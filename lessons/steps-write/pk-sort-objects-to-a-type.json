@@ -377,54 +377,6 @@
   }
  },
  "youdo-2": {
-  "goal": "We find: all the leaves.",
-  "steps": [
-   "Look at all the things.",
-   "Here is a leaf. Can you find more?",
-   "So these 3 are leaves. Circle them."
-  ],
-  "why": "Leaves can be red, brown or green.",
-  "say": [
-   "Look at the shape.",
-   "3 leaves."
-  ],
-  "answer": "There are 3 leaves.",
-  "pic": {
-   "fp": "136agj6",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [4, 8, 648, 150]},
-    {"k": "own", "crop": [4, 8, 648, 150], "marks": [["ring", 108, 20, 81, 60]]},
-    {"k": "own", "crop": [4, 8, 648, 150], "marks": [["path", "M122 20h53a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-53a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "b"], ["path", "M32 85h53a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-53a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "b"], ["path", "M231 87h53a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-53a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
- },
- "exit-0": {
-  "goal": "We find: all the cars.",
-  "steps": [
-   "Look at all the toys.",
-   "Here is a car. Can you find more?",
-   "So these 3 are cars. Circle them."
-  ],
-  "why": "A car has wheels.",
-  "say": [
-   "These are cars.",
-   "These are not cars."
-  ],
-  "answer": "There are 3 cars.",
-  "pic": {
-   "fp": "fsm0d4",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [20, 8, 458, 202]},
-    {"k": "own", "crop": [20, 8, 458, 202], "marks": [["ring", 224, 24, 104, 81]]},
-    {"k": "own", "crop": [20, 8, 458, 202], "marks": [["path", "M238 24h76a14 14 0 0 1 14 14v53a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-53a14 14 0 0 1 14 -14Z", "b"], ["path", "M381 36h76a14 14 0 0 1 14 14v53a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-53a14 14 0 0 1 14 -14Z", "b"], ["path", "M167 126h76a14 14 0 0 1 14 14v53a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-53a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
- },
- "youdo-3": {
   "goal": "We find: the hoop for each thing.",
   "steps": [
    "Look at each hoop. Leaves here. Stones here.",
@@ -438,41 +390,73 @@
    "Stones go with stones."
   ],
   "answer": "The leaf goes to the leaf hoop. The 2 stones go to the stone hoop.",
-  "pic": {
-   "fp": "1prd91b",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, 8, 440, 364], "marks": [["ring", 37, 138, 124, 124], ["ring", 271, 138, 124, 124]]},
-    {"k": "own", "crop": [-4, 8, 440, 364], "marks": [["ring", 168, 11, 92, 68]]},
-    {"k": "own", "crop": [-4, 8, 440, 364], "marks": [["path", "M213 74L160 300", "b"], ["ring", 14, 14, 90, 66], ["ring", 327, 14, 90, 66]]},
-    {"k": "own", "crop": [-4, 8, 440, 364], "marks": [["path", "M213 74L160 300", "b"], ["path", "M84 74Q215 130 278 304", "b"], ["path", "M396 74Q428 180 386 302", "b"]]}
-   ]
-  }
+  "pic": {"fp": "1prd91b", "first": true, "see": [], "write": [{"k": "own", "crop": [-4, 8, 440, 364], "marks": [["ring", 37, 138, 124, 124], ["ring", 271, 138, 124, 124]]}, {"k": "own", "crop": [-4, 8, 440, 364], "marks": [["ring", 168, 11, 92, 68]]}, {"k": "own", "crop": [-4, 8, 440, 364], "marks": [["path", "M213 74L160 300", "b"], ["ring", 14, 14, 90, 66], ["ring", 327, 14, 90, 66]]}, {"k": "own", "crop": [-4, 8, 440, 364], "marks": [["path", "M213 74L160 300", "b"], ["path", "M84 74Q215 130 278 304", "b"], ["path", "M396 74Q428 180 386 302", "b"]]}]}
+ },
+ "exit-0": {
+  "goal": "We find: which hoop each toy goes in.",
+  "steps": [
+   "Look at the first toy. Is it a car?",
+   "Yes. It goes here. Is the ball a car?",
+   "No. It goes here. Where does teddy go?",
+   "So these are cars. These are not cars."
+  ],
+  "why": "We ask 1 question for every toy: is it a car?",
+  "say": [
+   "These are cars.",
+   "These are not cars."
+  ],
+  "answer": "2 toys are cars. The ball and teddy are not cars.",
+  "keep": [{"k": "own", "marks": [["ring", 26.0, 4, 104, 92.0]]}, {"k": "own", "marks": [["path", "M78 98L89 202", "b"], ["ring", 168.0, 2, 100, 96.0]]}, {"k": "own", "marks": [["path", "M78 98L89 202", "b"], ["path", "M218 98L407 202", "b"], ["ring", 308.0, 2, 100, 96.0]]}, {"k": "own", "marks": [["path", "M78 98L89 202", "b"], ["path", "M218 98L407 202", "b"], ["path", "M358 98L477 202", "b"], ["path", "M498 98L179 202", "b"]]}],
+  "pic": {"first": true, "see": []}
+ },
+ "youdo-3": {
+  "goal": "We find: all the leaves.",
+  "steps": [
+   "Look at all the things.",
+   "Here is a leaf. Can you find more?",
+   "So these 3 are leaves. Circle them."
+  ],
+  "why": "Leaves can be red, brown or green.",
+  "say": [
+   "Look at the shape.",
+   "3 leaves."
+  ],
+  "answer": "There are 3 leaves.",
+  "pic": {"fp": "136agj6", "first": true, "see": [], "write": [{"k": "own", "crop": [4, 8, 648, 150]}, {"k": "own", "crop": [4, 8, 648, 150], "marks": [["ring", 108, 20, 81, 60]]}, {"k": "own", "crop": [4, 8, 648, 150], "marks": [["path", "M122 20h53a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-53a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "b"], ["path", "M32 85h53a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-53a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "b"], ["path", "M231 87h53a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-53a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "youdo-4": {
-  "goal": "We find: 1 more thing that belongs.",
+  "asks": {"n": 3, "2": "How many leaves go together?"},
+  "goal": "We find: 3 things that go together, and why.",
   "steps": [
-   "Look in the hoop. What are these?",
-   "These are fruit. What can you draw?",
-   "So draw 1 more fruit. Here is 1 way."
+   "Find a leaf. Color it.",
+   "Find 2 more leaves.",
+   "So the 3 leaves go together."
   ],
-  "why": "A fruit belongs with fruit.",
+  "why": "Things of one type go together.",
   "say": [
-   "Apple, pear, banana.",
-   "1 more fruit."
+   "These are all leaves.",
+   "The 3 leaves go together."
   ],
-  "answer": "1 more fruit is in the hoop, like an orange.",
-  "pic": {
-   "fp": "1pbdz8m",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 396, 226]},
-    {"k": "own", "crop": [-4, -4, 396, 226], "marks": [["t", 246, 172, "?", "k", 30]]},
-    {"k": "own", "crop": [-4, -4, 396, 226], "marks": [["paint", "M248.0 156.0Q251.1 142.6 266.0 144.7Q263.4 159.1 248.0 156.0Z", "g", 1], ["paint", "M248.0 156.0L263.4 146.2Z", "g", 1], ["paint", "M226 175a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "o", 1]]}
-   ]
-  },
-  "note": "Any fruit is right."
+  "answer": "3 leaves go together. 3 cars go together too.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M58 100C62 32 116 14 166 24C158 80 116 116 58 100z", "g"], ["line", 48, 110, 130, 48, "k"]]}, {"k": "own", "marks": [["paint", "M58 100C62 32 116 14 166 24C158 80 116 116 58 100z", "g"], ["line", 48, 110, 130, 48, "k"], ["paint", "M478 100C482 32 536 14 586 24C578 80 536 116 478 100z", "g"], ["line", 468, 110, 550, 48, "k"], ["paint", "M268 230C272 162 326 144 376 154C368 210 326 246 268 230z", "g"], ["line", 258, 240, 340, 178, "k"]]}, {"k": "own", "marks": [["paint", "M58 100C62 32 116 14 166 24C158 80 116 116 58 100z", "g"], ["line", 48, 110, 130, 48, "k"], ["paint", "M478 100C482 32 536 14 586 24C578 80 536 116 478 100z", "g"], ["line", 468, 110, 550, 48, "k"], ["paint", "M268 230C272 162 326 144 376 154C368 210 326 246 268 230z", "g"], ["line", 258, 240, 340, 178, "k"]]}]}
+ },
+ "youdo-5": {
+  "asks": {"n": 4, "1": "What is not a leaf?"},
+  "goal": "We find: 2 leaves and 2 other things to draw.",
+  "steps": [
+   "Draw a green leaf and a red leaf.",
+   "In the next box, draw a stone.",
+   "Draw a car too. It is not a leaf.",
+   "So one box is leaves and one is not leaves."
+  ],
+  "why": "Things of one type go together.",
+  "say": [
+   "Leaves here.",
+   "Not leaves there.",
+   "One box is leaves",
+   "and one is not leaves."
+  ],
+  "answer": "One box is leaves and one is not leaves. Anything that is not a leaf works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M33.36 148.6C38.16 83.8 93.36 62.2 141.36 74.2C134.16 127 90.96 163 33.36 148.6z", "g"], ["path", "M23.76 158.2L107.76 95.8", "k"], ["paint", "M181.2 148.6C186 83.8 241.2 62.2 289.2 74.2C282 127 238.8 163 181.2 148.6z", "r"], ["path", "M171.6 158.2L255.6 95.8", "k"]]}, {"k": "own", "marks": [["paint", "M33.36 148.6C38.16 83.8 93.36 62.2 141.36 74.2C134.16 127 90.96 163 33.36 148.6z", "g"], ["path", "M23.76 158.2L107.76 95.8", "k"], ["paint", "M181.2 148.6C186 83.8 241.2 62.2 289.2 74.2C282 127 238.8 163 181.2 148.6z", "r"], ["path", "M171.6 158.2L255.6 95.8", "k"], ["paint", "M353.1 129.2C350.8 97 385.3 85.5 415.2 90.1C447.4 94.7 465.8 115.4 458.9 133.8C452 156.8 360 159.1 353.1 129.2z", "p"], ["path", "M380.7 110.8C389.9 103.9 399.1 102.75 408.3 103.9", "k"]]}, {"k": "own", "marks": [["paint", "M33.36 148.6C38.16 83.8 93.36 62.2 141.36 74.2C134.16 127 90.96 163 33.36 148.6z", "g"], ["path", "M23.76 158.2L107.76 95.8", "k"], ["paint", "M181.2 148.6C186 83.8 241.2 62.2 289.2 74.2C282 127 238.8 163 181.2 148.6z", "r"], ["path", "M171.6 158.2L255.6 95.8", "k"], ["paint", "M353.1 129.2C350.8 97 385.3 85.5 415.2 90.1C447.4 94.7 465.8 115.4 458.9 133.8C452 156.8 360 159.1 353.1 129.2z", "p"], ["path", "M380.7 110.8C389.9 103.9 399.1 102.75 408.3 103.9", "k"], ["paint", "M518.36 112.6L531.86 77.5L575.06 77.5L588.56 112.6z", "y"], ["paint", "M485.96 112.6L615.56 112.6L615.56 145L485.96 145z", "b"], ["paint", "M499.46 147.7C499.46 138.76 506.72 131.5 515.66 131.5C524.6 131.5 531.86 138.76 531.86 147.7C531.86 156.64 524.6 163.9 515.66 163.9C506.72 163.9 499.46 156.64 499.46 147.7z", "p"], ["paint", "M569.66 147.7C569.66 138.76 576.92 131.5 585.86 131.5C594.8 131.5 602.06 138.76 602.06 147.7C602.06 156.64 594.8 163.9 585.86 163.9C576.92 163.9 569.66 156.64 569.66 147.7z", "p"]]}, {"k": "own", "marks": [["paint", "M33.36 148.6C38.16 83.8 93.36 62.2 141.36 74.2C134.16 127 90.96 163 33.36 148.6z", "g"], ["path", "M23.76 158.2L107.76 95.8", "k"], ["paint", "M181.2 148.6C186 83.8 241.2 62.2 289.2 74.2C282 127 238.8 163 181.2 148.6z", "r"], ["path", "M171.6 158.2L255.6 95.8", "k"], ["paint", "M353.1 129.2C350.8 97 385.3 85.5 415.2 90.1C447.4 94.7 465.8 115.4 458.9 133.8C452 156.8 360 159.1 353.1 129.2z", "p"], ["path", "M380.7 110.8C389.9 103.9 399.1 102.75 408.3 103.9", "k"], ["paint", "M518.36 112.6L531.86 77.5L575.06 77.5L588.56 112.6z", "y"], ["paint", "M485.96 112.6L615.56 112.6L615.56 145L485.96 145z", "b"], ["paint", "M499.46 147.7C499.46 138.76 506.72 131.5 515.66 131.5C524.6 131.5 531.86 138.76 531.86 147.7C531.86 156.64 524.6 163.9 515.66 163.9C506.72 163.9 499.46 156.64 499.46 147.7z", "p"], ["paint", "M569.66 147.7C569.66 138.76 576.92 131.5 585.86 131.5C594.8 131.5 602.06 138.76 602.06 147.7C602.06 156.64 594.8 163.9 585.86 163.9C576.92 163.9 569.66 156.64 569.66 147.7z", "p"]]}]}
  }
 }

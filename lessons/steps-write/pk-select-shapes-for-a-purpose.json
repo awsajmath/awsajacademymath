@@ -174,32 +174,21 @@
   "note": "Other answers are right too: the orange square (the only orange one) or the turned square (the only turned one). Ask for the reason."
  },
  "ido-1": {
-  "goal": "We find: the shapes that do not belong.",
+  "goal": "We find: the shape for the window.",
   "steps": [
-   "Look at the 3 shapes.",
-   "Look at the colors. Which is different?",
-   "Blue does not belong. Which one has corners?",
-   "So the triangle also does not belong."
+   "The house needs a window.",
+   "Count the sides of the space. How many?",
+   "4 sides. Which shape has 4 sides?",
+   "So the square fits. Circle it."
   ],
-  "why": "Each one is different in 1 way.",
+  "why": "The window has 4 sides, so a square fits.",
   "say": [
-   "This one is blue.",
-   "This one has corners.",
-   "They do not belong."
+   "The window has 4 sides.",
+   "I chose a square because it fits."
   ],
-  "answer": "The blue circle is the only blue one. The triangle is the only one with corners.",
-  "pic": {
-   "fp": "88sy8b",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-10, -8, 440, 208]},
-    {"k": "own", "crop": [-10, -8, 440, 208], "marks": [["paint", "M32 180a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "b"], ["paint", "M188 180a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "g"], ["paint", "M354 180a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "g"]]},
-    {"k": "own", "crop": [-10, -8, 440, 208], "marks": [["oval", 0, 40, 86, 86], ["dot", 365, 44, "r"], ["dot", 320, 122, "r"], ["dot", 410, 122, "r"]]},
-    {"k": "own", "crop": [-10, -8, 440, 208], "marks": [["oval", 0, 40, 86, 86, "b"], ["path", "M323 31h84a14 14 0 0 1 14 14v75a14 14 0 0 1 -14 14h-84a14 14 0 0 1 -14 -14v-75a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  },
-  "note": "The big circle is right too: it is the only big one. Any shape is right with a good reason."
+  "answer": "The square. It fits the window because it has 4 sides.",
+  "keep": [{"k": "own", "crop": [-6, -4, 772, 216], "marks": [["path", "M63.8 116.5H113.4V166.1H63.8Z", "y"]]}, {"k": "own", "crop": [-6, -4, 772, 216], "marks": [["path", "M63.8 116.5H113.4V166.1H63.8Z", "y"], ["t", 50, 141, "1", "k", 28], ["t", 88.6, 101, "2", "k", 28], ["t", 127, 141, "3", "k", 28], ["t", 88.6, 184, "?", "k", 28]]}, {"k": "own", "crop": [-6, -4, 772, 216], "marks": [["path", "M63.8 116.5H113.4V166.1H63.8Z", "y"], ["t", 50, 141, "1", "k", 28], ["t", 88.6, 101, "2", "k", 28], ["t", 127, 141, "3", "k", 28], ["t", 88.6, 184, "4", "k", 28]]}, {"k": "own", "crop": [-6, -4, 772, 216], "marks": [["paint", "M63.8 116.5H113.4V166.1H63.8Z", "b", 1], ["ring", 449, 44, 120, 120, "b"]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: the shape that does not belong.",
@@ -377,56 +366,56 @@
   }
  },
  "exit-0": {
-  "goal": "We find: if the 2 shapes are the same shape.",
-  "steps": [
-   "Look at the 2 shapes.",
-   "Count the sides of each. How many?",
-   "4 sides and 4 sides. Same shape?",
-   "So both are squares. Circle yes."
-  ],
-  "why": "A turned square is still a square.",
-  "say": [
-   "4 sides and 4 sides.",
-   "Both are squares.",
-   "Yes, the same shape."
-  ],
-  "answer": "Yes, both shapes are squares. One is turned.",
-  "pic": {
-   "fp": "1f7m4h5",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-48, -4, 698, 184]},
-    {"k": "own", "crop": [-48, -4, 698, 184], "marks": [["t", 63, 13, "1", "k", 28], ["t", 134, 86, "2", "k", 28], ["t", 63, 161, "3", "k", 28], ["t", -14, 86, "?", "k", 20], ["t", 314, 34, "1", "k", 28], ["t", 314, 138, "2", "k", 28], ["t", 210, 138, "3", "k", 28], ["t", 202, 34, "?", "k", 20]]},
-    {"k": "own", "crop": [-48, -4, 698, 184], "marks": [["t", 63, 13, "1", "k", 28], ["t", 134, 86, "2", "k", 28], ["t", 63, 161, "3", "k", 28], ["t", -14, 86, "4", "k", 28], ["t", 314, 34, "1", "k", 28], ["t", 314, 138, "2", "k", 28], ["t", 210, 138, "3", "k", 28], ["t", 202, 34, "4", "k", 28]]},
-    {"k": "own", "crop": [-48, -4, 698, 184], "marks": [["path", "M404 9h85a14 14 0 0 1 14 14v132a14 14 0 0 1 -14 14h-85a14 14 0 0 1 -14 -14v-132a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
- },
- "youdo-3": {
   "goal": "We find: the shape for the tent.",
   "steps": [
-   "The tent needs a shape.",
-   "Count the sides. How many?",
-   "It has 3 sides. What shape is it?",
-   "So it is a triangle. Draw it."
+   "Look at the tent space.",
+   "Count its sides. How many?",
+   "3 sides. Which shape has 3 sides?",
+   "So the triangle fits. Circle it."
   ],
-  "why": "A shape with 3 straight sides is a triangle.",
+  "why": "The tent has 3 sides, so a triangle fits.",
   "say": [
-   "Count the sides. 1, 2, 3.",
-   "Draw a triangle."
+   "The tent has 3 sides.",
+   "I chose a triangle because it fits."
   ],
-  "answer": "A triangle is drawn for the tent.",
-  "pic": {
-   "fp": "wue2iu",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-14, -4, 194, 234]},
-    {"k": "own", "crop": [-14, -4, 194, 234], "marks": [["t", 33, 140, "1", "k", 34], ["t", 133, 140, "2", "k", 34], ["t", 83, 198, "?", "k", 34]]},
-    {"k": "own", "crop": [-14, -4, 194, 234], "marks": [["dot", 8, 213, "r"], ["dot", 158, 213, "r"], ["dot", 83, 83, "r"], ["t", 33, 140, "1", "k", 34], ["t", 133, 140, "2", "k", 34], ["t", 83, 198, "3", "k", 34]]},
-    {"k": "own", "crop": [-14, -4, 194, 234], "marks": [["path", "M8 213L158 213L83 83Z", "b"]]}
-   ]
-  }
+  "answer": "The triangle. It fits the tent because it has 3 sides.",
+  "keep": [{"k": "own", "crop": [-6, -4, 861, 192], "marks": [["path", "M8 171.9L128 171.9L68 68Z", "y"]]}, {"k": "own", "crop": [-6, -4, 861, 192], "marks": [["path", "M8 171.9L128 171.9L68 68Z", "g"], ["t", 22, 112, "1", "k", 30], ["t", 114, 112, "2", "k", 30], ["t", 68, 150, "?", "k", 30]]}, {"k": "own", "crop": [-6, -4, 861, 192], "marks": [["path", "M8 171.9L128 171.9L68 68Z", "g"], ["t", 22, 112, "1", "k", 30], ["t", 114, 112, "2", "k", 30], ["t", 68, 150, "3", "k", 30]]}, {"k": "own", "crop": [-6, -4, 861, 192], "marks": [["paint", "M8 171.9L128 171.9L68 68Z", "g", 1], ["ring", 469, 18, 157, 142, "b"]]}],
+  "pic": {"first": true, "see": []}
+ },
+ "youdo-3": {
+  "asks": {"n": 4, "1": "What shape can the door be?"},
+  "goal": "We find: good shapes for the door and the window.",
+  "steps": [
+   "Draw a big square for the house.",
+   "Pick a tall rectangle for the door.",
+   "Pick a circle for the window.",
+   "So each part has a good shape."
+  ],
+  "why": "We pick a shape that is good for the job.",
+  "say": [
+   "Think: which shape",
+   "is good for a door?",
+   "Each part has a good shape."
+  ],
+  "answer": "Each part has a good shape. A square window also works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M390 90L390 230L250 230L250 90z", "y"], ["paint", "M232 90L320 14L408 90z", "r"]]}, {"k": "own", "marks": [["paint", "M390 90L390 230L250 230L250 90z", "y"], ["paint", "M232 90L320 14L408 90z", "r"], ["paint", "M268 144h44v86h-44z", "o"]]}, {"k": "own", "marks": [["paint", "M390 90L390 230L250 230L250 90z", "y"], ["paint", "M232 90L320 14L408 90z", "r"], ["paint", "M268 144h44v86h-44z", "o"], ["paint", "M331 146a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "b"]]}, {"k": "own", "marks": [["paint", "M390 90L390 230L250 230L250 90z", "y"], ["paint", "M232 90L320 14L408 90z", "r"], ["paint", "M268 144h44v86h-44z", "o"], ["paint", "M331 146a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "b"]]}]}
+ },
+ "youdo-4": {
+  "asks": {"n": 4, "2": "How is the triangle different?"},
+  "goal": "We find: 3 shapes to draw where 1 does not belong.",
+  "steps": [
+   "Draw 2 blue circles.",
+   "Draw 1 blue triangle.",
+   "The triangle is not a circle.",
+   "So the triangle does not belong."
+  ],
+  "why": "A shape can be different in shape, size or color.",
+  "say": [
+   "Make 2 go together.",
+   "Make 1 different.",
+   "The triangle does not belong."
+  ],
+  "answer": "The triangle does not belong. A different size or color also works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M133 125a52 52 0 1 0 104 0a52 52 0 1 0 -104 0z", "b"], ["paint", "M268 125a52 52 0 1 0 104 0a52 52 0 1 0 -104 0z", "b"]]}, {"k": "own", "marks": [["paint", "M133 125a52 52 0 1 0 104 0a52 52 0 1 0 -104 0z", "b"], ["paint", "M268 125a52 52 0 1 0 104 0a52 52 0 1 0 -104 0z", "b"], ["paint", "M456 77.65L510 171.18L402 171.18z", "b"]]}, {"k": "own", "marks": [["paint", "M133 125a52 52 0 1 0 104 0a52 52 0 1 0 -104 0z", "b"], ["paint", "M268 125a52 52 0 1 0 104 0a52 52 0 1 0 -104 0z", "b"], ["paint", "M456 77.65L510 171.18L402 171.18z", "b"], ["ring", 395, 70.7, 122, 107.5]]}, {"k": "own", "marks": [["paint", "M133 125a52 52 0 1 0 104 0a52 52 0 1 0 -104 0z", "b"], ["paint", "M268 125a52 52 0 1 0 104 0a52 52 0 1 0 -104 0z", "b"], ["paint", "M456 77.65L510 171.18L402 171.18z", "b"]]}]}
  }
 }

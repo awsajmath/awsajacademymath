@@ -34,7 +34,9 @@
   // the picture for a card word (the lesson slides' own pictures, tk/ordercards_pics.js), or null (a word card)
   function picOf(w) {
     if (!PICS) return null; const k = lc(w), a = PICS.alias[k] || k;
-    return PICS.pics[a] || null;
+    if (PICS.pics[a]) return PICS.pics[a];
+    // a thing the slide shows (the house with the red roof): its own drawing
+    const S = window.AwsajSlide; if (!S || !S.has(k) || !S.found().some(q => q.k.replace(/~\d+$/, '') === k)) return null; const g = S.art(k); return g ? [100, 100, g] : null;
   }
   function picSVG(w, x, y, bw, bh) {
     const p = picOf(w); if (!p) return '';
@@ -318,7 +320,7 @@
       // the move: an orange arrow from the marker one card on (after) or back (before)
       if (s.mk >= 0 && (s.ask === 'after' || s.ask === 'before') && s.lit.length && !s.ring) {
         const j = s.ans[0], [xa, ya] = G.at(s.mk), [xb, yb] = G.at(j);
-        if (ya === yb) { const y = ya + G.ch + 22, a = xa + G.cw / 2, b = xb + G.cw / 2; g += `<path d="M${a} ${y} Q ${(a + b) / 2} ${y + 34} ${b} ${y}" fill="none" stroke="${C_OB}" stroke-width="4"/><path d="M${b} ${y - 2} l${b > a ? -4 : 4} 14 l${b > a ? -10 : 10} -8z" fill="${C_OB}"/>`; }
+        if (ya === yb) { const y = ya + G.ch + 22, a = xa + G.cw / 2, b = xb + G.cw / 2; g += `<path d="M${a} ${y} Q ${(a + b) / 2} ${y + 34} ${b} ${y}" fill="none" stroke="${C_OB}" stroke-width="4"/><path d="${TK.util.jumpHead(a, y, (a + b) / 2, y + 34, b, y, 4)}" fill="${C_OB}"/>`; }
       }
       return g;
     },

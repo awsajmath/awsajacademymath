@@ -1,7 +1,7 @@
 {
  "slug": "g2-years-months-and-days",
  "scripts": {
-  "efc36137a1": "4 × 10 is / 4 *tens*. | 10, 20, 30, [40]. / 4 × 10 = [40].",
+  "2972046f83": "I add *ones to ones*, / tens to tens. | 6 + 2 = [8]. / 3 + 4 = [7]. / 36 + 42 = [78].",
   "c142496fb8": "The long hand / counts *minutes* in 5s. | The short hand is past [10]. / The long hand is on 8: [40]. / It is [10:40].",
   "ab1a3dd985": "*Ones* from ones, / tens from tens. | 2 − 1 = [1]. / 7 − 3 = [4]. / 72 − 31 = [41].",
   "98d04520ec": "*Halves* are / 2 equal parts. | [4] and [4] make 8. / Half of 8 is [4].",
@@ -26,6 +26,11 @@
   "4ca85155a3": "Each *column* / is a day of the week. | 15 is under [Tue]. / June 15 is a [Tuesday].",
   "7707da36ef": "A *leap year* has / 1 extra day. | 28 + 1 = [29]. / I circle [b].",
   "ced55994a1": "1 week is *7 days*. / I change weeks to days. | 4 × 7 = [28]. / January has [31] days. / [31] is more than [28].",
-  "d04891de38": "A *leap year* has / 1 extra day. | 365 + 1 = [366]. / It is [true]."
+  "d04891de38": "A *leap year* has / 1 extra day. | 365 + 1 = [366]. / It is [true].",
+  "e096e1fd11": "1 week is / *7 days*. | 7, 14, [21]. / 3 × 7 = [21]. / 3 weeks is [21] days.",
+  "157ff8ffee": "1 week is 7 days. / Count in 7s. | [5] weeks = [35] days",
+  "277bca6b63": "Circle all the *months* / with 31 days first. | [July] and [August]",
+  "32a5d98bd2": "April has [30] days. | A year has [365] days. / A *leap year* has 1 more: / [366] days.",
+  "f8a2331710": "6 weeks is [42] days. / A month is *31 or fewer*. | 6 weeks [>] 1 month."
  }
 }

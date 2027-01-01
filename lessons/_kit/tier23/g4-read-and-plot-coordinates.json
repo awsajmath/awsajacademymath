@@ -3,7 +3,7 @@
  "lines": {
   "4687a1b73d": "Give the fact: 5 × 7 = 35 is written. Student adds 3 × 7.",
   "33e686ae26": "Smaller: halves first (2 halves make 1 whole), then fourths, then eighths.",
-  "305b592a0d": "Smaller: 2 tens + 5 tens = 7 tens first. Then add 5 ones.",
+  "305b592a0d": "Smaller: 5 ones + 0 ones = 5 ones first. Then add 2 tens + 5 tens.",
   "54d06adcf7": "Give the first step: 500, 550 (halfway) and 600 are written. Student says which is closer.",
   "df3197599e": "Point: student points to where the 2 axes meet. Choice of 2: (0, 0) or (1, 1).",
   "1cf8f535fb": "Pair it: in (3, 4), y = 4. Then in (5, 7), y = ?",
@@ -25,6 +25,9 @@
   "7ea547bf39": "Give the first step: x = 2 is written. Student finds y from (9, 6).",
   "ba0f5bd00a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "0aa91638fe": "Fewer: plot (1, 1) and (2, 2) only. Ask, what do you notice?",
-  "35bec7ef85": "Pair it: (0, 3) is on the y-axis at 3. Then (0, 7)."
+  "35bec7ef85": "Pair it: (0, 3) is on the y-axis at 3. Then (0, 7).",
+  "5b984f57fc": "Give the first step: y = 4 for A and B is written. Student picks one more x.",
+  "4737b92367": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "3c37b477a5": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

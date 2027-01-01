@@ -1,0 +1,81 @@
+{
+ "id": "G3_6_times_table_and_division_facts",
+ "module": "g3_6_times_table_and_division_facts",
+ "gap": "The Exit asks for a missing number (6 × □ = 36) and 2 division facts. The I Do problems only count in 6s and double the 3s.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Use the array. Find each missing number.\", svg=array(4, 6), work=AN(frs(\"6 × {B} = 24\" + SP + \"24 ÷ 6 = {B}\", \"{B} ÷ 4 = 6\"), \"4\", \"4\", \"24\"), a=\"6 × 4 = 24; 24 ÷ 6 = 4; 24 ÷ 4 = 6\", notes=\"Each row has 6. Count in 6s: 6, 12, 18, 24. That is 4 rows, so 6 × 4 = 24. The same 3 numbers make the 2 division facts.\")",
+   "g": {
+    "intro": "In this problem we find a missing number in 3 facts.",
+    "teach": "Multiply and divide undo each other. 6, 4 and 24 make 1 fact family.",
+    "how": [
+     "Count the rows in 6s: 6, 12, 18, 24.",
+     "That is 4 rows, so 6 × 4 = 24.",
+     "Divide: 24 ÷ 6 = 4.",
+     "The first number is the total: 24 ÷ 4 = 6."
+    ],
+    "say": "Divide *undoes* multiply. | 6 × [4] = 24. / 24 ÷ 6 = [4]. / [24] ÷ 4 = 6.",
+    "tier": "Smaller: 6 × ___ = 12 and 12 ÷ 6 = ___ first, with 2 rows of 6.",
+    "watch": "Writing 18 for 6 × ___ = 24 (24 − 6). Response: “How many rows of 6 make 24?”",
+    "concrete": [
+     "Make rows of 6 counters until you have 24.",
+     "Count the rows: 4.",
+     "Put the 24 counters into 4 equal groups: 6 in each."
+    ],
+    "visual": [
+     "Point to each row and count in 6s: 6, 12, 18, 24.",
+     "Count the rows: 4.",
+     "Write 24 ÷ 6 = 4 and 24 ÷ 4 = 6."
+    ],
+    "words": "How many 6s make 24? In a division, the total comes first.",
+    "best": [
+     {
+      "k": "array",
+      "rows": 4,
+      "cols": 6,
+      "showTotal": true
+     },
+     {
+      "k": "countingstick",
+      "step": 6,
+      "ask": [
+       4
+      ]
+     },
+     {
+      "k": "multchart",
+      "col": 6,
+      "hit": [
+       4,
+       6
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I count the rows in 6s to 24. Then I use the same 3 numbers to divide.",
+    "ask": "How many 6s make 24?",
+    "right": "4; 4; 24",
+    "mistake": "Writes 18 for 6 × ___ = 24: takes 6 away from 24."
+   },
+   "steps": {
+    "goal": "We find: 6 × ? = 24, 24 ÷ 6 = ? and ? ÷ 4 = 6.",
+    "steps": [
+     "6 × ? = 24. Count in 6s: 6, 12, 18, 24.",
+     "That is 4 rows of 6. 6 × 4 = 24.",
+     "24 ÷ 6: how many 6s are in 24? 4.",
+     "? ÷ 4 = 6. The total comes first. Go back: 6 × 4 = 24.",
+     "So 6 × 4 = 24, 24 ÷ 6 = 4 and 24 ÷ 4 = 6."
+    ],
+    "why": "Divide undoes multiply. 4 rows of 6 make 24, so 24 makes 4 groups of 6.",
+    "say": [
+     "Count in 6s to 24.",
+     "That is 4 rows.",
+     "24 ÷ 6 = 4."
+    ],
+    "answer": "6 × 4 = 24, 24 ÷ 6 = 4 and 24 ÷ 4 = 6."
+   },
+   "materials": "24 counters"
+  }
+ }
+}

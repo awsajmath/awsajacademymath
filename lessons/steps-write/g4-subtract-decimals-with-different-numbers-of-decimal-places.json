@@ -47,6 +47,7 @@
   "answer": "63 ÷ 7 = 9."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 367 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 6.",
@@ -192,23 +193,22 @@
   "answer": "5.36 − 3.50 = 1.86."
  },
  "youdo-1": {
-  "goal": "We find: 4.7 − 1.35 with the column method.",
+  "goal": "We decide: is Jassim right? Then we find 7.2 − 2.27.",
   "steps": [
-   "Write 4.7 over 1.35. Line up the decimal points.",
-   "4.7 has no hundredths. Write 0 there.",
-   "Hundredths: 0 is less than 5. Exchange 1 tenth for 10 hundredths: 10 − 5 = 5.",
-   "Tenths: 6 − 3 = 3.",
-   "Ones: 4 − 1 = 3.",
-   "So 4.7 − 1.35 = 3.35."
+   "7.2 = 7.20. Exchange 1 tenth for 10 hundredths.",
+   "Hundredths: 10 − 7 = 3.",
+   "Exchange 1 one for 10 tenths. Tenths: 11 − 2 = 9.",
+   "Ones: 6 − 2 = 4.",
+   "So 7.20 − 2.27 = 4.93. Circle False. We can find it."
   ],
-  "why": "1 of a place makes 10 of the place to its right. The number stays the same.",
+  "why": "When there are no hundredths, we make them from 1 tenth.",
   "say": [
-   "Points under points.",
-   "4.7 is the same as 4.70.",
-   "Not enough here: I exchange.",
-   "4.7 − 1.35 = 3.35."
+   "Write 7.2 as 7.20.",
+   "Exchange 1 tenth for 10 hundredths.",
+   "Jassim is not right."
   ],
-  "answer": "4.70 − 1.35 = 3.35."
+  "answer": "False. Exchange 1 tenth for 10 hundredths: 7.20 − 2.27 = 4.93.",
+  "pic": {"fp": "1al0a7s", "make": [["Build 7.2 with counters: 7 ones and 2 tenths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 7, "t": 2}]}], ["Take away 2.27. First take 7 hundredths. The hundredths column is empty. What can you exchange?", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 7, "t": 2}], "hl": ["h"]}], ["Exchange 1 tenth for 10 hundredths. Now there is 1 tenth and 10 hundredths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 7, "t": 1, "h": 10}], "add": {"h": 10}}], ["Now take away 7 hundredths. Can you do it?", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 7, "t": 1, "h": 10}], "gone": {"h": 7}}], ["Next, exchange 1 one for 10 tenths. Then you take away 2 tenths and 2 ones.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 6, "t": 11, "h": 3}], "add": {"t": 10}}]], "see": [["Look at the counters for 7.2. There are 7 ones and 2 tenths.", {"k": "own", "marks": []}], ["Jassim needs hundredths. Take 1 tenth. How many hundredths is it?", {"k": "own", "marks": [["ring", 256, 47, 48, 48], ["t", 428, 115, "?", "p", 34]]}], ["1 tenth is 10 hundredths. Exchange it. Now there are hundredths counters.", {"k": "own", "marks": [["x", 265, 55, 30, 30], ["arrow", 306, 90, 360, 95], ["dot", 372, 75, "p"], ["dot", 400, 75, "p"], ["dot", 428, 75, "p"], ["dot", 456, 75, "p"], ["dot", 484, 75, "p"], ["dot", 372, 117, "p"], ["dot", 400, 117, "p"], ["dot", 428, 117, "p"], ["dot", 456, 117, "p"], ["dot", 484, 117, "p"]]}], ["Write 7.2 as 7.20. Now do the hundredths: 10 − 7 = ?", [{"k": "own", "marks": [["x", 265, 55, 30, 30], ["dot", 372, 75, "p"], ["dot", 400, 75, "p"], ["dot", 428, 75, "p"], ["dot", 456, 75, "p"], ["dot", 484, 75, "p"], ["dot", 372, 117, "p"], ["dot", 400, 117, "p"], ["dot", 428, 117, "p"], ["dot", 456, 117, "p"], ["dot", 484, 117, "p"]], "h": 130}, {"k": "col", "op": "−", "rows": ["7.20", "2.27"], "ex": {"-1": "1", "-2": "10"}, "hi": [-2], "ans": "_.__"}]], ["10 − 7 = 3. Write 3 hundredths.", [{"k": "own", "marks": [["x", 265, 55, 30, 30], ["dot", 372, 75, "p"], ["dot", 400, 75, "p"], ["dot", 428, 75, "p"], ["dot", 456, 75, "p"], ["dot", 484, 75, "p"], ["dot", 372, 117, "p"], ["dot", 400, 117, "p"], ["dot", 428, 117, "p"], ["dot", 456, 117, "p"], ["dot", 484, 117, "p"]], "h": 130}, {"k": "col", "op": "−", "rows": ["7.20", "2.27"], "ex": {"-1": "1", "-2": "10"}, "hi": [-2], "ans": "_._3"}]], ["Next, the tenths. 1 tenth is not enough to take 2. Exchange 1 one for 10 tenths.", [{"k": "own", "marks": [["x", 265, 55, 30, 30], ["dot", 372, 75, "p"], ["dot", 400, 75, "p"], ["dot", 428, 75, "p"], ["dot", 456, 75, "p"], ["dot", 484, 75, "p"], ["dot", 372, 117, "p"], ["dot", 400, 117, "p"], ["dot", 428, 117, "p"], ["dot", 456, 117, "p"], ["dot", 484, 117, "p"]], "h": 130}, {"k": "col", "op": "−", "rows": ["7.20", "2.27"], "ex": {"0": "6", "-1": "11", "-2": "10"}, "hi": [-1], "ans": "_._3"}]], ["So was Jassim right? Circle True or False. Then finish: 11 − 2 tenths and 6 − 2 ones.", [{"k": "col", "op": "−", "rows": ["7.20", "2.27"], "ex": {"0": "6", "-1": "11", "-2": "10"}, "ans": "_._3"}, {"k": "cards", "items": ["True", "False"]}]]], "write": [{"k": "own", "marks": [["x", 265, 55, 30, 30], ["arrow", 306, 90, 360, 95], ["dot", 372, 75, "p"], ["dot", 400, 75, "p"], ["dot", 428, 75, "p"], ["dot", 456, 75, "p"], ["dot", 484, 75, "p"], ["dot", 372, 117, "p"], ["dot", 400, 117, "p"], ["dot", 428, 117, "p"], ["dot", 456, 117, "p"], ["dot", 484, 117, "p"]]}, [{"k": "own", "marks": [["x", 265, 55, 30, 30], ["dot", 372, 75, "p"], ["dot", 400, 75, "p"], ["dot", 428, 75, "p"], ["dot", 456, 75, "p"], ["dot", 484, 75, "p"], ["dot", 372, 117, "p"], ["dot", 400, 117, "p"], ["dot", 428, 117, "p"], ["dot", 456, 117, "p"], ["dot", 484, 117, "p"]], "h": 130}, {"k": "col", "op": "−", "rows": ["7.20", "2.27"], "ex": {"-1": "1", "-2": "10"}, "hi": [-2], "ans": "_._3"}], [{"k": "own", "marks": [["x", 265, 55, 30, 30], ["dot", 372, 75, "p"], ["dot", 400, 75, "p"], ["dot", 428, 75, "p"], ["dot", 456, 75, "p"], ["dot", 484, 75, "p"], ["dot", 372, 117, "p"], ["dot", 400, 117, "p"], ["dot", 428, 117, "p"], ["dot", 456, 117, "p"], ["dot", 484, 117, "p"]], "h": 130}, {"k": "col", "op": "−", "rows": ["7.20", "2.27"], "ex": {"0": "6", "-1": "11", "-2": "10"}, "ans": "_.93", "hi": [-1]}], [{"k": "own", "marks": [["x", 265, 55, 30, 30], ["dot", 372, 75, "p"], ["dot", 400, 75, "p"], ["dot", 428, 75, "p"], ["dot", 456, 75, "p"], ["dot", 484, 75, "p"], ["dot", 372, 117, "p"], ["dot", 400, 117, "p"], ["dot", 428, 117, "p"], ["dot", 456, 117, "p"], ["dot", 484, 117, "p"]], "h": 130}, {"k": "col", "op": "−", "rows": ["7.20", "2.27"], "ex": {"0": "6", "-1": "11", "-2": "10"}, "ans": "_.93", "hi": [0]}], [{"k": "col", "op": "−", "rows": ["7.20", "2.27"], "ex": {"0": "6", "-1": "11", "-2": "10"}, "ans": "4.93"}, {"k": "cards", "items": ["True", "False"]}]]}
  },
  "youdo-2": {
   "goal": "We find: 9.59 − 1.8 with the column method.",
@@ -230,6 +230,22 @@
   "answer": "9.59 − 1.80 = 7.79."
  },
  "youdo-5": {
+  "goal": "We find: 8 − 3.65. Then we circle it.",
+  "steps": [
+   "Start at 8. Jump back 0.65.",
+   "8 is 7 and 1. 1 − 0.65 = 0.35. So 8 − 0.65 = 7.35.",
+   "Then jump back 3 from 7.35.",
+   "So 8 − 3.65 = 4.35. Circle b)."
+  ],
+  "why": "The decimal part is one small jump. Then the whole number is an easy jump.",
+  "say": [
+   "Jump the decimal part first.",
+   "Then jump the ones.",
+   "8 − 3.65 = 4.35."
+  ],
+  "answer": "b) 4.35"
+ },
+ "youdo-3": {
   "goal": "We find: how long the plank is now.",
   "steps": [
    "Read the story two times.",
@@ -247,41 +263,24 @@
   ],
   "answer": "2.60 − 0.52 = 2.08. The plank is 2.08 m long."
  },
- "youdo-3": {
-  "goal": "We find: 8 − 3.65. Then we circle it.",
-  "steps": [
-   "Start at 8. Jump back 3: 8 − 3 = 5.",
-   "Then jump back 0.65 from 5.",
-   "5 is 4 and 1. 1 − 0.65 = 0.35.",
-   "So 8 − 3.65 = 4.35. Circle b)."
-  ],
-  "why": "Whole numbers are easy jumps. The decimal part is one more jump.",
-  "say": [
-   "Jump the ones first.",
-   "Then jump the decimal part.",
-   "8 − 3.65 = 4.35."
-  ],
-  "answer": "b) 4.35"
- },
  "youdo-6": {
-  "goal": "We find: the mass of the bag now.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 54.3, 7.2 and 14.54.",
-   "Draw a bar model. The whole is 54.3 g. Mark 7.2 g on it.",
-   "First work out 54.3 − 7.2. That is what is left.",
-   "Then take away 14.54 from what is left.",
-   "So 54.3 − 7.2 = 47.1, and 47.1 − 14.54 = 32.56. The mass of the bag is 32.56 g now."
+   "Pick a number with 1 decimal place: 5.4.",
+   "Write a placeholder 0: 5.40.",
+   "5.40 − 3.25 = 2.15.",
+   "So 5.4 − 2.15 = 3.25. There are other ways too."
   ],
-  "why": "The bar shows each part taken away. Work out what is left, one part at a time.",
+  "why": "5.4 is the same as 5.40.",
   "say": [
-   "The bag gets lighter.",
-   "First work out what is left.",
-   "The mass is 32.56 g."
+   "Write a placeholder 0 first: 5.40.",
+   "5.4 − 2.15 = 3.25"
   ],
-  "answer": "54.3 − 7.2 = 47.1, then 47.1 − 14.54 = 32.56. The mass of the bag is 32.56 g now."
+  "answer": "5.4 − 2.15 = 3.25 · 7.8 − 4.55 = 3.25. The number we take away must have 5 hundredths.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5.4 − ? = 3.25"]}]], "write": [{"k": "eq", "rows": ["5.4 − ? = 3.25"]}, {"k": "eq", "rows": ["5.4 − ? = 3.25"]}, {"k": "eq", "rows": ["5.4 − 2.15 = 3.25"]}, {"k": "eq", "rows": ["5.4 − 2.15 = 3.25", "7.8 − 4.55 = 3.25"]}]}
  },
  "pre-1": {
+  "asks": {"n": 5, "3": "How many tenths and hundredths does 4.70 have?"},
   "goal": "We find: the number equal to 4.7.",
   "steps": [
    "4.7 has 4 ones and 7 tenths.",
@@ -426,49 +425,26 @@
   }
  },
  "ido-2": {
-  "goal": "We decide: is Jassim right? Then we find 7.2 − 2.27.",
+  "goal": "We find: 4.7 − 1.35 with the column method.",
   "steps": [
-   "7.2 = 7.20. Exchange 1 tenth for 10 hundredths.",
-   "Hundredths: 10 − 7 = 3.",
-   "Exchange 1 one for 10 tenths. Tenths: 11 − 2 = 9.",
-   "Ones: 6 − 2 = 4.",
-   "So 7.20 − 2.27 = 4.93. Circle False. We can find it."
+   "Write 4.7 over 1.35. Line up the decimal points.",
+   "4.7 has no hundredths. Write 0 there.",
+   "Hundredths: 0 is less than 5. Exchange 1 tenth for 10 hundredths: 10 − 5 = 5.",
+   "Tenths: 6 − 3 = 3.",
+   "Ones: 4 − 1 = 3.",
+   "So 4.7 − 1.35 = 3.35."
   ],
-  "why": "When there are no hundredths, we make them from 1 tenth.",
+  "why": "1 of a place makes 10 of the place to its right. The number stays the same.",
   "say": [
-   "Write 7.2 as 7.20.",
-   "Exchange 1 tenth for 10 hundredths.",
-   "Jassim is not right."
+   "Points under points.",
+   "4.7 is the same as 4.70.",
+   "Not enough here: I exchange.",
+   "4.7 − 1.35 = 3.35."
   ],
-  "answer": "False. Exchange 1 tenth for 10 hundredths: 7.20 − 2.27 = 4.93.",
-  "pic": {
-   "fp": "1al0a7s",
-   "make": [
-    ["Build 7.2 with counters: 7 ones and 2 tenths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 7, "t": 2}]}],
-    ["Take away 2.27. First take 7 hundredths. The hundredths column is empty. What can you exchange?", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 7, "t": 2}], "hl": ["h"]}],
-    ["Exchange 1 tenth for 10 hundredths. Now there is 1 tenth and 10 hundredths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 7, "t": 1, "h": 10}], "add": {"h": 10}}],
-    ["Now take away 7 hundredths. Can you do it?", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 7, "t": 1, "h": 10}], "gone": {"h": 7}}],
-    ["Next, exchange 1 one for 10 tenths. Then you take away 2 tenths and 2 ones.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 6, "t": 11, "h": 3}], "add": {"t": 10}}]
-   ],
-   "see": [
-    ["Look at the counters for 7.2. There are 7 ones and 2 tenths.", {"k": "own", "marks": []}],
-    ["Jassim needs hundredths. Take 1 tenth. How many hundredths is it?", {"k": "own", "marks": [["ring", 256, 47, 48, 48], ["t", 428, 115, "?", "p", 34]]}],
-    ["1 tenth is 10 hundredths. Exchange it. Now there are hundredths counters.", {"k": "own", "marks": [["x", 265, 55, 30, 30], ["arrow", 306, 90, 360, 95], ["dot", 372, 75, "p"], ["dot", 400, 75, "p"], ["dot", 428, 75, "p"], ["dot", 456, 75, "p"], ["dot", 484, 75, "p"], ["dot", 372, 117, "p"], ["dot", 400, 117, "p"], ["dot", 428, 117, "p"], ["dot", 456, 117, "p"], ["dot", 484, 117, "p"]]}],
-    ["Write 7.2 as 7.20. Now do the hundredths: 10 − 7 = ?", [{"k": "own", "marks": [["x", 265, 55, 30, 30], ["dot", 372, 75, "p"], ["dot", 400, 75, "p"], ["dot", 428, 75, "p"], ["dot", 456, 75, "p"], ["dot", 484, 75, "p"], ["dot", 372, 117, "p"], ["dot", 400, 117, "p"], ["dot", 428, 117, "p"], ["dot", 456, 117, "p"], ["dot", 484, 117, "p"]], "h": 130}, {"k": "col", "op": "−", "rows": ["7.20", "2.27"], "ex": {"-1": "1", "-2": "10"}, "hi": [-2], "ans": "_.__"}]],
-    ["10 − 7 = 3. Write 3 hundredths.", [{"k": "own", "marks": [["x", 265, 55, 30, 30], ["dot", 372, 75, "p"], ["dot", 400, 75, "p"], ["dot", 428, 75, "p"], ["dot", 456, 75, "p"], ["dot", 484, 75, "p"], ["dot", 372, 117, "p"], ["dot", 400, 117, "p"], ["dot", 428, 117, "p"], ["dot", 456, 117, "p"], ["dot", 484, 117, "p"]], "h": 130}, {"k": "col", "op": "−", "rows": ["7.20", "2.27"], "ex": {"-1": "1", "-2": "10"}, "hi": [-2], "ans": "_._3"}]],
-    ["Next, the tenths. 1 tenth is not enough to take 2. Exchange 1 one for 10 tenths.", [{"k": "own", "marks": [["x", 265, 55, 30, 30], ["dot", 372, 75, "p"], ["dot", 400, 75, "p"], ["dot", 428, 75, "p"], ["dot", 456, 75, "p"], ["dot", 484, 75, "p"], ["dot", 372, 117, "p"], ["dot", 400, 117, "p"], ["dot", 428, 117, "p"], ["dot", 456, 117, "p"], ["dot", 484, 117, "p"]], "h": 130}, {"k": "col", "op": "−", "rows": ["7.20", "2.27"], "ex": {"0": "6", "-1": "11", "-2": "10"}, "hi": [-1], "ans": "_._3"}]],
-    ["So was Jassim right? Circle True or False. Then finish: 11 − 2 tenths and 6 − 2 ones.", [{"k": "col", "op": "−", "rows": ["7.20", "2.27"], "ex": {"0": "6", "-1": "11", "-2": "10"}, "ans": "_._3"}, {"k": "cards", "items": ["True", "False"]}]]
-   ],
-   "write": [
-    {"k": "own", "marks": [["x", 265, 55, 30, 30], ["arrow", 306, 90, 360, 95], ["dot", 372, 75, "p"], ["dot", 400, 75, "p"], ["dot", 428, 75, "p"], ["dot", 456, 75, "p"], ["dot", 484, 75, "p"], ["dot", 372, 117, "p"], ["dot", 400, 117, "p"], ["dot", 428, 117, "p"], ["dot", 456, 117, "p"], ["dot", 484, 117, "p"]]},
-    [{"k": "own", "marks": [["x", 265, 55, 30, 30], ["dot", 372, 75, "p"], ["dot", 400, 75, "p"], ["dot", 428, 75, "p"], ["dot", 456, 75, "p"], ["dot", 484, 75, "p"], ["dot", 372, 117, "p"], ["dot", 400, 117, "p"], ["dot", 428, 117, "p"], ["dot", 456, 117, "p"], ["dot", 484, 117, "p"]], "h": 130}, {"k": "col", "op": "−", "rows": ["7.20", "2.27"], "ex": {"-1": "1", "-2": "10"}, "hi": [-2], "ans": "_._3"}],
-    [{"k": "own", "marks": [["x", 265, 55, 30, 30], ["dot", 372, 75, "p"], ["dot", 400, 75, "p"], ["dot", 428, 75, "p"], ["dot", 456, 75, "p"], ["dot", 484, 75, "p"], ["dot", 372, 117, "p"], ["dot", 400, 117, "p"], ["dot", 428, 117, "p"], ["dot", 456, 117, "p"], ["dot", 484, 117, "p"]], "h": 130}, {"k": "col", "op": "−", "rows": ["7.20", "2.27"], "ex": {"0": "6", "-1": "11", "-2": "10"}, "ans": "_.93", "hi": [-1]}],
-    [{"k": "own", "marks": [["x", 265, 55, 30, 30], ["dot", 372, 75, "p"], ["dot", 400, 75, "p"], ["dot", 428, 75, "p"], ["dot", 456, 75, "p"], ["dot", 484, 75, "p"], ["dot", 372, 117, "p"], ["dot", 400, 117, "p"], ["dot", 428, 117, "p"], ["dot", 456, 117, "p"], ["dot", 484, 117, "p"]], "h": 130}, {"k": "col", "op": "−", "rows": ["7.20", "2.27"], "ex": {"0": "6", "-1": "11", "-2": "10"}, "ans": "_.93", "hi": [0]}],
-    [{"k": "col", "op": "−", "rows": ["7.20", "2.27"], "ex": {"0": "6", "-1": "11", "-2": "10"}, "ans": "4.93"}, {"k": "cards", "items": ["True", "False"]}]
-   ]
-  }
+  "answer": "4.70 − 1.35 = 3.35."
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "In which one are the decimal points in one line?"},
   "goal": "We decide: which is set out correctly, A or B?",
   "steps": [
    "In A the 5 ones are under the 2 tenths. The decimal points are not in one line.",
@@ -502,41 +478,40 @@
   }
  },
  "wedo-3": {
-  "goal": "We find: how much the book costs.",
+  "goal": "We find: how long the ribbon is now.",
   "steps": [
-   "The note is QR 10.00. The change is QR 5.55. The other part is the price.",
-   "From 5.55 to 6 is 0.45.",
-   "From 6 to 10 is 4.",
-   "So 10.00 − 5.55 = 4.45. The book costs QR 4.45."
+   "She cuts off 2.24 m, so subtract. Write 6.5 over 2.24. Line up the decimal points.",
+   "6.5 has no hundredths. Write 0 there: 6.50.",
+   "Hundredths: 0 is less than 4. Exchange 1 tenth for 10 hundredths: 10 − 4 = 6.",
+   "Tenths: 4 − 2 = 2. Ones: 6 − 2 = 4.",
+   "So 6.5 − 2.24 = 4.26. The ribbon is 4.26 m long."
   ],
-  "why": "The price and the change together make the note.",
+  "why": "1 of a place makes 10 of the place to its right. Check: 4.26 + 2.24 = 6.50.",
   "say": [
-   "The note is QR 10.",
-   "Take away the change.",
-   "The book costs QR 4.45."
+   "6.5 is the same as 6.50.",
+   "Not enough: I exchange.",
+   "4.26 m is left."
   ],
-  "answer": "QR 10.00 − QR 5.55 = QR 4.45. The book costs QR 4.45.",
-  "pic": {
-   "fp": "bo2w6y",
-   "make": [
-    ["Put down a QR 10 note. This is what Ali gives.", {"k": "money", "items": ["QR 10"]}],
-    ["Exchange it for 10 QR 1 notes. The change is QR 5.55. Take away 5 riyals first.", {"k": "money", "items": ["QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1"], "x": 5}],
-    ["Now take away 55 dh more. We need coins. Exchange QR 1 for coins. How many dirhams is that?", {"k": "money", "items": ["QR 1", "QR 1", "QR 1", "QR 1", "QR 1"]}],
-    ["QR 1 is 100 dh. Take away 55 dh. The money that is left is the price of the book. Count it.", {"k": "money", "items": ["QR 1", "QR 1", "QR 1", "QR 1", "25 dh", "10 dh", "10 dh", "50 dh", "5 dh"]}]
-   ],
-   "see": [
-    ["Read the story two times. Point to the note, QR 10.00. Point to the change, QR 5.55.", {"k": "own", "marks": []}],
-    ["Ali gives QR 10. A part pays for the book. The other part comes back as change.", [{"k": "bar", "rows": [{"top": "QR 10 note", "parts": [[4.45, "book ?", "o"], [5.55, "change QR 5.55", "g"]]}]}, {"k": "own", "marks": [], "h": 150}]],
-    ["Count up from the change to the note. How far is it from 5.55 to 6?", [{"k": "bar", "rows": [{"top": "QR 10 note", "parts": [[4.45, "book ?", "o"], [5.55, "change QR 5.55", "g"]]}]}, {"k": "line", "lo": 5, "hi": 10, "step": 1, "lab": [6, 7, 8, 9, 10], "pts": [[5.55, "5.55", "r"]], "jumps": [[5.55, 6, "?"]]}]],
-    ["From 5.55 to 6 is 0.45. Now jump from 6 to 10. How far is it?", [{"k": "bar", "rows": [{"top": "QR 10 note", "parts": [[4.45, "book ?", "o"], [5.55, "change QR 5.55", "g"]]}]}, {"k": "line", "lo": 5, "hi": 10, "step": 1, "lab": [6, 7, 8, 9, 10], "pts": [[5.55, "5.55", "r"]], "jumps": [[5.55, 6, "0.45"], [6, 10, "?"]]}]],
-    ["So add the 2 jumps. Write how much the book costs.", [{"k": "line", "lo": 5, "hi": 10, "step": 1, "lab": [6, 7, 8, 9, 10], "pts": [[5.55, "5.55", "r"]], "jumps": [[5.55, 6, "0.45"], [6, 10, "?"]]}, {"k": "own", "marks": [], "h": 170}]]
-   ],
-   "write": [
-    [{"k": "bar", "rows": [{"top": "QR 10 note", "parts": [[4.45, "book ?", "o"], [5.55, "change QR 5.55", "g"]]}]}, {"k": "own", "marks": [], "h": 150}],
-    [{"k": "bar", "rows": [{"top": "QR 10 note", "parts": [[4.45, "book ?", "o"], [5.55, "change QR 5.55", "g"]]}]}, {"k": "line", "lo": 5, "hi": 10, "step": 1, "lab": [6, 7, 8, 9, 10], "pts": [[5.55, "5.55", "r"]], "jumps": [[5.55, 6, "0.45"], [6, 10, "?"]]}],
-    [{"k": "bar", "rows": [{"top": "QR 10 note", "parts": [[4.45, "book ?", "o"], [5.55, "change QR 5.55", "g"]]}]}, {"k": "line", "lo": 5, "hi": 10, "step": 1, "lab": [6, 7, 8, 9, 10], "pts": [[5.55, "5.55", "r"]], "jumps": [[5.55, 6, "0.45"], [6, 10, "4"]]}],
-    [{"k": "line", "lo": 5, "hi": 10, "step": 1, "lab": [6, 7, 8, 9, 10], "pts": [[5.55, "5.55", "r"]], "jumps": [[5.55, 6, "0.45"], [6, 10, "4"]]}, {"k": "own", "marks": [["t", 149, 199, "4", "b", 40], ["t", 211, 199, "4", "b", 40], ["t", 273, 199, "5", "b", 40]], "h": 190}]
-   ]
-  }
+  "answer": "6.50 − 2.24 = 4.26. The ribbon is 4.26 m long.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "col", "op": "−", "rows": ["6.5", "2.24"], "ans": "", "heads": true}, {"k": "col", "op": "−", "rows": ["6.50", "2.24"], "ans": "", "heads": true}, {"k": "col", "op": "−", "rows": ["6.50", "2.24"], "ans": "_._6", "heads": true, "hi": [-2], "ex": {"-1": "4", "-2": "10"}}, {"k": "col", "op": "−", "rows": ["6.50", "2.24"], "ans": "4.26", "heads": true, "hi": [-1, 0], "ex": {"-1": "4", "-2": "10"}}, [{"k": "col", "op": "−", "rows": ["6.50", "2.24"], "ans": "4.26", "heads": true, "ex": {"-1": "4", "-2": "10"}}, {"k": "eq", "rows": ["4.26 m is left"]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a piece: 1.85 m.",
+   "Write a placeholder 0: 4.50.",
+   "4.50 − 1.85 = 2.65.",
+   "2.65 is between 2 and 3.",
+   "So the piece can be 1.85 m. There are other ways too."
+  ],
+  "why": "The piece and what is left make 4.5 m.",
+  "say": [
+   "Write 4.5 as 4.50.",
+   "Then subtract.",
+   "4.5 − 1.85 = 2.65"
+  ],
+  "answer": "4.5 − 1.85 = 2.65 · 4.5 − 2.32 = 2.18. The piece is between 1.5 m and 2.5 m.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4.5 − 1.85 = ?"]}]], "write": [{"k": "eq", "rows": ["4.5 − 1.85 = ?"]}, {"k": "eq", "rows": ["4.5 − 1.85 = ?"]}, {"k": "eq", "rows": ["4.5 − 1.85 = 2.65"]}, {"k": "eq", "rows": ["4.5 − 1.85 = 2.65"]}, {"k": "eq", "rows": ["4.5 − 1.85 = 2.65", "4.5 − 2.32 = 2.18"]}]}
  }
 }

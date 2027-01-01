@@ -1,0 +1,11 @@
+{
+ "id": "G1_Add_and_subtract_1s",
+ "module": "g1_add_and_subtract_1s",
+ "gap": "The Exit asks students to start at 18, count back 5 and say where they end. No I Do counts back from a start number.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ]
+}

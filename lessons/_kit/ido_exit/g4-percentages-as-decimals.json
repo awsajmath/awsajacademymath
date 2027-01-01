@@ -1,0 +1,270 @@
+{
+ "id": "G4_Percentages_as_decimals",
+ "module": "g4_percentages_as_decimals",
+ "gap": "The Exit writes a 1-digit percent (7%) as a decimal and compares a decimal with a percent. The I Do problems show neither.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Write the percent and the decimal. Then write &lt;, &gt; or =.\", svg=__import__(\"defs._yb40\", fromlist=[\"x\"]).labeled([hsq(4, cell=22), hsq(64, cell=22)], gap=200, fs=24), work=AN(fr(\"&nbsp;&nbsp;&nbsp;&nbsp; \".join([\"A {B}% = {B}\", \"B {B}% = {B}\"])) + fr(\"0.04 {B} 64%\"), \"4\", \"0.04\", \"64\", \"0.64\", \"<\"), a=\"A 4% = 0.04. B 64% = 0.64. 0.04 < 64%\", notes=\"A: 4 squares out of 100 is 4% and 4 hundredths: 0.04. The 0 holds the tenths. B: 64 squares: 64% = 0.64. 0.04 is 4%, and 4% < 64%.\")",
+   "g": {
+    "intro": "In this problem we write 2 percents as decimals. Then we compare.",
+    "teach": "4% is 4 hundredths: 0.04. The 0 holds the tenths place. To compare, write both as percents.",
+    "how": [
+     "A: 4 squares out of 100. 4% = 0.04.",
+     "B: 6 columns and 4 squares. 64% = 0.64.",
+     "0.04 is 4%. 4% is less than 64%: write <."
+    ],
+    "say": "4% is 4 *hundredths*. / The 0 holds the tenths. | 4% = [0.04]. / 64% = [0.64]. / 0.04 is less than 64%.",
+    "tier": "Give the first step: 4 out of 100 is written. Student writes 4% and 0.04.",
+    "watch": "Writing 4% = 0.4. Response: “0.4 is 4 full columns: 40%. How many squares are shaded?”",
+    "concrete": [
+     "Cover 4 squares of a hundred square with counters.",
+     "Cover 64 squares of another one: 6 columns and 4 more.",
+     "Which one has more covered?"
+    ],
+    "visual": [
+     "Shade 4 squares and 64 squares on 2 hundred squares.",
+     "Write 4% = 0.04 and 64% = 0.64 under them."
+    ],
+    "words": "Is it 4 columns or 4 squares? What holds the tenths place?",
+    "best": [
+     {
+      "k": "percentgrid",
+      "shaded": 4
+     },
+     {
+      "k": "decimalgrid",
+      "shaded": 4
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h"
+      ],
+      "digits": "0.04"
+     }
+    ]
+   },
+   "g3": {
+    "say": "4 squares are 4 hundredths. There are no full columns, so write 0 tenths.",
+    "ask": "What is 4% as a decimal?",
+    "right": "0.04. And 0.04 < 64%.",
+    "mistake": "Writes 0.4: that is 4 tenths, 40%."
+   },
+   "steps": {
+    "goal": "We find: each shaded part as a percent and a decimal. Then we compare.",
+    "steps": [
+     "Percent means out of 100. A has 4 shaded squares: 4%.",
+     "4 squares are 4 hundredths. There are 0 tenths: 0.04.",
+     "B has 6 full columns and 4 squares: 64% = 0.64.",
+     "Write 0.04 as a percent: 4%. Compare 4% and 64%.",
+     "So 4% = 0.04, 64% = 0.64 and 0.04 < 64%."
+    ],
+    "why": "4 columns are 4 tenths, but 4 squares are 4 hundredths.",
+    "say": [
+     "4% is 0.04.",
+     "64% is 0.64.",
+     "0.04 is less than 64%."
+    ],
+    "answer": "4% = 0.04. 64% = 0.64. 0.04 < 64%.",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Put 4 counters on a hundred square. 4 out of 100 are covered.",
+       {
+        "k": "sq100",
+        "n": 4,
+        "names": [
+         "A"
+        ]
+       }
+      ],
+      [
+       "Now cover 64 squares: 6 full columns and 4 more.",
+       {
+        "k": "sq100",
+        "n": [
+         4,
+         64
+        ],
+        "names": [
+         "A",
+         "B"
+        ]
+       }
+      ],
+      [
+       "Which square has more covered?",
+       {
+        "k": "sq100",
+        "n": [
+         4,
+         64
+        ],
+        "names": [
+         "A",
+         "B"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "A has 4 small squares. Each small square is 1 hundredth.",
+       {
+        "k": "sq100",
+        "n": 4,
+        "names": [
+         "A"
+        ]
+       }
+      ],
+      [
+       "A has 0 full columns, so there are 0 tenths. Write a 0 in the tenths.",
+       [
+        {
+         "k": "sq100",
+         "n": 4,
+         "names": [
+          "A"
+         ]
+        },
+        {
+         "k": "pv",
+         "cols": "O . t h",
+         "rows": [
+          "0.0?"
+         ],
+         "hl": [
+          "t"
+         ]
+        }
+       ]
+      ],
+      [
+       "B has 6 full columns and 4 small squares: 6 tenths and 4 hundredths.",
+       [
+        {
+         "k": "sq100",
+         "n": 64,
+         "names": [
+          "B"
+         ]
+        },
+        {
+         "k": "pv",
+         "cols": "O . t h",
+         "rows": [
+          "0.6?"
+         ]
+        }
+       ]
+      ],
+      [
+       "So write each percent and decimal. Which one is less?",
+       [
+        {
+         "k": "sq100",
+         "n": [
+          4,
+          64
+         ],
+         "names": [
+          "A",
+          "B"
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "0.04 ? 64%"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "sq100",
+        "n": 4,
+        "names": [
+         "A"
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "4 out of 100 = 4%"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "sq100",
+        "n": 4,
+        "names": [
+         "A"
+        ]
+       },
+       {
+        "k": "pv",
+        "cols": "O . t h",
+        "rows": [
+         "0.04"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "sq100",
+        "n": 64,
+        "names": [
+         "B"
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "64% = 0.64"
+        ]
+       }
+      ],
+      {
+       "k": "eq",
+       "rows": [
+        "0.04 = 4%",
+        "4%  and  64%"
+       ]
+      },
+      [
+       {
+        "k": "sq100",
+        "n": [
+         4,
+         64
+        ],
+        "names": [
+         "4% = 0.04",
+         "64% = 0.64"
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "0.04 < 64%"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "2 hundred squares, counters",
+   "show": [
+    "<"
+   ]
+  }
+ }
+}

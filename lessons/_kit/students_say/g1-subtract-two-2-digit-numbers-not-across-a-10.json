@@ -1,10 +1,10 @@
 {
  "slug": "g1-subtract-two-2-digit-numbers-not-across-a-10",
  "scripts": {
-  "96bc93aada": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "96bc93aada": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15]. / 9 + 6 = [15].",
   "658f4b5b37": "69 and 1 more / makes a *new ten*. | After 69 / comes [70].",
   "b76c65b0a8": "I count the *greatest* coins first. / Then I count on. | 10, 20, [25]. / There are [25] dirhams.",
-  "b8d4aef7c0": "I take away *tens* / like ones. / 6 − 2 = [4]. | 6 tens − 2 tens / = [4] tens / = [40].",
+  "b8d4aef7c0": "I take away *tens* / like ones. / 6 − 2 = [4]. | 6 tens − 2 tens / = [4] tens / = [40]. / 60 − 20 = [40].",
   "b5b1922949": "*Take away* makes it less. | 8 take away 7 / is [1].",
   "60563da370": "I take away *ones*. / Only the ones change. | 8 − 7 = [1]. / So 48 − 7 = [41].",
   "c1b92a5c2f": "I take away *tens*. / Only the tens change. | 5 tens − 2 tens / = [3] tens. / 58 − 20 = [38].",
@@ -30,6 +30,8 @@
   "dc3e3df7b8": "*Difference* means subtract. | 9 − 3 = [6]. / 5 − 3 = [2]. / 59 − 33 = [26].",
   "fe39e7da70": "*Fewer* means subtract. / *Altogether* means add. | 25 − 11 = [14]. / 25 + [14] = [39].",
   "58743655c4": "*Gives away* / means subtract. | 65 − 23 = [42]. / Khalid has [42] shells.",
-  "0542a6ad2b": "86 is the *whole*. / 35 is a part. / I subtract to find it. | 6 − 5 = 1. / 8 − 3 = 5. / 86 − 35 = [51]."
+  "0542a6ad2b": "86 is the *whole*. / 35 is a part. / I subtract to find it. | 6 − 5 = 1. / 8 − 3 = 5. / 86 − 35 = [51].",
+  "2842ac7f47": "I take away the *ones*, / then the *tens*. | 6 − 3 = [3] ones. / 7 − 4 = [3] tens. / 76 − 43 = [33].",
+  "abcbee53a2": "The first number needs enough *tens* / and enough ones. | [85] − [32] = [53]"
  }
 }

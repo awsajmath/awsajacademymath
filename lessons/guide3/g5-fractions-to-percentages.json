@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Find what to multiply 4 by to make 100.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 1/4 as a percent?",
    "look_for": {
-    "right": "× 25: 25 hundredths = 25%.",
-    "mistake": "Writes 14%: writes the 1 and the 4 of 1/4 as a percent."
+    "right": "Majid: × 25: 25 hundredths = 25%.",
+    "mistake": "Aisha: writes the 1 and the 4 as a percent."
    }
   },
   {
@@ -121,55 +121,55 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many hundredths are in 7 tenths?",
    "look_for": {
     "right": "70 hundredths = 70%.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 7%."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you multiply 5 by to make 100?",
    "look_for": {
     "right": "× 20: 80 hundredths = 80%.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 45% or 4%."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you multiply the bottom by to make 100?",
    "look_for": {
     "right": "Dana. × 2 top and bottom: 36 hundredths = 36%.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks Omar: reads the top number as the percent."
    }
   },
   {
    "n": 17,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Who is right, Juan or Dana?",
+   "say": "20 × 5 = 100. So multiply the top by 5.",
+   "ask": "What percent is 1 twentieth?",
    "look_for": {
-    "right": "1: 70 hundredths = 70%. · 2: × 20: 80 hundredths = 80%. · 3: Dana. × 2 top and bottom: 36 hundredths = 36%.",
-    "mistake": "Choosing Juan by using the numerator."
+    "right": "11, 12, 13 and 14. They are 55%, 60%, 65% and 70%.",
+    "mistake": "Writes numbers between 50 and 75."
    }
   },
   {
    "n": 18,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is 9/10 as a percent?",
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Who is right, Omar or Dana?",
    "look_for": {
-    "right": "90 hundredths = 90%.",
-    "mistake": "Writes 9%: multiplies the bottom by 10 but not the top."
+    "right": "1: 70 hundredths = 70%. · 2: × 20: 80 hundredths = 80%. · 3: Dana. × 2 top and bottom: 36 hundredths = 36%. · 4: 11, 12, 13 and 14. They are 55%, 60%, 65% and 70%.",
+    "mistake": "Choosing Omar by using the numerator."
    }
   },
   {
    "n": 19,
-   "say": "Make each fraction out of 100 first.",
-   "ask": "What percent is 9 tenths? 1 fifth? 3 twentieths?",
+   "say": "Do the exit ticket on your own, then check how you feel.",
+   "ask": "What is 7/25 as a percent?",
    "look_for": {
-    "right": "False (90%). True. True.",
-    "mistake": "Circles True for 9/10 = 9%: reads the 9 and does not change tenths to hundredths."
+    "right": "28 hundredths = 28%.",
+    "mistake": "Writes 7%: multiplies the bottom by 4 but not the top."
    }
   },
   {
@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Make each fraction out of 100 first.",
+   "ask": "What percent is 9 tenths? 1 fifth? 3 twentieths?",
+   "look_for": {
+    "right": "False (90%). True. True.",
+    "mistake": "Circles True for 9/10 = 9%: reads the 9 and does not change tenths to hundredths."
+   }
+  },
+  {
+   "n": 23,
    "say": "Multiply top and bottom by 25.",
    "ask": "What is 3/4 as a percent?",
    "look_for": {
@@ -200,21 +209,12 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Change each fraction to hundredths.",
    "ask": "Which fractions equal 20%?",
    "look_for": {
     "right": "1/5 , 2/10 , 20/100 . Not 2/100 (2%).",
     "mistake": "Circles 2/100: thinks it matches 2/10, but 2/100 is only 2%."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Change 2/5 to a percent, add, then subtract from 100%.",
-   "ask": "What percent walk?",
-   "look_for": {
-    "right": "2/5 = 40%. 40% + 37% = 77%. 100% − 77% = 23% walk.",
-    "mistake": "Writing 61% by using 2% for 2/5."
    }
   },
   {
@@ -224,6 +224,15 @@
    "look_for": {
     "right": "× 20: 60 hundredths = 60%.",
     "mistake": "Writes 35%: writes the 3 and the 5 of 3/5 as a percent."
+   }
+  },
+  {
+   "n": 26,
+   "say": "1 tenth is 1 column. 1 fifth is 2 columns.",
+   "ask": "How many small squares are in 1 fifth?",
+   "look_for": {
+    "right": "Red 3/10 = 30% blue 2/5 = 40% green = 30%. Check: the 3 percents add to 100%.",
+    "mistake": "Writes 2 fifths = 2%, or 25%."
    }
   }
  ]

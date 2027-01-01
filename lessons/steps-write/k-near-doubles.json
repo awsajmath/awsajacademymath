@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 5, "3": "Which shape has no corners?"},
   "goal": "We find: which shape is the circle.",
   "steps": [
    "Look at each shape.",
@@ -45,6 +46,7 @@
   "answer": "1 less than 9 is 8."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "What numbers come after 5?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -60,6 +62,7 @@
   "answer": "There are 8 counters."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Which is less: 1 ten or 5 tens?"},
   "goal": "We find: the bigger number, 15 or 51.",
   "steps": [
    "Count the tens: 1 ten and 5 tens.",
@@ -263,21 +266,20 @@
   "answer": "6 + 6 = 12. 7 + 6 = 13."
  },
  "youdo-6": {
-  "goal": "We find: 9 + 9 and 9 + 10.",
+  "goal": "We find: 3 near doubles that the cards can make.",
   "steps": [
-   "Draw 2 ten frames, one under the other. Draw 9 dots in each.",
-   "9 + 9 = 18. That is double 9.",
-   "9 + 10 is double 9 and 1 more. Draw 1 more dot.",
-   "18 and 1 more is 19.",
-   "So 9 + 9 = 18 and 9 + 10 = 19."
+   "3 and 4 are 1 apart.",
+   "Double 3 is 6.",
+   "1 more is 7.",
+   "So 3 + 4 = 7. There are other ways too."
   ],
-  "why": "9 + 10 has just 1 more than double 9, so it is 1 more than 18.",
+  "why": "In a near double, the numbers are 1 apart.",
   "say": [
-   "Double 9 is 18.",
-   "9 + 10 is 1 more.",
-   "9 + 10 = 19."
+   "Find 2 cards that are 1 apart.",
+   "3 + 4 = 7"
   ],
-  "answer": "9 + 9 = 18. 9 + 10 = 19."
+  "answer": "3 + 4 = 7 · 6 + 7 = 13 · 7 + 8 = 15. These are all. 4 + 3 is the same as 3 + 4.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 + 4 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 + 4 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3 + 4 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["3 + 4 = 7", "6 + 7 = 13", "7 + 8 = 15"]}]]}
  },
  "wedo-3": {
   "goal": "We find: the near double. 3 + 3, 3 + 4, 3 + 8",
@@ -342,6 +344,8 @@
   "box": ["90"]
  },
  "wedo-2": {
+  "asks": {"n": 5, "4": "What is 1 more than 12?"},
+  "mid": {"1": ["12"]},
   "goal": "We decide: is 6 + 7 = 12 true or false?",
   "steps": [
    "Double 6 is 6 + 6 = 12.",
@@ -376,6 +380,7 @@
   "fill": ["13"]
  },
  "youdo-7": {
+  "mid": {"1": ["14"]},
   "goal": "We decide: is 15 double 7 and 1 more?",
   "steps": [
    "Double 7 is 7 + 7 = 14.",
@@ -407,6 +412,7 @@
   }
  },
  "exit-1": {
+  "mid": {"1": ["8"]},
   "goal": "We decide: is 10 double 4 and 1 more?",
   "steps": [
    "Double 4 is 4 + 4 = 8.",
@@ -458,6 +464,8 @@
   "ask": "Circle the near double. // {5 + 5|5 + 2|*5 + 6}"
  },
  "youdo-9": {
+  "asks": {"n": 5, "1": "How many more is 9 than 8?"},
+  "mid": {"1": ["16"]},
   "goal": "We decide: is 8 + 9 = 16 true or false?",
   "steps": [
    "Double 8 is 8 + 8 = 16.",
@@ -477,5 +485,23 @@
   "fill": [
    "17"
   ]
+ },
+ "youdo-10": {
+  "goal": "We find: a double and a near double that it helps with.",
+  "steps": [
+   "Pick 4 + 4 = 8.",
+   "Make 1 number 1 more: 4 + 5.",
+   "The total is 1 more: 9.",
+   "So 4 + 5 = 9."
+  ],
+  "why": "1 more in a part makes the total 1 more.",
+  "say": [
+   "Pick a double.",
+   "Then make 1 number 1 more.",
+   "4 + 4",
+   "= 8 · 4 + 5 = 9"
+  ],
+  "answer": "4 + 4 = 8 · 4 + 5 = 9. The near double is 1 more than the double.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4 + 4 = 8 · 4 + ? = ?"]}]], "write": [{"k": "eq", "rows": ["4 + 4 = 8 · 4 + ? = ?"]}, {"k": "eq", "rows": ["4 + 4 = 8 · 4 + 5 = ?"]}, {"k": "eq", "rows": ["4 + 4 = 8 · 4 + 5 = 9"]}, {"k": "eq", "rows": ["4 + 4 = 8 · 4 + 5 = 9"]}]}
  }
 }

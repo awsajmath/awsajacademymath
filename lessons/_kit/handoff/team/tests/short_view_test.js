@@ -21,6 +21,7 @@
 //  - group.html opens the lesson's Short lesson
 //   node lessons/_kit/handoff/team/tests/short_view_test.js PORT [--quick]     (SHOT=<folder> saves screenshots)
 'use strict';
+require('./teacher_view.js');
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -86,7 +87,8 @@ function overlapCheck() {
   const partsOf = pop => pop.evaluate(() => { const o = {}; document.querySelectorAll('.pk-sheet [data-q]').forEach(x => { o[x.dataset.q] = x.dataset.part || ''; }); return o; });
 
   // the Lesson menu
-  await p.click('#apLesson'); await p.waitForTimeout(200);
+  await p.click('#sbMoreBtn'); await p.click('#sbMore [data-mi=lesson] .sb-mb');      // in the one bar: More, Lesson menu
+  await p.waitForTimeout(200);
   const menu = await p.evaluate(() => [...document.querySelectorAll('#apLessonMenu [data-cmd]')].map(b => b.dataset.cmd + ':' + b.textContent.trim()));
   ok(menu.some(x => /^short:Group lesson set-up/.test(x)), 'Lesson menu has Group lesson set-up');
   ok(!menu.some(x => /^group:/.test(x) || /Group view/.test(x)), 'Lesson menu has no Group view');
@@ -111,7 +113,9 @@ function overlapCheck() {
     chip: (document.querySelector('#shChip') || {}).innerText || '', vis: !!(document.querySelector('#shChip') && document.querySelector('#shChip').offsetWidth), segs: AwsajShort.segs().map(s => s.min) }));
   ok(st.secs.join(',') === 'Title,Learn,I Do,I Do,We Do,We Do,We Do,You Do,Exit', 'teaching slides in order: ' + st.secs.join(','));
   ok(st.cur === st.keep[0] && st.count === '1 / 9', `starts on slide 1 of 9 (${st.count})`);
-  ok(st.vis && /6 min/.test(st.chip) && /Learn \+ I Do/.test(st.chip), 'the chip shows the part and its minutes: ' + st.chip.replace(/\s+/g, ' '));
+  // the parts and their minutes: on the row of lesson parts (coach.js, 25 Dec); the old chip shows only where that row does not
+  const row = await p.evaluate(() => ((document.querySelector('#coachRow') || {}).innerText || '').replace(/\s+/g, ' '));
+  ok(/CORE 20 MIN I Do 6 min We Do 7 min You Do 4 min Exit 3 min/i.test(row) || (/6 min/.test(st.chip) && /Learn \+ I Do/.test(st.chip)), 'the row shows each part and its minutes: ' + (row || st.chip));
   ok(st.segs.join(',') === '6,7,4,3', 'part times 6, 7, 4, 3');
   const fit = await p.evaluate(() => [...document.querySelectorAll('#apbar .ap-cl')].map(c => [c.id, Math.round(c.getBoundingClientRect().right)]).filter(x => x[1] > innerWidth + 1));
   ok(!fit.length, 'the tool bar still fits with the chip: ' + JSON.stringify(fit));
@@ -230,9 +234,9 @@ function overlapCheck() {
   ok(after.opt === 'A' && after.on && after.n === 9 && after.chip, 'after a reload: option A and the short board are back ' + JSON.stringify(after));
 
   // print: the student packet and the adult set
-  await p.evaluate(() => AwsajNav.openPrint()); await p.waitForTimeout(400);
-  const pm = await p.evaluate(() => { const b = document.getElementById('navPrintBox'); return { stu: !!b.querySelector('[data-shortgo=stu]'), adult: !!b.querySelector('[data-shortgo=adult]'), rows: [...b.querySelectorAll('input[data-shortk]')].map(i => i.dataset.shortk + ':' + i.checked), first: (b.querySelector('.npb > *') || {}).innerText || '' }; });
-  ok(pm.stu && pm.adult && /slides:true/.test(pm.rows.join()) && /foldT:true/.test(pm.rows.join()) && /dbl:false/.test(pm.rows.join()) && /Short lesson · A Review \+ Teach · 2 groups/.test(pm.first), 'Print offers the student packet and the adult set first: ' + JSON.stringify(pm));
+  await p.evaluate(() => AwsajNav.openPrint({ only: 'g2' })); await p.waitForTimeout(400); await p.click('[data-pick=g2adult]');
+  const pm = await p.evaluate(() => { const b = document.getElementById('navPrintBox'); return { stu: !!b.querySelector('[data-pick=g2stu].on'), adult: !!b.querySelector('[data-pick=g2adult]'), rows: [...b.querySelectorAll('input[data-short]')].map(i => i.dataset.short + ':' + i.checked) }; });
+  ok(pm.stu && pm.adult && /slides:true/.test(pm.rows.join()) && /foldT:true/.test(pm.rows.join()) && /dbl:false/.test(pm.rows.join()), 'Print offers the student packet and the teacher set: ' + JSON.stringify(pm));
   if (SHOT) await p.screenshot({ path: SHOT + '/short-print-menu.png' });
   await p.keyboard.press('Escape');
   {
@@ -285,12 +289,11 @@ function overlapCheck() {
   // Show all: the full lesson; its print has no labels and sheet.html is unchanged
   await p.evaluate(() => AwsajShort.setOn(false)); await p.waitForTimeout(300);
   await p.evaluate(() => { AwsajPlayer.nav.go(0); document.getElementById('next').click(); });
-  ok(await p.evaluate(() => AwsajPlayer.nav.cur() === 1 && !AwsajShort.on() && /\/ 25$/.test(document.getElementById('count').textContent)), 'Show all: the full lesson again (25 slides, Next goes to slide 2)');
+  ok(await p.evaluate(() => AwsajPlayer.nav.cur() === 1 && !AwsajShort.on() && document.getElementById('count').textContent.endsWith('/ ' + AwsajPlayer.slides.length)), 'Show all: the full lesson again (every slide, Next goes to slide 2)');
   {
-    const [pop] = await Promise.all([ctx.waitForEvent('page'), p.evaluate(() => AwsajNav.openCombined({ warm: true, lesson: true }, 'cards'))]);
-    await pop.waitForFunction(() => document.getElementById('ppbar') && document.querySelectorAll('#pages .page').length, null, { timeout: 60000 }); await pop.waitForTimeout(800);
-    ok(await pop.evaluate(() => document.querySelectorAll('#pages .page').length >= 5 && !document.querySelector('.stp, .stl, [data-part]')), 'the full lesson print (Show all) has no labels');
-    await pop.close();
+    await p.evaluate(() => AwsajNav.openPrint({ only: 'sheet' })); await p.waitForFunction(() => /\d page/.test((document.querySelector('.pz-print small') || {}).textContent || ''), null, { timeout: 60000 });
+    ok(await p.evaluate(() => { const d = document.querySelector('.pz-doc').contentDocument; return d.querySelectorAll('.page').length >= 5 && !d.querySelector('.stp, .stl, [data-part]'); }), 'the full lesson print (Show all) has no labels');
+    await p.keyboard.press('Escape');
   }
   ok(md5(path.join(ROOT, 'lessons', SLUG, 'sheet.html')) === sheetMd5, 'sheet.html on disk is unchanged');
 

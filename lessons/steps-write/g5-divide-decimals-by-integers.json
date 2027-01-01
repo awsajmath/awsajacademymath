@@ -77,21 +77,21 @@
   "answer": "24 ÷ 2 = 12."
  },
  "exit-1": {
-  "goal": "We find: 82.4 ÷ 4. We know 8.24 ÷ 4 = 2.06.",
+  "goal": "We find: 8.24 ÷ 4. We know 824 ÷ 4 = 206.",
   "steps": [
-   "We know 8.24 ÷ 4 = 2.06. We want 82.4 ÷ 4.",
-   "82.4 is 10 times 8.24. Every digit moves 1 place to the left.",
-   "The answer is 10 times bigger too. Work out 2.06 × 10.",
-   "So 2.06 × 10 = 20.6. 82.4 ÷ 4 = 20.6."
+   "We know 824 ÷ 4 = 206. We want 8.24 ÷ 4.",
+   "8.24 is 100 times smaller than 824. Every digit moves 2 places to the right.",
+   "The answer is 100 times smaller too. Work out 206 ÷ 100.",
+   "So 206 ÷ 100 = 2.06. 8.24 ÷ 4 = 2.06."
   ],
-  "why": "10 times bigger number, 10 times bigger answer. Check: 20.6 × 4 = 82.4.",
+  "why": "100 times smaller number, 100 times smaller answer. Check: 2.06 × 4 = 8.24.",
   "say": [
-   "8.24 ÷ 4 = 2.06.",
-   "82.4 ÷ 4 = 20.6."
+   "824 ÷ 4 = 206.",
+   "100 times smaller.",
+   "8.24 ÷ 4 = 2.06."
   ],
-  "answer": "82.4 ÷ 4 = 20.6, because 82.4 is 10 times 8.24.",
-  "note": "Empty Exit answer key; the answer is from the guide.",
-  "keep": [{"k": "gk", "p": [["eq", "8.24 ÷ 4 = 2.06", 46], ["eq", "82.4 ÷ 4 = [?]", 46]]}, {"k": "pv", "cols": "T O . t h", "rows": [["start", "8.24"], ["× 10", "82.4"]], "same": true, "move": [0, 1]}, [{"k": "pv", "cols": "T O . t h", "rows": [["start", "2.06"], ["× 10", "??.?"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "2.06 × 10 = [?]", 38]]}], [{"k": "pv", "cols": "T O . t h", "rows": [["start", "2.06"], ["× 10", "20.6"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "82.4 ÷ 4 = {b:20.6}", 38]]}]]
+  "answer": "8.24 ÷ 4 = 2.06, because 8.24 is 100 times smaller than 824.",
+  "keep": [{"k": "gk", "p": [["eq", "824 ÷ 4 = 206", 46], ["eq", "8.24 ÷ 4 = [?]", 46]]}, {"k": "pv", "cols": "H T O . t h", "rows": [["start", "824"], ["÷ 100", "8.24"]], "same": true, "move": [0, 1]}, [{"k": "pv", "cols": "H T O . t h", "rows": [["start", "206"], ["÷ 100", "?.??"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "206 ÷ 100 = [?]", 38]]}], [{"k": "pv", "cols": "H T O . t h", "rows": [["start", "206"], ["÷ 100", "2.06"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "8.24 ÷ 4 = {b:2.06}", 38]]}]]
  },
  "ido-0": {
   "goal": "We find: 2.4 ÷ 2 and 0.24 ÷ 2. We know 24 ÷ 2 = 12.",
@@ -111,22 +111,24 @@
   "answer": "2.4 ÷ 2 = 1.2 and 0.24 ÷ 2 = 0.12."
  },
  "ido-2": {
-  "goal": "We find: 5.28 ÷ 4. We exchange what is left over.",
+  "goal": "We find: 8.52 ÷ 6. We exchange what is left over.",
   "steps": [
-   "Write 4 outside and 5.28 inside. Put the decimal point on top, over the point inside.",
-   "Ones: 5 ÷ 4 = 1 r 1.",
-   "Exchange the 1 one left for 10 tenths: 10 + 2 = 12 tenths.",
-   "Tenths: 12 ÷ 4 = 3.",
-   "Hundredths: 8 ÷ 4 = 2.",
-   "So 5.28 ÷ 4 = 1.32."
+   "Write 6 outside and 8.52 inside. Put the decimal point on top, over the point inside.",
+   "Ones: 8 ÷ 6 = 1 r 2.",
+   "Exchange the 2 ones left for 20 tenths: 20 + 5 = 25 tenths.",
+   "Tenths: 25 ÷ 6 = 4 r 1. Exchange the 1 tenth left for 10 hundredths: 10 + 2 = 12.",
+   "Hundredths: 12 ÷ 6 = 2.",
+   "So 8.52 ÷ 6 = 1.42."
   ],
-  "why": "Check: 1.32 × 4 = 5.28.",
+  "why": "Check: 1.42 × 6 = 8.52.",
   "say": [
-   "1 one is left.",
-   "Exchange for 10 tenths.",
-   "5.28 ÷ 4 = 1.32."
+   "2 ones are left: exchange.",
+   "1 tenth is left: exchange.",
+   "8.52 ÷ 6 = 1.42."
   ],
-  "answer": "5.28 ÷ 4 = 1.32."
+  "answer": "8.52 ÷ 6 = 1.42.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "tab", "head": ["", "O", ".", "t", "h"], "rows": [["answer", "", ".", "", ""], ["6 )", "8", ".", "5", "2"]], "first": true}, {"k": "tab", "head": ["", "O", ".", "t", "h"], "rows": [["answer", "1", ".", "", ""], ["6 )", "8", ".", "5", "2"]], "first": true}, {"k": "tab", "head": ["", "O", ".", "t", "h"], "rows": [["answer", "1", ".", "", ""], ["6 )", "8", ".", "25", "2"]], "first": true}, {"k": "tab", "head": ["", "O", ".", "t", "h"], "rows": [["answer", "1", ".", "4", ""], ["6 )", "8", ".", "25", "12"]], "first": true}, {"k": "tab", "head": ["", "O", ".", "t", "h"], "rows": [["answer", "1", ".", "4", "2"], ["6 )", "8", ".", "25", "12"]], "first": true}, [{"k": "tab", "head": ["", "O", ".", "t", "h"], "rows": [["answer", "1", ".", "4", "2"], ["6 )", "8", ".", "25", "12"]], "first": true}, {"k": "eq", "rows": ["8.52 ÷ 6 = 1.42"], "size": 34}]]
  },
  "wedo-0": {
   "goal": "We find: 4.08 ÷ 4.",
@@ -389,6 +391,7 @@
   "answer": "3/5"
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "What is 72 hundredths ÷ 9?"},
   "goal": "We decide: is each division true or false?",
   "steps": [
    "54 tenths ÷ 6 = 9 tenths. This is 0.9: True.",
@@ -421,49 +424,23 @@
   }
  },
  "youdo-7": {
-  "boxes": ["1.95", "1.15"],
-  "goal": "We find: each share, then the money each friend has left.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Share QR 9.75 equally: 9.75 ÷ 5.",
-   "QR 9.75 is 975 dh. Split it: 500 + 450 + 25.",
-   "Divide each part by 5: 100, 90 and 5.",
-   "1 share: 100 + 90 + 5 = 195 dh. That is QR 1.95.",
-   "Each friend spends QR 0.80. Take it away.",
-   "So 1.95 − 0.80 = 1.15. Each share is QR 1.95 and QR 1.15 is left."
+   "2 friends: 9.60 ÷ 2 = 4.80.",
+   "3 friends: 9.60 ÷ 3 = 3.20.",
+   "4 friends: 9.60 ÷ 4 = 2.40. 5 friends get 1.92.",
+   "So the answers are 2, 3 and 4 friends."
   ],
-  "why": "First divide to find 1 share. Then subtract what is spent.",
+  "why": "When we divide by a greater number, each share is smaller.",
   "say": [
-   "Each share is 1.95 riyals.",
-   "Take away 0.80.",
-   "1.15 riyals are left."
+   "More friends means less money for each.",
+   "9.60 ÷ 2 = 4.80"
   ],
-  "answer": "Each share is QR 1.95. Each friend has QR 1.15 left.",
-  "pic": {
-   "fp": "nsn0mm",
-   "make": [
-    ["Take QR 9.75: 9 notes of QR 1, and 75 dh in coins.", {"k": "money", "items": ["QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "50 dh", "25 dh"]}],
-    ["Give 1 note to each of the 5 friends. QR 4.75 is left over.", [{"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "QR 1"}, {"k": "money", "items": ["QR 1", "QR 1", "QR 1", "QR 1", "50 dh", "25 dh"]}]],
-    ["Exchange the QR 4.75 for coins and share them. This is the money of 1 friend.", {"k": "money", "items": ["QR 1", "10 dh", "5 dh", "50 dh", "10 dh", "10 dh", "10 dh"]}],
-    ["The friend spends 80 dh. Take it away. Count what is left.", {"k": "money", "items": ["QR 1", "10 dh", "5 dh", "50 dh", "10 dh", "10 dh", "10 dh"], "x": 4}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 5 friends, QR 9.75 and QR 0.80.", {"k": "story", "nums": ["5 friends", "QR 9.75", "spends QR 0.80"], "q": "How much does each friend have left?"}],
-    ["Draw a bar for QR 9.75. Cut it into 5 equal shares.", {"k": "bar", "rows": [{"top": "QR 9.75", "n": [5, 1.95, "?"]}]}],
-    ["QR 9.75 is 975 dh. Split it: 500 + 450 + 25. Divide each part by 5.", {"k": "area", "w": [100, 90, 5], "h": [5], "cells": [["500", "450", "25"]]}],
-    ["1 share is 100 + 90 + 5 dirhams. Then take away QR 0.80, the money spent.", {"k": "bar", "rows": [{"top": "1 share: ?", "parts": [[0.8, "spent 0.80", "o"], [1.15, "left ?", "w"]]}]}],
-    ["So write 1 share. Then write how much is left.", {"k": "eq", "rows": ["9.75 ÷ 5 = ?", "? − 0.80 = ?"]}]
-   ],
-   "w": [
-    1,
-    2,
-    2,
-    3,
-    3,
-    4
-   ]
-  }
+  "answer": "9.60 ÷ 2 = 4.80 · 9.60 ÷ 3 = 3.20 · 9.60 ÷ 4 = 2.40. With 5 friends, each gets only QR 1.92.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["9.60 ÷ 2 = 4.80"]}]], "write": [{"k": "eq", "rows": ["9.60 ÷ 2 = 4.80"]}, {"k": "eq", "rows": ["9.60 ÷ 2 = 4.80"]}, {"k": "eq", "rows": ["9.60 ÷ 2 = 4.80"]}, {"k": "eq", "rows": ["9.60 ÷ 2 = 4.80", "9.60 ÷ 3 = 3.20", "9.60 ÷ 4 = 2.40"]}]}
  },
  "pre-2": {
+  "mid": {"2": ["2"]},
   "goal": "We find: 96 ÷ 3.",
   "steps": [
    "9 tens ÷ 3 = 3 tens. Write 3 over the 9.",
@@ -489,5 +466,22 @@
     [{"k": "own", "marks": [["t", 68, 28, "3", "b", 28], ["t", 108, 28, "2", "b", 28]], "h": 160}, {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 2}, {"T": 3, "O": 2}, {"T": 3, "O": 2}]}, {"k": "gk", "p": [["eq", "96 ÷ 3 = {b:32}", 32]]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "4 × 2 = 8 and 4 × 3 = 12.",
+   "Pick a decimal between 8 and 12: 8.4.",
+   "8 ÷ 4 = 2 and 0.4 ÷ 4 = 0.1.",
+   "So 8.4 ÷ 4 = 2.1. There are other ways too."
+  ],
+  "why": "Multiplying checks dividing.",
+  "say": [
+   "Pick the answer first.",
+   "Then multiply by 4.",
+   "8.4 ÷ 4 = 2.1"
+  ],
+  "answer": "8.4 ÷ 4 = 2.1 · 9.2 ÷ 4 = 2.3 · 11.6 ÷ 4 = 2.9. The first number is between 8 and 12.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 4 = ?"]}]], "write": [{"k": "eq", "rows": ["? ÷ 4 = ?"]}, {"k": "eq", "rows": ["8.4 ÷ 4 = ?"]}, {"k": "eq", "rows": ["8.4 ÷ 4 = ?"]}, {"k": "eq", "rows": ["8.4 ÷ 4 = 2.1", "9.2 ÷ 4 = 2.3", "11.6 ÷ 4 = 2.9"]}]}
  }
 }

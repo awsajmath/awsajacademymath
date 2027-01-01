@@ -14,6 +14,8 @@
 .mt-ts.two button:hover{background:#FFF3C4}.mt-ts.two button+button:hover{background:#F6D5CF}
 .mt-ts.taught{padding:0 13px;background:#FFD23F;border:2px solid #E0A800;color:#1A1614;box-shadow:0 0 12px rgba(255,210,63,.95)}
 .mt-ts.skipped{padding:0 13px;background:#E5483A;border:2px solid #A62B20;color:#fff;box-shadow:0 0 12px rgba(229,72,58,.85)}
+/* marked today: the same button says how to take it back */
+.mt-undo{margin-left:8px;padding-left:8px;border-left:1.5px solid currentColor;font-weight:700;text-decoration:underline;text-underline-offset:2px}
 .mt-ts:focus-visible,.mt-ts button:focus-visible,.mt-link:focus-visible,.mt-fold:focus-visible,.mt-given:focus-visible,.mt-chips button:focus-visible,.mt-seg button:focus-visible,.mt-x:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 /* folds and rows */
 .mt-fold{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;margin:8px 8px 0 0;border-radius:10px;border:2px solid var(--ink);background:#fff;font:inherit;font-weight:800;font-size:14.5px;cursor:pointer;color:var(--ink)}
@@ -297,3 +299,10 @@ button.mt-mb{cursor:pointer}button.mt-mb:hover,button.mt-mb[aria-expanded="true"
 .aw-sugl .aw-sugp.ll-b{min-height:32px;padding:0 10px;font-size:13px;border-radius:8px}
 .aw-sugl .aw-skip{min-height:32px}
 .aw-sugl .aw-sugd{white-space:nowrap}
+
+/* audit #42: the one next step card (home/nextstep.js) in a group's band */
+.mt-ns{border:3px solid var(--ink);border-radius:12px;background:#fff;box-shadow:0 0 0 3px var(--gold);overflow:hidden}
+.mt-ns>.mt-pastb{margin:0 0 12px 16px}
+.mt-band.folded .mt-fns{grid-column:span 2}
+.mt-fns small{font-size:14px;color:var(--ink-2)}
+@media (max-width:900px){.mt-band.folded .mt-fns{grid-column:1/-1}}

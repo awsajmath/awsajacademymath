@@ -1,0 +1,13 @@
+{
+ "slug": "g1-mixed-review-14",
+ "scripts": {
+  "4a30e6502c": "100 is 10 tens. / 7 and 3 make 10. | The missing number is [30].",
+  "31269fc9f3": "10 more is 1 ten more. / The ones stay the same. | The answer is [67].",
+  "11618c3ecd": "There are 6 equal parts. / 1 part is colored. | The fraction is [1/6].",
+  "ae68a70c6c": "Start at 7. / Count on 3 more. | The sum is [10].",
+  "ef38912ed4": "10 less is 1 ten less. / The ones stay the same. | The answer is [81].",
+  "a4a3a60cb0": "Start at 5. / Count on 3 more. | The sum is [8].",
+  "19fedb563f": "100 is 10 tens. / 1 and 9 make 10. | The missing number is [90].",
+  "ea8c4daf66": "There are 8 equal parts. / 1 part is colored. | The fraction is [1/8]."
+ }
+}

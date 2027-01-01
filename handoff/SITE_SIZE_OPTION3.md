@@ -3,6 +3,9 @@
 **How it works now**
 - The repo's lesson pages stay plain JSON, so every builder and patch script works as before. Nothing has to be redone when lessons change: the packing runs on every push to main.
 - `lessons/_kit/compress_lessons.py` packs the `window.LESSON` data in a staged copy; `python3 lessons/_kit/publish.py --stage DIR --compress` makes that copy.
+- Since 27 Dec 2026 the SLIDES are packed too (894 to 793 MB): on the live page `<div id="stage">` holds `<script>__awzw("...");</script>`, which writes them in place while the page loads. In the repo they stay plain HTML, so edit lessons as before.
+  - Code on the site that reads another lesson's page: use `fetch()` on a page that loads player.js, home.js, paper.js or databundles.js (it puts the slides back), or `window.awsajPageOf(html)`. A synchronous request, or curl on the live site, sees packed text.
+  - No `<script>` inside a slide: that lesson's slides would stay unpacked.
 - `.github/workflows/pages.yml` does this on every push to main and sends the copy to GitHub Pages. It deploys only when Settings > Pages > Source is "GitHub Actions"; until then it only builds.
 - The reader is in the databundles block (`lessons/player/databundles.js` and its 3 copies): `__awz` for the page itself, `window.awsajLessonOf(html)` for code that reads another lesson's page. Use that, not a pattern of your own.
 - Cloudflare still gets the plain pages (it has no total limit), so the backup does not depend on the packing.

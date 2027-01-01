@@ -4,21 +4,23 @@
 // 3 groups of 40). The ÷ plan built on 11 Dec stays as it was.
 //   python3 -m http.server PORT (repo root), then: node lessons/_kit/handoff/team/tests/equalgroups_round2_test.js PORT
 'use strict';
+require('./teacher_view.js');
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8991);
 // { t: text, ans: [answers], ex, exA, cfg, g: grade, n: steps (0 = no plan), last: words the last step says,
 //   eq: words the equation has, plates: counters on each plate at the end, total: counters at the end, out: plates outlined }
 const CASES = [
-  { t: '3 groups of 2 =', ans: [6], cfg: { groups: 3, each: 2, total: 6 }, n: 4, last: ['3 groups of 2 is 6.', '3 × 2 = 6.'], eq: ['×'], total: 6, hideT: true },
-  { t: '8 × 2 =', ans: [16], ex: { a: 8, op: '*', b: 2, r: null }, cfg: { groups: 8, each: 2, total: 16 }, n: 4, last: ['8 groups of 2 is 16.', '8 × 2 = 16.', 'Count in 2s 8 times: 2, 4, 6, 8, 10, 12, 14, 16.'], noLast: ['added'], total: 16, hideT: true },
-  { t: '10 × 6 =', ans: [60], ex: { a: 10, op: '*', b: 6, r: null }, cfg: { groups: 6, each: 10, total: '?', answer: 60 }, n: 4, last: ['6 groups of 10 is 60.', '10 × 6 = 60.'], total: 60 },
-  { t: '3 rows of 4 dots: 3 × 4 =', ans: [12], ex: { a: 3, op: '*', b: 4, r: null }, cfg: { groups: 3, each: 4, total: '?', answer: 12 }, n: 4, last: ['3 groups of 4 is 12.'], total: 12 },
-  { t: '4 groups of 4 =', ans: [16], g: 'K', cfg: { groups: 4, each: 4, total: 16 }, n: 4, last: ['4 groups of 4 is 16.', '4 + 4 + 4 + 4 = 16.'], noLast: ['×'], eq: ['groups of'], total: 16 },
+  { t: '3 groups of 2 =', ans: [6], cfg: { groups: 3, each: 2, total: 6 }, n: 3, last: ['4 + 2 = 6.', '3 groups of 2 make 6.'], mid: 'Count in 2s: 2, 4, ?', eq: ['groups of'], total: 6, hideT: true },
+  { t: '8 × 2 =', ans: [16], ex: { a: 8, op: '*', b: 2, r: null }, cfg: { groups: 8, each: 2, total: 16 }, n: 3, last: ['8 × 2 = 16.', '8 groups of 2 make 16.'], mid: 'Count in 2s: 2, 4, 6, 8, 10, 12, 14, ?', noLast: ['added'], total: 16, hideT: true },
+  { t: '10 × 6 =', ans: [60], ex: { a: 10, op: '*', b: 6, r: null }, cfg: { groups: 6, each: 10, total: '?', answer: 60 }, n: 3, last: ['50 + 10 = 60.', '10 × 6 = 60.'], total: 60 },
+  { t: '3 rows of 4 dots: 3 × 4 =', ans: [12], ex: { a: 3, op: '*', b: 4, r: null }, cfg: { groups: 3, each: 4, total: '?', answer: 12 }, n: 3, last: ['3 × 4 = 12.', '3 groups of 4 make 12.'], total: 12 },
+  { t: '4 groups of 4 =', ans: [16], g: 'K', cfg: { groups: 4, each: 4, total: 16 }, n: 3, last: ['12 + 4 = 16.', '4 groups of 4 make 16.'], noLast: ['×'], eq: ['groups of'], total: 16 },
   // the limit rule
-  { t: '43 × 3 =', ans: [129], ex: { a: 43, op: '*', b: 3, r: null }, cfg: { groups: 3, each: 43, total: '?', answer: 129 }, n: 0, big: [3, 43, 129] },
-  { t: '13 × 12 =', ans: [156], ex: { a: 13, op: '*', b: 12, r: null }, cfg: { groups: 13, each: 12, total: '?', answer: 156 }, n: 0 },
-  { t: '6 × 15 =', ans: [90], ex: { a: 6, op: '*', b: 15, r: null }, cfg: { groups: 6, each: 15, total: '?', answer: 90 }, n: 0 },
+  { t: '43 × 3 =', ans: [129], ex: { a: 43, op: '*', b: 3, r: null }, cfg: { groups: 3, each: 43, total: '?', answer: 129 }, n: 4, last: ['120 + 9 = 129.', '43 × 3 = 129.'], mid: 'Split 43 into 40 and 3.', big: [3, 43, 129] },
+  { t: '13 × 12 =', ans: [156], ex: { a: 13, op: '*', b: 12, r: null }, cfg: { groups: 13, each: 12, total: '?', answer: 156 }, n: 3, last: ['13 × 12 = 156.'] },
+  { t: '6 × 15 =', ans: [90], ex: { a: 6, op: '*', b: 15, r: null }, cfg: { groups: 6, each: 15, total: '?', answer: 90 }, n: 4, last: ['60 + 30 = 90.', '6 × 15 = 90.'], mid: 'Split 15 into 10 and 5.' },
   { t: '102 groups of 18', ans: [], cfg: { groups: 102, each: 18, total: 1840, remainder: 4 }, n: 0, big: [102, 18, 1840] },
   // fraction of an amount
   { t: 'Half of 14 =', ans: [7], cfg: { groups: 2, each: 7, total: 14 }, n: 3, last: ['7 on each plate.', 'Half of 14 is 7.', '7 + 7 = 14.'], first: 'Half means 2 equal groups.', eq: ['1/2', 'of'], plates: 7 },
@@ -31,15 +33,15 @@ const CASES = [
   // missing factor
   { t: '4 × □ = 24', ans: [6], ex: { a: 4, op: '*', b: null, r: 24, miss: 'b' }, cfg: { groups: 4, each: 6, total: 24 }, n: 4, last: ['6 on each plate.', '4 × 6 = 24.'], plates: 6 },
   { t: '□ × 2 = 14', ans: [7], exA: { a: null, op: '*', b: 2, r: 14, miss: 'a' }, cfg: { groups: 2, each: 7, total: 14 }, n: 4, last: ['7 × 2 = 14.'], plates: 7 },
-  { t: 'The answer is 12. Write a multiplication. ___ × = 12', ans: [], cfg: { groups: 2, each: 6, total: 12 }, n: 0 },
+  { t: 'The answer is 12. Write a multiplication. ___ × = 12', ans: [], cfg: { groups: 2, each: 6, total: 12 }, n: 3, last: ['3 × 4 = 12.', 'Other pairs work too.'] },
   // count in 2s, 5s, 10s
-  { t: 'Count in 5s.', ans: [15], cfg: { groups: 3, each: 5, total: 15 }, n: 3, last: ['3 fives are 15.', '5 + 5 + 5 = 15.'], mid: 'Count in 5s: 5, 10, 15.', total: 15 },
-  { t: 'Count in 10s: 50, 60,', ans: [70], cfg: { groups: 7, each: 10, total: '?', answer: 70 }, n: 3, last: ['7 tens are 70.'], total: 70 },
-  { t: 'Count in 2s. 2, 4, 6,', ans: [8], cfg: { groups: 4, each: 2, total: 8 }, n: 3, last: ['4 twos are 8.'], total: 8 },
-  { t: 'Count in 2s, 5s and 10s. Count the rods in 10s.', ans: [], cfg: { groups: 6, each: 10, total: 60 }, n: 3, last: ['6 tens are 60.'], total: 60 },
-  { t: 'Count in 2s.', ans: [], cfg: { groups: 3, each: 5, total: 15 }, n: 0 },
-  { t: 'Count the groups of 2. Circle the number.', ans: [], cfg: { groups: 3, each: 2, total: 6 }, n: 0 },
-  { t: 'Circle all the pictures with equal groups.', ans: [], cfg: { groups: 3, each: 4, total: 12 }, n: 0 },
+  { t: 'Count in 5s.', ans: [15], cfg: { groups: 3, each: 5, total: 15 }, n: 3, last: ['10 + 5 = 15.', 'Count in 5s to 15.'], total: 15 },
+  { t: 'Count in 10s: 50, 60,', ans: [70], cfg: { groups: 7, each: 10, total: '?', answer: 70 }, n: 3, last: ['60 + 10 = 70.', 'Count in 10s to 70.'], total: 70 },
+  { t: 'Count in 2s. 2, 4, 6,', ans: [8], cfg: { groups: 4, each: 2, total: 8 }, n: 3, last: ['6 + 2 = 8.', 'Count in 2s to 8.'], total: 8 },
+  { t: 'Count in 2s, 5s and 10s. Count the rods in 10s.', ans: [], cfg: { groups: 6, each: 10, total: 60 }, n: 3, last: ['6 groups of 10 make 60.', '6 × 10 = 60.'], total: 60 },
+  { t: 'Count in 2s.', ans: [], cfg: { groups: 3, each: 5, total: 15 }, n: 3, last: ['3 groups of 5 make 15.'] },
+  { t: 'Count the groups of 2. Circle the number.', ans: [], cfg: { groups: 3, each: 2, total: 6 }, n: 3, last: ['3 groups of 2 make 6.'] },
+  { t: 'Circle all the pictures with equal groups.', ans: [], cfg: { groups: 3, each: 4, total: 12 }, n: 3, last: ['3 groups of 4 make 12.'] },
   // the ÷ plan (built 11 Dec) as it was
   { t: '20 ÷ 2 =', ans: [10], ex: { a: 20, op: '/', b: 2, r: null }, cfg: { groups: 2, each: 10 }, n: 4, last: ['10 on each plate.', '20 ÷ 2 = 10.'], plates: 10 },
   { t: 'Find 26 ÷ 4.', ans: [6, 2], ex: { a: 26, op: '/', b: 4, r: null }, cfg: { groups: 6, each: 4 }, n: 5, last: ['6 r 2'], plates: 6 },
@@ -61,16 +63,16 @@ const CASES = [
         const S0 = d.init(cfg); S0.col = {}; S0.ink = [];
         const ctx0 = { s: S0, shown: k => !!S0.rev[k] };
         const out = { big: S0.big ? [S0.G, S0.E, S0.bigT] : null, hidT: !(S0.rev || {}).t, read: d.read(ctx0).map(x => x.val) };
-        const plan = d.demo({ start: JSON.stringify(S0) }, P);
+        const plan = d.demo({ start: JSON.stringify(S0), s: S0, def: d, key: d.key, loaded: cfg }, P);
         // a loaded problem with no plan: no general steps of the tool's own, no Show answer
         if (!plan) return Object.assign(out, { own: S0.big ? 0 : d.steps({ s: S0, loaded: cfg, dplan: null, shown: k => !!S0.rev[k] }).length, hasAns: d.hasAnswer({ s: S0, loaded: cfg, dplan: null }) });
-        const S = JSON.parse(JSON.stringify(S0)), says = [], aAt = [];
+        const S = JSON.parse(JSON.stringify(S0)), says = [], aAt = []; let own = true;
         // pile: the "Left over" column is drawn at that step; np: counters in it
         const pile = [], np = [];
-        plan.steps.forEach(st => { st.run(S); says.push(st.say); aAt.push(!!S.dmA); pile.push(!d.lay(S).noPile); np.push(d.pileOf(S).length); });
+        plan.steps.forEach(st => { st.run(S); if (S.work || S.D) own = false; says.push(st.say); aAt.push(!!S.dmA); pile.push(!d.lay(S).noPile); np.push(d.pileOf(S).length); });
         const tx = h => h.replace(/<br>/g, ' ').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ');
         const cnt = Array.from({ length: S.G }, (_, k) => S.items.filter(it => it.g === k).length);
-        return Object.assign(out, { n: plan.steps.length, says: says.map(tx), raw: says, aAt, eq0: tx(plan.eq(false)), eq1: tx(plan.eq(true)), eqRaw0: plan.eq(false),
+        return Object.assign(out, { n: plan.steps.length, says: says.map(tx), raw: says, aAt, ownPic: own, eq0: tx(plan.eq(false)), eq1: tx(plan.eq(true)), eqRaw0: plan.eq(false),
           cnt, total: S.items.length, out: S.dmOut || 0, tags: says[says.length - 1], pile, np });
       } finally { L.grade = g0; }
     }, C);
@@ -98,7 +100,8 @@ const CASES = [
     if (C.out) ok(r.out === C.out, `${id}: ${C.out} plates outlined blue (${r.out})`);
     if (C.hideT) ok(r.hidT, `${id}: Load hides the total (the answer)`);
     // the "Left over" column only at a step with counters to share in it, or the remainder (design review 12 Dec)
-    r.pile.forEach((on, i) => ok(on === (r.np[i] > 0), `${id}: step ${i + 1} ${on ? 'draws' : 'leaves out'} the Left over column with ${r.np[i]} counters in it`));
+    // (steps with a picture of their own, S.D or S.work, 26 Dec, do not draw the plates)
+    if (r.ownPic) r.pile.forEach((on, i) => ok(on === (r.np[i] > 0), `${id}: step ${i + 1} ${on ? 'draws' : 'leaves out'} the Left over column with ${r.np[i]} counters in it`));
   }
   console.log(`${pass} passed, ${fail} failed`); await b.close(); process.exit(fail ? 1 : 0);
 })();

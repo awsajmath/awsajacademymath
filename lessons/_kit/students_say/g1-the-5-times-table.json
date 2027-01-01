@@ -7,7 +7,7 @@
   "5a026b5d32": "An *array* / has equal rows. | 2 rows of 3. / 3, [6]. / 2 × 3 = [6].",
   "f905ff3257": "I *count in 5s*. | 5, 10, 15, [20].",
   "0dfd5f668f": "Each group has 5. / *Equal groups* of 5. | 5, [10]. / 2 groups of 5 / is [10].",
-  "0ad275d79f": "*Add* 5 / three times. | 5 + 5 = [10]. / [10] + 5 = [15].",
+  "0ad275d79f": "*Add* 5 / three times. | 5 + 5 = [10]. / [10] + 5 = [15]. / 5 + 5 + 5 = [15].",
   "fe7a66a66d": "*Multiply* is equal groups. / I count in 5s. | 5, 10, [15]. / 3 groups of 5 = [15].",
   "90b4c78361": "Each hand has 5. / 3 × 5 is / 3 *groups of 5*. | 5, 10, [15]. / 3 × 5 = [15].",
   "cac132ec79": "Each *jump* is 5. / 7 jumps is 7 × 5. | The gaps are / [10], [20] and [30]. / 7 × 5 = [35].",
@@ -27,6 +27,13 @@
   "cb53f963a2": "Each coin is 5 dh. / I *count in 5s*. | 5 × 5 = [25]. / That is [25] dirhams.",
   "ee0ea49bba": "Each *jump* is 5. / 4 jumps. | 5, 10, 15, [20]. / 4 × 5 = [20].",
   "67f67c0dc7": "9 fives or 6 fives. / *More groups* of 5 / is more. | 5 × 9 is [greater] / than 6 × 5.",
-  "7d11397990": "*Equal* means / the same amount. | [60] = 12 × 5. / 45 = 5 × [9]."
+  "7d11397990": "*Equal* means / the same amount. | [60] = 12 × 5. / 45 = 5 × [9].",
+  "86110ef20e": "Each coin is 5 dh. / I *count in 5s*. | 6 × 5 = [30]. / That is [30] dirhams.",
+  "4a2d270fdb": "How many *jumps* of 5 / make 45? | I count [9] jumps. / [9] × 5 = 45.",
+  "0b969f279b": "Count in 5s. / Stop before 25. | The numbers are 1, / 2, 3 and [4].",
+  "3859ef8375": "Count in 5s. / Stop at 30. | [4] × 5 dh = [20] dh",
+  "68c9b57c71": "7 *fives* is [35]. / 8 *fives* is [40]. | 7 × 5 is [less than] 8 × 5.",
+  "abbcd09167": "I *count in 5s*. | [55] = 11 × 5. / 35 = [7] × 5.",
+  "3b8e98f45a": "I *count in 5s*. | 10 × 5 = [50]. / [12] × 5 = 60."
  }
 }

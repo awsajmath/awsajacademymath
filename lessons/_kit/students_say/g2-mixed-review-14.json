@@ -1,0 +1,13 @@
+{
+ "slug": "g2-mixed-review-14",
+ "scripts": {
+  "11a5ab82b3": "Each pack is 50. / Count in 50s: 7 packs. | There are [350] cards.",
+  "bc684a6862": "40 is 4 tens. / Only the tens change. | The answer is [175].",
+  "909d114379": "Find the Thursday column. / Count the dates in it. | There are [5] Thursdays.",
+  "b1dbd39555": "There are 3 dice. / Each one shows 5. | [3] equal groups of [5].",
+  "48eb16701a": "50 is 5 tens. / Only the tens change. | The answer is [329].",
+  "948a9f1b78": "1 week is 7 days. / 5 + 7 = [12]. | The date is May [12].",
+  "5696006184": "Put 3 in each group. / Use all 15 counters. | There are [5] groups.",
+  "21e069f389": "Count in 50s. / Add 50 each time. | [650,] [700,] [800]."
+ }
+}

@@ -269,7 +269,7 @@ L["warm4_guides"] = [
        watch="Writing 425 (5 − 0 in the ones). Response: “Top number first: 0 − 5. Exchange.”",
        tools=[{"k": "column", "op": "-", "a": 500, "b": 125}, {"k": "numberline", "from": 370, "to": 500, "step": 10, "jumps": [[500, 400, "−100"], [400, 380, "−20"], [380, 375, "−5"]]}],
        support=S(["Make 500 with 5 hundred flats.", "Exchange 1 hundred for 10 tens, 1 ten for 10 ones.", "Take away 1 hundred, 2 tens, 5 ones.", "Count: 375."],
-                 ["Draw a number line.", "Jump back 100, then 20, then 5."], "“Take away 125 in parts: 100, 20, 5.”", "Try 500 − 100 first.",
+                 ["Draw a number line.", "Jump back 5, then 20, then 100."], "“Take away 125 in parts: 5, 20, 100.”", "Try 500 − 5 first.",
                  [{"k": "column", "op": "-", "a": 500, "b": 125}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

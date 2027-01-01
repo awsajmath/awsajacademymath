@@ -30,23 +30,25 @@
   "answer": "After 15 comes 20."
  },
  "ido-0": {
-  "goal": "We find: the total of the 5 dh coins.",
+  "asks": {"n": 4, "1": "How much money do the top coins make?"},
+  "goal": "We find: the total of each row.",
   "steps": [
-   "Each coin is 5 dh, so count in 5s.",
-   "Say 1 number for each coin.",
-   "5, 10, 15, 20, 25, 30.",
-   "So the total is 30 dirhams."
+   "Read the top coins: 5 dh. Count in 5s.",
+   "5, 10, 15, 20, 25, 30. The last number is the total.",
+   "Read the bottom coins: 10 dh. Count in 10s: 10, 20, 30, 40, 50, 60.",
+   "So the 5 dh coins are 30 dirhams. The 10 dh coins are 60 dirhams."
   ],
-  "why": "6 coins of 5 dh: 5, 10, 15, 20, 25, 30.",
+  "why": "6 coins each time, but a 10 dh coin is worth more.",
   "say": [
-   "The value is 5.",
-   "So I count in 5s.",
-   "5, 10, 15, 20, 25, 30.",
-   "The total is 30 dirhams."
+   "I count in 5s: 30.",
+   "I count in 10s: 60."
   ],
-  "answer": "The total is 30 dirhams."
+  "answer": "30 dirhams and 60 dirhams.",
+  "keep": [{"k": "own", "marks": [["ring", 1, 3, 64, 64, "r"]]}, {"k": "own", "marks": [["t", 154, 107, "15", "b", 24], ["t", 214, 107, "20", "b", 24], ["t", 274, 107, "25", "b", 24], ["t", 334, 107, "30", "b", 24]]}, {"k": "own", "marks": [["t", 154, 107, "15", "b", 24], ["t", 214, 107, "20", "b", 24], ["t", 274, 107, "25", "b", 24], ["t", 334, 107, "30", "b", 24], ["ring", 1, 165, 66, 64, "r"], ["t", 154, 269, "30", "b", 24], ["t", 214, 269, "40", "b", 24], ["t", 274, 269, "50", "b", 24], ["t", 334, 269, "60", "b", 24]]}, {"k": "own", "marks": [["t", 154, 107, "15", "b", 24], ["t", 214, 107, "20", "b", 24], ["t", 274, 107, "25", "b", 24], ["t", 334, 107, "30", "b", 24], ["t", 154, 269, "30", "b", 24], ["t", 214, 269, "40", "b", 24], ["t", 274, 269, "50", "b", 24], ["t", 334, 269, "60", "b", 24], ["ring", 302, 80, 64, 56, "r"], ["ring", 302, 242, 64, 56, "r"]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Count in 10s. What number is last?"},
   "goal": "We find: the total of the 10 dh coins.",
   "steps": [
    "Each coin is 10 dh, so count in 10s.",
@@ -97,6 +99,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "What is 10 more than 10?"},
   "goal": "We find: how many 10 dh coins make 20 dirhams?",
   "steps": [
    "Each coin is 10 dh. Count in 10s.",
@@ -114,6 +117,7 @@
   "answer": "We need 2 coins."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "How many 1 dh coins are there?"},
   "goal": "We find: the total of the 1 dh coins.",
   "steps": [
    "Each coin is 1 dh, so count in 1s.",
@@ -130,6 +134,7 @@
   "answer": "The total is 5 dirhams."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Count in 10s. What number is last?"},
   "goal": "We find: the total of the 10 dh coins.",
   "steps": [
    "Each coin is 10 dh, so count in 10s.",
@@ -147,6 +152,7 @@
   "answer": "The total is 30 dirhams."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Count in 5s. What number is last?"},
   "goal": "We find: the total of the 5 dh coins.",
   "steps": [
    "Each coin is 5 dh, so count in 5s.",
@@ -164,21 +170,21 @@
   "answer": "The total is 20 dirhams."
  },
  "exit-0": {
-  "goal": "We find: the total of the 10 dh coins.",
+  "asks": {"n": 3, "1": "How do we count the bottom coins?"},
+  "goal": "We find: the total of each row.",
   "steps": [
-   "Each coin is 10 dh, so count in 10s.",
-   "Say 1 number for each coin.",
-   "10, 20, 30, 40, 50.",
-   "So the total is 50 dirhams."
+   "The top coins say 5. Count in 5s: 5, 10, 15, 20, 25.",
+   "The bottom coins say 10. Count in 10s: 10, 20, 30, 40, 50.",
+   "So the 5 dh coins are 25 dirhams. The 10 dh coins are 50 dirhams."
   ],
-  "why": "5 coins of 10 dh: 10, 20, 30, 40, 50.",
+  "why": "5 coins each time, but a 10 dh coin is worth more.",
   "say": [
-   "The value is 10.",
-   "So I count in 10s.",
-   "10, 20, 30, 40, 50.",
-   "The total is 50 dirhams."
+   "I count in 5s: 25.",
+   "I count in 10s: 50."
   ],
-  "answer": "The total is 50 dirhams."
+  "answer": "25 dirhams and 50 dirhams.",
+  "keep": [{"k": "own", "marks": [["t", 33, 82, "5", "b", 24], ["t", 109, 82, "10", "b", 24], ["t", 185, 82, "15", "b", 24], ["t", 261, 82, "20", "b", 24], ["t", 337, 82, "25", "b", 24]]}, {"k": "own", "marks": [["t", 33, 82, "5", "b", 24], ["t", 109, 82, "10", "b", 24], ["t", 185, 82, "15", "b", 24], ["t", 261, 82, "20", "b", 24], ["t", 337, 82, "25", "b", 24], ["t", 33, 184, "10", "b", 24], ["t", 109, 184, "20", "b", 24], ["t", 185, 184, "30", "b", 24], ["t", 261, 184, "40", "b", 24], ["t", 337, 184, "50", "b", 24]], "crop": [0, 0, 372, 206]}, {"k": "own", "marks": [["ring", 310, 69, 54, 28, "r"], ["ring", 310, 171, 54, 28, "r"], ["t", 33, 82, "5", "b", 24], ["t", 109, 82, "10", "b", 24], ["t", 185, 82, "15", "b", 24], ["t", 261, 82, "20", "b", 24], ["t", 337, 82, "25", "b", 24], ["t", 33, 184, "10", "b", 24], ["t", 109, 184, "20", "b", 24], ["t", 185, 184, "30", "b", 24], ["t", 261, 184, "40", "b", 24], ["t", 337, 184, "50", "b", 24]], "crop": [0, 0, 372, 206]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-3": {
   "goal": "We decide: which is more, the 10 dh coins or the 5 dh coins?",
@@ -276,6 +282,7 @@
   }
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Which shape has 3 straight sides?"},
   "goal": "We find: which shape is the triangle.",
   "steps": [
    "Look at each shape.",
@@ -292,6 +299,7 @@
   "answer": "The triangle is the 2nd shape."
  },
  "warm-0": {
+  "asks": {"n": 4, "2": "Count on from 6. Where do we stop?"},
   "goal": "We find: how many balls?",
   "steps": [
    "Touch each ball once.",
@@ -326,6 +334,7 @@
   "keep": [{"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[65, -20], [165, -20], [165, -91], [65, -91]], "c": "r", "t": "4"}, {"p": [[65, -213], [165, -213], [165, -283], [65, -283]], "c": "b", "t": "7"}], "cir": [[245, -56, 27, "r"], [345, -56, 27, "r"], [445, -56, 27, "r"], [545, -56, 27, "r"], [245, -248, 29, "b"], [345, -248, 29, "b"], [445, -248, 29, "b"], [545, -248, 29, "b"], [645, -248, 29, "b"], [785, -248, 29, "b"], [885, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[245, -83], [245, -220]], "c": "k"}, {"p": [[345, -83], [345, -220]], "c": "k"}, {"p": [[445, -83], [445, -220]], "c": "k"}, {"p": [[545, -83], [545, -220]], "c": "k"}, {"p": [[65, -20], [165, -20], [165, -91], [65, -91]], "c": "r", "t": "4"}, {"p": [[65, -213], [165, -213], [165, -283], [65, -283]], "c": "b", "t": "7"}], "cir": [[245, -56, 27, "r"], [345, -56, 27, "r"], [445, -56, 27, "r"], [545, -56, 27, "r"], [245, -248, 29, "b"], [345, -248, 29, "b"], [445, -248, 29, "b"], [545, -248, 29, "b"], [645, -248, 29, "b"], [785, -248, 29, "b"], [885, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[913, -209], [928, -216], [935, -231], [935, -265], [928, -281], [913, -287], [617, -287], [601, -281], [595, -265], [595, -231], [601, -216], [617, -209]], "c": "y"}, {"p": [[245, -83], [245, -220]], "c": "k"}, {"p": [[345, -83], [345, -220]], "c": "k"}, {"p": [[445, -83], [445, -220]], "c": "k"}, {"p": [[545, -83], [545, -220]], "c": "k"}, {"p": [[65, -20], [165, -20], [165, -91], [65, -91]], "c": "r", "t": "4"}, {"p": [[65, -213], [165, -213], [165, -283], [65, -283]], "c": "b", "t": "7"}], "cir": [[245, -56, 27, "r"], [345, -56, 27, "r"], [445, -56, 27, "r"], [545, -56, 27, "r"], [245, -248, 29, "b"], [345, -248, 29, "b"], [445, -248, 29, "b"], [545, -248, 29, "b"], [645, -248, 29, "b"], [785, -248, 29, "b"], [885, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[913, -209], [928, -216], [935, -231], [935, -265], [928, -281], [913, -287], [617, -287], [601, -281], [595, -265], [595, -231], [601, -216], [617, -209]], "c": "y"}, {"p": [[245, -83], [245, -220]], "c": "k"}, {"p": [[345, -83], [345, -220]], "c": "k"}, {"p": [[445, -83], [445, -220]], "c": "k"}, {"p": [[545, -83], [545, -220]], "c": "k"}, {"p": [[65, -20], [165, -20], [165, -91], [65, -91]], "c": "r", "t": "4"}, {"p": [[65, -213], [165, -213], [165, -283], [65, -283]], "c": "b", "t": "7"}], "cir": [[245, -56, 27, "r"], [345, -56, 27, "r"], [445, -56, 27, "r"], [545, -56, 27, "r"], [245, -248, 29, "b"], [345, -248, 29, "b"], [445, -248, 29, "b"], [545, -248, 29, "b"], [645, -248, 29, "b"], [785, -248, 29, "b"], [885, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[913, -209], [928, -216], [935, -231], [935, -265], [928, -281], [913, -287], [617, -287], [601, -281], [595, -265], [595, -231], [601, -216], [617, -209]], "c": "y"}, {"p": [[245, -83], [245, -220]], "c": "k"}, {"p": [[345, -83], [345, -220]], "c": "k"}, {"p": [[445, -83], [445, -220]], "c": "k"}, {"p": [[545, -83], [545, -220]], "c": "k"}, {"p": [[65, -20], [165, -20], [165, -91], [65, -91]], "c": "r", "t": "4"}, {"p": [[154, -200], [170, -207], [176, -222], [176, -274], [170, -290], [154, -296], [76, -296], [61, -290], [54, -274], [54, -222], [61, -207], [76, -200]], "c": "y"}, {"p": [[65, -213], [165, -213], [165, -283], [65, -283]], "c": "b", "t": "7"}], "cir": [[245, -56, 27, "r"], [345, -56, 27, "r"], [445, -56, 27, "r"], [545, -56, 27, "r"], [245, -248, 29, "b"], [345, -248, 29, "b"], [445, -248, 29, "b"], [545, -248, 29, "b"], [645, -248, 29, "b"], [785, -248, 29, "b"], [885, -248, 29, "b"]]}]
  },
  "warm-2": {
+  "asks": {"n": 4, "1": "What number is on each coin?"},
   "goal": "We find: the 10 dh coin.",
   "steps": [
    "The number on a coin is its value.",
@@ -350,6 +359,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "What number is on each coin?"},
   "goal": "We find: the 5 dh coin.",
   "steps": [
    "The number on a coin is its value.",
@@ -374,6 +384,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "What is 10 more than 20?"},
   "goal": "We find: how many 10 dh coins make 30 dirhams?",
   "steps": [
    "Each coin is 10 dh. Count in 10s.",
@@ -389,5 +400,42 @@
    "I need 3 coins."
   ],
   "answer": "We need 3 coins."
+ },
+ "youdo-6": {
+  "asks": {"n": 4, "2": "How many coins did we count?"},
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick the 5 dh coin.",
+   "Count in 5s: 5, 10.",
+   "That is 2 coins.",
+   "So 2 coins of 5 dh make 10 dirhams. There are other ways too."
+  ],
+  "why": "Bigger coins need fewer coins to make 10 dirhams.",
+  "say": [
+   "Pick 1 dh,",
+   "5 dh or 10 dh.",
+   "Count to 10.",
+   "2 coins of 5 dh"
+  ],
+  "answer": "2 coins of 5 dh · 10 coins of 1 dh. 1 coin of 10 dh also works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? coins of 5 dh"]}]], "write": [{"k": "eq", "rows": ["? coins of 5 dh"]}, {"k": "eq", "rows": ["? coins of 5 dh"]}, {"k": "eq", "rows": ["2 coins of 5 dh"]}, {"k": "eq", "rows": ["2 coins of 5 dh", "10 coins of 1 dh"]}]}
+ },
+ "youdo-7": {
+  "asks": {"n": 3, "1": "Count 4 coins in 5s. How many?"},
+  "goal": "We find: how many dirhams the coins make.",
+  "steps": [
+   "Pick 5 dh. Draw 4 coins.",
+   "Count in 5s: 5, 10, 15, 20.",
+   "So 4 coins of 5 dh make 20 dirhams."
+  ],
+  "why": "We count the money, not the coins.",
+  "say": [
+   "Draw 4 coins, all the same.",
+   "Count the money.",
+   "4 coins of 5 dh.",
+   "20 dirhams."
+  ],
+  "answer": "4 coins of 5 dh. 20 dirhams. 1 dh coins make 4. 10 dh coins make 40.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 coins of 5 dh. ? dirhams."]}]]], "write": [[{"k": "own", "marks": [["paint", "M112 125a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 158, 125, "5 dh", "k", 30], ["paint", "M220 125a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 266, 125, "5 dh", "k", 30], ["paint", "M328 125a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 374, 125, "5 dh", "k", 30], ["paint", "M436 125a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 482, 125, "5 dh", "k", 30]]}, {"k": "eq", "rows": ["4 coins of 5 dh. ? dirhams."]}], [{"k": "own", "marks": [["paint", "M112 125a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 158, 125, "5 dh", "k", 30], ["paint", "M220 125a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 266, 125, "5 dh", "k", 30], ["paint", "M328 125a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 374, 125, "5 dh", "k", 30], ["paint", "M436 125a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 482, 125, "5 dh", "k", 30], ["t", 158.9, 208.1, "5", "k", 30], ["t", 265.4, 208.1, "10", "k", 30], ["t", 373.7, 208.1, "15", "k", 30], ["t", 482, 208.1, "20", "k", 30]]}, {"k": "eq", "rows": ["4 coins of 5 dh. ? dirhams."]}], [{"k": "own", "marks": [["paint", "M112 125a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 158, 125, "5 dh", "k", 30], ["paint", "M220 125a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 266, 125, "5 dh", "k", 30], ["paint", "M328 125a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 374, 125, "5 dh", "k", 30], ["paint", "M436 125a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 482, 125, "5 dh", "k", 30]]}, {"k": "eq", "rows": ["4 coins of 5 dh. 20 dirhams."]}]]}
  }
 }

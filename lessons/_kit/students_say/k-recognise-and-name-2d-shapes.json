@@ -1,7 +1,7 @@
 {
  "slug": "k-recognise-and-name-2d-shapes",
  "scripts": {
-  "97386d4045": "*Add* makes it more. | 3 and 2 / make [5]. / 3 + 2 = [5].",
+  "f40456db34": "After 49 / comes a *new ten*. | 47, 48, 49, [50].",
   "3cdf41e2d4": "I touch each counter *once*. / The last number / is how many. | There are [8] counters.",
   "d6af446d01": "[8] comes *after* 6, / so [8] is *greater*. | [8] is greater / than 6.",
   "1e65a9cb17": "Count in 10s: / *add 1 ten* each time. | 10, 20, 30, [40].",
@@ -26,6 +26,10 @@
   "7d059b6f04": "Turning does not / change the *name*. | [4] sides, all the same. / It is [a square]. / It is [false].",
   "e8ebfe9091": "Count the sides. / *3 sides* make a triangle. | [B] and [C] / have 3 sides.",
   "cf5e57ad5a": "The *faces* of a cube / are [squares]. | I see / [a square].",
-  "78c7ebe408": "A *face* is flat. / The front of the box / has 4 sides. | I see / [a rectangle]."
+  "78c7ebe408": "A *face* is flat. / The front of the box / has 4 sides. | I see / [a rectangle].",
+  "e87b808615": "A circle is *round* / all the way. / It is not stretched. | [A] and [D] / are circles.",
+  "237b5b635f": "Join 3 dots with straight lines. / Close the shape. | Both shapes have [3] sides. / Both are triangles.",
+  "ab2af2e472": "Draw a house or a car. / Use shapes. | triangles [1] · squares [1] / · rectangles [2] · circles [1]",
+  "735cb7a7a8": "[B] has 2 long, 2 short sides: / a *rectangle*. | [C] has 4 sides, all the same: / a *square*."
  }
 }

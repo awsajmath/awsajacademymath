@@ -268,7 +268,7 @@ L["warm4_guides"] = [
          support=_S(["Lay out play coins 50, 25, 10.", "Count on: 50, 75, 85."], ["Write the count under each coin."], "“Start with the biggest coin.”", [{"k": "coins", "coins": [50, 25, 10]}])),
     _gd0(intro="Box 3: we add 34 and 25.", steps=["Ones: 4 + 5 = 9.", "Tens: 30 + 20 = 50.", "50 + 9 = 59."], point="Tens with tens, ones with ones: 5 tens and 9 ones.", ell="Frame: “34 + 25 = ___.”",
          tier2="Use base 10.", watch="Writing 95. Response: “Tens first, then ones.”", tools=[{"k": "column", "op": "+", "a": 34, "b": 25}],
-         support=_S(["Make 34 and 25 with rods and cubes.", "Push the rods together: 5 tens. Cubes: 9. 59."], ["Number line: 34, jump 20 to 54, jump 5 to 59."], "“Tens with tens, ones with ones.”",
+         support=_S(["Make 34 and 25 with rods and cubes.", "Push the rods together: 5 tens. Cubes: 9. 59."], ["Number line: 34, jump 5 to 39, jump 20 to 59."], "“Tens with tens, ones with ones.”",
                     [{"k": "numberline", "from": 30, "to": 60, "step": 2, "labels": [30, 34, 54, 59, 60], "jumps": [[34, 54, "+20"], [54, 59, "+5"]]}])),
     _gd0(intro="Box 4: we halve 18.", steps=["Share 18 into 2 equal groups.", "9 each."], point="÷ 2 shares into 2 equal groups: 9 and 9 make 18.", ell="Frame: “18 ÷ 2 = ___.”",
          tier2="Share 18 counters onto 2 plates.", watch="Writing 16. Response: “Share, not take away.”", tools=[{"k": "barmodel", "mode": "share", "total": 18, "groups": 2, "each": "?", "answer": 9}],

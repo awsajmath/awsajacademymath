@@ -1,34 +1,51 @@
 {
  "warm-0": {
-  "goal": "We find: 2 + 2 = ?",
+  "goal": "We find: how many cubes.",
   "steps": [
-   "Count the red counters: 2.",
-   "Keep counting the blue: 3, 4.",
-   "So 2 + 2 = 4."
+   "Touch each cube once.",
+   "Count: 1, 2, 3, 4, 5 ...",
+   "The last number we say tells how many.",
+   "So there are 6 cubes. Write 6."
   ],
-  "why": "2 + 2 is a double. 2 and 2 more make 4.",
+  "why": "Count each cube once. The last number tells how many.",
   "say": [
-   "2 and 2 is a double.",
-   "I count them all.",
-   "2 + 2 = 4."
+   "Touch and count.",
+   "There are 6 cubes."
   ],
-  "answer": "2 + 2 = 4."
+  "answer": "There are 6 cubes.",
+  "pic": {
+   "fp": "j28zmn",
+   "see": [
+    ["Look at the cubes. Point to the first cube.", {"k": "own", "crop": [-2, -2, 252, 52], "marks": [["ring", 5, 5, 38, 38]]}],
+    ["Touch each cube once. Count.", {"k": "own", "crop": [-2, -2, 252, 82], "marks": [["t", 24, 60, "1", "b", 30], ["t", 64, 60, "2", "b", 30], ["t", 104, 60, "3", "b", 30], ["t", 144, 60, "4", "b", 30], ["t", 184, 60, "5", "b", 30], ["t", 224, 60, "?", "b", 30]]}],
+    ["So write the last number you say.", {"k": "own", "crop": [-2, -2, 252, 52]}]
+   ]
+  }
  },
  "warm-2": {
-  "goal": "We find: 6 − 1 = ?",
+  "goal": "We find: the next number when we count back.",
   "steps": [
-   "Count the balls: 6.",
-   "Cross out 1.",
-   "Count the balls left: 1, 2, 3, 4, 5.",
-   "So 6 − 1 = 5."
+   "Say 20, 19, 18.",
+   "Each number is 1 less.",
+   "The next number is 1 less than 18.",
+   "So the next number is 17."
   ],
-  "why": "6 take away 1 leaves 5.",
+  "why": "When we count back, each number is 1 less.",
   "say": [
-   "6 take away 1.",
-   "Count the balls left.",
-   "6 − 1 = 5."
+   "20, 19, 18 ...",
+   "1 less than 18.",
+   "The next number is 17."
   ],
-  "answer": "6 − 1 = 5."
+  "answer": "The next number is 17.",
+  "pic": {
+   "fp": "e533jk",
+   "see": [
+    ["Point and say: 20, 19, 18.", {"k": "own", "marks": [["ring", 5, 5, 166, 54]]}],
+    ["Each jump back is 1 less.", {"k": "own", "crop": [0, -42, 232, 108], "marks": [["path", "M35,0 Q60.0,-26 84,-2 M76,-2.5 L84,-1.5 L82.5,-10", "g"], ["t", 60.0, -26, "1 less", "g", 20], ["path", "M91,0 Q116.0,-26 140,-2 M132,-2.5 L140,-1.5 L138.5,-10", "g"], ["t", 116.0, -26, "1 less", "g", 20], ["path", "M147,0 Q172.0,-26 196,-2 M188,-2.5 L196,-1.5 L194.5,-10", "g"], ["t", 172.0, -26, "1 less", "g", 20], ["t", 200, 32, "?", "b", 28]]}],
+    ["So say the next number back. Write it.", {"k": "own", "marks": [["ring", 175, 5, 50, 54]]}]
+   ]
+  },
+  "box": ["17"]
  },
  "pre-0": {
   "goal": "We decide: which one is heavy?",
@@ -59,6 +76,7 @@
   "answer": "B, the pencil, is light."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Which side is down?"},
   "goal": "We decide: which is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -74,6 +92,7 @@
   "answer": "The apple is heavier."
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "Which side is up?"},
   "goal": "We decide: which is lighter?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -89,6 +108,7 @@
   "answer": "The pencil is lighter."
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Which side went down?"},
   "goal": "We decide: which is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -104,6 +124,7 @@
   "answer": "The melon is heavier."
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "Which side is down?"},
   "goal": "We decide: which is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -119,6 +140,7 @@
   "answer": "The book is heavier."
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "Which side is up?"},
   "goal": "We decide: which is lighter?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -134,6 +156,7 @@
   "answer": "The spoon is lighter."
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Is the car side up or down?"},
   "goal": "We decide: is the car heavier or lighter than the ball?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -149,23 +172,25 @@
   "answer": "The car is heavier than the ball."
  },
  "exit-0": {
-  "goal": "We decide: is the bucket heavier or lighter than the ball?",
+  "asks": {"n": 4, "1": "Which side is heavier, up or down?"},
+  "goal": "We find: the heavier one on A, the lighter one on B.",
   "steps": [
-   "Look at the scale. Down is heavier. Up is lighter.",
-   "The bucket side is down.",
-   "The ball side is up.",
-   "So circle heavier. The bucket is heavier than the ball."
+   "Scale A: the bottle side is down.",
+   "Down is heavier. Circle the bottle.",
+   "Scale B: the ball side is up.",
+   "So the ball is lighter. Circle the ball."
   ],
-  "why": "Down is heavier. Up is lighter.",
+  "why": "Heavier goes down. Lighter goes up.",
   "say": [
-   "The side that goes down is heavier.",
-   "The bucket is heavier than the ball."
+   "Down is heavier: the bottle.",
+   "Up is lighter: the ball."
   ],
-  "answer": "The bucket is heavier than the ball.",
-  "note": "Empty Exit key; the answer is from the guide.",
-  "keep": [-1, -1, -1, -1]
+  "answer": "A: the bottle is heavier. B: the ball is lighter.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["arrow", 210, 20, 210, 84, "r"]]}, {"k": "own", "marks": [["ring", 165, 90, 90, 84, "b"]]}, {"k": "own", "marks": [["ring", 165, 90, 90, 84, "b"], ["arrow", 348, 215, 348, 162, "r"]]}, {"k": "own", "marks": [["ring", 165, 90, 90, 84, "b"], ["ring", 303, 46, 90, 84, "b"]]}]
  },
  "ido-2": {
+  "asks": {"n": 4, "0": "Look at the scale. Is a side down?"},
   "goal": "We decide: are the two sides the same or not the same?",
   "steps": [
    "Look at the scale. Is a side down? No.",
@@ -196,6 +221,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Which side went down?"},
   "goal": "We decide: is Majid right that the balloon is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -226,6 +252,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Is the ball side up or down?"},
   "goal": "We decide: is Majid right that the ball is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -256,6 +283,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Is it heavy?"},
   "goal": "We find: all the words for the car.",
   "steps": [
    "Think of a real car.",
@@ -285,6 +313,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "0": "Look at the scale. Is a side down?"},
   "goal": "We decide: are the two sides the same or not the same?",
   "steps": [
    "Look at the scale. Is a side down? No.",
@@ -315,6 +344,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Must the ball go up or down?"},
   "goal": "We decide: which picture shows the ball lighter than the bottle?",
   "steps": [
    "The lighter side goes up.",
@@ -345,6 +375,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "Is the bigger thing heavier here?"},
   "goal": "We decide: is Majid right that the bag is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -375,35 +406,25 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: all the words for the paper clip.",
+  "asks": {"n": 4, "2": "Which is heavier: a book or a pencil?"},
+  "goal": "We find: 2 things to draw so side A goes down.",
   "steps": [
-   "Think of a real paper clip.",
-   "Is it light? Yes.",
-   "Is it small? Yes.",
-   "So circle light and small."
+   "Side A is down.",
+   "The heavier thing goes down.",
+   "A book is heavier than a pencil.",
+   "So draw the book on A and the pencil on B."
   ],
-  "why": "A paper clip is light and small. We can circle 2 words.",
+  "why": "The heavier side of a scale goes down.",
   "say": [
-   "I can circle 2 words.",
-   "The paper clip is light and small."
+   "The heavier thing goes on side A.",
+   "Draw the book on A",
+   "and the pencil on B."
   ],
-  "answer": "The paper clip is light and small.",
-  "pic": {
-   "fp": "jg36wn",
-   "make": [
-    ["Lift a real paper clip with 1 finger. Is it easy?", {"k": "own"}],
-    ["Put a pencil next to the clip.", {"k": "own", "crop": [0, 24, 470, 146], "marks": [["path", "M30,138 H420 L450,150 L420,162 H30 Z M420,138 V162 M50,138 V162", "o"], ["t", 235, 151, "pencil", "k", 30]]}],
-    ["Hold up the word cards that fit.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["heavy", "light", "large", "small"]}]]
-   ],
-   "see": [
-    ["Look at the paper clip. Think of a real one.", {"k": "own"}],
-    ["Think: a paper clip and a pencil on a scale. Which side goes down?", [{"k": "own", "h": 140}, {"k": "gk", "p": [["bal", "paper clip", "pencil", 1], ["opt", ["heavy", "light"]]]}]],
-    ["Look at the clip next to a pencil. Is the clip large or small?", [{"k": "own", "crop": [0, 24, 470, 146], "marks": [["path", "M30,138 H420 L450,150 L420,162 H30 Z M420,138 V162 M50,138 V162", "o"], ["t", 235, 151, "pencil", "k", 30]]}, {"k": "gk", "p": [["opt", ["large", "small"]]]}]],
-    ["So circle all the words for the paper clip.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["heavy", "light", "large", "small"]]]}]]
-   ]
-  }
+  "answer": "Draw the book on A and the pencil on B. The thing on side A must be heavier.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 16.8, 107, 230.8, 39.1]]}, {"k": "own", "marks": [["ring", 16.8, 107, 230.8, 39.1]]}, {"k": "own", "marks": [["paint", "M72 39h116v68h-116z", "b"], ["line", 88.24000000000001, 42.0, 88.24000000000001, 104.0, "k"], ["paint", "M111.44 53.96h53.36v14.96h-53.36z", "y"], ["paint", "M440 34h113.6v24h-113.6z", "y"], ["paint", "M440 34h14.4v24h-14.4z", "r"], ["paint", "M553.6 34L580 46L553.6 58z", "o"]]}, {"k": "own", "marks": [["paint", "M72 39h116v68h-116z", "b"], ["line", 88.24000000000001, 42.0, 88.24000000000001, 104.0, "k"], ["paint", "M111.44 53.96h53.36v14.96h-53.36z", "y"], ["paint", "M440 34h113.6v24h-113.6z", "y"], ["paint", "M440 34h14.4v24h-14.4z", "r"], ["paint", "M553.6 34L580 46L553.6 58z", "o"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Which picture has the book side down?"},
   "goal": "We decide: which picture is right for a book and a pencil?",
   "steps": [
    "A book is heavier than a pencil.",
@@ -434,6 +455,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Is it heavy?"},
   "goal": "We find: all the words for the melon.",
   "steps": [
    "Think of a real melon.",
@@ -463,20 +485,18 @@
   }
  },
  "warm-3": {
-  "goal": "We find: the difference between 7 and 4.",
+  "goal": "We find: 1 more than 19.",
   "steps": [
-   "Draw a row of 7 cubes. Draw a row of 4 cubes under it.",
-   "Match them 1 to 1.",
-   "How many have no match?",
-   "So the difference is 3."
+   "Start at 19.",
+   "Count on 1: 19, 20.",
+   "So 1 more than 19 is 20."
   ],
-  "why": "The cubes with no match show how many more 7 is than 4.",
+  "why": "20 comes just after 19.",
   "say": [
-   "Match 1 to 1.",
-   "Count the cubes with no match.",
-   "The difference is 3."
+   "1 more: 19 + 1.",
+   "1 more than 19 is 20."
   ],
-  "answer": "The difference is 3."
+  "answer": "1 more than 19 is 20."
  },
  "warm-1": {
   "goal": "We find: the number after 49.",
@@ -504,6 +524,7 @@
   "box": ["50"]
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "How many red counters have no match?"},
   "goal": "We find: which row has more.",
   "steps": [
    "Look at the red row and the blue row.",
@@ -528,6 +549,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Is it heavy?"},
   "goal": "We find: all the words for the camel.",
   "steps": [
    "Think of a real camel.",
@@ -542,5 +564,24 @@
   ],
   "answer": "The camel is heavy and large.",
   "pic": {"fp": "e82ygi", "make": [["Look at a toy camel. Think of a real camel.", {"k": "own"}], ["Stand next to a real camel. Could you lift it?", {"k": "own", "marks": [["path", "M180,98 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "k"], ["line", 188, 106, 188, 128, "k"], ["line", 188, 128, 181, 146, "k"], ["line", 188, 128, 195, 146, "k"], ["line", 188, 112, 177, 121, "k"], ["line", 188, 112, 199, 121, "k"], ["t", 188, 161, "you", "k", 24]], "crop": [0, 22, 222, 154]}], ["Hold up the word cards that fit.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["heavy", "light", "large", "small"]}]]], "see": [["Look at the camel. Think of a real camel.", {"k": "own"}], ["Think: a real camel and you on a big scale. Which side goes down?", [{"k": "own", "h": 140}, {"k": "gk", "p": [["bal", "camel", "you", -1], ["opt", ["heavy", "light"]]]}]], ["Look at you next to a real camel. Is the camel large or small?", [{"k": "own", "marks": [["path", "M180,98 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "k"], ["line", 188, 106, 188, 128, "k"], ["line", 188, 128, 181, 146, "k"], ["line", 188, 128, 195, 146, "k"], ["line", 188, 112, 177, 121, "k"], ["line", 188, 112, 199, 121, "k"], ["t", 188, 161, "you", "k", 24]], "crop": [0, 22, 222, 154]}, {"k": "gk", "p": [["opt", ["large", "small"]]]}]], ["So circle all the words for the camel.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["heavy", "light", "large", "small"]]]}]]]}
+ },
+ "youdo-9": {
+  "asks": {"n": 4, "2": "Which is hard to lift?"},
+  "goal": "We find: 2 things to draw, and which is heavier.",
+  "steps": [
+   "Draw a chair.",
+   "Draw a pencil.",
+   "The chair is hard to lift.",
+   "So the chair is heavier. Circle it."
+  ],
+  "why": "The heavier thing is harder to lift.",
+  "say": [
+   "Think of 2 things you",
+   "can pick up.",
+   "The chair is heavier.",
+   "Circle it."
+  ],
+  "answer": "The chair is heavier. Circle it. Check: is the circled thing really heavier?",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M107 24h14v146h-14z", "o"], ["paint", "M107 24h14v80h-14z", "o"], ["paint", "M107 94h100v16h-100z", "o"], ["paint", "M193 110h14v60h-14z", "o"], ["t", 157.0, 200, "chair", "k", 26]]}, {"k": "own", "marks": [["paint", "M107 24h14v146h-14z", "o"], ["paint", "M107 24h14v80h-14z", "o"], ["paint", "M107 94h100v16h-100z", "o"], ["paint", "M193 110h14v60h-14z", "o"], ["paint", "M393 95h147v30h-147z", "y"], ["paint", "M393 95h18v30h-18z", "r"], ["paint", "M540 95L573 110L540 125z", "o"], ["t", 157.0, 200, "chair", "k", 26], ["t", 483.0, 200, "pencil", "k", 26]]}, {"k": "own", "marks": [["paint", "M107 24h14v146h-14z", "o"], ["paint", "M107 24h14v80h-14z", "o"], ["paint", "M107 94h100v16h-100z", "o"], ["paint", "M193 110h14v60h-14z", "o"], ["paint", "M393 95h147v30h-147z", "y"], ["paint", "M393 95h18v30h-18z", "r"], ["paint", "M540 95L573 110L540 125z", "o"], ["t", 157.0, 200, "chair", "k", 26], ["t", 483.0, 200, "pencil", "k", 26], ["ring", 100, 17, 114, 160]]}, {"k": "own", "marks": [["paint", "M107 24h14v146h-14z", "o"], ["paint", "M107 24h14v80h-14z", "o"], ["paint", "M107 94h100v16h-100z", "o"], ["paint", "M193 110h14v60h-14z", "o"], ["paint", "M393 95h147v30h-147z", "y"], ["paint", "M393 95h18v30h-18z", "r"], ["paint", "M540 95L573 110L540 125z", "o"], ["t", 157.0, 200, "chair", "k", 26], ["t", 483.0, 200, "pencil", "k", 26], ["ring", 11.0, 10, 292.0, 210, "r"]]}]}
  }
 }

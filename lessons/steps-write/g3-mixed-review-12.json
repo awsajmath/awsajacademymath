@@ -1,0 +1,547 @@
+{
+ "wedo-0": {
+  "asks": {"n": 3, "0": "Are the groups equal?"},
+  "goal": "We find: how many pens there are in all.",
+  "steps": [
+   "There are 26 equal groups of 10, so multiply: 26 × 10.",
+   "26 × 10 is 26 tens. 26 tens = 260.",
+   "26 × 10 = 260. There are 260 pens."
+  ],
+  "why": "10 times as many: each digit moves 1 place to the left.",
+  "say": [
+   "Equal groups, so multiply.",
+   "26 × 10.",
+   "There are 260 pens."
+  ],
+  "answer": "There are 260 pens.",
+  "keep": [
+   {
+    "k": "eq",
+    "rows": [
+     "26 groups of 10",
+     "26 × 10 = ?"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "26",
+     "260"
+    ],
+    "move": [
+     0,
+     1
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "26",
+     "260"
+    ],
+    "move": [
+     0,
+     1
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many groups of 3 there are.",
+  "steps": [
+   "There are 21 counters. Each group has 3.",
+   "Circle groups of 3 until there are no counters left: 7 groups.",
+   "21 ÷ 3 = 7. There are 7 groups."
+  ],
+  "why": "We know the size of 1 group. We find how many groups.",
+  "say": [
+   "Circle groups of 3.",
+   "Count the groups.",
+   "There are 7 groups of 3."
+  ],
+  "answer": "There are 7 groups of 3.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "grp",
+    "n": 7,
+    "each": 3
+   },
+   [
+    {
+     "k": "grp",
+     "n": 7,
+     "each": 3
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "21 ÷ 3 = [7]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "There are 6 sides: 5, 3, 4, 4, 9 and 7.",
+   "Add each side once: 5 + 3 + 4 + 4 + 9 + 7.",
+   "The perimeter is 32 cm."
+  ],
+  "why": "The perimeter is all the way around the shape.",
+  "say": [
+   "Go all the way around.",
+   "Add each side once.",
+   "The perimeter is 32 cm."
+  ],
+  "answer": "The perimeter is 32 cm.",
+  "keep": [
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0,
+        7
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        5,
+        4
+       ],
+       [
+        9,
+        4
+       ],
+       [
+        9,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "sides": [
+       "5 cm",
+       "3 cm",
+       "4 cm",
+       "4 cm",
+       "9 cm",
+       "7 cm"
+      ],
+      "trace": [
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0,
+        7
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        5,
+        4
+       ],
+       [
+        9,
+        4
+       ],
+       [
+        9,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "sides": [
+       "5 cm",
+       "3 cm",
+       "4 cm",
+       "4 cm",
+       "9 cm",
+       "7 cm"
+      ],
+      "trace": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     }
+    ]
+   },
+   [
+    {
+     "k": "shape",
+     "shapes": [
+      {
+       "p": [
+        [
+         0,
+         7
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         5,
+         4
+        ],
+        [
+         9,
+         4
+        ],
+        [
+         9,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "sides": [
+        "5 cm",
+        "3 cm",
+        "4 cm",
+        "4 cm",
+        "9 cm",
+        "7 cm"
+       ],
+       "trace": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[32] cm"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 3, "0": "Which 2 thousands is 3,472 between?"},
+  "goal": "We find: 3,472 rounded to the nearest 1,000.",
+  "steps": [
+   "3,472 is between 3,000 and 4,000.",
+   "Halfway is 3,500. 3,472 is before halfway.",
+   "3,472 rounds to 3,000."
+  ],
+  "why": "5 or more goes up. 4 or less stays down.",
+  "say": [
+   "Between 3,000 and 4,000.",
+   "Halfway is 3,500.",
+   "3,472 rounds to 3,000."
+  ],
+  "answer": "3,472 rounds to 3,000."
+ },
+ "youdo-0": {
+  "asks": {"n": 3, "0": "Which 2 hundreds is 6,238 between?"},
+  "goal": "We find: 6,238 rounded to the nearest 100.",
+  "steps": [
+   "6,238 is between 6,200 and 6,300.",
+   "Halfway is 6,250. 6,238 is before halfway.",
+   "6,238 rounds to 6,200."
+  ],
+  "why": "5 or more goes up. 4 or less stays down.",
+  "say": [
+   "Between 6,200 and 6,300.",
+   "Halfway is 6,250.",
+   "6,238 rounds to 6,200."
+  ],
+  "answer": "6,238 rounds to 6,200."
+ },
+ "youdo-1": {
+  "goal": "We find: how many pages there are in all.",
+  "steps": [
+   "There are 6 equal groups of 30, so multiply: 6 × 30.",
+   "6 × 3 = 18, so 6 × 30 = 180.",
+   "6 × 30 = 180. There are 180 pages."
+  ],
+  "why": "10 times as many: each digit moves 1 place to the left.",
+  "say": [
+   "Equal groups, so multiply.",
+   "6 × 30.",
+   "There are 180 pages."
+  ],
+  "answer": "There are 180 pages.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       6,
+       30,
+       "30"
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       6,
+       30,
+       "30"
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       6,
+       30,
+       "30"
+      ],
+      "top": "180"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "There are 6 sides: 4, 2, 6, 3, 10 and 5.",
+   "Add each side once: 4 + 2 + 6 + 3 + 10 + 5.",
+   "The perimeter is 30 m."
+  ],
+  "why": "The perimeter is all the way around the shape.",
+  "say": [
+   "Go all the way around.",
+   "Add each side once.",
+   "The perimeter is 30 m."
+  ],
+  "answer": "The perimeter is 30 m.",
+  "keep": [
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0,
+        5
+       ],
+       [
+        4,
+        5
+       ],
+       [
+        4,
+        3
+       ],
+       [
+        10,
+        3
+       ],
+       [
+        10,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "sides": [
+       "4 m",
+       "2 m",
+       "6 m",
+       "3 m",
+       "10 m",
+       "5 m"
+      ],
+      "trace": [
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0,
+        5
+       ],
+       [
+        4,
+        5
+       ],
+       [
+        4,
+        3
+       ],
+       [
+        10,
+        3
+       ],
+       [
+        10,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "sides": [
+       "4 m",
+       "2 m",
+       "6 m",
+       "3 m",
+       "10 m",
+       "5 m"
+      ],
+      "trace": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     }
+    ]
+   },
+   [
+    {
+     "k": "shape",
+     "shapes": [
+      {
+       "p": [
+        [
+         0,
+         5
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         3
+        ],
+        [
+         10,
+         3
+        ],
+        [
+         10,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "sides": [
+        "4 m",
+        "2 m",
+        "6 m",
+        "3 m",
+        "10 m",
+        "5 m"
+       ],
+       "trace": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[30] m"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many boxes there are.",
+  "steps": [
+   "There are 45 in all. There are 5 in each box.",
+   "Make equal groups of 5, so divide: 45 ÷ 5.",
+   "9 × 5 = 45, so 45 ÷ 5 = 9. There are 9 boxes."
+  ],
+  "why": "We know the total and the size of 1 group. We divide.",
+  "say": [
+   "45 in all.",
+   "Groups of 5, so divide.",
+   "There are 9 boxes."
+  ],
+  "answer": "There are 9 boxes.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       9,
+       5,
+       "5"
+      ],
+      "top": "45"
+     }
+    ]
+   }
+  ]
+ }
+}

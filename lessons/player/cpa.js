@@ -138,8 +138,10 @@
      gets its own Make it and See it pictures (pic hook) as the types are built. */
   const TAG = { make: ['MAKE IT', 'hands-on'], see: ['SEE IT', 'picture'], write: ['WRITE IT', 'numbers'], know: ['KNOW IT', 'say it'] };
   const tagH = k => `<span class="cpa-tag cpa-t-${k}"><b>${TAG[k][0]}</b><i>${TAG[k][1]}</i></span>`;
+  // a mixed review day (LESSON.review): the picture of each written step was made for that problem, so it wins over the type's own
+  const rvKeep = el => { const G = window.AwsajGaps, K = (window.LESSON || {}).review && G && G.data && (G.data(el) || {}).keep; return !!K && K.some(k => k && typeof k === 'object'); };
   function pre(el) {
-    const c = ON ? forProblem(el) : null; if (!c || c.mode === 'pill') {   // an exit ticket: Write it only. One with its own pictures (first, steps-write) keeps them beside the written steps
+    const c = ON ? forProblem(el) : null; if (!c || c.mode === 'pill' || rvKeep(el) && window.AwsajCPATypes && !window.AwsajCPATypes.forProblem(el, { mode: c.mode, grade: c.grade, card: { tp: c.tp, make: c.make, see: c.see } })) {   // an exit ticket: Write it only. One with its own pictures (first, steps-write) keeps them beside the written steps
       const G = window.AwsajGaps, kp = G && G.data && (G.data(el) || {}).keep;
       if (kp) { const t = window.AwsajCPATypes ? window.AwsajCPATypes.forProblem(el, {}) : null, f = s => x => ({ stage: s, text: x.text, pic: x.pic, fall: x.fall, write: x.write, always: x.always }), see = t ? t.see.map(f('see')) : [];
         if (!see.some(x => x.pic)) see.push({ stage: 'see', text: '', pic: () => '' }); keepList(el, t ? t.make.map(f('make')) : [], see, t && t.type); return { lines: [], fold: [], hold: see, mode: 'pill', type: t && t.type }; }
@@ -147,6 +149,7 @@
       return ty ? { lines: [], fold: [], hold: ty.see.map(x => ({ stage: 'see', text: x.text, pic: x.pic, write: x.write, always: x.always })), mode: 'pill', type: ty.type } : null; }
     // a problem type's own Make it and See it steps and pictures (cpa_types.js), else the card's lines
     const ty = window.AwsajCPATypes ? window.AwsajCPATypes.forProblem(el, { mode: c.mode, grade: c.grade, card: { tp: c.tp, make: c.make, see: c.see } }) : null;
+    if (!ty && window.AwsajNewNums && AwsajNewNums.write && (AwsajNewNums.write(el.awsajQ) || {}).keep) { const hold = [{ stage: 'see', text: '', pic: () => '' }]; keepList(el, [], hold, null); return { lines: [], fold: [], hold, mode: 'pill', type: null }; }      // new numbers in the slide: the kit's picture for each step
     const make = (ty ? ty.make : c.make.map(text => ({ text }))).map(x => ({ stage: 'make', text: x.text, pic: x.pic, fall: x.fall })),
       see = (ty ? ty.see : c.see.map(text => ({ text }))).map(x => ({ stage: 'see', text: x.text, pic: x.pic, fall: x.fall, write: x.write, always: x.always }));
     // a problem with a picture for each written step only (an exit ticket of a lesson, asked on an assessment): the written steps with those pictures
@@ -162,7 +165,7 @@
   function keepList(el, make, see, type) {
     const G = window.AwsajGaps, d = G && G.data ? G.data(el) : null, K = d && d.keep; if (!d) return;
     // the problem's own pictures (type gaps-g4-g5) have none for the written steps, or an assessment question with its own numbers has its own: these win
-    const win = K && K.length === (d.steps || []).length && (type === 'gaps-g4-g5' ? !(d.pic && (d.pic.write || d.pic.w)) : ownAsk(el) && K.some(k => k && typeof k === 'object')); if (!win && see.some(x => x.always === 'all')) return;
+    const win = K && K.length === (d.steps || []).length && (type === 'gaps-g4-g5' ? !(d.pic && (d.pic.write || d.pic.w)) : rvKeep(el) || ownAsk(el) && K.some(k => k && typeof k === 'object')); if (!win && see.some(x => x.always === 'all')) return;
     const own = k => { const f = G.steps([['', k]])[0].pic; return () => { if (G.card) G.card(el); return f(); }; };
     [[make, d.makePics], [see, d.seePics]].forEach(([L, P]) => { if (P && P.length === L.length) L.forEach((x, i) => { if (P[i] !== -1) x.pic = own(P[i]); }); });   // its own pictures for the Make it / See it steps (one spec per step, -1: the type's own)
     if (!K) return;
@@ -285,9 +288,9 @@
     if (!ask && SS._picTexts) st.picTx = SS._picTexts(host);
     box.classList.toggle('cpa-nopic', !pic && !card);   // no picture: the step takes the whole width (no empty half)
     const big = box.querySelector('.ps-big');
-    big.innerHTML = `<div class="ps-note ps-now cpa-${x.stage}"><span class="ps-n">${i + 1}</span><span class="ps-w">${tagH(x.stage)} ${esc((ask ? ask.text : x.text).replace(/\u00a0(?=\d{1,3},\d{3})|(?<=,\d{3})\u00a0/g, ' '))}</span></div>`;   // long numbers may wrap: "from 420,000 to 430,000" ran out of the card
+    big.innerHTML = `<div class="ps-note ps-now cpa-${x.stage}"><span class="ps-n">${i + 1}</span><span class="ps-w">${tagH(x.stage)} ${frs(esc((ask ? ask.text : x.text).replace(/\u00a0(?=\d{1,3},\d{3})|(?<=,\d{3})\u00a0/g, ' ')))}</span></div>`;   // long numbers may wrap: "from 420,000 to 430,000" ran out of the card
     const prev = box.querySelector('.ps-prev'), from = Math.max(0, i - 3);
-    if (prev) prev.innerHTML = L2.slice(from, i).map((y, j) => `<li><span class="ps-pn">${from + j + 1}</span> ${esc(y.text)}</li>`).join('');
+    if (prev) prev.innerHTML = L2.slice(from, i).map((y, j) => `<li><span class="ps-pn">${from + j + 1}</span> ${frs(esc(y.text))}</li>`).join('');
     const prog = box.querySelector('.ps-prog'); if (prog) prog.innerHTML = progH(i, N);
     const dots = box.querySelector('.ps-dots'); if (dots) dots.innerHTML = Array.from({ length: N }, (_, j) => `<i class="${j === i ? 'ps-on' : ''}"></i>`).join('');
     box.querySelectorAll('.ps-back').forEach(b => { b.disabled = i === 0; });
@@ -304,17 +307,30 @@
     if (Mo && fwd) requestAnimationFrame(() => { if (st.pi === i && host.isConnected && !card) st.mo = Mo.play(host, was, { text: ask ? ask.text.replace(/\?.*$/, '') : x.text, fresh, still: !x.pic, again: nav }); });
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: i + 1, total: N, stage: x.stage, at: i + 1, of: N, stAt: i - L2.findIndex(y => y.stage === x.stage) + 1, stOf: L2.filter(y => y.stage === x.stage).length, text: x.text, ask: ask ? ask.text : '', guide: {} } }));
   }
+  // the picture never runs a step behind the words (25 Dec): the step says "43 + 37 = 80", its picture still has a ? there and the next one
+  // has the 80: the next one is shown now. Only when it is the same picture further on, and never when it also gives away what a later step works out.
+  const plainNum = t => String(t).replace(/[\u00a0\u202f]/g, ' ').replace(/\u2044/g, '/').replace(/(\d),(?=\d{3})/g, '$1'), numsIn = t => plainNum(t).match(/\d+(?:[.\/]\d+)?|\?/g) || [];
+  const sumsIn = t => [...plainNum(t).matchAll(/=\s*(?:QR\s*)?[−-]?(\d+(?:[.\/]\d+)?)/g)].map(m => m[1]), picNums = (d, h) => { d.innerHTML = h; return numsIn([...d.querySelectorAll('text')].map(t => t.textContent).join(' | ') || d.textContent); };
+  function caughtUp(h, own, steps, k, answer) {
+    const n = sumsIn(steps[k]).pop(); if (!n) return h; const d = document.createElement('div'), A = picNums(d, h); if (!A.includes('?') || A.includes(n)) return h;
+    let h2 = ''; try { h2 = own.write(steps.slice(0, k + 2).join(' '), steps[k + 1], { k: k + 1, last: k + 1 === steps.length - 1, all: steps }); } catch (e) { return h; } if (!h2) return h;
+    // the next picture asks something new with a name ("ones: ?"): this step's number would land there ("ones: 70"), so this step keeps its own
+    const named = x => { d.innerHTML = x; return [...d.querySelectorAll('text')].map(t => t.textContent.trim()).filter(t => /[a-z]:?\s*\?$/i.test(t)); }, was = named(h); if (named(h2).some(t => !was.includes(t))) return h;
+    const B = picNums(d, h2), of = (L, x) => L.filter(y => y === x).length, said = numsIn(steps.slice(0, k + 1).join(' ')), known = A.filter(x => x !== '?'); if (!B.includes(n) || known.filter(x => B.includes(x)).length < known.length * .75) return h;
+    const later = steps.slice(k + 1).flatMap(sumsIn).flatMap(x => [x, ...x.split('/')]).concat(numsIn(answer)); return later.some(x => x !== '?' && x !== n && !said.includes(x) && of(B, x) > of(A, x)) ? h : h2;
+  }
   // Write it with no picture of its own (a choice list, a Warm-up box): the type's last See it picture stays, so the numbers are
   // written beside the model and not beside an empty half; on the last step its gold ? turns into the answer
   function keepPic(st) {
-    const k = st.ask && st.k && st.k === st.data.plan.M - 1 ? st.k - 1 : st.k;   // the last step asks over the picture of the step before
-    const host = st.box.querySelector('.ps-parts'), own = st.pre.lines.concat(st.pre.fold, st.pre.hold || []).filter(x => x.pic && x.stage === 'see').pop(); if (!host || !own) return;
+    const k = st.ask && st.k && (st.ask.own || st.k === st.data.plan.M - 1) ? st.k - 1 : st.k;   // the last step asks over the picture of the step before
+    const host = st.box.querySelector('.ps-parts'), own = st.pre.lines.concat(st.pre.keep || [], st.pre.fold, st.pre.hold || []).filter(x => x.pic && x.stage === 'see').pop(); if (!host || !own || host.querySelector('.ps-frac-top')) return;   // fraction × whole number: its pieces go on fraction bars (probsteps.js drawFrac)
     const all = own.always === 'all';   // 'all': the type draws every written step itself, so the slide's own picture (a table to fill in) steps aside as in See it
     if (!all && cardPicShown(st.box)) return;
     // own.always: the type's picture follows the written steps (counters with their counts), so it takes the place of the card's still one
     if (!all && !(own.always && ((st.data || {}).model || {}).kind !== 'b10') && (host.querySelector('svg, img, table') || host.textContent.trim())) return;
     const said = own.write ? ((st.data.src || {}).steps || []).slice(0, k + 1).map(s => s.text || '').join(' ') : '';
     let h = ''; try { h = own.write ? own.write(said, String((((st.data.src || {}).steps || [])[k] || {}).text || ''), { k, last: k === st.data.plan.M - 1, all: ((st.data.src || {}).steps || []).map(s => String(s.text || '')) }) : own.pic(); } catch (e) { return; } if (!h) return;
+    if (all && own.write && !st.ask && k < st.data.plan.M - 1) h = caughtUp(h, own, ((st.data.src || {}).steps || []).map(s => String(s.text || '')), k, String((st.data.src || {}).answer || ''));
     if (all) st.box.classList.add('cpa-ownpic');
     host.innerHTML = `<div class="cpa-pic cpa-own">${h}</div>`; fitWords(host, st.pre.type);
     const at = txt(String((st.data.src || {}).answer || '')).replace(/^Answer:\s*/, '').replace(/^[a-d]\)\s*/, ''), a = /^(?:[\d\s+−-]+=\s*)?(\d[\d,]*)(?![\d\/.]*\d)(?!\s*[+−×÷])/.exec(at), last = k === st.data.plan.M - 1, qs = [...host.querySelectorAll('svg text')].filter(t => t.textContent.trim() === '?');   // "18", "b) 19", "4 + 2 = 6", "16 (7 + 3 = 10 ...)"
@@ -350,7 +366,23 @@
       const z = neat(v); return z ? fmt(z) : ''; };
     const step = f => { const T = all(); T.filter(t => t.s === '?').forEach(q => { if (q.e.textContent.trim() === '?') f(q, rowOf(all(), q), T); }); };
     // 1 a number sentence: as the last step says it, else worked out ("2 × 4 = ?")
-    step((q, row0) => { const row = row0.map(o => o.e === q.e ? Object.assign(o, { q: 1 }) : o), me = row.find(o => o.q); if (!me) return; const run = runOf(row, me, me.h * 2.6); if (run.some(o => o.h < me.h * .72)) return; let s = run.map(o => o.q ? '¿' : o.s).join('').replace(/\s+/g, '').replace(/-/g, '−');
+    // a ? that is the top or the bottom of a fraction ("1/3 = ?/6"): the sentence is read with its fractions whole and worked out as
+    // fractions. The top numbers alone ("1 = ?") are never a sum. Filled only when the step says that number too
+    const BAR = [...host.querySelectorAll('svg line, svg rect, svg path')].map(e => e.getBoundingClientRect()).filter(r => r.width > 6 && r.height < 6);
+    const barOf = o => BAR.find(r => r.left <= o.x + 1 && r.right >= o.x - 1 && r.width < Math.max(o.w, o.h) * 3.2 && Math.abs(r.top + r.height / 2 - o.y) < o.h * 1.35);
+    const inFrac = me => {     // null: not in a fraction; '': in one, and it stays; else the number
+      const T = all(), pair = o => { const L = barOf(o); if (!L) return null; const y = L.top + L.height / 2, p = T.filter(t => t.e !== o.e && t.x > L.left - 2 && t.x < L.right + 2 && (t.y - y) * (o.y - y) < 0 && Math.abs(t.y - y) < o.h * 1.35).sort((a, b) => Math.abs(a.y - y) - Math.abs(b.y - y))[0]; return p ? { n: o.y < y ? o : p, d: o.y < y ? p : o, y, l: L.left, r: L.right } : null; };
+      const F0 = pair(me); if (!F0) return null; const seen = new Set(), G = [];
+      T.filter(t => Math.abs(t.y - F0.y) < me.h * 1.5).sort((a, b) => a.x - b.x).forEach(t => { if (seen.has(t.e)) return; const p = /^[\d?]+$/.test(t.s) && pair(t); if (p && Math.abs(p.y - F0.y) < 4) { seen.add(p.n.e); seen.add(p.d.e); G.push({ f: 1, n: p.n.s, d: p.d.s, l: Math.min(p.l, p.n.l, p.d.l), r: Math.max(p.r, p.n.r, p.d.r), me: p.n.e === me.e || p.d.e === me.e }); } else if (Math.abs(t.y - F0.y) < me.h * .7) { seen.add(t.e); G.push({ s: t.s.replace(/-/g, '−'), l: t.l, r: t.r }); } });
+      let a = G.findIndex(g => g.me), b = a; if (a < 0) return ''; while (a > 0 && G[a].l - G[a - 1].r < me.h * 2.6) a--; while (b < G.length - 1 && G[b + 1].l - G[b].r < me.h * 2.6) b++;
+      const R = G.slice(a, b + 1), k = R.findIndex(g => g.s === '='); if (k < 1 || R.filter(g => g.s === '=').length !== 1) return '';
+      const sides = [R.slice(0, k), R.slice(k + 1)], Z = sides.find(z => z.some(g => g.me)), O = sides.find(z => z !== Z);
+      const val = z => { let N = 0, D = 1, sg = 1, need = true; for (let i = 0; i < z.length; i++) { const g = z[i]; if (/^[+−]$/.test(g.s || '')) { if (need) return null; sg = g.s === '+' ? 1 : -1; need = true; continue; } const n = g.f ? +g.n : +String(g.s).replace(/,/g, ''), d = g.f ? +g.d : 1; if (!Number.isInteger(n) || !(d > 0) || (!need && !(g.f && !z[i - 1].f && /^\d/.test(z[i - 1].s || '')))) return null; N = N * d + sg * n * D; D *= d; need = false; } return need ? null : [N, D]; };
+      const o = val(O), m = Z.find(g => g.me), i = Z.indexOf(m), top = m.n === '?', p = +(top ? m.d : m.n); if (!o || !Number.isInteger(p) || (m.n === '?' && m.d === '?')) return '';
+      const rest = Z.filter(g => !g.me); let N = o[0], D = o[1]; if (rest.length) { const w = i && /^\d+$/.test(Z[i - 1].s || '') && !Z[i - 1].f, sg = !i || w ? '+' : Z[i - 1].s, z = val(Z.map(g => g.me ? { f: 1, n: '0', d: '1' } : g)); if (!z || sg !== '+') return ''; N = N * z[1] - z[0] * D; D *= z[1]; }
+      const v = top ? N * p / D : p * D / N; return Number.isInteger(v) && v > 0 && new RegExp('(?<!\\d)' + v + '(?!\\d)').test(S) ? String(v) : '';
+    };
+    step((q, row0) => { const row = row0.map(o => o.e === q.e ? Object.assign(o, { q: 1 }) : o), me = row.find(o => o.q); if (!me) return; { const F = inFrac(me); if (F !== null) { if (F) put(q, F, 'fraction'); return; } } const run = runOf(row, me, me.h * 2.6); if (run.some(o => o.h < me.h * .72)) return; let s = run.map(o => o.q ? '¿' : o.s).join('').replace(/\s+/g, '').replace(/-/g, '−');
       const eq = s.split(/[;:]/).find(x => x.includes('¿')); if (!eq || !/=/.test(eq) || (eq.match(/=/g) || []).length !== 1 || /\?/.test(eq) || !/\d/.test(eq)) return;
       const v = solve(eq); if (v) put(q, v, 'sum'); });
     // the whole sentence is one piece of text ("9 − 2 = ?")
@@ -411,7 +443,7 @@
     const box = st.box, P0 = st.pre.lines.length, M = st.data.plan.M, k = st.k, N = P0 + M + 1;   // + 1: Know it
     st.kn = false; box.classList.add('cpa-on'); box.dataset.stage = 'write'; box.classList.remove('cpa-know'); box.classList.toggle('cpa-gaps', st.pre.type === 'gaps-g4-g5');   // its own pictures for the whole problem: no Part 1 / Part 2 tabs
     box.classList.remove('cpa-nopic', 'cpa-ownpic'); markQ(box, '');
-    if (!P0 && !st.pre.fold.length) { if (st.pre.hold) { keepPic(st);
+    if (!P0 && !st.pre.fold.length && !(st.short && st.pre.keep.length)) { if (st.pre.hold) { keepPic(st);
         const wn = k === M - 1 && !st.ask && st.view !== 'all' && box.querySelector('.ps-big .ps-note .ps-w'); if (wn && !wn.querySelector('.cpa-why')) wn.insertAdjacentHTML('beforeend', whyH(st)); }   // no Know it here (exit tickets): the reason comes with the answer
       fillLast(st); return; }
     keepPic(st); fillLast(st);
@@ -430,9 +462,10 @@
     foldBtn(st, show); fitNext(box);
   }
   /* ---------------------------------------------------------------- Know it: the class echo, then the answer sentence
-     The words are the Steps pass's (lessons/steps-write/<slug>.json, kept as data.src.write: say = short chunks of at
-     most 7 words, answer = the sentence). Until
-     they are there: the last Write it step's number sentence read in words, the class says it back. */
+     The echo is the Guide's (Tim, 27 Dec: one Class echo, the Guide's words in both places): the script in the problem's
+     note, key idea line then answer line. The answer sentence (steps-write "answer") is under it when the echo does not say it.
+     A problem with no script: the Steps pass's words (lessons/steps-write/<slug>.json, kept as data.src.write: say = short
+     chunks of at most 7 words). Until they are there: the last Write it step's number sentence read in words, the class says it back. */
   const WORDS = { '×': 'times', '÷': 'divided by', '+': 'plus', '−': 'minus', '-': 'minus', '=': 'is' };
   function echo(f) {   // a number sentence as the class says it, in short chunks in the lessons' words
     const g = /^\s*(\d[\d,.]*)\s*([×÷+−-])\s*(\d[\d,.]*)\s*=\s*(\d[\d,.]*)\s*$/.exec(f);
@@ -443,7 +476,19 @@
       return [`${a} take away ${b} is ${c}.`]; }
     return [f.replace(/\s*([×÷+−=]|-(?=\s|\d))\s*/g, (q, o) => ' ' + WORDS[o] + ' ').replace(/\s+/g, ' ').trim() + '.'];
   }
+  const bare = x => String(x || '').replace(/[\s\u00a0.,;:!]+/g, '').toLowerCase();
+  function guideEcho(st) {   // the Guide's script of this problem as [{ t: its words, h: as HTML }], one for each of its lines; null when it has none
+    const SS = window.AwsajStems, g = ((window.LESSON || {}).guideProblems || {})[(st.it || {}).q]; if (!g || !g.html || !SS || !SS.sayHtml) return null;
+    const d = document.createElement('div'); d.innerHTML = g.html;
+    const h = [...d.querySelectorAll('h4')].find(x => /^\s*ELL/i.test(x.textContent)), n = h && h.nextElementSibling, q = n ? SS.sayOf(n.textContent) : '';
+    if (!q || /_{2,}/.test(q)) return null;
+    return q.split(/\s*\|\s*/).filter(Boolean).map(x => ({ t: x.replace(/[*[\]]/g, '').replace(/\s+\/\s+/g, ' ').trim(),
+      h: SS.sayHtml(x, true)   // its fractions come stacked
+        .split('<span class="st-cut"></span>').map(c => `<span class="cpa-ch">${c}</span>`).join('<span class="st-cut"></span>') }));   // an echo chunk stays on one line
+  }
   function sayOf(st) {
+    const G = guideEcho(st);
+    if (G) { const all = bare(G.map(x => x.t).join(' ')), a = String(((st.data.src || {}).write || {}).answer || '').trim(); return { say: G.map(x => x.t), html: G.map(x => x.h), ans: all.includes(bare(a)) ? '' : a }; }
     const src = st.data.src || {}, steps = src.steps || [], w = src.write || {};   // the Steps pass's own words (L5): write.say, write.answer
     let say = w.say, ans = w.answer || '';
     if (typeof say === 'string') say = say.split(/(?<=[.!?])\s+/);
@@ -456,8 +501,8 @@
       say = m ? echo(m[1].replace(/\.$/, '')) : [];
     }
     say = say.map(x => String(x).trim()).filter(Boolean); ans = String(ans).trim();
-    const bare = x => String(x || '').replace(/[\s.!]+/g, '').toLowerCase(); if (say.length && bare(say[say.length - 1]) === bare(ans)) ans = '';   // the class says the answer already: not twice
-    return { say, ans };
+    if (say.length && bare(say[say.length - 1]) === bare(ans)) ans = '';   // the class says the answer already: not twice
+    return { say, ans, html: say.map(esc) };
   }
   function fitKnow(box, lines) {   // 3 or more lines: smaller words; then shrink until the card is inside the Steps
     const note = box.querySelector('.ps-big .ps-note.cpa-know'); if (!note) return;
@@ -466,22 +511,25 @@
     (function step() { if (!note.isConnected || n++ > 8 || room()) return; note.style.fontSize = (parseFloat(getComputedStyle(note).fontSize) * .9) + 'px'; requestAnimationFrame(step); })();
   }
   // the reason (steps-write "why"), the last line of the walk: students see it, one short line (it was only in the Guide)
-  const frs = h => h.replace(/(^|[^\d\/.,])(\d{1,3})\/(\d{1,4})(?![\d\/])/g, '$1<span class="ps-fr"><span class="ps-fn">$2</span><span class="ps-fd">$3</span></span>');
-  function whyH(st) { let w = txt(String((st.data.src || {}).why || '')).replace(/^Why\?\s*/, '').trim(); if (!w) return ''; if (w.length > 100) w = w.split(/(?<=[.!?])\s+(?=[A-Z0-9])/)[0];
-    return `<span class="cpa-why"><b>Why?</b> ${frs(esc(w))}</span>`; }
+  const frs = h => h.replace(/(^|[^\d\/.,])(\d{1,3})\/(\d{1,4})(?![\d\/])/g, '$1<span class="ps-fr"><span class="ps-fn">$2</span><span class="ps-fd">$3</span></span>').replace(/(\d+) (<span class="ps-fr"><span class="ps-fn">\d+<\/span><span class="ps-fd">\d+<\/span><\/span>)/g, '<span class="st-mx">$1 $2</span>');
+  // a homework question has its own reason and Class echo (lessons/_kit/homework_why.py) and no Know it card: both come with its answer
+  function paperEcho(st) { const g = ((window.LESSON || {}).guideProblems || {})[(st.it || {}).q]; if (!g || !g.why || !g.echo) return ''; const G = guideEcho(st);
+    return G ? `<span class="cpa-echo-h">Class echo</span>${G.map(x => `<span class="cpa-echo">${x.h}</span>`).join('')}` : ''; }
+  function homeWhy(q) { const w = (((window.LESSON || {}).guideProblems || {})[q] || {}).why; return w ? `<span class="cpa-why"><b>Why?</b> ${frs(esc(w))}</span>` : ''; }
+  function whyH(st) { const own = (((window.LESSON || {}).guideProblems || {})[(st.it || {}).q] || {}).why; let w = txt(String(own || (st.data.src || {}).why || '')).replace(/^Why\?\s*/, '').trim(); if (!w) return ''; if (w.length > 100 && !own) w = w.split(/(?<=[.!?])\s+(?=[A-Z0-9])/)[0];
+    return (st.kn ? '' : paperEcho(st)) + `<span class="cpa-why"><b>Why?</b> ${frs(esc(w))}</span>`; }
   function paintKnow(st, show) {
     const box = st.box; if (!box.classList.contains('ps-new')) { st.kn = false; return; }
-    const P0 = st.pre.lines.length, M = st.data.plan.M, N = P0 + M + 1, { say, ans } = sayOf(st);
+    const P0 = st.pre.lines.length, M = st.data.plan.M, N = P0 + M + 1, { say, ans, html } = sayOf(st);
     { const h = box.querySelector('.ps-parts'), ag = box.querySelector('.mo-again'); if (h && h._mo) h._mo.stop(); if (ag) ag.hidden = true; }   // tk/motion.js
     const drawn = box.dataset.stage === 'write' && box.classList.contains('cpa-ownpic');   // Write it drew over the slide's picture: Know it keeps that
     box.classList.remove('ps-all', 'ps-atend', 'cpa-nopic', 'cpa-ownpic'); box.classList.add('cpa-on', 'cpa-know'); if (drawn) box.classList.add('cpa-ownpic'); box.dataset.stage = 'know';
-    const same = (a, b) => { const z = x => String(x || '').replace(/[\s\u00a0.,;:]+/g, '').toLowerCase(); return z(a) === z(b); };   // the last echo line already says the answer: it is not printed twice
     const big = box.querySelector('.ps-big');
     big.innerHTML = `<div class="ps-note ps-now cpa-know"><span class="ps-n${N > 9 ? ' cpa-n2' : ''}">${N}</span><span class="ps-w">${tagH('know')}`
-      + (say.length ? `<span class="cpa-echo-h">Class echo</span>${say.map(x => `<span class="cpa-echo">${frs(esc(x))}</span>`).join('')}` : '')
-      + (ans && !same(say[say.length - 1], ans) ? `<span class="cpa-ans">${frs(esc(ans))}</span>` : '') + whyH(st) + `</span></div>`;
+      + (say.length ? `<span class="cpa-echo-h">Class echo</span>${html.map(x => `<span class="cpa-echo">${frs(x)}</span>`).join('')}` : '')
+      + (ans ? `<span class="cpa-ans">${frs(esc(ans))}</span>` : '') + whyH(st) + `</span></div>`;
     const prev = box.querySelector('.ps-prev'), steps = (st.data.src.steps || []).map(x => txt(String(x.text || ''))), from = Math.max(0, M - 3);
-    if (prev) prev.innerHTML = steps.slice(from, M).map((y, j) => `<li><span class="ps-pn">${P0 + from + j + 1}</span> ${esc(y)}</li>`).join('');
+    if (prev) prev.innerHTML = steps.slice(from, M).map((y, j) => `<li><span class="ps-pn">${P0 + from + j + 1}</span> ${frs(esc(y))}</li>`).join('');
     const prog = box.querySelector('.ps-prog'); if (prog) prog.innerHTML = progH(N - 1, N);
     const dots = box.querySelector('.ps-dots'); if (dots) dots.innerHTML = Array.from({ length: N }, (_, j) => `<i class="${j === N - 1 ? 'ps-on' : ''}"></i>`).join('');
     box.querySelectorAll('.ps-back').forEach(b => { b.disabled = false; });
@@ -499,9 +547,16 @@
   // the shared motion kit (tk/motion.js)
   if (!window.AwsajMotion && document.currentScript) { try { const here = document.currentScript.src, sc = document.createElement('script'); sc.src = here.slice(0, here.lastIndexOf('/') + 1) + 'tk/motion.js'; document.head.appendChild(sc); } catch (e) { } }
   // the problem types' Make it and See it (cpa_types.js), loaded beside this file; not on an MW4K sheet, which has its own steps (it is 5 MB)
-  // AwsajTypesReady: the Steps wait for it (probsteps.js resolve), so a problem opened at once still gets its type's own steps and pictures
-  if (!window.AwsajCPATypes && !(window.LESSON || {}).mwSheet && document.currentScript) { try { const here = document.currentScript.src, sc = document.createElement('script'); sc.src = here.slice(0, here.lastIndexOf('/') + 1) + 'cpa_types.js'; window.AwsajTypesReady = new Promise(ok => { sc.onload = sc.onerror = ok; }); document.head.appendChild(sc); } catch (e) { } }
-  window.AwsajCPA = { get, forProblem, mode: i => mode(i), boxes: i => boxes(i), STAGES, on: ON, pre: el => ON || /^PK/.test(GRADE) && !window.AWSAJ_CPA_OFF ? pre(el) : null /* PK: only a problem with its own keep pictures */, paintPre, paintWrite, paintKnow, sayOf, pic: null };
+  // It is the largest file of the player (1.7 MB squeezed), so it comes after the page is ready (Tim, 25 Dec, audit number 51): on the page's
+  // load, or at once when a problem's Steps need it (AwsajTypesLoad, probsteps.js resolve). AwsajTypesReady: the Steps wait for it, so a
+  // problem opened at once still gets its type's own steps and pictures
+  if (!window.AwsajCPATypes && !(window.LESSON || {}).mwSheet && document.currentScript) { try {
+    const here = document.currentScript.src, src = here.slice(0, here.lastIndexOf('/') + 1) + 'cpa_types.js'; let done, asked = false;
+    window.AwsajTypesReady = new Promise(ok => { done = ok; });
+    window.AwsajTypesLoad = () => { if (!asked) { asked = true; const sc = document.createElement('script'); sc.src = src; sc.onload = sc.onerror = done; document.head.appendChild(sc); } return window.AwsajTypesReady; };
+    if (document.readyState === 'complete') window.AwsajTypesLoad(); else window.addEventListener('load', window.AwsajTypesLoad);
+  } catch (e) { } }
+  window.AwsajCPA = { forget: i => { delete cache[i]; }, get, forProblem, mode: i => mode(i), boxes: i => boxes(i), STAGES, on: ON, pre: el => ON || /^PK/.test(GRADE) && !window.AWSAJ_CPA_OFF ? pre(el) : null /* PK: only a problem with its own keep pictures */, paintPre, paintWrite, paintKnow, sayOf, whyH, homeWhy, pic: null };
 
   let tries = 0;
   (function wait() {

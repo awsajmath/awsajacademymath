@@ -129,6 +129,8 @@
     var fit = opts.fit || null, fcache = {};
     var groups = taught(ms, fit ? 8 : 3).filter(function (g) { return Rg.TYPES[g.type]; });
     // (sheet only) a type the lesson's matches do not have, that makes the lesson's skill (xpsheet_skills.json "extra")
+    // (a third value "only": the sheet has this type alone, because the lesson's own type takes a whole page a problem)
+    if (fit && fit.extra && fit.extra.some(function (x) { return x[2] === 'only'; })) groups = [];
     if (fit && fit.extra) fit.extra.forEach(function (x, i) {
       if (Rg.TYPES[x[0]]) groups.push({ key: stableKey(x[0], x[1]), type: x[0], params: x[1], lad: null, part: 'youdo', n: 1, first: 1000 + i, tiers: [x[1].tier] });
     });
@@ -284,6 +286,8 @@
     if (w > 420) return w / Math.max(1, h) >= 2.4 ? 'wide' : 'big';
     if (String(p.frame || '').replace(/\[\]/g, '').length > 46 || String(p.prompt || '').length + String(p.story || '').length > 140) return 'big';
     if (p.choices && p.choices.style === 'list' && p.choices.items.join('').length > 60) return 'big';
+    // a story over a sum in columns with 5 or more places: on half a page its TTh, Th, H, T, O would print too small to read
+    if (p.type === 'addsub_column' && p.story && w >= 200 && /TTh/.test(p.picture)) return 'big';
     if (!p.picture && String(p.frame || '').indexOf('\n') < 0) return 'small';
     return 'half';
   }

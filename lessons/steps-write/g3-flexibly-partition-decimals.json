@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 4, "3": "60 is the tens part. How many ones does 68 have?"},
   "goal": "We find: 68 = 60 + ?",
   "steps": [
    "The whole is 68. One part is 60.",
@@ -50,6 +51,7 @@
   "answer": "There are 73 hundredths in 0.73."
  },
  "wedo-0": {
+  "asks": {"n": 6, "5": "What is left when we take 0.3 from 0.35?"},
   "goal": "We find: 0.35 split into 2 parts, in 2 ways.",
   "steps": [
    "Shade 0.35 on a hundred square: 3 columns and 5 small squares.",
@@ -68,6 +70,7 @@
   "answer": "0.35 = 0.3 + 0.05; 0.35 = 0.2 + 0.15."
  },
  "wedo-1": {
+  "asks": {"n": 6, "5": "What is left when we take 0.5 from 0.52?"},
   "goal": "We find: 0.52 split into 2 parts, in 2 ways.",
   "steps": [
    "Shade 0.52 on a hundred square: 5 columns and 2 small squares.",
@@ -86,6 +89,7 @@
   "answer": "0.52 = 0.5 + 0.02; 0.52 = 0.51 + 0.01."
  },
  "wedo-3": {
+  "asks": {"n": 6, "5": "What is left when we take 0.6 from 0.68?"},
   "goal": "We find: the missing part in each part-whole model.",
   "steps": [
    "Shade 0.68 on a hundred square: 6 columns and 8 small squares.",
@@ -104,6 +108,7 @@
   "answer": "0.68 = 0.6 + 0.08; 0.68 = 0.15 + 0.53."
  },
  "youdo-3": {
+  "asks": {"n": 6, "5": "What is left when we take 0.4 from 0.47?"},
   "goal": "We find: the missing part in each part-whole model.",
   "steps": [
    "Shade 0.47 on a hundred square: 4 columns and 7 small squares.",
@@ -122,24 +127,24 @@
   "answer": "0.47 = 0.4 + 0.07; 0.47 = 0.3 + 0.17."
  },
  "youdo-6": {
-  "goal": "We find: the missing numbers in 1.53 = 1.1 + ? + 0.03 and 2.78 = 1 + 0.08 + ?.",
+  "asks": {"n": 4, "3": "After the exchange, what are the 3 parts of 1.64?"},
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Write 1.53 in a place value chart. Write 1.1 and 0.03 under it.",
-   "Ones: 1 take away 1 leaves 0.",
-   "Tenths: 5 take away 1 leaves 4. Hundredths: 3 take away 3 leaves 0.",
-   "Write what is left as a decimal.",
-   "Do the same for 2.78: take away 1 and 0.08, column by column.",
-   "So 1.53 = 1.1 + 0.4 + 0.03 and 2.78 = 1 + 0.08 + 1.7."
+   "Break apart 1.64: 1 one, 6 tenths and 4 hundredths.",
+   "1.64 = 1 + 0.6 + 0.04.",
+   "Exchange 1 tenth for 10 hundredths.",
+   "So 1.64 = 1 + 0.5 + 0.14 too."
   ],
-  "why": "The parts together make the whole. What is left after we take away the parts we know is the missing part.",
+  "why": "1 tenth is the same as 10 hundredths.",
   "say": [
-   "Take away the parts you know.",
-   "Column by column.",
-   "Write what is left."
+   "Exchange 1 tenth for 10 hundredths.",
+   "1.64 = 1 + 0.5 + 0.14"
   ],
-  "answer": "0.4 and 1.7."
+  "answer": "1.64 = 1 + 0.6 + 0.04 · 1.64 = 1 + 0.5 + 0.14. Check: the 3 parts add to 1.64.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1.64 = 1 + ? + ?"]}]], "write": [{"k": "eq", "rows": ["1.64 = 1 + ? + ?"]}, {"k": "eq", "rows": ["1.64 = 1 + 0.6 + 0.04"]}, {"k": "eq", "rows": ["1.64 = 1 + 0.6 + 0.04"]}, {"k": "eq", "rows": ["1.64 = 1 + 0.6 + 0.04", "1.64 = 1 + 0.5 + 0.14"]}]}
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "How many columns and small squares are green?"},
   "goal": "We find: the missing number in 0.91 = 0.7 + ?.",
   "steps": [
    "Shade 0.91 on a hundred square: 9 columns and 1 small square.",
@@ -158,6 +163,7 @@
   "keep": [{"k": "sq100", "n": 91, "names": ["0.91"]}, [{"k": "sq100", "n": 70, "n2": 21}, {"k": "gk", "p": [["eq", "0.91 = 0.7 + [?]", 36]]}], [{"k": "sq100", "n": 70, "n2": 21}, {"k": "gk", "p": [["eq", "green: 10,  20,  21 hundredths", 36]]}], [{"k": "sq100", "n": 70, "n2": 21}, {"k": "gk", "p": [["eq", "0.91 = 0.7 + {b:0.21}", 36]]}]]
  },
  "youdo-2": {
+  "asks": {"n": 6, "5": "What is left when we take 0.7 from 0.74?"},
   "goal": "We find: 0.74 split into 2 parts, in 2 ways.",
   "steps": [
    "Shade 0.74 on a hundred square: 7 columns and 4 small squares.",
@@ -176,6 +182,7 @@
   "answer": "0.74 = 0.7 + 0.04; 0.74 = 0.6 + 0.14."
  },
  "youdo-4": {
+  "asks": {"n": 6, "5": "What is left when we take 0.1 from 0.25?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Shade 0.25 on a hundred square: 2 columns and 5 small squares.",
@@ -194,6 +201,7 @@
   "answer": "0.25 = 0.1 + 0.15; 0.73 = 0.5 + 0.23."
  },
  "youdo-5": {
+  "asks": {"n": 6, "5": "What is left when we take 0.16 from 0.86?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Shade 0.86 on a hundred square: 8 columns and 6 small squares.",
@@ -512,6 +520,7 @@
   "box": ["0.1"]
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Take 5 columns. How many small squares are left?"},
   "goal": "We find: 2 ways to break apart 0.62.",
   "steps": [
    "Shade 0.62 on a hundred square: 6 columns and 2 small squares.",
@@ -527,5 +536,21 @@
   ],
   "answer": "0.62 = 0.6 + 0.02 and 0.62 = 0.5 + 0.12 (other ways are correct too).",
   "keep": [{"k": "sq100", "n": 62, "names": ["0.62"]}, [{"k": "sq100", "n": 60, "n2": 2}, {"k": "gk", "p": [["eq", "6 tenths + 2 hundredths", 36]]}], [{"k": "sq100", "n": 50, "n2": 12}, {"k": "gk", "p": [["eq", "5 tenths + 12 hundredths", 36]]}], [{"k": "own", "marks": [["t", 195, 33, "0.6", "b", 46], ["t", 326, 33, "0.02", "b", 46], ["t", 195, 101, "0.5", "b", 46], ["t", 326, 101, "0.12", "b", 46]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "0.68 is 6 tenths and 8 hundredths: 0.6 + 0.08.",
+   "Take 1 tenth away from 0.6 to make 0.5.",
+   "Give 1 tenth to 0.08 to make 0.18.",
+   "So 0.5 + 0.18 = 0.68 too. There are other ways too."
+  ],
+  "why": "When one part is 1 tenth less, the other is 1 tenth more.",
+  "say": [
+   "Look at the tenths and the hundredths.",
+   "0.5 + 0.18 = 0.68"
+  ],
+  "answer": "0.6 + 0.08 = 0.68 · 0.5 + 0.18 = 0.68 · 0.4 + 0.28 = 0.68. 0.8 and 0.06 are not used.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["0.6 + 0.08 = 0.68", "0.5 + 0.18 = 0.68", "0.4 + 0.28 = 0.68"]}]]}
  }
 }

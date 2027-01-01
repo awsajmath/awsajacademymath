@@ -198,3 +198,22 @@ def g4ref(slug, r):
     return [t1, t2, t3], [refl('x', 5, (7, 1), 'G'), shp([(0, 2), (3, 2), (3, 5)], 'x', 4, 'draw')]
 def lessons(): I = index(); return {s: build(s, *f(s, random.Random(s)), I) for s, f in MAKE.items()}
 MAKE = {'g1-lines-of-symmetry-on-shapes': g1sym, 'g1-use-lines-of-symmetry-to-complete-shapes': g1use, 'g3-lines-of-symmetry': g3sym, 'g4-lines-of-symmetry': g4sym, 'g4-reflection-in-horizontal-and-vertical-lines': g4ref}
+# ------------------------------------------------------------------ the skill pages (skill.py): new problems for each type
+def skill_more():
+    B = dict(BB); D = lambda x, y, a, b: (x, y, a, b); B['wide'] = Rc(6, 3); B['tall'] = [(0, 0), (2, 0), (1, 4)]; B['bowl'] = [(2, 0), (4, 0), (6, 3), (0, 3)]; B['fir'] = [(2, 0), (4, 0), (4, 1), (6, 1), (3, 4), (0, 1), (2, 1)]
+    return {
+        'g1-lines-of-symmetry-on-shapes': [[isline(B['square'], V(2), 0, False), isline(B['house'], V(3), 0, False), isline(B['boat'], V(2), 0, False), isline(B['para'], V(3), 0, False), drawl1(B['gem'], 'vertical'), drawl1(B['arrow'], 'vertical')],
+                                           [whichs([B['arrow'], B['flag'], B['tent']]), whichs([B['right'], B['T'], B['slant']]), whichs([B['Lsq'], B['triangle'], B['kite']]), drawl1(B['boat'], 'vertical', ask='count')],
+                                           [complete(B['trap']), complete(B['gem'], 0, 'pentagon'), complete(B['square'], 0, 'square'), whichh(B['house'], 0, ['slide', 'up']), complete(B['arrow'])]],
+        'g1-use-lines-of-symmetry-to-complete-shapes': [[complete(B['house'], 0, 'pentagon'), complete(B['tent'], 0, 'triangle'), complete(B['boat']), complete(B['arrow']), complete(B['T']), whichh(B['trap'], 1, ['slide', 'up'])],
+                                                        [isline(B['tent'], V(3), 0, False), isline(B['gem'], V(1), 0, False), isline(B['cup'], V(2), 0, False), isline(B['flag'], V(2), 0, False), drawl1(B['house'], 'vertical'), drawl1(B['T'], 'vertical')],
+                                                        [whichs([B['house'], B['right'], B['kite']]), whichs([B['flag'], B['cross'], B['bt']]), whichs([B['cup'], B['trap'], B['Lsq']]), drawl1(B['bowl'], 'vertical', ask='count')]],
+        'g3-lines-of-symmetry': [[isline(B['square'], D(0, 0, 1, 1)), isline(B['rhomb'], Hz(2)), isline(B['house'], Hz(2)), isline(B['arrowr'], Hz(2)), drawl1(B['kite']), drawl1(B['cup'])],
+                                 [howmany(B['wide'], 'rectangle'), howmany(B['hex'], 'hexagon'), howmany(B['arrowr'], 'arrow'), howmany(reg_(4), 'square', draw=True), howmany(B['cup'], 'shape', draw=True)],
+                                 [shade([(2, 1), (3, 2), (2, 3)], 'v', 8, 5), shade([(3, 0), (1, 1), (2, 2), (3, 4)], 'v', 8, 5), pattern([(3, 1), (1, 2), (2, 3)], 'v', 8, 5), pattern([(2, 1), (3, 3), (1, 3)], 'v', 8, 5, ((6, 3), (5, 2))), shade([(2, 3), (3, 4), (4, 3)], 'h', 8, 6)]],
+        'g4-lines-of-symmetry': [[howmany(B['kite'], 'kite'), howmany(reg_(3), 'equilateral triangle'), howmany(B['wide'], 'rectangle'), howmany(reg_(5), 'regular pentagon', draw=True), howmany(B['cross'], 'cross', draw=True)],
+                                 [isline(B['rhomb'], V(3)), isline(B['house'], V(2)), isline(Rc(5, 2), D(0, 0, 5, 2)), isline(B['square'], D(0, 4, 1, -1)), isline(B['para'], Hz(1.5)), one1(B['house'], 'pentagon')],
+                                 [shade([(2, 4), (3, 3), (5, 4)], 'h', 8, 6), shade([(0, 3), (1, 4), (1, 2)], 'd', 5, 5), pattern([(2, 3), (3, 5), (4, 3), (5, 4)], 'h', 8, 6), pattern([(1, 0), (3, 1), (2, 3)], 'v', 8, 5, ((4, 1), (5, 1))), shade([(3, 1), (1, 1), (2, 2), (3, 3)], 'v', 8, 5)]],
+        'g4-reflection-in-horizontal-and-vertical-lines': [[refl('x', 5, (2, 5), 'A'), refl('y', 3, (3, 2), 'B'), refl('x', 6, (4, 3), 'C'), refl('y', 4, (8, 2), 'D'), refl('x', 5, (9, 4), 'E', draw=True)],
+                                                           [shp([(1, 1), (3, 1), (3, 5)], 'x', 5, 'draw'), shp([(1, 4), (5, 4), (5, 5), (1, 5)], 'y', 3, 'draw'), shp([(2, 1), (4, 1), (2, 4)], 'x', 5, 'right', 'Maha'), shp([(3, 0), (7, 0), (7, 2)], 'y', 3, 'draw')],
+                                                           [findl([(0, 2), (3, 2), (3, 4)], 'x', 5), findl([(1, 1), (6, 1), (6, 2), (1, 2)], 'y', 3), findl([(2, 5)], 'x', 6), findl([(4, 6)], 'y', 4)]]}

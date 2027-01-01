@@ -21,23 +21,23 @@
   {
    "id": "G2_Solve_problems_with_time-exit-1",
    "n": 1,
-   "prompt": "A lesson starts at 9:45 a.m. It lasts 30 minutes. Find the end time.",
+   "prompt": "Each lesson lasts 30 minutes. Write the times.",
    "kind": "text",
-   "answer_line": "___ a.m.",
-   "read_aloud": "Say: \"A lesson starts at 9:45 a.m. It lasts 30 minutes. Find the end time.\"",
+   "answer_line": "9:45 to ___\n___ to 3:10",
+   "read_aloud": "Say: \"Each lesson lasts 30 minutes. Write the times.\"",
    "ccss": "2.MD.C.7, 3.MD.A.1",
    "source_lesson": {
     "title": "Solve problems with time",
     "url": "lessons/g2-solve-problems-with-time/",
     "problem": "Exit 1"
    },
-   "answer": "10:15 a.m.",
-   "answer_full": "10:15 a.m.",
-   "work": "<p class=\"frame\"><span class=\"box\"></span> a.m.</p>",
+   "answer": "10:15; 2:40",
+   "answer_full": "10:15; 2:40",
+   "work": "<p class=\"frame\">9:45 to <span class=\"box\"></span></p><p class=\"frame\"><span class=\"box\"></span> to 3:10</p>",
    "teacher": {
-    "introduce": "In this problem we find an end time.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we find an end time and a start time.",
+    "ell": "Students say: “To find the end, I go *on*. / It ends at [10:15]. | To find the start, I go *back*. / It starts at [2:40].”",
+    "tier2": "Do o’clock times first: starts 9:00, lasts 30 minutes."
    }
   },
   {

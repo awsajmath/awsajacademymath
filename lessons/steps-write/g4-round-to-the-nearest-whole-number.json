@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 36 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 3.",
@@ -18,6 +19,7 @@
   "answer": "36 rounds to 40."
  },
  "ido-0": {
+  "asks": {"n": 6, "2": "Look at 3. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 12.3 rounded to the nearest whole number.",
   "steps": [
    "Circle the ones digit: 2.",
@@ -36,24 +38,26 @@
   "answer": "12.3 rounds to 12."
  },
  "ido-1": {
-  "goal": "We find: 7.9 rounded to the nearest whole number.",
+  "asks": {"n": 6, "2": "Look at 9. Is it 4 or less, or 5 or more?"},
+  "goal": "We find: 6.97 rounded to the nearest whole number.",
   "steps": [
-   "Circle the ones digit: 7.",
+   "Circle the ones digit: 6.",
    "Underline its neighbor: 9. The neighbor decides.",
    "Look at 9. Is it 4 or less, or 5 or more? || 9 is 5 or more. Up the score.",
-   "7 ones and 1 more is how many? || 8 ones.",
-   "The digit to the right of the ones becomes 0, so we leave it off.",
-   "So 7.9 rounds to 8."
+   "6 ones and 1 more is how many? || 7 ones.",
+   "Every digit to the right of the ones becomes 0. We leave them off.",
+   "So 6.97 rounds to 7."
   ],
-  "why": "7.9 is after halfway, 7.5, so it is nearer 8.",
+  "why": "6.97 is after halfway, 6.5, so it is nearer 7.",
   "say": [
    "9 is 5 or more.",
    "Up the score.",
-   "7.9 rounds to 8."
+   "6.97 rounds to 7."
   ],
-  "answer": "7.9 rounds to 8."
+  "answer": "6.97 rounds to 7."
  },
  "ido-2": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 8.5 rounded to the nearest whole number.",
   "steps": [
    "Circle the ones digit: 8.",
@@ -72,6 +76,7 @@
   "answer": "8.5 rounds to 9."
  },
  "wedo-0": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4.6 rounded to the nearest whole number.",
   "steps": [
    "Circle the ones digit: 4.",
@@ -90,24 +95,26 @@
   "answer": "4.6 rounds to 5."
  },
  "wedo-1": {
-  "goal": "We find: 6.97 rounded to the nearest whole number.",
+  "asks": {"n": 6, "2": "Look at 9. Is it 4 or less, or 5 or more?"},
+  "goal": "We find: 7.9 rounded to the nearest whole number.",
   "steps": [
-   "Circle the ones digit: 6.",
+   "Circle the ones digit: 7.",
    "Underline its neighbor: 9. The neighbor decides.",
    "Look at 9. Is it 4 or less, or 5 or more? || 9 is 5 or more. Up the score.",
-   "6 ones and 1 more is how many? || 7 ones.",
-   "Every digit to the right of the ones becomes 0. We leave them off.",
-   "So 6.97 rounds to 7."
+   "7 ones and 1 more is how many? || 8 ones.",
+   "The digit to the right of the ones becomes 0, so we leave it off.",
+   "So 7.9 rounds to 8."
   ],
-  "why": "6.97 is after halfway, 6.5, so it is nearer 7.",
+  "why": "7.9 is after halfway, 7.5, so it is nearer 8.",
   "say": [
    "9 is 5 or more.",
    "Up the score.",
-   "6.97 rounds to 7."
+   "7.9 rounds to 8."
   ],
-  "answer": "6.97 rounds to 7."
+  "answer": "7.9 rounds to 8."
  },
  "wedo-2": {
+  "asks": {"n": 7, "2": "Look at 2. Is it 4 or less, or 5 or more?"},
   "goal": "We decide: is Saad right that 5.2 rounds down to 4?",
   "steps": [
    "Circle the ones digit: 5.",
@@ -128,6 +135,7 @@
   "pic": {"fp": "1p7zpmr", "make": [["Take paper strips cut into tenths. Color 5 whole strips and 2 tenths. This is 5.2.", {"k": "frac", "items": [[52, 10, "5.2"]]}], ["Lay a strip from 5 to 6. Fold it in half: 5.5.", {"k": "line", "lo": 5, "hi": 6, "step": 0.1, "lab": "ends", "fmt": "d0", "pts": [[5.5, "halfway 5.5", "y"]]}], ["Put a counter on 5.2. Which end is closer?", {"+": 1, "pts": [[5.2, "5.2"], [5.5, "halfway 5.5", "y"]]}]], "see": [["Mark 5.2 on a line. Which 2 whole numbers is it between?", {"k": "line", "lo": 4, "hi": 6, "step": 0.1, "lab": [4, 5, 6], "fmt": "d0", "pts": [[5.2, "5.2"]]}], ["Mark halfway between them: 5.5. Is 5.2 before or after halfway?", {"+": 1, "half": 5.5}], ["Look at Saad's jump to 4. Does it stop at the closest whole number, or go past it?", {"k": "line", "lo": 4, "hi": 6, "step": 0.1, "lab": [4, 5, 6], "fmt": "d0", "pts": [[5.2, "5.2"]], "jumps": [[5.2, 4, "Saad"]]}], ["So circle True or False. Write the closest whole number.", {"k": "line", "lo": 4, "hi": 6, "step": 0.1, "lab": [4, 5, 6], "fmt": "d0", "pts": [[5.2, "5.2"]], "half": 5.5}]], "write": [{"k": "rnd", "rd": {"kind": "one", "it": [["5.2", 0]]}, "at": 0}, {"k": "rnd", "rd": {"kind": "one", "it": [["5.2", 0]]}, "at": 1}, {"k": "rnd", "rd": {"kind": "one", "it": [["5.2", 0]]}, "at": 2}, {"k": "rnd", "rd": {"kind": "one", "it": [["5.2", 0]]}, "at": 3}, {"k": "rnd", "rd": {"kind": "one", "it": [["5.2", 0]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["5.2", 0]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["5.2", 0]]}, "at": "end"}]}
  },
  "wedo-3": {
+  "asks": {"n": 6, "2": "Look at 2. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 3.28 rounded to the nearest whole number.",
   "steps": [
    "Circle the ones digit: 3.",
@@ -146,6 +154,7 @@
   "answer": "3.28 rounds to 3. Circle a) 3."
  },
  "youdo-0": {
+  "asks": {"n": 6, "2": "Look at 4. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 2.4 rounded to the nearest whole number.",
   "steps": [
    "Circle the ones digit: 2.",
@@ -164,6 +173,7 @@
   "answer": "2.4 rounds to 2."
  },
  "youdo-1": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 15.8 rounded to the nearest whole number.",
   "steps": [
    "Circle the ones digit: 5.",
@@ -182,6 +192,7 @@
   "answer": "15.8 rounds to 16."
  },
  "youdo-2": {
+  "asks": {"n": 6, "3": "The neighbor is 2. Does 10.2 round up or down?"},
   "goal": "We find: each number rounded to the nearest whole number.",
   "steps": [
    "3.6: circle the ones digit, 3. Its neighbor is 6.",
@@ -200,6 +211,7 @@
   "answer": "3.6 rounds to 4, 10.2 rounds to 10."
  },
  "youdo-3": {
+  "asks": {"n": 7, "1": "7.5: look at the digit next to the ones. Up the score, or let it rest?"},
   "goal": "We find: the numbers that round to 8.",
   "steps": [
    "Round each number to the nearest whole number.",
@@ -220,6 +232,7 @@
   "pic": {"fp": "fnuk4k", "make": [["Lay a paper strip from 7 to 9, cut into tenths. Put a card on 8.", {"k": "line", "lo": 7, "hi": 9, "step": 0.1, "lab": [7, 8, 9], "fmt": "d0", "ring": [8]}], ["Fold each side in half to find the 2 halfway points. Put a counter on each fold.", {"+": 1, "pts": [[7.5, "fold"], [8.5, "fold"]]}], ["Halfway rounds up. Color from 7.5 to just before 8.5. These numbers round to 8.", {"+": 1, "shade": [[7.5, 8.45]]}], ["Place each number card. Is it in the colored part?", [{"k": "cards", "items": ["a) 7.5", "b) 8.4", "c) 8.5", "d) 7.49"], "w": 4}, {"k": "line", "lo": 7, "hi": 9, "step": 0.1, "lab": [7, 8, 9], "fmt": "d0", "shade": [[7.5, 8.45]]}]]], "see": [["Mark halfway on each side of 8. These are a) 7.5 and c) 8.5.", {"k": "line", "lo": 7, "hi": 9, "step": 0.1, "lab": [7, 8, 9], "fmt": "d0", "ring": [8], "pts": [[7.5, "7.5"], [8.5, "8.5"]]}], ["Halfway rounds up. 7.5 goes up to 8. 8.5 goes up to 9. Shade from 7.5 to just before 8.5.", {"+": 1, "shade": [[7.5, 8.45]]}], ["Mark b) 8.4. Is it inside the shaded part?", {"+": 1, "pts": [[8.4, "8.4"]]}], ["Look closely near 7.5 for d) 7.49. Is it inside the shaded part?", {"k": "line", "lo": 7.4, "hi": 7.6, "step": 0.01, "lab": [7.4, 7.5, 7.6], "fmt": "d2", "shade": [[7.5, 7.6]], "pts": [[7.49, "7.49"]]}], ["So circle every number that is in the shaded part.", [{"k": "cards", "items": ["a) 7.5", "b) 8.4", "c) 8.5", "d) 7.49"], "w": 4}, {"k": "line", "lo": 7, "hi": 9, "step": 0.1, "lab": [7, 8, 9], "fmt": "d0", "shade": [[7.5, 8.45]]}]]], "write": [{"k": "rnd", "rd": {"kind": "list", "it": [["7.5", 0], ["8.4", 0], ["8.5", 0], ["7.49", 0]], "target": "8"}, "at": "start"}, {"k": "rnd", "rd": {"kind": "list", "it": [["7.5", 0], ["8.4", 0], ["8.5", 0], ["7.49", 0]], "target": "8"}, "at": 0}, {"k": "rnd", "rd": {"kind": "list", "it": [["7.5", 0], ["8.4", 0], ["8.5", 0], ["7.49", 0]], "target": "8"}, "at": 1}, {"k": "rnd", "rd": {"kind": "list", "it": [["7.5", 0], ["8.4", 0], ["8.5", 0], ["7.49", 0]], "target": "8"}, "at": 2}, {"k": "rnd", "rd": {"kind": "list", "it": [["7.5", 0], ["8.4", 0], ["8.5", 0], ["7.49", 0]], "target": "8"}, "at": 3}, {"k": "rnd", "rd": {"kind": "list", "it": [["7.5", 0], ["8.4", 0], ["8.5", 0], ["7.49", 0]], "target": "8"}, "at": 4}, {"k": "rnd", "rd": {"kind": "list", "it": [["7.5", 0], ["8.4", 0], ["8.5", 0], ["7.49", 0]], "target": "8"}, "at": "end"}]}
  },
  "youdo-4": {
+  "asks": {"n": 6, "2": "Look at 1. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 3,086.157 rounded to the nearest whole number.",
   "steps": [
    "Circle the ones digit: 6.",
@@ -238,6 +251,7 @@
   "answer": "3,086.157 rounds to 3,086."
  },
  "youdo-5": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: QR 12.75 rounded to the nearest riyal.",
   "steps": [
    "Circle the ones digit: 2.",
@@ -256,37 +270,24 @@
   "answer": "The book costs about QR 13."
  },
  "youdo-6": {
-  "goal": "We find: the smallest and largest numbers with 1 decimal place that round to 6.",
+  "asks": {"n": 4, "2": "Which number with 2 decimal places is less than 14.5?"},
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The number halfway from 5 to 6 rounds up to 6. It is the smallest.",
-   "Halfway from 6 to 7 is 6.5. It rounds up to 7. It is too big.",
-   "The largest is 1 tenth less than 6.5.",
-   "So the smallest is 5 + 0.5 = 5.5 and the largest is 6.5 − 0.1 = 6.4."
+   "13.5 is halfway. It rounds up to 14.",
+   "Pick 13.6. It has 1 decimal place.",
+   "Pick 14.25. It is less than 14.5.",
+   "So 13.6 and 14.25 both round to 14. There are other ways too."
   ],
-  "why": "5.5 is halfway and rounds up to 6; 6.5 rounds up to 7, so 6.4 is the largest.",
+  "why": "5 tenths or more rounds up.",
   "say": [
-   "The smallest is 5.5.",
-   "The largest is 6.4."
+   "Look at the tenths digit.",
+   "13.6 and 14.25"
   ],
-  "answer": "The smallest is 5.5. The largest is 6.4.",
-  "pic": {
-   "fp": "170o3hf",
-   "make": [
-    ["Lay a paper strip from 5 to 7, cut into tenths. Put a card on 6.", {"k": "line", "lo": 5, "hi": 7, "step": 0.1, "lab": [5, 6, 7], "fmt": "d0", "ring": [6]}],
-    ["Fold each side in half to find the 2 halfway points. Put a counter on each fold.", {"+": 1, "pts": [[5.5, "fold"], [6.5, "fold"]]}],
-    ["Halfway rounds up. Color from the first fold to just before the second fold.", {"+": 1, "shade": [[5.5, 6.45]]}]
-   ],
-   "see": [
-    ["6 is between 5 and 7. Each small mark is a number with 1 decimal place.", {"k": "line", "lo": 5, "hi": 7, "step": 0.1, "lab": [5, 6, 7], "fmt": "d0", "ring": [6]}],
-    ["Mark halfway from 5 to 6. Halfway rounds up, and this number rounds to 6.", {"+": 1, "pts": [[5.5, "?"]]}],
-    ["Mark halfway from 6 to 7: 6.5. It rounds up to 7. It is too big.", {"+": 1, "pts": [[5.5, "?"], [6.5, "6.5"]]}],
-    ["Shade the numbers that round to 6. Stop at the last mark before 6.5.", {"+": 1, "shade": [[5.5, 6.45]]}],
-    ["So write the first and the last mark in the shaded part.", {"+": 1, "pts": [[5.5, "?"], [6.4, "?"]]}]
-   ]
-  },
-  "fill": ["5.5", "6.4"]
+  "answer": "13.6 and 14.25 · 14.3 and 13.75. Any number from 13.5 up to 14.49.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? and ?"]}]], "write": [{"k": "eq", "rows": ["? and ?"]}, {"k": "eq", "rows": ["13.6 and ?"]}, {"k": "eq", "rows": ["13.6 and 14.25"]}, {"k": "eq", "rows": ["13.6 and 14.25", "14.3 and 13.75"]}]}
  },
  "youdo-7": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We decide: is Reem right that 9.5 rounds to 9?",
   "steps": [
    "Circle the ones digit: 9.",
@@ -306,6 +307,7 @@
   "pic": {"fp": "ma87k9", "make": [["Take a paper strip from 9 to 10, cut into tenths.", {"k": "line", "lo": 9, "hi": 10, "step": 0.1, "lab": "ends", "fmt": "d0"}], ["Fold it in half. The fold is at 9.5. Count the tenths on each side.", {"k": "line", "lo": 9, "hi": 10, "step": 0.1, "lab": "ends", "fmt": "d0", "pts": [[9.5, "halfway 9.5", "y"]]}], ["Put a counter on 9.5. It is on the fold. Which way does halfway around?", {"k": "line", "lo": 9, "hi": 10, "step": 0.1, "lab": "ends", "fmt": "d0", "pts": [[9.5, "9.5", "r"]]}]], "see": [["Mark 9.5 between 9 and 10.", {"k": "line", "lo": 9, "hi": 10, "step": 0.1, "lab": "ends", "fmt": "d0", "pts": [[9.5, "9.5", "r"]]}], ["Count the tenths to each end. The 2 jumps are the same. 9.5 is in the middle.", {"k": "line", "lo": 9, "hi": 10, "step": 0.1, "lab": "ends", "fmt": "d0", "pts": [[9.5, "9.5", "r"]], "jumps": [[9.5, 9, "5 tenths"], [9.5, 10, "5 tenths"]]}], ["The rule for the middle: 5 tenths or more rounds up. Which end is up?", {"k": "line", "lo": 9, "hi": 10, "step": 0.1, "lab": "ends", "fmt": "d0", "pts": [[9.5, "halfway 9.5", "r"]]}], ["So circle True or False. Write the whole number that 9.5 rounds to.", "="]], "write": [{"k": "rnd", "rd": {"kind": "one", "it": [["9.5", 0]]}, "at": 0}, {"k": "rnd", "rd": {"kind": "one", "it": [["9.5", 0]]}, "at": 1}, {"k": "rnd", "rd": {"kind": "one", "it": [["9.5", 0]]}, "at": 2}, {"k": "rnd", "rd": {"kind": "one", "it": [["9.5", 0]]}, "at": 3}, {"k": "rnd", "rd": {"kind": "one", "it": [["9.5", 0]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["9.5", 0]]}, "at": "end"}]}
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "Is 6.85 before or after 6.5?"},
   "goal": "We find: each number rounded to the nearest whole number.",
   "steps": [
    "6.4 is between 6 and 7, before 6.5. It is nearer 6.",
@@ -323,6 +325,7 @@
   "keep": [-1, -1, {"k": "tab", "rows": [["6.4", "6"], ["6.85", "7"]], "head": ["number", "rounds to"], "hc": [1]}]
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "Is 5.38 before or after halfway?"},
   "goal": "We find: 5.38 rounded to the nearest whole number.",
   "steps": [
    "5.38 is between 5 and 6.",
@@ -342,6 +345,7 @@
   "keep": [{"k": "line", "lo": 5, "hi": 6, "step": 0.1, "lab": [5, 6], "pts": [[5.38, "5.38", "o"]]}, {"k": "line", "lo": 5, "hi": 6, "step": 0.1, "lab": [5, 5.5, 6], "pts": [[5.38, "5.38", "o"]], "half": 5.5}, [{"k": "line", "lo": 5, "hi": 6, "step": 0.1, "lab": [5, 5.5, 6], "pts": [[5.38, "5.38", "o"]], "half": 5.5, "h": 210}, {"k": "eq", "rows": ["5.38 < 5.5"]}], {"k": "line", "lo": 5, "hi": 6, "step": 0.1, "lab": [5, 5.5, 6], "pts": [[5.38, "5.38", "o"]], "half": 5.5, "jumps": [[5.38, 5, ""]]}, [{"k": "line", "lo": 5, "hi": 6, "step": 0.1, "lab": [5, 5.5, 6], "pts": [[5.38, "5.38", "o"]], "half": 5.5, "jumps": [[5.38, 5, ""]], "ring": [5], "h": 210}, {"k": "eq", "rows": ["5.38 rounds to 5", "5.38 < 5.5"]}]]
  },
  "youdo-8": {
+  "asks": {"n": 6, "2": "Look at 3. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 6.3 rounded to the nearest whole number.",
   "steps": [
    "Circle the ones digit: 6.",
@@ -360,6 +364,7 @@
   "answer": "6.3 rounds to 6."
  },
  "youdo-9": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 21.7 rounded to the nearest whole number.",
   "steps": [
    "Circle the ones digit: 1.",
@@ -378,6 +383,7 @@
   "answer": "21.7 rounds to 22."
  },
  "youdo-10": {
+  "asks": {"n": 7, "1": "4.5: look at the digit next to the ones. Up the score, or let it rest?"},
   "goal": "We find: the numbers that round to 5.",
   "steps": [
    "Round each number to the nearest whole number.",
@@ -398,6 +404,7 @@
   "pic": {"fp": "1c50uml", "make": [["Lay a paper strip from 4 to 6, cut into tenths. Put a card on 5.", {"k": "line", "lo": 4, "hi": 6, "step": 0.1, "lab": [4, 5, 6], "fmt": "d0", "ring": [5]}], ["Fold each side in half to find the 2 halfway points. Put a counter on each fold.", {"+": 1, "pts": [[4.5, "fold"], [5.5, "fold"]]}], ["Halfway rounds up. Color from 4.5 to just before 5.5. These numbers round to 5.", {"+": 1, "shade": [[4.5, 5.45]]}], ["Place each number card. Is it in the colored part?", [{"k": "cards", "items": ["a) 4.5", "b) 5.5", "c) 4.9", "d) 5.09"], "w": 4}, {"k": "line", "lo": 4, "hi": 6, "step": 0.1, "lab": [4, 5, 6], "fmt": "d0", "shade": [[4.5, 5.45]]}]]], "see": [["Mark halfway on each side of 5. These are a) 4.5 and b) 5.5.", {"k": "line", "lo": 4, "hi": 6, "step": 0.1, "lab": [4, 5, 6], "fmt": "d0", "ring": [5], "pts": [[4.5, "4.5"], [5.5, "5.5"]]}], ["Halfway rounds up. 4.5 goes up to 5. 5.5 goes up to 6. Shade from 4.5 to just before 5.5.", {"+": 1, "shade": [[4.5, 5.45]]}], ["Mark c) 4.9. It is 1 tenth before 5. Is it inside the shaded part?", {"+": 1, "pts": [[4.9, "4.9"]]}], ["Mark d) 5.09. It is 9 hundredths after 5. Is it inside the shaded part?", {"+": 1, "pts": [[5.09, "5.09"]]}], ["So circle every number that is in the shaded part.", [{"k": "cards", "items": ["a) 4.5", "b) 5.5", "c) 4.9", "d) 5.09"], "w": 4}, {"k": "line", "lo": 4, "hi": 6, "step": 0.1, "lab": [4, 5, 6], "fmt": "d0", "shade": [[4.5, 5.45]]}]]], "write": [{"k": "rnd", "rd": {"kind": "list", "it": [["4.5", 0], ["5.5", 0], ["4.9", 0], ["5.09", 0]], "target": "5"}, "at": "start"}, {"k": "rnd", "rd": {"kind": "list", "it": [["4.5", 0], ["5.5", 0], ["4.9", 0], ["5.09", 0]], "target": "5"}, "at": 0}, {"k": "rnd", "rd": {"kind": "list", "it": [["4.5", 0], ["5.5", 0], ["4.9", 0], ["5.09", 0]], "target": "5"}, "at": 1}, {"k": "rnd", "rd": {"kind": "list", "it": [["4.5", 0], ["5.5", 0], ["4.9", 0], ["5.09", 0]], "target": "5"}, "at": 2}, {"k": "rnd", "rd": {"kind": "list", "it": [["4.5", 0], ["5.5", 0], ["4.9", 0], ["5.09", 0]], "target": "5"}, "at": 3}, {"k": "rnd", "rd": {"kind": "list", "it": [["4.5", 0], ["5.5", 0], ["4.9", 0], ["5.09", 0]], "target": "5"}, "at": 4}, {"k": "rnd", "rd": {"kind": "list", "it": [["4.5", 0], ["5.5", 0], ["4.9", 0], ["5.09", 0]], "target": "5"}, "at": "end"}]}
  },
  "youdo-11": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We find: QR 24.50 rounded to the nearest riyal.",
   "steps": [
    "Circle the ones digit: 4.",
@@ -416,6 +423,7 @@
   "answer": "The scarf costs about QR 25."
  },
  "youdo-12": {
+  "asks": {"n": 7, "2": "Look at 4. Is it 4 or less, or 5 or more?"},
   "goal": "We decide: is Sara right that 7.48 rounds to 8?",
   "steps": [
    "Circle the ones digit: 7.",
@@ -451,6 +459,7 @@
   "answer": "6 × 8 = 48."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 6,481 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 4.",
@@ -469,6 +478,7 @@
   "answer": "6,481 rounds to 6,500."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "Which is less: 2 tenths or 8 tenths?"},
   "goal": "We find: is 9.2 closer to 9 or to 10?",
   "steps": [
    "From 9.2 to 9 is 2 tenths.",
@@ -516,6 +526,7 @@
   "fill": ["120"]
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "Which is less: 45 hundredths or 50 hundredths?"},
   "goal": "We decide: how 0.45 and 0.5 compare.",
   "steps": [
    "0.5 is the same as 0.50, or 50 hundredths.",
@@ -567,5 +578,23 @@
     {"k": "own", "marks": [["path", "M34,46 Q58.6,22 83.2,46 M83.2,46 Q107.80000000000001,22 132.4,46 M132.4,46 Q157.0,22 181.6,46", "r"], ["t", 83.2, 102, "4.1", "n", 22], ["t", 132.4, 102, "4.2", "n", 22], ["t", 181.6, 102, "4.3", "b", 26]]}
    ]
   }
+ },
+ "youdo-13": {
+  "asks": {"n": 4, "1": "Start with 4. Which card can be the tenths?"},
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Start with 3. The tenths must be 5 or more: 3.5 and 3.6.",
+   "Start with 4. The tenths must be less than 5: 4.3.",
+   "4.5 and 4.6 round to 5.",
+   "So 3.5, 3.6 and 4.3 round to 4."
+  ],
+  "why": "5 tenths or more rounds up.",
+  "say": [
+   "It can round up",
+   "from 3 or down from 4.",
+   "3.5"
+  ],
+  "answer": "3.5 · 3.6 · 4.3. These are the only 3 ways. 4.5 rounds to 5.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["3.5", "3.6", "4.3"]}]]}
  }
 }

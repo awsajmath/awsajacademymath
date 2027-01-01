@@ -1,5 +1,6 @@
 {
  "ido-0": {
+  "asks": {"n": 4, "3": "Which numbers come after 5?"},
   "goal": "We find: the numbers after 5.",
   "steps": [
    "5 red counters are counted. Say 5.",
@@ -31,6 +32,7 @@
   "fill": ["6", "7"]
  },
  "ido-1": {
+  "asks": {"n": 5, "1": "Where is 1 jump after 5?"},
   "goal": "We find: the numbers from 5 to 10.",
   "steps": [
    "Put your finger on 5.",
@@ -48,6 +50,7 @@
   "answer": "We write 6, 7, 8, 9, 10."
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "Start at 3. Where do 4 jumps end?"},
   "goal": "We find: where we end. Start at 3. Count on 4.",
   "steps": [
    "Put your finger on 3.",
@@ -65,6 +68,7 @@
   "answer": "I end at 7."
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "What 2 numbers come after 5?"},
   "goal": "We find: the numbers after 4, 5.",
   "steps": [
    "4 red counters. Say 4.",
@@ -97,6 +101,7 @@
   "fill": ["6", "7"]
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "What number comes after 5?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Read 3, 4, 5.",
@@ -112,6 +117,7 @@
   "answer": "The missing numbers are 6, 7, 8."
  },
  "wedo-2": {
+  "asks": {"n": 5, "4": "Which numbers are between 3 and 7?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Read 2, 3.",
@@ -151,6 +157,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Start at 6. Where do 3 jumps end?"},
   "goal": "We find: where we end. Start at 6. Count on 3.",
   "steps": [
    "Put your finger on 6.",
@@ -168,6 +175,7 @@
   "answer": "I end at 9."
  },
  "wedo-4": {
+  "asks": {"n": 4, "2": "Which number does Khalid skip?"},
   "goal": "We decide: is Khalid right? True or False.",
   "steps": [
    "Count on from 3: 3, 4, 5.",
@@ -184,6 +192,7 @@
   "answer": "False. Khalid skips 5."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "What numbers come after 6?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Start at 6.",
@@ -200,6 +209,7 @@
   "answer": "The missing numbers are 7, 8, 9, 10."
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "What is 1 more than 5?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Start at 2.",
@@ -217,6 +227,7 @@
   "keep": [{"k": "gk", "p": [["trk", ["2", "?", "", "", ""], {"now": 0}]]}, {"k": "gk", "p": [["trk", ["2", "?", "", "", ""], {"j": "+1"}]]}, {"k": "gk", "p": [["trk", ["2", "3", "4", "5", "?"], {"j": "+1"}]]}, {"k": "gk", "p": [["trk", ["2", "3", "4", "5", "6"], {}]]}]
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "What numbers come after 7?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Start at 7.",
@@ -233,6 +244,7 @@
   "answer": "The missing numbers are 8, 9, 10."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "What numbers come after 3?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Start at 3.",
@@ -249,6 +261,7 @@
   "answer": "The missing numbers are 4, 5, 6, 7."
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "What is 1 more than 4?"},
   "goal": "We find: the number after 4.",
   "steps": [
    "Say 4. Do not count from 1.",
@@ -263,6 +276,7 @@
   "answer": "The number after 4 is 5."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "What numbers come after 4?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Start at 4.",
@@ -279,6 +293,7 @@
   "answer": "The missing numbers are 5, 6, 7, 8, 9, 10."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Start at 2. Where do 5 jumps end?"},
   "goal": "We find: where we end. Start at 2. Count on 5.",
   "steps": [
    "Put your finger on 2.",
@@ -296,6 +311,7 @@
   "answer": "I end at 7."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Is 7 before or after 8?"},
   "goal": "We find: what comes after 8?",
   "steps": [
    "Read 5, 6, 7, 8.",
@@ -311,21 +327,25 @@
   "answer": "9 comes after 8."
  },
  "youdo-7": {
-  "goal": "We find: the numbers after three.",
+  "asks": {"n": 4, "1": "What number is just before 8?"},
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "three is the same as 3.",
-   "Start at 3. Count on.",
-   "4, 5, 6.",
-   "So we write 4, 5, 6."
+   "Write 8 in box 3.",
+   "Before 8 is 7. Before 7 is 6.",
+   "After 8 is 9.",
+   "So the track is 6, 7, 8, 9. There are other ways too."
   ],
-  "why": "three means 3, and 4, 5, 6 come next.",
+  "why": "Each number is 1 more.",
   "say": [
-   "three is the same as 3.",
-   "3, 4, 5, 6."
+   "Put 8 in any box.",
+   "Then fill the track.",
+   "6, 7, 8, 9"
   ],
-  "answer": "We write 4, 5, 6."
+  "answer": "6, 7, 8, 9 · 5, 6, 7, 8. 7, 8, 9, 10 also works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, 8, ?"]}]], "write": [{"k": "eq", "rows": ["?, ?, 8, ?"]}, {"k": "eq", "rows": ["6, 7, 8, ?"]}, {"k": "eq", "rows": ["6, 7, 8, 9"]}, {"k": "eq", "rows": ["6, 7, 8, 9", "5, 6, 7, 8"]}]}
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "What 3 numbers come after 7?"},
   "goal": "We find: where we end. Start at 7. Count on 3.",
   "steps": [
    "Say 7.",
@@ -342,6 +362,7 @@
   "answer": "I end at 10."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Start at 4. Where do 3 jumps end?"},
   "goal": "We find: where we end. Start at 4. Count on 3.",
   "steps": [
    "Put your finger on 4.",
@@ -358,6 +379,7 @@
   "answer": "I end at 7."
  },
  "warm-1": {
+  "asks": {"n": 5, "3": "Which shape has no corners?"},
   "goal": "We find: which shape is the circle.",
   "steps": [
    "Look at each shape.",
@@ -375,6 +397,7 @@
   "answer": "The circle is on the right."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "What number do you say last?"},
   "goal": "We find: how many counters?",
   "steps": [
    "Touch each counter once.",
@@ -390,6 +413,7 @@
   "answer": "There are 5 counters."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "What number do you say last?"},
   "goal": "We find: how many counters?",
   "steps": [
    "Touch each counter once.",
@@ -423,6 +447,7 @@
   "keep": [-1, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "9"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "4"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [839, -59, 30, "r"], [939, -59, 30, "r"], [1039, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "9"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "4"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [839, -59, 30, "r"], [939, -59, 30, "r"], [1039, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[1065, -18], [1082, -25], [1089, -41], [1089, -77], [1082, -93], [1065, -100], [572, -100], [556, -93], [549, -77], [549, -41], [556, -25], [572, -18]], "c": "y"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "9"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "4"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [839, -59, 30, "r"], [939, -59, 30, "r"], [1039, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[1065, -18], [1082, -25], [1089, -41], [1089, -77], [1082, -93], [1065, -100], [572, -100], [556, -93], [549, -77], [549, -41], [556, -25], [572, -18]], "c": "y"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "9"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "4"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [839, -59, 30, "r"], [939, -59, 30, "r"], [1039, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[1065, -18], [1082, -25], [1089, -41], [1089, -77], [1082, -93], [1065, -100], [572, -100], [556, -93], [549, -77], [549, -41], [556, -25], [572, -18]], "c": "y"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "9"}, {"p": [[106, -212], [122, -219], [129, -236], [129, -291], [122, -307], [106, -314], [23, -314], [6, -307], [-1, -291], [-1, -236], [6, -219], [23, -212]], "c": "y"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "4"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [839, -59, 30, "r"], [939, -59, 30, "r"], [1039, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"]]}]
  },
  "warm-3": {
+  "asks": {"n": 4, "3": "Count 5 dots. Which word fits?"},
   "goal": "We find: the word for 5.",
   "steps": [
    "A number word is a number in letters.",
@@ -472,6 +497,7 @@
   "box": ["4"]
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "Where is the 7?"},
   "goal": "We find: the number 7.",
   "steps": [
    "Say each number: 1, 7, 4.",
@@ -496,6 +522,7 @@
   }
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Which number does Khalid skip?"},
   "goal": "We decide: is Khalid right? True or False.",
   "steps": [
    "Count on from 5: 5, 6, 7, 8.",
@@ -512,6 +539,7 @@
   "answer": "False. Khalid skips 8."
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "Start at 4. Where do 4 jumps end?"},
   "goal": "We find: where we end. Start at 4. Count on 4.",
   "steps": [
    "Put your finger on 4.",
@@ -529,6 +557,7 @@
   "answer": "I end at 8."
  },
  "youdo-11": {
+  "asks": {"n": 5, "4": "Which numbers are between 4 and 8?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Read 3, 4.",
@@ -545,5 +574,24 @@
   ],
   "answer": "The missing numbers are 5, 6, 7, 9, 10.",
   "pic": {"fp": "10szyas", "make": [["Lay number cards 3 to 10 in order. Turn 5 cards over.", {"k": "cards", "items": ["3", "4", "?", "?", "?", "8", "?", "?"], "w": 8}], ["Touch each card. Read the first 2: 3, 4.", {"k": "cards", "items": ["3", "4", "?", "?", "?", "8", "?", "?"], "w": 8, "now": [0, 1]}], ["Say 1 more each time. Say the 3 cards after 4.", {"k": "cards", "items": ["3", "4", "?", "?", "?", "8", "?", "?"], "w": 8, "now": [2, 3, 4]}], ["Read 8. Say the last 2 cards. Turn all the cards to check.", {"k": "cards", "items": ["3", "4", "?", "?", "?", "8", "?", "?"], "w": 8, "now": [6, 7]}]], "see": [["Read the numbers you see: 3, 4, 8.", {"k": "own", "marks": [["ring", 6, 6, 136, 62], ["ring", 356, 6, 66, 62]]}], ["Each step is 1 more. Start at 4. Say the 3 missing numbers.", {"k": "own", "crop": [0, -42, 568, 120], "marks": [["path", "M112,0 Q144.0,-26 175,-2 M167,-2.5 L175,-1.5 L173.5,-10", "g"], ["t", 144.0, -26, "1 more", "g", 16], ["path", "M182,0 Q214.0,-26 245,-2 M237,-2.5 L245,-1.5 L243.5,-10", "g"], ["t", 214.0, -26, "1 more", "g", 16], ["path", "M252,0 Q284.0,-26 315,-2 M307,-2.5 L315,-1.5 L313.5,-10", "g"], ["t", 284.0, -26, "1 more", "g", 16], ["path", "M322,0 Q354.0,-26 385,-2 M377,-2.5 L385,-1.5 L383.5,-10", "g"], ["t", 354.0, -26, "1 more", "g", 16], ["t", 179, 37, "?", "b", 28], ["t", 249, 37, "?", "b", 28], ["t", 319, 37, "?", "b", 28]]}], ["Start at 8. Say the 2 missing numbers.", {"k": "own", "crop": [0, -42, 568, 120], "marks": [["path", "M392,0 Q424.0,-26 455,-2 M447,-2.5 L455,-1.5 L453.5,-10", "g"], ["t", 424.0, -26, "1 more", "g", 16], ["path", "M462,0 Q494.0,-26 525,-2 M517,-2.5 L525,-1.5 L523.5,-10", "g"], ["t", 494.0, -26, "1 more", "g", 16], ["t", 459, 37, "?", "b", 28], ["t", 529, 37, "?", "b", 28]]}], ["So write the missing numbers in the boxes. Read the track to check.", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 6, 6, 136, 62], ["ring", 356, 6, 66, 62]]}, {"k": "own", "crop": [0, -42, 568, 120], "marks": [["path", "M112,0 Q144.0,-26 175,-2 M167,-2.5 L175,-1.5 L173.5,-10", "g"], ["t", 144.0, -26, "1 more", "g", 16], ["path", "M182,0 Q214.0,-26 245,-2 M237,-2.5 L245,-1.5 L243.5,-10", "g"], ["t", 214.0, -26, "1 more", "g", 16], ["path", "M252,0 Q284.0,-26 315,-2 M307,-2.5 L315,-1.5 L313.5,-10", "g"], ["t", 284.0, -26, "1 more", "g", 16], ["path", "M322,0 Q354.0,-26 385,-2 M377,-2.5 L385,-1.5 L383.5,-10", "g"], ["t", 354.0, -26, "1 more", "g", 16], ["t", 179, 37, "?", "b", 28], ["t", 249, 37, "?", "b", 28], ["t", 319, 37, "?", "b", 28]]}, {"k": "own", "marks": [["ring", 6, 6, 136, 62], ["ring", 356, 6, 66, 62]]}, {"k": "own", "crop": [0, -42, 568, 120], "marks": [["path", "M392,0 Q424.0,-26 455,-2 M447,-2.5 L455,-1.5 L453.5,-10", "g"], ["t", 424.0, -26, "1 more", "g", 16], ["path", "M462,0 Q494.0,-26 525,-2 M517,-2.5 L525,-1.5 L523.5,-10", "g"], ["t", 494.0, -26, "1 more", "g", 16], ["t", 459, 37, "?", "b", 28], ["t", 529, 37, "?", "b", 28]]}, {"k": "own", "crop": [0, -42, 568, 120], "marks": [["path", "M112,0 Q144.0,-26 175,-2 M167,-2.5 L175,-1.5 L173.5,-10", "g"], ["t", 144.0, -26, "1 more", "g", 16], ["path", "M182,0 Q214.0,-26 245,-2 M237,-2.5 L245,-1.5 L243.5,-10", "g"], ["t", 214.0, -26, "1 more", "g", 16], ["path", "M252,0 Q284.0,-26 315,-2 M307,-2.5 L315,-1.5 L313.5,-10", "g"], ["t", 284.0, -26, "1 more", "g", 16], ["path", "M322,0 Q354.0,-26 385,-2 M377,-2.5 L385,-1.5 L383.5,-10", "g"], ["t", 354.0, -26, "1 more", "g", 16], ["t", 179, 37, "5", "b", 44], ["t", 249, 37, "6", "b", 44], ["t", 319, 37, "7", "b", 44], ["path", "M392,0 Q424.0,-26 455,-2 M447,-2.5 L455,-1.5 L453.5,-10", "g"], ["t", 424.0, -26, "1 more", "g", 16], ["path", "M462,0 Q494.0,-26 525,-2 M517,-2.5 L525,-1.5 L523.5,-10", "g"], ["t", 494.0, -26, "1 more", "g", 16], ["t", 459, 37, "9", "b", 44], ["t", 529, 37, "10", "b", 44]]}]}
+ },
+ "youdo-12": {
+  "asks": {"n": 4, "2": "How many jumps did we make?"},
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Start at 6.",
+   "Count on: 7, 8, 9.",
+   "That is 3 jumps.",
+   "So start at 6 and count on 3. There are other ways too."
+  ],
+  "why": "A start closer to 9 needs fewer jumps.",
+  "say": [
+   "Pick a start number.",
+   "Count the jumps to 9.",
+   "Start at 6. Count on 3.",
+   "End at 9."
+  ],
+  "answer": "Start at 6. Count on 3. End at 9 · Start at 4. Count on 5. End at 9. Any start from 0 to 8. Check the jumps on the track.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Start at 6. Count on ?. End at 9."]}]]], "write": [[{"k": "own", "marks": [["ring", 353.3, 178.7, 46.2, 35.5]]}, {"k": "eq", "rows": ["Start at 6. Count on ?. End at 9."]}], [{"k": "own", "marks": [["path", "M377.2 157Q463 61 548.8 157M548.8 157L532.78 151.31M548.8 157L544.94 140.45", "r"], ["t", 449.0, 89, "+3", "r", 26]]}, {"k": "eq", "rows": ["Start at 6. Count on ?. End at 9."]}], [{"k": "own", "marks": [["path", "M377.2 157Q463 61 548.8 157M548.8 157L532.78 151.31M548.8 157L544.94 140.45", "r"], ["t", 449.0, 89, "+3", "r", 26]]}, {"k": "eq", "rows": ["Start at 6. Count on ?. End at 9."]}], [{"k": "own", "marks": [["path", "M262.8 157Q405.8 -83 548.8 157M548.8 157L534.16 148.36M548.8 157L548.17 140.01", "b"], ["t", 405.79999999999995, 17, "+5", "b", 26], ["path", "M377.2 157Q463 61 548.8 157M548.8 157L532.78 151.31M548.8 157L544.94 140.45", "r"], ["t", 449.0, 89, "+3", "r", 26]]}, {"k": "eq", "rows": ["Start at 6. Count on 3. End at 9.", "Start at 4. Count on 5. End at 9."]}]]}
  }
 }

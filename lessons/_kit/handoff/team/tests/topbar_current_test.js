@@ -1,6 +1,7 @@
 // R06 + R09 (Tim, 20 Dec): every top bar marks only the current page (black fill / ink ring + gold underline); Home marks none.
 // The strand pages use the site top bar (strandbar.js) with a breadcrumb, and its links go where the site's bar goes.
 // node lessons/_kit/handoff/team/tests/topbar_current_test.js PORT
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || 8000, B = `http://localhost:${PORT}`;
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL ' + m); } };
@@ -13,7 +14,7 @@ const cur = p => p.evaluate(() => {
 });
 (async () => {
   const br = await chromium.launch(), ctx = await br.newContext({ viewport: { width: 1440, height: 900 } }), p = await ctx.newPage();
-  const app = async (route, pw) => { await p.goto(B + '/index.html'); await p.evaluate(([r, w]) => { localStorage.setItem('awsaj_route', r); localStorage.setItem('awsaj_pathway', w); }, [route, pw]); await p.reload(); await p.waitForSelector('#maTop'); await p.waitForTimeout(1500); return cur(p); };
+  const app = async (route, pw) => { await p.goto(B + '/index.html'); await p.waitForSelector('#maTop'); await p.waitForTimeout(500); await p.evaluate(([r, w]) => { localStorage.setItem('awsaj_route', r); localStorage.setItem('awsaj_pathway', w); }, [route, pw]); await p.reload(); await p.waitForSelector('#maTop'); await p.waitForTimeout(1500); return cur(p); };
   let r = await app('null', 'grade'); ok(r.current.length === 0 && r.black.length === 0, 'Home: nothing current, nothing black ' + JSON.stringify(r));
   r = await app('null', 'intervention'); ok(r.current.length === 0 && r.black.length === 0, 'Home (Intervention): nothing current ' + JSON.stringify(r));
   r = await app('{"p":"track"}', 'grade'); ok(r.current.join() === 'track' && r.black.length === 1 && /My Teaching/.test(r.black[0]), 'My Teaching: only My Teaching is black ' + JSON.stringify(r));
@@ -36,7 +37,7 @@ const cur = p => p.evaluate(() => {
   ok(S.crumbs === 'Home › Intervention › Multiplication and Division', 'strand page breadcrumb ' + S.crumbs);
   ok(['home', 'track', 'assess', 'fluency', 'school'].every(n => S.nav.includes(n)) && S.pills === 8 && S.iv === 'true' && S.ts >= 2, 'strand page bar has every entry ' + JSON.stringify(S));
   ok(S.nf === '../../../number-fluency.html' && S.st === '../geometry/' && S.top === 0, 'strand page links ' + JSON.stringify(S));
-  await p.click('#maTop [data-nav=school]'); ok(await p.isVisible('#maTop [role=menu] [data-page=ccss]'), 'More opens its menu'); await p.keyboard.press('Escape');
+  await p.click('#maTop [data-nav=school]'); ok(await p.isVisible('#maTop [role=menu] [data-page=extra]'), 'More opens its menu'); await p.keyboard.press('Escape');
   await p.click('#maTop [data-nav=track]'); await p.waitForSelector('#maTop [data-nav=track][aria-current=page]', { timeout: 15000 }).then(() => ok(true), () => ok(false, 'My Teaching link opens My Teaching'));
   await p.goto(`${B}/lessons/intervention/${SL}/`); await p.waitForSelector('#maTop[data-strand-bar]');
   await p.click('#maTop [data-top-strand=geometry]'); await p.waitForSelector('#maTop [data-top-strand=geometry][aria-current=page]', { timeout: 15000 }).then(() => ok(true), () => ok(false, 'a strand pill opens that strand page'));

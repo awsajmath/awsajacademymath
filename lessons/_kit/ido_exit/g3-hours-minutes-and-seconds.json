@@ -1,0 +1,767 @@
+{
+ "id": "G3_Hours_minutes_and_seconds",
+ "module": "g3_hours_minutes_and_seconds",
+ "gap": "The Exit asks which time is longer when the units are different. No I Do compares 2 times. The I Do also uses 360 seconds, the same number as the Exit.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Circle the longer time.\", svg=table([\"seconds\", \"minutes\"], [[\"60\", \"1\"], [\"420\", \"?\"]], cw=[190, 190], rh=56, fs=34), work=choices([\"420 seconds\", \"6 minutes\"]) + AN(fr(\"420 seconds = {B} minutes\"), \"7\"), a=\"420 seconds (7 minutes)\", notes=\"Change to one unit. 420 ÷ 60 = 7, so 420 seconds = 7 minutes. 7 minutes is more than 6 minutes.\")",
+   "g": {
+    "intro": "In this problem we find the longer time.",
+    "teach": "The units are different. Change to one unit first: 420 seconds = 7 minutes. 7 minutes is longer than 6 minutes.",
+    "how": [
+     "60 seconds = 1 minute.",
+     "Seconds to minutes: 420 ÷ 60 = 7.",
+     "Compare 7 and 6. Circle 420 seconds."
+    ],
+    "say": "I change both / to *one unit*. | 420 seconds = [7] minutes. / [7] minutes is [longer] than 6. / I circle [420 seconds].",
+    "tier": "Smaller: 120 seconds or 1 minute? Then count in 60s to 420.",
+    "watch": "Circling 6 minutes. Response: “Change 420 seconds to minutes first.”",
+    "concrete": [
+     "Take 42 ten rods for 420 seconds.",
+     "Make groups of 6 rods. Each group is 1 minute.",
+     "Count the groups: 7. Compare with 6."
+    ],
+    "visual": [
+     "Draw 7 boxes of 60 seconds.",
+     "Draw 6 boxes under them.",
+     "Circle the longer row."
+    ],
+    "words": "Are the units the same? Change to one unit. Then compare.",
+    "best": [
+     {
+      "k": "convert",
+      "pair": "min-s",
+      "rows": [
+       1,
+       6,
+       7
+      ]
+     },
+     {
+      "k": "doublenumberline",
+      "top": {
+       "from": 0,
+       "to": 7,
+       "step": 1,
+       "label": "min"
+      },
+      "bottom": {
+       "from": 0,
+       "to": 420,
+       "step": 60,
+       "label": "s"
+      }
+     },
+     {
+      "k": "countingstick",
+      "step": 60,
+      "ask": [
+       7
+      ],
+      "answer": 420
+     }
+    ]
+   },
+   "g3": {
+    "say": "The units are different, so I change seconds to minutes.",
+    "ask": "How many 60s are in 420?",
+    "right": "420 seconds: it is 7 minutes.",
+    "mistake": "Circles 6 minutes: thinks minutes are always longer than seconds."
+   },
+   "steps": {
+    "goal": "We decide: which time is longer.",
+    "steps": [
+     "Change to one unit: minutes.",
+     "1 minute is 60 seconds: 420 ÷ 60 = 7 minutes.",
+     "Compare 7 minutes and 6 minutes. 7 is greater.",
+     "So circle 420 seconds."
+    ],
+    "why": "420 seconds is 7 minutes. That is 1 minute longer than 6 minutes.",
+    "say": [
+     "Change to one unit.",
+     "420 seconds is 7 minutes.",
+     "420 seconds is longer."
+    ],
+    "answer": "420 seconds is longer.",
+    "keep": [
+     {
+      "k": "tab",
+      "head": [
+       "time",
+       "in minutes"
+      ],
+      "rows": [
+       [
+        "420 seconds",
+        "?"
+       ],
+       [
+        "6 minutes",
+        "6"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ],
+          [
+           60,
+           "60",
+           "b"
+          ]
+         ],
+         "top": "420 seconds"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "420 ÷ 60 = 7 minutes",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "420 s",
+         "parts": [
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ]
+         ],
+         "top": "7 minutes"
+        },
+        {
+         "lab": "6 min",
+         "parts": [
+          [
+           1,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "1",
+           "g"
+          ]
+         ],
+         "top": "6 minutes"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "7 > 6",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "420 s",
+         "parts": [
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "b"
+          ]
+         ],
+         "top": "7 minutes"
+        },
+        {
+         "lab": "6 min",
+         "parts": [
+          [
+           1,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "1",
+           "g"
+          ]
+         ],
+         "top": "6 minutes"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "420 seconds",
+           "now"
+          ],
+          "6 minutes"
+         ],
+         {
+          "per": 4
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Make 1 paper strip for 1 minute. Write 60 seconds on it.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "1 minute",
+          "parts": [
+           [
+            60,
+            "60",
+            "b"
+           ],
+           [
+            360,
+            "",
+            "w",
+            "d"
+           ]
+          ],
+          "top": "420 seconds"
+         }
+        ]
+       }
+      ],
+      [
+       "Add strips of 60 until you have 420. How many minutes?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "? minutes",
+          "parts": [
+           [
+            60,
+            "60",
+            "b"
+           ],
+           [
+            60,
+            "60",
+            "b"
+           ],
+           [
+            60,
+            "60",
+            "b"
+           ],
+           [
+            60,
+            "60",
+            "b"
+           ],
+           [
+            60,
+            "60",
+            "b"
+           ],
+           [
+            60,
+            "60",
+            "b"
+           ],
+           [
+            60,
+            "60",
+            "b"
+           ]
+          ],
+          "top": "420 seconds"
+         }
+        ]
+       }
+      ],
+      [
+       "Now make 6 minutes with 6 strips. Which row is longer?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "420 s",
+          "parts": [
+           [
+            60,
+            "60",
+            "b"
+           ],
+           [
+            60,
+            "60",
+            "b"
+           ],
+           [
+            60,
+            "60",
+            "b"
+           ],
+           [
+            60,
+            "60",
+            "b"
+           ],
+           [
+            60,
+            "60",
+            "b"
+           ],
+           [
+            60,
+            "60",
+            "b"
+           ],
+           [
+            60,
+            "60",
+            "b"
+           ]
+          ],
+          "top": "420 seconds"
+         },
+         {
+          "lab": "6 min",
+          "parts": [
+           [
+            60,
+            "60",
+            "g"
+           ],
+           [
+            60,
+            "60",
+            "g"
+           ],
+           [
+            60,
+            "60",
+            "g"
+           ],
+           [
+            60,
+            "60",
+            "g"
+           ],
+           [
+            60,
+            "60",
+            "g"
+           ],
+           [
+            60,
+            "60",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 2 times. The units are not the same.",
+       {
+        "k": "cards",
+        "items": [
+         "420 seconds",
+         "6 minutes"
+        ]
+       }
+      ],
+      [
+       "60 seconds is 1 minute. Jump in 60s to 420. How many jumps?",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 420,
+        "step": 60,
+        "jumps": [
+         [
+          0,
+          60,
+          "1 min"
+         ],
+         [
+          60,
+          120,
+          "1 min"
+         ],
+         [
+          120,
+          180,
+          "1 min"
+         ],
+         [
+          180,
+          240,
+          "1 min"
+         ],
+         [
+          240,
+          300,
+          "1 min"
+         ],
+         [
+          300,
+          360,
+          "1 min"
+         ],
+         [
+          360,
+          420,
+          "1 min"
+         ]
+        ]
+       }
+      ],
+      [
+       "There are 7 jumps: 7 minutes. Compare 7 minutes and 6 minutes.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "420 s",
+          "parts": [
+           [
+            60,
+            "60",
+            "b"
+           ],
+           [
+            60,
+            "60",
+            "b"
+           ],
+           [
+            60,
+            "60",
+            "b"
+           ],
+           [
+            60,
+            "60",
+            "b"
+           ],
+           [
+            60,
+            "60",
+            "b"
+           ],
+           [
+            60,
+            "60",
+            "b"
+           ],
+           [
+            60,
+            "60",
+            "b"
+           ]
+          ],
+          "top": "7 minutes"
+         },
+         {
+          "lab": "6 min",
+          "parts": [
+           [
+            60,
+            "60",
+            "g"
+           ],
+           [
+            60,
+            "60",
+            "g"
+           ],
+           [
+            60,
+            "60",
+            "g"
+           ],
+           [
+            60,
+            "60",
+            "g"
+           ],
+           [
+            60,
+            "60",
+            "g"
+           ],
+           [
+            60,
+            "60",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So circle the longer time.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "420 s",
+           "parts": [
+            [
+             60,
+             "60",
+             "b"
+            ],
+            [
+             60,
+             "60",
+             "b"
+            ],
+            [
+             60,
+             "60",
+             "b"
+            ],
+            [
+             60,
+             "60",
+             "b"
+            ],
+            [
+             60,
+             "60",
+             "b"
+            ],
+            [
+             60,
+             "60",
+             "b"
+            ],
+            [
+             60,
+             "60",
+             "b"
+            ]
+           ],
+           "top": "7 minutes"
+          },
+          {
+           "lab": "6 min",
+           "parts": [
+            [
+             60,
+             "60",
+             "g"
+            ],
+            [
+             60,
+             "60",
+             "g"
+            ],
+            [
+             60,
+             "60",
+             "g"
+            ],
+            [
+             60,
+             "60",
+             "g"
+            ],
+            [
+             60,
+             "60",
+             "g"
+            ],
+            [
+             60,
+             "60",
+             "g"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "420 seconds",
+          "6 minutes"
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "materials": "42 ten rods, 1 timer",
+   "show": {
+    "v": [],
+    "pick": [
+     0
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "Sara faces east. Sara makes a half turn. Which way does Sara face now?": [
+  "تنظر سارة إلى الشرق. تدور سارة نصف دورة. إلى أي اتجاه تنظر سارة الآن؟",
+  0,
+  17168,
+  "eb341e8121"
+ ],
+ "Ali faces north. He makes 2 turns. Now he faces south. What could the turns be? Find 2 ways.": [
+  "ينظر علي إلى الشمال. يدور علي مرة، ثم يدور مرة أخرى. الآن ينظر إلى الجنوب. كم يمكن أن يدور في كل مرة؟ أوجد طريقتين.",
+  17168,
+  30064,
+  "b3afb13ea4"
+ ]
+}

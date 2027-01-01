@@ -81,7 +81,7 @@
       if (n > show) { g += last ? M('nq', tick(n, '?', C.q[1])) : ''; return; }
       const a = xs[i], b = xs[n], h = Math.min(34, Math.abs(b - a) * 0.4), col = c1 || C.g[1], u = back ? -1 : 1;
       g += `<path data-m="hop" d="M${f2(a)} ${y - 4} Q${f2((a + b) / 2)} ${f2(y - 4 - 2 * h)} ${f2(b)} ${y - 4}" fill="none" stroke="${col}" stroke-width="4" stroke-linecap="round"/>`;
-      g += M('land', `<path d="M${f2(b)} ${y - 2} l${-13 * u} -5 l${6 * u} -9 Z" fill="${col}"/>` + tx((a + b) / 2, y - h - 20, (j < 0 ? '−' : '+') + F(Math.abs(j)), { sz: 22, c: col }) + tick(n, last && !ans ? '?' : F(L[n]), last ? (ans ? BL : C.q[1]) : OUT));
+      g += M('land', `<path d="${TK.util.jumpHead(a, y - 4, (a + b) / 2, y - 4 - 2 * h, b, y - 4, 4)}" fill="${col}"/>` + tx((a + b) / 2, y - h - 20, (j < 0 ? '−' : '+') + F(Math.abs(j)), { sz: 22, c: col }) + tick(n, last && !ans ? '?' : F(L[n]), last ? (ans ? BL : C.q[1]) : OUT));
     });
     return g;
   }
@@ -91,14 +91,14 @@
   /* ---------------- working out: friendly jumps */
   const lead = b => { const p = Math.pow(10, Math.floor(Math.log10(b) + 1e-9)); return r6(Math.floor(b / p + 1e-9) * p); };
   const isI = Number.isInteger;
-  // a + b in 1 or 2 jumps: through the next ten for a 1-digit part, else the biggest place first
+  // a + b in 1 or 2 jumps: through the next ten for a 1-digit part, else the smallest place first (45 + 28: + 8, then + 20)
   function jumpsAdd(a, b) {
     if (isI(a) && isI(b) && b < 10) { const r = Math.ceil(a / 10) * 10; return a % 10 && r < a + b ? [r - a, a + b - r] : [b]; }
-    const l = lead(b), x = r6(b - l); return x > 0 ? [l, x] : [b];
+    const l = lead(b), x = r6(b - l); return x > 0 ? (TK.util.bigFirst() ? [l, x] : [x, l]) : [b];
   }
   function jumpsSub(a, b) {
     if (isI(a) && isI(b) && b < 10) { const o = a % 10; return o && o < b ? [-o, -(b - o)] : [-b]; }
-    const l = lead(b), x = r6(b - l); return x > 0 ? [-l, -x] : [-b];
+    const l = lead(b), x = r6(b - l); return x > 0 ? (TK.util.bigFirst() ? [-l, -x] : [-x, -l]) : [-b];
   }
   // the gap from s up to b, when the two jumps are easy to add (20 + 150); else null (take the short bar away)
   function jumpsUp(s, b, dh) {

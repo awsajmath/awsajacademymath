@@ -45,6 +45,7 @@
   "answer": "9 × 6 = 54."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 486 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 8.",
@@ -82,6 +83,7 @@
   "keep": [{"k": "line", "lo": -5, "hi": 5, "step": 1, "pts": [[-4, "", "b"], [5, "", "b"]]}, {"k": "line", "lo": -5, "hi": 5, "step": 1, "pts": [[-4, "", "b"], [5, "", "b"]], "jumps": [[-4, 0, "4"]]}, {"k": "line", "lo": -5, "hi": 5, "step": 1, "pts": [[-4, "", "b"], [5, "", "b"]], "jumps": [[-4, 0, "4"], [0, 5, "5"]]}, [{"k": "line", "lo": -5, "hi": 5, "step": 1, "pts": [[-4, "", "b"], [5, "", "b"]], "jumps": [[-4, 0, "4"], [0, 5, "5"]]}, {"k": "gk", "p": [["eq", "4 + 5 = [?]", 34]]}], [{"k": "line", "lo": -5, "hi": 5, "step": 1, "pts": [[-4, "", "b"], [5, "", "b"]], "jumps": [[-4, 0, "4"], [0, 5, "5"]]}, {"k": "gk", "p": [["eq", "4 + 5 = {b:9}", 34], ["eq", "difference = {b:9}", 34]]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "How many jumps are there from −11 to −7?"},
   "goal": "We find: the difference between −11 and −7.",
   "steps": [
    "Mark −11 and −7 on the number line.",
@@ -150,6 +152,7 @@
   "answer": "London is 15 °C warmer (7 + 8 = 15)."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "What do we do to go to the next number?"},
   "goal": "We find: the missing number between −4 and −2.",
   "steps": [
    "−5, −4, ?, −2, −1, 0: the numbers go up 1 for each box.",
@@ -288,44 +291,43 @@
   "seePics": [-1, -1, -1, -1, [{"k": "line", "lo": -4, "hi": 19, "pts": [[-3, "", "r"], [18, "", "b"]], "jumps": [[-3, 0, "3"], [0, 18, "18"]], "vert": true, "lab": [-3, 0, 5, 10, 15, 18]}, {"k": "eq", "rows": ["3 + 18 = ?"]}], {"k": "eq", "rows": ["floors up: ?"]}]
  },
  "youdo-6": {
-  "goal": "We find: the difference between −32 and 65.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Mark −32 and 65 on the number line.",
-   "Jump to 0. From −32 to 0 is 32.",
-   "From 0 to 65 is 65.",
-   "Add the 2 parts: 32 + 65.",
-   "So 32 + 65 = 97. The difference is 97."
+   "Pick a number below 0: −3.",
+   "From −3 to 0 is 3 jumps.",
+   "8 − 3 = 5, so 5 more jumps go to 5.",
+   "So the numbers are −3 and 5. There are other ways too."
+  ],
+  "why": "The jumps to 0 and from 0 add to the difference.",
+  "say": [
+   "Jump to 0.",
+   "Then jump from 0.",
+   "−3 and 5"
+  ],
+  "answer": "−3 and 5 · −1 and 7 · −6 and 2. The jumps to 0 and from 0 make 8.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["−3 and ?"]}]]], "write": [[{"k": "own", "marks": [["dot", 234.2, 150, "r"]]}, {"k": "eq", "rows": ["−3 and ?"]}], [{"k": "own", "marks": [["dot", 234.2, 150, "r"], ["t", 276.9, 108.1, "3", "k", 30], ["path", "M234.0 146Q248.3 110 262.6 146M253.6 139L262.6 146L263.6 135M262.6 146Q276.9 110 291.3 146M282.3 139L291.3 146L292.3 135M291.3 146Q305.6 110 319.9 146M310.9 139L319.9 146L320.9 135", "r"]]}, {"k": "eq", "rows": ["−3 and ?"]}], [{"k": "own", "marks": [["dot", 234.2, 150, "r"], ["dot", 463.0, 150, "r"], ["t", 276.9, 108.1, "3", "k", 30], ["t", 391.5, 108.1, "5", "k", 30], ["path", "M234.0 146Q248.3 110 262.6 146M253.6 139L262.6 146L263.6 135M262.6 146Q276.9 110 291.3 146M282.3 139L291.3 146L292.3 135M291.3 146Q305.6 110 319.9 146M310.9 139L319.9 146L320.9 135M319.9 146Q334.2 110 348.5 146M339.5 139L348.5 146L349.5 135M348.5 146Q362.8 110 377.1 146M368.1 139L377.1 146L378.1 135M377.1 146Q391.5 110 405.8 146M396.8 139L405.8 146L406.8 135M405.8 146Q420.1 110 434.4 146M425.4 139L434.4 146L435.4 135M434.4 146Q448.7 110 463.0 146M454.0 139L463.0 146L464.0 135", "r"]]}, {"k": "eq", "rows": ["−3 and ?"]}], [{"k": "own", "marks": [["path", "M234.2 138V116H463V138", "r"], ["dot", 234.2, 150, "r"], ["dot", 463.0, 150, "r"], ["t", 334.3, 116, 8, "r", 24], ["path", "M291.4 138V82H520.2V138", "b"], ["dot", 291.4, 150, "b"], ["dot", 520.2, 150, "b"], ["t", 448.7, 82, 8, "b", 24], ["path", "M148.4 138V48H377.2V138", "g"], ["dot", 148.4, 150, "g"], ["dot", 377.2, 150, "g"], ["t", 262.8, 48, 8, "g", 24]]}, {"k": "eq", "rows": ["−3 and 5", "−1 and 7", "−6 and 2"]}]]}
+ },
+ "wedo-3": {
+  "goal": "We decide: which choice is the difference between −7 and 11.",
+  "steps": [
+   "Mark −7 and 11 on the number line. 0 is between them.",
+   "Jump to 0. From −7 to 0 is 7.",
+   "From 0 to 11 is 11.",
+   "Add the 2 parts: 7 + 11.",
+   "So 7 + 11 = 18. Circle b) 18."
   ],
   "why": "The 2 numbers are on each side of 0. We jump to 0, then on, and add the 2 parts.",
   "say": [
    "I jump to 0.",
    "Then I jump from 0.",
-   "32 + 65 = 97."
+   "Circle b) 18."
   ],
-  "answer": "32 + 65 = 97. The difference is 97.",
-  "keep": [{"k": "line", "lo": -40, "hi": 70, "pts": [[-32, "", "r"], [65, "", "b"]], "jumps": [], "step": 10, "lab": [-40, -20, 0, 20, 40, 60]}, {"k": "line", "lo": -40, "hi": 70, "pts": [[-32, "", "r"], [65, "", "b"]], "jumps": [[-32, 0, "32"]], "step": 10, "lab": [-40, -20, 0, 20, 40, 60]}, {"k": "line", "lo": -40, "hi": 70, "pts": [[-32, "", "r"], [65, "", "b"]], "jumps": [[-32, 0, "32"], [0, 65, "65"]], "step": 10, "lab": [-40, -20, 0, 20, 40, 60]}, [{"k": "line", "lo": -40, "hi": 70, "pts": [[-32, "", "r"], [65, "", "b"]], "jumps": [[-32, 0, "32"], [0, 65, "65"]], "step": 10, "lab": [-40, -20, 0, 20, 40, 60]}, {"k": "eq", "rows": ["32 + 65 = ?"]}], [{"k": "line", "lo": -40, "hi": 70, "pts": [[-32, "", "r"], [65, "", "b"]], "jumps": [[-32, 0, "32"], [0, 65, "65"]], "step": 10, "lab": [-40, -20, 0, 20, 40, 60]}, {"k": "eq", "rows": ["32 + 65 = 97"]}]],
-  "seePics": [-1, -1, [{"k": "line", "lo": -40, "hi": 70, "pts": [[-32, "", "r"], [65, "", "b"]], "jumps": [[-32, 0, "32"], [0, 65, "65"]], "step": 10, "lab": [-40, -20, 0, 20, 40, 60]}, {"k": "eq", "rows": ["32 + 65 = ?"]}], {"k": "eq", "rows": ["difference: ?"]}]
- },
- "wedo-3": {
-  "goal": "We decide: which choice is the difference between −11 and −7.",
-  "steps": [
-   "Mark −11 and −7 on the number line.",
-   "Both are below 0. Do not cross 0.",
-   "Count the jumps from −11 to −7, 1 at a time.",
-   "Find your answer in the list.",
-   "So −10, −9, −8, −7: 4 jumps. Circle a) 4."
-  ],
-  "why": "Both numbers are on the same side of 0. We count the jumps between them.",
-  "say": [
-   "Both are below 0.",
-   "I count the jumps.",
-   "Circle a) 4."
-  ],
-  "answer": "a) 4",
-  "keep": [{"k": "cards", "items": ["a) 4", "b) 18", "c) −4", "d) 7"], "w": 4}, {"k": "line", "lo": -12, "hi": 1, "pts": [[-11, "", "r"], [-7, "", "b"]], "jumps": []}, {"k": "line", "lo": -12, "hi": 1, "pts": [[-11, "", "r"], [-7, "", "b"]], "jumps": [], "shade": [[-12, 0, "b"]]}, {"k": "line", "lo": -12, "hi": 1, "pts": [[-11, "", "r"], [-7, "", "b"]], "jumps": [[-11, -10, "1"], [-10, -9, "2"], [-9, -8, "3"], [-8, -7, "?"]]}, [{"k": "line", "lo": -12, "hi": 1, "pts": [[-11, "", "r"], [-7, "", "b"]], "jumps": [[-11, -10, "1"], [-10, -9, "2"], [-9, -8, "3"], [-8, -7, "?"]]}, {"k": "cards", "items": ["a) 4", "b) 18", "c) −4", "d) 7"], "w": 4}], [{"k": "line", "lo": -12, "hi": 1, "pts": [[-11, "", "r"], [-7, "", "b"]], "jumps": [[-11, -10, "1"], [-10, -9, "2"], [-9, -8, "3"], [-8, -7, "4"]]}, {"k": "cards", "items": ["a) 4", "b) 18", "c) −4", "d) 7"], "w": 4, "now": [0]}]],
-  "seePics": [-1, -1, [{"k": "line", "lo": -12, "hi": 1, "pts": [[-11, "", "r"], [-7, "", "b"]], "jumps": [[-11, -10, "1"], [-10, -9, "2"], [-9, -8, "3"], [-8, -7, "?"]]}, {"k": "cards", "items": ["a) 4", "b) 18", "c) −4", "d) 7"], "w": 4}], {"k": "cards", "items": ["a) 4", "b) 18", "c) −4", "d) 7"], "w": 4}]
+  "answer": "b) 18",
+  "keep": [{"k": "line", "lo": -12, "hi": 12, "step": 1, "pts": [[-7, "", "r"], [11, "", "b"]], "jumps": []}, {"k": "line", "lo": -12, "hi": 12, "step": 1, "pts": [[-7, "", "r"], [11, "", "b"]], "jumps": [[-7, 0, "7"]]}, {"k": "line", "lo": -12, "hi": 12, "step": 1, "pts": [[-7, "", "r"], [11, "", "b"]], "jumps": [[-7, 0, "7"], [0, 11, "11"]]}, [{"k": "line", "lo": -12, "hi": 12, "step": 1, "pts": [[-7, "", "r"], [11, "", "b"]], "jumps": [[-7, 0, "7"], [0, 11, "11"]]}, {"k": "eq", "rows": ["7 + 11 = ?"]}], [{"k": "eq", "rows": ["7 + 11 = 18"]}, {"k": "cards", "items": ["a) 4", "b) 18", "c) −4", "d) 7"], "w": 4, "now": [1]}]],
+  "pic": {"first": true, "see": []}
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Which is more: 5 parts or 3 parts?"},
   "goal": "We find: which fraction is bigger, 3/8 or 5/8.",
   "steps": [
    "Both fractions are eighths. The parts are the same size.",
@@ -420,6 +422,7 @@
   "fill": ["101"]
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Which jump number is 5 to 6?"},
   "goal": "We find: how many jumps from 2 to 6.",
   "steps": [
    "Start at 2. Do not count it.",
@@ -444,6 +447,7 @@
   "fill": ["3", "4"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "How many jumps from −3 to 0? How many from 0 to 1?"},
   "goal": "We decide: is the difference between −3 and 1 equal to 5?",
   "steps": [
    "Khadija counted the numbers −3, −2, −1, 0, 1. That is 5 numbers.",
@@ -475,6 +479,7 @@
   "fill": ["3", "4"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Do we cross 0 between −14 and −8?"},
   "goal": "We find: the difference between −14 and −8.",
   "steps": [
    "Mark −14 and −8 on the number line.",
@@ -491,5 +496,24 @@
   "answer": "b) 6",
   "ask": "What is the difference between −14 and −8? Circle. {a) 22|*b) 6|c) −6|d) 8}",
   "pic": {"fp": "1fuccw7", "first": true, "make": [["Make a paper number line from −15 to 1. The numbers below 0 are on the left.", {"k": "line", "lo": -15, "hi": 1, "pts": []}], ["Put a red clip on −14 and a blue clip on −8.", {"k": "line", "lo": -15, "hi": 1, "pts": [[-14, "", "r"], [-8, "", "b"]], "jumps": []}], ["Move your finger from the red clip to the blue clip. Count each mark.", "="]], "see": [["Draw a number line. Mark −14 and −8.", {"k": "line", "lo": -15, "hi": 1, "pts": [[-14, "", "r"], [-8, "", "b"]], "jumps": []}], ["Look for 0. Are both numbers on the same side of 0?", {"k": "line", "lo": -15, "hi": 1, "pts": [[-14, "", "r"], [-8, "", "b"]], "jumps": [], "ring": [0]}], ["Count the jumps from −14 to −8, 1 at a time.", {"k": "line", "lo": -15, "hi": 1, "pts": [[-14, "", "r"], [-8, "", "b"]], "jumps": [[-14, -13, "1"], [-13, -12, "2"], [-12, -11, "3"], [-11, -10, "4"], [-10, -9, "5"], [-9, -8, "?"]]}], ["So circle the number of jumps.", [{"k": "line", "lo": -15, "hi": 1, "pts": [[-14, "", "r"], [-8, "", "b"]], "jumps": [[-14, -13, "1"], [-13, -12, "2"], [-12, -11, "3"], [-11, -10, "4"], [-10, -9, "5"], [-9, -8, "?"]]}, {"k": "cards", "items": ["a) 22", "b) 6", "c) −6", "d) 8"], "w": 4}]]], "write": [{"k": "line", "lo": -15, "hi": 1, "pts": [[-14, "", "r"], [-8, "", "b"]], "jumps": []}, {"k": "line", "lo": -15, "hi": 1, "pts": [[-14, "", "r"], [-8, "", "b"]], "jumps": [], "ring": [0]}, {"k": "line", "lo": -15, "hi": 1, "pts": [[-14, "", "r"], [-8, "", "b"]], "jumps": [[-14, -13, "1"], [-13, -12, "2"], [-12, -11, "3"], [-11, -10, "4"], [-10, -9, "5"], [-9, -8, "?"]]}, {"k": "line", "lo": -15, "hi": 1, "pts": [[-14, "", "r"], [-8, "", "b"]], "jumps": [[-14, -13, "1"], [-13, -12, "2"], [-12, -11, "3"], [-11, -10, "4"], [-10, -9, "5"], [-9, -8, "6"]]}]}
+ },
+ "youdo-9": {
+  "asks": {"n": 4, "1": "Where do we land 6 jumps to the right of −3?"},
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Start at −3.",
+   "Jump 3 right to 0. Jump 3 more to 3.",
+   "That is 6 jumps.",
+   "So one number is 3. There are other ways too."
+  ],
+  "why": "The difference is the number of jumps, in both directions.",
+  "say": [
+   "You can jump right",
+   "or left from −3.",
+   "The difference between −3",
+   "and 3 is 6."
+  ],
+  "answer": "The difference between −3 and 3 is 6 · The difference between −3 and −9 is 6. These are the only 2 ways: right 6 or left 6.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["dot", 234.2, 100, "r"]]}, {"k": "own", "marks": [["dot", 234.2, 100, "r"], ["t", 276.9, 28, "3", "k", 30], ["t", 362, 28, "3", "k", 30], ["path", "M234.0 96Q276.8 44 319.6 96M310.6 89L319.6 96L320.6 85M319.6 96Q362.5 44 405.3 96M396.3 89L405.3 96L406.3 85", "r"]]}, {"k": "own", "marks": [["dot", 234.2, 100, "r"], ["t", 248.2, 53.9, "1", "k", 30], ["t", 276.8, 53.9, "2", "k", 30], ["t", 305.4, 53.9, "3", "k", 30], ["t", 333.9, 53.9, "4", "k", 30], ["t", 362.5, 53.9, "5", "k", 30], ["t", 391.1, 53.9, "6", "k", 30], ["path", "M234.0 96Q248.3 64 262.6 96M253.6 89L262.6 96L263.6 85M262.6 96Q276.8 64 291.1 96M282.1 89L291.1 96L292.1 85M291.1 96Q305.4 64 319.7 96M310.7 89L319.7 96L320.7 85M319.6 96Q333.9 64 348.2 96M339.2 89L348.2 96L349.2 85M348.2 96Q362.5 64 376.8 96M367.8 89L376.8 96L377.8 85M376.8 96Q391.0 64 405.3 96M396.3 89L405.3 96L406.3 85", "r"]]}, [{"k": "own", "marks": [["line", 234.2, 100, 234.2, 44.0, "r"], ["line", 234.2, 44.0, 405.8, 44.0, "r"], ["arrow", 405.8, 44.0, 405.8, 94, "r"], ["dot", 234.2, 100, "r"], ["t", 320.0, 44.0, "6", "r", 23], ["line", 234.2, 100, 234.2, 44.0, "b"], ["line", 234.2, 44.0, 62.6, 44.0, "b"], ["arrow", 62.6, 44.0, 62.6, 94, "b"], ["dot", 234.2, 100, "b"], ["t", 148.4, 44.0, "6", "b", 23], ["dot", 234.2, 100, "k"]]}, {"k": "eq", "rows": ["The difference between −3 and 3 is 6.", "The difference between −3 and −9 is 6."]}]]}
  }
 }

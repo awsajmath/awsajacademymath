@@ -16,37 +16,23 @@
   "answer": "3 × 3 = 9 and 3² = 9."
  },
  "ido-1": {
-  "goal": "We decide: is 12 a square number?",
+  "asks": {"n": 5, "2": "Can 100 make the same number of rows and columns?"},
+  "goal": "We decide: which is a square number, 18 or 100?",
   "steps": [
-   "A square number makes a square: the same rows and columns.",
-   "12 makes 1 × 12, 2 × 6 and 3 × 4.",
-   "Each one is a long rectangle, not a square.",
-   "So circle No. 12 is not a square number."
+   "A square has the same number of rows and columns.",
+   "18 makes 3 rows of 6 and 2 rows of 9. They are long rectangles.",
+   "100 makes 10 rows of 10. It is a square.",
+   "The same number 2 times: 100 = 10 × 10.",
+   "So circle 100. 100 = 10 × 10 = 10²."
   ],
-  "why": "3 × 3 = 9 and 4 × 4 = 16. 12 is between them, so no square makes 12.",
+  "why": "A square number is a number times itself. 4 × 4 = 16 and 5 × 5 = 25, so 18 is between them.",
   "say": [
-   "Arrays of 12 are rectangles.",
-   "None is a square.",
-   "12 is not a square number."
+   "18 makes long rectangles.",
+   "100 makes a square.",
+   "100 is 10 times 10."
   ],
-  "answer": "No. 12 is not a square number.",
-  "pic": {
-   "fp": "n2pdv8",
-   "make": [
-    ["Take 12 square tiles. Make 3 rows of 4.", {"k": "arr", "r": 3, "c": 4, "as": "sq"}],
-    ["Move the 12 tiles. Make 2 rows of 6. Is this a square or a long rectangle?", {"k": "arr", "r": 2, "c": 6, "as": "sq"}],
-    ["Try to make a square: 3 rows of 3. How many tiles do you use?", {"k": "grp", "n": 1, "each": 9, "as": "cube", "names": "3 rows of 3", "left": 3}],
-    ["You use 9 tiles. 3 tiles are left over. Try a bigger square: 4 rows of 4. Do you have enough tiles?", {"k": "arr", "r": 4, "c": 4, "as": "sq", "on": 12}]
-   ],
-   "see": [
-    ["Look at the 2 arrays. Each one has 12 squares.", {"k": "own", "marks": []}],
-    ["A square has the same number of rows and columns. Look at 3 × 4. Are the 2 numbers the same?", {"k": "own", "marks": [["path", "M3,3 H137 V105 H3 Z", "r"]]}],
-    ["Now look at 2 × 6. Are the 2 numbers the same?", {"k": "own", "marks": [["path", "M171,35 H369 V105 H171 Z", "r"]]}],
-    ["Now draw squares. 3 × 3 = ? and 4 × 4 = ?", [{"k": "own", "marks": [], "h": 130}, {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 3], [0, 3]], "grid": true, "t": "3 × 3 = ?", "c": "b"}, {"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "grid": true, "t": "4 × 4 = ?", "c": "b"}]}]],
-    ["3 × 3 = 9 and 4 × 4 = 16. Look for 12. Is it one of these squares?", [{"k": "own", "marks": [], "h": 130}, {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 3], [0, 3]], "grid": true, "t": "3 × 3 = 9", "c": "b"}, {"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "grid": true, "t": "4 × 4 = 16", "c": "b"}]}]],
-    ["So decide: can 12 tiles make a square? Circle Yes or No.", [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 3], [0, 3]], "grid": true, "t": "3 × 3 = 9", "c": "b"}, {"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "grid": true, "t": "4 × 4 = 16", "c": "b"}]}, {"k": "cards", "items": ["Yes", "No"]}]]
-   ]
-  }
+  "answer": "100 is a square number. 100 = 10 × 10 = 10².",
+  "pic": {"first": 1, "make": [["Take 18 square tiles. Make 3 rows of 6.", {"k": "arr", "r": 3, "c": 6, "as": "sq"}], ["Move the tiles. Make 2 rows of 9. Is it a square?", {"k": "arr", "r": 2, "c": 9, "as": "sq"}], ["No. Try 4 rows of 4 with 18 tiles. 2 tiles are left over.", {"k": "arr", "r": 4, "c": 4, "as": "sq", "top": "2 tiles left over"}], ["Now take a hundred square. Count the rows and the columns.", {"k": "arr", "r": 10, "c": 10, "as": "sq"}]], "see": [["Look at 3 rows of 6 and 2 rows of 9. Are the 2 numbers the same?", [{"k": "arr", "r": 3, "c": 6, "as": "sq", "top": "6", "side": "3"}, {"k": "arr", "r": 2, "c": 9, "as": "sq", "top": "9", "side": "2"}]], ["No. They are long rectangles. Now look at 100. How many rows?", {"k": "arr", "r": 10, "c": 10, "as": "sq", "side": "?"}], ["10 rows. How many columns?", {"k": "arr", "r": 10, "c": 10, "as": "sq", "side": "10", "top": "?"}]], "write": [[{"k": "arr", "r": 3, "c": 6, "as": "sq"}, {"k": "arr", "r": 10, "c": 10, "as": "sq"}], [{"k": "arr", "r": 3, "c": 6, "as": "sq", "top": "6", "side": "3"}, {"k": "arr", "r": 2, "c": 9, "as": "sq", "top": "9", "side": "2"}], {"k": "arr", "r": 10, "c": 10, "as": "sq", "top": "10", "side": "10"}, [{"k": "arr", "r": 10, "c": 10, "as": "sq", "top": "10", "side": "10", "h": 230}, {"k": "eq", "rows": ["100 = 10 × 10"]}], [{"k": "arr", "r": 10, "c": 10, "as": "sq", "top": "10", "side": "10", "h": 230}, {"k": "eq", "rows": ["100 = 10 × 10 = 10²"]}]]}
  },
  "wedo-0": {
   "goal": "We find: 5².",
@@ -97,6 +83,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "How many are in 4 rows of 4?"},
   "goal": "We decide: is Khadija right that 4² = 8?",
   "steps": [
    "Squared means times itself, not times 2.",
@@ -209,6 +196,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "Is 10² the same as 10 × 10 or 10 + 10?"},
   "goal": "We decide: true or false for each square number fact.",
   "steps": [
    "Squared means times itself.",
@@ -257,56 +245,46 @@
   "answer": "No. 5 × 5 = 25 and 6 × 6 = 36, and 30 is between them."
  },
  "youdo-6": {
-  "boxes": ["81", "81", "31"],
-  "goal": "We find: how many more tiles the garden needs.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The garden is 9 m by 9 m. It needs 9² tiles.",
-   "9² = 9 × 9 = 81 tiles in all.",
-   "50 tiles are already on the garden.",
-   "So 81 − 50 = 31. 31 more tiles are needed."
+   "Pick 4²: 4 × 4 = 16.",
+   "Pick 6²: 6 × 6 = 36.",
+   "16 + 36 = 52.",
+   "So 4² + 6² = 52, and 52 is between 50 and 100. There are other ways too."
   ],
-  "why": "The whole garden is 81 tiles. Take away the tiles that are already there.",
+  "why": "A square number is a number times itself.",
   "say": [
-   "9 squared is 81.",
-   "50 tiles are on already.",
-   "Take away 50."
+   "Find each square number first.",
+   "4² + 6² = 52"
   ],
-  "answer": "9² = 81 and 81 − 50 = 31. 31 more tiles are needed.",
-  "pic": {
-   "fp": "188sz9v",
-   "make": [
-    ["Make the garden: 9 rows of 9 tiles. Each tile is 1 square meter.", {"k": "arr", "r": 9, "c": 9, "as": "sq", "on": 0, "side": "9 m", "top": "9 m"}],
-    ["Color 50 tiles. They are already on the garden.", {"k": "arr", "r": 9, "c": 9, "as": "sq", "on": 50, "side": "9 m", "top": "9 m"}],
-    ["Count the white squares. They still need a tile.", {"+": 1}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 9 m, 9 m and 50 tiles.", {"k": "story", "nums": ["9 m long", "9 m wide", "50 tiles"], "q": "How many more tiles are needed?"}],
-    ["The garden is a square. 9² is 9 × 9 = 81. It needs 81 tiles in all.", {"k": "arr", "r": 9, "c": 9, "as": "sq", "on": 0, "side": "9 m", "top": "9 m"}],
-    ["Draw a bar for 81 tiles. 50 are already on the garden. Find the other part.", {"k": "bar", "rows": [{"top": "81 tiles", "parts": [[50, "50 on", "o"], [31, "?", "y", "d"]]}]}],
-    ["So take 50 away from 81. Write how many more tiles are needed.", [{"k": "bar", "rows": [{"top": "81 tiles", "parts": [[50, "50 on", "o"], [31, "?", "y", "d"]]}]}, {"k": "eq", "rows": ["81 − 50 = ?"]}]]
-   ]
-  },
-  "fill": ["31", "31"]
+  "answer": "4² + 6² = 52 · 1² + 8² = 65 · 3² + 7² = 58. There are many ways. 1² + 7² is exactly 50.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4² + ?² = ?"]}]], "write": [{"k": "eq", "rows": ["4² + ?² = ?"]}, {"k": "eq", "rows": ["4² + 6² = ?"]}, {"k": "eq", "rows": ["4² + 6² = 52"]}, {"k": "eq", "rows": ["4² + 6² = 52", "1² + 8² = 65", "3² + 7² = 58"]}]}
  },
  "exit-0": {
-  "goal": "We decide: is 81 a square number?",
+  "goal": "We decide: which is a square number, 72 or 81?",
   "steps": [
    "A square number is a number times itself.",
-   "Look for the same number twice: 9 × 9 = 81.",
-   "9 rows of 9 make a square.",
-   "So yes, 81 = 9 × 9 = 9². 81 is a square number."
+   "8 rows of 9 make 72. The 2 numbers are not the same.",
+   "9 rows of 9 make 81. It is a square.",
+   "So circle 81. 81 = 9 × 9 = 9²."
   ],
-  "why": "9 × 9 = 81, so 81 makes a square.",
+  "why": "8 × 8 = 64 and 9 × 9 = 81. 72 is between them, so no number times itself makes 72.",
   "say": [
    "A square number is",
    "a number times itself.",
    "81 is 9 squared."
   ],
-  "answer": "Yes. 81 = 9 × 9 = 9², so 81 is a square number.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
-  "keep": [{"k": "eq", "rows": ["? × ? = 81"]}, [{"k": "arr", "r": 9, "c": 9, "rcuts": [1, 2, 3, 4, 5, 6, 7, 8], "h": 210}, {"k": "eq", "rows": ["9 × 9 = 81"]}], {"k": "arr", "r": 9, "c": 9, "as": "sq", "top": "9", "side": "9"}, [{"k": "arr", "r": 9, "c": 9, "as": "sq", "top": "9", "side": "9", "h": 210}, {"k": "eq", "rows": ["81 = 9 × 9 = 9²"]}]]
+  "answer": "81 is a square number. 81 = 9 × 9 = 9².",
+  "keep": [{"k": "eq", "rows": ["? × ?", "the same number 2 times"]}, [{"k": "arr", "r": 8, "c": 9, "as": "sq", "top": "9", "side": "8", "h": 210}, {"k": "eq", "rows": ["8 × 9 = 72"]}], [{"k": "arr", "r": 9, "c": 9, "as": "sq", "top": "9", "side": "9", "h": 210}, {"k": "eq", "rows": ["9 × 9 = 81"]}], [{"k": "arr", "r": 9, "c": 9, "as": "sq", "top": "9", "side": "9", "h": 210}, {"k": "eq", "rows": ["81 = 9 × 9 = 9²"]}]],
+  "boxes": [
+   "9",
+   "9",
+   "9"
+  ],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Does 6² mean 6 × 6 or 6 × 2?"},
   "goal": "We decide: what is 6², and is Nasser right that it is 12?",
   "steps": [
    "Squared means times itself, not times 2.",
@@ -431,6 +409,7 @@
   "answer": "3 × 3 = 9."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 3. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,637 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 6.",
@@ -488,7 +467,7 @@
    "9 and 64."
   ],
   "answer": "3² = 9 and 8² = 64.",
-  "pic": {"first": true, "make": [["Make 3 rows of 3 tiles. It is a square. Count the tiles.", {"k": "arr", "r": 3, "c": 3, "as": "sq", "side": "3", "top": "3"}], ["Make 8 rows of 8 tiles. It is a square too.", {"k": "arr", "r": 8, "c": 8, "as": "sq", "side": "8", "top": "8"}], ["Count by 8s, one row at a time. How many tiles?", {"k": "arr", "r": 8, "c": 8, "as": "sq", "side": "8", "top": "8"}]], "see": [["Draw a square with 3 rows of 3. 3² means 3 × 3.", [{"k": "arr", "r": 3, "c": 3, "as": "sq", "side": "3", "top": "3"}, {"k": "eq", "rows": ["3 × 3 = ?"]}]], ["Draw a square with 8 rows of 8. 8² means 8 × 8.", [{"k": "arr", "r": 8, "c": 8, "as": "sq", "side": "8", "top": "8"}, {"k": "eq", "rows": ["8 × 8 = ?"]}]], ["So count the squares in each one. Write the 2 numbers.", [{"k": "arr", "r": 3, "c": 3, "as": "sq", "side": "3", "top": "3"}, {"k": "arr", "r": 8, "c": 8, "as": "sq", "side": "8", "top": "8"}]]], "write": [{"k": "eq", "rows": ["3² = 3 × 3"]}, [{"k": "arr", "r": 3, "c": 3, "as": "sq", "side": "3", "top": "3"}, {"k": "eq", "rows": ["3 × 3 = ?"]}], {"k": "eq", "rows": ["8² = 8 × 8"]}, [{"k": "arr", "r": 8, "c": 8, "as": "sq", "side": "8", "top": "8"}, {"k": "eq", "rows": ["8 × 8 = ?"]}]]}
+  "pic": {"first": true, "make": [["Make 3 rows of 3 tiles. It is a square. Count the tiles.", {"k": "arr", "r": 3, "c": 3, "as": "sq", "side": "3", "top": "3"}], ["Make 8 rows of 8 tiles. It is a square too.", {"k": "arr", "r": 8, "c": 8, "as": "sq", "side": "8", "top": "8"}], ["Count by 8s, one row at a time. How many tiles?", {"k": "arr", "r": 8, "c": 8, "as": "sq", "side": "8", "top": "8"}]], "see": [["Draw a square with 3 rows of 3. 3² means 3 × 3.", [{"k": "arr", "r": 3, "c": 3, "as": "sq", "side": "3", "top": "3"}, {"k": "eq", "rows": ["3 × 3 = ?"]}]], ["Draw a square with 8 rows of 8. 8² means 8 × 8.", [{"k": "arr", "r": 8, "c": 8, "as": "sq", "side": "8", "top": "8"}, {"k": "eq", "rows": ["8 × 8 = ?"]}]], ["So count the squares in each one. Write the 2 numbers.", [{"k": "arr", "r": 3, "c": 3, "as": "sq", "side": "3", "top": "3"}, {"k": "arr", "r": 8, "c": 8, "as": "sq", "side": "8", "top": "8"}]]], "write": [{"k": "eq", "rows": ["3² = 3 × 3"]}, [{"k": "arr", "r": 3, "c": 3, "as": "sq", "side": "3", "top": "3"}, {"k": "eq", "rows": ["3 × 3 = ?"]}], {"k": "eq", "rows": ["8² = 8 × 8"]}, [{"k": "arr", "r": 8, "c": 8, "as": "sq", "side": "8", "top": "8"}, {"k": "eq", "rows": ["8 × 8 = 64"]}]]}
  },
  "youdo-9": {
   "goal": "We find: all the square numbers in the list.",
@@ -506,5 +485,24 @@
   ],
   "answer": "b) 36 and c) 49 are square numbers.",
   "pic": {"first": true, "make": [["Take 24 tiles. Try to make a square. 5 rows of 5 needs 1 more tile.", {"k": "arr", "r": 5, "c": 5, "as": "sq", "on": 24}], ["Take 36 tiles. Make 6 rows. How many tiles are in each row?", {"k": "arr", "r": 6, "c": 6, "as": "sq"}], ["Try 49 tiles and 56 tiles. Which one makes a square?", [{"k": "arr", "r": 7, "c": 7, "as": "sq", "top": "49"}, {"k": "arr", "r": 7, "c": 8, "as": "sq", "top": "56"}]]], "see": [["Write the numbers times themselves: 5, 6, 7 and 8.", {"k": "eq", "rows": ["5 × 5 = 25", "6 × 6 = 36", "7 × 7 = 49", "8 × 8 = 64"]}], ["Look for 24, 36, 49 and 56 in your list. 24 and 56 are not there.", {"k": "eq", "rows": ["5 × 5 = 25", "6 × 6 = 36", "7 × 7 = 49", "8 × 8 = 64"]}], ["So circle the numbers that make a square.", [{"k": "arr", "r": 6, "c": 6, "as": "sq", "top": "36"}, {"k": "arr", "r": 7, "c": 7, "as": "sq", "top": "49"}]]], "write": [{"k": "eq", "rows": ["5 × 5 = 25", "6 × 6 = 36"]}, {"k": "eq", "rows": ["7 × 7 = 49"]}, {"k": "eq", "rows": ["7 × 7 = 49", "8 × 8 = 64"]}, [{"k": "arr", "r": 6, "c": 6, "as": "sq", "top": "36"}, {"k": "arr", "r": 7, "c": 7, "as": "sq", "top": "49"}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "4 × 4 = 16. Too few.",
+   "5 × 5 = 25 works.",
+   "6 × 6 = 36, 7 × 7 = 49, 8 × 8 = 64 and 9 × 9 = 81 work.",
+   "10 × 10 = 100. Too many.",
+   "So 1 side can be 5, 6, 7, 8 or 9 tiles."
+  ],
+  "why": "A square number makes a square.",
+  "say": [
+   "The length and the width",
+   "are the same.",
+   "1 side: 5, 6,",
+   "7, 8 or 9 tiles"
+  ],
+  "answer": "1 side: 5, 6, 7, 8 or 9 tiles. 10 × 10 = 100 is too many.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 side: ?, ?, ?, ? or ? tiles"]}]], "write": [{"k": "eq", "rows": ["1 side: ?, ?, ?, ? or ? tiles"]}, {"k": "eq", "rows": ["1 side: 5, ?, ?, ? or ? tiles"]}, {"k": "eq", "rows": ["1 side: 5, 6, 7, 8 or 9 tiles"]}, {"k": "eq", "rows": ["1 side: 5, 6, 7, 8 or 9 tiles"]}, {"k": "eq", "rows": ["1 side: 5, 6, 7, 8 or 9 tiles"]}]}
  }
 }

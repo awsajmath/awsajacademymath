@@ -117,7 +117,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will divide by sharing into equal groups and by making groups of the same size."
-finish_warm(L, WARM4, "Use rods for 10 × 3; count in 5s on fingers; touch and count each group; add the tens, then the ones.")
+finish_warm(L, WARM4, "Use rods for 10 × 3; count in 5s on fingers; touch and count each group; add the ones, then the tens.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 3 · Step 5 · Sharing and grouping"
 L["guide_url"] = "https://drive.google.com/file/d/1vPZ1yGQ5xMZtFxCRM1a_prflKbkHYBgg/view"

@@ -15,17 +15,17 @@
    "say": "Do the 4 warm-up boxes on page 1.",
    "ask": "How many stars?",
    "look_for": {
-    "right": "1: 8 · 2: the circle (in the middle) · 3: 7 · 4: 60",
+    "right": "1: 8 · 2: the circle (in the middle) · 3: 3 · 4: 60",
     "mistake": "Counts a star twice."
    }
   },
   {
    "n": 3,
    "say": "Let's check the warm-up boxes.",
-   "ask": "How many in all?",
+   "ask": "What comes after 4 when we count back?",
    "look_for": {
-    "right": "1: 8 · 2: the circle (in the middle) · 3: 7 · 4: 60",
-    "mistake": "Box 3: writes 3: takes away, not adds."
+    "right": "1: 8 · 2: the circle (in the middle) · 3: 3 · 4: 60",
+    "mistake": "Box 3: writes 5: counts up, not back."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Let's count on from 15.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the last number?",
    "look_for": {
-    "right": "16, 17, 18. The last number is 18.",
-    "mistake": "Writes 16 in the gap between marks."
+    "right": "Majid: 16, 17, 18. The last number is 18.",
+    "mistake": "Amna: writes 16 in the gap, not on a mark."
    }
   },
   {
@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the last number?",
+   "ask": "What number comes just before the gap?",
    "look_for": {
     "right": "3, 6, 9",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Skips a number."
    }
   },
   {
@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Mark your work with a colored pen.",
-   "ask": "Which problems did you get right?",
+   "say": "Put 12 in any box. Count on and back.",
+   "ask": "What comes before 12? What comes after?",
    "look_for": {
-    "right": "1: 3, 6, 9 · 2: 12, 15, 18 · 3: 17, 18, 19, 20",
-    "mistake": "Box 1: writes 4 for 3: skips a mark."
+    "right": "10, 11, 12, 13 · 12, 13, 14, 15. It can start at 9, 10, 11 or 12.",
+    "mistake": "Misses a number: 10, 12, 13, 14."
    }
   },
   {
    "n": 20,
+   "say": "Mark your work with a colored pen.",
+   "ask": "Which problems did you get right?",
+   "look_for": {
+    "right": "1: 3, 6, 9 · 2: 12, 15, 18 · 3: 17, 18, 19, 20 · 4: 10, 11, 12, 13 · 12, 13, 14, 15. It can start at 9, 10, 11 or 12.",
+    "mistake": "Box 1: writes 4 for 3: skips a mark."
+   }
+  },
+  {
+   "n": 21,
    "say": "Show me what you learned today.",
    "ask": "What numbers are missing?",
    "look_for": {
@@ -182,7 +191,16 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
+   "say": "Let's count back from 20.",
+   "ask": "What numbers do you say?",
+   "look_for": {
+    "right": "19, 18, 17, 16",
+    "mistake": "Writes 21: counts on, not back."
+   }
+  },
+  {
+   "n": 23,
    "say": "Let's check Yousef's start.",
    "ask": "Is Yousef right?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "Let's count back from 17.",
    "ask": "What numbers are missing?",
    "look_for": {
@@ -200,7 +218,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 25,
    "say": "Let's count on and count back.",
    "ask": "What numbers are missing?",
    "look_for": {
@@ -209,7 +227,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 26,
    "say": "Let's read the arrow.",
    "ask": "What is the number at the arrow?",
    "look_for": {
@@ -218,21 +236,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Let's find the start and the end.",
-   "ask": "What are the start and the end?",
+   "n": 27,
+   "say": "Count on from 15. Stop before 20.",
+   "ask": "Which number comes just after 15?",
    "look_for": {
-    "right": "The start is 7. The end is 17.",
-    "mistake": "Writes 10 and 20: thinks every line starts at 10."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Let's count back from 20.",
-   "ask": "What numbers do you say?",
-   "look_for": {
-    "right": "19, 18, 17, 16",
-    "mistake": "Writes 21: counts on, not back."
+    "right": "16, 17, 18 and 19. Any order is right.",
+    "mistake": "Writes 15 or 20 too."
    }
   }
  ]

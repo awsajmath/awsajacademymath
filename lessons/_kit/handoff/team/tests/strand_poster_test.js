@@ -1,6 +1,6 @@
 // The Intervention strand page, wave 2 (Tim, 20 Dec; mockups 33 left, 31 Look 3, 29 A; lessons/intervention/pathway.js):
 //  - the poster header: the strand colour block with the huge strand name and Short path | Full path, beside the black
-//    countdown block; "How this works" opens its panel
+//    countdown block; Help opens for the strand page
 //  - the countdown: "Pacing with" a grade's calendar (default: the grade the My Teaching group follows), the pathway itself
 //    (the strand's share of the 38 school weeks) or my own dates; the choice is saved on the device
 //  - steps across the top: 1 Strand assessment, 2 the grades as joined steps; the picked grade (gold) is the only grade
@@ -9,6 +9,7 @@
 //    (a moved assessment day too); without that file it says so and My own dates still counts
 //   python3 -m http.server PORT   (repo root)   then   node lessons/_kit/handoff/team/tests/strand_poster_test.js PORT
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8841), B = `http://127.0.0.1:${PORT}/`;
@@ -41,7 +42,8 @@ const TODAY = '2027-01-04';
   await p.click('[data-pw-pace]'); ok(await p.evaluate(() => !document.querySelector('[data-pw-pace-menu]').hidden), 'Pacing with opens its menu');
   await p.check('[data-pw-pace-opt][value=path]'); await p.waitForTimeout(200);
   const PT = await p.evaluate(() => document.querySelector('[data-pw-count]').innerText);
-  ok(/The pathway itself/.test(PT) && /6\.7 of the 38 school weeks \(68 of 385 key lessons\)/.test(PT), 'the pathway itself: 6.7 of the 38 weeks (68 of 385 key lessons)');
+  // the strand's share of the year: its key lessons out of all of them, in the 38 weeks (the numbers change when a lesson is added)
+  const M = /([\d.]+) of the 38 school weeks \((\d+) of (\d+) key lessons\)/.exec(PT); ok(/The pathway itself/.test(PT) && M && Math.abs(+M[1] - 38 * M[2] / M[3]) < 0.06, `the pathway itself: the weeks fit the key lessons (${M && M[0]})`);
   await p.check('[data-pw-pace-opt][value=own]'); await p.waitForTimeout(150);
   await p.fill('[data-pw-pace-z]', '2027-01-14'); await p.dispatchEvent('[data-pw-pace-z]', 'change'); await p.waitForTimeout(200);
   const OW = await p.evaluate(() => ({ n: +(document.querySelector('[data-pw-days]') || {}).dataset.pwDays, saved: JSON.parse(localStorage.getItem('awsajPathway:pace:counting-place-value')) }));
@@ -56,8 +58,8 @@ const TODAY = '2027-01-04';
   await p.click('[data-pw-step=G3]');
   ok(await p.evaluate(() => [...document.querySelectorAll('.pw-rung')].filter(r => r.offsetParent).map(r => r.dataset.grade).join() === 'G3' && localStorage.getItem('awsajPathway:step:counting-place-value') === 'G3'), 'a step shows that grade, saved on the device');
   ok(await p.evaluate(() => [...document.querySelectorAll('.pw-rung.cur .ab3')].length >= 2), 'the step checks use the three-part button');
-  await p.click('.pwp-how');
-  ok(await p.evaluate(() => { const h = document.querySelector('[data-pw-how-panel]'); return !h.hidden && /When to give the assessments/.test(h.innerText); }), 'How this works opens its panel');
+  await p.click('#awHelpBtn'); await p.waitForSelector('.ah-panel');
+  ok(/You are on: Intervention strand/.test(await p.innerText('.ah-side')), 'Help opens for the strand page'); await p.keyboard.press('Escape');
   ok(await p.evaluate(() => !/\u2014/.test(document.querySelector('#maStrand').innerText) && !/\bmust\b/i.test(document.querySelector('#maStrand').innerText)), 'wording: no em dash, no "must"');
   // the strand page on its own (W3 Fixes, 20 Dec): it loads home/calendar.js (made from index.html by
   // lessons/_kit/build_calendar.js), so its countdown counts the same as in the home app
@@ -66,13 +68,13 @@ const TODAY = '2027-01-04';
   let SA = await cnt();
   ok(SA.n === C.n && /Pacing with:\s*Grade 3 calendar/.test(SA.txt) && SA.txt.includes(exp.name.replace(/\s+/g, ' ')) && !/No school calendar/.test(SA.txt), `the page on its own: the same countdown as the home app (${SA.n} = ${C.n}, ${exp.name})`);
   ok(await p.evaluate(() => !!(window.AWSAJ_CAL && window.AWSAJ_CAL.weekDates) && !window.PACING && !!document.querySelector('script[src$="home/calendar.js"]')), 'the page on its own: the calendar comes from home/calendar.js (no home app data on the page)');
-  // a group's moved domain assessment day counts on both (Falcons follow Grade 3; OA ends Wed 6 Jan; moved to Tue 12 Jan)
+  // a group's moved domain assessment day counts on both (Falcons follow Grade 3; OA ends Thu 7 Jan; moved to Tue 12 Jan)
   await p.evaluate(() => { const o = JSON.parse(localStorage.getItem('awsaj_my_teaching_v1')); o.groups[0].moved = { 'exam:G3:1': '2027-01-12' }; localStorage.setItem('awsaj_my_teaching_v1', JSON.stringify(o)); });
   await p.reload(); await p.waitForSelector('[data-pw-count] [data-pw-days]', { timeout: 20000 }); SA = await cnt();
   await p.goto(B + 'index.html'); await p.waitForSelector('#maTop', { timeout: 30000 }); await p.click('[data-nav=home]').catch(() => { }); await p.waitForTimeout(300);
   await p.click('#maStrands [data-strand=counting-place-value]'); await p.waitForSelector('#maStrand [data-pw-days]', { timeout: 20000 });
   const HM = await cnt();
-  ok(SA.n === 5 && HM.n === 5, `a moved domain assessment day (Tue 12 Jan): 5 school days on the page on its own and in the home app (${SA.n}, ${HM.n})`);
+  ok(SA.n === 6 && HM.n === 6, `a moved domain assessment day (Tue 12 Jan): 6 school days on the page on its own and in the home app (${SA.n}, ${HM.n})`);
   // no group for this strand: the grade the teacher teaches (Grade 3), the same stop as the group's own calendar
   await p.evaluate(() => { const o = JSON.parse(localStorage.getItem('awsaj_my_teaching_v1')); delete o.groups[0].moved; localStorage.setItem('awsaj_my_teaching_v1', JSON.stringify(o)); });
   await p.goto(B + 'lessons/intervention/geometry/'); await p.waitForSelector('[data-pw-count] [data-pw-days]', { timeout: 20000 });
@@ -81,7 +83,7 @@ const TODAY = '2027-01-04';
   SA = await cnt(); ok(SA.n > 0 && /The pathway itself/.test(SA.txt), `the page on its own: the pathway itself counts too (${SA.n})`);
   await p.check('[data-pw-pace-opt][value=own]'); await p.waitForTimeout(100);
   await p.fill('[data-pw-pace-z]', '2027-01-14'); await p.dispatchEvent('[data-pw-pace-z]', 'change'); await p.waitForTimeout(200);
-  SA = await cnt(); ok(SA.n === 7 && SA.n === OW.n, `the page on its own: my own dates count the school calendar like the home app (7: Thu 7 Jan is not a school day) (${SA.n}, home ${OW.n})`);
+  SA = await cnt(); ok(SA.n === 8 && SA.n === OW.n, `the page on its own: my own dates count the school calendar like the home app (8: Mon 4 to Thu 7 Jan, then Sun 10 to Wed 13) (${SA.n}, home ${OW.n})`);
   // without home/calendar.js (the file missing): the countdown says it needs the calendar and my own dates count Sunday to Thursday
   const ctx2 = await b.newContext({ viewport: { width: 1440, height: 900 } });   // a new browser profile: the first one keeps the file in its cache
   await ctx2.addInitScript(t => { window.AWSAJ_TODAY = t; }, TODAY);

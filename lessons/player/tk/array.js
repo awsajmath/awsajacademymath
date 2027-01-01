@@ -374,7 +374,7 @@
   }
   // a fraction of a fraction on a unit square: an / ad across (columns), bn / bd down (rows), the parts where they cross; st: the step
   function fracScene(D, w, h) {
-    const fs = clamp(Math.min(w / 22, h / 9), 19, 32), U = Math.ceil(D.an / D.ad), top = fs * 1.35 + 20, capH = D.cap ? fs * 1.35 + 12 : 0, L = chipW(`${D.bn}/${D.bd}`, fs, 'g') + 28;
+    const fs = clamp(Math.min(w / 22, h / 9), 19, 32), U = Math.ceil(D.an / D.ad), top = fs * 1.35 + 20, capH = D.cap ? fs * 1.35 + 12 : 0, bt = D.names ? D.names[1] : `${D.bn}/${D.bd}`, L = chipW(bt, fs, 'g') + 28;
     const sq = Math.min((w - 2 * L - (U - 1) * 6) / U, h - top - capH - 12, 420), W0 = sq * U + (U - 1) * 0, x0 = (w - W0) / 2, y0 = top + 4 + Math.max(0, (h - top - capH - 10 - sq) / 2), cw = sq / D.ad, ch = sq / D.bd, st = D.st || 4;
     let g = '', a = '', b = '', o = '';
     for (let u = 0; u < U; u++) g += `<rect x="${e1(x0 + u * sq)}" y="${e1(y0)}" width="${e1(sq)}" height="${e1(sq)}" fill="#fff"/>`;
@@ -385,9 +385,9 @@
     for (let c = 1; c < D.ad * U; c++) la += ln(x0 + c * cw, y0, x0 + c * cw, y0 + sq, 2); if (st >= 2) for (let r = 1; r < D.bd; r++) lb += ln(x0, y0 + r * ch, x0 + W0, y0 + r * ch, 2);
     let fr = ''; for (let u = 0; u < U; u++) fr += `<rect x="${e1(x0 + u * sq)}" y="${e1(y0)}" width="${e1(sq)}" height="${e1(sq)}" fill="none" stroke="#1d2733" stroke-width="5"/>`;
     g += `<g data-m="fa">${a}</g><g data-m="fb">${b}</g>${o}<g>${la}</g><g data-m="fbl">${lb}</g>${fr}`;
-    const by = y0 - 10, bx = x0 - 12, aw = D.an * cw, bh = D.bn * ch, an = D.an > D.ad ? `${Math.floor(D.an / D.ad)}${D.an % D.ad ? ` ${D.an % D.ad}/${D.ad}` : ''}` : `${D.an}/${D.ad}`;
+    const by = y0 - 10, bx = x0 - 12, aw = D.an * cw, bh = D.bn * ch, an = D.names ? D.names[0] : D.an > D.ad ? `${Math.floor(D.an / D.ad)}${D.an % D.ad ? ` ${D.an % D.ad}/${D.ad}` : ''}` : `${D.an}/${D.ad}`;
     g += `<path data-m="lab" d="M${e1(x0 + 2)} ${e1(by + 5)} V${e1(by)} H${e1(x0 + aw - 2)} V${e1(by + 5)}" fill="none" stroke="#e07a1f" stroke-width="4"/>` + chip('la', x0 + aw / 2, by - 7 - fs * 0.67, an, fs, 'o');
-    if (st >= 2) g += `<path data-m="lbb" d="M${e1(bx + 5)} ${e1(y0 + 2)} H${e1(bx)} V${e1(y0 + bh - 2)} H${e1(bx + 5)}" fill="none" stroke="#1e8a4c" stroke-width="4"/>` + chip('lb', bx - 8, y0 + bh / 2, `${D.bn}/${D.bd}`, fs, 'g', { a: 'end' });
+    if (st >= 2) g += `<path data-m="lbb" d="M${e1(bx + 5)} ${e1(y0 + 2)} H${e1(bx)} V${e1(y0 + bh - 2)} H${e1(bx + 5)}" fill="none" stroke="#1e8a4c" stroke-width="4"/>` + chip('lb', bx - 8, y0 + bh / 2, bt, fs, 'g', { a: 'end' });
     if (D.cap) g += chip('cap', w / 2, y0 + sq + 10 + fs * 0.67, D.cap.t, fs, D.cap.k);
     return { svg: g, W: w, H: h };
   }
@@ -997,6 +997,14 @@
 
   // an L shape with its sides: the picture's own rectangles (grid.js, AwsajPoly)
   const lshape = ARR.lshape = P => { const G = window.AwsajPoly; try { return G && G.plan && !/circle|true or false/i.test(P && P.text || '') && /L shape|area of each part|split the shape|find the area\. (?:split|each square|whole)|area of (?:the|this) shape\.|missing length.*find the area|split it another way/i.test(P && P.text || '') ? G.plan(P) : null; } catch (e) { return null; } };
+  /* steps told as a list (showmore.js, tk/more/array.js): _p = { st: [{ s: words, D: the picture, mv: what moves }], end: the last
+     step with why and echo, eq: [question, answer] }, or { G: a goal for ARR.plan, look }. In the words {y:} {o:} {g:} are colored numbers, {a:} the answer, {b:} bold, | a new line */
+  ARR.told = p => {
+    if (p.G) return ARR.plan(Object.assign({ pre: [], post: [], rem: 0, u: 'r' }, p.G), { look: p.look || 'dots', split: p.split });
+    ARR.looks = Object.assign(ARR.looks || {}, { table: tableScene, chain: chainScene, layers: layerScene }); if (window.AwsajPoly && window.AwsajPoly.figScene) ARR.looks.fig = window.AwsajPoly.figScene;
+    const fx = h => h.replace(/(\d+)\/(\d+)/g, (m, n, d) => TK.util.fracHTML(n, d)), w = t => fx(esc(t).replace(/\{([yogab]):([^{}]*)\}/g, (m, k, v) => k === 'b' ? `<b>${v}</b>` : `<span class="dm-${k}">${v}</span>`).replace(/ ?\| ?/g, '<br>')), L = p.st.concat(p.end);
+    return { kind: 'told', eq: p.eq ? ARR.oneLine(d => fx(`<b>${esc(p.eq[0])}</b> ${TK.EQ.a(p.eq[1], d)}`)) : null, steps: ARR.steps(L.map(x => ({ say: w(x.s) + (x.why ? TK.EQ.end(w(x.why), w(x.echo)) : ''), D: x.D, mv: x.mv }))) };
+  };
   const def = {
     key: 'array', title: 'Array', icon: '⠿', place: 'tab', kit: 'Cells', headH: 0, fluid: 'both',
     // the controls always under the picture (M18, Tim's 4th example: the side column of buttons was messy and squeezed
@@ -1008,15 +1016,15 @@
     // the problem's own kind first (AwsajArr: the sums, stories, shares, fractions of an amount ...); else the older reading of
     // a plain sum on this array
     demo(ctx, P) {
-      if (!ctx.start) return null; const S0 = JSON.parse(ctx.start), R = S0.r, C = S0.c;
+      if (!ctx.start) return null; if (ctx.loaded && ctx.loaded._p) return ARR.told(ctx.loaded._p); const S0 = JSON.parse(ctx.start), R = S0.r, C = S0.c;
       let G = null; try { G = ARR.goal(P, R, C, R * C); } catch (e) { G = null; }
       return (G && ARR.plan(G, { look: G.kind === 'area' ? 'tiles' : 'dots', split: S0.split })) || (G || ARR.known(P) || !ARR.asks(S0, P) ? null : arrDemo(ctx, P)) || lshape(P) || ARR.more(P, { look: 'dots' });
     },
     // the array is the wrong size for its problem: the problem's own rows and columns (5 + 5 + 5 on a 2 by 10 array)
-    fromProb(cfg, P) { return ARR.fitCfg(cfg, P); },
+    fromProb(cfg, P) { return cfg._p ? cfg : ARR.fitCfg(cfg, P); },
     // two 2-digit sides belong on the area model; a perimeter belongs on grid paper (walk round the edge)
     redirect(c, P) {
-      const r = num(c.rows, NaN), k = num(c.cols, NaN); if (!P) return null;
+      const r = num(c.rows, NaN), k = num(c.cols, NaN); if (!P || c._p) return null;
       // "Is 29 a prime number?" with a hidden side (1 is in the printed answer)
       const pm = !(r >= 1 && k >= 1) && (P.text || '').match(/is (\d+) (?:a )?prime/i); if (pm && +pm[1] <= 100 && [r, k].some(x => x === +pm[1])) return { k: 'factorpairs', n: +pm[1] };
       if (!(r >= 1 && k >= 1)) return null;

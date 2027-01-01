@@ -1,0 +1,14 @@
+{
+ "A farmer has 20 m of fence. The farmer makes a rectangle. The sides are whole meters. 1. Find 2 ways. 2. Which way has the greatest area?": [
+  "لدى المزارع 20 مترا من السياج. يصنع المزارع مستطيلا. أطوال الأضلاع أمتار كاملة. السؤال الأول: أوجد طريقتين. السؤال الثاني: أي طريقة لها أكبر مساحة؟",
+  0,
+  38059,
+  "e532f908c1"
+ ],
+ "A fence goes around a garden. Do you need the area or the perimeter? Circle one.": [
+  "هناك سياج حول الحديقة. هل نحتاج إلى المساحة أم إلى المحيط لنعرف طول السياج؟ ضع دائرة حول إجابة واحدة.",
+  38059,
+  27982,
+  "6aca5574ad"
+ ]
+}

@@ -18,6 +18,7 @@
   "answer": "5 + 6 = 11."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "How many sides does a triangle have?"},
   "goal": "We find: which shape is the triangle.",
   "steps": [
    "Count the sides of each shape.",
@@ -33,6 +34,7 @@
   "answer": "The triangle is the shape with 3 sides."
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "Which line goes further?"},
   "goal": "We find: which line is longer.",
   "steps": [
    "Line up the starts of the lines.",
@@ -106,6 +108,7 @@
   "fill": ["3", "4"]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "How many groups of 2 are there?"},
   "goal": "We find: 2 + 2 + 2 written with ×.",
   "steps": [
    "Count the 2s: 1, 2, 3.",
@@ -156,39 +159,22 @@
   "fill": ["6"]
  },
  "ido-1": {
-  "goal": "We find: the fact for the array.",
+  "goal": "We find: ? × 2 = 18",
   "steps": [
-   "Each column has 2.",
-   "Count the columns: 4.",
-   "Count in 2s: 2, 4, 6 and 2 more.",
-   "So 4 × 2 = 8."
+   "Start at 0. Jump in 2s until you land on 18.",
+   "Count the jumps.",
+   "So 9 × 2 = 18."
   ],
-  "why": "4 columns of 2 make 8.",
+  "why": "9 jumps of 2 land on 18.",
   "say": [
-   "Each column is a group of 2.",
-   "4 columns of 2.",
-   "4 × 2 = 8."
+   "I jump in 2s to 18.",
+   "I count the jumps: 9.",
+   "9 groups of 2 is 18.",
+   "9 × 2 = 18."
   ],
-  "answer": "4 × 2 = 8.",
-  "pic": {
-   "fp": "1lnn7i4",
-   "make": [
-    ["Put 2 cubes in a column.", {"k": "arr", "r": 2, "c": 1, "as": "cube"}],
-    ["Make 4 columns the same.", {"k": "arr", "r": 2, "c": 4, "as": "cube", "cuts": [1, 2, 3]}],
-    ["Put each column on a plate. How many cubes on 2 plates?", {"k": "grp", "n": 4, "each": 2, "as": "cube", "names": ["2", "?", "", ""]}],
-    ["2 plates have 4 cubes.", {"k": "grp", "n": 4, "each": 2, "as": "cube", "names": ["2", "4", "", ""]}],
-    ["Count in 2s to the last plate. How many cubes?", {"k": "grp", "n": 4, "each": 2, "as": "cube", "names": ["2", "4", "6", "?"]}]
-   ],
-   "see": [
-    ["Look at 1 column. It has 2 dots.", {"k": "own", "marks": [["ring", 3, 3, 40, 86]]}],
-    ["Touch each column. How many columns?", {"k": "own", "marks": [["t", 23, 102.5, "1", "b", 28], ["t", 69, 102.5, "?", "b", 28]], "crop": [0, 0, 184, 115.8]}],
-    ["There are 4 columns. That is 4 groups of 2.", {"k": "own", "marks": [["t", 23, 102.5, "1", "b", 28], ["t", 69, 102.5, "2", "b", 28], ["t", 115, 102.5, "3", "b", 28], ["t", 161, 102.5, "4", "b", 28]], "crop": [0, 0, 184, 115.8]}],
-    ["Jump 2 for each column. Where are we after 2 jumps?", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 10, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"]], "ask": [4], "hide": [8]}]],
-    ["We are at 4. Keep jumping in 2s.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 10, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"]], "hide": [8]}]],
-    ["So make the last jump. Write the fact.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 10, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"], [6, 8, "2"]], "ask": [8]}]]
-   ]
-  },
-  "fill": ["8"]
+  "answer": "9 × 2 = 18.",
+  "keep": [1, {"k": "gk", "p": [["nl", 0, 18, 2, {"m": {"18": "b"}, "l": 1, "j": [[0, 2, "1", 1], [2, 4, "2", 1], [4, 6, "3", 1], [6, 8, "4", 1], [8, 10, "5", 1], [10, 12, "6", 1], [12, 14, "7", 1], [14, 16, "8", 1], [16, 18, "?", 1]]}]]}, {"k": "gk", "p": [["nl", 0, 18, 2, {"m": {"18": "b"}, "l": 1, "j": [[0, 2, "1", 1], [2, 4, "2", 1], [4, 6, "3", 1], [6, 8, "4", 1], [8, 10, "5", 1], [10, 12, "6", 1], [12, 14, "7", 1], [14, 16, "8", 1], [16, 18, "9", 1]]}], ["eq", "[9] × 2 = 18", 34]]}],
+  "seePics": [-1, -1, {"k": "gk", "p": [["nl", 0, 18, 2, {"m": {"18": "b"}, "l": 1, "j": [[0, 2, "1", 1], [2, 4, "2", 1], [4, 6, "3", 1], [6, 8, "4", 1], [8, 10, "5", 1], [10, 12, "6", 1], [12, 14, "7", 1], [14, 16, "8", 1], [16, 18, "?", 1]]}]]}, -1]
  },
  "wedo-0": {
   "goal": "We find: how many shoes, and the fact.",
@@ -226,6 +212,7 @@
   "fill": ["14"]
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "Count on in 2s from 12. What comes next?"},
   "goal": "We find: the missing numbers on the number line.",
   "steps": [
    "Start at 0. Each jump is 2.",
@@ -279,22 +266,24 @@
   "fill": ["10"]
  },
  "wedo-3": {
-  "goal": "We find: ? × 2 = 18",
+  "goal": "We find: the fact for the array.",
   "steps": [
-   "Start at 0. Jump in 2s until you land on 18.",
-   "Count the jumps.",
-   "So 9 × 2 = 18."
+   "Each column has 2.",
+   "Count the columns: 4.",
+   "Count in 2s: 2, 4, 6 and 2 more.",
+   "So 4 × 2 = 8."
   ],
-  "why": "9 jumps of 2 land on 18.",
+  "why": "4 columns of 2 make 8.",
   "say": [
-   "I jump in 2s to 18.",
-   "I count the jumps: 9.",
-   "9 groups of 2 is 18.",
-   "9 × 2 = 18."
+   "Each column is a group of 2.",
+   "4 columns of 2.",
+   "4 × 2 = 8."
   ],
-  "answer": "9 × 2 = 18.",
-  "keep": [1, {"k": "gk", "p": [["nl", 0, 18, 2, {"m": {"18": "b"}, "l": 1, "j": [[0, 2, "1", 1], [2, 4, "2", 1], [4, 6, "3", 1], [6, 8, "4", 1], [8, 10, "5", 1], [10, 12, "6", 1], [12, 14, "7", 1], [14, 16, "8", 1], [16, 18, "?", 1]]}]]}, {"k": "gk", "p": [["nl", 0, 18, 2, {"m": {"18": "b"}, "l": 1, "j": [[0, 2, "1", 1], [2, 4, "2", 1], [4, 6, "3", 1], [6, 8, "4", 1], [8, 10, "5", 1], [10, 12, "6", 1], [12, 14, "7", 1], [14, 16, "8", 1], [16, 18, "9", 1]]}], ["eq", "[9] × 2 = 18", 34]]}],
-  "seePics": [-1, -1, {"k": "gk", "p": [["nl", 0, 18, 2, {"m": {"18": "b"}, "l": 1, "j": [[0, 2, "1", 1], [2, 4, "2", 1], [4, 6, "3", 1], [6, 8, "4", 1], [8, 10, "5", 1], [10, 12, "6", 1], [12, 14, "7", 1], [14, 16, "8", 1], [16, 18, "?", 1]]}]]}, -1]
+  "answer": "4 × 2 = 8.",
+  "pic": {"fp": "1lnn7i4", "make": [["Put 2 cubes in a column.", {"k": "arr", "r": 2, "c": 1, "as": "cube"}], ["Make 4 columns the same.", {"k": "arr", "r": 2, "c": 4, "as": "cube", "cuts": [1, 2, 3]}], ["Put each column on a plate. How many cubes on 2 plates?", {"k": "grp", "n": 4, "each": 2, "as": "cube", "names": ["2", "?", "", ""]}], ["2 plates have 4 cubes.", {"k": "grp", "n": 4, "each": 2, "as": "cube", "names": ["2", "4", "", ""]}], ["Count in 2s to the last plate. How many cubes?", {"k": "grp", "n": 4, "each": 2, "as": "cube", "names": ["2", "4", "6", "?"]}]], "see": [["Look at 1 column. It has 2 dots.", {"k": "own", "marks": [["ring", 3, 3, 40, 86]]}], ["Touch each column. How many columns?", {"k": "own", "marks": [["t", 23, 102.5, "1", "b", 28], ["t", 69, 102.5, "?", "b", 28]], "crop": [0, 0, 184, 115.8]}], ["There are 4 columns. That is 4 groups of 2.", {"k": "own", "marks": [["t", 23, 102.5, "1", "b", 28], ["t", 69, 102.5, "2", "b", 28], ["t", 115, 102.5, "3", "b", 28], ["t", 161, 102.5, "4", "b", 28]], "crop": [0, 0, 184, 115.8]}], ["Jump 2 for each column. Where are we after 2 jumps?", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 10, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"]], "ask": [4], "hide": [8]}]], ["We are at 4. Keep jumping in 2s.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 10, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"]], "hide": [8]}]], ["So make the last jump. Write the fact.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 10, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"], [6, 8, "2"]], "ask": [8]}]]]},
+  "fill": [
+   "8"
+  ]
  },
  "youdo-0": {
   "goal": "We find: the fact for the plates.",
@@ -364,6 +353,7 @@
   "answer": "8 × 2 = 16."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "How many 2s make 8?"},
   "goal": "We find: ? × 2 = 8",
   "steps": [
    "Count in 2s to 8: 2, 4, 6, 8.",
@@ -398,6 +388,7 @@
   "answer": "10 × 2 = 20."
  },
  "youdo-5": {
+  "asks": {"n": 6, "2": "Do we say 15 when we count in 2s?"},
   "goal": "We find: which numbers are in the 2 times table.",
   "steps": [
    "Count in 2s: 2, 4, 6, 8. We skip 7. No.",
@@ -417,40 +408,38 @@
   "keep": [{"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[0, 2, ""], [2, 4, ""], [4, 6, ""], [6, 8, ""]], "m": {"7": "r"}, "l": 2}]]}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[0, 2, ""], [2, 4, ""], [4, 6, ""], [6, 8, ""], [8, 10, ""], [10, 12, ""]], "m": {"12": "b"}, "l": 2}]]}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[0, 2, ""], [2, 4, ""], [4, 6, ""], [6, 8, ""], [8, 10, ""], [10, 12, ""], [12, 14, ""], [14, 16, ""]], "m": {"15": "r"}, "l": 2}]]}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[0, 2, ""], [2, 4, ""], [4, 6, ""], [6, 8, ""], [8, 10, ""], [10, 12, ""], [12, 14, ""], [14, 16, ""]], "m": {"16": "b"}, "l": 2}]]}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[0, 2, ""], [2, 4, ""], [4, 6, ""], [6, 8, ""], [8, 10, ""], [10, 12, ""], [12, 14, ""], [14, 16, ""], [16, 18, ""], [18, 20, ""]], "m": {"20": "b"}, "l": 2}]]}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[0, 2, ""], [2, 4, ""], [4, 6, ""], [6, 8, ""], [8, 10, ""], [10, 12, ""], [12, 14, ""], [14, 16, ""], [16, 18, ""], [18, 20, ""]], "m": {}, "l": 2}], ["opt", ["7", "12", "15", "16", "20"], {}]]}]
  },
  "youdo-6": {
-  "goal": "We find: how many stickers Sara has.",
+  "goal": "We find: 3 facts from the 2 times table.",
   "steps": [
-   "Read it two times. Teacher reads, class says it back.",
-   "Circle 8 and 2 times.",
-   "Draw a bar for Omar: 8 stickers.",
-   "Draw 2 bars the same size for Sara.",
-   "2 bars of 8 is 2 × 8.",
-   "So 2 × 8 = 16. Sara has 16 stickers."
+   "Pick 3. 3 groups of 2 is 6.",
+   "Pick 4. 4 groups of 2 is 8.",
+   "Pick 6. 6 groups of 2 is 12.",
+   "So the facts are 3 × 2 = 6, 4 × 2 = 8 and 6 × 2 = 12."
   ],
-  "why": "2 times as many means 2 equal bars of 8 stickers.",
+  "why": "The first number tells how many groups of 2.",
   "say": [
-   "2 times as many is 2 bars.",
-   "2 × 8 = 16.",
-   "Sara has 16 stickers."
+   "Pick a card.",
+   "Make that many groups of 2.",
+   "3 × 2 = 6"
   ],
-  "answer": "2 × 8 = 16. Sara has 16 stickers.",
-  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Omar", "parts": [[8, "8", "r"]]}, {"lab": "Sara", "n": [2, 8, "8", "b"], "under": [[0, 1, "16"]]}]}, {"k": "eq", "rows": ["2 × 8 = 16"]}]]
+  "answer": "3 × 2 = 6 · 4 × 2 = 8 · 6 × 2 = 12. Card 6 is used 2 times. There are only 3 facts.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["3 × 2 = 6", "4 × 2 = 8", "6 × 2 = 12"]}]]}
  },
  "youdo-7": {
-  "goal": "We find: 11 × 2. We decide: is it odd or even?",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "11 × 2 means 11 groups of 2.",
-   "Count in 2s, 11 times: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22.",
-   "Groups of 2 always make pairs.",
-   "So 11 × 2 = 22. 22 is even. Circle even."
+   "Pick 5 dates for Mona.",
+   "2 times as many is 5 × 2.",
+   "5 × 2 = 10.",
+   "So Mona has 5 and Ali has 10. There are other ways too."
   ],
-  "why": "11 groups of 2 make 22, and 22 is all pairs.",
+  "why": "2 times as many means 2 equal groups.",
   "say": [
-   "11 groups of 2.",
-   "11 × 2 = 22.",
-   "Groups of 2 make pairs.",
-   "22 is even."
+   "Pick a number for Mona.",
+   "Times it by 2.",
+   "Mona 5 · Ali 10"
   ],
-  "answer": "11 × 2 = 22. 22 is even."
+  "answer": "Mona 5 · Ali 10 · Mona 7 · Ali 14 · Mona 10 · Ali 20. The number for Ali is always even.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Mona 5 · Ali ?"]}]], "write": [{"k": "eq", "rows": ["Mona 5 · Ali ?"]}, {"k": "eq", "rows": ["Mona 5 · Ali ?"]}, {"k": "eq", "rows": ["Mona 5 · Ali 10"]}, {"k": "eq", "rows": ["Mona 5 · Ali 10", "Mona 7 · Ali 14", "Mona 10 · Ali 20"]}]}
  },
  "exit-0": {
   "goal": "We find: 6 × 2 = ?",
@@ -471,6 +460,7 @@
   "keep": [{"k": "grp", "n": 6, "each": 2, "as": "dot"}, {"k": "line", "lo": 0, "hi": 12, "step": 2, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"]]}, {"k": "line", "lo": 0, "hi": 12, "step": 2, "jumps": [[0, 2, "1"], [2, 4, "2"], [4, 6, "3"], [6, 8, "4"], [8, 10, "5"], [10, 12, "6"]]}, {"k": "eq", "rows": ["6 × 2 = 12"]}]
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "How many 2s did we count?"},
   "goal": "We find: ? × 2 = 16",
   "steps": [
    "Count in 2s to 16: 2, 4, 6, 8, 10, 12, 14, 16.",

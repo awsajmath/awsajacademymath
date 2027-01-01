@@ -25,6 +25,11 @@
   "f5a7c997b8": "A fourth is / *1 of 4* equal groups. / Half is 1 of 2. | A fourth of 8 / is [2], [not] 4. / I circle [False].",
   "26ed65a38c": "Fourths need / *equal groups*. | 2, 2, 3, 1 / are [not equal]. / I circle [No].",
   "9d43301f48": "[14] comes *before* 19, / so [14] is *less*. | [14] is less / than 19.",
-  "1323c843e8": "A fourth is / *1 equal part*. | A fourth of 12 / is [3], not 4. / I circle [False]."
+  "1323c843e8": "A fourth is / *1 equal part*. | A fourth of 12 / is [3], not 4. / I circle [False].",
+  "15bc633d1f": "4 *equal groups* / are fourths. | 4 groups of 2. / I circle [Yes].",
+  "6b0b5309a2": "Make all 4 plates equal. / Count all the counters. | A fourth of [12] is [3].",
+  "4c1e34cef1": "A fourth is 1 / of 4 *equal groups*. | A fourth of [4] is [1].",
+  "7d40346e46": "Fourths are / 4 *equal* groups. | I circle [B]. / A fourth of 12 / is [3].",
+  "890e4ccdef": "Fourths are / 4 *equal* groups. | I circle [A]. / A fourth of 20 / is [5]."
  }
 }

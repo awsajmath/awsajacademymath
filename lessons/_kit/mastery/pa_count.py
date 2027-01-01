@@ -8,6 +8,9 @@ from qg_shape import ty_ as ty
 
 def pk(slug, types, ex):
     l = lesson(slug, types, ex); follow(slug, types); ktalk(types); ktalk(ex); l.update(grade='PK', cls='gk pk'); return l
+def new(O, slug, *T):
+    """the problems of a lesson's skill page, one list for each type (skill.py)"""
+    ktalk(T); O[slug]['more'] = list(T)
 def choose(nums, hit=None, y=150, x0=110):
     """the numbers to pick from; hit = the one with a ring"""
     o = ''
@@ -31,4 +34,6 @@ def lessons():
     O = {}; s = 'pk-find-6-7-and-8'; r = random.Random(s); N = [6, 7, 8]
     O[s] = pk(s, [ty('Count and circle the number', chPick('apple', 7, N, r), [pickn('star', 6, N, r, 1)], [pickn('fish', 8, N, r), drawn('ball', 7)]),
                   ty('Find 6, 7 and 8', chOut('leaf', 6, 10), [circ('ball', 7, 10, 1)], [circ('car', 6, 10), circ('apple', 8, 10)])], [pickn('flower', 7, N, r)])
+    # the skill page (skill.py): new problems for each type
+    new(O, s, [pickn('car', 7, N, r), drawn('ball', 6)], [circ('star', 7, 10), circ('leaf', 8, 10)])
     return O

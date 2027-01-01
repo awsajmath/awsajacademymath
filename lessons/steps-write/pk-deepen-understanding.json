@@ -120,6 +120,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "When do we stop coloring?"},
   "goal": "We find: how to show 4 in the boxes.",
   "steps": [
    "Look at the card. It says 4.",
@@ -170,30 +171,20 @@
   }
  },
  "ido-1": {
-  "goal": "We find: a boat that holds more.",
+  "goal": "We find: how many legs there are in all.",
   "steps": [
-   "Look. The small boat holds 4 marbles.",
-   "Make a big boat. How many marbles now?",
-   "So the big boat holds more. It holds 8."
+   "Look at the fish. How many legs?",
+   "0 legs. Now count the hen's legs.",
+   "So there are 2 legs in all. Color 2."
   ],
-  "why": "A big boat has more room.",
+  "why": "A fish has no legs. 0 means none.",
   "say": [
-   "The small boat holds 4.",
-   "The big boat holds 8.",
-   "8 is more than 4."
+   "The fish has 0 legs.",
+   "The hen has 2 legs.",
+   "2 legs in all."
   ],
-  "answer": "A bigger boat holds more marbles.",
-  "pic": {
-   "fp": "cr93fv",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -40, 710, 276.4], "marks": [["t", 120, 34, "4", "k", 36], ["paint", "M354 -16h344v246h-344Z", "w", 1], ["t", 526.0, 107.0, "?", "k", 60]]},
-    {"k": "own", "crop": [-6, -40, 710, 276.4], "marks": [["t", 120, 34, "4", "k", 36], ["fill", 466, 18, 126, 53, "w"], ["line", 399, 71, 661, 71, "k"], ["t", 528, 40, "?", "k", 50]]},
-    {"k": "own", "crop": [-6, -40, 710, 276.4], "marks": [["t", 120, 34, "4", "k", 36], ["t", 528, 4, "8", "b", 46], ["path", "M368 -28h318a14 14 0 0 1 14 14v230a14 14 0 0 1 -14 14h-318a14 14 0 0 1 -14 -14v-230a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  },
-  "note": "Other answers are right too, for example a wider boat or a boat with higher sides. In class the number of marbles can be different."
+  "answer": "There are 2 legs in all. The fish has 0 and the hen has 2.",
+  "pic": {"fp": "1wxde85", "first": true, "see": [], "write": [{"k": "own", "crop": [-4, -2, 320, 290], "marks": [["t", 68, 128, "?", "k", 36]]}, {"k": "own", "crop": [-4, -2, 320, 290], "marks": [["t", 68, 128, "0", "k", 36], ["t", 224, 146, "1", "k", 26], ["t", 253, 146, "? ", "o", 34]]}, {"k": "own", "crop": [-4, -2, 320, 290], "marks": [["t", 68, 128, "0", "k", 36], ["t", 224, 146, "1", "k", 26], ["t", 253, 146, "2", "k", 26], ["paint", "M10 164h58v58h-58Z", "y", 1], ["paint", "M68 164h58v58h-58Z", "y", 1], ["t", 39.0, 193.0, "1", "k", 36], ["t", 97.0, 193.0, "2", "b", 44]]}]}
  },
  "wedo-0": {
   "goal": "We find: how many legs there are in all.",
@@ -272,29 +263,21 @@
   }
  },
  "wedo-3": {
-  "goal": "We find: how many legs there are in all.",
+  "goal": "We find: a boat that holds more.",
   "steps": [
-   "Look at the fish. How many legs?",
-   "0 legs. Now count the hen's legs.",
-   "So there are 2 legs in all. Color 2."
+   "Look. The small boat holds 4 marbles.",
+   "Make a big boat. How many marbles now?",
+   "So the big boat holds more. It holds 8."
   ],
-  "why": "A fish has no legs. 0 means none.",
+  "why": "A big boat has more room.",
   "say": [
-   "The fish has 0 legs.",
-   "The hen has 2 legs.",
-   "2 legs in all."
+   "The small boat holds 4.",
+   "The big boat holds 8.",
+   "8 is more than 4."
   ],
-  "answer": "There are 2 legs in all. The fish has 0 and the hen has 2.",
-  "pic": {
-   "fp": "1wxde85",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -2, 320, 290], "marks": [["t", 68, 128, "?", "k", 36]]},
-    {"k": "own", "crop": [-4, -2, 320, 290], "marks": [["t", 68, 128, "0", "k", 36], ["t", 224, 146, "1", "k", 26], ["t", 253, 146, "? ", "o", 34]]},
-    {"k": "own", "crop": [-4, -2, 320, 290], "marks": [["t", 68, 128, "0", "k", 36], ["t", 224, 146, "1", "k", 26], ["t", 253, 146, "2", "k", 26], ["paint", "M10 164h58v58h-58Z", "y", 1], ["paint", "M68 164h58v58h-58Z", "y", 1], ["t", 39.0, 193.0, "1", "k", 36], ["t", 97.0, 193.0, "2", "b", 44]]}
-   ]
-  }
+  "answer": "A bigger boat holds more marbles.",
+  "pic": {"fp": "cr93fv", "first": true, "see": [], "write": [{"k": "own", "crop": [-6, -40, 710, 276.4], "marks": [["t", 120, 34, "4", "k", 36], ["paint", "M354 -16h344v246h-344Z", "w", 1], ["t", 526.0, 107.0, "?", "k", 60]]}, {"k": "own", "crop": [-6, -40, 710, 276.4], "marks": [["t", 120, 34, "4", "k", 36], ["fill", 466, 18, 126, 53, "w"], ["line", 399, 71, 661, 71, "k"], ["t", 528, 40, "?", "k", 50]]}, {"k": "own", "crop": [-6, -40, 710, 276.4], "marks": [["t", 120, 34, "4", "k", 36], ["t", 528, 4, "8", "b", 46], ["path", "M368 -28h318a14 14 0 0 1 14 14v230a14 14 0 0 1 -14 14h-318a14 14 0 0 1 -14 -14v-230a14 14 0 0 1 14 -14Z", "b"]]}]},
+  "note": "Other answers are right too, for example a wider boat or a boat with higher sides. In class the number of marbles can be different."
  },
  "youdo-0": {
   "goal": "We find: how many marbles are in the boat.",
@@ -345,28 +328,21 @@
   }
  },
  "exit-0": {
-  "goal": "We find: how many boxes to color.",
+  "goal": "We find: how many legs there are in all.",
   "steps": [
-   "Touch each marble. Count. How many?",
-   "Color 1 box for each marble.",
-   "So color 6 boxes for the 6 marbles."
+   "Count the legs of 1 goat. How many?",
+   "Color 4 boxes. Now count the next goat.",
+   "Color 4 more boxes.",
+   "So there are 8 legs in all."
   ],
-  "why": "1 box for each marble, so the numbers are the same.",
+  "why": "We color 1 box for each leg. Then we count the boxes.",
   "say": [
-   "1, 2, 3, 4, 5, 6.",
-   "6 marbles. 6 boxes."
+   "4 legs here and 4 legs there.",
+   "8 legs in all."
   ],
-  "answer": "There are 6 marbles in all. 6 boxes are colored.",
-  "pic": {
-   "fp": "1mrzlc8",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -2, 676, 196], "marks": [["t", 93.5, 30, "1", "k", 28], ["t", 124.1, 30, "2", "k", 28], ["t", 154.7, 30, "3", "k", 28], ["t", 185.3, 30, "4", "k", 28], ["t", 215.9, 30, "5", "k", 28], ["t", 246.5, 30, "? ", "o", 36]]},
-    {"k": "own", "crop": [-4, -2, 676, 196], "marks": [["t", 93.5, 30, "1", "k", 28], ["t", 124.1, 30, "2", "k", 28], ["t", 154.7, 30, "3", "k", 28], ["t", 185.3, 30, "4", "k", 28], ["t", 215.9, 30, "5", "k", 28], ["t", 246.5, 30, "? ", "o", 36], ["paint", "M384 39h56v56h-56Z", "y", 1], ["paint", "M440 39h56v56h-56Z", "y", 1], ["paint", "M496 39h56v56h-56Z", "y", 1], ["t", 412.0, 67.0, "1", "k", 32], ["t", 468.0, 67.0, "2", "k", 32], ["t", 524.0, 67.0, "3", "k", 32]]},
-    {"k": "own", "crop": [-4, -2, 676, 196], "marks": [["t", 93.5, 30, "1", "k", 28], ["t", 124.1, 30, "2", "k", 28], ["t", 154.7, 30, "3", "k", 28], ["t", 185.3, 30, "4", "k", 28], ["t", 215.9, 30, "5", "k", 28], ["t", 246.5, 30, "6", "b", 36], ["paint", "M384 39h56v56h-56Z", "y", 1], ["paint", "M440 39h56v56h-56Z", "y", 1], ["paint", "M496 39h56v56h-56Z", "y", 1], ["paint", "M552 39h56v56h-56Z", "y", 1], ["paint", "M608 39h56v56h-56Z", "y", 1], ["paint", "M384 95h56v56h-56Z", "y", 1], ["t", 412.0, 67.0, "1", "k", 32], ["t", 468.0, 67.0, "2", "k", 32], ["t", 524.0, 67.0, "3", "k", 32], ["t", 580.0, 67.0, "4", "k", 32], ["t", 636.0, 67.0, "5", "k", 32], ["t", 412.0, 123.0, "6", "b", 40]]}
-   ]
-  }
+  "answer": "There are 8 legs in all: 4 and 4.",
+  "keep": [{"k": "own", "crop": [-4, -4, 706, 194], "marks": [["t", 38, 172, "1", "k", 24], ["t", 62, 172, "2", "k", 24], ["t", 98, 172, "3", "k", 24], ["t", 122, 172, "? ", "o", 34]]}, {"k": "own", "crop": [-4, -4, 706, 194], "marks": [["t", 38, 172, "1", "k", 24], ["t", 62, 172, "2", "k", 24], ["t", 98, 172, "3", "k", 24], ["t", 122, 172, "4", "k", 24], ["paint", "M394 20h60v60h-60Z", "y", 1], ["t", 424, 51, "1", "k", 34], ["paint", "M454 20h60v60h-60Z", "y", 1], ["t", 484, 51, "2", "k", 34], ["paint", "M514 20h60v60h-60Z", "y", 1], ["t", 544, 51, "3", "k", 34], ["paint", "M574 20h60v60h-60Z", "y", 1], ["t", 604, 51, "4", "k", 34], ["t", 228, 172, "1", "k", 24], ["t", 252, 172, "2", "k", 24], ["t", 288, 172, "3", "k", 24], ["t", 312, 172, "? ", "o", 34]]}, {"k": "own", "crop": [-4, -4, 706, 194], "marks": [["t", 38, 172, "1", "k", 24], ["t", 62, 172, "2", "k", 24], ["t", 98, 172, "3", "k", 24], ["t", 122, 172, "4", "k", 24], ["t", 228, 172, "1", "k", 24], ["t", 252, 172, "2", "k", 24], ["t", 288, 172, "3", "k", 24], ["t", 312, 172, "4", "k", 24], ["paint", "M394 20h60v60h-60Z", "y", 1], ["t", 424, 51, "1", "k", 34], ["paint", "M454 20h60v60h-60Z", "y", 1], ["t", 484, 51, "2", "k", 34], ["paint", "M514 20h60v60h-60Z", "y", 1], ["t", 544, 51, "3", "k", 34], ["paint", "M574 20h60v60h-60Z", "y", 1], ["t", 604, 51, "4", "k", 34], ["paint", "M634 20h60v60h-60Z", "o", 1], ["t", 664, 51, "5", "k", 34], ["paint", "M394 80h60v60h-60Z", "o", 1], ["t", 424, 111, "6", "k", 34], ["paint", "M454 80h60v60h-60Z", "o", 1], ["t", 484, 111, "7", "k", 34], ["paint", "M514 80h60v60h-60Z", "o", 1], ["t", 544, 111, "?", "k", 30]]}, {"k": "own", "crop": [-4, -4, 706, 194], "marks": [["t", 38, 172, "1", "k", 24], ["t", 62, 172, "2", "k", 24], ["t", 98, 172, "3", "k", 24], ["t", 122, 172, "4", "k", 24], ["t", 228, 172, "1", "k", 24], ["t", 252, 172, "2", "k", 24], ["t", 288, 172, "3", "k", 24], ["t", 312, 172, "4", "k", 24], ["paint", "M394 20h60v60h-60Z", "y", 1], ["t", 424, 51, "1", "k", 34], ["paint", "M454 20h60v60h-60Z", "y", 1], ["t", 484, 51, "2", "k", 34], ["paint", "M514 20h60v60h-60Z", "y", 1], ["t", 544, 51, "3", "k", 34], ["paint", "M574 20h60v60h-60Z", "y", 1], ["t", 604, 51, "4", "k", 34], ["paint", "M634 20h60v60h-60Z", "o", 1], ["t", 664, 51, "5", "k", 34], ["paint", "M394 80h60v60h-60Z", "o", 1], ["t", 424, 111, "6", "k", 34], ["paint", "M454 80h60v60h-60Z", "o", 1], ["t", 484, 111, "7", "k", 34], ["paint", "M514 80h60v60h-60Z", "o", 1], ["t", 544, 111, "8", "k", 34]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "goal": "We find: the boat with the most marbles.",
@@ -393,27 +369,38 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: how many fish there are in all.",
+  "asks": {"n": 4, "2": "How many birds make 4 legs?"},
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Count the fish on the left. How many?",
-   "4 here. Count on. How many in all?",
-   "So there are 7 fish in all. Circle 7."
+   "A cat has 4 legs. Draw 1 cat.",
+   "A bird has 2 legs.",
+   "Draw 2 birds. Count the legs: 4.",
+   "So 1 cat works, and 2 birds work."
   ],
-  "why": "We count both groups. The last number tells how many.",
+  "why": "Different animals can have the same number of legs.",
   "say": [
-   "4 here and 3 there.",
-   "7 in all."
+   "You can draw 1 animal or more.",
+   "1 cat works, and 2 birds work."
   ],
-  "answer": "There are 7 fish in all.",
-  "pic": {
-   "fp": "11cljg",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, 8, 358, 232], "marks": [["t", 57, 79, "1", "k", 26], ["t", 110, 79, "2", "k", 26], ["t", 57, 120, "3", "k", 26], ["t", 110, 120, "? ", "o", 34]]},
-    {"k": "own", "crop": [-4, 8, 358, 232], "marks": [["t", 57, 79, "1", "k", 26], ["t", 110, 79, "2", "k", 26], ["t", 57, 120, "3", "k", 26], ["t", 110, 120, "4", "k", 26], ["t", 247, 79, "5", "k", 26], ["t", 300, 79, "6", "k", 26], ["t", 247, 120, "? ", "o", 34]]},
-    {"k": "own", "crop": [-4, 8, 358, 232], "marks": [["t", 57, 79, "1", "k", 26], ["t", 110, 79, "2", "k", 26], ["t", 57, 120, "3", "k", 26], ["t", 110, 120, "4", "k", 26], ["t", 247, 79, "5", "k", 26], ["t", 300, 79, "6", "k", 26], ["t", 247, 120, "7", "b", 34], ["path", "M151 150h48a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-48a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "2 children, or 1 child and 1 bird, also work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M83.8 142h15.4v74.8h-15.4z", "o"], ["paint", "M110.2 142h15.4v74.8h-15.4z", "o"], ["paint", "M180.6 142h15.4v74.8h-15.4z", "o"], ["paint", "M207 142h15.4v74.8h-15.4z", "o"], ["paint", "M83.8 120Q39.8 98 61.8 40.8L75 45.2Q66.2 89.2 97 106.8z", "o"], ["paint", "M72.8 128.8a79.2 37.4 0 1 1 158.4 0a79.2 37.4 0 1 1 -158.4 0z", "o"], ["paint", "M193.8 76L196 23.2L226.8 49.6z", "o"], ["paint", "M235.6 49.6L266.4 23.2L268.6 76z", "o"], ["paint", "M189.4 89.2a41.8 41.8 0 1 1 83.6 0a41.8 41.8 0 1 1 -83.6 0z", "o"], ["path", "M215.8 82.6h.1", "k"], ["path", "M246.6 82.6h.1", "k"]]}, {"k": "own", "marks": [["paint", "M83.8 142h15.4v74.8h-15.4z", "o"], ["paint", "M110.2 142h15.4v74.8h-15.4z", "o"], ["paint", "M180.6 142h15.4v74.8h-15.4z", "o"], ["paint", "M207 142h15.4v74.8h-15.4z", "o"], ["paint", "M83.8 120Q39.8 98 61.8 40.8L75 45.2Q66.2 89.2 97 106.8z", "o"], ["paint", "M72.8 128.8a79.2 37.4 0 1 1 158.4 0a79.2 37.4 0 1 1 -158.4 0z", "o"], ["paint", "M193.8 76L196 23.2L226.8 49.6z", "o"], ["paint", "M235.6 49.6L266.4 23.2L268.6 76z", "o"], ["paint", "M189.4 89.2a41.8 41.8 0 1 1 83.6 0a41.8 41.8 0 1 1 -83.6 0z", "o"], ["path", "M215.8 82.6h.1", "k"], ["path", "M246.6 82.6h.1", "k"]]}, {"k": "own", "marks": [["paint", "M83.8 142h15.4v74.8h-15.4z", "o"], ["paint", "M110.2 142h15.4v74.8h-15.4z", "o"], ["paint", "M180.6 142h15.4v74.8h-15.4z", "o"], ["paint", "M207 142h15.4v74.8h-15.4z", "o"], ["paint", "M83.8 120Q39.8 98 61.8 40.8L75 45.2Q66.2 89.2 97 106.8z", "o"], ["paint", "M72.8 128.8a79.2 37.4 0 1 1 158.4 0a79.2 37.4 0 1 1 -158.4 0z", "o"], ["paint", "M193.8 76L196 23.2L226.8 49.6z", "o"], ["paint", "M235.6 49.6L266.4 23.2L268.6 76z", "o"], ["paint", "M189.4 89.2a41.8 41.8 0 1 1 83.6 0a41.8 41.8 0 1 1 -83.6 0z", "o"], ["path", "M215.8 82.6h.1", "k"], ["path", "M246.6 82.6h.1", "k"], ["line", 386.84, 141.5, 386.84, 175.51999999999998, "o"], ["line", 414.56, 141.5, 414.56, 175.51999999999998, "o"], ["paint", "M449.84 69.68L472.52 82.28L449.84 91.1z", "o"], ["paint", "M354.08 112.52a45.36 30.24 0 1 1 90.72 0a45.36 30.24 0 1 1 -90.72 0z", "b"], ["paint", "M408.26 79.76a23.94 23.94 0 1 1 47.88 0a23.94 23.94 0 1 1 -47.88 0z", "b"], ["path", "M438.5 74.72h.1", "k"], ["line", 532.84, 141.5, 532.84, 175.51999999999998, "o"], ["line", 560.56, 141.5, 560.56, 175.51999999999998, "o"], ["paint", "M595.84 69.68L618.52 82.28L595.84 91.1z", "o"], ["paint", "M500.08 112.52a45.36 30.24 0 1 1 90.72 0a45.36 30.24 0 1 1 -90.72 0z", "b"], ["paint", "M554.26 79.76a23.94 23.94 0 1 1 47.88 0a23.94 23.94 0 1 1 -47.88 0z", "b"], ["path", "M584.5 74.72h.1", "k"], ["t", 378.1, 198.8, "1", "k", 30], ["t", 415.4, 198.8, "2", "k", 30], ["t", 530.8, 198.8, "3", "k", 30], ["t", 562.8, 198.8, "4", "k", 30]]}, {"k": "own", "marks": [["paint", "M83.8 142h15.4v74.8h-15.4z", "o"], ["paint", "M110.2 142h15.4v74.8h-15.4z", "o"], ["paint", "M180.6 142h15.4v74.8h-15.4z", "o"], ["paint", "M207 142h15.4v74.8h-15.4z", "o"], ["paint", "M83.8 120Q39.8 98 61.8 40.8L75 45.2Q66.2 89.2 97 106.8z", "o"], ["paint", "M72.8 128.8a79.2 37.4 0 1 1 158.4 0a79.2 37.4 0 1 1 -158.4 0z", "o"], ["paint", "M193.8 76L196 23.2L226.8 49.6z", "o"], ["paint", "M235.6 49.6L266.4 23.2L268.6 76z", "o"], ["paint", "M189.4 89.2a41.8 41.8 0 1 1 83.6 0a41.8 41.8 0 1 1 -83.6 0z", "o"], ["path", "M215.8 82.6h.1", "k"], ["path", "M246.6 82.6h.1", "k"], ["line", 386.84, 141.5, 386.84, 175.51999999999998, "o"], ["line", 414.56, 141.5, 414.56, 175.51999999999998, "o"], ["paint", "M449.84 69.68L472.52 82.28L449.84 91.1z", "o"], ["paint", "M354.08 112.52a45.36 30.24 0 1 1 90.72 0a45.36 30.24 0 1 1 -90.72 0z", "b"], ["paint", "M408.26 79.76a23.94 23.94 0 1 1 47.88 0a23.94 23.94 0 1 1 -47.88 0z", "b"], ["path", "M438.5 74.72h.1", "k"], ["line", 532.84, 141.5, 532.84, 175.51999999999998, "o"], ["line", 560.56, 141.5, 560.56, 175.51999999999998, "o"], ["paint", "M595.84 69.68L618.52 82.28L595.84 91.1z", "o"], ["paint", "M500.08 112.52a45.36 30.24 0 1 1 90.72 0a45.36 30.24 0 1 1 -90.72 0z", "b"], ["paint", "M554.26 79.76a23.94 23.94 0 1 1 47.88 0a23.94 23.94 0 1 1 -47.88 0z", "b"], ["path", "M584.5 74.72h.1", "k"]]}]}
+ },
+ "youdo-4": {
+  "asks": {"n": 4, "3": "Which boat holds more marbles?"},
+  "goal": "We find: a bigger boat and more marbles to draw.",
+  "steps": [
+   "Count the marbles in this boat: 4.",
+   "Draw a boat that is wider.",
+   "Draw 7 marbles in it. Count them.",
+   "So my boat holds more marbles."
+  ],
+  "why": "A bigger boat can hold more.",
+  "say": [
+   "This boat holds 4.",
+   "Your boat holds more.",
+   "My boat holds more marbles."
+  ],
+  "answer": "My boat holds more marbles. 5, 6, 7 or more marbles work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["t", 61.2, 133.5, "1", "k", 30], ["t", 98.5, 133.5, "2", "k", 30], ["t", 134, 133.5, "3", "k", 30], ["t", 171.3, 133.5, "4", "k", 30]]}, {"k": "own", "marks": [["path", "M255 42L625 42L585 158L295 158z", "r"]]}, {"k": "own", "marks": [["path", "M255 42L625 42L585 158L295 158z", "r"], ["paint", "M313 134a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z", "r"], ["paint", "M350 134a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z", "b"], ["paint", "M387 134a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z", "g"], ["paint", "M424 134a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z", "y"], ["paint", "M461 134a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z", "o"], ["paint", "M498 134a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z", "p"], ["paint", "M535 134a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z", "r"], ["t", 329, 134, "1", "k", 24], ["t", 366, 134, "2", "k", 24], ["t", 403, 134, "3", "k", 24], ["t", 440, 134, "4", "k", 24], ["t", 477, 134, "5", "k", 24], ["t", 514, 134, "6", "k", 24], ["t", 551, 134, "7", "k", 24]]}, {"k": "own", "marks": [["path", "M255 42L625 42L585 158L295 158z", "r"], ["paint", "M313 134a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z", "r"], ["paint", "M350 134a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z", "b"], ["paint", "M387 134a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z", "g"], ["paint", "M424 134a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z", "y"], ["paint", "M461 134a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z", "o"], ["paint", "M498 134a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z", "p"], ["paint", "M535 134a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z", "r"]]}]}
  }
 }

@@ -1,9 +1,9 @@
 {
  "slug": "g2-estimate-on-a-number-line-to-1000",
  "lines": {
+  "a03d7b69f4": "Smaller: 40 + 6 first (46). Then put 300 in front.",
   "4283c2eef3": "Give the split: 6 is 5 and 1 is written. Student does 15 − 5, then 10 − 1.",
   "c0f0fbc12f": "Fewer: count only the 25 dh group first (50). Then the 10 dh group (40).",
-  "7bc88119f8": "Smaller: 2 rows of 4 first (8). Then add 1 more row.",
   "9eb56520dc": "Say it first: count in 50s from 0 to 300 together. Then fill the box.",
   "6b40fda163": "Act it out: share 10 cubes into 2 equal groups. Count one group.",
   "354a7f35c9": "Prerequisite first: half of 10 is 5. Then 100 is 10 tens, half is 5 tens.",
@@ -26,10 +26,14 @@
   "c5c9f9080c": "Give the first step: the marks 250, 500, 750 are written. Student places 200 near 250.",
   "856832eb64": "Fewer: place 506 and 599 only (near the ends). Then 545.",
   "d26c047a8e": "Choice of 2: point near 100 and near 200. Ask, where does 109 go?",
-  "4c6edea93b": "Give the first step: Huda's number is about 400. Student finds halfway on 0 to 500 (250).",
   "2d362f1752": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "932d35bb6a": "Choice of 2: point to the left and right of 500. Ask, is 200 less or more than 500?",
   "122b80073d": "Fewer: do one arrow only. Find the two hundreds it is between, then halfway.",
-  "ee26961127": "Fewer: place 648 only, next to the 650 mark. Then 629."
+  "ee26961127": "Fewer: place 648 only, next to the 650 mark. Then 629.",
+  "d1a5c75dee": "Prerequisite first: half of 100 is 50. Then 600 + 50.",
+  "58a05fa0e9": "Give the first number. The student finds the rest, then tries a different first number.",
+  "69df615f31": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "41bd7207ce": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "e3781f078e": "Use 0 to 100 first: halfway is 50. Where is 34?"
  }
 }

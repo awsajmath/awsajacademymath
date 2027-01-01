@@ -1,0 +1,346 @@
+{
+ "id": "G1_Compare_lengths_and_heights",
+ "module": "g1_compare_lengths_and_heights",
+ "gap": "The Exit said “Measure both” but printed 11 cm and 7 cm. You Do had no measuring. We Do 3 ordered 3 lengths, which is the next lesson.",
+ "swap": [
+  [
+   "youdo-0",
+   "youdo-2"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, wide=False, work=AN(fr(\"{B} cm {B} {B} cm\"), \"11\", \"&gt;\", \"7\"), a=\"11 cm > 7 cm\")",
+   "g": {
+    "intro": "In this problem we measure 2 things and compare.",
+    "teach": "Both start at 0. Read where each one ends: 11 cm and 7 cm. 11 > 7.",
+    "how": [
+     "Measure A from 0: 11 cm.",
+     "Measure B from 0: 7 cm.",
+     "Compare 11 and 7. Write >."
+    ],
+    "say": "A is [11] cm. / B is [7] cm. | 11 is *greater* than 7. / [11 cm] [>] [7 cm].",
+    "tier": "Measure A only. Then measure B. Then write the sign.",
+    "watch": "Writing 12 and 8 (counts the marks). Response: “Start at 0. Read the number at the end.”",
+    "concrete": [
+     "Make a train of 11 centimeter cubes for A.",
+     "Make a train of 7 centimeter cubes for B.",
+     "Line them up on a ruler from 0. Read the ends."
+    ],
+    "visual": [
+     "Follow the dotted line from the end of A down to the ruler: 11.",
+     "Follow the dotted line from the end of B: 7.",
+     "Write both numbers. Then write the sign."
+    ],
+    "words": "Start at 0. Read the number at the end. Then compare.",
+    "best": [
+     {
+      "k": "cube",
+      "towers": [
+       11,
+       7
+      ]
+     },
+     {
+      "k": "ruler",
+      "unit": "cm",
+      "length": 15,
+      "start": 0,
+      "end": 11,
+      "object": "stick"
+     },
+     {
+      "k": "compare",
+      "a": 11,
+      "b": 7
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "Where does A end? Where does B end?",
+    "right": "11 cm > 7 cm",
+    "mistake": "Writes 11 cm < 7 cm: turns the sign the wrong way."
+   },
+   "steps": {
+    "goal": "We find: how long A and B are, and the sign.",
+    "steps": [
+     "A and B both start at 0.",
+     "A ends at 11. A is 11 cm.",
+     "B ends at 7. B is 7 cm.",
+     "11 is greater than 7. So write 11 cm > 7 cm."
+    ],
+    "why": "The open side of the sign faces the longer one.",
+    "say": [
+     "A is 11 cm. B is 7 cm.",
+     "11 is greater than 7."
+    ],
+    "answer": "11 cm > 7 cm.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        60,
+        4,
+        60,
+        106,
+        "r"
+       ],
+       [
+        "ring",
+        41,
+        130,
+        38,
+        32,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        437,
+        130,
+        38,
+        32,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        293,
+        130,
+        38,
+        32,
+        "r"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         437,
+         130,
+         38,
+         32,
+         "r"
+        ],
+        [
+         "ring",
+         293,
+         130,
+         38,
+         32,
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:11 cm > 7 cm}",
+         38
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "11",
+     ">",
+     "7"
+    ]
+   },
+   "show": [
+    ">"
+   ],
+   "line": "Measures both from 0 and compares: 11 cm > 7 cm.",
+   "materials": "1 cm ruler, 18 centimeter cubes"
+  },
+  "wedo-2": {
+   "item": "dict(wide=True, prompt=\"Measure both heights. Write &lt;, &gt; or =.\", svg=__import__(\"svg\")._svg(330, 292, (lambda T, y: \"\".join(['<rect x=\"6\" y=\"0\" width=\"70\" height=\"262\" rx=\"4\" fill=\"#fdf3c8\" stroke=\"#222\" stroke-width=\"2.4\"/>'] + [f'<line x1=\"76\" y1=\"{y(i)}\" x2=\"54\" y2=\"{y(i)}\" stroke=\"#222\" stroke-width=\"2.2\"/>' + T(30, y(i) + 8, i, 22) for i in range(10)] + [f'<line x1=\"76\" y1=\"{y(h)}\" x2=\"{x}\" y2=\"{y(h)}\" stroke=\"#d32f2f\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><rect x=\"{x}\" y=\"{y(h)}\" width=\"66\" height=\"{26*h}\" fill=\"{c}\" stroke=\"#222\" stroke-width=\"2.6\"/>' + T(x + 33, 284, n, 30) for x, h, c, n in ((120, 6, \"#2f6fd1\", \"A\"), (234, 8, \"#f2b705\", \"B\"))] + ['<line x1=\"76\" y1=\"248\" x2=\"326\" y2=\"248\" stroke=\"#222\" stroke-width=\"3\"/>', T(40, 284, \"cm\", 20)]))(lambda x, y, t, z: f'<text x=\"{x}\" y=\"{y}\" font-family=\"Andika, sans-serif\" font-size=\"{z}\" text-anchor=\"middle\">{t}</text>', lambda n: 248 - 26 * n)), work=AN(fr(\"{B} cm {B} {B} cm\"), \"6\", \"&lt;\", \"8\"), a=\"6 cm < 8 cm\", notes=\"The ruler stands up. Both towers start at 0. Go across from the top to the ruler: A is 6 cm, B is 8 cm. 6 < 8.\")",
+   "g": {
+    "intro": "In this problem we measure 2 heights and compare.",
+    "teach": "Both towers start at 0. Go across from the top to the ruler: 6 cm and 8 cm. 6 < 8.",
+    "how": [
+     "Go across from the top of A: 6 cm.",
+     "Go across from the top of B: 8 cm.",
+     "Compare 6 and 8. Write <."
+    ],
+    "say": "A is [6] cm tall. / B is [8] cm tall. | 6 is *less* than 8. / A is [shorter] than B.",
+    "tier": "Measure tower A only. Then tower B. Then write the sign.",
+    "watch": "Writing 6 cm > 8 cm. Response: “Which tower is taller? The open side goes there.”",
+    "concrete": [
+     "Build towers of 6 and 8 centimeter cubes.",
+     "Stand a ruler next to them, 0 at the bottom.",
+     "Read the ruler at the top of each tower."
+    ],
+    "visual": [
+     "Put a finger on the top of A. Go across to the ruler.",
+     "Do the same for B.",
+     "Write both numbers. Then write the sign."
+    ],
+    "words": "Start at 0. Read the number at the top. Then compare.",
+    "best": [
+     {
+      "k": "cube",
+      "towers": [
+       6,
+       8
+      ]
+     },
+     {
+      "k": "compare",
+      "a": 6,
+      "b": 8
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 10,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       6,
+       8
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Heights go up. Read the ruler at the top of each tower.",
+    "ask": "Which tower is taller?",
+    "right": "6 cm < 8 cm",
+    "mistake": "Writes 6 cm > 8 cm: turns the sign the wrong way."
+   },
+   "steps": {
+    "goal": "We find: how tall A and B are, and the sign.",
+    "steps": [
+     "Both towers start at 0.",
+     "The top of A is at 6. A is 6 cm tall.",
+     "The top of B is at 8. B is 8 cm tall.",
+     "6 is less than 8. So write 6 cm < 8 cm."
+    ],
+    "why": "The open side of the sign faces the taller tower.",
+    "say": [
+     "A is 6 cm. B is 8 cm.",
+     "6 is less than 8."
+    ],
+    "answer": "6 cm < 8 cm.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        76,
+        248,
+        326,
+        248,
+        "r"
+       ],
+       [
+        "ring",
+        12,
+        234,
+        36,
+        30,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        12,
+        78,
+        36,
+        30,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        12,
+        26,
+        36,
+        30,
+        "r"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         12,
+         78,
+         36,
+         30,
+         "r"
+        ],
+        [
+         "ring",
+         12,
+         26,
+         36,
+         30,
+         "r"
+        ]
+       ],
+       "h": 250
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:6 cm < 8 cm}",
+         38
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "6",
+     "<",
+     "8"
+    ]
+   },
+   "show": [
+    "<"
+   ],
+   "materials": "14 centimeter cubes, 1 cm ruler"
+  }
+ }
+}

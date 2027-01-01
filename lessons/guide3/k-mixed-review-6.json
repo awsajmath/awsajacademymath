@@ -1,0 +1,95 @@
+{
+ "slug": "k-mixed-review-6",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the whole.",
+   "ask": "Do we need a part or the whole?",
+   "look_for": {
+    "right": "9",
+    "mistake": "Takes away: writes 3."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find how many frogs there are.",
+   "ask": "Do we count all of them?",
+   "look_for": {
+    "right": "7 frogs",
+    "mistake": "Counts everything: 10."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many ones 18 has.",
+   "ask": "How many frames are full?",
+   "look_for": {
+    "right": "8 ones",
+    "mistake": "Writes 18: counts all the counters."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find which one is heavier.",
+   "ask": "Which side is down?",
+   "look_for": {
+    "right": "watermelon",
+    "mistake": "Does not look at the scale."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many sticks there are.",
+   "ask": "How many are in the bundle?",
+   "look_for": {
+    "right": "17 sticks",
+    "mistake": "Writes 8: counts the bundle as 1."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the missing part.",
+   "ask": "Do we need a part or the whole?",
+   "look_for": {
+    "right": "2",
+    "mistake": "Adds 10 and 8. A part is smaller than the whole."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find which one is lighter.",
+   "ask": "Which side is down?",
+   "look_for": {
+    "right": "pencil",
+    "mistake": "Does not look at the scale."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many red cars there are.",
+   "ask": "Do we count all of them?",
+   "look_for": {
+    "right": "5 red cars",
+    "mistake": "Counts everything: 8."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem in color.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 17 sticks · 6: 2 · 7: pencil · 8: 5 red cars",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

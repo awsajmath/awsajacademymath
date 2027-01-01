@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Estimate first, then add, then compare.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is the answer reasonable?",
    "look_for": {
-    "right": "5,000 and 4,807: reasonable.",
-    "mistake": "Writes 3,707: forgets to exchange."
+    "right": "Hessa: 5,000 and 4,807: reasonable.",
+    "mistake": "Nasser: forgets to exchange."
    }
   },
   {
@@ -138,47 +138,47 @@
   },
   {
    "n": 16,
-   "say": "Round each number, then subtract.",
-   "ask": "What is the estimate?",
+   "say": "Round each number, then add.",
+   "ask": "Is Amna right?",
    "look_for": {
-    "right": "True. 5,000 + 3,000 = 8,000. (Actual 7,930.)",
-    "mistake": "Writes 6,000: rounds 2,950 down to 2,000."
+    "right": "8,000. No: 18,066 is much too big.",
+    "mistake": "Says Yes: does not estimate."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is your estimate for problem 1?",
+   "say": "Round first. Then add.",
+   "ask": "Which 2 tens add to 70?",
    "look_for": {
-    "right": "No. Class A could have 34 and class B 44: 78, more than 75.",
-    "mistake": "Writes 3,000 for 3,912: rounds down."
+    "right": "32 + 41 → 30 + 40 · 18 + 52 → 20 + 50. Check: round each number. The 2 tens add to 70.",
+    "mistake": "Writes 35 for 30. 35 rounds up to 40."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is your estimate for problem 1?",
+   "say": "Choose the 2 rounded numbers first.",
+   "ask": "Which 2 thousands add to 9,000?",
    "look_for": {
-    "right": "1: 4,000 + 2,000 = 6,000 · 2: True. 5,000 + 3,000 = 8,000. (Actual 7,930.) · 3: No. Class A could have 34 and class B 44: 34 + 44 = 78, more than 75.",
-    "mistake": "Writes 3,000 for 3,912: rounds down."
+    "right": "3,912 + 5,104 → 4,000 + 5,000 = 9,000 · 2,385 + 6,821 → 2,000 + 7,000 = 9,000. Check: round each number. Then add.",
+    "mistake": "Makes the real total 9,000, not the estimate."
    }
   },
   {
    "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is your estimate for problem 1?",
+   "look_for": {
+    "right": "1: 4,000 + 2,000 = 6,000 · 2: 7,000 + 1,000 = 8,000. No: 18,066 is much too big. (Actual 8,066.) · 3: 32 + 41 → 30 + 40 · 18 + 52 → 20 + 50. Check: round each number. The 2 tens add to 70. · 4: 3,912 + 5,104 → 4,000 + 5,000 = 9,000 · 2,385 + 6,821 → 2,000 + 7,000 = 9,000. Check: round each number. Then add.",
+    "mistake": "Writes 3,000 for 3,912: rounds down."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is your estimate for 6,789 + 2,870?",
    "look_for": {
     "right": "1: 7,000 + 3,000 = 10,000. Yes: 9,659 is close to 10,000. · 2: 5,000 + 4,000 = 9,000. No. (Actual 9,187.)",
     "mistake": "Rounds both down: gets 6,000 + 2,000 = 8,000 and says No for box 1."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Round each amount to the nearest 1,000, then add.",
-   "ask": "Which shop made the most money?",
-   "look_for": {
-    "right": "A: 16,000. B: 18,000. C: 17,000. Shop B.",
-    "mistake": "Rounds 8,614 down to 8,000: looks only at the thousands digit."
    }
   },
   {
@@ -201,15 +201,24 @@
   },
   {
    "n": 23,
-   "say": "Round each number, then add.",
-   "ask": "Is Amna right?",
+   "say": "Round each amount to the nearest 1,000, then add.",
+   "ask": "Which shop made the most money?",
    "look_for": {
-    "right": "8,000. No: 18,066 is much too big.",
-    "mistake": "Says Yes: does not estimate."
+    "right": "A: 16,000. B: 18,000. C: 17,000. Shop B.",
+    "mistake": "Rounds 8,614 down to 8,000: looks only at the thousands digit."
    }
   },
   {
    "n": 24,
+   "say": "Round each number, then add.",
+   "ask": "What is the estimate?",
+   "look_for": {
+    "right": "True. 5,000 + 3,000 = 8,000. (Actual 7,930.)",
+    "mistake": "Circles False: compares 8,000 with the exact answer 7,930."
+   }
+  },
+  {
+   "n": 25,
    "say": "Add first, then round to check.",
    "ask": "Is the answer reasonable?",
    "look_for": {
@@ -218,12 +227,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Find each estimate, then compare with 6,684.",
-   "ask": "Whose estimate is closer?",
+   "n": 26,
+   "say": "2,100 rounds to 2,000.",
+   "ask": "What must the first number round to?",
    "look_for": {
-    "right": "Dhiyab 6,000. Wafa 6,600. Wafa is closer.",
-    "mistake": "Picks Dhiyab because his numbers look rounder."
+    "right": "5, 6, 7, 8 and 9. With 4, the estimate is 7,000.",
+    "mistake": "Finds the exact total, not the estimate."
    }
   }
  ]

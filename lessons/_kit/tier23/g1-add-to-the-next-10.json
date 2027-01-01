@@ -27,6 +27,7 @@
   "499a5df2ee": "Choice of 2: show only a) 4 and b) 6. Do 4 + ? = 10 first.",
   "d5a538082d": "Fewer: do 27 and 16 only. Count in 10s to find the next 10.",
   "9cc568a8e0": "Prerequisite first: ? + 4 = 10. Then ? + 44 = 50.",
-  "2ed48509cb": "Prerequisite first: 1 + 9 = 10. Then ask, yes or no, 51 + 9 = 60?"
+  "2ed48509cb": "Prerequisite first: 1 + 9 = 10. Then ask, yes or no, 51 + 9 = 60?",
+  "d3a7c0cfd0": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

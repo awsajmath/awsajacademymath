@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",
@@ -31,7 +31,7 @@
     {
      "id": "G3_Partition_shapes_into_equal_areas",
      "title": "Partition shapes into equal areas",
-     "week": "W31",
+     "week": "W33",
      "codes": [
       "3.G.A.2"
      ],
@@ -45,7 +45,7 @@
     {
      "id": "G3_Polygons",
      "title": "Polygons",
-     "week": "W31",
+     "week": "W34",
      "codes": [
       "3.G.A.1"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G3_Triangles",
      "title": "Triangles",
-     "week": "W32",
+     "week": "W34",
      "codes": [
       "3.G.A.1"
      ],
@@ -73,7 +73,7 @@
     {
      "id": "G3_Quadrilaterals",
      "title": "Quadrilaterals",
-     "week": "W32",
+     "week": "W34",
      "codes": [
       "3.G.A.1",
       "5.G.B.3"
@@ -221,7 +221,7 @@
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W31",
+        "week": "W33",
         "problem": "You Do 1",
         "helper": "rparts",
         "slug": "g3-partition-shapes-into-equal-areas"
@@ -271,7 +271,7 @@
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W31",
+        "week": "W33",
         "problem": "You Do 2",
         "helper": "cparts",
         "slug": "g3-partition-shapes-into-equal-areas"
@@ -322,7 +322,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W31",
+        "week": "W34",
         "problem": "Exit ticket 1",
         "helper": "pshape",
         "slug": "g3-polygons"
@@ -372,7 +372,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W31",
+        "week": "W34",
         "problem": "You Do 1",
         "helper": "pshape",
         "slug": "g3-polygons"
@@ -423,7 +423,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W32",
+        "week": "W34",
         "problem": "Exit ticket 2",
         "helper": "",
         "slug": "g3-triangles"
@@ -474,7 +474,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W32",
+        "week": "W34",
         "problem": "You Do 4",
         "helper": "curvy",
         "slug": "g3-triangles"
@@ -524,7 +524,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W32",
+        "week": "W34",
         "problem": "Exit ticket 1",
         "helper": "qgrid",
         "slug": "g3-quadrilaterals"
@@ -574,7 +574,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W32",
+        "week": "W34",
         "problem": "You Do 1",
         "helper": "qshape",
         "slug": "g3-quadrilaterals"
@@ -594,7 +594,7 @@
        ]
       }
      ],
-     "week": "W33"
+     "week": "W35"
     },
     "post": {
      "name": "Version B",
@@ -640,7 +640,7 @@
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W31",
+        "week": "W33",
         "problem": "You Do 3",
         "helper": "row",
         "slug": "g3-partition-shapes-into-equal-areas"
@@ -691,7 +691,7 @@
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W31",
+        "week": "W33",
         "problem": "You Do 5",
         "helper": "gshape",
         "slug": "g3-partition-shapes-into-equal-areas"
@@ -742,7 +742,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W31",
+        "week": "W34",
         "problem": "You Do 2",
         "helper": "pshape",
         "slug": "g3-polygons"
@@ -794,7 +794,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "week": "W31",
+        "week": "W34",
         "problem": "You Do 3",
         "helper": "pshape",
         "slug": "g3-polygons"
@@ -844,7 +844,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W32",
+        "week": "W34",
         "problem": "You Do 6",
         "helper": "opened",
         "slug": "g3-triangles"
@@ -871,36 +871,39 @@
        ],
        "review": false,
        "ccss_label": "3.G.A.1",
-       "prompt": "True or false? A shape with 3 sides and one curved side is a triangle.",
-       "form_prompt": "True or false? A shape with 3 sides and one curved side is a triangle.",
+       "prompt": "True or false? A shape with 3 straight sides that do not meet is a triangle.",
+       "form_prompt": "True or false? A shape with 3 straight sides that do not meet is a triangle.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
+       "kind": "choice",
+       "choices": [
+        "True",
+        "False"
+       ],
        "answer": "False",
        "accept": [
         "False",
         "false"
        ],
        "paper_answer": "False",
-       "answer_full": "False. Sides must be straight.",
+       "answer_full": "False",
        "points": 1,
-       "help": "Say: \"True or false? A shape with 3 sides and one curved side is a triangle.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"True or false? A shape with 3 sides and one curved side is a triangle.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"True or false? A shape with 3 straight sides that do not meet is a triangle.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? A shape with 3 straight sides that do not meet is a triangle.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "True False",
        "scoring": "auto",
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-g/img/DOMAIN_G3_G-domain-post-6.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "week": "W32",
-        "problem": "Exit ticket 2",
-        "helper": "",
+        "week": "W34",
+        "problem": "You Do 1",
+        "helper": "row",
         "slug": "g3-triangles"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "pacings": [
         "S",
@@ -949,7 +952,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W32",
+        "week": "W34",
         "problem": "You Do 2",
         "helper": "qshape",
         "slug": "g3-quadrilaterals"
@@ -999,7 +1002,7 @@
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
-        "week": "W32",
+        "week": "W34",
         "problem": "You Do 3",
         "helper": "qshape",
         "slug": "g3-quadrilaterals"
@@ -1019,7 +1022,7 @@
        ]
       }
      ],
-     "week": "W33"
+     "week": "W35"
     }
    }
   }
@@ -1030,11 +1033,11 @@
  "blocks": [
   {
    "id": "5",
-   "weeks": "W31-W33"
+   "weeks": "W33-W35"
   }
  ],
- "pre_week": "W31",
- "post_week": "W33",
+ "pre_week": "W33",
+ "post_week": "W35",
  "standards_taught": [
   "3.G.A.1",
   "3.G.A.2"

@@ -1,0 +1,1103 @@
+{
+ "id": "G1_Measure_in_metres",
+ "module": "g1_measure_in_metres",
+ "gap": "The Exit's second question asks students to choose cm or m. No I Do chooses a unit.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Is the flagpole taller or shorter than 1 m? Circle. Then circle the better unit.\", svg=svg._svg(300, 306, '<rect x=\"60\" y=\"18\" width=\"10\" height=\"276\" fill=\"#b9c0c7\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"65\" cy=\"13\" r=\"8\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/>' '<path d=\"M70 26H100l9 5.5l-9 5.5l9 5.5l-9 5.5l9 5.5l-9 5.5l9 5.5l-9 5.5l9 5.5l-9 5.5l9 5.5l-9 5.5H70Z\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.6\"/>' '<path d=\"M100 26l9 5.5l-9 5.5l9 5.5l-9 5.5l9 5.5l-9 5.5l9 5.5l-9 5.5l9 5.5l-9 5.5l9 5.5l-9 5.5H190V26Z\" fill=\"#8a1538\" stroke=\"#222\" stroke-width=\"1.6\"/>' + _stick_v(170, 294, 70) + '<line x1=\"20\" y1=\"294\" x2=\"270\" y2=\"294\" stroke=\"#222\" stroke-width=\"3\"/>'), work=choices([\"taller\", \"shorter\"]) + UNIT, a=\"taller; m\", notes=\"Both start on the ground. The top of the flagpole is much higher than the top of the 1 m stick: taller. A flagpole is big, so we use meters. We use centimeters for small things.\")",
+   "g": {
+    "intro": "In this problem we compare a flagpole with 1 meter and choose a unit.",
+    "teach": "The flagpole is much taller than 1 m, so we measure it in meters. Centimeters are for small things.",
+    "how": [
+     "Both start on the ground. Look at the tops.",
+     "The flagpole is higher. Circle taller.",
+     "Big or small? Big: use meters.",
+     "Circle m."
+    ],
+    "say": "The flagpole is / [taller] than 1 meter. | *Big* things: meters. / I circle [m].",
+    "tier": "Do part 1 only: which top is higher? Then ask, is the flagpole big or small?",
+    "watch": "Circling cm. Response: “1 cm is as wide as a finger. Is a flagpole small?”",
+    "concrete": [
+     "Hold up a 1 cm cube. It is very small.",
+     "Stand a meter stick on the floor. It is long.",
+     "Which one do we use for a tall flagpole? The meter stick."
+    ],
+    "visual": [
+     "Point to the top of the 1 m stick, then the top of the flagpole.",
+     "Draw 1 m sticks up the flagpole: about 4.",
+     "Only a few meters, so m is the better unit."
+    ],
+    "words": "Small things: centimeters. Big things: meters.",
+    "best": [
+     {
+      "k": "unitmeasure",
+      "mode": "height",
+      "items": [
+       {
+        "name": "flagpole",
+        "len": 16,
+        "color": "blue"
+       },
+       {
+        "name": "1 m stick",
+        "len": 4,
+        "color": "red"
+       }
+      ],
+      "unit": "cubes",
+      "units": true,
+      "job": {
+       "t": "pick",
+       "i": 0,
+       "word": "taller",
+       "head": "Flagpole",
+       "res": "taller",
+       "say": "Both start on the ground. The flagpole is * than 1 m.",
+       "echo": "The flagpole is <b>taller</b> than 1 m."
+      }
+     },
+     {
+      "k": "datatable",
+      "cols": [
+       "Length",
+       "For the flagpole"
+      ],
+      "rows": [
+       "1 cm",
+       "1 m"
+      ],
+      "data": [
+       [
+        "as wide as a finger",
+        "too many"
+       ],
+       [
+        "a big step",
+        "?"
+       ]
+      ],
+      "corner": "Tool",
+      "work": {
+       "do": "table",
+       "head": [
+        "Tool",
+        "Length",
+        "For the flagpole"
+       ],
+       "rows": [
+        [
+         "1 cm",
+         "as wide as a finger",
+         "too many"
+        ],
+        [
+         "1 m",
+         "a big step",
+         "about 4@1"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        1
+       ],
+       "say": [
+        "1 cm is as wide as your finger. A flagpole needs {too many} of them.",
+        "1 m is a big step. A flagpole is |about 4| of them. That is easy to count.",
+        "A flagpole is big. Circle [m]. // Big things: meters. // A flagpole: *meters*."
+       ],
+       "eq": [
+        "For a flagpole:",
+        "m"
+       ]
+      }
+     },
+     {
+      "k": "ruler",
+      "unit": "cm",
+      "length": 15,
+      "start": 0,
+      "end": 8,
+      "job": {
+       "t": "unit",
+       "thing": "flagpole",
+       "size": "4 m",
+       "units": [
+        "cm",
+        "m"
+       ],
+       "tall": 1
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Compare the tops. Then ask: big or small?",
+    "ask": "Do we use cm or m for a flagpole?",
+    "right": "taller; m",
+    "mistake": "Circles cm: thinks of a small thing."
+   },
+   "steps": {
+    "goal": "We decide: taller or shorter than 1 m, and cm or m.",
+    "steps": [
+     "The flagpole and the 1 m stick start on the same ground.",
+     "The top of the flagpole is higher. Circle taller.",
+     "1 cm is small, like the width of a finger. It is for small things.",
+     "1 m is long, like a meter stick. It is for big things.",
+     "So the flagpole is taller than 1 m. Circle m."
+    ],
+    "why": "A flagpole is big, so we use the big unit, meters.",
+    "say": [
+     "The flagpole is taller than 1 m.",
+     "cm is for small things.",
+     "I circle m."
+    ],
+    "answer": "The flagpole is taller than 1 m. The better unit is m.",
+    "pic": {
+     "make": [
+      [
+       "Hold a 1 cm cube. It is very small.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "ruler",
+          10,
+          {
+           "o": [
+            0,
+            1,
+            "1 cm"
+           ],
+           "u": "cm"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Stand a meter stick on the floor. It is long.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          3,
+          2,
+          {
+           "p": [
+            [
+             [
+              [
+               1,
+               0
+              ],
+              [
+               1.5,
+               0
+              ],
+              [
+               1.5,
+               2
+              ],
+              [
+               1,
+               2
+              ]
+             ],
+             "b"
+            ]
+           ]
+          }
+         ],
+         [
+          "t",
+          "1 meter stick",
+          "k",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "Which one do we use for a tall flagpole?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          6,
+          8,
+          {
+           "p": [
+            [
+             [
+              [
+               1,
+               0
+              ],
+              [
+               1.25,
+               0
+              ],
+              [
+               1.25,
+               8
+              ],
+              [
+               1,
+               8
+              ]
+             ],
+             "y"
+            ],
+            [
+             [
+              [
+               1.25,
+               0.2
+              ],
+              [
+               3.3,
+               0.2
+              ],
+              [
+               3.3,
+               1.6
+              ],
+              [
+               1.25,
+               1.6
+              ]
+             ],
+             "r"
+            ],
+            [
+             [
+              [
+               4.4,
+               6
+              ],
+              [
+               4.8,
+               6
+              ],
+              [
+               4.8,
+               8
+              ],
+              [
+               4.4,
+               8
+              ]
+             ],
+             "b"
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the ground. The flagpole and the 1 m stick start there.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          6,
+          8,
+          {
+           "p": [
+            [
+             [
+              [
+               1,
+               0
+              ],
+              [
+               1.25,
+               0
+              ],
+              [
+               1.25,
+               8
+              ],
+              [
+               1,
+               8
+              ]
+             ],
+             "y"
+            ],
+            [
+             [
+              [
+               1.25,
+               0.2
+              ],
+              [
+               3.3,
+               0.2
+              ],
+              [
+               3.3,
+               1.6
+              ],
+              [
+               1.25,
+               1.6
+              ]
+             ],
+             "r"
+            ],
+            [
+             [
+              [
+               4.4,
+               6
+              ],
+              [
+               4.8,
+               6
+              ],
+              [
+               4.8,
+               8
+              ],
+              [
+               4.4,
+               8
+              ]
+             ],
+             "b"
+            ]
+           ],
+           "d": [
+            [
+             1.1,
+             8,
+             "r"
+            ],
+            [
+             4.6,
+             8,
+             "r"
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the 2 tops. Which top is higher?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          6,
+          8,
+          {
+           "p": [
+            [
+             [
+              [
+               1,
+               0
+              ],
+              [
+               1.25,
+               0
+              ],
+              [
+               1.25,
+               8
+              ],
+              [
+               1,
+               8
+              ]
+             ],
+             "y"
+            ],
+            [
+             [
+              [
+               1.25,
+               0.2
+              ],
+              [
+               3.3,
+               0.2
+              ],
+              [
+               3.3,
+               1.6
+              ],
+              [
+               1.25,
+               1.6
+              ]
+             ],
+             "r"
+            ],
+            [
+             [
+              [
+               4.4,
+               6
+              ],
+              [
+               4.8,
+               6
+              ],
+              [
+               4.8,
+               8
+              ],
+              [
+               4.4,
+               8
+              ]
+             ],
+             "b"
+            ]
+           ],
+           "d": [
+            [
+             1.1,
+             0,
+             "r"
+            ],
+            [
+             4.6,
+             6,
+             "r"
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "How many meter sticks tall is it? Is it big or small?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          6,
+          8,
+          {
+           "p": [
+            [
+             [
+              [
+               1,
+               0
+              ],
+              [
+               1.25,
+               0
+              ],
+              [
+               1.25,
+               8
+              ],
+              [
+               1,
+               8
+              ]
+             ],
+             "y"
+            ],
+            [
+             [
+              [
+               1.25,
+               0.2
+              ],
+              [
+               3.3,
+               0.2
+              ],
+              [
+               3.3,
+               1.6
+              ],
+              [
+               1.25,
+               1.6
+              ]
+             ],
+             "r"
+            ],
+            [
+             [
+              [
+               4.4,
+               0
+              ],
+              [
+               4.8,
+               0
+              ],
+              [
+               4.8,
+               2
+              ],
+              [
+               4.4,
+               2
+              ]
+             ],
+             "o"
+            ],
+            [
+             [
+              [
+               4.4,
+               2
+              ],
+              [
+               4.8,
+               2
+              ],
+              [
+               4.8,
+               4
+              ],
+              [
+               4.4,
+               4
+              ]
+             ],
+             "b"
+            ],
+            [
+             [
+              [
+               4.4,
+               4
+              ],
+              [
+               4.8,
+               4
+              ],
+              [
+               4.8,
+               6
+              ],
+              [
+               4.4,
+               6
+              ]
+             ],
+             "o"
+            ],
+            [
+             [
+              [
+               4.4,
+               6
+              ],
+              [
+               4.8,
+               6
+              ],
+              [
+               4.8,
+               8
+              ],
+              [
+               4.4,
+               8
+              ]
+             ],
+             "b"
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "grid",
+         6,
+         8,
+         {
+          "p": [
+           [
+            [
+             [
+              1,
+              0
+             ],
+             [
+              1.25,
+              0
+             ],
+             [
+              1.25,
+              8
+             ],
+             [
+              1,
+              8
+             ]
+            ],
+            "y"
+           ],
+           [
+            [
+             [
+              1.25,
+              0.2
+             ],
+             [
+              3.3,
+              0.2
+             ],
+             [
+              3.3,
+              1.6
+             ],
+             [
+              1.25,
+              1.6
+             ]
+            ],
+            "r"
+           ],
+           [
+            [
+             [
+              4.4,
+              6
+             ],
+             [
+              4.8,
+              6
+             ],
+             [
+              4.8,
+              8
+             ],
+             [
+              4.4,
+              8
+             ]
+            ],
+            "b"
+           ]
+          ],
+          "d": [
+           [
+            1.1,
+            8,
+            "r"
+           ],
+           [
+            4.6,
+            8,
+            "r"
+           ]
+          ]
+         }
+        ]
+       ]
+      },
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          6,
+          8,
+          {
+           "p": [
+            [
+             [
+              [
+               1,
+               0
+              ],
+              [
+               1.25,
+               0
+              ],
+              [
+               1.25,
+               8
+              ],
+              [
+               1,
+               8
+              ]
+             ],
+             "y"
+            ],
+            [
+             [
+              [
+               1.25,
+               0.2
+              ],
+              [
+               3.3,
+               0.2
+              ],
+              [
+               3.3,
+               1.6
+              ],
+              [
+               1.25,
+               1.6
+              ]
+             ],
+             "r"
+            ],
+            [
+             [
+              [
+               4.4,
+               6
+              ],
+              [
+               4.8,
+               6
+              ],
+              [
+               4.8,
+               8
+              ],
+              [
+               4.4,
+               8
+              ]
+             ],
+             "b"
+            ]
+           ],
+           "d": [
+            [
+             1.1,
+             0,
+             "r"
+            ],
+            [
+             4.6,
+             6,
+             "r"
+            ]
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           [
+            "taller",
+            "now"
+           ],
+           "shorter"
+          ],
+          {
+           "per": 4
+          }
+         ]
+        ]
+       }
+      ],
+      {
+       "k": "gk",
+       "p": [
+        [
+         "ruler",
+         10,
+         {
+          "o": [
+           0,
+           1,
+           "1 cm"
+          ],
+          "u": "cm"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "grid",
+         6,
+         8,
+         {
+          "p": [
+           [
+            [
+             [
+              1,
+              0
+             ],
+             [
+              1.25,
+              0
+             ],
+             [
+              1.25,
+              8
+             ],
+             [
+              1,
+              8
+             ]
+            ],
+            "y"
+           ],
+           [
+            [
+             [
+              1.25,
+              0.2
+             ],
+             [
+              3.3,
+              0.2
+             ],
+             [
+              3.3,
+              1.6
+             ],
+             [
+              1.25,
+              1.6
+             ]
+            ],
+            "r"
+           ],
+           [
+            [
+             [
+              4.4,
+              0
+             ],
+             [
+              4.8,
+              0
+             ],
+             [
+              4.8,
+              2
+             ],
+             [
+              4.4,
+              2
+             ]
+            ],
+            "o"
+           ],
+           [
+            [
+             [
+              4.4,
+              2
+             ],
+             [
+              4.8,
+              2
+             ],
+             [
+              4.8,
+              4
+             ],
+             [
+              4.4,
+              4
+             ]
+            ],
+            "b"
+           ],
+           [
+            [
+             [
+              4.4,
+              4
+             ],
+             [
+              4.8,
+              4
+             ],
+             [
+              4.8,
+              6
+             ],
+             [
+              4.4,
+              6
+             ]
+            ],
+            "o"
+           ],
+           [
+            [
+             [
+              4.4,
+              6
+             ],
+             [
+              4.8,
+              6
+             ],
+             [
+              4.8,
+              8
+             ],
+             [
+              4.4,
+              8
+             ]
+            ],
+            "b"
+           ]
+          ]
+         }
+        ]
+       ]
+      },
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          6,
+          8,
+          {
+           "p": [
+            [
+             [
+              [
+               1,
+               0
+              ],
+              [
+               1.25,
+               0
+              ],
+              [
+               1.25,
+               8
+              ],
+              [
+               1,
+               8
+              ]
+             ],
+             "y"
+            ],
+            [
+             [
+              [
+               1.25,
+               0.2
+              ],
+              [
+               3.3,
+               0.2
+              ],
+              [
+               3.3,
+               1.6
+              ],
+              [
+               1.25,
+               1.6
+              ]
+             ],
+             "r"
+            ],
+            [
+             [
+              [
+               4.4,
+               6
+              ],
+              [
+               4.8,
+               6
+              ],
+              [
+               4.8,
+               8
+              ],
+              [
+               4.4,
+               8
+              ]
+             ],
+             "b"
+            ]
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           [
+            "taller",
+            "now"
+           ],
+           "shorter",
+           "cm",
+           [
+            "m",
+            "now"
+           ]
+          ],
+          {
+           "per": 4
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "1 meter stick, 1 cm cube",
+   "show": {
+    "v": [],
+    "pick": [
+     0,
+     3
+    ]
+   }
+  }
+ }
+}

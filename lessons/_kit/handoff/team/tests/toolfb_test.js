@@ -11,6 +11,8 @@
 //    waits in localStorage awsaj_feedback_queue
 // --shots DIR saves screenshots (deviceScaleFactor 2) of the Feedback button and the open form, light and dark.
 'use strict';
+require('./teacher_view.js');
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path'), fs = require('fs');
@@ -124,7 +126,7 @@ async function playerRun(b, o) {
   const tag = o.aplus ? (o.dark ? 'A+ dark' : 'A+ light') : 'classic';
   console.log('Player, ' + tag);
   const { ctx, p } = await open(b, { aplus: o.aplus, dark: o.dark, dsf: SHOTS ? 2 : 1 });
-  await lesson(p);
+  await lesson(p, o.aplus ? '?layout=aplus&bar=simple' : '?layout=classic&bar=full');
   const tools = o.tools || TOOLS;
   for (let i = 0; i < tools.length; i++) {
     const k = tools[i];

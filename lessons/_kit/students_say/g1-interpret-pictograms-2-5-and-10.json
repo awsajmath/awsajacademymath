@@ -1,7 +1,7 @@
 {
  "slug": "g1-interpret-pictograms-2-5-and-10",
  "scripts": {
-  "f2b558ad52": "9 needs 1 / to *make 10*. / 8 is 1 and 7. | 9 + 1 = 10. / 10 + 7 = [17].",
+  "f2b558ad52": "9 needs 1 / to *make 10*. / 8 is 1 and 7. | 9 + 1 = 10. / 10 + 7 = [17]. / 9 + 8 = [17].",
   "a5a61dc832": "The *heavier* side / goes down. | The [melon] is heavier.",
   "463905294c": "*Half* means / 2 equal parts. | [5] and [5] make 10. / Half of 10 is [5].",
   "f7bdc5c5ef": "5 tens is 50. / *Tens and ones* together. | 50 and 7 / is [57].",
@@ -25,6 +25,11 @@
   "07980c3792": "*More than 20* / means 21 or more. / 20 is not more. | [Football] is 30. / [Rugby] is 25. / I circle [football] and [rugby].",
   "4b8a864e29": "1 symbol is / *2 big cats*. / I count in 2s. | 2, 4, 6, [8]. / There are [8] tigers. / Esraa is [not right].",
   "6e769f542e": "The *difference* / is how many more. | 25 − 20 = [5]. / [5] more chose tuna.",
-  "a4ca46aa74": "I count on / from 4 to 7. / *Subtract* finds the gap. | 5, 6, 7. / 7 − 4 = [3]."
+  "a4ca46aa74": "I count on / from 4 to 7. / *Subtract* finds the gap. | 5, 6, 7. / 7 − 4 = [3].",
+  "fa4b13ba8b": "1 triangle is *5*. / I count in 5s. | 5, 10, 15, 20, [25]. / [25] children chose tuna.",
+  "aaf738debc": "10 more children / is 1 more whole face. | [football] has 10 more than [tennis].",
+  "bba56d78b3": "Each ball is 2 goals. / Count in 2s. | Ali [8] goals + Sara [4] goals / = 12 goals",
+  "a89d4ab98f": "1 circle is 10. / *Half a circle* is [5]. | Apple is 35. Pear is 20. / 35 − 20 = [15].",
+  "0685fa3aba": "1 triangle is 10. / *Half a triangle* is [5]. | Juice is [45]. Milk is 20. / 45 − 20 = [25]."
  }
 }

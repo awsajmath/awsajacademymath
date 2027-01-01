@@ -26,6 +26,8 @@
   "ddfc787044": "The *units digits* repeat. | 6, 10, 14, [18], [22], [26]. / Next is [30], / so the units digit is [0].",
   "af23599394": "Adding 10 / does not change / the *units digit*. | It always ends in 5, / so it is always [odd]. / [No] even numbers.",
   "a608bd8de8": "The *units digits* / repeat in a cycle. | 4, 8, [12], [16], [20]. / Units: [4], [8], [2], [6], [0].",
-  "5e6de48c42": "Even + 4 / is still [even]. / Every number is [even]. | 47 is [odd], / so it is [not] in the pattern."
+  "5e6de48c42": "Even + 4 / is still [even]. / Every number is [even]. | 47 is [odd], / so it is [not] in the pattern.",
+  "623d6e710a": "Write 4 numbers. / Look at the *units digits*. | Start at [2]. / Add [6].",
+  "0855bda976": "Look only at the *units digits*. | Start at [5]. / Add [5]."
  }
 }

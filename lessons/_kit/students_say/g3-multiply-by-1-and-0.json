@@ -11,7 +11,7 @@
   "6dba2c81d8": "Any number × 1 / is the *same number*. / Any number × 0 is *0*. | 4 groups of 1 = [4]. / 4 groups of 0 = [0].",
   "f59f38f4a9": "4 plates, *1* on each. / Multiply turns around. | 4 groups of 1 = 4. / 4 × 1 = [4]. / 1 × 4 = [4].",
   "a64ec70ea6": "4 plates, *0* on each. / There is nothing to count. | 4 groups of 0 = 0. / 4 × 0 = [0].",
-  "d4fcda3228": "× 1 keeps / the *same number*. | 5 × 1 = [5]. / 5 × 3 = [15].",
+  "d4fcda3228": "× 1 keeps / the *same number*. | 5 × 1 = [5]. / 5 × 3 = [15]. / 5 × 1 × 3 = [15].",
   "5e6816fba9": "6 plates, *1* on each. / × 1 keeps the number. | 6 groups of 1 = 6. / 6 × 1 = [6].",
   "5e5e1e9f68": "8 vases, *0* in each. / × 0 makes 0. | 8 groups of 0 = 0. / 8 × 0 = [0].",
   "9c61f37993": "Any number × 0 / is *0*. | 9 groups of 0 = [0]. / Faisal is [not right].",
@@ -38,6 +38,9 @@
   "2e1ced0b88": "× 1 keeps / the *same number*. / × 0 makes *0*. | 6 × 1 = [6]. / 1 × 4 = [4]. / 0 × 8 = [0].",
   "0cf13d1c9f": "× 1 keeps / the *same number*. / × 0 makes *0*. | 7 × 1 = [7]. / 1 × 7 = [7]. / I circle [a] and [c].",
   "7ecffe3077": "× 1 keeps / the *same number*. / × 0 makes *0*. | 250 × 1 = [250]. / 250 × 0 = [0]. / I circle [a].",
-  "a332e7c89d": "× 1 keeps / the *same number*. | 5 × 1 × 1 = [5]. / [5] × 6 = [30]."
+  "a332e7c89d": "× 1 keeps / the *same number*. | 5 × 1 × 1 = [5]. / [5] × 6 = [30].",
+  "83f08ae2c0": "6 plates, *1* on each. / × 1 keeps the number. | 6 groups of 1 = 6. / 6 × 1 = [6].",
+  "1bb4eb5ea5": "Multiply by 1: it stays 7. / Add 1: it is 8. | [7] × [1] < [7] + [1]",
+  "3d25735a07": "The 1 does not change the *product*. | [1] × [3] × [4] = 12"
  }
 }

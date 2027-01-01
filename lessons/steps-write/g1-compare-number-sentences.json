@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 4, "2": "How many sides does the square have?"},
   "goal": "We find: the shape with 4 sides.",
   "steps": [
    "Put a finger on one side. Count each side once.",
@@ -48,6 +49,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which is less: 6 ones or 8 ones?"},
   "goal": "We find: the greater number, 26 or 28.",
   "steps": [
    "The tens are the same. Compare the ones: 6 and 8.",
@@ -63,7 +65,7 @@
   "answer": "28 is the greater number."
  },
  "pre-1": {
-  "goal": "We find: 14 + 25 = .",
+  "goal": "We find: 14 + 25 = ?",
   "steps": [
    "Write 14 and 25 in columns, ones under ones.",
    "Ones: 4 + 5 = 9.",
@@ -97,6 +99,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 4, 7, {"a": [0, 1, 0]}], ["eq", "4 tens + 1 ten = 5 tens", 30]]}, {"k": "gk", "p": [["b10", 0, 4, 7, {"a": [0, 1, 0]}], ["eq", "5 tens and {r:7} ones", 30]]}, {"k": "gk", "p": [["nl", 40, 60, 1, {"j": [[47, 57, "+10"]], "m": {"47": "r", "57": "b"}, "l": [40, 50, 60]}], ["eq", "47 + 10 = {b:57}", 38]]}]
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "What number is 4 tens and 5 ones?"},
   "goal": "We decide: is 40 + 5 equal to 45?",
   "steps": [
    "40 is 4 tens. 5 is 5 ones.",
@@ -130,6 +133,7 @@
   "keep": [{"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[14, 9, "−5"]], "m": {"14": "r", "9": "b"}, "l": [0, 5]}], ["eq", "14 − 5 = {b:9}", 38]]}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[14, 9, "−5", 0], [14, 19, "+5"]], "m": {"14": "r", "9": "b", "19": "b"}, "l": [0, 5]}], ["eq", "14 + 5 = {b:19}", 38]]}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[14, 9, "−5", 0], [14, 19, "+5", 0]], "m": {"14": "r", "9": "b", "19": "b"}, "l": [0, 5]}], ["eq", "9 < 19", 38]]}, {"k": "gk", "p": [["cmp", "14 − 5", "14 + 5"], ["eq", "{r:9} < {b:19}", 38], ["opt", ["Yes", "No"], {}]]}]
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "22 is on both sides. What do we compare?"},
   "goal": "We find: <, > or = for 7 + 22 and 4 + 22.",
   "steps": [
    "Both sides have 22.",
@@ -164,6 +168,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 3, 4], ["eq", "30 + 4 = 34"]]}, {"k": "gk", "p": [["bar", [["", [[29, "29", "b"], [1, "1", "g"], [4, "4", "b"]]]], {"top": "29 + 5"}], ["eq", "30 + 4 = 34"]]}, {"k": "gk", "p": [["bar", [["30 + 4", [[30, "30", "r"], [4, "4", "r"]]], ["29 + 5", [[29, "29", "b"], [5, "5", "b"]]]], {"right": ""}], ["eq", "{r:34} and {b:34}"]]}, {"k": "gk", "p": [["bar", [["30 + 4", [[30, "30", "r"], [4, "4", "r"]]], ["29 + 5", [[29, "29", "b"], [5, "5", "b"]]]]], ["eq", "{r:30 + 4} = {b:29 + 5}"]]}]
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "What is 12 + 6?"},
   "goal": "We decide: is 17 the same as 12 + 6?",
   "steps": [
    "= means “is the same as”.",
@@ -180,6 +185,7 @@
   "keep": [0, 1, 2, [{"k": "bar", "rows": [{"lab": "17", "parts": [[17, "17", "r"]]}, {"lab": "12 + 6", "parts": [[18, "18", "b"]]}]}, {"k": "gk", "p": [["eq", "{r:17} = {b:12 + 6}", 38], ["opt", ["True", ["False", "now"]], {"per": 4}]]}]]
  },
  "youdo-5": {
+  "mid": {"2": ["15"], "3": ["15", "14"], "4": ["15", "14"]},
   "goal": "We find: <, > or = for 20 − 5 and 20 − 6.",
   "steps": [
    "Both sides start at 20.",
@@ -198,6 +204,7 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["row", ["opt", ["20 − 5"], {"z": 36}], ["eq", "{b:>}", 50], ["opt", ["20 − 6"], {"z": 36}], {"gap": 16}], ["eq", "{r:15} {b:>} {b:14}", 36]]}]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "What is 10 + 5?"},
   "goal": "We decide: is 16 the same as 10 + 5?",
   "steps": [
    "= means “is the same as”.",
@@ -214,55 +221,57 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["row", ["t", "16"], ["tf", 16, 0]], ["row", ["t", "15"], ["tf", 0, 15]], ["eq", "10 + 5 = {b:15}", 34], ["opt", [["True", "dim"], ["False", "now"]]]]}]
  },
  "youdo-7": {
-  "goal": "We decide: is 20 − 7 the same as 8 + 5?",
+  "goal": "We decide: is 19 − 5 the same as 8 + 6?",
   "steps": [
-   "Left side: 20 − 7 = 13.",
-   "Right side: 8 + 5 = 13.",
-   "13 and 13 are the same.",
+   "Left side: 19 − 5 = 14.",
+   "Right side: 8 + 6 = 14.",
+   "14 and 14 are the same.",
    "So circle True."
   ],
-  "why": "Both sides have the value 13.",
+  "why": "Both sides have the value 14.",
   "say": [
-   "20 − 7 is 13.",
-   "8 + 5 is 13.",
+   "19 − 5 is 14.",
+   "8 + 6 is 14.",
    "Both sides are the same."
   ],
-  "answer": "True. 20 − 7 = 13 and 8 + 5 = 13.",
-  "keep": [{"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[20, 13, "−7"]], "m": {"20": "r", "13": "b"}, "l": [0, 5, 10, 15, 20]}], ["eq", "20 − 7 = {b:13}", 38]]}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[8, 13, "+5"]], "m": {"8": "r", "13": "b"}, "l": [0, 5, 10, 15, 20]}], ["eq", "8 + 5 = {b:13}", 38]]}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[20, 13, "−7"]], "m": {"20": "r", "13": "b"}, "l": [0, 5, 10, 15, 20]}], ["nl", 0, 20, 1, {"j": [[8, 13, "+5"]], "m": {"8": "r", "13": "b"}, "l": [0, 5, 10, 15, 20]}]]}, {"k": "gk", "p": [["eq", "20 − 7 = 8 + 5", 38], ["eq", "{b:13} = {b:13}", 38], ["opt", ["True", "False"], {}]]}]
+  "answer": "True. 19 − 5 = 14 and 8 + 6 = 14.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[19, 14, "−5"]], "m": {"19": "r", "14": "b"}, "l": [0, 5, 10]}], ["eq", "19 − 5 = {b:14}", 38]]}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[8, 14, "+6"]], "m": {"8": "r", "14": "b"}, "l": [0, 20]}], ["eq", "8 + 6 = {b:14}", 38]]}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[19, 14, "−5"]], "m": {"19": "r", "14": "b"}, "l": [0, 5, 10]}], ["nl", 0, 20, 1, {"j": [[8, 14, "+6"]], "m": {"8": "r", "14": "b"}, "l": [0, 20]}]]}, {"k": "gk", "p": [["eq", "19 − 5 = 8 + 6", 38], ["eq", "{b:14} = {b:14}", 38], ["opt", [["True", "now"], "False"], {"per": 4}]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
-  "goal": "We find: 38 + 12 = ? and 38 − 12 = ?",
+  "asks": {"n": 4, "2": "Which is greater: 11 or 10?"},
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "38 + 10 = 48. 48 + 2 = 50.",
-   "38 − 10 = 28. 28 − 2 = 26.",
-   "50 is greater than 26.",
-   "So 38 + 12 > 38 − 12."
+   "Put 8 and 3 on the left: 11.",
+   "Put 6 and 4 on the right: 10.",
+   "11 is greater than 10.",
+   "So 8 + 3 > 6 + 4. There are other ways too."
   ],
-  "why": "Adding 12 makes more. Subtracting 12 makes less.",
+  "why": "> means the left side is greater.",
   "say": [
-   "38 + 12 is 50.",
-   "38 − 12 is 26.",
-   "50 is greater than 26."
+   "Find both totals.",
+   "The left total must be greater.",
+   "8 + 3 > 6 + 4"
   ],
-  "answer": "The answers are 50 and 26. 38 + 12 > 38 − 12.",
-  "keep": [0, 1, 2, {"k": "gk", "p": [["nl", 20, 56, 1, {"j": [[38, 48, "+10", 0], [48, 50, "+2", 0], [38, 28, "−10", 0], [28, 26, "−2", 0]], "l": [20], "m": {"38": "r", "50": "b", "26": "b"}}], ["eq", "38 + 12 = {b:50}     38 − 12 = {b:26}", 32], ["eq", "{r:38 + 12}  >  {b:38 − 12}", 38]]}]
+  "answer": "8 + 3 > 6 + 4 · 8 + 6 > 4 + 3. 8 + 4 > 6 + 3 also works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["8 + 3 > ? + ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["8 + 3 > ? + ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["8 + 3 > 6 + 4", "8 + 6 > 4 + 3"]}]]}
  },
  "youdo-9": {
-  "goal": "We find: who has more stickers.",
+  "asks": {"n": 4, "2": "Do we take away more than 4 or less than 4?"},
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Saad and Mo both start with 65.",
-   "Saad gets 17. Mo gets 16.",
-   "17 is more than 16.",
-   "So circle Saad. 65 + 17 > 65 + 16."
+   "Both sides start with 20.",
+   "The left side must have more left.",
+   "Take away less than 4.",
+   "So 0, 1, 2 and 3 work."
   ],
-  "why": "They start the same, and Saad gets 1 more than Mo.",
+  "why": "When you take away less, more is left.",
   "say": [
-   "Both start with 65.",
-   "17 is more than 16.",
-   "Saad has more."
+   "Both sides start with 20.",
+   "0, 1, 2 and 3 work."
   ],
-  "answer": "Saad has more stickers: 65 + 17 > 65 + 16.",
-  "keep": [2, {"k": "gk", "p": [["bar", [["Saad", [[65, "65", "k"], [17, "17", "r"]]], ["Mo", [[65, "65", "k"], [16, "16", "b"]]]]]]}, 3, {"k": "gk", "p": [["bar", [["Saad", [[65, "65", "k"], [17, "17", "r"]]], ["Mo", [[65, "65", "k"], [16, "16", "b"]]]]], ["cmp", "65 + 17", "65 + 16", 30], ["opt", ["Saad", "Mo"], {}]]}]
+  "answer": "0, 1, 2 and 3. Take away less, more is left.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["20 − ? > 20 − 4"]}]], "write": [{"k": "eq", "rows": ["20 − ? > 20 − 4"]}, {"k": "eq", "rows": ["20 − ? > 20 − 4"]}, {"k": "eq", "rows": ["20 − ? > 20 − 4"]}, {"k": "eq", "rows": ["20 − 0 > 20 − 4", "20 − 1 > 20 − 4", "20 − 2 > 20 − 4", "20 − 3 > 20 − 4"]}]}
  },
  "ido-0": {
   "goal": "We find: the symbol for 3 + 6 and 7 + 1.",
@@ -352,33 +361,26 @@
   }
  },
  "ido-1": {
-  "goal": "We find: the symbol for 14 + 7 and 14 + 9.",
+  "goal": "We decide: <, > or = for part 1, and True or False for part 2.",
+  "boxes": [
+   ">"
+  ],
   "steps": [
-   "Both sides start with 14. This part is the same.",
-   "Look at the other parts: 7 and 9.",
-   "So 7 is less than 9. Write <. 14 + 7 < 14 + 9."
+   "Part 1. Both sides start with 17.",
+   "17 − 3 = 14 and 17 − 8 = 9.",
+   "14 is more than 9. Write >.",
+   "Part 2. 18 − 6 = 12 and 7 + 5 = 12.",
+   "So both sides are 12. Circle True."
   ],
-  "why": "The first part is the same, so only the other part decides.",
+  "why": "When we take away less, more is left.",
   "say": [
-   "14 is the same.",
-   "7 is less than 9.",
-   "14 + 7 is less."
+   "14 is more than 9.",
+   "18 − 6 is 12. 7 + 5 is 12.",
+   "The same. It is true."
   ],
-  "answer": "14 + 7 < 14 + 9.",
-  "pic": {
-   "fp": "phb14c",
-   "make": [
-    ["Make 2 cube trains. Put 14 cubes in each.", {"k": "bar", "rows": [{"lab": "14", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}, {"lab": "14", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}]}],
-    ["Add 7 blue cubes to the top. Add 9 to the bottom.", {"k": "bar", "rows": [{"lab": "14 + 7", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "14 + 9", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}]}],
-    ["Look only at the blue cubes. Which train has more?", "="]
-   ],
-   "see": [
-    ["Point to 14 in both bars. This part is the same.", {"k": "own", "marks": [["path", "M152 2H409.7V156H152Z", "b"]]}],
-    ["Point to the other parts: 7 and 9.", {"k": "own", "marks": [["path", "M410 2H537.5V72H410Z", "b"], ["path", "M410 86H574V156H410Z", "b"]]}],
-    ["Look at the ends. Which other part is longer?", {"k": "own", "marks": [["line", 537.5, 0, 537.5, 160, "r"], ["line", 574, 0, 574, 160, "r"]]}],
-    ["So write <, > or = in the circle.", [{"k": "own", "marks": [["line", 537.5, 0, 537.5, 160, "r"], ["line", 574, 0, 574, 160, "r"]]}, {"k": "gk", "p": [["cmp", "14 + 7", "14 + 9", 34]]}]]
-   ]
-  }
+  "answer": "17 − 3 > 17 − 8. True: 18 − 6 = 12 and 7 + 5 = 12.",
+  "keep": [{"k": "gk", "p": [["bar", [["17 − 3", [[14, "?", "r"], [3, "− 3", "k"]]], ["17 − 8", [[9, "?", "r"], [8, "− 8", "k"]]]]]]}, {"k": "gk", "p": [["bar", [["17 − 3", [[14, "14", "r"], [3, "− 3", "k"]]], ["17 − 8", [[9, "9", "r"], [8, "− 8", "k"]]]]]]}, [{"k": "gk", "p": [["bar", [["17 − 3", [[14, "14", "r"], [3, "− 3", "k"]]], ["17 − 8", [[9, "9", "r"], [8, "− 8", "k"]]]]]]}, {"k": "gk", "p": [["eq", "17 − 3 {b:>} 17 − 8", 36]]}], {"k": "gk", "p": [["bar", [["18", [[12, "12", "r"], [6, "− 6", "k"]]], ["7 + 5", [[7, "7", "r"], [5, "5", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["18 − 6", [[12, "12", "r"]]], ["7 + 5", [[7, "7", "r"], [5, "5", "b"]]]]], ["eq", "12 = 12", 38], ["opt", [["True", "now"], "False"], {"per": 4}]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-1": {
   "goal": "We find: the symbol for 9 − 3 and 9 − 4.",
@@ -410,6 +412,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 3, "2": "Cross out 4 from 9. How many are left?"},
   "goal": "We find: the symbol for 10 − 5 and 9 − 4.",
   "steps": [
    "Top row: cross out 5. 10 − 5 = 5.",
@@ -439,6 +442,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "When we take away more, is more or less left?"},
   "goal": "We decide: is Ahmed right that 45 − 24 is greater?",
   "steps": [
    "Both sides start with 45.",
@@ -471,6 +475,7 @@
   "fill": ["34", "21"]
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "9 is more than 5. Which side is more?"},
   "goal": "We find: <, > or = for 13 + 5 and 13 + 9.",
   "steps": [
    "Both sides have 13.",

@@ -1,0 +1,207 @@
+{
+ "id": "G4_Mental_strategies",
+ "module": "g4_mental_strategies",
+ "gap": "The goal is to add and subtract in my head. You Do 1 asked for the column method, and no You Do used break apart.",
+ "new": {
+  "youdo-0": {
+   "item": "dict(OLD, prompt=\"Find 6,040 + 2,030. Break apart.\", svg=\"\", work=AN((fr(f\"6,000 + 2,000 = {BOX}\") + fr(f\"40 + 30 = {BOX}\") + fr(f\"6,040 + 2,030 = {BOX}\")).replace(\"<p class=\\\"frame\\\"\", \"<p class=\\\"frame\\\" style=\\\"line-height:13mm;font-size:14pt\\\"\"), \"8,000\", \"70\", \"8,070\"), calc=False, a=\"70. 8,000. 8,070.\", notes=\"Break apart both numbers. Add the tens. Add the thousands. Put the parts together.\")",
+   "g": {
+    "intro": "In this problem we break apart to add in our heads.",
+    "teach": "6,040 is 6,000 and 40. 2,030 is 2,000 and 30. Add the parts: 70 + 8,000 = 8,070.",
+    "how": [
+     "Break apart both numbers.",
+     "Add the tens: 40 + 30 = 70.",
+     "Add the thousands: 6,000 + 2,000 = 8,000.",
+     "Put the parts together: 8,070."
+    ],
+    "say": "I *break apart* both numbers. | 40 + 30 = [70]. / 6,000 + 2,000 = [8,000]. / The sum is [8,070].",
+    "tier": "Do 40 + 30 with rods first. Then add the thousands.",
+    "watch": "Writing 8,700. Response: “70 is 7 tens. Which place is that?”",
+    "concrete": [
+     "Build 6,040 and 2,030 with place value counters.",
+     "Put the tens together. Put the thousands together.",
+     "Read it: 8 thousands and 7 tens, 8,070."
+    ],
+    "visual": [
+     "Draw 2 part-whole models: 6,000 and 40, 2,000 and 30.",
+     "Join the thousands. Join the tens."
+    ],
+    "words": "Which parts go together?",
+    "best": [
+     {
+      "k": "pvchart",
+      "digits": "6040",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "numberline",
+      "open": true,
+      "from": 6000,
+      "to": 8100,
+      "jumps": [
+       [
+        6040,
+        8040,
+        "+ 2,000"
+       ],
+       [
+        8040,
+        8070,
+        "+ 30"
+       ]
+      ],
+      "labels": [
+       6040,
+       8040,
+       8070
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       6040,
+       2030
+      ],
+      "answer": 8070
+     }
+    ]
+   },
+   "g3": {
+    "say": "Break apart both numbers. Add the parts in your head.",
+    "ask": "What is 40 + 30?",
+    "right": "70. 8,000. 8,070.",
+    "mistake": "Writes 8,700: puts the 7 tens in the hundreds."
+   },
+   "steps": {
+    "goal": "We find: 6,040 + 2,030. We break apart.",
+    "steps": [
+     "6,040 is 6,000 and 40. 2,030 is 2,000 and 30.",
+     "Add the tens: 40 + 30 = 70.",
+     "Add the thousands: 6,000 + 2,000 = 8,000.",
+     "So 70 + 8,000 = 8,070. 6,040 + 2,030 = 8,070."
+    ],
+    "why": "Add the tens and the thousands by themselves. Then put the parts together.",
+    "say": [
+     "Add the tens.",
+     "Add the thousands.",
+     "Put the parts together."
+    ],
+    "answer": "6,040 + 2,030 = 8,070.",
+    "keep": [
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "thousands",
+       "tens"
+      ],
+      "rows": [
+       [
+        "6,040",
+        "6,000",
+        "40"
+       ],
+       [
+        "2,030",
+        "2,000",
+        "30"
+       ]
+      ],
+      "first": true
+     },
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "thousands",
+       "tens"
+      ],
+      "rows": [
+       [
+        "6,040",
+        "6,000",
+        "40"
+       ],
+       [
+        "2,030",
+        "2,000",
+        "30"
+       ],
+       [
+        "sum",
+        "8,000",
+        ""
+       ]
+      ],
+      "first": true,
+      "hc": [
+       1
+      ]
+     },
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "thousands",
+       "tens"
+      ],
+      "rows": [
+       [
+        "6,040",
+        "6,000",
+        "40"
+       ],
+       [
+        "2,030",
+        "2,000",
+        "30"
+       ],
+       [
+        "sum",
+        "8,000",
+        "70"
+       ]
+      ],
+      "first": true,
+      "hc": [
+       2
+      ]
+     },
+     [
+      {
+       "k": "tab",
+       "head": [
+        "thousands",
+        "tens"
+       ],
+       "rows": [
+        [
+         "8,000",
+         "70"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6,040 + 2,030 = 8,070"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "place value counters"
+  }
+ }
+}

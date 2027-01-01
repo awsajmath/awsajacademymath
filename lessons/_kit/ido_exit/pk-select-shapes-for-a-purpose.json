@@ -1,0 +1,503 @@
+{
+ "id": "PK_Select_shapes_for_a_purpose",
+ "module": "pk_select_shapes_for_a_purpose",
+ "gap": "The Exit asks if 2 shapes are the same shape when one is turned. Both I Do problems only find the one that does not belong.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Compare the 2 shapes. Are they the same shape?\", svg=side(shp(\"tri\", 130, \"#9bd17c\"), shp(\"tri\", 130, \"#9bd17c\", rot=180), side.__globals__[\"svg\"]._svg(290, 158, \"\".join(f'<rect x=\"{x}\" y=\"4\" width=\"130\" height=\"150\" rx=\"14\" fill=\"white\" stroke=\"#777\" stroke-width=\"2.4\"/><text x=\"{x+65}\" y=\"140\" font-family=\"Andika, Lexend, sans-serif\" font-size=\"32\" font-weight=\"700\" text-anchor=\"middle\">{w}</text><circle cx=\"{x+65}\" cy=\"60\" r=\"42\" fill=\"white\" stroke=\"{c}\" stroke-width=\"6\"/><path d=\"{d}\" fill=\"none\" stroke=\"{c}\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>' for x, w, c, d in ((4, \"yes\", \"#3f9b3a\", \"M48 61L64 76L91 43\"), (156, \"no\", \"#d33\", \"M204 43L238 77M238 43L204 77\")))), gap=50), a=\"yes: both are triangles. One is turned.\", notes=\"Point to each shape. Count the sides: 3 and 3. Turn a real triangle tile upside down. SAY: 'I only turned it. It is still a triangle.' Circle yes. All say: 'Yes. Both are triangles. One is turned.'\")",
+   "g": {
+    "intro": "In this problem we compare 2 shapes. One is turned.",
+    "teach": "Turning a shape does not change it. A turned triangle is still a triangle.",
+    "how": [
+     "Count the sides of each: 3 and 3.",
+     "Turn a real tile to check.",
+     "Circle yes."
+    ],
+    "say": "A turned triangle / is *still* a triangle. | [Yes]. Both are / [triangles].",
+    "tier": "Easier: turn a triangle tile. Ask: “Is it still a triangle?”",
+    "watch": "Saying no: it is upside down. Response: “Count the sides. I only turned it.”",
+    "concrete": [
+     "Put a triangle tile on the table.",
+     "Turn it so the point is down.",
+     "Count the sides again: 3."
+    ],
+    "visual": [
+     "Draw a triangle with the point up.",
+     "Turn the paper around. Count the sides: 3."
+    ],
+    "words": "How many sides? I turn it. How many sides now? Is it the same shape?",
+    "best": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "triangle",
+       {
+        "name": "triangle",
+        "rotate": 180
+       }
+      ],
+      "show": [
+       "sides"
+      ],
+      "task": {
+       "t": "turn",
+       "a": "triangle down green",
+       "b": "triangle green"
+      }
+     },
+     {
+      "k": "patternblocks",
+      "job": "find",
+      "want": "triangle",
+      "items": [
+       {
+        "n": "triangle"
+       },
+       {
+        "n": "triangle",
+        "r": 180
+       }
+      ],
+      "yes": true
+     },
+     {
+      "k": "shapehunt",
+      "mode": "2d",
+      "shapes": [
+       "triangle",
+       "circle"
+      ],
+      "objects": [
+       "pizza slice",
+       "plate",
+       "sign",
+       "clock"
+      ],
+      "ask": "triangle"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Count the sides. Turning does not change a shape.",
+    "ask": "Are they the same shape?",
+    "right": "Yes. Both are triangles. One is turned.",
+    "mistake": "Says no: thinks turning makes a new shape."
+   },
+   "steps": {
+    "goal": "We find: if the 2 shapes are the same shape.",
+    "steps": [
+     "Look at the 2 shapes.",
+     "Count the sides of each. How many?",
+     "3 sides and 3 sides. Same shape?",
+     "So both are triangles. Circle yes."
+    ],
+    "why": "A turned triangle is still a triangle.",
+    "say": [
+     "3 sides and 3 sides.",
+     "Both are triangles.",
+     "Yes, the same shape."
+    ],
+    "answer": "Yes, both shapes are triangles. One is turned.",
+    "keep": [
+     {
+      "k": "own",
+      "crop": [
+       -40,
+       -34,
+       730.0,
+       226
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -40,
+       -34,
+       730.0,
+       226
+      ],
+      "marks": [
+       [
+        "t",
+        16.5,
+        79.0,
+        "1",
+        "k",
+        28
+       ],
+       [
+        "t",
+        129.5,
+        79.0,
+        "2",
+        "k",
+        28
+       ],
+       [
+        "t",
+        73.0,
+        155.3,
+        "?",
+        "k",
+        28
+       ],
+       [
+        "t",
+        212.5,
+        79.0,
+        "1",
+        "k",
+        28
+       ],
+       [
+        "t",
+        325.5,
+        79.0,
+        "2",
+        "k",
+        28
+       ],
+       [
+        "t",
+        269.0,
+        2.700000000000003,
+        "?",
+        "k",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -40,
+       -34,
+       730.0,
+       226
+      ],
+      "marks": [
+       [
+        "t",
+        16.5,
+        79.0,
+        "1",
+        "k",
+        28
+       ],
+       [
+        "t",
+        129.5,
+        79.0,
+        "2",
+        "k",
+        28
+       ],
+       [
+        "t",
+        73.0,
+        155.3,
+        "3",
+        "k",
+        28
+       ],
+       [
+        "t",
+        212.5,
+        79.0,
+        "1",
+        "k",
+        28
+       ],
+       [
+        "t",
+        325.5,
+        79.0,
+        "2",
+        "k",
+        28
+       ],
+       [
+        "t",
+        269.0,
+        2.700000000000003,
+        "3",
+        "k",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -40,
+       -34,
+       730.0,
+       226
+      ],
+      "marks": [
+       [
+        "t",
+        16.5,
+        79.0,
+        "1",
+        "k",
+        28
+       ],
+       [
+        "t",
+        129.5,
+        79.0,
+        "2",
+        "k",
+        28
+       ],
+       [
+        "t",
+        73.0,
+        155.3,
+        "3",
+        "k",
+        28
+       ],
+       [
+        "t",
+        212.5,
+        79.0,
+        "1",
+        "k",
+        28
+       ],
+       [
+        "t",
+        325.5,
+        79.0,
+        "2",
+        "k",
+        28
+       ],
+       [
+        "t",
+        269.0,
+        2.700000000000003,
+        "3",
+        "k",
+        28
+       ],
+       [
+        "ring",
+        396.0,
+        4.0,
+        130,
+        150,
+        "b"
+       ]
+      ]
+     }
+    ]
+   },
+   "keep": [
+    {
+     "k": "own",
+     "crop": [
+      -40,
+      -34,
+      730.0,
+      226
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      -40,
+      -34,
+      730.0,
+      226
+     ],
+     "marks": [
+      [
+       "t",
+       16.5,
+       79.0,
+       "1",
+       "k",
+       28
+      ],
+      [
+       "t",
+       129.5,
+       79.0,
+       "2",
+       "k",
+       28
+      ],
+      [
+       "t",
+       73.0,
+       155.3,
+       "?",
+       "k",
+       28
+      ],
+      [
+       "t",
+       212.5,
+       79.0,
+       "1",
+       "k",
+       28
+      ],
+      [
+       "t",
+       325.5,
+       79.0,
+       "2",
+       "k",
+       28
+      ],
+      [
+       "t",
+       269.0,
+       2.700000000000003,
+       "?",
+       "k",
+       28
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      -40,
+      -34,
+      730.0,
+      226
+     ],
+     "marks": [
+      [
+       "t",
+       16.5,
+       79.0,
+       "1",
+       "k",
+       28
+      ],
+      [
+       "t",
+       129.5,
+       79.0,
+       "2",
+       "k",
+       28
+      ],
+      [
+       "t",
+       73.0,
+       155.3,
+       "3",
+       "k",
+       28
+      ],
+      [
+       "t",
+       212.5,
+       79.0,
+       "1",
+       "k",
+       28
+      ],
+      [
+       "t",
+       325.5,
+       79.0,
+       "2",
+       "k",
+       28
+      ],
+      [
+       "t",
+       269.0,
+       2.700000000000003,
+       "3",
+       "k",
+       28
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      -40,
+      -34,
+      730.0,
+      226
+     ],
+     "marks": [
+      [
+       "t",
+       16.5,
+       79.0,
+       "1",
+       "k",
+       28
+      ],
+      [
+       "t",
+       129.5,
+       79.0,
+       "2",
+       "k",
+       28
+      ],
+      [
+       "t",
+       73.0,
+       155.3,
+       "3",
+       "k",
+       28
+      ],
+      [
+       "t",
+       212.5,
+       79.0,
+       "1",
+       "k",
+       28
+      ],
+      [
+       "t",
+       325.5,
+       79.0,
+       "2",
+       "k",
+       28
+      ],
+      [
+       "t",
+       269.0,
+       2.700000000000003,
+       "3",
+       "k",
+       28
+      ],
+      [
+       "ring",
+       396.0,
+       4.0,
+       130,
+       150,
+       "b"
+      ]
+     ]
+    }
+   ],
+   "materials": "2 triangle tiles",
+   "show": {
+    "v": [],
+    "ring": [
+     "yes"
+    ]
+   }
+  }
+ }
+}

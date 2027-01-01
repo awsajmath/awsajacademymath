@@ -1,22 +1,24 @@
 {
  "exit-0": {
-  "goal": "We find: a fourth of 16, shared into 4 equal groups.",
+  "goal": "We find: a fourth of 20, shared into 4 equal groups.",
   "steps": [
-   "Count all the counters: 16.",
+   "Count all the counters: 20.",
    "Share them into 4 equal groups, 1 at a time.",
    "Count 1 group.",
-   "So a fourth of 16 is 4."
+   "So a fourth of 20 is 5."
   ],
-  "why": "16 shared into 4 equal groups is 4 in each, and 1 group is a fourth.",
+  "why": "20 shared into 4 equal groups is 5 in each, and 1 group is a fourth.",
   "say": [
-   "16 shared into 4 equal groups.",
-   "4 in each group.",
-   "A fourth of 16 is 4."
+   "20 shared into 4 equal groups.",
+   "5 in each group.",
+   "A fourth of 20 is 5."
   ],
-  "answer": "A fourth of 16 is 4.",
-  "keep": [-1, -1, -1, -1]
+  "answer": "5 on each plate. A fourth of 20 is 5.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["ring", 2, 2, 400, 78]]}, {"k": "own", "marks": [["paint", "M22.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M56.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M90.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M39.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M73.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M164.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M198.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M232.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M181.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M215.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M306.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M340.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M374.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M323.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M357.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M448.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M482.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M516.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M465.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M499.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"]]}, {"k": "own", "marks": [["paint", "M22.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M56.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M90.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M39.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M73.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M164.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M198.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M232.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M181.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M215.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M306.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M340.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M374.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M323.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M357.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M448.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M482.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M516.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M465.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M499.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["ring", 3, 101, 130, 130]]}, [{"k": "own", "marks": [["paint", "M22.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M56.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M90.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M39.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M73.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M164.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M198.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M232.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M181.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M215.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M306.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M340.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M374.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M323.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M357.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M448.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M482.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M516.0 149.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M465.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["paint", "M499.0 183.0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "r"], ["ring", 3, 101, 130, 130]]}, {"k": "gk", "p": [["eq", "A fourth of 20 is {b:5}", 34]]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "4 groups of 5 make what number?"},
   "goal": "We find: how many in all when a fourth is 5.",
   "steps": [
    "A fourth is 1 of 4 equal groups.",
@@ -34,6 +36,7 @@
   "answer": "There are 20 in all."
  },
  "ido-0": {
+  "asks": {"n": 5, "2": "How many plates are a fourth?"},
   "goal": "We find: a fourth of 12.",
   "steps": [
    "Count them all: 12.",
@@ -52,41 +55,7 @@
   "answer": "A fourth of 12 is 3."
  },
  "ido-1": {
-  "goal": "We find: a fourth of 8. We halve, then halve again.",
-  "steps": [
-   "Halve 8: share 8 into 2 equal groups.",
-   "Half of 8 is 4.",
-   "Halve again: share 4 into 2 equal groups.",
-   "Half of 4 is 2.",
-   "So a fourth of 8 is 2."
-  ],
-  "why": "Half of 8 is 4 and half of 4 is 2, so a fourth of 8 is 2.",
-  "say": [
-   "Halve, then halve again.",
-   "Half of 8 is 4.",
-   "Half of 4 is 2.",
-   "A fourth of 8 is 2."
-  ],
-  "answer": "A fourth of 8 is 2."
- },
- "wedo-0": {
-  "goal": "We find: a fourth of 16.",
-  "steps": [
-   "Count them all: 16.",
-   "Look at the 4 plates. Each has the same.",
-   "1 plate is a fourth.",
-   "Count 1 plate: 4.",
-   "So a fourth of 16 is 4."
-  ],
-  "why": "16 on 4 equal plates is 4 on each plate, and 1 plate is a fourth.",
-  "say": [
-   "4 equal plates.",
-   "1 plate is a fourth.",
-   "A fourth of 16 is 4."
-  ],
-  "answer": "A fourth of 16 is 4."
- },
- "wedo-1": {
+  "asks": {"n": 5, "3": "How many are on 1 plate now?"},
   "goal": "We find: a fourth of 8, by sharing 8 counters onto the plates.",
   "steps": [
    "Count the counters: 8.",
@@ -104,7 +73,44 @@
   ],
   "answer": "There are 2 on each plate, so a fourth of 8 is 2."
  },
+ "wedo-0": {
+  "asks": {"n": 5, "3": "How many are on 1 plate?"},
+  "goal": "We find: a fourth of 16.",
+  "steps": [
+   "Count them all: 16.",
+   "Look at the 4 plates. Each has the same.",
+   "1 plate is a fourth.",
+   "Count 1 plate: 4.",
+   "So a fourth of 16 is 4."
+  ],
+  "why": "16 on 4 equal plates is 4 on each plate, and 1 plate is a fourth.",
+  "say": [
+   "4 equal plates.",
+   "1 plate is a fourth.",
+   "A fourth of 16 is 4."
+  ],
+  "answer": "A fourth of 16 is 4."
+ },
+ "wedo-1": {
+  "goal": "We find: a fourth of 8. We halve, then halve again.",
+  "steps": [
+   "Halve 8: share 8 into 2 equal groups.",
+   "Half of 8 is 4.",
+   "Halve again: share 4 into 2 equal groups.",
+   "Half of 4 is 2.",
+   "So a fourth of 8 is 2."
+  ],
+  "why": "Half of 8 is 4 and half of 4 is 2, so a fourth of 8 is 2.",
+  "say": [
+   "Halve, then halve again.",
+   "Half of 8 is 4.",
+   "Half of 4 is 2.",
+   "A fourth of 8 is 2."
+  ],
+  "answer": "A fourth of 8 is 2."
+ },
  "wedo-2": {
+  "asks": {"n": 4, "2": "How many plates make 4?"},
   "goal": "We decide: is Amal right that a fourth of 8 is 4?",
   "steps": [
    "Share 8 onto 4 equal plates.",
@@ -135,6 +141,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "How many are in 1 part?"},
   "goal": "We find: a fourth of 20.",
   "steps": [
    "The whole bar is 20.",
@@ -152,6 +159,7 @@
   "answer": "A fourth of 20 is 5."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "How many does each plate get?"},
   "goal": "We find: a fourth of 4.",
   "steps": [
    "Count them all: 4.",
@@ -199,6 +207,7 @@
   "fill": ["2"]
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Do all the plates have the same?"},
   "goal": "We decide: are the 4 groups equal?",
   "steps": [
    "Count each plate: 1, 3, 1, 3.",
@@ -229,6 +238,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "How many are on each plate now?"},
   "goal": "We find: a fourth of 12, by sharing 12 counters onto the plates.",
   "steps": [
    "Count the counters: 12.",
@@ -247,6 +257,7 @@
   "answer": "There are 3 on each plate, so a fourth of 12 is 3."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "How many equal parts are in the bar?"},
   "goal": "We find: a fourth of 16.",
   "steps": [
    "The whole bar is 16.",
@@ -264,6 +275,7 @@
   "answer": "A fourth of 16 is 4."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "How many plates do we circle?"},
   "goal": "We find: a fourth of the apples.",
   "steps": [
    "Count all the apples: 8.",
@@ -301,21 +313,22 @@
   "note": "Any 1 plate is right."
  },
  "youdo-6": {
-  "goal": "We find: how many in all when a fourth is 2.",
+  "asks": {"n": 4, "2": "How many are in each group?"},
+  "goal": "We decide: which sets we can share into 4 equal groups.",
   "steps": [
-   "A fourth is 1 of 4 equal groups.",
-   "Put 2 in each of the 4 groups.",
-   "Count them all: 2, 4, 6, 8.",
-   "So there are 8 in all."
+   "Look at C: 8 counters.",
+   "Put 1 in each of 4 groups. Then put 1 more in each.",
+   "2 in each group, and 0 left over.",
+   "So 8 counters share into 4 equal groups."
   ],
-  "why": "4 equal groups of 2 make 8, so 2 is a fourth of 8.",
+  "why": "4 equal groups must use all the counters.",
   "say": [
-   "1 group is 2.",
-   "4 equal groups make the whole.",
-   "2, 4, 6, 8.",
-   "2 is a fourth of 8."
+   "Give 1 to each group.",
+   "Then go again.",
+   "8 counters share into 4 equal groups."
   ],
-  "answer": "There are 8 in all."
+  "answer": "8 counters share into 4 equal groups. A and C. B has 2 left over.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 383, 3, 254, 166, "b"]]}, {"k": "own", "marks": [["ring", 383, 3, 254, 166, "b"], ["t", 426.1, 58.7, "1", "k", 30], ["t", 482.9, 58.7, "2", "k", 30], ["t", 541.5, 58.7, "3", "k", 30], ["t", 596.5, 58.7, "4", "k", 30], ["t", 426.1, 115.5, "1", "k", 30], ["t", 482.9, 115.5, "2", "k", 30], ["t", 541.5, 115.5, "3", "k", 30], ["t", 596.5, 115.5, "4", "k", 30]]}, {"k": "own", "marks": [["ring", 383, 3, 254, 166, "b"], ["ring", 395.9, 25, 58.6, 120.7], ["ring", 454.5, 25, 56.8, 120.7], ["ring", 513.1, 25, 56.8, 120.7], ["ring", 569.9, 25, 58.6, 120.7]]}, {"k": "own", "marks": [["ring", 3, 3, 156, 166, "b"], ["ring", 383, 3, 254, 166, "b"]]}]}
  },
  "youdo-7": {
   "goal": "We find: half of 12 and a fourth of 12.",
@@ -395,6 +408,7 @@
   "answer": "Half of 8 is 4."
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "What do 1 ten and 2 ones make?"},
   "goal": "We find: how many counters?",
   "steps": [
    "Touch each counter once.",
@@ -444,6 +458,7 @@
   "answer": "Double 3 is 6."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which shape has 4 equal parts?"},
   "goal": "We decide: which shape shows a fourth?",
   "steps": [
    "A fourth is 1 of 4 equal parts.",
@@ -466,6 +481,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "How many are in 1 equal part?"},
   "goal": "We find: a fourth of 24.",
   "steps": [
    "The whole bar is 24.",
@@ -482,5 +498,23 @@
   "answer": "A fourth of 24 is 6.",
   "pic": {"fp": "1mdw3nv", "first": true, "make": [["Count out 24 counters. Put out 4 plates.", [{"k": "gk", "p": [["cu", [[24, "r"]], {"per": 12}]]}, {"k": "grp", "n": 4, "each": 0, "as": "dot"}]], ["Share the counters, 1 at a time, until none are left.", {"k": "grp", "n": 4, "each": 6, "as": "dot"}], ["Count 1 plate. 1 plate is a fourth.", {"k": "grp", "n": 4, "each": 6, "as": "dot", "ring": [0], "names": ["?", "", "", ""]}]], "see": [["Look at the whole bar. It is 24.", {"k": "own", "crop": [0, -26, 312, 140]}], ["The bar has 4 equal parts. 1 part is a fourth.", {"k": "own", "crop": [0, -26, 312, 140], "marks": [["ring", 4, 46, 76, 64]]}], ["Share 24 dots into the 4 parts. Count 1 part.", [{"k": "own", "crop": [0, -26, 312, 140], "h": 170, "marks": [["ring", 4, 46, 76, 64]]}, {"k": "grp", "n": 4, "each": 6, "as": "dot", "ring": [0]}]], ["So write how many are in 1 part.", [{"k": "own", "crop": [0, -26, 312, 140], "marks": [["ring", 4, 46, 76, 64]]}, {"k": "gk", "p": [["eq", "A fourth of 24 is [?]", 36]]}]]], "write": [{"k": "own", "crop": [0, -26, 312, 140]}, {"k": "own", "crop": [0, -26, 312, 140], "marks": [["ring", 4, 46, 76, 64]]}, [{"k": "own", "crop": [0, -26, 312, 140], "h": 170, "marks": [["ring", 4, 46, 76, 64], ["fill", 14, 60, 56, 40, "w"], ["t", 42, 78, "6", "b", 34]]}, {"k": "grp", "n": 4, "each": 6, "as": "dot", "ring": [0]}], [{"k": "own", "crop": [0, -26, 312, 140], "marks": [["ring", 4, 46, 76, 64], ["fill", 14, 60, 56, 40, "w"], ["t", 42, 78, "6", "b", 34]]}, {"k": "gk", "p": [["eq", "A fourth of 24 is {b:6}", 36]]}]]},
   "ask": "Complete the sentence. // A fourth of 24 is [6]."
+ },
+ "youdo-9": {
+  "asks": {"n": 4, "3": "What is a fourth of 8?"},
+  "goal": "We find: a fourth of the number.",
+  "steps": [
+   "Draw 2 dots in each box.",
+   "Count all the dots: 8.",
+   "1 group has 2.",
+   "So a fourth of 8 is 2."
+  ],
+  "why": "A fourth is 1 of 4 equal groups.",
+  "say": [
+   "Put the same number",
+   "of dots in each box.",
+   "A fourth of 8 is 2."
+  ],
+  "answer": "A fourth of 8 is 2. A fourth of 4 is 1. A fourth of 12 is 3.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A fourth of ? is 2."]}]]], "write": [[{"k": "own", "marks": [["paint", "M38.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M81.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M201.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M244.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M364.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M407.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M527.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M570.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"]]}, {"k": "eq", "rows": ["A fourth of ? is 2."]}], [{"k": "own", "marks": [["paint", "M38.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M81.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M201.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M244.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M364.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M407.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M527.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M570.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["t", 54, 93, "1", "k", 23.2], ["t", 97, 93, "2", "k", 23.2], ["t", 217, 93, "3", "k", 23.2], ["t", 260, 93, "4", "k", 23.2], ["t", 380, 93, "5", "k", 23.2], ["t", 423, 93, "6", "k", 23.2], ["t", 543, 93, "7", "k", 23.2], ["t", 586, 93, "8", "k", 23.2]]}, {"k": "eq", "rows": ["A fourth of ? is 2."]}], [{"k": "own", "marks": [["paint", "M38.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M81.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M201.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M244.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M364.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M407.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M527.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M570.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["ring", 32.5, 71.5, 86, 43]]}, {"k": "eq", "rows": ["A fourth of ? is 2."]}], [{"k": "own", "marks": [["paint", "M38.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M81.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M201.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M244.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M364.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M407.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M527.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M570.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"]]}, {"k": "eq", "rows": ["A fourth of 8 is 2."]}]]}
  }
 }

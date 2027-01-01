@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "The angle is bigger than a right angle but less than a straight line.",
-   "ask": "Is the angle acute, right, obtuse or reflex?",
+   "say": "Look inside the shape at each corner.",
+   "ask": "What is the name of each angle?",
    "look_for": {
-    "right": "obtuse",
-    "mistake": "Says acute: mixes up acute and obtuse."
+    "right": "A right, B obtuse, C acute, D right",
+    "mistake": "Names the angle outside the shape."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The length of the lines does not change the angle.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Are angles x and y acute or obtuse?",
    "look_for": {
-    "right": "False. Both angles are 130°, so both are obtuse. The length of the lines does not change the angle.",
-    "mistake": "Agrees with Bilal: thinks shorter lines make a smaller angle."
+    "right": "Ali: False. Both angles are 130°, so both are obtuse. The length of the lines does not change the angle.",
+    "mistake": "Lulwa: looks at the lines, not the opening."
    }
   },
   {
@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Look inside the shape at each corner.",
-   "ask": "What is the name of each angle?",
+   "say": "Look at the turn between the 2 lines of each angle.",
+   "ask": "Which angle is greater than 90° and less than 180°?",
    "look_for": {
     "right": "B",
-    "mistake": "Names the angle outside the shape."
+    "mistake": "Circles an angle that is less than 90°."
    }
   },
   {
@@ -175,19 +175,19 @@
   {
    "n": 20,
    "say": "Work alone and show me what you learned today.",
-   "ask": "Which shapes have an obtuse angle?",
+   "ask": "What is the name of angle A? Of angle B?",
    "look_for": {
-    "right": "B, D, F and H (hexagon, parallelogram, obtuse triangle, pentagon)",
-    "mistake": "Misses the obtuse angle in a triangle, or picks a rectangle."
+    "right": "A: obtuse · B: reflex",
+    "mistake": "B: writes obtuse: looks at the side with no red mark."
    }
   },
   {
    "n": 21,
-   "say": "Look inside the shape at each corner.",
-   "ask": "What is the name of each angle?",
+   "say": "The angle is bigger than a right angle but less than a straight line.",
+   "ask": "Is the angle acute, right, obtuse or reflex?",
    "look_for": {
-    "right": "A right, B obtuse, C acute, D right",
-    "mistake": "Names the angle outside the shape."
+    "right": "obtuse",
+    "mistake": "Says acute: mixes up acute and obtuse."
    }
   },
   {
@@ -206,6 +206,15 @@
    "look_for": {
     "right": "Obtuse. 90° + 3° = 93°, which is greater than 90°.",
     "mistake": "Says acute: takes 3 from 90."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Acute is less than 90°. Reflex is more than 180°.",
+   "ask": "Which angle needs only 2 cards?",
+   "look_for": {
+    "right": "Acute 25° obtuse 125° reflex 215°. Obtuse: 125 or 152. Reflex: 215 or 251.",
+    "mistake": "Makes an obtuse angle bigger than 180°."
    }
   }
  ]

@@ -86,7 +86,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find and draw horizontal and vertical lines."
-finish_warm(L, WARM4, "Count in 4s for 6 × 4; count on in 5s on a clock; add the tens, then the ones; touch and count each corner.")
+finish_warm(L, WARM4, "Count in 4s for 6 × 4; count on in 5s on a clock; add the ones, then the tens; touch and count each corner.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 4 · Step 5 · Horizontal and vertical"
 L["guide_url"] = "https://drive.google.com/file/d/1Vjx1IT0asgHI7qNQLgLhTpKi8plj61FF/view"
@@ -242,7 +242,7 @@ L["warm4_guides"] = [
          tools=[{"k": "clock", "time": "2:10", "to": "2:45"}],
          support=dict(concrete=["Set a clock to 2:10.", "Move the minute hand in 5s to 2:45, counting jumps."], visual=["Time number line 2:10 to 2:45.", "Jump in 5s: 7 jumps, 35 minutes."],
                       say="“2:10 to 2:45 is 35 minutes.”", tools=[{"k": "clock", "time": "2:10", "to": "2:45"}])),
-    _gdl(intro="In this box we find 34 + 25.", steps=["Add the tens: 30 + 20 = 50.", "Add the ones: 4 + 5 = 9.", "Write 59."],
+    _gdl(intro="In this box we find 34 + 25.", steps=["Add the ones: 4 + 5 = 9.", "Add the tens: 30 + 20 = 50.", "Write 59."],
          point="Tens join tens and ones join ones: 5 tens and 9 ones is 59.", ell="Frame: “34 + 25 = ___.”",
          tier2="Build both numbers with base 10.", watch="Writing 5 + 9 = 14. Response: “5 tens is 50.”",
          tools=[{"k": "bundles", "tens": 5, "ones": 9}, {"k": "numberline", "from": 30, "to": 60, "step": 10, "labels": "all", "open": True, "jumps": [[34, 54, "+20"], [54, 59, "+5"]]}],

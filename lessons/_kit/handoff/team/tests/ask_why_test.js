@@ -4,7 +4,9 @@
    2 Steps and the Guide, one lesson of each grade: the Guide's line is the line of the step on the board, and the last step has the Why.
    3 MW4K sheets (a blank page stands in for the PDF): the sheet's own steps ask first too, and end with the Why.
    Needs a server on the repo (python3 -m http.server 8977). ONLY=1, 2 or 3: that part only. */
-const { chromium } = require('playwright'), path = require('path'), fs = require('fs'), ROOT = path.join(__dirname, '../../../../..');
+require('./teacher_view.js');
+require('./tools_ready.js');
+const { chromium } = require('./long_steps'), path = require('path'), fs = require('fs'), ROOT = path.join(__dirname, '../../../../..');
 const PORT = process.argv[2] || 8977, B = `http://127.0.0.1:${PORT}`, ONLY = process.env.ONLY || '123';
 let good = 0, bad = 0; const ok = (c, m) => { c ? good++ : (bad++, console.log('  FAIL ' + m)); };
 const TOOLS = [
@@ -21,7 +23,7 @@ function blank(n) {
 }
 (async () => {
   const br = await chromium.launch();
-  const page = async (o = {}) => { const c = await br.newContext(Object.assign({ viewport: { width: 1366, height: 800 }, serviceWorkers: 'block' }, o)), p = await c.newPage(); p.on('pageerror', e => ok(false, 'page error ' + e.message)); await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' })); return p; };
+  const page = async (o = {}) => { const c = await br.newContext(Object.assign({ viewport: { width: 1366, height: 800 }, serviceWorkers: 'block' }, o)), p = await c.newPage(); await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } }); p.on('pageerror', e => ok(false, 'page error ' + e.message)); await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' })); return p; };
   const lesson = async (p, l) => { await p.goto(`${B}/lessons/${l}/index.html?layout=aplus&bar=simple`); await p.waitForFunction(() => window.AwsajAplus && AwsajAplus.ready && window.AwsajTK && window.AwsajSteps && AwsajSteps.ready, null, { timeout: 60000 }); await p.waitForTimeout(600); };
 
   async function tools() {

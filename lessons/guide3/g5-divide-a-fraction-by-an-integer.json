@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Share the 9 parts between 3.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 9/10 ÷ 3?",
    "look_for": {
-    "right": "3/10",
-    "mistake": "Writes 3/30: divides the top by 3 and also multiplies the bottom by 3."
+    "right": "Saad: 3/10",
+    "mistake": "Dana: divides the top and multiplies the bottom too."
    }
   },
   {
@@ -129,29 +129,29 @@
   },
   {
    "n": 15,
-   "say": "There are 2 steps.",
-   "ask": "How much juice is in each cup?",
+   "say": "The parts are elevenths. Share the number of parts.",
+   "ask": "Each group has 2 parts. How many parts for 2 groups?",
    "look_for": {
-    "right": "8/10 − 2/10 = 6/10 . 6/10 ÷ 3 = 2/10 of a liter in each cup.",
-    "mistake": "Dividing 8 tenths by 3."
+    "right": "4/11 ÷ 2 = 2/11 · 6/11 ÷ 3 = 2/11 · 10/11 ÷ 5 = 2/11. Also 8 elevenths ÷ 4. Dividing by 1 works too.",
+    "mistake": "Divides the denominator too."
    }
   },
   {
    "n": 16,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How much juice is in each cup?",
+   "ask": "Problem 1: What is 4/5 ÷ 2?",
    "look_for": {
-    "right": "1: 2/5 · 2: 1/10 . 1/27 . · 3: 8/10 − 2/10 = 6/10 . 6/10 ÷ 3 = 2/10 of a liter in each cup.",
-    "mistake": "Forgetting to subtract what Omar drinks."
+    "right": "1: 2/5 · 2: 1/10 . 1/27 . · 3: 4/11 ÷ 2 = 2/11 · 6/11 ÷ 3 = 2/11 · 10/11 ÷ 5 = 2/11. Also 8 elevenths ÷ 4. Dividing by 1 works too.",
+    "mistake": "Problem 1: Writes 2/10 for 1: halves the top and also doubles the bottom."
    }
   },
   {
    "n": 17,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is 6/7 ÷ 3?",
+   "ask": "Will the top number share? If not, what do we split?",
    "look_for": {
-    "right": "1: 2/7 · 2: 1/27",
-    "mistake": "Writes 6/21 for 1: multiplies the bottom by 3 and keeps the top."
+    "right": "1: 2/7 · 2: 1/20",
+    "mistake": "Writes 1/9 for 2: adds 5 + 4 to find the parts."
    }
   },
   {
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Ali cuts 5/9 of a pizza into 3 equal pieces.",
-   "ask": "What fraction is each piece?",
+   "say": "Split every part. Then there are 12 parts.",
+   "ask": "If you split every third into 4, how many parts?",
    "look_for": {
-    "right": "5/27 ( 5/9 ÷ 3: split every ninth into 3)",
-    "mistake": "Writes 5/3: divides the 9 by 3 instead of splitting every ninth."
+    "right": "1/3 ÷ 4 = 1/12 · 1/2 ÷ 6 = 1/12 · 1/4 ÷ 3 = 1/12. Also 1 sixth ÷ 2. The 2 numbers multiply to 12.",
+    "mistake": "Uses 2 numbers that add to 12."
    }
   }
  ]

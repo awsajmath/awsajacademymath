@@ -1,9 +1,9 @@
 {
  "slug": "k-the-number-line-to-20",
  "lines": {
+  "e2cd30074a": "Smaller: count back 3, 2, 1 first. Then 6, 5, 4, ?",
   "6412565f91": "Smaller: count the top row of 4 first. Then count on to 8.",
   "2b0fc158c3": "Choice of 2: show only the circle and a square. Ask, which is round?",
-  "c31e8bfeda": "Smaller: 5 and 1 more first. Then 5 and 2 more.",
   "85d81b53ef": "Say it first: echo 10, 20, 30, 40, 50. Then ask, what comes next?",
   "843676f594": "Smaller: 4, 5, ? first. Then 14, 15, ?",
   "e6e36ab11d": "Pair it: 1 less than 3, then 1 less than 13. Ask, what is the same?",
@@ -26,9 +26,12 @@
   "4debc99226": "Fewer: count on only: 14, 15, 16. Then count back.",
   "3fdc7c2440": "Smaller: a line 10 to 15 first. Count on to the arrow.",
   "c99a39bcf4": "Fewer: find the start only. Count back from 11: 10, 9, 8, 7.",
-  "923fe7849b": "Fewer: write 19 and 18 only. Count back from 20.",
   "d3720861e5": "Fewer: find the start only. Count back from 11: 10, 9, 8, 7.",
   "775c0d91ab": "Fewer: count on only: 14, 15, 16. Then count back.",
-  "7f482c5939": "Give the first step: count back 10, 9 together. Ask, is that the start?"
+  "7f482c5939": "Give the first step: count back 10, 9 together. Ask, is that the start?",
+  "c3df1da88a": "Give the first step: 16 is written. Student counts on to 18.",
+  "de8447fa9a": "Do 1 way together. Then the student makes a different one.",
+  "7a0ad2b214": "Do 1 way together. Then the student makes a different one.",
+  "6c254263a1": "Fewer: write 19 and 18 only. Count back from 20."
  }
 }

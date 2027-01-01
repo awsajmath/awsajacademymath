@@ -246,7 +246,7 @@ L["warm4_guides"] = [
     gd(intro="In this box we multiply: 3 groups of 5.", steps=["Count in 5s 3 times.", "5, 10, 15.", "Write 15."], point="3 × 5 is 3 equal groups of 5.", ell="Frame: “3 groups of 5 is ___.”",
        tier2="Show 3 hands.", watch="Writing 8. Response: “× means groups of.”", tools=[{"k": "equalgroups", "groups": 3, "each": 5, "total": 15}],
        support=S(["Make 3 towers of 5 cubes. Count in 5s."], ["Draw 3 rows of 5 dots."], "“3 fives is 15.”", [{"k": "array", "rows": 3, "cols": 5}])),
-    gd(intro="In this box we subtract 83 − 46.", steps=["83 − 40 = 43.", "43 − 3 = 40.", "40 − 3 = 37."], point="Taking 46 as 40, 3 and 3 uses 40 as a stop.",
+    gd(intro="In this box we subtract 83 − 46.", steps=["83 − 3 = 80.", "80 − 3 = 77.", "77 − 40 = 37."], point="Taking 46 as 40, 3 and 3 uses 40 as a stop.",
        ell="Frame: “83 take away 46 is ___.”", tier2="Use base 10.", watch="Writing 43 (6 − 3). Response: “Can we take 6 ones from 3 ones?”",
        tools=[{"k": "column", "op": "-", "a": 83, "b": 46, "mode": "steps"}],
        support=S(["Build 83 with rods and cubes. Swap 1 rod for 10 cubes.", "Take away 4 rods and 6 cubes.", "Count: 37."], ["Number line: back 40, back 3, back 3."],

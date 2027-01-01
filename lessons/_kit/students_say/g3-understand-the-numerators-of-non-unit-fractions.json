@@ -2,7 +2,7 @@
  "slug": "g3-understand-the-numerators-of-non-unit-fractions",
  "scripts": {
   "ef3d59cf27": "*Multiply* is equal groups. / I count in 5s. | 5, 10, 15, 20, 25, 30, [35]. / 5 × 7 = [35].",
-  "5a7ffd2b53": "I take away 28 / in *parts*: 20, 3, 5. | 73 − 20 = [53]. / [53] − 3 = [50]. / [50] − 5 = [45].",
+  "5a7ffd2b53": "I take away 28 / in *parts*: 3, 5, 20. | 73 − 3 = [70]. / [70] − 5 = [65]. / [65] − 20 = [45]. / 73 − 28 = [45].",
   "01a8189827": "The digit's *place* / gives its value. / The 3 is in the [tens]. | The 3 is worth [30].",
   "cd2dfd947a": "I start with / the *biggest* coin. / Then I count on. | 50, 60, 70, [75]. / There are [75] dirhams.",
   "e251a2d99f": "[4] *equal parts*. / [1] is shaded. | It is [1 fourth].",
@@ -31,6 +31,9 @@
   "bd775f892f": "Each shaded part / is *1 fifth*. | 5 equal parts, 2 shaded. / It is [2 fifths]. / That is [2] groups of 1 fifth.",
   "4cd8c2768d": "Each shaded part / is *1 fourth*. | 1, 2, 3 fourths. / 3 fourths is [3] groups / of 1 fourth.",
   "81fab77174": "Each part / is *1 sixth*. | 5 sixths is [5] groups / of 1 sixth.",
-  "e3f5e4d13d": "Each part / is *1 seventh*. | 4 sevenths is [4] groups / of 1 seventh."
+  "e3f5e4d13d": "Each part / is *1 seventh*. | 4 sevenths is [4] groups / of 1 seventh.",
+  "0a3b4090d1": "The *denominator* counts / all the equal parts. / The *numerator* counts shaded parts. | 4 equal parts. / 3 are shaded. / It is [3 fourths].",
+  "b9e6336778": "2 fifths is 2 groups / of 1 fifth. | [2/5]",
+  "38a7f1dca1": "4 parts are shaded. / Each part is 1 sixth. | [4/6] is [4] groups of [1/6]"
  }
 }

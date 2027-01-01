@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Read the scale that starts at 0 on the arm.",
-   "ask": "What is the angle?",
+   "say": "I read 115°. That is more than 90° and less than 180°, so it is obtuse.",
+   "ask": "What type is 115°?",
    "look_for": {
-    "right": "35",
-    "mistake": "Reading the wrong scale: 145°."
+    "right": "obtuse",
+    "mistake": "Reads 65° and circles acute: uses the wrong scale."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Read the scale that starts at 0.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the angle?",
    "look_for": {
-    "right": "125",
-    "mistake": "Reading the wrong scale: 55°."
+    "right": "Fatima: 125",
+    "mistake": "Ali: reads the wrong scale."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What type of angle is it?",
    "look_for": {
     "right": "obtuse",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles acute: does not compare with a right angle."
    }
   },
   {
@@ -142,16 +142,16 @@
    "ask": "What is the angle?",
    "look_for": {
     "right": "60",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Reads the wrong scale: writes 120."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Is it more or less than 90°?",
    "look_for": {
     "right": "acute (less than 90°)",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles right: 89° looks like 90°."
    }
   },
   {
@@ -160,38 +160,47 @@
    "ask": "What is the angle?",
    "look_for": {
     "right": "150",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Reads the wrong scale: writes 30."
    }
   },
   {
    "n": 19,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "An obtuse angle is between 90° and 180°.",
+   "ask": "How many degrees are in a full turn?",
    "look_for": {
-    "right": "360 − 70 = 290°",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Small 120°, reflex 240° · small 150°, reflex 210° · small 95°, reflex 265°. Check: the 2 angles add to 360°.",
+    "mistake": "Makes the 2 angles add to 180°."
    }
   },
   {
    "n": 20,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "What is the reflex angle when the small one is 70°?",
+   "ask": "Problem 1: What type of angle is it?",
    "look_for": {
-    "right": "1: obtuse · 2: 60 · 3: acute (less than 90°) · 4: 150 · 5: 360 − 70 = 290°",
-    "mistake": "Writing 110 by using 180."
+    "right": "1: obtuse · 2: 60 · 3: acute (less than 90°) · 4: 150 · 5: Small 120°, reflex 240° · small 150°, reflex 210° · small 95°, reflex 265°. Check: the 2 angles add to 360°.",
+    "mistake": "Problem 1: Circles acute: does not compare with a right angle."
    }
   },
   {
    "n": 21,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What type of angle is 122°?",
+   "ask": "Which scale starts at 0? Is it more or less than 90°?",
    "look_for": {
-    "right": "obtuse",
-    "mistake": "Writes 140 for 2: reads the outer scale, not the one that starts at 0."
+    "right": "75°; acute",
+    "mistake": "Writes 105°: reads the wrong scale."
    }
   },
   {
    "n": 22,
+   "say": "Now try this one on your own.",
+   "ask": "What is the angle?",
+   "look_for": {
+    "right": "40",
+    "mistake": "Reads the wrong scale: writes 140."
+   }
+  },
+  {
+   "n": 23,
    "say": "Acute is less than 90°.",
    "ask": "Which angles are acute?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Line up 0 on one arm.",
    "ask": "Where do you mark 65°?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Let's remember how big an acute angle can be.",
    "ask": "Why is Mo wrong?",
    "look_for": {
@@ -218,12 +227,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Now try this one on your own.",
-   "ask": "What is the angle?",
+   "n": 26,
+   "say": "Pick the acute angle. Then add 50°.",
+   "ask": "Is your second angle more than 90°?",
    "look_for": {
-    "right": "40",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Acute 60° obtuse 110°. The acute angle is between 40° and 90°.",
+    "mistake": "Picks 30°. Then 80° is acute, not obtuse."
    }
   }
  ]

@@ -1,8 +1,8 @@
 {
  "slug": "k-compare-lengths-and-heights",
  "lines": {
+  "1d42199c6a": "Smaller: 1 less than 3 first, then 1 less than 9. Say the number before.",
   "81ee32e26b": "Smaller: count 5 balls first, then all 9. Say the last number again.",
-  "5a1e12ba59": "Prerequisite first: 1 more than 3, then 1 more than 4. Then 3 and 2.",
   "b7b9be04be": "Smaller: towers of 3 and 1 first. Ask, which is taller? Then 8 and 5.",
   "a11277007b": "Choice of 2: show only the square and the circle. Ask, which has 4 sides?",
   "f9363d9d50": "Act it out: build towers of 1 and 7 cubes. Ask, which goes high up? Then 3 and 7.",
@@ -25,6 +25,10 @@
   "d0918ad66e": "Give the first step: B is moved to A's start. Student says which goes further.",
   "0b5fda3425": "Give the first step: mark the start and the end of the first ribbon. Student draws past the end mark.",
   "03c3639667": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "d9ad769958": "Say it first: teacher says B is longer than A. Student says only the A sentence."
+  "d9ad769958": "Say it first: teacher says B is longer than A. Student says only the A sentence.",
+  "85e185169d": "Smaller: trains of 2 and 6 cubes first. Then the picture.",
+  "f3b3e52767": "Start with 2 words: tall or short? Point to the tree. Then do heavy or light.",
+  "2a7bd3c865": "Do 1 way together. Then the student makes a different one.",
+  "4317c17751": "First task: compare 2 real pencils only."
  }
 }

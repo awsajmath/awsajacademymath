@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",
@@ -257,7 +257,7 @@
      "paper": "g1-place-value/standard-pre.pdf",
      "key": "g1-place-value/standard-pre-key.pdf",
      "pages": 6,
-     "minutes": 8,
+     "minutes": 14,
      "items": [
       {
        "id": "G1_NBT_1-standard-pre-1",
@@ -1152,7 +1152,7 @@
      "paper": "g1-place-value/priority-pre.pdf",
      "key": "g1-place-value/priority-pre-key.pdf",
      "pages": 6,
-     "minutes": 8,
+     "minutes": 14,
      "items": [
       {
        "id": "G1_NBT_1-priority-pre-1",
@@ -1977,7 +1977,7 @@
      "paper": "g1-place-value/essential-pre.pdf",
      "key": "g1-place-value/essential-pre-key.pdf",
      "pages": 6,
-     "minutes": 8,
+     "minutes": 14,
      "items": [
       {
        "id": "G1_NBT_1-essential-pre-1",

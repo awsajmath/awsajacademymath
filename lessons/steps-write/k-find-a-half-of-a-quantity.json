@@ -18,40 +18,40 @@
   "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
-  "goal": "We find: the whole that 4 is half of.",
+  "goal": "We find: half of 8 cookies.",
   "steps": [
-   "Both halves are 4. The whole is 4 + 4.",
-   "Draw a ten frame. Draw 4 dots on top and 4 below.",
-   "Count the top row: 4. Count on along the bottom row: 5, 6, 7, 8.",
-   "So 4 is half of 8."
-  ],
-  "why": "4 and 4 make 8, so 4 is 1 of 2 equal groups of 8.",
-  "say": [
-   "4 is half.",
-   "The whole is double 4.",
-   "4 + 4 = 8."
-  ],
-  "answer": "4 is half of 8.",
-  "note": "The answer key is empty; the answer 8 is from the guide.",
-  "keep": [{"k": "gk", "p": [["pw", "?", ["4", "4"]]]}, {"k": "grid", "x": [0, 5], "y": [0, 2], "noax": true, "cir": [[0.5, 1.5, 0.32, "r"], [1.5, 1.5, 0.32, "r"], [2.5, 1.5, 0.32, "r"], [3.5, 1.5, 0.32, "r"], [0.5, 0.5, 0.32, "b"], [1.5, 0.5, 0.32, "b"], [2.5, 0.5, 0.32, "b"], [3.5, 0.5, 0.32, "b"]]}, [{"k": "grid", "x": [0, 5], "y": [0, 2], "noax": true, "cir": [[0.5, 1.5, 0.32, "r"], [1.5, 1.5, 0.32, "r"], [2.5, 1.5, 0.32, "r"], [3.5, 1.5, 0.32, "r"], [0.5, 0.5, 0.32, "b"], [1.5, 0.5, 0.32, "b"], [2.5, 0.5, 0.32, "b"], [3.5, 0.5, 0.32, "b"]]}, {"k": "eq", "rows": ["4 + 4 = ?"]}], [{"k": "grid", "x": [0, 5], "y": [0, 2], "noax": true, "cir": [[0.5, 1.5, 0.32, "r"], [1.5, 1.5, 0.32, "r"], [2.5, 1.5, 0.32, "r"], [3.5, 1.5, 0.32, "r"], [0.5, 0.5, 0.32, "b"], [1.5, 0.5, 0.32, "b"], [2.5, 0.5, 0.32, "b"], [3.5, 0.5, 0.32, "b"]]}, {"k": "eq", "rows": ["4 + 4 = 8", "4 is half of 8"]}]]
- },
- "ido-0": {
-  "goal": "We find: half of 8 candies.",
-  "steps": [
-   "Count the candies: 8.",
-   "Share 8 into 2 equal groups.",
-   "Put 1 candy on each plate. Keep going until none are left.",
+   "Count the cookies: 8.",
+   "Put 1 on each plate. Go on until none are left.",
    "Check: 4 and 4. The groups are equal.",
-   "Count 1 group: 4.",
    "So half of 8 is 4."
   ],
-  "why": "8 shared into 2 equal groups is 4 and 4, and 1 group is half.",
+  "why": "8 makes 2 equal groups of 4, and 1 group is half.",
   "say": [
-   "Half is 1 of 2 equal groups.",
-   "4 and 4 are equal.",
+   "Share into 2 equal groups.",
+   "1 group is half.",
    "Half of 8 is 4."
   ],
-  "answer": "Half of 8 is 4."
+  "answer": "4 on each plate. Half of 8 is 4.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["ring", 4, 6, 162, 92]]}, {"k": "own", "marks": [["paint", "M307.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M421.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"]]}, {"k": "own", "marks": [["paint", "M307.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M335.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M307.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M335.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M421.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M449.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M421.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M449.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"]]}, [{"k": "own", "marks": [["paint", "M307.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M335.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M307.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M335.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M421.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M449.0 40.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M421.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["paint", "M449.0 68.0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r"], ["ring", 279, 3, 102, 102]]}, {"k": "gk", "p": [["eq", "Half of 8 is {b:4}", 34]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: half of 18. Then we say it another way.",
+  "steps": [
+   "Count the candies: 18. This is the whole.",
+   "Put 1 candy on each plate. Keep going until none are left.",
+   "Check: 9 and 9. The groups are equal.",
+   "1 group is half. Half of 18 is 9.",
+   "Put the groups together: 9 and 9 make 18.",
+   "So 9 is half of 18."
+  ],
+  "why": "Half is 1 of 2 equal groups. The 2 groups together make the whole.",
+  "say": [
+   "Half of 18 is 9.",
+   "9 and 9 make 18.",
+   "9 is half of 18."
+  ],
+  "answer": "Half of 18 is 9. 9 is half of 18."
  },
  "wedo-0": {
   "goal": "We find: half of the 6 crayons.",
@@ -70,6 +70,7 @@
   "answer": "Circle 3 crayons. Half of 6 is 3."
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "Are the colored and white counters equal?"},
   "goal": "We find: half of the 4 counters.",
   "steps": [
    "Count the counters: 4.",
@@ -103,6 +104,7 @@
   "answer": "Half of 10 is 5."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "What is 7 more than 7?"},
   "goal": "We find: the whole that 7 is half of.",
   "steps": [
    "Both halves are 7. The whole is 7 + 7.",
@@ -136,6 +138,7 @@
   "answer": "Half of 4 is 2."
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "How many are colored? How many are white?"},
   "goal": "We find: half of the 6 counters.",
   "steps": [
    "Count the counters: 6.",
@@ -169,6 +172,7 @@
   "answer": "Half of 10 is 5."
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "How many of the 2 rows is half?"},
   "goal": "We find: half of 12.",
   "steps": [
    "There are 12 dots in 2 equal rows.",
@@ -216,6 +220,7 @@
   "answer": "Half of 16 is 8."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Start at 5. What is 5 more?"},
   "goal": "We find: the whole that 5 is half of.",
   "steps": [
    "Both halves are 5. The whole is 5 + 5.",
@@ -232,44 +237,25 @@
   "answer": "5 is half of 10."
  },
  "youdo-6": {
-  "goal": "We decide: is half of 8 equal to 2?",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "There are 8 dots in 2 equal rows.",
-   "Half is 1 of the 2 equal rows.",
-   "Tariq says 2. But 2 dots do not make a full row.",
-   "So count 1 row: 4. Circle False. Half of 8 is 4."
+   "Count the counters: 8.",
+   "Half of 8 is 4.",
+   "Color the 4 counters in the top row.",
+   "So 4 on the left side is a new way."
   ],
-  "why": "Half is 1 of 2 equal parts. 2 and 2 make 4, not 8.",
+  "why": "Half is always 4, but it can be any 4 counters.",
   "say": [
-   "2 equal rows.",
-   "1 row is half.",
-   "Half of 8 is 4."
+   "Half of 8",
+   "is the same number each time.",
+   "4 on the left side",
+   "is a new way."
   ],
-  "answer": "False. Half of 8 is 4.",
-  "pic": {
-   "fp": "184s8gn",
-   "make": [
-    ["Take 8 counters and 2 plates.", {"k": "gk", "p": [["cu", [[8, "r"]], {"per": 11}], ["grp", 2, 0, {"k": "ring"}]]}],
-    ["Put 1 on each plate. Do it again and again.", {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}], ["grp", 2, 2, {"k": "ring"}]]}],
-    ["Put the last 2 on the plates. Count 1 plate. Is it 2?", {"k": "gk", "p": [["cu", [[2, "r"]], {"per": 11}], ["grp", 2, 3, {"k": "ring"}]]}]
-   ],
-   "see": [
-    ["Count all the dots.", {"k": "own", "marks": [["t", 26, 26, "1", "w", 28], ["t", 74, 26, "2", "w", 28], ["t", 122, 26, "3", "w", 28], ["t", 170, 26, "4", "w", 28], ["t", 26, 74, "5", "w", 28], ["t", 74, 74, "6", "w", 28], ["t", 122, 74, "7", "w", 28], ["t", 170, 74, "?", "w", 28]]}],
-    ["There are 8 dots.", {"k": "own", "marks": [["t", 26, 26, "1", "w", 28], ["t", 74, 26, "2", "w", 28], ["t", 122, 26, "3", "w", 28], ["t", 170, 26, "4", "w", 28], ["t", 26, 74, "5", "w", 28], ["t", 74, 74, "6", "w", 28], ["t", 122, 74, "7", "w", 28], ["t", 170, 74, "8", "w", 28]]}],
-    ["Look at the 2 rows. Are they equal?", {"k": "own", "marks": [["path", "M6,6 h184 v40 h-184 Z", "b"], ["path", "M6,54 h184 v40 h-184 Z", "g"]]}],
-    ["Half is 1 of the 2 equal rows. Count 1 row.", {"k": "own", "marks": [["path", "M6,6 h184 v40 h-184 Z", "b"], ["t", 26, 26, "1", "w", 28], ["t", 74, 26, "2", "w", 28], ["t", 122, 26, "3", "w", 28], ["t", 170, 26, "?", "w", 28]]}],
-    ["Tariq says 2. Put a ring on 2 dots. Is it a full row?", {"k": "own", "marks": [["path", "M6,6 h184 v40 h-184 Z", "b"], ["ring", 8, 8, 86, 36]]}],
-    ["So circle True or False. Then write half of 8.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["t", "Half of 8 is 2.", "k", 30], ["opt", ["True", "False"]], ["eq", "Half of 8 is [].", 34]]}]]
-   ],
-   "write": [
-    {"k": "own", "marks": [["t", 26, 26, "1", "w", 28], ["t", 74, 26, "2", "w", 28], ["t", 122, 26, "3", "w", 28], ["t", 170, 26, "4", "w", 28], ["t", 26, 74, "5", "w", 28], ["t", 74, 74, "6", "w", 28], ["t", 122, 74, "7", "w", 28], ["t", 170, 74, "8", "w", 28]]},
-    {"k": "own", "marks": [["path", "M6,6 h184 v40 h-184 Z", "b"], ["t", 26, 26, "1", "w", 28], ["t", 74, 26, "2", "w", 28], ["t", 122, 26, "3", "w", 28], ["t", 170, 26, "?", "w", 28]]},
-    {"k": "own", "marks": [["path", "M6,6 h184 v40 h-184 Z", "b"], ["ring", 8, 8, 86, 36]]},
-    [{"k": "own", "marks": [["path", "M6,6 h184 v40 h-184 Z", "b"], ["t", 26, 26, "1", "w", 28], ["t", 74, 26, "2", "w", 28], ["t", 122, 26, "3", "w", 28], ["t", 170, 26, "4", "w", 28]], "h": 190}, {"k": "gk", "p": [["t", "Half of 8 is 2.", "k", 30], ["opt", ["True", ["False", "now"]]], ["eq", "Half of 8 is {b:4}.", 36]]}]
-   ]
-  }
+  "answer": "Any 4 counters in each box are right.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 54.1, 46.2, "1", "k", 30], ["t", 121.6, 46.2, "2", "k", 30], ["t", 190.8, 46.2, "3", "k", 30], ["t", 258.3, 46.2, "4", "k", 30], ["t", 54.1, 122.5, "5", "k", 30], ["t", 121.6, 122.5, "6", "k", 30], ["t", 190.8, 122.5, "7", "k", 30], ["t", 258.3, 122.5, "8", "k", 30]]}, {"k": "own"}, {"k": "own", "marks": [["paint", "M27 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M95 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M163 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M231 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"]]}, {"k": "own", "marks": [["paint", "M27 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M95 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M163 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M231 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M353 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M421 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M353 122a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M421 122a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "How many dots are in both frames?"},
   "goal": "We find: the whole that 6 is half of.",
   "steps": [
    "Both halves are 6. The whole is 6 + 6.",
@@ -287,6 +273,7 @@
   "keep": [{"k": "gk", "p": [["pw", "?", ["6", "6"]]]}, 1, 2, {"k": "gk", "p": [["pw", "12", ["6", "6"]]]}]
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "What does the last number tell us?"},
   "goal": "We find: how many stars?",
   "steps": [
    "Touch each star once.",
@@ -374,6 +361,7 @@
   }
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "How many sides does a rectangle have?"},
   "goal": "We find: the rectangle.",
   "steps": [
    "The first shape is round. It has no straight sides.",
@@ -398,6 +386,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Do both plates have the same number?"},
   "goal": "We decide: are the 2 groups equal?",
   "steps": [
    "Count the first plate: 2.",
@@ -436,6 +425,7 @@
   "answer": "Half of 14 is 7."
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "What is 9 more than 9?"},
   "goal": "We find: the whole that 9 is half of.",
   "steps": [
    "Both halves are 9. The whole is 9 + 9.",
@@ -451,5 +441,22 @@
   "answer": "9 is half of 18.",
   "pic": {"fp": "1ki1l1g", "first": true, "make": [["Put 9 counters on a ten frame. That is 1 half.", {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}]]}], ["The other half is the same. Put 9 on another ten frame.", {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}]]}]], "see": [["Look at the 2 rows. Each row is 1 half. Each half is 9.", {"k": "own"}], ["Draw 9 dots in 2 ten frames.", {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}]]}], ["Start at 9. Count on the 9 blue dots.", {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}], ["t", "9, 10, 11, ...", "k", 28]]}], ["So write the whole.", {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}], ["eq", "9 is half of [?]", 36]]}]], "write": [{"k": "own"}, {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}]]}, {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}], ["trk", ["10", "11", "12", "13", "14", "15", "16", "17", "18"], {"per": 9}]]}, {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}], ["eq", "9 is half of {b:18}", 36]]}]},
   "ask": "Find the missing number. // 9 is half of [18]."
+ },
+ "youdo-10": {
+  "goal": "We find: half of the number of dots.",
+  "steps": [
+   "Draw 4 dots in each box.",
+   "Count all the dots: 8.",
+   "1 group has 4.",
+   "So half of 8 is 4."
+  ],
+  "why": "Half is 1 of 2 equal groups.",
+  "say": [
+   "Put the same number",
+   "of dots in each box.",
+   "Half of 8 is 4."
+  ],
+  "answer": "Half of 8 is 4. Check: 2 groups the same. Write all, then 1 group.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Half of ? is 4."]}]]], "write": [[{"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M412.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}, {"k": "eq", "rows": ["Half of ? is 4."]}], [{"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M412.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["t", 105, 67, "1", "k", 28.1], ["t", 157, 67, "2", "k", 28.1], ["t", 209, 67, "3", "k", 28.1], ["t", 105, 119, "4", "k", 28.1], ["t", 431, 67, "5", "k", 28.1], ["t", 483, 67, "6", "k", 28.1], ["t", 535, 67, "7", "k", 28.1], ["t", 431, 119, "8", "k", 28.1]]}, {"k": "eq", "rows": ["Half of ? is 4."]}], [{"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M412.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["ring", 80.3, 42.3, 153.4, 101.4]]}, {"k": "eq", "rows": ["Half of ? is 4."]}], [{"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M412.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}, {"k": "eq", "rows": ["Half of 8 is 4."]}]]}
  }
 }

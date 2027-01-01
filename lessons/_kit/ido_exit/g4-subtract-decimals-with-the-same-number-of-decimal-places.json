@@ -1,0 +1,333 @@
+{
+ "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places",
+ "module": "g4_subtract_decimals_with_the_same_number_of_decimal_places",
+ "gap": "The Exit's money problem (4.50 − 1.75) needs 2 exchanges, one from the ones. The I Do shows only 1 exchange, from the tenths.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Huda has QR 6.30. Then she spends QR 2.85. How much is left?\", svg=colsub(\"6.30\", \"2.85\", exch={0: \"\"}), work=AN(big(\"QR {B}\"), \"3.45\"), a=\"QR 3.45\", notes=\"Hundredths: 0 − 5 is not enough. Exchange 1 tenth: 10 − 5 = 5. Tenths: 2 − 8 is not enough. Exchange 1 one: 12 − 8 = 4. Ones: 5 − 2 = 3. QR 3.45.\")",
+   "g": {
+    "intro": "In this problem we subtract money. We exchange 2 times.",
+    "teach": "0 hundredths is not enough: exchange 1 tenth for 10 hundredths. Then 2 tenths is not enough: exchange 1 one for 10 tenths.",
+    "how": [
+     "Exchange 1 tenth: 10 − 5 = 5 hundredths.",
+     "Now 2 tenths are left. Exchange 1 one: 12 − 8 = 4 tenths.",
+     "Ones: 5 − 2 = 3.",
+     "QR 3.45 is left."
+    ],
+    "say": "0 − 5: not enough. / I *exchange* 1 tenth. / 2 − 8: not enough. / I *exchange* 1 one. | QR [3.45] is left.",
+    "tier": "Smaller: 6.30 − 2.15 first (1 exchange, 4.15). Then 6.30 − 2.85.",
+    "watch": "Writing 4.55: 8 − 3 and 5 − 0. Response: “Start at the top. 0 take away 5: enough? If not, exchange.”",
+    "concrete": [
+     "Make 6.30 with place value counters.",
+     "Exchange 1 tenth for 10 hundredths. Take away 5.",
+     "Exchange 1 one for 10 tenths. Take away 8. Take away 2 ones."
+    ],
+    "visual": [
+     "Write 6.30 over 2.85. Line up the points.",
+     "Cross out 3, write 2. Write 10 hundredths.",
+     "Cross out 6, write 5. Write 12 tenths."
+    ],
+    "words": "Can we subtract? If not, exchange 1 from the next place. Check the tenths again after the first exchange.",
+    "best": [
+     {
+      "k": "column",
+      "op": "-",
+      "a": "6.30",
+      "b": "2.85"
+     },
+     {
+      "k": "base10",
+      "a": "6.30",
+      "b": "2.85",
+      "op": "-",
+      "whole": "flat",
+      "cols": [
+       "O",
+       "t",
+       "h"
+      ]
+     },
+     {
+      "k": "pvchart",
+      "digits": "6.30",
+      "cols": [
+       "O",
+       "t",
+       "h"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "0 is not enough, so exchange 1 tenth. Then exchange 1 one.",
+    "ask": "How much is left?",
+    "right": "QR 3.45",
+    "mistake": "Writes QR 4.55: takes the top digit from the bottom digit."
+   },
+   "steps": {
+    "goal": "We find: how much money Huda has left.",
+    "steps": [
+     "Write 6.30 over 2.85. Line up the decimal points.",
+     "Hundredths: 0 is less than 5. Exchange 1 tenth for 10 hundredths: 10 − 5 = 5.",
+     "Tenths: 2 is less than 8. Exchange 1 one for 10 tenths: 12 − 8 = 4.",
+     "Ones: 5 − 2 = 3.",
+     "So 6.30 − 2.85 = 3.45. QR 3.45 is left."
+    ],
+    "why": "1 of a place makes 10 of the place to its right. Check: 3.45 + 2.85 = 6.30.",
+    "say": [
+     "Points under points.",
+     "Not enough: I exchange.",
+     "QR 3.45 is left."
+    ],
+    "answer": "QR 3.45 is left.",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Use counters: 6 ones are 6 riyals. 3 tenths are 30 dirhams.",
+       {
+        "k": "pv",
+        "cols": "O . t h",
+        "cnt": [
+         {
+          "O": 6,
+          "t": 3
+         }
+        ]
+       }
+      ],
+      [
+       "We need to take 5 hundredths. Exchange 1 tenth for 10 hundredths.",
+       {
+        "k": "pv",
+        "cols": "O . t h",
+        "cnt": [
+         {
+          "O": 6,
+          "t": 2,
+          "h": 10
+         }
+        ],
+        "add": {
+         "h": 10
+        }
+       }
+      ],
+      [
+       "Take away 5 hundredths.",
+       {
+        "k": "pv",
+        "cols": "O . t h",
+        "cnt": [
+         {
+          "O": 6,
+          "t": 2,
+          "h": 10
+         }
+        ],
+        "gone": {
+         "h": 5
+        }
+       }
+      ],
+      [
+       "We need to take 8 tenths. Exchange 1 one for 10 tenths.",
+       {
+        "k": "pv",
+        "cols": "O . t h",
+        "cnt": [
+         {
+          "O": 5,
+          "t": 12,
+          "h": 5
+         }
+        ],
+        "add": {
+         "t": 10
+        }
+       }
+      ],
+      [
+       "Take away 8 tenths and 2 ones. Count what is left.",
+       {
+        "k": "pv",
+        "cols": "O . t h",
+        "cnt": [
+         {
+          "O": 5,
+          "t": 12,
+          "h": 5
+         }
+        ],
+        "gone": {
+         "t": 8,
+         "O": 2
+        }
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Huda has QR 6.30. She spends one part. The other part is left.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "QR 6.30",
+          "parts": [
+           [
+            2.85,
+            "spends QR 2.85",
+            "g"
+           ],
+           [
+            3.45,
+            "left ?",
+            "o"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Look at the hundredths: 0 − 5. Not enough. We must exchange.",
+       {
+        "k": "col",
+        "op": "−",
+        "rows": [
+         "6.30",
+         "2.85"
+        ],
+        "ans": "",
+        "heads": true,
+        "hi": [
+         -2
+        ]
+       }
+      ],
+      [
+       "So look at the tenths after the exchange: 2 − 8. Exchange again.",
+       {
+        "k": "col",
+        "op": "−",
+        "rows": [
+         "6.30",
+         "2.85"
+        ],
+        "ans": "",
+        "heads": true,
+        "hi": [
+         -1
+        ],
+        "ex": {
+         "-1": "2",
+         "-2": "10"
+        }
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "6.30",
+        "2.85"
+       ],
+       "ans": "",
+       "heads": true
+      },
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "6.30",
+        "2.85"
+       ],
+       "ans": "?.?5",
+       "heads": true,
+       "hi": [
+        -2
+       ],
+       "ex": {
+        "-1": "2",
+        "-2": "10"
+       }
+      },
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "6.30",
+        "2.85"
+       ],
+       "ans": "?.45",
+       "heads": true,
+       "hi": [
+        -1
+       ],
+       "ex": {
+        "0": "5",
+        "-1": "12",
+        "-2": "10"
+       }
+      },
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "6.30",
+        "2.85"
+       ],
+       "ans": "3.45",
+       "heads": true,
+       "hi": [
+        0
+       ],
+       "ex": {
+        "0": "5",
+        "-1": "12",
+        "-2": "10"
+       }
+      },
+      [
+       {
+        "k": "col",
+        "op": "−",
+        "rows": [
+         "6.30",
+         "2.85"
+        ],
+        "ans": "3.45",
+        "heads": true,
+        "ex": {
+         "0": "5",
+         "-1": "12",
+         "-2": "10"
+        }
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "QR 3.45 is left"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "place value counters (1, 0.1, 0.01), 1 place value chart",
+   "show": {
+    "v": [
+     ""
+    ],
+    "at": {
+     "6": "3",
+     "7": "4",
+     "8": "5"
+    }
+   }
+  }
+ }
+}

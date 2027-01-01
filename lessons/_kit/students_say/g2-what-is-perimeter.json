@@ -26,6 +26,7 @@
   "d92ea30ba6": "*Many shapes* / have a perimeter of 8. | A 2 by 2 square: / 2 + 2 + 2 + 2 / = [8] cm.",
   "2f92a7c50c": "Only a *closed* shape / has a perimeter. | An open shape has a [gap]. / I cannot go all the way [around].",
   "4207f7e80b": "A *pentagon* has / [5] straight sides. | A pentagon has [5] sides.",
-  "4d6e00f667": "Only a *closed* shape / has a perimeter. | [B] and [C] are closed. / A and D have gaps."
+  "4d6e00f667": "Only a *closed* shape / has a perimeter. | [B] and [C] are closed. / A and D have gaps.",
+  "ed9ab80938": "Count the *sides* on the edge only. | perimeter [8] cm and perimeter [10] cm"
  }
 }

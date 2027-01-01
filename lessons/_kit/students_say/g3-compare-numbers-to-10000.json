@@ -1,7 +1,7 @@
 {
  "slug": "g3-compare-numbers-to-10000",
  "scripts": {
-  "f07e2e7d3d": "I add *ones*, then tens. / [13] ones is [1] ten, [3] ones. | 6 + 7 = [13]. / 40 + 30 = [70]. / [70] + [13] = [83].",
+  "f07e2e7d3d": "I add *ones*, then tens. / [13] ones is [1] ten, [3] ones. | 6 + 7 = [13]. / 40 + 30 = [70]. / [70] + [13] = [83]. / 46 + 37 = [83].",
   "cdeb05f6ec": "0 hundreds still needs a *0*. / It keeps each digit in place. | 3 thousands, 0 hundreds, / 4 tens, 6 ones / is [3,046].",
   "7d7d293fe0": "7 ones is 5 or more, / so I [round up]. | 47 is between 40 and 50. / 47 rounds to [50].",
   "4eefb16607": "I add the coins / worth the *most* first. | 25 + 25 = [50] dh. / [50] + 10 = [60] dh.",
@@ -25,6 +25,8 @@
   "e66c4f5e98": "Same thousands and hundreds, / so the *tens* decide. | 3 tens [>] 0 tens. / [6,235] is greater.",
   "a3cc95da31": "Same thousands and hundreds, / so the *tens* decide. | 1 ten [<] 2 tens. / 4,512 [<] 4,521. / It is [False].",
   "dc9b5eb222": "Same units: m. / Same thousands, / so the *hundreds* decide. | 5 hundreds [>] 0 hundreds. / 2,500 m [>] 2,060 m.",
-  "dc658f52d3": "The *greatest digit* goes / in the greatest place. | [7], then [5], then [4], then [1]. / The greatest number is [7,541]."
+  "dc658f52d3": "The *greatest digit* goes / in the greatest place. | [7], then [5], then [4], then [1]. / The greatest number is [7,541].",
+  "629baea72e": "Same thousands, / so the *hundreds* decide. | 7 hundreds > 5 hundreds. / 5,718 [>] 5,518.",
+  "bbb6317ddc": "Look at the thousands first, / then the hundreds. | 4,500 < [5,147] < 7,200"
  }
 }

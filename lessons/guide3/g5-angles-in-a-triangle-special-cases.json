@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Take 100 from 180, then halve.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is a?",
    "look_for": {
-    "right": "40",
-    "mistake": "Writing 80°, forgetting to halve."
+    "right": "Amna: 40",
+    "mistake": "Yousef: forgets to share by 2."
    }
   },
   {
@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do 3 equal angles add to?",
    "look_for": {
     "right": "b) 60°",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles 90°: thinks all special triangles have a right angle."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is a?",
    "look_for": {
     "right": "80",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Uses the top angle as a base angle."
    }
   },
   {
@@ -151,16 +151,16 @@
    "ask": "What is a?",
    "look_for": {
     "right": "62",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Uses the top angle as a base angle."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Is 80° the top angle or a base angle?",
    "look_for": {
-    "right": "80° is the top angle: 50° and 50°",
-    "mistake": "Guesses without looking at the picture."
+    "right": "80° is the top angle: 50° and 50° · Or 80° is a base angle: 80° and 20°",
+    "mistake": "Finds only 1 answer: 50° and 50°."
    }
   },
   {
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "190; 180",
     "mistake": "Thinking any 2 equal angles make an isosceles triangle."
+   }
+  },
+  {
+   "n": 25,
+   "say": "The big angle is the angle that is not equal.",
+   "ask": "If the big angle is 120°, how much is left?",
+   "look_for": {
+    "right": "120°, 30°, 30° · 110°, 35°, 35° · 140°, 20°, 20°. Check: 2 angles are equal. All 3 add to 180°.",
+    "mistake": "Makes 2 big equal angles, like 110° and 110°."
    }
   }
  ]

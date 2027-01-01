@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "Add 1 more group of 45.",
-   "ask": "What is 45 × 6?",
+   "say": "I know 7 × 8 = 56. So 56 tens ÷ 8 is 7 tens.",
+   "ask": "What is 560 ÷ 8?",
    "look_for": {
-    "right": "45; 270",
-    "mistake": "Writes 226: adds 1, not 1 more group of 45."
+    "right": "70, and 560 ÷ 7 = 80.",
+    "mistake": "Writes 7: forgets that 560 is 56 tens."
    }
   },
   {
    "n": 10,
-   "say": "Use the inverse and think in tens.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 480 ÷ 8?",
    "look_for": {
-    "right": "60; 80; 480",
-    "mistake": "Writes 6: uses 48 ÷ 8 = 6 and forgets 480 is 10 times 48."
+    "right": "Reem: 60; 80; 480",
+    "mistake": "Majid: forgets that 480 is 10 times 48."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Look at how each number changes.",
-   "ask": "Is 6,000 − 1,999 equal to 4,000?",
+   "say": "Use the fact you know.",
+   "ask": "Is 0.9 more or less than 1?",
    "look_for": {
-    "right": "True: both numbers are 1 less. False: 6,000 − 1,999 = 4,001.",
-    "mistake": "Says true: thinks the difference stays the same when only 1 number changes."
+    "right": "True. False: 0.9 × 7 = 6.3.",
+    "mistake": "Circles True for both: does not see that 0.9 is 10 times smaller than 9."
    }
   },
   {
@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How does the fact change?",
    "look_for": {
     "right": "90; 40",
     "mistake": "Writes 9: forgets that they are tens."
@@ -130,37 +130,37 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many 25s do you have now?",
    "look_for": {
     "right": "125",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Starts again: does not add 1 more 25."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Is it 1 group more or 1 group less?",
    "look_for": {
     "right": "48; 432 and 48; 528",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Changes the wrong number: adds 10, not 48."
    }
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "What is 8 × QR 1?",
+   "say": "4,800 is 100 times 48.",
+   "ask": "How many times greater than 48 is 4,800?",
    "look_for": {
-    "right": "QR 8; QR 0.08; QR 7.92",
-    "mistake": "Writes QR 7.99: takes away 1 dirham, not 8 dirhams."
+    "right": "60 × 80 = 4,800 · 6 × 800 = 4,800 · 600 × 8 = 4,800. Also 6,000 × 0.8 and more. Turned-around facts work too.",
+    "mistake": "Makes only 1 number 10 times greater and gets 480."
    }
   },
   {
    "n": 18,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How much does Omar pay for 8 pens?",
+   "ask": "Problem 1: What changed? By how much?",
    "look_for": {
-    "right": "1: 420; 4,200; 4.2 · 2: 90; 40 · 3: 125 · 4: 48; 432. 48; 528. · 5: QR 8; QR 0.08; QR 7.92",
-    "mistake": "Writes QR 7.99: takes away 1 dirham, not 8 dirhams."
+    "right": "1: 420; 4,200; 4.2 · 2: 90; 40 · 3: 125 · 4: 48; 432. 48; 528. · 5: 60 × 80 = 4,800 · 6 × 800 = 4,800 · 600 × 8 = 4,800. Also 6,000 × 0.8 and more. Turned-around facts work too.",
+    "mistake": "Problem 1: Writes 42 for 0.7 × 6."
    }
   },
   {
@@ -197,6 +197,15 @@
    "look_for": {
     "right": "825; 825 − 300 = 525. For a difference, take 9 from BOTH numbers. Esraa added 9 to one.",
     "mistake": "Agrees with Esraa: thinks moving the 9 to the other number keeps the difference."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Add 1 more group, or take away 1 group.",
+   "ask": "41 × 15 has 1 more group of what number?",
+   "look_for": {
+    "right": "41 × 15 = 615 · 39 × 15 = 585 · 40 × 16 = 640. 40 × 14 = 560 works too.",
+    "mistake": "Adds 1 to 600 and writes 601."
    }
   }
  ]

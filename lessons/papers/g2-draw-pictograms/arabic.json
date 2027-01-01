@@ -1,0 +1,14 @@
+{
+ "Use the picture graph. 1. Find how many children voted. 2. Find how many more chose yellow than red.": [
+  "استعمل الرسم بالصور. السؤال الأول: كم طفلا صوّت؟ السؤال الثاني: بكم يزيد عدد الأطفال الذين اختاروا اللون الأصفر على عدد الأطفال الذين اختاروا اللون الأحمر؟",
+  0,
+  39913,
+  "38ae21e33a"
+ ],
+ "Use the picture graph. 1. Find how many children voted. 2. Find how many more chose green than yellow.": [
+  "استعمل الرسم بالصور. السؤال الأول: كم طفلا صوّت؟ السؤال الثاني: بكم يزيد عدد الأطفال الذين اختاروا اللون الأخضر على عدد الأطفال الذين اختاروا اللون الأصفر؟",
+  39913,
+  38871,
+  "f374ca16bc"
+ ]
+}

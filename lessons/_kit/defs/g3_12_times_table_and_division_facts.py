@@ -344,7 +344,7 @@ _SUP = {
           "“7 × 10 is 7 groups of 10: 7 tens is 70.”", "Count in 10s on fingers: 1 finger for each ten.", [{"k": "bundles", "tens": 7, "ones": 0}]),
         S(["Make 2 groups of 7 counters.", "Count all: 14."], ["Draw 2 rows of 7 dots.", "Count them."],
           "“× 2 is double. Double 7 is 14.”", "Start with double 5 = 10, then 2 more twos.", [EQG(2, 7)]),
-        S(["Make 18 with 1 ten and 8 ones.", "Make 18 again.", "Put the tens together, then the ones: 20 + 16 = 36."],
+        S(["Make 18 with 1 ten and 8 ones.", "Make 18 again.", "Put the ones together, then the tens: 20 + 16 = 36."],
           ["Draw 2 rows of 1 ten rod and 8 ones.", "Count the tens, then the ones."],
           "“Double 18: double the tens, double the ones, then add.”", "Double 8 first: 16.", [{"k": "bundles", "tens": 2, "ones": 16}]),
     ],

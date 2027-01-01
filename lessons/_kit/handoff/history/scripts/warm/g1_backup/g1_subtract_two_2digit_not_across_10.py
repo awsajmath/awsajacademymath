@@ -209,7 +209,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Difference means subtract: 59 − 33. 2. 9 − 3 = 6 ones. 3. 5 − 3 = 2 tens: 26.",
         tell="“Find the difference: take the smaller from the bigger.”",
         ell="Pre-teach “difference” as “how far apart”. Frame: “The difference is ___.”",
-        tier2="Count on from 33 to 59 in tens then ones.",
+        tier2="Count on from 33 to 59 in ones, then tens.",
         watch="Adding 59 + 33. Response: “Difference means how far apart. Subtract.”",
         reveals="Links difference to subtraction. Skip if overloaded."),
 ]): p["guide"] = g

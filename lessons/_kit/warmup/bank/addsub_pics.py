@@ -11,6 +11,11 @@ Grade 3 adds a place value chart with counters (pv_chart), fraction bars for sub
 (cube_groups).
 """
 import re
+import os
+import sys
+
+sys.path.append(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+import jump_heads  # noqa: E402
 
 FONT = 'font-family="Andika, sans-serif"'
 INK, BLUE, ORANGE = '#222', '#1F4E8C', '#D9731A'
@@ -196,9 +201,8 @@ def jump_line(marks, jumps, unknown=None, tick=1, w=340, fs=28, labels=True):
         xa, xc = X(a), X(c)
         hg = arc(a, c)
         mid = (xa + xc) / 2
-        sg = 1 if c > a else -1
         b += (f'<path d="M{xa:.1f},{y - 5} Q{mid:.1f},{y - hg * 1.9:.1f} {xc:.1f},{y - 5}" fill="none" stroke="{ORANGE}" stroke-width="3.6" data-jump="{a},{c}"/>'
-              f'<polygon points="{xc:.1f},{y - 3} {xc - sg * 13:.1f},{y - 14} {xc - sg * 2:.1f},{y - 18}" fill="{ORANGE}"/>')
+              f'<polygon points="{jump_heads.points(xa, y - 5, mid, y - hg * 1.9, xc, y - 5, 3.6)}" fill="{ORANGE}"/>')
         if lab: b += text(mid, y - hg - 6, lab, fs, ORANGE)
     return svg(w, bottom + 6, b)
 

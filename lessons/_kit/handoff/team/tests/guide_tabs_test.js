@@ -4,6 +4,7 @@
 // tab. Every section's "Always show" switch moves it up into the Guide part. Print still prints every section of every note.
 //   node lessons/_kit/handoff/team/tests/guide_tabs_test.js [PORT] [--shots DIR] [slug ...]
 // Serves the repo root itself when no PORT is given.
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const http = require('http'), fs = require('fs'), path = require('path');
@@ -45,7 +46,7 @@ async function open(b, base, slug, ap, vp, theme) {
   const ctx = await b.newContext({ viewport: vp });
   await ctx.addInitScript(([ap, theme]) => { try { localStorage.setItem('awsajPlayer:layout', ap ? 'aplus' : 'classic');
     if (theme) localStorage.setItem('awsajPlayer:aplus:theme', JSON.stringify(theme)); } catch (e) { } }, [ap, theme]);
-  const pg = await ctx.newPage(); pg.errs = [];
+  const pg = await ctx.newPage(); await pg.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } }); pg.errs = [];
   pg.on('pageerror', e => pg.errs.push(String(e))); pg.on('console', m => { if (m.type() === 'error' && !/favicon|Failed to load resource/.test(m.text())) pg.errs.push(m.text()); });
   await pg.goto(`${base}/lessons/${slug}/index.html#slide=1`); await pg.waitForTimeout(1200);
   if (ap) await pg.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready, null, { timeout: 8000 }).catch(() => { });

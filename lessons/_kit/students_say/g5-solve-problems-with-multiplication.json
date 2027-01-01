@@ -19,13 +19,18 @@
   "56886e4ed0": "5 is *half of 10*. / I multiply by 10, / then halve. | 86 × 10 = [860]. / [860] ÷ 2 = [430].",
   "7442f9f7f0": "36 = 12 × 3. / I use *factors*. | 3 × 4 = [12]. / 12 × [12] = [144].",
   "abeaba4165": "1,999 is 1 less than 2,000. / I *adjust*: / take away 1 riyal 3 times. | 2,000 × 3 = QR [6,000]. / [6,000] − 3 = QR [5,997].",
-  "f8c3746f74": "99 is 1 less than 100. / I *adjust*: / take away 1 group. | 53 × 100 = [5,300]. / [5,300] − 53 = [5,247].",
-  "09a6d0c720": "5 is *half of 10*. / I multiply by 10, / then halve. | 126 × 10 = [1,260]. / [1,260] ÷ 2 = [630].",
+  "f8c3746f74": "99 is 1 less than 100. / I *adjust*: / take away 1 group. | 53 × 100 = [5,300]. / [5,300] − 53 = [5,247]. / 53 × 99 = [5,247].",
+  "09a6d0c720": "5 is *half of 10*. / I multiply by 10, / then halve. | 126 × 10 = [1,260]. / [1,260] ÷ 2 = [630]. / 126 × 5 = [630].",
   "281b392b2d": "99 is 1 less than 100. / I *adjust*: / take away 1 group. | 37 × 99 = [3,700 − 37]. / I circle [b].",
   "cc52a3aa92": "6 = 2 × 3. / I use *factors*. | 44 × 2 = [88]. / [88] × 3 = [264] seats.",
   "2bc151b0a2": "32 = 8 × 4. / 4 × 25 = [100]. | 32 × 25 = 8 × [100] / = [800].",
   "683ea519e4": "1,010 is *1,000 and 10*. / I multiply each part, / then add. | 32 × 1,000 = [32,000]. / 32 × 10 = [320]. / [32,320] boxes.",
   "dfda985e66": "99 is 1 less than 100. / I *adjust*: / take away 1 group. | 63 × 100 = [6,300]. / [6,300] − 63 = [6,237].",
-  "717fa682d1": "I check each way. / × 5 is / *× 10, then halve*. | [True], [false], [true]. / 72 × 99 = 7,200 − 72."
+  "717fa682d1": "I check each way. / × 5 is / *× 10, then halve*. | [True], [false], [true]. / 72 × 99 = 7,200 − 72.",
+  "251ac2269e": "16 = 8 × 2. / I use *factors*. | 2 × 6 = [12]. / 8 × [12] = [96].",
+  "7021bd84d1": "Multiply by 100. / Then *adjust*. | [12] × 99 = [1,188]",
+  "239e93a520": "Make 1 number smaller / and the other number bigger. | 24 × 15 = [12] × [30]",
+  "191556b7c2": "99 is *1 less* than 100. / I take away 1 group of [63]. | 63 × 100 = [6,300]. / 6,300 − 63 = [6,237]. / It costs QR [6,237].",
+  "e884725c29": "99 is *1 less* than 100. / I take away 1 box: [57]. | 57 × 100 = [5,700]. / 5,700 − 57 = [5,643] dates."
  }
 }

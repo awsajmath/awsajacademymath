@@ -1,0 +1,95 @@
+{
+ "slug": "g4-mixed-review-3",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find 5,236 ÷ 4.",
+   "ask": "Which place do we divide first?",
+   "look_for": {
+    "right": "1,309",
+    "mistake": "Leaves out the 0: writes 139."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 5/8 + 6/8.",
+   "ask": "Are the parts the same size?",
+   "look_for": {
+    "right": "11/8 = 1 3/8",
+    "mistake": "Adds the bottom numbers too: 11/16."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find which number is greater.",
+   "ask": "Which place do we compare first?",
+   "look_for": {
+    "right": "0.62 < 0.7",
+    "mistake": "Writes >: thinks 62 is more than 7."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the area.",
+   "ask": "Around the shape, or inside the shape?",
+   "look_for": {
+    "right": "12 × 7 = 84 square cm",
+    "mistake": "Finds the perimeter: 38."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how much juice is left.",
+   "ask": "Are the parts the same size?",
+   "look_for": {
+    "right": "7/6 = 1 1/6 liters",
+    "mistake": "Writes 7: forgets the size of the parts."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the area.",
+   "ask": "Around the shape, or inside the shape?",
+   "look_for": {
+    "right": "15 × 4 = 60 square m",
+    "mistake": "Finds the perimeter: 38."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many dates are in each box.",
+   "ask": "Do we make more, or do we share?",
+   "look_for": {
+    "right": "1,246 dates",
+    "mistake": "Forgets what is left: starts each place new."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find who jumps farther.",
+   "ask": "Which place do we compare first?",
+   "look_for": {
+    "right": "Ali",
+    "mistake": "Picks Omar: thinks 28 is more than 4."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 7/6 = 1 1/6 liters · 6: 15 × 4 = 60 square m · 7: 1,246 dates · 8: Ali",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

@@ -313,7 +313,7 @@ L["warm4_guides"] = [
          watch="Writing 13 (7 + 6). Response: “× means groups of.”", tools=[{"k": "multchart", "col": 6, "hit": [7, 6]}],
          support=S(["Make 7 cups of 6 counters.", "Count in 6s to 42."], ["Draw 7 rows of 6 dots.", "Draw a line after 5 rows: 30 and 12."],
                    "“5 sixes and 2 more sixes.”", "Use 6 × 6 = 36, then 1 more 6.", [{"k": "array", "rows": 7, "cols": 6, "split": 5}])),
-    _gd0(intro="In this box we count the money.", steps=["QR 1 + QR 1 = QR 2.", "50 dh + 25 dh = 75 dh.", "Write QR 2 and 75 dh."],
+    _gd0(intro="In this box we count the money.", steps=["50 dh + 25 dh = 75 dh.", "QR 1 + QR 1 = QR 2.", "Write QR 2 and 75 dh."],
          point="Count the notes in riyals, then the coins in dirhams.", ell="Frame: “QR ___ and ___ dh.”", tier2="Give 2 play QR 1 notes and 50 dh and 25 dh coins.",
          watch="Writing QR 4 (counting the pieces). Response: “Count the value on each one.”", tools=[{"k": "coins", "coins": [50, 25], "bills": [1, 1], "grade": "Grade 3", "total": False}],
          support=S(["Put the 2 notes in one pile and the 2 coins in another.", "Count the notes: QR 2.", "Count the coins: 50, 75 dh."], ["Draw the notes and coins.", "Ring the notes, then the coins."],

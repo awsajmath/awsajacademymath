@@ -44,6 +44,7 @@
   "answer": "9 × 6 = 54."
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "How many times does the paper corner fit?"},
   "goal": "We find: how many right angles the rectangle has.",
   "steps": [
    "Put a paper corner in each corner of the rectangle.",
@@ -59,6 +60,7 @@
   "answer": "4 right angles."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "How many quarter turns does the arrow make?"},
   "goal": "We find: the size of the turn.",
   "steps": [
    "Start at the gray arrow. It points up.",
@@ -75,6 +77,7 @@
   "answer": "A half turn."
  },
  "warm-3": {
+  "asks": {"n": 3, "2": "How many quarters does the blue arrow go around?"},
   "goal": "We find: the size of the clockwise turn.",
   "steps": [
    "Start at the gray arrow. It points up.",
@@ -90,6 +93,7 @@
   "answer": "A quarter turn."
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Is this angle smaller, bigger or the same as the paper corner?"},
   "goal": "We decide: the name of the angle.",
   "steps": [
    "Put a paper corner on the angle, one side on a line.",
@@ -109,6 +113,7 @@
   "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "right": [0], "c": "y", "t": "folded paper: a square corner"}]}, {"k": "own", "marks": [["path", "M22.0,172.0 L92.0,172.0 L92.0,102.0 L22.0,102.0 Z", "o"]], "crop": [-6.0, -6.0, 206.0, 206.0]}]
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Is the other line inside or past the paper corner?"},
   "goal": "We decide: the name of the angle.",
   "steps": [
    "Put a paper corner on the angle, one side on a line.",
@@ -128,6 +133,7 @@
   "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "right": [0], "c": "y", "t": "folded paper: a square corner"}]}, {"k": "own", "marks": [["path", "M22.0,144.9 L85.7,127.8 L68.6,64.0 L4.9,81.2 Z", "o"]], "crop": [-6.0, -6.0, 201.0, 179.0]}]
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "Is the other line inside or past the paper corner?"},
   "goal": "We decide: the name of the angle.",
   "steps": [
    "Put a paper corner on the angle, one side on a line.",
@@ -147,6 +153,7 @@
   "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "right": [0], "c": "y", "t": "folded paper: a square corner"}]}, {"k": "own", "marks": [["path", "M128.1,128.1 L189.2,117.3 L178.4,56.3 L117.3,67.0 Z", "o"]], "crop": [-6.0, -6.0, 310.0, 162.0]}]
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Is this angle smaller or bigger than the paper corner?"},
   "goal": "We decide: the name of the angle.",
   "steps": [
    "Put a paper corner on the angle, one side on a line.",
@@ -162,6 +169,7 @@
   "answer": "The angle is acute."
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Does the other line fit along the paper corner?"},
   "goal": "We decide: the name of the angle.",
   "steps": [
    "Put a paper corner on the angle, one side on a line.",
@@ -177,6 +185,7 @@
   "answer": "The angle is a right angle."
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Is the other line inside or past the paper corner?"},
   "goal": "We decide: the name of the angle.",
   "steps": [
    "Put a paper corner on the angle, one side on a line.",
@@ -192,6 +201,7 @@
   "answer": "The angle is obtuse."
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "Where is the hour hand: inside, along or past the paper corner?"},
   "goal": "We decide: the name of the angle between the hands at 3 o'clock.",
   "steps": [
    "Put a paper corner at the middle of the clock, one side on the minute hand.",
@@ -207,6 +217,7 @@
   "answer": "b) right. The angle is a right angle."
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "Does an acute angle open more or less than a quarter turn?"},
   "goal": "We decide: is an acute angle a greater turn than a right angle?",
   "steps": [
    "A right angle is a quarter turn.",
@@ -223,6 +234,7 @@
   "answer": "False. An acute angle is less than a quarter turn."
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "Does an obtuse angle open more or less than a quarter turn?"},
   "goal": "We decide: is an obtuse angle less than a right angle?",
   "steps": [
    "A right angle is a quarter turn.",
@@ -239,6 +251,7 @@
   "answer": "False. An obtuse angle is greater than a right angle."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "Does C open more or less than the checker?"},
   "goal": "We find: the angle that is a quarter turn.",
   "steps": [
    "A quarter turn is a right angle.",
@@ -266,6 +279,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 5, "2": "Does D open more or less than the checker?"},
   "goal": "We find: all the acute angles.",
   "steps": [
    "An acute angle is less than a right angle.",
@@ -300,6 +314,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Which angle opens less than the checker? What is its name?"},
   "boxes": ["a, d", "c", "b"],
   "goal": "We find: the right, acute and obtuse angles in the shape.",
   "steps": [
@@ -334,6 +349,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "Must the second line be inside or outside the checker?"},
   "goal": "We find: how to draw 2 acute angles.",
   "steps": [
    "An acute angle is less than a right angle.",
@@ -375,38 +391,25 @@
   "note": "Many answers are possible. Each angle that turns less than a right angle is correct."
  },
  "youdo-6": {
-  "goal": "We find: how many right angles and how many obtuse angles.",
+  "asks": {"n": 4, "3": "What kinds of angles does the shape have now?"},
+  "goal": "We find: a shape with 2 right angles and 1 acute angle.",
   "steps": [
-   "d and e have a square mark. They are right angles.",
-   "a and c open more than the checker. They are obtuse.",
-   "b opens more than the checker too. It is obtuse.",
-   "So there are 2 right angles and 3 obtuse angles."
+   "Draw a straight side at the bottom.",
+   "Draw a right angle at each end of the left side.",
+   "Make the bottom side longer than the top side. Join the ends.",
+   "So the shape has 2 right angles, 1 acute and 1 obtuse angle."
   ],
-  "why": "A right angle fits the checker. An obtuse angle opens more.",
+  "why": "An acute angle is less than a right angle.",
   "say": [
-   "d and e are right angles.",
-   "a, b and c are obtuse.",
-   "2 right and 3 obtuse."
+   "Start with the 2 right angles.",
+   "The shape has 2 right angles,",
+   "1 acute and 1 obtuse angle."
   ],
-  "answer": "There are 2 right angles and 3 obtuse angles.",
-  "pic": {
-   "fp": "1qdfep",
-   "make": [
-    ["Take a square piece of paper. Its corner is a right angle. This is your checker.", {"k": "gk", "p": [["row", ["sh", "square", {"c": "g", "z": 130, "lab": "checker"}]]]}],
-    ["Open 2 straws to fit the corner. This is a right angle.", {"k": "angle", "angles": [{"parts": [[90, "", "g"]], "t": "right angle"}]}],
-    ["Open the straws more. Now they open more than a right angle. This is obtuse.", {"k": "angle", "angles": [{"parts": [[90, "", "g"]], "t": "right angle"}, {"parts": [[130, "", "b"]], "t": "obtuse angle"}]}]
-   ],
-   "see": [
-    ["Look at the shape. It has 5 angles: a, b, c, d and e.", {"k": "own", "crop": [-6, 20, 552, 424]}],
-    ["Look at d and e. They have a square mark. What kind of angle has this mark?", {"k": "own", "marks": [["ring", 487, 407, 30, 30], ["ring", 23, 407, 30, 30]], "crop": [-6, 20, 552, 424]}],
-    ["Put the checker inside corner a. Does angle a open less, the same, or more?", {"k": "own", "marks": [["path", "M30.0 190.0L30.0 280.0L120.0 280.0L120.0 190.0Z", "g"]], "crop": [-6, 20, 552, 424]}],
-    ["Put the checker inside corner b. Does angle b open less, the same, or more?", {"k": "own", "marks": [["path", "M270.0 30.0L195.1 79.9L245.0 154.8L319.9 104.9Z", "g"]], "crop": [-6, 20, 552, 424]}],
-    ["Put the checker inside corner c. Does angle c open less, the same, or more?", {"k": "own", "marks": [["path", "M510.0 190.0L510.0 280.0L420.0 280.0L420.0 190.0Z", "g"]], "crop": [-6, 20, 552, 424]}],
-    ["So count the angles that fit the checker. Then count the angles that open more.", {"k": "own", "marks": [["path", "M30.0 190.0L30.0 280.0L120.0 280.0L120.0 190.0Z", "g"], ["path", "M270.0 30.0L195.1 79.9L245.0 154.8L319.9 104.9Z", "g"], ["path", "M510.0 190.0L510.0 280.0L420.0 280.0L420.0 190.0Z", "g"], ["path", "M510.0 430.0L420.0 430.0L420.0 340.0L510.0 340.0Z", "g"], ["path", "M30.0 430.0L120.0 430.0L120.0 340.0L30.0 340.0Z", "g"]], "crop": [-6, 20, 552, 424]}]
-   ]
-  }
+  "answer": "The shape has 2 right angles, 1 acute and 1 obtuse angle. The last angle must be obtuse.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M183.64 286.73H510.91", "b"]]}, {"k": "own", "marks": [["path", "M207.64 68.55v24h-24", "r"], ["path", "M207.64 286.73v-24h-24", "r"], ["path", "M401.82 68.55H183.64V286.73H510.91", "b"]]}, {"k": "own", "marks": [["path", "M183.64 68.55L401.82 68.55L510.91 286.73L183.64 286.73z", "b"], ["path", "M207.64 68.55v24h-24", "r"], ["path", "M207.64 286.73v-24h-24", "r"]]}, {"k": "own", "marks": [["path", "M183.64 68.55L401.82 68.55L510.91 286.73L183.64 286.73z", "b"], ["path", "M207.64 68.55v24h-24", "r"], ["path", "M207.64 286.73v-24h-24", "r"], ["t", 416.3636363636364, 264.9090909090909, "acute", "r", 24], ["t", 357.27272727272725, 93.0909090909091, "obtuse", "r", 24]]}]}
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "Which way must the second line go to make a right angle?"},
   "goal": "We find: how to draw 2 right angles.",
   "steps": [
    "A right angle is a quarter turn.",
@@ -446,6 +449,7 @@
   "note": "Many answers are possible. The angles can be turned any way."
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "B and D are acute. Which angles are left?"},
   "goal": "We find: all the obtuse angles.",
   "steps": [
    "An obtuse angle is more than a right angle.",
@@ -480,6 +484,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Put the checker on B. Does B open more or less?"},
   "goal": "We decide: is Majid right that B is obtuse?",
   "steps": [
    "B has long lines, but the size of an angle is the turn.",
@@ -512,6 +517,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 5, "3": "Is C less than or greater than a right angle?"},
   "goal": "We decide: is each angle acute, right or obtuse?",
   "steps": [
    "Compare each angle with a right angle (a square corner).",
@@ -538,5 +544,23 @@
     ["Put the checker on B. Does B open less, the same or more?", {"k": "own", "marks": [["path", "M57.5 112.2h66v-66h-66Z", "g"], ["path", "M312.5 132h66v-66h-66Z", "g"]]}],
     ["Put the checker on C. Does C open less, the same or more?", {"k": "own", "marks": [["path", "M57.5 112.2h66v-66h-66Z", "g"], ["path", "M312.5 132h66v-66h-66Z", "g"], ["path", "M602.7 119.3h66v-66h-66Z", "g"]]}],
     ["So circle: less is acute, the same is right, more is obtuse.", [{"k": "own", "marks": [["path", "M57.5 112.2h66v-66h-66Z", "g"], ["path", "M312.5 132h66v-66h-66Z", "g"], ["path", "M602.7 119.3h66v-66h-66Z", "g"]], "h": 220}, {"k": "gk", "p": [["row", ["t", "A", "k", 28], ["opt", ["acute", "right", "obtuse"], {"per": 4}], {"gap": 20}], ["row", ["t", "B", "k", 28], ["opt", ["acute", "right", "obtuse"], {"per": 4}], {"gap": 20}], ["row", ["t", "C", "k", 28], ["opt", ["acute", "right", "obtuse"], {"per": 4}], {"gap": 20}]]}]]]}
+ },
+ "youdo-8": {
+  "asks": {"n": 4, "2": "How many square corners do T and E have?"},
+  "goal": "We find: 3 capital letters that have a right angle.",
+  "steps": [
+   "A right angle is a square corner.",
+   "L has 1 square corner.",
+   "T has 2, and E has 4.",
+   "So L, T and E have right angles."
+  ],
+  "why": "A right angle is the same size in every letter.",
+  "say": [
+   "Look for a square corner",
+   "in the letter.",
+   "L"
+  ],
+  "answer": "L · T · E. Also F and H.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["L"]}, {"k": "eq", "rows": ["L"]}, {"k": "eq", "rows": ["L", "T", "E"]}]}
  }
 }

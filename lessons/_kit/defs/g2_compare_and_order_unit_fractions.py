@@ -291,10 +291,10 @@ L["warm4_guides"] = [
         tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 352}],
         support=_S(["Lay out 3 flats, 5 rods, 2 cubes.", "Count: 300, 350, 352."], ["Draw a place value chart.", "Write 3, 5, 2 in H, T, O."],
                    "“3 hundreds, 5 tens, 2 ones.”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 352}])),
-    _gd(intro="Box 4: we subtract 28 from 63.", steps=["Take away 20: 43.", "Take away 3: 40.", "Take away 5: 35."], point="Taking away in parts keeps each step easy.",
+    _gd(intro="Box 4: we subtract 28 from 63.", steps=["Take away 3: 60.", "Take away 5: 55.", "Take away 20: 35."], point="Taking away in parts keeps each step easy.",
         ell="Frame: “63 − 28 = ___.”", tier2="Use base 10.", watch="Writing 45 (8 − 3). Response: “3 ones: is there enough to take 8?”",
         tools=[NLW(30, 70, 5, [[63, 43, "−20"], [43, 40, "−3"], [40, 35, "−5"]]), {"k": "column", "op": "-", "a": 63, "b": 28}],
-        support=_S(["Make 63 with 6 rods and 3 cubes.", "Swap 1 rod for 10 cubes.", "Take away 2 rods and 8 cubes: 35."], ["Draw a number line 30 to 70.", "Jump back 20, then 3, then 5."],
+        support=_S(["Make 63 with 6 rods and 3 cubes.", "Swap 1 rod for 10 cubes.", "Take away 2 rods and 8 cubes: 35."], ["Draw a number line 30 to 70.", "Jump back 3, then 5, then 20."],
                    "“Not enough ones: exchange a ten.”", [NLW(30, 70, 5, [[63, 43, "−20"], [43, 40, "−3"], [40, 35, "−5"]])])),
 ]
 

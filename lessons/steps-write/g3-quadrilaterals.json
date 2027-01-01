@@ -19,6 +19,7 @@
   "keep": [-1, -1, -1, -1, -1]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which shape has 4 equal sides but no right angles?"},
   "goal": "We decide: the name of a shape with 4 equal sides and no right angles.",
   "steps": [
    "A square has 4 right angles. Not this one.",
@@ -42,6 +43,7 @@
   "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "right": [0, 1, 2, 3], "ticks": [1, 1, 1, 1], "t": "square", "c": "b"}, {"p": [[1.4, 0], [5.4, 0], [4, 3.75], [0, 3.75]], "ticks": [1, 1, 1, 1], "t": "rhombus", "c": "g"}, {"p": [[0, 0], [6, 0], [6, 3.4], [0, 3.4]], "right": [0, 1, 2, 3], "t": "rectangle", "c": "o"}]}, {"k": "gk", "p": [["opt", [["a) square", "dim"], "b) rhombus", "c) rectangle"], {"per": 4}]]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "right": [0, 1, 2, 3], "ticks": [1, 1, 1, 1], "t": "square", "c": "b"}, {"p": [[1.4, 0], [5.4, 0], [4, 3.75], [0, 3.75]], "ticks": [1, 1, 1, 1], "t": "rhombus", "c": "g"}, {"p": [[0, 0], [6, 0], [6, 3.4], [0, 3.4]], "right": [0, 1, 2, 3], "t": "rectangle", "c": "o"}]}, {"k": "gk", "p": [["opt", [["a) square", "dim"], "b) rhombus", ["c) rectangle", "dim"]], {"per": 4}]]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "right": [0, 1, 2, 3], "ticks": [1, 1, 1, 1], "t": "square", "c": "b"}, {"p": [[1.4, 0], [5.4, 0], [4, 3.75], [0, 3.75]], "ticks": [1, 1, 1, 1], "t": "rhombus", "c": "g"}, {"p": [[0, 0], [6, 0], [6, 3.4], [0, 3.4]], "right": [0, 1, 2, 3], "t": "rectangle", "c": "o"}]}, {"k": "gk", "p": [["opt", [["a) square", "dim"], "b) rhombus", ["c) rectangle", "dim"]], {"per": 4}]]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "right": [0, 1, 2, 3], "ticks": [1, 1, 1, 1], "t": "square", "c": "b"}, {"p": [[1.4, 0], [5.4, 0], [4, 3.75], [0, 3.75]], "ticks": [1, 1, 1, 1], "t": "rhombus", "c": "g"}, {"p": [[0, 0], [6, 0], [6, 3.4], [0, 3.4]], "right": [0, 1, 2, 3], "t": "rectangle", "c": "o"}]}, {"k": "gk", "p": [["opt", [["a) square", "dim"], ["b) rhombus", "now"], ["c) rectangle", "dim"]], {"per": 4}]]}]]
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "Look at the top side of C. Is it straight?"},
   "goal": "We decide: is each shape a quadrilateral?",
   "steps": [
    "A quadrilateral is closed, with 4 straight sides.",
@@ -61,22 +63,26 @@
   "note": "The guide does not say what is wrong with B; the step says it is not a closed shape with 4 straight sides."
  },
  "ido-1": {
-  "goal": "We decide: the name of the shape.",
+  "asks": {"n": 4, "2": "Which shape has 2 pairs of parallel sides but no right angles?"},
+  "goal": "We decide: which shape is a parallelogram with no right angles.",
   "steps": [
-   "Test each angle with a paper corner: 4 right angles.",
-   "Compare the sides: 2 long, 2 short. Not all equal.",
-   "4 right angles, sides not all equal: a rectangle.",
-   "So circle rectangle."
+   "A has 4 right angles. Its sides are not all equal: a rectangle.",
+   "The arrows show parallel sides. They never meet. B has 1 pair: a trapezoid.",
+   "C has 2 pairs of parallel sides and no right angles: a parallelogram.",
+   "So C is the parallelogram with no right angles."
   ],
-  "why": "It has 4 right angles but its sides are not all equal, so it is a rectangle, not a square.",
+  "why": "We name a shape by its angles and by its parallel sides.",
   "say": [
-   "4 right angles,",
-   "sides not all equal.",
-   "It is a rectangle."
+   "4 right angles: rectangle.",
+   "1 pair of parallel sides: trapezoid.",
+   "2 pairs: parallelogram."
   ],
-  "answer": "The shape is a rectangle."
+  "answer": "C is a parallelogram with no right angles.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 3.4], [0, 3.4]], "right": [0, 1, 2, 3], "c": "b", "t": "rectangle"}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [4.6, 3.4], [1.4, 3.4]], "c": "o", "t": "trapezoid", "trace": [0, 2]}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [6.4, 3.4], [1.4, 3.4]], "c": "g", "t": "parallelogram", "trace": [0, 1, 2, 3]}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 3.4], [0, 3.4]], "right": [0, 1, 2, 3], "c": "b", "t": "A rectangle"}, {"p": [[0, 0], [6, 0], [4.6, 3.4], [1.4, 3.4]], "c": "o", "t": "B trapezoid"}, {"p": [[0, 0], [5, 0], [6.4, 3.4], [1.4, 3.4]], "c": "g", "t": "C parallelogram"}]}]
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "Which shape has 4 equal sides and no right angles?"},
   "goal": "We decide: the name of the shape.",
   "steps": [
    "Look at the tick marks: all 4 sides are equal.",
@@ -93,6 +99,7 @@
   "answer": "The shape is a rhombus."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "At how many vertices does the paper corner fit?"},
   "goal": "We find: how many right angles a rectangle has.",
   "steps": [
    "A right angle is a square corner.",
@@ -109,6 +116,7 @@
   "answer": "A rectangle has 4 right angles."
  },
  "wedo-0": {
+  "asks": {"n": 6, "1": "A is a turned square. Does it still count?"},
   "goal": "We find: all the quadrilaterals.",
   "steps": [
    "Count the straight sides of each shape.",
@@ -128,6 +136,7 @@
   "note": "The guide does not say what C and E are, so the steps test them together."
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "Which shape has only 1 pair of parallel sides?"},
   "goal": "We decide: the name of the shape.",
   "steps": [
    "The arrows show parallel sides. Parallel sides never meet.",
@@ -145,6 +154,7 @@
   "answer": "The shape is a trapezoid."
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "Does a square have all the attributes of a rectangle?"},
   "goal": "We decide: is a square a rectangle?",
   "steps": [
    "A rectangle has 4 sides and 4 right angles.",
@@ -160,6 +170,7 @@
   "answer": "True: a square is a special rectangle."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "How many angles fit the paper corner?"},
   "goal": "We find: 2 attributes of this shape.",
   "steps": [
    "Put a finger on one side. Count each side once: 4.",
@@ -177,6 +188,7 @@
   "answer": "It has 4 sides and 4 right angles."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which shape has 4 equal sides and 4 right angles?"},
   "goal": "We decide: the best name for the shape.",
   "steps": [
    "Look at the tick marks: all 4 sides are equal.",
@@ -193,6 +205,7 @@
   "answer": "The best name is square."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Are all 4 sides equal? Can it be a rhombus?"},
   "goal": "We decide: the name of the shape.",
   "steps": [
    "Find the arrows: 2 pairs of parallel sides.",
@@ -209,6 +222,7 @@
   "answer": "The shape is a parallelogram."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Do the 2 corners on the right fit the paper corner?"},
   "goal": "We find: how many right angles the shape has.",
   "steps": [
    "Test each corner with a paper corner.",
@@ -277,6 +291,7 @@
   "answer": "It has 4 sides and 1 pair of parallel sides."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "What does a square need that this shape does not have?"},
   "goal": "We decide: is Luay right?",
   "steps": [
    "Check the sides: all 4 are equal.",
@@ -295,6 +310,7 @@
   "note": "The guide's class echo says \"Luay is [False]\"; the say lines use \"Luay is not right.\""
  },
  "youdo-6": {
+  "asks": {"n": 5, "2": "Which shape has only 3 sides?"},
   "goal": "We find: 2 quadrilaterals, and 2 shapes that are not quadrilaterals.",
   "steps": [
    "Use a ruler. Join 4 dots: a square. It has 4 sides.",
@@ -338,20 +354,22 @@
   }
  },
  "youdo-7": {
-  "goal": "We decide: the name of a shape with 4 sides, 4 right angles and sides not all equal.",
+  "asks": {"n": 4, "2": "Which other shapes have 2 pairs of parallel sides?"},
+  "goal": "We find: 3 names for the shape that I could be.",
   "steps": [
-   "4 right angles: a square or a rectangle.",
-   "A rhombus does not need right angles. Cross it out.",
-   "A square has all sides equal. Cross it out.",
-   "So circle b) rectangle."
+   "Think of the shapes with 4 sides.",
+   "A rectangle has 2 pairs of parallel sides.",
+   "A rhombus and a parallelogram have 2 pairs too.",
+   "So I could be any of these shapes."
   ],
-  "why": "It has 4 right angles but its sides are not all equal, so it is a rectangle.",
+  "why": "Different shapes can fit the same clue.",
   "say": [
-   "4 right angles,",
-   "sides not all equal.",
-   "I circle b, rectangle."
+   "Opposite sides are parallel",
+   "in all of these shapes.",
+   "I could be a parallelogram."
   ],
-  "answer": "The shape is a rectangle."
+  "answer": "I could be a parallelogram · I could be a rectangle · I could be a rhombus. Also a square. Not a trapezoid.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["I could be a ?."]}]], "write": [{"k": "eq", "rows": ["I could be a ?."]}, {"k": "eq", "rows": ["I could be a ?."]}, {"k": "eq", "rows": ["I could be a parallelogram."]}, {"k": "eq", "rows": ["I could be a parallelogram.", "I could be a rectangle.", "I could be a rhombus."]}]}
  },
  "warm-0": {
   "goal": "We find: 9 × 4 = ?",
@@ -382,6 +400,7 @@
   "answer": "4 × 5 cm = 20 cm."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,385 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 3.",
@@ -417,6 +436,7 @@
   "keep": [{"k": "open", "stops": ["650 dh", "1,000 dh"], "jumps": []}, {"k": "open", "stops": ["650 dh", "700 dh", "1,000 dh"], "jumps": [[0, 1, "50 dh"]]}, {"k": "open", "stops": ["650 dh", "700 dh", "1,000 dh"], "jumps": [[0, 1, "50 dh"], [1, 2, "300 dh"]]}, {"k": "open", "stops": ["650 dh", "700 dh", "1,000 dh"], "jumps": [[0, 1, "50 dh"], [1, 2, "300 dh"], [0, 2, "350 dh", "b"]]}]
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "How do we count each side only one time?"},
   "goal": "We find: how many sides the shape has.",
   "steps": [
    "Start at one side. Put a dot on it.",
@@ -445,6 +465,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "What do we call a shape with 3 straight sides?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "Count the sides: 1, 2, 3.",

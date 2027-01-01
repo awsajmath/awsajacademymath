@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 3, "1": "Count in 5s around the clock. Where do you stop?"},
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
    "The long hand goes around once in 1 hour.",
@@ -79,6 +80,7 @@
   "answer": "7 × 6 = 42."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Is 45° more or less than 90°?"},
   "goal": "We decide: is 45° acute, right or obtuse?",
   "steps": [
    "A right angle is 90°.",
@@ -215,6 +217,7 @@
   ]
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Which lesson is in the same row as 09:40?"},
   "goal": "We find: what starts at 09:40.",
   "steps": [
    "Find 09:40 in the Time column.",
@@ -309,6 +312,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 3, "2": "What time is in the Pool row of this column?"},
   "goal": "We find: when the 12:30 bus is at the Pool.",
   "steps": [
    "Find 12:30 in the Bus station row.",
@@ -542,6 +546,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "Do we go down the column or across the row?"},
   "goal": "We find: when the 10:01 train is at the Museum.",
   "steps": [
    "Find 10:01 in the Souq Road row.",
@@ -775,6 +780,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "What time is at School in the 07:00 column?"},
   "goal": "We find: when the 07:00 bus is at School.",
   "steps": [
    "Find 07:00 in the Palm Street row.",
@@ -1071,6 +1077,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "Which time is in the Market row of this column?"},
   "goal": "We find: when the 06:40 bus is at the Market.",
   "steps": [
    "Find 06:40 in the Palm Street row.",
@@ -1317,6 +1324,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "Can Huda take the 13:20 bus?"},
   "goal": "We find: the next bus and when it is at the Library.",
   "steps": [
    "Look at the Health center row: 13:20, 14:20, 15:20.",
@@ -1772,345 +1780,10 @@
    "It takes 58 minutes."
   ],
   "answer": "58 minutes (23 + 35).",
-  "pic": {
-   "fp": "18b5smb",
-   "make": [
-    [
-     "Set a clock to 14:37. The bus leaves School.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "clk",
-        2,
-        37,
-        {
-         "lab": "14:37"
-        }
-       ]
-      ]
-     }
-    ],
-    [
-     "Turn the minute hand to the o'clock, 15:00. How many minutes?",
-     [
-      {
-       "k": "gk",
-       "p": [
-        [
-         "row",
-         [
-          "clk",
-          2,
-          37,
-          {
-           "a": [
-            37,
-            60
-           ],
-           "lab": "14:37"
-          }
-         ],
-         [
-          "clk",
-          3,
-          0,
-          {
-           "lab": "15:00"
-          }
-         ]
-        ]
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "37 + ? = 60"
-       ],
-       "size": 30
-      }
-     ]
-    ],
-    [
-     "37 + 23 = 60. That is 23 minutes.",
-     [
-      {
-       "k": "gk",
-       "p": [
-        [
-         "row",
-         [
-          "clk",
-          2,
-          37,
-          {
-           "a": [
-            37,
-            60
-           ],
-           "lab": "14:37"
-          }
-         ],
-         [
-          "clk",
-          3,
-          0,
-          {
-           "lab": "15:00"
-          }
-         ]
-        ]
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "37 + 23 = 60"
-       ],
-       "size": 30
-      }
-     ]
-    ],
-    [
-     "Turn on from 15:00 to 15:35. Count the minutes. Add them to 23.",
-     [
-      {
-       "k": "gk",
-       "p": [
-        [
-         "row",
-         [
-          "clk",
-          3,
-          0,
-          {
-           "lab": "15:00"
-          }
-         ],
-         [
-          "clk",
-          3,
-          35,
-          {
-           "a": [
-            0,
-            35
-           ],
-           "lab": "15:35"
-          }
-         ]
-        ]
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "23 + ? = _"
-       ],
-       "size": 30
-      }
-     ]
-    ]
-   ],
-   "see": [
-    [
-     "Look at the time line. The bus leaves School at 14:37. It is at the Library at 15:35.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "fill",
-        126.0,
-        16.0,
-        116,
-        38,
-        "w"
-       ],
-       [
-        "t",
-        184.0,
-        34.0,
-        "?",
-        "r",
-        28
-       ],
-       [
-        "fill",
-        406.0,
-        16.0,
-        116,
-        38,
-        "w"
-       ],
-       [
-        "t",
-        464.0,
-        34.0,
-        "?",
-        "r",
-        28
-       ],
-       [
-        "ring",
-        26.0,
-        135.6,
-        92,
-        42
-       ],
-       [
-        "ring",
-        586.0,
-        135.6,
-        92,
-        42
-       ]
-      ]
-     }
-    ],
-    [
-     "First jump to the o'clock: 14:37 to 15:00. 37 + ? = 60",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "fill",
-        126.0,
-        16.0,
-        116,
-        38,
-        "w"
-       ],
-       [
-        "t",
-        184.0,
-        34.0,
-        "?",
-        "r",
-        28
-       ],
-       [
-        "fill",
-        406.0,
-        16.0,
-        116,
-        38,
-        "w"
-       ],
-       [
-        "t",
-        464.0,
-        34.0,
-        "?",
-        "r",
-        28
-       ],
-       [
-        "ring",
-        122.0,
-        12.0,
-        124,
-        46
-       ]
-      ]
-     }
-    ],
-    [
-     "37 + 23 = 60. The first jump is 23 minutes.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "fill",
-        406.0,
-        16.0,
-        116,
-        38,
-        "w"
-       ],
-       [
-        "t",
-        464.0,
-        34.0,
-        "?",
-        "r",
-        28
-       ],
-       [
-        "ring",
-        122.0,
-        12.0,
-        124,
-        46
-       ]
-      ]
-     }
-    ],
-    [
-     "Now jump from 15:00 to 15:35. How many minutes?",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "fill",
-        406.0,
-        16.0,
-        116,
-        38,
-        "w"
-       ],
-       [
-        "t",
-        464.0,
-        34.0,
-        "?",
-        "r",
-        28
-       ],
-       [
-        "ring",
-        402.0,
-        12.0,
-        124,
-        46
-       ]
-      ]
-     }
-    ],
-    [
-     "This jump is 35 minutes.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "ring",
-        402.0,
-        12.0,
-        124,
-        46
-       ]
-      ]
-     }
-    ],
-    [
-     "So add the 2 jumps. Write the minutes.",
-     [
-      {
-       "k": "own",
-       "marks": []
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "23 + 35 = ?"
-       ],
-       "size": 32
-      }
-     ]
-    ]
-   ]
-  }
+  "pic": {"fp": "18b5smb", "make": [["Set a clock to 14:37. The bus leaves School.", {"k": "gk", "p": [["clk", 2, 37, {"lab": "14:37"}]]}], ["Turn the minute hand to the o'clock, 15:00. How many minutes?", [{"k": "gk", "p": [["row", ["clk", 2, 37, {"a": [37, 60], "lab": "14:37"}], ["clk", 3, 0, {"lab": "15:00"}]]]}, {"k": "eq", "rows": ["37 + ? = 60"], "size": 30}]], ["37 + 23 = 60. That is 23 minutes.", [{"k": "gk", "p": [["row", ["clk", 2, 37, {"a": [37, 60], "lab": "14:37"}], ["clk", 3, 0, {"lab": "15:00"}]]]}, {"k": "eq", "rows": ["37 + 23 = 60"], "size": 30}]], ["Turn on from 15:00 to 15:35. Count the minutes. Add them to 23.", [{"k": "gk", "p": [["row", ["clk", 3, 0, {"lab": "15:00"}], ["clk", 3, 35, {"a": [0, 35], "lab": "15:35"}]]]}, {"k": "eq", "rows": ["23 + ? = _"], "size": 30}]]], "see": [["Look at the time line. The bus leaves School at 14:37. It is at the Library at 15:35.", {"k": "own", "marks": [["t", 454, 34, "?", "r", 28], ["t", 734, 34, "?", "r", 28], ["ring", 296, 135.6, 92, 42], ["ring", 856, 135.6, 92, 42]]}], ["First jump to the o'clock: 14:37 to 15:00. 37 + ? = 60", {"k": "own", "marks": [["t", 454, 34, "?", "r", 28], ["t", 734, 34, "?", "r", 28], ["ring", 392, 12, 124, 46]]}], ["37 + 23 = 60. The first jump is 23 minutes.", {"k": "own", "marks": [["t", 454, 34, "23 min", "b", 28], ["t", 734, 34, "?", "r", 28], ["ring", 392, 12, 124, 46]]}], ["Now jump from 15:00 to 15:35. How many minutes?", {"k": "own", "marks": [["t", 454, 34, "23 min", "b", 28], ["t", 734, 34, "?", "r", 28], ["ring", 672, 12, 124, 46]]}], ["This jump is 35 minutes.", {"k": "own", "marks": [["t", 454, 34, "23 min", "b", 28], ["t", 734, 34, "35 min", "b", 28], ["ring", 672, 12, 124, 46]]}], ["So add the 2 jumps. Write the minutes.", [{"k": "own", "marks": [["t", 454, 34, "23 min", "b", 28], ["t", 734, 34, "35 min", "b", 28]]}, {"k": "eq", "rows": ["23 + 35 = ?"], "size": 32}]]]}
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "Which train has a dash at Souq Road?"},
   "goal": "We find: the train that does not stop at Souq Road.",
   "steps": [
    "A time means the train stops. A dash means it does not stop.",
@@ -2375,636 +2048,28 @@
    "It takes 1 hour 6 minutes."
   ],
   "answer": "1 hour 6 minutes.",
-  "pic": {
-   "fp": "a5l4qx",
-   "make": [
-    [
-     "Set a clock to 08:10.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "clk",
-        8,
-        10,
-        {
-         "lab": "08:10"
-        }
-       ]
-      ]
-     }
-    ],
-    [
-     "Turn the minute hand all the way around once. What time is it now?",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "clk",
-        8,
-        10,
-        {
-         "a": [
-          10,
-          69.9
-         ],
-         "lab": "start 08:10"
-        }
-       ]
-      ]
-     }
-    ],
-    [
-     "It is 09:10. That is 1 hour.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "row",
-        [
-         "clk",
-         8,
-         10,
-         {
-          "lab": "08:10"
-         }
-        ],
-        [
-         "clk",
-         9,
-         10,
-         {
-          "lab": "09:10"
-         }
-        ]
-       ]
-      ]
-     }
-    ],
-    [
-     "Keep turning to 09:16. Count the minutes from 09:10.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "row",
-        [
-         "clk",
-         9,
-         10,
-         {
-          "lab": "09:10"
-         }
-        ],
-        [
-         "clk",
-         9,
-         16,
-         {
-          "a": [
-           10,
-           16
-          ],
-          "lab": "09:16"
-         }
-        ]
-       ]
-      ]
-     }
-    ]
-   ],
-   "see": [
-    [
-     "Look at the time line. The train leaves Al Bahar at 08:10. It is at the Museum at 09:16.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "ring",
-        26.0,
-        135.6,
-        92,
-        42
-       ],
-       [
-        "ring",
-        586.0,
-        135.6,
-        92,
-        42
-       ]
-      ]
-     }
-    ],
-    [
-     "Jump 1 hour from 08:10. What time is it?",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "t",
-        282.0,
-        25.1,
-        "1 h",
-        "r",
-        30
-       ],
-       [
-        "t",
-        492.0,
-        166.0,
-        "?",
-        "r",
-        30
-       ],
-       [
-        "ring",
-        424.0,
-        136.0,
-        136.0,
-        60.0
-       ]
-      ]
-     }
-    ],
-    [
-     "1 hour after 08:10 is 09:10.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "t",
-        282.0,
-        25.1,
-        "1 h",
-        "r",
-        30
-       ],
-       [
-        "t",
-        492.0,
-        166.0,
-        "09:10",
-        "r",
-        30
-       ],
-       [
-        "ring",
-        424.0,
-        136.0,
-        136.0,
-        60.0
-       ]
-      ]
-     }
-    ],
-    [
-     "Now jump from 09:10 to 09:16. How many minutes?",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "t",
-        282.0,
-        25.1,
-        "1 h",
-        "r",
-        30
-       ],
-       [
-        "t",
-        492.0,
-        166.0,
-        "09:10",
-        "r",
-        30
-       ],
-       [
-        "t",
-        562.0,
-        25.1,
-        "?",
-        "r",
-        30
-       ],
-       [
-        "ring",
-        506.0,
-        -0.40000000000000036,
-        112.0,
-        51.0
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the hour jump and the minute jump together.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "t",
-        282.0,
-        25.1,
-        "1 h",
-        "r",
-        30
-       ],
-       [
-        "t",
-        492.0,
-        166.0,
-        "09:10",
-        "r",
-        30
-       ],
-       [
-        "t",
-        562.0,
-        25.1,
-        "?",
-        "r",
-        30
-       ],
-       [
-        "ring",
-        226.0,
-        -0.40000000000000036,
-        112.0,
-        51.0
-       ],
-       [
-        "ring",
-        506.0,
-        -0.40000000000000036,
-        112.0,
-        51.0
-       ]
-      ]
-     }
-    ]
-   ]
-  },
+  "pic": {"fp": "a5l4qx", "make": [["Set a clock to 08:10.", {"k": "gk", "p": [["clk", 8, 10, {"lab": "08:10"}]]}], ["Turn the minute hand all the way around once. What time is it now?", {"k": "gk", "p": [["clk", 8, 10, {"a": [10, 69.9], "lab": "start 08:10"}]]}], ["It is 09:10. That is 1 hour.", {"k": "gk", "p": [["row", ["clk", 8, 10, {"lab": "08:10"}], ["clk", 9, 10, {"lab": "09:10"}]]]}], ["Keep turning to 09:16. Count the minutes from 09:10.", {"k": "gk", "p": [["row", ["clk", 9, 10, {"lab": "09:10"}], ["clk", 9, 16, {"a": [10, 16], "lab": "09:16"}]]]}]], "see": [["Look at the time line. The train leaves Al Bahar at 08:10. It is at the Museum at 09:16.", {"k": "own", "marks": [["ring", 310.0, 135.6, 92, 42], ["ring", 870.0, 135.6, 92, 42]]}], ["Jump 1 hour from 08:10. What time is it?", {"k": "own", "marks": [["t", 566.0, 25.1, "1 h", "r", 30], ["t", 776.0, 166.0, "?", "r", 30], ["ring", 708.0, 136.0, 136.0, 60.0]]}], ["1 hour after 08:10 is 09:10.", {"k": "own", "marks": [["t", 566.0, 25.1, "1 h", "r", 30], ["t", 776.0, 166.0, "09:10", "r", 30], ["ring", 708.0, 136.0, 136.0, 60.0]]}], ["Now jump from 09:10 to 09:16. How many minutes?", {"k": "own", "marks": [["t", 566.0, 25.1, "1 h", "r", 30], ["t", 776.0, 166.0, "09:10", "r", 30], ["t", 846.0, 25.1, "?", "r", 30], ["ring", 790.0, -0.4, 112.0, 51.0]]}], ["So write the hour jump and the minute jump together.", {"k": "own", "marks": [["t", 566.0, 25.1, "1 h", "r", 30], ["t", 776.0, 166.0, "09:10", "r", 30], ["t", 846.0, 25.1, "?", "r", 30], ["ring", 510.0, -0.4, 112.0, 51.0], ["ring", 790.0, -0.4, 112.0, 51.0]]}]]},
   "fill": [
    "6 min"
   ]
  },
  "youdo-6": {
-  "goal": "We find: how long the trip to City Center takes.",
+  "asks": {"n": 5, "3": "How long is the trip from the Sports Club to School?"},
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "The train leaves at 09:10. It arrives at 10:31.",
-   "09:10 to 10:10 is 1 hour.",
-   "From 10:10 to 10:31, count on the minutes.",
-   "So 31 − 10 = 21. The trip takes 1 hour 21 minutes."
+   "The bus is at Palm Street at 07:00.",
+   "It is at the Market at 07:25. That is 25 minutes.",
+   "It is at School at 07:35. That is 35 minutes.",
+   "From the Sports Club, 07:12 to 07:35 is 23 minutes.",
+   "So there are 3 ways."
   ],
-  "why": "Jump the full hour first. Then count the minutes left.",
+  "why": "Each column shows 1 bus.",
   "say": [
-   "Jump 1 hour to 10:10.",
-   "Jump on to 10:31.",
-   "It takes 1 hour 21 minutes."
+   "Read down the 07:00 column.",
+   "Palm Street to Market: 25 minutes"
   ],
-  "answer": "1 hour 21 minutes.",
-  "pic": {
-   "fp": "hz0p6z",
-   "make": [
-    [
-     "Set a clock to 09:10.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "clk",
-        9,
-        10,
-        {
-         "lab": "09:10"
-        }
-       ]
-      ]
-     }
-    ],
-    [
-     "Turn the minute hand all the way around once. What time is it now?",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "clk",
-        9,
-        10,
-        {
-         "a": [
-          10,
-          69.9
-         ],
-         "lab": "start 09:10"
-        }
-       ]
-      ]
-     }
-    ],
-    [
-     "It is 10:10. That is 1 hour.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "row",
-        [
-         "clk",
-         9,
-         10,
-         {
-          "lab": "09:10"
-         }
-        ],
-        [
-         "clk",
-         10,
-         10,
-         {
-          "lab": "10:10"
-         }
-        ]
-       ]
-      ]
-     }
-    ],
-    [
-     "Keep turning to 10:31. Count the minutes from 10:10.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "row",
-        [
-         "clk",
-         10,
-         10,
-         {
-          "lab": "10:10"
-         }
-        ],
-        [
-         "clk",
-         10,
-         31,
-         {
-          "a": [
-           10,
-           31
-          ],
-          "lab": "10:31"
-         }
-        ]
-       ]
-      ]
-     }
-    ]
-   ],
-   "see": [
-    [
-     "Look at the 09:10 train. Find Al Bahar and City Center in its column.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "path",
-        "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z",
-        "o"
-       ],
-       [
-        "ring",
-        519.2,
-        8.0,
-        116.8,
-        46.0
-       ],
-       [
-        "ring",
-        519.2,
-        224.0,
-        116.8,
-        46.0
-       ]
-      ]
-     }
-    ],
-    [
-     "Jump 1 hour from 09:10. What time is it?",
-     [
-      {
-       "k": "own",
-       "marks": [
-        [
-         "path",
-         "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z",
-         "o"
-        ],
-        [
-         "ring",
-         519.2,
-         8.0,
-         116.8,
-         46.0
-        ],
-        [
-         "ring",
-         519.2,
-         224.0,
-         116.8,
-         46.0
-        ]
-       ],
-       "h": 170
-      },
-      {
-       "k": "open",
-       "stops": [
-        "09:10",
-        "?",
-        "10:31"
-       ],
-       "jumps": [
-        [
-         0,
-         1,
-         "1 hour"
-        ]
-       ],
-       "at": [
-        0,
-        60,
-        81
-       ]
-      }
-     ]
-    ],
-    [
-     "1 hour after 09:10 is 10:10.",
-     [
-      {
-       "k": "own",
-       "marks": [
-        [
-         "path",
-         "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z",
-         "o"
-        ],
-        [
-         "ring",
-         519.2,
-         8.0,
-         116.8,
-         46.0
-        ],
-        [
-         "ring",
-         519.2,
-         224.0,
-         116.8,
-         46.0
-        ]
-       ],
-       "h": 170
-      },
-      {
-       "k": "open",
-       "stops": [
-        "09:10",
-        "10:10",
-        "10:31"
-       ],
-       "jumps": [
-        [
-         0,
-         1,
-         "1 hour"
-        ]
-       ],
-       "at": [
-        0,
-        60,
-        81
-       ]
-      }
-     ]
-    ],
-    [
-     "Now jump from 10:10 to 10:31. How many minutes?",
-     [
-      {
-       "k": "own",
-       "marks": [
-        [
-         "path",
-         "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z",
-         "o"
-        ],
-        [
-         "ring",
-         519.2,
-         8.0,
-         116.8,
-         46.0
-        ],
-        [
-         "ring",
-         519.2,
-         224.0,
-         116.8,
-         46.0
-        ]
-       ],
-       "h": 170
-      },
-      {
-       "k": "open",
-       "stops": [
-        "09:10",
-        "10:10",
-        "10:31"
-       ],
-       "jumps": [
-        [
-         0,
-         1,
-         "1 hour"
-        ],
-        [
-         1,
-         2,
-         "? min"
-        ]
-       ],
-       "at": [
-        0,
-        60,
-        81
-       ]
-      }
-     ]
-    ],
-    [
-     "So write the hour jump and the minute jump together.",
-     [
-      {
-       "k": "own",
-       "marks": [
-        [
-         "path",
-         "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z",
-         "o"
-        ],
-        [
-         "ring",
-         519.2,
-         8.0,
-         116.8,
-         46.0
-        ],
-        [
-         "ring",
-         519.2,
-         224.0,
-         116.8,
-         46.0
-        ]
-       ],
-       "h": 170
-      },
-      {
-       "k": "open",
-       "stops": [
-        "09:10",
-        "10:10",
-        "10:31"
-       ],
-       "jumps": [
-        [
-         0,
-         1,
-         "1 hour"
-        ],
-        [
-         1,
-         2,
-         "? min"
-        ]
-       ],
-       "at": [
-        0,
-        60,
-        81
-       ]
-      }
-     ]
-    ]
-   ]
-  },
-  "fill": [
-   "21"
-  ]
+  "answer": "Palm Street to Market: 25 minutes · Palm Street to School: 35 minutes · Sports Club to School: 23 minutes. These are the only 3 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Palm Street to ?: ? minutes"]}]]], "write": [[{"k": "own", "marks": [["ring", 369.3, 10.7, 106.5, 39.1]]}, {"k": "eq", "rows": ["Palm Street to ?: ? minutes"]}], [{"k": "own", "marks": [["ring", 369.3, 10.7, 106.5, 39.1], ["ring", 369.3, 122.5, 106.5, 39.1]]}, {"k": "eq", "rows": ["Palm Street to ?: ? minutes"]}], [{"k": "own", "marks": [["ring", 369.3, 10.7, 106.5, 39.1], ["ring", 369.3, 179.3, 106.5, 39.1]]}, {"k": "eq", "rows": ["Palm Street to ?: ? minutes"]}], [{"k": "own", "marks": [["ring", 369.3, 67.5, 106.5, 39.1], ["ring", 369.3, 179.3, 106.5, 39.1]]}, {"k": "eq", "rows": ["Palm Street to ?: ? minutes"]}], [{"k": "own", "marks": [["fill", 354.0, 3, 136, 224, "y"], ["path", "M354 3h136v224h-136z", "r"], ["t", 422.0, 31.0, "07:00", "k", 28], ["t", 422.0, 87.0, "07:12", "k", 28], ["t", 422.0, 143.0, "07:25", "k", 28], ["t", 422.0, 199.0, "07:35", "k", 28]]}, {"k": "eq", "rows": ["Palm Street to Market: 25 minutes", "Palm Street to School: 35 minutes", "Sports Club to School: 23 minutes"]}]]}
  },
  "youdo-2": {
   "goal": "We find: how long the trip from Palm Street to School takes.",
@@ -4478,6 +3543,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Which bus gets to School too late?"},
   "goal": "We find: the latest bus Sara can take.",
   "steps": [
    "The buses are at School at 07:15, 07:35 and 07:55.",
@@ -4900,6 +3966,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "When is the 09:10 train at City Center?"},
   "goal": "We decide: is each sentence true or false?",
   "steps": [
    "The 08:30 train has a dash at the Museum. It does not stop there. False.",
@@ -5251,6 +4318,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "How many dashes are in the 08:30 column?"},
   "goal": "We find: why the 08:30 train is faster.",
   "steps": [
    "From 08:10 to 09:33 is 1 hour 23 minutes.",
@@ -5692,315 +4760,27 @@
   }
  },
  "exit-0": {
-  "goal": "We find: the time the 13:30 bus arrives at the Health center.",
+  "goal": "We find: when the bus arrives, and how long the trip takes.",
   "steps": [
-   "Find the Bus station row. Find 13:30 in that row.",
-   "This is our bus. Read down its column. Stay in this column.",
-   "Find the Health center row. Go across to our column.",
-   "So the bus arrives at the Health center at 14:20."
+   "Find 14:30 in the Bus station row. This column is our bus.",
+   "Read down to the Health center row. The bus arrives at 15:20.",
+   "Jump to the o'clock. From 14:30 to 15:00 is 30 minutes.",
+   "From 15:00 to 15:20 is 20 minutes.",
+   "So 30 + 20 = 50. It arrives at 15:20. The trip takes 50 minutes."
   ],
-  "why": "Each column is 1 bus. Each row is 1 place.",
+  "why": "Each column is 1 bus. An hour has 60 minutes, so we stop at the o'clock on the way.",
   "say": [
-   "Find the bus.",
-   "Read down the column.",
-   "Stop at the Health center: 14:20."
+   "It arrives at 15:20.",
+   "30 minutes, then 20 more.",
+   "The trip takes 50 minutes."
   ],
-  "answer": "14:20",
-  "keep": [
-   {
-    "k": "own",
-    "marks": [
-     [
-      "ring",
-      8,
-      8,
-      296,
-      46
-     ],
-     [
-      "ring",
-      438,
-      8,
-      116,
-      46
-     ]
-    ]
-   },
-   {
-    "k": "own",
-    "marks": [
-     [
-      "ring",
-      437,
-      7,
-      118,
-      264
-     ]
-    ]
-   },
-   {
-    "k": "own",
-    "marks": [
-     [
-      "ring",
-      437,
-      7,
-      118,
-      264
-     ],
-     [
-      "ring",
-      8,
-      170,
-      296,
-      46
-     ],
-     [
-      "arrow",
-      312,
-      216,
-      432,
-      216,
-      "r"
-     ]
-    ]
-   },
-   {
-    "k": "own",
-    "marks": [
-     [
-      "ring",
-      437,
-      7,
-      118,
-      264
-     ],
-     [
-      "ring",
-      441,
-      171,
-      110,
-      44
-     ],
-     [
-      "ring",
-      8,
-      170,
-      296,
-      46
-     ]
-    ]
-   }
-  ],
-  "pic": {
-   "fp": "6fmjo4",
-   "make": [
-    [
-     "Put a finger on Bus station. Slide it across to 13:30.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "ring",
-        8,
-        8,
-        296,
-        46
-       ],
-       [
-        "ring",
-        438,
-        8,
-        116,
-        46
-       ],
-       [
-        "arrow",
-        308,
-        58,
-        436,
-        58,
-        "r"
-       ]
-      ]
-     }
-    ],
-    [
-     "This is our bus. Cover the other 2 buses with paper strips.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "fill",
-        310,
-        2,
-        122,
-        276,
-        "y"
-       ],
-       [
-        "fill",
-        560,
-        2,
-        122,
-        276,
-        "y"
-       ],
-       [
-        "ring",
-        438,
-        8,
-        116,
-        46
-       ]
-      ]
-     }
-    ],
-    [
-     "Slide your finger down. Stop at Health center. What time is there?",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "fill",
-        310,
-        2,
-        122,
-        276,
-        "y"
-       ],
-       [
-        "fill",
-        560,
-        2,
-        122,
-        276,
-        "y"
-       ],
-       [
-        "ring",
-        438,
-        8,
-        116,
-        46
-       ],
-       [
-        "ring",
-        8,
-        170,
-        296,
-        46
-       ],
-       [
-        "arrow",
-        558,
-        58,
-        558,
-        192,
-        "r"
-       ]
-      ]
-     }
-    ]
-   ],
-   "see": [
-    [
-     "Look at the schedule. Each column is 1 bus.",
-     {
-      "k": "own"
-     }
-    ],
-    [
-     "Find the Bus station row. Find 13:30 in this row.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "ring",
-        8,
-        8,
-        296,
-        46
-       ],
-       [
-        "ring",
-        438,
-        8,
-        116,
-        46
-       ]
-      ]
-     }
-    ],
-    [
-     "This is our bus. Stay in its column.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "ring",
-        437,
-        7,
-        118,
-        264
-       ]
-      ]
-     }
-    ],
-    [
-     "Where does the bus go? Find the Health center row.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "ring",
-        437,
-        7,
-        118,
-        264
-       ],
-       [
-        "ring",
-        8,
-        170,
-        296,
-        46
-       ]
-      ]
-     }
-    ],
-    [
-     "So go across to our column. Write the time.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "ring",
-        437,
-        7,
-        118,
-        264
-       ],
-       [
-        "ring",
-        8,
-        170,
-        296,
-        46
-       ],
-       [
-        "arrow",
-        310,
-        220,
-        436,
-        220,
-        "r"
-       ]
-      ]
-     }
-    ]
-   ]
-  }
+  "answer": "It arrives at 15:20. The trip takes 50 minutes.",
+  "keep": [{"k": "own", "marks": [["ring", 8, 8, 296, 46], ["ring", 561, 7, 119, 264]]}, {"k": "own", "marks": [["ring", 561, 7, 119, 264], ["ring", 565, 171, 111, 44], ["ring", 8, 170, 296, 46]]}, {"k": "gk", "p": [["row", ["clk", 2, 30, {"a": [30, 60], "lab": "14:30"}], ["clk", 3, 0, {"lab": "15:00"}]]]}, {"k": "gk", "p": [["row", ["clk", 3, 0, {"lab": "15:00"}], ["clk", 3, 20, {"a": [0, 20], "lab": "15:20"}]]]}, [{"k": "bar", "rows": [{"parts": [[50, "14:30 to 15:20", "r"]]}, {"parts": [[30, "30 min", "o"], [20, "20 min", "g"]]}]}, {"k": "eq", "rows": ["30 + 20 = 50 minutes"]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "15:20",
+   "50"
+  ]
  },
  "youdo-8": {
   "goal": "We decide: do the 2 trains take the same time?",
@@ -6784,5 +5564,22 @@
    "2"
   ],
   "ask": "Noor says: “The 08:10 train and the 09:10 train take the same time to City Center.” {True|*False} // The 08:10 train takes [2] minutes longer."
+ },
+ "youdo-9": {
+  "asks": {"n": 4, "2": "What time is 35 minutes after 14:00?"},
+  "goal": "We find: the times for 3 buses that take 35 minutes.",
+  "steps": [
+   "Pick a time at School: 14:00.",
+   "Count on 35 minutes.",
+   "The bus is at the Library at 14:35.",
+   "So the times are 14:00 and 14:35."
+  ],
+  "why": "All the buses take the same time.",
+  "say": [
+   "Count on 35 minutes.",
+   "School 14:00 Library 14:35"
+  ],
+  "answer": "School 14:00 Library 14:35 · School 15:10 Library 15:45 · School 16:40 Library 17:15. Check: every Library time is 35 minutes later.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["School 14:00 Library ?"]}]], "write": [{"k": "eq", "rows": ["School 14:00 Library ?"]}, {"k": "eq", "rows": ["School 14:00 Library ?"]}, {"k": "eq", "rows": ["School 14:00 Library 14:35"]}, {"k": "eq", "rows": ["School 14:00 Library 14:35", "School 15:10 Library 15:45", "School 16:40 Library 17:15"]}]}
  }
 }

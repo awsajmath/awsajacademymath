@@ -16,6 +16,7 @@
   "answer": "Yes, 48 is a multiple of 6. 6 × 8 = 48."
  },
  "pre-0": {
+  "asks": {"n": 5, "2": "What do 10 tenths make?"},
   "goal": "We decide: 10 hundredths = 1 tenth, 10 tenths or 1 whole?",
   "steps": [
    "Ring the 10 hundredths. The ring goes to the next column to the left, the tenths.",
@@ -47,6 +48,7 @@
   "answer": "7 × 7 = 49."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 3. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 46,382 rounded to the nearest 1,000.",
   "steps": [
    "Circle the thousands digit: 6.",
@@ -65,6 +67,7 @@
   "answer": "46,382 rounds to 46,000."
  },
  "warm-2": {
+  "asks": {"n": 6, "3": "When there are more parts, is each part bigger or smaller?"},
   "goal": "We decide: which is greater, 1/3 or 1/5.",
   "steps": [
    "Draw 2 bars the same length, in 3 and 5 equal parts.",
@@ -325,6 +328,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 3, "1": "How many thousandths make 1 hundredth?"},
   "goal": "We decide: is each sentence true or false?",
   "steps": [
    "1 tenth = 100 thousandths. 4 × 100 = 400. 4/10 = 400/1000. True.",
@@ -359,35 +363,22 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: how many thousandths go with 1/10 and 2/100 to make 136/1000.",
+  "asks": {"n": 4, "2": "How many hundredths and thousandths are there now?"},
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "136/1000 = 1/10 + 3/100 + 6/1000.",
-   "We want 2 hundredths, not 3. Exchange 1 hundredth for 10 thousandths.",
-   "Add these 10 thousandths to the 6 thousandths.",
-   "So 10 + 6 = 16. 136/1000 = 1/10 + 2/100 + 16/1000."
+   "254 thousandths = 2 tenths + 5 hundredths + 4 thousandths.",
+   "Exchange 1 hundredth for 10 thousandths.",
+   "Now there are 4 hundredths and 14 thousandths.",
+   "So 2 tenths + 4 hundredths + 14 thousandths works. There are other ways too."
   ],
-  "why": "1 hundredth is the same as 10 thousandths. The total does not change.",
+  "why": "The parts change, but the total stays the same.",
   "say": [
-   "Exchange 1 hundredth.",
-   "It makes 10 thousandths.",
-   "Now there are 16 thousandths."
+   "We can exchange 1",
+   "hundredth for 10 thousandths.",
+   "254/1000 = 2/10 + 4/100 + 14/1000"
   ],
-  "answer": "136/1000 = 1/10 + 2/100 + 16/1000.",
-  "pic": {
-   "fp": "1qjy8i2",
-   "make": [
-    ["Build 136/1000 with counters: 1 tenth, 3 hundredths, 6 thousandths.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 1, "h": 3, "th": 6}]}],
-    ["Take 1 hundredth away. Now there are 2 hundredths.", {"+": 1, "gone": {"h": 1}}],
-    ["Exchange it for 10 thousandths. Put them in the last column. Count all the thousandths.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 1, "h": 2, "th": 16}], "add": {"th": 10}}]
-   ],
-   "see": [
-    ["Write 136/1000 in the chart. The 1 tenth stays the same.", {"k": "pv", "cols": "O . t h th", "rows": ["0.136"], "hl": ["t"]}],
-    ["Look at the other part, 36/1000. It is 3 hundredths and 6 thousandths.", {"k": "bar", "rows": [{"top": "36/1000", "parts": [[10, "1/100", "o"], [10, "1/100", "o"], [10, "1/100", "o"], [6, "6/1000", "g"]]}]}],
-    ["We need only 2 hundredths. Exchange 1 hundredth for 10 thousandths.", {"k": "bar", "rows": [{"top": "36/1000", "parts": [[10, "1/100", "o"], [10, "1/100", "o"], [10, "10/1000", "g"], [6, "6/1000", "g"]]}]}],
-    ["So add the green thousandths. Write the number on top of the fraction.", {"k": "bar", "rows": [{"top": "36/1000", "parts": [[10, "1/100", "o"], [10, "1/100", "o"], [10, "10/1000", "g"], [6, "6/1000", "g"]], "under": [[0, 1, "2/100"], [2, 3, "? thousandths"]]}]}]
-   ]
-  },
-  "fill": ["16"]
+  "answer": "254/1000 = 2/10 + 5/100 + 4/1000 · 254/1000 = 2/10 + 4/100 + 14/1000 · 254/1000 = 1/10 + 15/100 + 4/1000. There are many ways. Check: the parts make 254 thousandths.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["254/1000 = 2/10 + 5/100 + 4/1000"]}]], "write": [{"k": "eq", "rows": ["254/1000 = 2/10 + 5/100 + 4/1000"]}, {"k": "eq", "rows": ["254/1000 = 2/10 + 5/100 + 4/1000"]}, {"k": "eq", "rows": ["254/1000 = 2/10 + 5/100 + 4/1000"]}, {"k": "eq", "rows": ["254/1000 = 2/10 + 5/100 + 4/1000", "254/1000 = 2/10 + 4/100 + 14/1000", "254/1000 = 1/10 + 15/100 + 4/1000"]}]}
  },
  "ido-0": {
   "goal": "We find: the fraction of the grid that is shaded.",
@@ -403,23 +394,7 @@
    "It is 6 thousandths."
   ],
   "answer": "6/1000 of the grid is shaded.",
-  "pic": {
-   "fp": "1x7mfm8",
-   "make": [
-    ["Look at the whole square on the card. Cut it into 10 columns. Each is 1 tenth.", {"k": "own", "marks": [["path", "M4,4 h30 v300 h-30 Z", "r"]], "crop": [-6, -6, 320, 320]}],
-    ["Cut 1 column into 10 small boxes. Each is 1 hundredth.", {"k": "own", "marks": [["path", "M4,4 h30 v30 h-30 Z", "r"]], "crop": [-6, -6, 320, 320]}],
-    ["Cut 1 small box into 10 thin parts. Each thin part is 1 thousandth.", {"k": "own", "marks": [["path", "M4,4 h3 v30 h-3 Z", "r"]], "crop": [-4, -2, 58, 42]}],
-    ["Put a counter of 1 thousandth on each blue part. Go on until all are covered.", [{"k": "own", "marks": [], "crop": [-4, -2, 58, 42], "h": 160}, {"k": "pv", "cols": "t h th", "cnt": [{"th": 2}]}]]
-   ],
-   "see": [
-    ["The big square is 1 whole. Find the blue part.", {"k": "own", "marks": [["ring", -2, -2, 32, 42]], "crop": [-6, -6, 320, 320]}],
-    ["Look closer at the first small box. How many thin parts fit in 1 box?", {"k": "own", "marks": [["path", "M4,4 h30 v30 h-30 Z", "r"], ["t", 47, 19, "?", "r", 10]], "crop": [-4, -2, 64, 42]}],
-    ["10 thin parts fit in 1 box. 10 boxes make a column. How many thin parts are in 1 column?", {"k": "own", "marks": [["path", "M4,4 h30 v300 h-30 Z", "r"], ["t", 60, 154, "?", "r", 30]], "crop": [-6, -6, 320, 320], "h": 330}],
-    ["10 × 10 = 100. 1 column is 100 thin parts. There are 10 columns. How many parts are in the whole?", [{"k": "own", "marks": [["path", "M4,4 h300 v300 h-300 Z", "r"], ["t", 50, 340, "", "r", 10]], "crop": [-6, -6, 320, 320], "h": 280}, {"k": "eq", "rows": ["10 × 100 = ?"], "size": 34}]],
-    ["10 × 100 = 1,000. The whole has 1,000 parts. Write 1,000 under the line.", [{"k": "own", "marks": [["path", "M4,4 h300 v300 h-300 Z", "r"]], "crop": [-6, -6, 320, 320], "h": 280}, {"k": "eq", "rows": ["?/1,000"], "size": 34}]],
-    ["So count the blue thin parts. Write this number on top.", [{"k": "own", "marks": [], "crop": [-4, -2, 58, 42], "h": 230}, {"k": "eq", "rows": ["?/1,000"], "size": 34}]]
-   ]
-  },
+  "pic": {"fp": "1x7mfm8", "make": [["Look at the whole square on the card. Cut it into 10 columns. Each is 1 tenth.", {"k": "own", "marks": [["path", "M4,34 h30 v300 h-30 Z", "r"]], "crop": [-6, 24, 320, 320]}], ["Cut 1 column into 10 small boxes. Each is 1 hundredth.", {"k": "own", "marks": [["path", "M4,34 h30 v30 h-30 Z", "r"]], "crop": [-6, 24, 320, 320]}], ["Cut 1 small box into 10 thin parts. Each thin part is 1 thousandth.", {"k": "own", "marks": [["path", "M370,74 h20 v200 h-20 Z", "r"]], "crop": [352, 62, 236, 220]}], ["Put a counter of 1 thousandth on each blue part. Go on until all are covered.", [{"k": "own", "marks": [], "crop": [352, 62, 236, 220], "h": 200}, {"k": "pv", "cols": "t h th", "cnt": [{"th": 2}]}]]], "see": [["The big square is 1 whole. Find the blue part.", {"k": "own", "marks": [["ring", -2, 28, 42, 42]], "crop": [-6, 24, 320, 320]}], ["Look closer at the first small box. How many thin parts fit in 1 box?", {"k": "own", "marks": [["path", "M4,34 h30 v30 h-30 Z", "r"], ["path", "M370,74 h200 v200 h-200 Z", "r"]], "crop": [-6, 24, 606, 320]}], ["10 thin parts fit in 1 box. 10 boxes make a column. How many thin parts are in 1 column?", {"k": "own", "marks": [["path", "M4,34 h30 v300 h-30 Z", "r"], ["t", 60, 184, "?", "r", 30]], "crop": [-6, 24, 320, 320], "h": 330}], ["10 × 10 = 100. 1 column is 100 thin parts. There are 10 columns. How many parts are in the whole?", [{"k": "own", "marks": [["path", "M4,34 h300 v300 h-300 Z", "r"]], "crop": [-6, 24, 320, 320], "h": 280}, {"k": "eq", "rows": ["10 × 100 = ?"], "size": 34}]], ["10 × 100 = 1,000. The whole has 1,000 parts. Write 1,000 under the line.", [{"k": "own", "marks": [["path", "M4,34 h300 v300 h-300 Z", "r"]], "crop": [-6, 24, 320, 320], "h": 280}, {"k": "eq", "rows": ["?/1,000"], "size": 34}]], ["So count the blue thin parts. Write this number on top.", [{"k": "own", "marks": [], "crop": [352, 62, 236, 220], "h": 230}, {"k": "eq", "rows": ["?/1,000"], "size": 34}]]]},
   "fill": ["6"]
  },
  "ido-1": {
@@ -659,21 +634,29 @@
   "fill": ["2", "2", "352"]
  },
  "exit-0": {
-  "goal": "We find: the parts of 243/1000.",
+  "goal": "We find: the shaded fraction and its parts.",
   "steps": [
-   "243 thousandths is 0.243. Write it in a place value chart.",
-   "The tenths digit is 2. The hundredths digit is 4. The thousandths digit is 3.",
-   "Add the 3 parts: 2 tenths, 4 hundredths and 3 thousandths.",
-   "So 243/1000 = 2/10 + 4/100 + 3/1000."
+   "The whole has 1,000 thin parts. 3 full columns are 300 parts.",
+   "2 full boxes are 20 parts.",
+   "There are 6 more thin parts: 300 + 20 + 6 = 326. The fraction is 326/1000.",
+   "So 326/1000 = 3/10 + 2/100 + 6/1000."
   ],
-  "why": "Each digit gives 1 part: tenths, hundredths, thousandths.",
+  "why": "1 column is 1 tenth, 1 box is 1 hundredth and 1 thin part is 1 thousandth.",
   "say": [
-   "2 tenths.",
-   "4 hundredths.",
-   "3 thousandths."
+   "3 columns: 3 tenths.",
+   "2 boxes: 2 hundredths.",
+   "6 thin parts: 6 thousandths."
   ],
-  "answer": "243/1000 = 2/10 + 4/100 + 3/1000",
-  "keep": [[{"k": "eq", "rows": ["243/1000 = 243 thousandths"], "size": 30}, {"k": "pv", "cols": "O . t h th", "rows": ["0.243"]}], {"k": "pv", "cols": "O . t h th", "rows": ["0.243"], "hl": ["t", "h", "th"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["0.243"], "hl": ["t", "h", "th"]}, {"k": "eq", "rows": ["2 tenths + 4 hundredths + 3 thousandths"], "size": 26}], [{"k": "pv", "cols": "O . t h th", "rows": ["0.243"]}, {"k": "eq", "rows": ["243/1000 = 2/10 + 4/100 + 3/1000"]}]]
+  "answer": "326/1000 = 3/10 + 2/100 + 6/1000.",
+  "boxes": [
+   "326",
+   "1000",
+   "3",
+   "2",
+   "6"
+  ],
+  "keep": [[{"k": "own", "marks": []}, {"k": "eq", "rows": ["3 columns = 300"]}], [{"k": "own", "marks": []}, {"k": "eq", "rows": ["2 boxes = 20"]}], [{"k": "own", "marks": []}, {"k": "eq", "rows": ["300 + 20 + 6 = 326"]}], [{"k": "own", "marks": []}, {"k": "eq", "rows": ["326/1000 = 3/10 + 2/100 + 6/1000"], "size": 28}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
   "goal": "We find: the missing thousandths.",
@@ -711,5 +694,22 @@
   "answer": "Disagree. 20/1000 > 16/1000.",
   "pic": {"fp": "1xzintx", "make": [["Take 2 hundredths counters. Take 16 thousandths counters for Ali's number.", {"k": "pv", "cols": "t h th", "cnt": [{"h": 2}, {"th": 16}]}], ["Exchange each hundredths counter for 10 thousandths counters.", {"k": "grp", "n": 2, "each": 10}], ["Now all the counters are thousandths. How many are in the 2 groups of 10? Is it more than 16?", "="]], "see": [["Ali compares 16 and 2. But look at the size of the parts.", {"k": "bar", "rows": [{"lab": "2/100", "parts": [[10, "1 hundredth", "o"], [10, "1 hundredth", "o"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}], ["Cut each hundredth into 10 equal parts. Now all the parts are thousandths.", {"k": "bar", "rows": [{"lab": "2/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}], ["Count the thin parts in each bar. Which bar is longer?", {"k": "bar", "rows": [{"lab": "2/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[0, 19, "?"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}], ["So do you agree with Ali? Circle a word. Then complete the fraction.", [{"k": "bar", "rows": [{"lab": "2/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}, {"k": "eq", "rows": ["2/100 = ?/1000"]}]]], "write": [{"k": "bar", "rows": [{"lab": "2/100", "parts": [[10, "1 hundredth", "o"], [10, "1 hundredth", "o"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}, {"k": "bar", "rows": [{"lab": "2/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}, {"k": "bar", "rows": [{"lab": "2/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[0, 19, "20"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}, {"k": "bar", "rows": [{"lab": "2/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[0, 19, "20"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}]},
   "ask": "Ali says, “16/1000 is greater than 2/100, because 16 is greater than 2.” Do you agree? {Agree|*Disagree} // 2/100 = [20/1000]"
+ },
+ "youdo-10": {
+  "asks": {"n": 4, "2": "Which number can we pick between 10 and 20?"},
+  "goal": "We find: 3 numbers that the missing numerator could be.",
+  "steps": [
+   "1 hundredth = 10 thousandths.",
+   "2 hundredths = 20 thousandths.",
+   "Pick a number between 10 and 20: 15.",
+   "So 15 thousandths works. There are other ways too."
+  ],
+  "why": "Each hundredth is 10 thousandths.",
+  "say": [
+   "1 hundredth is 10 thousandths.",
+   "1/100 < 15/1000 < 2/100"
+  ],
+  "answer": "1/100 < 15/1000 < 2/100 · 1/100 < 11/1000 < 2/100 · 1/100 < 18/1000 < 2/100. Any whole number from 11 to 19.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/100 < ?/1000 < 2/100"]}]], "write": [{"k": "eq", "rows": ["1/100 < ?/1000 < 2/100"]}, {"k": "eq", "rows": ["1/100 < ?/1000 < 2/100"]}, {"k": "eq", "rows": ["1/100 < 15/1000 < 2/100"]}, {"k": "eq", "rows": ["1/100 < 15/1000 < 2/100", "1/100 < 11/1000 < 2/100", "1/100 < 18/1000 < 2/100"]}]}
  }
 }

@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Find the pairs that make 18.",
-   "ask": "What are the factors of 18?",
+   "say": "Look at 3.5. Can a factor be a decimal?",
+   "ask": "Is 3.5 a factor of 21?",
    "look_for": {
-    "right": "1, 2, 3, 6, 9, 18",
-    "mistake": "Missing 2 and 9."
+    "right": "No. Factors are whole numbers. The factors of 21 are 1, 3, 7 and 21.",
+    "mistake": "Circles Yes: 3.5 × 6 = 21 is true, but 3.5 is not a whole number."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Complete the pairs for 20.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are the factors of 20?",
    "look_for": {
-    "right": "2 × 10, 4 × 5. Factors: 1, 2, 4, 5, 10, 20.",
-    "mistake": "Writes 3 as a factor: 20 ÷ 3 leaves 2 over."
+    "right": "Lulwa: 2 × 10, 4 × 5. Factors: 1, 2, 4, 5, 10, 20.",
+    "mistake": "Hamad: writes 3 as a factor of 20."
    }
   },
   {
@@ -130,41 +130,50 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many rows, and how many in each row?",
    "look_for": {
     "right": "2 and 8",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes how many counters, not the rows and columns."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What times 1 makes 40?",
    "look_for": {
     "right": "1 × 40, 2 × 20, 4 × 10, 5 × 8",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Forgets 1 × 40."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Is a factor of 10 bigger than 10?",
    "look_for": {
-    "right": "They are multiples of 10, not factors",
-    "mistake": "Guesses without looking at the picture."
+    "right": "They are multiples of 10, not factors · The factors of 10 are 1, 2, 5 and 10",
+    "mistake": "Mixes up factors and multiples."
    }
   },
   {
    "n": 18,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Are 20, 30 and 40 factors of 10?",
+   "say": "4 factors make 2 factor pairs.",
+   "ask": "What are the factor pairs of 6?",
    "look_for": {
-    "right": "1: 2 and 8 · 2: 1 × 40, 2 × 20, 4 × 10, 5 × 8 · 3: They are multiples of 10, not factors",
-    "mistake": "Mixing up factors and multiples."
+    "right": "6: factors 1, 2, 3 and 6 · 8: factors 1, 2, 4 and 8 · 15: factors 1, 3, 5 and 15. 10 and 14 also work.",
+    "mistake": "Writes 12, but 12 has 6 factors."
    }
   },
   {
    "n": 19,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Are 20, 30 and 40 factors of 10?",
+   "look_for": {
+    "right": "1: 2 and 8 · 2: 1 × 40, 2 × 20, 4 × 10, 5 × 8 · 3: They are multiples of 10, not factors · 4: 6: factors 1, 2, 3 and 6 · 8: factors 1, 2, 4 and 8 · 15: factors 1, 3, 5 and 15. 10 and 14 also work.",
+    "mistake": "Mixing up factors and multiples."
+   }
+  },
+  {
+   "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What are the factors of 32?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "A factor divides the number with none left over.",
    "ask": "Is 7 a factor of 28? How do you know?",
    "look_for": {
@@ -182,34 +191,34 @@
    }
   },
   {
-   "n": 21,
-   "say": "Look at 3.5. Can a factor be a decimal?",
-   "ask": "Is 3.5 a factor of 21?",
-   "look_for": {
-    "right": "No. Factors are whole numbers. The factors of 21 are 1, 3, 7 and 21.",
-    "mistake": "Circles Yes: 3.5 × 6 = 21 is true, but 3.5 is not a whole number."
-   }
-  },
-  {
    "n": 22,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Find the pairs that make 18.",
+   "ask": "What are the factors of 18?",
    "look_for": {
-    "right": "2 × 6, 3 × 4",
-    "mistake": "Guesses without looking at the picture."
+    "right": "1, 2, 3, 6, 9, 18",
+    "mistake": "Missing 2 and 9."
    }
   },
   {
    "n": 23,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "2 times what makes 12?",
    "look_for": {
-    "right": "5, 15, 3, 30, 2",
-    "mistake": "Guesses without looking at the picture."
+    "right": "2 × 6, 3 × 4 · Factors: 1, 2, 3, 4, 6, 12",
+    "mistake": "Forgets 1 × 12 in the list."
    }
   },
   {
    "n": 24,
+   "say": "Now try this one on your own.",
+   "ask": "Does it divide 30 with 0 left over?",
+   "look_for": {
+    "right": "5, 15, 3, 30, 2",
+    "mistake": "Misses a factor: does not check each number."
+   }
+  },
+  {
+   "n": 25,
    "say": "Try to find a pair of numbers that makes 11.",
    "ask": "Is Amir right?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "List the factors in pairs.",
    "ask": "Which number has more factors?",
    "look_for": {
@@ -227,12 +236,12 @@
    }
   },
   {
-   "n": 26,
-   "say": "A number with only 2 factors is prime.",
-   "ask": "What is Eman's number?",
+   "n": 27,
+   "say": "2 and 5 must both divide the number.",
+   "ask": "Is 2 a factor of 15?",
    "look_for": {
-    "right": "23 (factors 1 and 23).",
-    "mistake": "Choosing 21, which is 3 × 7."
+    "right": "My number could be 10, 20, 30 or 40. All of them end in 0.",
+    "mistake": "Writes 15, but 2 is not a factor of 15."
    }
   }
  ]

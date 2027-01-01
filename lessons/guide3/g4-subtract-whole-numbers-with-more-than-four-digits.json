@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Line up the ones first.",
-   "ask": "What is 31,534 − 3,274?",
+   "say": "All zeros, so I exchange 1 ten thousand down to the ones.",
+   "ask": "What is 20,000 − 7,358?",
    "look_for": {
-    "right": "28,260",
-    "mistake": "Writes 4 in the tens: takes 3 from 7."
+    "right": "12,642",
+    "mistake": "Writes 27,358: takes 0 from each bottom digit."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Take the bottom digit from the top digit in each column.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 4,214 − 2,539?",
    "look_for": {
-    "right": "1,675",
-    "mistake": "Writes 2,325: takes the smaller digit from the larger."
+    "right": "Hamad: 1,675",
+    "mistake": "Sara: takes the smaller digit from the larger."
    }
   },
   {
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 57,315 − 22,104?",
+   "say": "Exchange 1 ten for 10 ones.",
+   "ask": "Are there enough ones to subtract?",
    "look_for": {
-    "right": "Jassim: 19,415; total: 75,305",
-    "mistake": "Circles d) in problem 5: does not work out 52,800 − 31,900 = 20,900."
+    "right": "45,312 − 34,806 = 10,506 · 62,541 − 21,329 = 41,212. Check: the first ones digit is smaller than the second.",
+    "mistake": "Picks ones that need no exchange."
    }
   },
   {
@@ -186,7 +186,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 57,315 − 22,104?",
    "look_for": {
-    "right": "1: 35,211 · 2: 27,808. Yes: exchange in the ones and in the thousands · 3: 33,841 · 4: 117,215 · 5: a) 19,000 and c) 19,500 · 6: Jassim: 19,415; total: 75,305",
+    "right": "1: 35,211 · 2: 27,808. Yes: exchange in the ones and in the thousands · 3: 33,841 · 4: 117,215 · 5: a) 19,000 and c) 19,500 · 6: 45,312 − 34,806 = 10,506 · 62,541 − 21,329 = 41,212. Check: the first ones digit is smaller than the second.",
     "mistake": "Circles d) in problem 5: does not work out 52,800 − 31,900 = 20,900."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "False. 45,541 − 25,865 = 19,676.",
     "mistake": "Circles True: takes the smaller digit from the larger."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Seats take away people is empty seats.",
+   "ask": "How many people come? Pick a number.",
+   "look_for": {
+    "right": "50,000 − 35,000 = 15,000 · 50,000 − 42,700 = 7,300. Any number of people from 30,001 to 50,000.",
+    "mistake": "Adds the people to the seats."
    }
   }
  ]

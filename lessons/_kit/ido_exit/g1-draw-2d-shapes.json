@@ -1,0 +1,116 @@
+{
+ "id": "G1_Draw_2D_shapes",
+ "module": "g1_draw_2d_shapes",
+ "gap": "The Exit gives the number of sides, and students draw the shape and name it. Both I Dos give the name first.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Draw 2 different shapes with 3 straight sides. Name them.\", svg=paper(**SQ, kind=\"dot\"), work=frame(f\"They are {GAP}\"), a=\"triangles (e.g. a small one and a big tall one: each has 3 straight sides and 3 vertices)\", notes=\"Draw from dot to dot and count each side: 1, 2, 3, back to the start. 3 straight sides: it is a triangle. Draw a bigger, different one. Count again: 1, 2, 3.\")",
+   "g": {
+    "intro": "In this problem we draw 2 shapes with 3 straight sides and name them.",
+    "teach": "We count the sides to name a shape. 3 straight sides make a triangle.",
+    "how": [
+     "Draw 3 straight sides. Count: 1, 2, 3.",
+     "Join the last side to the start.",
+     "3 sides and 3 vertices: a triangle.",
+     "Draw a different one. Count again. Write triangles."
+    ],
+    "say": "I count the sides: / *1, 2, 3*. | It has [3] straight sides. / It is a [triangle].",
+    "tier": "Fewer: draw 1 shape only. Count 3 sides and name it.",
+    "watch": "Drawing the same shape twice. Response: “Make the second one bigger or taller.”",
+    "concrete": [
+     "Make a shape with 3 straight sides on a geoboard.",
+     "Touch and count each side: 1, 2, 3.",
+     "Make a different one. Count again: 1, 2, 3."
+    ],
+    "visual": [
+     "Draw a small shape with 3 sides, dot to dot.",
+     "Draw a big, tall one.",
+     "Make a check mark on each side as you count."
+    ],
+    "words": "How many sides did we draw? What is the name of a shape with 3 sides?",
+    "best": [
+     {
+      "k": "geoboard",
+      "size": 5,
+      "shapes": [
+       [
+        [
+         0,
+         4
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         1,
+         2
+        ]
+       ],
+       [
+        [
+         1,
+         0
+        ],
+        [
+         4,
+         1
+        ],
+        [
+         4,
+         4
+        ]
+       ]
+      ],
+      "show": [
+       "sides",
+       "vertices"
+      ]
+     },
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "triangle",
+       "right triangle"
+      ],
+      "show": [
+       "sides",
+       "vertices"
+      ]
+     },
+     {
+      "k": "grid",
+      "cols": 10,
+      "rows": 6
+     }
+    ]
+   },
+   "g3": {
+    "say": "Count each side as you draw: 1, 2, 3, back to the start.",
+    "ask": "What is a shape with 3 straight sides called?",
+    "right": "triangles: 2 different ones, each with 3 straight sides",
+    "mistake": "Leaves a gap: the last side does not join the start."
+   },
+   "steps": {
+    "goal": "We find: 2 shapes with 3 straight sides, and their name.",
+    "steps": [
+     "Use a ruler. Draw 3 straight sides. Count: 1, 2, 3.",
+     "Join back to the start. Check: 3 sides and 3 vertices.",
+     "Draw a bigger one. It has 3 straight sides too: 1, 2, 3.",
+     "So they are triangles."
+    ],
+    "why": "Any shape with 3 straight sides is a triangle.",
+    "say": [
+     "3 straight sides.",
+     "3 vertices.",
+     "They are triangles."
+    ],
+    "answer": "They are triangles."
+   },
+   "materials": "1 ruler, 1 geoboard, 2 rubber bands",
+   "show": [
+    "triangles"
+   ]
+  }
+ }
+}

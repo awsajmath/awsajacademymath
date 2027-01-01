@@ -6,7 +6,7 @@
   "c0e69926bd": "250 is *25 tens*. | 25 tens ÷ 5 = [5] tens. / 250 ÷ 5 = [50].",
   "65e2e15530": "10 hundreds / make *1 thousand*. | 6 + 7 = [13] hundreds. / 3,600 + 2,750 / = [6,350].",
   "4a19ab32f8": "*Kilo* means [1,000]. | 1 kg = [1,000] g.",
-  "3d4171b898": "I *count up* / from 1.75 to 5. | 1.75 to 2: [0.25]. / 2 to 5: [3]. / The difference is QR [3.25].",
+  "3d4171b898": "I *count up* / from 1.75 to 5. | 1.75 to 2: [0.25]. / 2 to 5: [3]. / The difference is QR [3.25]. / 5.00 − 1.75 = [3.25].",
   "fc1cecbdbd": "*Perimeter* is / the distance around. | 5 + 3 + 5 + 3 / = [16] cm.",
   "6a49b8ce7b": "*Multi-step*: / I find the cost first, / then the change. | 3 × 12.50 = 37.50. / 50 − 37.50 = [12.50].",
   "2674be028b": "Step 1 is the *cost*. / Step 2 is the change. | 3 × 12.50 = [37.50]. / 50 − [37.50] = [12.50]. / The change is QR [12.50].",
@@ -28,6 +28,10 @@
   "a69ace7793": "I find / a *fraction of a fraction*. | 240 ÷ 4 = [60]. / [60] ÷ 3 = [20] students.",
   "03716a2534": "Step 1 is *2 notebooks*. / Step 2 is add the bag. | 2 × 6.25 = [12.50]. / [12.50] + 34 = [46.50]. / Noor pays QR [46.50].",
   "16468fc869": "First I find / the *area of the garden*. | 12 × 7 = [84] m². / 84 ÷ 4 = [21]. / 3 × [21] = [63] m².",
-  "5335e8a61c": "First I *change kg to g*. | 5 kg = [5,000] g. / 6 × 450 = [2,700]. / 5,000 − [2,700] = [2,300] g."
+  "5335e8a61c": "First I *change kg to g*. | 5 kg = [5,000] g. / 6 × 450 = [2,700]. / 5,000 − [2,700] = [2,300] g.",
+  "14281bcd16": "I find 1 fifth, / then *2 fifths*. | 30 ÷ 5 = 6. / 2 × 6 = [12] walk. / 30 − [12] = [18].",
+  "6a43771272": "The length / and the width add to 12. | [8] cm × [4] cm / = [32] cm²",
+  "15318c8bb7": "Find the cost of the books. / Then add the pens. | [3] pens / and [2] books cost QR [17]",
+  "ab72deeb11": "Step 1: 3 × 7.50 = [22.50]. | *Change* is what is left. / 50 − 22.50 = [27.50]. / The change is QR [27.50]."
  }
 }

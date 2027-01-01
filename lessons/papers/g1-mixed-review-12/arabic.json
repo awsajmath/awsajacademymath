@@ -1,0 +1,32 @@
+{
+ "Each full row has 10 cubes. How many cubes are there?": [
+  "في كل صف كامل 10 مكعبات. كم عدد المكعبات؟",
+  0,
+  10698,
+  "16f04963fc"
+ ],
+ "A movie is 1 hour and 5 minutes. How many minutes is that?": [
+  "مدة الفيلم ساعة واحدة و5 دقائق. كم دقيقة مدة الفيلم؟",
+  10698,
+  15826,
+  "d8116fcc16"
+ ],
+ "The game is 1 hour. 55 minutes are over. How many minutes are left?": [
+  "مدة اللعبة ساعة واحدة. مرت 55 دقيقة. كم دقيقة بقيت؟",
+  26524,
+  14280,
+  "a268bb5aad"
+ ],
+ "Hamad has 65 stickers. He wants 70 stickers. How many more does he need?": [
+  "لدى حمد 65 ملصقا. يريد أن يصبح لديه 70 ملصقا. كم ملصقا آخر يحتاج؟",
+  40804,
+  20542,
+  "65740be9ae"
+ ],
+ "Each bag has 10 apples. There are 5 more apples. How many apples are there?": [
+  "في كل كيس 10 تفاحات. هناك 5 تفاحات أخرى. كم عدد التفاحات كلها؟",
+  61346,
+  14653,
+  "abdab89ead"
+ ]
+}

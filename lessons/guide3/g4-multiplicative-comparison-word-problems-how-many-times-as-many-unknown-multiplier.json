@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Times as tall means divide.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many times as tall is the tree?",
    "look_for": {
-    "right": "n = 35 ÷ 5 = 7. 7 times as tall.",
-    "mistake": "Writes 30: subtracts."
+    "right": "Aisha: n = 35 ÷ 5 = 7. 7 times as tall.",
+    "mistake": "Yousef: subtracts, so finds how many more."
    }
   },
   {
@@ -165,29 +165,29 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Divide to find how many times as much.",
+   "ask": "How many 8s are in 24?",
    "look_for": {
-    "right": "1: 20 ÷ 4 = 5. 20 is 5 times as many as 4. · 2: n = 27 ÷ 9 = 3. 3 times as many. · 3: b) 7 times (56 ÷ 8 = 7) · 4: False. Bilal has 24 more (32 − 8). Bilal has 4 times as many (32 ÷ 8 = 4).",
-    "mistake": "4: Agrees with Khawla: subtracts 32 − 8 = 24 for times as many."
+    "right": "QR 24 is 3 times as much as QR 8 · QR 24 is 6 times as much as QR 4 · QR 48 is 6 times as much as QR 8. Any 2 cards work. Divide the greater price by the smaller.",
+    "mistake": "Subtracts: 24 − 8 = 16."
    }
   },
   {
    "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 20 ÷ 4 = 5. 20 is 5 times as many as 4. · 2: n = 27 ÷ 9 = 3. 3 times as many. · 3: b) 7 times (56 ÷ 8 = 7) · 4: False. Bilal has 24 more (32 − 8). Bilal has 4 times as many (32 ÷ 8 = 4). · 5: QR 24 is 3 times as much as QR 8 · QR 24 is 6 times as much as QR 4 · QR 48 is 6 times as much as QR 8. Any 2 cards work. Divide the greater price by the smaller.",
+    "mistake": "4: Agrees with Khawla: subtracts 32 − 8 = 24 for times as many."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "How many times as long is the rope?",
    "look_for": {
     "right": "1: n = 45 ÷ 9 = 5. 5 times as long. · 2: s = 28 ÷ 4 = 7. Saad has QR 7.",
     "mistake": "Writes 36: subtracts 45 − 9."
-   }
-  },
-  {
-   "n": 21,
-   "say": "The cap costs less than the watch.",
-   "ask": "How much is the cap?",
-   "look_for": {
-    "right": "54 = 6 × c. c = 54 ÷ 6 = 9. The cap costs QR 9.",
-    "mistake": "Writes QR 324: multiplies instead of dividing."
    }
   },
   {
@@ -201,6 +201,15 @@
   },
   {
    "n": 23,
+   "say": "The cap costs less than the watch.",
+   "ask": "How much is the cap?",
+   "look_for": {
+    "right": "54 = 6 × c. c = 54 ÷ 6 = 9. The cap costs QR 9.",
+    "mistake": "Writes QR 324: multiplies instead of dividing."
+   }
+  },
+  {
+   "n": 24,
    "say": "The helmet costs less, so divide.",
    "ask": "How much is the helmet?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Put the big number before the equal sign.",
    "ask": "What is n?",
    "look_for": {
@@ -218,12 +227,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Use − for more and ÷ for times.",
-   "ask": "How many more, and how many times as heavy?",
+   "n": 26,
+   "say": "Add 12 first. Then divide.",
+   "ask": "How many cards does Mona have if Ali has 6?",
    "look_for": {
-    "right": "48 − 6 = 42 pounds more. 48 ÷ 6 = 8 times as heavy.",
-    "mistake": "Writes 8 more and 42 times: swaps − and ÷."
+    "right": "Ali 6 Mona 18 3 times as many · Ali 4 Mona 16 4 times as many · Ali 3 Mona 15 5 times as many. Ali can have 1, 2, 3, 4, 6 or 12 cards.",
+    "mistake": "Multiplies by 12, not adds 12."
    }
   }
  ]

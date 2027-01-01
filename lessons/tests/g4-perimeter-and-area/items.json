@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",
@@ -180,7 +180,7 @@
      "paper": "g4-perimeter-and-area/standard-pre.pdf",
      "key": "g4-perimeter-and-area/standard-pre-key.pdf",
      "pages": 6,
-     "minutes": 7,
+     "minutes": 19,
      "items": [
       {
        "id": "G4_MD_1-standard-pre-1",
@@ -886,7 +886,7 @@
      "paper": "g4-perimeter-and-area/priority-pre.pdf",
      "key": "g4-perimeter-and-area/priority-pre-key.pdf",
      "pages": 6,
-     "minutes": 6,
+     "minutes": 18,
      "items": [
       {
        "id": "G4_MD_1-priority-pre-1",
@@ -1513,7 +1513,7 @@
      "paper": "g4-perimeter-and-area/essential-pre.pdf",
      "key": "g4-perimeter-and-area/essential-pre-key.pdf",
      "pages": 6,
-     "minutes": 6,
+     "minutes": 18,
      "items": [
       {
        "id": "G4_MD_1-essential-pre-1",

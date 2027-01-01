@@ -35,15 +35,32 @@
   const slides = [...document.querySelectorAll('#stage section')];
 
   /* ---------- marks (the same CSS on the page and inside each sheet page's frame) ---------- */
+  // the answer is showing here: the digits show in their boxes, and a decimal box fills in its one point and puts the spare rings away (0.009 never reads 0 0 0 9)
+  const DOTS = ':is(.wcell.wshow,:is(section,.wcell,.acell,.ccell,.ecell,li,.ypi)[data-mg-rev="1"],.ylist.ans li:not(:has(.stephide)),.acell:not(:has(.stephide)),.ccell:has(.aval):not(:has(.stephide)),section:has(>.answer:not([hidden])))';
   const MARK_CSS = `.mg-host{position:relative!important}
 .mg-a{position:absolute;left:0;top:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;font-family:Andika,'Comic Sans MS',sans-serif;font-weight:700;color:${ANS};white-space:nowrap;pointer-events:none;line-height:1;z-index:3;overflow:visible}
-[data-mg-red] .mg-a{color:#c62828}section[data-mg-rev="1"] .jbox .kd.ans{visibility:visible}[data-mg-red] svg [data-mg="txt"]{fill:#c62828}
+[data-mg-red] .mg-a{color:#c62828}:is(section,.wcell,.acell,.ccell,.ecell,li)[data-mg-rev="1"] .jbox .kd.ans{visibility:visible}#stage .ansoff .jbox .kd.ans{visibility:hidden}${DOTS} .jbox .kd.ans{visibility:visible}${DOTS} .jbox>.jp.ans::after{background:#c62828;border-color:#c62828}${DOTS} .jbox>.jp:not(.ans)::after{visibility:hidden}#stage .ansoff .jbox>.jp.ans::after{background:#fff;border-color:#333}#stage .ansoff .jbox>.jp::after{visibility:visible}#stage .ansoff aw-why{--why:hidden}.answer .lpoff{display:none}[data-mg-red] svg [data-mg="txt"]{fill:#c62828}
+.wcell.wshow .mga{visibility:visible}
+.mg-fr{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.02;font-size:.78em;margin:0 .12em;text-align:center}.mg-fr>span{padding:0 .1em}.mg-fr>span+span{border-top:.08em solid currentColor}
 .mg-a.inl{position:static;display:inline-block;margin-left:.25em;font-size:1em}
 .mg-a.blank{background:rgba(255,255,255,.85);border-radius:4px}
 .mg-circ{position:relative!important}
 #stage .spick.mg-pick,#stage .sch.mg-pick{border-color:${ANS}!important;box-shadow:0 0 0 3px ${ANS}}
+#stage :is([data-mg-red],.wcell) .spick.mg-pick,#stage :is([data-mg-red],.wcell) .sch.mg-pick{border-color:#c62828!important;box-shadow:0 0 0 4px #c62828}
+#stage .mg-out{text-decoration:line-through;text-decoration-color:#c62828;text-decoration-thickness:.12em}
+#stage .mg-hid{visibility:hidden!important}
+/* Check and Warm-up boxes with the answer already in the page: a ring (ringa: drawn, ringb and mgr, mgq: round a choice) or words (mgb) that Show answer shows */
+:is(.ccell:has(.mg-note),.ccell[data-mg-rev="1"],section[data-mg-rev="1"],.wcell.wshow,:is(.ccell,.acell):has(.aval:not(.stephide))) .ringa{visibility:visible}
+:is(.ccell:has(.mg-note),.ccell[data-mg-rev="1"],section[data-mg-rev="1"],.wcell.wshow,:is(.ccell,.acell):has(.aval:not(.stephide))) .ringb{box-shadow:0 0 0 5px #C62828}
+.mgr,.mgq{padding:0 .25em;border-radius:.4em;white-space:nowrap}
+[data-mg-rev="1"] .mgr,.ccell:not(:has(.stephide)) .mgq{box-shadow:0 0 0 4px #c62828}
+:is(.acell,.ccell):has(.stephide) .mgb{visibility:hidden}
+#stage .wline:has(.mg-word){line-height:1!important;height:auto!important;width:auto!important;min-width:5em;padding:0 .3em;text-align:center}
+#stage .mg-word{display:inline-block;color:#c62828;font-weight:700;line-height:1.15;white-space:nowrap}
 #stage svg rect.mg-pick{stroke:${ANS}!important;stroke-width:6!important}
+#stage [data-mg-red] svg rect.mg-pick{stroke:#c62828!important}
 .mg-circ::after{content:'';position:absolute;left:-12px;top:-10px;right:-12px;bottom:-10px;border:4px solid ${ANS};border-radius:50%;pointer-events:none;z-index:3}
+.mg-one{border-radius:.25em;outline:5px solid #c62828;outline-offset:.06em;white-space:nowrap}
 .mg-blank{display:inline-block;position:relative}
 .mg-note{font-family:Andika,'Comic Sans MS',sans-serif;font-weight:700;color:${ANS};margin-top:.3em;font-size:.95em}
 .mg-tx{border-radius:.18em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
@@ -992,13 +1009,19 @@
     });
   }
   const WHITE = /^(white|#fff|#ffffff)$/i;
+  // a cell with no color and no edge that lies under a filled box drawn after it (the rows of a picture graph): a number written there
+  // cannot be seen, so it is not an answer box
+  const hidden = c => { if (c.getAttribute('fill-opacity') !== '0' || (c.getAttribute('stroke') || 'none') !== 'none' || c.tagName.toLowerCase() !== 'rect') return false;
+    const n = (e, a) => +e.getAttribute(a) || 0, x = n(c, 'x') + n(c, 'width') / 2, y = n(c, 'y') + n(c, 'height') / 2;
+    for (let e = c.nextElementSibling; e; e = e.nextElementSibling) if (e.tagName.toLowerCase() === 'rect' && !e.dataset.mg && !/^(none|transparent)$/i.test(e.getAttribute('fill') || '') && e.getAttribute('fill-opacity') !== '0' && x > n(e, 'x') && x < n(e, 'x') + n(e, 'width') && y > n(e, 'y') && y < n(e, 'y') + n(e, 'height')) return true;
+    return false; };
   function svgCells(svg, line) {                   // write-in cells of a picture students write on (number tracks, part-whole)
     // several pictures joined into one (render_html.py join_svgs): each one keeps its own cells
     if (svg.hasAttribute('data-pics')) return [...svg.children].flatMap(c => c.tagName.toLowerCase() === 'svg' ? svgCells(c, line) : []);
     const marked = !!svg.querySelector('[data-cell="1"]');
     if (!line && !marked && !svg.hasAttribute('data-write')) return [];
     const cells = [...svg.querySelectorAll('rect, circle')].filter(c => {
-      if (inDefs(c) || c.dataset.mg) return false;
+      if (inDefs(c) || c.dataset.mg || hidden(c)) return false;
       const dc = c.getAttribute('data-cell'); if (line ? dc !== '0' : dc === '0' || (marked && dc !== '1')) return false;   // line: the boxes of a number sentence drawn beside the picture
       if (!marked) {
         if (!WHITE.test(c.getAttribute('fill') || '') || !c.hasAttribute('stroke')) return false;
@@ -1020,7 +1043,7 @@
     if (slot.matches('.cq')) return { before: textOf(slot), after: '' };
     const line = slot.parentNode.closest('p, .frame, .u, li, .cband, .atxt, .ctxt, .wtxt, .etxt, .say') || slot.parentNode;
     const d = slot.ownerDocument, r = d.createRange();
-    const part = (a, b) => { const c = d.createElement('div'); c.appendChild(a); c.querySelectorAll('.box, .sbox, .mg-blank').forEach(x => x.replaceWith(' \u25a1 ')); return textOf(c); };
+    const part = (a, b) => { const c = d.createElement('div'); c.appendChild(a); c.querySelectorAll('.aval').forEach(x => x.remove()); c.querySelectorAll('.box, .sbox, .mg-blank').forEach(x => x.replaceWith(' \u25a1 ')); return textOf(c); };
     r.setStart(line, 0); r.setEndBefore(slot); const bf = part(r.cloneContents());
     r.setStartAfter(slot); r.setEnd(line, line.childNodes.length); const af = part(r.cloneContents());
     return { before: bf.split('\u25a1').pop().trim(), after: af.split('\u25a1')[0].trim(), full: bf.trim() };
@@ -1209,7 +1232,7 @@
     });
   }
   function solve(prob, ans, sheet) {
-    if (cache.has(prob)) return cache.get(prob);
+    const kept = cache.get(prob); if (kept && [...kept.boxes, ...kept.cells].every(s => s.isConnected)) return kept;      // new numbers in the slide bring new boxes (newnums.js)
     const S = slotsOf(prob, sheet), vals = new Map();
     S.cells = S.cells.filter(c => c.getAttribute('opacity') !== '0');      // an unseen box only says "no boxes on this drawing"
     const seen = nums(textOf(prob));
@@ -1318,12 +1341,17 @@
     let fs = Math.max(10, h * 0.78, Math.min(around * 0.8, h * 1.3)); span.style.fontSize = fs + 'px';
     // shrink a long answer to the box's width (measured on screen: the text's own width, not its box's)
     const r = span.ownerDocument.createRange(); r.selectNodeContents(span);
-    const B = host.getBoundingClientRect(), W = B.width, words = inside && /[a-z]{2}/i.test(span.textContent), max = words ? 0.94 : 1.1, to = words ? 0.92 : 1.05;
+    const B = host.getBoundingClientRect(), W = B.width, words = inside && /[a-z]{2}/i.test(span.textContent), snug = words || LIST.test(span.textContent), max = snug ? 0.94 : 1.1, to = snug ? 0.92 : 1.05;
     for (let n = 0; n < 6 && W; n++) { const tw = r.getBoundingClientRect().width; if (tw <= W * max) break; fs *= Math.max(0.5, W * to / tw); span.style.fontSize = fs + 'px'; }
     if (!words || !/\s/.test(span.textContent) || fs > h * 0.42) return;
     span.style.whiteSpace = 'normal'; span.style.textAlign = 'center';
     for (let q = h * 0.42; q > fs * 1.15; q *= 0.92) { span.style.fontSize = q + 'px'; const b = r.getBoundingClientRect(); if (b.width <= W * 0.94 && b.height <= B.height * 0.94) return; }
     span.style.whiteSpace = ''; span.style.fontSize = fs + 'px';
+  }
+  // words with a fraction in them ("1/2 > 1/3"): the top number stands over the bottom number, as everywhere on the slides
+  function fracText(e, v) {
+    const d = e.ownerDocument; e.textContent = '';
+    String(v).split(/(\d+\/\d+)(?![\d/])/).forEach((x, i) => { if (i % 2) { const f = d.createElement('span'); f.className = 'mg-fr'; x.split('/').forEach(n => { const s = d.createElement('span'); s.textContent = n; f.appendChild(s); }); e.appendChild(f); } else if (x) e.appendChild(d.createTextNode(x)); });
   }
   function showSlot(slot, v, like) {            // like: the picture's own numbers set the size (Show answer)
     const d = slot.ownerDocument;
@@ -1349,6 +1377,15 @@
           g.dataset.mg = 'txt'; g.style.pointerEvents = 'none'; slot.after(g); slot._mg = g; return;
         }
       }
+      const tl = like && /^tally (\d+)$/.exec(v);   // "tally 8": a gate of 5 and 3 marks
+      if (tl) {
+        const N = +tl[1], X = i => i % 5 + Math.floor(i / 5) * 5.6, W = X(N - 1) - (N % 5 ? 0 : 1) || 1, z = Math.min(bb.height * 0.62, bb.width * 0.84 / W * 3), st = Math.min(z / 3, bb.width * 0.84 / W), x0 = cx - W * st / 2, y0 = cy - z / 2;
+        let p = ''; for (let i = 0; i < N; i++) p += i % 5 < 4 ? `M${x0 + X(i) * st} ${y0}v${z}` : `M${x0 + (X(i) - 4.5) * st} ${y0 + z * 0.78}L${x0 + (X(i) - 0.5) * st} ${y0 + z * 0.22}`;
+        const e = d.createElementNS('http://www.w3.org/2000/svg', 'path');
+        for (const [k, q] of [['d', p], ['fill', 'none'], ['stroke', '#c62828'], ['stroke-width', z * 0.09], ['stroke-linecap', 'round']]) e.setAttribute(k, q);
+        if (slot.getAttribute('transform')) e.setAttribute('transform', slot.getAttribute('transform'));
+        e.dataset.mg = 'txt'; e.style.pointerEvents = 'none'; slot.after(e); slot._mg = e; return;
+      }
       t.setAttribute('font-size', fs);
       t.textContent = v; t.dataset.mg = 'txt'; t.style.pointerEvents = 'none'; slot.after(t); slot._mg = t;
       const sr = slot.getBoundingClientRect();          // the "?" printed in the space goes while its answer shows
@@ -1365,10 +1402,16 @@
       return;
     }
     slot.classList.add('mg-host');
-    const s = d.createElement('span'); s.className = 'mg-a' + (slot.matches('.mg-blank') ? ' blank' : ''); s.textContent = v; slot.appendChild(s);
+    const s = d.createElement('span'); s.className = 'mg-a' + (slot.matches('.mg-blank') ? ' blank' : ''); fracText(s, v); slot.appendChild(s);
     if (like && !slot.matches('.mg-blank')) growTo(slot, s, v);
     fitText(slot, s, like); slot._mg = s;
+    if (s.querySelector('.mg-fr')) {      // a stacked fraction: the box is taller while its answer shows; what stands round it does not move
+      const h = slot.offsetHeight, c = getComputedStyle(slot), m = [parseFloat(c.marginTop) || 0, parseFloat(c.marginBottom) || 0]; slot._mgh = ['height', 'marginTop', 'marginBottom'].map(k => [k, slot.style[k]]);
+      slot.style.height = h * 1.5 + 'px'; slot.style.marginTop = m[0] - h * .25 + 'px'; slot.style.marginBottom = m[1] - h * .25 + 'px';
+      const f = parseFloat(s.style.fontSize) || 0, q = slot.clientHeight * .54; if (f > q) s.style.fontSize = q + 'px';
+    }
   }
+  const LIST = /\d, \d.*, |^\d+, \d+$|\d to \d/;      // 3, 4, 5 or 1,231 to 1,234: more than one answer (never 1,234)
   // a word or a long number in a small box of a sentence: the box gets wider while its answer shows, so the answer is easy to read
   function growTo(slot, s, v) {
     const r = slot.getBoundingClientRect(), k = slot.offsetWidth / (r.width || 1); if (!slot.offsetWidth || v.length < 3) return;
@@ -1376,6 +1419,19 @@
     const g = slot.ownerDocument.createRange(); g.selectNodeContents(s); const need = g.getBoundingClientRect().width * k * 1.08 + 14; if (need <= slot.offsetWidth) return;
     const old = slot.style.width, sec = slot.closest('section, .ypi') || slot.parentNode, line = slot.parentNode, S = sec.getBoundingClientRect(), top = line.getBoundingClientRect().height;
     const e = slot.ownerDocument.createRange(); slot._mgw = old;
+    // every answer of a "find all" problem in one box: the box takes the whole list, and the whole line gets smaller if it must
+    const fr = LIST.test(v) && slot.closest('.frame');
+    if (fr) {
+      const z0 = fr._mgz ? fr._mgz.at : +getComputedStyle(fr).zoom || 1, w0 = parseFloat(fr.style.width) || 0, H = fr.getBoundingClientRect().height, B = (fr.closest('.fillin') || sec).getBoundingClientRect();
+      if (!fr._mgz) fr._mgz = { zoom: fr.style.zoom, width: fr.style.width };
+      slot.style.width = need + 'px';
+      for (const z of [1, 0.93, 0.86, 0.8, 0.74, 0.68, 0.62, 0.56, 0.5, 0.45, 0.4]) {
+        fr.style.zoom = fr._mgz.at = z0 * z; if (w0) fr.style.width = w0 / z + 'px';
+        e.selectNodeContents(fr); const b = e.getBoundingClientRect();
+        if (b.right <= B.right + 4 && b.left >= B.left - 4 && b.height <= H * 1.05) return;
+      }
+      slot.style.width = old; Object.assign(fr.style, { zoom: fr._mgz.zoom, width: fr._mgz.width }); fr._mgz = null;
+    }
     for (const f of [1, 0.85, 0.7, 0.58, 0.47, 0.38]) {   // no room at full size: the widest box that fits, with smaller words
       if (need * f <= slot.offsetWidth) break;
       slot.style.width = need * f + 'px'; e.selectNodeContents(line); const b = e.getBoundingClientRect();
@@ -1385,7 +1441,9 @@
     slot._mgw = undefined;
   }
   function hideSlot(slot) {
-    slot.removeAttribute('data-mg-on'); if (slot._mgw !== undefined) { slot.style.width = slot._mgw; slot._mgw = undefined; }
+    slot.removeAttribute('data-mg-on'); if (slot._mgh) { slot._mgh.forEach(([k, v]) => { slot.style[k] = v; }); slot._mgh = null; }
+    if (slot._mgw !== undefined) { slot.style.width = slot._mgw; slot._mgw = undefined; }
+    const fr = slot.closest('.frame'); if (fr && fr._mgz && !fr.querySelector('[data-mg-on]')) { fr.style.zoom = fr._mgz.zoom; fr.style.width = fr._mgz.width; fr._mgz = null; }
     [].concat(slot._mg || []).forEach(x => x.remove()); slot._mg = null; (slot._mgq || []).forEach(q => { q.style.visibility = ''; }); slot._mgq = null;
     slot.querySelectorAll && slot.querySelectorAll('.mg-a').forEach(x => x.remove());
     if (slot.nextSibling && slot.nextSibling.dataset && slot.nextSibling.dataset.mg === 'txt') slot.nextSibling.remove();
@@ -1438,21 +1496,22 @@
     push(ctx, () => np.isConnected, () => n.remove(), () => { if (!n.isConnected) np.insertBefore(n, nx && nx.parentNode === np ? nx : null); });
     return true;
   }
-  // a Regenerate card (regenbtns.js, in the pop-up over the slides or the PDF view): its own key, drawn by regenview.js
+  // a Regenerate card (regenbtns.js, in the pop-up over the slides or the PDF view): its own key, drawn by regenview.js in place of the
+  // problem (Show answer, or a tap with Magic answer). The key's line for the teacher ("Common mistake: ...") stays off the board
+  const rgCard = () => [...document.querySelectorAll('#ydpop .rgv, #rgpop .rgv')].find(c => c._rg && !c.closest('[hidden]')) || null;
+  const rgOn = card => !!card._rgq;
   function regenAnswerAt(ctx, card) {
     const V = window.AwsajRegenView, pr = card._rg, body = card.querySelector('.rg-body');
     if (!V || !pr || !body) return false;
-    const on = [...body.querySelectorAll('[data-mg-on], .mg-circ')];
-    if (on.length) { on.forEach(x => { if (x.hasAttribute('data-mg-on')) hideSlot(x); x.classList.remove('mg-circ'); }); return true; }
-    let k; try { k = document.createElement('div'); k.innerHTML = V.problemHTML(pr, { key: true, scale: 1, avail: 760 }); } catch (e) { return false; }
-    const a = [...body.querySelectorAll('*')], b = [...k.querySelectorAll('*')];
-    if (a.length !== b.length) return false;
-    let n = 0;
-    b.forEach((e, i) => {
-      if (e.matches('.rg-dc') && e.textContent.trim() && !a[i].textContent.trim()) { showSlot(a[i], e.textContent.trim()); n++; }
-      else if (e.matches('.rg-ch.right, .rg-ci.key')) { a[i].classList.add('mg-circ'); n++; }
-    });
-    if (!n) toast('The answer: ' + (pr.answer != null ? pr.answer : ''));
+    if (rgOn(card)) { body.replaceChildren(...card._rgq); card._rgq = null; }
+    else {
+      let k; try { k = document.createElement('div'); k.innerHTML = V.problemHTML(pr, { key: true, scale: 1, avail: 760 }); } catch (e) { return false; }
+      k.querySelectorAll('.rg-keynote').forEach(x => { if (/^(?:Key|Common mistake):/.test(x.textContent.trim())) x.remove(); });
+      const plain = document.createElement('div'); plain.innerHTML = V.problemHTML(pr, { scale: 1, avail: 760 });
+      if (plain.innerHTML === k.innerHTML && pr.answer != null) { const n = document.createElement('div'); n.className = 'mg-note'; n.textContent = 'Answer: ' + pr.answer; k.appendChild(n); }      // nothing in the problem shows its answer
+      card._rgq = [...body.childNodes]; body.replaceChildren(...k.childNodes);
+    }
+    try { V.fit(card); const P = window.AwsajPlayer; if (P && P.fitPop && card.closest('#ydpop')) P.fitPop(); } catch (e) { }
     return true;
   }
   function answerAt(ctx) {
@@ -1534,26 +1593,58 @@
      otherwise the answers go into the problems' boxes (as Magic answer does), the right choice gets a ring, and a problem
      with no box shows "Answer: ..." under it. Disabled only when no problem on screen has an answer. ---------- */
   const isSheet = () => pmode() === 'sheet';
+  // Show answer works on the problem in focus only, and each problem keeps its own answer shown or hidden, so moving to the
+  // next problem never brings answers up (Tim, 26 Dec). On the whole slide or page it works on all of them.
+  const oneNow = () => { const A = window.AwsajAplus; return !(A && A.ready && A.one) || A.one(isSheet()); };
+  function oneAt() {
+    const P = window.AwsajPlayer; if (!P || !P.probs || !P.pick || isSheet() || P.popOpen()) return -1;
+    const k = P.pick(); return k >= 0 && P.probs().length > 1 && oneNow() ? k : -1;
+  }
+  const STEP_SEL = '.aval, .ylist.ans .a';
+  // S.cells: each problem is shown and hidden on its own; S.steps: the answers of an answers slide; S.line: the slide's answer line
   function ansScope() {
     if (isSheet()) {
       if (pdfOnlySheet()) return null;
       // just after Next the sheet is still scrolling: the answers belong on the page it is going to, not the one it leaves
       const nav = (window.AwsajPlayer || {}).nav, go = nav && nav.sheetGoing ? nav.sheetGoing() : -1;
-      const pg = (go >= 0 && document.querySelectorAll('#sheet .spage')[go]) || visiblePage(), fr = pg && pg.querySelector('iframe.hframe'), d = fr && fr.contentDocument;
+      const pages = [...document.querySelectorAll('#sheet .spage')], pg = (go >= 0 && pages[go]) || visiblePage(), fr = pg && pg.querySelector('iframe.hframe'), d = fr && fr.contentDocument;
       if (!d || !d.body) return null;
       addCss(d);
-      return { kind: 'sheet', root: d.body, probs: [...d.body.querySelectorAll('[data-q]')].filter(q => !q.parentElement.closest('[data-q]')) };
+      const all = [...d.body.querySelectorAll('[data-q]')].filter(q => !q.parentElement.closest('[data-q]')), Q = nav && nav.sheetQ && nav.sheetQ();
+      const one = Q && pages[Q.p] === pg && oneNow() ? all.filter(q => q.dataset.q === Q.q) : [], probs = one.length ? one : all;
+      return { kind: 'sheet', root: d.body, probs, cells: probs };
     }
     const pop = $('ydpop');
-    if (pop && !pop.hidden) { const r = pop.querySelector('.ypi') || pop; return { kind: 'pop', root: r, probs: [r] }; }
+    if (pop && !pop.hidden) { const r = pop.querySelector('.ypi') || pop, st = [...r.querySelectorAll(STEP_SEL)]; return { kind: 'pop', root: r, probs: [r], steps: st.length ? st : null }; }
     const sec = slides[cur()]; if (!sec) return null;
+    const cells = [...sec.querySelectorAll(PROB_SEL)], k = oneAt(), one = k >= 0 ? cells[k] : null;
     if (/answers/i.test((sec.querySelector('.bar span') || {}).textContent || '')) {
-      const P = window.AwsajPlayer, st = P && P.answer && P.answer.steps ? P.answer.steps() : [];
+      const st = [...(one || sec).querySelectorAll(STEP_SEL)].filter(x => sec.contains(x));
       return { kind: 'slide', root: sec, probs: [], line: sec.querySelector('.answer'), steps: st.length ? st : null };
     }
-    const cells = [...sec.querySelectorAll(PROB_SEL)];
-    return { kind: 'slide', root: sec, probs: cells.length ? cells : [sec], line: sec.querySelector('.answer') };
+    const line = sec.querySelector('.answer'), parts = line && cells.length > 1 ? lineParts(line, cells.length) : null;
+    const probs = one ? [one] : cells.length ? cells : [sec];
+    return { kind: 'slide', root: sec, probs, line, parts, all: cells, one: parts ? k : -1, cells: line ? null : probs };
   }
+  // an exit ticket's answer line holds the answers of its two problems ("Answer: 48 and 84 | 360"): a part for each
+  function lineParts(line, n) {
+    let p = [...line.querySelectorAll(':scope > .lp')]; if (p.length) return p.length === n ? p : null;
+    const m = line.innerHTML.match(/^(\s*Answer:\s*)?([\s\S]*)$/), t = m[2].split(/(\s\|\s)/); if (t.length !== 2 * n - 1) return null;
+    line.innerHTML = (m[1] || '') + t.map((x, i) => `<span class="${i % 2 ? 'lps' : 'lp'}">${x}</span>`).join('');
+    p = [...line.querySelectorAll(':scope > .lp')]; return p.length === n ? p : null;
+  }
+  // the exit ticket with the answers of problems `on` (their places) shown, the others hidden
+  function showParts(S, on) {
+    hideIn(S.root); S.all.forEach(c => c.classList.remove('ansoff')); S.line.hidden = !on.length;
+    const cut = on.length && on.length < S.parts.length;
+    S.parts.forEach((p, i) => p.classList.toggle('lpoff', !!cut && !on.includes(i)));
+    S.line.querySelectorAll('.lps').forEach(x => x.classList.toggle('lpoff', !!cut));
+    if (!on.length) return;
+    fillLine(S);
+    if (S.all.some(c => c.classList.contains('nn-on'))) S.all.forEach((c, i) => { if (on.includes(i) && !c.querySelector('.mg-pick') && cellShow(c)) { S.root.setAttribute('data-mg-red', '1'); S.root.setAttribute('data-mg-rev', '1'); } });      // new numbers in one of its problems (newnums.js)
+    if (cut) S.all.forEach((c, i) => { if (!on.includes(i)) { hideIn(c); c.classList.add('ansoff'); } });
+  }
+  const partsOn = S => (S.line.hidden ? [] : S.all.map((c, i) => i).filter(i => !S.all[i].classList.contains('ansoff')));
   const probAns = (S, p) => { try { return S.kind === 'sheet' ? sheetAns(p) : slideAns({ kind: S.kind }, p); } catch (e) { return ''; } };
   // a paper's student view (paper.js): Show answer opens the key view at this question, the answer shown there
   // (not when the question slide carries its own answer line, as a warm-up paper's .pp-wans does: that line shows)
@@ -1561,19 +1652,43 @@
   const keyUrl = () => { const pp = L.paper; return pp && !pp.key && pp.keyUrl && !isSheet() && !ownLine() ? pp.keyUrl : ''; };
   const onQuestion = () => { const sec = slides[cur()]; return !!sec && sec.dataset.sec === 'Question'; };
   function ansHas() {
+    const rg = rgCard(); if (rg) return !!window.AwsajRegenView;
     if (keyUrl()) return onQuestion();
     const S = ansScope(); if (!S) return false;
     if (S.steps || (S.line && S.kind === 'slide')) return true;
     return S.probs.some(p => !!probAns(S, p));
   }
+  const isRev = p => p.getAttribute('data-mg-rev') === '1';
   function ansShown() {
+    const rg = rgCard(); if (rg) return rgOn(rg);
     const S = ansScope(); if (!S) return false;
     if (S.steps) return !S.steps.some(x => x.classList.contains('stephide'));
+    if (S.parts) { const on = partsOn(S); return S.one >= 0 ? on.includes(S.one) : on.length === S.all.length; }
     if (S.line && S.kind === 'slide') return !S.line.hidden;
+    if (S.cells) return S.cells.some(isRev) && S.cells.every(p => isRev(p) || !probAns(S, p));
     return S.root.getAttribute('data-mg-rev') === '1';
   }
   // the spaces of one fraction or mixed number ("5 eighths − 2 eighths = [ ]": 3 eighths; "19/15 = [ ] [ ]/15": 1 and 4). True when all are filled
-  const PARTS = ['', '', 'hal(?:f|ves)', 'thirds?', '(?:fourth|quarter)s?', 'fifths?', 'sixths?', 'sevenths?', 'eighths?', 'ninths?', 'tenths?', '', 'twelfths?'];
+  const PARTS = ['', '', 'hal(?:f|ves)', 'thirds?', '(?:fourth|quarter)s?', 'fifths?', 'sixths?', 'sevenths?', 'eighths?', 'ninths?', 'tenths?', '', 'twelfths?']; PARTS[100] = 'hundredths?'; PARTS[1000] = 'thousandths?';
+  // several drawn boxes and an answer such as "1 3/4" or "4/5, 4/7": the value of each box by its PLACE (top over bottom, a whole number
+  // beside its fraction, then left to right and row by row), never by its order in the drawing. null when the places do not fit the answer
+  function byPlace(all, main) {
+    const want = []; main.replace(/(?:(\d+) )?(\d+)\s*\/\s*(\d+)|(\d[\d,]*(?:\.\d+)?)/g, (x, w, n, d, k) => { if (n) { if (w) want.push({ v: [w], by: true }); want.push({ v: [n, d] }); } else want.push({ v: [k.replace(/,$/, '')] }); });
+    const B = all.map(s => { const r = s.getBoundingClientRect(); return { s, r, x: r.left + r.width / 2, y: r.top + r.height / 2 }; }); if (B.some(b => !b.r.width || !b.r.height)) return null;
+    const under = b => B.filter(c => c !== b && Math.abs(c.x - b.x) < Math.min(b.r.width, c.r.width) * .3 && c.r.top > b.r.top + b.r.height * .7 && c.r.top - b.r.bottom < b.r.height * 1.2).sort((c, d) => c.r.top - d.r.top)[0];
+    const units = [], used = new Set(), pairs = want.some(u => u.v.length === 2);
+    B.sort((a, b) => a.r.top - b.r.top).forEach(b => { if (used.has(b)) return; used.add(b); const c = pairs && under(b); if (c && !used.has(c)) { used.add(c); units.push({ b: [b, c], x: b.x, top: b.r.top, end: c.r.bottom, l: Math.min(b.r.left, c.r.left), r: b.r.right }); } else units.push({ b: [b], x: b.x, top: b.r.top, end: b.r.bottom, l: b.r.left, r: b.r.right }); });
+    // rows: units whose heights overlap
+    const rows = []; units.sort((a, b) => a.top - b.top).forEach(u => { const m = (u.top + u.end) / 2, row = rows.find(w => m > w.top && m < w.end || (w.top + w.end) / 2 > u.top && (w.top + w.end) / 2 < u.end); if (row) { row.u.push(u); row.top = Math.min(row.top, u.top); row.end = Math.max(row.end, u.end); } else rows.push({ u: [u], top: u.top, end: u.end }); });
+    const line = rows.flatMap(w => w.u.sort((a, b) => a.x - b.x));
+    if (line.length !== want.length || line.some((u, i) => u.b.length !== want[i].v.length)) return null;
+    if (want.some((w, i) => w.by && (line[i + 1].l - line[i].r > (line[i].r - line[i].l) * 1.5 || line[i + 1].l < line[i].r - 2 || line[i].top > line[i + 1].end || line[i].end < line[i + 1].top))) return null;      // the whole number stands beside its fraction
+    // a table with gaps in more than one row and column: its key may go row by row or column by column ("4, 10, 9, 32" for bicycles and
+    // wheels), so it fills only when both ways are the same, or when the numbers go up (or down) row by row, as on a number track
+    const cols = rows.length > 1 ? [...line].sort((a, b) => Math.abs(a.x - b.x) < Math.min(a.r - a.l, b.r - b.l) * .5 ? a.top - b.top : a.x - b.x) : line, num = want.map(w => (w.v.length === 1 ? +w.v[0].replace(/,/g, '') : NaN));
+    if (cols.some((u, i) => u !== line[i]) && !num.every((k, i) => !i || k > num[i - 1]) && !num.every((k, i) => !i || k < num[i - 1])) return null;
+    const out = new Map(); line.forEach((u, i) => u.b.forEach((b, k) => out.set(b.s, want[i].v[k]))); return all.map(s => out.get(s));
+  }
   function wholeFrac(all, main) {
     main = main.replace(/[\u00bc-\u00be\u2150-\u215e]/g, c => ' ' + c.normalize('NFKD').replace('\u2044', '/')).replace(/\s+/g, ' ').trim();      // 1⅞
     const m = main.match(/^((?:(\d+) )?(\d+)\s?\/\s?(\d+))(?: = .*)?$/), w = !m && main.match(/^(\d+) ([a-z]+)(?: = .*)?$/i), wd = w ? PARTS.findIndex(x => x && new RegExp('^' + x + '$', 'i').test(w[2])) : -1;
@@ -1598,22 +1713,126 @@
     put.forEach(([s, v]) => { showSlot(s, v, true); s.setAttribute('data-mg-rev', '1'); });
     return true;
   }
-  function cellShow(p) {
-    const a = probAns({ kind: 'slide' }, p); if (!a) return false;
+  // the choices that the answer names, or none when it does not name them exactly
+  function rightPills(pills, a) {
+    const main = flat(noParen(a)), bare = t => t.replace(/^\(?[a-e]\)\s*/, ''), txt = pills.map(c => norm(textOf(c)));
+    // True or False (Yes or No) asked for each of 2 or more sums: "True. False (4 + 5 = 9). True." gives one ring for each, in order
+    const two = txt.length > 3 && txt.length % 2 === 0 && /^(true|yes)$/.test(txt[0]) && /^(false|no)$/.test(txt[1]) && txt.every((t, i) => t === txt[i % 2]);
+    if (two) { const say = (noParen(String(a)).toLowerCase().match(/\b(?:true|false|yes|no)\b/g) || []); return say.length === txt.length / 2 && say.every(w => w === txt[0] || w === txt[1]) ? say.map((w, k) => pills[2 * k + (w === txt[0] ? 0 : 1)]) : []; }
+    // "a) 2 × 7" for the choice 2 × 7 or the choice a, and "(0, 0)": the answer names one choice exactly
+    const m = /^([a-e])\)\s*(.+)$/.exec(String(a).trim()), one = [m ? m[2] : String(a), m ? m[1] : ''].map(w => w && pills.filter((c, i) => txt[i] === norm(w))).find(r => r && r.length === 1);
+    if (one) return one;
+    // "wheel, door, window": every part names a choice, so all of them are right
+    const list = main.split(/\s*,(?!\d{3})\s*|\s+and\s+/i).filter(Boolean).map(w => pills.filter((c, i) => txt[i] === norm(w)));
+    if (list.length > 1 && list.every(r => r.length === 1) && new Set(list.map(r => r[0])).size === list.length) return list.map(r => r[0]);
+    // the same words said another way: "the egg, at the top" for egg, "5 quarters" for 5 fourths (quarters)
+    const plain = t => norm(String(t).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\(.*$|,(?!\d{3}).*$/, '')).replace(/^the /, '').replace(/quarter/g, 'fourth'), same = pills.filter(c => plain(textOf(c)) === plain(a));
+    if (same.length === 1) return same;
+    const want = main.split(/\s*(?:,(?!\d{3})|;|\band\b)\s*/i).map(norm).filter(Boolean), it = items(a);
+    const right = pills.filter((c, i) => txt[i] && (it.includes(txt[i]) || it.includes(bare(txt[i])))), got = right.map(c => norm(textOf(c)));
+    return !right.length || right.length === pills.length || new Set(got).size !== got.length || right.length !== want.length ? [] : right;
+  }
+  // the answers slides (Warm-up answers, Check answers): the right choice has a red ring while its answer shows (player.css .mg-key)
+  function ringKeys() {
+    document.querySelectorAll('#stage :is(.acell, .ccell)').forEach(c => {
+      const v = c.querySelector('.aval'), pills = [...c.querySelectorAll('.sch, .spick')]; if (!v || !pills.length) return;
+      rightPills(pills, textOf(v).trim().replace(/^=\s*/, '')).forEach(x => x.classList.add('mg-key'));
+    });
+  }
+  // a white part of a bar or a shape beside its shaded parts is not a space to write in
+  function partOf(e) {
+    if (!(e instanceof SVGElement) || e.getAttribute('data-cell') === '1') return false;
+    const r = e.getBoundingClientRect(), T = [...e.ownerSVGElement.querySelectorAll('text')].map(t => t.getBoundingClientRect());
+    return [...e.ownerSVGElement.querySelectorAll(e.tagName)].some(o => { if (o === e || WHITE.test(o.getAttribute('fill') || 'none')) return false; const q = o.getBoundingClientRect();
+      return Math.abs(q.width - r.width) < 1.5 && Math.abs(q.height - r.height) < 1.5 && !T.some(t => t.left + t.width / 2 > q.left && t.left + t.width / 2 < q.right && t.top + t.height / 2 > q.top && t.top + t.height / 2 < q.bottom); });
+  }
+  // the spaces that a class can see (a problem that its picture writes too keeps its words hidden, data-dup), when the answer has one plain
+  // reading for them: a fraction, a sign between two numbers, a number and its remainder, or one number
+  function seenFill(p, a) {
+    const see = e => e.getClientRects().length > 0, pair = String(a).trim().match(/^\(?([−-]?\d+)(?:, | and )([−-]?\d+)\)?$/);
+    let main = flat(noParen(a)).replace(/^[a-e]\)\s*/, ''), all = slotsIn(p).filter(see);
+    if (!all.length) all = [...p.querySelectorAll('svg')].flatMap(v => !v.parentElement.closest('svg') && /=/.test(textOf(v)) ? svgCells(v, true) : []).filter(see);
+    if (!all.length || all.some(s => s.hasAttribute('data-mg-on'))) return false;
+    const own = all.filter(s => s.hasAttribute('data-an')), mix = main.match(/^(\d+) (\d+\/\d+)$/), rest = all.filter(s => !own.includes(s));
+    if (own.length && (!rest.length || wholeFrac(rest, main))) { own.forEach(s => { showSlot(s, s.getAttribute('data-an'), true); s.setAttribute('data-mg-rev', '1'); }); return true; }
+    if (wholeFrac(all, main)) return true;
+    // "2 1/6 = 1 [ ]/6": the whole number is there already
+    if (mix && all.length === 1 && [...p.querySelectorAll('svg text')].some(t => see(t) && t.textContent.trim().split(/\s+/).pop() === mix[1]) && wholeFrac(all, mix[2])) return true;
+    const sign = all.length === 1 && main.match(/^(\S+) ([<>=]) (\S+)$/), rem = all.length === 2 && main.match(/^(\d+) r (\d+)$/);
+    const pic = [...p.querySelectorAll('svg text, .ctxt, .atxt, .wtxt')].filter(see).map(t => t.textContent).join(' ');
+    // "[ ] tenths": 7 tenths
+    const unit = all.length === 1 && main.match(/^(\d+) ([a-z]+)$/i); if (unit && new RegExp('\\b' + unit[2] + '\\s*$', 'i').test(pic)) main = unit[1];
+    // a column sum: one box for each digit, side by side under the line
+    const R = all.map(s => s.getBoundingClientRect()), inRow = all.length > 1 && /^\d[\d,]*$/.test(main) && R.every((r, i) => Math.abs(r.top - R[0].top) < r.height * .2 && (!i || r.left > R[i - 1].left && r.left - R[i - 1].right < r.width * 1.2));
+    const v = pair && all.length === 2 ? [pair[1], pair[2]] : sign && !/[<>=]/.test(pic) ? [sign[2]] : rem ? [rem[1], rem[2]] : all.length === 1 && (/^\d[\d,.]*$/.test(main) || all[0].matches('.sbox') && /^\d+(, \d+)+$/.test(main)) ? [main]
+      : inRow && main.replace(/,/g, '').length === all.length ? [...main.replace(/,/g, '')]
+      : all.length > 1 && /^\d+(, \d+)+$/.test(main) && main.split(', ').length === all.length ? main.split(', ') : null;
+    if (!v || all.some(partOf)) return false;
+    if (all.length > 1 && !rem && !pair && all.some(s => s instanceof SVGElement)) { const q = inRow ? v : byPlace(all, main); if (!q || q.join() !== v.join()) return false; }
+    if (pair && all.length === 2 && all.every(s => s instanceof SVGElement)) { const [x, y] = all.map(s => s.getBoundingClientRect()); if (y.left < x.right - 2 && y.top < x.bottom - 2) return false; }
+    all.forEach((s, i) => { showSlot(s, v[i], true); s.setAttribute('data-mg-rev', '1'); });
+    return true;
+  }
+  // You Do answers: each row is one of the You Do slides again. When its picture and choices are the same as on that slide, the
+  // row gets the slide's own checked numbers, rings and drawn parts (show_answers.json, showpic). Nothing alike, or two slides alike: false
+  function twinFill(c) {
+    const SP = window.AwsajShowPic; if (!SP || !SP.drawAs || !(SP.pics(c).length || SP.choices(c).length)) return false;
+    const g = SP.hash(c), ask = e => flat(prompt(e)).replace(/[^a-z\d]+/gi, '').toLowerCase(), q = ask(c), here = c.closest('section');
+    let T = slides.filter(s => s !== here && s.dataset.sec === here.dataset.sec && s.querySelector('.answer') && !s.querySelector('.ylist.ans, .nn-on') && SP.hash(s) === g);
+    if (T.length > 1 || !SP.pics(c).length) T = T.filter(s => ask(s) === q || ask(s).includes(q) || q.includes(ask(s)));
+    if (T.length !== 1) return false;
+    const s = T[0], key = slideKey(s), d = SHOWN[key]; let did = false;
+    // the slide is out of sight now, so its spaces cannot be counted: the pictures are the same, so the row's own count tells. The
+    // slide's extra pictures (aw-more, last in the list) are not in the row
+    const v = d && (Array.isArray(d) ? d : d.v || []), n = slotsIn(c).length, m = shapesIn(c).length, more = s.querySelector('aw-more') && !c.querySelector('aw-more');
+    if (v && (n === v.length || (more && n < v.length)) && (!d.at || more || m === shapesIn(s).length)) { putList(c, { ...(Array.isArray(d) ? {} : d), v: v.slice(0, n), at: Object.fromEntries(Object.entries(d.at || {}).filter(([i]) => +i < m)) }); did = !!c.querySelector('[data-mg-on], .mg-pick'); }
+    if (SP.drawAs(c, s, key)) { c.setAttribute('data-mg-red', '1'); c.setAttribute('data-mg-rev', '1'); did = true; }
+    return did;
+  }
+  // the answers slides again: the drawn boxes of the problem fill in while its answer shows (boxes with a place for each digit hold theirs already)
+  function keyFill(v, on) {
+    const c = v.matches('.aval') ? v.closest('.acell, .ccell') : v.closest('.ylist.ans > li'); if (!c) return;
+    if (!on) { hideIn(c); return; }
+    if (c.querySelector('.ringa') && !c.matches('.ccell')) return;
+    try { if (c.matches('li') && twinFill(c)) return; } catch (e) { hideIn(c); }
+    if (c.matches('li')) {      // You Do answers: the red ring round the right choice
+      const pills = [...c.querySelectorAll('.q .sch, .q .spick')]; let right = pills.length ? rightPills(pills, textOf(v).trim().replace(/^=\s*/, '')) : [];
+      // "No. 40 hundredths is more", "False: ...": the first word is the choice, when the problem asks it once ("8 · 16 · Yes, both are even": the part that says it)
+      const w = !right.length && pills.length === 2 && (L => L.length === 1 && L[0])(textOf(v).split(/\s·\s/).map(x => /^(yes|no|true|false)\b/i.exec(x.trim())).filter(Boolean)); if (w) right = pills.filter(x => norm(textOf(x)) === norm(w[1]));
+      if (pills.length) { if (right.length && right.length < pills.length) { right.forEach(x => x.classList.add('mg-pick')); c.setAttribute('data-mg-red', '1'); } return; }
+      if (ringOne(c, textOf(v).trim())) { c.setAttribute('data-mg-red', '1'); return; }      // choices in the drawing
+    }
+    const held = [...c.querySelectorAll('.jbox')].some(b => b.getClientRects().length);
+    try { const t = textOf(v).trim().replace(/^=\s*/, '') || '=', ring = !c.matches('li') && !c.querySelector('.sch, .spick') && ringOne(c, t); let did = ![...c.querySelectorAll('.ringa')].some(drawnText) && (seenFill(c, t) || (!held && cellFill(c, t)));      // (a number that the page holds drawn shows by itself)
+      const box = [...c.querySelectorAll('.sbox')]; if (!did && c.querySelector('.ringa') && box.length === 1 && /^[-−]?(?:\d+ )?\d+(?:\/\d+)?$/.test(t)) { showSlot(box[0], t, true); box[0].setAttribute('data-mg-rev', '1'); did = true; }      // its picture holds the answer drawn: the space in the words
+      // a Check problem: the same values in the same spaces as on its question slide (revealIn)
+      if (!did && !held && c.matches('.ccell') && !/\/|\bor\b/.test(t.replace(/\s*\(.*?\)/g, '')) && ![...c.querySelectorAll('.ringa')].some(drawnText)) { const R = solve(c, t, false), S = [...R.boxes, ...R.cells], got = S.filter(s => R.vals.get(s)); if (!R.choices.length && got.length === S.length) got.forEach(s => { if (!s.hasAttribute('data-mg-on')) showSlot(s, R.vals.get(s), s instanceof SVGElement && /^\d+\/\d+$/.test(R.vals.get(s))); s.setAttribute('data-mg-rev', '1'); did = true; }); }
+      if (did || ring) c.setAttribute('data-mg-red', '1'); } catch (e) { }      // (the same ring as on the slide before it)
+  }
+  const drawnText = e => /\S/.test(e.textContent) || (e.matches('use') && /\S/.test((e.ownerDocument.getElementById((e.getAttribute('href') || '').slice(1)) || {}).textContent || ''));
+  // a Check or Warm-up problem without choice boxes: the red ring round its right choice (showpic.js), only when the answer names just one
+  const ringOne = (p, a) => { try { return !!window.AwsajShowPic && window.AwsajShowPic.ringOne(p, a); } catch (e) { return false; } };
+  function cellShow(p, S) {
+    const a = probAns(S || { kind: 'slide' }, p); if (!a) return false;
+    const right = rightPills([...p.querySelectorAll('.sch, .spick')].filter(x => !x.closest('.wansv')), a);
+    if (right.length) { right.forEach(c => c.classList.add('mg-pick')); return true; }
+    if (p.matches('.wcell') && p.querySelector('.ringa, .ringb')) return true;      // the page holds the answer drawn: it shows now (MARK_CSS)
+    const r = ringOne(p, a); return cellFill(p, a) || r;
+  }
+  // a warm-up problem that holds its answer in its own boxes: its drawn number track fills too
+  const cellTrack = p => { const a = probAns({ kind: 'slide' }, p); return !!a && cellFill(p, String(a).trim().replace(/^=\s*/, '')); };
+  function cellFill(p, a) {
     const main = flat(noParen(a)), sq = s => String(s).replace(/\s+/g, '').toLowerCase();
     const pills = [...p.querySelectorAll('.sch, .spick')].filter(x => !x.closest('.wansv'));
-    if (pills.length) {
-      const bare = t => t.replace(/^\(?[a-e]\)\s*/, ''), txt = pills.map(c => norm(textOf(c)));
-      const want = main.split(/\s*(?:,(?!\d{3})|;|\band\b)\s*/i).map(norm).filter(Boolean), it = items(a);
-      const right = pills.filter((c, i) => txt[i] && (it.includes(txt[i]) || it.includes(bare(txt[i]))));
-      const got = right.map(c => norm(textOf(c)));
-      if (!right.length || right.length === pills.length || new Set(got).size !== got.length || right.length !== want.length) return false;
-      right.forEach(c => c.classList.add('mg-pick')); return true;
-    }
-    if (wholeFrac(slotsIn(p), main)) return true;
+    if (pills.length) return false;
+    // new numbers in the box (newnums.js): each space holds its own answer
+    const own = p.classList.contains('nn-on') ? [...p.querySelectorAll('.sbox, svg [data-cell="1"]')] : [];
+    if (own.length && own.every(b => b.hasAttribute('data-an'))) { own.forEach(b => { if (!b.hasAttribute('data-mg-on')) showSlot(b, b.getAttribute('data-an'), true); b.setAttribute('data-mg-rev', '1'); }); return true; }
+    if (seenFill(p, a)) return true;
     const R = solve(p, a, false), all = [...R.boxes, ...R.cells]; if (!all.length) return false;
     let v = all.map(s => R.vals.get(s) || ''), unit = false;
     const sign = all.length === 1 && (/^[<>=]$/.test(v[0]) || /<[^<>]*>|compare/i.test(prompt(p))) && (main.match(/[<>=]/g) || []);      // "Write <, > or =": the sign, not a number
+    const twice = all.length === 2 && R.boxes.length === 1 && R.cells.length === 1 && v[0] === v[1] && (flat(v[0]) === main || main.startsWith(flat(v[0]) + '/'));      // the same space in the words and in the picture
     if (sign) { if (sign.length !== 1) return false; v = [sign[0]]; }
     else {
       if (v.some(x => !x) || /[<>]/.test(main)) return false;
@@ -1621,30 +1840,36 @@
       const rest = all.length === 1 && main.startsWith(w0) ? main.slice(w0.length).trim() : null;
       if (rest && /^\d[\d.,]*$/.test(v[0]) && /^(dh|QR|cm|mm|m|km|g|kg|ml|l|L|°C?|%)$/.test(rest) && !/[a-z\d]/i.test(sides(all[0])[1])) { v = [main]; unit = true; }   // "50 dh + 25 dh = [ ]": 75 dh, with its unit
       const line = all.length === 1 && !(all[0] instanceof SVGElement) ? flat(around(all[0]).after) : '';
-      if (!(unit || rest === '' || w0 === main || (rest && line && sq(line).startsWith(sq(rest))) || (all.length > 1 && /\d/.test(main) && !/[a-z=]/i.test(main) && fracNums(main).join() === v.join()))) return false;
+      if (!(twice || unit || rest === '' || w0 === main || (rest && line && sq(line).startsWith(sq(rest))) || (all.length > 1 && /\d/.test(main) && !/[a-z=]/i.test(main) && fracNums(main).join() === v.join()))) return false;
     }
+    if (all.some(partOf)) return false;      // a white part of a bar is no answer box
+    if (!twice && all.length > 1 && all.some(s => s instanceof SVGElement)) { v = byPlace(all, main); if (!v) return false; }
     all.forEach((s, i) => { if (!s.hasAttribute('data-mg-on')) showSlot(s, v[i], unit); s.setAttribute('data-mg-rev', '1'); });
     return true;
   }
+  // "1/2 = [ ]/4", answer 2/4: the box holds the 2 and the 4 stands on the slide, so the answer is all there
+  const partDone = (p, kd, a) => { const f = a.trim().match(/^(\d+)\/(\d+)$/), t = ' ' + prompt(p).replace(/[^\d]+/g, ' ') + ' '; return !!f && (kd === f[1] && t.includes(` ${f[2]} `) || kd === f[2] && t.includes(` ${f[1]} `)); };
   function revealIn(S) {
     let n = 0;
     S.probs.forEach(p => {
       const a = probAns(S, p); if (!a) return;
       if (S.kind === 'sheet' && /^hw-/.test(p.dataset.q || '') && window.AwsajHomework) { window.AwsajHomework.reveal(p, a); n++; return; }
       const R = solve(p, a, S.kind === 'sheet');
+      const one = S.kind === 'slide' && p.matches('.ccell') && ringOne(p, a);
       if (S.kind === 'slide' && !(R.choices.length && R.right.length) && wholeFrac([...slotsIn(p)], flat(noParen(a)))) { n++; return; }
       const slots = [...R.boxes, ...R.cells].filter(s => { const v = R.vals.get(s); return v != null && v !== ''; });
-      slots.forEach(s => { if (!s.hasAttribute('data-mg-on')) showSlot(s, R.vals.get(s)); s.setAttribute('data-mg-rev', '1'); });
-      let ringed = false;
-      if (R.choices.length && R.right.length) {
+      slots.forEach(s => { const v = R.vals.get(s); if (!s.hasAttribute('data-mg-on')) showSlot(s, v, s instanceof SVGElement && /^\d+\/\d+$/.test(v)); s.setAttribute('data-mg-rev', '1'); });   // a fraction in a drawn box: the top number over the bottom number
+      let ringed = one;
+      if (!one && R.choices.length && R.right.length) {
         if (S.kind === 'sheet') { R.right.forEach(c => c.classList.add('mg-circ')); ringed = true; }
         else ringed = ringWords(R.choices, R.right).length > 0;
       }
+      if (S.kind === 'slide' && !slots.length && !ringed && p.querySelector('.sch, .spick')) ringed = cellShow(p, S);      // Check slides: the right word or number in a box gets the ring, as on the Warm-up
       // boxes with one place for each digit hold their answer already (it shows now): no line too, when they hold all of it
       const kd = S.kind === 'slide' ? [...p.querySelectorAll('.jbox .kd.ans')].map(k => k.textContent).join('') : '';
-      if (!slots.length && !ringed && !(kd && kd.replace(/\D/g, '') === noParen(a).replace(/\D/g, '') && (noParen(a).match(/[a-z]+/gi) || []).every(w => new RegExp('\\b' + w, 'i').test(textOf(p))))) {        // no box to write in: the answer under the problem
+      if (!slots.length && !ringed && !(kd && (kd.replace(/\D/g, '') === noParen(a).replace(/\D/g, '') || partDone(p, kd, noParen(a))) && (noParen(a).match(/[a-z]+/gi) || []).every(w => new RegExp('\\b' + w, 'i').test(textOf(p))))) {        // no box to write in: the answer under the problem
         const d = p.ownerDocument, note = d.createElement('div');
-        note.className = 'mg-note'; note.dataset.mg = 'note'; note.textContent = 'Answer: ' + a;
+        note.className = 'mg-note'; note.dataset.mg = 'note'; const words = d.createElement('span'); fracText(words, 'Answer: ' + a); note.appendChild(words);
         (p.matches('section') ? (p.querySelector('.u, .frame, .say, p') || p).parentNode : p).appendChild(note);
       }
       n++;
@@ -1665,40 +1890,60 @@
   const shapesIn = sec => [sec, ...[...sec.querySelectorAll('aw-more')].map(m => m.shadowRoot).filter(Boolean)].flatMap(r => [...r.querySelectorAll('rect, circle, ellipse')]).filter(e => !e.closest('.answer, [data-mg]'));
   const SELF = (document.currentScript || {}).src || '';
   if (SELF && L.id) fetch(new URL('show_answers.json', SELF)).then(r => r.ok ? r.json() : {}).then(d => { SHOWN = d[L.id] || {}; }).catch(() => { });
+  // the picture is finished too, and the right choice gets its ring (Tim, 25 Dec): showpic.js
+  if (SELF && L.id && !window.AwsajShowPic) { const sc = document.createElement('script'); sc.src = new URL('showpic.js', SELF).href; document.head.appendChild(sc); }
   function fillLine(S) {
-    const d = SHOWN[slideKey(S.root)];
-    // boxes that hold their answer (data-an, written by the lesson)
-    const own = [...S.root.querySelectorAll('.sbox[data-an]')].filter(b => !b.closest('.answer'));
+    fillBoxes(S);
+    if (window.AwsajShowPic && window.AwsajShowPic.draw(S.root, slideKey(S.root))) { S.root.setAttribute('data-mg-red', '1'); S.root.setAttribute('data-mg-rev', '1'); }
+  }
+  function fillBoxes(S) {
+    const NN = window.AwsajNewNums, d = NN && NN.marks && NN.marks(S.root) || SHOWN[slideKey(S.root)];      // new numbers in the slide bring their own (newnums.js)
+    // boxes and table cells that hold their answer (data-an, written by the lesson)
+    const own = [...S.root.querySelectorAll('.sbox[data-an], svg [data-cell="1"][data-an]')].filter(b => !b.closest('.answer'));
     own.forEach(b => { if (!b.hasAttribute('data-mg-on')) showSlot(b, b.getAttribute('data-an'), true); b.setAttribute('data-mg-rev', '1'); });
     if (own.length) { S.root.setAttribute('data-mg-red', '1'); S.root.setAttribute('data-mg-rev', '1'); }
-    if (!d) return;
-    const v = Array.isArray(d) ? d : d.v, all = slotsIn(S.root); if (all.length !== v.length) return;
-    const fill = (s, x) => { if (!s || x === '') return; if (!s.hasAttribute('data-mg-on')) showSlot(s, x, true); s.setAttribute('data-mg-rev', '1'); };
-    const at = d.at ? shapesIn(S.root) : []; for (const i in d.at || {}) fill(at[i], d.at[i]);
+    if (d) putList(S.root, d);
+  }
+  function putList(root, d) {
+    const v = Array.isArray(d) ? d : d.v || [], all = slotsIn(root); if (all.length !== v.length && !(d.nn && !v.length)) return;
+    const fill = (s, x) => { if (!s || x == null || x === '') return; if (!s.hasAttribute('data-mg-on')) showSlot(s, x, true); s.setAttribute('data-mg-rev', '1'); };
+    const at = d.at ? shapesIn(root) : []; for (const i in d.at || {}) fill(at[i], d.at[i]);
     all.forEach((s, i) => fill(s, v[i]));
     // the choice to circle: pick = its place among the choice boxes; ring = the letter on the picture ("A")
-    const ch = [...S.root.querySelectorAll('.spick, .sch')].filter(e => !e.closest('.answer')); (d.pick || []).forEach(i => ch[i] && ch[i].classList.add('mg-pick'));
-    (d.ring || []).forEach(w => { const x = [...S.root.querySelectorAll('.pvis svg text')].find(e => e.textContent.trim() === w), r = x && x.previousElementSibling; if (r && r.tagName === 'rect') r.classList.add('mg-pick'); });
-    S.root.setAttribute('data-mg-red', '1'); S.root.setAttribute('data-mg-rev', '1');
+    const ch = [...root.querySelectorAll('.spick, .sch')].filter(e => !e.closest('.answer')); (d.pick || []).forEach(i => ch[i] && ch[i].classList.add('mg-pick'));
+    (d.ring || []).forEach(w => { const x = [...root.querySelectorAll('.pvis svg text, .ymini svg text')].find(e => e.textContent.trim() === w), r = x && x.previousElementSibling; if (r && r.tagName === 'rect') r.classList.add('mg-pick'); });
+    root.setAttribute('data-mg-red', '1'); root.setAttribute('data-mg-rev', '1');
   }
   function hideIn(root) {
     if (window.AwsajHomework) window.AwsajHomework.hide(root);
     [root, ...[...root.querySelectorAll('aw-more')].map(m => m.shadowRoot).filter(Boolean)].forEach(r =>   // the drawings in an aw-more too
       r.querySelectorAll('[data-mg-rev="1"]').forEach(s => { s.removeAttribute('data-mg-rev'); hideSlot(s); }));
     root.querySelectorAll('[data-mg="note"]').forEach(x => x.remove());
+    if (window.AwsajShowPic) window.AwsajShowPic.clear(root);
     root.querySelectorAll('.mg-circ, .mg-pick').forEach(x => x.classList.remove('mg-circ', 'mg-pick'));
     root.querySelectorAll('.mg-tok').forEach(unwrap);
     root.removeAttribute('data-mg-rev'); root.removeAttribute('data-mg-red');
   }
   function ansToggle() {
+    const rg = rgCard(); if (rg) { regenAnswerAt(null, rg); return rgOn(rg); }
     if (keyUrl()) { if (onQuestion()) location.assign(keyUrl() + '&reveal=1#slide=' + (cur() + 1)); return false; }
     const S = ansScope(); if (!S) return false;
-    // an answers slide (Warm-up, Check, You Do answers): every answer at once, then all hidden again (Tim 23 Dec)
-    if (S.steps) { const on = S.steps.some(x => x.classList.contains('stephide')); S.steps.forEach(x => x.classList.toggle('stephide', !on)); return on; }
+    // an answers slide (Warm-up, Check, You Do answers): the answer in focus, or every answer at once, then hidden again
+    if (S.steps) { ringKeys(); const on = S.steps.some(x => x.classList.contains('stephide')); S.steps.forEach(x => { x.classList.toggle('stephide', !on); keyFill(x, on); }); return on; }
+    if (S.parts) {
+      const was = partsOn(S), on = !ansShown();
+      showParts(S, S.one < 0 ? (on ? S.all.map((c, i) => i) : []) : on ? [...was, S.one] : was.filter(i => i !== S.one)); return on;
+    }
     if (S.line && S.kind === 'slide') { S.line.hidden = !S.line.hidden; if (S.line.hidden) hideIn(S.root); else fillLine(S); return !S.line.hidden; }
+    if (S.cells) {
+      if (ansShown()) { S.cells.forEach(p => { if (isRev(p)) hideIn(p); }); return false; }
+      let n = 0; S.cells.forEach(p => { n += isRev(p) ? 1 : revealIn({ kind: S.kind, root: p, probs: [p] }); });
+      if (!n) { toast('No answer is stored for this problem.'); return false; }
+      if (S.kind === 'sheet') watchSheet(S.root);
+      return true;
+    }
     if (S.root.getAttribute('data-mg-rev') === '1') { hideIn(S.root); return false; }
     if (!revealIn(S)) { toast('No answer is stored for this problem.'); return false; }
-    if (S.kind === 'sheet') watchSheet(S.root);
     return true;
   }
   // the PDF view: a page's answers hide again once another page is the one shown (as a slide's do when it is left)
@@ -1706,13 +1951,18 @@
   function watchSheet(root) {
     sheetRev = root; clearInterval(sheetT);
     sheetT = setInterval(() => {
-      const r = sheetRev, sc = isSheet() ? ansScope() : null;
-      if (!r || !r.isConnected || r.getAttribute('data-mg-rev') !== '1') { sheetRev = null; clearInterval(sheetT); return; }
-      if (!sc || sc.root !== r) { hideIn(r); sheetRev = null; clearInterval(sheetT); try { window.AwsajPlayer.answer.sync(); } catch (e) { } }
+      const r = sheetRev, sc = isSheet() ? ansScope() : null, on = r && r.isConnected ? [...r.querySelectorAll('[data-q][data-mg-rev="1"]')] : [];
+      if (!on.length) { sheetRev = null; clearInterval(sheetT); return; }
+      if (!sc || sc.root !== r) { on.forEach(hideIn); sheetRev = null; clearInterval(sheetT); try { window.AwsajPlayer.answer.sync(); } catch (e) { } }
     }, 400);
   }
   // leaving a slide: its answers hide again (as the answer line does)
-  function ansReset() { document.querySelectorAll('#stage section[data-mg-rev="1"], #ydpop [data-mg-rev="1"]').forEach(r => { if (r.matches('section, .ypi, #ydpop')) hideIn(r); }); }
+  function ansReset() {
+    // each problem first, then the slide: a problem's mark is not one of the slide's filled boxes
+    document.querySelectorAll('#stage [data-mg-red="1"]').forEach(hideIn);      // the red numbers and rings of the answers slides
+    [PROB_SEL, 'section, .ypi, #ydpop'].forEach(q => document.querySelectorAll('#stage [data-mg-rev="1"], #ydpop [data-mg-rev="1"]').forEach(r => { if (r.matches(q)) hideIn(r); }));
+    document.querySelectorAll('#stage .ansoff, #stage .lpoff').forEach(x => x.classList.remove('ansoff', 'lpoff'));
+  }
 
   // the key view opened by Show answer (&reveal=1): the answer of the question shown, once the page is ready
   if (/[?&]reveal=1\b/.test(location.search)) {
@@ -1727,6 +1977,6 @@
     setTimeout(rv, 400);
   }
   window.AwsajMagic = { set: setMagic, off, mode: () => mode, color: () => col, setColor: pickCol, trans: () => trans, setTrans, transMax: () => T_MAX, eraseAt,
-    ans: { has: ansHas, shown: ansShown, toggle: ansToggle, reset: ansReset, cellShow, cellHide: hideIn }, stepsAnswer, audit, auditSlide, slideKey, slotsIn, shapesIn, solve, sheetAns, slideAns, clear: clearHere, clearRoot: clearMarks };
-  sync();
+    ans: { has: ansHas, shown: ansShown, toggle: ansToggle, reset: ansReset, one: oneAt, cellShow, cellTrack, fracText, cellHide: hideIn }, stepsAnswer, audit, auditSlide, slideKey, slotsIn, shapesIn, solve, sheetAns, slideAns, clear: clearHere, clearRoot: clearMarks };
+  ringKeys(); sync();
 })();

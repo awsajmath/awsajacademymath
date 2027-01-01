@@ -209,6 +209,12 @@ const raw = {
       check(!!m2 && num(m2[1]) === u * c, 'multdiv_area: the key cell is the row times the column, in red');
     }));
     check(!!kp, 'multdiv_area: the key has a picture');
+    // 4 parts: the column beside the model adds the parts to the total, one digit in each box, and is empty for the student
+    if (rs.length === 2) {
+      const rows = [0, 1, 2, 3, 4].map((j) => num(texts(kp, 'data-add="' + j + '"').join(''))), ps = []; rs.forEach((u) => cs.forEach((c) => ps.push(u * c)));
+      check(/Add the parts/.test(p.picture) && !/data-add=/.test(p.picture), 'multdiv_area: Add the parts stands beside the model, empty');
+      check(ps.every((x, i) => rows[i] === x) && rows[4] === total, 'multdiv_area: the key adds the 4 parts to the total');
+    }
     const cls = rs.length === 1 ? (a >= 20 ? 1 : 0) : (a % 10 <= 3 && b % 10 <= 3 ? 0 : 1);
     return { answer: [fmt(total)], score: [rs.length, cls] };
   },

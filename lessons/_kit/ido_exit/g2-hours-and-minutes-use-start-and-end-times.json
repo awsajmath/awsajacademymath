@@ -1,0 +1,361 @@
+{
+ "id": "G2_Hours_and_minutes_use_start_and_end_times",
+ "module": "g2_hours_and_minutes_use_start_and_end_times",
+ "gap": "The Exit finds 2 durations and circles the longer one. No I Do compares 2 durations.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"A is 2:45 to 3:15. B is 2:35 to 3:10. Circle the longer time.\", svg=__import__(\"svg\").side_by_side(*[__import__(\"svg\").side_by_side(__import__(\"svg\")._svg(44, 190, f'<text x=\"22\" y=\"138\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">{n}</text>'), t, gap=4) for n, t in ((\"A\", tline([(0, \"2:45\"), (15, \"3:00\"), (30, \"3:15\")], [\"+ 15 min\", \"+ 15 min\"], w=440)), (\"B\", tline([(0, \"2:35\"), (25, \"3:00\"), (35, \"3:10\")], [\"+ 25 min\", \"+ 10 min\"], w=440)))], gap=24), work=AN(fr(\"A: {B} min &nbsp; B: {B} min\"), \"30\", \"35\") + fr(\"Longer: \" + __import__(\"defs._yb37\", fromlist=[\"pick\"]).pick(\"A\", \"B\")), a=\"A: 15 + 15 = 30 minutes. B: 25 + 10 = 35 minutes. B is longer\", notes=\"Find each duration first. A: 15 to the o’clock, then 15: 30 minutes. B: 25 to the o’clock, then 10: 35 minutes. 35 is more than 30, so B is longer.\")",
+   "g": {
+    "intro": "In this problem we find 2 durations, then compare them.",
+    "teach": "Find how long each one is first. Do not look only at the end time.",
+    "how": [
+     "A: 15 + 15 = 30 minutes.",
+     "B: 25 + 10 = 35 minutes.",
+     "35 is more than 30. Circle B."
+    ],
+    "say": "I find *how long* / each one is. | A is [30] minutes. / B is [35] minutes. / [B] is longer.",
+    "tier": "Give the first one: A is 30 minutes is written. Student finds B, then compares.",
+    "watch": "Circling A because it ends later. Response: “How many minutes is each one?”",
+    "concrete": [
+     "Set a clock to 2:45. Move it on to 3:15: 30 minutes.",
+     "Set it to 2:35. Move it on to 3:10: 35 minutes.",
+     "Make a cube tower for each: 1 cube for 5 minutes. Compare."
+    ],
+    "visual": [
+     "Point to the jumps on line A. Add: 15 + 15.",
+     "Point to the jumps on line B. Add: 25 + 10.",
+     "Compare 30 and 35."
+    ],
+    "words": "B ends first, but B starts earlier too. Count the minutes.",
+    "best": [
+     {
+      "k": "clock",
+      "time": "2:35",
+      "to": "3:10"
+     },
+     {
+      "k": "clock",
+      "time": "2:45",
+      "to": "3:15"
+     },
+     {
+      "k": "compare",
+      "a": 30,
+      "b": 35,
+      "towers": false
+     }
+    ]
+   },
+   "g3": {
+    "say": "I find both durations first, then I compare the minutes.",
+    "ask": "Which one is longer, A or B?",
+    "right": "B: 35 minutes. A is 30 minutes",
+    "mistake": "Circles A: it ends later, but the minutes were not counted."
+   },
+   "steps": {
+    "goal": "We find: which is longer, A or B.",
+    "steps": [
+     "A: jump from 2:45 to 3:00. Then jump to 3:15.",
+     "15 + 15 = 30. A is 30 minutes.",
+     "B: jump from 2:35 to 3:00. Then jump to 3:10.",
+     "25 + 10 = 35. B is 35 minutes.",
+     "So B is longer: 35 minutes is more than 30 minutes."
+    ],
+    "why": "We compare how long each one is, not when it ends.",
+    "say": [
+     "A is 30 minutes.",
+     "B is 35 minutes.",
+     "B is longer."
+    ],
+    "answer": "B is longer. A is 30 minutes and B is 35 minutes.",
+    "keep": [
+     {
+      "k": "open",
+      "stops": [
+       "2:45",
+       "3:00",
+       "3:15"
+      ],
+      "at": [
+       0,
+       50,
+       100
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "15 min"
+       ],
+       [
+        1,
+        2,
+        "15 min"
+       ]
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "2:45",
+       "3:00",
+       "3:15"
+      ],
+      "at": [
+       0,
+       50,
+       100
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "15 min"
+       ],
+       [
+        1,
+        2,
+        "15 min"
+       ],
+       [
+        0,
+        2,
+        "30 min",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "2:35",
+       "3:00",
+       "3:10"
+      ],
+      "at": [
+       0,
+       71.4,
+       100
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "25 min"
+       ],
+       [
+        1,
+        2,
+        "10 min"
+       ]
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "2:35",
+       "3:00",
+       "3:10"
+      ],
+      "at": [
+       0,
+       71.4,
+       100
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "25 min"
+       ],
+       [
+        1,
+        2,
+        "10 min"
+       ],
+       [
+        0,
+        2,
+        "35 min",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "A",
+        "parts": [
+         [
+          30,
+          "30 min",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "B",
+        "parts": [
+         [
+          35,
+          "35 min",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Set a clock to 2:45. Move it on to 3:15. Count the minutes for A.",
+       {
+        "k": "clock",
+        "times": [
+         "2:45",
+         "3:15"
+        ],
+        "names": [
+         "start",
+         "end"
+        ]
+       }
+      ],
+      [
+       "Set it to 2:35. Move it on to 3:10. Count the minutes for B.",
+       {
+        "k": "clock",
+        "times": [
+         "2:35",
+         "3:10"
+        ],
+        "names": [
+         "start",
+         "end"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at line A. Add the 2 jumps.",
+       {
+        "k": "open",
+        "stops": [
+         "2:45",
+         "3:00",
+         "3:15"
+        ],
+        "at": [
+         0,
+         50,
+         100
+        ],
+        "jumps": [
+         [
+          0,
+          1,
+          "15 min"
+         ],
+         [
+          1,
+          2,
+          "15 min"
+         ],
+         [
+          0,
+          2,
+          "?",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at line B. Add the 2 jumps.",
+       {
+        "k": "open",
+        "stops": [
+         "2:35",
+         "3:00",
+         "3:10"
+        ],
+        "at": [
+         0,
+         71.4,
+         100
+        ],
+        "jumps": [
+         [
+          0,
+          1,
+          "25 min"
+         ],
+         [
+          1,
+          2,
+          "10 min"
+         ],
+         [
+          0,
+          2,
+          "?",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "So draw a bar for each time. Which bar is longer?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "A",
+          "parts": [
+           [
+            15,
+            "15",
+            "g"
+           ],
+           [
+            15,
+            "15",
+            "g"
+           ]
+          ]
+         },
+         {
+          "lab": "B",
+          "parts": [
+           [
+            25,
+            "25",
+            "b"
+           ],
+           [
+            10,
+            "10",
+            "b"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "1 geared clock, 13 cubes",
+   "show": {
+    "v": [],
+    "pick": [
+     1
+    ]
+   }
+  }
+ }
+}

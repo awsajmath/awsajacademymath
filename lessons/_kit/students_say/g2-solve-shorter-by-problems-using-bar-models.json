@@ -1,8 +1,8 @@
 {
  "slug": "g2-solve-shorter-by-problems-using-bar-models",
  "scripts": {
+  "2972046f83": "I add *ones to ones*, / tens to tens. | 6 + 2 = [8]. / 3 + 4 = [7]. / 36 + 42 = [78].",
   "d804d82e07": "I count the *biggest coin* first. / Then I count on. | 50, [75]. / There are [75] dirhams.",
-  "b61e7de3f6": "*Multiply* is equal groups. / 6 groups of 10. | 10, 20, 30, 40, 50, [60]. / 10 × 6 = [60].",
   "d5456c545e": "The line goes / *in 100s*. | 100, 200, 300, / 400, 500, [600]. / The arrow is at [600].",
   "cafe60c5d6": "Not enough ones: / I *exchange* 1 ten / for 10 ones. | 15 − 7 = [8]. / 7 − 3 = [4]. / 85 − 37 = [48].",
   "5637a0b363": "50 is 5 tens. / I take away *3 tens*. | 5 tens − 3 tens / = [2] tens. / 50 − 30 = [20].",
@@ -25,6 +25,9 @@
   "96d0adcf23": "Same start: / the *gap* / is how much shorter. | 71 − 36 = [35]. / The black rope is [35] inches shorter.",
   "b5859ce605": "The straw is the stick / *take away the gap*. / I subtract. | 58 − 24 = [34]. / The straw is [34] cm.",
   "125b4b27b8": "The shorter object / gets the *shorter bar*. | Card [38], poster [75]. / [75] − [38] = [37]. / The card is [37] cm shorter.",
-  "3ec7401bc6": "I compare only / the crayon and the pencil. / The marker is *not needed*. | 19 − 9 = [10]. / The crayon is [10] cm shorter."
+  "3ec7401bc6": "I compare only / the crayon and the pencil. / The marker is *not needed*. | 19 − 9 = [10]. / The crayon is [10] cm shorter.",
+  "6b5dbae6d1": "Same start: / the *gap* / is how much shorter. | 43 − 27 = [16]. / Hamad's ribbon is [16] cm shorter.",
+  "8947844aab": "Pick the rope first. / Then subtract 12. | rope [40] in string [28] in",
+  "45b57903ee": "Pick a crayon. / Then subtract from 19. | crayon [9] cm: [10] cm shorter"
  }
 }

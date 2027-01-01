@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 2, "0": "How can we count on the notes to find the total?"},
   "goal": "We find: the total of QR 5, QR 5, QR 1 and QR 1.",
   "steps": [
    "Count on the notes: QR 5, QR 10, QR 11, QR 12.",
@@ -30,20 +31,23 @@
   "answer": "2,400 ÷ 100 = 24."
  },
  "ido-1": {
-  "goal": "We find: 380 ÷ 10.",
+  "goal": "We find: 8,000 ÷ 10, 8,000 ÷ 100 and 8,000 ÷ 1,000.",
   "steps": [
-   "Write 380 in a place value chart: 3 hundreds and 8 tens.",
-   "÷ 10: every digit moves 1 place to the right.",
-   "3 hundreds become 3 tens. 8 tens become 8 ones.",
-   "So 380 ÷ 10 = 38."
+   "Write 8,000 in the chart. The 8 is in the thousands.",
+   "÷ 10: the 8 moves 1 place right: 800.",
+   "÷ 100: the 8 moves 2 places right: 80.",
+   "÷ 1,000: the 8 moves 3 places right: 8.",
+   "So 8,000 ÷ 10 = 800, 8,000 ÷ 100 = 80 and 8,000 ÷ 1,000 = 8."
   ],
-  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 38 × 10 = 380.",
+  "why": "Each place to the right is 10 times less.",
   "say": [
-   "÷ 10: 1 place right.",
-   "The digits move.",
-   "380 ÷ 10 = 38."
+   "10: 1 place. 100: 2 places.",
+   "1,000: 3 places.",
+   "800, 80, 8."
   ],
-  "answer": "380 ÷ 10 = 38."
+  "answer": "8,000 ÷ 10 = 800. 8,000 ÷ 100 = 80. 8,000 ÷ 1,000 = 8.",
+  "keep": [{"k": "pv", "cols": "TTh Th H T O", "rows": ["8,000"]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "8,000"], ["÷ 10", "800"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "8,000"], ["÷ 100", "80"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "8,000"], ["÷ 1,000", "8"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["÷ 10", "800"], ["÷ 100", "80"], ["÷ 1,000", "8"]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: 150 ÷ 10.",
@@ -79,6 +83,7 @@
   "answer": "7,000 ÷ 100 = 70."
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "How many places did the 5 move in 500?"},
   "goal": "We decide: is Rashid right that 5,000 ÷ 100 = 500?",
   "steps": [
    "÷ 100: every digit moves 2 places to the right.",
@@ -126,6 +131,7 @@
   "answer": "260 ÷ 10 = 26."
  },
  "youdo-1": {
+  "asks": {"n": 5, "2": "We divide by 100. How many places do the digits move?"},
   "goal": "We find: 5,000 ÷ 10, 5,000 ÷ 100 and 5,000 ÷ 1,000.",
   "steps": [
    "Write 5,000 in a place value chart.",
@@ -163,6 +169,7 @@
   "answer": "3,600 ÷ 100 = 36."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "We divide by 1,000. How many places do the digits move?"},
   "goal": "We find: 320 ÷ 10, 3,200 ÷ 100 and 32,000 ÷ 1,000.",
   "steps": [
    "320 ÷ 10: digits move 1 place right. 320 ÷ 10 = 32.",
@@ -195,6 +202,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What do 4 thousands become after ÷ 100?"},
   "goal": "We decide: is 4,000 ÷ 100 = 400 true or false?",
   "steps": [
    "÷ 100: every digit moves 2 places to the right.",
@@ -226,40 +234,39 @@
   "fill": ["0"]
  },
  "youdo-6": {
-  "goal": "We find: 8,000 ÷ 1,000.",
+  "asks": {"n": 4, "2": "Which number divided by 100 is 400?"},
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Write 8,000 in a place value chart: 8 thousands.",
-   "÷ 1,000: every digit moves 3 places to the right.",
-   "8 thousands become 8 ones.",
-   "So 8,000 ÷ 1,000 = 8."
+   "Try 10 in the first box: 4,000 ÷ 10 = 400.",
+   "The other side must be 400 too.",
+   "40,000 ÷ 100 = 400.",
+   "So 4,000 ÷ 10 = 40,000 ÷ 100. There are other ways too."
   ],
-  "why": "Every digit moves 3 places right, so the number is 1,000 times smaller. Check: 8 × 1,000 = 8,000.",
+  "why": "40,000 is 10 times 4,000, so we divide by 10 times as much.",
   "say": [
-   "÷ 1,000: 3 places right.",
-   "The digits move.",
-   "8,000 ÷ 1,000 = 8."
+   "Find one side first.",
+   "Then match it.",
+   "4,000 ÷ 10 = 40,000 ÷ 100"
   ],
-  "answer": "8,000 ÷ 1,000 = 8.",
-  "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["", "8000"], ["÷ 1,000", ""]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "8000"], ["÷ 1,000", "?"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "8000"], ["÷ 1,000", "8"]], "hl": ["O"]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "8000"], ["÷ 1,000", "8"]], "ring": [[1, "O"]]}],
-  "seePics": [{"k": "pv", "cols": "Th H T O", "rows": [["", "8000"], ["÷ 1,000", ""]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "8000"], ["÷ 1,000", "?"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "8000"], ["÷ 1,000", "?"]], "hl": ["O"]}],
-  "makePics": [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 8}, {}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 8}, {"O": 1}], "gone": {"Th": 1}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 8}, {"O": 8}], "gone": {"Th": 8}, "hl": ["O"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 8}], "rows": ["?"]}]
+  "answer": "4,000 ÷ 10 = 40,000 ÷ 100 · 4,000 ÷ 100 = 40,000 ÷ 1,000. Both sides are 400, or both sides are 40.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4,000 ÷ 10 = 40,000 ÷ ?"]}]], "write": [{"k": "eq", "rows": ["4,000 ÷ 10 = 40,000 ÷ ?"]}, {"k": "eq", "rows": ["4,000 ÷ 10 = 40,000 ÷ ?"]}, {"k": "eq", "rows": ["4,000 ÷ 10 = 40,000 ÷ 100"]}, {"k": "eq", "rows": ["4,000 ÷ 10 = 40,000 ÷ 100", "4,000 ÷ 100 = 40,000 ÷ 1,000"]}]}
  },
  "exit-0": {
-  "goal": "We find: 4,700 ÷ 100.",
+  "goal": "We find: 4,700 ÷ 100 and 29,000 ÷ 1,000.",
   "steps": [
-   "Write 4,700 in a place value chart: 4 thousands and 7 hundreds.",
-   "÷ 100: every digit moves 2 places to the right.",
-   "4 thousands become 4 tens. 7 hundreds become 7 ones.",
-   "So 4,700 ÷ 100 = 47."
+   "÷ 100: every digit moves 2 places right.",
+   "4,700 ÷ 100 = 47.",
+   "÷ 1,000: every digit moves 3 places right.",
+   "So 4,700 ÷ 100 = 47 and 29,000 ÷ 1,000 = 29."
   ],
-  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 47 × 100 = 4,700.",
+  "why": "÷ 100 makes a number 100 times smaller. Check: 47 × 100 = 4,700 and 29 × 1,000 = 29,000.",
   "say": [
-   "÷ 100: 2 places right.",
-   "The digits move.",
-   "4,700 ÷ 100 = 47."
+   "÷ 100: 2 places right. 47.",
+   "÷ 1,000: 3 places right. 29."
   ],
-  "answer": "4,700 ÷ 100 = 47.",
-  "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["start", "4,700"], ["÷ 100", ""]], "same": true}, [{"k": "pv", "cols": "Th H T O", "rows": [["start", "4,700"], ["÷ 100", "??"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "2 places right", 34]]}], [{"k": "pv", "cols": "Th H T O", "rows": [["start", "4,700"], ["÷ 100", "47"]], "same": true, "move": [0, 1], "ring": [[1, "T"], [1, "O"]]}, {"k": "gk", "p": [["eq", "4,700 ÷ 100 = [?]", 34]]}], [{"k": "pv", "cols": "Th H T O", "rows": [["start", "4,700"], ["÷ 100", "47"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "4,700 ÷ 100 = {b:47}", 34]]}]]
+  "answer": "4,700 ÷ 100 = 47 and 29,000 ÷ 1,000 = 29.",
+  "keep": [{"k": "pv", "cols": "TTh Th H T O", "rows": [["", "4,700"], ["÷ 100", "??"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "4,700"], ["÷ 100", "47"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "29,000"], ["÷ 1,000", "??"]], "move": [0, 1]}, [{"k": "pv", "cols": "TTh Th H T O", "rows": [["", "29,000"], ["÷ 1,000", "29"]], "move": [0, 1]}, {"k": "eq", "rows": ["4,700 ÷ 100 = 47", "29,000 ÷ 1,000 = 29"]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: 4,500 ÷ 10, and why there is a 0 in the ones.",
@@ -294,6 +301,7 @@
   "fill": ["0"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Which way do the digits move when we multiply by 10?"},
   "goal": "We find: the missing number.",
   "steps": [
    "? ÷ 10 = 23. Use the inverse: 23 × 10.",
@@ -313,6 +321,7 @@
   "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"T": 2, "O": 3}, {}]}, {"k": "eq", "rows": ["? ÷ 10 = 23", "23 × 10 = ?"]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 2, "O": 3}, {"H": 1, "T": 1}], "gone": {"T": 1, "O": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 2, "O": 3}, {"H": 2, "T": 3}], "gone": {"T": 2, "O": 3}, "hl": ["H", "T"]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 3}], "rows": ["???"]}]
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "What is 6,000 ÷ 10? Is it 60?"},
   "goal": "We find: all that equal 60.",
   "steps": [
    "600 ÷ 10 = 60. Yes.",
@@ -346,20 +355,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the rope's length in meters.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "100 cm = 1 m, so divide by 100.",
-   "900 ÷ 100: the 9 moves 2 places right.",
-   "9 hundreds become 9 ones: 9.",
-   "So the rope is 9 m long."
+   "The 3 must move 4 places right.",
+   "÷ 10 moves it 1 place: 3,000.",
+   "÷ 1,000 moves it 3 more places: 3.",
+   "So 30,000 ÷ 10 ÷ 1,000 = 3. There are other ways too."
   ],
-  "why": "Check: 9 × 100 = 900 cm.",
+  "why": "1 place and 3 places make 4 places.",
   "say": [
-   "Divide by 100.",
-   "900 ÷ 100 = 9.",
-   "It is 9 m."
+   "The digit 3",
+   "must move 4 places right.",
+   "30,000 ÷ 10 ÷ 1,000 = 3"
   ],
-  "answer": "The rope is 9 m long (900 ÷ 100)."
+  "answer": "30,000 ÷ 10 ÷ 1,000 = 3 · 30,000 ÷ 100 ÷ 100 = 3 · 30,000 ÷ 1,000 ÷ 10 = 3. These are the only 3 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["30,000 ÷ ? ÷ ? = 3"]}]], "write": [{"k": "eq", "rows": ["30,000 ÷ ? ÷ ? = 3"]}, {"k": "eq", "rows": ["30,000 ÷ 10 ÷ ? = 3"]}, {"k": "eq", "rows": ["30,000 ÷ 10 ÷ 1,000 = 3"]}, {"k": "eq", "rows": ["30,000 ÷ 10 ÷ 1,000 = 3", "30,000 ÷ 100 ÷ 100 = 3", "30,000 ÷ 1,000 ÷ 10 = 3"]}]}
  },
  "pre-1": {
   "goal": "We find: 1 hundred = ? tens.",
@@ -376,6 +386,7 @@
   "answer": "1 hundred = 10 tens."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which column is the 5 in?"},
   "goal": "We find: the value of the 5 in 2,050.",
   "steps": [
    "Find the 5 in 2,050.",
@@ -420,6 +431,7 @@
   "answer": "60 ÷ 10 = 6."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 46 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 4.",
@@ -438,6 +450,7 @@
   "answer": "46 rounds to 50."
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "Which column is the first with different digits?"},
   "goal": "We find: the smaller number, 7,050 or 7,005.",
   "steps": [
    "Line up the places. Start at the greatest place.",

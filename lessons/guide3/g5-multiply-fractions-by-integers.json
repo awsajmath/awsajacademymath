@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "Multiply the whole, then the fraction.",
-   "ask": "What is 2 1/5 × 3?",
+   "say": "Multiply both parts.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "2 × 3 = 6; 1/5 × 3 = 3/5 ; 2 1/5 × 3 = 6 3/5",
-    "mistake": "Writing 6 1/5 by not multiplying the fraction."
+    "right": "2 × 3 = 6; 2/5 × 3 = 6/5 = 1 1/5 ; 7 1/5",
+    "mistake": "Writing 6 and 6 fifths."
    }
   },
   {
    "n": 10,
-   "say": "6/4 is more than 1.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 3/4 × 2?",
    "look_for": {
-    "right": "6/4 = 1 2/4 = 1 1/2",
-    "mistake": "Writes 6/8: multiplies the denominator by 2 as well as the numerator."
+    "right": "Sara: 6/4 = 1 2/4 = 1 1/2",
+    "mistake": "Jassim: multiplies the denominator by 2 too."
    }
   },
   {
@@ -111,10 +111,10 @@
   },
   {
    "n": 13,
-   "say": "The dog eats 3 1/2 cans each week.",
-   "ask": "How many cans in 4 weeks?",
+   "say": "The horse eats 3 1/2 bags each week.",
+   "ask": "How many bags in 4 weeks?",
    "look_for": {
-    "right": "3 × 4 = 12; 1/2 × 4 = 2; 12 + 2 = 14 cans",
+    "right": "3 × 4 = 12; 1/2 × 4 = 2; 12 + 2 = 14 bags",
     "mistake": "Writing 12 1/2 by not multiplying the half."
    }
   },
@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Work it out first, then find it.",
-   "ask": "What is your answer?",
+   "say": "Multiply the whole, then the fraction.",
+   "ask": "What is 2 1/5 × 3?",
    "look_for": {
-    "right": "a) 4 1/2 ( 18/4 = 4 2/4 = 4 1/2 )",
-    "mistake": "Circling 18 over 24."
+    "right": "2 × 3 = 6; 1/5 × 3 = 3/5 ; 2 1/5 × 3 = 6 3/5",
+    "mistake": "Writing 6 1/5 by not multiplying the fraction."
    }
   },
   {
@@ -147,15 +147,24 @@
   },
   {
    "n": 17,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Is 12/8 equal to 1 1/2?",
+   "say": "Change 2 and 4 sevenths to sevenths first.",
+   "ask": "How many sevenths are in 2 wholes?",
    "look_for": {
-    "right": "1: 6/7 · 2: a) 4 1/2 ( 18/4 = 4 2/4 = 4 1/2 ) · 3: True. 12/8 = 1 4/8 = 1 1/2 .",
-    "mistake": "Saying false because 12/8 looks bigger."
+    "right": "3/7 × 6 = 2 4/7 · 2/7 × 9 = 2 4/7 · 6/7 × 3 = 2 4/7. The 2 numbers multiply to 18.",
+    "mistake": "Makes the 2 numbers multiply to 4."
    }
   },
   {
    "n": 18,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Is 12/8 equal to 1 1/2?",
+   "look_for": {
+    "right": "1: 6/7 · 2: 2 × 3 = 6; 1/5 × 3 = 3/5; 2 1/5 × 3 = 6 3/5 · 3: True. 12/8 = 1 4/8 = 1 1/2 . · 4: 3/7 × 6 = 2 4/7 · 2/7 × 9 = 2 4/7 · 6/7 × 3 = 2 4/7. The 2 numbers multiply to 18.",
+    "mistake": "Saying false because 12/8 looks bigger."
+   }
+  },
+  {
+   "n": 19,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 3/7 × 4?",
    "look_for": {
@@ -164,25 +173,7 @@
    }
   },
   {
-   "n": 19,
-   "say": "Multiply the 2 and the 2/3.",
-   "ask": "What is 2 2/3 × 2?",
-   "look_for": {
-    "right": "2 × 2 = 4; 2/3 × 2 = 4/3 = 1 1/3; 2 2/3 × 2 = 5 1/3",
-    "mistake": "Writes 4 2/3: multiplies the 2 but not the 2/3."
-   }
-  },
-  {
    "n": 20,
-   "say": "The cat eats 4 1/2 cans each week.",
-   "ask": "How many cans in 6 weeks?",
-   "look_for": {
-    "right": "4 × 6 = 24; 1/2 × 6 = 3; 24 + 3 = 27 cans",
-    "mistake": "Writing 24 1/2 by not multiplying the half."
-   }
-  },
-  {
-   "n": 21,
    "say": "Use the bars.",
    "ask": "What is 6/5 as a mixed number?",
    "look_for": {
@@ -191,7 +182,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Multiply the numerator only.",
    "ask": "What is 4 × 2/9?",
    "look_for": {
@@ -200,16 +191,34 @@
    }
   },
   {
-   "n": 23,
-   "say": "Multiply both parts.",
-   "ask": "What is your answer?",
+   "n": 22,
+   "say": "Multiply the 2 and the 2/3.",
+   "ask": "What is 2 2/3 × 2?",
    "look_for": {
-    "right": "2 × 3 = 6; 2/5 × 3 = 6/5 = 1 1/5 ; 7 1/5",
-    "mistake": "Writing 6 and 6 fifths."
+    "right": "2 × 2 = 4; 2/3 × 2 = 4/3 = 1 1/3; 2 2/3 × 2 = 5 1/3",
+    "mistake": "Writes 4 2/3: multiplies the 2 but not the 2/3."
+   }
+  },
+  {
+   "n": 23,
+   "say": "The cat eats 4 1/2 cans each week.",
+   "ask": "How many cans in 6 weeks?",
+   "look_for": {
+    "right": "4 × 6 = 24; 1/2 × 6 = 3; 24 + 3 = 27 cans",
+    "mistake": "Writing 24 1/2 by not multiplying the half."
    }
   },
   {
    "n": 24,
+   "say": "Work it out first, then find it.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "a) 4 1/2 ( 18/4 = 4 2/4 = 4 1/2 )",
+    "mistake": "Circling 18 over 24."
+   }
+  },
+  {
+   "n": 25,
    "say": "6 and 9 can both be divided by 3.",
    "ask": "What is 2/9 × 3?",
    "look_for": {
@@ -218,12 +227,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Find the gray blocks, then the red blocks, then add.",
-   "ask": "How tall is the tower?",
+   "n": 26,
+   "say": "Find the height of the gray blocks. Then add red blocks.",
+   "ask": "How tall are 2 gray blocks?",
    "look_for": {
-    "right": "2 1/4 × 4 = 9 cm; 1 1/2 × 2 = 3 cm; 9 + 3 = 12 cm",
-    "mistake": "Writing 8 1/4 cm for the gray blocks."
+    "right": "1 gray = 2 1/4 cm, 1 red = 1 1/2 cm · 4 gray + 4 red = 15 cm · 2 gray + 7 red = 15 cm. 6 gray and 1 red works too.",
+    "mistake": "Uses 15 blocks, not 15 cm."
    }
   }
  ]

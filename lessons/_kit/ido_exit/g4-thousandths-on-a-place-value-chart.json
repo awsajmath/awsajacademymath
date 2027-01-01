@@ -1,0 +1,300 @@
+{
+ "id": "G4_Thousandths_on_a_place_value_chart",
+ "module": "g4_thousandths_on_a_place_value_chart",
+ "gap": "Exit question 2 breaks apart a decimal in 2 ways. Both I Do problems only read a chart.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"1. Write the number on the chart.<br>2. Break apart 0.164 in 2 ways.\", svg=pvd([0, 5, 0, 2], cw=100, r=16), work=AN((frs(\"The number is {B}\", \"0.1 + {B} + {B}\", \"0.1 + 0.05 + {B}\")).replace(\"<p class=\\\"frame\\\"\", \"<p class=\\\"frame\\\" style=\\\"line-height:11mm;font-size:11pt\\\"\"), \"0.502\", \"0.06\", \"0.004\", \"0.014\"), a=\"1. 0.502   2. 0.06 + 0.004; 0.014\", notes=\"5 tenths, 0 hundredths, 2 thousandths: 0.502. 0.164 is 1 tenth, 6 hundredths, 4 thousandths. Way 2: 0.05 uses 5 of the 6 hundredths. 1 hundredth is 10 thousandths: 10 + 4 = 14 thousandths, 0.014.\")",
+   "g": {
+    "intro": "In this problem we read a chart. Then we break apart a decimal in 2 ways.",
+    "teach": "0.164 is 1 tenth, 6 hundredths and 4 thousandths. We can exchange 1 hundredth for 10 thousandths: 5 hundredths and 14 thousandths.",
+    "how": [
+     "The hundredths are empty: write 0. 0.502.",
+     "Way 1: 0.1 + 0.06 + 0.004.",
+     "Way 2: use 5 hundredths. 1 hundredth is left.",
+     "1 hundredth is 10 thousandths. 10 + 4 = 14: 0.014."
+    ],
+    "say": "1 hundredth is / *10 thousandths*. | 10 + 4 = [14] thousandths. / 0.164 = 0.1 + 0.05 + [0.014].",
+    "tier": "Smaller: break apart 0.064 first: 0.06 + 0.004. Then 0.05 + 0.014.",
+    "watch": "Writing 0.004 in way 2. Response: “0.05 uses 5 hundredths. Where is the other one?”",
+    "concrete": [
+     "Build 0.164: 1 tenth, 6 hundredths, 4 thousandths.",
+     "Exchange 1 hundredth for 10 thousandths.",
+     "Count: 5 hundredths and 14 thousandths."
+    ],
+    "visual": [
+     "Draw the chart with 0.1, 0.01 and 0.001 counters.",
+     "Cross out 1 hundredth. Draw 10 thousandths."
+    ],
+    "words": "We exchange 1 hundredth for 10 thousandths. The number stays the same.",
+    "best": [
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h",
+       "th"
+      ],
+      "digits": "0.164"
+     },
+     {
+      "k": "thousandgrid",
+      "shaded": 164
+     },
+     {
+      "k": "arrowcards",
+      "n": 0.164,
+      "split": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "I exchange 1 hundredth for 10 thousandths. 10 + 4 = 14.",
+    "ask": "0.164 = 0.1 + 0.05 + what?",
+    "right": "0.014 (way 1: 0.06 + 0.004; part 1: 0.502)",
+    "mistake": "Writes 0.004: forgets the other hundredth."
+   },
+   "steps": {
+    "goal": "We find: the number on the chart, then 2 ways to break apart 0.164.",
+    "steps": [
+     "The chart has 5 tenths, 0 hundredths and 2 thousandths: 0.502.",
+     "0.164 is 1 tenth, 6 hundredths and 4 thousandths.",
+     "Way 1: 6 hundredths is 0.06. 4 thousandths is 0.004.",
+     "Way 2: 0.05 uses 5 of the 6 hundredths. 1 hundredth is left.",
+     "1 hundredth is 10 thousandths. 10 + 4 = 14 thousandths: 0.014.",
+     "So 0.164 = 0.1 + 0.06 + 0.004 and 0.164 = 0.1 + 0.05 + 0.014."
+    ],
+    "why": "1 hundredth is the same as 10 thousandths, so both ways make 0.164.",
+    "say": [
+     "An empty column needs a 0.",
+     "1 hundredth is 10 thousandths.",
+     "14 thousandths is 0.014."
+    ],
+    "answer": "The number is 0.502. 0.164 = 0.1 + 0.06 + 0.004 = 0.1 + 0.05 + 0.014.",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Make 0.164 with counters: 1 tenth, 6 hundredths, 4 thousandths.",
+       {
+        "k": "pv",
+        "cols": "O . t h th",
+        "cnt": [
+         {
+          "t": 1,
+          "h": 6,
+          "th": 4
+         }
+        ]
+       }
+      ],
+      [
+       "Take 1 hundredth away. Exchange it for 10 thousandths.",
+       {
+        "k": "pv",
+        "cols": "O . t h th",
+        "cnt": [
+         {
+          "t": 1,
+          "h": 6,
+          "th": 4
+         }
+        ],
+        "gone": {
+         "h": 1
+        }
+       }
+      ],
+      [
+       "Now count the thousandths. 10 + 4 = ?",
+       {
+        "k": "pv",
+        "cols": "O . t h th",
+        "cnt": [
+         {
+          "t": 1,
+          "h": 5,
+          "th": 14
+         }
+        ],
+        "hl": [
+         "h",
+         "th"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Part 1: count each column. Which column is empty?",
+       {
+        "k": "pv",
+        "cols": "O . t h th",
+        "cnt": [
+         {
+          "t": 5,
+          "th": 2
+         }
+        ]
+       }
+      ],
+      [
+       "Part 2: write 0.164 in a chart. What is each digit worth?",
+       {
+        "k": "pv",
+        "rows": [
+         "0.164"
+        ],
+        "cols": "O . t h th",
+        "hl": [
+         "h",
+         "th"
+        ]
+       }
+      ],
+      [
+       "Way 2 uses only 5 hundredths. How many hundredths are left over?",
+       [
+        {
+         "k": "pv",
+         "cols": "O . t h th",
+         "cnt": [
+          {
+           "t": 1,
+           "h": 6,
+           "th": 4
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "6 − 5 = ? hundredth"
+         ]
+        }
+       ]
+      ],
+      [
+       "1 hundredth. It is 10 thousandths. Put it with the 4.",
+       [
+        {
+         "k": "pv",
+         "cols": "O . t h th",
+         "cnt": [
+          {
+           "t": 1,
+           "h": 5,
+           "th": 14
+          }
+         ],
+         "hl": [
+          "h",
+          "th"
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "10 + 4 = ? thousandths"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "pv",
+       "rows": [
+        "0.502"
+       ],
+       "cols": "O . t h th"
+      },
+      {
+       "k": "pv",
+       "rows": [
+        "0.164"
+       ],
+       "cols": "O . t h th"
+      },
+      [
+       {
+        "k": "pv",
+        "rows": [
+         "0.164"
+        ],
+        "cols": "O . t h th",
+        "hl": [
+         "h",
+         "th"
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "0.1 + 0.06 + 0.004"
+        ],
+        "size": 30
+       }
+      ],
+      [
+       {
+        "k": "pv",
+        "cols": "O . t h th",
+        "cnt": [
+         {
+          "t": 1,
+          "h": 6,
+          "th": 4
+         }
+        ],
+        "gone": {
+         "h": 1
+        }
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "0.1 + 0.05 + ?"
+        ],
+        "size": 30
+       }
+      ],
+      [
+       {
+        "k": "pv",
+        "cols": "O . t h th",
+        "cnt": [
+         {
+          "t": 1,
+          "h": 5,
+          "th": 14
+         }
+        ],
+        "hl": [
+         "h",
+         "th"
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "10 + 4 = 14 thousandths"
+        ]
+       }
+      ],
+      {
+       "k": "eq",
+       "rows": [
+        "0.164 = 0.1 + 0.06 + 0.004",
+        "0.164 = 0.1 + 0.05 + 0.014"
+       ],
+       "size": 30
+      }
+     ]
+    }
+   },
+   "materials": "1 place value chart, place value counters (0.1, 0.01, 0.001)"
+  }
+ }
+}

@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 4, "2": "At how many vertices does the paper corner fit?"},
   "goal": "We find: how many right angles a rectangle has.",
   "steps": [
    "A right angle is a square corner.",
@@ -228,43 +229,41 @@
   "answer": "163 × 5 = 815."
  },
  "youdo-6": {
-  "goal": "We find: the km the bus travels in 3 days.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "The story is 156 × 3.",
-   "Break apart 156: 100 + 50 + 6.",
-   "100 × 3 = 300. 50 × 3 = 150.",
-   "6 × 3 = 18.",
-   "300 + 150 + 18 = 468.",
-   "So 156 × 3 = 468 km."
+   "Estimate: 150 × 4 = 600.",
+   "1 hundred, 4 tens and 2 ones is 142. That is too small.",
+   "152 × 4 = 608. That is greater than 600.",
+   "So the digits are 5, 6, 7, 8 and 9."
   ],
-  "why": "Each part is multiplied by 3, so the parts add up to the whole answer.",
+  "why": "More tens make a greater product.",
   "say": [
-   "Break apart the number.",
-   "Multiply each part.",
-   "Add the parts."
+   "150 × 4 is exactly 600.",
+   "The digits are 5,",
+   "6, 7, 8 and 9."
   ],
-  "answer": "156 × 3 = 468 km."
+  "answer": "5, 6, 7, 8 and 9. With 4, the product is 568.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1?2 × 4 > 600"]}]], "write": [{"k": "eq", "rows": ["1?2 × 4 > 600"]}, {"k": "eq", "rows": ["1?2 × 4 > 600"]}, {"k": "eq", "rows": ["1?2 × 4 > 600"]}, {"k": "eq", "rows": ["152 × 4 > 600", "162 × 4 > 600", "172 × 4 > 600", "182 × 4 > 600", "192 × 4 > 600"]}]}
  },
  "youdo-7": {
-  "goal": "We find: the students in 7 grades of 112.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The story is 112 × 7.",
-   "Break apart 112: 100 + 10 + 2.",
-   "100 × 7 = 700. 10 × 7 = 70.",
-   "2 × 7 = 14.",
-   "700 + 70 + 14 = 784.",
-   "So 112 × 7 = 784 students."
+   "200 × 5 = 1,000, so the number is less than 200.",
+   "Pick an even ones digit: 124.",
+   "4 × 5 = 20, 20 × 5 = 100, 100 × 5 = 500.",
+   "So 124 × 5 = 620. There are other ways too."
   ],
-  "why": "Each part is multiplied by 7, so the parts add up to the whole answer.",
+  "why": "An even number times 5 ends in 0.",
   "say": [
-   "Break apart the number.",
-   "Multiply each part.",
-   "Add the parts."
+   "4 × 5 = 20,",
+   "so the product ends in 0.",
+   "124 × 5 = 620"
   ],
-  "answer": "112 × 7 = 784 students."
+  "answer": "124 × 5 = 620 · 160 × 5 = 800. Any even number from 100 to 198 works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 5 = ?"]}]], "write": [{"k": "eq", "rows": ["? × 5 = ?"]}, {"k": "eq", "rows": ["124 × 5 = ?"]}, {"k": "eq", "rows": ["124 × 5 = ?"]}, {"k": "eq", "rows": ["124 × 5 = 620", "160 × 5 = 800"]}]}
  },
  "warm-0": {
-  "goal": "We find: 305 − 128 = .",
+  "goal": "We find: 305 − 128 = ?",
   "steps": [
    "Write 305 over 128, ones under ones.",
    "Ones: 5 is less than 8, and there are no tens.",
@@ -298,21 +297,22 @@
   "keep": [{"k": "gk", "p": [["fr", [[1, 4, "fourths"], [2, 8, "eighths", "g"]]]]}, {"k": "gk", "p": [["fr", [[3, 4, "fourths"], [0, 8, "eighths"]]], ["eq", "3 × 2 eighths", 32]]}, {"k": "gk", "p": [["fr", [[3, 4, "fourths"], [6, 8, "eighths", "b"]]], ["eq", "3 fourths = {b:6} eighths", 34]]}]
  },
  "wedo-3": {
-  "goal": "We find: the estimate, then 247 × 4.",
+  "goal": "We decide: is 150 × 3 = 45 right?",
   "steps": [
-   "247 is close to 250. 250 × 4 = 1,000.",
-   "4 × 200 = 800. 4 × 40 = 160. 4 × 7 = 28.",
-   "800 + 160 + 28 = 988.",
-   "988 is close to 1,000. It makes sense.",
-   "So the estimate is 1,000 and 247 × 4 = 988."
+   "Split 150 into 100 and 50. 100 × 3 = 300.",
+   "50 × 3 = 150.",
+   "Both parts are ready: 300 and 150.",
+   "Saad's 45 is too small. One part is 300 already.",
+   "So 300 + 150 = 450. 150 × 3 = 450, not 45. Circle No."
   ],
-  "why": "247 is a little less than 250, so 988 is a little less than 1,000.",
+  "why": "The 0 holds the ones place. Saad left it out.",
   "say": [
-   "250 × 4 = 1,000.",
-   "800 + 160 + 28 = 988.",
-   "988 is close to 1,000."
+   "Split 150 into 100 and 50.",
+   "The parts are 300 and 150.",
+   "150 × 3 = 450, not 45."
   ],
-  "answer": "The estimate is 1,000. 247 × 4 = 988."
+  "answer": "No. 150 × 3 = 450.",
+  "pic": {"fp": "1dj3gh3", "make": [["Make 150 with 1 hundred and 5 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 5}]}], ["Make 150 3 times. How many hundreds? How many tens?", {"k": "own"}], ["There are 3 hundreds and 15 tens. Take 10 tens to exchange.", {"k": "own", "marks": [["path", "M190 38 H354 V112 H190 Z", "r"]]}], ["Exchange the 10 tens for 1 hundred. Now count the hundreds and the tens.", {"k": "own", "marks": [["path", "M190 38 H354 V112 H190 Z", "r"], ["arrow", 190, 75, 112, 75, "r"], ["t", 42, 75, "?", "n", 24]]}]], "see": [["Look at the chart. It shows 150 made 3 times. Saad says it is 45.", {"k": "own"}], ["Split 150 into 100 and 50. First, 100 × 3 = ?", [{"k": "own", "marks": [["path", "M4 38 H180 V154 H4 Z", "r"]], "h": 150}, {"k": "area", "w": [100, 50], "h": [3], "cells": [["?", ""]]}]], ["100 × 3 = 300. Now 50 × 3 = ?", [{"k": "own", "marks": [["path", "M184 38 H360 V154 H184 Z", "r"]], "h": 150}, {"k": "area", "w": [100, 50], "h": [3], "cells": [["300", "?"]]}]], ["50 × 3 = 150. Both parts are ready.", [{"k": "own", "h": 150}, {"k": "area", "w": [100, 50], "h": [3], "cells": [["300", "150"]]}]], ["Look at Saad's 45. One part is 300 already. Can the answer be 45?", [{"k": "area", "w": [100, 50], "h": [3], "cells": [["300", "150"]]}, {"k": "cards", "items": [["45", "Saad's answer"]]}]], ["So add the 2 parts. Circle Yes or No. Write the right answer.", [{"k": "area", "w": [100, 50], "h": [3], "cells": [["300", "150"]]}, {"k": "cards", "items": ["Yes", "No"]}]]], "w": [1, 2, 3, 4, 5]}
  },
  "youdo-5": {
   "goal": "We decide: who is correct about 245 × 5?",
@@ -333,45 +333,21 @@
   "keep": [0, {"k": "gk", "p": [["arr", 5, 5, {}], ["eq", "5 × 5 = 2{b:5}", 36]]}, {"k": "gk", "p": [["tbl", [["×", "200", "40", "5"], ["5", "1,000", "200", "25"]], {}], ["eq", "1,000 + 200 + 25 = [?]", 32]]}, {"k": "gk", "p": [["tbl", [["×", "200", "40", "5"], ["5", "1,000", "200", "25"]], {}], ["eq", "245 × 5 = {b:1,225}", 36], ["opt", ["Rashid", "Talal", "Both", "Neither"], {}]]}]
  },
  "ido-2": {
-  "goal": "We decide: is 150 × 3 = 45 right?",
+  "goal": "We find: the estimate, then 247 × 4.",
   "steps": [
-   "Split 150 into 100 and 50. 100 × 3 = 300.",
-   "50 × 3 = 150.",
-   "Both parts are ready: 300 and 150.",
-   "Saad's 45 is too small. One part is 300 already.",
-   "So 300 + 150 = 450. 150 × 3 = 450, not 45. Circle No."
+   "247 is close to 250. 250 × 4 = 1,000.",
+   "4 × 200 = 800. 4 × 40 = 160. 4 × 7 = 28.",
+   "800 + 160 + 28 = 988.",
+   "988 is close to 1,000. It makes sense.",
+   "So the estimate is 1,000 and 247 × 4 = 988."
   ],
-  "why": "The 0 holds the ones place. Saad left it out.",
+  "why": "247 is a little less than 250, so 988 is a little less than 1,000.",
   "say": [
-   "Split 150 into 100 and 50.",
-   "The parts are 300 and 150.",
-   "150 × 3 = 450, not 45."
+   "250 × 4 = 1,000.",
+   "800 + 160 + 28 = 988.",
+   "988 is close to 1,000."
   ],
-  "answer": "No. 150 × 3 = 450.",
-  "pic": {
-   "fp": "1dj3gh3",
-   "make": [
-    ["Make 150 with 1 hundred and 5 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 5}]}],
-    ["Make 150 3 times. How many hundreds? How many tens?", {"k": "own"}],
-    ["There are 3 hundreds and 15 tens. Take 10 tens to exchange.", {"k": "own", "marks": [["path", "M190 38 H354 V112 H190 Z", "r"]]}],
-    ["Exchange the 10 tens for 1 hundred. Now count the hundreds and the tens.", {"k": "own", "marks": [["path", "M190 38 H354 V112 H190 Z", "r"], ["arrow", 190, 75, 112, 75, "r"], ["t", 42, 75, "?", "n", 24]]}]
-   ],
-   "see": [
-    ["Look at the chart. It shows 150 made 3 times. Saad says it is 45.", {"k": "own"}],
-    ["Split 150 into 100 and 50. First, 100 × 3 = ?", [{"k": "own", "marks": [["path", "M4 38 H180 V154 H4 Z", "r"]], "h": 150}, {"k": "area", "w": [100, 50], "h": [3], "cells": [["?", ""]]}]],
-    ["100 × 3 = 300. Now 50 × 3 = ?", [{"k": "own", "marks": [["path", "M184 38 H360 V154 H184 Z", "r"]], "h": 150}, {"k": "area", "w": [100, 50], "h": [3], "cells": [["300", "?"]]}]],
-    ["50 × 3 = 150. Both parts are ready.", [{"k": "own", "h": 150}, {"k": "area", "w": [100, 50], "h": [3], "cells": [["300", "150"]]}]],
-    ["Look at Saad's 45. One part is 300 already. Can the answer be 45?", [{"k": "area", "w": [100, 50], "h": [3], "cells": [["300", "150"]]}, {"k": "cards", "items": [["45", "Saad's answer"]]}]],
-    ["So add the 2 parts. Circle Yes or No. Write the right answer.", [{"k": "area", "w": [100, 50], "h": [3], "cells": [["300", "150"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
-   ],
-   "w": [
-    1,
-    2,
-    3,
-    4,
-    5
-   ]
-  }
+  "answer": "The estimate is 1,000. 247 × 4 = 988."
  },
  "wedo-2": {
   "goal": "We decide: is 152 × 5 = 550 right?",

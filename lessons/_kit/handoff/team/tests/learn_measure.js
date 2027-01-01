@@ -1,4 +1,5 @@
 // measure the Learn picture (the svg/img in .lvis) against the fill area: max(h/H, w/W), and the key words' zoom
+require('./teacher_view.js');
 const { chromium } = require('playwright'); const fs = require('fs');
 const [PORT, OUT, EVERY] = process.argv.slice(2);
 const L = fs.readdirSync(require('path').resolve(__dirname, '../../../..')).filter(d => /^(pk|k|g\d)-/.test(d) && fs.existsSync(require('path').resolve(__dirname, '../../../..', d, 'index.html'))).filter((d, i) => i % (+EVERY || 1) === 0);

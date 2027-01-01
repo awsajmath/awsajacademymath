@@ -1,0 +1,11 @@
+{
+ "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+ "module": "g4_follow_rule_extend_number_pattern",
+ "gap": "The Exit asks students to find the rule of a pattern. In every I Do the rule is given.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-10"
+  ]
+ ]
+}

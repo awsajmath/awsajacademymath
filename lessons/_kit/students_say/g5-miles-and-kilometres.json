@@ -1,7 +1,7 @@
 {
  "slug": "g5-miles-and-kilometres",
  "scripts": {
-  "145b21793d": "7 groups of 8 is / 5 groups and *2 groups*. | 8 × 5 = [40]. / 8 × 2 = [16]. / [40] + [16] = [56].",
+  "145b21793d": "7 groups of 8 is / 5 groups and *2 groups*. | 8 × 5 = [40]. / 8 × 2 = [16]. / [40] + [16] = [56]. / 8 × 7 = [56].",
   "b3cc62022b": "1 *kilometer* is / 1,000 meters. | 2 × 1,000 = [2,000]. / 2 km = [2,000] m.",
   "027f72de65": "I compare the *tenths* first. / 0.6 is 0.60. | 4 tenths is [less] / than 6 tenths. / 0.46 [<] 0.6.",
   "4940b59ea4": "1 foot is / *12 inches*. | 3 × 12 = [36]. / 3 feet = [36] inches.",
@@ -26,6 +26,10 @@
   "dff6ad2d43": "45 is 5 × 9. / I *multiply both* by 9. | 8 × 9 = [72]. / 45 miles is about [72] km.",
   "0b907c4d6f": "2.5 is half of 5. / I *halve both*. | 8 ÷ 2 = [4]. / 2.5 miles is about [4] km.",
   "d314b5c56d": "I change to *km* first. / 50 is 5 × 10. | 8 × 10 = [80]. / [80] is [greater] than 75. / [50 miles] is farther.",
-  "b49782caeb": "72 is 8 × 9. / I *multiply both* by 9. | 5 × 9 = [45]. / 72 km is about [45] miles."
+  "b49782caeb": "72 is 8 × 9. / I *multiply both* by 9. | 5 × 9 = [45]. / 72 km is about [45] miles.",
+  "f712361cb8": "10 is 5 × 2. / I *double both*. | 8 × 2 = [16]. / 10 miles is about [16] km.",
+  "d9a27dbc3f": "First change 40 km to *miles*: / about 25 miles. | [10] miles + [15] miles ≈ 40 km",
+  "2ed7a7e11e": "Multiply 5 *miles* and 8 km / by the same number. | [35] miles ≈ [56] km",
+  "fb2a3a0a82": "35 is 5 × 7. / I *multiply both* by 7. | 8 × 7 = [56]. / 35 miles is about [56] km."
  }
 }

@@ -149,7 +149,7 @@
   "keep": [{"k": "open", "stops": ["QR 1.75", "QR 5"], "jumps": []}, {"k": "open", "stops": ["QR 1.75", "QR 2", "QR 5"], "jumps": [[0, 1, "25 dh"]]}, {"k": "open", "stops": ["QR 1.75", "QR 2", "QR 5"], "jumps": [[0, 1, "25 dh"], [1, 2, "QR 3"]]}, {"k": "open", "stops": ["QR 1.75", "QR 2", "QR 5"], "jumps": [[0, 1, "25 dh"], [1, 2, "QR 3"], [0, 2, "QR 3.25", "b"]]}]
  },
  "warm-2": {
-  "goal": "We find: 4,213 × 3 = .",
+  "goal": "We find: 4,213 × 3 = ?",
   "steps": [
    "Write 4,213 with 3 under the ones.",
    "Ones: 3 × 3 = 9.",
@@ -224,37 +224,24 @@
   "fill": ["60", "80", "480"]
  },
  "wedo-2": {
-  "goal": "We decide: is each number sentence True or False?",
+  "asks": {"n": 5, "3": "What is 0.9 × 7?"},
+  "goal": "We decide: is each new fact true or false?",
   "steps": [
-   "6,000 − 2,000 = 4,000.",
-   "5,999 − 1,999: both numbers are 1 less. The difference is still 4,000. True.",
-   "6,000 − 1,999: only 1 number is 1 less. 1 + 4,000 = 4,001. False.",
-   "So the first is True and the second is False: 6,000 − 1,999 = 4,001."
+   "Start with the fact: 9 × 7 = 63. So 63 ÷ 7 = 9.",
+   "630 is 63 tens. 63 tens ÷ 7 = 9 tens = 90.",
+   "So the first one is True. Now look at 0.9 × 7.",
+   "0.9 is 9 tenths. 9 tenths × 7 = 63 tenths = 6.3.",
+   "So 0.9 × 7 = 6.3, not 63. The second one is False."
   ],
-  "why": "When both numbers change the same way, the difference stays the same.",
+  "why": "630 is 10 times 63. 0.9 is 10 times smaller than 9. The answers change in the same way.",
   "say": [
-   "Both numbers are 1 less.",
-   "The difference stays the same.",
-   "Only one number changed.",
-   "The difference is 1 more."
+   "I know 9 × 7 = 63.",
+   "630 ÷ 7 = 90 is true.",
+   "0.9 × 7 is 6.3."
   ],
-  "answer": "The first is True. The second is False: 6,000 − 1,999 = 4,001.",
-  "pic": {
-   "fp": "w6dset",
-   "make": [
-    ["Make 2 pieces of number line with tape. One is near 2,000 and one is near 6,000.", [{"k": "line", "lo": 1997, "hi": 2003, "step": 1, "pts": [[2000, null]]}, {"k": "line", "lo": 5997, "hi": 6003, "step": 1, "pts": [[6000, null]]}]],
-    ["Sentence 1: slide both counters to 1,999 and 5,999. Did both move the same way?", [{"k": "line", "lo": 1997, "hi": 2003, "step": 1, "pts": [[1999, null]], "jumps": [[2000, 1999, "1 left"]]}, {"k": "line", "lo": 5997, "hi": 6003, "step": 1, "pts": [[5999, null]], "jumps": [[6000, 5999, "1 left"]]}]],
-    ["Sentence 2: put them back. Slide only one, to 1,999. What happens to the gap between them?", [{"k": "line", "lo": 1997, "hi": 2003, "step": 1, "pts": [[1999, null]], "jumps": [[2000, 1999, "1 left"]]}, {"k": "line", "lo": 5997, "hi": 6003, "step": 1, "pts": [[6000, null]]}]]
-   ],
-   "see": [
-    ["Show 6,000 − 2,000 on a number line. The gap is 4,000.", {"k": "line", "lo": 0, "hi": 7000, "step": 1000, "lab": [0, 2000, 4000, 6000], "pts": [[2000, null], [6000, null]], "jumps": [[2000, 6000, "4,000"]]}],
-    ["Sentence 1: 2,000 and 6,000 both move 1 left. The gap keeps its size.", [{"k": "line", "lo": 1997, "hi": 2003, "step": 1, "pts": [[1999, null]], "jumps": [[2000, 1999, "1 left"]]}, {"k": "line", "lo": 5997, "hi": 6003, "step": 1, "pts": [[5999, null]], "jumps": [[6000, 5999, "1 left"]]}]],
-    ["Sentence 2: only 2,000 moves 1 left. 6,000 stays. The gap gets 1 longer.", [{"k": "line", "lo": 1997, "hi": 2003, "step": 1, "pts": [[1999, null]], "jumps": [[2000, 1999, "1 left"]]}, {"k": "line", "lo": 5997, "hi": 6003, "step": 1, "pts": [[6000, null]]}]],
-    ["Count on from 1,999 to 6,000: first 1, then 4,000. Is this gap 4,000?", {"k": "open", "stops": ["1,999", "2,000", "6,000"], "at": [0, 20, 100], "jumps": [[0, 1, "+ 1"], [1, 2, "+ 4,000"]]}],
-    ["So circle True or False for each sentence.", {"k": "cards", "items": [["5,999 − 1,999 = 6,000 − 2,000", "True or False?"], ["6,000 − 1,999 = 4,000", "True or False?"]], "w": 1}]
-   ]
-  },
-  "fill": ["=True", "=False"]
+  "answer": "630 ÷ 7 = 90 is True. 0.9 × 7 = 63 is False: it is 6.3.",
+  "keep": [[{"k": "arr", "r": 9, "c": 7, "as": "dot", "top": "7", "side": "9", "h": 230}, {"k": "eq", "rows": ["63 ÷ 7 = 9"], "size": 36}], {"k": "bar", "rows": [{"n": [7, 9, "9 tens", "b"], "top": "63 tens"}]}, {"k": "eq", "rows": ["630 ÷ 7 = 90 ✓", "0.9 × 7 = ?"], "size": 36}, {"k": "pv", "cols": "T O t", "rows": [["9 × 7", "63"], ["0.9 × 7", "6.3"]]}, {"k": "eq", "rows": ["630 ÷ 7 = 90 ✓", "0.9 × 7 = 6.3, not 63"], "size": 32}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "goal": "We find: 360 ÷ 4 and 360 ÷ 9. We use 9 × 4 = 36.",
@@ -333,17 +320,18 @@
    "make": [
     ["Make 15 columns of 12 counters. 12 × 15 = 180.", {"k": "arr", "r": 12, "c": 15, "side": "12", "top": "15 columns"}],
     ["12 × 16 means 16 columns. Add 1 more column. How many counters do you add?", {"k": "arr", "r": 12, "c": 16, "side": "12", "top": "16 columns", "cuts": [15]}],
-    ["Count on from 180. Add the 10, then the 2.", {"k": "cards", "items": [["180", "15 columns"], ["10", "new"], ["2", "new"]]}]
+    ["Count on from 180. Add the 2, then the 10.", {"k": "cards", "items": [["180", "15 columns"], ["10", "new"], ["2", "new"]]}]
    ],
    "see": [
     ["Draw a bar with 15 parts of 12. The whole bar is 180.", {"k": "bar", "rows": [{"top": "180", "n": [15, 12, "12", "o"]}]}],
     ["12 × 16 has 1 more part. The new part is 12, not 1.", {"k": "bar", "rows": [{"top": "?", "parts": [[12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "g"]], "under": [[0, 14, "180"]]}]}],
-    ["Start at 180 on a number line. Jump 12: first 10, then 2.", {"k": "line", "lo": 178, "hi": 194, "step": 1, "lab": [180, 190], "jumps": [[180, 190, "+ 10"], [190, 192, "+ 2"]], "ask": [192]}],
+    ["Start at 180 on a number line. Jump 12: first 2, then 10.", {"k": "line", "lo": 178, "hi": 194, "step": 1, "lab": [180, 182], "jumps": [[180, 182, "+ 2"], [182, 192, "+ 10"]], "ask": [192]}],
     ["So circle the number that is 12 more than 180.", {"k": "cards", "items": ["a) 181", "b) 192", "c) 196", "d) 1,800"], "w": 4}]
    ]
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "In d), did both numbers change, or only 1?"},
   "goal": "We find: all the subtractions equal to 4,000.",
   "steps": [
    "a) 6,000 − 2,000 = 4,000. Yes.",
@@ -376,39 +364,23 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: how much Omar pays for 8 pens.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Pay QR 1 for each pen: 8 × QR 1 = QR 8.",
-   "QR 0.99 is QR 0.01 less than QR 1.",
-   "That is too much by 8 × QR 0.01 = QR 0.08.",
-   "Take the QR 0.08 away from QR 8.",
-   "So QR 8 − QR 0.08 = QR 7.92. Omar pays QR 7.92."
+   "6 × 8 = 48.",
+   "4,800 is 48 × 100.",
+   "Make 6 ten times greater. Make 8 ten times greater.",
+   "So 60 × 80 = 4,800. There are other ways too."
   ],
-  "why": "QR 0.99 is almost QR 1. Take away 1 dirham for each pen.",
+  "why": "10 times and 10 times is 100 times.",
   "say": [
-   "8 pens at QR 1: QR 8.",
-   "Take away 8 dirhams.",
-   "Omar pays QR 7.92."
+   "4,800 is 100 times 48.",
+   "60 × 80 = 4,800"
   ],
-  "answer": "8 × QR 1 = QR 8; 8 × QR 0.01 = QR 0.08; Omar pays QR 7.92.",
-  "pic": {
-   "fp": "1ky6fss",
-   "make": [
-    ["Put a QR 1 note for each of the 8 pens.", {"k": "money", "items": ["QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1"]}],
-    ["Each pen is QR 0.99. That is 1 dirham less than QR 1. Omar gets back 1 dh for each pen.", {"k": "money", "items": ["1 dh", "1 dh", "1 dh", "1 dh", "1 dh", "1 dh", "1 dh", "1 dh"]}],
-    ["Omar gives 8 notes. The shop gives back 8 dirhams. How much does Omar pay?", [{"k": "money", "items": ["QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1"]}, {"k": "money", "items": ["1 dh", "1 dh", "1 dh", "1 dh", "1 dh", "1 dh", "1 dh", "1 dh"]}]]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 0.99 and 8 pens.", {"k": "story", "nums": ["QR 0.99", "8 pens"], "q": "How much does Omar pay?"}],
-    ["QR 0.99 is 1 dirham (QR 0.01) less than QR 1. The thin green part is 1 dirham.", {"k": "bar", "rows": [{"lab": "1 pen", "top": "QR 1", "parts": [[99, "QR 0.99", "o"], [1, "", "g"]]}]}],
-    ["Pay QR 1 for each of the 8 pens. This is 8 × QR 1.", {"k": "bar", "rows": [{"lab": "8 pens", "top": "?", "n": [8, 100, "QR 1", "o"]}]}],
-    ["That is 1 dirham too much for each pen. This is 8 × QR 0.01, or 8 hundredths.", {"k": "pv", "cols": "O . t h", "rows": [["1 pen", "0.01"], ["8 pens", "0.??"]], "hl": ["h"]}],
-    ["So take the 8 dirhams (the thin green part) away from the riyals. Write the price.", {"k": "bar", "rows": [{"lab": "8 pens", "top": "8 × QR 1", "parts": [[792, "", "o"], [8, "", "g"]], "under": [[0, 0, "?"]]}]}]
-   ]
-  },
-  "fill": ["7.92"]
+  "answer": "60 × 80 = 4,800 · 6 × 800 = 4,800 · 600 × 8 = 4,800. Also 6,000 × 0.8 and more. Turned-around facts work too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × ? = 4,800"]}]], "write": [{"k": "eq", "rows": ["? × ? = 4,800"]}, {"k": "eq", "rows": ["? × ? = 4,800"]}, {"k": "eq", "rows": ["? × ? = 4,800"]}, {"k": "eq", "rows": ["60 × 80 = 4,800", "6 × 800 = 4,800", "600 × 8 = 4,800"]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "How can we change both numbers to keep the difference the same?"},
   "goal": "We find: why Esraa is wrong.",
   "steps": [
    "Esraa takes 9 from 309 but adds 9 to 834. The difference changes.",
@@ -440,44 +412,31 @@
   }
  },
  "ido-1": {
-  "goal": "We find: 45 × 6, using 45 × 5 = 225.",
+  "goal": "We find: 560 ÷ 8, 560 ÷ 7 and 35 × 6.",
   "steps": [
-   "45 × 5 = 225. This is 5 groups of 45.",
-   "45 × 6 is 6 groups. That is 1 more group of 45.",
-   "Add 40 first: 225 + 40 = 265.",
-   "So 265 + 5 = 270. 45 × 6 = 225 + 45 = 270."
+   "Start with the fact: 7 × 8 = 56. So 56 ÷ 8 = 7 and 56 ÷ 7 = 8.",
+   "560 is 56 tens. 56 tens ÷ 8 = 7 tens = 70.",
+   "56 tens ÷ 7 = 8 tens = 80.",
+   "35 × 6 is 5 groups of 35 and 1 more group. Add 35 to 175.",
+   "So 560 ÷ 8 = 70, 560 ÷ 7 = 80 and 35 × 6 = 175 + 35 = 210."
   ],
-  "why": "6 groups are 5 groups and 1 more group. We add 1 more 45.",
+  "why": "Division undoes multiplication. 560 is 10 times 56, so each answer is 10 times as big too.",
   "say": [
-   "5 groups are 225.",
-   "Add 1 more group of 45.",
-   "6 groups are 270."
+   "7 × 8 = 56.",
+   "560 is 56 tens.",
+   "1 more group of 35."
   ],
-  "answer": "45 × 6 = 225 + 45 = 270.",
-  "pic": {
-   "fp": "1u4wbjw",
-   "make": [
-    ["Make 1 group of 45 with ten rods and cubes. 5 groups like this make 225.", [{"k": "gk", "p": [["b10", 0, 4, 5, {"lab": "45"}]]}, {"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "45"}]],
-    ["The question is 45 × 6. That is 6 groups. How many more groups do you need?", [{"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "45"}, {"k": "eq", "rows": ["6 − 5 = ?"]}]],
-    ["You need 1 more group. Put 1 more group of 45 with the 225. How much is it now?", [{"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "45", "ring": [5]}, {"k": "eq", "rows": ["225 + 45 = ?"]}]]
-   ],
-   "see": [
-    ["Look at the bar. 5 boxes of 45 make 225.", {"k": "own", "marks": [["path", "M6,58 H436 V122 H6 Z", "r"]]}],
-    ["45 × 6 means 6 boxes of 45. How many more boxes is that than 5?", {"k": "own", "marks": [["path", "M436,58 H522 V122 H436 Z", "r"]]}],
-    ["It is 1 more box of 45. Add 45 to 225. First add 40. 225 + 40 = ?", [{"k": "own", "marks": [["path", "M436,58 H522 V122 H436 Z", "r"]], "h": 150}, {"k": "open", "stops": ["225", "?", " "], "jumps": [[0, 1, "+ 40"]]}]],
-    ["225 + 40 = 265. Now add the 5. Where do you land?", [{"k": "own", "marks": [["path", "M436,58 H522 V122 H436 Z", "r"]], "h": 150}, {"k": "open", "stops": ["225", "265", "?"], "jumps": [[0, 1, "+ 40"], [1, 2, "+ 5"]]}]],
-    ["So write the number you add. Then write the answer to 45 × 6.", [{"k": "own", "marks": [["path", "M436,58 H522 V122 H436 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["45 × 6 = 225 + ?", "45 × 6 = ?"]}]]
-   ]
-  },
-  "fill": ["270", "45", "270"]
+  "answer": "560 ÷ 8 = 70, 560 ÷ 7 = 80 and 35 × 6 = 175 + 35 = 210.",
+  "keep": [[{"k": "arr", "r": 7, "c": 8, "as": "dot", "top": "8", "side": "7", "h": 230}, {"k": "eq", "rows": ["56 ÷ 8 = 7", "56 ÷ 7 = 8"], "size": 36}], {"k": "bar", "rows": [{"n": [8, 7, "7 tens", "b"], "top": "56 tens"}]}, {"k": "bar", "rows": [{"n": [7, 8, "8 tens", "g"], "top": "56 tens"}]}, {"k": "bar", "rows": [{"parts": [[35, "35", "b"], [35, "35", "b"], [35, "35", "b"], [35, "35", "b"], [35, "35", "b"], [35, "35", "y"]], "under": [[0, 4, "175"], [5, 5, "+ 35"]]}]}, {"k": "eq", "rows": ["560 ÷ 8 = 70", "560 ÷ 7 = 80", "35 × 6 = 210"]}],
+  "pic": {"make": [["Put down 7 rows of 8 tens counters. That is 56 tens = 560.", [{"k": "arr", "r": 7, "c": 8, "as": "dot", "top": "8", "side": "7", "h": 230}, {"k": "eq", "rows": ["56 tens = 560"], "size": 30}]], ["Share 56 tens into 8 equal groups. How many tens in 1 group?", [{"k": "arr", "r": 7, "c": 8, "as": "dot", "hc": [0], "top": "8 groups", "h": 230}, {"k": "eq", "rows": ["56 tens ÷ 8 = ? tens"], "size": 30}]], ["Now share 56 tens into 7 equal groups. How many tens in 1 group?", [{"k": "arr", "r": 7, "c": 8, "as": "dot", "hr": [0], "side": "7", "h": 230}, {"k": "eq", "rows": ["56 tens ÷ 7 = ? tens"], "size": 30}]]], "see": [["Use the fact to divide. 56 ÷ 8 = ? and 56 ÷ 7 = ?", [{"k": "arr", "r": 7, "c": 8, "as": "dot", "top": "8", "side": "7", "h": 230}, {"k": "eq", "rows": ["56 ÷ 8 = ?", "56 ÷ 7 = ?"], "size": 30}]], ["Now look at the bar. 5 boxes make 175. How much is 1 more box?", {"k": "bar", "rows": [{"parts": [[35, "35", "b"], [35, "35", "b"], [35, "35", "b"], [35, "35", "b"], [35, "35", "b"], [35, "35", "y"]], "under": [[0, 4, "175"], [5, 5, "+ ?"]]}]}]], "write": [[{"k": "arr", "r": 7, "c": 8, "as": "dot", "top": "8", "side": "7", "h": 230}, {"k": "eq", "rows": ["56 ÷ 8 = 7", "56 ÷ 7 = 8"], "size": 36}], {"k": "bar", "rows": [{"n": [8, 7, "7 tens", "b"], "top": "56 tens"}]}, {"k": "bar", "rows": [{"n": [7, 8, "8 tens", "g"], "top": "56 tens"}]}, {"k": "bar", "rows": [{"parts": [[35, "35", "b"], [35, "35", "b"], [35, "35", "b"], [35, "35", "b"], [35, "35", "b"], [35, "35", "y"]], "under": [[0, 4, "175"], [5, 5, "+ 35"]]}]}, {"k": "eq", "rows": ["560 ÷ 8 = 70", "560 ÷ 7 = 80", "35 × 6 = 210"]}]}
  },
  "wedo-1": {
   "goal": "We find: 64 × 4, using 64 × 5 = 320.",
   "steps": [
    "64 × 5 = 320. This is 5 groups of 64.",
    "64 × 4 is 4 groups. That is 1 group of 64 less.",
-   "Take away 60 first: 320 − 60 = 260.",
-   "So 260 − 4 = 256. 64 × 4 = 320 − 64 = 256."
+   "Take away 4 first: 320 − 4 = 316.",
+   "So 316 − 60 = 256. 64 × 4 = 320 − 64 = 256."
   ],
   "why": "4 groups are 5 groups without 1 group. We subtract one 64.",
   "say": [
@@ -496,8 +455,8 @@
    "see": [
     ["Look at the bar. 5 boxes of 64 make 320.", {"k": "own", "marks": [["path", "M6,58 H436 V122 H6 Z", "r"]]}],
     ["64 × 4 means 4 boxes of 64. Look at the crossed-out box. What do we take away?", {"k": "own", "marks": [["path", "M350,58 H436 V122 H350 Z", "r"]]}],
-    ["We take away 1 box of 64. First take away 60. 320 − 60 = ?", [{"k": "own", "marks": [["path", "M350,58 H436 V122 H350 Z", "r"]], "h": 150}, {"k": "open", "stops": [" ", "?", "320"], "jumps": [[2, 1, "− 60"]]}]],
-    ["320 − 60 = 260. Now take away the 4. Where do you land?", [{"k": "own", "marks": [["path", "M350,58 H436 V122 H350 Z", "r"]], "h": 150}, {"k": "open", "stops": ["?", "260", "320"], "jumps": [[2, 1, "− 60"], [1, 0, "− 4"]]}]],
+    ["We take away 1 box of 64. First take away 4. 320 − 4 = ?", [{"k": "own", "marks": [["path", "M350,58 H436 V122 H350 Z", "r"]], "h": 150}, {"k": "open", "stops": [" ", "?", "320"], "jumps": [[2, 1, "− 4"]]}]],
+    ["320 − 4 = 316. Now take away the 60. Where do you land?", [{"k": "own", "marks": [["path", "M350,58 H436 V122 H350 Z", "r"]], "h": 150}, {"k": "open", "stops": ["?", "316", "320"], "jumps": [[2, 1, "− 4"], [1, 0, "− 60"]]}]],
     ["So write the number you take away. Then write the answer to 64 × 4.", [{"k": "own", "marks": [["path", "M350,58 H436 V122 H350 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["64 × 4 = 320 − ?", "64 × 4 = ?"]}]]
    ]
   },
@@ -576,5 +535,22 @@
   ],
   "answer": "65 × 6 = 390.",
   "keep": [{"k": "bar", "rows": [{"parts": [[65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "b"]], "top": "325"}]}, {"k": "bar", "rows": [{"parts": [[65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "y"]], "top": "?"}]}, {"k": "eq", "rows": ["325 + 65 = ?"]}, {"k": "eq", "rows": ["65 × 6 = 325 + 65 = 390"]}]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 new facts from 40 × 15 = 600.",
+  "steps": [
+   "Change 40 to 41.",
+   "41 × 15 has 1 more group of 15.",
+   "600 + 15 = 615.",
+   "So 41 × 15 = 615. There are other ways too."
+  ],
+  "why": "1 more group adds the size of 1 group.",
+  "say": [
+   "Add 1 more group,",
+   "or take away 1 group.",
+   "41 × 15 = 615"
+  ],
+  "answer": "41 × 15 = 615 · 39 × 15 = 585 · 40 × 16 = 640. 40 × 14 = 560 works too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["41 × ? = ?"]}]], "write": [{"k": "eq", "rows": ["41 × ? = ?"]}, {"k": "eq", "rows": ["41 × 15 = ?"]}, {"k": "eq", "rows": ["41 × 15 = 615"]}, {"k": "eq", "rows": ["41 × 15 = 615", "39 × 15 = 585", "40 × 16 = 640"]}]}
  }
 }

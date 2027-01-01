@@ -145,6 +145,7 @@
   "answer": "Yes"
  },
  "wedo-0": {
+  "asks": {"n": 5, "2": "A square is next to the line. Where is its partner?"},
   "goal": "We find: the squares to shade to make the shape symmetrical.",
   "steps": [
    "Take 1 blue square. Count to the line: count every square, the blue one too.",
@@ -227,6 +228,7 @@
   "answer": "Yes"
  },
  "youdo-2": {
+  "asks": {"n": 5, "1": "How far past the line does the partner square go?"},
   "goal": "We find: the squares to shade to make the shape symmetrical.",
   "steps": [
    "Take 1 blue square. Count to the line: count every square, the blue one too.",
@@ -261,6 +263,7 @@
   "answer": "6 lines."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Is 120° more or less than 90°?"},
   "goal": "We decide: is 120° acute, right or obtuse?",
   "steps": [
    "A right angle is 90°.",
@@ -276,6 +279,7 @@
   "answer": "120° is obtuse."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "How many times do we count each side?"},
   "goal": "We find: how many sides a hexagon has.",
   "steps": [
    "Mark one side. Start there.",
@@ -300,6 +304,7 @@
   "fill": ["6"]
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Which line goes straight up and down?"},
   "goal": "We find: the vertical line.",
   "steps": [
    "Vertical means straight up and down.",
@@ -324,6 +329,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 6, "3": "Can we fold D so the corners match?"},
   "goal": "We find: the shapes that have a line of symmetry.",
   "steps": [
    "A: the halves do not match on any fold. No.",
@@ -359,6 +365,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Where does the matching corner go on the right?"},
   "goal": "We find: a shape with 4 sides and exactly 1 line of symmetry.",
   "steps": [
    "Draw a line straight down. This is the line of symmetry.",
@@ -398,6 +405,7 @@
   "note": "Many answers are possible: a kite or a trapezoid with 2 equal slanted sides."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How many lines does each corner give?"},
   "goal": "We find: how many lines of symmetry the pentagon has.",
   "steps": [
    "A line goes from a corner to the middle of the opposite side.",
@@ -436,6 +444,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "1": "How many lines of symmetry does square B have?"},
   "goal": "We find: the shapes with more than 1 line of symmetry.",
   "steps": [
    "Kite A folds only left on right. 1 line. No.",
@@ -470,6 +479,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Does one part cover the other part?"},
   "goal": "We find: why Talal is wrong.",
   "steps": [
    "The 2 parts are equal in size. This is true.",
@@ -500,5 +510,22 @@
    ]
   },
   "fill": ["match"]
+ },
+ "youdo-8": {
+  "goal": "We find: a pattern with 2 lines of symmetry.",
+  "steps": [
+   "Draw 1 line down the middle and 1 across the middle.",
+   "Color 2 squares in one corner part.",
+   "Color their partners in the other 3 parts. 4 × 2 = 8.",
+   "So the pattern has 2 lines of symmetry."
+  ],
+  "why": "Each line has the same pattern on both sides.",
+  "say": [
+   "Each colored square needs",
+   "a partner across each line.",
+   "The pattern has 2 lines of symmetry."
+  ],
+  "answer": "The pattern has 2 lines of symmetry. Fold on each line. The colored squares must match.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["line", 320.0, 3.0, 320.0, 333.0, "r"], ["line", 155.0, 168.0, 485.0, 168.0, "r"]]}, {"k": "own", "marks": [["fill", 265.0, 3.0, 55.0, 55.0, "b"], ["fill", 210.0, 113.0, 55.0, 55.0, "b"], ["line", 320.0, 3.0, 320.0, 333.0, "r"], ["line", 155.0, 168.0, 485.0, 168.0, "r"]]}, {"k": "own", "marks": [["fill", 265.0, 3.0, 55.0, 55.0, "b"], ["fill", 320.0, 3.0, 55.0, 55.0, "b"], ["fill", 210.0, 113.0, 55.0, 55.0, "b"], ["fill", 375.0, 113.0, 55.0, 55.0, "b"], ["fill", 210.0, 168.0, 55.0, 55.0, "b"], ["fill", 375.0, 168.0, 55.0, 55.0, "b"], ["fill", 265.0, 278.0, 55.0, 55.0, "b"], ["fill", 320.0, 278.0, 55.0, 55.0, "b"], ["line", 320.0, 3.0, 320.0, 333.0, "r"], ["line", 155.0, 168.0, 485.0, 168.0, "r"]]}, {"k": "own", "marks": [["fill", 265.0, 3.0, 55.0, 55.0, "b"], ["fill", 320.0, 3.0, 55.0, 55.0, "b"], ["fill", 210.0, 113.0, 55.0, 55.0, "b"], ["fill", 375.0, 113.0, 55.0, 55.0, "b"], ["fill", 210.0, 168.0, 55.0, 55.0, "b"], ["fill", 375.0, 168.0, 55.0, 55.0, "b"], ["fill", 265.0, 278.0, 55.0, 55.0, "b"], ["fill", 320.0, 278.0, 55.0, 55.0, "b"], ["line", 320.0, 3.0, 320.0, 333.0, "r"], ["line", 155.0, 168.0, 485.0, 168.0, "r"]]}]}
  }
 }

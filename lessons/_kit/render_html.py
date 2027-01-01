@@ -673,6 +673,8 @@ def exit_paper(L, slug):
 
 
 # You Do rows show the problem itself, not only the instruction: its work line, or a small copy of its picture
+# the answers slide of a mixed review day: 4 rows of the same height (a picture row has no height of its own)
+YR_CSS = '<style>.ylist.rv{height:100%}.ylist.rv li{flex:1 1 0!important;min-height:0!important;font-size:38px!important;line-height:1.12!important;border-top:2px solid #e3ddd0}.ylist.rv li:first-child{border-top:0}.ylist.rv .st{display:none}.ylist.rv .q{flex:1;min-width:0}.ylist.rv .yw{font-size:1em!important;white-space:normal}.ylist.rv .jbox{--js:56px!important}.ylist.rv .sbox{height:56px!important}.ylist.rv li.ypicw .q,.ylist.rv li.ypic .q{flex-direction:row;gap:24px;justify-content:flex-start}.ylist.rv li.ypic .ymini,.ylist.rv li.ypicw .ymini{flex:1 0 250px;height:100%;margin:0}.ylist.rv li.ypic .yq,.ylist.rv li.ypicw .yq{flex:0 1 auto;text-align:left}.ylist.rv li .ymini svg,.ylist.rv li .ymini img{height:calc(100cqh - 12px)!important;max-width:100%!important}.ylist.rv .a{font-size:42px!important;width:400px!important;line-height:1.1!important}</style>'
 YD_CSS = ("<style>.ylist .yw{margin-left:.7em;color:#222;white-space:nowrap;font-size:1.45em}.ylist .ymini{display:inline-flex;align-items:center;margin-left:.7em;vertical-align:middle}"
           ".ylist .ymini svg,.ylist .ymini img{height:3.2em;width:auto;max-width:16em}.ylist .yw .sbox{height:.9em}"
           # a row with a picture (coordinator, 4 Dec): the prompt, then the picture (with its number choices) centered under it,
@@ -739,6 +741,7 @@ def aval_eq(w):
 
 
 def pbody(p):
+    if p.get("lc_body"): return p["lc_body"]          # a challenge problem (lesson_challenge/build.py) has its slide ready
     v = visual(p, "pvis") if (p.get("img") or p.get("svg")) else ""
     if not v and outer_svg(_wk(p)): v = f'<div class="pvis">{outer_svg(_wk(p))}</div>'   # a picture inside the work
     work = plain(mark_choices(_wk(p)))
@@ -779,71 +782,75 @@ def build(L, youdo=None, extra=None, exits=None):
     ys = [L["youdo"][i] for i in yk]
     # title
     S.append(slide("Title", f'<div class="titlebox{" xlong" if len(T) > 60 else " long" if len(T) > 32 else ""}" style="background:{SEC["Title"]}">{esc(T)}</div>'
-                   f'<div class="ican">{L["ican"]}</div><div class="meta">{" · ".join(esc(x) for x in (L["grade"], L.get("wrm", ""), L.get("ccss", "")) if x)}</div>'
+                   f'<div class="ican">{L["ican"]}</div><div class="meta">{" · ".join(esc(x) for x in (L["grade"], "" if L.get("wrm", "").startswith("WRM ") else L.get("wrm", ""), L.get("ccss", "")) if x)}</div>'
                    + enrich_badge(L),
                    notes_text(L.get("student_intro") or "In this lesson we will " + L["ican"][6:].rstrip(".") + "." if L["ican"].startswith("I can ") else L.get("student_intro", ""),
                               say=f'"Today we will learn: {L["ican"]}"', do="Students repeat it (choral, then partner).")))
-    # warm-up (Tim, 24 Nov, Q1 and Q2): ONE set of 4 large boxes in a 2 x 2 grid, 1 and 2 easier, 3 and 4 harder.
-    # A box takes a whole row only when its picture needs the width. The slide shows the same 4 as the sheet.
-    W4 = warm4(L)
-    def _wt(w, v):
-        ins, pr = slide_text(w["slide"], bool(v))
-        return f'<div class="wtxt">{ins}</div>' + (f'<div class="wtxt">{pr}</div>' if pr else "")
-    cells = ""
-    for i, w in enumerate(W4):
-        v = warm_clock(visual(w, "wvis"))
-        big = " wcalc" if w.get("calc") else ""
-        span = " span2" if w.get("full") else ""
-        cells += warm_side(f'<div class="wcell{big}{span}"><b class="badge">{i + 1}</b><span class="wtag">{esc(w.get("strand", ""))}</span>'
-                           f'{fill_blanks(_wt(w, v), w)}{v}{slide_box_below(_wt(w, v), w, strict=True)}</div>')
-    S.append(slide("Warm-up", W4_CSS + bar("Warm-up", T, "Warm-up") + f'<div class="w4grid">{cells}</div>',
-                   notes_text(intro=f"In this warm-up we will practice {len(W4)} problems from earlier lessons.",
-                              do=("Students do box 1, then try box 2." if len(W4) <= 2 else "Students do all 4 boxes on page 1: 1 and 2 first, then 3 and 4. 4 minutes."),
-                              watch="Anyone stuck on box 1 or 2: work it with them on the board.")))
-    acells = "".join(f'<div class="acell"><b class="badge">{i + 1}</b><div class="atxt">{fill_blanks(" ".join(x for x in slide_text(w["slide"], bool(visual(w, "avis"))) if x), w, key=True)}'
-                     f'{slide_box_below(" ".join(x for x in slide_text(w["slide"], bool(visual(w, "avis"))) if x), w, key=True, strict=True)}</div>'
-                     f'{warm_clock(visual(w, "avis"))}'
-                     f'<div class="aval">{aval_eq(w)}{esc(w["a"])}</div></div>' for i, w in enumerate(W4))
-    S.append(slide("Warm-up", W4_CSS + bar("Warm-up answers", T, "Warm-up") + f'<div class="agrid w4ans">{acells}</div>',
-                   notes_text(intro="Let's check the warm-up.", do="Students check each box. Work any missed problem out in its box.")))
-    # Where we are (M15, Tim): Last lesson -> Today -> Next, right after the warm-up; the same slide where_we_are.py adds to
-    # published lessons (where_we_are_html.py). Its entry has 'ww': the Guide's note for render_site's guideSlides.
-    import where_we_are_html as WW
-    _I = L.get("intro") or {}
-    S.append(WW.for_render(L, visual({k: _I[k] for k in ("img", "svg") if _I.get(k)}, "lvis"), SEC["Title"]))
-    # check + answers
-    def check_cells(show):
-        out = ""
-        for i, p in enumerate(L["prereq"]):
-            v = visual(p, "cvis")
-            ins, pr = slide_text(p["slide"], bool(v))
-            txt = (f'<div class="ctxt {"" if v else "huge"}">{ins}</div>' if not pr else
-                   f'<div class="ctxt">{ins}</div><div class="ctxt huge" style="margin-top:{"30" if v else "150"}px">{pr}</div>')
-            # Tim, 4 Dec: Check problems are numbered on from the warm-up (5, 6, 7), so choices can be lettered A, B, C
-            out += (f'<div class="ccell"><b class="badge">{len(W4) + 1 + i}</b>'
-                    f'{fill_blanks(txt, p, key=show)}{v}{slide_box_below(txt, p, key=show)}'
-                    f'{f"<div class=aval>{esc(p[chr(97)])}</div>" if show else ""}</div>')
-        return out
-    S.append(slide("Check", bar("Check: what do I already know?", T, "Check") + f'<div class="cgrid">{check_cells(False)}</div>',
-                   notes_text("Let's see what we already know.", do=f"Students answer the {len(L['prereq'])} checks on page 1. Note anyone who misses one.")))
-    S.append(slide("Check", bar("Check answers", T, "Check") + f'<div class="cgrid">{check_cells(True)}</div>', notes_text(do="Students check their answers.")))
-    # learn
-    I = L["intro"]
-    # vpics (rewrite-wordprob, Tim 6 Dec): a small picture FIRST, then the word, for lessons that give one per word
-    vp = I.get("vpics") or {}
-    chips = "".join(f'<div class="chip">'
-                    + (f'<span class="vpic" style="display:inline-block;vertical-align:middle;width:96px;height:58px;margin-right:12px">{vp[k["w"]]}</span>' if vp.get(k["w"]) else "")
-                    + f'<b>{esc(k["w"])}</b> = {esc(k["m"])}'
-                    + (f'<div class="arw"><span lang="ar" dir="rtl">{esc(k["ar"])}</span> <i>({esc(k["tr"])})</i></div>' if k["ar"] else "")
-                    + '</div>' for k in key_words(L))
-    chips = ('<style>.chip .arw{margin:6px 0 0 4px;font-size:30px;color:#1E6F66}.chip .arw span{font-family:"Noto Naskh Arabic","Geeza Pro",'
-             '"Segoe UI","DejaVu Sans",sans-serif;font-size:34px}.chip .arw i{font-size:24px;color:#555}</style>' + chips)
-    # the key words and the picture are two blocks, so the player's picture rule sizes the picture on its own (job 1d-2, M8)
-    S.append(slide("Learn", bar("Let's learn", T, "Learn") +
-                   f'<div class="learn lsplit"><div class="chips">{chips}</div></div>{visual({k: I[k] for k in ("img", "svg") if I.get(k)}, "lvis")}'
-                   f'<div class="rule">Rule: {I["rule"]}</div><div class="say">Say it: “{esc(I["stem"])}”</div>',
-                   notes_text(L.get("student_intro", ""), say="Say each word; students repeat. Then the Arabic word, if it helps.",
-                              do="Point to the picture as you say the rule.")))
+    def _opening():                          # warm-up, Where we are, Check, Learn (a review day has none of them)
+        # warm-up (Tim, 24 Nov, Q1 and Q2): ONE set of 4 large boxes in a 2 x 2 grid, 1 and 2 easier, 3 and 4 harder.
+        # A box takes a whole row only when its picture needs the width. The slide shows the same 4 as the sheet.
+        W4 = warm4(L)
+        def _wt(w, v):
+            ins, pr = slide_text(w["slide"], bool(v))
+            return f'<div class="wtxt">{ins}</div>' + (f'<div class="wtxt">{pr}</div>' if pr else "")
+        cells = ""
+        for i, w in enumerate(W4):
+            v = warm_clock(visual(w, "wvis"))
+            big = " wcalc" if w.get("calc") else ""
+            span = " span2" if w.get("full") else ""
+            cells += warm_side(f'<div class="wcell{big}{span}"><b class="badge">{i + 1}</b><span class="wtag">{esc(w.get("strand", ""))}</span>'
+                               f'{fill_blanks(_wt(w, v), w)}{v}{slide_box_below(_wt(w, v), w, strict=True)}</div>')
+        S.append(slide("Warm-up", W4_CSS + bar("Warm-up", T, "Warm-up") + f'<div class="w4grid">{cells}</div>',
+                       notes_text(intro=f"In this warm-up we will practice {len(W4)} problems from earlier lessons.",
+                                  do=("Students do box 1, then try box 2." if len(W4) <= 2 else "Students do all 4 boxes on page 1: 1 and 2 first, then 3 and 4. 4 minutes."),
+                                  watch="Anyone stuck on box 1 or 2: work it with them on the board.")))
+        acells = "".join(f'<div class="acell"><b class="badge">{i + 1}</b><div class="atxt">{fill_blanks(" ".join(x for x in slide_text(w["slide"], bool(visual(w, "avis"))) if x), w, key=True)}'
+                         f'{slide_box_below(" ".join(x for x in slide_text(w["slide"], bool(visual(w, "avis"))) if x), w, key=True, strict=True)}</div>'
+                         f'{warm_clock(visual(w, "avis"))}'
+                         f'<div class="aval">{aval_eq(w)}{esc(w["a"])}</div></div>' for i, w in enumerate(W4))
+        S.append(slide("Warm-up", W4_CSS + bar("Warm-up answers", T, "Warm-up") + f'<div class="agrid w4ans">{acells}</div>',
+                       notes_text(intro="Let's check the warm-up.", do="Students check each box. Work any missed problem out in its box.")))
+        # Where we are (M15, Tim): Last lesson -> Today -> Next, right after the warm-up; the same slide where_we_are.py adds to
+        # published lessons (where_we_are_html.py). Its entry has 'ww': the Guide's note for render_site's guideSlides.
+        import where_we_are_html as WW
+        _I = L.get("intro") or {}
+        S.append(WW.for_render(L, visual({k: _I[k] for k in ("img", "svg") if _I.get(k)}, "lvis"), SEC["Title"]))
+        # check + answers
+        def check_cells(show):
+            out = ""
+            for i, p in enumerate(L["prereq"]):
+                v = visual(p, "cvis")
+                ins, pr = slide_text(p["slide"], bool(v))
+                txt = (f'<div class="ctxt {"" if v else "huge"}">{ins}</div>' if not pr else
+                       f'<div class="ctxt">{ins}</div><div class="ctxt huge" style="margin-top:{"30" if v else "150"}px">{pr}</div>')
+                # Tim, 4 Dec: Check problems are numbered on from the warm-up (5, 6, 7), so choices can be lettered A, B, C
+                out += (f'<div class="ccell"><b class="badge">{len(W4) + 1 + i}</b>'
+                        f'{fill_blanks(txt, p, key=show)}{v}{slide_box_below(txt, p, key=show)}'
+                        f'{f"<div class=aval>{esc(p[chr(97)])}</div>" if show else ""}</div>')
+            return out
+        S.append(slide("Check", bar("Check: what do I already know?", T, "Check") + f'<div class="cgrid">{check_cells(False)}</div>',
+                       notes_text("Let's see what we already know.", do=f"Students answer the {len(L['prereq'])} checks on page 1. Note anyone who misses one.")))
+        S.append(slide("Check", bar("Check answers", T, "Check") + f'<div class="cgrid">{check_cells(True)}</div>', notes_text(do="Students check their answers.")))
+        # learn
+        I = L["intro"]
+        # vpics (rewrite-wordprob, Tim 6 Dec): a small picture FIRST, then the word, for lessons that give one per word
+        vp = I.get("vpics") or {}
+        chips = "".join(f'<div class="chip">'
+                        + (f'<span class="vpic" style="display:inline-block;vertical-align:middle;width:96px;height:58px;margin-right:12px">{vp[k["w"]]}</span>' if vp.get(k["w"]) else "")
+                        + f'<b>{esc(k["w"])}</b> = {esc(k["m"])}'
+                        + (f'<div class="arw"><span lang="ar" dir="rtl">{esc(k["ar"])}</span> <i>({esc(k["tr"])})</i></div>' if k["ar"] else "")
+                        + '</div>' for k in key_words(L))
+        chips = ('<style>.chip .arw{margin:6px 0 0 4px;font-size:30px;color:#1E6F66}.chip .arw span{font-family:"Noto Naskh Arabic","Geeza Pro",'
+                 '"Segoe UI","DejaVu Sans",sans-serif;font-size:34px}.chip .arw i{font-size:24px;color:#555}</style>' + chips)
+        # the key words and the picture are two blocks, so the player's picture rule sizes the picture on its own (job 1d-2, M8)
+        S.append(slide("Learn", bar("Let's learn", T, "Learn") +
+                       f'<div class="learn lsplit"><div class="chips">{chips}</div></div>{visual({k: I[k] for k in ("img", "svg") if I.get(k)}, "lvis")}'
+                       f'<div class="rule">Rule: {I["rule"]}</div><div class="say">Say it: “{esc(I["stem"])}”</div>',
+                       notes_text(L.get("student_intro", ""), say="Say each word; students repeat. Then the Arabic word, if it helps.",
+                                  do="Point to the picture as you say the rule.")))
+    rv = bool(L.get("review"))              # a mixed review day (defs/_mixed_review.py): problems 1 to 4 together, 5 to 8 alone
+    y0 = len(L["wedo"]) if rv else 0        # its You Do numbers go on from the We Do
+    if not rv: _opening()
     # problems
     def prob(sec, n, p, stars=0):
         p = annotated(p)                      # number answers print as joined digit boxes, like the paper
@@ -853,8 +860,12 @@ def build(L, youdo=None, extra=None, exits=None):
         return slide(sec, bar(sec, T, sec) + f'<b class="badge pb">{n}</b>' + gside(f'<div class="prompt">{esc(st)}{pr}</div>', fitwrap(body)),
                      teacher_notes(p), p["a"])
     for i, p in enumerate(L["ido"]): S.append(prob("I Do", i + 1, p))
-    for i, p in enumerate(L["wedo"]): S.append(prob("We Do", i + 1, p))
+    for i, p in enumerate(L["wedo"]):
+        S.append(prob("We Do", i + 1, p))
+        if i == 0 and p.get("talk"):          # Talk first (Tim, 25 Dec): two students' answers under the problem
+            import talk_first; S[-1]["html"] = talk_first.section(S[-1]["html"], p["talk"]["slug"], p["talk"])
     def yrow(p):                            # the problem itself after the instruction (Tim, 4 Dec)
+        if p.get("lc_body"): return ""
         if p.get("big"): return f'<span class="yw">{esc(p["big"])}</span>'
         w = lines_html(plain(mark_choices(_wk(p)))).replace("<br>", " &nbsp; ")
         if w: return f'<span class="yw">{w}</span>'
@@ -874,13 +885,15 @@ def build(L, youdo=None, extra=None, exits=None):
     # one You Do problem per slide, large and centered with its picture (Tim, 4 Dec, Simplify item 7); the first one's notes
     # carry the start line ("Turn to page 3 ..."; render_site writes the real page)
     for i, p in enumerate(ys):
-        st = "★" * p.get("stars", 0) + " " if p.get("stars") else ""
+        st = "★" * p.get("stars", 0) + " " if p.get("stars") and not rv else ""
         pr = which_prompt(plain(p["prompt"]), bool(p.get("img") or p.get("svg") or outer_svg(_wk(p))), bool(plain(strip_svgs(_wk(p))) or p.get("big")))
         nt = teacher_notes(p)
-        if i == 0: nt = notes_text("Now you try. Turn to page 3. Start at ★. Go as far as you can.", do="Check every student's first ★ problem within 2 minutes.") + "\n" + nt
-        S.append(slide("You Do", bar("You Do", T, "You Do") + f'<b class="badge pb">{i + 1}</b>' + gside(f'<div class="prompt">{esc(st)}{pr}</div>', pbody(p)), nt, p["a"]))
-    items = "".join(f'<li{_yc(r)}><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}{r}</span><span class="a">{esc(p["a"])}</span></li>' for i, p in enumerate(ys) for r in [yrow(p)])
-    S.append(slide("You Do", bar("You Do answers", T, "You Do") + YD_CSS + f'<ol class="ylist ans">{items}</ol>', notes_text(do="Students mark their own work with a colored pen.")))
+        if i == 0 and rv: nt = notes_text(f"Now you try {y0 + 1} to {y0 + len(ys)} on your own.", do="Walk around. Help with the first step only.") + "\n" + nt
+        elif i == 0: nt = notes_text("Now you try. Turn to page 3. Start at ★. Go as far as you can.", do="Check every student's first ★ problem within 2 minutes.") + "\n" + nt
+        S.append(slide("You Do", bar("You Do", T, "You Do") + f'<b class="badge pb">{y0 + i + 1}</b>' + gside(f'<div class="prompt">{esc(st)}{pr}</div>', pbody(p)), nt, p["a"]))
+    items = "".join(f'<li{_yc(r)}><b class="badge">{y0+i+1}</b><span class="st">{"" if rv else "★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}{r}</span><span class="a">{esc(p.get("lc_row") or p["a"])}</span></li>' for i, p in enumerate(ys) for r in [yrow(p)])
+    S.append(slide("You Do", bar("You Do answers", T, "You Do") + YD_CSS + (YR_CSS if rv else "") + f'<ol class="ylist ans{" rv" if rv else ""}">{items}</ol>', notes_text(do="Students mark their own work with a colored pen.")))
+    if rv: return S                         # no exit ticket and no Extra Practice on a review day
     def exit_body(p):                       # the exit slide shows the picture (img, svg, or a picture in the work) and the lines
         p = annotated(p)
         v = visual(p, "evis") if (p.get("img") or p.get("svg")) else ""
@@ -912,6 +925,7 @@ def render(L):
             .replace("/*DECKID*/", json.dumps(L["id"] + ("-redrawn" if REDRAW else "")))
             .replace('/*LESSONTOOLS*/["hundred"]', json.dumps(L.get("tools", ["hundred"]))))
     return page
+
 
 if __name__ == "__main__":
     out = sys.argv[1] if len(sys.argv) > 1 else f"{B}/out"

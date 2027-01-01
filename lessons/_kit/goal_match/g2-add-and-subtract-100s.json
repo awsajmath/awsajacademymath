@@ -1,0 +1,194 @@
+{
+ "id": "G2_Add_and_subtract_100s",
+ "module": "g2_add_and_subtract_100s",
+ "gap": "845 − 800 leaves 0 hundreds. No I Do or We Do shows that.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, work=AN(frs(\"462 + 300 = {B}\", \"845 − 600 = {B}\"), \"762\", \"245\"), a=\"762 · 245\")",
+   "g": {
+    "intro": "In this problem we add 300 and subtract 600.",
+    "teach": "Only the hundreds digit changes. The tens and ones stay the same.",
+    "how": [
+     "462 + 300: 4 hundreds plus 3 hundreds is 7 hundreds. 762.",
+     "845 − 600: 8 hundreds minus 6 hundreds is 2 hundreds. 245."
+    ],
+    "say": "Only the *hundreds* change. | 462 + 300 = [762]. / 845 − 600 = [245].",
+    "tier": "Do 400 + 300 and 800 − 600 first.",
+    "watch": "Writing 785 for 845 − 600 (takes 6 tens). Response: “600 is 6 hundreds. Which place?”",
+    "concrete": [
+     "Build 462 with base 10. Add 3 flats.",
+     "Build 845 with base 10. Take away 6 flats.",
+     "Read each number."
+    ],
+    "visual": [
+     "Write each number in a place value chart.",
+     "Change only the hundreds digit.",
+     "Read the new number."
+    ],
+    "words": "Which digit changes? Which digits stay?",
+    "best": [
+     {
+      "k": "base10",
+      "a": 845,
+      "b": 600,
+      "op": "-"
+     },
+     {
+      "k": "pvchart",
+      "digits": 462,
+      "show": "hidden"
+     },
+     {
+      "k": "arrowcards",
+      "n": 462,
+      "split": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "Which digit changes?",
+    "right": "762 · 245",
+    "mistake": "Writes 785 for 845 − 600: takes away 6 tens."
+   },
+   "steps": {
+    "goal": "We find: 462 + 300 and 845 − 600.",
+    "steps": [
+     "462 + 300: 4 hundreds + 3 hundreds = 7 hundreds.",
+     "The tens and ones stay: 762.",
+     "845 − 600: 8 hundreds − 6 hundreds = 2 hundreds.",
+     "The tens and ones stay: 245.",
+     "So 462 + 300 = 762 and 845 − 600 = 245."
+    ],
+    "why": "Only the hundreds change.",
+    "say": [
+     "Only the hundreds change.",
+     "462 + 300 = 762.",
+     "845 − 600 = 245."
+    ],
+    "answer": "462 + 300 = 762 and 845 − 600 = 245.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        4,
+        6,
+        2,
+        {
+         "a": [
+          3,
+          0,
+          0
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pv",
+        [
+         "Hundreds",
+         "Tens",
+         "Ones"
+        ],
+        [
+         [
+          "4",
+          "6",
+          "2"
+         ],
+         [
+          "7",
+          "6",
+          "2"
+         ]
+        ],
+        {
+         "hl": [
+          1,
+          2
+         ],
+         "names": [
+          "462",
+          "+ 300"
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        8,
+        4,
+        5,
+        {
+         "x": [
+          6,
+          0,
+          0
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pv",
+        [
+         "Hundreds",
+         "Tens",
+         "Ones"
+        ],
+        [
+         [
+          "8",
+          "4",
+          "5"
+         ],
+         [
+          "2",
+          "4",
+          "5"
+         ]
+        ],
+        {
+         "hl": [
+          1,
+          2
+         ],
+         "names": [
+          "845",
+          "− 600"
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "462 + 300 = 762",
+       "845 − 600 = 245"
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Adds and subtracts 100s: only the hundreds change.",
+   "materials": "8 flats, 6 rods, 5 cubes"
+  }
+ }
+}

@@ -1,0 +1,439 @@
+{
+ "id": "G5_Equivalent_fractions_and_simplifying",
+ "module": "g5_equivalent_fractions_and_simplifying",
+ "gap": "The second Exit question asks if a fraction can be simplified. No I Do shows how to check that the only common factor is 1.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Simplify 12/20. Then check: can you simplify again?\", svg=E((12, 20), \"=\", (None, None), \"=\", (None, None), fs=44), work=choices([\"Yes\", \"No\"]), a=\"6/10 = 3/5. No: only 1 is a common factor.\")",
+   "g": {
+    "intro": "In this problem we simplify, then we check that we can stop.",
+    "teach": "÷ 2 gives 6 tenths. ÷ 2 again gives 3 fifths. 3 and 5 have only 1 as a common factor, so we stop.",
+    "how": [
+     "÷ 2 top and bottom: 6 tenths.",
+     "6 and 10 are both even: ÷ 2 again: 3 fifths.",
+     "Factors of 3: 1, 3. Factors of 5: 1, 5.",
+     "Only 1 is in both lists: circle No."
+    ],
+    "say": "I list the factors / of the top and the bottom. | 12 twentieths = [3 fifths]. / 3 and 5: / the only *common factor* is [1]. / I stop.",
+    "tier": "Give the first step: ÷ 2 gives 6 tenths is written. Ask: is there a common factor left?",
+    "watch": "Stopping at 6 tenths. Response: “6 and 10 are both even. Can you divide again?”",
+    "concrete": [
+     "Lay out 20 squares. Turn over 12.",
+     "Make groups of 4: 3 of the 5 groups are turned over.",
+     "3 groups and 5 groups: no bigger equal groups fit both."
+    ],
+    "visual": [
+     "Draw a bar in 20 parts. Shade 12. Ring groups of 4: 3 of 5 groups.",
+     "Write the factors: 3: 1, 3 and 5: 1, 5. Ring the 1s."
+    ],
+    "words": "Is there a common factor bigger than 1? No? Then this is the simplest form.",
+    "best": [
+     {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       5,
+       10,
+       20
+      ],
+      "line": "12/20"
+     },
+     {
+      "k": "fractionbar",
+      "den": 20,
+      "shaded": 12
+     },
+     {
+      "k": "fractionlines",
+      "dens": [
+       5,
+       10,
+       20
+      ],
+      "to": 1,
+      "marks": [
+       "12/20"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I list the factors of 3 and of 5. Only 1 is in both, so I stop.",
+    "ask": "Can 3/5 be simplified?",
+    "right": "No. The only common factor of 3 and 5 is 1.",
+    "mistake": "Stops at 6/10: 6 and 10 can both be divided by 2."
+   },
+   "steps": {
+    "goal": "We find: 12/20 in simplest form. Then we check it.",
+    "steps": [
+     "12 and 20 are both even. Divide both by 2: 12/20 = 6/10.",
+     "6 and 10 are both even. Divide both by 2 again: 6/10 = 3/5.",
+     "Check 3/5. List the factors of 3: 1, 3. List the factors of 5: 1, 5.",
+     "The only common factor is 1. We cannot simplify again.",
+     "So 12/20 = 3/5. Circle No."
+    ],
+    "why": "When the only common factor is 1, the fraction is in its simplest form.",
+    "say": [
+     "Divide top and bottom.",
+     "Check the factors again.",
+     "Only 1 is common: stop."
+    ],
+    "answer": "12/20 = 6/10 = 3/5. No, 3/5 cannot be simplified.",
+    "keep": [
+     {
+      "k": "frac",
+      "items": [
+       [
+        12,
+        20,
+        "12/20"
+       ],
+       [
+        6,
+        10,
+        "6/10",
+        "g"
+       ]
+      ]
+     },
+     {
+      "k": "frac",
+      "items": [
+       [
+        6,
+        10,
+        "6/10"
+       ],
+       [
+        3,
+        5,
+        "3/5",
+        "g"
+       ]
+      ]
+     },
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "3",
+        "1",
+        "3",
+        ""
+       ],
+       [
+        "5",
+        "1",
+        "",
+        "5"
+       ]
+      ],
+      "first": true,
+      "ring": []
+     },
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "3",
+        "1",
+        "3",
+        ""
+       ],
+       [
+        "5",
+        "1",
+        "",
+        "5"
+       ]
+      ],
+      "first": true,
+      "ring": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "12/20 = 6/10 = 3/5"
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "Yes",
+          [
+           "No",
+           "now"
+          ]
+         ],
+         {
+          "per": 4,
+          "z": 34
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "make": [
+      [
+       "Lay out 20 squares. Color 12. Make groups of 4.",
+       {
+        "k": "arr",
+        "r": 5,
+        "c": 4,
+        "as": "dot",
+        "hr": [
+         0,
+         1,
+         2
+        ],
+        "side": "5 groups"
+       }
+      ],
+      [
+       "How many groups are there? How many groups are colored?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            4,
+            "4",
+            "o"
+           ],
+           [
+            4,
+            "4",
+            "o"
+           ],
+           [
+            4,
+            "4",
+            "o"
+           ],
+           [
+            4,
+            "4",
+            "w"
+           ],
+           [
+            4,
+            "4",
+            "w"
+           ]
+          ],
+          "top": "20 squares",
+          "under": [
+           [
+            0,
+            2,
+            "? groups colored"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw 12 of 20. Draw tenths under it. How many tenths are the same?",
+       {
+        "k": "frac",
+        "items": [
+         [
+          12,
+          20,
+          "12/20"
+         ],
+         [
+          6,
+          10,
+          "?/10",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw fifths under it. How many fifths are the same?",
+       {
+        "k": "frac",
+        "items": [
+         [
+          6,
+          10,
+          "6/10"
+         ],
+         [
+          3,
+          5,
+          "?/5",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "Now check 3 and 5. Which factor is in both lists?",
+       {
+        "k": "tab",
+        "rows": [
+         [
+          "3",
+          "1",
+          "3",
+          ""
+         ],
+         [
+          "5",
+          "1",
+          "",
+          "5"
+         ]
+        ],
+        "first": true,
+        "ring": []
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "frac",
+       "items": [
+        [
+         12,
+         20,
+         "12/20"
+        ],
+        [
+         6,
+         10,
+         "6/10",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "frac",
+       "items": [
+        [
+         6,
+         10,
+         "6/10"
+        ],
+        [
+         3,
+         5,
+         "3/5",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "tab",
+       "rows": [
+        [
+         "3",
+         "1",
+         "3",
+         ""
+        ],
+        [
+         "5",
+         "1",
+         "",
+         "5"
+        ]
+       ],
+       "first": true,
+       "ring": []
+      },
+      {
+       "k": "tab",
+       "rows": [
+        [
+         "3",
+         "1",
+         "3",
+         ""
+        ],
+        [
+         "5",
+         "1",
+         "",
+         "5"
+        ]
+       ],
+       "first": true,
+       "ring": [
+        [
+         0,
+         1
+        ],
+        [
+         1,
+         1
+        ]
+       ]
+      },
+      [
+       {
+        "k": "eq",
+        "rows": [
+         "12/20 = 6/10 = 3/5"
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "Yes",
+           [
+            "No",
+            "now"
+           ]
+          ],
+          {
+           "per": 4,
+           "z": 34
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "20 square tiles, fraction strips (fifths, tenths)",
+   "show": {
+    "v": [
+     "6",
+     "3",
+     "10",
+     "5"
+    ],
+    "pick": [
+     1
+    ]
+   }
+  }
+ }
+}

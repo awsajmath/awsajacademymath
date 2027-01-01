@@ -28,23 +28,31 @@
   "answer": "8 × 12 = 96."
  },
  "exit-0": {
-  "goal": "We find: the coordinates of T.",
+  "asks": {"n": 5, "1": "What are the coordinates of T?"},
+  "goal": "We find: the coordinates of T, and where V (−2, 5) goes.",
   "steps": [
-   "Start at 0. Go 3 left on the x-axis. Left of 0 is negative.",
-   "Now you are right above T. The x-coordinate is −3.",
-   "Then go down 4 to T. Down from 0 is negative. The y-coordinate is −4.",
-   "So T is (−3, −4): across first, then up or down."
+   "Start at 0. Go 3 left. Then go 4 down to T.",
+   "So T is (−3, −4). Left and down are negative.",
+   "V is (−2, 5). −2 is negative, so go 2 left.",
+   "5 is positive, so go 5 up.",
+   "So draw a dot there. Write V."
   ],
-  "why": "Across first, then up or down: the first number is always x.",
+  "why": "The first number is across. The second number is up or down.",
   "say": [
    "Across first, then up or down.",
-   "Left 3, down 4.",
-   "T is at (−3, −4)."
+   "T is (−3, −4).",
+   "V: left 2, up 5."
   ],
-  "answer": "(−3, −4)",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "answer": "T (−3, −4); V is left 2, up 5.",
+  "keep": [{"k": "own", "marks": [["arrow", 308, 308, 164, 308, "o"], ["arrow", 164, 308, 164, 500, "g"]]}, {"k": "own", "marks": [["arrow", 308, 308, 164, 308, "o"], ["arrow", 164, 308, 164, 500, "g"]]}, {"k": "own", "marks": [["arrow", 308, 308, 212, 308, "o"]]}, {"k": "own", "marks": [["arrow", 308, 308, 212, 308, "o"], ["arrow", 212, 308, 212, 68, "g"]]}, {"k": "own", "marks": [["arrow", 308, 308, 212, 308, "o"], ["arrow", 212, 308, 212, 68, "g"], ["dot", 212, 68, "r"], ["t", 176, 58, "V", "r", 34]]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "−3",
+   "−4"
+  ]
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "How far up is A? What is its y-coordinate?"},
   "goal": "We find: the coordinates of A.",
   "steps": [
    "Start at 0. Go 3 right on the x-axis.",
@@ -62,40 +70,49 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
-  "goal": "We find: the coordinates of B.",
+  "asks": {"n": 4, "3": "Which quadrant is left and up?"},
+  "goal": "We find: the quadrant of the point (−4, 5).",
   "steps": [
-   "Start at 0. Go 4 left on the x-axis. Left of 0 is negative.",
-   "Now you are right under B. The x-coordinate is −4.",
-   "Then go up 2 to B. The y-coordinate is 2.",
-   "So B is (−4, 2): across first, then up or down."
+   "x is −4. Negative x is left.",
+   "y is 5. Positive y is up.",
+   "The quadrants go: 1st right and up, 2nd left and up, 3rd left and down, 4th right and down.",
+   "So (−4, 5) is in b) the 2nd quadrant."
   ],
-  "why": "Across first, then up or down: the first number is always x.",
+  "why": "The signs of x and y tell which way to go from 0. That gives the quadrant.",
   "say": [
-   "Across first, then up or down.",
-   "Left 4, up 2.",
-   "B is at (−4, 2)."
+   "x tells left or right.",
+   "y tells up or down.",
+   "Left and up is the 2nd."
   ],
-  "answer": "(−4, 2)",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "(−4, 5) is in b) the 2nd quadrant.",
+  "pic": {"fp": "1p7smih", "make": [["Stand at 0 on a floor grid. The x-axis goes across. The y-axis goes up and down.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "pts": [[0, 0, "you"]]}], ["The first number is −4. Walk 4 steps left.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "arrows": [[0, 0, -4, 0, "4 left"]], "pts": [[-4, 0, ""]]}], ["The second number is 5. Walk 5 steps up. Which part of the grid are you in?", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "arrows": [[0, 0, -4, 0, "4 left"], [-4, 0, -4, 5, "5 up"]], "pts": [[-4, 5, "you"]]}]], "see": [["The axes cut the grid into 4 quadrants. The 1st is right and up. Count round to the left.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "polys": [{"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "c": "o", "t": "1st"}, {"p": [[0, 0], [-6, 0], [-6, 6], [0, 6]], "c": "g", "t": "2nd"}, {"p": [[0, 0], [-6, 0], [-6, -6], [0, -6]], "c": "p", "t": "3rd"}, {"p": [[0, 0], [6, 0], [6, -6], [0, -6]], "c": "y", "t": "4th"}]}], ["Now find (−4, 5). x is −4. Negative x is left of 0. Go 4 left.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "arrows": [[0, 0, -4, 0, "4 left"]]}], ["y is 5. Positive y is up. Go 5 up and mark the point.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "arrows": [[0, 0, -4, 0, "4 left"], [-4, 0, -4, 5, "5 up"]], "pts": [[-4, 5, "(−4, 5)"]]}], ["So find this part on the first grid. Circle the name of the quadrant.", {"+": 1}]]}
  },
  "ido-2": {
-  "goal": "We find: the coordinates of C.",
+  "asks": {"n": 5, "1": "What are the coordinates of C?"},
+  "goal": "We find: the coordinates of C, and where S (4, −5) goes.",
   "steps": [
-   "Start at 0. Go 2 left on the x-axis. Left of 0 is negative.",
-   "Now you are right above C. The x-coordinate is −2.",
-   "Then go down 3 to C. Down from 0 is negative. The y-coordinate is −3.",
-   "So C is (−2, −3): across first, then up or down."
+   "Start at 0. Go 2 left. Then go 3 down to C.",
+   "So C is (−2, −3). Left and down are negative.",
+   "S is (4, −5). Start at 0. Go 4 right.",
+   "−5 is negative, so go 5 down.",
+   "So draw a dot there. Write S."
   ],
-  "why": "Across first, then up or down: the first number is always x.",
+  "why": "The first number is across. The second number is up or down.",
   "say": [
    "Across first, then up or down.",
-   "Left 2, down 3.",
-   "C is at (−2, −3)."
+   "C is (−2, −3).",
+   "S: right 4, down 5."
   ],
-  "answer": "(−2, −3)",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "C (−2, −3); S is right 4, down 5.",
+  "keep": [{"k": "own", "marks": [["arrow", 308, 308, 212, 308, "o"], ["arrow", 212, 308, 212, 452, "g"]]}, {"k": "own", "marks": [["arrow", 308, 308, 212, 308, "o"], ["arrow", 212, 308, 212, 452, "g"]]}, {"k": "own", "marks": [["arrow", 308, 308, 500, 308, "o"]]}, {"k": "own", "marks": [["arrow", 308, 308, 500, 308, "o"], ["arrow", 500, 308, 500, 548, "g"]]}, {"k": "own", "marks": [["arrow", 308, 308, 500, 308, "o"], ["arrow", 500, 308, 500, 548, "g"], ["dot", 500, 548, "r"], ["t", 536, 538, "S", "r", 34]]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "−2",
+   "−3"
+  ]
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "We are right under A. How many squares up is A?"},
   "goal": "We find: the coordinates of A.",
   "steps": [
    "Start at 0. Go across the x-axis to 4, right under A.",
@@ -112,6 +129,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Do we go up or down to D? How far?"},
   "goal": "We find: the coordinates of D.",
   "steps": [
    "Start at 0. Go 4 right on the x-axis.",
@@ -129,6 +147,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "Which number comes first for F: −1 or 3?"},
   "goal": "We find: the coordinates of F.",
   "steps": [
    "Start at 0. Go 1 left on the x-axis. Left of 0 is negative.",
@@ -146,6 +165,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "How far down is H? What is its y-coordinate?"},
   "goal": "We find: the coordinates of H.",
   "steps": [
    "Start at 0. Go 2 right on the x-axis.",
@@ -163,6 +183,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "P is (2, −4). Do we go up or down? How far?"},
   "goal": "We find: where to plot P and Q.",
   "steps": [
    "P (2, −4): start at 0. Go 2 right on the x-axis.",
@@ -179,6 +200,7 @@
   "answer": "P: right 2, down 4. Q: left 3, down 1."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "K has x = 0. Do we move across?"},
   "goal": "We find: where to plot J and K.",
   "steps": [
    "J (−4, −4): start at 0. Go 4 left on the x-axis.",
@@ -195,6 +217,7 @@
   "answer": "J: left 4, down 4. K: on the y-axis, up 3."
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "How do we get from 0 to N?"},
   "goal": "We find: the coordinates of M and N.",
   "steps": [
    "M: start at 0. Go 5 left, then 2 down. Left and down are negative.",
@@ -211,6 +234,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "We go back 5. How many more after we reach 0?"},
   "goal": "We find: 3 − 5.",
   "steps": [
    "Start at 3. Go back 3 to 0.",
@@ -286,36 +310,25 @@
   "fill": ["70°"]
  },
  "wedo-3": {
-  "goal": "We find: the quadrant of the point (−4, 5).",
+  "asks": {"n": 4, "1": "We went 4 left. What is the x-coordinate of B?"},
+  "goal": "We find: the coordinates of B.",
   "steps": [
-   "x is −4. Negative x is left.",
-   "y is 5. Positive y is up.",
-   "The quadrants go: 1st right and up, 2nd left and up, 3rd left and down, 4th right and down.",
-   "So (−4, 5) is in b) the 2nd quadrant."
+   "Start at 0. Go 4 left on the x-axis. Left of 0 is negative.",
+   "Now you are right under B. The x-coordinate is −4.",
+   "Then go up 2 to B. The y-coordinate is 2.",
+   "So B is (−4, 2): across first, then up or down."
   ],
-  "why": "The signs of x and y tell which way to go from 0. That gives the quadrant.",
+  "why": "Across first, then up or down: the first number is always x.",
   "say": [
-   "x tells left or right.",
-   "y tells up or down.",
-   "Left and up is the 2nd."
+   "Across first, then up or down.",
+   "Left 4, up 2.",
+   "B is at (−4, 2)."
   ],
-  "answer": "(−4, 5) is in b) the 2nd quadrant.",
-  "pic": {
-   "fp": "1p7smih",
-   "make": [
-    ["Stand at 0 on a floor grid. The x-axis goes across. The y-axis goes up and down.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "pts": [[0, 0, "you"]]}],
-    ["The first number is −4. Walk 4 steps left.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "arrows": [[0, 0, -4, 0, "4 left"]], "pts": [[-4, 0, ""]]}],
-    ["The second number is 5. Walk 5 steps up. Which part of the grid are you in?", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "arrows": [[0, 0, -4, 0, "4 left"], [-4, 0, -4, 5, "5 up"]], "pts": [[-4, 5, "you"]]}]
-   ],
-   "see": [
-    ["The axes cut the grid into 4 quadrants. The 1st is right and up. Count round to the left.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "polys": [{"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "c": "o", "t": "1st"}, {"p": [[0, 0], [-6, 0], [-6, 6], [0, 6]], "c": "g", "t": "2nd"}, {"p": [[0, 0], [-6, 0], [-6, -6], [0, -6]], "c": "p", "t": "3rd"}, {"p": [[0, 0], [6, 0], [6, -6], [0, -6]], "c": "y", "t": "4th"}]}],
-    ["Now find (−4, 5). x is −4. Negative x is left of 0. Go 4 left.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "arrows": [[0, 0, -4, 0, "4 left"]]}],
-    ["y is 5. Positive y is up. Go 5 up and mark the point.", {"k": "grid", "x": [-6, 6], "y": [-6, 6], "arrows": [[0, 0, -4, 0, "4 left"], [-4, 0, -4, 5, "5 up"]], "pts": [[-4, 5, "(−4, 5)"]]}],
-    ["So find this part on the first grid. Circle the name of the quadrant.", {"+": 1}]
-   ]
-  }
+  "answer": "(−4, 2)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "y is −2. Do we go up or down?"},
   "goal": "We find: the quadrant of the point (−3, −2).",
   "steps": [
    "x is −3. Negative x is left.",
@@ -346,6 +359,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Which point is right and down: (3, −2) or (−3, 2)?"},
   "goal": "We find: all the points in the 4th quadrant.",
   "steps": [
    "The 4th quadrant is right and down. x is positive and y is negative.",
@@ -405,6 +419,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Where is Dalal's point (−2, 3)? Is it the same place?"},
   "goal": "We decide: is E at (−2, 3)?",
   "steps": [
    "The first number is across. Go 3 right from 0. x = 3.",
@@ -437,41 +452,26 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the name of the shape.",
+  "asks": {"n": 4, "2": "We need 2 more vertices. Which axis do we go past now?"},
+  "goal": "We find: the 4 vertices of a rectangle across all quadrants.",
   "steps": [
-   "Plot A, B, C and D. Go across first, then up or down.",
-   "Join the points in order: A, B, C, D, A.",
-   "The long sides are 6 and the short sides are 4.",
-   "All 4 corners are square corners.",
-   "So the shape is a rectangle."
+   "Start in the 1st quadrant: (4, 2).",
+   "Go left past the y-axis: (−3, 2).",
+   "Go down past the x-axis: (−3, −1). Then go right: (4, −1).",
+   "So the rectangle has 1 vertex in each quadrant."
   ],
-  "why": "A rectangle has 4 square corners, and its opposite sides are equal.",
+  "why": "The rectangle goes around the point (0, 0).",
   "say": [
-   "2 sides are 6 long.",
-   "2 sides are 4 long.",
-   "4 square corners make a rectangle."
+   "Go across first.",
+   "Then go up or down.",
+   "(4, 2), (−3, 2),",
+   "(−3, −1), (4, −1)"
   ],
-  "answer": "It is a rectangle.",
-  "pic": {
-   "fp": "14aoxzg",
-   "make": [
-    ["Use a big grid. A is (−3, 2). Start at 0. Go 3 left, then 2 up. Put a counter there.", {"k": "grid", "x": [-5, 5], "y": [-5, 5], "pts": [[-3, 2, "A", "r"]], "arrows": [[0, 0, -3, 0, ""], [-3, 0, -3, 2, ""]]}],
-    ["Put a counter at B: 3 right, 2 up. Put one at C: 3 right, 2 down.", {"k": "grid", "x": [-5, 5], "y": [-5, 5], "pts": [[-3, 2, "A", "r"], [3, 2, "B", "r"], [3, -2, "C", "r"]]}],
-    ["Put a counter at D: 3 left, 2 down. Now all 4 points are on the grid.", {"k": "grid", "x": [-5, 5], "y": [-5, 5], "pts": [[-3, 2, "A", "r"], [3, 2, "B", "r"], [3, -2, "C", "r"], [-3, -2, "D", "r"]]}],
-    ["Put string around the counters: A, B, C, D, A. What shape does the string make?", {"k": "grid", "x": [-5, 5], "y": [-5, 5], "pts": [[-3, 2, "A", "r"], [3, 2, "B", "r"], [3, -2, "C", "r"], [-3, -2, "D", "r"]], "arrows": [[-3, 2, 3, 2, ""], [3, 2, 3, -2, ""]]}]
-   ],
-   "see": [
-    ["Look at the grid. A is (−3, 2). Start at 0. Which way do you go first?", {"k": "own", "marks": [["dot", 308, 308, "r"]], "crop": [40, 30, 560, 560]}],
-    ["Go 3 left, then 2 up. Mark A. Now find B (3, 2).", {"k": "own", "marks": [["arrow", 308, 308, 164, 308, "r"], ["arrow", 164, 308, 164, 212, "r"], ["dot", 164, 212, "r"], ["t", 135.2, 180.8, "A", "r", 30]], "crop": [40, 30, 560, 560]}],
-    ["B is 3 right and 2 up. Mark B. Now find C (3, −2) and D (−3, −2).", {"k": "own", "marks": [["arrow", 308, 308, 452, 308, "r"], ["arrow", 452, 308, 452, 212, "r"], ["dot", 164, 212, "r"], ["t", 135.2, 180.8, "A", "r", 30], ["dot", 452, 212, "r"], ["t", 480.8, 180.8, "B", "r", 30]], "crop": [40, 30, 560, 560]}],
-    ["C is 3 right, 2 down. D is 3 left, 2 down. Mark them. Join A, B, C, D, A.", {"k": "own", "marks": [["dot", 164, 212, "r"], ["t", 135.2, 180.8, "A", "r", 30], ["dot", 452, 212, "r"], ["t", 480.8, 180.8, "B", "r", 30], ["dot", 452, 404, "r"], ["t", 480.8, 437.6, "C", "r", 30], ["dot", 164, 404, "r"], ["t", 135.2, 437.6, "D", "r", 30], ["path", "M164,212 H452 V404 H164 Z", "r"]], "crop": [40, 30, 560, 560]}],
-    ["Count the squares along the top side and along the right side. How long are they?", {"k": "own", "marks": [["dot", 164, 212, "r"], ["t", 135.2, 180.8, "A", "r", 30], ["dot", 452, 212, "r"], ["t", 480.8, 180.8, "B", "r", 30], ["dot", 452, 404, "r"], ["t", 480.8, 437.6, "C", "r", 30], ["dot", 164, 404, "r"], ["t", 135.2, 437.6, "D", "r", 30], ["path", "M164,212 H452 V404 H164 Z", "r"], ["t", 380, 176, "?", "r", 20], ["t", 496, 270, "?", "r", 20]], "crop": [40, 30, 560, 560]}],
-    ["The top is 6 long and the right side is 4 long. Check the corners. Are they square?", {"k": "own", "marks": [["dot", 164, 212, "r"], ["t", 135.2, 180.8, "A", "r", 30], ["dot", 452, 212, "r"], ["t", 480.8, 180.8, "B", "r", 30], ["dot", 452, 404, "r"], ["t", 480.8, 437.6, "C", "r", 30], ["dot", 164, 404, "r"], ["t", 135.2, 437.6, "D", "r", 30], ["path", "M164,212 H452 V404 H164 Z", "r"], ["t", 380.0, 190.39999999999998, "6", "r", 30], ["t", 476.0, 260, "4", "r", 30], ["path", "M164,236.0 H188.0 V212", "n"], ["path", "M452,236.0 H428.0 V212", "n"], ["path", "M452,380.0 H428.0 V404", "n"], ["path", "M164,380.0 H188.0 V404", "n"]], "crop": [40, 30, 560, 560]}],
-    ["So look at the sides and the 4 corners. Write the name of the shape.", {"k": "own", "marks": [["dot", 164, 212, "r"], ["t", 135.2, 180.8, "A", "r", 30], ["dot", 452, 212, "r"], ["t", 480.8, 180.8, "B", "r", 30], ["dot", 452, 404, "r"], ["t", 480.8, 437.6, "C", "r", 30], ["dot", 164, 404, "r"], ["t", 135.2, 437.6, "D", "r", 30], ["path", "M164,212 H452 V404 H164 Z", "r"], ["t", 380.0, 190.39999999999998, "6", "r", 30], ["t", 476.0, 260, "4", "r", 30], ["path", "M164,236.0 H188.0 V212", "n"], ["path", "M452,236.0 H428.0 V212", "n"], ["path", "M452,380.0 H428.0 V404", "n"], ["path", "M164,380.0 H188.0 V404", "n"]], "crop": [40, 30, 560, 560]}]
-   ]
-  }
+  "answer": "(4, 2), (−3, 2), (−3, −1), (4, −1). Check: the 4 points have different signs.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["(4, 2), (?, 2), (?, ?), (4, ?)"]}]]], "write": [[{"k": "own", "marks": [["dot", 464.0, 138, "r"], ["t", 511, 120, "(4, 2)", "k", 26]]}, {"k": "eq", "rows": ["(4, 2), (?, 2), (?, ?), (4, ?)"]}], [{"k": "own", "marks": [["dot", 464.0, 138, "r"], ["dot", 212.0, 138, "r"], ["path", "M464 138H212", "r"], ["t", 307.0, 138, "2", "k", 21], ["t", 155, 120, "(−3, 2)", "k", 26]]}, {"k": "eq", "rows": ["(4, 2), (−3, 2), (−3, ?), (4, ?)"]}], [{"k": "own", "marks": [["dot", 464.0, 138, "r"], ["dot", 212.0, 138, "r"], ["dot", 212.0, 246, "r"], ["dot", 464.0, 246, "r"], ["path", "M464 138H212V246H464", "r"], ["t", 209.0, 228, "−3", "k", 21], ["t", 302.0, 246, "−1", "k", 21], ["t", 307.0, 138, "2", "k", 21], ["t", 155, 266, "(−3, −1)", "k", 26], ["t", 520, 266, "(4, −1)", "k", 26]]}, {"k": "eq", "rows": ["(4, 2), (−3, 2), (−3, −1), (4, −1)"]}], [{"k": "own", "marks": [["path", "M464 138L212 138L212 246L464 246z", "r"], ["t", 209.0, 228, "−3", "k", 21], ["t", 464.0, 228, "4", "k", 21], ["t", 302.0, 246, "−1", "k", 21], ["t", 307.0, 138, "2", "k", 21], ["dot", 464.0, 138, "r"], ["dot", 212.0, 138, "r"], ["dot", 212.0, 246, "r"], ["dot", 464.0, 246, "r"]]}, {"k": "eq", "rows": ["(4, 2), (−3, 2), (−3, −1), (4, −1)"]}]]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "How do we go from 0 to R?"},
   "boxes": ["first", "−2", "4"],
   "goal": "We find: why Mo is wrong, and where R is.",
   "steps": [
@@ -506,6 +506,7 @@
   "fill": ["first", "−2", "4"]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "y is −6. Is the point above 0 or below 0?"},
   "goal": "We find: the quadrant of the point (2, −6).",
   "steps": [
    "Look at the signs: x = 2 is positive, y = −6 is negative.",
@@ -521,5 +522,25 @@
   ],
   "answer": "d) 4th",
   "keep": [[{"k": "eq", "rows": ["(2, −6): x = 2,  y = −6"]}], [{"k": "grid", "x": [-7, 7], "y": [-7, 7], "step": 1, "pts": [], "arrows": [[0, 0, 2, 0, "right 2"]]}], [{"k": "grid", "x": [-7, 7], "y": [-7, 7], "step": 1, "pts": [[2, -6, "(2, −6)", "r"]], "arrows": [[0, 0, 2, 0, ""], [2, 0, 2, -6, "down 6"]]}], [{"k": "cards", "items": ["1st", "2nd", "3rd", "4th"], "now": [3], "dim": [0, 1, 2]}, {"k": "gk", "p": [["eq", "(+, −) is the {b:4th} quadrant", 36]]}]]
+ },
+ "youdo-8": {
+  "asks": {"n": 4, "2": "The 4th quadrant is down. Which cards can y be?"},
+  "boxes": ["(1, −1), (1, −2), (2, −1), (2, −2)"], "goal": "We find: all the answers that work.",
+  "steps": [
+   "The 4th quadrant is right and down.",
+   "x is positive: 1 or 2.",
+   "y is negative: −1 or −2.",
+   "So the points are (1, −1), (1, −2), (2, −1) and (2, −2)."
+  ],
+  "why": "The signs of x and y give the quadrant.",
+  "say": [
+   "In the 4th quadrant,",
+   "go right and then down.",
+   "The points are (1, −1),",
+   "(1, −2), (2, −1)",
+   "and (2, −2)."
+  ],
+  "answer": "(1, −1), (1, −2), (2, −1) and (2, −2). There are 4.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["(1, −1) and (1, −2)", "(2, −1) and (2, −2)"]}]]}
  }
 }

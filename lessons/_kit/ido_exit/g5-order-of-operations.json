@@ -1,0 +1,11 @@
+{
+ "id": "G5_Order_of_operations",
+ "module": "g5_order_of_operations",
+ "gap": "The Exit asks students to draw parentheses to make 5 + 5 × 5 = 50. In the I Do problems the parentheses are already there.",
+ "swap": [
+  [
+   "ido-2",
+   "wedo-2"
+  ]
+ ]
+}

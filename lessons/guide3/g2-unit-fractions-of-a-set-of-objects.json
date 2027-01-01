@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "1 fifth means 5 equal groups.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 1 fifth of 15?",
    "look_for": {
-    "right": "3",
-    "mistake": "Writes 5: gives the number of groups."
+    "right": "Rashid: 3",
+    "mistake": "Mariam: gives the number of groups."
    }
   },
   {
@@ -156,15 +156,24 @@
   },
   {
    "n": 18,
-   "say": "Let's check your You Do answers.",
-   "ask": "Which is greater: 1 third of 24 or 1 fourth of 24?",
+   "say": "Each equal part has 10.",
+   "ask": "How many are in 2 parts of 10?",
    "look_for": {
-    "right": "1: 3 · 2: 6 · 3: 1 third of 24 = 8. 1 fourth of 24 = 6. 1 third is greater.",
-    "mistake": "Picks 1 fourth: thinks 4 is bigger, so it is more."
+    "right": "1/2 of 20 = 10 · 1/3 of 30 = 10 · 1/5 of 50 = 10. 1 fourth of 40 works too.",
+    "mistake": "Makes the set 10, not the part."
    }
   },
   {
    "n": 19,
+   "say": "Let's check your You Do answers.",
+   "ask": "Which is greater: 1 third of 24 or 1 fourth of 24?",
+   "look_for": {
+    "right": "1: 3 · 2: 6 · 3: 1 third of 24 = 8. 1 fourth of 24 = 6. 1 third is greater. · 4: 1/2 of 20 = 10 · 1/3 of 30 = 10 · 1/5 of 50 = 10. 1 fourth of 40 works too.",
+    "mistake": "Picks 1 fourth: thinks 4 is bigger, so it is more."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone, then check how you feel.",
    "ask": "What is 1 fifth of 20?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "1 half means 2 equal parts.",
    "ask": "What is 1 half of 16?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "1 fourth means 4 equal parts.",
    "ask": "What is 1 fourth of 20?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Share the tens, then share the ones.",
    "ask": "What is 1 third of 36?",
    "look_for": {
@@ -200,21 +209,12 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "30 is one half, so find the whole.",
    "ask": "1 half of what number is 30?",
    "look_for": {
     "right": "60",
     "mistake": "Writes 15: halves 30."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Find each child's counters, then add.",
-   "ask": "How many counters do they have in total?",
-   "look_for": {
-    "right": "8 + 6 = 14 counters.",
-    "mistake": "Stops after one child: says 8."
    }
   },
   {
@@ -224,6 +224,15 @@
    "look_for": {
     "right": "18",
     "mistake": "Writes 2: divides 6 by 3."
+   }
+  },
+  {
+   "n": 26,
+   "say": "It must share into 3 groups and into 4.",
+   "ask": "Can you share this number into 3? Into 4?",
+   "look_for": {
+    "right": "1/3 of 12 = 4, 1/4 of 12 = 3 · 1/3 of 24 = 8, 1/4 of 24 = 6. 8 does not share by 3. 15 does not share by 4.",
+    "mistake": "Uses 15. It shares by 3, but not by 4."
    }
   }
  ]

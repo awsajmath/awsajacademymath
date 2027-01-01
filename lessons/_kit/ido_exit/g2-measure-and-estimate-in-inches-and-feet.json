@@ -1,0 +1,574 @@
+{
+ "id": "G2_Measure_estimate_inches_feet",
+ "module": "g2_measure_estimate_inches_feet",
+ "gap": "The Exit asks for the best length from cm, inches, feet and meters. The I Do only picks inches or feet.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"About how tall is a teacher? Circle.\", svg=svg._svg(150, 300, '<g stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M52,172 L56,280 L71,280 L75,190 L79,280 L94,280 L98,172 Z\" fill=\"#44546a\"/><path d=\"M42,282 h30 v10 h-34 q0,-8 4,-10 Z M108,282 h-30 v10 h34 q0,-8 -4,-10 Z\" fill=\"#5a3a22\"/><path d=\"M50,72 L34,84 L26,164 L38,166 L48,112 L50,176 L100,176 L102,112 L112,166 L124,164 L116,84 L100,72 Z\" fill=\"#7fb3e0\"/><circle cx=\"32\" cy=\"172\" r=\"8\" fill=\"#e0ac84\"/><circle cx=\"118\" cy=\"172\" r=\"8\" fill=\"#e0ac84\"/><path d=\"M67,58 h16 v16 h-16 Z\" fill=\"#e0ac84\"/><ellipse cx=\"75\" cy=\"40\" rx=\"20\" ry=\"24\" fill=\"#e0ac84\"/><path d=\"M54,38 Q52,12 75,12 Q98,12 96,38 Q88,26 75,26 Q62,26 54,38 Z\" fill=\"#33241a\"/></g><circle cx=\"67\" cy=\"40\" r=\"2.6\" fill=\"#222\"/><circle cx=\"83\" cy=\"40\" r=\"2.6\" fill=\"#222\"/><path d=\"M67,51 q8,6 16,0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"4\" y1=\"294\" x2=\"146\" y2=\"294\" stroke=\"#222\" stroke-width=\"3\"/>'), work=choices([\"5 cm\", \"5 inches\", \"5 feet\", \"5 meters\"]), a=\"5 feet\", notes=\"THINK ALOUD: All the numbers are 5, so I look at the unit. 5 cm is a finger. 5 inches is about a hand. 5 meters is taller than the room. 5 feet fits.\")",
+   "g": {
+    "intro": "In this problem we choose the best height from 4 choices.",
+    "teach": "The number is always 5. The unit decides the size.",
+    "how": [
+     "5 cm is about a finger. Too short.",
+     "5 inches is about a hand. Too short.",
+     "5 meters is taller than the room. Too tall.",
+     "5 feet is 5 rulers. Circle 5 feet."
+    ],
+    "say": "All say 5. / I look at the *unit*. | 5 rulers is about / as tall as a teacher. / I circle [5 feet].",
+    "tier": "Choice of 2: 5 inches or 5 feet? Hold up a ruler.",
+    "watch": "Circling 5 meters. Response: “A door is about 2 meters. Is a teacher taller than a door?”",
+    "concrete": [
+     "Show 5 cm and 5 inches on a ruler.",
+     "Hold 1-foot rulers end to end beside the teacher. Count to 5.",
+     "Hold up 1 meter stick. 5 of them go past the ceiling."
+    ],
+    "visual": [
+     "Point to the teacher on the slide.",
+     "Draw 5 rulers end to end, from the floor to the head."
+    ],
+    "words": "Same number, different units. Which one fits a teacher?",
+    "best": [
+     {
+      "k": "ruler",
+      "unit": "in",
+      "length": 12,
+      "start": 0,
+      "end": 5,
+      "job": {
+       "t": "bars",
+       "L": [
+        "5 cm",
+        "5 inches",
+        "5 feet",
+        "5 meters"
+       ],
+       "ask": "about",
+       "thing": {
+        "n": "teacher",
+        "v": "5 feet"
+       }
+      }
+     },
+     {
+      "k": "unitmeasure",
+      "mode": "height",
+      "items": [
+       {
+        "name": "teacher",
+        "len": 5,
+        "color": "blue"
+       }
+      ],
+      "unit": "cubes",
+      "units": true,
+      "job": {
+       "t": "fit",
+       "n": "teacher",
+       "v": 5,
+       "box": "1 foot",
+       "u": "feet",
+       "say": "5 feet",
+       "no": "A teacher is about 60 inches. That is a lot to count.",
+       "know": "It is taller than you. A foot is about as long as a big shoe.",
+       "why": "A big thing needs a big unit.",
+       "h": 1
+      }
+     },
+     {
+      "k": "convert",
+      "pair": "ft-in",
+      "rows": [
+       1,
+       2,
+       5
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "All the numbers are 5, so I look at the unit.",
+    "ask": "Which one fits a teacher?",
+    "right": "5 feet",
+    "mistake": "Circles 5 meters: does not know that 1 meter is about 3 feet."
+   },
+   "steps": {
+    "goal": "We find: about how tall a teacher is.",
+    "steps": [
+     "5 cm is about as long as a finger. Too short.",
+     "5 inches is about as long as a hand. Too short.",
+     "5 meters is taller than the room. Too tall.",
+     "So a teacher is about 5 feet tall. Circle 5 feet."
+    ],
+    "why": "5 feet is 5 rulers, end to end. That is about as tall as a teacher.",
+    "say": [
+     "5 inches is too short.",
+     "5 meters is too tall.",
+     "A teacher is about 5 feet tall."
+    ],
+    "answer": "5 feet",
+    "keep": [
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           5,
+           "",
+           "r"
+          ]
+         ],
+         "lab": "5 cm"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "5 cm",
+           "dim"
+          ],
+          "5 inches",
+          "5 feet",
+          "5 meters"
+         ],
+         {
+          "per": 4
+         }
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           5,
+           "",
+           "r"
+          ]
+         ],
+         "lab": "5 cm"
+        },
+        {
+         "parts": [
+          [
+           12.7,
+           "",
+           "g"
+          ]
+         ],
+         "lab": "5 inches"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "5 cm",
+           "dim"
+          ],
+          [
+           "5 inches",
+           "dim"
+          ],
+          "5 feet",
+          "5 meters"
+         ],
+         {
+          "per": 4
+         }
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           5,
+           "",
+           "r"
+          ]
+         ],
+         "lab": "5 cm"
+        },
+        {
+         "parts": [
+          [
+           12.7,
+           "",
+           "g"
+          ]
+         ],
+         "lab": "5 inches"
+        },
+        {
+         "parts": [
+          [
+           152,
+           "",
+           "b"
+          ]
+         ],
+         "lab": "5 feet"
+        },
+        {
+         "parts": [
+          [
+           500,
+           "",
+           "y"
+          ]
+         ],
+         "lab": "5 meters"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "5 cm",
+           "dim"
+          ],
+          [
+           "5 inches",
+           "dim"
+          ],
+          "5 feet",
+          [
+           "5 meters",
+           "dim"
+          ]
+         ],
+         {
+          "per": 4
+         }
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           5,
+           "",
+           "r"
+          ]
+         ],
+         "lab": "5 cm"
+        },
+        {
+         "parts": [
+          [
+           12.7,
+           "",
+           "g"
+          ]
+         ],
+         "lab": "5 inches"
+        },
+        {
+         "parts": [
+          [
+           152,
+           "",
+           "b"
+          ]
+         ],
+         "lab": "5 feet"
+        },
+        {
+         "parts": [
+          [
+           500,
+           "",
+           "y"
+          ]
+         ],
+         "lab": "5 meters"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "5 cm",
+           "dim"
+          ],
+          [
+           "5 inches",
+           "dim"
+          ],
+          [
+           "5 feet",
+           "now"
+          ],
+          [
+           "5 meters",
+           "dim"
+          ]
+         ],
+         {
+          "per": 4
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Look at 5 cm and 5 inches. Hold them up to a teacher.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            5,
+            "",
+            "r"
+           ]
+          ],
+          "lab": "5 cm"
+         },
+         {
+          "parts": [
+           [
+            12.7,
+            "",
+            "g"
+           ]
+          ],
+          "lab": "5 inches"
+         },
+         {
+          "parts": [
+           [
+            152,
+            "",
+            "w"
+           ]
+          ],
+          "lab": "teacher"
+         }
+        ]
+       }
+      ],
+      [
+       "Hold 5 rulers end to end, from the floor up. Each ruler is 1 foot.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "teacher",
+          "parts": [
+           [
+            5,
+            "?",
+            "w"
+           ]
+          ]
+         },
+         {
+          "lab": "rulers",
+          "parts": [
+           [
+            1,
+            "1 foot",
+            "o"
+           ],
+           [
+            1,
+            "1 foot",
+            "g"
+           ],
+           [
+            1,
+            "1 foot",
+            "o"
+           ],
+           [
+            1,
+            "1 foot",
+            "g"
+           ],
+           [
+            1,
+            "1 foot",
+            "o"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a bar for the teacher. Draw 1 ruler. It is 1 foot.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "teacher",
+          "parts": [
+           [
+            5,
+            "?",
+            "w"
+           ]
+          ]
+         },
+         {
+          "lab": "rulers",
+          "parts": [
+           [
+            1,
+            "1 foot",
+            "o"
+           ],
+           [
+            4,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Draw more rulers. How many rulers so far?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "teacher",
+          "parts": [
+           [
+            5,
+            "?",
+            "w"
+           ]
+          ]
+         },
+         {
+          "lab": "rulers",
+          "parts": [
+           [
+            1,
+            "1 foot",
+            "o"
+           ],
+           [
+            1,
+            "1 foot",
+            "g"
+           ],
+           [
+            1,
+            "1 foot",
+            "o"
+           ],
+           [
+            2,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So go on to the top. Which unit fits: cm, inches, feet or meters?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "teacher",
+          "parts": [
+           [
+            5,
+            "?",
+            "w"
+           ]
+          ]
+         },
+         {
+          "lab": "rulers",
+          "parts": [
+           [
+            1,
+            "1 foot",
+            "o"
+           ],
+           [
+            1,
+            "1 foot",
+            "g"
+           ],
+           [
+            1,
+            "1 foot",
+            "o"
+           ],
+           [
+            1,
+            "1 foot",
+            "g"
+           ],
+           [
+            1,
+            "1 foot",
+            "o"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "Five 1-foot rulers, 1 meter stick",
+   "show": {
+    "v": [],
+    "pick": [
+     2
+    ]
+   }
+  }
+ }
+}

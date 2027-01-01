@@ -12,9 +12,10 @@
 //   node lessons/_kit/handoff/team/tests/inverse_steps_test.js PORT --all 1/8 --record   (one eighth of every page; writes
 //        handoff/inverse-ops/routed-1of8.json for inverse_scan.py list)
 // Serve the repo root first: python3 -m http.server PORT
+require('./teacher_view.js');
 const fs = require('fs'), path = require('path');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
-const { chromium } = require(PW);
+const { chromium } = require('./long_steps');
 const PORT = +(process.argv[2] || 8977), ARGS = process.argv.slice(3);
 const ALL = ARGS.includes('--all'), RECORD = ARGS.includes('--record'), SH = (ARGS.find(a => /^\d+\/\d+$/.test(a)) || '1/1').split('/').map(Number);
 const ROOT = path.resolve(__dirname, '../../../../..');
@@ -24,8 +25,8 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 const WORDS = /—|\btests?\b|regroup|borrow/i;
 const CASES = [
   { url: 'lessons/paper/?src=lessons/papers/g3-understand-the-whole/homework-core.json', q: 'q-14', ans: '17', route: 'columns', M: 6, ex: true },
-  { url: 'lessons/paper/?src=lessons/papers/g3-partition-a-mixed-number/homework-core.json', q: 'q-12', ans: '6', route: 'count on', M: 3 },
-  { url: 'lessons/paper/?src=lessons/papers/g3-6-times-table-and-division-facts/homework-core.json', q: 'q-14', ans: '23', route: 'columns', M: 6, ex: true }
+  { url: 'lessons/paper/?src=lessons/papers/g2-add-10s-across-a-100/homework-core.json', q: 'q-14', ans: '7', route: 'count on', M: 3 },
+  { url: 'lessons/paper/?src=lessons/papers/g2-add-two-numbers-across-a-100/homework-core.json', q: 'q-12', ans: '9', route: 'columns', M: 5 }
 ];
 const VIEW = () => { const b = document.querySelector('.ps-layer'); if (!b) return null; const r = b.getBoundingClientRect();
   const t = e => e ? e.textContent.replace(/\s+/g, ' ').trim() : '';

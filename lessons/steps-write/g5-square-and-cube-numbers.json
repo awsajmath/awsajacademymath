@@ -31,22 +31,28 @@
   "answer": "2³ = 8."
  },
  "ido-2": {
-  "goal": "We find: 3³.",
+  "goal": "We write 3 × 3 × 3 with a small number, then find it.",
   "steps": [
-   "3³ means 3 × 3 × 3.",
-   "1 layer is 3 rows of 3: 3 × 3 = 9.",
-   "There are 3 layers: 9 × 3.",
-   "So 3³ = 9 × 3 = 27."
+   "Count the threes: 3 × 3 × 3 has 3 threes.",
+   "Write 3 with a small 3: 3³.",
+   "1 layer is 3 × 3 = 9.",
+   "So 3 layers are 9 × 3 = 27. 3³ = 27."
   ],
-  "why": "3 layers of 9 cubes make 27.",
+  "why": "The small number tells how many times we multiply the same number.",
   "say": [
-   "1 layer is 3 × 3.",
-   "There are 3 layers.",
+   "Count the threes: 3.",
+   "Write 3 cubed.",
    "3 cubed is 27."
   ],
-  "answer": "3³ = 27."
+  "answer": "3 × 3 × 3 = 3³ = 27.",
+  "keep": [[{"k": "box", "l": 3, "w": 3, "h": 3, "cubes": true, "labs": ["3", "3", "3"]}, {"k": "eq", "rows": ["3 × 3 × 3"], "size": 40}], [{"k": "box", "l": 3, "w": 3, "h": 3, "cubes": true, "labs": ["3", "3", "3"]}, {"k": "gk", "p": [["eq", "3 × 3 × 3 = {b:3³}", 40]]}], [{"k": "box", "l": 3, "w": 3, "h": 1, "cubes": true, "t": "1 layer: 3 × 3 = 9 cubes"}, {"k": "eq", "rows": ["3 × 3 = 9"], "size": 36}], [{"k": "box", "l": 3, "w": 3, "h": 3, "cubes": true, "labs": ["3", "3", "3"]}, {"k": "gk", "p": [["eq", "3³ = 9 × 3 = {b:27}", 40]]}]],
+  "boxes": [
+   "3³",
+   "27"
+  ]
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "What is 3 × 3?"},
   "goal": "We decide: is 9 a square number?",
   "steps": [
    "A square number makes a full square.",
@@ -95,6 +101,7 @@
   "fill": ["25", "125"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "We have 3 rows of 3. How many in all?"},
   "goal": "We decide: is Eman right that 3² = 6?",
   "steps": [
    "3² means 3 × 3, not 3 × 2.",
@@ -205,40 +212,29 @@
   "answer": "4³ = 64."
  },
  "youdo-3": {
-  "boxes": [">", "="],
-  "goal": "We decide: <, > or = for 3² and 2³, and for 4² and 2⁴.",
+  "goal": "We compare: 3² and 2³, then 4² and 3³.",
   "steps": [
-   "3² = 3 × 3 = 9.",
-   "2³ = 2 × 2 × 2 = 8. Compare: 9 > 8.",
-   "4² = 4 × 4 = 16.",
-   "2⁴ = 2 × 2 × 2 × 2 = 16. Compare: 16 = 16.",
-   "So 3² > 2³ and 4² = 2⁴."
+   "3² = 3 × 3 = 9. 2³ = 2 × 2 × 2 = 8.",
+   "9 is greater than 8: 3² > 2³.",
+   "4² = 4 × 4 = 16. 3³ = 3 × 3 × 3 = 27.",
+   "So 16 is less than 27: 4² < 3³."
   ],
-  "why": "9 is greater than 8, and both 4² and 2⁴ are 16.",
+  "why": "We compare the values, not the big digits.",
   "say": [
-   "I work out each side first.",
-   "9 > 8.",
-   "16 = 16."
+   "Find each number first.",
+   "9 is greater than 8.",
+   "16 is less than 27."
   ],
-  "answer": "3² = 9 and 2³ = 8, so 3² > 2³. 4² and 2⁴ are both 16, so 4² = 2⁴.",
-  "pic": {
-   "fp": "1fg9wsw",
-   "make": [
-    ["Make 3² with cubes: 3 rows of 3. Count the cubes.", {"k": "arr", "r": 3, "c": 3, "as": "cube", "side": "3", "top": "3"}],
-    ["Make 2³: 2 long, 2 wide and 2 high. Count 2 layers of 4. Which is more?", {"k": "box", "l": 2, "w": 2, "h": 2, "cubes": true}],
-    ["Make 4²: 4 rows of 4. Count the cubes.", {"k": "arr", "r": 4, "c": 4, "as": "cube", "side": "4", "top": "4"}],
-    ["Make 2⁴: 2 × 2 × 2 × 2. That is 2 groups of 8. Which is more, or are they equal?", {"k": "grp", "n": 2, "each": 8, "as": "cube", "names": "2 × 2 × 2"}]
-   ],
-   "see": [
-    ["Write each one as a product. The small number tells how many to multiply.", {"k": "eq", "rows": ["3^2 = 3 × 3", "2^3 = 2 × 2 × 2", "4^2 = 4 × 4", "2^4 = 2 × 2 × 2 × 2"], "size": 30}],
-    ["Draw 3² as 3 groups of 3. Draw 2³ as 4 groups of 2. Compare the bars.", {"k": "bar", "rows": [{"lab": "3^2", "n": [3, 3, "3", "o"]}, {"lab": "2^3", "n": [4, 2, "2", "g"]}]}],
-    ["Draw 4² as 4 groups of 4. Draw 2⁴ as 8 groups of 2. Compare the bars.", {"k": "bar", "rows": [{"lab": "4^2", "n": [4, 4, "4", "o"]}, {"lab": "2^4", "n": [8, 2, "2", "g"]}]}],
-    ["So write <, > or = in each box.", {"k": "eq", "rows": ["3^2 ? 2^3", "4^2 ? 2^4"]}]
-   ]
-  },
-  "fill": [">", "="]
+  "answer": "3² > 2³ and 4² < 3³.",
+  "keep": [{"k": "eq", "rows": ["3² = 3 × 3 = 9", "2³ = 2 × 2 × 2 = 8"], "size": 34}, {"k": "gk", "p": [["eq", "9 > 8", 40], ["eq", "3² {b:>} 2³", 40]]}, {"k": "eq", "rows": ["4² = 4 × 4 = 16", "3³ = 3 × 3 × 3 = 27"], "size": 34}, {"k": "gk", "p": [["eq", "16 < 27", 40], ["eq", "4² {b:<} 3³", 40]]}],
+  "boxes": [
+   ">",
+   "<"
+  ],
+  "pic": {"make": [["Make 3 rows of 3 counters.", {"k": "arr", "r": 3, "c": 3}], ["Make a 2 by 2 by 2 cube with cubes.", {"k": "box", "l": 2, "w": 2, "h": 2, "cubes": true, "labs": ["2", "2", "2"]}]], "see": [["Which has more: the square for 3² or the cube for 2³?", [{"k": "arr", "r": 3, "c": 3, "as": "sq"}, {"k": "box", "l": 2, "w": 2, "h": 2, "cubes": true}]], ["Now look at the square for 4² and the cube for 3³.", [{"k": "arr", "r": 4, "c": 4, "as": "sq"}, {"k": "box", "l": 3, "w": 3, "h": 3, "cubes": true}]]]}
  },
  "youdo-4": {
+  "asks": {"n": 5, "1": "What are the first cube numbers?"},
   "goal": "We decide: which are cube numbers?",
   "steps": [
    "A cube number is a number × itself × itself.",
@@ -271,6 +267,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "What is 1 × 1? Does it change when we × 1 again?"},
   "goal": "We decide: what is 1³?",
   "steps": [
    "1³ means 1 × 1 × 1.",
@@ -301,36 +298,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: 10² and 10³, and the difference.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "10² means 10 × 10.",
-   "10³ means 10 × 10 × 10: 100 × 10.",
-   "Difference: 1,000 − 100.",
-   "So 10² = 100, 10³ = 1,000, and the difference is 900."
+   "Choose 6². 6 × 6 = 36.",
+   "We need a little more than 4.",
+   "3² = 3 × 3 = 9.",
+   "So 6² + 3² = 36 + 9 = 45. There are other ways too."
   ],
-  "why": "10 × 10 = 100, 100 × 10 = 1,000 and 1,000 − 100 = 900.",
+  "why": "A square number is a number × itself.",
   "say": [
-   "10 squared is 100.",
-   "10 cubed is 1,000.",
-   "1,000 − 100 = 900."
+   "Find each square first.",
+   "Then add.",
+   "6² + 3² = 45"
   ],
-  "answer": "10² = 100 and 10³ = 1,000. The difference is 900.",
-  "pic": {
-   "fp": "2o4ai3",
-   "make": [
-    ["Take a hundred square. It is 10 rows of 10. This is 10².", {"k": "sq100", "n": 100, "names": ["10^2"]}],
-    ["Stack 10 of these layers. It is 10 long, 10 wide and 10 high. This is 10³.", {"k": "box", "l": 10, "w": 10, "h": 10, "cubes": true, "fill": 10}],
-    ["The difference: take 1 layer of 10² away from the top. Count the layers that are left.", {"k": "box", "l": 10, "w": 10, "h": 10, "cubes": true, "fill": 9}]
-   ],
-   "see": [
-    ["10² is 10 × 10. Draw 10 rows of 10.", {"k": "arr", "r": 10, "c": 10, "as": "sq", "side": "10", "top": "10"}],
-    ["10³ is 10 × 10 × 10. The cube has 10 layers. The blue layer is 10².", {"k": "box", "l": 10, "w": 10, "h": 10, "cubes": true, "fill": 1}],
-    ["Draw the 10 layers in a bar. Each part is 10².", {"k": "bar", "rows": [{"top": "10^3", "n": [10, 100, "10^2", "g"]}]}],
-    ["To find the difference, cross out one part for 10².", {"k": "bar", "rows": [{"top": "10^3", "parts": [[100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "", "n", "x"]], "under": [[0, 8, "?"], [9, 9, "10^2"]]}]}],
-    ["So write 10², 10³ and the part that is left.", [{"k": "bar", "rows": [{"top": "10^3", "parts": [[100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "", "n", "x"]], "under": [[0, 8, "?"], [9, 9, "10^2"]]}]}, {"k": "eq", "rows": ["10^2 = ?", "10^3 = ?"], "size": 30}]]
-   ]
-  },
-  "fill": ["900", "100", "1,000"]
+  "answer": "6² + 3² = 45 · 7² + 2² = 53 · 5² + 5² = 50. Also 7² + 1², 7² + 3², 6² + 4² and 5² + 4².",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6² + ?² = ?"]}]], "write": [{"k": "eq", "rows": ["6² + ?² = ?"]}, {"k": "eq", "rows": ["6² + ?² = ?"]}, {"k": "eq", "rows": ["6² + 3² = ?"]}, {"k": "eq", "rows": ["6² + 3² = 45", "7² + 2² = 53", "5² + 5² = 50"]}]}
  },
  "exit-0": {
   "goal": "We find: 8² and 6³.",
@@ -351,22 +333,24 @@
   "keep": [[{"k": "arr", "r": 8, "c": 8, "as": "sq", "top": "8", "side": "8", "h": 260}, {"k": "eq", "rows": ["8² = 8 × 8 = ?"], "size": 36}], [{"k": "box", "l": 6, "w": 6, "h": 6, "cubes": true, "labs": ["6", "6", "6"]}, {"k": "eq", "rows": ["6³ = 6 × 6 × 6 = ?"], "size": 36}], [{"k": "box", "l": 6, "w": 6, "h": 1, "cubes": true, "t": "1 layer: 6 × 6 = 36 cubes"}, {"k": "eq", "rows": ["36 × 6 = 180 + 36 = ?"], "size": 36}], [{"k": "gk", "p": [["eq", "8² = 8 × 8 = {b:64}", 36], ["eq", "6³ = 6 × 6 × 6 = {b:216}", 36]]}, {"k": "box", "l": 6, "w": 6, "h": 6, "cubes": true, "labs": ["6", "6", "6"]}]]
  },
  "exit-1": {
-  "goal": "We decide: is 4² = 8 true or false?",
+  "goal": "We write 9 × 9 × 9 and 12 × 12 with a small number.",
   "steps": [
-   "4² means 4 × 4, not 4 × 2.",
-   "Count in 4s: 4, 8, 12, 16.",
-   "4 × 2 = 8 is a different calculation.",
-   "So circle False, because 4² = 4 × 4 = 16."
+   "Count the nines in 9 × 9 × 9: 3.",
+   "Write 9 with a small 3: 9³.",
+   "Count the twelves in 12 × 12: 2.",
+   "So 9 × 9 × 9 = 9³ and 12 × 12 = 12²."
   ],
-  "why": "4 rows of 4 make 16, not 8.",
+  "why": "The small number tells how many times we multiply the same number.",
   "say": [
-   "4 squared is 4 × 4.",
-   "Not 4 × 2.",
-   "4 squared is 16."
+   "3 nines: 9 cubed.",
+   "2 twelves: 12 squared."
   ],
-  "answer": "False, because 4² = 4 × 4 = 16.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
-  "keep": [[{"k": "arr", "r": 4, "c": 4, "as": "dot", "top": "4", "side": "4"}, {"k": "eq", "rows": ["4² = 4 × 4"], "size": 36}], [{"k": "arr", "r": 4, "c": 4, "as": "dot", "top": "4", "side": "4"}, {"k": "line", "lo": 0, "hi": 16, "step": 4, "jumps": [[0, 4, ""], [4, 8, ""], [8, 12, ""], [12, 16, ""]], "h": 130}], [{"k": "arr", "r": 4, "c": 2, "as": "dot", "top": "2", "side": "4"}, {"k": "eq", "rows": ["4 × 2 = 8"], "size": 36}], [{"k": "arr", "r": 4, "c": 4, "as": "dot", "top": "4", "side": "4"}, {"k": "gk", "p": [["eq", "4² = 4 × 4 = {b:16}", 36]]}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]], {"per": 4}]]}]]
+  "answer": "9 × 9 × 9 = 9³ and 12 × 12 = 12².",
+  "keep": [{"k": "cards", "items": ["9", "9", "9"]}, {"k": "gk", "p": [["eq", "9 × 9 × 9 = {b:9³}", 40]]}, {"k": "cards", "items": ["12", "12"]}, {"k": "gk", "p": [["eq", "9 × 9 × 9 = {b:9³}", 40], ["eq", "12 × 12 = {b:12²}", 40]]}],
+  "boxes": [
+   "9³",
+   "12²"
+  ]
  },
  "youdo-7": {
   "goal": "We find: the square numbers between 100 and 200.",
@@ -463,7 +447,7 @@
   "answer": "3 × 4 × 2 = 24."
  },
  "warm-3": {
-  "goal": "We find: 1,250 × 4 = .",
+  "goal": "We find: 1,250 × 4 = ?",
   "steps": [
    "Write 1,250 with 4 under the ones.",
    "Ones: 0 × 4 = 0. Write 0.",
@@ -482,6 +466,7 @@
   "answer": "1,250 × 4 = 5,000."
  },
  "warm-2": {
+  "asks": {"n": 5, "3": "Does 13 have any factors besides 1 and 13?"},
   "goal": "We decide: which number is prime?",
   "steps": [
    "A prime number has exactly 2 factors: 1 and itself.",
@@ -543,7 +528,7 @@
    "9 squared is 81."
   ],
   "answer": "9² = 81.",
-  "pic": {"first": true, "make": [["Make 1 row of 9 tiles.", {"k": "arr", "r": 1, "c": 9, "as": "sq"}], ["Make 9 rows of 9. It is a full square.", {"k": "arr", "r": 9, "c": 9, "as": "sq", "side": "9", "top": "9"}], ["Count by 9s, one row at a time. How many tiles?", {"k": "arr", "r": 9, "c": 9, "as": "sq", "side": "9", "top": "9"}]], "see": [["Look at the picture. There are 9 rows and 9 columns.", {"k": "own", "marks": []}], ["9² means 9 × 9.", {"k": "eq", "rows": ["9² = 9 × 9"]}], ["So count 9 rows of 9. Write the number.", [{"k": "arr", "r": 9, "c": 9, "as": "sq", "side": "9", "top": "9"}, {"k": "eq", "rows": ["9 × 9 = ?"]}]]], "write": [{"k": "eq", "rows": ["9² = 9 × 9"]}, {"k": "own", "marks": []}, [{"k": "arr", "r": 9, "c": 9, "as": "sq", "side": "9", "top": "9"}, {"k": "eq", "rows": ["9 × 9 = ?"]}]]}
+  "pic": {"first": true, "make": [["Make 1 row of 9 tiles.", {"k": "arr", "r": 1, "c": 9, "as": "sq"}], ["Make 9 rows of 9. It is a full square.", {"k": "arr", "r": 9, "c": 9, "as": "sq", "side": "9", "top": "9"}], ["Count by 9s, one row at a time. How many tiles?", {"k": "arr", "r": 9, "c": 9, "as": "sq", "side": "9", "top": "9"}]], "see": [["Look at the picture. There are 9 rows and 9 columns.", {"k": "own", "marks": []}], ["9² means 9 × 9.", {"k": "eq", "rows": ["9² = 9 × 9"]}], ["So count 9 rows of 9. Write the number.", [{"k": "arr", "r": 9, "c": 9, "as": "sq", "side": "9", "top": "9"}, {"k": "eq", "rows": ["9 × 9 = ?"]}]]], "write": [{"k": "eq", "rows": ["9² = 9 × 9"]}, {"k": "own", "marks": []}, [{"k": "arr", "r": 9, "c": 9, "as": "sq", "side": "9", "top": "9"}, {"k": "eq", "rows": ["9 × 9 = 81"]}]]}
  },
  "youdo-9": {
   "boxes": ["<", "="],
@@ -567,5 +552,22 @@
    "<",
    "="
   ]
+ },
+ "youdo-10": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "2³ = 8 and 4³ = 64.",
+   "The square must be between 8 and 64.",
+   "The squares 9, 16, 25, 36 and 49 fit.",
+   "So the numbers are 3, 4, 5, 6 and 7."
+  ],
+  "why": "8² is 64. It is equal to 4³, not less.",
+  "say": [
+   "Find 2³ and 4³ first.",
+   "The numbers are 3,",
+   "4, 5, 6 and 7."
+  ],
+  "answer": "3, 4, 5, 6 and 7. There are 5 numbers.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2³ < ?² < 4³"]}]], "write": [{"k": "eq", "rows": ["2³ < ?² < 4³"]}, {"k": "eq", "rows": ["2³ < ?² < 4³"]}, {"k": "eq", "rows": ["2³ < ?² < 4³"]}, {"k": "eq", "rows": ["2³ < 3² < 4³", "2³ < 4² < 4³", "2³ < 5² < 4³", "2³ < 6² < 4³", "2³ < 7² < 4³"]}]}
  }
 }

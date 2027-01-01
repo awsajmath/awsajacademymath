@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Multiply for area and add for perimeter.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the area of the 7 cm by 5 cm rectangle?",
    "look_for": {
-    "right": "Area: 35 square cm. Perimeter: 24 cm.",
-    "mistake": "Writes 12 cm for the perimeter: adds only 2 sides."
+    "right": "Ali: Area: 35 square cm. Perimeter: 24 cm.",
+    "mistake": "Lulwa: adds only 2 sides."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "Is the first sentence true?",
    "look_for": {
     "right": "False (see A and B); True",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles True: thinks the same area means the same perimeter."
    }
   },
   {
@@ -132,8 +132,8 @@
    "say": "Now try this one on your own.",
    "ask": "What is the perimeter?",
    "look_for": {
-    "right": "Area: 24 square cm",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Area: 24 square cm · Perimeter: 22 cm",
+    "mistake": "Mixes them up: adds for area, multiplies for perimeter."
    }
   },
   {
@@ -141,8 +141,8 @@
    "say": "Now try this one on your own.",
    "ask": "What is the area?",
    "look_for": {
-    "right": "Area: 9 × 3 = 27 and 5 × 3 = 15, so 42 square m",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Area: 9 × 3 = 27 and 5 × 3 = 15, so 42 square m · Perimeter: 9 + 3 + 4 + 3 + 5 + 6 = 30 m",
+    "mistake": "Multiplies the 2 longest sides only."
    }
   },
   {
@@ -150,8 +150,8 @@
    "say": "Now try this one on your own.",
    "ask": "Which way has the greatest area?",
    "look_for": {
-    "right": "Length + width = 10: e.g",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Length + width = 10: e.g. 9 by 1 (9), 7 by 3 (21), 5 by 5 (25 square m, the greatest)",
+    "mistake": "Finds 2 rectangles that do not use 20 m."
    }
   },
   {
@@ -166,23 +166,14 @@
   {
    "n": 19,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is the perimeter of 7 cm by 4 cm?",
+   "ask": "Where can we split the shape?",
    "look_for": {
-    "right": "Area: 28 square cm. Perimeter: 22 cm.",
-    "mistake": "Adding only 2 sides: 11 cm."
+    "right": "Area: 40 square cm. Perimeter: 34 cm.",
+    "mistake": "Writes 70 for the area: does 10 × 7, as if it is 1 full rectangle."
    }
   },
   {
    "n": 20,
-   "say": "Check each sentence with a rectangle.",
-   "ask": "Is the first sentence true?",
-   "look_for": {
-    "right": "False (5 by 1 and 4 by 2: the same perimeter, not the same area); True",
-    "mistake": "Circles True for the first sentence: thinks the same distance around means the same number of squares."
-   }
-  },
-  {
-   "n": 21,
    "say": "A square has 4 equal sides.",
    "ask": "What is the area?",
    "look_for": {
@@ -191,12 +182,21 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "A fence goes around the outside.",
    "ask": "Do we need the area or the perimeter?",
    "look_for": {
     "right": "perimeter",
     "mistake": "Circles area: thinks the fence covers the grass inside the garden."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Check each sentence with a rectangle.",
+   "ask": "Is the first sentence true?",
+   "look_for": {
+    "right": "False (5 by 1 and 4 by 2: the same perimeter, not the same area); True",
+    "mistake": "Circles True for the first sentence: thinks the same distance around means the same number of squares."
    }
   },
   {
@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Multiply for area and add for perimeter.",
-   "ask": "What is the area of the classroom?",
-   "look_for": {
-    "right": "Area: 9 × 8 = 72 square feet. Perimeter: 9 + 8 + 9 + 8 = 34 feet.",
-    "mistake": "Writes 34 square feet for the area: adds the sides instead of multiplying."
-   }
-  },
-  {
-   "n": 26,
    "say": "Split the shape into 2 rectangles.",
    "ask": "What is the area?",
    "look_for": {
     "right": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm. Perimeter: 5 + 3 + 3 + 3 + 8 + 6 = 28 cm.",
     "mistake": "Multiplying 8 × 6 = 48."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Count squares for area. Count sides for perimeter.",
+   "ask": "How can you break 10 into 2 rectangles?",
+   "look_for": {
+    "right": "Shape 1: perimeter = 14 · Shape 2: perimeter = 16. L shapes in a 3 by 4 rectangle have perimeter 14.",
+    "mistake": "Counts the squares inside for the perimeter."
    }
   }
  ]

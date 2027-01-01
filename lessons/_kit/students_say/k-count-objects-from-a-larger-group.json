@@ -1,7 +1,7 @@
 {
  "slug": "k-count-objects-from-a-larger-group",
  "scripts": {
-  "75445155e0": "*Add 1* gives / the next number. | 3 and 1 make [4].",
+  "0fd7f98f20": "Counting forward, / each number is *1 more*. | 4, 5, 6, / [7].",
   "2b0fc158c3": "A circle is *round*. / It has no corners. | I circle / [the round shape].",
   "5c53536468": "*Line up* the ends. / Longer goes further. | The [top] pencil / is longer.",
   "ea4ccdc5d5": "The *heavier* side / goes down. | The [book] is heavier.",
@@ -27,6 +27,9 @@
   "f8b05df092": "*Count out 4* means / take only 4. | Noor is [not right]. / Noor needs [4] cubes.",
   "8c9c76d35d": "I touch each apple *once*. | There are [7] apples. / I write [7].",
   "7624555bf6": "I touch each frog *once*. | There are [8] frogs. / I write [8].",
-  "fb3ec3d794": "*Circle 6* means / a group of 6. | Ebtisam is [not right]. / I ring [all 6] bears."
+  "fb3ec3d794": "*Circle 6* means / a group of 6. | Ebtisam is [not right]. / I ring [all 6] bears.",
+  "8bc15abe46": "1, 2 are done. / I touch only *red*. | 3, 4, [5]. / There are [5] red cubes.",
+  "a38027da46": "Circle as many as you want, / but not all. | [5] circled. / [3] not circled.",
+  "8b1aae474f": "Count 3 balls. / Then stop. | Each box has [3] circled balls."
  }
 }

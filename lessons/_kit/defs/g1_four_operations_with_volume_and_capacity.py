@@ -210,7 +210,7 @@ def S(concrete, visual, say, tools, ideas=None):
 
 def TOT(a, b):
     return S([f"Pour {a} mL into one measuring pitcher and {b} mL into another.", "Build each amount with base 10: tens and ones.", f"Pour them together. Read the pitcher: {a + b} mL."],
-             [f"Draw a bar model: {a} and {b} are the parts.", f"Add tens, then ones: {a + b}."], f"“Total means put together. {a} mL and {b} mL make {a + b} mL.”", [JUG(a + b), BAR("?", [a, b])])
+             [f"Draw a bar model: {a} and {b} are the parts.", f"Add ones, then tens: {a + b}."], f"“Total means put together. {a} mL and {b} mL make {a + b} mL.”", [JUG(a + b), BAR("?", [a, b])])
 
 
 def DIF(a, b):
@@ -234,7 +234,7 @@ def TWO(a, b, c):
 SUP = {
     "prereq": [
         S(["Pour water into a measuring pitcher.", "Put a finger on each line from the bottom: 10, 20, 30, 40."], ["Draw the beaker. Write 10, 20, 30 ... on the lines.", "Mark the water at 40."], "“Each line is 10 mL.”", [JUG(40)]),
-        S(["Build 70 with 7 rods and 15 with 1 rod and 5 cubes.", "Put the rods together: 8. Add the cubes: 85."], ["Draw a number line. Jump 10 from 70, then 5."], "“Add the tens, then the ones.”", [B10(70, 15), {"k": "bundles", "tens": 8, "ones": 5}]),
+        S(["Build 70 with 7 rods and 15 with 1 rod and 5 cubes.", "Put the rods together: 8. Add the cubes: 85."], ["Draw a number line. Jump 10 from 70, then 5."], "“Add the ones, then the tens.”", [B10(70, 15), {"k": "bundles", "tens": 8, "ones": 5}]),
         S(["Take 3 ten rods. Share them onto 2 plates: 1 each, 1 left.", "Swap the last rod for 10 cubes: 5 each.", "Each plate: 15."], ["Draw a bar of 30 in 2 equal parts.", "Write 15 in each: 15 + 15 = 30."],
           "“Half of 30 is 15, because 15 + 15 = 30.”", [{"k": "equalgroups", "groups": 2, "each": 15, "total": 30}]),
     ],

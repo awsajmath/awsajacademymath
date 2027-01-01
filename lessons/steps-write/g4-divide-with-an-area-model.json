@@ -16,20 +16,20 @@
   "answer": "96 ÷ 4 = 24."
  },
  "ido-1": {
-  "goal": "We find: 75 ÷ 5 = ?",
+  "goal": "We find: 135 ÷ 3 = ?",
   "steps": [
-   "Write 5 on the side and 75 inside.",
-   "Tens of 5: count in 50s: 50. Take 50 away. 25 is left.",
-   "Count in 5s to 25: 5, 10, 15, 20, 25. Nothing is left.",
-   "So 10 + 5 = 15. 75 ÷ 5 = 15."
+   "Write 3 on the side and 135 inside.",
+   "Tens of 3: count in 30s: 30, 60, 90, 120. Take 120 away. 15 is left.",
+   "Count in 3s to 15: 3, 6, 9, 12, 15. Nothing is left.",
+   "So 40 + 5 = 45. 135 ÷ 3 = 45."
   ],
-  "why": "We take away the biggest groups of 5 first. The parts on top add to the answer.",
+  "why": "We take away the biggest groups of 3 first. The parts on top add to the answer.",
   "say": [
-   "Take away big groups of 5.",
+   "Take away big groups of 3.",
    "Add the parts on top.",
-   "75 ÷ 5 = 15."
+   "135 ÷ 3 = 45."
   ],
-  "answer": "75 ÷ 5 = 15."
+  "answer": "135 ÷ 3 = 45."
  },
  "ido-2": {
   "goal": "We find: 248 ÷ 2 = ?",
@@ -131,38 +131,39 @@
   "answer": "584 ÷ 4 = 146."
  },
  "youdo-6": {
-  "goal": "We find: 158 ÷ 6 = ? r ?",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Write 6 on the side and 158 inside.",
-   "Tens of 6: count in 60s: 60, 120. Take 120 away. 38 is left.",
-   "Count in 6s up to 38: 6, 12, 18, 24, 30, 36. 2 is left.",
-   "So 20 + 6 = 26. 158 ÷ 6 = 26 r 2."
+   "4 × 20 = 80, so use 80.",
+   "92 − 80 = 12.",
+   "12 ÷ 4 = 3, so 12 works too.",
+   "So 92 = 80 + 12. There are other ways too."
   ],
-  "why": "We take away the biggest groups of 6 first. The parts on top add to the answer. What is left at the end is the remainder.",
+  "why": "In an area model we can break the number in different ways.",
   "say": [
-   "Take away big groups of 6.",
-   "Add the parts on top.",
-   "158 ÷ 6 = 26 r 2."
+   "Choose parts that are easy",
+   "to divide by 4.",
+   "92 = 80 + 12"
   ],
-  "answer": "158 ÷ 6 = 26 r 2."
+  "answer": "92 = 80 + 12 · 92 = 40 + 52 · 92 = 60 + 32. Each way gives 92 ÷ 4 = 23.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["92 = 80 + ?"]}]], "write": [{"k": "eq", "rows": ["92 = 80 + ?"]}, {"k": "eq", "rows": ["92 = 80 + 12"]}, {"k": "eq", "rows": ["92 = 80 + 12"]}, {"k": "eq", "rows": ["92 = 80 + 12", "92 = 40 + 52", "92 = 60 + 32"]}]}
  },
  "exit-0": {
-  "goal": "We find: 72 ÷ 3 = ?",
+  "goal": "We find: 87 ÷ 3 = ?",
   "steps": [
-   "Write 3 on the side and 72 inside.",
-   "Tens of 3: count in 30s: 30, 60. Take 60 away. 12 is left.",
-   "Count in 3s to 12: 3, 6, 9, 12. Nothing is left.",
-   "So 20 + 4 = 24. 72 ÷ 3 = 24."
+   "Write 3 on the side and 87 inside.",
+   "Tens of 3: count in 30s: 30, 60. Take 60 away. 27 is left.",
+   "3 × 9 = 27. Take 27 away. Nothing is left.",
+   "So 20 + 9 = 29. 87 ÷ 3 = 29."
   ],
   "why": "We take away the biggest groups of 3 first. The parts on top add to the answer.",
   "say": [
    "Take away big groups of 3.",
    "Add the parts on top.",
-   "72 ÷ 3 = 24."
+   "87 ÷ 3 = 29."
   ],
-  "answer": "72 ÷ 3 = 24.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
-  "keep": [{"k": "area", "w": [24], "h": [3], "wl": ["?"], "cells": [["72"]]}, [{"k": "area", "w": [20, 4], "h": [3], "wl": ["20", "?"], "cells": [["60", "?"]]}, {"k": "gk", "p": [["eq", "72 − 60 = 12", 34]]}], [{"k": "area", "w": [20, 4], "h": [3], "wl": ["20", "4"], "cells": [["60", "12"]]}, {"k": "gk", "p": [["eq", "72 − 60 = 12", 34], ["eq", "12 − 12 = 0", 34]]}], [{"k": "area", "w": [20, 4], "h": [3], "wl": ["20", "4"], "cells": [["60", "12"]]}, {"k": "gk", "p": [["eq", "20 + 4 = {b:24}", 36], ["eq", "72 ÷ 3 = {b:24}", 36]]}]]
+  "answer": "87 ÷ 3 = 29.",
+  "keep": [{"k": "area", "w": [29], "h": [3], "wl": ["?"], "cells": [["87"]]}, [{"k": "area", "w": [20, 9], "h": [3], "wl": ["20", "?"], "cells": [["60", "?"]]}, {"k": "gk", "p": [["eq", "87 − 60 = 27", 34]]}], [{"k": "area", "w": [20, 9], "h": [3], "wl": ["20", "9"], "cells": [["60", "27"]]}, {"k": "gk", "p": [["eq", "87 − 60 = 27", 34], ["eq", "27 − 27 = 0", 34]]}], [{"k": "area", "w": [20, 9], "h": [3], "wl": ["20", "9"], "cells": [["60", "27"]]}, {"k": "gk", "p": [["eq", "20 + 9 = {b:29}", 36], ["eq", "87 ÷ 3 = {b:29}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: 345 ÷ 5 = ?",
@@ -199,20 +200,20 @@
   "answer": "65 ÷ 5 = 13."
  },
  "youdo-4": {
-  "goal": "We find: 135 ÷ 3 = ?",
+  "goal": "We find: 75 ÷ 5 = ?",
   "steps": [
-   "Write 3 on the side and 135 inside.",
-   "Tens of 3: count in 30s: 30, 60, 90, 120. Take 120 away. 15 is left.",
-   "Count in 3s to 15: 3, 6, 9, 12, 15. Nothing is left.",
-   "So 40 + 5 = 45. 135 ÷ 3 = 45."
+   "Write 5 on the side and 75 inside.",
+   "Tens of 5: count in 50s: 50. Take 50 away. 25 is left.",
+   "Count in 5s to 25: 5, 10, 15, 20, 25. Nothing is left.",
+   "So 10 + 5 = 15. 75 ÷ 5 = 15."
   ],
-  "why": "We take away the biggest groups of 3 first. The parts on top add to the answer.",
+  "why": "We take away the biggest groups of 5 first. The parts on top add to the answer.",
   "say": [
-   "Take away big groups of 3.",
+   "Take away big groups of 5.",
    "Add the parts on top.",
-   "135 ÷ 3 = 45."
+   "75 ÷ 5 = 15."
   ],
-  "answer": "135 ÷ 3 = 45."
+  "answer": "75 ÷ 5 = 15."
  },
  "youdo-5": {
   "goal": "We find: 738 ÷ 6 = ?",
@@ -309,24 +310,24 @@
   "answer": "72 ÷ 6 = 12."
  },
  "youdo-7": {
-  "goal": "We find: how many stickers each child gets. 8 children share 96 stickers equally.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Share equally: divide. 96 ÷ 8.",
-   "Area model: 8 on the side, 96 for the area. 8 × 10 = 80. 16 left.",
-   "8 × 2 = 16. 0 left.",
-   "Add the parts on top: 10 + 2 = 12.",
-   "So 96 ÷ 8 = 12. Each child gets 12 stickers."
+   "3 × 20 = 60, so the number is more than 60.",
+   "Add 4 more threes: 60 + 12 = 72.",
+   "20 + 4 = 24.",
+   "So 72 ÷ 3 = 24. There are other ways too."
   ],
-  "why": "8 × 12 = 96.",
+  "why": "The area model adds the parts of the answer.",
   "say": [
-   "10 + 2 = 12.",
-   "96 ÷ 8 = 12.",
-   "Each child gets 12."
+   "20 threes is 60.",
+   "We need more than 60.",
+   "72 ÷ 3 = 24"
   ],
-  "answer": "96 ÷ 8 = 12. Each child gets 12 stickers."
+  "answer": "72 ÷ 3 = 24 · 84 ÷ 3 = 28. The first number is from 63 to 87.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 3 = ?"]}]], "write": [{"k": "eq", "rows": ["? ÷ 3 = ?"]}, {"k": "eq", "rows": ["72 ÷ 3 = ?"]}, {"k": "eq", "rows": ["72 ÷ 3 = 24"]}, {"k": "eq", "rows": ["72 ÷ 3 = 24", "84 ÷ 3 = 28"]}]}
  },
  "warm-2": {
-  "goal": "We find: 3,605 − 1,248 = .",
+  "goal": "We find: 3,605 − 1,248 = ?",
   "steps": [
    "Write 3,605 over 1,248, ones under ones.",
    "Ones: 5 is less than 8. No tens: exchange 1 hundred for 10 tens.",
@@ -389,6 +390,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Is 120 more or less than 96?"},
   "goal": "We decide: which fact is not more than 96?",
   "steps": [
    "4 × 20 = 80. 80 is less than 96. It fits.",

@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 3, "2": "How many fingers are up?"},
   "goal": "We find: how many fingers are up.",
   "steps": [
    "Look at the hand.",
@@ -25,6 +26,7 @@
   }
  },
  "warm-1": {
+  "asks": {"n": 3, "2": "Which shows night: sun or moon?"},
   "goal": "We find: the night picture.",
   "steps": [
    "Look at the 2 pictures.",
@@ -49,6 +51,7 @@
   }
  },
  "warm-2": {
+  "asks": {"n": 4, "3": "Which group has fish with no partner?"},
   "goal": "We find: the group with more fish.",
   "steps": [
    "Look at the 2 groups of fish.",
@@ -176,32 +179,22 @@
   }
  },
  "ido-1": {
-  "goal": "We decide: what is the same about the 3 shapes.",
+  "goal": "We find: the best shape for the bottom of a tower.",
   "steps": [
-   "Look at the cube, the box and the pyramid.",
-   "Touch each face. Is it flat?",
-   "Look for a curved part. Is there one?",
-   "So all 3 shapes have flat faces."
+   "Look at the 3 shapes.",
+   "A block goes on top. Which top is flat?",
+   "So the cube is best. Circle it."
   ],
-  "why": "Every face is flat and nothing is curved, so they do not roll.",
+  "why": "A cube has flat faces. It stays still and blocks sit on it.",
   "say": [
-   "Every face is flat.",
-   "No part is curved."
+   "A cube has flat faces.",
+   "It is best for the bottom."
   ],
-  "answer": "All these shapes have flat faces.",
-  "pic": {
-   "fp": "k9xd3s",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-10, -10, 748.0, 228.0]},
-    {"k": "own", "marks": [["paint", "M20.2 167.6L123.2 191.7L123.2 79.0L20.2 54.9Z", "y"], ["paint", "M84.6 16.3L187.6 40.4L123.2 79.0L20.2 54.9Z", "y"], ["paint", "M187.6 153.1L187.6 40.4L123.2 79.0L123.2 191.7Z", "y"], ["paint", "M276.3 138.2L411.5 165.2L411.5 98.3L276.3 71.4Z", "y"], ["paint", "M316.4 43.1L451.7 70.0L411.5 98.3L276.3 71.4Z", "y"], ["paint", "M451.7 136.8L451.7 70.0L411.5 98.3L411.5 165.2Z", "y"], ["paint", "M711.7 148.0L661.2 182.4L624.0 25.5Z", "y"], ["paint", "M661.2 182.4L536.3 168.5L624.0 25.5Z", "y"]], "crop": [-10, -10, 748.0, 228.0]},
-    {"k": "own", "marks": [["path", "M27 9h154a14 14 0 0 1 14 14v162a14 14 0 0 1 -14 14h-154a14 14 0 0 1 -14 -14v-162a14 14 0 0 1 14 -14Z", "y"], ["path", "M283 36h162a14 14 0 0 1 14 14v108a14 14 0 0 1 -14 14h-162a14 14 0 0 1 -14 -14v-108a14 14 0 0 1 14 -14Z", "y"], ["path", "M543 18h162a14 14 0 0 1 14 14v143a14 14 0 0 1 -14 14h-162a14 14 0 0 1 -14 -14v-143a14 14 0 0 1 14 -14Z", "y"]], "crop": [-10, -10, 748.0, 228.0]},
-    {"k": "own", "marks": [["path", "M20.2 167.6L123.2 191.7L123.2 79.0L20.2 54.9Z", "b"], ["path", "M84.6 16.3L187.6 40.4L123.2 79.0L20.2 54.9Z", "b"], ["path", "M187.6 153.1L187.6 40.4L123.2 79.0L123.2 191.7Z", "b"], ["path", "M276.3 138.2L411.5 165.2L411.5 98.3L276.3 71.4Z", "b"], ["path", "M316.4 43.1L451.7 70.0L411.5 98.3L276.3 71.4Z", "b"], ["path", "M451.7 136.8L451.7 70.0L411.5 98.3L411.5 165.2Z", "b"], ["path", "M711.7 148.0L661.2 182.4L624.0 25.5Z", "b"], ["path", "M661.2 182.4L536.3 168.5L624.0 25.5Z", "b"]], "crop": [-10, -10, 748.0, 228.0]}
-   ]
-  }
+  "answer": "The cube is best for the bottom. It has a flat top and a flat bottom.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-10, -10, 418, 138]}, {"k": "own", "crop": [-10, -10, 418, 138], "marks": [["oval", 46, 1, 26, 26, "r"], ["path", "M155 33L187 14L242 26L209 46Z", "g"], ["oval", 316, 1, 46, 26, "r"]]}, {"k": "own", "crop": [-10, -10, 418, 138], "marks": [["path", "M161 5h76a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "Which rolls: the curved or flat one?"},
   "goal": "We find: the shape that rolls down the ramp.",
   "steps": [
    "Look at the 2 shapes on the ramp.",
@@ -215,16 +208,7 @@
    "The cube stays."
   ],
   "answer": "The sphere rolls down the ramp. The cube stays or slides.",
-  "pic": {
-   "fp": "1hc95e8",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-10, -10, 580.0, 320.0]},
-    {"k": "own", "marks": [["path", "M33 25h70a14 14 0 0 1 14 14v70a14 14 0 0 1 -14 14h-70a14 14 0 0 1 -14 -14v-70a14 14 0 0 1 14 -14Z", "y"], ["path", "M155 80h66a14 14 0 0 1 14 14v70a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-70a14 14 0 0 1 14 -14Z", "y"]], "crop": [-10, -10, 580.0, 320.0]},
-    {"k": "own", "marks": [["path", "M33 25h70a14 14 0 0 1 14 14v70a14 14 0 0 1 -14 14h-70a14 14 0 0 1 -14 -14v-70a14 14 0 0 1 14 -14Z", "b"], ["path", "M112 60Q276.0 -10 440 262M440.1 251.0L440 262L430.2 256.9", "b"]], "crop": [-10, -10, 580.0, 320.0]}
-   ]
-  }
+  "pic": {"fp": "1hc95e8", "first": true, "see": [], "write": [{"k": "own", "crop": [-10, -10, 580.0, 320.0]}, {"k": "own", "marks": [["path", "M160 80h76a14 14 0 0 1 14 14v76a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-76a14 14 0 0 1 14 -14Z", "y"], ["path", "M20 16h76a14 14 0 0 1 14 14v78a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-78a14 14 0 0 1 14 -14Z", "y"]], "crop": [-10, -10, 580.0, 320.0]}, {"k": "own", "marks": [["path", "M160 80h76a14 14 0 0 1 14 14v76a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-76a14 14 0 0 1 14 -14Z", "b"], ["arrow", 264, 164, 430, 240, "b"]], "crop": [-10, -10, 580.0, 320.0]}]}
  },
  "wedo-1": {
   "goal": "We decide: if the ball can stack.",
@@ -306,6 +290,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "Which shape has a curved side?"},
   "goal": "We find: the shape that rolls down the ramp.",
   "steps": [
    "Look at the ramp and the 3 shapes.",
@@ -406,12 +391,13 @@
   "note": "The rectangular prism is right too. The sphere rolls off; the cone only works on top."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "What can stack on the box?"},
   "goal": "We find: a tower of shapes that stack.",
   "steps": [
    "Look at the empty box.",
    "Draw a big box at the bottom.",
    "Draw a cube on top of it.",
-   "So here is 1 way. A cone is on top."
+   "So here is 1 way. A cone can go on top."
   ],
   "why": "Flat faces stack. A cone can only go on top.",
   "say": [
@@ -434,19 +420,20 @@
   "note": "Any tower of cubes or rectangular prisms is right; a cone or a pyramid only on top."
  },
  "youdo-4": {
-  "goal": "We find: the best shape for the bottom of a tower.",
+  "goal": "We decide: what is the same about the 3 shapes.",
   "steps": [
-   "Look at the 3 shapes.",
-   "A block goes on top. Which top is flat?",
-   "So the cube is best. Circle it."
+   "Look at the cube, the box and the pyramid.",
+   "Touch each face. Is it flat?",
+   "Look for a curved part. Is there one?",
+   "So all 3 shapes have flat faces."
   ],
-  "why": "A cube has flat faces. It stays still and blocks sit on it.",
+  "why": "Every face is flat and nothing is curved, so they do not roll.",
   "say": [
-   "A cube has flat faces.",
-   "It is best for the bottom."
+   "Every face is flat.",
+   "No part is curved."
   ],
-  "answer": "The cube is best for the bottom. It has a flat top and a flat bottom.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-10, -10, 418, 138]}, {"k": "own", "crop": [-10, -10, 418, 138], "marks": [["oval", 46, 1, 26, 26, "r"], ["path", "M155 33L187 14L242 26L209 46Z", "g"], ["oval", 316, 1, 46, 26, "r"]]}, {"k": "own", "crop": [-10, -10, 418, 138], "marks": [["path", "M161 5h76a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}]}
+  "answer": "All these shapes have flat faces.",
+  "pic": {"fp": "k9xd3s", "first": true, "see": [], "write": [{"k": "own", "crop": [-10, -10, 748.0, 228.0]}, {"k": "own", "marks": [["paint", "M20.2 167.6L123.2 191.7L123.2 79.0L20.2 54.9Z", "y"], ["paint", "M84.6 16.3L187.6 40.4L123.2 79.0L20.2 54.9Z", "y"], ["paint", "M187.6 153.1L187.6 40.4L123.2 79.0L123.2 191.7Z", "y"], ["paint", "M276.3 138.2L411.5 165.2L411.5 98.3L276.3 71.4Z", "y"], ["paint", "M316.4 43.1L451.7 70.0L411.5 98.3L276.3 71.4Z", "y"], ["paint", "M451.7 136.8L451.7 70.0L411.5 98.3L411.5 165.2Z", "y"], ["paint", "M711.7 148.0L661.2 182.4L624.0 25.5Z", "y"], ["paint", "M661.2 182.4L536.3 168.5L624.0 25.5Z", "y"]], "crop": [-10, -10, 748.0, 228.0]}, {"k": "own", "marks": [["path", "M27 9h154a14 14 0 0 1 14 14v162a14 14 0 0 1 -14 14h-154a14 14 0 0 1 -14 -14v-162a14 14 0 0 1 14 -14Z", "y"], ["path", "M283 36h162a14 14 0 0 1 14 14v108a14 14 0 0 1 -14 14h-162a14 14 0 0 1 -14 -14v-108a14 14 0 0 1 14 -14Z", "y"], ["path", "M543 18h162a14 14 0 0 1 14 14v143a14 14 0 0 1 -14 14h-162a14 14 0 0 1 -14 -14v-143a14 14 0 0 1 14 -14Z", "y"]], "crop": [-10, -10, 748.0, 228.0]}, {"k": "own", "marks": [["path", "M20.2 167.6L123.2 191.7L123.2 79.0L20.2 54.9Z", "b"], ["path", "M84.6 16.3L187.6 40.4L123.2 79.0L20.2 54.9Z", "b"], ["path", "M187.6 153.1L187.6 40.4L123.2 79.0L123.2 191.7Z", "b"], ["path", "M276.3 138.2L411.5 165.2L411.5 98.3L276.3 71.4Z", "b"], ["path", "M316.4 43.1L451.7 70.0L411.5 98.3L276.3 71.4Z", "b"], ["path", "M451.7 136.8L451.7 70.0L411.5 98.3L411.5 165.2Z", "b"], ["path", "M711.7 148.0L661.2 182.4L624.0 25.5Z", "b"], ["path", "M661.2 182.4L536.3 168.5L624.0 25.5Z", "b"]], "crop": [-10, -10, 748.0, 228.0]}]}
  },
  "youdo-5": {
   "goal": "We find: the shape that does not stack.",
@@ -462,5 +449,24 @@
   ],
   "answer": "The sphere does not stack. It rolls away.",
   "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-10, -10, 418, 138]}, {"k": "own", "crop": [-10, -10, 418, 138], "marks": [["path", "M16 34L69 47L69 104L16 91Z", "r"], ["path", "M154 42L224 56L224 90L154 76Z", "r"], ["t", 339, 60, "?", "k", 40]]}, {"k": "own", "crop": [-10, -10, 418, 138], "marks": [["path", "M301 5h76a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}]}
+ },
+ "youdo-6": {
+  "asks": {"n": 4, "2": "What game needs a shape that rolls?"},
+  "goal": "We find: a way to use the shape we pick.",
+  "steps": [
+   "Pick the sphere.",
+   "It rolls every way.",
+   "A ball game needs a shape that rolls. Draw it.",
+   "So the sphere is good for a ball game."
+  ],
+  "why": "Curved shapes roll. Flat shapes stack.",
+  "say": [
+   "Will it roll?",
+   "Will it stack?",
+   "The sphere",
+   "is good for a ball game."
+  ],
+  "answer": "The sphere is good for a ball game. Cube: a tower. Cylinder: roll it down a ramp.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["ring", 27.0, 7.0, 106.0, 106.0, "r"]]}, {"k": "own", "marks": [["ring", 27.0, 7.0, 106.0, 106.0, "r"]]}, {"k": "own", "marks": [["ring", 27.0, 7.0, 106.0, 106.0, "r"], ["path", "M230 242.96L211.28 296", "k"], ["path", "M230 242.96L276.8 274.16", "k"], ["path", "M192.56 218L230 199.28L267.44 218", "k"], ["paint", "M215.96 189.92L244.04 189.92L250.28 242.96L209.72 242.96z", "b"], ["paint", "M205.04 164.96a24.96 24.96 0 1 0 49.92 0a24.96 24.96 0 1 0 -49.92 0z", "y"], ["path", "M221.26 162.46h.1", "k"], ["path", "M238.74 162.46h.1", "k"], ["path", "M220.02 174.94Q230 183.68 239.98 174.94", "k"], ["paint", "M290 256a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["path", "M291.4 247.6Q318 233.6 344.6 247.6", "k"], ["arrow", 362, 242, 440, 210, "k"]]}, {"k": "own", "marks": [["ring", 27.0, 7.0, 106.0, 106.0, "r"], ["path", "M230 242.96L211.28 296", "k"], ["path", "M230 242.96L276.8 274.16", "k"], ["path", "M192.56 218L230 199.28L267.44 218", "k"], ["paint", "M215.96 189.92L244.04 189.92L250.28 242.96L209.72 242.96z", "b"], ["paint", "M205.04 164.96a24.96 24.96 0 1 0 49.92 0a24.96 24.96 0 1 0 -49.92 0z", "y"], ["path", "M221.26 162.46h.1", "k"], ["path", "M238.74 162.46h.1", "k"], ["path", "M220.02 174.94Q230 183.68 239.98 174.94", "k"], ["paint", "M290 256a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["path", "M291.4 247.6Q318 233.6 344.6 247.6", "k"], ["arrow", 362, 242, 440, 210, "k"]]}]}
  }
 }

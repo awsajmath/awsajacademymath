@@ -4,6 +4,7 @@
 //   - Easier / Harder also work without a pause, in every drill; the Magic pen colors and does not pause
 //   - the pen marks of one problem are gone on the next, in the round and on the big answer cards
 //   node lessons/_kit/handoff/team/tests/nf_midround_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), B = `http://localhost:${+(process.argv[2] || 8977)}`;
 let fails = 0, passes = 0; const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
@@ -11,10 +12,10 @@ let fails = 0, passes = 0; const ok = (c, m) => { if (c) passes++; else { fails+
   const b = await chromium.launch();
   const start = async (set, picks) => {
     const p = await b.newPage({ viewport: { width: 1366, height: 768 } }); p.on('pageerror', e => ok(false, 'page error ' + e.message));
-    await p.addInitScript(([s, k]) => { localStorage.setItem('awsajNF:set', JSON.stringify(Object.assign({ sec: 7, count: 10, round: 'one', who: 'class', answer: 'paper', beeps3: false, scard: false, echoEnd: false, sound: 'off', reveal: 'big', kSay: 1 }, s))); if (k) sessionStorage.setItem('awsajNF:picks:g1-measure-in-centimetres', JSON.stringify(k)); }, [set, picks]);
+    await p.addInitScript(([s, k]) => { localStorage.setItem('awsajNF:set', JSON.stringify(Object.assign({ sec: 7, count: 10, round: 'one', who: 'class', answer: 'paper', beeps3: false, scard: false, echoEnd: false, sound: 'off', reveal: 'big', kSay: 1, tfirst: false }, s))); if (k) sessionStorage.setItem('awsajNF:picks:g1-measure-in-centimetres', JSON.stringify(k)); }, [set, picks]);
     await p.goto(`${B}/lessons/g1-measure-in-centimetres/index.html?layout=aplus&bar=simple`); await p.waitForFunction(() => window.AwsajNF && document.getElementById('apNF'), null, { timeout: 30000 });
     await p.evaluate(() => window.AwsajNF.open('pick')); await p.waitForTimeout(500);
-    await p.evaluate(w => window.AwsajNF.act({ act: 'play', who: w }), set.who || 'class'); await p.waitForSelector('#nfRoot .tstrip');
+    await p.evaluate(w => window.AwsajNF.act({ act: 'play', who: w }), set.who || 'class'); await p.locator(`#nfRoot [data-act=asksec][data-v="${set.sec || 7}"]`).click(); await p.waitForSelector('#nfRoot .tstrip');
     p.q = sel => p.locator('#nfRoot ' + sel); p.lv = () => p.q('.lvb b').innerText(); p.at = () => p.evaluate(() => [...document.getElementById('nfRoot').shadowRoot.querySelectorAll('.steps .n')].findIndex(x => x.classList.contains('now')));
     p.secs = () => p.q('#nfLeft').innerText(); p.fact = () => p.q('.bigf').innerText(); return p;
   };
@@ -37,6 +38,17 @@ let fails = 0, passes = 0; const ok = (c, m) => { if (c) passes++; else { fails+
       await p.q('.adj .go').click(); await p.waitForTimeout(1300); ok(parseInt(await p.secs()) < 15, 'Go on starts the clock');
       const l1 = await p.lv(), at = await p.at(); await p.q('.tstrip [data-act=lvstep][data-d="-1"]').click(); ok(await p.lv() === l0 && l1 !== l0 && await p.at() === at && await p.q('.adj').count() === 0, 'Easier without a pause, on the same problem number');
       await p.q('[data-p=magic]').click(); await p.q('.pc').click({ position: { x: 300, y: 60 } }); ok(await p.q('.adj').count() === 0, 'Magic does not pause'); await p.close();
+    },
+    async () => {   // the paused bar with a long skill name: nothing lies over anything else at any common width (28 Dec), in the Google Site too (its pencil takes 88 px)
+      const D = require('../../../../player/fluency/G5.json'), sk = D.skills.find(s => /^Divide with unit fractions \(/.test(s.name));
+      const p = await start({}, [{ g: 'G5', k: 'S', id: sk.id }]); await p.q('button.left').click();
+      for (const infr of [false, true]) for (const [w, h] of [[1024, 700], [1180, 720], [1280, 720], [1366, 768], [1528, 880], [1707, 960], [1920, 1080]]) { await p.setViewportSize({ width: w, height: h });
+        const bad = await p.evaluate(v => { const s = document.getElementById('nfRoot').shadowRoot, a = s.querySelector('.adj'), A = a.getBoundingClientRect(), out = []; s.querySelector('.nf').classList.toggle('infr', v);
+          const E = [...a.querySelectorAll('.b,.now,.al,.go')].filter(e => e.getClientRects().length).map(e => [e.innerText, e.getBoundingClientRect()]);
+          E.forEach(([t, r], i) => { if (r.right > A.right || r.bottom > A.bottom || r.left < A.left || r.top < A.top) out.push(t + ' is outside'); E.slice(i + 1).forEach(([u, z]) => { if (r.left < z.right - 1 && z.left < r.right - 1 && r.top < z.bottom - 1 && z.top < r.bottom - 1) out.push(t + ' over ' + u); }); });
+          const n = a.querySelector('.now'); if (n.getClientRects().length && n.scrollWidth > n.clientWidth + 1) out.push('the name leaves its box'); return out; }, infr);
+        ok(!bad.length, `${w} wide${infr ? ' in the Google Site' : ''}: ` + bad.slice(0, 3).join(', ')); }
+      ok(await p.q('.note').isHidden(), 'the beep note does not peek out from under the bar'); await p.close();
     },
     async () => {   // the pen
       const p = await start({ sec: 'tap' }), ink = () => p.evaluate(() => window.AwsajNFPens.state().ink);

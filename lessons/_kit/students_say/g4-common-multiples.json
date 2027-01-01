@@ -28,6 +28,8 @@
   "6f0856f91d": "I count in *9s* from 63. / Multiples of 5 / end in 0 or 5. | 63, 72, 81, / 90, 99. / The answer is [90].",
   "d39be59d3c": "*Same day* means / a common multiple / of 3 and 10. | [30] is the first. / 1 + [30] = [31]. / They swim on [March 31].",
   "9cfa9241d0": "I count in *12s*. / I stop at the first / in the 9s. | 12, 24, [36]. / 9 × 4 = [36]. / I circle [b], [36].",
-  "49f3f2a6cb": "*Together* means / a common multiple / of 15 and 20. | 60 is the first. / They leave together / at [10:00]."
+  "49f3f2a6cb": "*Together* means / a common multiple / of 15 and 20. | 60 is the first. / They leave together / at [10:00].",
+  "c2ab275fd7": "24 must be / in both lists of *multiples*. | 24 is a common multiple / of [3] and [4].",
+  "889d3a91fa": "The number must be / in the 3s / and the 4s. | [1][2]"
  }
 }

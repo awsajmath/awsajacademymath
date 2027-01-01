@@ -31,24 +31,30 @@
   "answer": "4 × 5 = 20."
  },
  "exit-0": {
-  "boxes": ["="],
-  "goal": "We decide: <, > or = for 4 × 5 and 5 × 4. We explain.",
+  "asks": {"n": 4, "2": "30 ÷ 3 makes 3 equal parts. How big is each part?"},
+  "goal": "We decide: <, > or = for each pair. We explain.",
   "steps": [
-   "4 × 5 is 4 groups of 5: 20.",
-   "5 × 4 is 5 groups of 4: 20.",
-   "The numbers change places. The total stays the same.",
-   "So 4 × 5 = 5 × 4. Write =."
+   "4 × 5 and 5 × 4: the numbers change places. Both are 20.",
+   "30 ÷ 5: 5 equal parts. Each part is 6.",
+   "30 ÷ 3: 3 equal parts. Each part is 10.",
+   "So 4 × 5 = 5 × 4, and 30 ÷ 5 < 30 ÷ 3."
   ],
-  "why": "Both make 20: the factors change places.",
+  "why": "The same whole in more parts makes each part smaller. 6 is less than 10.",
   "say": [
    "20 = 20.",
-   "4 × 5 = 5 × 4."
+   "30 ÷ 5 = 6. 30 ÷ 3 = 10.",
+   "30 ÷ 5 < 30 ÷ 3."
   ],
-  "answer": "4 × 5 = 5 × 4. I know because both are 20.",
-  "note": "Empty Exit answer key; the answer is from the guide.",
-  "keep": [{"k": "own", "marks": [["ring", -2, 30, 168, 140], ["t", 82, 230, "20", "r", 43]], "crop": [-4, -6, 374, 250]}, {"k": "own", "marks": [["ring", 232, -3, 136, 170], ["t", 82, 230, "20", "r", 43], ["t", 300, 230, "20", "b", 43]], "crop": [-4, -6, 374, 250]}, [{"k": "own", "marks": [["t", 82, 230, "20", "r", 43], ["t", 300, 230, "20", "b", 43]], "crop": [-4, -6, 374, 250]}, {"k": "eq", "rows": ["20 = 20"]}], [{"k": "own", "marks": [["t", 82, 230, "20", "r", 43], ["t", 300, 230, "20", "b", 43]], "crop": [-4, -6, 374, 250]}, {"k": "gk", "p": [["eq", "4 × 5 {b:=} 5 × 4", 38]]}]]
+  "answer": "4 × 5 = 5 × 4. 30 ÷ 5 < 30 ÷ 3. I know because more parts means smaller parts.",
+  "keep": [{"k": "gk", "p": [["row", ["arr", 4, 5, {"lab": 1}], ["arr", 5, 4, {"lab": 1}], {"gap": 60}], ["eq", "20 = 20", 36]]}, {"k": "gk", "p": [["bar", [["", [[6, "6", "r"], [6, "6", "r"], [6, "6", "r"], [6, "6", "r"], [6, "6", "r"]]]], {"top": "30"}], ["eq", "30 ÷ 5 = {b:6}", 36]]}, {"k": "gk", "p": [["bar", [["", [[6, "6", "r"], [6, "6", "r"], [6, "6", "r"], [6, "6", "r"], [6, "6", "r"]]]], {"top": "30"}], ["bar", [["", [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"]]]], {"top": "30"}], ["eq", "30 ÷ 3 = {b:10}", 36]]}, {"k": "gk", "p": [["eq", "4 × 5 {b:=} 5 × 4", 36], ["eq", "30 ÷ 5 {b:<} 30 ÷ 3", 36]]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "=",
+   "<"
+  ]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Do fewer parts make each part smaller or bigger?"},
   "goal": "We decide: <, > or = for 20 ÷ 4 and 20 ÷ 5.",
   "steps": [
    "Same whole: 20.",
@@ -96,6 +102,7 @@
   "answer": "2 × 6 < 7 × 2."
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "Do more parts make each part smaller or bigger?"},
   "goal": "We decide: <, > or = for 15 ÷ 3 and 15 ÷ 5.",
   "steps": [
    "Same whole: 15.",
@@ -112,6 +119,7 @@
   "answer": "15 ÷ 3 > 15 ÷ 5."
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "How do we say 5 × 4 with the words “groups of”?"},
   "goal": "We decide: what does 5 × 4 mean? 5 groups of 4, or 5 + 4?",
   "steps": [
    "Read × as groups of.",
@@ -127,6 +135,7 @@
   "answer": "5 × 4 means 5 groups of 4."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "How can we write 2 rows of 5 with ×?"},
   "goal": "We decide: which shows 2 rows of 5: 2 × 5 or 2 × 4?",
   "steps": [
    "Count the rows: 2.",
@@ -205,6 +214,7 @@
   "answer": "0, 1 or 2 (any number less than 3)."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "The factors change places. Does the total change?"},
   "goal": "We decide: <, > or = for 3 × 6 and 6 × 3.",
   "steps": [
    "Look at the numbers: 3 and 6 on both sides.",
@@ -235,6 +245,7 @@
   "answer": "5 × 2 > 4 × 2."
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "Which is less: 3 groups of 4 or 3 groups of 5?"},
   "goal": "We decide: <, > or = for 3 pairs of facts.",
   "steps": [
    "6 × 5 and 5 × 6: the factors change places. =.",
@@ -281,6 +292,7 @@
   "answer": "24 ÷ 2 > 24 ÷ 3, 30 ÷ 10 < 30 ÷ 6, 16 ÷ 2 > 16 ÷ 4."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which is more: 3 slices or 4 slices?"},
   "goal": "We decide: which has more, a bowl or a plate? 12 slices into 4 bowls, or onto 3 plates.",
   "steps": [
    "Share 12 into 4 bowls: 12 ÷ 4 = 3 in each bowl.",
@@ -297,6 +309,7 @@
   "answer": "12 ÷ 4 = 3, 12 ÷ 3 = 4. A plate has more."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "How many are in 4 groups of 8?"},
   "goal": "We decide: is Laith right that 8 × 4 is more than 4 × 8?",
   "steps": [
    "8 × 4 is 8 groups of 4: 32.",
@@ -403,5 +416,21 @@
   "answer": "0, 1, 2 or 3 (any number less than 4).",
   "ask": "Write a number to make it true. Draw it. // 4 × 6 > 6 × [3]",
   "pic": {"fp": "jyq22h", "first": true, "make": [["Make 4 rows of 6 counters.", {"k": "arr", "r": 4, "c": 6}], ["Make 4 rows of 6 again. The 2 sides are equal. Is one side more?", {"k": "own", "marks": [["dot", 287.5, 22, "b"], ["dot", 314.5, 22, "b"], ["dot", 341.5, 22, "b"], ["dot", 368.5, 22, "b"], ["dot", 395.5, 22, "b"], ["dot", 422.5, 22, "b"], ["dot", 287.5, 49, "b"], ["dot", 314.5, 49, "b"], ["dot", 341.5, 49, "b"], ["dot", 368.5, 49, "b"], ["dot", 395.5, 49, "b"], ["dot", 422.5, 49, "b"], ["dot", 287.5, 76, "b"], ["dot", 314.5, 76, "b"], ["dot", 341.5, 76, "b"], ["dot", 368.5, 76, "b"], ["dot", 395.5, 76, "b"], ["dot", 422.5, 76, "b"], ["dot", 287.5, 103, "b"], ["dot", 314.5, 103, "b"], ["dot", 341.5, 103, "b"], ["dot", 368.5, 103, "b"], ["dot", 395.5, 103, "b"], ["dot", 422.5, 103, "b"], ["fill", 254, 134, 204, 40, "w"], ["t", 355, 154, "4 groups of 6", "b", 27]]}], ["Take rows away from the second side. Now which side is more?", {"k": "own", "marks": [["t", 355, 62, "?", "b", 30]]}]], "see": [["Look at the picture. Both sides have groups of 6.", {"k": "own"}], ["4 × 6 is 4 groups of 6. The sign > says this side is more.", [{"k": "own", "marks": [["path", "M4,2 H188 V122 H4 Z", "r"]], "h": 250}, {"k": "eq", "rows": ["4 × 6 > 6 × ?"]}]], ["So draw fewer than 4 rows of 6 in the box. Write how many rows.", [{"k": "own", "marks": [["t", 355, 62, "?", "b", 30]], "h": 250}, {"k": "eq", "rows": ["4 × 6 > 6 × ?"]}]]], "write": [{"k": "own"}, [{"k": "own", "marks": [["path", "M4,2 H188 V122 H4 Z", "r"]], "h": 250}, {"k": "eq", "rows": ["fewer than 4 groups"]}], [{"k": "own", "marks": [["dot", 287.5, 22, "b"], ["dot", 314.5, 22, "b"], ["dot", 341.5, 22, "b"], ["dot", 368.5, 22, "b"], ["dot", 395.5, 22, "b"], ["dot", 422.5, 22, "b"], ["dot", 287.5, 49, "b"], ["dot", 314.5, 49, "b"], ["dot", 341.5, 49, "b"], ["dot", 368.5, 49, "b"], ["dot", 395.5, 49, "b"], ["dot", 422.5, 49, "b"], ["dot", 287.5, 76, "b"], ["dot", 314.5, 76, "b"], ["dot", 341.5, 76, "b"], ["dot", 368.5, 76, "b"], ["dot", 395.5, 76, "b"], ["dot", 422.5, 76, "b"], ["fill", 254, 134, 204, 40, "w"], ["t", 355, 154, "3 groups of 6", "b", 27]], "h": 250}, {"k": "eq", "rows": ["24 > 18"]}], [{"k": "own", "marks": [["dot", 287.5, 22, "b"], ["dot", 314.5, 22, "b"], ["dot", 341.5, 22, "b"], ["dot", 368.5, 22, "b"], ["dot", 395.5, 22, "b"], ["dot", 422.5, 22, "b"], ["dot", 287.5, 49, "b"], ["dot", 314.5, 49, "b"], ["dot", 341.5, 49, "b"], ["dot", 368.5, 49, "b"], ["dot", 395.5, 49, "b"], ["dot", 422.5, 49, "b"], ["dot", 287.5, 76, "b"], ["dot", 314.5, 76, "b"], ["dot", 341.5, 76, "b"], ["dot", 368.5, 76, "b"], ["dot", 395.5, 76, "b"], ["dot", 422.5, 76, "b"], ["fill", 254, 134, 204, 40, "w"], ["t", 355, 154, "3 groups of 6", "b", 27]], "h": 250}, {"k": "eq", "rows": ["4 × 6 > 6 × 3"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "3 × 8 = 24.",
+   "Think of groups that make 24.",
+   "4 groups of 6 make 24.",
+   "So 3 × 8 = 4 × 6. There are other ways too."
+  ],
+  "why": "Both sides have the same total.",
+  "say": [
+   "Find 3 × 8 first.",
+   "3 × 8 = 4 × 6"
+  ],
+  "answer": "3 × 8 = 4 × 6 · 3 × 8 = 6 × 4 · 3 × 8 = 2 × 12. 1 × 24, 24 × 1 and 12 × 2 work too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 × 8 = ? × ?"]}]], "write": [{"k": "eq", "rows": ["3 × 8 = ? × ?"]}, {"k": "eq", "rows": ["3 × 8 = ? × ?"]}, {"k": "eq", "rows": ["3 × 8 = 4 × 6"]}, {"k": "eq", "rows": ["3 × 8 = 4 × 6", "3 × 8 = 6 × 4", "3 × 8 = 2 × 12"]}]}
  }
 }

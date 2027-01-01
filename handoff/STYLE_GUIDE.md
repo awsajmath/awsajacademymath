@@ -76,6 +76,7 @@ White bar, line under it. Left to right: logo (black 32 px square, gold "A", the
 ## 5. Buttons, pills and chips
 - **Buttons:** 50 px tall, 12 px corners, 0 18px padding. Main action = black fill, cream text (one per area). Others = white with `--line-2` border. Disabled = gray `#7A746C`. Quiet action = underlined link text ("More settings").
 - **Now ring:** a 3 px gold ring marks the one button to press next (Start, Teach).
+- **Search box:** on every page, in the free room before A- A+ (home/search.js, `AwsajSearch.mount(el)`). 50 px high, 12 px corners, white; only the magnifying glass when there is little room; it grows over the buttons to its left while in use. Leave at least 50 px free for it.
 - **Grade pills:** top bar 46 x 44; settings 56 x 56, 12 px corners, 20 px 800.
 - **Chips:** round (999 px), 1 px border, 14 px 700; gold fill for the key one; caps mono chip for tags like "ENRICHMENT".
 - **Segmented choice** (Standard / Priority / Essential): equal boxes, 2 px border, bold name + small line under it; picked = black fill.

@@ -87,7 +87,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Lina has QR 30. Dad gives Lina QR 15. Lina spends QR 20. How much money does Lina have now?",
              work=frs("30 + 15 = {B}", "{B} − 20 = {B}"), a="QR 45; QR 25", multistep=True),
-        dict(wide=True, prompt="A book costs QR 8. A ruler costs QR 5. Ali pays with a QR 20 note. How much change does Ali get?",
+        dict(wide=True, prompt="A book costs QR 8. A ruler costs QR 5. Ali pays with 2 QR 10 notes. How much change does Ali get?",
              work=frs("8 + 5 = {B}", "20 − {B} = {B}"), a="QR 13; QR 7", multistep=True),
     ],
 )

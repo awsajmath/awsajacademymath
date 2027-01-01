@@ -437,7 +437,8 @@
     }
     /* a + ? = t (make a whole when t = 1) */
     function pMiss(a, t, o) {
-      o = o || {}; const D = lcm(a.d, t.d); if (D < 2 || D > (o.dec || D === 1000 ? 1000 : 100)) return null; const ca = a.c * D / a.d, ct = t.c * D / t.d, S = ct - ca, W = Math.max(1, Math.ceil(ct / D)); if (S <= 0 || W > 8 || W * D > (o.dec || D === 1000 ? 3000 : 140)) return null;
+      o = o || {}; if (t.mix && a.d === 1 && a.t === a.c + '/1') a = Object.assign({}, a, { t: String(a.c) });      // a whole beside a mixed number is written 3, not 3/1
+      const D = lcm(a.d, t.d); if (D < 2 || D > (o.dec || D === 1000 ? 1000 : 100)) return null; const ca = a.c * D / a.d, ct = t.c * D / t.d, S = ct - ca, W = Math.max(1, Math.ceil(ct / D)); if (S <= 0 || W > 8 || W * D > (o.dec || D === 1000 ? 3000 : 140)) return null;
       const one = near(t.v, 1), rt = o.dec ? decT(S, D) : S % D ? (S > D && (t.mix || a.mix || t.d === 1) ? mx(S, D) : T(S, D)) : t.d > 1 && !t.mix && !a.mix ? T(S, D) : String(S / D), tt = one ? '1 whole' : t.t, conv = a.d !== D && a.d !== 1;
       const goal = one ? `1 whole is ${o.dec ? `${D} ${U(D, D)}` : T(D, D)}` : `${t.t} is ${cntW(ct, D)}`, few = D * W <= 24;
       return { kind: one ? 'make-whole' : 'missing', ans: S / D, st: [
@@ -1153,6 +1154,15 @@
         { say: `${r === 1 ? '1 quarter turn' : r + ' quarter turns'}: a ${An(TNM[r])} ${An(w(!cw))} ends at the same place.${tail ? ' ' + tail : ''}` + end(`${q} and ${r} make 4 quarter turns. That is all the way around.`, q === 2 ? `A ${Bo('half turn')} ends the same both ways.` : `${Bo(q)} and ${Bo(r)} make ${Bo(4)} quarter turns.`), D: D(a, Object.assign({}, b, { fin: 1 })) }],
         eq: f => f ? EQa(`${TNM[r]} ${w(!cw)}`, f) : EQt('Same end:') + EQa('', f), tr: null };
     }
+    // "ends the same as" for two turns that do not: a quarter turn clockwise, a quarter turn counterclockwise
+    function pTurnNot(q, cw, q2, cw2, st) {
+      const w = c => c ? 'clockwise' : 'counterclockwise', at = (n, c) => ((st + (c ? n : -n)) % 4 + 4) % 4, e = at(q, cw), e2 = at(q2, cw2), a = { st, q, cw, lab: [null, null, w(cw), null], fin: 1 }, b = { st, q: q2, cw: cw2, lab: [null, null, w(cw2), null], c: 'g', fin: 1 }, D = (x, y) => ({ rows: [], turns: [x, y], note: null, nc: 'a' });
+      return { kind: 'turn-not-same', ans: null, yn: false, st: [
+        { say: `Do a ${O(TNM[q])} ${w(cw)}. It ends pointing ${Bo(UP4[e])}.`, D: D(a, Object.assign({}, b, { q: 0, fin: 0 })) },
+        { say: `Start at the same place. Do a ${Gr(TNM[q2])} ${w(cw2)}. It ends pointing ${Bo(UP4[e2])}.`, D: D(a, b) },
+        { say: `One ends ${An(UP4[e])} and one ends ${An(UP4[e2])}. The sentence is ${An('false')}.` + end('The 2 turns go opposite ways.', `One ends ${Bo(UP4[e])}. One ends ${Bo(UP4[e2])}.`), D: D(a, b) }],
+        eq: f => EQt('Same end?') + EQa(f ? 'False' : '', f), tr: null };
+    }
     // half past on a clock face: the minute hand goes halfway around
     function pHalfPast(h, mins) {
       const lab = ['12', '3', '6', '9'], D = (q, x, n) => ({ rows: [], turns: [Object.assign({ st: 0, q, cw: true, lab }, x || {})], note: n || null, nc: 'a' }), a = mins ? '30 minutes' : `half past ${h}`;
@@ -1170,7 +1180,8 @@
       const rot = [...el.querySelectorAll('svg [transform*="rotate("]')].map(e => { const m = e.getAttribute('transform').match(/rotate\((-?[\d.]+)/); return m ? ((Math.round(m[1] / 90) % 4) + 4) % 4 : 0; }), th = (T.match(/\b(arrow|pencil|lollipop|car|triangle|flag|shape|minute hand)\b/i) || [0, 'arrow'])[1].toLowerCase(), per = (T.match(/\b([A-Z][a-z]+) (?:faces|makes|turns)\b/) || [])[1], name = per && !/^(The|It|She|He|Each)$/.test(per) ? per : null;
       const NE = /\b(from|faces?|facing) [NESW]\b/.test(T), nesw = ['N', 'E', 'S', 'W'], q0 = one(stem), cfgQ = cfg.den === 4 && cfg.shaded > 0 ? cfg.shaded : cfg.den === 2 && cfg.shaded === 1 ? 2 : 0;
       // the same end place the other way round
-      if (/same (?:way|as|place)|ends the same/i.test(T) && q0 && q0 < 4 && wy(stem.split(/same/i)[0] + ' ' + (stem.match(/same as (.*)/) || ['', ''])[1]) != null) { const src = /same as a \S+ turn/i.test(stem) && !/ends the same/i.test(stem) ? stem.match(/same as (.*)/i)[1] : stem.split(/same|\. Find|ends in/i)[0], q = one(src), w = wy(src); if (!q || w == null) return null; const tf = /\{true\}|\{yes\}/i.test(T); return pTurnSame(q, w, 0, tf ? `The sentence is ${An('true')}.` : ''); }
+      if (/same (?:way|as|place)|ends the same/i.test(T) && q0 && q0 < 4 && wy(stem.split(/same/i)[0] + ' ' + (stem.match(/same as (.*)/) || ['', ''])[1]) != null) { const src = /same as a \S+ turn/i.test(stem) && !/ends the same/i.test(stem) ? stem.match(/same as (.*)/i)[1] : stem.split(/same|\. Find|ends in/i)[0], q = one(src), w = wy(src); if (!q || w == null) return null; const b2 = stem.match(new RegExp('same as (?:a |an )?' + X + ' turn (clockwise|counterclockwise)', 'i')); if (b2 && /ends the same/i.test(stem)) { const q2 = TQ[b2[1].toLowerCase()], w2 = /^clock/i.test(b2[2]); if (((w ? q : -q) - (w2 ? q2 : -q2)) % 4) return pTurnNot(q, w, q2, w2, 0); }
+        const tf = /\{true\}|\{yes\}/i.test(T); return pTurnSame(q, w, 0, tf ? `The sentence is ${An('true')}.` : ''); }
       if (/\bsays\b/i.test(T)) { const m = T.match(new RegExp(X + ' turn (clockwise|counterclockwise) each time', 'i')); return m && /both/i.test(A) ? pTurnSame(TQ[m[1].toLowerCase()], /^clock/i.test(m[2]), 0, `${An('Both')} are right.`) : null; }
       // a clock's minute hand, or a compass: from 12 to 3, from N to E
       { const m = T.match(/from (12|3|6|9) to (12|3|6|9)\b/) || T.match(/from ([NESW]) to ([NESW])\b/); if (m) { const l = /\d/.test(m[1]) ? ['12', '3', '6', '9'] : nesw, a = l.indexOf(m[1]), b = l.indexOf(m[2]), w = wy(A || T.match(/\{[^}]*\}/) + ''), q = ((w === false ? a - b : b - a) + 4) % 4 || 4; return w == null || (one(A) && one(A) !== q) ? null : pTurn({ st: a, q, cw: w, lab: l, words: l, th, sayWay: 1 }); } }

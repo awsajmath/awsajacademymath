@@ -48,6 +48,7 @@
   "answer": "9 − 7 = 2."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which tower reaches highest?"},
   "goal": "We decide: which tower is the tallest?",
   "steps": [
    "They stand on the same floor.",
@@ -82,22 +83,23 @@
   "keep": [{"k": "own"}, {"k": "own"}, {"k": "gk", "p": [["bar", [["yellow", [[10, "10", "y"]]], ["red", [[3, "3", "r"]]]]]]}, {"k": "gk", "p": [["bar", [["yellow", [[10, "10", "y"]]], ["red", [[3, "3", "r"], [7, "?", "e"]]]]], ["eq", "10 − 3 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["yellow", [[10, "10", "y"]]], ["red", [[3, "3", "r"], [7, "7", "e"]]]]], ["eq", "10 − 3 = {b:7}", 38]]}]
  },
  "exit-1": {
-  "goal": "We find: how many children chose mint.",
+  "asks": {"n": 4, "2": "How high do we shade for banana?"},
+  "goal": "We find: how many blocks to shade for each fruit.",
   "steps": [
-   "Find the mint column.",
-   "Each shaded block is 1.",
-   "Count the shaded blocks in the mint column.",
-   "So there are 3 shaded blocks. 3 children chose mint."
+   "Read the table. Apple is 6.",
+   "Find 6 on the scale. Shade up to 6.",
+   "Banana is 8. Find 8 on the scale.",
+   "So shade 6 blocks for apple and 8 blocks for banana."
   ],
-  "why": "Each shaded block is 1, so we count the shaded blocks.",
+  "why": "1 block is 1 child.",
   "say": [
-   "Find the mint column.",
-   "Each block is 1.",
-   "3 children chose mint."
+   "Read the number.",
+   "Find it on the scale.",
+   "Shade up to it."
   ],
-  "answer": "3 children chose mint.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture.",
-  "keep": [{"k": "own", "marks": [["ring", 146, 293, 88, 26]]}, {"k": "own", "marks": [["ring", 144, 261, 92, 22], ["t", 190, 272, "1 child", "k", 20]]}, {"k": "own", "marks": [["ring", 146, 293, 88, 26], ["t", 190, 272, "1", "k", 25], ["t", 190, 246, "2", "k", 25], ["t", 190, 220, "3", "k", 25]]}, {"k": "own", "marks": [["ring", 142, 207, 96, 78], ["t", 190, 185, "3 children", "b", 26]]}]
+  "answer": "Apple 6 blocks, banana 8 blocks.",
+  "keep": [{"k": "own", "marks": [["ring", 4, 56, 296, 48]]}, {"k": "own", "marks": [["ring", 358, 114, 28, 28], ["fill", 390, 129, 110, 156, "y"], ["line", 390, 129, 500, 129, "r"], ["t", 445, 144, "6", "r", 24]]}, {"k": "own", "marks": [["ring", 4, 108, 296, 48], ["ring", 358, 62, 28, 28], ["fill", 390, 129, 110, 156, "y"], ["line", 390, 129, 500, 129, "r"], ["t", 445, 144, "6", "r", 24]]}, {"k": "own", "marks": [["fill", 390, 129, 110, 156, "y"], ["line", 390, 129, 500, 129, "r"], ["t", 445, 144, "6", "r", 24], ["fill", 500, 77, 110, 208, "y"], ["line", 500, 77, 610, 77, "r"], ["t", 555, 92, "8", "r", 24]]}],
+  "pic": {"first": true, "see": []}
  },
  "ido-0": {
   "goal": "We find: how many children chose strawberry.",
@@ -116,24 +118,26 @@
   "answer": "7 children chose strawberry."
  },
  "ido-1": {
-  "goal": "We find: how many more chose chocolate than strawberry.",
+  "goal": "We find: the blocks to shade, and how many more chose rice.",
   "steps": [
-   "Find the chocolate column and the strawberry column. Each shaded block is 1.",
-   "Count the shaded blocks in each column.",
-   "Chocolate is 9 and strawberry is 7.",
-   "Subtract to find how many more.",
-   "So 9 − 7 = 2. 2 more chose chocolate than strawberry."
+   "Rice is 9. Find 9 on the scale. Draw a line.",
+   "Shade from the bottom up to 9.",
+   "Soup is 4. Shade up to 4.",
+   "Look at the gap between the 2 tops.",
+   "So 9 − 4 = 5. 5 more chose rice than soup."
   ],
-  "why": "The difference between the two numbers tells how many more.",
+  "why": "1 block is 1 child. The gap is the extra children.",
   "say": [
-   "Chocolate is 9.",
-   "Strawberry is 7.",
-   "9 − 7 = 2.",
-   "2 more chose chocolate than strawberry."
+   "Rice: shade 9.",
+   "Soup: shade 4.",
+   "9 − 4 = 5. 5 more."
   ],
-  "answer": "2 more chose chocolate than strawberry."
+  "answer": "Rice 9 blocks, soup 4 blocks. 9 − 4 = 5. 5 more chose rice.",
+  "keep": [{"k": "own", "marks": [["ring", 4, 56, 296, 48], ["ring", 358, 36, 28, 28], ["line", 390, 51, 500, 51, "r"]]}, {"k": "own", "marks": [["ring", 4, 56, 296, 48], ["fill", 390, 51, 110, 234, "y"], ["line", 390, 51, 500, 51, "r"], ["t", 445, 66, "9", "r", 24]]}, {"k": "own", "marks": [["ring", 4, 108, 296, 48], ["fill", 390, 51, 110, 234, "y"], ["line", 390, 51, 500, 51, "r"], ["t", 445, 66, "9", "r", 24], ["fill", 500, 181, 110, 104, "y"], ["line", 500, 181, 610, 181, "r"], ["t", 555, 196, "4", "r", 24]]}, {"k": "own", "marks": [["fill", 390, 51, 110, 234, "y"], ["line", 390, 51, 500, 51, "r"], ["t", 445, 66, "9", "r", 24], ["fill", 500, 181, 110, 104, "y"], ["line", 500, 181, 610, 181, "r"], ["t", 555, 196, "4", "r", 24], ["arrow", 555, 175, 555, 57, "b"], ["t", 585, 115, "?", "b", 30]]}, [{"k": "own", "marks": [["fill", 390, 51, 110, 234, "y"], ["line", 390, 51, 500, 51, "r"], ["t", 445, 66, "9", "r", 24], ["fill", 500, 181, 110, 104, "y"], ["line", 500, 181, 610, 181, "r"], ["t", 555, 196, "4", "r", 24], ["arrow", 555, 175, 555, 57, "b"], ["t", 585, 115, "5", "b", 30]]}, {"k": "gk", "p": [["eq", "9 − 4 = {b:5}", 38]]}]],
+  "pic": {"first": true, "see": []}
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "What is 5 and another gate?"},
   "goal": "We find: how many tally marks there are.",
   "steps": [
    "Each gate is 5 marks: 4 marks and 1 across.",
@@ -202,21 +206,19 @@
   "answer": "2 more chose a dog than a cat."
  },
  "youdo-6": {
-  "goal": "We find: how many children chose a cat, a dog or a bird.",
+  "goal": "We find: how many blocks to shade for cat and dog.",
   "steps": [
-   "Find the cat, dog and bird columns. Each shaded block is 1.",
-   "Count the shaded blocks in each column.",
-   "Cat is 6, dog is 8 and bird is 5.",
-   "Add 2 numbers first. Then add the next one.",
-   "So 6 + 8 = 14 and 14 + 5 = 19. 6 + 8 + 5 = 19 children."
+   "Shade 3 blocks for cat.",
+   "Dog has 2 more: 3 + 2 = 5.",
+   "So shade 5 blocks for dog."
   ],
-  "why": "All the columns added together give the total.",
+  "why": "2 more means the same number and 2 extra.",
   "say": [
-   "Count each column.",
-   "Add 2 numbers at a time.",
-   "There are 19 children."
+   "Shade the cat blocks first.",
+   "cat 3 · dog 5"
   ],
-  "answer": "6 + 8 + 5 = 19 children."
+  "answer": "Cat 3 · dog 5. Check: dog has 2 blocks more than cat.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["cat 3 · dog ?"]}]]], "write": [[{"k": "own", "marks": [["paint", "M210 286h130v30h-130z", "o"], ["paint", "M210 256h130v30h-130z", "o"], ["paint", "M210 226h130v30h-130z", "o"]]}, {"k": "eq", "rows": ["cat 3 · dog ?"]}], [{"k": "own", "marks": [["paint", "M210 286h130v30h-130z", "o"], ["paint", "M210 256h130v30h-130z", "o"], ["paint", "M210 226h130v30h-130z", "o"], ["paint", "M340 286h130v30h-130z", "b"], ["paint", "M340 256h130v30h-130z", "b"], ["paint", "M340 226h130v30h-130z", "b"]]}, {"k": "eq", "rows": ["cat 3 · dog ?"]}], [{"k": "own", "marks": [["paint", "M210 286h130v30h-130z", "o"], ["paint", "M210 256h130v30h-130z", "o"], ["paint", "M210 226h130v30h-130z", "o"], ["paint", "M340 286h130v30h-130z", "b"], ["paint", "M340 256h130v30h-130z", "b"], ["paint", "M340 226h130v30h-130z", "b"], ["paint", "M340 196h130v30h-130z", "b"], ["paint", "M340 166h130v30h-130z", "b"]]}, {"k": "eq", "rows": ["cat 3 · dog 5"]}]]}
  },
  "warm-3": {
   "goal": "We find: double 4.",
@@ -235,6 +237,7 @@
   "keep": [{"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["eq", "{r:4} + {b:4}", 44]]}, 0, {"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["eq", "{r:4} + {b:4} = [8]", 44]]}]
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How many blocks do you count?"},
   "goal": "We find: how many yellow blocks.",
   "steps": [
    "Each block is 1.",
@@ -259,6 +262,7 @@
   "fill": ["3", "4", "5", "6"]
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "Which column has no blocks?"},
   "goal": "We find: the flavor 0 children chose.",
   "steps": [
    "0 children means no blocks.",
@@ -289,6 +293,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "2": "Which column is the tallest?"},
   "goal": "We find: the most popular color.",
   "steps": [
    "The most popular color has the tallest column.",
@@ -318,6 +323,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Where do we start to shade?"},
   "goal": "We find: how many blocks to shade for each sport.",
   "steps": [
    "Read the number for each sport in the table.",
@@ -355,6 +361,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "Which column is the shortest?"},
   "goal": "We find: the least popular pet.",
   "steps": [
    "The least popular pet has the shortest column.",
@@ -384,6 +391,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Where do we start to shade?"},
   "goal": "We find: which blocks to shade for red.",
   "steps": [
    "Each block is 1.",
@@ -417,6 +425,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "How many tally marks are there for the eraser?"},
   "goal": "We find: how many blocks to shade for each item.",
   "steps": [
    "Scissors: 4 marks.",
@@ -454,6 +463,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Which pets have 6 or more?"},
   "goal": "We find: all the pets chosen by more than 5 children.",
   "steps": [
    "More than 5 means 6 or more.",
@@ -512,5 +522,22 @@
     ["So circle Yes or No. Then finish 9 − 5.", [{"k": "own", "marks": [["line", 46, 179, 316, 179, "r"], ["path", "M136 91H226V179H136Z", "b"]], "h": 210}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "9 − 5 = [?]", 32]]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: how many blocks to shade for each color.",
+  "steps": [
+   "Red has the most: 5 blocks.",
+   "10 − 5 = 5 blocks for blue and green.",
+   "3 blocks and 2 blocks make 5.",
+   "So red is 5, blue is 3, green is 2."
+  ],
+  "why": "1 block is 1 child.",
+  "say": [
+   "Shade 10 blocks in all.",
+   "Give red the most.",
+   "red 5 · blue 3 · green 2"
+  ],
+  "answer": "Red 5 · blue 3 · green 2. Check: 10 blocks in all. Red has the most.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["red 5 · blue ? · green ?"]}]]], "write": [[{"k": "own", "marks": [["paint", "M145 286h130v30h-130z", "r"], ["paint", "M145 256h130v30h-130z", "r"], ["paint", "M145 226h130v30h-130z", "r"], ["paint", "M145 196h130v30h-130z", "r"], ["paint", "M145 166h130v30h-130z", "r"]]}, {"k": "eq", "rows": ["red 5 · blue ? · green ?"]}], [{"k": "own", "marks": [["paint", "M145 286h130v30h-130z", "r"], ["paint", "M145 256h130v30h-130z", "r"], ["paint", "M145 226h130v30h-130z", "r"], ["paint", "M145 196h130v30h-130z", "r"], ["paint", "M145 166h130v30h-130z", "r"]]}, {"k": "eq", "rows": ["red 5 · blue ? · green ?"]}], [{"k": "own", "marks": [["paint", "M145 286h130v30h-130z", "r"], ["paint", "M145 256h130v30h-130z", "r"], ["paint", "M145 226h130v30h-130z", "r"], ["paint", "M145 196h130v30h-130z", "r"], ["paint", "M145 166h130v30h-130z", "r"], ["paint", "M275 286h130v30h-130z", "b"], ["paint", "M275 256h130v30h-130z", "b"], ["paint", "M275 226h130v30h-130z", "b"], ["paint", "M405 286h130v30h-130z", "g"], ["paint", "M405 256h130v30h-130z", "g"]]}, {"k": "eq", "rows": ["red 5 · blue ? · green ?"]}], [{"k": "own", "marks": [["paint", "M145 286h130v30h-130z", "r"], ["paint", "M145 256h130v30h-130z", "r"], ["paint", "M145 226h130v30h-130z", "r"], ["paint", "M145 196h130v30h-130z", "r"], ["paint", "M145 166h130v30h-130z", "r"], ["paint", "M275 286h130v30h-130z", "b"], ["paint", "M275 256h130v30h-130z", "b"], ["paint", "M275 226h130v30h-130z", "b"], ["paint", "M405 286h130v30h-130z", "g"], ["paint", "M405 256h130v30h-130z", "g"]]}, {"k": "eq", "rows": ["red 5 · blue 3 · green 2"]}]]}
  }
 }

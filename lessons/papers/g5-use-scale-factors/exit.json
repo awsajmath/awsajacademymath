@@ -43,24 +43,25 @@
   {
    "id": "G5_Use_scale_factors-exit-2",
    "n": 2,
-   "prompt": "Shape J was enlarged by scale factor 3. One side of J is 9 cm. How long was the original side?",
+   "prompt": "Rectangle A is enlarged to make rectangle B. Find the scale factor.",
    "kind": "number",
-   "answer_line": "___ cm",
-   "read_aloud": "Say: \"Shape J was enlarged by scale factor 3. One side of J is 9 cm. How long was the original side?\"",
+   "answer_line": "The scale factor is ⟦5⟧",
+   "read_aloud": "Say: \"Rectangle A is enlarged to make rectangle B. Find the scale factor.\" Point to the picture.",
    "ccss": "5.NF.B.5, 6.RP.A.3",
    "source_lesson": {
     "title": "Use scale factors",
     "url": "lessons/g5-use-scale-factors/",
     "problem": "Exit 2"
    },
-   "answer": "3 cm (9 ÷ 3)",
-   "answer_full": "3 cm (9 ÷ 3)",
-   "work": "<p class=\"frame\"><span class=\"box\"></span> cm</p>",
+   "answer": "5 (4 × 5 = 20, 3 × 5 = 15)",
+   "answer_full": "5 (4 × 5 = 20, 3 × 5 = 15)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 694.4 300\" width=\"694.4\" height=\"300\"><rect x=\"121.2\" y=\"246\" width=\"64\" height=\"48\" fill=\"#bfe0f5\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"153.2\" y=\"234.0\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4 cm</text><text x=\"111.2\" y=\"283.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">3 cm</text><text x=\"153.2\" y=\"285.2\" font-family=\"Andika, sans-serif\" font-size=\"45.6\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text><rect x=\"366.4\" y=\"54\" width=\"320\" height=\"240\" fill=\"#ffd98a\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"526.4\" y=\"42.0\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">20 cm</text><text x=\"356.4\" y=\"187.7\" font-family=\"Andika, sans-serif\" font-size=\"38\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">15 cm</text><text x=\"526.4\" y=\"189.2\" font-family=\"Andika, sans-serif\" font-size=\"45.6\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text></svg>",
+   "work": "<p class=\"frame\">The scale factor is <span class=\"box\" data-an=\"5\"></span></p>",
    "boxes": 1,
    "teacher": {
-    "introduce": "In this problem we find the original side.",
-    "ell": "Read it aloud.",
-    "tier2": "Allow cubes."
+    "introduce": "In this problem we find the scale factor.",
+    "ell": "Students say: “The *scale factor* is / how many times as long. | 4 × [5] = 20. / 3 × [5] = 15. / The scale factor is [5].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   }
  ]

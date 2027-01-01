@@ -1,10 +1,10 @@
 {
  "slug": "g1-count-vertices-on-2d-shapes",
  "lines": {
-  "645056694c": "Give the split: 7 is 2 and 5 is written. Student makes 10, then adds 5.",
+  "dbdcaa6375": "Say it first: count 10, 20, 30 together. Then 30, 40, 50 and the next ten.",
+  "0290657d4f": "Smaller: 1 more than 5 first. Then 1 more than 45.",
   "234dbc2727": "Pattern first: count on 6, 7, 8, 9. Then 76, 77, 78, 79.",
   "25c9892b9a": "Smaller: 27 = 20 + 7 first. Then 47 = ? + 7.",
-  "b0d2a4a8b5": "Prerequisite first: 7 − 3 = 4. Then say it as tens: 7 tens − 3 tens.",
   "e6de3cf04e": "Smaller: count the 3 sides of a triangle first. Then the rectangle.",
   "a72071e51c": "Choice of 2: hexagon or pentagon? Count the 6 sides first.",
   "7257440d34": "Point: point to the red line. Ask, is it straight? Is it on the edge?",
@@ -26,6 +26,8 @@
   "f702ada757": "Prerequisite first: a square has 4, a triangle has 3. Then 4 + 3 = 7.",
   "bbd5a3a4ec": "Partly done: the 3 vertices of the arrow head are circled. Student circles the rest and counts to 7.",
   "925f08a15b": "Fewer: count the 6 outside points first. Then the 6 inside vertices.",
-  "5ab5c344d0": "Fewer: check 3 shapes only. Ask, 5 vertices, yes or no?"
+  "5ab5c344d0": "Fewer: check 3 shapes only. Ask, 5 vertices, yes or no?",
+  "fadedeed47": "Point: point to the 2 dents first. Say, 2 sides meet here. Then count all 6.",
+  "47e4c8b3fd": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

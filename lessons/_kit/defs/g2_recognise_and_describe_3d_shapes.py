@@ -250,11 +250,11 @@ L["warm4_guides"] = [
          tools=[{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}],
          support=dict(concrete=["Trace a hexagon pattern block.", "Put a counter on each side: 6."], visual=["Number each side 1 to 6."], say="“Count each side once.”",
                       tools=[{"k": "patternblocks", "pieces": ["hexagon"]}])),
-    _G26(intro="In this box we add 45 and 38.", steps=["Add the tens: 45 + 30 = 75.", "Add 5 to make 80.", "Add 3 more: 83."], point="We add the tens first, then make the next ten with the ones.",
+    _G26(intro="In this box we add 45 and 38.", steps=["Add 5 to make 50.", "Add 3 more: 53.", "Add the tens: 53 + 30 = 83."], point="We make the next ten with the ones first, then add the tens.",
          ell="Frame: “45 and 38 make 83.”", tier2="Base 10: exchange 10 ones for 1 ten.", watch="Writing 73. Response: “13 ones is 1 ten and 3.”",
          tools=[{"k": "column", "op": "+", "a": 45, "b": 38}],
-         support=dict(concrete=["Make 45 and 38 with base 10.", "Join the cubes: 13. Swap 10 cubes for 1 rod.", "Count: 83."], visual=["Draw a number line from 45.", "Jump 30, then 5, then 3."],
-                      say="“Tens first. Then make the next ten.”", tools=[{"k": "numberline", "from": 40, "to": 90, "step": 5, "labels": "all", "jumps": [[45, 75, "+30"], [75, 80, "+5"], [80, 83, "+3"]]}])),
+         support=dict(concrete=["Make 45 and 38 with base 10.", "Join the cubes: 13. Swap 10 cubes for 1 rod.", "Count: 83."], visual=["Draw a number line from 45.", "Jump 5, then 3, then 30."],
+                      say="“Ones first: make the next ten. Then the tens.”", tools=[{"k": "numberline", "from": 40, "to": 90, "step": 5, "labels": "all", "jumps": [[45, 75, "+30"], [75, 80, "+5"], [80, 83, "+3"]]}])),
 ]
 
 # ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------

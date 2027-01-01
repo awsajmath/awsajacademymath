@@ -1,0 +1,344 @@
+{
+ "id": "G5_Read_and_write_numbers_to_10000000",
+ "module": "g5_read_and_write_numbers_to_10000000",
+ "gap": "The Exit asks students to write half a million in digits. No I Do shows this. I Do 2 must also keep words to digits.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Write in digits: three million, fifty-two thousand, eighteen.\", svg=pvc(None, C7, mode=\"write\", group=True, cw=82), work=AN(fr(\"one and a half million = {B}\"), \"1,500,000\"),\n a=\"3,052,018; 1,500,000\", notes=\"Millions: 3. Thousands part: fifty-two = 052. Ones part: eighteen = 018. Half a million is half of 1,000,000: 500,000. One and a half million = 1,000,000 + 500,000 = 1,500,000.\")",
+   "g": {
+    "intro": "In this problem we write 2 numbers in digits.",
+    "teach": "Each part after a comma has 3 digits, so 0 holds the empty places: 052, 018. Half a million is half of 1,000,000: 500,000.",
+    "how": [
+     "Millions: 3. Thousands: 052. Ones: 018.",
+     "Write 3,052,018.",
+     "Half of 1,000,000 is 500,000.",
+     "1,000,000 + 500,000 = 1,500,000."
+    ],
+    "say": "Each part has *3 digits*. / 0 holds the place. | Fifty-two thousand is [052]. / Eighteen is [018]. / *Half a million* is [500,000]. / One and a half million is [1,500,000].",
+    "tier": "Smaller: fifty-two thousand alone first (52,000). Then the full number.",
+    "watch": "Writing 3,52,18. Response: “Each part has 3 digits. Put a 0 first.”",
+    "concrete": [
+     "Put 3 million, 5 ten thousand, 2 thousand, 1 ten and 8 one counters on a chart.",
+     "Put a 0 card in each empty column.",
+     "Exchange 1 million for 10 hundred thousands. Half is 5: 500,000."
+    ],
+    "visual": [
+     "Draw 3 boxes: millions, thousands, ones. Write 3, 052, 018.",
+     "Draw a number line from 0 to 2,000,000. Mark halfway from 1,000,000 to 2,000,000."
+    ],
+    "words": "How many digits are in each part? What is half of 1,000,000?",
+    "best": [
+     {
+      "k": "pvchart",
+      "digits": 3052018,
+      "show": "hidden",
+      "cols": [
+       "M",
+       "HTh",
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 2000000,
+      "step": 500000,
+      "labels": "ends",
+      "marks": [
+       {
+        "at": 1500000,
+        "show": "?"
+       }
+      ]
+     },
+     {
+      "k": "arrowcards",
+      "n": "3052018"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Each part has 3 digits. Half a million is half of 1,000,000.",
+    "ask": "What is half of 1,000,000?",
+    "right": "500,000, so one and a half million is 1,500,000.",
+    "mistake": "Writes 3,52,18: leaves out the zeros."
+   },
+   "steps": {
+    "goal": "We find: 2 numbers in digits.",
+    "steps": [
+     "Three million: write 3 in the millions.",
+     "Fifty-two thousand needs 3 digits: 0, 5, 2.",
+     "Eighteen needs 3 digits: 0, 1, 8. The number is 3,052,018.",
+     "Half a million is half of 1,000,000: 500,000.",
+     "So one and a half million is 1,000,000 + 500,000 = 1,500,000."
+    ],
+    "why": "Each part after a comma has 3 digits. 0 holds the empty places.",
+    "say": [
+     "3 digits in each part.",
+     "Half a million is 500,000.",
+     "Add it to 1,000,000."
+    ],
+    "answer": "3,052,018 and 1,500,000",
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "rows": [
+       "3,???,???"
+      ],
+      "hl": [
+       "M"
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "rows": [
+       "3,052,???"
+      ],
+      "hl": [
+       "HTh",
+       "TTh",
+       "Th"
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "rows": [
+       "3,052,018"
+      ],
+      "hl": [
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         2,
+         500000,
+         "500,000",
+         "b"
+        ],
+        "top": "1,000,000"
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1000000,
+          "1,000,000",
+          "o"
+         ],
+         [
+          500000,
+          "500,000",
+          "b"
+         ]
+        ],
+        "top": "1,500,000"
+       }
+      ]
+     }
+    ],
+    "pic": {
+     "make": [
+      [
+       "Three million: put 3 counters in the millions.",
+       {
+        "k": "pv",
+        "cols": "M HTh TTh Th H T O",
+        "cnt": [
+         {
+          "M": 3
+         }
+        ]
+       }
+      ],
+      [
+       "Fifty-two thousand: put 5 ten thousands and 2 thousands.",
+       {
+        "k": "pv",
+        "cols": "M HTh TTh Th H T O",
+        "cnt": [
+         {
+          "M": 3,
+          "TTh": 5,
+          "Th": 2
+         }
+        ]
+       }
+      ],
+      [
+       "Eighteen: put 1 ten and 8 ones. Which columns are empty?",
+       {
+        "k": "pv",
+        "cols": "M HTh TTh Th H T O",
+        "cnt": [
+         {
+          "M": 3,
+          "TTh": 5,
+          "Th": 2,
+          "T": 1,
+          "O": 8
+         }
+        ]
+       }
+      ],
+      [
+       "Half a million: exchange 1 million for 10 hundred thousands. Take half. How many?",
+       [
+        {
+         "k": "pv",
+         "cols": "M HTh TTh Th H T O",
+         "cnt": [
+          {
+           "HTh": 10
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "half of 10 hundred thousands = ?"
+         ],
+         "size": 30
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Read the number in 3 parts: millions, thousands, ones.",
+       {
+        "k": "tab",
+        "head": [
+         "millions",
+         "thousands",
+         "ones"
+        ],
+        "rows": [
+         [
+          "three",
+          "fifty-two",
+          "eighteen"
+         ],
+         [
+          "?",
+          "?",
+          "?"
+         ]
+        ]
+       }
+      ],
+      [
+       "Write 3 for the millions. The next parts need 3 digits each.",
+       {
+        "k": "tab",
+        "head": [
+         "millions",
+         "thousands",
+         "ones"
+        ],
+        "rows": [
+         [
+          "three",
+          "fifty-two",
+          "eighteen"
+         ],
+         [
+          "3",
+          "_ _ _",
+          "_ _ _"
+         ]
+        ]
+       }
+      ],
+      [
+       "Fifty-two has 2 digits. Put a 0 first: 052. Now do eighteen.",
+       {
+        "k": "tab",
+        "head": [
+         "millions",
+         "thousands",
+         "ones"
+        ],
+        "rows": [
+         [
+          "three",
+          "fifty-two",
+          "eighteen"
+         ],
+         [
+          "3",
+          "052",
+          "?"
+         ]
+        ]
+       }
+      ],
+      [
+       "Half a million is halfway from 0 to 1,000,000: 500,000.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 2000000,
+        "step": 500000,
+        "lab": [
+         0,
+         1000000,
+         2000000
+        ],
+        "pts": [
+         [
+          500000,
+          "half a million"
+         ]
+        ]
+       }
+      ],
+      [
+       "One and a half million is halfway from 1,000,000 to 2,000,000. What number is it?",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 2000000,
+        "step": 500000,
+        "lab": [
+         0,
+         1000000,
+         2000000
+        ],
+        "ask": [
+         1500000
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "1 place value chart to millions, place value counters",
+   "show": [
+    "3",
+    "0",
+    "5",
+    "2",
+    "0",
+    "1",
+    "8"
+   ]
+  }
+ }
+}

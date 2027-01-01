@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "2": "What sides does a rectangle have?"},
   "goal": "We find: the rectangle.",
   "steps": [
    "Look at the 3 shapes.",
@@ -284,6 +285,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "Which pictures have nothing in them?"},
   "goal": "We find: which pictures show zero.",
   "steps": [
    "Look at the 4 pictures.",
@@ -310,6 +312,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "Which bowl has no fish?"},
   "goal": "We find: the bowl with zero fish.",
   "steps": [
    "Look at bowl A and bowl B.",
@@ -335,6 +338,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "Which plate has no dates?"},
   "goal": "We find: the plate with zero dates.",
   "steps": [
    "Look at plate A and plate B.",
@@ -360,6 +364,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "Which tree has no apples?"},
   "goal": "We find: the tree with zero apples.",
   "steps": [
    "Look at tree A and tree B.",
@@ -385,6 +390,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "2": "Which plate is empty: A or B?"},
   "goal": "We find: the plate with zero dates.",
   "steps": [
    "Look at plate A and plate B.",
@@ -410,6 +416,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 3, "2": "Which number means none?"},
   "goal": "We find: the card that says 0.",
   "steps": [
    "Look at the 3 number cards.",
@@ -434,28 +441,37 @@
   }
  },
  "youdo-4": {
-  "goal": "We find: the pictures that show zero.",
+  "asks": {"n": 4, "3": "How many cats and cars are there?"},
+  "goal": "We find: 2 things that there are zero of.",
   "steps": [
-   "Look at A, B and C.",
-   "Look at each one. How many?",
-   "So A and C show 0. Circle them."
+   "Look at the picture.",
+   "I look for cats. I cannot see any.",
+   "I look for cars. I cannot see any.",
+   "So there are zero cats and zero cars."
   ],
-  "why": "Zero means none: no dots and no fingers up.",
+  "why": "When there are none, the number is zero.",
   "say": [
-   "A has no dots.",
-   "C has no fingers up.",
-   "Both show zero."
+   "Zero means you cannot see any.",
+   "There are zero cats."
   ],
-  "answer": "A (the empty five frame) and C (the closed hand) show zero.",
-  "pic": {
-   "fp": "1my5zew",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -8, 734, 162]},
-    {"k": "own", "crop": [-6, -8, 734, 162], "marks": [["t", 166, 73, "?", "k", 30], ["t", 440, 72, "1", "k", 22], ["t", 472, 66, "2", "k", 22], ["t", 690, 40, "?", "k", 30]]},
-    {"k": "own", "crop": [-6, -8, 734, 162], "marks": [["t", 166, 73, "0", "b", 44], ["t", 440, 72, "1", "k", 22], ["t", 472, 66, "2", "k", 22], ["t", 690, 40, "0", "b", 40], ["path", "M57 31h232a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-232a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "b"], ["path", "M623 2h87a14 14 0 0 1 14 14v114a14 14 0 0 1 -14 14h-87a14 14 0 0 1 -14 -14v-114a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "There are zero cats · There are zero cars. Anything not in the picture works.",
+  "pic": {"first": true, "see": [], "write": [[{"k": "own"}, {"k": "eq", "rows": ["There are zero ?."]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["There are zero cats.", "There are zero cars."]}]]}
+ },
+ "youdo-5": {
+  "asks": {"n": 4, "2": "How do we show zero dates?"},
+  "goal": "We find: how many dates to draw on each plate.",
+  "steps": [
+   "Draw 3 dates on the first plate.",
+   "Draw 2 dates on the last plate.",
+   "Leave the middle plate empty.",
+   "So the middle plate has zero dates."
+  ],
+  "why": "Zero means there are none.",
+  "say": [
+   "Zero means no dates at all.",
+   "The middle plate has zero dates."
+  ],
+  "answer": "The middle plate has zero dates. Any 1 of the 3 plates can be empty.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M46.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"], ["paint", "M90.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"], ["paint", "M134.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"]]}, {"k": "own", "marks": [["paint", "M46.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"], ["paint", "M90.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"], ["paint", "M134.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"], ["paint", "M488.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"], ["paint", "M544.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"]]}, {"k": "own", "marks": [["paint", "M46.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"], ["paint", "M90.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"], ["paint", "M134.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"], ["paint", "M488.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"], ["paint", "M544.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"], ["ring", 224.6, 9.3, 195.3, 195.3]]}, {"k": "own", "marks": [["paint", "M46.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"], ["paint", "M90.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"], ["paint", "M134.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"], ["paint", "M488.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"], ["paint", "M544.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"]]}]}
  }
 }

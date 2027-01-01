@@ -113,10 +113,37 @@ class Prob:
         return f'{"You Do" if self.kind == "youdo" else "Exit ticket"} {(self.pos if self.pos is not None else self.idx) + 1}'
 
 
+class MadeProb:
+    """a problem of a lesson whose def makes its problems with functions (defs/_facts20.py), so there is no dict(...) to
+    read: the def makes it again with new numbers (rec["remake"])."""
+    node, kw = None, {}
+
+    def __init__(self, L, kind, idx, mod, r):
+        self.L, self.kind, self.idx, self.pos, self.mod, self.remake = L, kind, idx, idx, mod, r['remake']
+        self.orig = {k: v for k, v in dict(r['prob'], a=r['test_a'], work=r.get('test_work') or r['prob'].get('work')).items() if k not in ('guide', 'notes')}
+        self.stars = self.orig.get('stars')
+
+    label = property(lambda self: Prob.label.fget(self))
+
+    def new(self, seed, avoid):
+        import random
+        rng = random.Random(seed)
+        for _ in range(60):
+            r, a = self.remake(rng)
+            d = {k: v for k, v in dict(r['prob'], a=a, work=r.get('test_work') or r['prob'].get('work')).items() if k not in ('guide', 'notes')}
+            nums = [[int(x) for x in re.findall(r'(?<!\d)\d+(?!\d)', re.sub(r'<[^>]+>', ' ', f"{y.get('prompt')} | {y.get('svg')} | {y.get('work')}"))] for y in (self.orig, d)]
+            key = {Fraction(x): Fraction(y) for x, y in zip(*nums) if x != y}
+            if key and key not in avoid: return d, key
+        return None, None
+
+
 def problems(L):
     """the lesson's You Do and exit problems as source nodes (only dict(...) literals in its own def file)."""
     mod = idmod().get(L['id'])
     if not mod: return []
+    recs = getattr(sys.modules[mod], 'L', {}).get('_recs')
+    if recs and any(r.get('remake') for k in ('youdo', 'exit') for r in recs.get(k) or []):
+        return [MadeProb(L, k, i, mod, r) for k in ('youdo', 'exit') for i, r in enumerate(recs[k]) if r.get('remake')]
     src, tree = _tree(mod)
     assigns = {n.targets[0].id: n.value for n in tree.body
                if isinstance(n, ast.Assign) and len(n.targets) == 1 and isinstance(n.targets[0], ast.Name)}
@@ -1133,6 +1160,10 @@ def _item_fix(P, d):
 def variant(P, grade, strand, title, form_seed, avoid=()):
     """(item dict, info) for one form of a problem, or (None, reason). info['how'] is 'numbers' (new numbers) or
     'as the lesson' (no number could be changed safely: the lesson problem as it is; info['why'] says why)."""
+    if isinstance(P, MadeProb):
+        d, key = P.new(form_seed, list(avoid))
+        if d is None: return None, 'no new numbers left'
+        return d, dict(mapping=key, how='numbers', derived=0, free=2, relations=1, equations=len(equations(filled_text(d))))
     plan = Plan(P, grade, strand, title)
     orig = P.orig
     if not orig: return None, 'no lesson item'

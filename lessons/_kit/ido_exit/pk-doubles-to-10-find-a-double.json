@@ -1,0 +1,11 @@
+{
+ "id": "PK_Doubles_to_10_find_a_double",
+ "module": "pk_doubles_to_10_find_a_double",
+ "gap": "The Exit asks which card is a double and which is not. Both I Do problems only show doubles on fingers.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-3"
+  ]
+ ]
+}

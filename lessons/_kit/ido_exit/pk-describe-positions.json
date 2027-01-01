@@ -1,0 +1,371 @@
+{
+ "id": "PK_Describe_positions",
+ "module": "pk_describe_positions",
+ "gap": "The Exit asks for \"in between the □ and the □\". No I Do or We Do uses in between.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Find the plums. Explain: “They are in between the ___ and the ___.”\", svg=shelf([\"banana\", \"plum\", \"apple\"], W=360, s=66), a=\"“They are in between the bananas and the apples.”\", notes=\"Name each row: bananas, plums, apples. Point to the plums. Look up: 'The plums are under the bananas.' Look down: 'The plums are above the apples.' SAY: 'In the middle of 2 things: in between.' All say: 'The plums are in between the bananas and the apples.'\")",
+   "g": {
+    "intro": "In this problem we say where the plums are.",
+    "teach": "In between means in the middle of 2 things. The plums are under the bananas and above the apples.",
+    "how": [
+     "Point to the plums.",
+     "Look up: bananas. Look down: apples.",
+     "Say both: “In between the bananas and the apples.”"
+    ],
+    "say": "The plums are / *in between* | the [bananas] / and the [apples].",
+    "tier": "Act it out: 3 children in a line. Say who is in between.",
+    "watch": "Naming only 1 fruit. Response: “In between needs 2 things. What is above? What is under?”",
+    "concrete": [
+     "Stack 3 trays: bananas, plums, apples.",
+     "Touch the bananas, then the apples.",
+     "Touch the plums: in between."
+    ],
+    "visual": [
+     "Draw 3 shelves with fruit.",
+     "Ring the plums. Point up, then down."
+    ],
+    "words": "What is above the plums? What is under the plums? So where are the plums?",
+    "best": [
+     {
+      "k": "placescene",
+      "scene": "table",
+      "items": [
+       [
+        "plums",
+        "between",
+        "bananas",
+        "apples"
+       ]
+      ],
+      "ask": "between",
+      "hide": true
+     },
+     {
+      "k": "gridmap",
+      "cols": 1,
+      "rows": 3,
+      "items": [
+       [
+        0,
+        2,
+        "bananas"
+       ],
+       [
+        0,
+        1,
+        "plums"
+       ],
+       [
+        0,
+        0,
+        "apples"
+       ]
+      ],
+      "char": "none",
+      "label": "Picture map"
+     },
+     {
+      "k": "cube",
+      "towers": [
+       2
+      ],
+      "work": {
+       "do": "stack",
+       "ref": "bananas",
+       "put": [
+        [
+         "plum shelf",
+         "under"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "In between means in the middle of 2 things.",
+    "ask": "Where are the plums?",
+    "right": "They are in between the bananas and the apples.",
+    "mistake": "Names only 1 fruit, not both."
+   },
+   "steps": {
+    "boxes": [
+     "bananas",
+     "apples"
+    ],
+    "goal": "We find: where the plums are.",
+    "steps": [
+     "Find the plums. Now look up.",
+     "They are under the bananas. Now look down.",
+     "They are above the apples. Which 2 fruits are next to them?",
+     "So they are in between the bananas and the apples."
+    ],
+    "why": "In between means in the middle of 2 things.",
+    "say": [
+     "Bananas above.",
+     "Apples under.",
+     "The plums are in between."
+    ],
+    "answer": "The plums are in between the bananas and the apples.",
+    "keep": [
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       360,
+       278
+      ],
+      "marks": [
+       [
+        "ring",
+        12,
+        98,
+        336,
+        77
+       ],
+       [
+        "arrow",
+        180,
+        98,
+        180,
+        58,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       360,
+       278
+      ],
+      "marks": [
+       [
+        "ring",
+        12,
+        98,
+        336,
+        77
+       ],
+       [
+        "ring",
+        12,
+        10,
+        336,
+        77
+       ],
+       [
+        "arrow",
+        180,
+        176,
+        180,
+        222,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       360,
+       278
+      ],
+      "marks": [
+       [
+        "ring",
+        12,
+        98,
+        336,
+        77
+       ],
+       [
+        "ring",
+        12,
+        10,
+        336,
+        77
+       ],
+       [
+        "ring",
+        12,
+        186,
+        336,
+        77
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       360,
+       278
+      ],
+      "marks": [
+       [
+        "ring",
+        12,
+        10,
+        336,
+        77
+       ],
+       [
+        "ring",
+        12,
+        186,
+        336,
+        77
+       ],
+       [
+        "ring",
+        12,
+        98,
+        336,
+        77,
+        "b"
+       ]
+      ]
+     }
+    ]
+   },
+   "keep": [
+    {
+     "k": "own",
+     "crop": [
+      0,
+      0,
+      360,
+      278
+     ],
+     "marks": [
+      [
+       "ring",
+       12,
+       98,
+       336,
+       77
+      ],
+      [
+       "arrow",
+       180,
+       98,
+       180,
+       58,
+       "b"
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      0,
+      0,
+      360,
+      278
+     ],
+     "marks": [
+      [
+       "ring",
+       12,
+       98,
+       336,
+       77
+      ],
+      [
+       "ring",
+       12,
+       10,
+       336,
+       77
+      ],
+      [
+       "arrow",
+       180,
+       176,
+       180,
+       222,
+       "b"
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      0,
+      0,
+      360,
+      278
+     ],
+     "marks": [
+      [
+       "ring",
+       12,
+       98,
+       336,
+       77
+      ],
+      [
+       "ring",
+       12,
+       10,
+       336,
+       77
+      ],
+      [
+       "ring",
+       12,
+       186,
+       336,
+       77
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      0,
+      0,
+      360,
+      278
+     ],
+     "marks": [
+      [
+       "ring",
+       12,
+       10,
+       336,
+       77
+      ],
+      [
+       "ring",
+       12,
+       186,
+       336,
+       77
+      ],
+      [
+       "ring",
+       12,
+       98,
+       336,
+       77,
+       "b"
+      ]
+     ]
+    }
+   ],
+   "materials": "3 trays, 1 banana, 1 plum, 1 apple",
+   "show": [
+    "bananas",
+    "apples"
+   ]
+  }
+ }
+}

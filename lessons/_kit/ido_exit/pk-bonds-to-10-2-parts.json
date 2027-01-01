@@ -1,0 +1,11 @@
+{
+ "id": "PK_Bonds_to_10_2_parts",
+ "module": "pk_bonds_to_10_2_parts",
+ "gap": "Exit question 2 gives one part (8) and asks for the missing part of 10 on a ten frame. Both I Do problems show the 2 parts already made on plates.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-3"
+  ]
+ ]
+}

@@ -17,6 +17,7 @@
   "answer": "60 + 30 = 90."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "The second hand goes around once. How many seconds is that?"},
   "goal": "We find: the seconds in 1 minute.",
   "steps": [
    "The second hand goes around once in 1 minute.",
@@ -49,6 +50,7 @@
   "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60]}], ["t", "1 minute = 60 seconds", "k", 30]]]}, 0, {"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 6, 0], "lab": "6 tens + 6 tens = ? tens"}]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"]], "top": "120 seconds"}]}]
  },
  "ido-0": {
+  "asks": {"n": 4, "0": "Is writing your name a quick job or a long job?"},
   "goal": "We decide: the unit for writing your name.",
   "steps": [
    "Writing your name is quick.",
@@ -64,6 +66,7 @@
   "answer": "It takes 30 seconds to write your name."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Which is greater: 60 minutes or 24 minutes?"},
   "goal": "We decide: <, > or = for 1 hour and 24 minutes.",
   "steps": [
    "Change to the same unit: minutes.",
@@ -96,6 +99,7 @@
   }
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "Put 60, 90 and 45 in order. Which is the least?"},
   "goal": "We find: the order, shortest first.",
   "steps": [
    "Change to the same unit: seconds.",
@@ -130,6 +134,7 @@
   "fill": ["C", "A", "B"]
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Sleep at night is long. Which unit is for long times?"},
   "goal": "We decide: the unit for a night of sleep.",
   "steps": [
    "Sleep at night is long.",
@@ -145,6 +150,7 @@
   "answer": "Sara sleeps for 9 hours."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Which is greater: 100 minutes or 60 minutes?"},
   "goal": "We decide: <, > or = for 100 minutes and 1 hour.",
   "steps": [
    "Change to the same unit: minutes.",
@@ -177,6 +183,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Which is shorter: 59 seconds or 60 seconds?"},
   "goal": "We decide: is Dalal correct?",
   "steps": [
    "Change to the same unit: seconds.",
@@ -209,6 +216,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Which is the least: 60 or 100 or 120?"},
   "goal": "We find: the order, shortest first.",
   "steps": [
    "Change to the same unit: seconds.",
@@ -245,6 +253,7 @@
   "fill": ["C", "B", "A"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "Which units do not fit a shower? Why?"},
   "goal": "We decide: the unit for a shower.",
   "steps": [
    "A shower is not very quick, and not very long.",
@@ -293,51 +302,46 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: who wins, and how many seconds faster.",
+  "goal": "We find: 3 times that Sara's run could take.",
   "steps": [
-   "Change Joud’s time to seconds: 60 + 10 = 70.",
-   "Omar takes 92 seconds. Joud takes 70 seconds. The shorter time wins.",
-   "The ? is the gap. Find the difference: 92 − 70.",
-   "So Joud wins. Joud is 22 seconds faster."
+   "1 minute is 60 seconds.",
+   "Pick 10 more seconds: 60 + 10 = 70.",
+   "70 is less than 92, so it is faster.",
+   "So Sara can run in 1 minute and 10 seconds. There are other ways too."
   ],
-  "why": "Joud takes 70 seconds, less than 92, and 92 − 70 = 22.",
+  "why": "1 minute is 60 seconds.",
   "say": [
-   "Change to the same unit.",
-   "Joud is 70 seconds.",
-   "Joud wins by 22 seconds."
+   "Faster means less time.",
+   "1 minute and 10 seconds",
+   "= 70 seconds"
   ],
-  "answer": "Joud wins. Joud is 22 seconds faster.",
-  "keep": [{"k": "gk", "p": [["bar", [["Omar", [[92, "92", "r"]]], ["Joud", [[60, "60", "b"], [10, "10", "b"]]]], {}], ["eq", "60 + 10 = [70]", 34]]}, {"k": "gk", "p": [["bar", [["Omar", [[92, "92", "r"]]], ["Joud", [[70, "70", "b"]]]], {}]]}, {"k": "gk", "p": [["bar", [["Omar", [[92, "92", "r"]]], ["Joud", [[70, "70", "b"], [22, "?", "e"]]]], {}], ["eq", "92 − 70 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["Omar", [[92, "92", "r"]]], ["Joud", [[70, "70", "b"], [22, "22", "y"]]]], {}], ["eq", "92 − 70 = [22]", 34]]}]
+  "answer": "1 minute and 10 seconds = 70 seconds · 1 minute and 20 seconds = 80 seconds · 1 minute and 30 seconds = 90 seconds. Any time from 61 to 91 seconds is right.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 minute and ? seconds = ? seconds"]}]], "write": [{"k": "eq", "rows": ["1 minute and ? seconds = ? seconds"]}, {"k": "eq", "rows": ["1 minute and 10 seconds = 70 seconds"]}, {"k": "eq", "rows": ["1 minute and 10 seconds = 70 seconds"]}, {"k": "eq", "rows": ["1 minute and 10 seconds = 70 seconds", "1 minute and 20 seconds = 80 seconds", "1 minute and 30 seconds = 90 seconds"]}]}
  },
  "exit-0": {
-  "boxes": ["seconds"],
-  "fill": ["seconds"],
-  "goal": "We decide: the unit for 5 star jumps.",
+  "asks": {"n": 4, "2": "Which is less: 60 seconds or 70 seconds?"},
+  "goal": "We find: the unit for 5 star jumps, and <, > or =.",
   "steps": [
-   "5 star jumps are quick.",
-   "Minutes and hours are too long. No.",
-   "Quick jobs take seconds. Yes.",
-   "So circle seconds. It takes 10 seconds."
+   "5 star jumps are quick. Quick jobs take seconds.",
+   "Compare. Change 1 minute to 60 seconds.",
+   "60 seconds is less than 70 seconds.",
+   "So circle 10 seconds, and write 1 minute < 70 seconds."
   ],
-  "why": "5 star jumps take about 10 seconds.",
+  "why": "Star jumps are quick, and 60 is less than 70.",
   "say": [
-   "Quick or long?",
-   "A quick job takes seconds."
+   "A quick job takes seconds.",
+   "1 minute is 60 seconds.",
+   "60 is less than 70."
   ],
-  "answer": "It takes 10 seconds to do 5 star jumps.",
-  "note": "Exit answer key is empty; seconds is from the guide.",
-  "keep": [-1, {"k": "gk", "p": [["trk", ["1", "2", "3", "4", "5"]], ["t", "5 star jumps", "k", 26]]}, -1, -1, -1],
-  "pic": {"fp": "z96d4c", "make": [
-    ["Set a stopwatch to 0. One full turn is 1 minute.", {"k": "dial", "max": 60, "step": 5, "lab": 10, "val": 0, "t": "start"}],
-    ["Do 5 star jumps. Then stop. Where is the hand?", [{"k": "gk", "p": [["row", ["t", "star jumps", "k", 26], ["trk", ["1", "2", "3", "4", "5"]], {"gap": 16}]]}, {"k": "dial", "max": 60, "step": 5, "lab": 10, "val": 10, "t": "stop"}]],
-    ["The hand moved to 10. It did not make a full turn. Which unit?", [{"k": "dial", "max": 60, "step": 5, "lab": 10, "val": 10}, {"k": "eq", "rows": ["10 ?"]}, {"k": "cards", "items": ["seconds", "minutes", "hours"]}]]], "see": [
-    ["Read it: 5 star jumps take 10 of a unit. Which unit?", [{"k": "gk", "p": [["row", ["t", "star jumps", "k", 26], ["trk", ["1", "2", "3", "4", "5"]], {"gap": 16}]]}, {"k": "eq", "rows": ["10 ?"]}, {"k": "cards", "items": ["seconds", "minutes", "hours"]}]],
-    ["Try hours. 10 hours is a whole day at school and more. Does it fit?", [{"k": "gk", "p": [["row", ["t", "star jumps", "k", 26], ["trk", ["1", "2", "3", "4", "5"]], {"gap": 16}]]}, {"k": "gk", "p": [["row", ["clk", 8, 0, {"lab": "8:00 a.m.", "r": 70}], ["t", "10 hours", "k", 26], ["clk", 6, 0, {"lab": "6:00 p.m.", "r": 70}], {"gap": 24}]]}, {"k": "cards", "items": ["seconds", "minutes", "hours"], "now": [2]}]],
-    ["Try minutes. The long hand moves from 12 to 2. Does it fit?", [{"k": "gk", "p": [["row", ["t", "star jumps", "k", 26], ["trk", ["1", "2", "3", "4", "5"]], {"gap": 16}]]}, {"k": "gk", "p": [["clk", 9, 10, {"a": [0, 10], "lab": "10 minutes", "r": 70}]]}, {"k": "cards", "items": ["seconds", "minutes", "hours"], "now": [1]}]],
-    ["Try seconds. Count to 10 as you jump. Does it fit?", [{"k": "gk", "p": [["row", ["t", "star jumps", "k", 26], ["trk", ["1", "2", "3", "4", "5"]], {"gap": 16}]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "jumps": [[0, 2, "jump 1"], [2, 4, "2"], [4, 6, "3"], [6, 8, "4"], [8, 10, "5"]], "u": ""}, {"k": "cards", "items": ["seconds", "minutes", "hours"], "now": [0]}]],
-    ["So circle the unit that fits 5 quick jumps.", [{"k": "gk", "p": [["row", ["t", "star jumps", "k", 26], ["trk", ["1", "2", "3", "4", "5"]], {"gap": 16}]]}, {"k": "eq", "rows": ["10 ?"]}, {"k": "cards", "items": ["seconds", "minutes", "hours"]}]]]}
+  "answer": "10 seconds; 1 minute < 70 seconds.",
+  "boxes": [
+   "<"
+  ],
+  "keep": [{"k": "gk", "p": [["opt", [["10 seconds", "now"], "10 minutes", "10 hours"], {"per": 3}]]}, {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "60 seconds", "b"]]}]}, {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "60 seconds", "b"]]}, {"lab": "70 seconds", "parts": [[70, "70 seconds", "o"]]}]}, {"k": "gk", "p": [["opt", [["10 seconds", "now"], "10 minutes", "10 hours"], {"per": 3}], ["eq", "1 minute {b:<} 70 seconds", 34]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "How many hours are in 1 day?"},
   "goal": "We decide: <, > or = for 1 day and 20 hours.",
   "steps": [
    "Change to the same unit: hours.",
@@ -370,6 +374,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Which is longer: an hour or a few seconds?"},
   "goal": "We decide: which activity takes longer.",
   "steps": [
    "Eating a grape takes a few seconds.",
@@ -404,6 +409,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "1 hour is 60 minutes. Is 50 minutes more or less?"},
   "goal": "We decide: the longest time.",
   "steps": [
    "Change to minutes. 1 hour is 60 minutes.",
@@ -420,6 +426,8 @@
   "answer": "The longest time is 1 hour."
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "How many minutes is 60 seconds?"},
+  "mid": {"2": ["=1 minute", null]},
   "goal": "We find: the order, shortest first.",
   "steps": [
    "Change to the same unit: minutes.",
@@ -473,6 +481,7 @@
   "keep": [0, {"k": "gk", "p": [["b10", 0, 6, 12], ["eq", "24 + 24 + 24 = [72]", 34]]}, {"k": "gk", "p": [["cmp", "72 hours", "70 hours"]]}, {"k": "gk", "p": [["eq", "72 > 70", 44], ["opt", [["True", "now"], "False"]]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which is the least: 90 or 100 or 120?"},
   "goal": "We find: the order, shortest first.",
   "steps": [
    "Change to the same unit: seconds.",
@@ -522,21 +531,24 @@
   "answer": "Half of 20 = 10."
  },
  "warm-3": {
-  "goal": "We find: 6 × 5 = ?",
+  "goal": "We find: 73 − 28.",
   "steps": [
-   "Count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
-   "That is 6 jumps.",
-   "So 6 × 5 = 30."
+   "Write 73 over 28, ones under ones. Ones: 3 is less than 8.",
+   "Exchange 1 ten for 10 ones. Ones: 13 − 8 = 5.",
+   "Tens: 7 is now 6. 6 − 2 = 4.",
+   "So 73 − 28 = 45."
   ],
-  "why": "6 jumps of 5 land on 30.",
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
   "say": [
-   "Count in 5s, 6 times.",
-   "5, 10, 15, 20, 25, 30.",
-   "6 × 5 = 30."
+   "Not enough ones: exchange.",
+   "Ones: 13 − 8 = 5.",
+   "Tens: 6 − 2 = 4.",
+   "73 − 28 = 45."
   ],
-  "answer": "6 × 5 = 30."
+  "answer": "73 − 28 = 45."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
@@ -552,6 +564,7 @@
   "answer": "The time is 25 minutes past 4."
  },
  "pre-2": {
+  "asks": {"n": 5, "2": "How far does the long hand go in 1 hour?"},
   "goal": "We decide: which is longer, 1 minute or 1 hour?",
   "steps": [
    "In 1 minute, the long hand moves 1 small mark.",
@@ -568,6 +581,7 @@
   "answer": "1 hour is longer than 1 minute."
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "How many seconds are in 1 minute? And in 2 minutes?"},
   "goal": "We find: the order, shortest first.",
   "steps": [
    "Change to the same unit: seconds.",
@@ -589,5 +603,25 @@
    "A",
    "C"
   ]
+ },
+ "youdo-9": {
+  "asks": {"n": 4, "2": "What do we do that takes hours?"},
+  "goal": "We find: a thing I do in seconds, minutes and hours.",
+  "steps": [
+   "Seconds are very short: clap 5 times.",
+   "Minutes are longer: eat lunch.",
+   "Hours are very long: sleep at night.",
+   "So each thing has a unit that fits."
+  ],
+  "why": "Short things use small units. Long things use big units.",
+  "say": [
+   "Think of quick things first,",
+   "then long things.",
+   "seconds: clap 5 times",
+   "minutes: eat lunch",
+   "hours: sleep at night"
+  ],
+  "answer": "Seconds: clap 5 times minutes: eat lunch hours: sleep at night. Many answers. Each thing must fit its unit.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["seconds: clap 5 times", "minutes: ?", "hours: ?"]}]], "write": [{"k": "eq", "rows": ["seconds: clap 5 times", "minutes: ?", "hours: ?"]}, {"k": "eq", "rows": ["seconds: clap 5 times", "minutes: eat lunch", "hours: ?"]}, {"k": "eq", "rows": ["seconds: clap 5 times", "minutes: eat lunch", "hours: sleep at night"]}, {"k": "eq", "rows": ["seconds: clap 5 times", "minutes: eat lunch", "hours: sleep at night"]}]}
  }
 }

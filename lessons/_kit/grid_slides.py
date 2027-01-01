@@ -172,7 +172,7 @@ def grid_svg(sv):
             x, y = xR + 14, ax
             t = _set(_set(t, "text-anchor", "start"), "dominant-baseline", "central")
         if w == "y":
-            x, y = ay, yT - 14
+            x, y = ay, yT - 12.5 - .25 * f           # its tail clear of the arrow tip
             t = _set(t, "text-anchor", "middle")
         for k, v in (("fill", c), ("font-weight", "700"), ("font-size", round(f, 1)), ("x", round(x, 1)), ("y", round(y, 1)), ("class", "gaxl")):
             t = _set(t, k, v)

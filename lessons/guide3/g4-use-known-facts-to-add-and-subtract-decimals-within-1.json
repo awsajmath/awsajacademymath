@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "34 hundredths + 15 hundredths.",
-   "ask": "What is 0.34 + 0.15?",
+   "say": "10 hundredths make 1 tenth.",
+   "ask": "What is 0.14 + 0.36?",
    "look_for": {
-    "right": "0.49",
-    "mistake": "Writes 4.9: puts the point after the 4, not before it."
+    "right": "0.5",
+    "mistake": "Writes 0.410: does not exchange."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Hundredths stay hundredths.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 0.02 + 0.06?",
    "look_for": {
-    "right": "0.08",
-    "mistake": "Writes 0.8: makes them tenths."
+    "right": "Rashid: 0.08",
+    "mistake": "Noor: writes tenths, not hundredths."
    }
   },
   {
@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "10 hundredths make 1 tenth.",
-   "ask": "What is 0.14 + 0.36?",
+   "say": "34 hundredths + 15 hundredths.",
+   "ask": "What is 0.34 + 0.15?",
    "look_for": {
-    "right": "0.5",
-    "mistake": "Writes 0.410: does not exchange."
+    "right": "0.49",
+    "mistake": "Writes 4.9: puts the point after the 4, not before it."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 0.5 + 0.3?",
+   "say": "The digits are the same. Now they are hundredths.",
+   "ask": "How do you write 36 hundredths?",
    "look_for": {
-    "right": "0.4 L",
-    "mistake": "Writes 0.08: makes tenths into hundredths."
+    "right": "42 + 36 = 78 0.42 + 0.36 = 0.78 · 50 + 28 = 78 0.50 + 0.28 = 0.78. Check: 42 hundredths is 0.42.",
+    "mistake": "Writes 4.2 + 3.6."
    }
   },
   {
@@ -168,17 +168,17 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 0.5 + 0.3?",
    "look_for": {
-    "right": "1: 8; 0.8 · 2: 0.64 · 3: 0.42 · 4: 0.4 L (0.75 take away 0.2 is 0.55; 0.55 take away 0.15 is 0.4)",
+    "right": "1: 8; 0.8 · 2: 0.64 · 3: 0.42 · 4: 42 + 36 = 78 0.42 + 0.36 = 0.78 · 50 + 28 = 78 0.50 + 0.28 = 0.78. Check: 42 hundredths is 0.42.",
     "mistake": "Writes 0.08: makes tenths into hundredths."
    }
   },
   {
    "n": 20,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is 0.56 + 0.12?",
+   "say": "Do the exit ticket on your own.",
+   "ask": "Which fact helps you add? Which fact helps you subtract?",
    "look_for": {
-    "right": "0.68",
-    "mistake": "Writes 6.8: puts the point after the 6, not before it."
+    "right": "0.89; 0.54",
+    "mistake": "Writes 8.9: puts the point after the 8, not before it."
    }
   },
   {
@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "Add tenths with tenths.",
+   "ask": "What is 0.5 + 0.12?",
+   "look_for": {
+    "right": "0.62",
+    "mistake": "Writes 0.17: adds the 5 to the hundredths."
+   }
+  },
+  {
+   "n": 25,
    "say": "Check what 0.1 is worth before you subtract.",
    "ask": "Is Rashid right?",
    "look_for": {
@@ -218,12 +227,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Add tenths with tenths.",
-   "ask": "What is 0.5 + 0.12?",
+   "n": 26,
+   "say": "Use a fact that makes 35, like 75 − 40.",
+   "ask": "What is 35 + 40?",
    "look_for": {
-    "right": "0.62",
-    "mistake": "Writes 0.17: adds the 5 to the hundredths."
+    "right": "0.75 − 0.4 = 0.35 · 0.89 − 0.54 = 0.35 · 0.47 − 0.12 = 0.35. Check: 0.35 + the second decimal = the first decimal.",
+    "mistake": "Uses 0.75 − 0.04, but that is 0.71."
    }
   }
  ]

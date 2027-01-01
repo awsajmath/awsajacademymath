@@ -1,0 +1,264 @@
+{
+ "id": "G2_Reasoning_about_multiplication",
+ "module": "g2_reasoning_about_multiplication",
+ "gap": "The goal is multiplications and divisions with <, > or =. The Exit asked only 4 × 5 and 5 × 4.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Write &lt;, &gt; or =. Explain how you know.\", svg=roomy(bars(30, 5, 3, show=False, w=190)), work=AN(f'<p class=\"frame\">4 × 5 {BOX} 5 × 4</p><p class=\"frame\">30 ÷ 5 {BOX} 30 ÷ 3</p>', \"=\", \"&lt;\") + '<p class=\"frame\">I know because</p>' + lines(1), a=\"= and &lt;. 20 = 20 · 6 &lt; 10: more parts, smaller parts\")",
+   "g": {
+    "intro": "In this problem we compare 2 multiplications. Then we compare 2 divisions.",
+    "teach": "Factors that change places give the same total. The same whole in more parts gives smaller parts.",
+    "how": [
+     "4 × 5 and 5 × 4: the factors change places. Both are 20. Write =.",
+     "30 ÷ 5 is 5 parts of 6. 30 ÷ 3 is 3 parts of 10.",
+     "6 is less than 10. Write <.",
+     "Say how you know."
+    ],
+    "say": "The factors change places. / 4 × 5 [=] 5 × 4. | *More parts*, / so each part is smaller. / 30 ÷ 5 [<] 30 ÷ 3.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 30 ÷ 5 > 30 ÷ 3 (5 is more than 3). Response: “Look at 1 part of each bar. Which is longer?”",
+    "concrete": [
+     "Build 4 rows of 5 counters. Turn the tray: 5 rows of 4.",
+     "Share 30 cubes into 5 groups: 6 in each.",
+     "Share 30 cubes into 3 groups: 10 in each."
+    ],
+    "visual": [
+     "Point to 1 part of the first bar. Then 1 part of the second bar.",
+     "Write 6 and 10 in the parts.",
+     "6 is less than 10."
+    ],
+    "words": "Same whole. More parts, so smaller parts.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 5,
+      "each": 6,
+      "total": 30
+     },
+     {
+      "k": "equalgroups",
+      "groups": 3,
+      "each": 10,
+      "total": 30
+     },
+     {
+      "k": "array",
+      "rows": 4,
+      "cols": 5,
+      "showTotal": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "Which has bigger parts, 30 ÷ 5 or 30 ÷ 3?",
+    "right": "= (20 = 20) · < (6 < 10). More parts, so each part is smaller.",
+    "mistake": "Writes 30 ÷ 5 > 30 ÷ 3: thinks 5 parts are bigger than 3 parts."
+   },
+   "steps": {
+    "goal": "We decide: <, > or = for each pair. We explain.",
+    "steps": [
+     "4 × 5 and 5 × 4: the numbers change places. Both are 20.",
+     "30 ÷ 5: 5 equal parts. Each part is 6.",
+     "30 ÷ 3: 3 equal parts. Each part is 10.",
+     "So 4 × 5 = 5 × 4, and 30 ÷ 5 < 30 ÷ 3."
+    ],
+    "why": "The same whole in more parts makes each part smaller. 6 is less than 10.",
+    "say": [
+     "20 = 20.",
+     "30 ÷ 5 = 6. 30 ÷ 3 = 10.",
+     "30 ÷ 5 < 30 ÷ 3."
+    ],
+    "answer": "4 × 5 = 5 × 4. 30 ÷ 5 < 30 ÷ 3. I know because more parts means smaller parts.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "arr",
+         4,
+         5,
+         {
+          "lab": 1
+         }
+        ],
+        [
+         "arr",
+         5,
+         4,
+         {
+          "lab": 1
+         }
+        ],
+        {
+         "gap": 60
+        }
+       ],
+       [
+        "eq",
+        "20 = 20",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "",
+          [
+           [
+            6,
+            "6",
+            "r"
+           ],
+           [
+            6,
+            "6",
+            "r"
+           ],
+           [
+            6,
+            "6",
+            "r"
+           ],
+           [
+            6,
+            "6",
+            "r"
+           ],
+           [
+            6,
+            "6",
+            "r"
+           ]
+          ]
+         ]
+        ],
+        {
+         "top": "30"
+        }
+       ],
+       [
+        "eq",
+        "30 ÷ 5 = {b:6}",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "",
+          [
+           [
+            6,
+            "6",
+            "r"
+           ],
+           [
+            6,
+            "6",
+            "r"
+           ],
+           [
+            6,
+            "6",
+            "r"
+           ],
+           [
+            6,
+            "6",
+            "r"
+           ],
+           [
+            6,
+            "6",
+            "r"
+           ]
+          ]
+         ]
+        ],
+        {
+         "top": "30"
+        }
+       ],
+       [
+        "bar",
+        [
+         [
+          "",
+          [
+           [
+            10,
+            "10",
+            "b"
+           ],
+           [
+            10,
+            "10",
+            "b"
+           ],
+           [
+            10,
+            "10",
+            "b"
+           ]
+          ]
+         ]
+        ],
+        {
+         "top": "30"
+        }
+       ],
+       [
+        "eq",
+        "30 ÷ 3 = {b:10}",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "4 × 5 {b:=} 5 × 4",
+        36
+       ],
+       [
+        "eq",
+        "30 ÷ 5 {b:<} 30 ÷ 3",
+        36
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "=",
+     "<"
+    ]
+   },
+   "line": "= and <. Shows: compares × facts and ÷ facts by how they are made.",
+   "materials": "30 counters",
+   "show": [
+    "=",
+    "<"
+   ]
+  }
+ }
+}

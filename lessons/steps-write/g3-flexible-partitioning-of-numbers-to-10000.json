@@ -14,6 +14,7 @@
   "answer": "10 hundreds = 1,000."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which column is the 6 in?"},
   "goal": "We find: the value of the 6 in 3,628.",
   "steps": [
    "Find the 6 in 3,628.",
@@ -114,23 +115,24 @@
   "answer": "2,315 = 2,000 + 200 + 110 + 5."
  },
  "youdo-0": {
-  "goal": "We find: the missing part in 3,472 = 3,000 + 400 + ? + 12.",
+  "goal": "We find: the missing part in 4,628 = 4,000 + 500 + ? + 8.",
   "steps": [
-   "3,472 is 3 thousands, 4 hundreds, 7 tens and 2 ones.",
-   "12 needs 12 ones. There are only 2.",
-   "Exchange 1 ten for 10 ones.",
-   "7 tens take away 1 ten leaves 6 tens.",
-   "So 3,472 = 3,000 + 400 + 60 + 12."
+   "4,628 is 4 thousands, 6 hundreds, 2 tens and 8 ones.",
+   "500 uses 5 of the 6 hundreds. 1 hundred is left. Exchange it for 10 tens.",
+   "10 tens and 2 tens make 12 tens.",
+   "So the missing part is 120."
   ],
-  "why": "1 ten is the same as 10 ones. The parts change, the whole stays the same.",
+  "why": "1 hundred is the same as 10 tens. The parts change, the whole stays the same.",
   "say": [
-   "Exchange 1 ten for 10 ones.",
-   "Now 6 tens.",
-   "The whole stays 3,472."
+   "Exchange 1 hundred for 10 tens.",
+   "Now 12 tens.",
+   "The whole stays 4,628."
   ],
-  "answer": "The missing part is 60. 3,472 = 3,000 + 400 + 60 + 12."
+  "answer": "The missing part is 120. 4,628 = 4,000 + 500 + 120 + 8.",
+  "pic": {"first": 1, "see": [["Look at 4,628. How many hundreds?", {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [4, 6, 2, 8]]]}], ["Exchange 1 hundred for 10 tens.", {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [4, 6, 2, 8], {"x": [0, 1, 0, 0], "a": [0, 0, 10, 0]}]]}]], "write": [{"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [4, 6, 2, 8]]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [4, 6, 2, 8], {"x": [0, 1, 0, 0], "a": [0, 0, 10, 0]}]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [4, 5, 12, 8]]]}, {"k": "eq", "rows": ["4,628 = 4,000 + 500 + [120] + 8"]}]}
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "How much are 32 tens?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "20 hundreds = 2,000: True.",
@@ -165,23 +167,22 @@
   "answer": "The missing part is 1,100. 4,136 = 3,000 + 1,100 + 30 + 6."
  },
  "exit-0": {
-  "goal": "We find: the missing part in 2,339 = 2,000 + 300 + ? + 19.",
+  "goal": "We find: the missing part in each way.",
   "steps": [
-   "2,339 is 2 thousands, 3 hundreds, 3 tens and 9 ones.",
-   "19 needs 19 ones. There are only 9.",
-   "Exchange 1 ten for 10 ones.",
-   "3 tens take away 1 ten. How many tens are left?",
-   "So 2,339 = 2,000 + 300 + 20 + 19."
+   "5,846 is 5 thousands, 8 hundreds, 4 tens and 6 ones. The first missing part is 4 tens: 40.",
+   "The second way has 700. That is 1 hundred less.",
+   "Exchange 1 hundred for 10 tens.",
+   "Now 10 tens and 4 tens make 14 tens: 140.",
+   "So the missing parts are 40 and 140."
   ],
-  "why": "1 ten is the same as 10 ones. The parts change, the whole stays the same.",
+  "why": "1 hundred is the same as 10 tens. The parts change, the whole stays the same.",
   "say": [
-   "Exchange 1 ten for 10 ones.",
-   "Now 2 tens.",
-   "The whole stays 2,339."
+   "Exchange 1 hundred for 10 tens.",
+   "Now 14 tens.",
+   "The whole stays 5,846."
   ],
-  "answer": "The missing part is 20. 2,339 = 2,000 + 300 + 20 + 19.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
-  "keep": [{"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [2, 3, 3, 9]]]}, {"k": "gk", "p": [["bar", [["need", [[19, "19 ones", "y"]]], ["have", [[9, "9 ones", "r"], [10, "?", "e"]]]]]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [2, 3, 3, 9], {"x": [0, 0, 1, 0], "a": [0, 0, 0, 10]}]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [2, 3, 2, 19]]]}, {"k": "eq", "rows": ["2,339 = 2,000 + 300 + 20 + 19"]}]
+  "answer": "5,846 = 5,000 + 800 + 40 + 6 and 5,846 = 5,000 + 700 + 140 + 6.",
+  "keep": [{"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [5, 8, 4, 6]]]}, {"k": "eq", "rows": ["8 hundreds = 7 hundreds + 1 hundred"]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [5, 8, 4, 6], {"x": [0, 1, 0, 0], "a": [0, 0, 10, 0]}]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [5, 7, 14, 6]]]}, {"k": "eq", "rows": ["5,846 = 5,000 + 800 + [40] + 6", "5,846 = 5,000 + 700 + [140] + 6"]}]
  },
  "youdo-2": {
   "goal": "We find: 1,000 + 1,300 + 40 + 2 = ?",
@@ -215,6 +216,7 @@
   "answer": "9 × 4 = 36."
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "10 tens is 100. How much is 50 tens?"},
   "goal": "We decide: is 50 tens = 5,000 true or false?",
   "steps": [
    "10 tens is 100.",
@@ -232,6 +234,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 10, 0, {"lab": "10 tens = 100"}]]}, [{"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "100", "names": ["10 tens", "10 tens", "10 tens", "10 tens", "10 tens"]}, {"k": "gk", "p": [["eq", "50 tens = 5 × 100 = 500", 36]]}], [{"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "100", "names": ["10 tens", "10 tens", "10 tens", "10 tens", "10 tens"]}, {"k": "gk", "p": [["eq", "50 tens = 500, not 5,000", 34], ["opt", ["True", ["False", "now"]], {"per": 4}]]}]]
  },
  "ido-2": {
+  "asks": {"n": 3, "1": "10 hundreds is 1,000. How much are 10 more hundreds?"},
   "goal": "We find: the value of 20 hundreds.",
   "steps": [
    "10 hundreds is 1,000.",
@@ -284,6 +287,7 @@
   "keep": [{"k": "gk", "p": [["opt", [["46 hundreds", "now"], "4,000 + 600", "3 thousands and 16 hundreds", "460 ones"], {"w": 700}], ["bar", [["", [[1000, "1,000", "r"], [1000, "1,000", "r"], [1000, "1,000", "r"], [1000, "1,000", "r"], [600, "600", "b"]]]], {"top": "4,600"}]]}, {"k": "gk", "p": [["opt", ["46 hundreds", ["4,000 + 600", "now"], "3 thousands and 16 hundreds", "460 ones"], {"w": 700}], ["bar", [["", [[4000, "4,000", "r"], [600, "600", "b"]]]], {"top": "4,600"}]]}, {"k": "gk", "p": [["opt", ["46 hundreds", "4,000 + 600", ["3 thousands and 16 hundreds", "now"], "460 ones"], {"w": 700}], ["bar", [["", [[3000, "3,000", "r"], [1600, "1,600", "b"]]]], {"top": "4,600"}]]}, 3, {"k": "gk", "p": [["opt", [["46 hundreds", "now"], ["4,000 + 600", "now"], ["3 thousands and 16 hundreds", "now"], ["460 ones", "dim"]], {"w": 700}], ["eq", "46 hundreds = {b:4,600}", 28], ["eq", "4,000 + 600 = {b:4,600}", 28], ["eq", "3,000 + 1,600 = {b:4,600}", 28]]}]
  },
  "youdo-5": {
+  "asks": {"n": 6, "4": "We had 16 tens and exchanged 1. How many tens are left?"},
   "goal": "We find: the missing part in 5,263 = 5,000 + 100 + ? + 13.",
   "steps": [
    "5,263 is 5 thousands, 2 hundreds, 6 tens and 3 ones.",
@@ -336,7 +340,7 @@
   "keep": [{"k": "bar", "rows": [{"parts": [[5000, "5,000", "r"], [1000, "1,000", "b"], [400, "400", "b"]], "top": "6,400"}]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "6,400"], ["+ 20", "20"], ["+ 9", "9"], ["total", "????"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["1,400", "1,400"]], "hl": ["Th", "H"]}, {"k": "gk", "p": [["eq", "5,000 + 1,400 + 20 + 9", 32], ["eq", "= {r:6,429}"], ["t", "not 51,429"]]}]
  },
  "warm-3": {
-  "goal": "We find: 602 − 245 = .",
+  "goal": "We find: 602 − 245 = ?",
   "steps": [
    "Write 602 over 245, ones under ones.",
    "Ones: 2 is less than 5, and there are no tens.",
@@ -388,6 +392,7 @@
   "keep": [{"k": "gk", "p": [["nl", 0, 24, 1, {"m": {"12": "r"}, "j": [], "l": [0, 6, 12, 18, 24], "n": {"12": "noon"}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]]]}, {"k": "gk", "p": [["nl", 0, 24, 1, {"m": {"12": "r", "15": "b"}, "j": [[12, 15, "+3", 1]], "l": [0, 6, 12, 18, 24], "n": {}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]], ["eq", "12 + 3 = {b:15}", 36]]}, 1, {"k": "gk", "p": [["row", ["clk", 3, 45, {"lab": "3:45 pm"}], ["dig", "15:45"], {"gap": 70}], ["eq", "3:45 pm = {b:15:45}", 36]]}]
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Look at the other edge. Is it on the other line?"},
   "goal": "We decide: is this a right angle?",
   "steps": [
    "Fold a paper to make a right-angle checker.",
@@ -415,5 +420,22 @@
     [{"k": "own", "marks": [["path", "M89.0 136.6L149.6 101.6L114.6 41.0L54.0 76.0Z", "n"], ["path", "M102.9 128.6L94.9 114.7L81.0 122.7", "k"]], "crop": [-10, 0, 360, 180], "h": 250}, {"k": "cards", "items": ["Yes", "No"], "now": [0]}]
    ]
   }
+ },
+ "youdo-8": {
+  "asks": {"n": 4, "2": "After the exchange, how many thousands and hundreds are there?"},
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "3,500 is 3 thousands and 5 hundreds.",
+   "Exchange 1 thousand for 10 hundreds.",
+   "Now there are 2 thousands and 15 hundreds.",
+   "So 2 thousands and 15 hundreds make 3,500. There are other ways too."
+  ],
+  "why": "An exchange does not change the number.",
+  "say": [
+   "1 thousand is 10 hundreds.",
+   "2 thousands and 15 hundreds"
+  ],
+  "answer": "3 thousands and 5 hundreds · 2 thousands and 15 hundreds · 1 thousand and 25 hundreds. Also 0 thousands and 35 hundreds. There are 4 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 thousands and 5 hundreds"]}]], "write": [{"k": "eq", "rows": ["3 thousands and 5 hundreds"]}, {"k": "eq", "rows": ["3 thousands and 5 hundreds"]}, {"k": "eq", "rows": ["3 thousands and 5 hundreds"]}, {"k": "eq", "rows": ["3 thousands and 5 hundreds", "2 thousands and 15 hundreds", "1 thousand and 25 hundreds"]}]}
  }
 }

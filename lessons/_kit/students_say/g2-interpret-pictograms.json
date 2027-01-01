@@ -7,7 +7,7 @@
   "0a87fffe4a": "25 and 25 / make [50]. | 25 + 25 = [50]. / [50] + 10 = [60]. / There are [60] dirhams.",
   "d0e85da03c": "*Multiply* is equal groups. / 4 groups of 10. | 10, 20, 30, [40]. / 10 × 4 = [40].",
   "7f626d2e7b": "*Half* is 2 equal parts. | [5] and [5] make 10. / Half of 10 is [5].",
-  "38e1822d18": "15 is 10 and 5. / I take away / the *10*, then the 5. | 40 − 10 = [30]. / [30] − 5 = [25].",
+  "38e1822d18": "15 is 10 and 5. / I take away / the *5*, then the 10. | 40 − 5 = [35]. / [35] − 10 = [25]. / 40 − 15 = [25].",
   "e914239dbe": "I read the *key* first. / Half a symbol / is half the key. | 1 star is 10. / Half a star is [5].",
   "53b9730348": "I read the *key*. / 1 star is 10. | 10, 20, 30, [40]. / 4 stars show [40] ice creams.",
   "464eecc18b": "1 star is 10. / *Half* a star / is half of 10. | 10 + 5 = [15] ice creams.",
@@ -21,6 +21,11 @@
   "1a6f005311": "1 star is 10. / *Half* a star / is half of 10. | 10 + 10 + 5 / = [25] ice creams.",
   "e985e079df": "I use the *key* first, / then compare with 8. | Red [10], white [12], / blue [7], yellow [3]. / I circle [red] and [white].",
   "8bcb99f2c4": "Same symbols, / different *key*. | 4 × 5 = [20]. / 4 × 10 = [40]. / Joud is [not right].",
-  "aa9212e61f": "30 is *3 tens*. / Only the tens digit changes. | 55, 65, [75]. / 45 + 30 = [75]."
+  "aa9212e61f": "30 is *3 tens*. / Only the tens digit changes. | 55, 65, [75]. / 45 + 30 = [75].",
+  "2955332600": "Same key, / so the *longest* row / shows the most. | [Wednesday] has the most.",
+  "a5835ad6f8": "4 circles of 2 cars / are 8 cars. | 1 circle = [2] cars. / Red has [8] cars.",
+  "4b95f88463": "Thursday is 20. / Wednesday is 40. | Friday: [25] ice creams",
+  "dff14aacab": "*Half* a star is 5. / Tuesday 20, Thursday 15. | 20 − 15 = [5] more. / 20 + 15 = [35] in all.",
+  "afeda447d7": "1 circle is 10. / *Half* a circle is 5. | 45 − 20 = [25] more. / 35 + 20 = [55] in all."
  }
 }

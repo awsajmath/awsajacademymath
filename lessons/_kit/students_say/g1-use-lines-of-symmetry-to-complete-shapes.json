@@ -1,9 +1,9 @@
 {
  "slug": "g1-use-lines-of-symmetry-to-complete-shapes",
  "scripts": {
-  "944f005b1c": "7 needs 3 / to *make 10*. / 6 is 3 and 3. | 7 + 3 = 10. / 10 + 3 = [13].",
+  "944f005b1c": "7 needs 3 / to *make 10*. / 6 is 3 and 3. | 7 + 3 = 10. / 10 + 3 = [13]. / 7 + 6 = [13].",
   "0c7b0ff98d": "A *side* / is a straight edge. / I count each side once. | The hexagon / has [6] sides.",
-  "45cd258f51": "Take away *tens* / like ones. / 5 − 2 = [3]. | 5 tens − 2 tens / = [3] tens / = [30].",
+  "45cd258f51": "Take away *tens* / like ones. / 5 − 2 = [3]. | 5 tens − 2 tens / = [3] tens / = [30]. / 50 − 20 = [30].",
   "ee68023d4a": "I *count in 2s*. / Add 2 each time. | 2, 4, 6, [8].",
   "d35389f90f": "*Vertical* means / straight up and down. | The line [is] vertical. / I circle [Yes].",
   "203773a5b0": "I *fold* on the line. / Both halves [match]. | The halves [match]. / I circle [Yes].",
@@ -24,6 +24,11 @@
   "9fba349ed1": "I count the squares. / The *same* on / the other side. | The top is [1] square away. / The bottom is [2] squares away.",
   "3af6be5113": "A *line of symmetry*: / both halves match / when I fold. | I circle [A], [C] and [E].",
   "55a946148a": "I count to *every vertex*, / the inside corners too. | I mark each and join. / It is an [I shape].",
-  "fba8c3c958": "A *reflection* keeps / [the same] distance / from the line. | 2 squares, then [2] squares. / It is [true]."
+  "fba8c3c958": "A *reflection* keeps / [the same] distance / from the line. | 2 squares, then [2] squares. / It is [true].",
+  "2801dc80a5": "Every vertex / has a *partner* / the same distance away. | I mark each, then join. / It is a [T shape].",
+  "f00db42153": "[3] squares this side, / [3] squares on the other side. | The line goes / down the *middle*. / Both halves [match].",
+  "c257ddd38b": "Start on the line / and end on the line. | Join the vertices and both sides [match].",
+  "b54bfa5fa0": "Both sides of the line must match. | The rectangle has [4] sides, / and both sides match.",
+  "e50d476016": "I count *1, 2, 1* / on this side. | I count [1], [2], [1] / on the other side. / Then I join."
  }
 }

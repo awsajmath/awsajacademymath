@@ -1,0 +1,11 @@
+{
+ "id": "G4_Convert_units_of_time",
+ "module": "g4_convert_units_of_time",
+ "gap": "The Exit changes minutes to seconds. No I Do shows that 1 minute is 60 seconds or multiplies by 60.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ]
+}

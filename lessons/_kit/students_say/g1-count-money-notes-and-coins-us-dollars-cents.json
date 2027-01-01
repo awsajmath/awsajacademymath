@@ -1,10 +1,10 @@
 {
  "slug": "g1-count-money-notes-and-coins-us-dollars-cents",
  "scripts": {
-  "79de49c767": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "79de49c767": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15]. / 9 + 6 = [15].",
   "4acfbae03f": "2 *equal parts*. / 1 part is shaded. | [1 half] is shaded.",
   "c88482ad51": "Count in *5s*: / add 5 each time. | 5, 10, 15, / [20], [25].",
-  "4dd9fbc025": "Take away *tens* like ones. / 6 − 1 = [5]. | 6 tens − 1 ten / = [5] tens / = [50].",
+  "4dd9fbc025": "Take away *tens* like ones. / 6 − 1 = [5]. | 6 tens − 1 ten / = [5] tens / = [50]. / 60 − 10 = [50].",
   "4718aca0c7": "100 dh make *QR 1*. | 50, 100. / [2] coins make QR 1.",
   "dc6172bf4b": "QR 1 is the *same value* / as [100] dh. | QR 1 = [100] dh.",
   "817debbd1d": "Count in *25s*: / add 25 each time. | 25, 50, 75, / [100].",
@@ -27,6 +27,10 @@
   "a5396bebd3": "*Notes first*. / 50 + 50 dh make QR 1. / The rest stays dirhams. | 10, 20, then [21]. / [QR 21] and [25 dh].",
   "245a7e7c2f": "*Notes first*, / then the coins. / 100 dh make QR 1. | 5, 6, then [7]. / The total is [QR 7].",
   "282268f19e": "*Notes first*. / 50 dh and 50 dh / make QR 1. | 5, then [6]. / The total is [QR 6].",
-  "f3cfcc289d": "4 coins of 25 dh / make 100 dh. / That is *QR 1*. | QR 5 and QR 1 / is [QR 6]. / It is [false]."
+  "f3cfcc289d": "4 coins of 25 dh / make 100 dh. / That is *QR 1*. | QR 5 and QR 1 / is [QR 6]. / It is [false].",
+  "ea06048663": "*Notes first*. / 50 dh and 50 dh / make QR 1. | 10, 20, then [21]. / The total is [QR 21].",
+  "49dfd47ff9": "Make QR 1 with *coins*: 100 dh. | [QR 5, QR 1, 50 dh, / 50 dh] = QR 7",
+  "7e2677bab2": "Add the 2 *notes*. / The coins make QR 1. | QR [10] + QR [5] + 50 / dh + 50 dh = QR [16]",
+  "9ce92f7ed7": "*Notes first*: 50, 55. / 25, 50, 75, 100 dh / make QR 1. | It is [QR 56]. / [10 dh] is left."
  }
 }

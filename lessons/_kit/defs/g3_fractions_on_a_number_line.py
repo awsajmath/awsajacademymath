@@ -259,7 +259,7 @@ L["warm4_guides"] = [
         watch="Writing 16 (adds). Response: “Times means groups. 6 groups of 10.”", tools=[{"k": "bundles", "tens": 6, "ones": 0}],
         support=dict(concrete=["Take 6 ten rods.", "Count in 10s: 10, 20, 30, 40, 50, 60."], visual=["Draw 6 sticks for 6 tens.", "Count in 10s."],
                      say="“6 tens is 60.”", ideas="Count in 10s on a hundred square.", tools=[{"k": "equalgroups", "groups": 6, "each": 10, "total": 60}])),
-    _gd(intro="In this box we find 47 + 47.", steps=["Add the tens: 40 + 40 = 80.", "Add the ones: 7 + 7 = 14.", "80 + 14 = 94."],
+    _gd(intro="In this box we find 47 + 47.", steps=["Add the ones: 7 + 7 = 14.", "Add the tens: 40 + 40 = 80.", "80 + 14 = 94."],
         point="14 ones is 1 ten and 4 ones, so the tens grow to 9: 94. It is double 47.", ell="Frame: “47 + 47 = ___.”",
         tier2="Build both with base 10; swap 10 cubes for a rod.", watch="Writing 814. Response: “14 ones is 1 ten and 4 ones.”",
         tools=[{"k": "column", "op": "+", "a": 47, "b": 47}, {"k": "numberline", "from": 40, "to": 100, "step": 10, "labels": "all", "open": True, "jumps": [[47, 87, "+40"], [87, 94, "+7"]]}],

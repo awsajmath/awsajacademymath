@@ -1,0 +1,323 @@
+{
+ "id": "PK_Create_own_maps_from_familiar_places",
+ "module": "pk_create_own_maps_from_familiar_places",
+ "gap": "The Exit asks students to draw the way along the road and circle what they pass first. The I Do problems only show where the places go.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"1. Draw the way from the house to the school. 2. Circle what you pass first.\", svg=_road([(\"house\", \"up\"), (\"park\", \"down\"), (\"shop\", \"up\"), (\"school\", \"down\")], W=640, H=260, start=True), a=\"a line along the road to the school; the park is circled\", notes=\"Point to the green dot by the house: 'Start here.' Draw a line along the road to the school. Then go back to the house and walk 2 fingers along the road. ASK: 'What do we pass first?' (the park) Circle it. All say: 'First, I pass the park. Next, I pass the shop.'\")",
+   "g": {
+    "intro": "In this problem we draw the way to school and find what we pass first.",
+    "teach": "The way goes along the road. We pass the place next to the house first.",
+    "how": [
+     "Start at the house.",
+     "Draw a line along the road to the school.",
+     "Go back. What is first? Circle the park."
+    ],
+    "say": "*First*, I pass / the [park]. | *Next*, I pass / the [shop].",
+    "tier": "Easier: trace the road with a finger first. Then draw the line.",
+    "watch": "Circling the house. Response: “We start at the house. Walk. What do you pass first?”",
+    "concrete": [
+     "Make a paper road. Put 4 photo cards along it.",
+     "Walk a toy person from the house to the school.",
+     "Stop at each place. Say its name."
+    ],
+    "visual": [
+     "Draw a line from the green dot to the school.",
+     "Point to the first place after the house: the park."
+    ],
+    "words": "Start at the house. Walk along the road. What do we pass first?",
+    "best": [
+     {
+      "k": "gridmap",
+      "cols": 7,
+      "rows": 3,
+      "items": [
+       [
+        0,
+        2,
+        "house"
+       ],
+       [
+        2,
+        0,
+        "park"
+       ],
+       [
+        4,
+        2,
+        "shop"
+       ],
+       [
+        6,
+        0,
+        "school"
+       ]
+      ],
+      "start": [
+       0,
+       1
+      ],
+      "face": "right",
+      "mode": "arrows",
+      "route": "6 right",
+      "showRoute": true
+     },
+     {
+      "k": "placescene",
+      "scene": "park",
+      "items": [
+       [
+        "house",
+        "on",
+        "road"
+       ],
+       [
+        "park",
+        "on",
+        "road"
+       ],
+       [
+        "shop",
+        "on",
+        "road"
+       ],
+       [
+        "school",
+        "on",
+        "road"
+       ]
+      ],
+      "ask": "first",
+      "hide": true,
+      "above": true,
+      "path": [
+       "house",
+       "school"
+      ]
+     },
+     {
+      "k": "topview",
+      "items": [
+       [
+        0,
+        2,
+        "house"
+       ],
+       [
+        2,
+        0,
+        "park"
+       ],
+       [
+        4,
+        2,
+        "shop"
+       ],
+       [
+        6,
+        0,
+        "school"
+       ]
+      ],
+      "cols": 7,
+      "rows": 3,
+      "view": "both",
+      "route": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        4,
+        1
+       ],
+       [
+        5,
+        1
+       ],
+       [
+        6,
+        1
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I start at the house and go along the road.",
+    "ask": "What do I pass first?",
+    "right": "First, the park. Next, the shop.",
+    "mistake": "Circles the house: that is the start."
+   },
+   "steps": {
+    "goal": "We find: the way to school and what we pass first.",
+    "steps": [
+     "Start at the house.",
+     "Draw a line along the road to the school.",
+     "Go back to the house. What do you pass first?",
+     "So the park is first. Circle the park."
+    ],
+    "why": "The first place after the house is the park.",
+    "say": [
+     "Start at the house.",
+     "First, I pass the park.",
+     "Next, I pass the shop."
+    ],
+    "answer": "The line goes along the road to the school. We pass the park first.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        46,
+        9,
+        98,
+        98
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        40,
+        130,
+        600,
+        130,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M40 130H600",
+        "b"
+       ],
+       [
+        "arrow",
+        95,
+        108,
+        196,
+        108
+       ],
+       [
+        "t",
+        166,
+        204,
+        "?",
+        "k",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M40 130H600",
+        "b"
+       ],
+       [
+        "ring",
+        196,
+        154,
+        98,
+        95,
+        "b"
+       ]
+      ]
+     }
+    ]
+   },
+   "keep": [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "ring",
+       46,
+       9,
+       98,
+       98
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "arrow",
+       40,
+       130,
+       600,
+       130,
+       "b"
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "path",
+       "M40 130H600",
+       "b"
+      ],
+      [
+       "arrow",
+       95,
+       108,
+       196,
+       108
+      ],
+      [
+       "t",
+       166,
+       204,
+       "?",
+       "k",
+       36
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "path",
+       "M40 130H600",
+       "b"
+      ],
+      [
+       "ring",
+       196,
+       154,
+       98,
+       95,
+       "b"
+      ]
+     ]
+    }
+   ],
+   "materials": "1 paper road, 4 photo cards, 1 toy person"
+  }
+ }
+}

@@ -908,7 +908,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -945,12 +945,6 @@
         "where": "quiz-pk-essential W05 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-pk-essential W05 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -1119,27 +1113,33 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 1,
-        "gap": 4,
-        "lesson": "PK_Sort_objects_to_a_type"
+        "week": 4,
+        "gap": 1,
+        "lesson": "PK_Subitise_1_2_and_3"
        },
        "ccss": [
-        "K.MD.B.3"
+        "K.CC.B.5"
        ],
-       "prompt": "Circle all the acorns.",
-       "form_prompt": "Circle all the acorns. How many do you circle? Type the number.",
+       "prompt": "Circle the plates with 3 dots.",
+       "form_prompt": "Circle the plates with 3 dots. Choose the 2 plates.",
        "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
+       "kind": "choice",
+       "choices": [
+        "first",
+        "second",
+        "third",
+        "fourth"
        ],
-       "paper_answer": "the 3 acorns",
-       "answer_full": "the 3 acorns",
+       "answer": "first; third",
+       "accept": [
+        "first",
+        "third"
+       ],
+       "paper_answer": "the first and third plates",
+       "answer_full": "the first and third plates (3 dots)",
        "points": 1,
-       "help": "Circle all the acorns.",
-       "read_aloud": "Circle all the acorns.",
+       "help": "Circle the plates with 3 dots.",
+       "read_aloud": "Circle the plates with 3 dots.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1150,21 +1150,22 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "PK_Sort_objects_to_a_type",
-        "title": "Sort objects to a type",
-        "url": "/lessons/pk-sort-objects-to-a-type/",
-        "slug": "pk-sort-objects-to-a-type",
-        "week": "W01",
-        "problem": "You Do 1",
-        "helper": "mixed"
+        "id": "PK_Subitise_1_2_and_3",
+        "title": "Subitize 1, 2 and 3",
+        "url": "/lessons/pk-subitise-1-2-and-3/",
+        "slug": "pk-subitise-1-2-and-3",
+        "week": "W04",
+        "problem": "You Do 5",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       }
      ],
      "topic": "Show 1, 2 and 3; 1 more"
@@ -1203,7 +1204,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -1240,16 +1241,10 @@
         "where": "quiz-pk-essential W06 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-pk-essential W06 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -1401,28 +1396,28 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 4,
-        "gap": 2,
-        "lesson": "PK_Find_1_2_and_3"
+        "week": 5,
+        "gap": 1,
+        "lesson": "PK_Represent_1_2_and_3"
        },
        "ccss": [
-        "K.CC.B.4",
+        "K.CC.A.3",
         "K.CC.B.5"
        ],
-       "prompt": "Count the fingers. Circle the number.",
-       "form_prompt": "Count the fingers. Circle the number.",
-       "form": "as on paper",
+       "prompt": "Color 3 cups.",
+       "form_prompt": "Color 3 cups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
-       "paper_answer": "2",
-       "answer_full": "2",
+       "paper_answer": "any 3 cups colored",
+       "answer_full": "any 3 cups colored",
        "points": 1,
-       "help": "Count the fingers. Circle the number.",
-       "read_aloud": "Count the fingers. Circle the number.",
+       "help": "Color 3 cups.",
+       "read_aloud": "Color 3 cups.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1433,13 +1428,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "PK_Find_1_2_and_3",
-        "title": "Find 1, 2 and 3",
-        "url": "/lessons/pk-find-1-2-and-3/",
-        "slug": "pk-find-1-2-and-3",
-        "week": "W04",
+        "id": "PK_Represent_1_2_and_3",
+        "title": "Represent 1, 2 and 3",
+        "url": "/lessons/pk-represent-1-2-and-3/",
+        "slug": "pk-represent-1-2-and-3",
+        "week": "W05",
         "problem": "You Do 5",
-        "helper": "side"
+        "helper": "row"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1454,27 +1449,27 @@
        "n": 5,
        "section": "review",
        "review_of": {
-        "week": 2,
-        "gap": 4,
-        "lesson": "PK_Compare_amounts"
+        "week": 5,
+        "gap": 1,
+        "lesson": "PK_1_more"
        },
        "ccss": [
-        "K.CC.C.6"
+        "K.CC.B.4"
        ],
-       "prompt": "Circle the set with fewer.",
-       "form_prompt": "Circle the set with fewer. How many do you circle? Type the number.",
+       "prompt": "Put 1 more counter. Point to how many now on the track.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. Type the number you point to.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "4",
        "accept": [
-        "1"
+        "4"
        ],
-       "paper_answer": "the set with 1 fish",
-       "answer_full": "the set with 1 fish (top)",
+       "paper_answer": "4. 1 more than 3 is 4.",
+       "answer_full": "4. 1 more than 3 is 4.",
        "points": 1,
-       "help": "Circle the set with fewer.",
-       "read_aloud": "Circle the set with fewer.",
+       "help": "Put 1 more counter. Point to how many now on the track.",
+       "read_aloud": "Put 1 more counter. Point to how many now on the track.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1485,16 +1480,16 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "PK_Compare_amounts",
-        "title": "Compare amounts",
-        "url": "/lessons/pk-compare-amounts/",
-        "slug": "pk-compare-amounts",
-        "week": "W02",
-        "problem": "You Do 4",
-        "helper": "_w"
+        "id": "PK_1_more",
+        "title": "1 more",
+        "url": "/lessons/pk-1-more/",
+        "slug": "pk-1-more",
+        "week": "W05",
+        "problem": "Exit ticket 1",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2039,28 +2034,31 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 4,
-        "gap": 4,
-        "lesson": "PK_Find_1_2_and_3"
+        "week": 7,
+        "gap": 1,
+        "lesson": "PK_Subitise_4_and_5"
        },
        "ccss": [
-        "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Count the fish. Circle the number.",
-       "form_prompt": "Count the fish. Circle the number.",
+       "prompt": "Look at the dots. Circle how many.",
+       "form_prompt": "Look at the dots. Circle how many. First plate: (a) ___ dots. Second plate: (b) ___ dots. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "4; 5",
        "accept": [
-        "3"
+        "4; 5",
+        "4, 5",
+        "four; five",
+        "four, five",
+        "4 and 5"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "4 for the first plate, 5 for the second plate",
+       "answer_full": "4 for the first plate, 5 for the second plate",
        "points": 1,
-       "help": "Count the fish. Circle the number.",
-       "read_aloud": "Count the fish. Circle the number.",
+       "help": "Look at the dots. Circle how many.",
+       "read_aloud": "Look at the dots. Circle how many.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2071,16 +2069,16 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "PK_Find_1_2_and_3",
-        "title": "Find 1, 2 and 3",
-        "url": "/lessons/pk-find-1-2-and-3/",
-        "slug": "pk-find-1-2-and-3",
-        "week": "W04",
-        "problem": "You Do 1",
-        "helper": "stack"
+        "id": "PK_Subitise_4_and_5",
+        "title": "Subitize 4 and 5",
+        "url": "/lessons/pk-subitise-4-and-5/",
+        "slug": "pk-subitise-4-and-5",
+        "week": "W07",
+        "problem": "Exit ticket 1",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2610,7 +2608,7 @@
         "url": "/lessons/pk-find-0-to-5/",
         "slug": "pk-find-0-to-5",
         "week": "W10",
-        "problem": "You Do 4",
+        "problem": "You Do 2",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
@@ -2626,28 +2624,27 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 8,
-        "gap": 2,
-        "lesson": "PK_Represent_4_and_5"
+        "week": 9,
+        "gap": 1,
+        "lesson": "PK_Composition_of_1_5"
        },
        "ccss": [
-        "K.CC.A.3",
-        "K.CC.B.5"
+        "K.OA.A.3"
        ],
-       "prompt": "Color 4 boxes. Leave 1 gap.",
-       "form_prompt": "Color 4 boxes. Leave 1 gap. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Count all the beanbags. Circle the number.",
+       "form_prompt": "Count all the beanbags. Circle the number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "4 boxes colored, 1 box left white",
-       "answer_full": "4 boxes colored, 1 box left white",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Color 4 boxes. Leave 1 gap.",
-       "read_aloud": "Color 4 boxes. Leave 1 gap.",
+       "help": "Count all the beanbags. Circle the number.",
+       "read_aloud": "Count all the beanbags. Circle the number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2658,13 +2655,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "PK_Represent_4_and_5",
-        "title": "Represent 4 and 5",
-        "url": "/lessons/pk-represent-4-and-5/",
-        "slug": "pk-represent-4-and-5",
-        "week": "W08",
-        "problem": "You Do 5",
-        "helper": "_w"
+        "id": "PK_Composition_of_1_5",
+        "title": "Composition of 1 - 5",
+        "url": "/lessons/pk-composition-of-1-5/",
+        "slug": "pk-composition-of-1-5",
+        "week": "W09",
+        "problem": "You Do 2",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -3052,7 +3049,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -3074,6 +3071,12 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-pk-essential W12 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-pk-essential W12 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -3092,7 +3095,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
@@ -3136,7 +3139,7 @@
         "helper": "_rings"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3201,14 +3204,14 @@
        "review_of": {
         "week": 10,
         "gap": 2,
-        "lesson": "PK_Introduce_zero"
+        "lesson": "PK_Find_0_to_5"
        },
        "ccss": [
-        "K.CC.A.3",
-        "K.CC.B.4"
+        "K.CC.B.4",
+        "K.CC.B.5"
        ],
-       "prompt": "Circle the tree with zero apples.",
-       "form_prompt": "Circle the tree with zero apples. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Match the cards with the same amount.",
+       "form_prompt": "Match the cards with the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -3216,11 +3219,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the tree with no apples",
-       "answer_full": "the tree with no apples (on the left)",
+       "paper_answer": "2 fingers to 2; the empty card to 0",
+       "answer_full": "2 fingers to 2; the empty card to 0",
        "points": 1,
-       "help": "Circle the tree with zero apples.",
-       "read_aloud": "Circle the tree with zero apples.",
+       "help": "Match the cards with the same amount.",
+       "read_aloud": "Match the cards with the same amount.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -3231,13 +3234,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "PK_Introduce_zero",
-        "title": "Introduce zero",
-        "url": "/lessons/pk-introduce-zero/",
-        "slug": "pk-introduce-zero",
+        "id": "PK_Find_0_to_5",
+        "title": "Find 0 to 5",
+        "url": "/lessons/pk-find-0-to-5/",
+        "slug": "pk-find-0-to-5",
         "week": "W10",
-        "problem": "You Do 2",
-        "helper": "opts"
+        "problem": "You Do 5",
+        "helper": "match"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -3252,28 +3255,29 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 8,
-        "gap": 4,
-        "lesson": "PK_Represent_4_and_5"
+        "week": 9,
+        "gap": 3,
+        "lesson": "PK_Composition_of_4_and_5"
        },
        "ccss": [
-        "K.CC.A.3",
-        "K.CC.B.5"
+        "K.OA.A.3"
        ],
-       "prompt": "Color 4 boxes. Leave 1 gap.",
-       "form_prompt": "Color 4 boxes. Leave 1 gap. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "There are 5 frogs. 2 are on the log. How many are in the pool? Circle the number.",
+       "form_prompt": "There are 5 frogs. 2 are on the log. How many are in the pool? Type the number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3",
+        "three",
+        "3 frogs"
        ],
-       "paper_answer": "4 boxes colored, 1 box left white",
-       "answer_full": "4 boxes colored, 1 box left white",
+       "paper_answer": "3. “2 is a part and 3 is a part",
+       "answer_full": "3. “2 is a part and 3 is a part. The whole is 5.”",
        "points": 1,
-       "help": "Color 4 boxes. Leave 1 gap.",
-       "read_aloud": "Color 4 boxes. Leave 1 gap.",
+       "help": "There are 5 frogs. 2 are on the log. How many are in the pool? Circle the number.",
+       "read_aloud": "There are 5 frogs. 2 are on the log. How many are in the pool? Circle the number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -3284,13 +3288,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "PK_Represent_4_and_5",
-        "title": "Represent 4 and 5",
-        "url": "/lessons/pk-represent-4-and-5/",
-        "slug": "pk-represent-4-and-5",
-        "week": "W08",
-        "problem": "You Do 5",
-        "helper": "_w"
+        "id": "PK_Composition_of_4_and_5",
+        "title": "Composition of 4 and 5",
+        "url": "/lessons/pk-composition-of-4-and-5/",
+        "slug": "pk-composition-of-4-and-5",
+        "week": "W09",
+        "problem": "Exit ticket 1",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4147,13 +4151,19 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-pk-essential W18 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-pk-essential W18 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -4282,7 +4292,7 @@
         "helper": "_w"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
         "5": "4",
         "6": "5",
@@ -4349,28 +4359,28 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 16,
-        "gap": 2,
-        "lesson": "PK_Represent_6_7_and_8"
+        "week": 13,
+        "gap": 5,
+        "lesson": "PK_Find_6_7_and_8"
        },
        "ccss": [
-        "K.CC.A.3",
+        "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Color 7. Fill the top row first.",
-       "form_prompt": "Color 7. Fill the top row first. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Circle the ten frame with 8.",
+       "form_prompt": "Circle the ten frame with 8. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "bottom",
        "accept": [
-        "1"
+        "bottom"
        ],
-       "paper_answer": "the top row",
-       "answer_full": "the top row (5) and 2 in the bottom row colored",
+       "paper_answer": "the bottom ten frame",
+       "answer_full": "the bottom ten frame (8)",
        "points": 1,
-       "help": "Color 7. Fill the top row first.",
-       "read_aloud": "Color 7. Fill the top row first.",
+       "help": "Circle the ten frame with 8.",
+       "read_aloud": "Circle the ten frame with 8.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4381,13 +4391,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "PK_Represent_6_7_and_8",
-        "title": "Represent 6, 7 and 8",
-        "url": "/lessons/pk-represent-6-7-and-8/",
-        "slug": "pk-represent-6-7-and-8",
-        "week": "W16",
-        "problem": "You Do 1",
-        "helper": "tenframe"
+        "id": "PK_Find_6_7_and_8",
+        "title": "Find 6, 7 and 8",
+        "url": "/lessons/pk-find-6-7-and-8/",
+        "slug": "pk-find-6-7-and-8",
+        "week": "W13",
+        "problem": "You Do 5",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4899,7 +4909,7 @@
         "helper": "_w"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, new numbers",
        "numbers_changed": {
         "5": "3",
         "6": "4",
@@ -4915,28 +4925,27 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 16,
-        "gap": 4,
-        "lesson": "PK_Represent_6_7_and_8"
+        "week": 18,
+        "gap": 2,
+        "lesson": "PK_Double_to_8_find_a_double"
        },
        "ccss": [
-        "K.CC.A.3",
-        "K.CC.B.5"
+        "K.OA.A.1"
        ],
-       "prompt": "Match the plate to the ten frame.",
-       "form_prompt": "Match the plate to the ten frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Circle the double.",
+       "form_prompt": "Circle the double. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "bottom",
        "accept": [
-        "1"
+        "bottom"
        ],
-       "paper_answer": "the plate of 8 to the ten frame of 8; the plate of 6 to the ten frame of 6",
-       "answer_full": "the plate of 8 to the ten frame of 8; the plate of 6 to the ten frame of 6",
+       "paper_answer": "the bottom pair",
+       "answer_full": "the bottom pair (4 and 4)",
        "points": 1,
-       "help": "Match the plate to the ten frame.",
-       "read_aloud": "Match the plate to the ten frame.",
+       "help": "Circle the double.",
+       "read_aloud": "Circle the double.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4947,13 +4956,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "PK_Represent_6_7_and_8",
-        "title": "Represent 6, 7 and 8",
-        "url": "/lessons/pk-represent-6-7-and-8/",
-        "slug": "pk-represent-6-7-and-8",
-        "week": "W16",
+        "id": "PK_Double_to_8_find_a_double",
+        "title": "Double to 8 (find a double)",
+        "url": "/lessons/pk-double-to-8-find-a-double/",
+        "slug": "pk-double-to-8-find-a-double",
+        "week": "W18",
         "problem": "You Do 5",
-        "helper": "match"
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4976,7 +4985,7 @@
      "key": "quiz-pk-essential/w21-key.pdf",
      "html": "quiz-pk-essential/w21.html",
      "key_html": "quiz-pk-essential/w21-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
@@ -5035,7 +5044,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 4
      },
      "items": [
       {
@@ -5197,27 +5206,32 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 17,
-        "gap": 4,
-        "lesson": "PK_Composition_of_6_7_and_8"
+        "week": 18,
+        "gap": 3,
+        "lesson": "PK_Double_to_8_find_a_double"
        },
        "ccss": [
-        "K.OA.A.3"
+        "K.OA.A.1"
        ],
-       "prompt": "Draw 3 spots on the other wing. Make 6.",
-       "form_prompt": "Draw 3 spots on the other wing. Make 6. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Point to the double.",
+       "form_prompt": "Point to the double. Which one? Type left or right.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "left",
        "accept": [
-        "1"
+        "left",
+        "the left one",
+        "3 and 3",
+        "the 3 and 3",
+        "the 3 and 3 domino",
+        "double 3"
        ],
-       "paper_answer": "3 spots drawn on the empty wing: 3 and 3 make 6",
-       "answer_full": "3 spots drawn on the empty wing: 3 and 3 make 6",
+       "paper_answer": "the 3 and 3 domino (on the left)",
+       "answer_full": "the 3 and 3 domino (on the left)",
        "points": 1,
-       "help": "Draw 3 spots on the other wing. Make 6.",
-       "read_aloud": "Draw 3 spots on the other wing. Make 6.",
+       "help": "Point to the double.",
+       "read_aloud": "Point to the double.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -5228,16 +5242,16 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "PK_Composition_of_6_7_and_8",
-        "title": "Composition of 6, 7 and 8",
-        "url": "/lessons/pk-composition-of-6-7-and-8/",
-        "slug": "pk-composition-of-6-7-and-8",
-        "week": "W17",
-        "problem": "You Do 4",
-        "helper": "_w"
+        "id": "PK_Double_to_8_find_a_double",
+        "title": "Double to 8 (find a double)",
+        "url": "/lessons/pk-double-to-8-find-a-double/",
+        "slug": "pk-double-to-8-find-a-double",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5726,26 +5740,26 @@
        "review_of": {
         "week": 21,
         "gap": 3,
-        "lesson": "PK_Represent_9_and_10"
+        "lesson": "PK_Conceptual_subitising_to_10"
        },
        "ccss": [
-        "K.CC.A.3",
-        "K.CC.B.5"
+        "K.CC.B.5",
+        "K.OA.A.3"
        ],
-       "prompt": "Circle the bead string that shows 9.",
-       "form_prompt": "Circle the bead string that shows 9. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Color the ten frame. Show 10 in 2 parts.",
+       "form_prompt": "Color the ten frame. Show 10 in 2 parts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "bottom",
+       "answer": "1",
        "accept": [
-        "bottom"
+        "1"
        ],
-       "paper_answer": "the bottom bead string",
-       "answer_full": "the bottom bead string (9 beads pushed across, 1 left)",
+       "paper_answer": "10 shown in two parts in two colors, for example 9 and 1 or 5 and 5",
+       "answer_full": "10 shown in two parts in two colors, for example 9 and 1 or 5 and 5",
        "points": 1,
-       "help": "Circle the bead string that shows 9.",
-       "read_aloud": "Circle the bead string that shows 9.",
+       "help": "Color the ten frame. Show 10 in 2 parts.",
+       "read_aloud": "Color the ten frame. Show 10 in 2 parts.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -5756,13 +5770,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "PK_Represent_9_and_10",
-        "title": "Represent 9 and 10",
-        "url": "/lessons/pk-represent-9-and-10/",
-        "slug": "pk-represent-9-and-10",
+        "id": "PK_Conceptual_subitising_to_10",
+        "title": "Conceptual subitizing to 10",
+        "url": "/lessons/pk-conceptual-subitising-to-10/",
+        "slug": "pk-conceptual-subitising-to-10",
         "week": "W21",
-        "problem": "You Do 6",
-        "helper": "_w"
+        "problem": "Exit ticket 2",
+        "helper": "tenframe"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5779,26 +5793,26 @@
        "review_of": {
         "week": 20,
         "gap": 4,
-        "lesson": "PK_Find_9_and_10"
+        "lesson": "PK_Compare_numbers_to_10"
        },
        "ccss": [
-        "K.CC.B.4",
-        "K.CC.B.5"
+        "K.CC.C.6",
+        "K.CC.C.7"
        ],
-       "prompt": "Count the cookies. Circle the number.",
-       "form_prompt": "Count the cookies. Circle the number.",
-       "form": "as on paper",
+       "prompt": "Circle the 2 dominoes with the same number of spots.",
+       "form_prompt": "Circle the 2 dominoes with the same number of spots. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "10",
+       "answer": "1",
        "accept": [
-        "10"
+        "1"
        ],
-       "paper_answer": "10",
-       "answer_full": "10",
+       "paper_answer": "2 and 5, and 3 and 4",
+       "answer_full": "2 and 5, and 3 and 4 (both 7)",
        "points": 1,
-       "help": "Count the cookies. Circle the number.",
-       "read_aloud": "Count the cookies. Circle the number.",
+       "help": "Circle the 2 dominoes with the same number of spots.",
+       "read_aloud": "Circle the 2 dominoes with the same number of spots.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -5809,12 +5823,12 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "PK_Find_9_and_10",
-        "title": "Find 9 and 10",
-        "url": "/lessons/pk-find-9-and-10/",
-        "slug": "pk-find-9-and-10",
+        "id": "PK_Compare_numbers_to_10",
+        "title": "Compare numbers to 10",
+        "url": "/lessons/pk-compare-numbers-to-10/",
+        "slug": "pk-compare-numbers-to-10",
         "week": "W20",
-        "problem": "You Do 4",
+        "problem": "You Do 5",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -6198,7 +6212,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -6211,6 +6225,12 @@
         "where": "quiz-pk-essential W28 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-pk-essential W28 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -6329,11 +6349,11 @@
         "url": "/lessons/pk-verbal-counting-beyond-20/",
         "slug": "pk-verbal-counting-beyond-20",
         "week": "W28",
-        "problem": "You Do 4",
+        "problem": "You Do 2",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6394,16 +6414,15 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 24,
-        "gap": 4,
-        "lesson": "PK_Make_arrangements_of_10"
+        "week": 23,
+        "gap": 5,
+        "lesson": "PK_Composition_to_10"
        },
        "ccss": [
-        "K.CC.B.5",
         "K.OA.A.3"
        ],
-       "prompt": "Circle every group of 10.",
-       "form_prompt": "Circle every group of 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle 2 plates that make 10.",
+       "form_prompt": "Circle 2 plates that make 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -6411,11 +6430,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "2 groups: the 2 rows of 5 and the circle",
-       "answer_full": "2 groups: the 2 rows of 5 and the circle (not the 8)",
+       "paper_answer": "7 and 3",
+       "answer_full": "7 and 3",
        "points": 1,
-       "help": "Circle every group of 10.",
-       "read_aloud": "Circle every group of 10.",
+       "help": "Circle 2 plates that make 10.",
+       "read_aloud": "Circle 2 plates that make 10.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -6426,13 +6445,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "PK_Make_arrangements_of_10",
-        "title": "Make arrangements of 10",
-        "url": "/lessons/pk-make-arrangements-of-10/",
-        "slug": "pk-make-arrangements-of-10",
-        "week": "W24",
+        "id": "PK_Composition_to_10",
+        "title": "Composition to 10",
+        "url": "/lessons/pk-composition-to-10/",
+        "slug": "pk-composition-to-10",
+        "week": "W23",
         "problem": "You Do 5",
-        "helper": "stack"
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -6864,7 +6883,7 @@
      "key": "quiz-pk-essential/w30-key.pdf",
      "html": "quiz-pk-essential/w30.html",
      "key_html": "quiz-pk-essential/w30-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -6924,7 +6943,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 0
      },
      "items": [
       {
@@ -7033,31 +7052,28 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 24,
-        "gap": 6,
-        "lesson": "PK_Make_arrangements_of_10"
+        "week": 27,
+        "gap": 3,
+        "lesson": "PK_Build_numbers_beyond_10_10_13"
        },
        "ccss": [
         "K.CC.B.5",
-        "K.OA.A.3"
+        "K.NBT.A.1"
        ],
-       "prompt": "1. Explain: “___ and ___. ___ in all.” 2. Count again.",
-       "form_prompt": "Explain: “(a) ___ and (b) ___. (c) ___ in all.” Type the answers in order, with a ; between them.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Match each picture to its number.",
+       "form_prompt": "Match each picture to its number. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "6; 4; 10",
+       "answer": "1",
        "accept": [
-        "6; 4; 10",
-        "6, 4, 10",
-        "4; 6; 10",
-        "4, 6, 10"
+        "1"
        ],
-       "paper_answer": "“6 here and 4 here",
-       "answer_full": "“6 here and 4 here. 10 in all.” Still 10 when moved.",
+       "paper_answer": "10 and 3 to 13; 10 and 1 to 11",
+       "answer_full": "10 and 3 to 13; 10 and 1 to 11",
        "points": 1,
-       "help": "1. Explain: “blank and blank. blank in all.” 2. Count again.",
-       "read_aloud": "1. Explain: “blank and blank. blank in all.” 2. Count again.",
+       "help": "Match each picture to its number.",
+       "read_aloud": "Match each picture to its number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -7068,13 +7084,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "PK_Make_arrangements_of_10",
-        "title": "Make arrangements of 10",
-        "url": "/lessons/pk-make-arrangements-of-10/",
-        "slug": "pk-make-arrangements-of-10",
-        "week": "W24",
-        "problem": "Exit ticket 1",
-        "helper": "side"
+        "id": "PK_Build_numbers_beyond_10_10_13",
+        "title": "Build numbers beyond 10 (10-13)",
+        "url": "/lessons/pk-build-numbers-beyond-10-10-13/",
+        "slug": "pk-build-numbers-beyond-10-10-13",
+        "week": "W27",
+        "problem": "You Do 5",
+        "helper": "match"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7383,7 +7399,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 9,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
@@ -7432,12 +7448,6 @@
         "where": "quiz-pk-essential W33 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-pk-essential W33 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -7556,28 +7566,29 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 29,
-        "gap": 4,
-        "lesson": "PK_How_many_did_I_add"
+        "week": 28,
+        "gap": 5,
+        "lesson": "PK_Continue_patterns_beyond_10_14_20"
        },
        "ccss": [
-        "K.OA.A.1",
-        "K.OA.A.2"
+        "K.CC.A.2",
+        "K.CC.B.4"
        ],
-       "prompt": "Count the yellow counters. Circle how many were added.",
-       "form_prompt": "Count the yellow counters. Circle how many were added.",
+       "prompt": "Find the missing tower. Say: “___ comes after ___.”",
+       "form_prompt": "Find the missing tower. Say: “(a) ___ comes after (b) ___.” Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "2",
+       "answer": "13; 12",
        "accept": [
-        "2"
+        "13; 12",
+        "13, 12"
        ],
-       "paper_answer": "2",
-       "answer_full": "2 (in the middle)",
+       "paper_answer": "13: “13 comes after 12.”",
+       "answer_full": "13: “13 comes after 12.”",
        "points": 1,
-       "help": "Count the yellow counters. Circle how many were added.",
-       "read_aloud": "Count the yellow counters. Circle how many were added.",
+       "help": "Find the missing tower. Say: “blank comes after blank.”",
+       "read_aloud": "Find the missing tower. Say: “blank comes after blank.”",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -7588,16 +7599,16 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "PK_How_many_did_I_add",
-        "title": "How many did I add",
-        "url": "/lessons/pk-how-many-did-i-add/",
-        "slug": "pk-how-many-did-i-add",
-        "week": "W29",
-        "problem": "You Do 1",
-        "helper": "stack"
+        "id": "PK_Continue_patterns_beyond_10_14_20",
+        "title": "Continue patterns beyond 10 (14-20)",
+        "url": "/lessons/pk-continue-patterns-beyond-10-14-20/",
+        "slug": "pk-continue-patterns-beyond-10-14-20",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "stairs"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

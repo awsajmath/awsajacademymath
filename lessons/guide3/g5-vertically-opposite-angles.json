@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Look across the crossing point from b.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which angle is opposite the 35°?",
    "look_for": {
-    "right": "b = 35°",
-    "mistake": "Writing 145°: uses the straight line."
+    "right": "Sara: b = 35°",
+    "mistake": "Jassim: uses the straight line: 180° − 35°."
    }
   },
   {
@@ -130,55 +130,55 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which angle is opposite a?",
    "look_for": {
     "right": "a = 48°",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Subtracts from 180°: uses the wrong angle."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which angle is opposite a?",
    "look_for": {
     "right": "a = 105°",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Subtracts from 180°: uses the wrong angle."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which angles are opposite each other?",
    "look_for": {
     "right": "a = 116°, b = 64°, c = 116°",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says all the angles are equal."
    }
   },
   {
    "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "The angle opposite is equal, and the 2 angles next to it make 180° with it.",
+   "ask": "What do 2 angles on a straight line add to?",
    "look_for": {
-    "right": "a = 140 ÷ 2 = 70°",
-    "mistake": "Guesses without looking at the picture."
+    "right": "70°, 110°, 70°, 110°. Check: opposite angles are equal. Angles side by side add to 180°.",
+    "mistake": "Makes all 4 angles the same."
    }
   },
   {
    "n": 19,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "What is 140 ÷ 2?",
+   "ask": "Problem 1: Which angle is opposite a?",
    "look_for": {
-    "right": "1: a = 48° · 2: a = 105° · 3: a = 116°, b = 64°, c = 116° · 4: a = 140 ÷ 2 = 70°; b = 180 − 70 = 110°",
-    "mistake": "Writing a = 140° for 4: forgets there are 2 angles."
+    "right": "1: a = 48° · 2: a = 105° · 3: a = 116°, b = 64°, c = 116° · 4: 70°, 110°, 70°, 110°. Check: opposite angles are equal. Angles side by side add to 180°.",
+    "mistake": "Problem 1: Subtracts from 180°: uses the wrong angle."
    }
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "Which angle is on a straight line with 132°?",
+   "say": "Find the angle, then circle the reason.",
+   "ask": "Which angle is across from y? What do we call them?",
    "look_for": {
-    "right": "x = 48° (straight line); y = 132° (vertical angles)",
-    "mistake": "Writing x = 132°: thinks x is opposite."
+    "right": "y = 132°; vertical angles",
+    "mistake": "Writes 48°: does 180 − 132, as if y is next to 132°."
    }
   },
   {
@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Look across the crossing point from a.",
+   "ask": "Which angle is opposite the 140°?",
+   "look_for": {
+    "right": "a = 140° because vertical angles are equal",
+    "mistake": "Writing a = 40°: uses the straight line."
+   }
+  },
+  {
+   "n": 23,
    "say": "Look at where a and b sit on the lines.",
    "ask": "What do a and b add up to?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Check each picture for 2 straight lines that cross.",
    "ask": "Do the lines in C cross?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
-   "say": "a and b make 180°, and b is 2 times a.",
-   "ask": "How many equal parts make 180°?",
-   "look_for": {
-    "right": "a = 60°, b = 120° (a + b = 180, 3 equal parts: 60)",
-    "mistake": "Writing a = 90°: splits 180 into 2 parts."
-   }
-  },
-  {
    "n": 25,
-   "say": "Look across the crossing point from a.",
-   "ask": "Which angle is opposite the 140°?",
+   "say": "The 2 angles marked a are equal.",
+   "ask": "What is half of 300?",
    "look_for": {
-    "right": "a = 140° because vertical angles are equal",
-    "mistake": "Writing a = 40°: uses the straight line."
+    "right": "A = 160°, b = 20° · a = 155°, b = 25°. a is more than 150° and less than 180°.",
+    "mistake": "Makes a more than 300°."
    }
   }
  ]

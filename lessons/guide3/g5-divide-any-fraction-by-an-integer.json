@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Split every third into 4.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 1/3 ÷ 4?",
    "look_for": {
-    "right": "1/12",
-    "mistake": "Writes 4/3: multiplies the top by 4 instead of dividing."
+    "right": "Reem: 1/12",
+    "mistake": "Jassim: multiplies the top by 4."
    }
   },
   {
@@ -130,37 +130,37 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many equal parts does the whole have now?",
    "look_for": {
     "right": "1/6",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Divides the denominator, not multiplies it."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "Which are equal to 4 9 ÷ 2?",
+   "ask": "What is half of 4 ninths?",
    "look_for": {
     "right": "2/9 and 4/18",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles only 2/9: does not see that 4/18 is equal."
    }
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Which 2 numbers multiply to 15?",
+   "ask": "If you split every fifth into 3, what are the new parts?",
    "look_for": {
-    "right": "1/3 + 1/3 = 2/3",
-    "mistake": "Guesses without looking at the picture."
+    "right": "2/5 ÷ 3 = 2/15 · 2/3 ÷ 5 = 2/15 · 4/5 ÷ 6 = 2/15. Check: split every part. The answer must equal 2 fifteenths.",
+    "mistake": "Divides the denominator: 15 ÷ 3."
    }
   },
   {
    "n": 18,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How much is in each glass?",
+   "ask": "What is half of 4 ninths?",
    "look_for": {
-    "right": "1: 1/6 · 2: 2/9 and 4/18 (they are equivalent). · 3: 1/3 + 1/3 = 2/3 . 2/3 ÷ 4 = 2/12 = 1/6 of a liter in each glass.",
-    "mistake": "Item 3: writes 1/12: divides only one 1/3 by 4."
+    "right": "1: 1/6 · 2: 2/9 and 4/18 (they are equivalent). · 3: 2/5 ÷ 3 = 2/15 · 2/3 ÷ 5 = 2/15 · 4/5 ÷ 6 = 2/15. Check: split every part. The answer must equal 2 fifteenths.",
+    "mistake": "2: Circles only 2/9: does not see that 4/18 is equal."
    }
   },
   {
@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "Split every third into 3.",
+   "ask": "What fraction does each child get?",
+   "look_for": {
+    "right": "2/9",
+    "mistake": "Writes 2/1: divides the bottom 3 by 3 instead of splitting every part."
+   }
+  },
+  {
+   "n": 25,
    "say": "Let's check Eman's reason with the size of the parts.",
    "ask": "Is Eman right?",
    "look_for": {
@@ -218,12 +227,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Split every third into 3.",
-   "ask": "What fraction does each child get?",
+   "n": 26,
+   "say": "Put the smaller number on top. Divide by the last card.",
+   "ask": "If you split every fourth into 5, what are the new parts?",
    "look_for": {
-    "right": "2/9",
-    "mistake": "Writes 2/1: divides the bottom 3 by 3 instead of splitting every part."
+    "right": "3/4 ÷ 5 = 3/20 · 3/5 ÷ 4 = 3/20 · 4/5 ÷ 3 = 4/15. 2 of the answers are the same: 3 twentieths.",
+    "mistake": "Multiplies the top number too: 15 twentieths."
    }
   }
  ]

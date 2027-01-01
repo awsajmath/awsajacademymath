@@ -1,0 +1,20 @@
+{
+ "Omar runs 3,123 m on Monday. He runs 3,075 m on Tuesday. How far does he run in total?": [
+  "يجري عمر 3,123 مترا يوم الاثنين. يجري 3,075 مترا يوم الثلاثاء. كم مترا يجري في المجموع؟",
+  0,
+  38821,
+  "c0b9e632b1"
+ ],
+ "Sara runs 4,758 m in 2 days. How far could she run each day? Do not exchange. Find 2 ways.": [
+  "تجري سارة 4,758 مترا في يومين. كم مترا يمكن أن تجري في كل يوم؟ لا تستخدم إعادة التجميع. أوجد طريقتين.",
+  38821,
+  36510,
+  "a1864e5084"
+ ],
+ "A school has 1,550 books. It gets 1,302 more books. How many books does it have now?": [
+  "في المدرسة 1,550 كتابا. تحصل المدرسة على 1,302 كتاب آخر. كم كتابا فيها الآن؟",
+  75331,
+  28989,
+  "8a6e083823"
+ ]
+}

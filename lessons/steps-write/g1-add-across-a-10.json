@@ -62,6 +62,7 @@
   "answer": "40 + 30 = 70."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "How many more is it from 8 to 10?"},
   "goal": "We find: the bond to 10 for 8.",
   "steps": [
    "Start at 8. We want 10.",
@@ -149,21 +150,21 @@
  "wedo-1": {
   "goal": "We find: 27 + 6 = ?",
   "steps": [
-   "Write 6 under the 7: ones under ones.",
-   "Add the ones: 7 + 6 = 13.",
-   "13 is 1 ten and 3 ones.",
-   "Write 3 in the ones. The 1 ten goes with the tens.",
-   "Add the tens: 2 + 1 = 3.",
-   "So 27 + 6 = 33."
+   "27 needs 3 to make the next ten, 30.",
+   "6 is 3 and 3.",
+   "Start at 27. Jump 3 to 30.",
+   "Jump 3 more.",
+   "So 27 + 3 = 30 and 30 + 3 = 33. 27 + 6 = 33."
   ],
-  "why": "13 ones make 1 ten and 3 ones. The ten goes with the tens.",
+  "why": "We make the next ten first. Then we add the rest.",
   "say": [
-   "Ones under ones.",
-   "7 + 6 = 13.",
-   "Write 3. The ten goes up.",
-   "2 + 1 = 3 tens."
+   "27 needs 3 to make 30.",
+   "6 is 3 and 3.",
+   "27 + 6 = 33."
   ],
-  "answer": "27 + 6 = 33."
+  "answer": "27 + 3 = 30. 30 + 3 = 33. 27 + 6 = 33.",
+  "keep": [{"k": "gk", "p": [["nl", 26, 34, 1, {"j": [], "m": {"27": "r", "30": "y"}, "l": 1}]]}, {"k": "gk", "p": [["pw", "6", ["3", "3"]]]}, {"k": "gk", "p": [["nl", 26, 34, 1, {"j": [[27, 30, "+3"]], "m": {"27": "r", "30": "y"}, "l": 1}]]}, {"k": "gk", "p": [["nl", 26, 34, 1, {"j": [[27, 30, "+3", 0], [30, 33, "+3"]], "m": {"27": "r", "30": "y", "33": "?"}, "l": 1}]]}, {"k": "gk", "p": [["nl", 26, 34, 1, {"j": [[27, 30, "+3", 0], [30, 33, "+3", 0]], "m": {"27": "r", "30": "y", "33": "b"}, "l": 1}], ["eq", "27 + 6 = {b:33}", 38]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-2": {
   "goal": "We find: 25 + 7 = ?",
@@ -254,25 +255,25 @@
   "keep": [{"k": "gk", "p": [["tf", 9, 0, {"e": 1}], ["eq", "{r:9} + [?] = 10", 38]]}, 0, 1, {"k": "gk", "p": [["nl", 8, 16, 1, {"j": [[9, 10, "+1", 0], [10, 15, "+?", 1]], "m": {"9": "r", "10": "k", "15": "?"}}]]}, {"k": "gk", "p": [["nl", 8, 16, 1, {"j": [[9, 10, "+1", 0], [10, 15, "+5", 1]], "m": {"9": "r", "10": "k", "15": "b"}}], ["eq", "{r:9} + {b:6} = [15]", 40]]}]
  },
  "youdo-3": {
-  "goal": "We find: 38 + 5 = ?",
+  "goal": "We find: 47 + 5 = ?",
   "steps": [
-   "Write 5 under the 8: ones under ones.",
-   "Add the ones: 8 + 5 = 13.",
-   "13 is 1 ten and 3 ones.",
-   "Write 3 in the ones. The 1 ten goes with the tens.",
-   "Add the tens: 3 + 1 = 4.",
-   "So 38 + 5 = 43."
+   "How many does 47 need to make the next ten?",
+   "Split 5: fill the ten, then the rest.",
+   "Start at 47. Jump to the next ten.",
+   "Jump the rest.",
+   "So 47 + 3 = 50 and 50 + 2 = 52. 47 + 5 = 52."
   ],
-  "why": "Check: 38 + 2 = 40, 40 + 3 = 43.",
+  "why": "We make the next ten first. Then we add the rest.",
   "say": [
-   "Ones under ones.",
-   "8 + 5 = 13.",
-   "Write 3. The ten goes up.",
-   "3 + 1 = 4 tens."
+   "47 needs 3 to make 50.",
+   "5 is 3 and 2.",
+   "47 + 5 = 52."
   ],
-  "answer": "38 + 5 = 43."
+  "answer": "47 + 3 = 50. 50 + 2 = 52. 47 + 5 = 52.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 4, 0], ["tf", 7, 0, {"e": 1}]], ["eq", "{r:47} + [?] = 50", 38]]}, 0, 1, {"k": "gk", "p": [["nl", 46, 53, 1, {"j": [[47, 50, "+3", 0], [50, 52, "+?", 1]], "m": {"47": "r", "50": "k", "52": "?"}}]]}, {"k": "gk", "p": [["nl", 46, 53, 1, {"j": [[47, 50, "+3", 0], [50, 52, "+2", 1]], "m": {"47": "r", "50": "k", "52": "b"}}], ["eq", "{r:47} + {b:5} = [52]", 40]]}]
  },
  "youdo-4": {
+  "asks": {"n": 5, "1": "How many does 8 need to make 10?"},
   "goal": "We find: each sum as 10 + a number.",
   "steps": [
    "5 + 6: 5 needs 5 to make 10. 6 is 5 and the rest.",
@@ -310,22 +311,23 @@
   "answer": "14 + 7 = 21, 13 + 9 = 22, 19 + 6 = 25 and 4 + 19 = 23."
  },
  "youdo-6": {
-  "goal": "We find: 47 + 5 = ?",
+  "goal": "We find: 38 + 5 = ?",
   "steps": [
-   "How many does 47 need to make the next ten?",
-   "Split 5: fill the ten, then the rest.",
-   "Start at 47. Jump to the next ten.",
-   "Jump the rest.",
-   "So 47 + 3 = 50 and 50 + 2 = 52. 47 + 5 = 52."
+   "Write 5 under the 8: ones under ones.",
+   "Add the ones: 8 + 5 = 13.",
+   "13 is 1 ten and 3 ones.",
+   "Write 3 in the ones. The 1 ten goes with the tens.",
+   "Add the tens: 3 + 1 = 4.",
+   "So 38 + 5 = 43."
   ],
-  "why": "We make the next ten first. Then we add the rest.",
+  "why": "Check: 38 + 2 = 40, 40 + 3 = 43.",
   "say": [
-   "47 needs 3 to make 50.",
-   "5 is 3 and 2.",
-   "47 + 5 = 52."
+   "Ones under ones.",
+   "8 + 5 = 13.",
+   "Write 3. The ten goes up.",
+   "3 + 1 = 4 tens."
   ],
-  "answer": "47 + 3 = 50. 50 + 2 = 52. 47 + 5 = 52.",
-  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 4, 0], ["tf", 7, 0, {"e": 1}]], ["eq", "{r:47} + [?] = 50", 38]]}, 0, 1, {"k": "gk", "p": [["nl", 46, 53, 1, {"j": [[47, 50, "+3", 0], [50, 52, "+?", 1]], "m": {"47": "r", "50": "k", "52": "?"}}]]}, {"k": "gk", "p": [["nl", 46, 53, 1, {"j": [[47, 50, "+3", 0], [50, 52, "+2", 1]], "m": {"47": "r", "50": "k", "52": "b"}}], ["eq", "{r:47} + {b:5} = [52]", 40]]}]
+  "answer": "38 + 5 = 43."
  },
  "youdo-7": {
   "goal": "We decide: is Majid right? 17 + 5 = 21?",
@@ -362,21 +364,22 @@
   "fill": ["22"]
  },
  "youdo-8": {
-  "goal": "We find: 76 + 8 = ?",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "How many does 76 need to make the next ten?",
-   "Split 8: fill the ten, then the rest.",
-   "Start at 76. Jump to the next ten.",
-   "Jump the rest.",
-   "So 76 + 4 = 80 and 80 + 4 = 84. 76 + 8 = 84."
+   "Pick a start before 30: 27.",
+   "27 + 3 = 30.",
+   "30 + 2 = 32.",
+   "3 + 2 = 5.",
+   "So 27 + 5 = 32. There are other ways too."
   ],
-  "why": "We make the next ten first. Then we add the rest.",
+  "why": "One jump makes 30. Then 2 more makes 32.",
   "say": [
-   "76 needs 4 to make 80.",
-   "8 is 4 and 4.",
-   "76 + 8 = 84."
+   "Jump to 30 first.",
+   "Then jump 2 more.",
+   "27 + 5 = 32"
   ],
-  "answer": "76 + 4 = 80. 80 + 4 = 84. 76 + 8 = 84."
+  "answer": "27 + 5 = 32 · 24 + 8 = 32. Any start from 23 to 29 works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["27 + ? = 32"]}]]], "write": [[{"k": "own", "marks": [["ring", 251.2, 92.3, 46.2, 35.5]]}, {"k": "eq", "rows": ["27 + ? = 32"]}], [{"k": "own", "marks": [["path", "M272.33 70Q343.83 -2 415.33 70M406.33 57L415.33 70L399.33 68", "r"], ["t", 343.83333333333337, 18, "+3", "r", 24]]}, {"k": "eq", "rows": ["27 + ? = 32"]}], [{"k": "own", "marks": [["path", "M272.33 70Q343.83 -2 415.33 70M406.33 57L415.33 70L399.33 68", "r"], ["t", 343.83333333333337, 18, "+3", "r", 24], ["path", "M415.33 70Q463 -2 510.67 70M501.67 57L510.67 70L494.67 68", "r"], ["t", 463.0, 18, "+2", "r", 24]]}, {"k": "eq", "rows": ["27 + ? = 32"]}], [{"k": "own", "marks": [["path", "M272.33 70Q343.83 -2 415.33 70M406.33 57L415.33 70L399.33 68", "r"], ["t", 343.83333333333337, 18, "+3", "r", 24], ["path", "M415.33 70Q463 -2 510.67 70M501.67 57L510.67 70L494.67 68", "r"], ["t", 463.0, 18, "+2", "r", 24]]}, {"k": "eq", "rows": ["27 + ? = 32"]}], [{"k": "own", "marks": [["path", "M272.33 70Q343.83 -2 415.33 70M406.33 57L415.33 70L399.33 68", "r"], ["t", 343.83333333333337, 18, "+3", "r", 24], ["path", "M415.33 70Q463 -2 510.67 70M501.67 57L510.67 70L494.67 68", "r"], ["t", 463.0, 18, "+2", "r", 24], ["path", "M129.33 206Q272.33 134 415.33 206M406.33 193L415.33 206L399.33 204", "b"], ["t", 272.3333333333333, 154, "+6", "b", 24], ["path", "M415.33 206Q463 134 510.67 206M501.67 193L510.67 206L494.67 204", "b"], ["t", 463.0, 154, "+2", "b", 24]]}, {"k": "eq", "rows": ["27 + 5 = 32", "24 + 8 = 32"]}]]}
  },
  "exit-0": {
   "goal": "We find: 8 + 5 = ?",
@@ -416,6 +419,7 @@
   "keep": [{"k": "gk", "p": [["row", ["b10", 0, 1, 0], ["tf", 8, 0, {"e": 1}]], ["eq", "{r:18} + [2] = 20", 38]]}, 0, 1, {"k": "gk", "p": [["nl", 17, 23, 1, {"j": [[18, 20, "+2", 0], [20, 22, "+2", 1]], "m": {"18": "r", "20": "k", "22": "?"}}]]}, {"k": "gk", "p": [["nl", 17, 23, 1, {"j": [[18, 20, "+2", 0], [20, 22, "+2", 1]], "m": {"18": "r", "20": "k", "22": "b"}}], ["eq", "{r:18} + {b:4} = [22]", 40]]}]
  },
  "pre-1": {
+  "asks": {"n": 4, "3": "How many did you count from 4 to 5?"},
   "goal": "We find: the other part of 5.",
   "steps": [
    "The whole is 5.",
@@ -481,5 +485,22 @@
   "answer": "46 + 4 = 50. 50 + 3 = 53. 46 + 7 = 53.",
   "pic": {"fp": "nh88os", "first": true, "write": [{"k": "line", "lo": 46, "hi": 54, "step": 1, "jumps": [[46, 50, "+4"]]}, {"k": "gk", "p": [["pw", "7", ["4", "3"]]]}, {"k": "line", "lo": 46, "hi": 54, "step": 1, "jumps": [[46, 50, "+4"]]}, {"k": "line", "lo": 46, "hi": 54, "step": 1, "jumps": [[46, 50, "+4"], [50, 53, "+3"]], "ask": [53]}, [{"k": "line", "lo": 46, "hi": 54, "step": 1, "jumps": [[46, 50, "+4"], [50, 53, "+3"]], "ring": [53]}, {"k": "gk", "p": [["eq", "46 + 7 = {b:53}", 40]]}]], "see": [["Find 46 on the number line.", {"k": "own"}], ["Jump to the next ten. How big is the jump?", {"k": "line", "lo": 46, "hi": 54, "step": 1, "jumps": [[46, 50, "+?"]]}], ["7 is in 2 parts. What is left to jump?", {"k": "gk", "p": [["pw", "7", ["4", "?"]]]}], ["Jump the rest. Where do you stop?", {"k": "line", "lo": 46, "hi": 54, "step": 1, "jumps": [[46, 50, "+4"], [50, 53, "+?"]], "ask": [53]}], ["So write the missing numbers.", {"k": "line", "lo": 46, "hi": 54, "step": 1, "jumps": [[46, 50, "+4"], [50, 53, "+?"]], "ask": [53]}]], "make": [["Make 46: 4 tens and 6 ones.", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 tens"}], ["tf", 6, 0], {"gap": 24}]]}], ["Get 7 blue counters. Fill the frame first.", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 tens"}], ["tf", 6, 0], {"gap": 24}], ["cu", [[7, "b"]], {"per": 10}]]}], ["The frame is full. Put the rest on a new frame. How many in all?", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 tens"}], ["tf", 6, 7], {"gap": 24}]]}]]},
   "ask": "Find 46 + 7. // 46 + [4] = [50]  [50] + [3] = [53]"
+ },
+ "youdo-11": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Make 26. Add 8.",
+   "26 + 4 = 30.",
+   "30 + 4 = 34. That is past 30.",
+   "So 26 + 8 = 34. There are other ways too."
+  ],
+  "why": "Make the ten first. Then add the rest.",
+  "say": [
+   "Make a 2-digit number.",
+   "Then add 1 card.",
+   "26 + 8 = 34"
+  ],
+  "answer": "26 + 8 = 34 · 58 + 6 = 64. The 2 ones digits must add to more than 10.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["26 + 8 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["26 + 8 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["26 + 8 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["26 + 8 = 34", "58 + 6 = 64"]}]]}
  }
 }

@@ -2,9 +2,9 @@
  "slug": "g1-measure-in-metres",
  "scripts": {
   "81f6bb807f": "A side is / a *straight* line. / I count each side once. | A hexagon has / [6] sides.",
-  "9318c6190c": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "9318c6190c": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15]. / 9 + 6 = [15].",
   "ad21692c73": "I count on / from the *greatest* coin. | 10, 20, [25]. / The total is [25] dh.",
-  "76b69c19ee": "Add *tens* like ones. / 6 + 1 = [7]. | 6 tens + 1 ten / = [7] tens / = [70].",
+  "76b69c19ee": "Add *tens* like ones. / 6 + 1 = [7]. | 6 tens + 1 ten / = [7] tens / = [70]. / 60 + 10 = [70].",
   "23fc35614d": "I start at *0*. / I read the end. | The crayon is [7] cm long.",
   "d6b82d0d61": "I start / measuring at [0]. | We start at [0].",
   "e2d06c1d91": "Line up / the *starts*. / Then look at the ends. | [A] is longer.",
@@ -24,6 +24,11 @@
   "683e8c072a": "Sticks go *end to end*. / Each stick is 1 m. | [4] sticks: [4] m. / The rope is [4] m long.",
   "0924b33904": "Small things: *cm*. / Big things: *m*. | A door is [big]. / I use [m].",
   "8970e26c72": "A meter stick / is my *1 m* check. | [A bus] and [a classroom] / are longer than 1 m.",
-  "b63f520c0e": "Check the *unit* / makes sense. / A foot is small. | Omar is [not right]. / A foot is [18 cm]."
+  "b63f520c0e": "Check the *unit* / makes sense. / A foot is small. | Omar is [not right]. / A foot is [18 cm].",
+  "ffcbbf5d7d": "Both start / on the *floor*. / I compare the tops. | The bookcase is [taller] / than 1 meter.",
+  "93a3e2442d": "The flagpole is / [taller] than 1 meter. | *Big* things: meters. / I circle [m].",
+  "e144dbac8e": "Count the meters / on each side of the cut. | [4] m and [2] m",
+  "dec6098736": "Put the *meter stick* next / to the thing. | taller than 1 m: / [door] and [date palm]",
+  "93f5e8bb23": "The wall *starts* at 0 m. / It *ends* at [5] m. | The wall is [5] m long."
  }
 }

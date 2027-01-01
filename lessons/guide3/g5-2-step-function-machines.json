@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "The two machines have the same steps in a different order.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Are the outputs the same?",
    "look_for": {
-    "right": "Top: 2, then 3. Bottom: 2, then 4. No, the order changes the output.",
-    "mistake": "Thinking the order does not matter."
+    "right": "Mariam: Top: 2, then 3. Bottom: 2, then 4. No, the order changes the output.",
+    "mistake": "Ali: thinks the order does not matter."
    }
   },
   {
@@ -130,19 +130,19 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which step do you undo first?",
    "look_for": {
-    "right": "19 − 4 = 15, 15 ÷ 3 = 5",
-    "mistake": "Guesses without looking at the picture."
+    "right": "19 − 4 = 15, 15 ÷ 3 = 5 · The input is 5",
+    "mistake": "Works forward from the output, not backward."
    }
   },
   {
    "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Do one times, then the other. Together it is × 12.",
+   "ask": "If the first step is × 2, what comes next?",
    "look_for": {
-    "right": "× 10",
-    "mistake": "Guesses without looking at the picture."
+    "right": "× 2 then × 6 · × 3 then × 4 · × 12 then × 1. Turned-around pairs count, like × 6 then × 2.",
+    "mistake": "Uses 2 numbers that add to 12, like × 5 then × 7."
    }
   },
   {
@@ -150,17 +150,17 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How do you undo × 3 and + 4?",
    "look_for": {
-    "right": "1: 10, then 12 · 2: 19 − 4 = 15, 15 ÷ 3 = 5. The input is 5. · 3: × 10 · + 10 · × 4",
+    "right": "1: 10, then 12 · 2: 19 − 4 = 15, 15 ÷ 3 = 5. The input is 5. · 3: × 2 then × 6 · × 3 then × 4 · × 12 then × 1. Turned-around pairs count, like × 6 then × 2.",
     "mistake": "Undoing ÷ 3 before − 4."
    }
   },
   {
    "n": 18,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is 3 × 5 + 4?",
+   "ask": "What do we undo first in machine B?",
    "look_for": {
-    "right": "3 × 5 = 15, 15 + 4 = 19",
-    "mistake": "Doing 5 + 4 first and getting 27."
+    "right": "A: 19 · B: 7",
+    "mistake": "Writes 28 for B: undoes + 3 and stops."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you do after the first step?",
    "look_for": {
     "right": "9",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Does only the first step."
    }
   },
   {
@@ -201,20 +201,20 @@
   },
   {
    "n": 23,
-   "say": "Each ticket is QR 3 and delivery is QR 2.",
-   "ask": "How much does Ali pay for 4 tickets?",
-   "look_for": {
-    "right": "4 × 3 = 12, 12 + 2 = 14. Ali pays QR 14.",
-    "mistake": "Adding delivery to each ticket: 4 × 5 = 20."
-   }
-  },
-  {
-   "n": 24,
    "say": "Undo − 4 first, then undo × 5.",
    "ask": "What is 51 + 4?",
    "look_for": {
     "right": "51 + 4 = 55, 55 ÷ 5 = 11. The input is 11.",
     "mistake": "Doing 51 ÷ 5 first."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Multiply first. Then add what is missing.",
+   "ask": "After × 5 you have 20. How many more to 22?",
+   "look_for": {
+    "right": "4 → × 5 → + 2 → 22 · 4 → × 3 → + 10 → 22 · 4 → × 4 → + 6 → 22. Also × 1 then + 18, and × 2 then + 14.",
+    "mistake": "Adds first, then multiplies."
    }
   }
  ]

@@ -1,7 +1,7 @@
 {
  "slug": "k-count-objects-from-a-larger-group",
  "lines": {
-  "75445155e0": "Pattern first: 1 and 1, then 2 and 1, then 3 and 1. Ask, what is the next number?",
+  "0fd7f98f20": "Smaller: 1, 2, 3 and the next number first. Then 4, 5, 6.",
   "2b0fc158c3": "Choice of 2: show only the circle and a square. Ask, which is round?",
   "5c53536468": "Choice of 2: point to the 2 far ends only. Ask, which one goes further?",
   "ea4ccdc5d5": "Choice of 2: point to the low side, then the high side. Ask, which side is heavier?",
@@ -27,6 +27,9 @@
   "f8b05df092": "Act it out: put 7 cubes out. Student counts out 4 and stops. Then say true or false.",
   "8c9c76d35d": "Assessment: no change to the task. Read it aloud; answer by pointing or saying.",
   "7624555bf6": "Assessment: no change to the task. Read it aloud; answer by pointing or saying.",
-  "fb3ec3d794": "Act it out: 6 children stand inside a hoop. Ask, is the group 1 or 6? Then the bears."
+  "fb3ec3d794": "Act it out: 6 children stand inside a hoop. Ask, is the group 1 or 6? Then the bears.",
+  "8bc15abe46": "Give the first step: point to red cube 3. Student goes on: 4, 5.",
+  "a38027da46": "Do 1 way together. Then the student makes a different one.",
+  "8b1aae474f": "Do 1 way together. Then the student makes a different one."
  }
 }

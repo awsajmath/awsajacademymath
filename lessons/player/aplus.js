@@ -131,7 +131,7 @@
     //  - opened from the website (index.html): awsajReturn as before; its name is awsajReturn.label when the site saves one,
     //    else read from the site's view (localStorage awsaj_route: null = Home, {g} = a grade, {p} = a page);
     //  - else Home.
-    const SITE_PAGES = { track: 'My Teaching', assess: 'Assessments', ccss: 'Common Core coverage', fluency: 'Fluency Up!', boost: 'Power Up!', howto: 'How we teach', progress: 'Progress', flashback: 'Flashback' };
+    const SITE_PAGES = { track: 'My Teaching', assess: 'Assessments', extra: 'Extra files', howto: 'How we teach', progress: 'Progress' };
     const STRANDS = { 'counting-place-value': 'Counting and Place Value', 'addition-subtraction': 'Addition and Subtraction', 'multiplication-division-operations': 'Multiplication and Division',
       'fractions-decimals-percentages': 'Fractions, Decimals and Percentages', measurement: 'Measurement', geometry: 'Geometry', 'statistics-data': 'Statistics and Data', 'operations-algebra': 'Operations and Algebra' };
     const gradeWord = id => { id = String(id || '').toUpperCase(); return id === 'PK' ? 'PK4' : id === 'K' ? 'Kindergarten' : /^G\d$/.test(id) ? 'Grade ' + id.slice(1) : ''; };
@@ -341,9 +341,10 @@
     }
     const curBox = () => { const k = stageW(); return k ? stageBox(k, edgeOf(W[k].k)) : null; };
     // free area in screen coordinates (the problem goes here), avoiding floating tool windows
+    let dockH = 0;      // the PDF view: room kept at the bottom for the English and Arabic bar (wordproblem.js)
     function freeRect(aspect) {
       const m = mainR(), b = curBox(), g = 14;
-      const I = { top: b && b.e === 'top' ? b.h : 0, bottom: penOff + (b && b.e === 'bottom' ? b.h : 0), left: leftW() + (b && b.e === 'left' ? b.w : 0), right: rightW() + LY.extraR + (b && b.e === 'right' ? b.w : 0) };
+      const I = { top: b && b.e === 'top' ? b.h : 0, bottom: penOff + (b && b.e === 'bottom' ? b.h : 0) + (view === 'slides' ? 0 : dockH), left: leftW() + (b && b.e === 'left' ? b.w : 0), right: rightW() + LY.extraR + (b && b.e === 'right' ? b.w : 0) };
       const F = { x: m.x + I.left + g, y: m.y + I.top + g, w: m.w - I.left - I.right - 2 * g, h: m.h - I.top - I.bottom - 2 * g };
       const O = Object.values(W).filter(w => w.where === 'float' && w.el.isConnected).map(w => w.el.getBoundingClientRect())
         .map(r => ({ x: r.left, y: r.top, w: r.width, h: r.height })).filter(o => o.w > 0 && inter(o, F));
@@ -463,7 +464,7 @@
         if (C.free) return;
         const r = C.target(); if (!r) return;
         const o = origin(), wholePg = C.overview || !!LS.get('wholePage', false);
-        const rr = wholePg ? pageRect(C, r) : r;
+        const rr = wholePg ? pageRect(C, r) : r; dockH = A.dock ? A.dock(wholePg) : 0;
         const T = fitT(rr, 2.4, o.x, o.y), z = C.uz || 1;
         if (z !== 1) { const cx = T.F.x + T.F.w / 2 - o.x, cy = T.F.y + T.F.h / 2 - o.y; T.x = cx - (cx - T.x) * z; T.y = cy - (cy - T.y) * z; T.s *= z; }   // the rail's + −: about the middle
         place(T, anim);
@@ -567,6 +568,8 @@
       setTimeout(() => { camHTML(); renderBits(); }, 30);
     }
 
+    A.sheetWhole = () => { const C = camFor('sheet'); return !!(C.overview || LS.get('wholePage', false)); };      // the whole page shows
+    A.sheetFit = () => { if (view !== 'slides') camFor(view).fit(true); };
     A.refocus = () => { sheetAct = Date.now(); onSheetFocus(); };     // a tap on the problem already focused: zoom in to it again
     function sheetGo(m) {
       if (!m) return;
@@ -595,13 +598,17 @@
             // clicked (its own slide), else the problem's own one-problem slide (You Do 1, not the You Do slide of all three)
             const pk = window.AwsajParts && window.AwsajParts.pickedSlide ? window.AwsajParts.pickedSlide(q) : -1;
             const own = pk >= 0 ? pk : ownSlide(it);
-            if (own >= 0) N.go(own); else if (it && it.slide != null) N.go(it.slide, it.pick != null ? it.pick : -1); else P.setMode('slides');
+            // the problem the teacher came with is still in focus: back to the very slide they came from
+            if (cameFrom && cameFrom.q === q && pk < 0) N.go(cameFrom.slide); else if (own >= 0) N.go(own); else if (it && it.slide != null) N.go(it.slide, it.pick != null ? it.pick : -1); else P.setMode('slides');
           }
         } else {
-          const m = (from === 'slides' ? sheetEntry(cp) : N.sheetQ()) || (P.sheetMap || [])[0] || null;
-          const C = camFor(v); setFree(C, false); C.overview = true;
+          const C = camFor(v), slide = N.cur(); setFree(C, false); C.overview = true;
+          const open = () => { const m = (from === 'slides' ? sheetEntry(cp) : N.sheetQ()) || (P.sheetMap || [])[0] || null;
           // the same problem in focus on the sheet (nav.sheet waits for the pages and draws its frame)
           if (m) N.sheet(m); else if (N.mode() !== 'sheet') P.setMode('sheet');
+          if (from === 'slides') cameFrom = { slide, q: m }; };
+          // the first time, the Extra Practice problems join the map only once the pages are in (player.js loadHtmlSheet)
+          if (from === 'slides' && !P.sheetPages().length) { P.setMode("sheet"); waitSheet(open, -90); } else open();
           waitSheet(() => { C.fit(false); camHTML(); });
         }
         renderBits(); layout(false);
@@ -609,6 +616,7 @@
         save();
       }, from === v ? 0 : 110);
     }
+    let cameFrom = null;
     const waitSheet = (fn, t = 0) => { if (P.sheetPages().length || t > 60) fn(); else setTimeout(() => waitSheet(fn, t + 1), 100); };
     // S9: a problem's own slide: in its part, the slide with ONE problem whose number is the problem's number ("You Do 1": the
     // slide with badge 1 alone). -1 when the problem only sits on a slide of several (the warm-up: its slide and pick stay).
@@ -704,8 +712,8 @@
         el.setAttribute('aria-selected', on ? 'true' : 'false');
         el.title = out ? `${m.full}: ${whereName(w)}. Tap to bring it into the tab` : w && w.tucked ? `${m.full}: tap to send it back out` : m.full;
         const pl = $('.tpl', el);
-        if (pl) { const st = !!w && w.where === 'stage'; pl.hidden = !on || (w && (w.where === 'float' || w.where === 'overlay'));
-          pl.innerHTML = ic(st ? 'small' : 'big'); pl.title = st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; pl.setAttribute('aria-label', pl.title); }
+        if (pl) { const st = !!w && (w.where === 'stage' || isWide(w)); pl.hidden = !on || (w && (w.where === 'float' || w.where === 'overlay'));
+          pl.innerHTML = ic(st ? 'small' : 'big'); pl.title = placeTitle(w, st); pl.setAttribute('aria-label', pl.title); }
       });
       // Guide | Support | Tools (Tim, 22 Dec): the open tools sit on a second row, shown while Tools is chosen
       const nTools = S.tabs.filter(t => isTool(t.id)).length, tt = tabEl('tools'), inTools = S.active === 'tools' || isTool(S.active);
@@ -727,8 +735,42 @@
       $('#apCollapse').title = folded() ? 'Open the deck' : 'Fold the deck to a thin rail'; $('#apCollapse').setAttribute('aria-label', $('#apCollapse').title);
       $$('[data-open]').forEach(b => b.classList.toggle('primary', S.active === b.dataset.open && !folded()));
       Object.values(W).forEach(chromeBtns); supName(); supBadge(hostNote());
-      requestAnimationFrame(overflow);
+      requestAnimationFrame(overflow); toolWide();
     }
+    /* ---------------- the large tool window (Tim, 25 Dec, look B). A tool opens in the panel beside the slide; the large window
+       is only an option: its ⤢ button gives the tool the whole room between the pens and the edge, with the problem in one line
+       on top. The same button, "Back to the slide", or another tab gives the slide its room again. First the six tools that had the smallest pictures. */
+    const NOT_WIDE = new Set(['objects', 'grid']);   // their picture is not larger there; a ruler, protractor or angle maker lies on the problem
+    let twOn = false, twQ = null, twId = null;
+    function canWide(w) { return !!w && w.where === 'tab' && !NOT_WIDE.has(w.k) && catPlace(w.k) !== 'overlay' && !S.two && !window.AWSAJ_TOOL_NARROW && innerWidth > 900; }
+    function isWide(w) { return canWide(w) && twId === w.id; }
+    // on an MW4K sheet the Steps tab goes large too (Ana, 28 Dec): it holds the tool most teachers use there. twId is 'guide' then
+    const TW_BACK = L.mwSheet ? 'Back to the sheet' : 'Back to the slide';
+    const stepsCan = () => !!L.mwSheet && !S.two && !window.AWSAJ_TOOL_NARROW && innerWidth > 900, stepsWide = () => twId === 'guide' && S.active === 'guide' && stepsCan();
+    A.steps = { can: stepsCan, wide: stepsWide, set: on => wide(on ? 'guide' : null), back: TW_BACK };
+    A.toolLarge = () => twOn;
+    // the Steps window goes away when the tool goes large: it would cover the left half of the tool
+    function wide(id) { if (id && window.AwsajSteps && window.AwsajSteps.close) window.AwsajSteps.close(); twId = id; render(); schedule(); }
+    function placeTitle(w, st) { return canWide(w) ? (st ? TW_BACK : 'Larger window') : st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; }
+    function toolWide() {
+      const w = isTool(S.active) ? W[kOf(S.active)] : null, on = (isWide(w) || stepsWide()) && !folded();
+      if (!on) twId = null;
+      root.classList.toggle('ap-toolon', isTool(S.active) && !folded());     // Both view gives the panel more room (coach.js bothSizes)
+      if (on !== twOn) { twOn = on; root.classList.toggle('ap-tw', on); if (!on) twQ = null; setTimeout(fitHosted, 30); }
+      if (on) toolLine();
+    }
+    function toolLine() {
+      if (S.active === 'guide') { const e = $('#apTwLine'); if (e) e.hidden = true; twQ = null; return; }      // Steps shows its problem itself
+      let el = $('#apTwLine'); if (!el) { el = h('div', ''); el.id = 'apTwLine'; el.innerHTML = '<b class="tw-n"></b><span class="tw-t"></span><button type="button" class="tw-x">' + TW_BACK + '</button>'; $('.tw-x', el).onclick = () => wide(null); deckBody.appendChild(el); }
+      el.hidden = false;
+      if (L.mwSheet) { const d = window.AwsajSheetNav && window.AwsajSheetNav.line(), k = d ? d.n + ':' + d.html : ''; if (k === twQ) return; twQ = k; $('.tw-n', el).textContent = d ? d.n : ''; $('.tw-t', el).innerHTML = d ? d.html : ''; twFit(el); return; }
+      let q = ''; try { q = String((P.currentProblem() || {}).key || '').replace(/^prereq-/, 'pre-'); } catch (e) { }
+      const A2 = window.AwsajSteps, key = q + ':' + N.cur(); if (key === twQ) return; twQ = key;
+      $('.tw-n', el).textContent = ''; $('.tw-t', el).textContent = '';
+      if (A2 && A2.line && q) A2.line(q).then(d => { if (twQ !== key || !d) return; $('.tw-n', el).textContent = d.n; $('.tw-t', el).innerHTML = d.html; twFit(el); });
+    }
+    // the whole problem in the line: a long one gets smaller words, then a second line
+    function twFit(el) { const t = $('.tw-t', el); el.classList.remove('tw-2'); t.style.fontSize = ''; for (let f = 24; f > 18 && t.scrollWidth > t.clientWidth + 1; f -= 1) t.style.fontSize = f + 'px'; if (t.scrollWidth > t.clientWidth + 1) el.classList.add('tw-2'); const v = el.offsetHeight + 'px'; if (root.style.getPropertyValue('--twh') !== v) { root.style.setProperty('--twh', v); setTimeout(fitHosted, 30); } }
     function overflow() {
       const r = scrollEl.getBoundingClientRect();
       const hidden = folded() ? 0 : $$('.ap-tab:not(.closing)', scrollEl).filter(e => { const b = e.getBoundingClientRect(); return b.right > r.right + 2 || b.left < r.left - 2; }).length;
@@ -898,8 +940,8 @@
         ['pointerdown'].forEach(t => { pl.addEventListener(t, e => e.stopPropagation()); fl.addEventListener(t, e => e.stopPropagation()); });
         const x = grp.querySelector('.x'); grp.insertBefore(fl, x); grp.insertBefore(pl, fl);
       }
-      const st = w.where === 'stage' || w.where === 'overlay';
-      pl.innerHTML = ic(st ? 'small' : 'big'); pl.title = st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; pl.setAttribute('aria-label', pl.title);
+      const st = w.where === 'stage' || w.where === 'overlay' || isWide(w);
+      pl.innerHTML = ic(st ? 'small' : 'big'); pl.title = placeTitle(w, st); pl.setAttribute('aria-label', pl.title);
       pl.hidden = w.where === 'float';
       fl.innerHTML = ic(w.where === 'float' ? 'dockin' : 'float'); fl.title = w.where === 'float' ? 'Put it back in its tab' : 'Float this tool (or drag its title bar to an edge)'; fl.setAttribute('aria-label', fl.title);
     }
@@ -1099,7 +1141,7 @@
       render(); mount(w, { from }); schedule(); save();
       setTimeout(fitHosted, 40);
     }
-    function togglePlace(id) { const w = W[id]; if (!w) return; if (w.where === 'stage' || w.where === 'overlay') toTab(id); else toStage(id); }
+    function togglePlace(id) { const w = W[id]; if (!w) return; if (canWide(w)) { wide(isWide(w) ? null : id); return; } if (w.where === 'stage' || w.where === 'overlay') toTab(id); else toStage(id); }
     function popOut(id, at) {
       const w = W[id]; if (!w) return;
       const from = rect(w.el);
@@ -1411,6 +1453,11 @@
       try { t[1](c || undefined); } catch (e) { console.error(e); }
     }
     A.openTool = openTool;
+    // #slide=7&slides&tool=numberline (the search box, home/search.js): the tool opens with that problem's own set-up
+    const linkTool = (/[#&]tool=([a-z0-9_-]+)/i.exec(location.hash) || [])[1];
+    if (linkTool && TOOLS[linkTool]) { let n = 0; if (window.AwsajToolsLoad) window.AwsajToolsLoad(); const t = setInterval(() => { const TK = window.AwsajTK; if (!(A.ready && (TK && TK.setupFor)) && ++n < (window.AwsajToolsLoad ? 240 : 40)) return; clearInterval(t);
+      let c = null; try { c = TK.wants(linkTool) && TK.setupFor(linkTool); } catch (e) { } openTool(c || linkTool);
+      try { history.replaceState(history.state, '', location.href.replace(/&tool=[a-z0-9_-]+/i, '')); } catch (e) { } }, 250); }
     // the guide's own tool buttons (best tools, Tools row, support card) open through the player: watch for panels (adopt)
 
     /* ================================================================ the bottom bar */
@@ -1501,9 +1548,10 @@
     $('#apNext').onclick = () => { released = false; P.step(1); };
     $('#apViews').addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (b) setView(b.dataset.v); });
     function renderPos() {
-      const cp = P.currentProblem(), lab = curLabel();
+      const cp = P.currentProblem(), CU = window.AwsajCatch, cu = view === 'slides' && CU && CU.on && CU.pos ? CU.pos() : null, lab = cu ? cu[0] : curLabel();   // catchup.js
       let sub = '';
-      if (view === 'slides') sub = window.AwsajShort && window.AwsajShort.on() ? 'Group · ' + window.AwsajShort.pos() : `Slide ${N.cur() + 1} of ${P.slides.length}`;
+      if (cu) sub = cu[1];
+      else if (view === 'slides') sub = window.AwsajShort && window.AwsajShort.on() ? 'Group · ' + window.AwsajShort.pos() : `Slide ${N.cur() + 1} of ${P.slides.length}`;
       else { const q = N.sheetQ(); const n = P.sheetPages().length; sub = q ? `Page ${q.p + 1}${n ? ' of ' + n : ''}` : 'Sheet'; }
       $('#apPos').innerHTML = `<span>${esc(lab)}</span><small>${esc(sub)}</small>`;
       $('#apPos').title = cp && cp.text ? cp.text : lab;
@@ -1810,7 +1858,7 @@
 
     /* ================================================================ camera column */
     // the old camera column is gone: what changed it (the focus, the page) now refreshes the pen rail's Focus button
-    function camHTML() { try { penPopRender(); } catch (e) { } }
+    function camHTML() { try { penPopRender(); } catch (e) { } try { P.answer.sync(); if (window.AwsajBar) window.AwsajBar.sync(); } catch (e) { } }      // Show answer follows the focus
     // a slide with several boxes: a drag, a pinch or the wheel lets go of the box (the whole slide again)
     // Focus on the rail: the first press zooms to the focused problem, the second shows the whole slide or page again
     function focusedNow() { if (view === 'slides') return !!cellRect(); const C = camFor(view); return !C.free && !C.overview; }
@@ -1891,7 +1939,7 @@
     let bitsQ = 0;
     function renderBits() {
       cancelAnimationFrame(bitsQ);
-      bitsQ = requestAnimationFrame(() => { renderPos(); renderBest(); renderSupport(); renderContents(); camHTML(); syncInk(); });
+      bitsQ = requestAnimationFrame(() => { if (twOn) toolLine(); renderPos(); renderBest(); renderSupport(); renderContents(); camHTML(); syncInk(); });
     }
     // the guide changes with the slide, the picked box or the sheet problem: the bar and the tabs follow
     new MutationObserver(() => renderBits()).observe($('#guideBody'), { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
@@ -1917,7 +1965,10 @@
     }, true);
     window.addEventListener('resize', () => { render(); layout(false); setTimeout(fitHosted, 60); });
     // A+ / A− on a kit tool: its tab, band or split grows or shrinks with it (tool audit A8)
-    document.addEventListener('wy-zoom', () => { render(); schedule(false); setTimeout(fitHosted, 60); });
+    // In the panel a tool has the panel's size (fitTool), so its own A+ / A− (More) moves that size: before 27 Dec the press was undone at once
+    document.addEventListener('wy-zoom', e => { const w = Object.values(W).find(x => x.el === e.target), z = e.detail && e.detail.z;
+      if (w && w.where === 'tab' && z && Math.abs(z - Math.max(0.7, Math.min(1.45, tzNow))) > 0.01) A.textSize(z / 0.8 * 100);      // 0.8: the panel's 100%
+      render(); schedule(false); setTimeout(fitHosted, 60); });
     // a band's kit tool asks for the height it needs (tk.js fit): lay out again (once per frame)
     let wantQ = 0;
     document.addEventListener('wy-want', e => {
@@ -1935,6 +1986,8 @@
     A.state = () => ({ view, tabs: S.tabs.map(t => t.id), active: S.active, collapsed: folded(), autoFold, deckW: deck.getBoundingClientRect().width, stage: S.stage,
       tools: Object.values(W).map(w => ({ id: w.id, k: w.k, where: w.where, tucked: !!w.tucked, upd: !!w.upd })), released, pick: P.pick(), slide: N.cur(),
       free: view !== 'slides' ? camFor(view).free : false, sheetQ: N.sheetQ() ? N.sheetQ().q : null, penOff, slideT: Object.assign({}, slideT) });
+    // is one problem in focus (zoomed in to), not the whole slide or page? Show answer then answers that problem only (magic.js)
+    A.one = sheet => (sheet ? focusedNow() : !released);
     A.view = () => view; A.setView = setView; A.free = () => (view !== 'slides' ? camFor(view).free : false); A.cam = () => camFor(view); A.releaseSlide = releaseSlide;
     A.focusBox = i => { released = false; P.setPick(i); animNext = true; N.fit(); };      // focus box i (the old camera column's box buttons)
     // the one-top-bar layout (coach.js): the rail's width, the Guide's default narrower by shift, a fixed Guide width and
@@ -1948,21 +2001,39 @@
     $$('body > .panel').forEach(adopt);
     // restore this lesson's tools (with their numbers and places)
     if (saved && Array.isArray(saved.tabs) && saved.tabs.length) {
-      restoring = true;
-      saved.tabs.forEach(t => {
-        const k = t.k; if (!TOOLS[k]) return;
-        if (t.where === 'stage') LS.set('place:' + k, 'stage'); else if (t.where === 'float') LS.set('place:' + k, 'float'); else if (t.where === 'overlay') LS.set('place:' + k, 'overlay'); else LS.set('place:' + k, 'tab');
-        try { TOOLS[k][1](t.cfg || undefined); } catch (e) { }
-        // a tool the player opened for the problem stays the player's: the next problem replaces it (tk.js problemChanged)
-        const pe = t.auto && document.getElementById(kOf(t.id)); if (pe) pe.dataset.tkAuto = '1';
-        const w = Object.values(W).find(x => x.k === k); if (w && t.tucked && w.where === 'tab') w.tucked = true;
-      });
-      restoring = false; bootQuiet = performance.now() + 2500;
-      S.active = saved.active || 'guide';
-      if (saved.two && tab(saved.two)) S.two = saved.two;
+      const back = () => {
+        restoring = true;
+        saved.tabs.forEach(t => {
+          const k = t.k; if (!TOOLS[k]) return;
+          if (t.where === 'stage') LS.set('place:' + k, 'stage'); else if (t.where === 'float') LS.set('place:' + k, 'float'); else if (t.where === 'overlay') LS.set('place:' + k, 'overlay'); else LS.set('place:' + k, 'tab');
+          try { TOOLS[k][1](t.cfg || undefined); } catch (e) { }
+          // a tool the player opened for the problem stays the player's: the next problem replaces it (tk.js problemChanged)
+          const pe = t.auto && document.getElementById(kOf(t.id)); if (pe) pe.dataset.tkAuto = '1';
+          const w = Object.values(W).find(x => x.k === k); if (w && t.tucked && w.where === 'tab') w.tucked = true;
+        });
+        restoring = false; bootQuiet = performance.now() + 2500;
+      };
+      if (!window.AwsajToolWait) {
+        back(); S.active = saved.active || 'guide';
+        if (saved.two && tab(saved.two)) S.two = saved.two;
+      } else {
+        // the tools are still on their way (tk/later.js): the lesson opens on its Guide, and the tabs come back when the tools are here. Until
+        // then nothing is saved over them. The class has moved to another problem: they stay closed, as at any new problem
+        if (isTool(S.active)) S.active = 'guide'; if (isTool(S.two)) S.two = null;
+        const was = S.active; restoring = true;
+        try { window.AwsajTK.problemChanged(); } catch (e) { }      // where the class is now
+        window.AwsajToolsLoad().then(() => {
+          if (window.AwsajTK.moved) { restoring = false; save(); return; }
+          back(); if (S.active === was || isTool(S.active)) S.active = saved.active || 'guide';
+          if (saved.two && tab(saved.two)) S.two = saved.two;
+          render(); layout(false); save();
+        });
+      }
     }
     render();
     syncInk();
+    // the tools came after the lesson (tk/later.js): the Best tools buttons, and an open Tools menu, take their set-ups
+    window.addEventListener('awsaj:tools', () => { try { renderBest(); if ($('#apTools').classList.contains('on')) showTools(true); } catch (e) { } });
     // start in the player's view (it remembers slides or sheet; an old saved "pdf" view is the Sheet)
     if (N.mode() === 'sheet') setView('sheet', { force: true });
     else body.classList.add('ap-v-slides');

@@ -1,0 +1,272 @@
+{
+ "id": "G5_Equivalent_fractions_decimals_and_percentages",
+ "module": "g5_equivalent_fractions_decimals_and_percentages",
+ "gap": "The second Exit question compares a percent with a decimal. No I Do changes both to percents and compares.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=f\"Write {sf(1, 5)} as a percent. Then circle the greater one.\", svg=None,\n work=AN(big(f'{sf(1, 5)} = {sf(\"{B}\", 100)} = {{B}} = {{B}}%'), \"20\", \"0.2\", \"20\") + fr(pick(sf(1, 5), \"15%\")), a=\"× 20: 20/100 = 0.2 = 20%. 20% > 15%, so 1/5 is greater.\")",
+   "g": {
+    "intro": "In this problem we compare a fraction and a percent.",
+    "teach": "We can only compare amounts in the same form. 1 fifth = 20 hundredths = 0.2 = 20%, and 20% is more than 15%.",
+    "how": [
+     "5 × 20 = 100, so × 20.",
+     "1 × 20 = 20: 20 hundredths.",
+     "20 hundredths = 0.2 = 20%.",
+     "20% > 15%. Circle 1 fifth."
+    ],
+    "say": "I write both as *percents*. / Then I compare. | 1 fifth = [20] hundredths = [20]%. / 20% is *greater* than 15%. / [1 fifth] is greater.",
+    "tier": "Smaller: 1 half = 50 hundredths = 50% first. Is it greater than 40%? Then 1 fifth.",
+    "watch": "Circling 15% because 15 is greater than 5. Response: “Write 1 fifth as a percent first.”",
+    "concrete": [
+     "Lay a fifths strip over a hundred square: 1 fifth covers 20 squares.",
+     "Cover 15 squares on another hundred square.",
+     "20 squares are more than 15 squares."
+    ],
+    "visual": [
+     "Draw 2 bars of 100%, the same length.",
+     "Shade 20% on one and 15% on the other. Compare."
+    ],
+    "words": "Are they in the same form? Change the fraction to a percent. Now compare.",
+    "best": [
+     {
+      "k": "percentgrid",
+      "shaded": 20
+     },
+     {
+      "k": "decimalgrid",
+      "grid": 100,
+      "shaded": 20
+     },
+     {
+      "k": "fractionbar",
+      "den": 5,
+      "shaded": 1
+     }
+    ]
+   },
+   "g3": {
+    "say": "I change 1/5 to a percent first. Then I compare 2 percents.",
+    "ask": "Which is greater, 1/5 or 15%?",
+    "right": "1/5 = 20/100 = 20%, so 1/5 is greater.",
+    "mistake": "Circles 15%: compares 15 with the 5 of 1/5."
+   },
+   "steps": {
+    "goal": "We decide which is greater: 1/5 or 15%.",
+    "steps": [
+     "Make the denominator 100: 5 × 20 = 100.",
+     "Multiply the top by 20 too: 1/5 = 20/100.",
+     "20/100 = 0.2 = 20%.",
+     "Now compare 2 percents: 20% and 15%.",
+     "So 20% > 15%, and 1/5 is greater."
+    ],
+    "why": "Percents are all out of 100, so we can compare them.",
+    "say": [
+     "Make the denominator 100.",
+     "1/5 is 20%.",
+     "20% is greater than 15%."
+    ],
+    "answer": "1/5 = 20/100 = 0.2 = 20%. 1/5 is greater than 15%.",
+    "pic": {
+     "make": [
+      [
+       "Take 1 fifths strip. Shade 1 part: 1/5.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          1,
+          5,
+          "1/5"
+         ]
+        ]
+       }
+      ],
+      [
+       "Put it over a hundred square. 1/5 covers 2 columns. How many squares?",
+       {
+        "k": "sq100",
+        "n": 20,
+        "names": [
+         "1/5 = ? of 100"
+        ]
+       }
+      ],
+      [
+       "Shade 15 squares on another hundred square: 15%. Which one has more?",
+       {
+        "k": "sq100",
+        "n": [
+         20,
+         15
+        ],
+        "names": [
+         "1/5",
+         "15%"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "1/5 and 15% look different. Write both as percents first.",
+       {
+        "k": "cards",
+        "items": [
+         "1/5",
+         "15%"
+        ]
+       }
+      ],
+      [
+       "Make the denominator 100. 5 × 20 = 100. Multiply the top by 20 too.",
+       {
+        "k": "tab",
+        "head": [
+         "",
+         "fraction",
+         "hundredths"
+        ],
+        "rows": [
+         [
+          "top",
+          "1",
+          "?"
+         ],
+         [
+          "bottom",
+          "5",
+          "100"
+         ]
+        ],
+        "first": true,
+        "top": [
+         [
+          1,
+          2,
+          "× 20"
+         ]
+        ]
+       }
+      ],
+      [
+       "20 out of 100 is 0.20 = 0.2. What percent is it?",
+       {
+        "k": "sq100",
+        "n": 20,
+        "names": [
+         "20/100 = 0.2 = ?%"
+        ]
+       }
+      ],
+      [
+       "Draw 2 bars of 100%. Shade 1 fifth and 15%. Which part is longer?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "1/5",
+          "n": [
+           5,
+           20,
+           "",
+           "o"
+          ],
+          "shade": 1
+         },
+         {
+          "lab": "15%",
+          "parts": [
+           [
+            15,
+            "15%",
+            "g"
+           ],
+           [
+            85,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "keep": [
+     {
+      "k": "eq",
+      "rows": [
+       "5 × 20 = 100"
+      ],
+      "size": 36
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "1/5 = 20/100"
+      ],
+      "size": 36
+     },
+     {
+      "k": "sq100",
+      "n": 20,
+      "names": [
+       "20/100 = 0.2 = 20%"
+      ]
+     },
+     {
+      "k": "sq100",
+      "n": [
+       20,
+       15
+      ],
+      "names": [
+       "20%",
+       "15%"
+      ]
+     },
+     [
+      {
+       "k": "sq100",
+       "n": [
+        20,
+        15
+       ],
+       "names": [
+        "20%",
+        "15%"
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "1/5",
+           "now"
+          ],
+          "15%"
+         ],
+         {
+          "per": 4
+         }
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "2 hundred squares, fraction strips (fifths)",
+   "show": {
+    "v": [],
+    "pick": [
+     0
+    ]
+   }
+  }
+ }
+}

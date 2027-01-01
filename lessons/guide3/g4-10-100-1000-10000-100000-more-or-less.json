@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "10,000 lives in the ten thousands, so we take 1 from that digit.",
-   "ask": "What is 10,000 less than 312,368?",
+   "say": "Each jump is 1,000 less, so watch the thousands: 32, 31, 30.",
+   "ask": "Which number is wrong?",
    "look_for": {
-    "right": "302,368",
-    "mistake": "Writes 32,368: drops the 0."
+    "right": "28,368. It should be 29,368.",
+    "mistake": "Says all are right: does not check the last jump."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Find the tens digit and add 1 to it.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 10 more than 245,163?",
    "look_for": {
-    "right": "245,173",
-    "mistake": "Writes 245,164: adds 1 to the ones."
+    "right": "Lulwa: 245,173",
+    "mistake": "Yousef: adds 1 to the ones."
    }
   },
   {
@@ -165,29 +165,29 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Each jump changes 1 digit here.",
+   "ask": "Which digit changes when you add 1,000?",
    "look_for": {
-    "right": "1: 45,637 · 2: False. They go up by 10: the tens digit changes. · 3: 257,301",
-    "mistake": "Writes 45,628: adds 1 to the ones, not the tens."
+    "right": "52,300 → 53,300 → 53,400 · 52,300 → 52,310 → 52,320 · 52,300 → 62,300 → 62,400. There are 16 ways. The 2 jumps can be the same.",
+    "mistake": "Changes the wrong digit."
    }
   },
   {
    "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 45,637 · 2: False. They go up by 10: the tens digit changes. · 3: 257,301 · 4: 52,300 → 53,300 → 53,400 · 52,300 → 52,310 → 52,320 · 52,300 → 62,300 → 62,400. There are 16 ways. The 2 jumps can be the same.",
+    "mistake": "Writes 45,628: adds 1 to the ones, not the tens."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 1,000 less than 20,417?",
    "look_for": {
     "right": "1: 19,417; 20,407 · 2: 10,875 (not 11,875)",
     "mistake": "Writes 10,417: changes the ten thousands digit."
-   }
-  },
-  {
-   "n": 21,
-   "say": "There are 0 hundreds, so we exchange 1 thousand for 10 hundreds.",
-   "ask": "What is 100 less than 5,038?",
-   "look_for": {
-    "right": "False. 4,938",
-    "mistake": "Agrees with Khalid: writes 9 hundreds but does not take 1 from the thousands."
    }
   },
   {
@@ -201,33 +201,6 @@
   },
   {
    "n": 23,
-   "say": "10,000 lives in the ten thousands, so only that digit changes.",
-   "ask": "What are 10,000 more and 10,000 less than 64,309?",
-   "look_for": {
-    "right": "74,309; 54,309",
-    "mistake": "Changes the thousands: writes 65,309 and 63,309."
-   }
-  },
-  {
-   "n": 24,
-   "say": "100 more makes 10 hundreds, so we exchange more than once.",
-   "ask": "What is 100 more than 199,950?",
-   "look_for": {
-    "right": "200,050",
-    "mistake": "Does not exchange: writes 1,991,050."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Add 100 to each number and look for a 9 in the hundreds.",
-   "ask": "Which numbers change the thousands digit?",
-   "look_for": {
-    "right": "3,950, 6,920 and 12,980",
-    "mistake": "Circles 5,450 too: thinks 100 more always changes the thousands."
-   }
-  },
-  {
-   "n": 26,
    "say": "100 less changes the hundreds digit, from 9 to 8.",
    "ask": "What is 100 less than 83,950?",
    "look_for": {
@@ -236,12 +209,57 @@
    }
   },
   {
+   "n": 24,
+   "say": "There are 0 hundreds, so we exchange 1 thousand for 10 hundreds.",
+   "ask": "What is 100 less than 5,038?",
+   "look_for": {
+    "right": "False. 4,938",
+    "mistake": "Agrees with Khalid: writes 9 hundreds but does not take 1 from the thousands."
+   }
+  },
+  {
+   "n": 25,
+   "say": "10,000 lives in the ten thousands, so only that digit changes.",
+   "ask": "What are 10,000 more and 10,000 less than 64,309?",
+   "look_for": {
+    "right": "74,309; 54,309",
+    "mistake": "Changes the thousands: writes 65,309 and 63,309."
+   }
+  },
+  {
+   "n": 26,
+   "say": "100 more makes 10 hundreds, so we exchange more than once.",
+   "ask": "What is 100 more than 199,950?",
+   "look_for": {
+    "right": "200,050",
+    "mistake": "Does not exchange: writes 1,991,050."
+   }
+  },
+  {
    "n": 27,
+   "say": "Add 100 to each number and look for a 9 in the hundreds.",
+   "ask": "Which numbers change the thousands digit?",
+   "look_for": {
+    "right": "3,950, 6,920 and 12,980",
+    "mistake": "Circles 5,450 too: thinks 100 more always changes the thousands."
+   }
+  },
+  {
+   "n": 28,
    "say": "10 more is 1 more ten, not a zero on the end.",
    "ask": "What is 10 more than 312,368?",
    "look_for": {
     "right": "False. 312,378. Omar added a zero; 10 more changes only the tens.",
     "mistake": "Agrees with Omar: thinks 10 more means add a zero."
+   }
+  },
+  {
+   "n": 29,
+   "say": "The hundreds digit is 9, so the thousands digit changes.",
+   "ask": "What is 100 more than 900?",
+   "look_for": {
+    "right": "100 more than 4,950 is 5,050 · 100 more than 26,900 is 27,000. The hundreds digit of the first number must be 9.",
+    "mistake": "Picks a hundreds digit less than 9."
    }
   }
  ]

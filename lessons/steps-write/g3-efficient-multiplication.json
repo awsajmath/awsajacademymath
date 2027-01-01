@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 3, "1": "How many dirhams do the coins make?"},
   "goal": "We find: the total of QR 5, QR 1, 25 dh and 25 dh.",
   "steps": [
    "Count on the notes: QR 5, QR 6.",
@@ -16,6 +17,7 @@
   "answer": "The total is QR 6 and 50 dh."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which column is the 6 in?"},
   "goal": "We find: the value of the 6 in 615.",
   "steps": [
    "Find the 6 in 615.",
@@ -81,19 +83,29 @@
   "answer": "5 × 8 = 40, 1 × 8 = 8, 40 + 8 = 48."
  },
  "ido-1": {
-  "goal": "We find: 6 × 8 another way. 8 is 4 and 4.",
+  "goal": "We find: 18 × 5 in 2 ways. Then we choose a way and say why.",
   "steps": [
-   "Split 8 into 4 and 4.",
-   "6 × 4 = 24.",
-   "6 × 8 is double 6 × 4. Double 24 = 48.",
-   "So 6 × 8 = 48."
+   "First way: 18 × 10 = 180.",
+   "× 5 is half of × 10. Half of 180 is 90.",
+   "Second way: halve 18 and double 5. 18 × 5 = 9 × 10.",
+   "9 × 10 = 90. The answer is the same.",
+   "So I choose 9 × 10, because it is 1 easy fact."
   ],
-  "why": "8 columns is 4 columns twice.",
+  "why": "Both ways give 90. 9 × 10 is quicker to work out than half of 180.",
   "say": [
-   "6 × 4 = 24.",
-   "Double 24 = 48."
+   "Both ways give 90.",
+   "I choose 9 × 10",
+   "because it is 1 easy fact."
   ],
-  "answer": "6 × 4 = 24. Double 24 = 48."
+  "answer": "18 × 5 = 90. I chose 9 × 10 because it is 1 easy fact.",
+  "boxes": [
+   "180",
+   "90",
+   "90",
+   "it is 1 easy fact"
+  ],
+  "keep": [{"k": "eq", "rows": ["18 × 10 = 180"]}, {"k": "bar", "rows": [{"parts": [[90, "18 × 5 = 90", "b"], [90, "the other half", "w"]], "top": "18 × 10 = 180"}]}, [{"k": "arr", "r": 5, "c": 18, "cuts": [9], "side": "5", "top": "9 and 9"}, {"k": "eq", "rows": ["18 × 5 = 9 × 10"]}], [{"k": "eq", "rows": ["9 × 10 = 90"]}, {"k": "eq", "rows": ["18 × 5 = 90"]}], {"k": "gk", "p": [["opt", ["18 × 10, then halve", ["9 × 10", "now"]], {"per": 2}], ["t", "because it is 1 easy fact", "b", 28]]}],
+  "pic": {"first": true, "see": []}
  },
  "ido-2": {
   "goal": "We find: 6 × 8 from 6 × 10.",
@@ -126,7 +138,118 @@
    "2 × 6 = 12.",
    "30 + 12 = 42."
   ],
-  "answer": "5 × 6 = 30, 2 × 6 = 12, 30 + 12 = 42."
+  "answer": "5 × 6 = 30, 2 × 6 = 12, 30 + 12 = 42.",
+  "pic": {
+   "first": true,
+   "make": [
+    [
+     "Make 7 rows of 6 counters.",
+     {
+      "k": "arr",
+      "r": 7,
+      "c": 6,
+      "side": "7",
+      "top": "6"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "7 rows of 6.",
+     {
+      "k": "arr",
+      "r": 7,
+      "c": 6,
+      "side": "7",
+      "top": "6"
+     }
+    ],
+    [
+     "Split 7 rows into 5 rows and 2 rows.",
+     [
+      {
+       "k": "arr",
+       "r": 5,
+       "c": 6,
+       "side": "5",
+       "top": "6"
+      },
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 6,
+       "side": "2",
+       "c1": "b"
+      }
+     ]
+    ]
+   ],
+   "write": [
+    [
+     {
+      "k": "arr",
+      "r": 5,
+      "c": 6,
+      "side": "5",
+      "top": "6"
+     },
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 6,
+      "side": "2",
+      "c1": "b"
+     }
+    ],
+    {
+     "k": "arr",
+     "r": 5,
+     "c": 6,
+     "side": "5",
+     "top": "6"
+    },
+    {
+     "k": "arr",
+     "r": 2,
+     "c": 6,
+     "side": "2",
+     "top": "6",
+     "c1": "b"
+    },
+    [
+     {
+      "k": "arr",
+      "r": 5,
+      "c": 6,
+      "side": "5",
+      "top": "6"
+     },
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 6,
+      "side": "2",
+      "c1": "b"
+     }
+    ],
+    [
+     {
+      "k": "arr",
+      "r": 5,
+      "c": 6,
+      "side": "5",
+      "top": "6"
+     },
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 6,
+      "side": "2",
+      "c1": "b"
+     }
+    ]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: 4 × 9. We use 4 × 10.",
@@ -226,6 +349,7 @@
   "answer": "50 + 30 = 80 and 8 × 10 = 80. I like halve and double because it is one easy step (either way, with a reason)."
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "Which hour has the short hand just gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10.",
@@ -261,8 +385,8 @@
  "warm-0": {
   "goal": "We find: 38 + 54 = ?",
   "steps": [
-   "Add the tens: 30 + 50 = 80.",
    "Add the ones: 8 + 4 = 12.",
+   "Add the tens: 30 + 50 = 80.",
    "Put them together: 80 + 12 = 92.",
    "So 38 + 54 = 92."
   ],
@@ -272,7 +396,7 @@
    "38 + 54 = 92."
   ],
   "answer": "38 + 54 = 92.",
-  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "8"], ["5", "4"], ["8", "0"]], {"names": ["38", "+ 54", "30 + 50"], "hl": 0}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "8"], ["5", "4"], ["8", "0"], ["1", "2"]], {"names": ["38", "+ 54", "30 + 50", "8 + 4"], "hl": 1}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "8"], ["5", "4"], ["8", "0"], ["1", "2"], ["?", "?"]], {"names": ["38", "+ 54", "30 + 50", "8 + 4", "="]}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "8"], ["5", "4"], ["8", "0"], ["1", "2"], ["9", "2"]], {"names": ["38", "+ 54", "30 + 50", "8 + 4", "="]}], ["eq", "38 + 54 = {b:92}", 36]]}]
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "8"], ["5", "4"], ["1", "2"]], {"names": ["38", "+ 54", "8 + 4"], "hl": 1}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "8"], ["5", "4"], ["1", "2"], ["8", "0"]], {"names": ["38", "+ 54", "8 + 4", "30 + 50"], "hl": 0}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "8"], ["5", "4"], ["1", "2"], ["8", "0"], ["?", "?"]], {"names": ["38", "+ 54", "8 + 4", "30 + 50", "="]}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "8"], ["5", "4"], ["1", "2"], ["8", "0"], ["9", "2"]], {"names": ["38", "+ 54", "8 + 4", "30 + 50", "="]}], ["eq", "38 + 54 = {b:92}", 36]]}]
  },
  "pre-2": {
   "goal": "We find: 2 × ? = 8",
@@ -289,21 +413,19 @@
   "answer": "2 × 4 = 8."
  },
  "youdo-5": {
-  "goal": "We find: 18 × 5.",
+  "goal": "We find: 6 × 8 another way. 8 is 4 and 4.",
   "steps": [
-   "18 × 10 = 180.",
-   "Half of 100 is 50. Half of 80 is 40.",
-   "Put the 2 halves together: 50 + 40.",
-   "So 18 × 5 = 90."
+   "Split 8 into 4 and 4.",
+   "6 × 4 = 24.",
+   "6 × 8 is double 6 × 4. Double 24 = 48.",
+   "So 6 × 8 = 48."
   ],
-  "why": "5 is half of 10, and 18 × 5 is half of 18 × 10.",
+  "why": "8 columns is 4 columns twice.",
   "say": [
-   "Multiply by 10: 180.",
-   "Halve it: 90.",
-   "18 × 5 = 90."
+   "6 × 4 = 24.",
+   "Double 24 = 48."
   ],
-  "answer": "18 × 10 = 180 and half of 180 = 90.",
-  "keep": [{"k": "pv", "cols": "H T O", "rows": [["18", "18"], ["18 × 10", "180"]]}, {"k": "gk", "p": [["row", ["pw", "100", ["50", "50"]], ["pw", "80", ["40", "40"]]]]}, {"k": "gk", "p": [["bar", [["", [[90, "50 + 40", "r"], [90, "the other half", "b"]]]], {"top": "180"}], ["eq", "50 + 40 = [?]"]]}, {"k": "gk", "p": [["bar", [["", [[90, "18 × 5 = 90", "r"], [90, "18 × 5 = 90", "b"]]]], {"top": "18 × 10 = 180"}]]}]
+  "answer": "6 × 4 = 24. Double 24 = 48."
  },
  "wedo-2": {
   "goal": "We find: 14 × 5 in two ways.",
@@ -373,33 +495,22 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: 15 × 9 with Jassim's way.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "15 × 10 = 150.",
-   "15 × 9 is 1 group of 15 less. Take away 15.",
-   "So 150 − 15 = 135. 15 × 9 = 135."
+   "Halve 6 to get 3.",
+   "Double 12 to get 24.",
+   "24 × 3 = 60 + 12 = 72.",
+   "So 12 × 6 = 24 × 3 = 72. There are other ways too."
   ],
-  "why": "9 groups is 10 groups take away 1 group.",
+  "why": "Half as many groups, but each group is 2 times as big.",
   "say": [
-   "First do × 10.",
-   "Take away 1 group of 15.",
-   "15 × 9 = 135."
+   "Halve one and double the other.",
+   "The answer stays the same.",
+   "12 × 6",
+   "= 6 × 12 = 72"
   ],
-  "answer": "15 × 10 = 150. 150 − 15 = 135.",
-  "pic": {
-   "fp": "3nid3c",
-   "make": [
-    ["Make 10 rows of 15 counters. This is 15 × 10.", {"k": "arr", "r": 10, "c": 15, "side": "10", "top": "15"}],
-    ["15 × 9 is only 9 rows. Take away 1 row of 15.", {"k": "arr", "r": 10, "c": 15, "xo": 15, "side": "10", "top": "15"}]
-   ],
-   "see": [
-    ["Look at Jassim's way. 12 × 9 is 12 × 10 take away one 12.", {"k": "own"}],
-    ["Do the same for 15 × 9. Draw 10 groups of 15. 15 × 10 = ?", {"k": "bar", "rows": [{"top": "15 × 10 = ?", "n": [10, 15, "15"]}]}],
-    ["15 × 10 = 150. Write 150 on top.", {"k": "bar", "rows": [{"top": "15 × 10 = 150", "n": [10, 15, "15"]}]}],
-    ["We need only 9 groups. Take away 1 group of 15.", {"k": "bar", "rows": [{"top": "15 × 10 = 150", "parts": [[15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15", "o", "x"]]}]}],
-    ["So find 150 take away 15. Write 15 × 9.", {"k": "bar", "rows": [{"top": "15 × 10 = 150", "parts": [[15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15", "o", "x"]], "under": [[0, 8, "15 × 9 = ?"]]}]}]
-   ]
-  }
+  "answer": "12 × 6 = 6 × 12 = 72 · 12 × 6 = 24 × 3 = 72. The answer is 72 both ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["12 × 6 = 6 × ? = ?"]}]], "write": [{"k": "eq", "rows": ["12 × 6 = 6 × ? = ?"]}, {"k": "eq", "rows": ["12 × 6 = 6 × 12 = ?"]}, {"k": "eq", "rows": ["12 × 6 = 6 × 12 = 72"]}, {"k": "eq", "rows": ["12 × 6 = 6 × 12 = 72", "12 × 6 = 24 × 3 = 72"]}]}
  },
  "youdo-4": {
   "goal": "We find: Talal's mistake in 21 × 3.",
@@ -435,22 +546,27 @@
   }
  },
  "exit-1": {
-  "boxes": ["260", "260", "130"],
-  "goal": "We find: 26 × 5.",
+  "goal": "We find: 26 × 5. We choose a way and say why.",
   "steps": [
-   "5 is half of 10. So 26 × 5 is half of 26 × 10.",
-   "26 × 10: every digit moves 1 place left. 26 × 10 = 260.",
-   "Halve 260: half of 200 is 100, half of 60 is 30. Add 100 + 30.",
-   "So half of 260 is 130. 26 × 5 = 130."
+   "One way: 26 × 10 = 260.",
+   "× 5 is half of × 10. Half of 260 is 130.",
+   "The other way: halve 26 and double 5. 26 × 5 = 13 × 10.",
+   "13 × 10 = 130. The answer is the same.",
+   "So I can choose 13 × 10, because it is 1 easy fact."
   ],
-  "why": "5 groups of 26 is half of 10 groups of 26.",
+  "why": "Both ways give 130. An efficient way has fewer, easier steps.",
   "say": [
-   "× 5 is half of × 10.",
-   "26 × 10 = 260.",
-   "Half of 260 is 130."
+   "Both ways give 130.",
+   "I choose 13 × 10",
+   "because it is 1 easy fact."
   ],
-  "answer": "26 × 5 = 130.",
-  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "w"], [26, "26", "w"], [26, "26", "w"], [26, "26", "w"], [26, "26", "w"]], "top": "26 × 10", "under": [[0, 4, "26 × 5 = ?"]]}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"]], "top": "26 × 10 = 260"}]}, {"k": "gk", "p": [["eq", "26 × 10 = 260", 36]]}], [{"k": "bar", "rows": [{"lab": "260", "parts": [[200, "200", "b"], [60, "60", "g"]]}, {"lab": "halve", "parts": [[100, "100", "b"], [100, "100", "w"], [30, "30", "g"], [30, "30", "w"]]}]}, {"k": "gk", "p": [["eq", "100 + 30 = [?]", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "w"], [26, "26", "w"], [26, "26", "w"], [26, "26", "w"], [26, "26", "w"]], "top": "260", "under": [[0, 4, "130"]]}]}, {"k": "gk", "p": [["eq", "Half of 260 = {b:130}", 36], ["eq", "26 × 5 = {b:130}", 36]]}]]
+  "answer": "26 × 5 = 130. Either way is right, with a reason.",
+  "boxes": [
+   "130",
+   "it is 1 easy fact"
+  ],
+  "keep": [{"k": "eq", "rows": ["26 × 10 = 260"]}, {"k": "bar", "rows": [{"parts": [[130, "26 × 5 = 130", "b"], [130, "the other half", "w"]], "top": "26 × 10 = 260"}]}, [{"k": "arr", "r": 5, "c": 26, "cuts": [13], "side": "5", "top": "13 and 13"}, {"k": "eq", "rows": ["26 × 5 = 13 × 10"]}], [{"k": "eq", "rows": ["13 × 10 = 130"]}, {"k": "eq", "rows": ["26 × 5 = 130"]}], {"k": "gk", "p": [["opt", ["26 × 10, then halve", ["13 × 10", "now"]], {"per": 2}], ["t", "because it is 1 easy fact", "b", 28]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
   "goal": "We find: 22 × 5. We halve one number and double the other.",

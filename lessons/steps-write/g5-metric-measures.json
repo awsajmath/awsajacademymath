@@ -62,6 +62,7 @@
   "answer": "204 + 680 = 884. 34 × 26 = 884."
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "Is 1 km too long or too short for a field?"},
   "goal": "We decide: the best unit for the length of a soccer field.",
   "steps": [
    "1 m is about 1 big step. A field is about 100 big steps.",
@@ -92,6 +93,7 @@
   "fill": ["m"]
  },
  "pre-0": {
+  "asks": {"n": 4, "3": "Which unit tells how heavy a thing is?"},
   "goal": "We decide: which unit is a unit of mass.",
   "steps": [
    "Mass is how heavy a thing is.",
@@ -116,6 +118,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "How many meters are in 1 kilometer?"},
   "goal": "We decide: which is longer, 1 meter or 1 kilometer.",
   "steps": [
    "1 meter is about 1 big step.",
@@ -139,6 +142,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "Is 2 km too short or too tall for a door?"},
   "goal": "We decide: the best estimate for the height of a door.",
   "steps": [
    "A door is a bit taller than a grown-up.",
@@ -172,6 +176,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "In kilometers, is the desk's number big or tiny?"},
   "goal": "We decide: is a kilometer a good unit for a desk?",
   "steps": [
    "1 km is 1,000 m. It is a 12-minute walk.",
@@ -204,6 +209,7 @@
   "fill": ["cm"]
  },
  "youdo-0": {
+  "asks": {"n": 5, "2": "Do mL and L tell how long or how much liquid?"},
   "goal": "We find: all the units of length.",
   "steps": [
    "Length is how long a thing is.",
@@ -238,6 +244,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Are m and km shorter or longer than a pencil?"},
   "goal": "We decide: the best unit for the length of a pencil.",
   "steps": [
    "A pencil is short. It fits on a small ruler.",
@@ -269,6 +276,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "How many meters is 2 km?"},
   "goal": "We decide: True or False for each estimate.",
   "steps": [
    "A small spoon holds only a little liquid: about 5 mL. True.",
@@ -300,6 +308,7 @@
   "fill": ["✓", "✗", "✓"]
  },
  "youdo-5": {
+  "asks": {"n": 5, "0": "Road: how long?"},
   "boxes": ["km", "kg", "L", "m"],
   "goal": "We decide: the best unit for each one.",
   "steps": [
@@ -335,6 +344,7 @@
   "fill": [null, "km", null, "kg", null, "L", null, "m"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "About how many big steps long is a field?"},
   "goal": "We decide: is a soccer field about 100 km long?",
   "steps": [
    "100 km is about 1 hour in a car.",
@@ -366,6 +376,7 @@
   "fill": ["m"]
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Which number is at the end of the bar?"},
   "goal": "We find: the length of the bar in cm.",
   "steps": [
    "The bar starts at 0.",
@@ -395,6 +406,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 3, "2": "Which units tell how much a thing holds?"},
   "goal": "We decide: does each unit measure length, mass or capacity?",
   "steps": [
    "Length is how long: mm, cm, m, km.",
@@ -431,39 +443,31 @@
   }
  },
  "ido-1": {
-  "boxes": ["t", "g", "kg"],
-  "goal": "We decide: which unit is best for each mass, g, kg or t?",
+  "asks": {"n": 4, "1": "Is a car measured in g or t?"},
+  "goal": "We decide: the best unit for each one.",
   "steps": [
-   "The apple is light, less than 1 kg. Use g.",
-   "The bag of rice is a few kilograms. Use kg.",
-   "So the car is very heavy, about 1,000 kg. Use t."
+   "Pool: how long? m or km. A pool is about 25 big steps: m.",
+   "Car: how heavy? g or t. A car is very heavy: t.",
+   "Can: how much does it hold? mL or L. It is less than 1 L: mL.",
+   "So write m, t and mL."
   ],
-  "why": "Small units are for light things. Big units are for heavy things.",
+  "why": "First ask what we measure. Then choose the unit that fits the size.",
   "say": [
-   "Light things: grams.",
-   "Heavy things: kilograms.",
-   "Very heavy things: tons."
+   "Length: a pool, m.",
+   "Very heavy: a car, t.",
+   "A can holds less than 1 L: mL."
   ],
-  "answer": "Car: t. Apple: g. Bag of rice: kg.",
-  "pic": {
-   "fp": "76ymtl",
-   "make": [
-    ["Hold an apple in one hand and a 1 kg bag in the other. Which one is heavier?", [{"k": "own", "marks": [], "crop": [140, 0, 125, 156], "h": 150}, {"k": "cards", "items": [["1 kg", "bag of sugar"]]}]],
-    ["The 1 kg bag goes down. The apple is lighter than 1 kg.", {"k": "gk", "p": [["bal", "apple", "1 kg", 1]]}],
-    ["Now lift a bag of rice. Put 1 kg bags next to it. Is it heavier than 1 bag?", [{"k": "own", "marks": [], "crop": [276, 0, 170, 156], "h": 140}, {"k": "bar", "rows": [{"lab": "rice", "n": [5, 1, "1 kg"]}]}]],
-    ["Look at a car. You cannot lift it. It is as heavy as about 1,000 bags of 1 kg.", [{"k": "own", "marks": [], "crop": [-10, 0, 135, 156], "h": 140}, {"k": "cards", "items": [["1,000 kg", "about 1 car"]]}]]
-   ],
-   "see": [
-    ["Look at the 3 things. Which one is light? Which one is very heavy?", {"k": "own", "marks": [], "crop": [-10, 0, 464, 156]}],
-    ["Read the table from small to big. 1 t is much heavier than 1 kg.", [{"k": "own", "marks": [], "crop": [-10, 0, 464, 156], "h": 130}, {"k": "tab", "head": ["big unit", "small unit"], "rows": [["1 kg", "1,000 g"], ["1 t", "1,000 kg"]]}]],
-    ["Look at the apple. It is lighter than 1 kg. Which unit is for light things?", [{"k": "own", "marks": [["path", "M146,4 H262 V154 H146 Z", "y"]], "crop": [-10, 0, 464, 156], "h": 130}, {"k": "cards", "items": ["g", "kg", "t"]}]],
-    ["Look at the bag of rice. It is heavier than 1 kg. A person can lift it. Which unit fits?", [{"k": "own", "marks": [["path", "M270,4 H444 V154 H270 Z", "y"]], "crop": [-10, 0, 464, 156], "h": 130}, {"k": "cards", "items": ["g", "kg", "t"]}]],
-    ["Look at the car. It is about 1,000 kg. Find 1,000 kg in the table.", [{"k": "own", "marks": [["path", "M0,4 H116 V154 H0 Z", "y"]], "crop": [-10, 0, 464, 156], "h": 130}, {"k": "tab", "head": ["big unit", "small unit"], "rows": [["1 kg", "1,000 g"], ["1 t", "1,000 kg"]], "ring": [[1, 1]]}]],
-    ["So write one unit for each thing: g, kg or t.", [{"k": "own", "marks": [], "crop": [-10, 0, 464, 156], "h": 150}, {"k": "cards", "items": ["g", "kg", "t"]}]]
-   ]
-  }
+  "answer": "Pool: m. Car: t. Can: mL.",
+  "keep": [{"k": "tab", "head": ["Thing", "We ask", "Unit"], "rows": [["pool", "how long?", "?"], ["car", "", ""], ["can", "", ""]], "hr": [0]}, {"k": "tab", "head": ["Thing", "We ask", "Unit"], "rows": [["pool", "how long?", "m"], ["car", "how heavy?", "?"], ["can", "", ""]], "hr": [1]}, {"k": "tab", "head": ["Thing", "We ask", "Unit"], "rows": [["pool", "how long?", "m"], ["car", "how heavy?", "t"], ["can", "how much does it hold?", "?"]], "hr": [2]}, {"k": "tab", "head": ["Thing", "We ask", "Unit"], "rows": [["pool", "how long?", "m"], ["car", "how heavy?", "t"], ["can", "how much does it hold?", "mL"]]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "m",
+   "t",
+   "mL"
+  ]
  },
  "wedo-0": {
+  "asks": {"n": 3, "1": "Does a glass hold more or less than 1 L?"},
   "goal": "We decide: which unit is best for a glass, mL or L?",
   "steps": [
    "1 mL is about 20 drops. 1 L is a big bottle.",
@@ -494,6 +498,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "What is the most the glass can hold?"},
   "goal": "We decide: is each line about the capacity true or false?",
   "steps": [
    "Capacity is the most the glass can hold.",
@@ -525,6 +530,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Is 1 mL too small or too big for a bucket?"},
   "goal": "We decide: which unit is best for a bucket, mL, L or kg?",
   "steps": [
    "kg tells how heavy. It is a unit of mass, not of capacity.",
@@ -560,6 +566,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "Which choices are more than 1 kg?"},
   "goal": "We find: the best estimate for the mass of an apple.",
   "steps": [
    "An apple is lighter than 1 kg.",
@@ -621,30 +628,62 @@
   }
  },
  "exit-0": {
-  "fill": ["mL"],
-  "goal": "We decide: the best unit for the capacity of a glass.",
+  "asks": {"n": 4, "1": "Is a book longer or shorter than 1 m?"},
+  "goal": "We decide: the best unit for each one.",
   "steps": [
-   "Capacity is how much a glass holds.",
-   "cm is for length. g is for mass. They do not fit.",
-   "A glass holds less than 1 L.",
-   "So circle mL. A glass holds about 250 mL."
+   "Book: we ask how long. cm and m are for length.",
+   "A book is shorter than 1 m. Use cm.",
+   "Fish tank: we ask how much it holds. mL and L are for capacity.",
+   "So use L. It takes many 1 L bottles to fill a fish tank."
   ],
-  "why": "We choose the unit that fits. A glass is much smaller than 1 L.",
+  "why": "First ask what we measure. Then choose the unit that fits the size.",
   "say": [
-   "Capacity is how much it holds.",
-   "A glass is less than 1 L.",
-   "So we use mL."
+   "Length of a book: cm.",
+   "Capacity: how much it holds.",
+   "A fish tank: L."
   ],
-  "answer": "Circle mL. A glass holds about 250 mL.",
-  "pic": {"fp": "1jvqc6q", "make": [
-    ["Take a glass of water and an empty 1 L pitcher.", [{"k": "gk", "p": [["sh", [[12, 0], [88, 0], [76, 100], [24, 100]], {"c": "b", "lab": "1 glass of water", "z": 110}]]}, {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0, "t": "1 L pitcher"}]}]],
-    ["Pour the water into the pitcher. Is the pitcher full?", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.25, "t": "1 glass"}]}],
-    ["No. Keep pouring. 4 glasses fill the pitcher: 1 L.", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.25, "t": "1 glass"}, {"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.5, "t": "2"}, {"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.75, "t": "3"}, {"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 1, "t": "4 glasses"}]}],
-    ["Look at 1 glass again. Is it more than 1 L or less than 1 L?", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.25, "t": "1 glass"}, {"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 1, "t": "1 L"}]}]], "see": [
-    ["Capacity is how much a glass holds. Which units measure that?", [{"k": "gk", "p": [["sh", [[12, 0], [88, 0], [76, 100], [24, 100]], {"c": "b", "lab": "1 glass of water", "z": 110}]]}, {"k": "cards", "items": ["cm", "L", "mL", "g"]}]],
-    ["cm is for length. g is for how heavy. They do not fit.", [{"k": "gk", "p": [["sh", [[12, 0], [88, 0], [76, 100], [24, 100]], {"c": "b", "lab": "1 glass of water", "z": 110}]]}, {"k": "cards", "items": [["cm", "length"], ["L", "capacity"], ["mL", "capacity"], ["g", "mass"]], "dim": [0, 3]}]],
-    ["This pitcher holds 1 L. Does 1 glass fill it?", [{"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.25, "t": "1 glass of water"}]}, {"k": "cards", "items": ["L", "mL"]}]],
-    ["1 L is 1,000 mL. A glass holds about 250 of these small parts.", [{"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 250, "lev": 250, "t": "1 glass of water"}]}, {"k": "cards", "items": ["L", "mL"]}]],
-    ["So circle the best unit for a glass.", [{"k": "eq", "rows": ["A glass holds about 250 ?"]}, {"k": "cards", "items": ["cm", "L", "mL", "g"]}]]]}
+  "answer": "Book: cm. Fish tank: L.",
+  "keep": [{"k": "tab", "head": ["Thing", "We ask", "Unit"], "rows": [["book", "how long?", "cm or m"], ["fish tank", "", ""]], "hr": [0]}, {"k": "tab", "head": ["Thing", "We ask", "Unit"], "rows": [["book", "how long?", "cm"], ["fish tank", "", ""]], "hr": [0]}, {"k": "tab", "head": ["Thing", "We ask", "Unit"], "rows": [["book", "how long?", "cm"], ["fish tank", "how much does it hold?", "mL or L"]], "hr": [1]}, {"k": "tab", "head": ["Thing", "We ask", "Unit"], "rows": [["book", "how long?", "cm"], ["fish tank", "how much does it hold?", "L"]], "hr": [1]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "cm",
+   "L"
+  ]
+ },
+ "youdo-8": {
+  "asks": {"n": 4, "2": "About how many grams is the water in a small bottle?"},
+  "goal": "We find: about how long and how heavy our thing is.",
+  "steps": [
+   "Choose a thing: a water bottle.",
+   "It is a little shorter than a ruler: about 20 cm.",
+   "Water in a small bottle is about 500 g.",
+   "So it is about 20 cm long, and its mass is about 500 g."
+  ],
+  "why": "Length and mass need different units.",
+  "say": [
+   "cm is for length.",
+   "g is for mass.",
+   "my thing: water bottle"
+  ],
+  "answer": "My thing: water bottle · length: about 20 cm · mass: about 500 g. Check: a length unit, then a mass unit, and sensible numbers.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["my thing: water bottle"]}]], "write": [{"k": "eq", "rows": ["my thing: water bottle"]}, {"k": "eq", "rows": ["my thing: water bottle"]}, {"k": "eq", "rows": ["my thing: water bottle"]}, {"k": "eq", "rows": ["my thing: water bottle", "length: about 20 cm", "mass: about 500 g"]}]}
+ },
+ "youdo-9": {
+  "asks": {"n": 4, "1": "What thing is a little taller than an adult?"},
+  "goal": "We find: a real thing that matches each measure.",
+  "steps": [
+   "2 m is a little taller than an adult.",
+   "A door is about that tall.",
+   "A big water bottle holds 2 L. A pineapple can be 2 kg.",
+   "So a door, a big bottle and a pineapple work."
+  ],
+  "why": "The unit tells us the kind of measure and the size.",
+  "say": [
+   "The number is always 2,",
+   "but the units are different.",
+   "a door is about 2 m tall."
+  ],
+  "answer": "A door is about 2 m tall · a big bottle holds about 2 L · a pineapple has a mass of about 2 kg. Many answers work. Check that each thing is a sensible size.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? is about 2 m tall."]}]], "write": [{"k": "eq", "rows": ["? is about 2 m tall."]}, {"k": "eq", "rows": ["? is about 2 m tall."]}, {"k": "eq", "rows": ["? is about 2 m tall."]}, {"k": "eq", "rows": ["a door is about 2 m tall.", "a big bottle holds about 2 L.", "a pineapple has a mass of about 2 kg."]}]}
  }
 }

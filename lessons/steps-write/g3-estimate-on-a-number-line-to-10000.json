@@ -15,6 +15,7 @@
   "answer": "1/4 of 100 = 25."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "How many dirhams do the 2 coins make?"},
   "goal": "We find: the total of QR 1, QR 1, 25 dh and 10 dh.",
   "steps": [
    "Count the QR 1 notes: QR 1, QR 2.",
@@ -46,22 +47,21 @@
   "answer": "The midpoint is 100 ÷ 2 = 50."
  },
  "ido-1": {
-  "goal": "We find: about what number the arrow points to.",
+  "goal": "We find: the midpoint, then where 1,500 goes.",
   "steps": [
-   "There are 10 intervals from 0 to 10,000.",
-   "10,000 ÷ 10 = 1,000. Each interval is 1,000.",
-   "The arrow is between 1,000 and 2,000.",
-   "The arrow is right on halfway.",
-   "Half of 1,000 is 500.",
-   "So it is about 1,500."
+   "The line goes from 0 to 2,000.",
+   "Half of 2,000 is 1,000. The midpoint is 1,000.",
+   "1,500 is between 1,000 and 2,000.",
+   "So draw the arrow halfway between 1,000 and 2,000."
   ],
-  "why": "1,000 + 500 = 1,500, the number halfway between 1,000 and 2,000.",
+  "why": "1,000 + 500 = 1,500. From 1,500 to 2,000 is 500 too.",
   "say": [
-   "It is between 1,000 and 2,000.",
-   "It is right on halfway.",
-   "It is about 1,500."
+   "Half of 2,000 is 1,000.",
+   "1,500 is to the right.",
+   "It is halfway to 2,000."
   ],
-  "answer": "It is about 1,500."
+  "answer": "The midpoint is 1,000. The arrow to 1,500 is halfway between 1,000 and 2,000.",
+  "keep": [{"k": "line", "lo": 0, "hi": 2000, "step": 1000, "lab": "ends"}, {"k": "line", "lo": 0, "hi": 2000, "step": 1000, "lab": [0, 1000, 2000], "half": 1000}, {"k": "line", "lo": 0, "hi": 2000, "step": 1000, "lab": [0, 1000, 2000], "half": 1000, "shade": [[1000, 2000, "y"]]}, {"k": "line", "lo": 0, "hi": 2000, "step": 1000, "lab": [0, 1000, 2000], "half": 1000, "jumps": [[1000, 1500, "+500"], [1500, 2000, "+500"]], "pts": [[1500, "1,500", "r"]]}]
  },
  "ido-2": {
   "goal": "We decide: is the arrow at 6,500?",
@@ -99,6 +99,7 @@
   "box": ["7,000"]
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How far is 4,500 from 5,000? How far is it from 2,500?"},
   "goal": "We decide: where 4,500 goes on the number line.",
   "steps": [
    "The midpoint is 5,000. The fourth marks are 2,500 and 7,500.",
@@ -115,6 +116,7 @@
   "answer": "Draw the arrow just left of the midpoint. 4,500 is closer to 5,000 than 2,500."
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Does 7,300 go left or right of the midpoint?"},
   "goal": "We decide: where 7,300 goes on the number line.",
   "steps": [
    "The midpoint is 5,000. The fourth marks are 2,500 and 7,500.",
@@ -131,6 +133,7 @@
   "answer": "Draw the arrow just left of 7,500. 7,300 is closer to 7,500 than 5,000."
  },
  "wedo-2": {
+  "asks": {"n": 5, "1": "Which arrow is nearly at 10,000? Which number is it?"},
   "goal": "We decide: which number each arrow shows.",
   "steps": [
    "The midpoint is 5,000.",
@@ -208,23 +211,25 @@
   "answer": "The midpoint is 1,000 ÷ 2 = 500."
  },
  "youdo-3": {
-  "goal": "We find: about what numbers the arrows point to.",
+  "asks": {"n": 5, "2": "Which fourth mark is B close to?"},
+  "goal": "We find: about what number A, B and C show.",
   "steps": [
-   "From 6,000 to 7,000 is 1,000. There are 10 intervals.",
-   "1,000 ÷ 10 = 100. Each interval is 100.",
-   "First arrow: halfway between 6,200 and 6,300. About 6,250.",
-   "Second arrow: on the mark 6,800.",
-   "So the arrows show about 6,250 and 6,800."
+   "The midpoint is 5,000. The fourth marks are 2,500 and 7,500.",
+   "A is a little after 0, before 2,500.",
+   "B is a little before 7,500.",
+   "C is nearly at 10,000.",
+   "So A ≈ 1,000, B ≈ 7,000, C ≈ 9,900."
   ],
-  "why": "Find the 2 marks each arrow is between. Then use halfway to estimate.",
+  "why": "The midpoint and the fourth marks help us estimate.",
   "say": [
-   "Find the 2 marks.",
-   "Before or after halfway?",
-   "About 6,250 and 6,800."
+   "The midpoint is 5,000.",
+   "Find the fourth marks.",
+   "Estimate each arrow."
   ],
-  "answer": "The arrows show about 6,250 and 6,800."
+  "answer": "A is about 1,000. B is about 7,000. C is about 9,900."
  },
  "youdo-6": {
+  "asks": {"n": 5, "2": "Where would 900 be on the number line?"},
   "goal": "We decide: who has the better estimate, Saad or Hamad?",
   "steps": [
    "The midpoint is 5,000.",
@@ -257,22 +262,21 @@
   }
  },
  "exit-0": {
-  "goal": "We find: the midpoint, then where 7,500 goes.",
+  "goal": "We find: the midpoint, then where 4,500 goes.",
   "steps": [
-   "The line goes from 0 to 10,000.",
-   "Half of 10,000 is 5,000.",
-   "7,500 is between 5,000 and 10,000.",
-   "5,000 + 2,500 = 7,500. From 7,500 to 10,000 is 2,500 too.",
-   "So the midpoint is 5,000. Draw 7,500 halfway between 5,000 and 10,000."
+   "The line goes from 0 to 6,000.",
+   "Half of 6,000 is 3,000.",
+   "4,500 is between 3,000 and 6,000.",
+   "3,000 + 1,500 = 4,500. From 4,500 to 6,000 is 1,500 too.",
+   "So the midpoint is 3,000. Draw the arrow halfway between 3,000 and 6,000."
   ],
-  "why": "7,500 is halfway between the midpoint and the end.",
+  "why": "4,500 is halfway between the midpoint and the end.",
   "say": [
-   "The midpoint is halfway.",
-   "Half of 10,000 is 5,000."
+   "Half of 6,000 is 3,000.",
+   "4,500 is to the right."
   ],
-  "answer": "The midpoint is 5,000. Draw 7,500 halfway between 5,000 and 10,000.",
-  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
-  "keep": [{"k": "line", "lo": 0, "hi": 10000, "step": 2500, "lab": "ends"}, {"k": "line", "lo": 0, "hi": 10000, "step": 2500, "lab": [0, 5000, 10000], "half": 5000}, {"k": "line", "lo": 0, "hi": 10000, "step": 2500, "lab": [0, 5000, 10000], "half": 5000, "shade": [[5000, 10000, "y"]]}, {"k": "line", "lo": 0, "hi": 10000, "step": 2500, "lab": [0, 5000, 10000], "half": 5000, "jumps": [[5000, 7500, "+2,500"], [7500, 10000, "+2,500"]]}, {"k": "line", "lo": 0, "hi": 10000, "step": 2500, "lab": [0, 5000, 10000], "half": 5000, "pts": [[7500, "7,500", "r"]]}]
+  "answer": "The midpoint is 3,000. The arrow to 4,500 is halfway between 3,000 and 6,000.",
+  "keep": [{"k": "line", "lo": 0, "hi": 6000, "step": 3000, "lab": "ends"}, {"k": "line", "lo": 0, "hi": 6000, "step": 3000, "lab": [0, 3000, 6000], "half": 3000}, {"k": "line", "lo": 0, "hi": 6000, "step": 3000, "lab": [0, 3000, 6000], "half": 3000, "shade": [[3000, 6000, "y"]]}, {"k": "line", "lo": 0, "hi": 6000, "step": 1500, "lab": [0, 3000, 6000], "half": 3000, "jumps": [[3000, 4500, "+1,500"], [4500, 6000, "+1,500"]]}, {"k": "line", "lo": 0, "hi": 6000, "step": 1500, "lab": [0, 3000, 6000], "half": 3000, "pts": [[4500, "4,500", "r"]]}]
  },
  "youdo-1": {
   "goal": "We find: about what number the arrow points to.",
@@ -291,6 +295,7 @@
   "answer": "It is about 3,000."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Is 9,000 less than or more than 5,000?"},
   "goal": "We decide: is each number left or right of the midpoint?",
   "steps": [
    "The midpoint is 5,000.",
@@ -322,6 +327,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 3, "1": "Is 3,900 before or after halfway from 3,000 to 4,000?"},
   "goal": "We decide: where 3,450 and 3,900 go on the number line.",
   "steps": [
    "3,450 is between 3,000 and 4,000, before halfway.",
@@ -337,51 +343,38 @@
   "answer": "Draw 3,450 just before 3,500, 3,900 near 4,000."
  },
  "youdo-5": {
-  "goal": "We find: about what number A, B and C show.",
+  "goal": "We find: about what numbers the arrows point to.",
   "steps": [
-   "The midpoint is 5,000. The fourth marks are 2,500 and 7,500.",
-   "A is a little after 0, before 2,500.",
-   "B is a little before 7,500.",
-   "C is nearly at 10,000.",
-   "So A ≈ 1,000, B ≈ 7,000, C ≈ 9,900."
+   "From 6,000 to 7,000 is 1,000. There are 10 intervals.",
+   "1,000 ÷ 10 = 100. Each interval is 100.",
+   "First arrow: halfway between 6,200 and 6,300. About 6,250.",
+   "Second arrow: on the mark 6,800.",
+   "So the arrows show about 6,250 and 6,800."
   ],
-  "why": "The midpoint and the fourth marks help us estimate.",
+  "why": "Find the 2 marks each arrow is between. Then use halfway to estimate.",
   "say": [
-   "The midpoint is 5,000.",
-   "Find the fourth marks.",
-   "Estimate each arrow."
+   "Find the 2 marks.",
+   "Before or after halfway?",
+   "About 6,250 and 6,800."
   ],
-  "answer": "A is about 1,000. B is about 7,000. C is about 9,900."
+  "answer": "The arrows show about 6,250 and 6,800."
  },
  "youdo-7": {
-  "goal": "We find: the end point of the number line.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The line starts at 0.",
-   "3,000 is the midpoint.",
-   "The end is double the midpoint.",
-   "So the end point is 3,000 + 3,000 = 6,000."
+   "Pick a midpoint between 2,000 and 3,000: 2,500.",
+   "From 0 to the midpoint is 2,500.",
+   "From the midpoint to the end is 2,500 too.",
+   "So the end is 2,500 + 2,500 = 5,000. There are other ways too."
   ],
-  "why": "The midpoint is halfway, so the end is twice as far from 0.",
+  "why": "The midpoint is halfway from the start to the end.",
   "say": [
-   "The midpoint is halfway.",
-   "The end is double."
+   "The 2 halves",
+   "of the line are equal.",
+   "0, midpoint 2,500, end 5,000"
   ],
-  "answer": "The end point is 3,000 + 3,000 = 6,000.",
-  "pic": {
-   "fp": "h62765",
-   "make": [
-    ["Make a floor line. Put a card at 0. Put 3,000 in the middle.", {"k": "line", "lo": 0, "hi": 6000, "step": 3000, "lab": [0, 3000]}],
-    ["Walk from 0 to 3,000. This is half of the line.", {"k": "line", "lo": 0, "hi": 6000, "step": 3000, "lab": [0, 3000], "jumps": [[0, 3000, "3,000"]]}],
-    ["Walk the same length again to the end. Where are you now?", {"k": "line", "lo": 0, "hi": 6000, "step": 3000, "lab": [0, 3000], "jumps": [[0, 3000, "3,000"], [3000, 6000, "3,000"]], "ask": [6000]}]
-   ],
-   "see": [
-    ["Look at the line. It starts at 0. 3,000 is in the middle.", {"k": "own", "marks": [["ring", 28, 43, 24, 28], ["ring", 156, 43, 68, 28]]}],
-    ["The first half goes from 0 to 3,000. It is 3,000 long.", {"k": "own", "marks": [["path", "M40,12 Q115,-44 190,12", "o"], ["t", 115, -28, "3,000", "o", 20]], "crop": [0, -44, 380, 124]}],
-    ["The second half has the same length. It is 3,000 too.", {"k": "own", "marks": [["path", "M40,12 Q115,-44 190,12", "o"], ["t", 115, -28, "3,000", "o", 20], ["path", "M190,12 Q265,-44 340,12", "g"], ["t", 265, -28, "3,000", "g", 20]], "crop": [0, -44, 380, 124]}],
-    ["So add the 2 halves. Write the end point.", {"k": "own", "marks": [["path", "M40,12 Q115,-44 190,12", "o"], ["t", 115, -28, "3,000", "o", 20], ["path", "M190,12 Q265,-44 340,12", "g"], ["t", 265, -28, "3,000", "g", 20], ["ring", 312, 42, 56, 30], ["t", 340, 57, "?", "r", 20]], "crop": [0, -44, 380, 124]}]
-   ]
-  },
-  "fill": ["6,000"]
+  "answer": "0, midpoint 2,500, end 5,000 · 0, midpoint 2,200, end 4,400 · 0, midpoint 2,900, end 5,800. The end is double the midpoint.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["0, midpoint 2,500, end ?"]}]], "write": [{"k": "eq", "rows": ["0, midpoint 2,500, end ?"]}, {"k": "eq", "rows": ["0, midpoint 2,500, end ?"]}, {"k": "eq", "rows": ["0, midpoint 2,500, end ?"]}, {"k": "eq", "rows": ["0, midpoint 2,500, end 5,000", "0, midpoint 2,200, end 4,400", "0, midpoint 2,900, end 5,800"]}]}
  },
  "exit-1": {
   "goal": "We decide: is the arrow closer to 5,000 or 10,000?",
@@ -443,6 +436,7 @@
   "answer": "10,000 ÷ 2 = 5,000."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "The short hand is past which number: 9 or 10?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
@@ -504,6 +498,7 @@
   ]
  },
  "youdo-9": {
+  "asks": {"n": 5, "2": "Which number is the smallest? Which arrow shows it?"},
   "goal": "We decide: which number each arrow shows.",
   "steps": [
    "The midpoint is 5,000.",
@@ -521,5 +516,22 @@
   "answer": "A = 1,100, B = 3,200, C = 9,800.",
   "pic": {"fp": "bguo1t", "first": true, "make": [["Make a floor line from 0 to 10,000. Put a note on the midpoint, 5,000.", {"k": "line", "lo": 0, "hi": 10000, "step": 1000, "lab": [0, 5000, 10000], "ring": [5000]}], ["Take the 3 number cards. Which numbers are less than 5,000? Which is more?", [{"k": "line", "lo": 0, "hi": 10000, "step": 1000, "lab": [0, 5000, 10000], "ring": [5000]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"]}]], ["Each mark is 1,000. Find the 2 marks around 3,200. Then do 1,100 and 9,800.", [{"k": "line", "lo": 0, "hi": 10000, "step": 1000, "lab": [0, 1000, 2000, 3000, 4000, 9000, 10000]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"]}]]], "see": [["Look at the 3 arrows. The middle of the line is 5,000.", {"k": "own", "marks": [["ring", 326, 93, 68, 28]]}], ["Start with 9,800. It is only 200 less than 10,000. Which arrow is close to 10,000?", [{"k": "own", "marks": [["ring", 641, 93, 78, 28]]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"], "now": [1]}]], ["Look at 1,100 and 3,200. Both are less than 5,000. Which one is nearer to 0?", [{"k": "own", "marks": [["ring", 22, 93, 36, 28], ["ring", 326, 93, 68, 28]]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"], "now": [0, 2]}]], ["Halfway from 0 to 5,000 is 2,500. Which number is after 2,500?", [{"k": "own", "marks": [["line", 200, 64, 200, 88, "r"], ["t", 200, 106, "2,500", "r", 20]]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"], "now": [0, 2]}]], ["So write the number for A, for B and for C.", [{"k": "own"}, {"k": "cards", "items": ["3,200", "9,800", "1,100"]}]]], "write": [{"k": "own", "marks": [["ring", 326, 93, 68, 28]]}, [{"k": "own", "marks": [["ring", 641, 93, 78, 28]]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"], "now": [1]}], [{"k": "own", "marks": [["ring", 22, 93, 36, 28]]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"], "now": [2]}], [{"k": "own", "marks": [["ring", 326, 93, 68, 28]]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"], "now": [0]}], [{"k": "own"}, {"k": "cards", "items": [["1,100", "A"], ["3,200", "B"], ["9,800", "C"]]}]]},
   "ask": "Match the numbers to the arrows A, B and C: 3,200, 9,800 and 1,100. // A = [1,100] , B = [3,200] , C = [9,800]"
+ },
+ "youdo-10": {
+  "asks": {"n": 4, "1": "What number is halfway from 0 to 5,000?"},
+  "goal": "We find: 3 numbers that the arrow could show.",
+  "steps": [
+   "The midpoint is 5,000. The number is less than 5,000.",
+   "Halfway from 0 to 5,000 is 2,500.",
+   "The number must be more than 2,500.",
+   "So 3,000, 4,000 and 4,800 all work."
+  ],
+  "why": "A number past halfway is closer to the end.",
+  "say": [
+   "Halfway from 0 to 5,000 is 2,500.",
+   "3,000"
+  ],
+  "answer": "3,000 · 4,000 · 4,800. Any number from 2,501 to 4,999 works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own", "marks": [["ring", 276.9, 143.7, 85.2, 37.3], ["line", 49.7, 126, 319.6, 126, "o"]]}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["t", 184.6, 60.3, "2,500", "k", 30], ["arrow", 184.6, 78, 184.6, 120.6, "o"]]}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["t", 184.6, 60.3, "2,500", "k", 30], ["arrow", 184.6, 78, 184.6, 120.6, "o"], ["line", 184.6, 126, 319.6, 126, "o"]]}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["arrow", 212.0, 78, 212.0, 112, "r"], ["t", 212.0, 62, "3,000", "r", 24], ["arrow", 266.0, 42, 266.0, 112, "r"], ["t", 266.0, 26, "4,000", "r", 24], ["arrow", 309.2, 78, 309.2, 112, "r"], ["t", 309.2, 62, "4,800", "r", 24]]}, {"k": "eq", "rows": ["3,000", "4,000", "4,800"]}]]}
  }
 }

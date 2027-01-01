@@ -2,13 +2,14 @@
 //   python3 -m http.server PORT   (repo root)   then   node lessons/_kit/handoff/team/tests/my_teaching_test.js PORT [shots-dir]
 // UX redesign 19 Dec (mockups 36 B / 37 / 38 / 10c): bands that fold and pin, the Upcoming assessment strip, This week
 // (big today tile), Lessons to the end (milestones), pop-ups, the grouping guidance; the calendar moved (G3 OA now ends
-// Wed 6 Jan 2027, W15 has 4 days), so the stop / test-day / new-domain days follow it. 21 Dec: assessments on their own pacing days (OA domain assessment Sun 10 Jan).
+// Thu 7 Jan 2027, W15 has 4 days), so the stop / test-day / new-domain days follow it. 21 Dec: assessments on their own pacing days (OA domain assessment Sun 10 Jan).
 // Checks: the My Teaching button opens the page; no sign-in and nothing sent to the tracker; the set-up (name, grades I
 // teach, groups, the calendar grade of an intervention group, the note on top); Taught | Skip on day blocks and on the
 // shared lesson rows (yellow / red, tap again to undo); days behind; test days from the calendar (move one, put it back);
 // the stop pop-up (stop with the grade is suggested / keep going); the test days take over the card (domain test a must,
 // strand test again optional); ONE pop-up for all groups at a new domain; the link for another computer; a phone width.
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const args = process.argv.slice(2), PORT = +(args.find(a => /^\d+$/.test(a)) || 8841), B = `http://127.0.0.1:${PORT}/`, SHOTS = args.find(a => !/^\d+$/.test(a));
@@ -16,7 +17,7 @@ let passes = 0, fails = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
 (async () => {
   const b = await chromium.launch(), ctx = await b.newContext({ viewport: { width: 1366, height: 950 }, deviceScaleFactor: SHOTS ? 2 : 1 });
-  await ctx.addInitScript(() => { try { window.AWSAJ_TODAY = localStorage.getItem('__today') || '2026-11-18'; } catch (e) { } });
+  await ctx.addInitScript(() => { try { window.AWSAJ_TODAY = localStorage.getItem('__today') || '2026-11-17'; } catch (e) { } });
   const p = await ctx.newPage(), errs = [], tracker = [];
   p.on('pageerror', e => errs.push(String(e))); p.on('request', r => { if (/workers\.dev|\/api\//.test(r.url())) tracker.push(r.url()); });
   const shot = async n => { if (SHOTS) await p.screenshot({ path: SHOTS + '/' + n + '.png' }); };
@@ -52,13 +53,14 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   ok(S.name === 'Mr Tim · 5T' && S.grades.join() === 'G3,G4' && S.groups.length === 2 && S.groups[1].follow === 'G3' && S.groups[1].path === 'iv', 'saved: name, grades, two groups');
   ok(!/"(student|students|pin|password|token)"/i.test(JSON.stringify(S)), 'the saved data has no student, PIN or sign-in fields');
   const [A, F] = S.groups.map(g => g.id);
-  // ----- a normal teaching day (Wed 18 Nov, inside Grade 3 Operations & Algebraic Thinking)
+  // ----- a normal teaching day (Tue 17 Nov, inside Grade 3 Operations & Algebraic Thinking; Thu 19 Nov is a unit assessment's own day, so lessons go on Tue and Wed)
   await p.evaluate(([A, F]) => { AwsajTeaching.store.patch(A, { since: '2026-11-08' }); AwsajTeaching.store.patch(F, { since: '2026-11-08' }); }, [A, F]); await p.waitForTimeout(300);
   const card = `[data-mt-group="${A}"]`;
   ok(/days? behind/.test(await p.locator(card + ' [data-mt-status]').innerText()), 'a group with unmarked past lessons is "N days behind the calendar"');
   const todayB = card + ' [data-mt-today]';
   ok(await p.locator(todayB + ' .ll-pdf').count() >= 1 && await p.locator(todayB + ' .ll-b.pri').count() >= 1 && await p.locator(todayB + ' .mt-ts').count() >= 1 && await p.locator(card + ' .mt-day2 .mt-ts').count() === 0, "big today tile: PDF, Slides and Taught | Skip; the other day tiles have no Taught | Skip");
   ok(await p.locator(card + ' .mt-day2').count() >= 3, 'This week: the other school days as smaller tiles');
+  ok(/THU\s*19\s*SUGGESTED\s*UNIT\s*End of unit assessment/i.test(await p.locator(card + ' .mt-week').innerText()), 'the unit assessment has its own day this week (audit #11)');
   const firstSec = await p.locator(card + ' .mt-bbody > *').first().getAttribute('data-mt-up');
   ok(firstSec === '1', 'the Upcoming assessment strip comes first in the band');
   const rows = card + ' [data-mt-week-rows] .ll-ls';
@@ -88,10 +90,10 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   ok(await p.locator(card + ' [data-mt-pop]').count() === 0, 'moving away closes a hover pop-up');
   const dom = card + ' [data-mt-popat^="a:exam:"]', pop = card + ' [data-mt-pop]';
   await p.click(dom); await p.mouse.move(2, 2); await p.waitForTimeout(450);
-  ok(await p.locator(pop).count() === 1 && /Wed 6 Jan/i.test(await p.locator(pop).innerText()), 'click the domain assessment: the pop-up stays open; its day comes from the calendar (Wed 6 Jan)');
+  ok(await p.locator(pop).count() === 1 && /Thu 7 Jan/i.test(await p.locator(pop).innerText()), 'click the domain assessment: the pop-up stays open; its day comes from the calendar (Thu 7 Jan)');
   ok(await p.locator(pop + ' .mt-3b .mt-3p').count() === 3 && await p.locator(pop + ' [data-mt-give]').count() === 1, 'assessment pop-up: Paper | On the board | Key and Mark given');
   await p.click(pop + ' .mt-link'); await p.fill(pop + ' input[type=date]', '2027-01-05'); await p.waitForSelector(pop + ' .mt-moved');
-  ok(/You moved this\. Calendar says Wed 6 Jan/i.test(await p.locator(pop).innerText()), 'a moved assessment day says so');
+  ok(/You moved this\. Calendar says Thu 7 Jan/i.test(await p.locator(pop).innerText()), 'a moved assessment day says so');
   await p.click(pop + ' .mt-moved .mt-link'); await p.waitForTimeout(200);
   ok(await p.locator(pop + ' .mt-moved').count() === 0, 'Put it back');
   await p.keyboard.press('Escape'); await p.waitForTimeout(150);
@@ -111,21 +113,25 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   await p.reload(); await p.waitForSelector('[data-mt-group]'); await p.waitForTimeout(600);
   ok(await p.locator(card + '[data-mt-open-band]').count() === 1 && await p.locator(`[data-mt-group="${F}"][data-mt-folded]`).count() === 1, 'fold and pin are saved on this device');
   await p.click('[data-mt-open-all]'); await p.waitForTimeout(200);
-  // How this works: the grouping guidance
+  // How grouping works: the grouping guidance
   await p.click(card + ' [data-mt-how]'); await p.waitForSelector('[data-mt-dialog="guide"]');
-  ok(/Make 1 to 3 groups/.test(await p.locator('[data-mt-dialog="guide"]').innerText()) && /generally best/i.test(await p.locator('[data-mt-dialog="guide"]').innerText()), 'How this works opens the grouping guidance');
+  ok(/Make 1 to 3 groups/.test(await p.locator('[data-mt-dialog="guide"]').innerText()) && /generally best/i.test(await p.locator('[data-mt-dialog="guide"]').innerText()), 'How grouping works opens the grouping guidance');
   await p.keyboard.press('Escape'); await p.waitForTimeout(150);
   ok(await p.locator('[data-mt-dialog]').count() === 0 && await p.locator('[data-mt-page]').count() === 1, 'Escape closes the guidance and stays on the page');
-  // the intervention group follows the Grade 3 calendar
+  // the intervention group follows the Grade 3 calendar; its first step is Form A (audit #42), then the lessons
+  ok(/Give the strand assessment \(Form A\)/.test(await p.locator(`[data-mt-group="${F}"]`).innerText()), 'the one next step: Form A before the first lesson');
+  await p.evaluate(F => { const g = AwsajTeaching.store.get().groups.find(x => x.id === F); AwsajTeaching.store.give(F, 'strand:' + g.strand + ':d:1', 'g'); }, F); await p.waitForTimeout(300);
+  // audit 3: after Form A the card asks for the start grade and the path, then the lessons start
+  ok(/Choose the start grade/.test(await p.locator(`[data-mt-group="${F}"]`).innerText()), 'after Form A: the start grade is asked'); await p.locator(`[data-mt-group="${F}"] [data-ns-do="grade"]`).last().click(); await p.locator(`[data-mt-group="${F}"] [data-ns-do="place"]`).click(); await p.waitForTimeout(300);
   ok(/follows the Grade 3 calendar/i.test(await p.locator(`[data-mt-group="${F}"]`).innerText()) && await p.locator(`[data-mt-group="${F}"] [data-mt-today] .ll-pdf`).count() === 1, 'the intervention group follows its calendar grade and has a lesson today');
   // both tests at the end of a domain are required for an Intervention group (Tim, 25 Dec): the strand retest (Form B) on the
   // school day before, then the grade level domain assessment; no lesson on those two days
   const both = await p.evaluate(async F => { const T = AwsajTeaching, g = T.store.get().groups.find(x => x.id === F), D = await AwsajProgressPage.loadAll(), v = T.view(g, D), A = T.assess(v, D);
     const e = A.all.filter(x => !x.prev && (x.kind === 'strand2' || x.kind === 'domain')); return { e: e.map(x => x.date + ' ' + x.kind + ' ' + (x.req ? 'req' : 'sug')), form: (e[0].files || {}).paper || '', on: v.seq.filter(q => e.some(x => x.date === q.date)).length }; }, F);
-  ok(both.e.join() === '2027-01-05 strand2 req,2027-01-06 domain req' && /\/B\.pdf$/.test(both.form) && both.on === 0, 'Intervention group: strand retest Tue 5 Jan and domain assessment Wed 6 Jan, both required, no lesson on them ' + JSON.stringify(both));
+  ok(both.e.join() === '2027-01-06 strand2 req,2027-01-07 domain req' && /\/B\.pdf$/.test(both.form) && both.on === 0, 'Intervention group: strand retest Wed 6 Jan and domain assessment Thu 7 Jan, both required, no lesson on them ' + JSON.stringify(both));
   // ----- the assessment day (Sun 10 Jan: Grade 3 Operations & Algebraic Thinking's domain assessment on its own day in the
-  // pacing, the school day after its last lessons). Its lessons ended on Wed 6, so the stop pop-up opens too: Keep going for now
-  await day('2027-01-06');   // S01 B (23 Dec): the domain assessment is on the last school day of its domain
+  // pacing, the school day after its last lessons). Its lessons ended on Thu 7, so the stop pop-up opens too: Keep going for now
+  await day('2027-01-07');   // S01 B (23 Dec): the domain assessment is on the last school day of its domain
   if (await p.locator('[data-mt-dialog="stop"]').count()) { await p.click('[data-mt-keep]'); await p.waitForTimeout(300); }
   if (await p.locator('[data-mt-dialog="next"]').count()) { await p.keyboard.press('Escape'); await p.waitForTimeout(300); }   // a new domain starts too: Ask me later
   ok(await p.locator(card + ' [data-mt-due]').count() === 1, 'assessment day: the Upcoming assessment strip says it is due');
@@ -144,15 +150,16 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   await p.evaluate(A => { const g = AwsajTeaching.store.get().groups.find(g => g.id === A); AwsajTeaching.store.patch(A, { keep: {} }); }, A); await p.waitForSelector('[data-mt-dialog="stop"]');
   await p.click('[data-mt-stop]'); await p.waitForTimeout(300);
   ok(await p.locator('[data-mt-dialog="stop"]').count() === 0 && (await st()).groups[0].stop['d:1'] === 1, 'Stop with the grade is saved');
-  ok(/Stopped with the grade · \d+ lessons? to come back to/.test(await p.locator(card + ' [data-mt-status]').innerText()), 'the card says it stopped and how many lessons to come back to');
-  // ----- a new domain (Sun 17 Jan: Grade 3 Priority starts Fractions in W17): ONE pop-up for all groups
+  ok(/FRACTIONS/i.test(await p.locator(card).innerText()) && +((await p.locator(card).innerText()).match(/come back to \((\d+)\)/i) || [])[1] >= 10, 'stopped on the new domain\'s first day: the group is on the new domain, the lessons left are on the list to come back to');
+  // ----- a new domain (Sun 17 Jan: Grade 3 Priority starts Fractions in W17): ONE pop-up for all grade level groups;
+  // an Intervention group has its one next step instead (audit #42)
   await day('2027-01-17'); await p.waitForSelector('[data-mt-dialog="next"]');
-  ok(await p.locator('[data-mt-next-group]').count() === 2, 'one pop-up lists both groups');
-  ok(await p.locator(`[data-mt-next-group="${F}"] [data-mt-f="strand"]`).inputValue() === 'fractions-decimals-percentages', 'the intervention group is offered the strand of the new domain');
-  ok(/Continue grade level/.test(await p.locator(`[data-mt-next-group="${A}"] .mt-seg .on`).innerText()) && /Continue intervention/.test(await p.locator(`[data-mt-next-group="${F}"] .mt-seg .on`).innerText()), 'each group is filled in: continue its pathway');
+  ok(await p.locator('[data-mt-next-group]').count() === 1, 'the pop-up lists the grade level group');
+  { const n = await p.evaluate(F => AwsajNext.stepOf(AwsajNext.groupNow(F)), F); ok(n.sl === 'fractions-decimals-percentages', 'the intervention group\'s next step is in the new domain\'s strand: ' + n.title); }
+  ok(/Continue grade level/.test(await p.locator(`[data-mt-next-group="${A}"] .mt-seg .on`).innerText()) , 'each group is filled in: continue its pathway');
   await shot('5-all-groups-pop-up');
   await p.click('[data-mt-confirm]'); await p.waitForTimeout(400); S = await st();
-  ok(await p.locator('[data-mt-dialog="next"]').count() === 0 && S.groups[1].strand === 'fractions-decimals-percentages' && S.groups[0].ok['d:2'] === 1, 'Confirm saves every group');
+  ok(await p.locator('[data-mt-dialog="next"]').count() === 0 && S.groups[0].ok['d:2'] === 1, 'Confirm saves every group');
   ok(/Fractions/i.test(await p.locator(card + ' .mt-what').innerText()), 'the grade level group is on the new domain');
   await p.reload(); await p.waitForSelector('[data-mt-group]'); await p.waitForTimeout(600);
   ok(await p.locator('[data-mt-dialog]').count() === 0, 'no pop-up again after Confirm');

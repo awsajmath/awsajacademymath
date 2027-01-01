@@ -45,24 +45,24 @@
   {
    "id": "G3_Count_squares-exit-2",
    "n": 2,
-   "prompt": "A rectangle has 3 rows of 4 squares. Find the area.",
+   "prompt": "A rectangle has 3 rows of 7 squares. Find the area.",
    "kind": "number",
    "answer_line": "The area is ___ squares.",
-   "read_aloud": "Say: \"A rectangle has 3 rows of 4 squares. Find the area.\"",
+   "read_aloud": "Say: \"A rectangle has 3 rows of 7 squares. Find the area.\"",
    "ccss": "3.MD.C.6, 2.G.A.2",
    "source_lesson": {
     "title": "Count squares",
     "url": "lessons/g3-count-squares/",
     "problem": "Exit 2"
    },
-   "answer": "12 squares",
-   "answer_full": "12 squares",
+   "answer": "21 squares",
+   "answer_full": "21 squares",
    "work": "<p class=\"frame\">The area is <span class=\"box\"></span> squares.</p>",
    "boxes": 2,
    "teacher": {
     "introduce": "In this problem there is no picture.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "ell": "Students say: “*Equal rows*: / 3 rows of 7. | 7, 14, [21]. / The area is [21] squares.”",
+    "tier2": "Do 2 rows of 7 first: 14. Then add 1 more row."
    }
   }
  ]

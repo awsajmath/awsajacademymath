@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count the whole squares, then the part squares.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "About what is the area?",
    "look_for": {
-    "right": "Area about 20 cm² (accept 18 to 22).",
-    "mistake": "Counts every part square as 1 whole square."
+    "right": "Rashid: Area about 20 cm² (accept 18 to 22).",
+    "mistake": "Hessa: counts every part square as 1 whole."
    }
   },
   {
@@ -201,20 +201,20 @@
   },
   {
    "n": 23,
-   "say": "Count the squares, then multiply by 100.",
-   "ask": "What is the area of the park?",
-   "look_for": {
-    "right": "14 × 100 = 1,400. The park is about 1,400 m².",
-    "mistake": "Writes 14 m²: forgets that 1 square is 100 m²."
-   }
-  },
-  {
-   "n": 24,
    "say": "Each square stands for 100 m².",
    "ask": "About what is the area of the lake?",
    "look_for": {
     "right": "about 23 squares, so about 2,300 m² (accept 2,100 to 2,500)",
     "mistake": "Writes 23 m²: forgets to multiply by 100."
+   }
+  },
+  {
+   "n": 24,
+   "say": "2 half squares make 1 whole square.",
+   "ask": "How much area do 4 half squares make?",
+   "look_for": {
+    "right": "9 whole squares and 2 half squares · 8 whole squares and 4 half squares · 6 whole squares and 8 half squares. Check: 2 half squares make 1 whole square.",
+    "mistake": "Counts each half square as 1 whole square."
    }
   }
  ]

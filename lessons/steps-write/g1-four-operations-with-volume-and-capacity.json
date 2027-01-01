@@ -33,37 +33,40 @@
   "answer": "60 − 30 = 30."
  },
  "exit-1": {
-  "goal": "We find: how much water in 4 bottles of 2 L.",
+  "asks": {"n": 4, "3": "How many tens does each tank get?"},
+  "goal": "We find: how much is in all. Then how much is in each tank.",
   "steps": [
-   "There are 4 bottles. Each has 2 L.",
-   "Count in 2s, 4 times: 2, 4, 6, 8.",
-   "That is 4 jumps.",
-   "So 4 × 2 = 8. There is 8 L in all."
+   "There are 6 bottles. Each has 10 L.",
+   "Count in 10s: 10, 20, 30, 40, 50, 60. The total is 60 L.",
+   "60 is 6 tens. Share 6 tens into 2 equal parts.",
+   "So each tank has 3 tens. That is 30 L."
   ],
-  "why": "4 equal groups of 2 L make 8 L.",
+  "why": "30 and 30 make 60, so the 2 tanks are equal.",
   "say": [
-   "2, 4, 6, 8.",
-   "4 × 2 = 8.",
-   "There is 8 L."
+   "6 × 10 = 60 L.",
+   "Share 6 tens into 2.",
+   "Each tank has 30 L."
   ],
-  "answer": "There is 8 L in all.",
-  "note": "Empty Exit answer key; the answer is from the guide.",
-  "keep": [{"k": "gk", "p": [["grp", 4, 1, {"k": "box", "t": "2 L", "lab": "bottle"}]]}, [{"k": "gk", "p": [["grp", 4, 1, {"k": "box", "t": "2 L", "lab": ["2", "4", "6", "8"]}]]}], [{"k": "line", "lo": 0, "hi": 10, "step": 2, "jumps": [[0, 2, "1"], [2, 4, "2"], [4, 6, "3"], [6, 8, "4"]]}, {"k": "gk", "p": [["eq", "4 × 2 = [?]", 36]]}], [{"k": "line", "lo": 0, "hi": 10, "step": 2, "jumps": [[0, 2, "+2 L"], [2, 4, "+2 L"], [4, 6, "+2 L"], [6, 8, "+2 L"]], "ring": [8]}, {"k": "gk", "p": [["eq", "4 × 2 L = {b:8 L}", 36]]}]]
+  "answer": "The total is 60 L. Each tank has 30 L.",
+  "keep": [{"k": "gk", "p": [["grp", 6, 1, {"k": "box", "t": "10 L", "lab": "bottle"}]]}, [{"k": "gk", "p": [["grp", 6, 1, {"k": "box", "t": "10 L", "lab": ["10", "20", "30", "40", "50", "60"]}]]}, {"k": "gk", "p": [["eq", "6 × 10 L = {b:60 L}", 36]]}], {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "6 tens: share into 2"}]]}, {"k": "gk", "p": [["bar", [["tank 1", [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"]]], ["tank 2", [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"]]]], {}], ["eq", "each tank: {b:30 L}", 36]]}]
  },
  "ido-2": {
-  "goal": "We find: the total volume of 3 bottles of 2 L.",
+  "asks": {"n": 4, "3": "How many tens does each tank get?"},
+  "goal": "We find: how much is in all. Then how much is in each tank.",
   "steps": [
-   "Saad pours 3 bottles. Each has 2 L.",
-   "Count in 2s, 3 times: 2, 4, 6.",
-   "That is 3 jumps.",
-   "So 3 × 2 = 6. The total volume is 6 L."
+   "There are 4 bottles. Each has 10 L.",
+   "Count in 10s: 10, 20, 30, 40. The total is 40 L.",
+   "40 is 4 tens. Share 4 tens into 2 equal parts.",
+   "So each tank has 2 tens. That is 20 L."
   ],
-  "why": "3 equal groups of 2 L make 6 L.",
+  "why": "20 and 20 make 40, so the 2 tanks are equal.",
   "say": [
-   "2, 4, 6.",
-   "3 × 2 = 6 L."
+   "4 × 10 = 40 L.",
+   "Share 4 tens into 2.",
+   "Each tank has 20 L."
   ],
-  "answer": "The total volume is 6 L."
+  "answer": "The total is 40 L. Each tank has 20 L.",
+  "keep": [{"k": "gk", "p": [["grp", 4, 1, {"k": "box", "t": "10 L", "lab": "bottle"}]]}, [{"k": "gk", "p": [["grp", 4, 1, {"k": "box", "t": "10 L", "lab": ["10", "20", "30", "40"]}]]}, {"k": "gk", "p": [["eq", "4 × 10 L = {b:40 L}", 36]]}], {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "4 tens: share into 2"}]]}, {"k": "gk", "p": [["bar", [["tank 1", [[10, "10", "r"], [10, "10", "r"]]], ["tank 2", [[10, "10", "b"], [10, "10", "b"]]]], {}], ["eq", "each tank: {b:20 L}", 36]]}]
  },
  "wedo-1": {
   "goal": "We find: the total volume of milk in 4 bottles of 5 L.",
@@ -319,23 +322,22 @@
   "answer": "The total volume is 20 L."
  },
  "youdo-6": {
-  "goal": "We find: how much drink Majid has left.",
+  "goal": "We find: how much water is in A and in B.",
   "steps": [
-   "Draw a bar model. First put 15 mL and 68 mL together.",
-   "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten.",
-   "15 + 68 = 83 mL.",
-   "Then take away 34 mL from the total.",
-   "83 − 34 = 49 mL.",
-   "So 49 mL is left."
+   "Pick A: 50 mL.",
+   "70 − 50 = 20. B has 20 mL.",
+   "50 is more than 20.",
+   "So A has 50 mL and B has 20 mL."
   ],
-  "why": "He makes the drink, so we add first; he drinks some, so then we take away.",
+  "why": "The 2 volumes add to the total.",
   "say": [
-   "First add.",
-   "15 + 68 = 83 mL.",
-   "Then take away.",
-   "83 − 34 = 49 mL."
+   "Pick a volume for A.",
+   "Find the rest for B.",
+   "A 50 mL + B 20 mL",
+   "= 70 mL"
   ],
-  "answer": "15 + 68 = 83 mL; 83 − 34 = 49 mL. 49 mL is left."
+  "answer": "A 50 mL + B 20 mL = 70 mL. A is more than 35 mL. Check: the total is 70 mL.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A 50 mL + B ? mL = 70 mL"]}]]], "write": [[{"k": "own", "marks": [["fill", 84, 175.0, 190, 109.0, "b"], ["line", 86, 175.0, 272, 175.0, "b"]]}, {"k": "eq", "rows": ["A 50 mL + B ? mL = 70 mL"]}], [{"k": "own", "marks": [["fill", 84, 175.0, 190, 109.0, "b"], ["line", 86, 175.0, 272, 175.0, "b"], ["fill", 410, 240.4, 190, 43.599999999999994, "b"], ["line", 412, 240.4, 598, 240.4, "b"]]}, {"k": "eq", "rows": ["A 50 mL + B ? mL = 70 mL"]}], [{"k": "own", "marks": [["fill", 84, 175.0, 190, 109.0, "b"], ["line", 86, 175.0, 272, 175.0, "b"], ["fill", 410, 240.4, 190, 43.599999999999994, "b"], ["line", 412, 240.4, 598, 240.4, "b"]]}, {"k": "eq", "rows": ["A 50 mL + B ? mL = 70 mL"]}], [{"k": "own", "marks": [["fill", 84, 175.0, 190, 109.0, "b"], ["line", 86, 175.0, 272, 175.0, "b"], ["fill", 410, 240.4, 190, 43.599999999999994, "b"], ["line", 412, 240.4, 598, 240.4, "b"]]}, {"k": "eq", "rows": ["A 50 mL + B 20 mL = 70 mL"]}]]}
  },
  "pre-1": {
   "goal": "We find: 70 + 15 = ?",
@@ -355,6 +357,7 @@
   "keep": [0, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["7", "0"], ["1", "5"], ["?", "5"]], {"names": ["", "+", "="], "hl": 1}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["7", "0"], ["1", "5"], ["?", "5"]], {"names": ["", "+", "="], "hl": 0}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["7", "0"], ["1", "5"], ["8", "5"]], {"names": ["", "+", "="]}]]}]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "1 ten is left. How do we share it into 2 cups?"},
   "goal": "We find: 30 ÷ 2 = ?",
   "steps": [
    "Share 30 mL of juice equally into 2 cups.",
@@ -431,6 +434,7 @@
   "seePics": [{"k": "bar", "rows": [{"parts": [[60, "60 mL", "r"], [18, "18 mL", "b"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[60, "60 mL", "r"], [18, "18 mL", "b"]], "top": "78 mL"}, {"parts": [[40, "40 mL", "g", "x"], [38, "?", "y", "d"]]}]}, {"k": "eq", "rows": ["78 mL − 40 mL = ? mL"]}]
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "50 is 5 tens. How many tens can each cup get?"},
   "goal": "We find: how much juice is in each cup.",
   "steps": [
    "Share 50 mL of juice equally into 2 cups.",
@@ -447,5 +451,24 @@
   "answer": "Each cup has b) 25 mL.",
   "ask": "50 mL of juice is shared equally into 2 cups. How much is in each cup? Circle it. // {a) 100 mL|*b) 25 mL|c) 48 mL}",
   "pic": {"fp": "rn8q8x", "first": true, "make": [["Build 50 with 5 tens.", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "50"}]]}], ["Share the tens into 2 cups. 1 ten is left.", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "cup 1"}], ["b10", 0, 2, 0, {"lab": "cup 2"}], ["b10", 0, 1, 0, {"lab": "left"}], {"gap": 80}]]}], ["Exchange the last ten for 10 ones. Share them too.", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "cup 1"}], ["b10", 0, 2, 0, {"lab": "cup 2"}], ["b10", 0, 0, 10, {"lab": "10 ones"}], {"gap": 70}]]}]], "see": [["Draw a bar for 50 mL.", {"k": "gk", "p": [["bar", [["", [[50, "50 mL", "b"]]]]]]}], ["Cut it into 2 equal parts. Each part is 1 cup.", {"k": "gk", "p": [["bar", [["", [[25, "?", "b"], [25, "?", "b"]]]], {"top": "50 mL"}]]}], ["50 is 5 tens. How many tens for each cup? Is any left?", {"k": "gk", "p": [["bar", [["", [[25, "?", "b"], [25, "?", "b"]]]], {"top": "50 mL"}], ["b10", 0, 5, 0]]}], ["So how much is in each cup? Circle a, b or c.", {"k": "gk", "p": [["bar", [["", [[25, "?", "b"], [25, "?", "b"]]]], {"top": "50 mL"}], ["opt", ["a) 100 mL", "b) 25 mL", "c) 48 mL"]]]}]], "write": [{"k": "gk", "p": [["bar", [["", [[25, "?", "b"], [25, "?", "b"]]]], {"top": "50 mL"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "cup 1"}], ["b10", 0, 2, 0, {"lab": "cup 2"}], ["b10", 0, 1, 0, {"lab": "left"}], {"gap": 80}]]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 5, {"lab": "cup 1"}], ["b10", 0, 2, 5, {"lab": "cup 2"}], {"gap": 90}]]}, {"k": "gk", "p": [["bar", [["", [[25, "25 mL", "b"], [25, "25 mL", "b"]]]], {"top": "50 mL"}], ["opt", ["a) 100 mL", "b) 25 mL", "c) 48 mL"]]]}]}
+ },
+ "youdo-10": {
+  "asks": {"n": 4, "1": "How many 2s make 10?"},
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick 1 size: 2 L.",
+   "Count in 2s to 10: 2, 4, 6, 8, 10.",
+   "That is 5 bottles.",
+   "So 5 bottles of 2 L make 10 L. There are other ways too."
+  ],
+  "why": "Equal bottles make equal groups.",
+  "say": [
+   "Count in 2s,",
+   "or in 5s, to 10.",
+   "5 bottles of 2 L",
+   "= 10 L"
+  ],
+  "answer": "5 bottles of 2 L = 10 L · 2 bottles of 5 L = 10 L. 10 bottles of 1 L works too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? bottles of 2 L = 10 L"]}]], "write": [{"k": "eq", "rows": ["? bottles of 2 L = 10 L"]}, {"k": "eq", "rows": ["? bottles of 2 L = 10 L"]}, {"k": "eq", "rows": ["5 bottles of 2 L = 10 L"]}, {"k": "eq", "rows": ["5 bottles of 2 L = 10 L", "2 bottles of 5 L = 10 L"]}]}
  }
 }

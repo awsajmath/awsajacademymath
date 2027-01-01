@@ -1,10 +1,10 @@
 {
  "slug": "g2-make-decisions",
  "lines": {
+  "a52a59146f": "Prerequisite first: 7 − 3 = 4. Then say it as tens: 7 tens − 3 tens.",
   "e5e64a48ac": "Prerequisite first: 7 + 3 = 10. Then 8 is 3 and 5, so 10 + 5.",
   "7f3bed330b": "Smaller: half of 8 first (4 + 4). Then half of 18.",
   "8358910c3b": "Smaller: compare 40 and 49 first. Then 409 and 490: hundreds the same, look at tens.",
-  "64d90d2181": "Pattern first: count in 5s to 20 on fingers. Ask, how many 5s?",
   "0abc5fec22": "Act it out: push 2 piles of counters together. Ask, did we add or subtract?",
   "7b51cf4291": "Choice of 2: hold up + or − card. Show 2 towers and point to the gap first.",
   "a965f9e47f": "Smaller: 2 + ? = 10 first. Then 52 + ? = 60.",
@@ -26,6 +26,11 @@
   "d276596878": "Give the first step: 65 − 20 = 45 is written. Student adds 1 back.",
   "1e79c1fd9a": "Give the first step: 58 + 20 = 78 is written. Student takes 1 back.",
   "001f042a6f": "Give the first step: 54 + 40 = 94 is written. Student takes 1 back.",
-  "4c8e1f3244": "Fewer: 2 parts first: 45 + 17. Then add 29."
+  "4c8e1f3244": "Fewer: 2 parts first: 45 + 17. Then add 29.",
+  "3a1ef063b2": "Smaller: Faisal has 6, 2 more than Nouf. How many has Nouf? Then 56 and 18.",
+  "520ebba5e3": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "ce3aee9b59": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "5b2a509d36": "Smaller: 20 − 9. Take away 10, put 1 back: 11. Then 64 − 29.",
+  "4c3e030374": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

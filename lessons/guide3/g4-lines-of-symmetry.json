@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Each square needs a partner the same distance from the line.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which squares do you shade?",
    "look_for": {
-    "right": "The mirror image on the right: each shaded square has a partner the same distance from the line (7 squares shaded).",
-    "mistake": "Copies the shape without flipping it, so the squares do not mirror the line."
+    "right": "Rashid: The mirror image on the right: each shaded square has a partner the same distance from the line (7 squares shaded).",
+    "mistake": "Amna: copies the shape and does not flip it."
    }
   },
   {
@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Fold on the slanted line in your mind.",
+   "say": "Fold on the dashed line in your mind.",
    "ask": "Is the dashed line a line of symmetry?",
    "look_for": {
     "right": "Yes",
-    "mistake": "Circles Yes: thinks any line in the middle works."
+    "mistake": "Circles No: does not check that the two halves match."
    }
   },
   {
@@ -166,7 +166,7 @@
   {
    "n": 19,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "ask": "How many lines of symmetry does the hexagon have?",
    "look_for": {
     "right": "1: 1 vertical line from the top vertex. · 2: Yes · 3: 6 · 4: For example a kite or an isosceles trapezoid, with its 1 line drawn.",
     "mistake": "Writes 3 for the hexagon in problem 4: counts only the lines through the corners."
@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Fold on the slanted line in your mind.",
+   "ask": "Is the dashed line a line of symmetry?",
+   "look_for": {
+    "right": "No",
+    "mistake": "Circles Yes: thinks any line in the middle works."
+   }
+  },
+  {
+   "n": 23,
    "say": "In this pentagon, each line goes from a corner to the middle of the opposite side.",
    "ask": "How many lines of symmetry does the pentagon have?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "More than 1 means 2 or more.",
    "ask": "Which shapes have more than 1 line of symmetry?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Picture folding the parallelogram on the dashed line.",
    "ask": "Why is Talal wrong?",
    "look_for": {
@@ -218,12 +227,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Fold on the slanted line in your mind.",
-   "ask": "Is the dashed line a line of symmetry?",
+   "n": 26,
+   "say": "Each colored square needs a partner across each line.",
+   "ask": "If you fold on this line, do the squares match?",
    "look_for": {
-    "right": "No",
-    "mistake": "Circles Yes: thinks any line in the middle works."
+    "right": "The pattern has 2 lines of symmetry. Fold on each line. The colored squares must match.",
+    "mistake": "Makes the pattern match on 1 line only."
    }
   }
  ]

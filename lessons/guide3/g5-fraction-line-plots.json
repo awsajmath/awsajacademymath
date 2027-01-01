@@ -84,20 +84,20 @@
   },
   {
    "n": 10,
-   "say": "3 cups each hold 1/2 liter.",
-   "ask": "What is 3 × 1/2?",
+   "say": "Each X is 1 cup. We use the X's to answer 2 questions.",
+   "ask": "Which cup has the most? Which has the least?",
    "look_for": {
-    "right": "3 × 1/2 = 1 1/2 liters",
-    "mistake": "Writes 3/6: multiplies the top and the bottom by 3."
+    "right": "1: 1 1/2 liters · 2: 3/4 liter",
+    "mistake": "Writes 3 for 1: counts the X's and stops."
    }
   },
   {
    "n": 11,
-   "say": "Count the X's above 5/8.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many ribbons are 5/8 inch?",
    "look_for": {
-    "right": "3 ribbons",
-    "mistake": "Writes 9: counts all the X's, not just the ones above 5/8."
+    "right": "Majid: 3 ribbons",
+    "mistake": "Aisha: counts all the X's."
    }
   },
   {
@@ -130,46 +130,46 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many X marks are above 1?",
    "look_for": {
     "right": "3 strips",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Counts every strip, not only the 1 inch strips."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Where are the first X and the last X?",
    "look_for": {
     "right": "1 3/4 − 3/4 = 1 inch",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Counts the shells, not their lengths."
    }
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "1 X is 1 cup. Add all 4 cups.",
+   "ask": "How many fourths are in 2 liters?",
    "look_for": {
-    "right": "1/4 + 1/4 + 1/2 + 1/2 + 1/2 + 1 = 3 liters",
-    "mistake": "Guesses without looking at the picture."
+    "right": "1/4 + 2/4 + 2/4 + 3/4 = 2 · 1/4 + 1/4 + 2/4 + 4/4 = 2. Check: the 4 numerators add to 8.",
+    "mistake": "Counts the X's and says 4 liters."
    }
   },
   {
    "n": 18,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "What is the total water in all 6 cups?",
+   "ask": "What is 1 3/4 − 3/4?",
    "look_for": {
-    "right": "1: 3 strips · 2: 1 3/4 − 3/4 = 1 inch · 3: 1/4 + 1/4 + 1/2 + 1/2 + 1/2 + 1 = 3 liters",
-    "mistake": "Counting the cups: 6 liters."
+    "right": "1: 3 strips · 2: 1 3/4 − 3/4 = 1 inch · 3: 1/4 + 2/4 + 2/4 + 3/4 = 2 · 1/4 + 1/4 + 2/4 + 4/4 = 2. Check: the 4 numerators add to 8.",
+    "mistake": "2: Counts the shells, not their lengths."
    }
   },
   {
    "n": 19,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "How many strings are 3/4 inch?",
+   "ask": "How many X's go above 3/4?",
    "look_for": {
-    "right": "3 strings",
-    "mistake": "Writes 7: counts all the X's, not just the ones above 3/4."
+    "right": "2 X's at 1/4, 1 at 1/2, 3 at 3/4 · 2 1/4 liters",
+    "mistake": "Writes 3 liters: counts the X's above 3/4, not the milk."
    }
   },
   {
@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Find the total, then share it by 8.",
-   "ask": "How much water goes in each beaker?",
-   "look_for": {
-    "right": "Total: 1/2 + 2 + 1 1/2 = 4 liters. 4 ÷ 8 = 1/2 liter in each beaker.",
-    "mistake": "Writing 4 liters for each beaker."
-   }
-  },
-  {
-   "n": 25,
    "say": "Find the longest and the shortest lace.",
    "ask": "What is 1 3/4 − 1/4?",
    "look_for": {
     "right": "1 3/4 − 1/4 = 1 1/2 feet",
     "mistake": "Writes 1 3/4 feet: gives the longest lace, not the difference."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Draw the shortest X and the longest X first.",
+   "ask": "1 and 1 fourth is how many fourths?",
+   "look_for": {
+    "right": "Longest 7/4 − shortest 2/4 = 1 1/4. The other X's go between these 2, or on them.",
+    "mistake": "Draws an X that is longer than the longest."
    }
   }
  ]

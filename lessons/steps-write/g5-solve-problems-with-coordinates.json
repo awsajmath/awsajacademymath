@@ -15,6 +15,7 @@
   "answer": "3 and 5 tenths = 3.5."
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "P is left of 0. Is its x positive or negative?"},
   "goal": "We find: the coordinates of P.",
   "steps": [
    "Start at 0. Go across the x-axis until you are right under P.",
@@ -49,6 +50,7 @@
   "answer": "7 × 13 = 91."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "How long are the left side and the right side?"},
   "goal": "We find: what is true about opposite sides of a rectangle.",
   "steps": [
    "Top and bottom are opposite: 6 and 6.",
@@ -142,6 +144,7 @@
   "fill": ["40"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Look at the 3 points. Do the x-coordinates change?"},
   "goal": "We decide: does the x-coordinate stay the same on a horizontal line?",
   "steps": [
    "Take 3 points on a horizontal line: (−2, 3), (0, 3), (4, 3).",
@@ -172,6 +175,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "D is level with C. What is its y-coordinate?"},
   "goal": "We find: the coordinates of D.",
   "steps": [
    "D is straight below A. It has the x-coordinate of A: −6.",
@@ -201,6 +205,7 @@
   "fill": ["D (−6, −2)"]
  },
  "youdo-4": {
+  "asks": {"n": 6, "2": "Look at the y of (4, 0). Is it on the line?"},
   "goal": "We find: all the points on the line.",
   "steps": [
    "Both points have y = 4, and the line goes straight across. Every point on it has y = 4.",
@@ -233,43 +238,25 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the 2 top vertices of the square.",
+  "asks": {"n": 4, "1": "Every side is 4. Where do we land if we go up from B?"},
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The bottom side goes from x = −2 to x = 3: 2 + 3 = 5.",
-   "Every side of a square is equal, and A and B are at the bottom. Go up 5 from each one.",
-   "Going up does not change x. It adds 5 to y.",
-   "So y is −1 + 5 = 4. The other vertices are (−2, 4) and (3, 4)."
+   "From −3 to 1 is 4 squares. All sides are 4.",
+   "Go up 4 from B: (1, 5).",
+   "Go up 4 from A: (−3, 5).",
+   "So the other vertices are (1, 5) and (−3, 5). There are other ways too."
   ],
-  "why": "A square has 4 equal sides. Going up changes only y.",
+  "why": "A square has 4 equal sides.",
   "say": [
-   "The side is 5.",
-   "Go up 5 from A.",
-   "Go up 5 from B."
+   "The side AB",
+   "can be the top or the bottom.",
+   "(1, 5) and (−3, 5)"
   ],
-  "answer": "The other 2 vertices are (−2, 4) and (3, 4).",
-  "pic": {
-   "fp": "1h3ubyt",
-   "make": [
-    ["Put counters on a floor grid at A (−2, −1) and B (3, −1).", {"k": "grid", "x": [-4, 6], "y": [-2, 5], "pts": [[-2, -1, "A"], [3, -1, "B"]]}],
-    ["Walk from A to B. Count the steps: 2 steps to x = 0, then 3 more. The side is 5.", {"k": "grid", "x": [-4, 6], "y": [-2, 5], "pts": [[-2, -1, "A"], [3, -1, "B"]], "arrows": [[-2, -1, 3, -1]], "polys": [{"p": [[0.5, -1.5]], "c": "y", "t": "5"}]}],
-    ["All sides of a square are equal. Go 5 steps up from A. Go 5 steps up from B. Put counters there.", {"k": "grid", "x": [-4, 6], "y": [-2, 5], "pts": [[-2, -1, "A"], [3, -1, "B"], [-2, 4, "?"], [3, 4, "?"]], "arrows": [[-2, -1, -2, 3.6, "5"], [3, -1, 3, 3.6, "5"]]}]
-   ],
-   "see": [
-    ["Draw A and B. Join them. This is the bottom side.", {"k": "grid", "x": [-4, 6], "y": [-2, 5], "pts": [[-2, -1, "A (−2, −1)"], [3, -1, "B (3, −1)"]], "polys": [{"p": [[-2, -1], [3, -1]], "c": "b", "dash": 1}]}],
-    ["Find how long the bottom is. From −2 to 0 is 2, from 0 to 3 is 3. 2 + 3 = 5.", {"k": "line", "lo": -4, "hi": 6, "step": 1, "pts": [[-2, "A"], [3, "B"]], "jumps": [[-2, 0, "2", "b"], [0, 3, "3", "b"]]}],
-    ["Every side is 5. Draw the left and right sides 5 squares up.", {"k": "grid", "x": [-4, 6], "y": [-2, 5], "pts": [[-2, -1, "A"], [3, -1, "B"]], "polys": [{"p": [[-2, -1], [3, -1]], "c": "b", "dash": 1}], "arrows": [[-2, -1, -2, 4, "5"], [3, -1, 3, 4, "5"]]}],
-    ["Going up does not change x. It changes y: count 5 up from −1.", {"k": "grid", "x": [-4, 6], "y": [-2, 5], "pts": [[-2, -1, "A"], [3, -1, "B"], [-2, 4, "?"], [3, 4, "?"]], "polys": [{"p": [[-2, -1], [3, -1], [3, 4], [-2, 4]], "c": "o"}]}],
-    ["So read the 2 top corners. Write their coordinates.", "="]
-   ],
-   "write": [
-    {"k": "line", "lo": -4, "hi": 6, "step": 1, "pts": [[-2, "A"], [3, "B"]], "jumps": [[-2, 0, "2", "b"], [0, 3, "3", "b"]]},
-    {"k": "grid", "x": [-4, 6], "y": [-2, 5], "pts": [[-2, -1, "A"], [3, -1, "B"]], "polys": [{"p": [[-2, -1], [3, -1]], "c": "b", "dash": 1}], "arrows": [[-2, -1, -2, 4, "5"], [3, -1, 3, 4, "5"]]},
-    {"k": "grid", "x": [-4, 6], "y": [-2, 5], "pts": [[-2, -1, "A"], [3, -1, "B"], [-2, 4, "?"], [3, 4, "?"]], "polys": [{"p": [[-2, -1], [3, -1], [3, 4], [-2, 4]], "c": "o"}]},
-    {"k": "grid", "x": [-4, 6], "y": [-2, 5], "pts": [[-2, -1, "A"], [3, -1, "B"], [-2, 4, "(−2, 4)", "b"], [3, 4, "(3, 4)", "b"]], "polys": [{"p": [[-2, -1], [3, -1], [3, 4], [-2, 4]], "c": "o"}]}
-   ]
-  }
+  "answer": "(1, 5) and (−3, 5) · (1, −3) and (−3, −3). (−1, 3) and (−1, −1) work too, with A opposite B.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["(1, ?) and (−3, ?)"]}]]], "write": [[{"k": "own", "marks": [["line", 212, 174, 356, 174, "o"], ["dot", 212, 174, "b"], ["dot", 356, 174, "b"], ["t", 307.0, 174, "1", "k", 21], ["t", 230, 193, "1", "k", 24], ["t", 266, 193, "2", "k", 24], ["t", 302, 193, "3", "k", 24], ["t", 338, 193, "4", "k", 24]]}, {"k": "eq", "rows": ["(1, ?) and (−3, ?)"]}], [{"k": "own", "marks": [["dot", 356.0, 30, "r"], ["path", "M356 174V30", "r"], ["t", 406, 30, "(1, 5)", "k", 26]]}, {"k": "eq", "rows": ["(1, 5) and (−3, ?)"]}], [{"k": "own", "marks": [["dot", 356.0, 30, "r"], ["dot", 212.0, 30, "r"], ["path", "M356 174V30M212 174V30", "r"], ["t", 406, 30, "(1, 5)", "k", 26], ["t", 152, 30, "(−3, 5)", "k", 26]]}, {"k": "eq", "rows": ["(1, 5) and (−3, 5)"]}], [{"k": "own", "marks": [["path", "M212 174L356 174L356 30L212 30z", "r"], ["t", 307.0, 174, "1", "k", 21], ["t", 307.0, 30, "5", "k", 21], ["dot", 212.0, 174, "r"], ["dot", 356.0, 174, "r"], ["dot", 356.0, 30, "r"], ["dot", 212.0, 30, "r"], ["path", "M212 174L356 174L356 318L212 318z", "g"], ["t", 209.0, 228, "−3", "k", 21], ["t", 356.0, 228, "1", "k", 21], ["t", 302.0, 318, "−3", "k", 21], ["t", 307.0, 174, "1", "k", 21], ["dot", 212.0, 174, "g"], ["dot", 356.0, 174, "g"], ["dot", 356.0, 318, "g"], ["dot", 212.0, 318, "g"], ["line", 212.0, 174, 356.0, 174, "b"], ["t", 307.0, 174, "1", "k", 21], ["dot", 212.0, 174, "b"], ["dot", 356.0, 174, "b"]]}, {"k": "eq", "rows": ["(1, 5) and (−3, 5)", "(1, −3) and (−3, −3)"]}]]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Mo wrote (−1, −5). What is wrong with the order?"},
   "boxes": ["A", "−5", "−1"],
   "goal": "We find: why Mo is wrong, and we find D.",
   "steps": [
@@ -303,6 +290,7 @@
   "fill": ["D (−5, −1)"]
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Look at A and B. What is the same on this line?"},
   "goal": "We find: the coordinates of C.",
   "steps": [
    "The line is horizontal. A is (−4, 3) and B is (4, 3).",
@@ -340,6 +328,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 3, "2": "Where does the horizontal line meet the y-axis?"},
   "goal": "We find: the coordinates of D.",
   "steps": [
    "The vertical line meets the x-axis at 3. x is 3.",
@@ -374,6 +363,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "Which line gives us the y of M? What is y?"},
   "goal": "We find: the coordinates of M.",
   "steps": [
    "The vertical line meets the x-axis at 2. x is 2.",
@@ -404,6 +394,7 @@
   "fill": ["=M (2, −1)"]
  },
  "ido-2": {
+  "asks": {"n": 3, "1": "D is level with C. Which number is the same: x or y?"},
   "goal": "We find: the coordinates of D.",
   "steps": [
    "A is (−3, 4). D is straight down from A. The x is the same: −3.",
@@ -438,6 +429,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "D is level with C. Which number is the same: x or y?"},
   "goal": "We find: the coordinates of D.",
   "steps": [
    "A is (−4, 2). D is straight down from A. The x is the same: −4.",
@@ -472,6 +464,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Look at E and F. Which number stays the same: x or y?"},
   "goal": "We find: the coordinates of G.",
   "steps": [
    "The line is vertical. E is (2, 4) and F is (2, −3).",
@@ -509,6 +502,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "C is straight down from B. What is the x of C?"},
   "goal": "We find: the coordinates of A and C.",
   "steps": [
    "A is level with B. The y of A is 3.",
@@ -611,6 +605,7 @@
   "fill": ["5"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "Does y change when we move along a horizontal line?"},
   "goal": "We find: the coordinates of the point.",
   "steps": [
    "The line is horizontal. It crosses the y-axis at −2.",
@@ -648,6 +643,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "Where does each line meet its axis? What are x and y?"},
   "goal": "We find: the coordinates of K.",
   "steps": [
    "K is the point where the 2 lines cross.",
@@ -665,6 +661,7 @@
   "keep": [{"k": "own", "marks": [["dot", 164, 212, "r"], ["t", 140, 190, "K", "r", 34]]}, {"k": "own", "marks": [["dot", 164, 212, "r"], ["line", 164, 68, 164, 548, "r"], ["ring", 140, 306, 48, 44]]}, {"k": "own", "marks": [["dot", 164, 212, "r"], ["line", 68, 212, 548, 212, "b"], ["ring", 272, 192, 40, 40]]}, [{"k": "own", "marks": [["dot", 164, 212, "r"], ["t", 140, 190, "K", "r", 34]], "h": 300}, {"k": "gk", "p": [["eq", "K = ({b:−3}, {b:2})", 36]]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which point is level with D? What is the same?"},
   "goal": "We find: the coordinates of D.",
   "steps": [
    "Plot A, B and C.",
@@ -680,5 +677,24 @@
   ],
   "answer": "D is (−4, −3).",
   "keep": [{"k": "grid", "x": [-6, 8], "y": [-5, 7], "pts": [[-4, 6, "A (−4, 6)", "r"], [5, 6, "B (5, 6)", "r"], [5, -3, "C (5, −3)", "r"]], "polys": [], "arrows": []}, [{"k": "grid", "x": [-6, 8], "y": [-5, 7], "pts": [[-4, 6, "A (−4, 6)", "r"], [5, 6, "B (5, 6)", "r"], [5, -3, "C (5, −3)", "r"]], "polys": [], "arrows": [[-4, 6, -4, -4.6, ""]], "h": 290}, {"k": "eq", "rows": ["D = (?, ?)"], "size": 36}], [{"k": "grid", "x": [-6, 8], "y": [-5, 7], "pts": [[-4, 6, "A (−4, 6)", "r"], [5, 6, "B (5, 6)", "r"], [5, -3, "C (5, −3)", "r"]], "polys": [], "arrows": [[-4, 6, -4, -4.6, ""], [5, -3, -5.6, -3, ""]], "h": 290}, {"k": "eq", "rows": ["D = (?, ?)"], "size": 36}], [{"k": "grid", "x": [-6, 8], "y": [-5, 7], "pts": [[-4, 6, "A (−4, 6)", "r"], [5, 6, "B (5, 6)", "r"], [5, -3, "C (5, −3)", "r"], [-4, -3, "D (−4, −3)", "b"]], "polys": [{"p": [[-4, 6], [5, 6], [5, -3], [-4, -3]], "c": "b"}], "arrows": [], "h": 290}, {"k": "gk", "p": [["eq", "D = ({b:−4}, {b:−3})", 36]]}]]
+ },
+ "youdo-8": {
+  "asks": {"n": 4, "2": "On the vertical line, which number is always the same?"},
+  "goal": "We find: 2 more points on each of the 2 lines.",
+  "steps": [
+   "The horizontal line goes across. y is always −2.",
+   "Pick x: 0 and −4. We get (0, −2) and (−4, −2).",
+   "The vertical line goes up and down. x is always 3.",
+   "So (3, 4) and (3, 0) are on the vertical line."
+  ],
+  "why": "All points on a horizontal line have the same y.",
+  "say": [
+   "On a vertical line,",
+   "x stays the same.",
+   "vertical: (3, 4),",
+   "(3, 0)"
+  ],
+  "answer": "Horizontal: (0, −2), (−4, −2) · vertical: (3, 4), (3, 0). Horizontal: y is −2. Vertical: x is 3.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["horizontal: (?, −2), (?, −2)"]}]], "write": [{"k": "eq", "rows": ["horizontal: (?, −2), (?, −2)"]}, {"k": "eq", "rows": ["horizontal: (0, −2), (−4, −2)"]}, {"k": "eq", "rows": ["horizontal: (0, −2), (−4, −2)"]}, {"k": "eq", "rows": ["horizontal: (0, −2), (−4, −2)", "vertical: (3, 4), (3, 0)"]}]}
  }
 }

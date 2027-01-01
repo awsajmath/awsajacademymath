@@ -18,7 +18,7 @@
   const GO = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
   const plural = (n, w) => n + ' ' + w + (n === 1 ? '' : 's');
   const short = iso => { if (!iso) return ''; const a = iso.split('-').map(Number); return a[2] + ' ' + M[a[1] - 1]; };
-  const span = (a, z) => (!a ? '' : a === z || !z ? short(a) : short(a) + ' to ' + short(z));
+  const span = (a, z) => (!a ? '' : a === z || !z ? short(a) : short(a) + ' to ' + short(z).replace(' ', '\u00a0'));
   const stTxt = t => String(t || '').replace(/\*/g, '').replace(/(\d) x (\d)/g, '$1 \u00d7 $2');
   const wks = w => (w[0] === w[1] ? w[0] : w[0] + '\u2013' + w[1]);
 
@@ -36,7 +36,7 @@
   const h = React.createElement;
 
   // ---------- one lesson, one line
-  function MaPcRow({ gid, st, cl, wk, date, why, whyText, attrs, now, big: bigNow }) {
+  function MaPcRow({ gid, st, cl, wk, date, why, whyText, attrs, now, today, big: bigNow }) {
     const sup = useMaSup(), [mr, setMr] = useMaMrOpen(), [spop, setSpop] = React.useState(null), [open, setOpen] = React.useState(false), [bg, setBig] = React.useState(null), big = bg == null ? !!bigNow : bg;
     const sl = maSlugOf(cl), chain = (sup && sl && sup[sl]) || [], a = Object.assign({}, attrs || {}), cls = a.className || ''; delete a.className;
     const chips = chain.length ? h('span', { key: 'sup', className: 'll-sup', 'data-support-chain': sl }, h('small', null, 'Support'),
@@ -47,8 +47,8 @@
     return h(React.Fragment, null,
       h('div', Object.assign({ className: 'pc-row' + (now ? ' now' : '') + (open ? ' open' : '') + (big ? ' big' : '') + (cls ? ' ' + cls : ''), 'data-pc-row': sl || '' }, a),
         h('span', { className: 'pc-w' }, wk || ''), h('span', { className: 'pc-d' }, date || ''),
-        h('div', { className: 'pc-t', title: st.n + (whyText ? ' \u00b7 ' + whyText : '') }, h('b', { role: 'button', tabIndex: 0, 'data-pc-big': 1, 'aria-expanded': big, title: big ? 'Back to one line' : 'Show this lesson big', onClick: () => setBig(!big), onKeyDown: e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setBig(!big); } } }, st.n),
-          st.g && st.g !== gid && wk ? h('span', { className: 'pc-why' }, (GN[st.g] || st.g) + ' lesson') : null, why ? h('span', { className: 'pc-why' }, why) : null),
+        h('div', { className: 'pc-t', title: st.n + (whyText ? ' \u00b7 ' + whyText : '') }, h('b', { role: 'button', tabIndex: 0, 'data-pc-big': 1, 'aria-expanded': big, title: big ? 'Back to one line' : 'Show this lesson big', onClick: () => setBig(!big), onKeyDown: e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setBig(!big); } } }, st.n), window.AwsajTwoDays ? window.AwsajTwoDays.Chip(h, sl) : null,
+          st.g && st.g !== gid && wk ? h('span', { className: 'pc-why' }, (GN[st.g] || st.g) + ' lesson') : null, why ? h('span', { className: 'pc-why' }, why) : null, today ? h('em', { className: 'pc-nw', 'data-now-chip': 'lesson' }, 'Today') : null),
         h('div', { className: 'pc-b ll-lb ll-lb3' }, cl ? maRowGroups(cl, more, chips) : [h('span', { key: 'n', className: 'll-none' }, 'Not built yet'), h('span', { key: 'm', className: 'll-g ll-g-help' }, h('span', { className: 'll-gb' }, more, chips))]),
         h('button', { type: 'button', className: 'pc-more', 'data-pc-more': 1, 'aria-expanded': open, onClick: () => setOpen(!open) }, open ? 'Less' : 'More', h('i', { 'aria-hidden': 'true' }, '\u25be'))),
       mr ? h(MaMoreRes, { gid: st.g || gid, st, chain, sl, onClose: () => setMr(false) }) : null,
@@ -86,10 +86,13 @@
           strand: sl, strandName: U.strand || sl, strandDay: sE ? sE.iso : '', pre: at(preE), hasPre: !!preE, post, hasPost: !!postE,
           from: I.first.b !== c ? I.first : null, goes: I.last.b !== c ? I.last : null, ends: I.end.b !== c && I.last.b === c ? I.end : null }; });
       const others = rows.filter(r => r.other || !(P.main || []).includes(r.id));
+      // a unit too small for a heading of its own (its lessons sit in More lessons): its challenge task shows there
+      // (K.MD.4 and G1.OA.2 have only one or two lessons in a year and no challenge task or family page, so no buttons)
+      const small = [...new Set(others.map(r => r.id))].filter(id => id && UN[id] && !['K.MD.4', 'G1.OA.2'].includes(id) && !plan.order.some(k => (plan.blocks[k].main || []).includes(id))).map(id => ({ id, name: UN[id].name || id }));
       // the weekly quiz of a week goes with the unit that has the week's last lesson; weeks with no unit lesson, with More lessons
       const quiz = {}; if (u.kind !== 'enrich') rows.forEach(r => { const own = !r.other && (P.main || []).includes(r.id); if (own) quiz[r.wk] = r.id; else if (!quiz[r.wk]) quiz[r.wk] = 'other'; });
-      return { c, P, u, key, col: MA_TILE_COL[key] || '#E9E2D3', code: u.kind === 'enrich' ? 'E' : 'D' + (P.bi + 1), name: u.n, rows, w, d0, d1: near ? exIso : rows.length ? rows[rows.length - 1].iso : last(w[1]), stat: stat([w[0], near ? exE.wk : w[1]]),
-        n: W ? W.distinct(rows.map(r => String(r.st.n).toLowerCase())).length : rows.length, units, others, quiz, exE, exIso, DX };
+      return { c, P, u, key, col: maBlockCol(grade.id, c, key) || '#E9E2D3', code: u.kind === 'enrich' ? 'E' : 'D' + (P.bi + 1), name: u.n, rows, w, d0, d1: near ? exIso : rows.length ? rows[rows.length - 1].iso : last(w[1]), stat: stat([w[0], near ? exE.wk : w[1]]),
+        n: W ? W.distinct(rows.map(r => String(r.st.n).toLowerCase())).length : rows.length, units, others, small, quiz, exE, exIso, DX };
     });
   }
   const STX = { done: '\u2713 Taught', now: 'This week', later: 'Later' };
@@ -106,7 +109,7 @@
     React.useEffect(() => { setUsel({}); setOpen({}); setSd(0); setSr(0); setWo({}); }, [grade.id]);
     const b = B.find(q => q.c === sel) || B[0];
     // the unit shown: the one tapped, else this week's, else the first
-    const defU = q => { const t = q.rows.find(r => r.wk === wkNow && !r.other && q.units.some(u => u.id === r.id)); if (t) return t.id; const n = q.units.find(u => maWn(u.w[0]) <= now && now <= maWn(u.w[1])); return n ? n.id : q.units.length ? (q.stat === 'now' && (q.units.find(u => maWn(u.w[0]) > now) || q.units[q.units.length - 1]).id) || q.units[0].id : 'other'; };
+    const defU = q => { const T0 = AWn ? AWn.today() : '', wr = q.rows.filter(r => r.wk === wkNow), t = wr.find(r => r.iso >= T0) || wr[wr.length - 1]; if (t) return !t.other && q.units.some(u => u.id === t.id) ? t.id : 'other'; const n = q.units.find(u => maWn(u.w[0]) <= now && now <= maWn(u.w[1])); return n ? n.id : q.units.length ? (q.stat === 'now' && (q.units.find(u => maWn(u.w[0]) > now) || q.units[q.units.length - 1]).id) || q.units[0].id : 'other'; };
     const uid = q => { const v = usel[q.c]; return v && (v === 'other' ? q.others.length : q.units.some(u => u.id === v)) ? v : defU(q); };
     const pickU = (c, id) => { setUsel(v => Object.assign({}, v, { [c]: id })); if (c !== sel) choose(c); };
     const show = id => setTimeout(() => { const e = id ? document.querySelector(id) : box.current; if (!e) return; const top = document.getElementById('maTop'), off = (top && /sticky|fixed/.test(getComputedStyle(top).position) ? top.getBoundingClientRect().height : 0) + 12, y = e.getBoundingClientRect().top; if (y < off || y > innerHeight * 0.55) window.scrollBy({ top: y - off, behavior: 'smooth' }); }, 60);
@@ -117,14 +120,20 @@
       window.__maShowLesson = f; return () => { if (window.__maShowLesson === f) window.__maShowLesson = null; }; });
 
     // ---------- the pieces the views share
-    const row = (r, o) => h(MaPcRow, Object.assign({ key: r.c + '-' + r.j, gid: grade.id, st: r.st, cl: r.cl, wk: r.wk, date: fmt(r.iso), now: r.wk === wkNow, big: tab === 'teach' && r.wk === wkNow, why: r.other ? r.why : null, whyText: r.other ? r.whyText : '',
+    // "This week" on the domain, on the unit and "Today" on the lesson are one chip (Tim, 26 Dec). No lesson that day: no Today chip.
+    // A week with no lesson (a slow pacing, or PK): the chip stays on the unit the week falls in
+    const TODAY = AWn ? AWn.today() : '', hasNow = L => L.some(r => r.wk === wkNow), wkChip = on => (on ? h('em', { className: 'pc-nw', 'data-now-chip': 'unit' }, STX.now) : null);
+    // a lesson added to this pacing after its week had passed (st.ad, lessons/_kit/pacing_priority.py): to catch up this year
+    const late = r => !!(r.st.ad && r.iso && r.iso < r.st.ad), LATE = 'New on this pacing. Its week has passed: teach it on a free day',
+      D2 = 'The second day of this lesson';   // st.d2, lessons/_kit/pacing_january.py
+    const row = (r, o) => h(MaPcRow, Object.assign({ key: r.c + '-' + r.j, gid: grade.id, st: r.st, cl: r.cl, wk: r.wk, date: fmt(r.iso), now: r.wk === wkNow, today: !!r.iso && r.iso === TODAY, big: tab === 'teach' && r.wk === wkNow, why: late(r) ? 'Catch-up' : r.st.d2 ? 'Day 2' : r.other ? r.why : null, whyText: late(r) ? LATE : r.st.d2 ? D2 : r.other ? r.whyText : '',
       attrs: { className: r.other ? 'o' : '', 'data-lesson-row': r.j, 'data-lesson-unit': r.other ? '' : r.id, 'data-other': r.other ? r.why || '' : undefined, 'data-week': r.wk, 'data-date': r.iso, 'data-block': r.c } }, o || {}));
     const quizO = (P, wk) => (A && A.weeklyQuiz && x.asA ? A.weeklyQuiz(WQ, grade.id, P, maWn(wk)) : null);
     const quizF = (P, wk) => { const q = quizO(P, wk); return q && q.paper ? ['PDF', q.paper, q.key] : null; };
     const quizT = (P, wk) => { const q = quizO(P, wk); return (q && q.topic) || ''; };   // what it tests
     const unitF = (id, P, k) => { const ut = A ? A.unitTests(T, id, P)[0] : null, f = ut ? A.pick(ut.links) : {}; return f[k] ? [['PDF', f[k], f[k + 'Key']]] : []; };
     const strandF = (sl, f) => (f = A && sl ? A.pick(A.strandTest(T, sl)) : {}, [['Form A', f.A, f.AKey], ['Form B', f.B, f.BKey]]);
-    const examF = q => (q.DX && q.DX.pre ? [['Version A', q.DX.pre, q.DX.preKey], ['Version B', q.DX.post, q.DX.postKey]] : []);
+    const examF = q => (A && q.DX && q.DX.pre ? A.examForms(q.DX) : []);
     const quizRow = (q, wk) => { const f = quizF(pace, wk); return f ? h(Test, { key: 'q' + wk, title: 'Weekly check-in quiz' + (quizT(pace, wk) ? ': ' + quizT(pace, wk) : ''), date: wk + ' \u00b7 end of the week', forms: [f], now: wk === wkNow, attrs: { 'data-week-quiz': wk } }) : null; };
     const lessons = (q, L, id) => L.map((r, i) => { const end = !L[i + 1] || L[i + 1].wk !== r.wk; return h(React.Fragment, { key: i }, row(r), end && q.quiz[r.wk] === id ? quizRow(q, r.wk) : null); });
     const isLast = (q, u) => u === q.units[q.units.length - 1];
@@ -133,7 +142,7 @@
     const again = q => (q.exE ? [...new Set(q.units.map(u => (x.UN[u.id] || {}).strand_slug).filter(Boolean))].map(sl => { const f = strandF(sl).filter(z => z[1]); return f.length ? h(Test, { key: 'ag' + sl, title: 'Strand assessment again: ' + x.strandName(sl), date: 'after the domain assessment', note: 'to show growth \u00b7 required for Intervention groups, before the domain assessment', forms: [f[f.length - 1]], attrs: { 'data-strand-again': sl } }) : null; }) : null);
     const blockName = c => { const q = B.find(z => z.c === c); return q ? q.code + ' ' + q.name : ''; };
     const inside = (q, id) => { const u = q.units.find(z => z.id === id);
-      if (!u) return h('div', { className: 'pc-in' }, h(Head), lessons(q, q.others, 'other'), q.units.length ? null : [exam(q), again(q)]);
+      if (!u) return h('div', { className: 'pc-in' }, h(Head), lessons(q, q.others, 'other'), q.units.length ? null : [exam(q), again(q)], moreMix(q));
       return h('div', { className: 'pc-in', 'data-unit-lessons': id },
         u.from ? h('p', { className: 'pc-note' }, 'This unit began in ' + blockName(u.from.b) + ', ' + u.from.wk + '.') : null,
         u.strand ? h(Test, { req: true, title: 'Strand assessment: ' + u.strandName, date: fmt(u.strandDay || u.d0), forms: strandF(u.strand), attrs: { 'data-strand-row': u.strand, 'data-unit-assess': id } }) : null,
@@ -146,33 +155,59 @@
     const uhead = (t, s, isNow, extra) => h('div', { className: 'pc-uh' }, h('b', null, t), h('span', null, s), extra || null, isNow ? h('em', null, 'This week') : null);
     const uline = u => span(u.d0, u.d1) + ' \u00b7 ' + wks(u.w) + ' \u00b7 ' + plural(u.n, 'lesson');
     const check = u => (x.ckHtml ? h('span', { className: 'pc-ck', dangerouslySetInnerHTML: { __html: x.ckHtml(u.id) } }) : null);
+    // the unit's challenge task: Paper, On the board and Key in a small pop-up (home/challenge.js). In the domain's last unit the
+    // pop-up also has the domain's explain pages (Tim, 25 Dec); a domain with no units of its own has a button with only those
+    const exOf = q => (q && q.exE && q.DX && q.DX.explain ? { name: q.name, x: q.DX.explain } : null);
+    const chal = (u, full, ex) => h('button', { key: u.id, type: 'button', className: 'pc-chal', 'data-challenge': u.id, 'data-challenge-name': u.name, 'data-challenge-explain': ex ? JSON.stringify(ex) : undefined, 'aria-haspopup': 'dialog', 'aria-expanded': 'false', title: 'Challenge: one open task for this unit. For early finishers, or the whole class at the end' }, '\u2605 Challenge' + (full ? ': ' + u.name : ''));
+    // the family page: one PDF in English and Arabic to send home (Tim, 26 Dec; lessons/_kit/family/build.js), opened in
+    // our PDF page (lessons/tests/view.js), which has Print and Feedback. Every unit has one, and
+    // every domain, shown in the last unit of the last block of that domain. The file name comes from the id: G3.NF.1 = g3/nf-1.pdf
+    const famA = (id, name, what) => { const p = id.toLowerCase().split('.'); return h('a', { key: 'fam' + id, className: 'pc-fam', 'data-family': id, href: 'lessons/tests/view.html?paper=lessons/family/' + p[0] + '/' + (p[2] ? p[1] + '-' + p[2] : 'domain-' + p[1]) + '.pdf', target: '_blank', rel: 'noreferrer',
+      title: 'Family page: one page in English and Arabic to send home ' + what + '. Key words, and one easy activity to do together.' }, 'Family page' + (name ? ': ' + name : '')); };
+    // PK's blocks are topics, not domains, so a domain's page goes with the last block that teaches it
+    const domOf = q => (q.u.kind === 'domain' ? q.u.dom : grade.id === 'PK' && q.units.length ? q.units[0].id.split('.')[1] : '');
+    const DOMN = { CC: 'Counting', OA: 'Adding and taking away', MD: 'Measurement', G: 'Shapes' };
+    const famDom = q => { const d = domOf(q); return d && !B.slice(B.indexOf(q) + 1).some(z => domOf(z) === d) ? famA(grade.id + '.' + d, grade.id === 'PK' ? 'all of ' + (DOMN[d] || d) : 'whole domain', q.u.kind === 'domain' ? 'at the end of the domain ' + q.name : 'after the last unit of this topic') : null; };
     const chart = (cls, l1, c1, l2, c2, l3, c3, st) => h('div', { className: 'pc-one ' + cls, style: st }, [[l1, c1, 'do'], [l2, c2, 'un'], [l3, c3, 'le']].map(([l, c, k], i) => h('div', { key: k, className: 'pc-rw ' + k }, h('div', { className: 'pc-rl' }, h('i', null, i + 1), l), c)));
     const bar = (t, s, r) => h('div', { className: 'pc-bar' }, h('h2', null, t), h('span', null, s), r || null);
+    // PK4: what each color means (index.html MA_PK_KEY)
+    const kinds = grade.id === 'PK' ? h('ul', { className: 'pc-kinds', 'aria-label': 'What the colors mean' }, MA_PK_KEY.map(([k, t]) => h('li', { key: k }, h('i', { style: { background: MA_TILE_COL[k] }, 'aria-hidden': 'true' }), t))) : null;
     const nowBtn = h('button', { type: 'button', className: 'pc-now', 'data-gp-thisweek': wkNow, onClick: toNow }, 'Go to this week');
-    const domCells = h('div', { className: 'pc-cells' + (B.length > 9 ? ' many' : ''), lang: 'en' }, B.map(q => h('button', { key: q.c, type: 'button', className: 'pc-cell' + (q === b ? ' on' : ''), style: vars(q), 'data-unit': q.c, 'aria-pressed': q === b, onClick: () => choose(q.c) },
-      h('span', { className: 'k' }, q.code, h('em', { className: q.stat }, STX[q.stat])), h('b', null, q.name), h('small', null, h('strong', null, span(q.d0, q.d1)), wks(q.w) + ' \u00b7 ' + plural(q.n, 'lesson')))));
+    // mixed review days: the last weeks name them as days; the ones with no date yet stand under the list (lessons/_kit/calendar_june.py)
+    const MIX = /^Mixed review (\d+)$/, noun = q => (q.rows.length && q.rows.every(r => MIX.test(r.st.n || '')) ? 'review day' : 'lesson');
+    const moreMix = q => { if (q.u.kind !== 'enrich') return null; const dated = q.rows.map(r => (MIX.exec(r.st.n || '') || [])[1]), L = [];
+      for (let n = 1; n <= 40; n++) { const c = customLesson(grade.id, 'Mixed review ' + n); if (c && c.path && !dated.includes(String(n))) L.push([n, c.path]); }
+      return L.length ? h('div', { className: 'pc-mix', 'data-more-review': L.length }, h('b', null, dated.some(Boolean) ? 'More review days' : 'Mixed review days'), h('span', null, 'No date. Use one on any support day.'),
+        h('div', null, L.map(([n, p]) => h('a', { key: n, href: p, 'aria-label': 'Mixed review ' + n }, n)))) : null; };
+    const domCells = h('div', { className: 'pc-cells' + (B.length > 9 ? ' many' : ''), lang: 'en' }, B.map(q => h('button', { key: q.c, type: 'button', className: 'pc-cell st-' + q.stat + (q === b ? ' on' : ''), style: vars(q), 'data-unit': q.c, 'aria-pressed': q === b, onClick: () => choose(q.c) },
+      h('span', { className: 'k' }, q.code, h('em', { className: q.stat }, STX[q.stat])), h('b', null, q.name), h('small', null, h('strong', null, span(q.d0, q.d1)), ' ', wks(q.w) + ' \u00b7 ' + plural(q.n, noun(q))))));
     const unitCells = (q, all) => { const id = uid(q); return h('div', { className: 'pc-cells' }, q.units.map(u => h('button', { key: u.id, type: 'button', className: 'pc-cell' + (id === u.id ? ' on' : ''), 'data-gp-unit': u.id, 'aria-pressed': id === u.id, onClick: () => pickU(q.c, u.id) },
-      h('span', { className: 'n' }, u.k), h('b', null, u.name), h('small', null, uline(u)))),
-      all && q.others.length ? h('button', { type: 'button', className: 'pc-cell' + (id === 'other' ? ' on' : ''), 'data-gp-unit': 'other', 'aria-pressed': id === 'other', onClick: () => pickU(q.c, 'other') }, h('span', { className: 'n' }, '+'), h('b', null, q.units.length ? 'More lessons' : 'All lessons'), h('small', null, plural(q.others.length, 'lesson') + (q.units.length ? ' \u00b7 reviews and extras' : ''))) : null,
+      h('span', { className: 'n' }, u.k), wkChip(hasNow(u.rows) || (!hasNow(q.rows) && maWn(u.w[0]) <= now && now <= maWn(u.w[1]))), h('b', null, u.name), h('small', null, uline(u)))),
+      all && q.others.length ? h('button', { type: 'button', className: 'pc-cell' + (id === 'other' ? ' on' : ''), 'data-gp-unit': 'other', 'aria-pressed': id === 'other', onClick: () => pickU(q.c, 'other') }, h('span', { className: 'n' }, '+'), wkChip(hasNow(q.others)), h('b', null, q.units.length ? 'More lessons' : noun(q) === 'lesson' ? 'All lessons' : 'All review days'), h('small', null, plural(q.others.length, noun(q)) + (q.units.length ? ' \u00b7 reviews and extras' : ''))) : null,
       all && q.exE ? h('button', { type: 'button', className: 'pc-cell as', 'data-gp-exam': q.exE.key, onClick: () => { pickU(q.c, q.units.length ? q.units[q.units.length - 1].id : 'other'); show('#maLessonList [data-block-stop]'); } }, h('span', { className: 'n' }, '\u2605'), h('b', null, 'Domain assessment'), h('small', null, 'Required \u00b7 ' + fmt(q.exIso))) : null); };
+    // a week with no new lesson: say so over the rows, with the day of the next lesson (audit 26 Dec)
+    const noNew = () => { const all = B.flatMap(q => q.rows); if (all.some(r => r.wk === wkNow)) return null;
+      const n = all.filter(r => r.iso && r.iso >= TODAY).sort((p, q) => (p.iso < q.iso ? -1 : p.iso > q.iso ? 1 : 0))[0];
+      return h('div', { className: 'pc-nn', 'data-no-new': wkNow }, h('b', null, 'This week \u00b7 ' + wkNow), h('span', null, 'No new lesson. Catch up, or practice a unit that was hard.'),
+        n ? h('button', { type: 'button', className: 'pc-now w', 'data-next-lesson': n.iso, onClick: () => { pickU(n.c, !n.other && B.find(q => q.c === n.c).units.some(u => u.id === n.id) ? n.id : 'other'); show('#maLessonList [data-date="' + n.iso + '"]'); } }, 'Next lesson: ' + fmt(n.iso)) : null); };
     const nUnits = B.reduce((n, q) => n + q.units.length, 0);
 
     // ---------- Teach
     const teach = () => { const id = uid(b), u = b.units.find(z => z.id === id), nw = u ? u.rows.some(r => r.wk === wkNow) : b.others.some(r => r.wk === wkNow);
-      return h(React.Fragment, null, bar('The year, in order', 'Tap a domain, then a unit.', nowBtn),
+      return h(React.Fragment, null, bar('The year, in order', 'Tap a domain, then a unit.', nowBtn), noNew(), kinds,
         chart('', 'Domain', domCells, 'Unit', unitCells(b, true), 'Lessons', h('div', { className: 'pc-le', id: 'maLessonList', 'data-kind': b.u.kind || '', tabIndex: -1 },
-          u ? uhead(u.name, uline(u), nw, check(u)) : uhead(b.units.length ? 'More lessons' : b.name, plural(b.others.length, 'lesson') + (b.units.length ? ' \u00b7 reviews, and lessons outside these units' : ''), nw), inside(b, id)), vars(b))); };
+          u ? uhead(u.name, uline(u), nw, [famA(u.id, '', 'with this unit'), isLast(b, u) ? famDom(b) : null, h(React.Fragment, { key: 'ch' }, chal(u, false, isLast(b, u) ? exOf(b) : null)), h(React.Fragment, { key: 'ck' }, check(u))]) : uhead(b.units.length ? 'More lessons' : b.name, plural(b.others.length, noun(b)) + (b.units.length ? ' \u00b7 reviews, and lessons outside these units' : ''), nw, b.small.flatMap(u => [famA(u.id, u.name, 'with this unit'), chal(u, true)]).concat(b.units.length ? [] : [famDom(b)], !b.units.length && exOf(b) ? [chal({ id: 'explain:' + b.c, name: b.name }, true, exOf(b))] : [])), inside(b, id)), vars(b))); };
     // ---------- Quarters: a unit in every quarter it is taught in
     const quarters = () => { const W = (window.PACING || {}).weekDates || {}, QL = { Q1: 'Sep to Oct', Q2: 'Nov to Dec', Q3: 'Jan to Mar', Q4: 'Apr to Jun' }, qOf = w => (W[w] || {}).q || 'Q1', Q = ['Q1', 'Q2', 'Q3', 'Q4'], inQ = (w, q) => Q.indexOf(qOf(w[0])) <= Q.indexOf(q) && Q.indexOf(q) <= Q.indexOf(qOf(w[1]));
-      return h(React.Fragment, null, bar('The year in four quarters', 'Tap a unit to open its lessons. The date is its first lesson.'),
+      return h(React.Fragment, null, bar('The year in four quarters', 'Tap a unit to open its lessons. The date is its first lesson.'), kinds,
         h('div', { className: 'pc-qs' }, Q.map(k => h('section', { key: k, className: 'pc-q' + (qOf(wkNow) === k ? ' now' : ''), 'data-quarter': k }, h('h3', null, k, h('small', null, QL[k]), qOf(wkNow) === k ? h('em', null, 'Now') : null),
           B.filter(q => inQ(q.w, k)).map(q => h('div', { key: q.c, className: 'pc-qd', style: vars(q), 'data-plan-domain': q.c }, h('b', null, q.name, h('small', null, (qOf(q.w[0]) !== k ? 'continues \u00b7 ' : '') + span(q.d0, q.d1) + ' \u00b7 ' + wks(q.w))),
             q.units.filter(u => inQ(u.w, k)).map(u => h('button', { key: u.id, type: 'button', 'data-plan-unit': u.id, className: u.rows.some(r => r.wk === wkNow) ? 'now' : '', onClick: () => { setTab('teach'); pickU(q.c, u.id); show(); } }, u.name, h('span', null, short(u.d0)))),
-            !q.units.length ? h('button', { type: 'button', onClick: () => { setTab('teach'); pickU(q.c, 'other'); show(); } }, 'Review and go further', h('span', null, wks(q.w))) : null,
+            !q.units.length ? h('button', { type: 'button', title: 'Review and go further: open the lessons of ' + q.name + '.', onClick: () => { setTab('teach'); pickU(q.c, 'other'); show(); } }, 'Review and go further', h('span', null, wks(q.w))) : null,
             q.exE && qOf(q.exE.wk) === k ? h('div', { className: 'x' }, 'Domain assessment', h('span', null, short(q.exIso))) : null)))))); };
     // ---------- Units: every unit on one line; a tap opens its lessons in place
     const units = () => h(React.Fragment, null, bar(plural(nUnits, 'unit'), 'Tap a unit to open its lessons.', Object.values(open).some(Boolean) ? h('button', { type: 'button', className: 'pc-now w', 'data-fold-all': 'close', onClick: () => setOpen({}) }, 'Close all') : null),
-      h('div', { className: 'pc-one pc-ul' }, h('div', { className: 'pc-ug h', 'aria-hidden': 'true' }, ['', 'Unit', 'Dates', 'Weeks', 'Lessons', 'Pre-assessment', 'Post-assessment', ''].map((t, i) => h('span', { key: i }, t))),
+      kinds, h('div', { className: 'pc-one pc-ul' }, h('div', { className: 'pc-ug h', 'aria-hidden': 'true' }, ['', 'Unit', 'Dates', 'Weeks', 'Lessons', 'Pre-assessment', 'Post-assessment', ''].map((t, i) => h('span', { key: i }, t))),
         B.flatMap(q => q.units.map(u => ({ q, u, id: u.id })).concat(q.units.length || !q.others.length ? [] : [{ q, u: null, id: 'other' }])).map(({ q, u, id }) => { const k = q.c + '|' + id, on = !!open[k], o = u || { name: q.name, d0: q.d0, d1: q.d1, w: q.w, n: q.n, rows: q.others };
           const post = !u ? '\u2013' : u.hasPost ? fmt(u.post) : u.goes ? 'in ' + (B.find(z => z.c === u.goes.b) || {}).code : isLast(q, u) && q.exE || q.exE ? 'Domain, ' + short(q.exIso) : '\u2013';
           return h('div', { key: k, className: 'pc-uu' + (on ? ' open' : ''), style: vars(q) }, h('button', { type: 'button', className: 'pc-ug', 'data-units-row': id, 'data-units-block': q.c, 'aria-expanded': on, onClick: () => setOpen(v => Object.assign({}, v, { [k]: !on })) },
@@ -224,7 +259,7 @@
           type('unit', false, 'Unit assessments: ' + u.name, h(React.Fragment, null, h('b', null, 'Before'), ' shows what students already know. ', h('b', null, 'After'), ' shows what they learned in this unit.'), '', null, null, [h(React.Fragment, { key: 'h' }, gh),
             uRow('pre', 'Before', u.hasPre ? fmt(u.pre) : '', u.id), uRow('post', 'After', u.hasPost ? fmt(u.post) : 'optional: the domain assessment takes its place', u.id)]),
           type('week', false, 'Weekly quizzes', 'A short check of the new lessons at the end of each week, with a little review. Tap a week to see the lessons it tests.', '', null, null, wk.length ? [h(React.Fragment, { key: 'h' }, gh), wk.map(wRow)] : h('p', { className: 'pc-note' }, 'No weekly quizzes in this unit.'))); }
-      return h(React.Fragment, null, bar('Assessments, unit by unit', 'Tap a domain, then a unit.', nowBtn),
+      return h(React.Fragment, null, bar('Assessments, unit by unit', 'Tap a domain, then a unit.', nowBtn), kinds,
         chart('', 'Domain', domCells, 'Unit', unitCells(b, !b.units.length), 'Assess', h('div', { className: 'pc-le', 'data-assess-unit': u ? u.id : '' }, u ? uhead(u.name, uline(u), u.rows.some(r => r.wk === wkNow), check(u)) : uhead(b.name, ''), body), vars(b))); };
     // --hc: the Help column, as wide as this grade's support chips need (one for each grade below; a domain can hold a lesson from the next grade), so the names get the rest
     return h('div', { className: 'pc', ref: box, 'data-pc-tab': tab, style: { '--hc': 121 + 26 * Math.max(0, GO.indexOf(grade.id), ...b.rows.map(r => GO.indexOf(r.st.g))) + 'px' } }, !x.asA ? h('p', { className: 'pc-note' }, 'Loading the lessons\u2026') : (({ quarters, units, std: standards, assess })[tab] || teach)(), AWn && x.asA && tab !== 'std' ? AWn.Rule(h) : null);

@@ -79,3 +79,9 @@ def lessons():
     L[g] = lesson(g, [('The parts of a thing', s.chThing(), [s.thing(o[0], 1), s.thing(o[1])], [s.thing(o[2]), s.thing(o[3]), s.drawn(1), s.drawn(2 if 1 not in o[:5] else 0)]), ('The part-whole model', s.chMod(6, 3), [s.mod([5, 3], 1), s.mod([8, 4])], [s.mod([9, 6]), s.mod([4, 5, 2]), s.mod([7, 5], draw=True), s.mod([10, 8], draw=True)]),
         ('Is it right?', s.chRt(9, 4), [s.right([7, 3], False, 1), s.right([6, 6], True)], [s.right([12, 5], False), s.right([8, 9], True), s.fix([9, 2]), s.fix([13, 6])])], [s.mod([11, 4]), s.mod([6, 8], draw=True)], I[g])
     return L
+
+# ---- the skill pages (skill.py): new problems for each type
+def skill_more():
+    s, t = Pt('k skill page'), Pt('g1 skill page')
+    return {'k-introduce-parts-and-wholes': [[s.see(1, 3), s.see(5, 2), s.see(3, 3), s.see(7, 1), s.see(4, 5), s.see(4, 2, draw=True), s.see(1, 5, draw=True)], [s.mod([2, 2]), s.mod([6, 3]), s.mod([1, 4]), s.mod([5, 5]), s.mod([3, 4]), s.mod([2, 6], draw=True), s.mod([8, 1], draw=True)], [s.right([4, 5], True), s.right([3, 2], False), s.fix([6, 2]), s.right([5, 1], True), s.right([4, 4], False)]],
+            'g1-introduction-to-parts-and-whole': [[], [t.mod([6, 5]), t.mod([10, 3]), t.mod([9, 9]), t.mod([12, 4]), t.mod([3, 6, 4]), t.mod([8, 7]), t.mod([5, 9], draw=True), t.mod([13, 5], draw=True)], []]}

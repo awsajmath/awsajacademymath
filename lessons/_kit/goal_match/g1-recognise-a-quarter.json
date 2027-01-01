@@ -1,0 +1,365 @@
+{
+ "id": "G1_Recognise_a_quarter",
+ "module": "g1_recognise_a_quarter",
+ "gap": "The Exit asks students to write 1/4 with numbers. No I Do, We Do or You Do wrote it.",
+ "new": {
+  "ido-2": {
+   "item": "dict(OLD, prompt=\"Does this show a fourth? Circle. Write the fraction.\", work=yes_no() + AN(fr(\"1/{S}\"), \"4\"), a=\"Yes. 4 equal triangles. 1 is shaded: 1/4.\", notes=\"Cut a paper square on both diagonals. The 4 triangles are the same size. 1 is shaded: a fourth. WRITE it big: 1 on top for 1 shaded part, 4 on the bottom for 4 equal parts.\")",
+   "g": {
+    "intro": "In this problem we find a fourth and write it with numbers.",
+    "teach": "4 equal triangles, 1 shaded. We write 1 on top and 4 on the bottom.",
+    "how": [
+     "Count the parts: 4. Same size? Yes.",
+     "1 is shaded. Circle Yes.",
+     "Write 1 on top: 1 part is shaded.",
+     "Write 4 on the bottom: 4 equal parts."
+    ],
+    "say": "4 *equal* triangles. / 1 is shaded. / I circle [Yes]. | 1 on top, / 4 on the bottom. / It is [1 fourth].",
+    "tier": "First count the parts together. Then write only the bottom number, 4.",
+    "watch": "Writing 3 on the bottom (counts the white parts). Response: “Count ALL the equal parts.”",
+    "concrete": [
+     "Cut a paper square on both diagonals.",
+     "Lay the 4 triangles on each other: same size.",
+     "Shade 1. Write 1 over 4."
+    ],
+    "visual": [
+     "Write 1, 2, 3, 4 in the triangles.",
+     "Point to the shaded one. Write 1 on top.",
+     "Point to all 4 parts. Write 4 on the bottom."
+    ],
+    "words": "1 shaded part goes on top. 4 equal parts go on the bottom.",
+    "best": [
+     {
+      "k": "fractionbar",
+      "den": 4,
+      "shaded": 1
+     },
+     {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 4,
+      "shade": 1
+     },
+     {
+      "k": "paperfold",
+      "shape": "strip",
+      "parts": 4,
+      "shade": 1
+     }
+    ]
+   },
+   "g3": {
+    "say": "Watch how I write a fourth with numbers.",
+    "ask": "Which number tells how many equal parts?",
+    "right": "Yes; 1/4",
+    "mistake": "Writes 1/3: counts only the white parts."
+   },
+   "steps": {
+    "goal": "We decide: is it a fourth? Then we write the fraction.",
+    "steps": [
+     "Count the parts: 4 triangles, the same size.",
+     "1 of the 4 equal parts is shaded. Circle Yes.",
+     "Write 1 on top for the 1 shaded part.",
+     "Write 4 on the bottom for the 4 equal parts. So it is 1/4."
+    ],
+    "why": "The bottom number counts all the equal parts. The top number counts the shaded part.",
+    "say": [
+     "4 equal triangles, 1 shaded.",
+     "1 on top, 4 on the bottom.",
+     "It is one fourth."
+    ],
+    "answer": "Yes. 1 of 4 equal parts is shaded: 1/4.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        79,
+        30,
+        "1",
+        "k",
+        25
+       ],
+       [
+        "t",
+        128,
+        79,
+        "2",
+        "k",
+        25
+       ],
+       [
+        "t",
+        79,
+        128,
+        "3",
+        "k",
+        25
+       ],
+       [
+        "t",
+        30,
+        79,
+        "4",
+        "k",
+        25
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "Yes",
+           "now"
+          ],
+          "No"
+         ],
+         {
+          "per": 2
+         }
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "1 on top",
+         "b",
+         30
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         79,
+         30,
+         "1",
+         "k",
+         25
+        ],
+        [
+         "t",
+         128,
+         79,
+         "2",
+         "k",
+         25
+        ],
+        [
+         "t",
+         79,
+         128,
+         "3",
+         "k",
+         25
+        ],
+        [
+         "t",
+         30,
+         79,
+         "4",
+         "k",
+         25
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:1/4}",
+         60
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 paper square, scissors",
+   "pick": [
+    0
+   ]
+  },
+  "youdo-0": {
+   "item": "dict(OLD, prompt=\"Color 1 fourth of the circle. Write the fraction.\", work=AN(fr(\"1/{S}\"), \"4\"), a=\"Color any 1 of the 4 parts. 1/4\")",
+   "g": {
+    "intro": "In this problem we color 1 fourth and write it.",
+    "teach": "1 of 4 equal parts is 1 fourth. We write 1 on top and 4 on the bottom.",
+    "how": [
+     "Count the equal parts: 4.",
+     "Color 1 part.",
+     "Write 4 on the bottom: 1/4."
+    ],
+    "say": "4 *equal parts*. / I color [1] part. | 1 on top, / [4] on the bottom. / It is [1 fourth].",
+    "tier": "Color 1 part first. Then count all the parts for the bottom number.",
+    "watch": "Writing 3 on the bottom. Response: “Count ALL the parts, the colored one too.”",
+    "concrete": [
+     "Fold a paper circle in half, then in half again.",
+     "Open it. Count the parts: 4.",
+     "Color 1 part."
+    ],
+    "visual": [
+     "Write 1, 2, 3, 4 in the parts.",
+     "Shade 1 part.",
+     "Write 1 on top and 4 on the bottom."
+    ],
+    "words": "1 colored part on top. 4 equal parts on the bottom.",
+    "best": [
+     {
+      "k": "fractionbar",
+      "den": 4,
+      "shaded": 1
+     },
+     {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 4,
+      "shade": 1
+     },
+     {
+      "k": "paperfold",
+      "shape": "strip",
+      "parts": 4,
+      "shade": 1
+     }
+    ]
+   },
+   "g3": {
+    "say": "Color 1 part. Then write the fraction.",
+    "ask": "How many equal parts are there?",
+    "right": "1 part colored; 1/4",
+    "mistake": "Writes 1/3: counts only the white parts."
+   },
+   "steps": {
+    "goal": "We find: 1 fourth of the circle, and the fraction.",
+    "steps": [
+     "Count the equal parts of the circle: 4.",
+     "Color 1 part.",
+     "Write 1 on top and 4 on the bottom. So it is 1/4."
+    ],
+    "why": "1 of the 4 equal parts is colored, so it is 1/4.",
+    "say": [
+     "4 equal parts.",
+     "I color 1 part.",
+     "It is 1 fourth."
+    ],
+    "answer": "Color any 1 of the 4 equal parts. Write 1/4.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        107,
+        46,
+        "1",
+        "k",
+        25
+       ],
+       [
+        "t",
+        107,
+        106,
+        "2",
+        "k",
+        25
+       ],
+       [
+        "t",
+        45,
+        106,
+        "3",
+        "k",
+        25
+       ],
+       [
+        "t",
+        45,
+        46,
+        "4",
+        "k",
+        25
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M76 76L76 4A72 72 0 0 1 148 76Z",
+        "b"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "paint",
+         "M76 76L76 4A72 72 0 0 1 148 76Z",
+         "b"
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:1/4}",
+         60
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 paper circle",
+   "draw": [
+    [
+     "paint",
+     "M76 76L76 4A72 72 0 0 1 148 76Z",
+     "b"
+    ]
+   ]
+  }
+ }
+}

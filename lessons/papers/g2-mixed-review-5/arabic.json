@@ -1,0 +1,26 @@
+{
+ "Omar has 35 cards. He gets 27 more. How many cards does he have now?": [
+  "لدى عمر 35 بطاقة. يحصل على 27 بطاقة أخرى. كم بطاقة لديه الآن؟",
+  0,
+  20615,
+  "ab12c3ac58"
+ ],
+ "Noor has 73 beads. Ali has 48 beads. How many more beads does Noor have?": [
+  "لدى نور 73 خرزة. لدى علي 48 خرزة. بكم يزيد عدد خرزات نور على عدد خرزات علي؟",
+  20615,
+  24934,
+  "5397147d74"
+ ],
+ "A box has 100 pencils. How many pencils are there?": [
+  "في العلبة 100 قلم رصاص. كم عدد أقلام الرصاص؟",
+  45549,
+  11638,
+  "f20b21b25f"
+ ],
+ "A class has 391 red blocks and 254 blue blocks. How many blocks are there in all?": [
+  "في غرفة الصف 391 مكعبا أحمر و254 مكعبا أزرق. كم عدد المكعبات كلها؟",
+  57187,
+  32486,
+  "fd1424e4f7"
+ ]
+}

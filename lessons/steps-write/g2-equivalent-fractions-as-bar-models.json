@@ -1,5 +1,6 @@
 {
  "pre-2": {
+  "asks": {"n": 5, "1": "Are the top bar's parts the same size?"},
   "goal": "We find: which bar has 4 equal parts.",
   "steps": [
    "Top bar: count the parts: 4.",
@@ -65,7 +66,7 @@
  "exit-0": {
   "goal": "We find: how many eighths are the same as 1/4.",
   "steps": [
-   "Split the top bar into 4 equal parts. Shade 1.",
+   "The top bar has 4 equal parts. 1 is shaded.",
    "Split each part of the bottom bar into 2: 8 parts.",
    "Shade the same length in the bottom bar. Count the parts.",
    "So 1/4 = 2/8."
@@ -77,8 +78,8 @@
    "1/4 = 2/8."
   ],
   "answer": "1/4 = 2/8.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "frac", "items": [[1, 4, "1/4", "b"]]}, {"k": "frac", "items": [[1, 4, "1/4", "b"], [0, 8, ""]]}, {"k": "frac", "items": [[1, 4, "1/4", "b"], [2, 8, "?/8", "b"]]}, {"k": "frac", "items": [[1, 4, "1/4", "b"], [2, 8, "2/8", "b"]]}]
+  "keep": [{"k": "frac", "items": [[1, 4, "1/4", "b"], [0, 4, ""]]}, {"k": "frac", "items": [[1, 4, "1/4", "b"], [0, 8, ""]]}, {"k": "frac", "items": [[1, 4, "1/4", "b"], [2, 8, "?/8", "b"]]}, {"k": "frac", "items": [[1, 4, "1/4", "b"], [2, 8, "2/8", "b"]]}],
+  "pic": {"first": true, "see": []}
  },
  "ido-1": {
   "goal": "We find: how many eighths are the same as 1/2.",
@@ -213,20 +214,20 @@
   "answer": "2/5 = 4/10."
  },
  "youdo-7": {
-  "goal": "We find: the fourths, sixths and eighths that are the same as 1/2.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Split the top bar into 2 equal parts. Shade 1.",
-   "Fourths bar: count up to the gold line: 2.",
-   "Sixths bar: count up to the gold line: 3.",
-   "Eighths bar: count up to the gold line: 4.",
-   "So 1/2 = 2/4 = 3/6 = 4/8."
+   "Pick a denominator: 8.",
+   "Half of 8 parts is 4 parts.",
+   "Shade 4 of 8 parts.",
+   "So 4 eighths = 1 half. There are other ways too."
   ],
-  "why": "Every bar is shaded to the same middle point, so each fraction is 1 half.",
+  "why": "Half of the parts is always 1 half of the bar.",
   "say": [
-   "All shaded to the middle.",
-   "1/2 = 2/4 = 3/6 = 4/8."
+   "Half of 8 parts is 4 parts.",
+   "4/8"
   ],
-  "answer": "1/2 = 2/4 = 3/6 = 4/8."
+  "answer": "2/4 · 3/6 · 4/8. Also 6 twelfths.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/?"]}]]], "write": [[{"k": "own", "marks": [["ring", 401, 0, 78, 88]]}, {"k": "pad", "h": 66, "marks": [["path", "M20.0 4h75.0v58h-75.0z", "k"], ["path", "M95.0 4h75.0v58h-75.0z", "k"], ["path", "M170.0 4h75.0v58h-75.0z", "k"], ["path", "M245.0 4h75.0v58h-75.0z", "k"], ["path", "M320.0 4h75.0v58h-75.0z", "k"], ["path", "M395.0 4h75.0v58h-75.0z", "k"], ["path", "M470.0 4h75.0v58h-75.0z", "k"], ["path", "M545.0 4h75.0v58h-75.0z", "k"]]}, {"k": "eq", "rows": ["?/8"]}], [{"k": "own", "marks": [["ring", 401, 0, 78, 88], ["ring", 241, 0, 78, 88]]}, {"k": "pad", "h": 66, "marks": [["path", "M20.0 4h75.0v58h-75.0z", "k"], ["path", "M95.0 4h75.0v58h-75.0z", "k"], ["path", "M170.0 4h75.0v58h-75.0z", "k"], ["path", "M245.0 4h75.0v58h-75.0z", "k"], ["path", "M320.0 4h75.0v58h-75.0z", "k"], ["path", "M395.0 4h75.0v58h-75.0z", "k"], ["path", "M470.0 4h75.0v58h-75.0z", "k"], ["path", "M545.0 4h75.0v58h-75.0z", "k"], ["line", 320, 0, 320, 66, "r"], ["t", 57.5, 33, "1", "k", 30], ["t", 132.5, 33, "2", "k", 30], ["t", 207.5, 33, "3", "k", 30], ["t", 282.5, 33, "4", "k", 30]]}, {"k": "eq", "rows": ["4/8"]}], [{"k": "own"}, {"k": "pad", "h": 66, "marks": [["paint", "M20.0 4h75.0v58h-75.0z", "o"], ["paint", "M95.0 4h75.0v58h-75.0z", "o"], ["paint", "M170.0 4h75.0v58h-75.0z", "o"], ["paint", "M245.0 4h75.0v58h-75.0z", "o"], ["path", "M20.0 4h75.0v58h-75.0z", "k"], ["path", "M95.0 4h75.0v58h-75.0z", "k"], ["path", "M170.0 4h75.0v58h-75.0z", "k"], ["path", "M245.0 4h75.0v58h-75.0z", "k"], ["path", "M320.0 4h75.0v58h-75.0z", "k"], ["path", "M395.0 4h75.0v58h-75.0z", "k"], ["path", "M470.0 4h75.0v58h-75.0z", "k"], ["path", "M545.0 4h75.0v58h-75.0z", "k"]]}, {"k": "eq", "rows": ["4/8"]}], [{"k": "own"}, {"k": "pad", "h": 66, "marks": [["paint", "M20.0 4h75.0v58h-75.0z", "o"], ["paint", "M95.0 4h75.0v58h-75.0z", "o"], ["paint", "M170.0 4h75.0v58h-75.0z", "o"], ["paint", "M245.0 4h75.0v58h-75.0z", "o"], ["path", "M20.0 4h75.0v58h-75.0z", "k"], ["path", "M95.0 4h75.0v58h-75.0z", "k"], ["path", "M170.0 4h75.0v58h-75.0z", "k"], ["path", "M245.0 4h75.0v58h-75.0z", "k"], ["path", "M320.0 4h75.0v58h-75.0z", "k"], ["path", "M395.0 4h75.0v58h-75.0z", "k"], ["path", "M470.0 4h75.0v58h-75.0z", "k"], ["path", "M545.0 4h75.0v58h-75.0z", "k"]]}, {"k": "eq", "rows": ["2/4", "3/6", "4/8"]}]]}
  },
  "warm-2": {
   "goal": "We find: 63 − 27.",
@@ -311,6 +312,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "Where does the shading end on the 2 bars?"},
   "goal": "We decide: is the same amount shaded?",
   "steps": [
    "The 2 bars are the same length.",
@@ -345,6 +347,7 @@
   "box": ["2"]
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Where does 2⁄4 end on the bar?"},
   "goal": "We decide: is 2/4 the same amount as 1/2?",
   "steps": [
    "Shade 2 of the 4 parts on the bottom bar.",
@@ -383,6 +386,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Which is more: 1⁄2 or 3⁄5?"},
   "goal": "We decide: is 1/2 equivalent to 3/5?",
   "steps": [
    "Find the end of 1/2 on the wall.",
@@ -414,6 +418,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which is less: 1⁄4 or 2⁄10?"},
   "goal": "We decide: is 1/4 equivalent to 2/10?",
   "steps": [
    "Find the end of 1/4 on the wall.",
@@ -445,6 +450,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Which parts are smaller: fourths or fifths?"},
   "goal": "We decide: do we agree with Fatima?",
   "steps": [
    "The 2 bars are the same length. Each has 2 shaded parts.",
@@ -477,6 +483,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Do 1⁄3 and 2⁄6 end at the same place?"},
   "goal": "We decide: is 1/3 equivalent to 2/6?",
   "steps": [
    "The 2 bars are the same length.",
@@ -509,35 +516,21 @@
   "fill": ["2/6"]
  },
  "youdo-6": {
-  "goal": "We find: which bars can show a fraction equivalent to 3/4.",
+  "asks": {"n": 4, "2": "How many parts are shaded now?"},
+  "goal": "We find: 3 fractions that are equal to 1 third.",
   "steps": [
-   "Bar A has 8 parts. 3/4 ends on a line. 6 parts: 6/8. Yes.",
-   "Bar B has 6 parts. 3/4 ends inside a part. No.",
-   "Bar C has 12 parts. 3/4 ends on a line. 9 parts: 9/12. Yes.",
-   "So circle A and C."
+   "Draw a bar with 3 equal parts. Shade 1.",
+   "Split each part into 2 equal parts.",
+   "Now 2 of 6 parts are shaded.",
+   "So 1 third = 2 sixths. There are other ways too."
   ],
-  "why": "A bar works when 3/4 ends on one of its lines.",
+  "why": "The shaded amount does not change.",
   "say": [
-   "3 fourths is 6 eighths.",
-   "3 fourths is 9 twelfths.",
-   "Sixths do not work."
+   "Split each third into 2 equal parts.",
+   "That makes sixths.",
+   "1/3 = 2/6"
   ],
-  "answer": "Bars A and C work: 3/4 = 6/8 = 9/12.",
-  "pic": {
-   "fp": "3udg83",
-   "make": [
-    ["Fold a strip into 4 equal parts. Color 3 parts. This is 3/4.", {"k": "frac", "items": [[3, 4]]}],
-    ["Fold strip A into 8 equal parts. Is there a fold under the end of 3/4?", {"k": "frac", "items": [[3, 4], [0, 8, "A"]]}],
-    ["Fold strip B into 6 equal parts. Is there a fold under the end of 3/4?", {"k": "frac", "items": [[3, 4], [0, 8, "A"], [0, 6, "B"]]}],
-    ["Fold strip C into 12 equal parts. Is there a fold under the end of 3/4?", {"k": "frac", "items": [[3, 4], [0, 8, "A"], [0, 6, "B"], [0, 12, "C"]]}]
-   ],
-   "see": [
-    ["Look at the top bar. It shows 3/4. All the bars are the same length.", {"k": "own", "marks": [["ring", 64, 17, 229, 58]]}],
-    ["Move the 3/4 onto bar A. Look at the red end. Is it on a line?", {"k": "own", "marks": [["fill", 55, 114, 225, 46, "b"], ["line", 280, 108, 280, 166, "r"]]}],
-    ["Move the 3/4 onto bar B. Is the red end on a line or inside a part?", {"k": "own", "marks": [["fill", 55, 176, 225, 46, "b"], ["line", 280, 170, 280, 228, "r"]]}],
-    ["Move the 3/4 onto bar C. Is the red end on a line?", {"k": "own", "marks": [["fill", 55, 238, 225, 46, "b"], ["line", 280, 232, 280, 290, "r"]]}],
-    ["So circle each bar where 3/4 ends on a line.", {"k": "own", "marks": [["line", 280, 108, 280, 166, "r"], ["line", 280, 170, 280, 228, "r"], ["line", 280, 232, 280, 290, "r"]]}]
-   ]
-  }
+  "answer": "1/3 = 2/6 · 1/3 = 3/9 · 1/3 = 4/12. Check: the denominator is 3 times the numerator.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/3 = ?/?"]}]], "write": [[{"k": "pad", "h": 66, "marks": [["paint", "M20.0 4h200.0v58h-200.0z", "o"], ["path", "M20.0 4h200.0v58h-200.0z", "k"], ["path", "M220.0 4h200.0v58h-200.0z", "k"], ["path", "M420.0 4h200.0v58h-200.0z", "k"]]}, {"k": "eq", "rows": ["1/3 = ?/?"]}], [{"k": "pad", "h": 66, "marks": [["paint", "M20.0 4h200.0v58h-200.0z", "o"], ["path", "M20.0 4h200.0v58h-200.0z", "k"], ["path", "M220.0 4h200.0v58h-200.0z", "k"], ["path", "M420.0 4h200.0v58h-200.0z", "k"], ["line", 120, 4, 120, 62, "b"], ["line", 320, 4, 320, 62, "b"], ["line", 520, 4, 520, 62, "b"]]}, {"k": "eq", "rows": ["1/3 = ?/6"]}], [{"k": "pad", "h": 66, "marks": [["paint", "M20.0 4h200.0v58h-200.0z", "o"], ["path", "M20.0 4h200.0v58h-200.0z", "k"], ["path", "M220.0 4h200.0v58h-200.0z", "k"], ["path", "M420.0 4h200.0v58h-200.0z", "k"], ["line", 120, 4, 120, 62, "b"], ["line", 320, 4, 320, 62, "b"], ["line", 520, 4, 520, 62, "b"], ["t", 70, 33, "1", "k", 30], ["t", 170, 33, "2", "k", 30]]}, {"k": "eq", "rows": ["1/3 = 2/6"]}], [{"k": "pad", "h": 134, "marks": [["paint", "M20.0 4h200.0v58h-200.0z", "o"], ["path", "M20.0 4h200.0v58h-200.0z", "k"], ["path", "M220.0 4h200.0v58h-200.0z", "k"], ["path", "M420.0 4h200.0v58h-200.0z", "k"], ["paint", "M20.0 72h100.0v58h-100.0z", "o"], ["paint", "M120.0 72h100.0v58h-100.0z", "o"], ["path", "M20.0 72h100.0v58h-100.0z", "k"], ["path", "M120.0 72h100.0v58h-100.0z", "k"], ["path", "M220.0 72h100.0v58h-100.0z", "k"], ["path", "M320.0 72h100.0v58h-100.0z", "k"], ["path", "M420.0 72h100.0v58h-100.0z", "k"], ["path", "M520.0 72h100.0v58h-100.0z", "k"]]}, {"k": "eq", "rows": ["1/3 = 2/6", "1/3 = 3/9", "1/3 = 4/12"]}]]}
  }
 }

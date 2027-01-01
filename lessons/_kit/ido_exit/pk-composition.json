@@ -1,0 +1,462 @@
+{
+ "id": "PK_Composition",
+ "module": "pk_composition",
+ "gap": "The Exit asks students to make 2 parts with 2 colors. Both I Do problems show groups that are already made, with no colors.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Show 2 parts of 4. Color some red. Color the rest yellow.\", svg=_rings(4, s=100, gap=30), work=AN('<p class=\"frame\"><span class=\"box\"></span> is a part and <span class=\"box\"></span> is a part. The whole is 4.</p>', \"3\", \"1\"), a=\"3 is a part and 1 is a part. The whole is 4.\", notes=\"Color 3 circles red. Color 1 circle yellow. Point to each part: '3 is a part. 1 is a part.' Sweep your hand over them all: 'The whole is 4.' ASK: 'Is there another way?' (2 and 2, 1 and 3) The whole is still 4.\")",
+   "g": {
+    "intro": "In this problem we make 2 parts of 4 with 2 colors.",
+    "teach": "Each color is a part. All the circles together are the whole: 4.",
+    "how": [
+     "Color 3 circles red.",
+     "Color the rest yellow: 1.",
+     "Say the parts. Say the whole: 4."
+    ],
+    "say": "[3] is a part. / [1] is a part. | The *whole* is [4].",
+    "tier": "Smaller: show 2 parts of 3 first. Then 2 parts of 4.",
+    "watch": "Leaving a circle white. Response: “Color all the rest yellow. Every circle is in a part.”",
+    "concrete": [
+     "Put out 4 two-color counters.",
+     "Turn 3 to red and 1 to yellow.",
+     "Count each part, then all: 4."
+    ],
+    "visual": [
+     "Draw 4 circles.",
+     "Color 3 red and 1 yellow.",
+     "Loop each color."
+    ],
+    "words": "How many are red? How many are yellow? How many in all?",
+    "best": [
+     {
+      "k": "partmat",
+      "whole": 4,
+      "parts": [
+       3,
+       1
+      ],
+      "start": "whole"
+     },
+     {
+      "k": "partwhole",
+      "whole": 4,
+      "parts": [
+       3,
+       1
+      ]
+     },
+     {
+      "k": "tenframe",
+      "count": 3,
+      "count2": 1,
+      "five": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Each color is a part.",
+    "ask": "What are the 2 parts?",
+    "right": "3 is a part and 1 is a part. The whole is 4.",
+    "mistake": "Says the whole is 3: counts only the red part."
+   },
+   "steps": {
+    "goal": "We find: 2 parts of 4.",
+    "steps": [
+     "Here are 4 circles.",
+     "Color some red. How many are red?",
+     "3 are red. Color the rest yellow. How many?",
+     "So 3 and 1 make 4. Here is 1 way."
+    ],
+    "why": "The 2 parts together make the whole.",
+    "say": [
+     "3 are red.",
+     "1 is yellow.",
+     "The whole is 4."
+    ],
+    "answer": "3 is a part and 1 is a part. The whole is 4.",
+    "note": "Other answers are right too: 2 and 2, or 1 and 3.",
+    "keep": [
+     {
+      "k": "own",
+      "crop": [
+       -8,
+       -4,
+       514,
+       104
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -8,
+       -4,
+       514,
+       146
+      ],
+      "marks": [
+       [
+        "paint",
+        "M10.0 54.0a44.0 44.0 0 1 0 88.0 0a44.0 44.0 0 1 0 -88.0 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M140.0 54.0a44.0 44.0 0 1 0 88.0 0a44.0 44.0 0 1 0 -88.0 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M270.0 54.0a44.0 44.0 0 1 0 88.0 0a44.0 44.0 0 1 0 -88.0 0Z",
+        "r",
+        1
+       ],
+       [
+        "t",
+        54,
+        122,
+        "1",
+        "k",
+        28
+       ],
+       [
+        "t",
+        184,
+        122,
+        "2",
+        "k",
+        28
+       ],
+       [
+        "t",
+        314,
+        122,
+        "?",
+        "k",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -8,
+       -4,
+       514,
+       146
+      ],
+      "marks": [
+       [
+        "paint",
+        "M10.0 54.0a44.0 44.0 0 1 0 88.0 0a44.0 44.0 0 1 0 -88.0 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M140.0 54.0a44.0 44.0 0 1 0 88.0 0a44.0 44.0 0 1 0 -88.0 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M270.0 54.0a44.0 44.0 0 1 0 88.0 0a44.0 44.0 0 1 0 -88.0 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M400.0 54.0a44.0 44.0 0 1 0 88.0 0a44.0 44.0 0 1 0 -88.0 0Z",
+        "y",
+        1
+       ],
+       [
+        "t",
+        184,
+        122,
+        "3",
+        "k",
+        36
+       ],
+       [
+        "t",
+        444,
+        122,
+        "?",
+        "k",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -8,
+       -4,
+       514,
+       232
+      ],
+      "marks": [
+       [
+        "paint",
+        "M10.0 54.0a44.0 44.0 0 1 0 88.0 0a44.0 44.0 0 1 0 -88.0 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M140.0 54.0a44.0 44.0 0 1 0 88.0 0a44.0 44.0 0 1 0 -88.0 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M270.0 54.0a44.0 44.0 0 1 0 88.0 0a44.0 44.0 0 1 0 -88.0 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M400.0 54.0a44.0 44.0 0 1 0 88.0 0a44.0 44.0 0 1 0 -88.0 0Z",
+        "y",
+        1
+       ],
+       [
+        "line",
+        184,
+        142,
+        262,
+        176,
+        "k"
+       ],
+       [
+        "line",
+        444,
+        142,
+        306,
+        176,
+        "k"
+       ],
+       [
+        "t",
+        184,
+        122,
+        "3",
+        "b",
+        38
+       ],
+       [
+        "t",
+        444,
+        122,
+        "1",
+        "b",
+        38
+       ],
+       [
+        "t",
+        284,
+        200,
+        "4",
+        "k",
+        40
+       ]
+      ]
+     }
+    ]
+   },
+   "keep": [
+    {
+     "k": "own",
+     "crop": [
+      -8,
+      -4,
+      514,
+      104
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      -8,
+      -4,
+      514,
+      146
+     ],
+     "marks": [
+      [
+       "paint",
+       "M10.0 54.0a44.0 44.0 0 1 0 88.0 0a44.0 44.0 0 1 0 -88.0 0Z",
+       "r",
+       1
+      ],
+      [
+       "paint",
+       "M140.0 54.0a44.0 44.0 0 1 0 88.0 0a44.0 44.0 0 1 0 -88.0 0Z",
+       "r",
+       1
+      ],
+      [
+       "paint",
+       "M270.0 54.0a44.0 44.0 0 1 0 88.0 0a44.0 44.0 0 1 0 -88.0 0Z",
+       "r",
+       1
+      ],
+      [
+       "t",
+       54,
+       122,
+       "1",
+       "k",
+       28
+      ],
+      [
+       "t",
+       184,
+       122,
+       "2",
+       "k",
+       28
+      ],
+      [
+       "t",
+       314,
+       122,
+       "?",
+       "k",
+       28
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      -8,
+      -4,
+      514,
+      146
+     ],
+     "marks": [
+      [
+       "paint",
+       "M10.0 54.0a44.0 44.0 0 1 0 88.0 0a44.0 44.0 0 1 0 -88.0 0Z",
+       "r",
+       1
+      ],
+      [
+       "paint",
+       "M140.0 54.0a44.0 44.0 0 1 0 88.0 0a44.0 44.0 0 1 0 -88.0 0Z",
+       "r",
+       1
+      ],
+      [
+       "paint",
+       "M270.0 54.0a44.0 44.0 0 1 0 88.0 0a44.0 44.0 0 1 0 -88.0 0Z",
+       "r",
+       1
+      ],
+      [
+       "paint",
+       "M400.0 54.0a44.0 44.0 0 1 0 88.0 0a44.0 44.0 0 1 0 -88.0 0Z",
+       "y",
+       1
+      ],
+      [
+       "t",
+       184,
+       122,
+       "3",
+       "k",
+       36
+      ],
+      [
+       "t",
+       444,
+       122,
+       "?",
+       "k",
+       28
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      -8,
+      -4,
+      514,
+      232
+     ],
+     "marks": [
+      [
+       "paint",
+       "M10.0 54.0a44.0 44.0 0 1 0 88.0 0a44.0 44.0 0 1 0 -88.0 0Z",
+       "r",
+       1
+      ],
+      [
+       "paint",
+       "M140.0 54.0a44.0 44.0 0 1 0 88.0 0a44.0 44.0 0 1 0 -88.0 0Z",
+       "r",
+       1
+      ],
+      [
+       "paint",
+       "M270.0 54.0a44.0 44.0 0 1 0 88.0 0a44.0 44.0 0 1 0 -88.0 0Z",
+       "r",
+       1
+      ],
+      [
+       "paint",
+       "M400.0 54.0a44.0 44.0 0 1 0 88.0 0a44.0 44.0 0 1 0 -88.0 0Z",
+       "y",
+       1
+      ],
+      [
+       "line",
+       184,
+       142,
+       262,
+       176,
+       "k"
+      ],
+      [
+       "line",
+       444,
+       142,
+       306,
+       176,
+       "k"
+      ],
+      [
+       "t",
+       184,
+       122,
+       "3",
+       "b",
+       38
+      ],
+      [
+       "t",
+       444,
+       122,
+       "1",
+       "b",
+       38
+      ],
+      [
+       "t",
+       284,
+       200,
+       "4",
+       "k",
+       40
+      ]
+     ]
+    }
+   ],
+   "materials": "4 two-color counters"
+  }
+ }
+}

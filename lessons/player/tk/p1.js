@@ -82,18 +82,20 @@
     finger: '#f2c9a0', teddy: '#9c6b3f', star: '#f5c518', apple: '#e5484d', ball: '#3b7dd8', car: '#e5484d', flower: '#ec7fb0', fish: '#f28c28', cup: '#3b7dd8', spoon: '#2fb36b', cube: '#e5484d', sock: '#9b59b6', leaf: '#2fb36b' };
   const KIND_STAR = { starfish: '#f28c28' };
   const kindOf = k => { const s = String(k == null ? '' : k).trim().toLowerCase(); return KIND_ALIAS[s] || s || 'counter'; };
-  const ICONS = () => Object.assign({}, (window.AwsajTools2 || {}).ICON || {}, MORE);
+  const ICONS = () => Object.assign({}, (window.AwsajTools2 || {}).ICON || {}, MORE, (window.AwsajSlide || {}).icons);      // the slides' own drawings win
   const hasKind = k => !!ICONS()[kindOf(k)];
   // the picture of `kind` (any word the lessons use; an unknown one is a counter), at x, y, size s
   function pic(kind, fill, x, y, s) {
     const I = ICONS(), k = kindOf(kind), f = I[k] || MORE.counter;
     return `<svg class="w2-pic p1-pic" x="${x}" y="${y}" width="${s}" height="${s}" viewBox="0 0 100 100" overflow="visible">${f(fill)}</svg>`;
   }
-  const kindCol = raw => KIND_STAR[String(raw || '').toLowerCase()] || KIND_COL[kindOf(raw)] || '#e53935';
+  const slideCol = k => window.AwsajSlide ? window.AwsajSlide.main(k) : '';
+  const kindCol = raw => KIND_STAR[String(raw || '').toLowerCase()] || slideCol(kindOf(raw)) || KIND_COL[kindOf(raw)] || '#e53935';
   // the kind's own word, singular / plural ("duck", "ducks"; "strawberries", "pom-poms")
   function kindWord(raw, n) {
     let w = String(raw == null || raw === '' ? 'counter' : raw).trim().toLowerCase();
     if (n === 1) return w;
+    if (w === 'fish' || w === 'sheep') return w;
     if (/(s|x|ch|sh)$/.test(w)) return w + 'es';
     if (/[^aeiou]y$/.test(w)) return w.slice(0, -1) + 'ies';
     if (w === 'child') return 'children'; if (w === 'sheep') return 'sheep'; if (w === 'starfish' || w === 'fish') return w;

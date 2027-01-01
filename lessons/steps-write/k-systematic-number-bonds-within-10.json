@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 4, "2": "What is the last number you say?"},
   "goal": "We find: how many counters?",
   "steps": [
    "Touch each counter.",
@@ -15,6 +16,7 @@
   "answer": "There are 9 counters."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Which shape has 4 sides the same?"},
   "goal": "We find: the square.",
   "steps": [
    "Look at the 3 shapes.",
@@ -31,6 +33,7 @@
   "answer": "The square is on the right."
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "Which tower is shorter?"},
   "goal": "We find: the smaller number, 8 or 5.",
   "steps": [
    "Build 8 cubes and 5 cubes.",
@@ -60,6 +63,7 @@
   "answer": "6 comes before 7."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "What are the 3 numbers after 6?"},
   "goal": "We find: the whole. The parts are 6 and 3.",
   "steps": [
    "The parts are 6 and 3.",
@@ -74,6 +78,7 @@
   "answer": "The whole is 9."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "What is the last number you say?"},
   "goal": "We find: how many dots?",
   "steps": [
    "Touch each dot once.",
@@ -89,6 +94,7 @@
   "answer": "There are 7 dots."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "5 and how many make 7?"},
   "goal": "We find: 5 red and 2 yellow. 5 and ? make 7.",
   "steps": [
    "Count the red: 5.",
@@ -139,36 +145,24 @@
   "fill": ["5"]
  },
  "ido-1": {
-  "goal": "We find: the next bond after 5 + 0, 4 + 1.",
+  "asks": {"n": 5, "3": "All are yellow. Does Khadija have it?"},
+  "goal": "We decide: Khadija found 2 + 1 and 1 + 2 for 3. Has Khadija found them all?",
   "steps": [
-   "Read 5 + 0, then 4 + 1.",
-   "Red goes down 1. Yellow goes up 1.",
-   "Turn over 1 more counter: 3 red, 2 yellow.",
-   "So the next bond is 3 + 2 = 5."
+   "Start with all red: 3 + 0. Khadija does not have it.",
+   "Turn over 1: 2 + 1. Khadija has it.",
+   "Turn over 1 more: 1 + 2. Khadija has it.",
+   "All yellow: 0 + 3. Khadija does not have it.",
+   "So No. Khadija is missing 3 + 0 and 0 + 3."
   ],
-  "why": "4 red take 1 is 3, 1 yellow and 1 more is 2, and 3 and 2 make 5.",
+  "why": "There are 4 bonds to 3, and Khadija has only 2.",
   "say": [
-   "Turn over 1 more.",
-   "Red goes down 1.",
-   "3 + 2 = 5."
+   "All means none missing.",
+   "3 + 0 is missing.",
+   "0 + 3 is missing.",
+   "I circle No."
   ],
-  "answer": "The next bond is 3 + 2 = 5.",
-  "pic": {
-   "fp": "1pqjb3h",
-   "make": [
-    ["Line up 5 counters. All are red: 5 + 0.", {"k": "gk", "p": [["col", ["row", ["cu", [[5, "r"]], {"per": 11, "d": 34}], ["eq", "{r:5} + {o:0} = 5", 36]]]]}],
-    ["Turn over 1 counter. What is the bond?", {"k": "gk", "p": [["col", ["row", ["cu", [[5, "r"]], {"per": 11, "d": 34}], ["eq", "{r:5} + {o:0} = 5", 36]], ["row", ["cu", [[4, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 5", 36]]]]}],
-    ["4 red and 1 yellow: 4 + 1.", {"k": "gk", "p": [["col", ["row", ["cu", [[5, "r"]], {"per": 11, "d": 34}], ["eq", "{r:5} + {o:0} = 5", 36]], ["row", ["cu", [[4, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "{r:4} + {o:1} = 5", 36]]]]}],
-    ["Turn over 1 more. Count the red. Count the yellow.", {"k": "gk", "p": [["col", ["row", ["cu", [[5, "r"]], {"per": 11, "d": 34}], ["eq", "{r:5} + {o:0} = 5", 36]], ["row", ["cu", [[4, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "{r:4} + {o:1} = 5", 36]], ["row", ["cu", [[3, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 5", 36]]]]}]
-   ],
-   "see": [
-    ["Read the bonds: 5 + 0, then 4 + 1.", {"k": "own"}],
-    ["Look at row 1. Look at row 2. What changes?", {"k": "own", "marks": [["path", "M1,5 h213 v98 h-213 Z", "b"]]}],
-    ["1 more counter is yellow.", {"k": "own", "marks": [["path", "M1,5 h213 v98 h-213 Z", "b"], ["path", "M171,58 h40 v42 h-40 Z", "g"]]}],
-    ["Look at row 3. Count the red. Count the yellow.", {"k": "own", "marks": [["path", "M1,106 h213 v47 h-213 Z", "b"]]}],
-    ["So write the bond in the boxes.", {"k": "own", "marks": [["t", 260, 129, "?", "r", 30], ["t", 330, 129, "?", "r", 30], ["t", 400, 129, "?", "r", 30]]}]
-   ]
-  }
+  "answer": "No. Khadija is missing 3 + 0 = 3 and 0 + 3 = 3.",
+  "pic": {"fp": "4m6ydo", "make": [["Put down Khadija’s 2 cards.", {"k": "cards", "items": ["2 + 1", "1 + 2"]}], ["Line up 3 counters, all red. What is the bond?", [{"k": "gk", "p": [["row", ["cu", [[3, "r"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 3", 36]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}]], ["It is 3 + 0. Look for it on Khadija’s cards.", [{"k": "gk", "p": [["row", ["cu", [[3, "r"]], {"per": 11, "d": 34}], ["eq", "{r:3} + {o:0} = 3", 36]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}]], ["Turn over 1 each time. Look for each bond.", [{"k": "gk", "p": [["col", ["row", ["cu", [[2, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 3", 36]], ["row", ["cu", [[1, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 3", 36]]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}]], ["Now all are yellow. Look for this bond too.", [{"k": "gk", "p": [["row", ["cu", [[3, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 3", 36]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}]]], "see": [["Look at the 3 empty counters. We color them.", {"k": "own"}], ["Color all 3 red. What is the bond?", [{"k": "gk", "p": [["row", ["cu", [[3, "r"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 3", 36]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}]], ["It is 3 + 0. Look for it in Khadija’s bonds.", [{"k": "gk", "p": [["row", ["cu", [[3, "r"]], {"per": 11, "d": 34}], ["eq", "{r:3} + {o:0} = 3", 36]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}]], ["Color 1 more yellow each time. What are the bonds?", [{"k": "gk", "p": [["col", ["row", ["cu", [[2, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 3", 36]], ["row", ["cu", [[1, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 3", 36]]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}]], ["They are 2 + 1 and 1 + 2. Khadija has them.", [{"k": "gk", "p": [["col", ["row", ["cu", [[2, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "{r:2} + {o:1} = 3", 36]], ["row", ["cu", [[1, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "{r:1} + {o:2} = 3", 36]]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"], "now": [0, 1]}]], ["Color all 3 yellow. Look for this bond too.", [{"k": "gk", "p": [["row", ["cu", [[3, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 3", 36]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}]], ["So has Khadija found them all? Circle Yes or No.", [{"k": "cards", "items": ["2 + 1", "1 + 2"]}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]], "write": [[{"k": "gk", "p": [["row", ["cu", [[3, "r"]], {"per": 11, "d": 34}], ["eq", "{r:3} + {o:0} = 3", 36]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}], [{"k": "gk", "p": [["row", ["cu", [[2, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "{r:2} + {o:1} = 3", 36]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"], "now": [0]}], [{"k": "gk", "p": [["col", ["row", ["cu", [[2, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "{r:2} + {o:1} = 3", 36]], ["row", ["cu", [[1, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "{r:1} + {o:2} = 3", 36]]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"], "now": [0, 1]}], [{"k": "gk", "p": [["row", ["cu", [[3, "y"]], {"per": 11, "d": 34}], ["eq", "{r:0} + {o:3} = 3", 36]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}], [{"k": "cards", "items": ["2 + 1", "1 + 2"]}, {"k": "gk", "p": [["t", "missing:", "k", 26], ["col", ["row", ["cu", [[3, "r"]], {"per": 11, "d": 34}], ["eq", "{r:3} + {o:0} = 3", 36]], ["row", ["cu", [[3, "y"]], {"per": 11, "d": 34}], ["eq", "{r:0} + {o:3} = 3", 36]]], ["opt", ["Yes", ["No", "now"]]]]}]]}
  },
  "wedo-0": {
   "goal": "We find: the last 2 bonds to 8.",
@@ -239,50 +233,24 @@
   "fill": ["4 + 3", "4", "3"]
  },
  "wedo-2": {
-  "goal": "We decide: Khadija found 2 + 1 and 1 + 2 for 3. Has Khadija found them all?",
+  "goal": "We find: the next bond after 5 + 0, 4 + 1.",
   "steps": [
-   "Start with all red: 3 + 0. Khadija does not have it.",
-   "Turn over 1: 2 + 1. Khadija has it.",
-   "Turn over 1 more: 1 + 2. Khadija has it.",
-   "All yellow: 0 + 3. Khadija does not have it.",
-   "So No. Khadija is missing 3 + 0 and 0 + 3."
+   "Read 5 + 0, then 4 + 1.",
+   "Red goes down 1. Yellow goes up 1.",
+   "Turn over 1 more counter: 3 red, 2 yellow.",
+   "So the next bond is 3 + 2 = 5."
   ],
-  "why": "There are 4 bonds to 3, and Khadija has only 2.",
+  "why": "4 red take 1 is 3, 1 yellow and 1 more is 2, and 3 and 2 make 5.",
   "say": [
-   "All means none missing.",
-   "3 + 0 is missing.",
-   "0 + 3 is missing.",
-   "I circle No."
+   "Turn over 1 more.",
+   "Red goes down 1.",
+   "3 + 2 = 5."
   ],
-  "answer": "No. Khadija is missing 3 + 0 = 3 and 0 + 3 = 3.",
-  "pic": {
-   "fp": "4m6ydo",
-   "make": [
-    ["Put down Khadija’s 2 cards.", {"k": "cards", "items": ["2 + 1", "1 + 2"]}],
-    ["Line up 3 counters, all red. What is the bond?", [{"k": "gk", "p": [["row", ["cu", [[3, "r"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 3", 36]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}]],
-    ["It is 3 + 0. Look for it on Khadija’s cards.", [{"k": "gk", "p": [["row", ["cu", [[3, "r"]], {"per": 11, "d": 34}], ["eq", "{r:3} + {o:0} = 3", 36]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}]],
-    ["Turn over 1 each time. Look for each bond.", [{"k": "gk", "p": [["col", ["row", ["cu", [[2, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 3", 36]], ["row", ["cu", [[1, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 3", 36]]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}]],
-    ["Now all are yellow. Look for this bond too.", [{"k": "gk", "p": [["row", ["cu", [[3, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 3", 36]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}]]
-   ],
-   "see": [
-    ["Look at the 3 empty counters. We color them.", {"k": "own"}],
-    ["Color all 3 red. What is the bond?", [{"k": "gk", "p": [["row", ["cu", [[3, "r"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 3", 36]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}]],
-    ["It is 3 + 0. Look for it in Khadija’s bonds.", [{"k": "gk", "p": [["row", ["cu", [[3, "r"]], {"per": 11, "d": 34}], ["eq", "{r:3} + {o:0} = 3", 36]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}]],
-    ["Color 1 more yellow each time. What are the bonds?", [{"k": "gk", "p": [["col", ["row", ["cu", [[2, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 3", 36]], ["row", ["cu", [[1, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 3", 36]]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}]],
-    ["They are 2 + 1 and 1 + 2. Khadija has them.", [{"k": "gk", "p": [["col", ["row", ["cu", [[2, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "{r:2} + {o:1} = 3", 36]], ["row", ["cu", [[1, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "{r:1} + {o:2} = 3", 36]]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"], "now": [0, 1]}]],
-    ["Color all 3 yellow. Look for this bond too.", [{"k": "gk", "p": [["row", ["cu", [[3, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 3", 36]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}]],
-    ["So has Khadija found them all? Circle Yes or No.", [{"k": "cards", "items": ["2 + 1", "1 + 2"]}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]
-   ],
-   "write": [
-    [{"k": "gk", "p": [["row", ["cu", [[3, "r"]], {"per": 11, "d": 34}], ["eq", "{r:3} + {o:0} = 3", 36]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}],
-    [{"k": "gk", "p": [["row", ["cu", [[2, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "{r:2} + {o:1} = 3", 36]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"], "now": [0]}],
-    [{"k": "gk", "p": [["col", ["row", ["cu", [[2, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "{r:2} + {o:1} = 3", 36]], ["row", ["cu", [[1, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "{r:1} + {o:2} = 3", 36]]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"], "now": [0, 1]}],
-    [{"k": "gk", "p": [["row", ["cu", [[3, "y"]], {"per": 11, "d": 34}], ["eq", "{r:0} + {o:3} = 3", 36]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}],
-    [{"k": "cards", "items": ["2 + 1", "1 + 2"]}, {"k": "gk", "p": [["t", "missing:", "k", 26], ["col", ["row", ["cu", [[3, "r"]], {"per": 11, "d": 34}], ["eq", "{r:3} + {o:0} = 3", 36]], ["row", ["cu", [[3, "y"]], {"per": 11, "d": 34}], ["eq", "{r:0} + {o:3} = 3", 36]]], ["opt", ["Yes", ["No", "now"]]]]}]
-   ]
-  }
+  "answer": "The next bond is 3 + 2 = 5.",
+  "pic": {"fp": "1pqjb3h", "make": [["Line up 5 counters. All are red: 5 + 0.", {"k": "gk", "p": [["col", ["row", ["cu", [[5, "r"]], {"per": 11, "d": 34}], ["eq", "{r:5} + {o:0} = 5", 36]]]]}], ["Turn over 1 counter. What is the bond?", {"k": "gk", "p": [["col", ["row", ["cu", [[5, "r"]], {"per": 11, "d": 34}], ["eq", "{r:5} + {o:0} = 5", 36]], ["row", ["cu", [[4, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 5", 36]]]]}], ["4 red and 1 yellow: 4 + 1.", {"k": "gk", "p": [["col", ["row", ["cu", [[5, "r"]], {"per": 11, "d": 34}], ["eq", "{r:5} + {o:0} = 5", 36]], ["row", ["cu", [[4, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "{r:4} + {o:1} = 5", 36]]]]}], ["Turn over 1 more. Count the red. Count the yellow.", {"k": "gk", "p": [["col", ["row", ["cu", [[5, "r"]], {"per": 11, "d": 34}], ["eq", "{r:5} + {o:0} = 5", 36]], ["row", ["cu", [[4, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "{r:4} + {o:1} = 5", 36]], ["row", ["cu", [[3, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 5", 36]]]]}]], "see": [["Read the bonds: 5 + 0, then 4 + 1.", {"k": "own"}], ["Look at row 1. Look at row 2. What changes?", {"k": "own", "marks": [["path", "M1,5 h213 v98 h-213 Z", "b"]]}], ["1 more counter is yellow.", {"k": "own", "marks": [["path", "M1,5 h213 v98 h-213 Z", "b"], ["path", "M171,58 h40 v42 h-40 Z", "g"]]}], ["Look at row 3. Count the red. Count the yellow.", {"k": "own", "marks": [["path", "M1,106 h213 v47 h-213 Z", "b"]]}], ["So write the bond in the boxes.", {"k": "own", "marks": [["t", 260, 129, "?", "r", 30], ["t", 330, 129, "?", "r", 30], ["t", 400, 129, "?", "r", 30]]}]]}
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "How many counters are yellow?"},
   "goal": "We find: the bond when all are yellow.",
   "steps": [
    "Count the red: 0.",
@@ -345,6 +313,7 @@
   "fill": ["1", "1", "2", "0", "2", "2"]
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "What happens to the second number?"},
   "goal": "We find: the missing bond to 9.",
   "steps": [
    "Read the list in order. Stop at the gap after 5 + 4.",
@@ -411,41 +380,22 @@
   "fill": ["1", "5", "6", "0", "6", "6"]
  },
  "youdo-4": {
-  "goal": "We find: the missing bond to 5 in Eman’s list.",
+  "asks": {"n": 4, "2": "How many bonds did you write?"},
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Start at 5 + 0. Eman has it.",
-   "Next are 4 + 1 and 3 + 2. Eman has them.",
-   "Next is 1 more yellow. Eman does not have it.",
-   "Last are 1 + 4 and 0 + 5. Eman has them.",
-   "So the missing bond is 2 + 3 = 5."
+   "Pick 4.",
+   "Write in order: 4 + 0, 3 + 1, 2 + 2, 1 + 3, 0 + 4.",
+   "Count them: 5.",
+   "So there are 5 bonds to 4."
   ],
-  "why": "In order, there are 6 bonds to 5. Eman has only 5 of them.",
+  "why": "Going in order helps us find them all.",
   "say": [
-   "I check in order.",
-   "Eman missed 1 bond.",
-   "2 + 3 = 5."
+   "Write the bonds in order.",
+   "Then count them.",
+   "There are 5 bonds to 4."
   ],
-  "answer": "The missing bond is 2 + 3 = 5.",
-  "pic": {
-   "fp": "nk81kn",
-   "make": [
-    ["Put down Eman’s 5 bonds on cards.", {"k": "cards", "items": ["3 + 2", "4 + 1", "0 + 5", "1 + 4", "5 + 0"], "w": 5}],
-    ["Which card is all red? Put it first.", [{"k": "gk", "p": [["cu", [[5, "r"]], {"per": 11}]]}, {"k": "cards", "items": ["3 + 2", "4 + 1", "0 + 5", "1 + 4", "5 + 0"], "w": 5}]],
-    ["It is 5 + 0. Which cards come next?", [{"k": "cards", "items": ["5 + 0", "?", "?", "?", "?", "?"], "w": 6}, {"k": "cards", "items": ["3 + 2", "4 + 1", "0 + 5", "1 + 4"], "w": 4}]],
-    ["Put the cards in order. There is a gap.", {"k": "cards", "items": ["5 + 0", "4 + 1", "3 + 2", "?", "1 + 4", "0 + 5"], "w": 6}],
-    ["Look at 3 + 2. Turn over 1 more to fill the gap.", [{"k": "gk", "p": [["col", ["row", ["cu", [[3, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "{r:3} + {o:2}", 36]], ["row", ["cu", [[2, "r"], [3, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?]", 36]]]]}, {"k": "cards", "items": ["5 + 0", "4 + 1", "3 + 2", "?", "1 + 4", "0 + 5"], "w": 6}]]
-   ],
-   "see": [
-    ["Look at the 5 empty counters. We color them.", {"k": "own"}],
-    ["Color all 5 red. What is the bond?", [{"k": "gk", "p": [["col", ["row", ["cu", [[5, "r"]], {"per": 11, "d": 34}], ["eq", "[?] + [?]", 36]]]]}, {"k": "cards", "items": ["3 + 2", "4 + 1", "0 + 5", "1 + 4", "5 + 0"], "w": 5}]],
-    ["It is 5 + 0. Find it in Eman’s bonds.", [{"k": "gk", "p": [["col", ["row", ["cu", [[5, "r"]], {"per": 11, "d": 34}], ["eq", "{r:5} + {o:0}", 36]]]]}, {"k": "cards", "items": ["3 + 2", "4 + 1", "0 + 5", "1 + 4", "5 + 0"], "w": 5, "now": [4]}]],
-    ["Color 1 more yellow each time. What are the bonds?", [{"k": "gk", "p": [["col", ["row", ["cu", [[5, "r"]], {"per": 11, "d": 34}], ["eq", "{r:5} + {o:0}", 36]], ["row", ["cu", [[4, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?]", 36]], ["row", ["cu", [[3, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?]", 36]]]]}, {"k": "cards", "items": ["3 + 2", "4 + 1", "0 + 5", "1 + 4", "5 + 0"], "w": 5, "now": [4]}]],
-    ["They are 4 + 1 and 3 + 2. Eman has them.", [{"k": "gk", "p": [["col", ["row", ["cu", [[5, "r"]], {"per": 11, "d": 34}], ["eq", "{r:5} + {o:0}", 36]], ["row", ["cu", [[4, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "{r:4} + {o:1}", 36]], ["row", ["cu", [[3, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "{r:3} + {o:2}", 36]]]]}, {"k": "cards", "items": ["3 + 2", "4 + 1", "0 + 5", "1 + 4", "5 + 0"], "w": 5, "now": [0, 1, 4]}]],
-    ["1 more yellow. Count. Look for it in Eman’s bonds.", [{"k": "gk", "p": [["col", ["row", ["cu", [[4, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "{r:4} + {o:1}", 36]], ["row", ["cu", [[3, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "{r:3} + {o:2}", 36]], ["row", ["cu", [[2, "r"], [3, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?]", 36]]]]}, {"k": "cards", "items": ["3 + 2", "4 + 1", "0 + 5", "1 + 4", "5 + 0"], "w": 5, "now": [0, 1, 4]}]],
-    ["So write the bond that Eman does not have.", [{"k": "gk", "p": [["col", ["row", ["cu", [[3, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "{r:3} + {o:2}", 36]], ["row", ["cu", [[2, "r"], [3, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?]", 36]], ["row", ["cu", [[1, "r"], [4, "y"]], {"per": 11, "d": 34}], ["eq", "{r:1} + {o:4}", 36]]]]}, {"k": "gk", "p": [["eq", "[?] + [?] = 5", 44]]}]]
-   ]
-  },
-  "fill": ["2", "3", "2", "3"]
+  "answer": "There are 5 bonds to 4. The number of bonds is 1 more than the whole.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["There are ? bonds to 4."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["There are ? bonds to 4."]}], [{"k": "own", "marks": [["t", 320, 34, "4 + 0", "r", 36], ["t", 320, 79, "3 + 1", "r", 36], ["t", 320, 124, "2 + 2", "r", 36], ["t", 320, 169, "1 + 3", "r", 36], ["t", 320, 214, "0 + 4", "r", 36]]}, {"k": "eq", "rows": ["There are ? bonds to 4."]}], [{"k": "own", "marks": [["t", 320, 34, "4 + 0", "r", 36], ["t", 320, 79, "3 + 1", "r", 36], ["t", 320, 124, "2 + 2", "r", 36], ["t", 320, 169, "1 + 3", "r", 36], ["t", 320, 214, "0 + 4", "r", 36], ["t", 191.7, 33.9, "1", "k", 30], ["t", 191.7, 78.3, "2", "k", 30], ["t", 191.7, 122.6, "3", "k", 30], ["t", 191.7, 167, "4", "k", 30], ["t", 191.7, 211.4, "5", "k", 30]]}, {"k": "eq", "rows": ["There are ? bonds to 4."]}], [{"k": "own", "marks": [["t", 320, 34, "4 + 0", "r", 36], ["t", 320, 79, "3 + 1", "r", 36], ["t", 320, 124, "2 + 2", "r", 36], ["t", 320, 169, "1 + 3", "r", 36], ["t", 320, 214, "0 + 4", "r", 36]]}, {"k": "eq", "rows": ["There are 5 bonds to 4."]}]]}
  },
  "exit-0": {
   "goal": "We find: the last 2 bonds to 5.",
@@ -475,24 +425,26 @@
     ["So write the last 2 bonds. Each bond makes 5.", {"k": "own", "marks": [["t", 210, 70, "?", "r", 30], ["t", 280, 70, "?", "r", 30], ["t", 350, 70, "?", "r", 30], ["t", 210, 114, "?", "r", 30], ["t", 280, 114, "?", "r", 30], ["t", 350, 114, "?", "r", 30]]}]]}
  },
  "exit-1": {
-  "goal": "We decide: Badr wrote 3 + 1, 2 + 2, 1 + 3 for 4. Has Badr found them all?",
+  "asks": {"n": 4, "2": "Which bond is missing at the end?"},
+  "goal": "We decide: has Badr found all the bonds to 6?",
   "steps": [
-   "Is 4 + 0 there, all red?",
-   "3 + 1, 2 + 2, 1 + 3 are there.",
-   "Is 0 + 4 there, all yellow?",
-   "So circle No. Badr is missing 4 + 0 and 0 + 4."
+   "Start with all red: 6 + 0. Badr does not have it.",
+   "Look at Badr's bonds: 5 + 1 to 1 + 5.",
+   "End with all yellow: 0 + 6. Badr does not have it.",
+   "So circle No. 6 + 0 and 0 + 6 are missing."
   ],
-  "why": "There are 5 bonds to 4, and Badr has only 3.",
+  "why": "There are 7 bonds to 6, and Badr has only 5.",
   "say": [
    "All means none missing.",
-   "4 + 0 is missing.",
-   "0 + 4 is missing.",
+   "6 + 0 is missing.",
+   "0 + 6 is missing.",
    "I circle No."
   ],
-  "answer": "No. Badr is missing 4 + 0 = 4 and 0 + 4 = 4.",
-  "keep": [{"k": "gk", "p": [["trk", ["4 + 0 ?", "3 + 1", "2 + 2", "1 + 3"], {"now": 0, "per": 5}]]}, {"k": "gk", "p": [["trk", ["4 + 0 ?", "3 + 1", "2 + 2", "1 + 3"], {"per": 5}], ["cu", [[3, "r"], [1, "y"]]], ["cu", [[2, "r"], [2, "y"]]], ["cu", [[1, "r"], [3, "y"]]]]}, {"k": "gk", "p": [["trk", ["4 + 0 ?", "3 + 1", "2 + 2", "1 + 3", "0 + 4 ?"], {"now": 4, "per": 5}]]}, {"k": "gk", "p": [["cu", [[4, "r"]]], ["eq", "{b:4 + 0} = 4", 30], ["cu", [[4, "y"]]], ["eq", "{b:0 + 4} = 4", 30], ["opt", [["Yes", "dim"], ["No", "now"]]]]}]
+  "answer": "No. Badr is missing 6 + 0 and 0 + 6.",
+  "keep": [{"k": "gk", "p": [["cu", [[6, "r"]], {"per": 11}], ["eq", "{b:6 + 0} = 6", 34], ["trk", ["5 + 1", "4 + 2", "3 + 3", "2 + 4", "1 + 5"], {"per": 5}]]}, {"k": "gk", "p": [["trk", ["5 + 1", "4 + 2", "3 + 3", "2 + 4", "1 + 5"], {"per": 5}], ["cu", [[5, "r"], [1, "y"]], {"per": 11}], ["cu", [[1, "r"], [5, "y"]], {"per": 11}]]}, {"k": "gk", "p": [["cu", [[6, "y"]], {"per": 11}], ["eq", "{b:0 + 6} = 6", 34], ["trk", ["5 + 1", "4 + 2", "3 + 3", "2 + 4", "1 + 5"], {"per": 5}]]}, {"k": "gk", "p": [["trk", ["6 + 0 ?", "0 + 6 ?"], {"per": 5}], ["opt", ["Yes", ["No", "now"]], {"per": 2}]]}]
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "All are yellow. Does Ali have it?"},
   "goal": "We decide: Ali found 4 + 1, 3 + 2, 2 + 3 and 1 + 4 for 5. Has Ali found them all?",
   "steps": [
    "Start with all red: 5 + 0. Ali does not have it.",
@@ -510,5 +462,23 @@
   ],
   "answer": "No. Ali is missing 5 + 0 = 5 and 0 + 5 = 5.",
   "pic": {"fp": "9x11kk", "make": [["Put down Ali’s 4 cards.", {"k": "cards", "items": ["4 + 1", "3 + 2", "2 + 3", "1 + 4"]}], ["Line up 5 counters, all red. What is the bond?", [{"k": "gk", "p": [["row", ["cu", [[5, "r"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 5", 36]]]}, {"k": "cards", "items": ["4 + 1", "3 + 2", "2 + 3", "1 + 4"]}]], ["It is 5 + 0. Look for it on Ali’s cards.", [{"k": "gk", "p": [["row", ["cu", [[5, "r"]], {"per": 11, "d": 34}], ["eq", "{r:5} + {o:0} = 5", 36]]]}, {"k": "cards", "items": ["4 + 1", "3 + 2", "2 + 3", "1 + 4"]}]], ["Turn over 1 each time. Look for each bond.", [{"k": "gk", "p": [["col", ["row", ["cu", [[4, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 5", 36]], ["row", ["cu", [[3, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 5", 36]], ["row", ["cu", [[2, "r"], [3, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 5", 36]], ["row", ["cu", [[1, "r"], [4, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 5", 36]]]]}, {"k": "cards", "items": ["4 + 1", "3 + 2", "2 + 3", "1 + 4"]}]], ["Now all are yellow. Look for this bond too.", [{"k": "gk", "p": [["row", ["cu", [[5, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 5", 36]]]}, {"k": "cards", "items": ["4 + 1", "3 + 2", "2 + 3", "1 + 4"]}]]], "see": [["Look at the 5 empty counters. We color them.", {"k": "own"}], ["Color all 5 red. What is the bond?", [{"k": "gk", "p": [["row", ["cu", [[5, "r"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 5", 36]]]}, {"k": "cards", "items": ["4 + 1", "3 + 2", "2 + 3", "1 + 4"]}]], ["It is 5 + 0. Look for it in Ali’s bonds.", [{"k": "gk", "p": [["row", ["cu", [[5, "r"]], {"per": 11, "d": 34}], ["eq", "{r:5} + {o:0} = 5", 36]]]}, {"k": "cards", "items": ["4 + 1", "3 + 2", "2 + 3", "1 + 4"]}]], ["Color 1 more yellow each time. What are the bonds?", [{"k": "gk", "p": [["col", ["row", ["cu", [[4, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 5", 36]], ["row", ["cu", [[3, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 5", 36]], ["row", ["cu", [[2, "r"], [3, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 5", 36]], ["row", ["cu", [[1, "r"], [4, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 5", 36]]]]}, {"k": "cards", "items": ["4 + 1", "3 + 2", "2 + 3", "1 + 4"]}]], ["They are 4 + 1, 3 + 2, 2 + 3 and 1 + 4. Ali has them.", [{"k": "gk", "p": [["col", ["row", ["cu", [[4, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "{r:4} + {o:1} = 5", 36]], ["row", ["cu", [[3, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "{r:3} + {o:2} = 5", 36]], ["row", ["cu", [[2, "r"], [3, "y"]], {"per": 11, "d": 34}], ["eq", "{r:2} + {o:3} = 5", 36]], ["row", ["cu", [[1, "r"], [4, "y"]], {"per": 11, "d": 34}], ["eq", "{r:1} + {o:4} = 5", 36]]]]}, {"k": "cards", "items": ["4 + 1", "3 + 2", "2 + 3", "1 + 4"], "now": [0, 1, 2, 3]}]], ["Color all 5 yellow. Look for this bond too.", [{"k": "gk", "p": [["row", ["cu", [[5, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 5", 36]]]}, {"k": "cards", "items": ["4 + 1", "3 + 2", "2 + 3", "1 + 4"]}]], ["So has Ali found them all? Circle Yes or No.", [{"k": "cards", "items": ["4 + 1", "3 + 2", "2 + 3", "1 + 4"]}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]], "write": [[{"k": "gk", "p": [["row", ["cu", [[5, "r"]], {"per": 11, "d": 34}], ["eq", "{r:5} + {o:0} = 5", 36]]]}, {"k": "cards", "items": ["4 + 1", "3 + 2", "2 + 3", "1 + 4"]}], [{"k": "gk", "p": [["row", ["cu", [[4, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "{r:4} + {o:1} = 5", 36]]]}, {"k": "cards", "items": ["4 + 1", "3 + 2", "2 + 3", "1 + 4"], "now": [0]}], [{"k": "gk", "p": [["col", ["row", ["cu", [[4, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "{r:4} + {o:1} = 5", 36]], ["row", ["cu", [[3, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "{r:3} + {o:2} = 5", 36]], ["row", ["cu", [[2, "r"], [3, "y"]], {"per": 11, "d": 34}], ["eq", "{r:2} + {o:3} = 5", 36]], ["row", ["cu", [[1, "r"], [4, "y"]], {"per": 11, "d": 34}], ["eq", "{r:1} + {o:4} = 5", 36]]]]}, {"k": "cards", "items": ["4 + 1", "3 + 2", "2 + 3", "1 + 4"], "now": [0, 1, 2, 3]}], [{"k": "gk", "p": [["row", ["cu", [[5, "y"]], {"per": 11, "d": 34}], ["eq", "{r:0} + {o:5} = 5", 36]]]}, {"k": "cards", "items": ["4 + 1", "3 + 2", "2 + 3", "1 + 4"]}], [{"k": "cards", "items": ["4 + 1", "3 + 2", "2 + 3", "1 + 4"]}, {"k": "gk", "p": [["t", "missing:", "k", 26], ["col", ["row", ["cu", [[5, "r"]], {"per": 11, "d": 34}], ["eq", "{r:5} + {o:0} = 5", 36]], ["row", ["cu", [[5, "y"]], {"per": 11, "d": 34}], ["eq", "{r:0} + {o:5} = 5", 36]]], ["opt", ["Yes", ["No", "now"]]]]}]]}
+ },
+ "youdo-6": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Start with 3 + 0.",
+   "Make the first part 1 less. Make the other part 1 more.",
+   "2 + 1, then 1 + 2, then 0 + 3.",
+   "So there are 4 bonds to 3."
+  ],
+  "why": "Going in order helps us find them all.",
+  "say": [
+   "Start with 3 and 0.",
+   "Move 1 each time.",
+   "3 + 0",
+   "= 3 · 2 + 1 = 3"
+  ],
+  "answer": "3 + 0 = 3 · 2 + 1 = 3 · 1 + 2 = 3 · 0 + 3 = 3. There are 4 bonds. Starting with 0 + 3 is right too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 + 0 = 3 · ? + ? = 3"]}]], "write": [{"k": "eq", "rows": ["3 + 0 = 3 · ? + ? = 3"]}, {"k": "eq", "rows": ["3 + 0 = 3 · ? + 1 = 3"]}, {"k": "eq", "rows": ["3 + 0 = 3 · 2 + 1 = 3"]}, {"k": "eq", "rows": ["3 + 0 = 3 · 2 + 1 = 3", "1 + 2 = 3 · 0 + 3 = 3"]}]}
  }
 }

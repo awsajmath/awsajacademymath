@@ -1,0 +1,236 @@
+{
+ "id": "G3_Add_and_subtract_1s_10s_100s_and_1000s",
+ "module": "g3_add_and_subtract_1s_10s_100s_and_1000s",
+ "gap": "Both Exit problems need an exchange. No You Do before the challenge needs one.",
+ "new": {
+  "youdo-2": {
+   "item": "dict(OLD, work=AN(big(f\"5,378 + 2,000 = {BOX}\") + big(f\"5,378 − 300 = {BOX}\") + big(f\"5,378 + 700 = {BOX}\") + big(f\"5,378 − 90 = {BOX}\"), \"7,378\", \"5,078\", \"6,078\", \"5,288\"), a=\"7,378 · 5,078 · 6,078 · 5,288\")",
+   "g": {
+    "intro": "In this problem we add to and subtract from 5,378.",
+    "teach": "+ 700 passes 6,000. − 90 passes 5,300. Split the jump.",
+    "how": [
+     "2,000 is 2 thousands: 7,378. 300 is 3 hundreds: 5,078.",
+     "+ 700: 3 hundreds + 7 hundreds = 10 hundreds. Exchange for 1 thousand: 6,078.",
+     "− 90: − 70 is 5,308, then − 20 is 5,288."
+    ],
+    "say": "I find the *place* first. / Then I split the jump. | [7,378], [5,078], / [6,078], [5,288].",
+    "tier": "Do 5,378 + 2,000 and 5,378 − 300 first. Name the place.",
+    "watch": "Writing 5,078 for 5,378 + 700. Response: “10 hundreds is 1 thousand. Where does it go?”",
+    "concrete": [
+     "Build 5,378 with place value counters.",
+     "Add 7 hundreds. Exchange 10 hundreds for 1 thousand.",
+     "Build 5,378 again. Exchange 1 hundred for 10 tens. Take away 9 tens."
+    ],
+    "visual": [
+     "Draw a number line from 5,378.",
+     "Jump + 700 and land on 6,078.",
+     "Jump − 70 to 5,308, then − 20 to 5,288."
+    ],
+    "words": "Which place changes? Do we pass a hundred or a thousand?",
+    "best": [
+     {
+      "k": "base10",
+      "a": 5378,
+      "b": 700,
+      "op": "+"
+     },
+     {
+      "k": "numberline",
+      "from": 5200,
+      "to": 5400,
+      "step": 10,
+      "labels": "ends",
+      "jumps": [
+       [
+        5378,
+        5308,
+        "−70"
+       ],
+       [
+        5308,
+        5288,
+        "−20"
+       ]
+      ]
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": "5,378"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Say the place first. Then check: do we need to exchange?",
+    "ask": "What is 3 hundreds + 7 hundreds?",
+    "right": "7,378 · 5,078 · 6,078 · 5,288",
+    "mistake": "Writes 5,078 for 5,378 + 700: loses the new thousand."
+   },
+   "steps": {
+    "goal": "We find: 5,378 + 2,000, − 300, + 700 and − 90.",
+    "steps": [
+     "+ 2,000 is 2 thousands: 5 + 2 = 7 thousands. 7,378.",
+     "− 300 is 3 hundreds: 3 − 3 = 0 hundreds. 5,078.",
+     "+ 700 is 7 hundreds: 3 + 7 = 10 hundreds. Exchange them for 1 thousand. 6,078.",
+     "− 90: split the jump. − 70 is 5,308. − 20 is 5,288.",
+     "So the answers are 7,378, 5,078, 6,078 and 5,288."
+    ],
+    "why": "Only the place we add or take changes, until we pass a hundred or a thousand. Then we exchange.",
+    "say": [
+     "Find the place first.",
+     "10 hundreds make 1 thousand."
+    ],
+    "answer": "5,378 + 2,000 = 7,378, 5,378 − 300 = 5,078, 5,378 + 700 = 6,078, 5,378 − 90 = 5,288.",
+    "pic": {
+     "first": 1,
+     "see": [
+      [
+       "Which place does 2,000 change?",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "rows": [
+         [
+          "start",
+          "5,378"
+         ],
+         [
+          "+ 2,000",
+          "?,378"
+         ]
+        ],
+        "same": true,
+        "hl": [
+         "Th"
+        ]
+       }
+      ],
+      [
+       "Add 7 hundreds to 3 hundreds. We get 10 hundreds.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "rows": [
+         [
+          "start",
+          "5,378"
+         ],
+         [
+          "+ 700",
+          "????"
+         ]
+        ],
+        "same": true,
+        "hl": [
+         "Th",
+         "H"
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        [
+         "start",
+         "5,378"
+        ],
+        [
+         "+ 2,000",
+         "7,378"
+        ]
+       ],
+       "same": true,
+       "hl": [
+        "Th"
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        [
+         "start",
+         "5,378"
+        ],
+        [
+         "− 300",
+         "5,078"
+        ]
+       ],
+       "same": true,
+       "hl": [
+        "H"
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        [
+         "start",
+         "5,378"
+        ],
+        [
+         "+ 700",
+         "?,?78"
+        ]
+       ],
+       "same": true,
+       "hl": [
+        "Th",
+        "H"
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 5270,
+       "hi": 5390,
+       "step": 10,
+       "lab": [
+        5300
+       ],
+       "pts": [
+        [
+         5378,
+         "5,378",
+         "r"
+        ]
+       ],
+       "jumps": [
+        [
+         5378,
+         5308,
+         "−70"
+        ],
+        [
+         5308,
+         5288,
+         "−20"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5,378 + 2,000 = [7,378]",
+        "5,378 − 300 = [5,078]",
+        "5,378 + 700 = [6,078]",
+        "5,378 − 90 = [5,288]"
+       ],
+       "size": 32
+      }
+     ]
+    }
+   },
+   "materials": "place value counters, a number line"
+  }
+ }
+}

@@ -1,0 +1,216 @@
+{
+ "id": "PK_Represent_0_to_5",
+ "module": "pk_represent_0_to_5",
+ "gap": "The Exit and all easy You Do problems asked only to count. The goal is to show a number in different ways.",
+ "swap": [
+  [
+   "youdo-2",
+   "youdo-3"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Show 2. Draw counters. Then use your fingers.\", svg=side(numcard(2, w=90, h=110, fs=76), fiveframe(0, s=90), gap=50, write=True), a=\"2 counters in the boxes; 2 fingers\")",
+   "g": {
+    "intro": "In this problem we show 2 in 2 ways.",
+    "teach": "2 counters and 2 fingers both show 2.",
+    "how": [
+     "Look at the number: 2.",
+     "Draw 2 counters: 1, 2. Stop.",
+     "Hold up 2 fingers."
+    ],
+    "say": "I show [2]. | *2 counters*. / *2 fingers*. / They all show [2].",
+    "tier": "Show 1 first: 1 counter, 1 finger.",
+    "watch": "Drawing a counter in all 5 boxes. Response: “Look at the number. Stop at 2.”",
+    "concrete": [
+     "Put 2 counters on a five frame.",
+     "Hold up 2 fingers.",
+     "Touch the number 2."
+    ],
+    "visual": [
+     "Draw a dot in the first box. Say 1.",
+     "Draw a dot in the next box. Say 2. Stop."
+    ],
+    "words": "Show 2 with counters. Now show 2 with your fingers.",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 2,
+      "five": true
+     },
+     {
+      "k": "fingers",
+      "n": 2
+     },
+     {
+      "k": "numeralwrite",
+      "n": 2,
+      "show_amount": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "This is 2. Show it 2 ways.",
+    "ask": "Can you show 2 with counters? With fingers?",
+    "right": "2 counters in the boxes. 2 fingers up.",
+    "mistake": "Fills all 5 boxes: does not stop at 2."
+   },
+   "steps": {
+    "goal": "We show: 2 in 2 ways.",
+    "steps": [
+     "Look at the number. It is 2.",
+     "Draw counters: 1, 2. Stop.",
+     "Now use your fingers. How many?",
+     "So 2 counters and 2 fingers show 2."
+    ],
+    "why": "Counters, fingers and the number all show 2.",
+    "say": [
+     "2 counters.",
+     "2 fingers.",
+     "They show 2."
+    ],
+    "answer": "2 counters and 2 fingers both show 2.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        -3,
+        -3,
+        104,
+        124
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       622,
+       134
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M164 59a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M254 59a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z",
+        "r",
+        1
+       ],
+       [
+        "t",
+        197,
+        59,
+        "1",
+        "k",
+        30
+       ],
+       [
+        "t",
+        287,
+        59,
+        "2",
+        "k",
+        30
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       622,
+       134
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M164 59a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M254 59a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z",
+        "r",
+        1
+       ],
+       [
+        "ring",
+        158,
+        20,
+        168,
+        78
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       622,
+       134
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M164 59a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M254 59a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z",
+        "r",
+        1
+       ],
+       [
+        "ring",
+        -3,
+        -3,
+        104,
+        124,
+        "b"
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       622,
+       134
+      ]
+     }
+    ]
+   },
+   "materials": "5 counters, 1 five frame",
+   "draw": [
+    [
+     "paint",
+     "M164 59a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z",
+     "r",
+     1
+    ],
+    [
+     "paint",
+     "M254 59a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z",
+     "r",
+     1
+    ]
+   ],
+   "line": "Draws 2 counters and shows 2 fingers."
+  }
+ }
+}

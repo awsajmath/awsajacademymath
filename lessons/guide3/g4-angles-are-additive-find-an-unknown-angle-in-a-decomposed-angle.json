@@ -84,20 +84,20 @@
   },
   {
    "n": 10,
-   "say": "Think: 85 plus what makes 120.",
-   "ask": "What is the missing angle?",
+   "say": "Ask first: is the ? the whole or a part?",
+   "ask": "Do we add or subtract? How do you know?",
    "look_for": {
-    "right": "35°",
-    "mistake": "Writes 205°: adds 85 + 120."
+    "right": "120° − 85° = 35°",
+    "mistake": "Writes 205°: adds the whole and the part."
    }
   },
   {
    "n": 11,
-   "say": "The 2 parts make the whole angle.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the whole angle?",
    "look_for": {
-    "right": "90°",
-    "mistake": "Writes 10°: subtracts 50 − 40."
+    "right": "Omar: 90°",
+    "mistake": "Reem: subtracts the parts."
    }
   },
   {
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Add the 2 parts you know, then take them from 90°.",
-   "ask": "What is the missing angle?",
+   "say": "The 3 small angles make the whole angle.",
+   "ask": "If one angle is 20°, how much is left?",
    "look_for": {
-    "right": "25°",
-    "mistake": "Writes 65°: adds 25 + 40 but does not take it from 90."
+    "right": "20° + 30° + 40° = 90° · 10° + 35° + 45° = 90°. Check: the 3 angles add to 90°.",
+    "mistake": "Makes each angle too big, so the total passes 90°."
    }
   },
   {
@@ -186,16 +186,16 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 80° · 2: 50° · 3: 90° · 4: 60° · 5: 110° − 45° = 65° · 6: 25°",
+    "right": "1: 80° · 2: 50° · 3: 90° · 4: 60° · 5: 110° − 45° = 65° · 6: 20° + 30° + 40° = 90° · 10° + 35° + 45° = 90°. Check: the 3 angles add to 90°.",
     "mistake": "Adds when it should subtract the part from the whole."
    }
   },
   {
    "n": 22,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is 45° + 25°?",
+   "ask": "Is the ? the whole or a part?",
    "look_for": {
-    "right": "1: 70° · 2: 60°",
+    "right": "1: +, 70° · 2: −, 60°",
     "mistake": "Subtracts: writes 20°."
    }
   },
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "More means add.",
-   "ask": "What is the total turn?",
+   "say": "Add the angles. The whole is 100°.",
+   "ask": "What goes with 80° to make 100°?",
    "look_for": {
-    "right": "35° + 40° = 75°",
-    "mistake": "Writes 5°: subtracts 40 − 35."
+    "right": "20° + 80° = 100° · 45° + 55° = 100° · 20° + 30° + 50° = 100°. These are the only 3 ways. Order does not matter.",
+    "mistake": "Stops at 2 angles and misses the way with 3."
    }
   }
  ]

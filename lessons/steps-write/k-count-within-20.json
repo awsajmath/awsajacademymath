@@ -1,5 +1,6 @@
 {
  "pre-1": {
+  "asks": {"n": 4, "2": "Is 8 before or after 9?"},
   "goal": "We find: the number after 9. Is it 8 or 10?",
   "steps": [
    "After means the next number.",
@@ -15,20 +16,24 @@
   "answer": "The number after 9 is 10."
  },
  "ido-0": {
-  "goal": "We find: 10 and 4 more is ?",
+  "asks": {"n": 5, "1": "What is 1 more than 10?"},
+  "goal": "We find: the missing numbers. 10, ?, ?, ?",
   "steps": [
-   "The full frame is 10.",
-   "Do not count from 1. Start at 10.",
-   "Count on 4: 11, 12, 13, 14.",
-   "So 10 and 4 more is 14."
+   "The full frame is 10. Start at 10.",
+   "1 more counter: 11. Write 11.",
+   "1 more: 12. Write 12.",
+   "1 more: 13. Write 13.",
+   "So the track is 10, 11, 12, 13. 10 and 3 more is 13."
   ],
-  "why": "10 counters and 4 more counters make 14.",
+  "why": "Each counter is 1 more. Each box on the track is 1 more.",
   "say": [
    "The full frame is 10.",
-   "I count on: 11, 12, 13, 14.",
-   "10 and 4 more is 14."
+   "I count on: 11, 12, 13.",
+   "10 and 3 more is 13."
   ],
-  "answer": "10 and 4 more is 14."
+  "answer": "The missing numbers are 11, 12 and 13. 10 and 3 more is 13.",
+  "keep": [{"k": "gk", "p": [["tf", 10, 3], ["trk", ["10", "?", "?", "?"], {"per": 4}]]}, {"k": "gk", "p": [["tf", 10, 3], ["trk", ["10", "11", "?", "?"], {"per": 4, "now": 1}]]}, {"k": "gk", "p": [["tf", 10, 3], ["trk", ["10", "11", "12", "?"], {"per": 4, "now": 2}]]}, {"k": "gk", "p": [["tf", 10, 3], ["trk", ["10", "11", "12", "13"], {"per": 4, "now": 3}]]}, {"k": "gk", "p": [["tf", 10, 3], ["trk", ["10", "11", "12", "13"], {"per": 4}], ["eq", "10 and 3 more is 13", 34]]}],
+  "pic": {"first": true, "make": [["Fill 1 ten frame. Put 3 counters in the next frame.", {"k": "gk", "p": [["tf", 10, 3]]}], ["The full frame is 10. Put down number card 10.", {"k": "gk", "p": [["tf", 10, 3], ["trk", ["10", "?", "?", "?"], {"per": 4}]]}]], "see": [["Point to the full frame. Point to 10 on the track.", {"k": "gk", "p": [["tf", 10, 3], ["trk", ["10", "?", "?", "?"], {"per": 4}]]}], ["Each counter is 1 more. Each box is 1 more. What comes after 10?", {"k": "gk", "p": [["tf", 10, 3], ["trk", ["10", "?", "?", "?"], {"per": 4, "now": 1}]]}]]}
  },
  "wedo-0": {
   "goal": "We find: 10 and 6 more is ?",
@@ -48,20 +53,20 @@
   "answer": "10 and 6 more is 16."
  },
  "wedo-1": {
-  "goal": "We find: the missing numbers. Count back: 18, 17, ?, ?, 14",
+  "goal": "We find: the missing numbers. 14, 15, ?, ?, 18",
   "steps": [
-   "Each box is 1 less.",
-   "Start at 17. Jump −1: 16.",
-   "Jump −1 again: 15.",
-   "Check: 15, then 14.",
-   "So the missing numbers are 16 and 15."
+   "Each box is 1 more.",
+   "1 more than 15 is 16. Write 16.",
+   "1 more than 16 is 17. Write 17.",
+   "Check: 17, then 18.",
+   "So the missing numbers are 16 and 17."
   ],
-  "why": "18, 17, 16, 15, 14: each number is 1 less.",
+  "why": "14, 15, 16, 17, 18: each number is 1 more.",
   "say": [
-   "Count back: 1 less each time.",
-   "18, 17, 16, 15, 14."
+   "Each box is 1 more.",
+   "14, 15, 16, 17, 18."
   ],
-  "answer": "The missing numbers are 16 and 15."
+  "answer": "The missing numbers are 16 and 17."
  },
  "wedo-2": {
   "goal": "We find: the number Amir misses. 13, 14, 15, 16, 18, 19",
@@ -81,6 +86,7 @@
   "keep": [-1, 0, 1, 2, {"k": "gk", "p": [["trk", ["13", "14", "15", "16", "17", "18", "19"], {"now": 4}], ["opt", ["12", ["17", "now"], "20"], {"per": 3}]]}]
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "How many ones are there?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The full frame is 10.",
@@ -97,6 +103,7 @@
   "answer": "There are 12 counters."
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "How many ones are there?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The full frame is 10.",
@@ -113,51 +120,41 @@
   "answer": "There are 13 counters."
  },
  "youdo-2": {
-  "goal": "We find: the missing numbers. Count on: 10, 11, 12, ?, ? Count back: 20, 19, ?, ?, ?",
-  "steps": [
-   "Track 1 goes up. Each box is 1 more.",
-   "Count on from 12: 13, 14.",
-   "Track 2 goes down. Each box is 1 less.",
-   "Count back from 19: 18, 17, 16.",
-   "So track 1 is 13, 14. Track 2 is 18, 17, 16."
-  ],
-  "why": "On is 1 more each box. Back is 1 less each box.",
-  "say": [
-   "On is 1 more.",
-   "Back is 1 less.",
-   "10, 11, 12, 13, 14.",
-   "20, 19, 18, 17, 16."
-  ],
-  "answer": "The missing numbers are 13, 14 and 18, 17, 16."
- },
- "exit-0": {
-  "fill": ["18", "19"],
-  "goal": "We find: the missing numbers. 16, 17, ?, ?, 20",
+  "goal": "We find: the missing numbers. 12, 13, ?, ?, 16",
   "steps": [
    "Each box is 1 more.",
-   "Start at 17. Jump +1: 18.",
-   "Jump +1 again: 19.",
-   "Check: 19, then 20.",
-   "So the missing numbers are 18 and 19."
+   "1 more than 13 is 14. Write 14.",
+   "1 more than 14 is 15. Write 15.",
+   "Check: 15, then 16.",
+   "So the missing numbers are 14 and 15."
   ],
-  "why": "16, 17, 18, 19, 20: each number is 1 more.",
+  "why": "12, 13, 14, 15, 16: each number is 1 more.",
   "say": [
-   "I count on to 20.",
-   "16, 17, 18, 19, 20."
+   "Each box is 1 more.",
+   "12, 13, 14, 15, 16."
   ],
-  "answer": "The missing numbers are 18 and 19.",
-  "pic": {"fp": "ll93le", "make": [
-    ["Put number cards 16 to 20 in order. Turn over 2 cards.", {"k": "gk", "p": [["trk", ["16", "17", "?", "?", "20"], {"per": 5}]]}],
-    ["Make 17: 1 ten and 7 ones.", {"k": "gk", "p": [["b10", 0, 1, 7, {"lab": "17"}]]}],
-    ["Add 1 cube. What number is on the first hidden card?", {"k": "gk", "p": [["b10", 0, 1, 7, {"a": [0, 0, 1], "lab": "?"}]]}],
-    ["Add 1 more cube. What number is on the next card?", {"k": "gk", "p": [["b10", 0, 1, 7, {"a": [0, 0, 2], "lab": "?"}]]}]], "see": [
-    ["Read the track: 16, 17. Each box is 1 more.", {"k": "own", "marks": [["path", "M41,0 Q68.0,-34 95,0 M95,0 l-11,-4 M95,0 l-2,-12", "b"], ["t", 68.0, -31, "+1", "b", 24]], "crop": [-4, -46, 336, 122]}],
-    ["What is 1 more than 17?", {"k": "own", "marks": [["path", "M41,0 Q68.0,-34 95,0 M95,0 l-11,-4 M95,0 l-2,-12", "b"], ["t", 68.0, -31, "+1", "b", 24], ["path", "M105,0 Q132.0,-34 159,0 M159,0 l-11,-4 M159,0 l-2,-12", "b"], ["t", 132.0, -31, "+1", "b", 24], ["t", 164, 36, "?", "b", 34]], "crop": [-4, -46, 336, 122]}],
-    ["Count on 1 more. What comes next?", {"k": "own", "marks": [["path", "M41,0 Q68.0,-34 95,0 M95,0 l-11,-4 M95,0 l-2,-12", "b"], ["t", 68.0, -31, "+1", "b", 24], ["path", "M105,0 Q132.0,-34 159,0 M159,0 l-11,-4 M159,0 l-2,-12", "b"], ["t", 132.0, -31, "+1", "b", 24], ["path", "M169,0 Q196.0,-34 223,0 M223,0 l-11,-4 M223,0 l-2,-12", "b"], ["t", 196.0, -31, "+1", "b", 24], ["t", 164, 36, "?", "b", 34], ["t", 228, 36, "?", "b", 34]], "crop": [-4, -46, 336, 122]}],
-    ["Check: 1 more must be 20.", {"k": "own", "marks": [["path", "M41,0 Q68.0,-34 95,0 M95,0 l-11,-4 M95,0 l-2,-12", "b"], ["t", 68.0, -31, "+1", "b", 24], ["path", "M105,0 Q132.0,-34 159,0 M159,0 l-11,-4 M159,0 l-2,-12", "b"], ["t", 132.0, -31, "+1", "b", 24], ["path", "M169,0 Q196.0,-34 223,0 M223,0 l-11,-4 M223,0 l-2,-12", "b"], ["t", 196.0, -31, "+1", "b", 24], ["path", "M233,0 Q260.0,-34 287,0 M287,0 l-11,-4 M287,0 l-2,-12", "b"], ["t", 260.0, -31, "+1", "b", 24], ["t", 164, 36, "?", "b", 34], ["t", 228, 36, "?", "b", 34], ["ring", 264, 8, 56, 56]], "crop": [-4, -46, 336, 122]}],
-    ["So write the 2 missing numbers.", {"k": "own", "marks": [["t", 164, 36, "?", "b", 34], ["t", 228, 36, "?", "b", 34]], "crop": [-4, -46, 336, 122]}]]}
+  "answer": "The missing numbers are 14 and 15."
+ },
+ "exit-0": {
+  "goal": "We find: how many counters, and the next 2 numbers.",
+  "steps": [
+   "The full frame is 10. Start at 10.",
+   "Count on: 11, 12, 13, 14, 15, 16, 17.",
+   "1 more than 17 is 18. 1 more is 19.",
+   "So there are 17 counters. Next: 18, 19."
+  ],
+  "why": "Each next number is 1 more.",
+  "say": [
+   "The full frame is 10.",
+   "I count on to 17.",
+   "Next: 18, 19."
+  ],
+  "answer": "There are 17 counters. The next 2 numbers are 18 and 19.",
+  "keep": [{"k": "gk", "p": [["tf", 10, 7], ["eq", "10", 38]]}, {"k": "gk", "p": [["tf", 10, 7], ["trk", ["10", "11", "12", "13", "14", "15", "16", "17"], {"per": 8, "now": 7}]]}, {"k": "gk", "p": [["tf", 10, 7], ["trk", ["16", "17", "?", "?"], {"per": 4, "now": 1}]]}, {"k": "gk", "p": [["tf", 10, 7], ["trk", ["16", "17", "18", "19"], {"per": 4, "now": 3}]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "How many ones are there?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The full frame is 10.",
@@ -191,24 +188,25 @@
   "answer": "There are 11 frogs."
  },
  "youdo-5": {
-  "goal": "We find: the number after 15. Then the number before 20.",
+  "asks": {"n": 4, "1": "Count back. What comes after 15?"},
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "After is the next number. 15, then 16.",
-   "14 is before 15. 51 is not next to 15.",
-   "Before is just behind. Count: 18, 19, 20.",
-   "21 is after 20. 2 is not next to 20.",
-   "So after 15 is 16. Before 20 is 19."
+   "Write 15 in box 3.",
+   "Count back: after 15 comes 14.",
+   "Boxes 1 and 2 are 17 and 16.",
+   "So the track is 17, 16, 15, 14. There are other ways too."
   ],
-  "why": "16 comes right after 15. 19 comes right before 20.",
+  "why": "Counting back is 1 less each time.",
   "say": [
-   "After is the next number.",
-   "Before is just behind.",
-   "After 15 is 16.",
-   "Before 20 is 19."
+   "Put 15 in any box.",
+   "Then fill the track.",
+   "17, 16, 15, 14"
   ],
-  "answer": "After 15 is 16. Before 20 is 19."
+  "answer": "17, 16, 15, 14 · 15, 14, 13, 12. 18 to 15, and 16 to 13, also work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, 15, ?"]}]], "write": [{"k": "eq", "rows": ["?, ?, 15, ?"]}, {"k": "eq", "rows": ["?, ?, 15, 14"]}, {"k": "eq", "rows": ["17, 16, 15, 14"]}, {"k": "eq", "rows": ["17, 16, 15, 14", "15, 14, 13, 12"]}]}
  },
  "youdo-6": {
+  "asks": {"n": 5, "3": "Does Noor say 17? Why or why not?"},
   "goal": "We find: all the numbers Noor says. Noor counts back from 16 to 10.",
   "steps": [
    "Count back from 16 to 10.",
@@ -226,6 +224,7 @@
   "answer": "Noor says 15, 13 and 12."
  },
  "exit-1": {
+  "asks": {"n": 7, "5": "How many ones are there?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The full frame is 10.",
@@ -242,6 +241,7 @@
   "answer": "There are 15 counters."
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "Which shape has 3 straight sides?"},
   "goal": "We find: which shape is the triangle.",
   "steps": [
    "Look at each shape.",
@@ -258,6 +258,7 @@
   "answer": "The triangle is the 2nd shape."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "Count on from 6. Where do we stop?"},
   "goal": "We find: how many stars?",
   "steps": [
    "Touch each star once.",
@@ -274,6 +275,7 @@
   "answer": "There are 8 stars."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "Count on from 5. Where do we stop?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -289,6 +291,7 @@
   "answer": "There are 7 counters."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "What is 2 more than 4?"},
   "goal": "We find: 4 apples and 2 apples. How many in all?",
   "steps": [
    "Count the apples: 4.",
@@ -321,6 +324,7 @@
   "keep": [-1, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[65, -20], [165, -20], [165, -91], [65, -91]], "c": "r", "t": "3"}, {"p": [[65, -213], [165, -213], [165, -283], [65, -283]], "c": "b", "t": "7"}], "cir": [[245, -56, 27, "r"], [345, -56, 27, "r"], [445, -56, 27, "r"], [245, -248, 29, "b"], [345, -248, 29, "b"], [445, -248, 29, "b"], [545, -248, 29, "b"], [645, -248, 29, "b"], [785, -248, 29, "b"], [885, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[245, -83], [245, -220]], "c": "k"}, {"p": [[345, -83], [345, -220]], "c": "k"}, {"p": [[445, -83], [445, -220]], "c": "k"}, {"p": [[65, -20], [165, -20], [165, -91], [65, -91]], "c": "r", "t": "3"}, {"p": [[65, -213], [165, -213], [165, -283], [65, -283]], "c": "b", "t": "7"}], "cir": [[245, -56, 27, "r"], [345, -56, 27, "r"], [445, -56, 27, "r"], [245, -248, 29, "b"], [345, -248, 29, "b"], [445, -248, 29, "b"], [545, -248, 29, "b"], [645, -248, 29, "b"], [785, -248, 29, "b"], [885, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[913, -209], [928, -216], [935, -231], [935, -265], [928, -281], [913, -287], [517, -287], [501, -281], [495, -265], [495, -231], [501, -216], [517, -209]], "c": "y"}, {"p": [[245, -83], [245, -220]], "c": "k"}, {"p": [[345, -83], [345, -220]], "c": "k"}, {"p": [[445, -83], [445, -220]], "c": "k"}, {"p": [[65, -20], [165, -20], [165, -91], [65, -91]], "c": "r", "t": "3"}, {"p": [[65, -213], [165, -213], [165, -283], [65, -283]], "c": "b", "t": "7"}], "cir": [[245, -56, 27, "r"], [345, -56, 27, "r"], [445, -56, 27, "r"], [245, -248, 29, "b"], [345, -248, 29, "b"], [445, -248, 29, "b"], [545, -248, 29, "b"], [645, -248, 29, "b"], [785, -248, 29, "b"], [885, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[913, -209], [928, -216], [935, -231], [935, -265], [928, -281], [913, -287], [517, -287], [501, -281], [495, -265], [495, -231], [501, -216], [517, -209]], "c": "y"}, {"p": [[245, -83], [245, -220]], "c": "k"}, {"p": [[345, -83], [345, -220]], "c": "k"}, {"p": [[445, -83], [445, -220]], "c": "k"}, {"p": [[65, -20], [165, -20], [165, -91], [65, -91]], "c": "r", "t": "3"}, {"p": [[65, -213], [165, -213], [165, -283], [65, -283]], "c": "b", "t": "7"}], "cir": [[245, -56, 27, "r"], [345, -56, 27, "r"], [445, -56, 27, "r"], [245, -248, 29, "b"], [345, -248, 29, "b"], [445, -248, 29, "b"], [545, -248, 29, "b"], [645, -248, 29, "b"], [785, -248, 29, "b"], [885, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[913, -209], [928, -216], [935, -231], [935, -265], [928, -281], [913, -287], [517, -287], [501, -281], [495, -265], [495, -231], [501, -216], [517, -209]], "c": "y"}, {"p": [[245, -83], [245, -220]], "c": "k"}, {"p": [[345, -83], [345, -220]], "c": "k"}, {"p": [[445, -83], [445, -220]], "c": "k"}, {"p": [[65, -20], [165, -20], [165, -91], [65, -91]], "c": "r", "t": "3"}, {"p": [[154, -200], [170, -207], [176, -222], [176, -274], [170, -290], [154, -296], [76, -296], [61, -290], [54, -274], [54, -222], [61, -207], [76, -200]], "c": "y"}, {"p": [[65, -213], [165, -213], [165, -283], [65, -283]], "c": "b", "t": "7"}], "cir": [[245, -56, 27, "r"], [345, -56, 27, "r"], [445, -56, 27, "r"], [245, -248, 29, "b"], [345, -248, 29, "b"], [445, -248, 29, "b"], [545, -248, 29, "b"], [645, -248, 29, "b"], [785, -248, 29, "b"], [885, -248, 29, "b"]]}]
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "What do we call 1 and 0?"},
   "goal": "We find: the number ten.",
   "steps": [
    "Ten fills a ten frame.",
@@ -353,5 +357,22 @@
   "answer": "The missing number is 16.",
   "pic": {"fp": "rnhpyu", "first": true, "make": [["Put out Amir's number cards.", {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "17", "18"], {"per": 7}]]}], ["Count from 12. Say each number. Stop when 1 is missing.", "="], ["Make a space where the number is missing.", {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "?", "17", "18"], {"per": 7}]]}]], "see": [["Read Amir's numbers. Amir says 15, then 17.", {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "17", "18"], {"now": [3, 4], "per": 7}]]}], ["Look at the empty box. It is after 15 and before 17.", {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "?", "17", "18"], {"per": 7}]]}], ["Say the numbers in order. Which number goes in the box?", "="], ["So circle the missing number.", {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "?", "17", "18"], {"per": 7}], ["opt", ["19", "11", ["16", ""]], {"per": 3}]]}]], "write": [{"k": "gk", "p": [["trk", ["12", "13", "14", "15", "17", "18"], {"per": 7}]]}, {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "?", "17", "18"], {"per": 7}]]}, {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "?", "17", "18"], {"per": 7}], ["opt", ["19", "11", ["16", ""]], {"per": 3}]]}, {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "16", "17", "18"], {"now": 4, "per": 7}], ["opt", ["19", "11", ["16", "now"]], {"per": 3}]]}]},
   "ask": "Amir counts: 12, 13, 14, 15, 17, 18. What number is missing? Circle it. // {19|11|*16}"
+ },
+ "youdo-8": {
+  "goal": "We find: how many there are in all.",
+  "steps": [
+   "Fill 1 ten frame: 10.",
+   "Draw 3 more dots.",
+   "Count on: 11, 12, 13.",
+   "So 10 and 3 more is 13."
+  ],
+  "why": "We know the full frame has 10, so we count on.",
+  "say": [
+   "Fill 1 ten frame.",
+   "Start to count at 10.",
+   "10 and 3 more is 13."
+  ],
+  "answer": "10 and 3 more is 13. Any number from 11 to 20 is right.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["10 and ? more is ?."]}]]], "write": [[{"k": "own", "marks": [["paint", "M16.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M16.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"]]}, {"k": "eq", "rows": ["10 and ? more is ?."]}], [{"k": "own", "marks": [["paint", "M16.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M16.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M340.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M400.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M460.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"]]}, {"k": "eq", "rows": ["10 and 3 more is ?."]}], [{"k": "own", "marks": [["paint", "M16.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M16.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M340.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M400.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M460.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["t", 362, 34, "11", "k", 32.4], ["t", 422, 34, "12", "k", 32.4], ["t", 482, 34, "13", "k", 32.4]]}, {"k": "eq", "rows": ["10 and 3 more is ?."]}], [{"k": "own", "marks": [["paint", "M16.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M16.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M340.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M400.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M460.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"]]}, {"k": "eq", "rows": ["10 and 3 more is 13."]}]]}
  }
 }

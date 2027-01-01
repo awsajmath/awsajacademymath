@@ -184,7 +184,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: break apart, partial
 
 attach(L, {
     "prereq": [
-        N("In this problem we add 4 parts.", "200 + 100 = 300, + 60 = 360, + 30 = 390.", ["Add the hundreds.", "Add the tens."], "Frame: “The total is ___.”",
+        N("In this problem we add 4 parts.", "200 + 100 = 300, + 60 = 360, + 30 = 390.", ["Add the tens.", "Add the hundreds."], "Frame: “The total is ___.”",
           "Column addition on grid paper.", "Writing 3,930. Response: “Line up the columns.”", tools=[{"k": "column", "op": "+", "a": 360, "b": 30, "mode": "steps"}]),
         N("In this problem we multiply tens by tens.", "30 × 40 is 3 tens × 4 tens = 12 hundreds = 1,200.", ["3 × 4 = 12.", "Tens × tens = hundreds.", "1,200."],
           "Frame: “3 tens × 4 tens = ___ hundreds.”", "Show 3 × 4, then × 10, then × 10.", "Writing 120. Response: “Tens × tens gives hundreds.”",
@@ -287,7 +287,7 @@ def AM(a, b):
 
 add_support(L, {
     "prereq": [
-        SP(["Show 200, 100, 60 and 30 with base 10: 3 flats, 9 rods.", "Count: 300, 360, 390."], ["Draw a place value chart.", "Add the hundreds, then the tens."], "“Add the hundreds, then the tens.”",
+        SP(["Show 200, 100, 60 and 30 with base 10: 3 flats, 9 rods.", "Count: 300, 360, 390."], ["Draw a place value chart.", "Add the tens, then the hundreds."], "“Add the tens, then the hundreds.”",
            [{"k": "column", "op": "+", "a": 360, "b": 30}, {"k": "pvchart", "digits": 390}]),
         SP(["Make 3 × 4 = 12 with cubes.", "Swap each cube for a 100 flat: 3 tens × 4 tens is 12 hundreds."], ["Draw a 30 by 40 rectangle split into 10 by 10 squares.", "Count the squares of 100: 12."],
            "“Tens times tens makes hundreds.”", [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "multchart", "col": 3, "hit": [4, 3]}]),

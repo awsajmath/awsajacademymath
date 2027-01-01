@@ -52,7 +52,7 @@
    "ask": "What is 2.68 × 3?",
    "look_for": {
     "right": "5: 30 · 6: 3 · 7: 8.04",
-    "mistake": "Writing 6.84 by forgetting to carry."
+    "mistake": "Writing 6.84 by forgetting to exchange."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "6 books is 3 times 2 books.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What do 6 books cost?",
    "look_for": {
-    "right": "QR 54",
-    "mistake": "Writing QR 22 by adding 4."
+    "right": "Saad: QR 54",
+    "mistake": "Amna: adds 4 to both lines."
    }
   },
   {
@@ -156,20 +156,20 @@
   },
   {
    "n": 18,
-   "say": "Grams, not kilograms.",
-   "ask": "What is your answer?",
+   "say": "1 pen costs QR 2.50. Then multiply.",
+   "ask": "How much do 2 pens cost?",
    "look_for": {
-    "right": "300 g",
-    "mistake": "Answers without counting or checking."
+    "right": "2 pens cost QR 5 · 6 pens cost QR 15 · 10 pens cost QR 25. Any even number of pens works.",
+    "mistake": "Subtracts 2 pens and QR 2, and gets QR 8."
    }
   },
   {
    "n": 19,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How much sugar for 3 cakes?",
+   "ask": "Problem 1: What do 5 notebooks cost?",
    "look_for": {
-    "right": "1: QR 15 · 2: 15 liters · 3: QR 75 · 4: 300 g",
-    "mistake": "Writes 0.3 g for 4: finds 0.3 kg but does not change it to grams."
+    "right": "1: QR 15 · 2: 15 liters · 3: QR 75 · 4: 2 pens cost QR 5 · 6 pens cost QR 15 · 10 pens cost QR 25. Any even number of pens works.",
+    "mistake": "Problem 1: Writes QR 8 for 1: adds 3 + 5 instead of multiplying."
    }
   },
   {
@@ -183,6 +183,15 @@
   },
   {
    "n": 21,
+   "say": "2 tickets is half of 4 tickets.",
+   "ask": "What do 2 tickets cost?",
+   "look_for": {
+    "right": "QR 10",
+    "mistake": "Writing QR 18 by taking away 2."
+   }
+  },
+  {
+   "n": 22,
    "say": "Find the crayons in 1 box first.",
    "ask": "How many crayons are in 7 boxes?",
    "look_for": {
@@ -191,21 +200,12 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "4 erasers is a third of 12 erasers.",
    "ask": "What do 4 erasers cost?",
    "look_for": {
     "right": "d) QR 2",
     "mistake": "Chooses a) QR 3: halves QR 6, but 4 erasers are a third of 12."
-   }
-  },
-  {
-   "n": 23,
-   "say": "2 tickets is half of 4 tickets.",
-   "ask": "What do 2 tickets cost?",
-   "look_for": {
-    "right": "QR 10",
-    "mistake": "Writing QR 18 by taking away 2."
    }
   },
   {
@@ -233,6 +233,15 @@
    "look_for": {
     "right": "QR 1.40 at Shop B",
     "mistake": "Choosing Shop A because QR 6 is less."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Find the price of 1 juice at Shop A first.",
+   "ask": "How much is 1 juice at Shop A?",
+   "look_for": {
+    "right": "3 juices for QR 4.50 · 4 juices for QR 6. Check: the riyals are less than double the juices.",
+    "mistake": "Uses a total less than QR 10 but not a cheaper juice."
    }
   }
  ]

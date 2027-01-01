@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",
@@ -27,7 +27,7 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W17",
+   "test_week": "W18",
    "lessons": [
     {
      "id": "G5_Metric_measures",
@@ -60,7 +60,7 @@
     {
      "id": "G5_Miles_and_kilometres",
      "title": "Miles and kilometers",
-     "week": "W17",
+     "week": "W18",
      "codes": [
       "5.MD.A.1"
      ],
@@ -145,7 +145,7 @@
      "paper": "g5-converting-units/standard-pre.pdf",
      "key": "g5-converting-units/standard-pre-key.pdf",
      "pages": 3,
-     "minutes": 5,
+     "minutes": 11,
      "items": [
       {
        "id": "G5_MD_1-standard-pre-1",
@@ -531,32 +531,29 @@
        ],
        "review": false,
        "ccss_label": "5.MD.A.1",
-       "prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
-       "form_prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
+       "prompt": "Find the total of 2.4 kg and 600 g. Circle it.",
+       "form_prompt": "Find the total of 2.4 kg and 600 g. Circle it.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) 2 kg",
-        "b) 1,208 g",
-        "c) 9.2 kg",
-        "d) 2,000 kg"
+        "8.4 kg",
+        "3 kg",
+        "2.46 kg"
        ],
-       "answer": "a) 2 kg",
+       "answer": "3 kg",
        "accept": [
-        "a) 2 kg",
-        "a",
-        "2 kg"
+        "3 kg"
        ],
-       "paper_answer": "a) 2 kg",
-       "answer_full": "a) 2 kg (1,200 g + 800 g = 2,000 g)",
+       "paper_answer": "3 kg",
+       "answer_full": "3 kg",
        "points": 1,
-       "help": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the total of 2.4 kg and 600 g. Circle it.\" Read the choices: \"8.4 kg\", \"3 kg\", \"2.46 kg\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the total of 2.4 kg and 600 g. Circle it.\" Read the choices: \"8.4 kg\", \"3 kg\", \"2.46 kg\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
+       "answer_line": "8.4 kg 3 kg 2.46 kg",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-post-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
@@ -565,7 +562,7 @@
         "problem": "You Do 6",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       }
      ]
@@ -575,12 +572,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W17",
+   "test_week": "W18",
    "lessons": [
     {
      "id": "G5_Metric_measures",
      "title": "Metric measures",
-     "week": "W16",
+     "week": "W15",
      "codes": [
       "5.MD.A.1"
      ],
@@ -599,7 +596,7 @@
     {
      "id": "G5_Calculate_with_metric_measures",
      "title": "Calculate with metric measures",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "5.MD.A.1"
      ],
@@ -678,7 +675,7 @@
      "paper": "g5-converting-units/priority-pre.pdf",
      "key": "g5-converting-units/priority-pre-key.pdf",
      "pages": 3,
-     "minutes": 5,
+     "minutes": 11,
      "items": [
       {
        "id": "G5_MD_1-priority-pre-1",
@@ -716,7 +713,7 @@
         "id": "G5_Metric_measures",
         "title": "Metric measures",
         "url": "/lessons/g5-metric-measures/",
-        "week": "W16",
+        "week": "W15",
         "problem": "You Do 3",
         "helper": "icon"
        },
@@ -754,7 +751,7 @@
         "id": "G5_Metric_measures",
         "title": "Metric measures",
         "url": "/lessons/g5-metric-measures/",
-        "week": "W16",
+        "week": "W15",
         "problem": "You Do 5",
         "helper": ""
        },
@@ -878,7 +875,7 @@
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
         "url": "/lessons/g5-calculate-with-metric-measures/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -929,7 +926,7 @@
         "id": "G5_Metric_measures",
         "title": "Metric measures",
         "url": "/lessons/g5-metric-measures/",
-        "week": "W16",
+        "week": "W15",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -970,7 +967,7 @@
         "id": "G5_Metric_measures",
         "title": "Metric measures",
         "url": "/lessons/g5-metric-measures/",
-        "week": "W16",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1064,41 +1061,38 @@
        ],
        "review": false,
        "ccss_label": "5.MD.A.1",
-       "prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
-       "form_prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
+       "prompt": "Find the total of 2.4 kg and 600 g. Circle it.",
+       "form_prompt": "Find the total of 2.4 kg and 600 g. Circle it.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) 2 kg",
-        "b) 1,208 g",
-        "c) 9.2 kg",
-        "d) 2,000 kg"
+        "8.4 kg",
+        "3 kg",
+        "2.46 kg"
        ],
-       "answer": "a) 2 kg",
+       "answer": "3 kg",
        "accept": [
-        "a) 2 kg",
-        "a",
-        "2 kg"
+        "3 kg"
        ],
-       "paper_answer": "a) 2 kg",
-       "answer_full": "a) 2 kg (1,200 g + 800 g = 2,000 g)",
+       "paper_answer": "3 kg",
+       "answer_full": "3 kg",
        "points": 1,
-       "help": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the total of 2.4 kg and 600 g. Circle it.\" Read the choices: \"8.4 kg\", \"3 kg\", \"2.46 kg\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the total of 2.4 kg and 600 g. Circle it.\" Read the choices: \"8.4 kg\", \"3 kg\", \"2.46 kg\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
+       "answer_line": "8.4 kg 3 kg 2.46 kg",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-post-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
         "url": "/lessons/g5-calculate-with-metric-measures/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 6",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       }
      ]
@@ -1108,12 +1102,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W17",
+   "test_week": "W18",
    "lessons": [
     {
      "id": "G5_Convert_metric_measures",
      "title": "Convert metric measures",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "5.MD.A.1",
       "4.MD.A.1"
@@ -1123,7 +1117,7 @@
     {
      "id": "G5_Calculate_with_metric_measures",
      "title": "Calculate with metric measures",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "5.MD.A.1"
      ],
@@ -1178,7 +1172,7 @@
      "paper": "g5-converting-units/essential-pre.pdf",
      "key": "g5-converting-units/essential-pre-key.pdf",
      "pages": 3,
-     "minutes": 3,
+     "minutes": 9,
      "items": [
       {
        "id": "G5_MD_1-essential-pre-1",
@@ -1212,7 +1206,7 @@
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
         "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W16",
+        "week": "W17",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1252,7 +1246,7 @@
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
         "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -1297,7 +1291,7 @@
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
         "url": "/lessons/g5-calculate-with-metric-measures/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -1347,7 +1341,7 @@
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
         "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -1387,7 +1381,7 @@
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
         "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1402,41 +1396,38 @@
        ],
        "review": false,
        "ccss_label": "5.MD.A.1",
-       "prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
-       "form_prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
+       "prompt": "Find the total of 2.4 kg and 600 g. Circle it.",
+       "form_prompt": "Find the total of 2.4 kg and 600 g. Circle it.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) 2 kg",
-        "b) 1,208 g",
-        "c) 9.2 kg",
-        "d) 2,000 kg"
+        "8.4 kg",
+        "3 kg",
+        "2.46 kg"
        ],
-       "answer": "a) 2 kg",
+       "answer": "3 kg",
        "accept": [
-        "a) 2 kg",
-        "a",
-        "2 kg"
+        "3 kg"
        ],
-       "paper_answer": "a) 2 kg",
-       "answer_full": "a) 2 kg (1,200 g + 800 g = 2,000 g)",
+       "paper_answer": "3 kg",
+       "answer_full": "3 kg",
        "points": 1,
-       "help": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the total of 2.4 kg and 600 g. Circle it.\" Read the choices: \"8.4 kg\", \"3 kg\", \"2.46 kg\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the total of 2.4 kg and 600 g. Circle it.\" Read the choices: \"8.4 kg\", \"3 kg\", \"2.46 kg\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
+       "answer_line": "8.4 kg 3 kg 2.46 kg",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-essential-post-3.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
         "url": "/lessons/g5-calculate-with-metric-measures/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 6",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       }
      ]

@@ -75,37 +75,37 @@
   },
   {
    "n": 9,
-   "say": "Add the hundreds, then the ones.",
+   "say": "Add the ones, then the hundreds.",
    "ask": "What is 502 + 305?",
    "look_for": {
-    "right": "800. 7. 807.",
+    "right": "7. 800. 807.",
     "mistake": "Writes 87: forgets the zeros."
    }
   },
   {
    "n": 10,
-   "say": "99 is close to 100, so add 100 and take 1 back.",
-   "ask": "What is 4,368 + 99?",
+   "say": "99 is close to 100. Jump 100, then fix it by 1.",
+   "ask": "What is 4,250 − 99?",
    "look_for": {
-    "right": "4,468. 4,468 − 1 = 4,467.",
-    "mistake": "Writes 4,469: adds 1 instead of taking it back."
+    "right": "4,150 + 1 = 4,151",
+    "mistake": "Writes 4,149: takes 1 more away, not 1 back."
    }
   },
   {
    "n": 11,
-   "say": "Use 7 − 3 = 4 and look at the place value.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are 700 − 300 and 70,000 − 30,000?",
    "look_for": {
-    "right": "400. 40,000.",
-    "mistake": "Writes 4,000: adds a 0 too many."
+    "right": "Talal: 400. 40,000.",
+    "mistake": "Fatima: writes one 0 too many."
    }
   },
   {
    "n": 12,
-   "say": "Take the thousands, then the tens.",
+   "say": "Take the tens, then the thousands.",
    "ask": "What is 9,070 − 3,060?",
    "look_for": {
-    "right": "6,000. 10. 6,010.",
+    "right": "10. 6,000. 6,010.",
     "mistake": "Writes 6,100: puts the 10 in the hundreds."
    }
   },
@@ -123,17 +123,17 @@
    "say": "Look for exchanges in each calculation.",
    "ask": "Mental or column for each one?",
    "look_for": {
-    "right": "mental (5,000 + 9,000 and 20 + 60: 14,080). column (exchanges in the ones and tens: 3,834).",
+    "right": "mental (20 + 60 and 5,000 + 9,000: 14,080). column (exchanges in the ones and tens: 3,834).",
     "mistake": "Uses mental for 2,456 + 1,378 and makes an exchange mistake."
    }
   },
   {
    "n": 15,
-   "say": "Start with the ones: 5 + 6 = 11, so exchange 10 ones for 1 ten.",
-   "ask": "What is 3,425 + 2,316?",
+   "say": "Break apart both numbers. Add the parts in your head.",
+   "ask": "What is 40 + 30?",
    "look_for": {
-    "right": "5,741",
-    "mistake": "Writes 5,731: does not exchange 10 ones for 1 ten."
+    "right": "70. 8,000. 8,070.",
+    "mistake": "Writes 8,700: puts the 7 tens in the hundreds."
    }
   },
   {
@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "2,999 is 1 less than 3,000. Round and adjust.",
+   "ask": "What is 6,250 − 3,000?",
    "look_for": {
-    "right": "1: 5,741 · 2: 900. 9,000. · 3: a) 2,459 · 4: 5,300 − 1,999 = 3,301 (− 2,000, + 1). 3,301 + 3,000 = 6,301. QR 6,301.",
-    "mistake": "Picks b) 2,461 in problem 3: adds 1 instead of taking it away."
+    "right": "6,250 − 2,999 = 3,251 · 6,250 − 2,499 = 3,751. Any number from 2,299 to 3,199 that ends in 99.",
+    "mistake": "Takes away 1 more. It should add 1 back."
    }
   },
   {
    "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 70. 8,000. 8,070. · 2: 900. 9,000. · 3: a) 2,459 · 4: 5,300 − 1,999 = 3,301 (− 2,000, + 1). 3,301 + 3,000 = 6,301. QR 6,301. · 5: 6,250 − 2,999 = 3,251 · 6,250 − 2,499 = 3,751. Any number from 2,299 to 3,199 that ends in 99.",
+    "mistake": "Picks b) 2,461 in problem 3: adds 1 instead of taking it away."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 3,724 − 999?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Only the hundreds digit changes.",
    "ask": "What are 4,150 + 100 and 4,150 − 100?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Check which digit changes.",
    "ask": "Which sentences are true?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Start with the ones and exchange when the top digit is smaller.",
    "ask": "What is 6,254 − 2,138?",
    "look_for": {
@@ -209,12 +218,21 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Let's think about what subtracting 1,000 does.",
    "ask": "Is Luay right?",
    "look_for": {
     "right": "No. 1,000 takes away 1 too many, so add 1 back. 5,241 − 999 = 4,242.",
     "mistake": "Agrees with Luay: takes away 1 more."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Round and adjust. 1,999 is almost 2,000.",
+   "ask": "Which easy number is 1,999 close to?",
+   "look_for": {
+    "right": "1,999 + 3,001 = 5,000 · 2,499 + 2,501 = 5,000. The other number always ends in 01.",
+    "mistake": "Writes 1,999 + 3,000. The total is 1 less than 5,000."
    }
   }
  ]

@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Ones row, then the 0, then the tens row.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 214 × 32?",
    "look_for": {
-    "right": "428; 6,420; 6,848",
-    "mistake": "Writes 1,070: forgets the 0 placeholder."
+    "right": "Aisha: 428; 6,420; 6,848",
+    "mistake": "Nasser: forgets the 0 in the tens row."
    }
   },
   {
@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "2 steps: multiply, then subtract.",
-   "ask": "What is your answer?",
+   "say": "Estimate: 300 × 12 = 3,600.",
+   "ask": "Is 200 × 12 more than 3,000?",
    "look_for": {
-    "right": "QR 3,000; QR 2,000",
-    "mistake": "Stopping at 3,000."
+    "right": "310 × 12 = QR 3,720 · 275 × 12 = QR 3,300. Any price from QR 251 to QR 333.",
+    "mistake": "Writes the total as the price of 1 desk."
    }
   },
   {
@@ -141,7 +141,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 336; 2,240; 2,576 · 2: b) 4,000 (200 × 20) · 3: QR 3,000; QR 2,000",
+    "right": "1: 336; 2,240; 2,576 · 2: b) 4,000 (200 × 20) · 3: 310 × 12 = QR 3,720 · 275 × 12 = QR 3,300. Any price from QR 251 to QR 333.",
     "mistake": "Writes 560 for problem 1: forgets the 0, so adds 336 + 224."
    }
   },
@@ -174,6 +174,15 @@
   },
   {
    "n": 20,
+   "say": "Write the 0 before the tens row.",
+   "ask": "What is 214 × 21?",
+   "look_for": {
+    "right": "4,494",
+    "mistake": "Writes 642: forgets the 0 placeholder."
+   }
+  },
+  {
+   "n": 21,
    "say": "Estimate both products first.",
    "ask": "Which sign goes between them?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Area is length × width.",
    "ask": "What is the area of the field?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Look at the value of the 2 in 23.",
    "ask": "Why do we write a 0?",
    "look_for": {
@@ -200,12 +209,12 @@
    }
   },
   {
-   "n": 23,
-   "say": "Write the 0 before the tens row.",
-   "ask": "What is 214 × 21?",
+   "n": 24,
+   "say": "Try a digit. Multiply. Then compare.",
+   "ask": "What is 332 × 12?",
    "look_for": {
-    "right": "4,494",
-    "mistake": "Writes 642: forgets the 0 placeholder."
+    "right": "0, 1, 2 and 3. With 4, the product is 4,104.",
+    "mistake": "Finds 1 digit and stops."
    }
   }
  ]

@@ -30,10 +30,24 @@
 .pc-bar{display:flex;flex-wrap:wrap;align-items:center;margin:0 2px 10px;gap:6px 12px;color:var(--ink,#1A1614)}.pc-bar h2{font-size:22px;font-weight:800;margin:0;letter-spacing:-.01em}.pc-bar span{font-size:15.5px;color:var(--ink-2,#3B322A)}
 .pc-now{margin-left:auto;min-height:44px;padding:0 16px;background:var(--pg);color:var(--pk);border:1.5px solid var(--pk);border-radius:10px;font-weight:700;font-size:15px;cursor:pointer}.pc-now.w{background:#fff}
 /* ---- the chart */
-/* PK4 has 18 short blocks: two lines of nine */
-.pc-cells.many{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));margin:0 -2px -2px 0}.pc-rw:has(>.many){overflow:hidden}.pc-cells.many .pc-cell{border-right:2px solid var(--pk);border-bottom:2px solid var(--pk);min-height:0!important;padding:0 11px 10px!important}
-.pc-cells.many .pc-cell .k{margin:0 -11px 8px!important;padding:5px 11px!important;font-size:21px!important;border-bottom:2px solid var(--pk)!important}.pc-cells.many .pc-cell em:not(.now){display:none}.pc-cells.many .pc-cell b{font-size:15.5px!important;hyphens:auto}.pc-cells.many .pc-cell::before,.pc-cells.many .pc-cell::after{display:none}
-.pc-cells.many .pc-cell .k em.now{font-size:0;width:12px;height:12px;border-radius:50%;padding:0;background:var(--pk)}
+/* PK4 has 18 short blocks: big number tiles, three lines of six (Ana, 28 Dec). The tile is the kind of math's color, the name is
+   the strongest text, then the dates, then the weeks. Taught: paler. This week: a gold frame. Open: the full color, a black frame. */
+.pc-rw:has(>.many){overflow:hidden;container-type:inline-size}
+.pc-cells.many{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin:0 -2px -2px 0}
+.pc-cells.many .pc-cell{display:grid;grid-template-columns:66px minmax(0,1fr);grid-template-rows:auto 1fr;min-height:118px!important;padding:0!important;border:0;border-right:2px solid var(--pk);border-bottom:2px solid var(--pk);background:color-mix(in srgb,var(--c) 26%,#fff)}
+.pc-cells.many .pc-cell .k{grid-row:1/3;margin:0!important;padding:10px 2px!important;flex-direction:column;flex-wrap:nowrap!important;justify-content:center;gap:6px;border-bottom:0!important;border-right:2px solid var(--pk);background:var(--c);font-size:26px!important}
+.pc-cells.many .pc-cell .k em{padding:0;background:none;color:var(--pk)}.pc-cells.many .st-later .k em{display:none}
+.pc-cells.many .pc-cell .k em.now{padding:4px 6px;background:var(--pk);color:var(--pg);font-weight:800;line-height:1.05;text-align:center;white-space:normal}
+.pc-cells.many .pc-cell b{padding:12px 10px 0 12px;font-size:20px!important;font-weight:900;letter-spacing:-.015em;line-height:1.14}
+.pc-cells.many .pc-cell small{align-self:end;margin:0;padding:6px 10px 11px 12px;font-size:14.5px;font-weight:500;line-height:1.35}.pc-cells.many .pc-cell small strong{font-size:16px;font-weight:700}
+.pc-cells.many .st-done{background:color-mix(in srgb,var(--c) 12%,#fff)}.pc-cells.many .st-done .k{background:color-mix(in srgb,var(--c) 55%,#fff)}
+.pc-cells.many .pc-cell.on{background:var(--c)}.pc-cells.many .pc-cell.on small{color:var(--pk)}
+.pc-cells.many .pc-cell::before{display:none}
+.pc-cells.many .pc-cell::after{content:none}.pc-cells.many .pc-cell:is(.on,.st-now)::after{content:"";display:block!important;position:absolute;inset:0;margin:0;border:0!important;z-index:2;pointer-events:none}
+.pc-cells.many .pc-cell.on::after{box-shadow:inset 0 0 0 4px var(--pk)}.pc-cells.many .pc-cell.st-now::after{box-shadow:inset 0 0 0 5px var(--pg),inset 0 0 0 7px var(--pk)}
+.pc-cells.many .pc-cell.st-now.on::after{box-shadow:inset 0 0 0 3px var(--pk),inset 0 0 0 8px var(--pg),inset 0 0 0 10px var(--pk)}
+/* the color key above it */
+.pc-kinds{display:flex;flex-wrap:wrap;gap:6px 20px;margin:0 2px 12px;padding:0;list-style:none;font-weight:700;font-size:15.5px;color:var(--ink,#1A1614)}.pc-kinds li{display:inline-flex;align-items:center;gap:8px}.pc-kinds i{width:22px;height:22px;border:2px solid var(--pk);border-radius:6px}
 .pc-one{--pt:color-mix(in srgb,var(--c,#E9E2D3) 24%,#fff);border:2.5px solid var(--pk);border-radius:16px;overflow:hidden;background:#fff;box-shadow:5px 6px 0 var(--pk)}
 .pc-rw{display:grid;grid-template-columns:84px minmax(0,1fr)}.pc-rw+.pc-rw{border-top:2.5px solid var(--pk)}
 .pc-rl{background:var(--pk);color:#fff;padding:16px 4px;text-align:center;font-weight:800;font-size:14.5px;line-height:1.2}.pc-rw+.pc-rw .pc-rl{border-top:1px solid #5b524a}
@@ -41,10 +55,13 @@
 .pc-cells{display:flex;min-width:0}
 .pc-cell{--pt:color-mix(in srgb,var(--c,#E9E2D3) 24%,#fff);flex:1 1 0;min-width:0;border:0;border-right:2px solid var(--pk);text-align:left;position:relative;display:flex;flex-direction:column;background:var(--pt);color:var(--pk);cursor:pointer;font-size:16px}
 .pc-cell:last-child{border-right:0}.pc-cell:hover{filter:brightness(.97)}
-.pc-cell b{font-size:17px;line-height:1.16;font-weight:800;overflow-wrap:break-word;min-width:0}.pc-cell small{font-size:14px;line-height:1.3;color:var(--p2);margin-top:auto;padding-top:6px}.pc-cell small strong{display:block;font-size:15.5px;color:var(--pk)}
+.pc-cell b{font-size:17px;line-height:1.16;font-weight:800;overflow-wrap:break-word;min-width:0}.pc-cell small{font-size:14px;line-height:1.3;color:var(--p2);margin-top:auto;padding-top:6px}.pc-cell small strong{display:block;font-size:15.5px;color:var(--pk);line-height:1.2;margin-bottom:3px}
 .do .pc-cell{padding:0 14px 18px;min-height:158px}
 .do .pc-cell .k{align-self:stretch;margin:0 -14px 11px;padding:6px 14px;background:var(--c);border-bottom:2px solid var(--pk);font-weight:900;font-size:27px;letter-spacing:-.04em;line-height:1.1;display:flex;align-items:center;justify-content:space-between;gap:6px}
 .pc-cell .k em{font:700 12.5px Archivo,sans-serif;letter-spacing:0;background:rgba(255,255,255,.82);border-radius:6px;padding:3px 8px;white-space:nowrap}.pc-cell .k em.now{background:var(--pk);color:var(--pg)}
+/* the same chip on this week's unit (top right, as on the domain) and on today's lesson */
+.pc-nw{font:700 12.5px Archivo,sans-serif;letter-spacing:0;background:var(--pk);color:var(--pg);border-radius:6px;padding:3px 8px;white-space:nowrap;flex:none}
+.un .pc-cell .pc-nw{grid-column:2;justify-self:end;margin:0 -6px 4px 0}.un .pc-cell:has(.pc-nw){padding-top:8px;align-content:start}.un .pc-cell:has(.pc-nw) .n{grid-row:1/4}.pc-t .pc-nw{margin-left:auto}
 .do .pc-cell.on{background:var(--c)}.do .pc-cell.on .k{font-size:44px;border-bottom:0;margin-bottom:2px;padding-top:9px}.do .pc-cell.on b{font-size:19px}.pc-cell.on small{color:var(--pk);font-weight:600}
 .do .pc-cell.on::before,.do .pc-cell.on::after,.un .pc-cell.on::before,.un .pc-cell.on::after{content:"";position:absolute;left:50%;border:solid transparent;border-bottom:0;z-index:2;pointer-events:none}
 .pc-cell.on::before{bottom:-20px;margin-left:-20px;border-width:20px 20px 0!important;border-top-color:var(--pk)!important}.pc-cell.on::after{bottom:-15px;margin-left:-17px;border-width:17px 17px 0!important;border-top-color:var(--c)!important}
@@ -54,6 +71,10 @@
 .pc-le{min-width:0}.pc-le:focus{outline:none}
 .pc-uh{display:flex;align-items:center;flex-wrap:wrap;gap:4px 14px;padding:22px 20px 14px;background:#fff;border-bottom:2px solid var(--pk)}.pc-uh>b{font-size:31px;font-weight:900;letter-spacing:-.03em;line-height:1}.pc-uh>span{font-size:16px;color:var(--p2);min-width:0}
 .pc-uh em{margin-left:auto;font:800 14.5px Archivo,sans-serif;background:var(--pk);color:var(--pg);padding:7px 12px;border-radius:8px;white-space:nowrap}.pc-uh .pc-ck+em{margin-left:0}.pc-uh .pc-ck{margin-left:auto}
+.pc-chal{margin-left:auto;min-height:44px;padding:8px 16px;border:2px solid var(--pk);border-radius:9px;background:#6A4C93;color:#fff;font:800 15.5px Archivo,sans-serif;white-space:nowrap;cursor:pointer}.pc-chal:hover{background:#5A3E80}.pc-chal:focus-visible{outline:3px solid #1F5FA8;outline-offset:2px}.pc-uh .pc-chal+.pc-ck,.pc-uh .pc-chal+em,.pc-uh .pc-chal+.pc-chal{margin-left:0}
+/* the family page, a link to its PDF: first of the heading's buttons (home/pacing.js, lessons/intervention/pathway.js) */
+.pc-fam{box-sizing:border-box;margin-left:auto;min-height:44px;display:inline-flex;align-items:center;padding:8px 16px;border:2px solid var(--pk);border-radius:9px;background:#1F4E8C;color:#fff;font:800 15.5px Archivo,sans-serif;text-decoration:none;cursor:pointer}.pc-fam:hover{background:#173C6D}.pc-fam:focus-visible{outline:3px solid #1F5FA8;outline-offset:2px}.pc-uh .pc-fam~.pc-fam,.pc-uh .pc-fam~.pc-chal,.pc-uh .pc-fam~.pc-ck{margin-left:0}
+@media (max-width:640px){.pc-uh .pc-fam{margin-left:0}}
 .pc-uh.s>b{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:24px;letter-spacing:0}.pc-uh.s>span{flex:1 1 300px;line-height:1.35}.pc-uh.s small{display:block;font-size:14px;margin-top:4px}
 .pc-note{margin:0;padding:10px 18px;font-size:15px;line-height:1.4;color:var(--p2);background:#FBF7EF;border-bottom:1px solid var(--pl)}
 /* ---- one lesson, one line */
@@ -128,8 +149,10 @@
 .pc-mid .pc-more,.pc-nar .pc-more{display:inline-flex;align-items:center;justify-content:center;gap:6px;grid-row:1;grid-column:5;min-width:78px;height:49px;border:1.5px solid var(--pk);border-radius:9px;background:#fff;color:var(--pk);font-weight:700;font-size:14px;padding:0 11px;cursor:pointer}
 .pc-more i{font-style:normal}.pc-more[aria-expanded="true"]{background:var(--pg)!important}.pc-more[aria-expanded="true"] i{transform:rotate(180deg)}
 :is(.pc-mid,.pc-nar) .pc-row .ll-g-teach{grid-row:1;grid-column:4}
-:is(.pc-mid,.pc-nar) .pc-row:not(.open) :is(.ll-g-practice,.ll-g-help,.ll-nf){display:none}
-:is(.pc-mid,.pc-nar) .pc-row .ll-gb>.ll-b.ll-grp{border-right:0}
+:is(.pc-mid,.pc-nar) .pc-row:not(.open) :is(.ll-g-practice,.ll-g-help),.pc-nar .pc-row:not(.open) .ll-nf{display:none}
+/* Fluency stays on the line at a laptop's width too (strand pages, 1366); the same width in every row, so PDF lines up */
+.pc-mid .pc-row:not(.big):not(.pc-lh) .ll-g-teach{min-width:276px}
+.pc-nar .pc-row:not(.open) .ll-gb>.ll-b.ll-grp{border-right:0}
 :is(.pc-mid,.pc-nar) .pc-row.open{background:var(--pt,#F6EEDC);padding-bottom:12px}
 :is(.pc-mid,.pc-nar) .pc-row.open .ll-g-practice{grid-row:2;grid-column:2/-1;margin-top:8px}
 :is(.pc-mid,.pc-nar) .pc-row.open .ll-g-help{grid-row:3;grid-column:2/-1;margin-top:8px}
@@ -150,7 +173,9 @@
 .pc-nar .pc-th{flex-wrap:wrap}.pc-nar .pc-th .tx{flex-basis:100%}.pc-nar .pc-th .rq{order:-1}.pc-nar .pc-ag{grid-template-columns:minmax(0,1fr);gap:8px}.pc-nar .pc-ag.h{display:none}.pc-nar .pc-ag>*{grid-row:auto!important}.pc-nar .pc-ac{display:block;border-top:1px solid var(--pl);padding-top:8px}.pc-nar .pc-ac>.pn{display:block;font-weight:700;font-size:14px;color:var(--p2);margin-bottom:2px}.pc-nar .pc-ac .mt{display:block}
 .pc-nar .pc-qs{grid-template-columns:repeat(2,minmax(0,1fr))}
 .pc-nar .pc-test{grid-template-columns:100px minmax(0,1fr) auto;gap:8px 10px;padding-left:12px;padding-right:12px}.pc-nar .pc-tag{font-size:12px}.pc-nar .pc-test .pc-tt b{margin-right:9px}.pc-nar .pc-test .pc-tt small{margin-left:0;margin-right:8px;display:inline-block}.pc-nar .ab3{flex-wrap:wrap;justify-content:flex-end;gap:5px}
-.pc-mid .pc-cells.many{grid-template-columns:repeat(6,minmax(0,1fr))}.pc-nar .pc-cells.many{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+@container (max-width:1400px){.pc .pc-cells.many{grid-template-columns:repeat(3,minmax(0,1fr))}.pc .pc-cells.many .pc-cell{min-height:96px!important}}
+@container (max-width:760px){.pc .pc-cells.many{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container (max-width:480px){.pc .pc-cells.many{grid-template-columns:minmax(0,1fr)}.pc .pc-cells.many .pc-cell{min-height:84px!important}}
 .pc-nar .pc-uh>b{font-size:26px}
 @media (max-width:1150px){.pc-poster{grid-template-columns:1fr}.pc-pl{border-right:2.5px solid var(--pk);border-radius:14px 14px 0 0}.pc-pr{border-radius:0}}
 @media (max-width:640px){#maUnits.ll.pcp{padding:12px 10px 30px!important}.pc-nar .pc-rw{grid-template-columns:1fr}.pc-rl{display:flex;align-items:center;gap:8px;padding:6px 12px;text-align:left}.pc-rl i{width:28px;height:28px;font-size:16px;margin:0}
@@ -174,7 +199,16 @@
 /* shading behind the lessons in the domain's color (strand pages: the strand's), each lesson its own white card with that color on the side (Tim, 23 Dec) */
 .pc-in{--e:var(--sh,var(--c,#F6C96A));background:color-mix(in srgb,var(--e) 38%,#fff);padding:12px 14px 16px;display:grid;gap:7px;grid-template-columns:minmax(0,1fr)}
 .pc-in .pc-row:not(.pc-lh),.pc-in .pc-test{border:1.5px solid var(--pl2);border-left:8px solid var(--e);border-radius:12px;padding-left:10px;padding-right:10px}
-.pc-in .pc-test{border-left-color:var(--p3);box-shadow:none;background:color-mix(in srgb,var(--e) 9%,#fff)}.pc-in .pc-test.req{border-left-color:#B3261E}
+/* assessments in the domain's color (Ana, 28 Dec): suggested a lighter shade with a dashed border, required the full color with a thick black one */
+.pc-in .pc-test{background:color-mix(in srgb,var(--e) 62%,#fff);border:2px dashed var(--pk);border-left:8px solid var(--pk);box-shadow:none}
+.pc-in .pc-test.req{background:var(--e);border:4px solid var(--pk);border-left-width:14px;padding-left:6px;padding-right:8px}
+.pc-in .pc-test .pc-tt small{color:var(--pk)}
+/* the strand pages' required rows sit in their own black box: the same color and tag */
+:is(.pw-start,.pw-end) .pc-test.req{background:var(--sh,var(--c,#F6C96A));border-left:14px solid var(--pk);padding-left:10px}
+:is(.pw-start,.pw-end) .pc-test .pc-tt small,:is(.pw-start,.pw-end) .pc-test .pc-tt small.nt{color:var(--pk)}
+:is(.pw-start,.pw-end) .pc-test.req+.pc-test.req{border-top:2px solid var(--pk)}
+:is(.pc-in,.pw-start,.pw-end) .pc-tag{font-size:13px;font-weight:800;padding:7px 0 6px;color:var(--pk);border-color:var(--pk)}
+:is(.pc-in,.pw-start,.pw-end) .pc-test.req .pc-tag{background:var(--pk);color:#fff}:is(.pc-in,.pw-start,.pw-end) .pc-test.req .pc-tag::before{content:"\2605  ";content:"\2605  " / ""}
 .pc-in .pc-row.now{box-shadow:none;background:#fff}
 .pc-in .pc-row.pc-lh{background:none;border:0;padding:0 11.5px 0 18px;min-height:20px;margin-bottom:-4px}
 .pc-in>.pc-note{border:0;background:none;padding:4px 10px}.pc-in>.pc-sec{border-radius:10px}
@@ -197,3 +231,11 @@
 .pc-bo{display:none}.pc .pc-row.big .pc-bo{display:block;flex:1 0 100%;font-size:15px;line-height:1.4;margin:-6px 0 4px}.pc-bo small{font-size:inherit}.pc-bo a{color:#0D55A5}.pc .pc-row.big .pc-lk.bo{display:none!important}
 .pc-in:not(:has(.pc-row:not(.big):not(.pc-lh))) .pc-lh{display:none}
 .pc .pc-row.big .pc-w,.pc .pc-row.big .pc-d{align-self:start;line-height:44px}
+/* a week with no new lesson (no calendar lesson this week): one line over the chart */
+.pc-nn{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;margin:0 0 10px;padding:9px 14px;background:#F6C96A;color:#1A1614;border:2px solid #1A1614;border-radius:10px;font-size:17px;line-height:1.3}.pc-nn b{font-weight:800;white-space:nowrap}.pc-nn .pc-now{margin-left:auto}
+/* the mixed review days with no date, under the last weeks' list */
+.pc-in>.pc-mix{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;background:#fff;border:2px solid var(--pk);border-radius:10px;padding:12px 16px;margin-top:8px}
+.pc-mix>b{font-size:18px;font-weight:800}.pc-mix>span{font-size:15px;color:var(--p2)}
+.pc-mix>div{display:flex;flex-wrap:wrap;gap:8px;flex-basis:100%}
+.pc-mix a{min-width:44px;min-height:44px;display:grid;place-items:center;border:2px solid var(--pk);border-radius:8px;background:var(--c);color:var(--pk);font-size:18px;font-weight:800;text-decoration:none}
+.pc-mix a:is(:hover,:focus-visible){background:var(--pk);color:#fff}

@@ -228,3 +228,14 @@ def lessons():
     for g, k in (('g1-count-money-pence-us-dollars-cents', 'dh'), ('g1-count-money-pounds-notes-and-coins-us-dollars-cents', 'qr'), ('g1-count-money-pounds-and-pence', 'mix'), ('g1-count-money-notes-and-coins-us-dollars-cents', 'mix')): L[g] = counting(g, I[g], k, 'notes-and-coins-us' in g and k == 'mix')
     for g, f in (('k-count-in-coins', kcount), ('g1-choose-notes-and-coins', choosing)): L[g] = f(g, I[g])
     L['k-recognise-coins'] = know('k-recognise-coins', I['k-recognise-coins'], (1, 5, 10, 25, 50)); g = 'k-recognise-notes-us-dollars-cents'; L[g] = know(g, I[g], (100, 500, 1000, 5000, 10000)); return L
+
+# ---- the skill pages (skill.py): new problems for each type
+def skill_more():
+    O = {}; s = Mn('k-count-in-coins skill')
+    O['k-count-in-coins'] = [[s.many(10, 4), s.many(5, 5), s.many(1, 8), s.many(10, 8), s.many(5, 2), s.many(5, 6, draw=True), s.many(10, 5, draw=True)], [s.need(10, 3, 'A balloon'), s.need(5, 3, 'An eraser'), s.need(10, 6, 'A small ball', 1), s.need(5, 4, 'A sticker', 2), s.need(5, 6, 'A pencil', 1), s.need(10, 2, 'A card', draw=True)], []]
+    s = Mn('g1-choose skill')
+    O['g1-choose-notes-and-coins'] = [[], [s.sets([[25, 10], [10, 10, 5], [25, 25]], 25), s.sets([[50, 10], [25, 25, 25], [50, 25, 5]], 80), s.sets([[1000, 100], [500, 500, 100], [500, 500, 500]], 1500), s.sets([[500, 100, 100], [500, 100], [1000]], 600), s.exact([25, 10]), s.exact([500, 100, 100]), s.exact([50, 10, 5])], []]
+    for g, F in (('k-recognise-coins', (1, 5, 10, 25, 50)), ('k-recognise-notes-us-dollars-cents', (100, 500, 1000, 5000, 10000))):
+        s = Mn(g + ' skill'); a, b, c, d, e = F
+        O[g] = [[s.find([b, d, a], 0), s.find([e, c, b], 0), s.find([d, a, b, c], 0), s.find([a, e, d, b], 1), s.draw1(c), s.draw1(a)], [s.howm([b, a, b, b], b), s.howm([d, c, d, a, d], d), s.howm([a, e, c, a, b, a], a), s.howm([c, b, c, c, e, c], c), s.draw1(d, 3), s.draw1(a, 4)], [s.most([b, c]), s.most([a, e, b]), s.most([d, a, c]), s.most([c, d, b], least=True), s.most([e, a, d], least=True)]]
+    return O

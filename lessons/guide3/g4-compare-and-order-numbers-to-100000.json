@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The tens are the first column that is different.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which sign goes between 53,418 and 53,472?",
    "look_for": {
-    "right": "<",
-    "mistake": "Writes >: compares the ones, 8 and 2."
+    "right": "Mariam: <",
+    "mistake": "Jassim: compares the ones, 8 and 2."
    }
   },
   {
@@ -165,29 +165,29 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Look at the ten thousands. Then the thousands.",
+   "ask": "Which digit must be in the ten thousands place?",
    "look_for": {
-    "right": "1: < · 2: < · 3: 6,241, 62,401, 62,410, 64,210",
-    "mistake": "Writes > for problem 1: compares the ones, 2 and 1, first."
+    "right": "50,000 < 52,068 < 56,000 · 50,000 < 50,268 < 56,000 · 50,000 < 52,860 < 56,000. Start with 50 or 52. There are 12 ways.",
+    "mistake": "Starts with 56, which is too big."
    }
   },
   {
    "n": 20,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "Which sign goes between 418,532 and 418,352?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: > · 2: 908, 972, 9,000, 90,000",
-    "mistake": "Writes <: compares the tens, 3 and 5."
+    "right": "1: < · 2: < · 3: 6,241, 62,401, 62,410, 64,210 · 4: 50,000 < 52,068 < 56,000 · 50,000 < 50,268 < 56,000 · 50,000 < 52,860 < 56,000. Start with 50 or 52. There are 12 ways.",
+    "mistake": "Writes > for problem 1: compares the ones, 2 and 1, first."
    }
   },
   {
    "n": 21,
-   "say": "Line up the ones and count the digits.",
-   "ask": "Is 8,612 greater than 27,430?",
+   "say": "Work alone and show me what you learned today.",
+   "ask": "Which sign goes between 48,532 and 48,352?",
    "look_for": {
-    "right": "False. 27,430 has 5 digits, 8,612 has 4. 27,430 is greater.",
-    "mistake": "Agrees with Khalid: compares 8 and 2."
+    "right": "1: > · 2: 908, 972, 9,000, 90,000",
+    "mistake": "Writes <: compares the tens, 3 and 5."
    }
   },
   {
@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "Line up the ones and count the digits.",
+   "ask": "Is 8,612 greater than 27,430?",
+   "look_for": {
+    "right": "False. 27,430 has 5 digits, 8,612 has 4. 27,430 is greater.",
+    "mistake": "Agrees with Khalid: compares 8 and 2."
+   }
+  },
+  {
+   "n": 25,
    "say": "Find the value of each side first.",
    "ask": "Which sign goes between 4,000 + 10,000 and 13,000?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "There may be more than 1 answer.",
    "ask": "Which numbers are greater than 50,500?",
    "look_for": {
@@ -227,7 +236,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "The hundreds column decides.",
    "ask": "Which digits make it true?",
    "look_for": {
@@ -236,7 +245,7 @@
    }
   },
   {
-   "n": 27,
+   "n": 28,
    "say": "Find the first column that is different.",
    "ask": "Is 32,011 greater than 31,520?",
    "look_for": {

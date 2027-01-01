@@ -1,21 +1,21 @@
 {
  "warm-0": {
-  "goal": "We find: 5 − 1 = ?",
+  "goal": "We find: 10, 9, 8, ?",
   "steps": [
-   "Count the counters: 5.",
-   "Take away 1.",
-   "Count the counters left: 1, 2, 3, 4.",
-   "So 5 − 1 = 4."
+   "Count back. Each number is 1 less.",
+   "Start at 8. Jump −1.",
+   "8 − 1 = 7.",
+   "So 10, 9, 8, 7."
   ],
-  "why": "5 take away 1 leaves 4.",
+  "why": "7 is 1 less than 8.",
   "say": [
-   "5 take away 1.",
-   "Count the counters left.",
-   "5 − 1 = 4."
+   "Counting back, each number is 1 less.",
+   "10, 9, 8, 7."
   ],
-  "answer": "5 − 1 = 4."
+  "answer": "The next number is 7."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which line stops first?"},
   "goal": "We decide: which line is shorter?",
   "steps": [
    "They start at the same line.",
@@ -63,6 +63,7 @@
   "keep": [-1, {"k": "grid", "x": [0, 2200], "y": [-700, 0], "step": 100, "noax": true, "polys": [{"p": [[-511, 416], [2711, 416], [2711, -3473], [-511, -3473]], "c": "w"}, {"p": [[-511, 416], [2711, 416], [2711, -3473], [-511, -3473]], "c": "w"}, {"p": [[-511, 416], [2711, 416], [2711, -3473], [-511, -3473]], "c": "w"}, {"p": [[-95, -43], [117, -43], [117, -192], [-95, -192]], "c": "r", "t": "19"}, {"p": [[-95, -452], [117, -452], [117, -601], [-95, -601]], "c": "b", "t": "14"}], "cir": [[230, -118, 47, "r"], [330, -118, 47, "r"], [430, -118, 47, "r"], [530, -118, 47, "r"], [630, -118, 47, "r"], [770, -118, 47, "r"], [870, -118, 47, "r"], [970, -118, 47, "r"], [1070, -118, 47, "r"], [1170, -118, 47, "r"], [1310, -118, 47, "r"], [1410, -118, 47, "r"], [1510, -118, 47, "r"], [1610, -118, 47, "r"], [1710, -118, 47, "r"], [1850, -118, 47, "r"], [1950, -118, 47, "r"], [2050, -118, 47, "r"], [2150, -118, 47, "r"], [230, -526, 47, "b"], [330, -526, 47, "b"], [430, -526, 47, "b"], [530, -526, 47, "b"], [630, -526, 47, "b"], [770, -526, 47, "b"], [870, -526, 47, "b"], [970, -526, 47, "b"], [1070, -526, 47, "b"], [1170, -526, 47, "b"], [1310, -526, 47, "b"], [1410, -526, 47, "b"], [1510, -526, 47, "b"], [1610, -526, 47, "b"]]}, {"k": "grid", "x": [0, 2200], "y": [-700, 0], "step": 100, "noax": true, "polys": [{"p": [[-511, 416], [2711, 416], [2711, -3473], [-511, -3473]], "c": "w"}, {"p": [[-511, 416], [2711, 416], [2711, -3473], [-511, -3473]], "c": "w"}, {"p": [[-511, 416], [2711, 416], [2711, -3473], [-511, -3473]], "c": "w"}, {"p": [[230, -169], [230, -475]], "c": "k"}, {"p": [[330, -169], [330, -475]], "c": "k"}, {"p": [[430, -169], [430, -475]], "c": "k"}, {"p": [[530, -169], [530, -475]], "c": "k"}, {"p": [[630, -169], [630, -475]], "c": "k"}, {"p": [[770, -169], [770, -475]], "c": "k"}, {"p": [[870, -169], [870, -475]], "c": "k"}, {"p": [[970, -169], [970, -475]], "c": "k"}, {"p": [[1070, -169], [1070, -475]], "c": "k"}, {"p": [[1170, -169], [1170, -475]], "c": "k"}, {"p": [[1310, -169], [1310, -475]], "c": "k"}, {"p": [[1410, -169], [1410, -475]], "c": "k"}, {"p": [[1510, -169], [1510, -475]], "c": "k"}, {"p": [[1610, -169], [1610, -475]], "c": "k"}, {"p": [[-95, -43], [117, -43], [117, -192], [-95, -192]], "c": "r", "t": "19"}, {"p": [[-95, -452], [117, -452], [117, -601], [-95, -601]], "c": "b", "t": "14"}], "cir": [[230, -118, 47, "r"], [330, -118, 47, "r"], [430, -118, 47, "r"], [530, -118, 47, "r"], [630, -118, 47, "r"], [770, -118, 47, "r"], [870, -118, 47, "r"], [970, -118, 47, "r"], [1070, -118, 47, "r"], [1170, -118, 47, "r"], [1310, -118, 47, "r"], [1410, -118, 47, "r"], [1510, -118, 47, "r"], [1610, -118, 47, "r"], [1710, -118, 47, "r"], [1850, -118, 47, "r"], [1950, -118, 47, "r"], [2050, -118, 47, "r"], [2150, -118, 47, "r"], [230, -526, 47, "b"], [330, -526, 47, "b"], [430, -526, 47, "b"], [530, -526, 47, "b"], [630, -526, 47, "b"], [770, -526, 47, "b"], [870, -526, 47, "b"], [970, -526, 47, "b"], [1070, -526, 47, "b"], [1170, -526, 47, "b"], [1310, -526, 47, "b"], [1410, -526, 47, "b"], [1510, -526, 47, "b"], [1610, -526, 47, "b"]]}, {"k": "grid", "x": [0, 2200], "y": [-700, 0], "step": 100, "noax": true, "polys": [{"p": [[-511, 416], [2711, 416], [2711, -3473], [-511, -3473]], "c": "w"}, {"p": [[-511, 416], [2711, 416], [2711, -3473], [-511, -3473]], "c": "w"}, {"p": [[-511, 416], [2711, 416], [2711, -3473], [-511, -3473]], "c": "w"}, {"p": [[2153, -35], [2186, -49], [2200, -82], [2200, -153], [2186, -187], [2153, -200], [1707, -200], [1674, -187], [1660, -153], [1660, -82], [1674, -49], [1707, -35]], "c": "y"}, {"p": [[230, -169], [230, -475]], "c": "k"}, {"p": [[330, -169], [330, -475]], "c": "k"}, {"p": [[430, -169], [430, -475]], "c": "k"}, {"p": [[530, -169], [530, -475]], "c": "k"}, {"p": [[630, -169], [630, -475]], "c": "k"}, {"p": [[770, -169], [770, -475]], "c": "k"}, {"p": [[870, -169], [870, -475]], "c": "k"}, {"p": [[970, -169], [970, -475]], "c": "k"}, {"p": [[1070, -169], [1070, -475]], "c": "k"}, {"p": [[1170, -169], [1170, -475]], "c": "k"}, {"p": [[1310, -169], [1310, -475]], "c": "k"}, {"p": [[1410, -169], [1410, -475]], "c": "k"}, {"p": [[1510, -169], [1510, -475]], "c": "k"}, {"p": [[1610, -169], [1610, -475]], "c": "k"}, {"p": [[-95, -43], [117, -43], [117, -192], [-95, -192]], "c": "r", "t": "19"}, {"p": [[-95, -452], [117, -452], [117, -601], [-95, -601]], "c": "b", "t": "14"}], "cir": [[230, -118, 47, "r"], [330, -118, 47, "r"], [430, -118, 47, "r"], [530, -118, 47, "r"], [630, -118, 47, "r"], [770, -118, 47, "r"], [870, -118, 47, "r"], [970, -118, 47, "r"], [1070, -118, 47, "r"], [1170, -118, 47, "r"], [1310, -118, 47, "r"], [1410, -118, 47, "r"], [1510, -118, 47, "r"], [1610, -118, 47, "r"], [1710, -118, 47, "r"], [1850, -118, 47, "r"], [1950, -118, 47, "r"], [2050, -118, 47, "r"], [2150, -118, 47, "r"], [230, -526, 47, "b"], [330, -526, 47, "b"], [430, -526, 47, "b"], [530, -526, 47, "b"], [630, -526, 47, "b"], [770, -526, 47, "b"], [870, -526, 47, "b"], [970, -526, 47, "b"], [1070, -526, 47, "b"], [1170, -526, 47, "b"], [1310, -526, 47, "b"], [1410, -526, 47, "b"], [1510, -526, 47, "b"], [1610, -526, 47, "b"]]}, {"k": "grid", "x": [0, 2200], "y": [-700, 0], "step": 100, "noax": true, "polys": [{"p": [[-511, 416], [2711, 416], [2711, -3473], [-511, -3473]], "c": "w"}, {"p": [[-511, 416], [2711, 416], [2711, -3473], [-511, -3473]], "c": "w"}, {"p": [[-511, 416], [2711, 416], [2711, -3473], [-511, -3473]], "c": "w"}, {"p": [[2153, -35], [2186, -49], [2200, -82], [2200, -153], [2186, -187], [2153, -200], [1707, -200], [1674, -187], [1660, -153], [1660, -82], [1674, -49], [1707, -35]], "c": "y"}, {"p": [[230, -169], [230, -475]], "c": "k"}, {"p": [[330, -169], [330, -475]], "c": "k"}, {"p": [[430, -169], [430, -475]], "c": "k"}, {"p": [[530, -169], [530, -475]], "c": "k"}, {"p": [[630, -169], [630, -475]], "c": "k"}, {"p": [[770, -169], [770, -475]], "c": "k"}, {"p": [[870, -169], [870, -475]], "c": "k"}, {"p": [[970, -169], [970, -475]], "c": "k"}, {"p": [[1070, -169], [1070, -475]], "c": "k"}, {"p": [[1170, -169], [1170, -475]], "c": "k"}, {"p": [[1310, -169], [1310, -475]], "c": "k"}, {"p": [[1410, -169], [1410, -475]], "c": "k"}, {"p": [[1510, -169], [1510, -475]], "c": "k"}, {"p": [[1610, -169], [1610, -475]], "c": "k"}, {"p": [[-95, -43], [117, -43], [117, -192], [-95, -192]], "c": "r", "t": "19"}, {"p": [[-95, -452], [117, -452], [117, -601], [-95, -601]], "c": "b", "t": "14"}], "cir": [[230, -118, 47, "r"], [330, -118, 47, "r"], [430, -118, 47, "r"], [530, -118, 47, "r"], [630, -118, 47, "r"], [770, -118, 47, "r"], [870, -118, 47, "r"], [970, -118, 47, "r"], [1070, -118, 47, "r"], [1170, -118, 47, "r"], [1310, -118, 47, "r"], [1410, -118, 47, "r"], [1510, -118, 47, "r"], [1610, -118, 47, "r"], [1710, -118, 47, "r"], [1850, -118, 47, "r"], [1950, -118, 47, "r"], [2050, -118, 47, "r"], [2150, -118, 47, "r"], [230, -526, 47, "b"], [330, -526, 47, "b"], [430, -526, 47, "b"], [530, -526, 47, "b"], [630, -526, 47, "b"], [770, -526, 47, "b"], [870, -526, 47, "b"], [970, -526, 47, "b"], [1070, -526, 47, "b"], [1170, -526, 47, "b"], [1310, -526, 47, "b"], [1410, -526, 47, "b"], [1510, -526, 47, "b"], [1610, -526, 47, "b"]]}, {"k": "grid", "x": [0, 2200], "y": [-700, 0], "step": 100, "noax": true, "polys": [{"p": [[-511, 416], [2711, 416], [2711, -3473], [-511, -3473]], "c": "w"}, {"p": [[-511, 416], [2711, 416], [2711, -3473], [-511, -3473]], "c": "w"}, {"p": [[-511, 416], [2711, 416], [2711, -3473], [-511, -3473]], "c": "w"}, {"p": [[2153, -35], [2186, -49], [2200, -82], [2200, -153], [2186, -187], [2153, -200], [1707, -200], [1674, -187], [1660, -153], [1660, -82], [1674, -49], [1707, -35]], "c": "y"}, {"p": [[230, -169], [230, -475]], "c": "k"}, {"p": [[330, -169], [330, -475]], "c": "k"}, {"p": [[430, -169], [430, -475]], "c": "k"}, {"p": [[530, -169], [530, -475]], "c": "k"}, {"p": [[630, -169], [630, -475]], "c": "k"}, {"p": [[770, -169], [770, -475]], "c": "k"}, {"p": [[870, -169], [870, -475]], "c": "k"}, {"p": [[970, -169], [970, -475]], "c": "k"}, {"p": [[1070, -169], [1070, -475]], "c": "k"}, {"p": [[1170, -169], [1170, -475]], "c": "k"}, {"p": [[1310, -169], [1310, -475]], "c": "k"}, {"p": [[1410, -169], [1410, -475]], "c": "k"}, {"p": [[1510, -169], [1510, -475]], "c": "k"}, {"p": [[1610, -169], [1610, -475]], "c": "k"}, {"p": [[-95, -43], [117, -43], [117, -192], [-95, -192]], "c": "r", "t": "19"}, {"p": [[94, -424], [127, -438], [141, -471], [141, -581], [127, -615], [94, -629], [-71, -629], [-105, -615], [-119, -581], [-119, -471], [-105, -438], [-71, -424]], "c": "y"}, {"p": [[-95, -452], [117, -452], [117, -601], [-95, -601]], "c": "b", "t": "14"}], "cir": [[230, -118, 47, "r"], [330, -118, 47, "r"], [430, -118, 47, "r"], [530, -118, 47, "r"], [630, -118, 47, "r"], [770, -118, 47, "r"], [870, -118, 47, "r"], [970, -118, 47, "r"], [1070, -118, 47, "r"], [1170, -118, 47, "r"], [1310, -118, 47, "r"], [1410, -118, 47, "r"], [1510, -118, 47, "r"], [1610, -118, 47, "r"], [1710, -118, 47, "r"], [1850, -118, 47, "r"], [1950, -118, 47, "r"], [2050, -118, 47, "r"], [2150, -118, 47, "r"], [230, -526, 47, "b"], [330, -526, 47, "b"], [430, -526, 47, "b"], [530, -526, 47, "b"], [630, -526, 47, "b"], [770, -526, 47, "b"], [870, -526, 47, "b"], [970, -526, 47, "b"], [1070, -526, 47, "b"], [1170, -526, 47, "b"], [1310, -526, 47, "b"], [1410, -526, 47, "b"], [1510, -526, 47, "b"], [1610, -526, 47, "b"]]}]
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Are the outside sides the same length?"},
   "goal": "We find: the shape the 2 triangles make.",
   "steps": [
    "Put the 2 triangles together. Match the 2 long sides.",
@@ -102,6 +103,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "How many small squares did we color?"},
   "goal": "We find: how many squares are in the rectangle.",
   "steps": [
    "Look at the dashed lines inside the rectangle.",
@@ -119,6 +121,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "How many sides are on the outside?"},
   "goal": "We find: the shape the 2 triangles make.",
   "steps": [
    "Put the 2 triangles together. Match the 2 long sides.",
@@ -135,23 +138,26 @@
   "answer": "square"
  },
  "ido-1": {
-  "goal": "We find: how many triangles are in the hexagon.",
+  "asks": {"n": 4, "2": "How many pieces are there?"},
+  "goal": "We find: where to draw the line, and how many pieces.",
   "steps": [
-   "Look at the dashed lines inside the hexagon.",
-   "Start at the top. Color one triangle. Say 1.",
-   "Go around once. Color each triangle once. Count as you go.",
-   "So 1, 2, 3, 4, 5, 6. There are 6 triangles. Write 6."
+   "Find the middle of the top side and the bottom side.",
+   "Draw 1 straight line down.",
+   "Touch each piece. Count: 1, 2.",
+   "So there are 2 pieces. They join and make the large rectangle. Write 2."
   ],
-  "why": "The dashed lines show where the pieces join. We count each piece once.",
+  "why": "1 line cuts the rectangle into 2 smaller rectangles.",
   "say": [
-   "The dashed lines show the pieces.",
-   "I go around once.",
-   "I color each piece once."
+   "I draw 1 line.",
+   "I see 2 pieces.",
+   "They join and make 1 rectangle."
   ],
-  "answer": "6",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "1 line down the middle. 2 pieces.",
+  "keep": [{"k": "own", "marks": [["dot", 190, 10, "r"], ["dot", 190, 100, "r"]]}, {"k": "own", "marks": [["line", 190, 10, 190, 100, "r"]]}, {"k": "own", "marks": [["line", 190, 10, 190, 100, "r"], ["t", 100, 55, "1", "b", 40], ["t", 280, 55, "2", "b", 40]]}, {"k": "gk", "p": [["row", ["rect", ["", "", "", ""], {"r": 1.6, "t": "1"}], ["rect", ["", "", "", ""], {"r": 1.6, "t": "2"}], {"gap": 4}], ["eq", "{b:2} pieces", 40]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How many sides are long? How many short?"},
   "goal": "We find: the shape the 2 squares make.",
   "steps": [
    "Put the 2 squares together. Match 2 sides that are the same length.",
@@ -168,6 +174,7 @@
   "answer": "rectangle"
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "How many squares did we color?"},
   "goal": "We find: how many squares are in the rectangle.",
   "steps": [
    "Look at the dashed lines inside the rectangle.",
@@ -185,6 +192,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "How many sides are on the outside?"},
   "goal": "We find: the shape the 2 triangles make.",
   "steps": [
    "Put the 2 triangles together. Match the 2 short straight sides.",
@@ -201,6 +209,7 @@
   "answer": "a larger triangle"
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Are the outside sides the same length?"},
   "goal": "We find: the shape the 2 rectangles make.",
   "steps": [
    "Put the 2 rectangles together. Match the 2 long sides.",
@@ -217,6 +226,7 @@
   "answer": "square (one rectangle on top of the other)"
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "How many triangles did we color?"},
   "goal": "We find: how many triangles are in the square.",
   "steps": [
    "Look at the dashed line inside the square.",
@@ -234,6 +244,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "How many small squares did we color?"},
   "goal": "We find: how many squares are in the big square.",
   "steps": [
    "Look at the dashed lines inside the big square.",
@@ -251,6 +262,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "How many small triangles did we color?"},
   "goal": "We find: how many triangles are in the big triangle.",
   "steps": [
    "Look at the dashed lines inside the big triangle.",
@@ -268,6 +280,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "How many small squares did we color?"},
   "goal": "We find: how many squares are in the shape.",
   "steps": [
    "Look at the dashed lines inside the big shape.",
@@ -303,6 +316,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-0": {
+  "asks": {"n": 4, "3": "Which shape has 3 sides?"},
   "goal": "We find: the triangle.",
   "steps": [
    "A triangle has 3 sides.",
@@ -349,6 +363,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "Which 2 shapes have the same sides?"},
   "goal": "We find: the 2 shapes that are the same.",
   "steps": [
    "Count the sides of each shape.",
@@ -373,6 +388,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Does a line down the middle make triangles?"},
   "goal": "We find: 1 line that makes 2 triangles.",
   "steps": [
    "A triangle has 3 sides.",
@@ -411,6 +427,7 @@
   "note": "There are 2 right lines: from either top corner to the bottom corner across from it."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What does a corner to corner line make?"},
   "goal": "We find: 1 line that makes 2 rectangles.",
   "steps": [
    "A rectangle has 4 sides.",
@@ -449,34 +466,41 @@
   "note": "A line across or a line down is right."
  },
  "youdo-6": {
-  "goal": "We decide: is Badr's shape a triangle?",
+  "asks": {"n": 4, "2": "What big shape do the 4 squares make?"},
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Trace around the new shape.",
-   "Count the sides: 1, 2, 3, 4.",
-   "A triangle has 3 sides.",
-   "So it is not a triangle. It is a rectangle. Circle False."
+   "Color 2 squares side by side.",
+   "Color 2 squares under them.",
+   "It makes a big square.",
+   "So another way is 4 squares in a row, a rectangle."
   ],
-  "why": "A triangle has 3 sides. This shape has 4 sides.",
+  "why": "The same small shapes can make different big shapes.",
   "say": [
-   "The new shape has 4 sides.",
-   "A triangle has 3 sides.",
-   "It is a rectangle."
+   "Color 4 squares that touch.",
+   "Then make a new shape.",
+   "Another way is 4 squares",
+   "in a row, a rectangle."
   ],
-  "answer": "False. 2 squares make a rectangle.",
-  "pic": {
-   "fp": "jppna3",
-   "make": [
-    ["Take 2 paper squares.", {"k": "shape", "shapes": [{"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "c": "b"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "c": "b"}]}],
-    ["Push them together. The sides must touch.", {"k": "own", "marks": [["ring", 63, 4, 14, 72]]}],
-    ["Run your finger around the new shape. Count the sides.", {"k": "own", "crop": [-16, -14, 172, 110], "marks": [["path", "M10,10 h120 v60 h-120 Z", "b"], ["t", 70, -4, "1", "b", 18], ["t", 144, 40, "2", "b", 18], ["t", 70, 86, "3", "b", 18], ["t", -4, 40, "?", "b", 18]]}]
-   ],
-   "see": [
-    ["Teacher reads, class says it back. Look at Badr's 2 squares.", [{"k": "own"}, {"k": "gk", "p": [["t", "Badr says: “It is a triangle.”", "k", 24]]}]],
-    ["Trace around the outside of the new shape.", {"k": "own", "crop": [-16, -14, 172, 110], "marks": [["path", "M10,10 h120 v60 h-120 Z", "b"]]}],
-    ["Count the sides: 1, 2, 3 ...", {"k": "own", "crop": [-16, -14, 172, 110], "marks": [["path", "M10,10 h120 v60 h-120 Z", "b"], ["t", 70, -4, "1", "b", 18], ["t", 144, 40, "2", "b", 18], ["t", 70, 86, "3", "b", 18], ["t", -4, 40, "?", "b", 18]]}],
-    ["Look at a triangle. It has 3 sides. Is Badr's shape the same?", [{"k": "own", "h": 160, "marks": [["path", "M10,10 h120 v60 h-120 Z", "b"]]}, {"k": "gk", "p": [["sh", "triangle", {"n": 1, "lab": "triangle"}]]}]],
-    ["So circle True or False.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
-   ]
-  }
+  "answer": "Another way is 4 squares in a row, a rectangle. A big square, a long rectangle and an L all work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M95.71 47.86h44.86v44.86h-44.86z", "r"], ["paint", "M140.57 47.86h44.86v44.86h-44.86z", "r"]]}, {"k": "own", "marks": [["paint", "M95.71 47.86h44.86v44.86h-44.86z", "r"], ["paint", "M140.57 47.86h44.86v44.86h-44.86z", "r"], ["paint", "M95.71 92.71h44.86v44.86h-44.86z", "r"], ["paint", "M140.57 92.71h44.86v44.86h-44.86z", "r"]]}, {"k": "own", "marks": [["paint", "M95.71 47.86h44.86v44.86h-44.86z", "r"], ["paint", "M140.57 47.86h44.86v44.86h-44.86z", "r"], ["paint", "M95.71 92.71h44.86v44.86h-44.86z", "r"], ["paint", "M140.57 92.71h44.86v44.86h-44.86z", "r"], ["ring", 89.7, 41.9, 101.7, 101.7]]}, {"k": "own", "marks": [["paint", "M95.71 47.86h44.86v44.86h-44.86z", "r"], ["paint", "M140.57 47.86h44.86v44.86h-44.86z", "r"], ["paint", "M95.71 92.71h44.86v44.86h-44.86z", "r"], ["paint", "M140.57 92.71h44.86v44.86h-44.86z", "r"], ["paint", "M320 92.71h44.86v44.86h-44.86z", "b"], ["paint", "M364.86 92.71h44.86v44.86h-44.86z", "b"], ["paint", "M409.71 92.71h44.86v44.86h-44.86z", "b"], ["paint", "M454.57 92.71h44.86v44.86h-44.86z", "b"]]}]}
+ },
+ "youdo-8": {
+  "asks": {"n": 4, "1": "What 2 shapes does the line make?"},
+  "goal": "We find: different ways to cut a square into smaller shapes.",
+  "steps": [
+   "Draw a line across the first square.",
+   "It makes 2 rectangles.",
+   "Draw a line from corner to corner in the second square.",
+   "So the same square can make 2 rectangles or 2 triangles."
+  ],
+  "why": "A big shape can be made from different smaller shapes.",
+  "say": [
+   "Draw 1 line in the first square.",
+   "Try a new line.",
+   "The same square",
+   "can make 2 rectangles or 2 triangles."
+  ],
+  "answer": "The same square can make 2 rectangles or 2 triangles. Rectangles in 1 square, triangles in the other, is 1 good answer.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["line", 70, 113, 280, 113, "r"]]}, {"k": "own", "marks": [["line", 70, 113, 280, 113, "r"], ["t", 174, 62.7, "1", "k", 30], ["t", 174, 169.2, "2", "k", 30]]}, {"k": "own", "marks": [["line", 70, 113, 280, 113, "r"], ["line", 360, 218, 570, 8, "r"]]}, {"k": "own", "marks": [["line", 70, 113, 280, 113, "r"], ["line", 360, 218, 570, 8, "r"]]}]}
  }
 }

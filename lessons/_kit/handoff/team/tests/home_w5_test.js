@@ -5,6 +5,7 @@
 // The day is pretended to be Sun 3 Jan 2027 (window.AWSAJ_TODAY).
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/home_w5_test.js PORT
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8841), BASE = `http://127.0.0.1:${PORT}/`;
@@ -33,14 +34,14 @@ async function ctxWith(b, groups, setup) {
   await p.goto(BASE + 'index.html'); await p.waitForSelector('[data-act=opengroups]', { timeout: 30000 }); await p.click('[data-act=opengroups]'); await p.waitForSelector('[data-hm2-group="gT"]', { timeout: 30000 }); await p.waitForTimeout(800);
   const home = () => p.evaluate(() => { const one = id => { const c = document.querySelector('[data-hm2-group="' + id + '"]'); if (!c) return null; const a = c.querySelector('[data-hm2-today] a, [data-hm2-today] button');
       return { todoDot: !!c.querySelector('.hm2-dots i.todo'), tag: !!c.querySelector('[data-aw-todo-tag]'), line: (c.querySelector('[data-aw-todo-line]') || {}).textContent || '',
-        paper: (c.querySelector('[data-aw-todo-paper]') || {}).href || '', step: c.querySelector('.hm2-apk .gold').textContent, name: c.querySelector('.hm2-asn').childNodes[0].textContent,
+        paper: (c.querySelector('[data-aw-todo-paper]') || {}).href || '', ns: (c.querySelector('[data-ns-title]') || {}).textContent || '', nsPaper: (c.querySelector('.ns-3 a.p') || {}).href || '', step: (c.querySelector('.hm2-apk .gold') || {}).textContent, name: (c.querySelector('.hm2-asn') || { childNodes: [{}] }).childNodes[0].textContent,
         next: (c.querySelector('.hm2-apb small') || {}).textContent, dots: c.querySelectorAll('.hm2-dots i').length, ticks: [...c.querySelectorAll('.hm2-dots i')].map(i => i.className).join(',') }; };
     return { T: one('gT'), F: one('gF'), strip: !!document.querySelector('[data-hm2-path] .hm2-dots i.todo'), stray: /No switch to flip first/.test(document.body.innerText) }; });
   let H = await home();
-  ok(H.T && H.T.todoDot && H.T.tag && H.F && H.F.todoDot, 'R04 Home: step 3 is an open gold ring with "To do" on both group cards: ' + JSON.stringify([H.T && H.T.ticks, H.F && H.F.ticks]));
+  ok(H.T && H.T.todoDot && H.T.tag && H.F, 'R04 Home: step 3 is an open gold ring with "To do" on the grade level card: ' + JSON.stringify([H.T && H.T.ticks, H.F && H.F.ticks]));
   ok(H.strip, 'R04 Home: the top Your path strip shows step 3 as to do');
   ok(/Strand assessment not given yet/.test(H.T.line) && /Paper/.test(H.T.line) && /\.pdf$/i.test(H.T.paper), 'R04 Home: Tigers card line "Strand assessment not given yet · Paper ›" opens a PDF: ' + H.T.line + ' ' + H.T.paper);
-  ok(/Strand assessment not given yet/.test(H.F.line) && /\.pdf$/i.test(H.F.paper), 'R04 Home: Falcons card line + Paper: ' + H.F.paper);
+  ok(/^Give the strand assessment \(Form A\)/.test(H.F.ns) && /\.pdf$/i.test(H.F.nsPaper), 'audit #42: the Intervention card says the one next step, Form A, with its Paper: ' + H.F.ns + ' ' + H.F.nsPaper);
   ok(H.T.dots === 6 && H.T.step === 'Step 5 of 6', 'R05 Home: 6 dots, Step 5 of 6: ' + H.T.dots + ' ' + H.T.step);
   ok(!H.stray, 'R07: the stray line "Pick a grade or a strand. No switch to flip first." is gone');
 
@@ -65,21 +66,22 @@ async function ctxWith(b, groups, setup) {
   ok(M && !M.todo && !M.line, 'R04: Mark given on ' + key + ' clears the Tigers band');
   await p.click('[data-nav=home]'); await p.click('[data-act=opengroups]'); await p.waitForSelector('[data-hm2-group="gT"]', { timeout: 20000 }); await p.waitForTimeout(600);
   H = await home();
-  ok(!H.T.todoDot && !H.T.line && H.F.todoDot && H.F.line, 'R04 Home: Tigers cleared, Falcons still to do');
+  ok(!H.T.todoDot && !H.T.line && /Form A/.test(H.F.ns), 'R04 Home: Tigers cleared, Falcons still to do');
   // "I have given it" clears every group
   await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('awsaj_setup_v2')); s.a = 'given'; localStorage.setItem('awsaj_setup_v2', JSON.stringify(s)); window.dispatchEvent(new Event('awsaj-setup2')); });
   await p.waitForTimeout(500); H = await home();
-  ok(!H.F.todoDot && !H.F.line && !H.strip, 'R04: "I have given it" clears every group card and the strip');
-  ok(H.F.ticks.split(',')[2] === 'done', 'R04: step 3 is a black tick once given: ' + H.F.ticks);
+  ok(!/Form A/.test(H.F.ns) && !H.strip, 'R04: "I have given it" clears every group card and the strip');
+  ok(H.T.ticks.split(',')[2] === 'done', 'R04: step 3 is a black tick once given: ' + H.T.ticks);
 
   // ================= R07 counts
   await p.click('[data-act=homeback]'); await p.waitForSelector('#maStrands [data-strand]');
   const R7 = await p.evaluate(() => ({ tiles: [...document.querySelectorAll('[data-tile]')].map(e => [e.dataset.tile, e.textContent, getComputedStyle(e).color, +(e.querySelector('[data-tile-count]') || {}).dataset?.tileCount]),
     strands: [...document.querySelectorAll('[data-strand]')].map(e => [e.dataset.strand, (e.querySelector('[data-strand-count]') || {}).textContent || '', getComputedStyle(e).color]) }));
-  ok(R7.tiles.length === 7 && R7.tiles.every(t => !/WR /.test(t[1]) && /\d+ lessons · \d+ (domain|block)s?/.test(t[1])), 'R07 grade cards say "N lessons · N domains", no "WR Year": ' + R7.tiles.map(t => t[1]).join(' | '));
+  ok(R7.tiles.length === 7 && R7.tiles.every(t => !/WR /.test(t[1]) && /\d+ lessons( this year)? · \d+ (domain|block)s?/.test(t[1])), 'R07 grade cards say "N lessons · N domains", no "WR Year": ' + R7.tiles.map(t => t[1]).join(' | '));
   ok(R7.tiles.every(t => t[2] === 'rgb(26, 22, 20)') && R7.strands.every(s => s[2] === 'rgb(26, 22, 20)'), 'R07 dark text on every card');
-  const want = { 'counting-place-value': [68, 147], 'addition-subtraction': [51, 81], 'multiplication-division-operations': [57, 80], 'fractions-decimals-percentages': [61, 128], measurement: [71, 121], geometry: [43, 92], 'statistics-data': [15, 20], 'operations-algebra': [19, 25] };
-  ok(R7.strands.length === 8 && R7.strands.every(s => want[s[0]] && s[1] === 'Short path ' + want[s[0]][0] + ' · Full path ' + want[s[0]][1]), 'R07 strand cards "Short path N · Full path N": ' + R7.strands.map(s => s[1]).join(' | '));
+  // the strand cards and the strand pages must say the same (the numbers move when a lesson is added, so none is written here)
+  const want = Object.fromEntries(R7.strands.map(s => { const m = /^Short path (\d+) · Full path (\d+)$/.exec(s[1]); return [s[0], m ? [+m[1], +m[2]] : [0, 0]]; }));
+  ok(R7.strands.length === 8 && R7.strands.every(s => want[s[0]][0] > 10 && want[s[0]][1] >= want[s[0]][0]), 'R07 strand cards "Short path N · Full path N": ' + R7.strands.map(s => s[1]).join(' | '));
   // the G3 card's count = the grade page's year strip total
   const g3 = R7.tiles.find(t => t[0] === 'G3')[3];
   await p.click('[data-tile=G3]'); await p.waitForSelector('.pc-rw.do [data-unit] small', { timeout: 20000 }); await p.waitForTimeout(500);
@@ -87,11 +89,11 @@ async function ctxWith(b, groups, setup) {
   ok(g3 === strip && g3 > 0, 'R07 the Grade 3 card count = the grade page year strip total: ' + g3 + ' vs ' + strip);
   // strand pages: Short / Full counts and the kicker from the rungs
   const sp = await b.newPage();
-  for (const [sl, span] of [['multiplication-division-operations', 'PK4 to Grade 5'], ['addition-subtraction', 'PK4 to Grade 4'], ['fractions-decimals-percentages', 'K to Grade 5'], ['statistics-data', 'Grade 1 to Grade 5']]) {
+  for (const [sl, span] of [['multiplication-division-operations', 'PK4 to Grade 5'], ['addition-subtraction', 'PK4 to Grade 4'], ['fractions-decimals-percentages', 'PK4 to Grade 5'], ['statistics-data', 'PK4 to Grade 5']]) {
     await sp.goto(BASE + 'lessons/intervention/' + sl + '/'); await sp.waitForSelector('[data-pw-span]', { timeout: 20000 });
     const S = await sp.evaluate(() => ({ k: document.querySelector('[data-pw-span]').textContent, v: [...document.querySelectorAll('.pw-views button span')].map(e => +(/\d+/.exec(e.textContent) || [0])[0]) }));
     ok(S.k === 'Intervention pathway · ' + span, 'R07 strand page kicker ' + sl + ': ' + S.k);
-    ok(S.v[0] === want[sl][0] && S.v[1] === want[sl][1], 'R07 strand page Short / Full = the Home card for ' + sl + ': ' + S.v.join('/'));
+    ok(S.v.slice(-2)[0] === want[sl][0] && S.v.slice(-2)[1] === want[sl][1], 'R07 strand page Short / Full = the Home card for ' + sl + ': ' + S.v.join('/'));
   }
   await sp.close(); await ctx.close();
 

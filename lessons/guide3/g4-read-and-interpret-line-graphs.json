@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Each small line is worth 5.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How much did the heart rate go up?",
    "look_for": {
-    "right": "70 − 60 = 10",
-    "mistake": "Reads 65 for 70: counts small lines as 1."
+    "right": "Hessa: 70 − 60 = 10",
+    "mistake": "Yousef: counts each small line as 1."
    }
   },
   {
@@ -147,29 +147,29 @@
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is the height at week 5?",
+   "say": "Read both dots. Then subtract.",
+   "ask": "What is the temperature on each day?",
    "look_for": {
-    "right": "1: 80 · 2: 100 − 85 = 15 · 3: About 75 cm. There is no reading at 4 and a half weeks, only between 70 and 80.",
-    "mistake": "Reads 75 for 80: counts small lines wrong."
+    "right": "Sunday and Tuesday: 30 − 20 = 10 · Monday and Friday: 35 − 25 = 10 · Wednesday and Saturday: 30 − 20 = 10. Also Sunday and Wednesday, Tuesday and Saturday, Thursday and Friday.",
+    "mistake": "Reads the day, but not the number beside the dot."
    }
   },
   {
    "n": 18,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "How much does the heart rate fall?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is the height at week 5?",
    "look_for": {
-    "right": "1: 100 − 95 = 5 · 2: No. There is no reading there, only an estimate.",
-    "mistake": "Adds 100 + 95 instead of finding the difference."
+    "right": "1: 80 · 2: 100 − 85 = 15 · 3: About 75 cm. There is no reading at 4 and a half weeks, only between 70 and 80. · 4: Sunday and Tuesday: 30 − 20 = 10 · Monday and Friday: 35 − 25 = 10 · Wednesday and Saturday: 30 − 20 = 10. Also Sunday and Wednesday, Tuesday and Saturday, Thursday and Friday.",
+    "mistake": "Reads 75 for 80: counts small lines wrong."
    }
   },
   {
    "n": 19,
-   "say": "Go up from week 2 to the line, then across to the scale.",
-   "ask": "What height is the line at week 2?",
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the heart rate at minute 8? At minute 9?",
    "look_for": {
-    "right": "No. At week 2 it is 35 cm.",
-    "mistake": "Says Yes: reads the big line above the point, which is 40 cm."
+    "right": "1: 100 − 95 = 5 · 2: No. There is no point at 4 and a half minutes, only an estimate.",
+    "mistake": "1: Writes 100 − 90 = 10: reads the point at minute 9 as 90."
    }
   },
   {
@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Go up from week 2 to the line, then across to the scale.",
+   "ask": "What height is the line at week 2?",
+   "look_for": {
+    "right": "No. At week 2 it is 35 cm.",
+    "mistake": "Says Yes: reads the big line above the point, which is 40 cm."
+   }
+  },
+  {
+   "n": 23,
    "say": "Look only at the Doha line.",
    "ask": "How many months is Doha above 25 °C?",
    "look_for": {
@@ -200,21 +209,12 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Check each sentence on the graph.",
    "ask": "Which sentences are true?",
    "look_for": {
     "right": "False. True. False.",
     "mistake": "Says London is warmer in March: reads the wrong line."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Find June first: half of April.",
-   "ask": "What is the total for March, April and June?",
-   "look_for": {
-    "right": "7,000 cars",
-    "mistake": "Adds 3,000 for June: forgets the half."
    }
   },
   {
@@ -224,6 +224,15 @@
    "look_for": {
     "right": "a), c) and d)",
     "mistake": "Circles b): reads week 3 (60 cm), not week 4 (70 cm)."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Read week 3 first. Then add.",
+   "ask": "How tall is the plant at week 3?",
+   "look_for": {
+    "right": "Week 4: 60 cm · Week 4: 55 cm · Week 4: 65 cm. Any height between 50 cm and 70 cm.",
+    "mistake": "Plots 20 cm, not 20 cm more than week 3."
    }
   }
  ]

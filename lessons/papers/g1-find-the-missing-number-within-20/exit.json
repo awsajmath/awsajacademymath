@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Find the missing number within 20",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Find_the_missing_number_within_20-exit-1",
+   "n": 1,
+   "prompt": "Find the missing numbers.",
+   "kind": "text",
+   "answer_line": "9 + ⟦7⟧ = 16   ⟦12⟧ − 3 = 9",
+   "read_aloud": "Say: \"Find the missing numbers.\" Point to the picture.",
+   "ccss": "1.OA.D.8",
+   "source_lesson": {
+    "title": "Find the missing number within 20",
+    "url": "lessons/g1-find-the-missing-number-within-20/",
+    "problem": "Exit 1"
+   },
+   "answer": "9 + 7 = 16 · 12 − 3 = 9",
+   "answer_full": "9 + 7 = 16 · 12 − 3 = 9",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 348.0 192.0\" width=\"348.0\" height=\"192.0\"><svg x=\"0\" y=\"0\" width=\"348.0\" height=\"88.0\" viewBox=\"0 0 348 88\"><rect x=\"4.0\" y=\"4\" width=\"340.0\" height=\"40\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"174.0\" y=\"32.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">16</text><rect x=\"4.0\" y=\"44\" width=\"191.2\" height=\"40\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"99.6\" y=\"72.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">9</text><rect x=\"195.2\" y=\"44\" width=\"148.8\" height=\"40\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"269.6\" y=\"72.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg><svg x=\"0\" y=\"104.0\" width=\"348.0\" height=\"88.0\" viewBox=\"0 0 348 88\"><rect x=\"4.0\" y=\"4\" width=\"340.0\" height=\"40\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"174.0\" y=\"32.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><rect x=\"4.0\" y=\"44\" width=\"85.0\" height=\"40\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"46.5\" y=\"72.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">3</text><rect x=\"89.0\" y=\"44\" width=\"255.0\" height=\"40\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"216.5\" y=\"72.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">9</text></svg></svg>",
+   "work": "<p class=\"frame\"><span class='nw' style='white-space:nowrap'>9 + <span class=\"box\" data-an=\"7\"></span> = 16</span> &nbsp; <span class='nw' style='white-space:nowrap'><span class=\"box\" data-an=\"12\"></span> − 3 = 9</span></p>",
+   "teacher": {
+    "introduce": "In this problem we find 2 missing numbers: 9 + ? = 16 and ? − 3 = 9.",
+    "ell": "Students say: “A *part* is missing: count on. / 9 + [7] = 16. | The *whole* is missing: add. / [12] − 3 = 9.”",
+    "tier2": "First task: point to the ?. Is it the whole or a part?"
+   }
+  },
+  {
+   "id": "G1_Find_the_missing_number_within_20-exit-2",
+   "n": 2,
+   "prompt": "Find the missing number.",
+   "kind": "number",
+   "answer_line": "___ − 6 = 10",
+   "read_aloud": "Say: \"Find the missing number.\" Point to the picture.",
+   "ccss": "1.OA.D.8",
+   "source_lesson": {
+    "title": "Find the missing number within 20",
+    "url": "lessons/g1-find-the-missing-number-within-20/",
+    "problem": "Exit 2"
+   },
+   "answer": "16 − 6 = 10 · ? = 16",
+   "answer_full": "16 − 6 = 10 · ? = 16",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 388 100\" width=\"388\" height=\"100\"><rect x=\"4.0\" y=\"4\" width=\"380.0\" height=\"46\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"194.0\" y=\"35.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><rect x=\"4.0\" y=\"50\" width=\"142.5\" height=\"46\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"75.2\" y=\"81.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">6</text><rect x=\"146.5\" y=\"50\" width=\"237.5\" height=\"46\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"265.2\" y=\"81.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">10</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> − 6 = 10</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem the whole is missing: ? − 6 = 10.",
+    "say": "“Is the ? on the whole or on a part?”",
+    "ell": "Frame: “The parts are 6 and 10. The whole is ___.”",
+    "tier2": "Read it aloud. Allow cubes. No prompting."
+   }
+  }
+ ]
+}

@@ -87,22 +87,24 @@
   "answer": "9,743 ÷ 6 = 1,623 r 5."
  },
  "wedo-3": {
-  "goal": "We find: how many vans are needed for 254 students.",
+  "goal": "We find: how many full boxes, and how many dates are left.",
   "steps": [
-   "Write 254 under the bar and 8 in front.",
-   "Hundreds: 2 is less than 8. Leave its box empty. Start with 25.",
-   "Tens: 25 ÷ 8 = 3 r 1. Write 3 above. Exchange: 1 small before the next digit.",
-   "Ones: 14 ÷ 8 = 1 r 6. Write 1 above. 6 is left: write r 6.",
-   "Do the students left over need a van? Yes. Add 1 more van.",
-   "So 254 ÷ 8 = 31 r 6. 32 vans are needed."
+   "Write 2,546 under the division bar and 8 in front.",
+   "Thousands: 2 is less than 8. Start with 25 hundreds.",
+   "Hundreds: 25 ÷ 8 = 3 r 1. Write 3 above. Exchange: 1 small before the next digit.",
+   "Tens: 14 ÷ 8 = 1 r 6. Write 1 above. Exchange: 6 small before the next digit.",
+   "Ones: 66 ÷ 8 = 8 r 2. Write 8 above. 2 is left: write r 2.",
+   "So 2,546 ÷ 8 = 318 r 2. 318 boxes are full. 2 dates are left."
   ],
-  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "why": "The remainder is what is left after making groups of 8.",
   "say": [
    "Divide each place from the left.",
    "Write what is left small.",
-   "32 vans are needed."
+   "318 full boxes, 2 dates left."
   ],
-  "answer": "254 ÷ 8 = 31 r 6. 32 vans are needed."
+  "answer": "2,546 ÷ 8 = 318 r 2. 318 full boxes, 2 dates left.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["ring", 6, 86, 48, 48, "b"]]}, {"k": "own", "marks": [["ring", 58, 86, 100, 48, "b"]]}, {"k": "own", "marks": [["t", 134, 58, "3", "r", 32], ["t", 167, 102, "1", "b", 19]]}, {"k": "own", "marks": [["t", 134, 58, "3", "r", 32], ["t", 167, 102, "1", "b", 19], ["t", 186, 58, "1", "r", 32], ["t", 219, 102, "6", "b", 19]]}, {"k": "own", "marks": [["t", 134, 58, "3", "r", 32], ["t", 167, 102, "1", "b", 19], ["t", 186, 58, "1", "r", 32], ["t", 219, 102, "6", "b", 19], ["t", 238, 58, "8", "r", 32], ["t", 342, 58, "2", "r", 32]]}, [{"k": "own", "marks": [["t", 134, 58, "3", "r", 32], ["t", 167, 102, "1", "b", 19], ["t", 186, 58, "1", "r", 32], ["t", 219, 102, "6", "b", 19], ["t", 238, 58, "8", "r", 32], ["t", 342, 58, "2", "r", 32]]}, {"k": "eq", "rows": ["318 full boxes, 2 dates left"], "size": 30}]]
  },
  "youdo-0": {
   "goal": "We find: 27 ÷ 4 = ? r ?",
@@ -140,6 +142,7 @@
   "answer": "3,947 ÷ 3 = 1,315 r 2."
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "In B, is the remainder less than the divisor?"},
   "goal": "We find: which answer is definitely wrong.",
   "steps": [
    "The remainder must be less than the divisor.",
@@ -158,22 +161,22 @@
   "pic": {"fp": "d7chfy", "make": [["A divides by 4 and has 3 left. Put 3 counters on 4 places. Is the group full?", {"k": "arr", "r": 1, "c": 4, "on": 3, "side": "A"}], ["B divides by 3 and has 5 left. Take 5 counters. Can you make a group of 3?", {"k": "arr", "r": 1, "c": 5, "cuts": [3], "side": "B"}], ["C divides by 7 and has 4 left. Put 4 counters on 7 places. Is the group full?", {"k": "arr", "r": 1, "c": 7, "on": 4, "side": "C"}]], "see": [["Do not divide. Look only at the divisor and the remainder.", {"k": "tab", "head": ["", "Divisor", "Remainder"], "rows": [["A", "4", "3"], ["B", "3", "5"], ["C", "7", "4"]], "first": true}], ["A: draw a bar for 1 group of 4 and a bar for the 3 left over.", {"k": "bar", "rows": [{"lab": "1 group", "parts": [[4, "4", "b"]]}, {"lab": "left over", "parts": [[3, "3", "o"]]}]}], ["B: draw 1 group of 3 and the 5 left over. Compare the bars.", {"k": "bar", "rows": [{"lab": "1 group", "parts": [[3, "3", "b"]]}, {"lab": "left over", "parts": [[5, "5", "o"]]}]}], ["C: draw 1 group of 7 and the 4 left over. Compare the bars.", {"k": "bar", "rows": [{"lab": "1 group", "parts": [[7, "7", "b"]]}, {"lab": "left over", "parts": [[4, "4", "o"]]}]}], ["So write the letter where another group still fits. Say why.", {"k": "tab", "head": ["", "Divisor", "Remainder"], "rows": [["A", "4", "3"], ["B", "3", "5"], ["C", "7", "4"]], "first": true}]]}
  },
  "youdo-6": {
-  "goal": "We find: how many full packs and how many bottles are not packed.",
+   "boxes": ["1,231", "1"],
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Thousands: 6 ÷ 6 = 1. Write 1 above.",
-   "Hundreds: 4 ÷ 6 = 0 r 4. Write 0 above. Exchange: 4 small before the next digit.",
-   "Tens: 48 ÷ 6 = 8. Write 8 above.",
-   "Ones: 5 ÷ 6 = 0 r 5. Write 0 above. 5 is left: write r 5.",
-   "Do the bottles left over fill a pack? No. They are left over.",
-   "So 6,485 ÷ 6 = 1,080 r 5. 1,080 full packs. 5 bottles are not packed."
+   "246 × 5 = 1,230. That has no remainder.",
+   "The remainder must be less than 5: 1, 2, 3 or 4.",
+   "Add each remainder to 1,230.",
+   "So the numbers are 1,231, 1,232, 1,233 and 1,234."
   ],
-  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "why": "A remainder is less than the number we divide by.",
   "say": [
-   "Divide each place from the left.",
-   "Write what is left small.",
-   "6,485 ÷ 6 = 1,080 r 5."
+   "The remainder is always less than 5.",
+   "The numbers are 1,231,",
+   "1,232, 1,233 and 1,234."
   ],
-  "answer": "6,485 ÷ 6 = 1,080 r 5. 1,080 full packs. 5 bottles are not packed."
+  "answer": "1,231, 1,232, 1,233 and 1,234. The remainders are 1 to 4.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 5 = 246 r ?"]}]], "write": [{"k": "eq", "rows": ["? ÷ 5 = 246 r ?"]}, {"k": "eq", "rows": ["? ÷ 5 = 246 r ?"]}, {"k": "eq", "rows": ["? ÷ 5 = 246 r ?"]}, {"k": "eq", "rows": ["1,231 ÷ 5 = 246 r 1", "1,232 ÷ 5 = 246 r 2", "1,233 ÷ 5 = 246 r 3", "1,234 ÷ 5 = 246 r 4"]}]}
  },
  "exit-0": {
   "goal": "We find: 8,407 ÷ 4 = ? r ?",
@@ -242,6 +245,7 @@
   "answer": "63 ÷ 7 = 9."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 785 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 7.",
@@ -284,6 +288,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Where do we find the divisor?"},
   "goal": "We find: the divisor in 85 ÷ 5.",
   "steps": [
    "85 is the number we share.",
@@ -357,6 +362,7 @@
   "answer": "7,415 ÷ 8 = 926 r 7."
  },
  "youdo-5": {
+  "asks": {"n": 5, "1": "How does a number end if it has a remainder of 1?"},
   "goal": "We find: the numbers with remainder 1 when we divide by 5.",
   "steps": [
    "Numbers in the 5s end in 0 or 5.",
@@ -497,6 +503,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "If 9 are left, can we make one more group of 8?"},
   "goal": "We decide: can Saad get a remainder of 9 when he divides by 8?",
   "steps": [
    "The remainder is what is left after making groups of 8.",

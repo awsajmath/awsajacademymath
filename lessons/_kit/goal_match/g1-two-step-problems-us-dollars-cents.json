@@ -1,0 +1,264 @@
+{
+ "id": "G1_Two_step_problems",
+ "module": "g1_two_step_problems",
+ "gap": "You Do 1 and 2 had 1 step each, so students never did a plain 2-step problem before the Exit. We Do 4 was 1 step in columns.",
+ "swap": [
+  [
+   "youdo-0",
+   "youdo-1"
+  ],
+  [
+   "youdo-3",
+   "youdo-4"
+  ]
+ ],
+ "new": {
+  "wedo-3": {
+   "item": "dict(prompt=\"Joud has QR 40. Mom gives Joud QR 25. Joud spends QR 30. How much money does Joud have now?\", work=AN(frs(\"40 + 25 = {B}\", \"{B} − 30 = {B}\"), \"65\", \"65\", \"35\"), a=\"QR 65; QR 35\", multistep=True)",
+   "g": {
+    "intro": "In this problem Joud gets money, then spends.",
+    "teach": "Step 1: add to find all the money, QR 65. Step 2: take away what Joud spends. QR 35 is left.",
+    "how": [
+     "Read it two times. Class echo: teacher reads, class says it back.",
+     "Circle 40, 25 and 30.",
+     "Step 1: 40 + 25 = 65. Ring 65.",
+     "Step 2: 65 − 30 = 35."
+    ],
+    "say": "Step 1: *add*. / Step 2: take away. | 40 + 25 = [65]. / [65] − 30 = [35]. / Joud has [QR 35].",
+    "tier": "Do step 1 only. Then ask: what does Joud do next?",
+    "watch": "Stopping at QR 65. Response: “Joud spends QR 30 next.”",
+    "concrete": [
+     "Give Joud QR 40, then QR 25 in play bills.",
+     "Count it all: QR 65.",
+     "Take QR 30 away. Count what is left."
+    ],
+    "visual": [
+     "Draw a bar with parts 40 and 25.",
+     "Draw a new bar: 65 with a part of 30."
+    ],
+    "words": "What do I find first? What do I find next?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       40,
+       25
+      ],
+      "answer": 65,
+      "unit": "QR"
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 65,
+      "parts": [
+       30,
+       "?"
+      ],
+      "unit": "QR"
+     },
+     {
+      "k": "numberline",
+      "from": 30,
+      "to": 70,
+      "step": 5,
+      "labels": "all",
+      "jumps": [
+       [
+        65,
+        35,
+        "−30"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Step 1: add. Ring the answer. Use it in step 2.",
+    "ask": "What do we find first? What do we find next?",
+    "right": "QR 65; QR 35",
+    "mistake": "Writes QR 65: forgets step 2."
+   },
+   "steps": {
+    "goal": "We find: QR 40 + QR 25, then take away QR 30.",
+    "steps": [
+     "Draw a bar. The parts are QR 40 and QR 25.",
+     "Add: QR 40 + QR 25 = QR 65. That is all the money.",
+     "Joud spends QR 30. Take away QR 30 from QR 65.",
+     "So QR 65 − QR 30 = QR 35. Joud has QR 35 now."
+    ],
+    "why": "First we add the money Joud has. Then we take away the money spent.",
+    "say": [
+     "Add first: QR 65.",
+     "Take away QR 30.",
+     "Joud has QR 35."
+    ],
+    "answer": "QR 65; QR 35",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "",
+        "parts": [
+         [
+          40,
+          "QR 40",
+          "r"
+         ],
+         [
+          25,
+          "QR 25",
+          "b"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           40,
+           "QR 40",
+           "r"
+          ],
+          [
+           25,
+           "QR 25",
+           "b"
+          ]
+         ],
+         "top": "QR 65"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "40 + 25 = {b:65}",
+         38
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           40,
+           "QR 40",
+           "r"
+          ],
+          [
+           25,
+           "QR 25",
+           "b"
+          ]
+         ],
+         "top": "QR 65"
+        },
+        {
+         "lab": "",
+         "parts": [
+          [
+           30,
+           "spends QR 30",
+           "y"
+          ],
+          [
+           35,
+           "?",
+           "d"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "65 − 30 = ?",
+         38
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           40,
+           "QR 40",
+           "r"
+          ],
+          [
+           25,
+           "QR 25",
+           "b"
+          ]
+         ],
+         "top": "QR 65"
+        },
+        {
+         "lab": "",
+         "parts": [
+          [
+           30,
+           "spends QR 30",
+           "y"
+          ],
+          [
+           35,
+           "QR 35",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "65 − 30 = {b:35}",
+         38
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "65",
+     "65",
+     "35"
+    ]
+   },
+   "materials": "play bills: six QR 10, one QR 5"
+  }
+ }
+}

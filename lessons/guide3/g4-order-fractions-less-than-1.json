@@ -33,7 +33,7 @@
    "say": "Look at our path: today we put fractions in order from smallest to greatest.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to compare two fractions and use or =.",
+    "right": "We learned to compare two fractions and use <, > or =.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Each fraction sits at its own mark on the line.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the order from smallest?",
    "look_for": {
-    "right": "2/8, 5/8, 7/8",
-    "mistake": "Puts 7/8 first: orders the wrong way."
+    "right": "Fatima: 2/8, 5/8, 7/8",
+    "mistake": "Ali: starts with the greatest."
    }
   },
   {
@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Same top number: a smaller bottom number means a bigger fraction.",
-   "ask": "What could the missing denominator be?",
-   "look_for": {
-    "right": "6, 7, 8 or 9 (4/9, 4/8, 4/7, 4/6)",
-    "mistake": "Writes 11: makes the fraction too small."
-   }
-  },
-  {
-   "n": 25,
    "say": "Change all the fractions to twenty-fourths.",
    "ask": "What is the order from greatest?",
    "look_for": {
     "right": "10/12, 2/6, 1/4, 5/24",
     "mistake": "Puts 5/24 first: thinks the biggest bottom number is the greatest."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Same top number: a smaller bottom number means a bigger fraction.",
+   "ask": "What could the missing denominator be?",
+   "look_for": {
+    "right": "6, 7, 8 or 9 (4/9, 4/8, 4/7, 4/6)",
+    "mistake": "Writes 11: makes the fraction too small."
    }
   }
  ]

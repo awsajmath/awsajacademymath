@@ -50,17 +50,16 @@
  "warm-3": {
   "goal": "We find: 72 − 28 = ?",
   "steps": [
-   "Take away 20: 72 − 20 = 52.",
-   "Take away 2 to get to 50: 52 − 2 = 50.",
-   "Take away 6 more: 50 − 6 = 44.",
+   "Take away the 8 ones in 2 jumps: 72 − 2 = 70.",
+   "70 − 6 = 64.",
+   "Take away 20: 64 − 20 = 44.",
    "So 72 − 28 = 44."
   ],
-  "why": "We took 20, 2 and 6. That is 28. Check: 44 + 28 = 72.",
+  "why": "We took 2, 6 and 20. That is 28. Check: 44 + 28 = 72.",
   "say": [
-   "72 − 20 = 52.",
-   "52 − 2 = 50.",
-   "50 − 6 = 44.",
-   "72 − 28 = 44."
+   "72 − 2 = 70.",
+   "70 − 6 = 64.",
+   "64 − 20 = 44."
   ],
   "answer": "72 − 28 = 44."
  },
@@ -121,6 +120,7 @@
   "answer": "12 ÷ 2 = 6, so half of 12 is 6."
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "All 12 are dealt. How many cakes are on 1 plate?"},
   "goal": "We find: share 12 cakes onto 4 plates. How many on each plate?",
   "steps": [
    "12 cakes. 4 plates.",
@@ -138,6 +138,7 @@
   "answer": "Each plate has 3 cakes."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Each ring has 4. How many rings are there?"},
   "goal": "We find: circle groups of 4. How many groups of 4 in 16?",
   "steps": [
    "There are 16. Ring 4.",
@@ -171,6 +172,7 @@
   "answer": "32 ÷ 4 = 8."
  },
  "wedo-0": {
+  "asks": {"n": 5, "1": "How can we deal so each bag gets the same number?"},
   "goal": "We find: 24 apples go into 4 bags equally. How many in each bag?",
   "steps": [
    "24 apples. 4 bags.",
@@ -188,6 +190,7 @@
   "answer": "There are 6 apples in each bag."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "How many jumps of 4 did we make to 20?"},
   "goal": "We find: 20 muffins, 4 fit in 1 box. How many boxes?",
   "steps": [
    "20 muffins. 4 muffins fit in 1 box.",
@@ -205,6 +208,7 @@
   "answer": "There are 5 boxes."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "We halve, then halve again. How many equal parts are there?"},
   "goal": "We find: halve 16, then halve again, to get 16 ÷ 4.",
   "steps": [
    "Halve 16: 8 and 8. 16 ÷ 2 = 8.",
@@ -222,6 +226,7 @@
   "answer": "16 ÷ 2 = 8, 8 ÷ 2 = 4, and 16 ÷ 4 = 4."
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "We made groups of 4 from 10. How many are left over?"},
   "goal": "We decide: Mo says every even number makes groups of 4. Is Mo right? We try 10.",
   "steps": [
    "10 is an even number.",
@@ -238,6 +243,7 @@
   "answer": "No, Mo is not right, because 10 makes 2 groups of 4 and 2 left over."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "How many rings of 4 do you see?"},
   "goal": "We find: how many groups of 4?",
   "steps": [
    "Each ring has 4.",
@@ -253,6 +259,7 @@
   "answer": "There are 5 groups of 4."
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "All 8 dots are drawn. How many are on 1 plate?"},
   "goal": "We find: share 8 dots onto 4 plates. How many on each plate?",
   "steps": [
    "8 dots. 4 plates.",
@@ -270,6 +277,7 @@
   "answer": "There are 2 dots on each plate."
  },
  "youdo-2": {
+  "asks": {"n": 5, "3": "All 28 are dealt into 4 parts. How many in 1 part?"},
   "goal": "We find: 28 in 4 equal parts. How much is each part?",
   "steps": [
    "The whole bar is 28.",
@@ -304,6 +312,7 @@
   "answer": "36 ÷ 4 = 9."
  },
  "youdo-4": {
+  "asks": {"n": 5, "4": "How many rings of 4 do 28 dots make?"},
   "goal": "We find: how many groups of 4 in 28, then circle it.",
   "steps": [
    "Draw 28 dots.",
@@ -323,6 +332,7 @@
   "makePics": [-1, {"k": "arr", "r": 7, "c": 4, "hr": [0]}, {"k": "arr", "r": 7, "c": 4, "hr": [0, 1, 2, 3, 4, 5, 6]}]
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "All 40 pencils are dealt. How many are in 1 pot?"},
   "goal": "We find: 40 pencils go into 4 pots equally. How many in each pot?",
   "steps": [
    "40 pencils. 4 pots.",
@@ -340,6 +350,7 @@
   "answer": "There are 10 pencils in each pot."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "What is 4 × 4? Is it 18?"},
   "goal": "We decide: true or false: 24 ÷ 4 = 6, 18 ÷ 4 = 4, 48 ÷ 4 = 12.",
   "steps": [
    "Check 24 ÷ 4. 6 × 4 = 24. True.",
@@ -356,25 +367,23 @@
   "answer": "24 ÷ 4 = 6 is true, 18 ÷ 4 = 4 is false, and 48 ÷ 4 = 12 is true."
  },
  "youdo-7": {
-  "goal": "We find: how many stickers are in each row?",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Sara has 20 stickers and buys 12 more. There are 4 equal rows.",
-   "First find all the stickers: 20 + 12 = 32.",
-   "4 equal rows: share 32 into 4.",
-   "Put 1 sticker in each row, around and around. Stop at 32.",
-   "So 32 ÷ 4 = 8. There are 8 stickers in each row."
+   "20 stickers make 4 rows of 5.",
+   "Put 1 more in each row. That is 4 more.",
+   "20 + 4 = 24. 24 ÷ 4 = 6.",
+   "So Sara could buy 4 stickers. There are other ways too."
   ],
-  "why": "4 rows of 8 make 32. 8 × 4 = 32.",
+  "why": "4 equal rows need a total in the 4s count.",
   "say": [
-   "First find all the stickers.",
-   "20 + 12 = 32.",
-   "32 ÷ 4 = 8.",
-   "8 stickers in each row."
+   "24 makes 4 equal rows of 6.",
+   "20 + 4 = 24"
   ],
-  "answer": "There are 8 stickers in each row.",
-  "keep": [1, {"k": "gk", "p": [["bar", [["", [[20, "20", "r"], [12, "12", "b"]]]], {"top": "32"}]]}, {"k": "gk", "p": [["bar", [["", [[8, "?", "e"], [8, "?", "e"], [8, "?", "e"], [8, "?", "e"]]]], {"top": "32"}]]}, {"k": "gk", "p": [["arr", 4, 3], ["t", "12 so far. Go on to 32."]]}, {"k": "gk", "p": [["arr", 4, 8], ["eq", "32 ÷ 4 = [8]", 34]]}]
+  "answer": "20 + 4 = 24 · 20 + 8 = 28 · 20 + 12 = 32. The rows have 6, 7 or 8 stickers.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["20 + 4 = ?"]}]], "write": [[{"k": "arr", "r": 4, "c": 5}, {"k": "eq", "rows": ["20 + 4 = ?"]}], [{"k": "arr", "r": 4, "c": 6, "cuts": [5]}, {"k": "eq", "rows": ["20 + 4 = ?"]}], [{"k": "arr", "r": 4, "c": 6, "cuts": [5]}, {"k": "eq", "rows": ["20 + 4 = 24"]}], [{"k": "arr", "r": 4, "c": 6, "cuts": [5]}, {"k": "eq", "rows": ["20 + 4 = 24", "20 + 8 = 28", "20 + 12 = 32"]}]]}
  },
  "exit-0": {
+  "asks": {"n": 5, "1": "Share 44 into 4 groups. What does each group get?"},
   "goal": "We find: 44 shared into 4 equal groups is ?, and how many groups of 4 are in 44.",
   "steps": [
    "44 is 4 tens and 4 ones.",
@@ -410,6 +419,7 @@
   "answer": "32 ÷ 2 = 16, 16 ÷ 2 = 8, and 32 ÷ 4 = 8."
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "12 of the 14 are in groups. How many are left over?"},
   "goal": "We decide: can we put any even number of counters in equal groups of 4? We try 14.",
   "steps": [
    "14 is an even number.",
@@ -426,5 +436,21 @@
   "answer": "No. 14 makes 3 groups of 4 and 2 left over.",
   "ask": "Mo says: “I can put any even number of counters in equal groups of 4.” // Is Mo right? {Yes|*No}   Explain with 14 counters.",
   "pic": {"fp": "1h6xvx4", "first": true, "make": [["Count out 14 counters.", {"k": "gk", "p": [["cu", [[14, "r"]], {}]]}], ["Put 4 counters in a group. Then make another group of 4.", {"k": "gk", "p": [["row", ["grp", 2, 4, {"k": "ring"}], ["cu", [[6, "b"]], {"per": 5}], {"gap": 30}]]}], ["Can you make 1 more group of 4? How many are left over?", {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring"}], ["cu", [[2, "b"]], {"per": 5}], {"gap": 30}]]}]], "see": [["14 is an even number: it makes pairs.", {"k": "gk", "p": [["cu", [[14, "r"]], {"per": 7}]]}], ["Circle a group of 4. Look at the ones left.", {"k": "gk", "p": [["row", ["grp", 1, 4, {"k": "ring"}], ["cu", [[10, "b"]], {"per": 5}], {"gap": 30}]]}], ["Circle 2 more groups of 4.", {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring"}], ["cu", [[2, "b"]], {"per": 5}], {"gap": 30}]]}], ["So look at the counters left over. Is Mo right? Circle Yes or No.", {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring"}], ["cu", [[2, "b"]], {}], {"gap": 30}], ["eq", "[?] left over", 36]]}]], "write": [{"k": "gk", "p": [["cu", [[14, "r"]], {"per": 7}]]}, {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring", "lab": ["4", "8", "12"]}], ["cu", [[2, "b"]], {"per": 5}], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring"}], ["cu", [[2, "b"]], {}], {"gap": 30}], ["eq", "3 groups, 2 left over", 32]]}, {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring"}], ["cu", [[2, "b"]], {}], {"gap": 30}], ["eq", "14 = 3 groups of 4 and 2 left over", 28]]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: 2 different divisions by 4 to color and write.",
+  "steps": [
+   "Color 5 squares in 1 row.",
+   "Color 3 more rows of 5.",
+   "4 rows of 5 are 20 squares.",
+   "So 20 ÷ 4 = 5."
+  ],
+  "why": "4 equal rows share the squares equally.",
+  "say": [
+   "4 rows of 5 make 20.",
+   "20 ÷ 4 = 5"
+  ],
+  "answer": "20 ÷ 4 = 5 · 28 ÷ 4 = 7. Check: 4 rows, with the same number in each row.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? ÷ 4 = 5"]}]]], "write": [[{"k": "own", "marks": [["paint", "M89 3h33v33h-33z", "r"], ["paint", "M122 3h33v33h-33z", "r"], ["paint", "M155 3h33v33h-33z", "r"], ["paint", "M188 3h33v33h-33z", "r"], ["paint", "M221 3h33v33h-33z", "r"]]}, {"k": "eq", "rows": ["? ÷ 4 = 5"]}], [{"k": "own", "marks": [["paint", "M89 3h33v33h-33z", "r"], ["paint", "M122 3h33v33h-33z", "r"], ["paint", "M155 3h33v33h-33z", "r"], ["paint", "M188 3h33v33h-33z", "r"], ["paint", "M221 3h33v33h-33z", "r"], ["paint", "M89 36h33v33h-33z", "r"], ["paint", "M122 36h33v33h-33z", "r"], ["paint", "M155 36h33v33h-33z", "r"], ["paint", "M188 36h33v33h-33z", "r"], ["paint", "M221 36h33v33h-33z", "r"], ["paint", "M89 69h33v33h-33z", "r"], ["paint", "M122 69h33v33h-33z", "r"], ["paint", "M155 69h33v33h-33z", "r"], ["paint", "M188 69h33v33h-33z", "r"], ["paint", "M221 69h33v33h-33z", "r"], ["paint", "M89 102h33v33h-33z", "r"], ["paint", "M122 102h33v33h-33z", "r"], ["paint", "M155 102h33v33h-33z", "r"], ["paint", "M188 102h33v33h-33z", "r"], ["paint", "M221 102h33v33h-33z", "r"]]}, {"k": "eq", "rows": ["? ÷ 4 = 5"]}], [{"k": "own", "marks": [["paint", "M89 3h33v33h-33z", "r"], ["paint", "M122 3h33v33h-33z", "r"], ["paint", "M155 3h33v33h-33z", "r"], ["paint", "M188 3h33v33h-33z", "r"], ["paint", "M221 3h33v33h-33z", "r"], ["paint", "M89 36h33v33h-33z", "r"], ["paint", "M122 36h33v33h-33z", "r"], ["paint", "M155 36h33v33h-33z", "r"], ["paint", "M188 36h33v33h-33z", "r"], ["paint", "M221 36h33v33h-33z", "r"], ["paint", "M89 69h33v33h-33z", "r"], ["paint", "M122 69h33v33h-33z", "r"], ["paint", "M155 69h33v33h-33z", "r"], ["paint", "M188 69h33v33h-33z", "r"], ["paint", "M221 69h33v33h-33z", "r"], ["paint", "M89 102h33v33h-33z", "r"], ["paint", "M122 102h33v33h-33z", "r"], ["paint", "M155 102h33v33h-33z", "r"], ["paint", "M188 102h33v33h-33z", "r"], ["paint", "M221 102h33v33h-33z", "r"], ["t", 288.5, 19.7, "5", "k", 30], ["t", 288.5, 53.4, "10", "k", 30], ["t", 288.5, 87.2, "15", "k", 30], ["t", 288.5, 119.1, "20", "k", 30]]}, {"k": "eq", "rows": ["? ÷ 4 = 5"]}], [{"k": "own", "marks": [["paint", "M89 3h33v33h-33z", "r"], ["paint", "M122 3h33v33h-33z", "r"], ["paint", "M155 3h33v33h-33z", "r"], ["paint", "M188 3h33v33h-33z", "r"], ["paint", "M221 3h33v33h-33z", "r"], ["paint", "M89 36h33v33h-33z", "r"], ["paint", "M122 36h33v33h-33z", "r"], ["paint", "M155 36h33v33h-33z", "r"], ["paint", "M188 36h33v33h-33z", "r"], ["paint", "M221 36h33v33h-33z", "r"], ["paint", "M89 69h33v33h-33z", "r"], ["paint", "M122 69h33v33h-33z", "r"], ["paint", "M155 69h33v33h-33z", "r"], ["paint", "M188 69h33v33h-33z", "r"], ["paint", "M221 69h33v33h-33z", "r"], ["paint", "M89 102h33v33h-33z", "r"], ["paint", "M122 102h33v33h-33z", "r"], ["paint", "M155 102h33v33h-33z", "r"], ["paint", "M188 102h33v33h-33z", "r"], ["paint", "M221 102h33v33h-33z", "r"], ["paint", "M89 168h33v33h-33z", "b"], ["paint", "M122 168h33v33h-33z", "b"], ["paint", "M155 168h33v33h-33z", "b"], ["paint", "M188 168h33v33h-33z", "b"], ["paint", "M221 168h33v33h-33z", "b"], ["paint", "M254 168h33v33h-33z", "b"], ["paint", "M287 168h33v33h-33z", "b"], ["paint", "M89 201h33v33h-33z", "b"], ["paint", "M122 201h33v33h-33z", "b"], ["paint", "M155 201h33v33h-33z", "b"], ["paint", "M188 201h33v33h-33z", "b"], ["paint", "M221 201h33v33h-33z", "b"], ["paint", "M254 201h33v33h-33z", "b"], ["paint", "M287 201h33v33h-33z", "b"], ["paint", "M89 234h33v33h-33z", "b"], ["paint", "M122 234h33v33h-33z", "b"], ["paint", "M155 234h33v33h-33z", "b"], ["paint", "M188 234h33v33h-33z", "b"], ["paint", "M221 234h33v33h-33z", "b"], ["paint", "M254 234h33v33h-33z", "b"], ["paint", "M287 234h33v33h-33z", "b"], ["paint", "M89 267h33v33h-33z", "b"], ["paint", "M122 267h33v33h-33z", "b"], ["paint", "M155 267h33v33h-33z", "b"], ["paint", "M188 267h33v33h-33z", "b"], ["paint", "M221 267h33v33h-33z", "b"], ["paint", "M254 267h33v33h-33z", "b"], ["paint", "M287 267h33v33h-33z", "b"], ["t", 435.5, 69.0, "20 ÷ 4 = 5", "r", 32], ["t", 435.5, 234.0, "28 ÷ 4 = 7", "b", 32]]}, {"k": "eq", "rows": ["20 ÷ 4 = 5", "28 ÷ 4 = 7"]}]]}
  }
 }

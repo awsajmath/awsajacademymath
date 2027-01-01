@@ -15,6 +15,7 @@
   "answer": "Yes, 7 is a factor of 42. 7 × 6 = 42."
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "Where do tenths go after the decimal point?"},
   "goal": "We decide: is 4/10 0.4, 4.10 or 0.04?",
   "steps": [
    "4/10 is 4 tenths.",
@@ -46,21 +47,21 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "ido-1": {
-  "goal": "We find: the shaded fraction and decimal.",
+  "goal": "We find: 0.08 as a fraction and 58/100 as a decimal.",
   "steps": [
-   "Count the full columns in 10s: 10, 20, 30, 40.",
-   "Count on the small squares in 1s.",
-   "Columns are tenths. Squares are hundredths.",
-   "So 41/100 = 0.41."
+   "Read 0.08 in a chart: 0 tenths and 8 hundredths.",
+   "8 hundredths: 8 small squares of 100. Write 8 over 100.",
+   "58/100 is 58 hundredths: 5 tenths and 8 hundredths.",
+   "So 0.08 = 8/100 and 58/100 = 0.58."
   ],
-  "why": "4 columns are 4 tenths and 1 more square is 1 hundredth.",
+  "why": "1 whole has 100 small squares. Each one is 1 hundredth: 1/100 or 0.01.",
   "say": [
-   "Columns in 10s.",
-   "Squares in 1s.",
-   "41/100 is 0.41."
+   "0.08 is 8 hundredths.",
+   "8 hundredths is 8/100.",
+   "58/100 is 0.58."
   ],
-  "answer": "41/100 = 0.41 (4 tenths and 1 hundredth).",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "answer": "0.08 = 8/100 and 58/100 = 0.58.",
+  "pic": {"first": 1, "make": [["Take a hundred square. Shade 8 small squares. This is 0.08.", {"k": "sq100", "n": 8, "names": ["0.08"]}], ["Take another one. Shade 58 squares. How many full columns?", {"k": "sq100", "n": 58, "names": ["58 hundredths"]}], ["5 full columns are 5 tenths. 8 more squares are 8 hundredths.", [{"k": "sq100", "n": 58, "names": ["58 hundredths"]}, {"k": "pv", "cols": "O . t h", "cnt": [{"t": 5, "h": 8}]}]]], "see": [["Look at the square. 8 of the 100 small squares are shaded.", {"k": "sq100", "n": 8, "names": ["0.08"]}], ["Each small square is 1 hundredth. 0.08 = ? hundredths", [{"k": "sq100", "n": 8, "names": ["0.08"]}, {"k": "eq", "rows": ["0.08 = ? hundredths"]}]], ["Now draw 58/100. Which digits go in the chart?", [{"k": "sq100", "n": 58, "names": ["58/100"]}, {"k": "pv", "rows": ["0.??"], "cols": "O . t h"}]]], "write": [{"k": "pv", "rows": ["0.08"], "cols": "O . t h", "hl": ["h"]}, [{"k": "sq100", "n": 8, "names": ["0.08"]}, {"k": "eq", "rows": ["0.08 = 8/100"]}], {"k": "pv", "rows": [["58/100", "0.58"]], "cols": "O . t h"}, [{"k": "pv", "rows": ["0.08", "0.58"], "cols": "O . t h"}, {"k": "eq", "rows": ["0.08 = 8/100", "58/100 = 0.58"]}]]}
  },
  "ido-2": {
   "goal": "We find: 1 51/100 as a decimal.",
@@ -111,6 +112,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "How many full columns would show 0.7?"},
   "goal": "We decide: is 7 shaded squares 0.7 or 0.07?",
   "steps": [
    "Each small square is 1 hundredth.",
@@ -140,6 +142,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "How many hundredths after 0.3 is the arrow?"},
   "goal": "We find: the decimal at the arrow.",
   "steps": [
    "The arrow is between 0.3 and 0.4.",
@@ -170,6 +173,7 @@
   "fill": ["0.35"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "How many full columns do 40 hundredths fill?"},
   "goal": "We decide: is 40/100 = 0.40 = 0.4 true?",
   "steps": [
    "40/100 is 40 hundredths.",
@@ -233,6 +237,7 @@
   "answer": "0.39 = 39/100 and 0.04 = 4/100."
  },
  "youdo-6": {
+  "asks": {"n": 3, "1": "Does 0.06 have 6 tenths or 6 hundredths?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "0.6 is 6 tenths: 6 columns, 60 hundredths. 0.6 = 60/100: True.",
@@ -281,6 +286,7 @@
   "answer": "52/100 = 0.52 and 7/10 = 0.7."
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "What decimal do the ones and the hundredths make?"},
   "goal": "We find: the decimal the hundred squares show.",
   "steps": [
    "Each hundred square is 1 whole.",
@@ -313,6 +319,7 @@
   "fill": ["3"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Where does the 7 go after the decimal point?"},
   "goal": "We decide: which decimal is 7/100?",
   "steps": [
    "7/100 is 7 hundredths: no tenths.",
@@ -328,19 +335,22 @@
   "answer": "b) 0.07 is 7/100."
  },
  "youdo-7": {
-  "goal": "We find: 4.27 in ones, tenths and hundredths.",
+  "asks": {"n": 4, "3": "How do we write 43 hundredths as a decimal?"},
+  "goal": "We find: a fraction and a decimal for the shaded part.",
   "steps": [
-   "Put 4.27 in a place value chart.",
-   "The digit before the decimal point is the ones.",
-   "Then tenths, then hundredths.",
-   "So 4.27 is 4 ones, 2 tenths and 7 hundredths."
+   "Shade 4 full columns. That is 40 squares.",
+   "Shade 3 more squares: 43 squares.",
+   "43 out of 100 squares is 43 hundredths.",
+   "So the decimal is 0.43."
   ],
-  "why": "4.27 = 4 + 0.2 + 0.07.",
+  "why": "Each column is 1 tenth. Each small square is 1 hundredth.",
   "say": [
-   "Ones, then the point.",
-   "Then tenths and hundredths."
+   "1 full column is 10 hundredths,",
+   "or 1 tenth.",
+   "43/100 = 0.43"
   ],
-  "answer": "4.27 is 4 ones, 2 tenths and 7 hundredths."
+  "answer": "43/100 = 0.43. 13, 23, 33 and more, up to 93 hundredths.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/100 = ?"]}]]], "write": [[{"k": "own", "marks": [["fill", 155.0, 3.0, 33.0, 33.0, "b"], ["fill", 155.0, 36.0, 33.0, 33.0, "b"], ["fill", 155.0, 69.0, 33.0, 33.0, "b"], ["fill", 155.0, 102.0, 33.0, 33.0, "b"], ["fill", 155.0, 135.0, 33.0, 33.0, "b"], ["fill", 155.0, 168.0, 33.0, 33.0, "b"], ["fill", 155.0, 201.0, 33.0, 33.0, "b"], ["fill", 155.0, 234.0, 33.0, 33.0, "b"], ["fill", 155.0, 267.0, 33.0, 33.0, "b"], ["fill", 155.0, 300.0, 33.0, 33.0, "b"], ["fill", 188.0, 3.0, 33.0, 33.0, "b"], ["fill", 188.0, 36.0, 33.0, 33.0, "b"], ["fill", 188.0, 69.0, 33.0, 33.0, "b"], ["fill", 188.0, 102.0, 33.0, 33.0, "b"], ["fill", 188.0, 135.0, 33.0, 33.0, "b"], ["fill", 188.0, 168.0, 33.0, 33.0, "b"], ["fill", 188.0, 201.0, 33.0, 33.0, "b"], ["fill", 188.0, 234.0, 33.0, 33.0, "b"], ["fill", 188.0, 267.0, 33.0, 33.0, "b"], ["fill", 188.0, 300.0, 33.0, 33.0, "b"], ["fill", 221.0, 3.0, 33.0, 33.0, "b"], ["fill", 221.0, 36.0, 33.0, 33.0, "b"], ["fill", 221.0, 69.0, 33.0, 33.0, "b"], ["fill", 221.0, 102.0, 33.0, 33.0, "b"], ["fill", 221.0, 135.0, 33.0, 33.0, "b"], ["fill", 221.0, 168.0, 33.0, 33.0, "b"], ["fill", 221.0, 201.0, 33.0, 33.0, "b"], ["fill", 221.0, 234.0, 33.0, 33.0, "b"], ["fill", 221.0, 267.0, 33.0, 33.0, "b"], ["fill", 221.0, 300.0, 33.0, 33.0, "b"], ["fill", 254.0, 3.0, 33.0, 33.0, "b"], ["fill", 254.0, 36.0, 33.0, 33.0, "b"], ["fill", 254.0, 69.0, 33.0, 33.0, "b"], ["fill", 254.0, 102.0, 33.0, 33.0, "b"], ["fill", 254.0, 135.0, 33.0, 33.0, "b"], ["fill", 254.0, 168.0, 33.0, 33.0, "b"], ["fill", 254.0, 201.0, 33.0, 33.0, "b"], ["fill", 254.0, 234.0, 33.0, 33.0, "b"], ["fill", 254.0, 267.0, 33.0, 33.0, "b"], ["fill", 254.0, 300.0, 33.0, 33.0, "b"]]}, {"k": "eq", "rows": ["?/100 = ?"]}], [{"k": "own", "marks": [["fill", 155.0, 3.0, 33.0, 33.0, "b"], ["fill", 155.0, 36.0, 33.0, 33.0, "b"], ["fill", 155.0, 69.0, 33.0, 33.0, "b"], ["fill", 155.0, 102.0, 33.0, 33.0, "b"], ["fill", 155.0, 135.0, 33.0, 33.0, "b"], ["fill", 155.0, 168.0, 33.0, 33.0, "b"], ["fill", 155.0, 201.0, 33.0, 33.0, "b"], ["fill", 155.0, 234.0, 33.0, 33.0, "b"], ["fill", 155.0, 267.0, 33.0, 33.0, "b"], ["fill", 155.0, 300.0, 33.0, 33.0, "b"], ["fill", 188.0, 3.0, 33.0, 33.0, "b"], ["fill", 188.0, 36.0, 33.0, 33.0, "b"], ["fill", 188.0, 69.0, 33.0, 33.0, "b"], ["fill", 188.0, 102.0, 33.0, 33.0, "b"], ["fill", 188.0, 135.0, 33.0, 33.0, "b"], ["fill", 188.0, 168.0, 33.0, 33.0, "b"], ["fill", 188.0, 201.0, 33.0, 33.0, "b"], ["fill", 188.0, 234.0, 33.0, 33.0, "b"], ["fill", 188.0, 267.0, 33.0, 33.0, "b"], ["fill", 188.0, 300.0, 33.0, 33.0, "b"], ["fill", 221.0, 3.0, 33.0, 33.0, "b"], ["fill", 221.0, 36.0, 33.0, 33.0, "b"], ["fill", 221.0, 69.0, 33.0, 33.0, "b"], ["fill", 221.0, 102.0, 33.0, 33.0, "b"], ["fill", 221.0, 135.0, 33.0, 33.0, "b"], ["fill", 221.0, 168.0, 33.0, 33.0, "b"], ["fill", 221.0, 201.0, 33.0, 33.0, "b"], ["fill", 221.0, 234.0, 33.0, 33.0, "b"], ["fill", 221.0, 267.0, 33.0, 33.0, "b"], ["fill", 221.0, 300.0, 33.0, 33.0, "b"], ["fill", 254.0, 3.0, 33.0, 33.0, "b"], ["fill", 254.0, 36.0, 33.0, 33.0, "b"], ["fill", 254.0, 69.0, 33.0, 33.0, "b"], ["fill", 254.0, 102.0, 33.0, 33.0, "b"], ["fill", 254.0, 135.0, 33.0, 33.0, "b"], ["fill", 254.0, 168.0, 33.0, 33.0, "b"], ["fill", 254.0, 201.0, 33.0, 33.0, "b"], ["fill", 254.0, 234.0, 33.0, 33.0, "b"], ["fill", 254.0, 267.0, 33.0, 33.0, "b"], ["fill", 254.0, 300.0, 33.0, 33.0, "b"], ["fill", 287.0, 3.0, 33.0, 33.0, "b"], ["fill", 287.0, 36.0, 33.0, 33.0, "b"], ["fill", 287.0, 69.0, 33.0, 33.0, "b"]]}, {"k": "eq", "rows": ["43/100 = ?"]}], [{"k": "own", "marks": [["fill", 155.0, 3.0, 33.0, 33.0, "b"], ["fill", 155.0, 36.0, 33.0, 33.0, "b"], ["fill", 155.0, 69.0, 33.0, 33.0, "b"], ["fill", 155.0, 102.0, 33.0, 33.0, "b"], ["fill", 155.0, 135.0, 33.0, 33.0, "b"], ["fill", 155.0, 168.0, 33.0, 33.0, "b"], ["fill", 155.0, 201.0, 33.0, 33.0, "b"], ["fill", 155.0, 234.0, 33.0, 33.0, "b"], ["fill", 155.0, 267.0, 33.0, 33.0, "b"], ["fill", 155.0, 300.0, 33.0, 33.0, "b"], ["fill", 188.0, 3.0, 33.0, 33.0, "b"], ["fill", 188.0, 36.0, 33.0, 33.0, "b"], ["fill", 188.0, 69.0, 33.0, 33.0, "b"], ["fill", 188.0, 102.0, 33.0, 33.0, "b"], ["fill", 188.0, 135.0, 33.0, 33.0, "b"], ["fill", 188.0, 168.0, 33.0, 33.0, "b"], ["fill", 188.0, 201.0, 33.0, 33.0, "b"], ["fill", 188.0, 234.0, 33.0, 33.0, "b"], ["fill", 188.0, 267.0, 33.0, 33.0, "b"], ["fill", 188.0, 300.0, 33.0, 33.0, "b"], ["fill", 221.0, 3.0, 33.0, 33.0, "b"], ["fill", 221.0, 36.0, 33.0, 33.0, "b"], ["fill", 221.0, 69.0, 33.0, 33.0, "b"], ["fill", 221.0, 102.0, 33.0, 33.0, "b"], ["fill", 221.0, 135.0, 33.0, 33.0, "b"], ["fill", 221.0, 168.0, 33.0, 33.0, "b"], ["fill", 221.0, 201.0, 33.0, 33.0, "b"], ["fill", 221.0, 234.0, 33.0, 33.0, "b"], ["fill", 221.0, 267.0, 33.0, 33.0, "b"], ["fill", 221.0, 300.0, 33.0, 33.0, "b"], ["fill", 254.0, 3.0, 33.0, 33.0, "b"], ["fill", 254.0, 36.0, 33.0, 33.0, "b"], ["fill", 254.0, 69.0, 33.0, 33.0, "b"], ["fill", 254.0, 102.0, 33.0, 33.0, "b"], ["fill", 254.0, 135.0, 33.0, 33.0, "b"], ["fill", 254.0, 168.0, 33.0, 33.0, "b"], ["fill", 254.0, 201.0, 33.0, 33.0, "b"], ["fill", 254.0, 234.0, 33.0, 33.0, "b"], ["fill", 254.0, 267.0, 33.0, 33.0, "b"], ["fill", 254.0, 300.0, 33.0, 33.0, "b"], ["fill", 287.0, 3.0, 33.0, 33.0, "b"], ["fill", 287.0, 36.0, 33.0, 33.0, "b"], ["fill", 287.0, 69.0, 33.0, 33.0, "b"]]}, {"k": "eq", "rows": ["43/100 = ?"]}], [{"k": "own", "marks": [["fill", 155.0, 3.0, 33.0, 33.0, "b"], ["fill", 155.0, 36.0, 33.0, 33.0, "b"], ["fill", 155.0, 69.0, 33.0, 33.0, "b"], ["fill", 155.0, 102.0, 33.0, 33.0, "b"], ["fill", 155.0, 135.0, 33.0, 33.0, "b"], ["fill", 155.0, 168.0, 33.0, 33.0, "b"], ["fill", 155.0, 201.0, 33.0, 33.0, "b"], ["fill", 155.0, 234.0, 33.0, 33.0, "b"], ["fill", 155.0, 267.0, 33.0, 33.0, "b"], ["fill", 155.0, 300.0, 33.0, 33.0, "b"], ["fill", 188.0, 3.0, 33.0, 33.0, "b"], ["fill", 188.0, 36.0, 33.0, 33.0, "b"], ["fill", 188.0, 69.0, 33.0, 33.0, "b"], ["fill", 188.0, 102.0, 33.0, 33.0, "b"], ["fill", 188.0, 135.0, 33.0, 33.0, "b"], ["fill", 188.0, 168.0, 33.0, 33.0, "b"], ["fill", 188.0, 201.0, 33.0, 33.0, "b"], ["fill", 188.0, 234.0, 33.0, 33.0, "b"], ["fill", 188.0, 267.0, 33.0, 33.0, "b"], ["fill", 188.0, 300.0, 33.0, 33.0, "b"], ["fill", 221.0, 3.0, 33.0, 33.0, "b"], ["fill", 221.0, 36.0, 33.0, 33.0, "b"], ["fill", 221.0, 69.0, 33.0, 33.0, "b"], ["fill", 221.0, 102.0, 33.0, 33.0, "b"], ["fill", 221.0, 135.0, 33.0, 33.0, "b"], ["fill", 221.0, 168.0, 33.0, 33.0, "b"], ["fill", 221.0, 201.0, 33.0, 33.0, "b"], ["fill", 221.0, 234.0, 33.0, 33.0, "b"], ["fill", 221.0, 267.0, 33.0, 33.0, "b"], ["fill", 221.0, 300.0, 33.0, 33.0, "b"], ["fill", 254.0, 3.0, 33.0, 33.0, "b"], ["fill", 254.0, 36.0, 33.0, 33.0, "b"], ["fill", 254.0, 69.0, 33.0, 33.0, "b"], ["fill", 254.0, 102.0, 33.0, 33.0, "b"], ["fill", 254.0, 135.0, 33.0, 33.0, "b"], ["fill", 254.0, 168.0, 33.0, 33.0, "b"], ["fill", 254.0, 201.0, 33.0, 33.0, "b"], ["fill", 254.0, 234.0, 33.0, 33.0, "b"], ["fill", 254.0, 267.0, 33.0, 33.0, "b"], ["fill", 254.0, 300.0, 33.0, 33.0, "b"], ["fill", 287.0, 3.0, 33.0, 33.0, "b"], ["fill", 287.0, 36.0, 33.0, 33.0, "b"], ["fill", 287.0, 69.0, 33.0, 33.0, "b"]]}, {"k": "eq", "rows": ["43/100 = 0.43"]}]]}
  },
  "exit-1": {
   "goal": "We find: 2 55/100 as a decimal.",
@@ -389,6 +399,7 @@
   "answer": "1 whole = 100 hundredths."
  },
  "pre-2": {
+  "asks": {"n": 5, "2": "Which place is the 8 in?"},
   "goal": "We decide: which digit of 19.08 is in the hundredths place?",
   "steps": [
    "Write 19.08 in a place value chart. The hundredths is the second place after the point.",
@@ -421,6 +432,7 @@
   "answer": "6 × 9 = 54."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "The parts are the same size. Which is more: 2 parts or 4 parts?"},
   "goal": "We decide: which is bigger, 2/5 or 4/5?",
   "steps": [
    "Both are fifths. The parts are the same size.",
@@ -471,6 +483,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "How many tenths are in 0.70 and in 0.7?"},
   "goal": "We decide: is 70/100 = 0.70 = 0.7 true?",
   "steps": [
    "70/100 is 70 hundredths.",
@@ -485,5 +498,23 @@
   ],
   "answer": "True. 70/100 = 0.70 = 0.7.",
   "ask": "True or false? 70/100 = 0.70 = 0.7 {*True|False}"
+ },
+ "youdo-9": {
+  "asks": {"n": 4, "2": "How many hundredths are 4 tenths and 7 hundredths together?"},
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick the cards 4 and 7.",
+   "0.47 is 4 tenths and 7 hundredths.",
+   "That is 47 hundredths.",
+   "So 0.47 = 47 hundredths. There are other ways too."
+  ],
+  "why": "1 tenth is 10 hundredths.",
+  "say": [
+   "The denominator is 100,",
+   "so we read hundredths.",
+   "0.47 = 47/100"
+  ],
+  "answer": "0.47 = 47/100 · 0.07 = 7/100 · 0.70 = 70/100. Also 0.74, 0.40 and 0.04. There are 6 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["0.47 = ?/100"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["0.47 = ?/100"]}], [{"k": "own"}, {"k": "eq", "rows": ["0.47 = ?/100"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["0.47 = 47/100", "0.07 = 7/100", "0.70 = 70/100"]}]]}
  }
 }

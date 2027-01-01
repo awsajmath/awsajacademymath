@@ -1,7 +1,7 @@
 {
  "slug": "g2-days-and-hours",
  "scripts": {
-  "437a64f7db": "*Multiply* is equal groups. / 4 groups of 5. | 5, 10, 15, [20]. / 5 × 4 = [20].",
+  "c17cb3a5a0": "Ones, then *tens*. | 5 − 1 = [4] ones. / 6 − 2 = [4] tens. / 65 − 21 = [44].",
   "2fbb040336": "The long hand / counts in *5s*. | 5, 10, 15, 20, [25]. / It is [4:25].",
   "ba0bbe6168": "*Ones with ones*, / tens with tens. / [11] ones is 1 ten, 1 one. | 3 + 8 = [11]. / 60 + 20 = [80]. / 63 + 28 = [91].",
   "1b2625ef90": "Long things / in *meters*. / Short things in centimeters. | A door is about 2 [m] tall.",
@@ -26,6 +26,12 @@
   "554a8b70f4": "1 day is *24 hours*. / I compare 30 and 24. | 30 is [greater] than 24. / 30 hours [>] 1 day.",
   "130f4aa78a": "1 day is [24 hours], / [not 60 hours]. | [1 day = 24 hours]. / [1 week = 7 days]. / [1 hour = 60 minutes].",
   "54957f77b5": "Each day / is *24 hours*. | 24 + 24 = [48]. / Maha is [right].",
-  "aed0820a70": "7 o'clock happens / *2 times* a day. | It could be [7 a.m.] / or [7 p.m.] / We [cannot tell]."
+  "aed0820a70": "7 o'clock happens / *2 times* a day. | It could be [7 a.m.] / or [7 p.m.] / We [cannot tell].",
+  "e36a8831c6": "Each day / *adds 24 hours*. | 48 + 24 = [72]. / 3 days = [72] hours.",
+  "e3e7ad593b": "2 days is 48 *hours*. / 3 days is 72 hours. | [50] hours",
+  "fc8c74cc4a": "1 day is 24 *hours*. | sleep [10] + school / [6] + other [8] = 1 day",
+  "4e00ea8fec": "2 days is / 24 + 24 = [48] hours. | 50 is *more than* 48. / I circle [Yes].",
+  "56e19a6820": "72 hours is 3 days. / 72 + 72 = 144. | 3 days *and* 3 days. / 144 hours is [6] days.",
+  "898ead38f1": "1 day is [24] hours. | I count in *24s* to 120. / 120 hours is [5] days."
  }
 }

@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 4, "1": "Which is the first column that is different?"},
   "goal": "We find: the greater number, 0.45 or 0.405.",
   "steps": [
    "Write 0 in the empty places: 0.450. Now both have 3 decimal places.",
@@ -123,7 +124,101 @@
    "6 + 20 = 26.",
    "Hamad is not right."
   ],
-  "answer": "False. 4 × 5 = 20, then 6 + 20 = 26."
+  "answer": "False. 4 × 5 = 20, then 6 + 20 = 26.",
+  "pic": {
+   "first": true,
+   "make": [],
+   "see": [
+    [
+     "Find the × first.",
+     {
+      "k": "eq",
+      "rows": [
+       "6 + 4 × 5"
+      ]
+     }
+    ]
+   ],
+   "write": [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "top": "4 × 5 = 20",
+       "parts": [
+        [
+         5,
+         "5",
+         "o"
+        ],
+        [
+         5,
+         "5",
+         "o"
+        ],
+        [
+         5,
+         "5",
+         "o"
+        ],
+        [
+         5,
+         "5",
+         "o"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "top": "6 + 20 = 26",
+       "parts": [
+        [
+         6,
+         "6",
+         "b"
+        ],
+        [
+         20,
+         "4 × 5 = 20",
+         "o"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 + 4 = 10",
+      "10 × 5 = 50"
+     ]
+    },
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "top": "26, not 50",
+       "parts": [
+        [
+         6,
+         "6",
+         "b"
+        ],
+        [
+         20,
+         "4 × 5 = 20",
+         "o"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We decide: which expressions have a value of 24? We circle them.",
@@ -172,7 +267,7 @@
   "answer": "3/4"
  },
  "pre-1": {
-  "goal": "We find: 400 − 125 = .",
+  "goal": "We find: 400 − 125 = ?",
   "steps": [
    "Write 400 over 125, ones under ones.",
    "Ones: 0 is less than 5. No tens: exchange 1 hundred for 10 tens.",
@@ -190,7 +285,7 @@
   "answer": "400 − 125 = 275."
  },
  "youdo-1": {
-  "goal": "We find: 4,503 − 2,178 = .",
+  "goal": "We find: 4,503 − 2,178 = ?",
   "steps": [
    "Write 4,503 over 2,178, ones under ones.",
    "Ones: 3 is less than 8. No tens: exchange 1 hundred for 10 tens.",
@@ -208,7 +303,7 @@
   "answer": "4,503 − 2,178 = 2,325."
  },
  "youdo-2": {
-  "goal": "We find: 342 × 6 = .",
+  "goal": "We find: 342 × 6 = ?",
   "steps": [
    "Write 342 with 6 under the ones.",
    "Ones: 2 × 6 = 12. Write 2, exchange 1 ten.",
@@ -225,23 +320,21 @@
   "answer": "342 × 6 = 2,052."
  },
  "ido-1": {
-  "goal": "We find: 2,345 + 1,786.",
+  "goal": "We find: 972 ÷ 4.",
   "steps": [
-   "Write 2,345 and 1,786 in columns, ones under ones.",
-   "Ones: 5 + 6 = 11. Write 1. Exchange 10 ones for 1 ten: a small 1 under the tens.",
-   "Tens: 4 + 8 + the exchanged 1 = 13. Write 3. Exchange 10 tens for 1 hundred.",
-   "Hundreds: 3 + 7 + the exchanged 1 = 11. Write 1. Exchange 10 hundreds for 1 thousand.",
-   "Thousands: 2 + 1 + the exchanged 1 = 4. Write 4.",
-   "So 2,345 + 1,786 = 4,131."
+   "Write 972 under the division bar and 4 in front.",
+   "Hundreds: 9 ÷ 4 = 2 r 1. Write 2 above. Exchange: 1 small before the next digit.",
+   "Tens: 17 ÷ 4 = 4 r 1. Write 4 above. Exchange: 1 small before the next digit.",
+   "Ones: 12 ÷ 4 = 3. Write 3 above.",
+   "So 972 ÷ 4 = 243."
   ],
-  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "why": "We divide each place from the left. What is left is exchanged into the next place. Check: 243 × 4 = 972.",
   "say": [
-   "Line up the ones.",
-   "Start with the ones.",
-   "10 or more: exchange 10 for 1.",
-   "2,345 + 1,786 = 4,131."
+   "Divide from the left.",
+   "Write what is left small.",
+   "972 ÷ 4 = 243."
   ],
-  "answer": "2,345 + 1,786 = 4,131."
+  "answer": "972 ÷ 4 = 243."
  },
  "wedo-1": {
   "goal": "We find: 7.5 − 2.38.",
@@ -384,22 +477,20 @@
   "makePics": [-1, -1, {"k": "area", "w": [50, 6], "h": [20, 4], "cells": [["10 flats", "12 rods"], ["20 rods", "24 cubes"]]}, {"k": "tab", "head": ["", "flats", "rods", "cubes"], "rows": [["count", "10", "32", "24"], ["exchange cubes", "10", "34", "4"], ["exchange rods", "13", "?", "4"]], "first": true}]
  },
  "youdo-4": {
-  "goal": "We find: 2/5 + 1/5.",
+  "goal": "We find: 64 × 35.",
   "steps": [
-   "Draw a bar in 5 equal parts. Shade 2 fifths in orange.",
-   "Shade 1 fifth more in green, next to the orange parts.",
-   "The parts are all fifths. Add the numerators. The denominator stays 5.",
-   "So 2 + 1 = 3: 2/5 + 1/5 = 3/5."
+   "35 is 3 tens and 5 ones.",
+   "Multiply by the ones: 64 × 5 = 320.",
+   "Multiply by the tens: 64 × 30 = 1,920.",
+   "So 320 + 1,920 = 2,240. 64 × 35 = 2,240."
   ],
-  "why": "The parts are all fifths. We count them, and the denominator stays 5.",
+  "why": "35 groups of 64 is 5 groups of 64 and 30 groups of 64.",
   "say": [
-   "Fifths stay fifths.",
-   "I add the numerators.",
-   "The denominator stays 5."
+   "64 × 5 = 320.",
+   "64 × 30 = 1,920.",
+   "Add the 2 rows: 2,240."
   ],
-  "answer": "3/5",
-  "keep": [{"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "w"], [1, null, "w"], [1, null, "w"]], "under": [[0, 1, "2/5"]]}]}, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "w"], [1, null, "w"]], "under": [[0, 1, "2/5"], [2, 2, "1/5"]]}]}, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "w"], [1, null, "w"]], "under": [[0, 2, "?"]]}]}, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "w"], [1, null, "w"]], "under": [[0, 2, "3/5"]]}]}],
-  "seePics": [{"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "w"], [1, null, "w"], [1, null, "w"]], "under": [[0, 1, "2/5"]]}]}, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "w"], [1, null, "w"]], "under": [[0, 1, "2/5"], [2, 2, "1/5"]]}]}, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "w"], [1, null, "w"]], "under": [[0, 2, "?"]]}]}]
+  "answer": "64 × 35 = 2,240."
  },
  "wedo-3": {
   "goal": "We find: the best estimate of 49 × 31.",
@@ -439,70 +530,36 @@
   }
  },
  "youdo-10": {
-  "goal": "We find: how many cans are left.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "All the cans: 15 × 24. 10 × 24 = 240 and 5 × 24 = 120.",
-   "240 + 120 = 360 cans.",
-   "The shop sells 196. Take them away.",
-   "So 360 − 196 = 164. 164 cans are left."
+   "Put 1 and 2 in the tens places: 13 and 24.",
+   "13 × 24 = 260 + 52.",
+   "260 + 52 = 312.",
+   "So 312 is less than 500. 13 × 24 works. There are other ways too."
   ],
-  "why": "First find all the cans. Then take away the cans that are sold.",
+  "why": "The tens digits change the product the most.",
   "say": [
-   "Find all the cans first.",
-   "15 groups of 24 is 360.",
-   "Take away 196."
+   "Small tens digits make a small product.",
+   "13 × 24 = 312"
   ],
-  "answer": "164 cans are left.",
-  "pic": {
-   "fp": "xniqg9",
-   "make": [
-    ["Put 15 cards on the table. Each card is a box of 24 cans.", {"k": "grp", "n": 15, "as": "txt", "t": "24"}],
-    ["10 boxes are 10 × 24 = 240 cans. 5 boxes are half of that: 120 cans.", {"k": "bar", "rows": [{"n": [15, 24, "24", "o"], "under": [[0, 9, "240"], [10, 14, "120"]]}]}],
-    ["Make 240 + 120 = 360 with counters: 3 hundreds and 6 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 6}]}],
-    ["Take away 200: 2 hundreds. That is 4 too many. Put 4 ones back. Count what is left.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 6, "O": 4}], "gone": {"H": 2}, "add": {"O": 4}}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 15 boxes, 24 cans and 196 cans.", {"k": "story", "nums": ["15 boxes", "24 cans in each", "sells 196 cans"], "q": "How many cans are left?"}],
-    ["Find all the cans first: 15 × 24. Split 15 into 10 and 5. Split 24 into 20 and 4.", {"k": "area", "w": [20, 4], "h": [10, 5], "cells": [["200", "40"], ["100", "20"]]}],
-    ["Add the 4 parts: 200 + 40 + 100 + 20 = 360 cans.", {"k": "bar", "rows": [{"top": "360 cans", "parts": [[200, "200", "o"], [40, "40", "g"], [100, "100", "p"], [20, "20", "y"]]}]}],
-    ["The shop sells 196. Take this part from the 360.", {"k": "bar", "rows": [{"top": "360 cans", "parts": [[196, "196 sold", "o"], [164, "?", "w"]]}]}],
-    ["So subtract. Write how many cans are left.", [{"k": "bar", "rows": [{"top": "360 cans", "parts": [[196, "196 sold", "o"], [164, "?", "w"]]}]}, {"k": "eq", "rows": ["360 − 196 = ?"]}]]
-   ]
-  },
-  "fill": ["164", "164"]
+  "answer": "13 × 24 = 312 · 12 × 34 = 408 · 14 × 32 = 448. Also 14 × 23 = 322. Turned-around pairs do not count.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["13 × 24 = ?"]}]]], "write": [[{"k": "own", "h": 90}, {"k": "pv", "cols": "T O", "rows": ["13", "24"], "ring": [[0, "T"], [1, "T"]]}, {"k": "eq", "rows": ["13 × 24 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["13 × 24 = 260 + 52"]}], [{"k": "own"}, {"k": "eq", "rows": ["260 + 52 = 312"]}], [{"k": "own"}, {"k": "eq", "rows": ["13 × 24 = 312", "12 × 34 = 408", "14 × 32 = 448"]}]]}
  },
  "youdo-8": {
-  "goal": "We find: how many pencils are left.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "All the pencils: 28 × 36. 20 × 36 = 720 and 8 × 36 = 288.",
-   "720 + 288 = 1,008 pencils.",
-   "The school gives out 450. Take them away.",
-   "So 1,008 − 450 = 558. 558 pencils are left."
+   "Pick the last number: 5.",
+   "8 × 5 = 40, so the parentheses must make 8.",
+   "6 + 2 = 8.",
+   "So (6 + 2) × 5 = 40. There are other ways too."
   ],
-  "why": "First find all the pencils. Then take away the pencils that are given out.",
+  "why": "The parentheses tell us what to do first.",
   "say": [
-   "Find all the pencils first.",
-   "28 groups of 36 is 1,008.",
-   "Take away 450."
+   "Do the parentheses first.",
+   "(6 + 2) × 5 = 40"
   ],
-  "answer": "558 pencils are left.",
-  "pic": {
-   "fp": "1cbo5h5",
-   "make": [
-    ["Put 28 cards on the table. Each card is a box of 36 pencils.", {"k": "grp", "n": 28, "as": "txt", "t": "36"}],
-    ["Put the boxes in groups: 10 boxes, 10 boxes and 8 boxes. 10 × 36 = 360 and 8 × 36 = 288.", {"k": "bar", "rows": [{"n": [28, 36, "", "o"], "under": [[0, 9, "360"], [10, 19, "360"], [20, 27, "288"]]}]}],
-    ["Make a strip for all the pencils: 360 + 360 + 288 = 1,008.", {"k": "bar", "rows": [{"top": "1,008", "parts": [[360, "360", "o"], [360, "360", "g"], [288, "288", "p"]]}]}],
-    ["Fold back 450. That is 360 and 90 more. Look at the parts that are left.", {"k": "bar", "rows": [{"top": "1,008", "parts": [[360, "360", "o", "x"], [90, "90", "g", "x"], [270, "270", "g"], [288, "288", "p"]], "under": [[0, 1, "450"], [2, 3, "?"]]}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 28 boxes, 36 pencils and 450 pencils.", {"k": "story", "nums": ["28 boxes", "36 pencils in each", "gives out 450"], "q": "How many pencils are left?"}],
-    ["Find all the pencils first: 28 × 36. Split 28 into 20 and 8. Split 36 into 30 and 6.", {"k": "area", "w": [30, 6], "h": [20, 8], "cells": [["600", "120"], ["240", "48"]]}],
-    ["Add the parts: 600 + 120 = 720 and 240 + 48 = 288. 720 + 288 = 1,008.", {"k": "bar", "rows": [{"top": "1,008 pencils", "parts": [[720, "720", "o"], [288, "288", "g"]]}]}],
-    ["The school gives out 450. Take this part from the 1,008.", {"k": "bar", "rows": [{"top": "1,008 pencils", "parts": [[450, "450 given", "o"], [558, "?", "w"]]}]}],
-    ["So subtract. Write how many pencils are left.", [{"k": "bar", "rows": [{"top": "1,008 pencils", "parts": [[450, "450 given", "o"], [558, "?", "w"]]}]}, {"k": "eq", "rows": ["1,008 − 450 = ?"]}]]
-   ]
-  },
-  "fill": ["558", "558"]
+  "answer": "(6 + 2) × 5 = 40 · (7 + 3) × 4 = 40 · (15 + 5) × 2 = 40. Check: add inside the parentheses first. Then multiply.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["(? + ?) × 5 = 40"]}]], "write": [{"k": "eq", "rows": ["(? + ?) × 5 = 40"]}, {"k": "eq", "rows": ["(? + ?) × 5 = 40"]}, {"k": "eq", "rows": ["(6 + 2) × 5 = 40"]}, {"k": "eq", "rows": ["(6 + 2) × 5 = 40", "(7 + 3) × 4 = 40", "(15 + 5) × 2 = 40"]}]}
  },
  "youdo-11": {
   "goal": "We find: the value of (9 − 4) × 6.",
@@ -518,22 +575,24 @@
    "5 × 6 = 30."
   ],
   "answer": "(9 − 4) × 6 = 30.",
-  "pic": {"first": true, "make": [["Make a row of 9 counters. Take away 4. This is 9 − 4.", {"k": "arr", "r": 1, "c": 9, "on": 5}], ["× 6 means 6 of these rows. Make 6 rows of 5.", {"k": "arr", "r": 6, "c": 5}], ["Count all the counters by 5s.", {"k": "eq", "rows": ["5 × 6 = ?"]}]], "see": [["Circle the parentheses. Do this part first: 9 − 4 = 5.", {"k": "eq", "rows": ["(9 − 4) × 6"]}], ["Write 5 in place of (9 − 4).", {"k": "eq", "rows": ["(9 − 4) × 6", "5 × 6"]}], ["So draw a bar with 6 parts of 5. Write the value.", [{"k": "bar", "rows": [{"n": [6, 5, "5", "o"], "top": "?"}]}, {"k": "eq", "rows": ["5 × 6 = ?"]}]]], "write": [{"k": "eq", "rows": ["(9 − 4) × 6"]}, {"k": "eq", "rows": ["(9 − 4) × 6", "5 × 6"]}, [{"k": "bar", "rows": [{"n": [6, 5, "5", "o"], "top": "?"}]}, {"k": "eq", "rows": ["5 × 6 = ?"]}]]}
+  "pic": {"first": true, "make": [["Make a row of 9 counters. Take away 4. This is 9 − 4.", {"k": "arr", "r": 1, "c": 9, "on": 5}], ["× 6 means 6 of these rows. Make 6 rows of 5.", {"k": "arr", "r": 6, "c": 5}], ["Count all the counters by 5s.", {"k": "eq", "rows": ["5 × 6 = ?"]}]], "see": [["Circle the parentheses. Do this part first: 9 − 4 = 5.", {"k": "eq", "rows": ["(9 − 4) × 6"]}], ["Write 5 in place of (9 − 4).", {"k": "eq", "rows": ["(9 − 4) × 6", "5 × 6"]}], ["So draw a bar with 6 parts of 5. Write the value.", [{"k": "bar", "rows": [{"n": [6, 5, "5", "o"], "top": "?"}]}, {"k": "eq", "rows": ["5 × 6 = ?"]}]]], "write": [{"k": "eq", "rows": ["(9 − 4) × 6"]}, {"k": "eq", "rows": ["(9 − 4) × 6", "5 × 6"]}, [{"k": "bar", "rows": [{"n": [6, 5, "5", "o"], "top": "?"}]}, {"k": "eq", "rows": ["5 × 6 = 30"]}]]}
  },
  "youdo-12": {
-  "goal": "We find: 64 × 35.",
+  "goal": "We find: 2/5 + 1/5.",
   "steps": [
-   "35 is 3 tens and 5 ones.",
-   "Multiply by the ones: 64 × 5 = 320.",
-   "Multiply by the tens: 64 × 30 = 1,920.",
-   "So 320 + 1,920 = 2,240. 64 × 35 = 2,240."
+   "Draw a bar in 5 equal parts. Shade 2 fifths in orange.",
+   "Shade 1 fifth more in green, next to the orange parts.",
+   "The parts are all fifths. Add the numerators. The denominator stays 5.",
+   "So 2 + 1 = 3: 2/5 + 1/5 = 3/5."
   ],
-  "why": "35 groups of 64 is 5 groups of 64 and 30 groups of 64.",
+  "why": "The parts are all fifths. We count them, and the denominator stays 5.",
   "say": [
-   "64 × 5 = 320.",
-   "64 × 30 = 1,920.",
-   "Add the 2 rows: 2,240."
+   "Fifths stay fifths.",
+   "I add the numerators.",
+   "The denominator stays 5."
   ],
-  "answer": "64 × 35 = 2,240."
+  "answer": "3/5",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "w"], [1, null, "w"], [1, null, "w"]], "under": [[0, 1, "2/5"]]}]}, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "w"], [1, null, "w"]], "under": [[0, 1, "2/5"], [2, 2, "1/5"]]}]}, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "w"], [1, null, "w"]], "under": [[0, 2, "?"]]}]}, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "w"], [1, null, "w"]], "under": [[0, 2, "3/5"]]}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "w"], [1, null, "w"], [1, null, "w"]], "under": [[0, 1, "2/5"]]}]}, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "w"], [1, null, "w"]], "under": [[0, 1, "2/5"], [2, 2, "1/5"]]}]}, {"k": "bar", "rows": [{"parts": [[1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "w"], [1, null, "w"]], "under": [[0, 2, "?"]]}]}]
  }
 }

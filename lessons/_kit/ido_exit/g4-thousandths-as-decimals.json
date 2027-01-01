@@ -1,0 +1,249 @@
+{
+ "id": "G4_Thousandths_as_decimals",
+ "module": "g4_thousandths_as_decimals",
+ "gap": "The Exit writes a sum of fractions as a decimal, and a number from words with no hundredths. The I Do has only a full chart and a number line.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=f\"Write 3 + {sf(2, 10)} + {sf(8, 1000)} as a decimal.\", svg=pvd_wide([3, 2, 0, 8]), work=AN(fr(\"{B}\"), \"3.208\"), a=\"3.208 (0 hundredths)\", notes=\"3 ones, 2 tenths, 8 thousandths. There are no hundredths: write 0 to hold the place. 3.208, not 3.28.\")",
+   "g": {
+    "intro": "In this problem we write a sum as a decimal. One place is empty.",
+    "teach": "3 ones, 2 tenths, 0 hundredths, 8 thousandths. Write 0 to hold the hundredths place: 3.208.",
+    "how": [
+     "Write 3 ones and the point.",
+     "Write 2 in the tenths.",
+     "No hundredths: write 0.",
+     "Write 8 in the thousandths: 3.208."
+    ],
+    "say": "There are no hundredths. / I write *0* / to hold the place. | 3 ones, 2 tenths, / 8 thousandths / is [3.208].",
+    "tier": "Fewer: write 3 ones and 2 tenths first (3.2). Then 0 hundredths. Then 8 thousandths.",
+    "watch": "Writing 3.28. Response: “8 thousandths is the third place. What holds the second place?”",
+    "concrete": [
+     "Put 3 ones, 2 tenths and 8 thousandths counters on a chart.",
+     "Point to the empty column. Put a 0 card there.",
+     "Read the chart: 3.208."
+    ],
+    "visual": [
+     "Draw a chart: Ones, Tenths, Hundredths, Thousandths.",
+     "Write one digit in each column: 3, 2, 0, 8."
+    ],
+    "words": "Which column is empty? What do we write there?",
+    "best": [
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h",
+       "th"
+      ],
+      "digits": "3.208"
+     },
+     {
+      "k": "arrowcards",
+      "n": 3.208,
+      "split": true
+     },
+     {
+      "k": "numberline",
+      "from": 3.2,
+      "to": 3.21,
+      "step": 0.001,
+      "labels": "all"
+     }
+    ]
+   },
+   "g3": {
+    "say": "One digit in each column. No hundredths, so write 0.",
+    "ask": "What is 3 ones, 2 tenths and 8 thousandths?",
+    "right": "3.208",
+    "mistake": "Writes 3.28: puts 8 in the hundredths place."
+   },
+   "steps": {
+    "goal": "We find: 3 + 2/10 + 8/1000 as a decimal.",
+    "steps": [
+     "3 ones: write 3 in the ones column. Put the point after it.",
+     "2/10 is 2 tenths: write 2 in the tenths column.",
+     "There are no hundredths: write 0 to hold the place.",
+     "8/1000 is 8 thousandths: write 8 in the thousandths column.",
+     "So 3 + 2/10 + 8/1000 = 3.208."
+    ],
+    "why": "The 0 keeps the 8 in the thousandths place. 3.28 has 8 hundredths.",
+    "say": [
+     "One digit in each column.",
+     "0 holds the empty place.",
+     "The number is 3.208."
+    ],
+    "answer": "3 + 2/10 + 8/1000 = 3.208.",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Put 3 ones, 2 tenths and 8 thousandths on a chart.",
+       {
+        "k": "pv",
+        "cols": "O . t h th",
+        "cnt": [
+         {
+          "O": 3,
+          "t": 2,
+          "th": 8
+         }
+        ]
+       }
+      ],
+      [
+       "Point to the empty column. How many hundredths are there?",
+       {
+        "k": "pv",
+        "cols": "O . t h th",
+        "cnt": [
+         {
+          "O": 3,
+          "t": 2,
+          "th": 8
+         }
+        ],
+        "hl": [
+         "h"
+        ]
+       }
+      ],
+      [
+       "Put a 0 card in the empty column. Read the chart.",
+       [
+        {
+         "k": "pv",
+         "cols": "O . t h th",
+         "cnt": [
+          {
+           "O": 3,
+           "t": 2,
+           "th": 8
+          }
+         ]
+        },
+        {
+         "k": "pv",
+         "cols": "O . t h th",
+         "rows": [
+          "3.20?"
+         ],
+         "ring": [
+          [
+           0,
+           "h"
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "3 is 3 ones. 2/10 is 2 tenths. Write each digit in its column.",
+       {
+        "k": "pv",
+        "cols": "O . t h th",
+        "rows": [
+         "3.2"
+        ],
+        "hl": [
+         "O",
+         "t"
+        ]
+       }
+      ],
+      [
+       "8/1000 is 8 thousandths. It goes in the third place.",
+       {
+        "k": "pv",
+        "cols": "O . t h th",
+        "rows": [
+         "3.2_8"
+        ],
+        "hl": [
+         "th"
+        ]
+       }
+      ],
+      [
+       "So what goes in the empty hundredths place?",
+       {
+        "k": "pv",
+        "cols": "O . t h th",
+        "rows": [
+         "3.2?8"
+        ],
+        "ring": [
+         [
+          0,
+          "h"
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "3"
+       ],
+       "hl": [
+        "O"
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "3.2"
+       ],
+       "hl": [
+        "t"
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "3.20"
+       ],
+       "hl": [
+        "h"
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        "3.208"
+       ],
+       "hl": [
+        "th"
+       ]
+      },
+      [
+       {
+        "k": "pv",
+        "cols": "O . t h th",
+        "rows": [
+         "3.208"
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "3 + 2/10 + 8/1000 = 3.208"
+        ],
+        "size": 34
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "place value counters (1, 0.1, 0.001), 1 place value chart"
+  }
+ }
+}

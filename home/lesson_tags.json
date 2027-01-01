@@ -120,7 +120,7 @@
 "ee": [
 "M.EE.4.G.1"
 ],
-"why": "Recognising line orientation; parallel/intersecting lines"
+"why": "Recognizing line orientation; parallel/intersecting lines"
 },
 "g2-how-many-ways": {
 "noee": 1,
@@ -739,11 +739,11 @@
 "ee": [
 "M.EE.4.MD.5"
 ],
-"why": "Recognising angles in shapes"
+"why": "Recognizing angles in shapes"
 },
 "g5-angles-in-a-triangle-missing-angles": {
 "noee": 1,
-"why": "Angle calculation reduced to recognising angles"
+"why": "Angle calculation reduced to recognizing angles"
 },
 "g5-area-of-a-parallelogram": {
 "ee": [
@@ -1106,7 +1106,7 @@
 "ee": [
 "M.EE.3.G.2"
 ],
-"why": "Recognising shapes split into equal parts"
+"why": "Recognizing shapes split into equal parts"
 },
 "k-estimate-on-a-number-line-to-20": {
 "ee": [
@@ -1208,7 +1208,7 @@
 "ee": [
 "M.EE.2.MD.8"
 ],
-"why": "Recognising coins; only money EE"
+"why": "Recognizing coins; only money EE"
 },
 "k-related-facts": {
 "ee": [
@@ -1269,6 +1269,18 @@
 "M.EE.2.NBT.1"
 ],
 "why": "Teens as ten and ones; see-also EEs weaker"
+},
+"k-find-and-make-number-bonds-to-20": {
+"cc": [
+"2.OA.B.2"
+],
+"why": "Also taught in Grade 2 (25 Dec): add and subtract within 20"
+},
+"k-near-doubles": {
+"cc": [
+"2.OA.B.2"
+],
+"why": "Also taught in Grade 2 (25 Dec): add and subtract within 20"
 },
 "k-understand-17-18-and-19": {
 "ee": [
@@ -1584,7 +1596,7 @@
 "ee": [
 "M.EE.K.G.2"
 ],
-"why": "Recognising 2-D shapes; reduced to matching shapes"
+"why": "Recognizing 2-D shapes; reduced to matching shapes"
 },
 "pk-talk-about-time": {
 "cc": [

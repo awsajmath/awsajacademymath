@@ -4,6 +4,7 @@
 // intervention pathway runs through the rungs grade to grade; it works on slides, the Sheet view and the paper player;
 // Settings turns it off; the classic player has no row.
 //   node lessons/_kit/handoff/team/tests/sequence_timeline_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');
@@ -12,6 +13,8 @@ const PORT = +(process.argv[2] || 8977), B = `http://localhost:${PORT}`;
 let fails = 0, passes = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
 const Q = '?layout=aplus&bar=simple';
+// the Unit button of the bottom bar opens the timeline
+const openUnit = async p => { if (await p.evaluate(() => { const e = document.getElementById('lyUnitPop'); return !!e && e.hidden; })) { await p.click('[aria-controls=lyUnitPop], #lyUnit, .ly-unit'); await p.waitForTimeout(500); } };
 const ready = p => p.waitForFunction(() => window.AwsajSeq && window.AwsajSeq.ready, null, { timeout: 30000 });
 const G = JSON.parse(fs.readFileSync(path.join(ROOT, 'home/sequence.json'), 'utf8'));
 const I = JSON.parse(fs.readFileSync(path.join(ROOT, 'home/sequence-intervention.json'), 'utf8'));
@@ -39,14 +42,13 @@ const geom = (p, sel) => p.evaluate(s => { const e = document.querySelector(s); 
     const p = await ctx.newPage(); p.on('pageerror', e => errs.push(e.message)); await p.setViewportSize({ width: w, height: h });
     await p.goto(`${B}/lessons/g2-turns-and-angles/index.html${Q}&pw=grade`); await ready(p); await p.waitForTimeout(1800);
     const tag = `${w}x${h}`;
-    // ---- the row: at the very bottom, under the tool bar, centred; this lesson at the centre
-    const row = await geom(p, '#seqbar'), vp = await geom(p, '#seqbar .sq-vp'), cur = await geom(p, '#seqbar .sq-i[aria-current]');
-    const pv = await geom(p, '#seqbar .sq-nav.pv'), nx = await geom(p, '#seqbar .sq-nav.nx'), sb = await geom(p, '#sbar'), wrap = await geom(p, '#wrap');
-    ok(row && row.d === 'flex' && Math.abs(row.b - h) < 1 && row.h <= 48 && row.w === w, `${tag}: a thin row at the very bottom ${JSON.stringify(row)}`);
-    ok(sb && Math.abs(sb.b - row.t) <= 1, `${tag}: the tool bar sits right on top of the row ${JSON.stringify(sb)}`);
-    ok(wrap && wrap.b <= row.t + 1, `${tag}: the slide area ends above the row (layout C: the tool bar is the side panel's foot, beside it) ${JSON.stringify(wrap)}`);
-    ok(vp && Math.abs(vp.cx - w / 2) <= 2, `${tag}: the strip is centred (${vp && vp.cx})`);
-    ok(cur && Math.abs(cur.cx - w / 2) <= 3, `${tag}: this lesson is at the centre (${cur && cur.cx})`);
+    // ---- in the lesson screen teachers see, the row is in the Unit pop-up: the Unit button in the bottom bar opens it
+    ok(!(await geom(p, '#seqbar')) || (await geom(p, '#seqbar')).h === 0, `${tag}: the row is put away until Unit is tapped`);
+    await openUnit(p);
+    const pop = await geom(p, '#lyUnitPop'), row = await geom(p, '#seqbar'), vp = await geom(p, '#seqbar .sq-vp'), cur = await geom(p, '#seqbar .sq-i[aria-current]');
+    const pv = await geom(p, '#seqbar .sq-nav.pv'), nx = await geom(p, '#seqbar .sq-nav.nx');
+    ok(pop && pop.l >= 0 && pop.r <= w && pop.b <= h && row && row.d === 'flex' && row.h >= 40 && row.l >= pop.l - 1 && row.r <= pop.r + 1, `${tag}: Unit opens the row, all of it on the screen ${JSON.stringify([pop, row])}`);
+    ok(cur && vp && Math.abs(cur.cx - vp.cx) <= 3, `${tag}: this lesson is at the centre of the row (${cur && cur.cx} / ${vp && vp.cx})`);
     ok(pv && nx && vp.l - pv.r >= 0 && vp.l - pv.r <= 12 && nx.l - vp.r >= 0 && nx.l - vp.r <= 12, `${tag}: ‹ and › right beside the strip`);
     const kinds = await p.evaluate(() => ['s', 'pre', 'post', 'x', 'l'].map(k => document.querySelectorAll(`#seqbar .sq-i[data-k="${k}"]`).length));
     ok(kinds.every(n => n > 0), `${tag}: lessons and all the assessments are there (strand, pre, post, CCSS) ${kinds}`);
@@ -75,13 +77,13 @@ const geom = (p, sel) => p.evaluate(s => { const e = document.querySelector(s); 
     const nx1 = expectGrade('g2-turns-and-angles', 1), pv1 = expectGrade('g2-turns-and-angles', -1);
     const pvHref = await p.evaluate(() => AwsajSeq.href(AwsajSeq.prev()));
     ok(pv1 && new URL(pvHref).pathname === '/' + G.L[pv1.l][0], `‹ goes to the previous lesson (${pvHref})`);
-    await Promise.all([p.waitForURL(/g2-make-3d-shapes|sq=/, { timeout: 15000 }), p.click('#seqbar .sq-nav.nx')]);
+    await openUnit(p); await Promise.all([p.waitForURL(u => !/turns-and-angles/.test(u.pathname), { timeout: 15000 }), p.click('#seqbar .sq-nav.nx')]);
     ok(nx1 && new URL(p.url()).pathname === '/' + G.L[nx1.l][0], `› goes to the next lesson (${p.url()})`);
     await ready(p); await p.waitForTimeout(800);
-    ok(await p.evaluate(() => /make-3d-shapes/.test(location.pathname) && AwsajSeq.seq().kind === 'grade' && document.querySelector('#seqbar [aria-current]') !== null), 'the next lesson has the timeline, still the grade level pathway, centred on it');
+    ok(await p.evaluate(() => !/turns-and-angles/.test(location.pathname) && AwsajSeq.seq().kind === 'grade' && document.querySelector('#seqbar [aria-current]') !== null), 'the next lesson has the timeline, still the grade level pathway, centred on it');
     // a click on a dot goes there
     const dot = await p.evaluate(() => { const c = +document.querySelector('#seqbar [aria-current]').dataset.j; return `#seqbar .sq-i[data-j="${c - 1}"]`; });
-    await Promise.all([p.waitForURL(/turns-and-angles/, { timeout: 15000 }), p.click(dot)]);
+    await openUnit(p); await Promise.all([p.waitForURL(/turns-and-angles/, { timeout: 15000 }), p.click(dot)]);
     ok(new URL(p.url()).pathname.includes('turns-and-angles'), 'a click on a dot goes to that lesson');
     await p.close();
   }
@@ -90,16 +92,17 @@ const geom = (p, sel) => p.evaluate(s => { const e = document.querySelector(s); 
   let p = await page(`lessons/g2-draw-polygons/index.html${Q}&pw=grade`);
   const n = await p.evaluate(() => { const q = AwsajSeq.seq(), j = AwsajSeq.next(); return { k: q.items[j].it.k, h: AwsajSeq.href(j) }; });
   ok(n.k === 'post' && /lessons\/paper\/\?pdf=lessons\/tests\/g2-shape\/standard-post\.pdf/.test(n.h), 'the last lesson of a unit: › is the unit post-assessment (STOP) ' + JSON.stringify(n));
-  await Promise.all([p.waitForURL(/lessons\/paper\//, { timeout: 15000 }), p.click('#seqbar .sq-nav.nx')]); await ready(p); await p.waitForTimeout(1500);
-  let s = await p.evaluate(() => { const c = document.querySelector('#seqbar [aria-current]'); return { k: c && c.dataset.k, cx: c && c.getBoundingClientRect().left + c.getBoundingClientRect().width / 2 }; });
-  ok(s.k === 'post' && Math.abs(s.cx - 683) <= 3, 'the post-assessment in the paper player: the timeline is centred on its diamond ' + JSON.stringify(s));
+  await openUnit(p); await Promise.all([p.waitForURL(/lessons\/paper\//, { timeout: 15000 }), p.click('#seqbar .sq-nav.nx')]); await ready(p); await p.waitForTimeout(1500);
+  await openUnit(p);
+  let s = await p.evaluate(() => { const c = document.querySelector('#seqbar [aria-current]'), v = document.querySelector('#seqbar .sq-vp').getBoundingClientRect(); return { k: c && c.dataset.k, w: v.width, off: c && c.getBoundingClientRect().left + c.getBoundingClientRect().width / 2 - v.left - v.width / 2 }; });
+  ok(s.k === 'post' && s.w > 200 && Math.abs(s.off) <= 3, 'the post-assessment in the paper player: the timeline is centred on its diamond ' + JSON.stringify(s));
   ok(await p.evaluate(() => { const q = AwsajSeq.seq(), j = AwsajSeq.next(), pj = AwsajSeq.prev(); return j > q.cur && q.items[pj].it.k === 'l'; }), 'from the post-assessment, › goes on past the unit and ‹ back to its last lesson');
   await p.close();
 
   // ---- the Sheet view and a homework paper in the player
   p = await page(`lessons/g2-turns-and-angles/index.html${Q}&pw=grade#sheet`);
-  s = { row: await geom(p, '#seqbar'), sheet: await geom(p, '#sheet'), sb: await geom(p, '#sbar'), mode: await p.evaluate(() => AwsajPlayer.nav.mode()) };
-  ok(s.mode === 'sheet' && s.row.d === 'flex' && s.sheet.b <= s.row.t + 1 && Math.abs(s.sb.b - s.row.t) <= 1, 'the Sheet view: the row under the tool bar, the sheet above ' + JSON.stringify(s));
+  await openUnit(p); s = { row: await geom(p, '#seqbar'), pop: await geom(p, '#lyUnitPop'), mode: await p.evaluate(() => AwsajPlayer.nav.mode()) };
+  ok(s.mode === 'sheet' && s.row.h >= 40 && s.pop.b <= 768, 'the PDF view: Unit opens the row there too ' + JSON.stringify(s));
   await p.close();
   p = await page(`lessons/paper/${Q}&src=lessons/papers/g2-turns-and-angles/homework-core.json&back=lessons/g2-turns-and-angles/`);
   s = await p.evaluate(() => { const q = AwsajSeq.seq(); return q && { k: q.kind, path: q.items[q.cur].it.l != null ? document.querySelector('#seqbar [aria-current]').getAttribute('href') : '' }; });
@@ -107,7 +110,7 @@ const geom = (p, sel) => p.evaluate(s => { const e = document.querySelector(s); 
   await p.close();
 
   // ---- the intervention pathway: from a strand (?pw=<strand>), through the rungs grade to grade
-  p = await page(`lessons/k-sort-3-d-shapes/index.html${Q}#slides&pw=geometry`);
+  p = await page(`lessons/k-sort-3-d-shapes/index.html${Q}#slides&pw=geometry`); await openUnit(p);
   s = await p.evaluate(() => { const q = AwsajSeq.seq(), nj = AwsajSeq.next(), x = q.items[nj].it, after = q.items.slice(nj + 1).find(y => y.it.k !== 'l');
     return { kind: q.kind, strand: q.strand, first: q.items[0].it.k, next: x.k, nextG: x.g, after: after && after.it.k, afterG: after && after.it.g,
       now: document.querySelector('#seqbar .sq-u.now .sq-ul').textContent, nextPill: (document.querySelector('#seqbar .sq-u.now ~ .sq-u.next .sq-ul') || {}).textContent,
@@ -131,23 +134,16 @@ const geom = (p, sel) => p.evaluate(s => { const e = document.querySelector(s); 
   await p.goto(`${B}/lessons/k-sort-3-d-shapes/index.html${Q}`); await ready(p);
   ok(await p.evaluate(() => AwsajSeq.seq().kind === 'grade'), 'no ?pw: grade level by default');
   // the ladder's lesson links carry the strand
-  await p.goto(B + '/lessons/intervention/geometry/'); await p.waitForSelector('.pw-body [data-open-lesson]', { state: 'attached', timeout: 20000 });
-  ok(await p.evaluate(() => [...document.querySelectorAll('.pw-body [data-open-lesson]')].every(a => /#slides&pw=geometry$/.test(a.getAttribute('href')))), 'the intervention ladder opens lessons with #slides&pw=<strand>');
+  await p.goto(B + '/lessons/intervention/geometry/'); await p.waitForSelector('a[href*="#slides"]', { state: 'attached', timeout: 20000 });
+  ok(await p.evaluate(() => { const A = [...document.querySelectorAll('a[href*="#slides"]')]; return A.length > 50 && A.every(a => /#slides(&group)?&pw=geometry(&|$)/.test(a.getAttribute('href'))); }), 'the intervention ladder opens lessons with #slides&pw=<strand>');
   await p.close();
 
-  // ---- Settings: off hides the row and gives the room back; on by default
+  // ---- the Unit button closes the row again; Escape too (the row is always one tap away, so Settings has no switch for it)
   p = await page(`lessons/g2-turns-and-angles/index.html${Q}&pw=grade`);
-  const bar0 = await p.evaluate(() => parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--ap-bar')));
-  await p.click('#sbar [data-sb=settings]').catch(() => p.evaluate(() => document.getElementById('apSetB').click()));
-  await p.waitForSelector('#apSet [data-sqset]', { timeout: 5000 });
-  ok(await p.evaluate(() => document.querySelector('#apSet [data-sqset]').getAttribute('aria-checked') === 'true'), 'Settings: "Lesson sequence timeline", on by default');
-  await p.click('#apSet [data-sqset]'); await p.waitForTimeout(300);
-  s = await p.evaluate(() => ({ on: document.documentElement.classList.contains('sq-on'), d: getComputedStyle(document.getElementById('seqbar')).display, bar: parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--ap-bar')), sb: document.getElementById('sbar').getBoundingClientRect().bottom }));
-  ok(!s.on && s.d === 'none' && s.bar === bar0 - 44 && Math.abs(s.sb - 768) <= 1, 'Settings off: no row, the tool bar back at the bottom ' + JSON.stringify(s));
-  await p.reload(); await ready(p); await p.waitForTimeout(800);
-  ok(await p.evaluate(() => !document.documentElement.classList.contains('sq-on')), 'off is remembered');
-  await p.evaluate(() => AwsajSeq.set(true)); await p.waitForTimeout(200);
-  ok(await p.evaluate(() => document.documentElement.classList.contains('sq-on')), 'and on again');
+  await openUnit(p); await p.click('#lyUnit'); await p.waitForTimeout(300);
+  ok(await p.evaluate(() => document.getElementById('lyUnitPop').hidden), 'a second tap on Unit puts the row away');
+  await openUnit(p); await p.keyboard.press('Escape'); await p.waitForTimeout(300);
+  ok(await p.evaluate(() => document.getElementById('lyUnitPop').hidden && !document.querySelector('#apSet [data-sqset]')), 'Escape puts it away; no switch in Settings');
   await p.close();
 
   // ---- the classic player: no row

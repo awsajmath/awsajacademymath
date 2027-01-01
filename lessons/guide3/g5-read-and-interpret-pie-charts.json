@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Find 1/5 of 30, then 3/5.",
-   "ask": "How many chose blue?",
+   "say": "First read the fraction. Then find that fraction of the total.",
+   "ask": "How many equal parts? How many are red?",
    "look_for": {
-    "right": "18",
-    "mistake": "Writing 6, only 1 fifth."
+    "right": "2/5 of 30 = 12",
+    "mistake": "Writes 1/3: counts 3 colors, not 5 equal parts."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "5 palm trees is 1 part of the circle.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many trees are there altogether?",
    "look_for": {
-    "right": "30",
-    "mistake": "Writes 5: gives the palm part, not all 6 parts (6 × 5)."
+    "right": "Mariam: 30",
+    "mistake": "Ali: counts 3 colors, not 6 equal parts."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "Which fruit did the most children choose?",
    "look_for": {
     "right": "a) banana",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks a color, not the biggest sector."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What fraction of the children chose grapes?",
    "look_for": {
     "right": "2/8 = 1/4",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Counts only the grape parts, not all the parts."
    }
   },
   {
@@ -142,47 +142,56 @@
    "ask": "Did more or less than a fourth choose apple?",
    "look_for": {
     "right": "less than a fourth",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles more: does not compare with a square corner."
    }
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "How many people have 2 TVs?",
+   "say": "First read the fraction. Then find that fraction of the total.",
+   "ask": "How many equal parts? How many are 2 TVs?",
    "look_for": {
-    "right": "360",
-    "mistake": "Guesses without looking at the picture."
+    "right": "3/10 of 1,200 = 360",
+    "mistake": "Writes 1/4: counts 4 colors, not 10 equal parts."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "” Is Mona right?",
+   "ask": "How many children are in each school?",
    "look_for": {
     "right": "School A 10, School B 20",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says Yes: looks at the sector, not at the total."
    }
   },
   {
    "n": 19,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What fraction chose grapes?",
+   "say": "The pie has 8 equal parts. A half is 4 parts.",
+   "ask": "How many parts are a fourth of the pie?",
    "look_for": {
-    "right": "1: a) banana · 2: 2/8 = 1/4 · 3: less than a fourth ( 1/8 ) · 4: 360 · 5: School A 10, School B 20. No: the totals are different, so 1/4 is a different number.",
-    "mistake": "Writes 2: counts the grape parts but does not write them out of 8 parts."
+    "right": "1 part is left for green. Red is 1, 2 or 3 parts. Blue is 3 or more.",
+    "mistake": "Colors 2 parts blue. That is exactly a fourth."
    }
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "How many children have 1 TV?",
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What fraction chose grapes?",
    "look_for": {
-    "right": "60",
-    "mistake": "Writing 20, only 1 fifth."
+    "right": "1: a) banana · 2: 2/8 = 1/4 · 3: less than a fourth ( 1/8 ) · 4: 3/10 of 1,200 = 360 · 5: School A 10, School B 20. No: the totals are different, so 1/4 is a different number. · 6: 1 part is left for green. Red is 1, 2 or 3 parts. Blue is 3 or more.",
+    "mistake": "Writes 2: counts the grape parts but does not write them out of 8 parts."
    }
   },
   {
    "n": 21,
+   "say": "First read the fraction. Then find that fraction of the total.",
+   "ask": "How many equal parts? How many are 1 TV?",
+   "look_for": {
+    "right": "3/5 of 100 = 60",
+    "mistake": "Writes 1/3: counts 3 colors, not 5 equal parts."
+   }
+  },
+  {
+   "n": 22,
    "say": "Find each amount out of 40.",
    "ask": "Which sentences are true?",
    "look_for": {
@@ -191,21 +200,12 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Add the fractions for 1 and 2 TVs.",
    "ask": "What fraction have fewer than 3 TVs?",
    "look_for": {
     "right": "5/10 = 1/2",
     "mistake": "Writes 9/10: counts the 3 TVs sector too."
-   }
-  },
-  {
-   "n": 23,
-   "say": "30 red counters is 2 parts.",
-   "ask": "How many yellow counters are there?",
-   "look_for": {
-    "right": "45 (1 part = 15)",
-    "mistake": "Writing 30 by copying red."
    }
   },
   {
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "30; 21; School A",
     "mistake": "Choosing School B because the sector looks bigger."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Find how many children are in 1 part.",
+   "ask": "What is 48 ÷ 8?",
+   "look_for": {
+    "right": "12, 18, 24, 30 or 36 children: 2 to 6 parts.",
+    "mistake": "Writes every number from 11 to 39."
    }
   }
  ]

@@ -1,5 +1,6 @@
 {
  "pre-1": {
+  "asks": {"n": 3, "1": "What does the top number of the fraction count?"},
   "goal": "We find: the fraction when 4 of 10 equal parts are shaded.",
   "steps": [
    "10 equal parts: each part is 1 tenth.",
@@ -44,37 +45,24 @@
   "answer": "30/100 = 3/10."
  },
  "ido-1": {
-  "goal": "We find: 32/100 as tenths and hundredths.",
+  "goal": "We find: the fraction that is shaded.",
   "steps": [
-   "32/100 is 32 squares.",
-   "3 full columns are 3 tenths.",
-   "The squares left over are hundredths.",
-   "So 32/100 = 3/10 + 2/100."
+   "Count the full columns: 2. That is 2 tenths, or 20 squares.",
+   "Count the extra squares: 6. That is 6 hundredths.",
+   "20 and 6 more is 26 shaded squares.",
+   "The whole has 100 equal squares.",
+   "So 26/100 is shaded."
   ],
-  "why": "3 columns and 2 squares make 32 hundredths.",
+  "why": "26 of the 100 equal squares are shaded.",
   "say": [
-   "3 columns are 3 tenths.",
-   "2 squares are 2 hundredths."
+   "2 tenths and 6 hundredths.",
+   "26 out of 100 squares.",
+   "26/100 is shaded."
   ],
-  "answer": "32/100 = 3/10 + 2/100.",
-  "pic": {
-   "fp": "1pa52ts",
-   "make": [
-    ["Take a hundred square. Color 1 column. It is 1 of 10 columns: 1/10.", {"k": "sq100", "n": [10], "names": ["1/10"]}],
-    ["Color 3 full columns.", {"k": "sq100", "n": [30], "names": ["3 columns"]}],
-    ["Color 2 small squares more. Each small square is 1/100. Now 32 squares have color.", {"k": "sq100", "n": [30], "names": ["32/100"], "n2": 2}]
-   ],
-   "see": [
-    ["Look at the hundred square. 32 of the 100 small squares have color: 32/100.", {"k": "own", "marks": [["t", 262, 104, "32/100", "b", 28]], "crop": [-4, -4, 320, 216]}],
-    ["Look at the blue part. How many full columns are there?", {"k": "own", "marks": [["path", "M4 4H64V204H4Z", "r"], ["t", 262, 80, "? columns", "r", 22]], "crop": [-4, -4, 320, 216]}],
-    ["There are 3 full columns. Each column is 1/10. How many tenths is this?", {"k": "own", "marks": [["path", "M4 4H64V204H4Z", "r"], ["t", 262, 80, "3 columns", "r", 22], ["t", 262, 130, "?/10", "r", 28]], "crop": [-4, -4, 320, 216]}],
-    ["Now look at the yellow squares. Each small square is 1/100. Count them.", {"k": "own", "marks": [["path", "M64 4H84V44H64Z", "r"], ["t", 262, 80, "?/10", "b", 28], ["t", 262, 140, "?/100", "r", 28]], "crop": [-4, -4, 320, 216]}],
-    ["So write how many tenths. Then write how many hundredths.", {"k": "own", "marks": [["t", 262, 64, "32/100 =", "n", 26], ["t", 262, 124, "?/10 + ?/100", "r", 24]], "crop": [-4, -4, 320, 216]}]
-   ]
-  },
-  "fill": ["3", "2"]
+  "answer": "2 tenths and 6 hundredths. 26/100 is shaded."
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "How many beads are on the left? How many on the right?"},
   "goal": "We find: the fractions on the left and the right of the Rekenrek.",
   "steps": [
    "The Rekenrek has 100 beads: each bead is 1 hundredth.",
@@ -92,6 +80,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "1⁄100 is 1 small square. How many squares is 1⁄10?"},
   "goal": "We decide: is Badr right that 1/100 is greater than 1/10?",
   "steps": [
    "More equal parts make each part smaller.",
@@ -122,6 +111,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "How many squares is 6⁄100? Is it equal to 6 tenths?"},
   "goal": "We decide: which are equal to 6 tenths?",
   "steps": [
    "6 tenths is 6 columns: 60 small squares.",
@@ -139,6 +129,7 @@
   "keep": [0, 1, 2, 3, [{"k": "gk", "p": [["opt", [["6/10", "now"], ["60/100", "now"], ["6/100", "dim"], ["60 hundredths", "now"]], {}]]}, {"k": "sq100", "n": [60, 60, 60], "names": ["6/10", "60/100", "60 hundredths"]}]]
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "How many of the 100 squares are shaded?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "Count the full columns in 10s: 10, 20.",
@@ -156,6 +147,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "40 squares are shaded. How many more make 45?"},
   "goal": "We find: 45/100 on the hundred square.",
   "steps": [
    "45/100 is 45 small squares.",
@@ -218,22 +210,27 @@
   }
  },
  "exit-0": {
-  "boxes": ["7", "100"],
-  "goal": "We find: the fraction that is shaded.",
+  "boxes": [
+   "38",
+   "100",
+   "5"
+  ],
+  "goal": "We find: the shaded fraction, and 50 hundredths in tenths.",
   "steps": [
-   "Look at the first column. It is not full. There are no full columns.",
-   "Count the small squares in 1s.",
-   "The whole has 100 squares.",
-   "So 7/100 is shaded."
+   "Count the full columns: 3. That is 30 squares.",
+   "Count on the 8 extra squares: 38.",
+   "The whole has 100 squares, so 38/100 is shaded.",
+   "So 38/100 is shaded. 50 squares are 5 full columns: 50/100 = 5/10."
   ],
-  "why": "7 small squares are 7 out of 100.",
+  "why": "1 column is 10 hundredths. That is 1 tenth.",
   "say": [
-   "Count the squares.",
-   "7 out of 100."
+   "38 out of 100 squares.",
+   "10 hundredths are 1 tenth.",
+   "50/100 = 5/10."
   ],
-  "answer": "7/100 is shaded.",
-  "note": "Empty Exit key; the count is only in the picture and is taken from the guide.",
-  "keep": [{"k": "own", "marks": [["ring", 4, 4, 14, 140]]}, {"k": "own", "marks": [["t", 11, 11, "1", "k", 24], ["t", 11, 25, "2", "k", 24], ["t", 11, 39, "3", "k", 24], ["t", 11, 53, "4", "k", 24], ["t", 11, 67, "5", "k", 24], ["t", 11, 81, "6", "k", 24], ["t", 11, 95, "7", "k", 24]]}, [{"k": "own", "marks": [["t", 11, 11, "1", "k", 24], ["t", 11, 25, "2", "k", 24], ["t", 11, 39, "3", "k", 24], ["t", 11, 53, "4", "k", 24], ["t", 11, 67, "5", "k", 24], ["t", 11, 81, "6", "k", 24], ["t", 11, 95, "7", "k", 24], ["ring", 4, 4, 140, 140]], "h": 300}, {"k": "eq", "rows": ["?/100"], "size": 36}], [{"k": "own", "marks": [["t", 11, 11, "1", "k", 24], ["t", 11, 25, "2", "k", 24], ["t", 11, 39, "3", "k", 24], ["t", 11, 53, "4", "k", 24], ["t", 11, 67, "5", "k", 24], ["t", 11, 81, "6", "k", 24], ["t", 11, 95, "7", "k", 24]], "h": 300}, {"k": "eq", "rows": ["7/100"], "size": 36}]]
+  "answer": "38/100 is shaded. 50/100 = 5/10.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["ring", 4, 4, 14, 140], ["ring", 18, 4, 14, 140], ["ring", 32, 4, 14, 140]]}, {"k": "own", "marks": [["ring", 4, 4, 14, 140], ["ring", 18, 4, 14, 140], ["ring", 32, 4, 14, 140], ["ring", 46, 4, 14, 112]]}, [{"k": "own", "marks": [["ring", 4, 4, 140, 140]], "h": 300}, {"k": "eq", "rows": ["38/100"], "size": 36}], [{"k": "sq100", "n": 50, "names": ["50/100"]}, {"k": "eq", "rows": ["50/100 = 5/10"], "size": 36}]]
  },
  "youdo-2": {
   "goal": "We find: 8 hundredths and 65 hundredths as fractions.",
@@ -250,6 +247,7 @@
   "answer": "8 hundredths = 8/100 and 65 hundredths = 65/100."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "How many tenths are 5 full columns?"},
   "goal": "We find: 57/100 as tenths and hundredths.",
   "steps": [
    "57/100 is 57 small squares.",
@@ -281,6 +279,7 @@
   "fill": ["5", "7"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Which is greater: 1 square or 1 column?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "4/10 is 4 columns: 40 squares. 4/10 = 40/100: True.",
@@ -297,20 +296,22 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["tbl", [["", "True or False?"], ["4/10 = 40/100", "True"], ["1/100 is greater than 1/10", "False"], ["25/100 = 2/10 + 5/100", "True"]], {"hl": [[1, 1], [2, 1], [3, 1]]}]]}]
  },
  "youdo-7": {
-  "goal": "We find: how many more hundredths Sara shades than Ali.",
+  "asks": {"n": 4, "2": "After the exchange, how many tenths and hundredths are there?"},
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Use the same unit: hundredths.",
-   "Ali shades 3/10: 3 columns, 30 hundredths.",
-   "Sara shades 45 hundredths. Take away 30.",
-   "So 45 − 30 = 15. Sara shades 15/100 more."
+   "6 tenths are 60 hundredths. 8 more make 68.",
+   "Exchange 1 tenth for 10 hundredths.",
+   "Now there are 5 tenths and 18 hundredths.",
+   "So 5 tenths + 18 hundredths = 68 hundredths. There are other ways too."
   ],
-  "why": "3 tenths is 30 hundredths, and 45 − 30 = 15.",
+  "why": "10 hundredths = 1 tenth.",
   "say": [
-   "Same unit first.",
-   "3 tenths is 30 hundredths.",
-   "45 take away 30 is 15."
+   "1 tenth",
+   "is the same as 10 hundredths.",
+   "68/100 = 5/10 + 18/100"
   ],
-  "answer": "Sara shades 15/100 more."
+  "answer": "68/100 = 6/10 + 8/100 · 68/100 = 5/10 + 18/100 · 68/100 = 4/10 + 28/100. Also 3 and 38, 2 and 48, or 1 and 58.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["68/100 = 6/10 + 8/100"]}]], "write": [{"k": "eq", "rows": ["68/100 = 6/10 + 8/100"]}, {"k": "eq", "rows": ["68/100 = 6/10 + 8/100"]}, {"k": "eq", "rows": ["68/100 = 6/10 + 8/100"]}, {"k": "eq", "rows": ["68/100 = 6/10 + 8/100", "68/100 = 5/10 + 18/100", "68/100 = 4/10 + 28/100"]}]}
  },
  "exit-1": {
   "goal": "We find: 3/10 = ?/100 and 20/100 = ?/10.",
@@ -329,6 +330,7 @@
   "answer": "3/10 = 30/100 and 20/100 = 2/10."
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "All 10 tenths are shaded. How many whole bars is that?"},
   "goal": "We find: how many wholes 10 tenths make.",
   "steps": [
    "Each tenth is 1 of 10 equal parts of a bar.",
@@ -371,7 +373,7 @@
   "answer": "36 ÷ 4 = 9."
  },
  "warm-2": {
-  "goal": "We find: 452 − 138 = .",
+  "goal": "We find: 452 − 138 = ?",
   "steps": [
    "Write 452 over 138, ones under ones.",
    "Ones: 2 is less than 8.",
@@ -404,6 +406,7 @@
   "answer": "6 tenths, 7 tenths, 8 tenths."
  },
  "youdo-8": {
+  "asks": {"n": 5, "1": "How many squares is 90⁄100? How many is 9⁄100?"},
   "goal": "We decide: which are equal to 9 tenths?",
   "steps": [
    "9 tenths is 9 columns: 90 small squares.",
@@ -419,5 +422,22 @@
   ],
   "answer": "90/100, 90 hundredths and 9/10 are equal to 9 tenths.",
   "keep": [0, 1, 2, 3, [{"k": "gk", "p": [["opt", [["90/100", "now"], ["9/100", "dim"], ["90 hundredths", "now"], ["9/10", "now"]], {}]]}, {"k": "sq100", "n": [90, 90, 90], "names": ["90/100", "90 hundredths", "9/10"]}]]
+ },
+ "youdo-9": {
+  "asks": {"n": 4, "2": "Which number is between 30 and 40?"},
+  "goal": "We find: 3 fractions between 3 tenths and 4 tenths.",
+  "steps": [
+   "3 tenths = 30 hundredths.",
+   "4 tenths = 40 hundredths.",
+   "35 is between 30 and 40.",
+   "So shade 35 squares: 35 hundredths. There are other ways too."
+  ],
+  "why": "1 full column is 10 hundredths, or 1 tenth.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "3/10 < 35/100 < 4/10"
+  ],
+  "answer": "3/10 < 35/100 < 4/10 · 3/10 < 32/100 < 4/10 · 3/10 < 39/100 < 4/10. Any number from 31 to 39 works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3/10 < ?/100 < 4/10"]}]]], "write": [[{"k": "own", "marks": [["path", "M154.4 2.8h99.4v330.2h-99.4z", "b"], ["t", 395.9, 167.9, "30", "k", 30]]}, {"k": "eq", "rows": ["3/10 < ?/100 < 4/10"]}], [{"k": "own", "marks": [["path", "M154.4 2.8h132.1v330.2h-132.1z", "b"], ["t", 395.9, 167.9, "40", "k", 30]]}, {"k": "eq", "rows": ["3/10 < ?/100 < 4/10"]}], [{"k": "own", "marks": [["path", "M154.4 2.8h99.4v330.2h-99.4z", "b"], ["path", "M154.4 2.8h132.1v330.2h-132.1z", "b"], ["t", 390.6, 167.9, "30 < 35 < 40", "k", 30]]}, {"k": "eq", "rows": ["3/10 < ?/100 < 4/10"]}], [{"k": "own", "marks": [["fill", 155.0, 3.0, 33.0, 33.0, "b"], ["fill", 155.0, 36.0, 33.0, 33.0, "b"], ["fill", 155.0, 69.0, 33.0, 33.0, "b"], ["fill", 155.0, 102.0, 33.0, 33.0, "b"], ["fill", 155.0, 135.0, 33.0, 33.0, "b"], ["fill", 155.0, 168.0, 33.0, 33.0, "b"], ["fill", 155.0, 201.0, 33.0, 33.0, "b"], ["fill", 155.0, 234.0, 33.0, 33.0, "b"], ["fill", 155.0, 267.0, 33.0, 33.0, "b"], ["fill", 155.0, 300.0, 33.0, 33.0, "b"], ["fill", 188.0, 3.0, 33.0, 33.0, "b"], ["fill", 188.0, 36.0, 33.0, 33.0, "b"], ["fill", 188.0, 69.0, 33.0, 33.0, "b"], ["fill", 188.0, 102.0, 33.0, 33.0, "b"], ["fill", 188.0, 135.0, 33.0, 33.0, "b"], ["fill", 188.0, 168.0, 33.0, 33.0, "b"], ["fill", 188.0, 201.0, 33.0, 33.0, "b"], ["fill", 188.0, 234.0, 33.0, 33.0, "b"], ["fill", 188.0, 267.0, 33.0, 33.0, "b"], ["fill", 188.0, 300.0, 33.0, 33.0, "b"], ["fill", 221.0, 3.0, 33.0, 33.0, "b"], ["fill", 221.0, 36.0, 33.0, 33.0, "b"], ["fill", 221.0, 69.0, 33.0, 33.0, "b"], ["fill", 221.0, 102.0, 33.0, 33.0, "b"], ["fill", 221.0, 135.0, 33.0, 33.0, "b"], ["fill", 221.0, 168.0, 33.0, 33.0, "b"], ["fill", 221.0, 201.0, 33.0, 33.0, "b"], ["fill", 221.0, 234.0, 33.0, 33.0, "b"], ["fill", 221.0, 267.0, 33.0, 33.0, "b"], ["fill", 221.0, 300.0, 33.0, 33.0, "b"], ["fill", 254.0, 3.0, 33.0, 33.0, "b"], ["fill", 254.0, 36.0, 33.0, 33.0, "b"], ["fill", 254.0, 69.0, 33.0, 33.0, "b"], ["fill", 254.0, 102.0, 33.0, 33.0, "b"], ["fill", 254.0, 135.0, 33.0, 33.0, "b"]]}, {"k": "eq", "rows": ["3/10 < 35/100 < 4/10", "3/10 < 32/100 < 4/10", "3/10 < 39/100 < 4/10"]}]]}
  }
 }

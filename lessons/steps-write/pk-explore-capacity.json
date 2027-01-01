@@ -169,28 +169,20 @@
   }
  },
  "ido-1": {
-  "goal": "We find: how many pine cones the pitcher holds.",
+  "goal": "We find: which holds more.",
   "steps": [
-   "Look at the top. The pitcher is full.",
-   "Count the pine cones. How many?",
-   "So the pitcher holds 5 pine cones."
+   "Look at the cup and the bucket.",
+   "Fill the cup with water.",
+   "Pour it in the bucket. Is it full?",
+   "So the bucket holds more. Circle it."
   ],
-  "why": "The pitcher is full with 5 pine cones in it.",
+  "why": "The water from the cup does not fill the bucket.",
   "say": [
-   "Fill it up. Count.",
-   "The pitcher holds 5 pine cones."
+   "The bucket is not full.",
+   "It holds more."
   ],
-  "answer": "The pitcher holds 5 pine cones.",
-  "pic": {
-   "fp": "1c6mmo6",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, 8, 228, 222], "marks": [["ring", 0, 14, 190, 17]]},
-    {"k": "own", "crop": [-4, 8, 228, 222], "marks": [["t", 60, 188, "1", "k", 28], ["t", 130, 188, "2", "k", 28], ["t", 60, 124, "3", "k", 28], ["t", 130, 124, "4", "k", 28], ["t", 95, 62, "?", "k", 28]]},
-    {"k": "own", "crop": [-4, 8, 228, 222], "marks": [["t", 60, 188, "1", "k", 28], ["t", 130, 188, "2", "k", 28], ["t", 60, 124, "3", "k", 28], ["t", 130, 124, "4", "k", 28], ["t", 95, 62, "5", "b", 36]]}
-   ]
-  }
+  "answer": "The bucket holds more than the cup.",
+  "pic": {"fp": "1wb2uuh", "first": true, "see": [], "write": [{"k": "own", "crop": [-6, -6, 384, 206]}, {"k": "own", "crop": [-6, -6, 384, 206], "marks": [["paint", "M19 72L97 72L97 139L19 139Z", "b"]]}, {"k": "own", "crop": [-6, -6, 384, 206], "marks": [["paint", "M240.5 110L335.9 110L327.1 175.6L249.2 175.6Z", "b"], ["path", "M100 50Q180 -20 262 88M248 80L263 90L265 72", "k"]]}, {"k": "own", "crop": [-6, -6, 384, 206], "marks": [["paint", "M240.5 110L335.9 110L327.1 175.6L249.2 175.6Z", "b"], ["path", "M221 -3h138a14 14 0 0 1 14 14v172a14 14 0 0 1 -14 14h-138a14 14 0 0 1 -14 -14v-172a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "wedo-0": {
   "goal": "We find: how many bricks the pitcher holds.",
@@ -242,32 +234,22 @@
   }
  },
  "wedo-2": {
-  "goal": "We find: which holds more.",
+  "goal": "We find: how many pine cones the pitcher holds.",
   "steps": [
-   "Look at the cup and the bucket.",
-   "Fill the cup with water.",
-   "Pour it in the bucket. Is it full?",
-   "So the bucket holds more. Circle it."
+   "Look at the top. The pitcher is full.",
+   "Count the pine cones. How many?",
+   "So the pitcher holds 5 pine cones."
   ],
-  "why": "The water from the cup does not fill the bucket.",
+  "why": "The pitcher is full with 5 pine cones in it.",
   "say": [
-   "The bucket is not full.",
-   "It holds more."
+   "Fill it up. Count.",
+   "The pitcher holds 5 pine cones."
   ],
-  "answer": "The bucket holds more than the cup.",
-  "pic": {
-   "fp": "1wb2uuh",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -6, 384, 206]},
-    {"k": "own", "crop": [-6, -6, 384, 206], "marks": [["paint", "M19 72L97 72L97 139L19 139Z", "b"]]},
-    {"k": "own", "crop": [-6, -6, 384, 206], "marks": [["paint", "M240.5 110L335.9 110L327.1 175.6L249.2 175.6Z", "b"], ["path", "M100 50Q180 -20 262 88M248 80L263 90L265 72", "k"]]},
-    {"k": "own", "crop": [-6, -6, 384, 206], "marks": [["paint", "M240.5 110L335.9 110L327.1 175.6L249.2 175.6Z", "b"], ["path", "M221 -3h138a14 14 0 0 1 14 14v172a14 14 0 0 1 -14 14h-138a14 14 0 0 1 -14 -14v-172a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The pitcher holds 5 pine cones.",
+  "pic": {"fp": "1c6mmo6", "first": true, "see": [], "write": [{"k": "own", "crop": [-4, 8, 228, 222], "marks": [["ring", 0, 14, 190, 17]]}, {"k": "own", "crop": [-4, 8, 228, 222], "marks": [["t", 60, 188, "1", "k", 28], ["t", 130, 188, "2", "k", 28], ["t", 60, 124, "3", "k", 28], ["t", 130, 124, "4", "k", 28], ["t", 95, 62, "?", "k", 28]]}, {"k": "own", "crop": [-4, 8, 228, 222], "marks": [["t", 60, 188, "1", "k", 28], ["t", 130, 188, "2", "k", 28], ["t", 60, 124, "3", "k", 28], ["t", 130, 124, "4", "k", 28], ["t", 95, 62, "5", "b", 36]]}]}
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "When is the glass full?"},
   "goal": "We find: how to make the glass full.",
   "steps": [
    "Find the top of the glass.",
@@ -392,5 +374,41 @@
     {"k": "own", "crop": [-30, -6, 296, 468], "marks": [["t", 103, 66, "1", "k", 26], ["t", 103, 118, "2", "k", 26], ["t", 68, 298, "1", "k", 26], ["t", 138, 298, "2", "k", 26], ["t", 68, 350, "3", "k", 26], ["t", 138, 350, "4", "k", 26], ["t", 68, 403, "5", "k", 26], ["t", 138, 403, "6", "k", 26], ["path", "M10 192h216a14 14 0 0 1 14 14v236a14 14 0 0 1 -14 14h-216a14 14 0 0 1 -14 -14v-236a14 14 0 0 1 14 -14Z", "b"]], "h": 500}
    ]
   }
+ },
+ "youdo-4": {
+  "asks": {"n": 4, "3": "Which are more: big or small stones?"},
+  "goal": "We find: how to fill a jar with big or small stones.",
+  "steps": [
+   "Draw big stones up to the top: 4.",
+   "Draw small stones up to the top: 9.",
+   "Count the stones in each jar.",
+   "So the jar holds more small stones."
+  ],
+  "why": "Small stones take less space, so more fit.",
+  "say": [
+   "Fill both jars to the top.",
+   "Count the stones.",
+   "The jar holds more small stones."
+  ],
+  "answer": "The jar holds more small stones. Any numbers work. Small stones need more.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M118.5 157a44.5 43.5 0 1 1 89 0a44.5 43.5 0 1 1 -89 0z", "o"], ["paint", "M118.5 65a44.5 43.5 0 1 1 89 0a44.5 43.5 0 1 1 -89 0z", "o"], ["paint", "M210.5 157a44.5 43.5 0 1 1 89 0a44.5 43.5 0 1 1 -89 0z", "o"], ["paint", "M210.5 65a44.5 43.5 0 1 1 89 0a44.5 43.5 0 1 1 -89 0z", "o"]]}, {"k": "own", "marks": [["paint", "M118.5 157a44.5 43.5 0 1 1 89 0a44.5 43.5 0 1 1 -89 0z", "o"], ["paint", "M118.5 65a44.5 43.5 0 1 1 89 0a44.5 43.5 0 1 1 -89 0z", "o"], ["paint", "M210.5 157a44.5 43.5 0 1 1 89 0a44.5 43.5 0 1 1 -89 0z", "o"], ["paint", "M210.5 65a44.5 43.5 0 1 1 89 0a44.5 43.5 0 1 1 -89 0z", "o"], ["paint", "M439.5 172.33a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M439.5 111a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M439.5 49.67a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M500.83 172.33a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M500.83 111a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M500.83 49.67a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M562.17 172.33a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M562.17 111a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M562.17 49.67a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"]]}, {"k": "own", "marks": [["paint", "M118.5 157a44.5 43.5 0 1 1 89 0a44.5 43.5 0 1 1 -89 0z", "o"], ["paint", "M118.5 65a44.5 43.5 0 1 1 89 0a44.5 43.5 0 1 1 -89 0z", "o"], ["paint", "M210.5 157a44.5 43.5 0 1 1 89 0a44.5 43.5 0 1 1 -89 0z", "o"], ["paint", "M210.5 65a44.5 43.5 0 1 1 89 0a44.5 43.5 0 1 1 -89 0z", "o"], ["paint", "M439.5 172.33a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M439.5 111a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M439.5 49.67a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M500.83 172.33a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M500.83 111a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M500.83 49.67a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M562.17 172.33a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M562.17 111a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M562.17 49.67a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["t", 163, 157, "1", "k", 34], ["t", 163, 65, "2", "k", 34], ["t", 255, 157, "3", "k", 34], ["t", 255, 65, "4", "k", 34], ["t", 468.7, 172.3, "1", "k", 34], ["t", 468.7, 111, "2", "k", 34], ["t", 468.7, 49.7, "3", "k", 34], ["t", 530, 172.3, "4", "k", 34], ["t", 530, 111, "5", "k", 34], ["t", 530, 49.7, "6", "k", 34], ["t", 591.3, 172.3, "7", "k", 34], ["t", 591.3, 111, "8", "k", 34], ["t", 591.3, 49.7, "9", "k", 34]]}, {"k": "own", "marks": [["paint", "M118.5 157a44.5 43.5 0 1 1 89 0a44.5 43.5 0 1 1 -89 0z", "o"], ["paint", "M118.5 65a44.5 43.5 0 1 1 89 0a44.5 43.5 0 1 1 -89 0z", "o"], ["paint", "M210.5 157a44.5 43.5 0 1 1 89 0a44.5 43.5 0 1 1 -89 0z", "o"], ["paint", "M210.5 65a44.5 43.5 0 1 1 89 0a44.5 43.5 0 1 1 -89 0z", "o"], ["paint", "M439.5 172.33a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M439.5 111a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M439.5 49.67a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M500.83 172.33a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M500.83 111a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M500.83 49.67a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M562.17 172.33a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M562.17 111a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M562.17 49.67a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"]]}]}
+ },
+ "youdo-5": {
+  "asks": {"n": 4, "1": "How can a pitcher hold more?"},
+  "goal": "We find: how many shells to draw in my pitcher.",
+  "steps": [
+   "Count the shells in this pitcher: 3.",
+   "Draw a pitcher that is taller and wider.",
+   "Draw 6 shells in it.",
+   "So my pitcher holds more: 6 shells."
+  ],
+  "why": "A bigger pitcher has more space inside.",
+  "say": [
+   "This pitcher holds 3 shells.",
+   "Yours holds more.",
+   "My pitcher holds more: 6 shells."
+  ],
+  "answer": "4, 5, 6 or more shells work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["t", 118.9, 151.2, "1", "k", 30], ["t", 118.9, 206.3, "2", "k", 30], ["t", 118.9, 259.5, "3", "k", 30]]}, {"k": "own", "marks": [["path", "M329 28L351 40H515V290H345V54z", "b"], ["path", "M515 80q71.4 0 64.6 75q-8.5 65 -64.6 65", "b"]]}, {"k": "own", "marks": [["path", "M329 28L351 40H515V290H345V54z", "b"], ["path", "M515 80q71.4 0 64.6 75q-8.5 65 -64.6 65", "b"], ["paint", "M387.46 275.08h15.08v8.12h-15.08z", "o"], ["paint", "M395 278.56L371.41 254.27Q395 214.76 418.59 254.27z", "o"], ["paint", "M395 278.56L384.66 247.73", "o"], ["paint", "M395 278.56L395 244.32", "o"], ["paint", "M395 278.56L405.34 247.73", "o"], ["paint", "M387.46 217.08h15.08v8.12h-15.08z", "o"], ["paint", "M395 220.56L371.41 196.27Q395 156.76 418.59 196.27z", "o"], ["paint", "M395 220.56L384.66 189.73", "o"], ["paint", "M395 220.56L395 186.32", "o"], ["paint", "M395 220.56L405.34 189.73", "o"], ["paint", "M387.46 159.08h15.08v8.12h-15.08z", "o"], ["paint", "M395 162.56L371.41 138.27Q395 98.76 418.59 138.27z", "o"], ["paint", "M395 162.56L384.66 131.73", "o"], ["paint", "M395 162.56L395 128.32", "o"], ["paint", "M395 162.56L405.34 131.73", "o"], ["paint", "M457.46 275.08h15.08v8.12h-15.08z", "o"], ["paint", "M465 278.56L441.41 254.27Q465 214.76 488.59 254.27z", "o"], ["paint", "M465 278.56L454.66 247.73", "o"], ["paint", "M465 278.56L465 244.32", "o"], ["paint", "M465 278.56L475.34 247.73", "o"], ["paint", "M457.46 217.08h15.08v8.12h-15.08z", "o"], ["paint", "M465 220.56L441.41 196.27Q465 156.76 488.59 196.27z", "o"], ["paint", "M465 220.56L454.66 189.73", "o"], ["paint", "M465 220.56L465 186.32", "o"], ["paint", "M465 220.56L475.34 189.73", "o"], ["paint", "M457.46 159.08h15.08v8.12h-15.08z", "o"], ["paint", "M465 162.56L441.41 138.27Q465 98.76 488.59 138.27z", "o"], ["paint", "M465 162.56L454.66 131.73", "o"], ["paint", "M465 162.56L465 128.32", "o"], ["paint", "M465 162.56L475.34 131.73", "o"]]}, {"k": "own", "marks": [["path", "M329 28L351 40H515V290H345V54z", "b"], ["path", "M515 80q71.4 0 64.6 75q-8.5 65 -64.6 65", "b"], ["paint", "M387.46 275.08h15.08v8.12h-15.08z", "o"], ["paint", "M395 278.56L371.41 254.27Q395 214.76 418.59 254.27z", "o"], ["paint", "M395 278.56L384.66 247.73", "o"], ["paint", "M395 278.56L395 244.32", "o"], ["paint", "M395 278.56L405.34 247.73", "o"], ["paint", "M387.46 217.08h15.08v8.12h-15.08z", "o"], ["paint", "M395 220.56L371.41 196.27Q395 156.76 418.59 196.27z", "o"], ["paint", "M395 220.56L384.66 189.73", "o"], ["paint", "M395 220.56L395 186.32", "o"], ["paint", "M395 220.56L405.34 189.73", "o"], ["paint", "M387.46 159.08h15.08v8.12h-15.08z", "o"], ["paint", "M395 162.56L371.41 138.27Q395 98.76 418.59 138.27z", "o"], ["paint", "M395 162.56L384.66 131.73", "o"], ["paint", "M395 162.56L395 128.32", "o"], ["paint", "M395 162.56L405.34 131.73", "o"], ["paint", "M457.46 275.08h15.08v8.12h-15.08z", "o"], ["paint", "M465 278.56L441.41 254.27Q465 214.76 488.59 254.27z", "o"], ["paint", "M465 278.56L454.66 247.73", "o"], ["paint", "M465 278.56L465 244.32", "o"], ["paint", "M465 278.56L475.34 247.73", "o"], ["paint", "M457.46 217.08h15.08v8.12h-15.08z", "o"], ["paint", "M465 220.56L441.41 196.27Q465 156.76 488.59 196.27z", "o"], ["paint", "M465 220.56L454.66 189.73", "o"], ["paint", "M465 220.56L465 186.32", "o"], ["paint", "M465 220.56L475.34 189.73", "o"], ["paint", "M457.46 159.08h15.08v8.12h-15.08z", "o"], ["paint", "M465 162.56L441.41 138.27Q465 98.76 488.59 138.27z", "o"], ["paint", "M465 162.56L454.66 131.73", "o"], ["paint", "M465 162.56L465 128.32", "o"], ["paint", "M465 162.56L475.34 131.73", "o"]]}]}
  }
 }

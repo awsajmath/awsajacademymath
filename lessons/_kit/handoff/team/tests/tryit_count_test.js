@@ -4,6 +4,9 @@
    step wrong first ("Not yet", the hint does not say the answer), then right ("Right!"), to the last step. In a move the
    blue dashed place is on top (a tap reaches it) and big, and Check does not pass before the last tap. No page errors, the
    card is not cut off. Rows: lesson, problem, kind. */
+require('./teacher_view.js');
+require('./tools_ready.js');
+const { report } = require('./still_there.js'), GONE = [];      // a tool that its problem does not offer any more is left out and named
 const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/playwright');
 const port = process.argv[2] || 8998, only = process.env.ONLY, [w, h] = (process.env.SIZE || '1366x768').split('x').map(Number);
 const PART = (([i, n]) => (x, j) => !n || j % n === +i)((process.env.SHARD || '').split('/'));   // SHARD=0/4 runs the first of 4 parts
@@ -108,7 +111,8 @@ const SMALL = { rekenrek: w < 900 ? 24 : 40, cube: 40, scale: 40, balance: 40, e
         await p.goto(`http://127.0.0.1:${port}/lessons/${L}/index.html?layout=aplus&bar=simple`); await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready && window.AwsajTK, null, { timeout: 60000 }); cur = L;
       }
       await p.evaluate(q => { const T = AwsajNav.toc, t = (typeof T === 'function' ? T() : T).flatMap(x => x.items).find(i => i.key === q); AwsajPlayer.nav.go(t.slide, t.pick != null ? t.pick : -1); }, Q); await p.waitForTimeout(600);
-      await p.evaluate(k => [...document.querySelectorAll('.gbb')].find(x => x.dataset.k === k).click(), K); await p.waitForTimeout(700);
+      if (!await p.evaluate(k => [...(document.querySelector('.gbest-top[data-best]') || document).querySelectorAll('.gbb')].some(x => x.dataset.k === k), K)) { GONE.push(`${L} ${Q} ${K}`); continue; }
+      await p.evaluate(k => [...(document.querySelector('.gbest-top[data-best]') || document).querySelectorAll('.gbb')].find(x => x.dataset.k === k).click(), K); await p.waitForTimeout(700);
       const C = f => p.evaluate(`(() => { const c = AwsajTK.live().filter(x => x.root.isConnected).pop(); return (${f})(c); })()`);
       const st = () => C(`c => c.tr ? { k: c.tr.k, read: !!c.tr.read, done: !!c.tr.done, bad: !!c.tr.bad, ok: c.tr.ok, move: !!c.tr.move, msg: String(c.tr.msg || ''), slots: c.tr.slots.map(s => ({ a: s.a, opts: s.opts, say: s.say })), t: c.root.querySelector('.dm-t').innerText, n: c.stp.list.length, see: !!(c.s.cm && ['still', 'see'].includes(c.s.cm.t)) } : null`);
       const btn = async s => { const r = await C(`c => { const e = c.root.querySelector('${s}'); if (!e) return null; const r = e.getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]; }`); if (!r) return false; await p.mouse.click(...r); await p.waitForTimeout(70); return true; };
@@ -138,5 +142,6 @@ const SMALL = { rekenrek: w < 900 ? 24 : 40, cube: 40, scale: 40, balance: 40, e
       if (await C(`c => { const d = c.v.dm.getBoundingClientRect(), r = c.root.getBoundingClientRect(); return d.bottom > innerHeight + 2 || d.right > r.right + 2; }`)) er('the card is cut off');
     } catch (e) { er(String(e).slice(0, 160)); cur = ''; }
   }
+  if (!only && !report(GONE, n)) bad++;
   console.log(`${bad ? 'FAILED ' + bad : 'OK'}: ${n} problems, ${moves} moves, ${w}x${h}`); await b.close(); process.exit(bad ? 1 : 0);
 })();

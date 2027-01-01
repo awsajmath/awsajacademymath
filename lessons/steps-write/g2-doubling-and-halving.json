@@ -47,6 +47,7 @@
   "answer": "Half of 6 = 3."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Count on from 10. What do we say for each coin?"},
   "goal": "We find: the total of 10 dh, 10 dh, 5 dh and 1 dh.",
   "steps": [
    "Start with the biggest coin: 10 dh.",
@@ -62,6 +63,7 @@
   "answer": "The total is 26 dirhams."
  },
  "warm-1": {
+  "asks": {"n": 9, "5": "We have 50. What do we say when we add a one?"},
   "goal": "We find: the number the tens and ones show.",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40, 50.",
@@ -92,22 +94,22 @@
   "answer": "16 ÷ 2 = 8."
  },
  "exit-0": {
-  "goal": "We find: double 8.",
+  "goal": "We find: double 8 and half of 20.",
   "steps": [
-   "Double means the same amount again.",
-   "8 and 8 more: 8 + 8 = 16.",
-   "2 groups of 8: 8 × 2 = 16.",
-   "So double 8 is 16. 8 + 8 = 16 and 8 × 2 = 16."
+   "Double 8 means 8 and 8 again.",
+   "8 + 8 = 16, so 8 × 2 = 16.",
+   "Half of 20 means 2 equal parts.",
+   "Share 20 into 2 parts. Each part has 10: 20 ÷ 2 = 10.",
+   "So 8 × 2 = 16 and 20 ÷ 2 = 10."
   ],
-  "why": "8 and 8 more make 16.",
+  "why": "Double puts the same amount again. Half makes 2 equal parts.",
   "say": [
-   "8 + 8 = 16.",
-   "8 × 2 = 16.",
-   "Double 8 is 16."
+   "Double 8 is 16.",
+   "Half of 20 is 10."
   ],
-  "answer": "8 + 8 = 16, 8 × 2 = 16, double 8 = 16.",
-  "note": "Empty Exit answer key; the answer is from the guide.",
-  "keep": [{"k": "gk", "p": [["row", ["tf", 8, 0], ["t", "and 8 again", "n", 28]]]}, {"k": "gk", "p": [["row", ["tf", 8, 0], ["tf", 0, 8]], ["eq", "8 + 8 = 16", 40]]}, [{"k": "grp", "n": 2, "each": 8}, {"k": "eq", "rows": ["8 × 2 = 16"]}], {"k": "gk", "p": [["row", ["tf", 8, 0], ["tf", 0, 8]], ["eq", "8 + 8 = 16", 36], ["eq", "8 × 2 = 16", 36], ["eq", "double 8 = {b:16}", 36]]}]
+  "answer": "8 × 2 = 16 and 20 ÷ 2 = 10.",
+  "keep": [{"k": "gk", "p": [["row", ["tf", 8, 0], ["t", "and 8 again", "n", 28]]]}, {"k": "gk", "p": [["row", ["tf", 8, 0], ["tf", 0, 8]], ["eq", "8 × 2 = 16", 40]]}, {"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0]], ["t", "20 counters", "k", 28]]}, [{"k": "grp", "n": 2, "each": 10}, {"k": "eq", "rows": ["20 ÷ 2 = 10"]}], {"k": "eq", "rows": ["8 × 2 = 16", "20 ÷ 2 = 10"]}],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: half of 10.",
@@ -203,6 +205,7 @@
   "answer": "14 ÷ 2 = 7. Half of 4 = 2."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",
@@ -286,23 +289,24 @@
   "keep": [0, {"k": "gk", "p": [["row", ["b10", 0, 3, 0], ["b10", 0, 0, 0, {"a": [0, 3, 0]}]], ["t", "6 tens in 2 equal groups", "k", 26]]}, 2, {"k": "gk", "p": [["eq", "{r:20} + {b:20} = [40]", 38], ["eq", "half of 60 = [30]", 38], ["eq", "{r:50} + {b:50} = [100]", 38]]}]
  },
  "youdo-7": {
-  "goal": "We find: the 3 missing numbers.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Double ☐ = 10. Share 10 dots into 2 equal parts. Count 1 part.",
-   "Halve ☐ = 10. Both halves are 10. Count 10 dots and 10 more.",
-   "Double ☐ = 20. Share 20 dots into 2 equal parts. Count 1 part.",
-   "So the missing numbers are 5, 20 and 10."
+   "Start at the end: 3.",
+   "Double 3 = 6.",
+   "Double 6 = 12.",
+   "So half of 12 is 6, and half of 6 is 3. There are other ways too."
   ],
-  "why": "Double and halve undo each other. Share into 2 equal parts to undo a double. Put 2 equal halves together to undo a halve.",
+  "why": "Doubling undoes halving.",
   "say": [
-   "Share into 2 equal parts.",
-   "2 halves make the whole.",
-   "5, 20 and 10."
+   "Half of 12 is 6.",
+   "Half of 6 is 3.",
+   "12 → 6 → 3"
   ],
-  "answer": "5, 20 and 10. Double 5 = 10. Halve 20 = 10. Double 10 = 20.",
-  "keep": [0, 1, 2, {"k": "gk", "p": [["eq", "double [5] = 10", 38], ["eq", "half of [20] = 10", 38], ["eq", "double [10] = 20", 38]]}]
+  "answer": "12 → 6 → 3 · 20 → 10 → 5. The first number is in the 4s: 4, 8, 12, 16.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? → ? → 3"]}]], "write": [{"k": "eq", "rows": ["? → ? → 3"]}, {"k": "eq", "rows": ["? → 6 → 3"]}, {"k": "eq", "rows": ["12 → 6 → 3"]}, {"k": "eq", "rows": ["12 → 6 → 3", "20 → 10 → 5"]}]}
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "One part has 4 and one has 3. Are they the same?"},
   "goal": "We decide: are the 2 parts equal?",
   "steps": [
    "Count the first part. It has 4.",
@@ -417,5 +421,22 @@
    ]
   },
   "fill": ["8"]
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Double 5 = 10. That is not more than 10.",
+   "Double 6 = 12. This works.",
+   "Double 9 = 18 works. Double 10 = 20 is too big.",
+   "So the numbers are 6, 7, 8 and 9."
+  ],
+  "why": "Double means add the number to itself.",
+  "say": [
+   "Double 6 is 12.",
+   "The numbers are 6,",
+   "7, 8 and 9."
+  ],
+  "answer": "6, 7, 8 and 9.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 2"]}]], "write": [{"k": "eq", "rows": ["? × 2"]}, {"k": "eq", "rows": ["? × 2"]}, {"k": "eq", "rows": ["? × 2"]}, {"k": "eq", "rows": ["6 × 2", "7 × 2", "8 × 2", "9 × 2"]}]}
  }
 }

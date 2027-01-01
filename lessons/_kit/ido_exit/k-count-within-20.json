@@ -1,0 +1,301 @@
+{
+ "id": "K_Count_within_20",
+ "module": "k_count_within_20",
+ "gap": "The Exit fills in the missing numbers on a track. The only I Do counts counters and has no track.",
+ "new": {
+  "ido-0": {
+   "show": {
+    "v": [],
+    "at": {
+     "34": "11",
+     "35": "12",
+     "36": "13"
+    }
+   },
+   "item": "dict(wide=True, prompt=\"Count the counters. Start at 10. Fill in the track.\", svg=stack_svgs(frames20(13, cell=40), T([10, None, None, None]), gap=22), work=AN(fr(\"10 and 3 more is {B}.\"), \"13\"), a=\"The track is 11, 12, 13. 10 and 3 more is 13.\", notes=\"The full frame is 10. Count on 1 for each counter: 11, 12, 13. Write each number in the track.\")",
+   "g": {
+    "intro": "In this problem we count 13 counters and fill in a track.",
+    "teach": "The full frame is 10. Count on 1 for each counter: 11, 12, 13. Each box on the track is 1 more.",
+    "how": [
+     "Point to the full frame: “10.”",
+     "Touch the next counter. Say 11. Write 11.",
+     "Do it again: 12, then 13.",
+     "Say: “10 and 3 more is 13.”"
+    ],
+    "say": "The full frame is *10*. / I count on. | [11], [12], [13]. | 10 and 3 more / is [13].",
+    "tier": "Smaller: 10 and 1 more first: 11. Write it in the track. Then 12 and 13.",
+    "watch": "Writing 31. Response: “Thirteen: 1 ten and 3 ones. Write the 1 first.”",
+    "concrete": [
+     "Fill 1 ten frame with 10 counters.",
+     "Put 3 counters on a second frame.",
+     "Touch each counter. Put down number cards 11, 12, 13."
+    ],
+    "visual": [
+     "Point to the full frame: 10. Point to 10 on the track.",
+     "Point to 1 more counter, then to the next box.",
+     "Write 11, 12, 13. Write the 1 first."
+    ],
+    "words": "I do not count from 1. I start at 10. 1 more counter, 1 more box.",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 10,
+      "count2": 3,
+      "frames": 2
+     },
+     {
+      "k": "numbertrack",
+      "from": 10,
+      "to": 14,
+      "marker": 10
+     },
+     {
+      "k": "rekenrek",
+      "beads": 20,
+      "show": 13
+     }
+    ]
+   },
+   "g3": {
+    "say": "The full frame is 10. I count on and fill in the track.",
+    "ask": "What comes after 10?",
+    "right": "11, 12, 13. 10 and 3 more is 13.",
+    "mistake": "Writes 31: writes the 3 first."
+   },
+   "steps": {
+    "goal": "We find: the missing numbers. 10, ?, ?, ?",
+    "steps": [
+     "The full frame is 10. Start at 10.",
+     "1 more counter: 11. Write 11.",
+     "1 more: 12. Write 12.",
+     "1 more: 13. Write 13.",
+     "So the track is 10, 11, 12, 13. 10 and 3 more is 13."
+    ],
+    "why": "Each counter is 1 more. Each box on the track is 1 more.",
+    "say": [
+     "The full frame is 10.",
+     "I count on: 11, 12, 13.",
+     "10 and 3 more is 13."
+    ],
+    "answer": "The missing numbers are 11, 12 and 13. 10 and 3 more is 13.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        10,
+        3
+       ],
+       [
+        "trk",
+        [
+         "10",
+         "?",
+         "?",
+         "?"
+        ],
+        {
+         "per": 4
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        10,
+        3
+       ],
+       [
+        "trk",
+        [
+         "10",
+         "11",
+         "?",
+         "?"
+        ],
+        {
+         "per": 4,
+         "now": 1
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        10,
+        3
+       ],
+       [
+        "trk",
+        [
+         "10",
+         "11",
+         "12",
+         "?"
+        ],
+        {
+         "per": 4,
+         "now": 2
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        10,
+        3
+       ],
+       [
+        "trk",
+        [
+         "10",
+         "11",
+         "12",
+         "13"
+        ],
+        {
+         "per": 4,
+         "now": 3
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "tf",
+        10,
+        3
+       ],
+       [
+        "trk",
+        [
+         "10",
+         "11",
+         "12",
+         "13"
+        ],
+        {
+         "per": 4
+        }
+       ],
+       [
+        "eq",
+        "10 and 3 more is 13",
+        34
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Fill 1 ten frame. Put 3 counters in the next frame.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          10,
+          3
+         ]
+        ]
+       }
+      ],
+      [
+       "The full frame is 10. Put down number card 10.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          10,
+          3
+         ],
+         [
+          "trk",
+          [
+           "10",
+           "?",
+           "?",
+           "?"
+          ],
+          {
+           "per": 4
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Point to the full frame. Point to 10 on the track.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          10,
+          3
+         ],
+         [
+          "trk",
+          [
+           "10",
+           "?",
+           "?",
+           "?"
+          ],
+          {
+           "per": 4
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Each counter is 1 more. Each box is 1 more. What comes after 10?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          10,
+          3
+         ],
+         [
+          "trk",
+          [
+           "10",
+           "?",
+           "?",
+           "?"
+          ],
+          {
+           "per": 4,
+           "now": 1
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "2 ten frames, 13 counters, number cards 10 to 13"
+  }
+ }
+}

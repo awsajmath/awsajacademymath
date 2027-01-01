@@ -1,0 +1,32 @@
+{
+ "How far does the car go in 4 hours?": [
+  "كم تسير السيارة في 4 ساعات؟",
+  0,
+  8019,
+  "b4ef185210"
+ ],
+ "A mat is 5 6 m long and 1 2 m wide. Find its area.": [
+  "طول البساط 5/6 متر وعرضه 1/2 متر. أوجد مساحة البساط.",
+  8019,
+  16317,
+  "cf85ed2cd0"
+ ],
+ "How much does the plant grow from week 2 to week 5?": [
+  "كم يزيد طول النبتة من الأسبوع 2 إلى الأسبوع 5؟",
+  24336,
+  17838,
+  "08e98d7ad6"
+ ],
+ "A hall is 108 feet long. How many yards is that?": [
+  "طول القاعة 108 أقدام. كم ياردة طول القاعة؟",
+  42174,
+  11878,
+  "ddc6183089"
+ ],
+ "A farm packs 648 eggs in 27 equal trays. How many eggs are in each tray?": [
+  "تضع المزرعة 648 بيضة في 27 طبقا بالتساوي. كم بيضة في كل طبق؟",
+  54052,
+  25385,
+  "482b18133c"
+ ]
+}

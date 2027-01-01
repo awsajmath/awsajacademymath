@@ -128,25 +128,25 @@
   "answer": "There are 4 boxes with 6 eggs in each, so 4 × 6 = 24."
  },
  "ido-1": {
-  "goal": "We find: 9 × 3, then double it to find 9 × 6.",
+  "goal": "We find: 9 × 3, 9 × 6 and 54 ÷ 6.",
   "steps": [
-   "Find 9 × 3. Count in 3s, 9 times.",
-   "3, 6, 9, 12, 15, 18, 21, 24, 27.",
-   "9 × 3 = 27.",
-   "6 is double 3, so we double 27.",
-   "27 + 27 = 54.",
-   "So 9 × 3 = 27 and 9 × 6 = 54."
+   "Count in 3s, 9 times: 9 × 3 = 27.",
+   "6 is double 3, so double 27.",
+   "27 + 27 = 54, so 9 × 6 = 54.",
+   "54 ÷ 6: how many rows of 6 make 54?",
+   "So 9 × 3 = 27, 9 × 6 = 54 and 54 ÷ 6 = 9."
   ],
-  "why": "6 is double 3, so 9 × 6 is double 27: 54.",
+  "why": "9 groups of 6 make 54, so 54 ÷ 6 = 9.",
   "say": [
-   "9 × 3 = 27.",
-   "6 is double 3.",
-   "27 + 27 = 54.",
-   "9 × 6 = 54."
+   "9 × 3 = 27. Double it.",
+   "9 × 6 = 54.",
+   "54 ÷ 6 = 9."
   ],
-  "answer": "9 × 3 = 27 and 9 × 6 = 54."
+  "answer": "9 × 3 = 27, 9 × 6 = 54 and 54 ÷ 6 = 9.",
+  "keep": [[{"k": "arr", "r": 9, "c": 3, "as": "dot", "side": "9", "top": "3"}, {"k": "gk", "p": [["eq", "9 × 3 = 27", 36]]}], [{"k": "bar", "rows": [{"parts": [[27, "27", "r"], [27, "27", "b"]], "top": "?"}]}, {"k": "gk", "p": [["eq", "27 + 27 = [?]", 36]]}], [{"k": "bar", "rows": [{"parts": [[27, "27", "r"], [27, "27", "b"]], "top": "54"}]}, {"k": "gk", "p": [["eq", "9 × 6 = 54", 36]]}], [{"k": "arr", "r": 9, "c": 6, "as": "dot", "side": "?", "top": "6"}, {"k": "gk", "p": [["eq", "54 ÷ 6 = [?]", 36]]}], {"k": "gk", "p": [["eq", "9 × 3 = {b:27}", 44], ["eq", "9 × 6 = {b:54}", 44], ["eq", "54 ÷ 6 = {b:9}", 44]]}]
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "All 24 are shared. How many are in each group?"},
   "goal": "We find: how many in each group?",
   "steps": [
    "We have 24 strawberries and 6 equal groups.",
@@ -165,6 +165,7 @@
   "answer": "There are 4 in each group, so 24 ÷ 6 = 4."
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "We know 6 × 7 = 42. Which divide facts go with it?"},
   "goal": "We find: the 4 facts in the fact family for the array.",
   "steps": [
    "Count the rows: 6. Count in each row: 7.",
@@ -183,6 +184,7 @@
   "answer": "6 × 7 = 42, 7 × 6 = 42, 42 ÷ 6 = 7, 42 ÷ 7 = 6."
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "Is 6 shared into 42 also 7?"},
   "goal": "We decide: true or false, for each one.",
   "steps": [
    "Check 3 × 6 = 6 × 3. Turn the array.",
@@ -218,6 +220,7 @@
   "answer": "5 × 6 = 30."
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "How many rings of 6 make 30?"},
   "goal": "We find: how many bags?",
   "steps": [
    "30 apples. 6 go in each bag.",
@@ -253,6 +256,7 @@
   "answer": "7 × 6 = 42."
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "We know 4 × 6. What is it when we turn it?"},
   "goal": "We find: the 4 facts for the array.",
   "steps": [
    "Count the rows: 4. In each row: 6.",
@@ -271,6 +275,7 @@
   "answer": "4 × 6 = 24, 6 × 4 = 24, 24 ÷ 4 = 6, 24 ÷ 6 = 4."
  },
  "youdo-4": {
+  "asks": {"n": 5, "1": "How can 8 × 3 help us find 8 × 6?"},
   "goal": "We find: which is 8 × 6? Then we circle it.",
   "steps": [
    "We know 8 × 3 = 24.",
@@ -289,6 +294,7 @@
   "answer": "8 × 6 = 48, so we circle c) 48."
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "10 rows make 60. How many more rows make 66?"},
   "goal": "We find: how many rows?",
   "steps": [
    "66 children. 6 sit in each row.",
@@ -307,21 +313,23 @@
   "answer": "There are 11 rows."
  },
  "youdo-6": {
-  "goal": "We find: how long are the 2 ribbons together?",
+  "asks": {"n": 4, "2": "Which numbers come next, up to 50?"},
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Red is 6 cm. Blue is 7 times as long.",
-   "Blue: 7 × 6. Count in 6s, 7 times.",
-   "6, 12, 18, 24, 30, 36, 42. Blue is 42 cm.",
-   "Together: 42 + 6 = 48.",
-   "So blue is 42 cm. The 2 ribbons are 48 cm together."
+   "Count in 6s: 6, 12, 18, 24.",
+   "24 is the first number after 20.",
+   "Keep going: 30, 36, 42, 48.",
+   "So Sara has 24, 30, 36, 42 or 48 eggs."
   ],
-  "why": "Blue is 7 × 6 = 42 cm, and 42 + 6 = 48 cm.",
+  "why": "Full boxes make multiples of 6.",
   "say": [
-   "Blue is 7 times 6 cm.",
-   "7 × 6 = 42.",
-   "42 + 6 = 48."
+   "Count in 6s.",
+   "Stop before 50.",
+   "Sara has 24, 30,",
+   "36, 42 or 48 eggs."
   ],
-  "answer": "Blue is 42 cm, and the 2 ribbons are 48 cm together."
+  "answer": "24, 30, 36, 42 and 48.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? eggs"]}]], "write": [{"k": "eq", "rows": ["? eggs"]}, {"k": "eq", "rows": ["? eggs"]}, {"k": "eq", "rows": ["? eggs"]}, {"k": "eq", "rows": ["24 eggs", "30 eggs", "36 eggs", "42 eggs", "48 eggs"]}]}
  },
  "youdo-7": {
   "goal": "We decide: why is Jaber wrong?",
@@ -375,5 +383,23 @@
    "60 ÷ 6 = 10."
   ],
   "answer": "60 ÷ 6 = 10."
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a 3s fact: 7 × 3 = 21.",
+   "6 is double 3.",
+   "Double 21 is 42.",
+   "So 7 × 6 = 42. There are other ways too."
+  ],
+  "why": "6 is 2 groups of 3.",
+  "say": [
+   "6 is double 3,",
+   "so the answer doubles.",
+   "7 × 3 = 21,",
+   "so 7 × 6 = 42"
+  ],
+  "answer": "7 × 3 = 21, so 7 × 6 = 42 · 4 × 3 = 12, so 4 × 6 = 24. Check: the second answer is double the first.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["7 × 3 = 21, so 7 × 6 = ?"]}]], "write": [{"k": "eq", "rows": ["7 × 3 = 21, so 7 × 6 = ?"]}, {"k": "eq", "rows": ["7 × 3 = 21, so 7 × 6 = ?"]}, {"k": "eq", "rows": ["7 × 3 = 21, so 7 × 6 = 42"]}, {"k": "eq", "rows": ["7 × 3 = 21, so 7 × 6 = 42", "4 × 3 = 12, so 4 × 6 = 24"]}]}
  }
 }

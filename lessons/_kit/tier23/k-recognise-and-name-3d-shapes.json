@@ -1,10 +1,10 @@
 {
  "slug": "k-recognise-and-name-3d-shapes",
  "lines": {
-  "1725cf4be3": "Smaller: 1 + 1 and 2 + 1 on fingers first. Then 3 + 2.",
+  "287b7ee87d": "Smaller: count back 5, 4, then the next. Then 20, 19, and the next.",
+  "9113e2a079": "Give the first step: the top row is 5 is written. Student counts on the bottom row.",
   "ce253db70a": "Act it out: hold a hand above your head, then below. Then find the shape above the circle.",
   "72be09f1dd": "Choice of 2: show only the full glass and the empty glass. Ask, which is full?",
-  "2b8174e734": "Smaller: 3 take away 1 on fingers first. Then 5 take away 2.",
   "330e4b12a5": "Choice of 2: show only the circle and one shape with corners. Ask, which is round?",
   "63f319fa3a": "Act it out: hold a real cube and a paper square. Ask, which can stand up on its own?",
   "af395ee59f": "Act it out: roll a ball and push a cube on the table. Ask, which one rolls?",
@@ -25,6 +25,11 @@
   "f6e65a6590": "Pair it: hold a real dice, then this shape. Ask, are all the faces squares?",
   "f535ae4501": "Fewer: one clue first. Ask, which ones roll? Then ask, which has 2 flat faces?",
   "9d1281fcc7": "Pair it: hold a real dice, then a real box. Ask, are all the faces squares?",
-  "205ba0c52d": "Fewer: do A and B only first. Ask, can I hold it? Then C and D."
+  "205ba0c52d": "Fewer: do A and B only first. Ask, can I hold it? Then C and D.",
+  "adbf2b37da": "Act it out: hold a real can. Touch the 2 flat circles. Then find the cylinders.",
+  "8beee9b9fb": "Do 1 way together. Then the student makes a different one.",
+  "be9d3b36ce": "Do 1 way together. Then the student makes a different one.",
+  "73f402189e": "Fewer: match only the cone and the cylinder first.",
+  "0eabf23583": "Find the cone first. Then find the pyramid."
  }
 }

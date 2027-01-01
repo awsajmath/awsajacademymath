@@ -24,6 +24,7 @@
   "57e1776b4a": "Give the first step: the first box is 0, 8 − 8 = 0. Student fills 24 and 32.",
   "57b38bd520": "Prerequisite first: even or odd? Say it for 44, 48, 47. Then answer.",
   "be62fae4d2": "Choice of 2: show only 6 and 16. Ask, which is 8 × a number?",
-  "2f2a524506": "Pair it: is 30 a multiple of 3 and 5? Is 30 a multiple of 2 and 10?"
+  "2f2a524506": "Pair it: is 30 a multiple of 3 and 5? Is 30 a multiple of 2 and 10?",
+  "efbb5d30c7": "Smaller: count 2 rows of 5 first (5, 10). Then all 4 rows."
  }
 }

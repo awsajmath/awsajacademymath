@@ -339,7 +339,7 @@ L["warm4_guides"] = [
         tier2="Base 10 on a place value chart.", watch="Writing 8,133. Response: “Only 1 digit in each place. Exchange.”",
         tools=[{"k": "column", "op": "+", "a": 347, "b": 586}],
         support=_sup(["Build 347 and 586 with base 10.", "13 ones: swap 10 for 1 ten.", "13 tens: swap 10 for 1 hundred. Count: 933."],
-                     ["Number line: 347, jump 500 to 847, jump 80 to 927, jump 6 to 933."], "“10 ones make 1 ten. 10 tens make 1 hundred.”",
+                     ["Number line: 347, jump 6 to 353, jump 80 to 433, jump 500 to 933."], "“10 ones make 1 ten. 10 tens make 1 hundred.”",
                      [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 347},
                       {"k": "numberline", "from": 300, "to": 950, "step": 50, "open": True, "jumps": [[347, 847, "+500"], [847, 927, "+80"], [927, 933, "+6"]]}])),
     _gd(intro="In this box we count the right angles in a rectangle.", steps=["Find each corner.", "Check it with a square corner card.", "4 right angles. Write 4."],

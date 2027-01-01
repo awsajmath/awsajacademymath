@@ -1,0 +1,4199 @@
+{
+ "g1-describe-movement": [
+  {
+   "q": "pre-0",
+   "pre": "planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“The circle is on the left of the square.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "ask": "word",
+      "items": [
+       "circle",
+       "square",
+       ""
+      ],
+      "thing": "circle",
+      "of": "square",
+      "boxes": true
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "g1-describe-movement-and-turns": [
+  {
+   "q": "warm-1",
+   "pre": "t;], [1, 0, &quot;tree&quot;]]}]\"></div><h5>Teacher words</h5><p>“The star is left of the tree.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "ask": "word",
+      "items": [
+       "star",
+       "",
+       "tree"
+      ],
+      "thing": "star",
+      "of": "tree",
+      "boxes": true
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "g1-equal-and-unequal-parts": [
+  {
+   "q": "colors-27dec wedo-2",
+   "pre": ">Lay the parts on top of each other: they match.</li><li>Count the parts: 3.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;circle&quot;, &quot;parts&quot;: 3}]\"></div><h5>Visual</h5><ol><li>Put a dot in each part of the circle on the slide.</li><li>Count the dots: 3.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;circle&quot;, &quot;parts&quot;: 3}]\"></div><h5>Teacher words</h5><p>“Same size first. Then count: 3 equal parts.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 3
+     },
+     "new": {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 3
+     },
+     "why": "the slide's shape is a circle"
+    }
+   ]
+  },
+  {
+   "q": "colors-27dec exit-0",
+   "pre": "i>Fold a paper square so the 2 parts match.</li><li>Open it.</li><li>Draw on the fold.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;folds&quot;: [&quot;half&quot;]}]\"></div><h5>Visual</h5><ol><li>Draw 1 line on the square on the slide.</li><li>Check that the 2 parts are the same size.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 4, &quot;rows&quot;: 4}]\"></div><h5>Teacher words</h5><p>“Fold it. Do the 2 parts fit?”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, ",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 2
+     },
+     "new": {
+      "k": "partition",
+      "shape": "square",
+      "parts": 2
+     },
+     "why": "the slide's shape is a square"
+    },
+    {
+     "old": {
+      "k": "paperfold",
+      "shape": "strip",
+      "parts": 2
+     },
+     "new": {
+      "k": "paperfold",
+      "shape": "square",
+      "parts": 2
+     },
+     "why": "the slide's shape is a square"
+    }
+   ]
+  }
+ ],
+ "g1-find-a-half": [
+  {
+   "q": "colors-27dec pre-0",
+   "pre": "i><li>Compare it with the slide circle.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;strip&quot;, &quot;folds&quot;: [&quot;half&quot;], &quot;shade&quot;: 1}]\"></div><h5>Visual</h5><ol><li>Point to the circle on the slide.</li><li>Count the equal parts.</li><li>Count the shaded parts.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;den&quot;: 2, &quot;k&quot;: &quot;fractioncircles&quot;, &quot;shaded&quot;: 1}]\"></div><h5>Teacher words</h5><p>“2 equal parts. 1 is shaded: 1 half.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 2,
+      "shade": 1
+     },
+     "new": {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 2,
+      "shade": 1
+     },
+     "why": "the slide's shape is a circle"
+    }
+   ]
+  },
+  {
+   "q": "colors-27dec wedo-3",
+   "pre": "hade the same part as the slide.</li><li>Count the equal parts.</li><li>Count the shaded parts.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 1}]\"></div><h5>Visual</h5><ol><li>Point to the circle on the slide.</li><li>Count the equal parts.</li><li>Count the shaded parts.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 1}]\"></div><h5>Teacher words</h5><p>“1 of 2 equal parts is 1 half.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 2,
+      "shade": 1
+     },
+     "new": {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 2,
+      "shade": 1
+     },
+     "why": "the slide's shape is a circle"
+    }
+   ]
+  }
+ ],
+ "g1-find-a-quarter": [
+  {
+   "q": "colors-27dec pre-1",
+   "pre": "<div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;folds&quot;: [&quot;half&quot;, &quot;half&quot;], &quot;k&quot;: &quot;paperfold&quot;, &quot;shade&quot;: 1, &quot;shape&quot;: &quot;square&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the square on the slide.</li><li>Count the equal parts.</li><li>Count the shaded parts.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;parts&quot;: 4, &quot;shade&quot;: 1, &quot;shape&quot;: &quot;square&quot;}]\"></div><h5>Teacher words</h5><p>“1 of 4 equal parts is a fourth.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 4,
+      "shade": 1
+     },
+     "new": {
+      "k": "partition",
+      "shape": "square",
+      "parts": 4,
+      "shade": 1
+     },
+     "why": "the slide's shape is a square"
+    },
+    {
+     "old": {
+      "k": "paperfold",
+      "shape": "strip",
+      "parts": 4,
+      "shade": 1
+     },
+     "new": {
+      "k": "paperfold",
+      "shape": "square",
+      "parts": 4,
+      "shade": 1
+     },
+     "why": "the slide's shape is a square"
+    }
+   ]
+  }
+ ],
+ "g1-language-of-position": [
+  {
+   "q": "youdo-4",
+   "pre": ";cat&quot;}]\"></div><h5>Teacher words</h5><p>“Below means lower down. Behind means at the back.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cat",
+      "base": "table",
+      "show": [
+       "under"
+      ],
+      "want": "under",
+      "word": "below",
+      "or": [
+       "below",
+       "behind"
+      ]
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "pre-1",
+   "pre": "quot;: &quot;cat&quot;}]\"></div><h5>Teacher words</h5><p>“Under means lower than the table top.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cat",
+      "base": "table",
+      "show": [
+       "under"
+      ],
+      "want": "under",
+      "or": [
+       "on",
+       "under"
+      ]
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "eacher words</h5><p>“Higher up is above. Lower down is below. The triangle is above the square.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "cup"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "triangle",
+      "top": "triangle",
+      "bottom": "square"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "ido-2",
+   "pre": "iv><h5>Teacher words</h5><p>“Between needs 2 things. The car is between the cup and the bucket.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to 2 wor",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "car"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "items": [
+       "cup",
+       "car",
+       "bucket"
+      ],
+      "boxes": true,
+      "ask": "between",
+      "of": "car"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "5>Teacher words</h5><p>“Left and right are from our hands. The cat is to the right of the frog.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "items": [
+       "dog",
+       "frog",
+       "cat"
+      ],
+      "boxes": true,
+      "ask": "right",
+      "of": "frog"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "><h5>Teacher words</h5><p>“Higher up is above. Lower down is below. The book is above the ball.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "above"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "book",
+      "top": "book",
+      "bottom": "ball"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "5>Teacher words</h5><p>“Left and right are from our hands. The pear is to the left of the ball.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "apple",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "items": [
+       "pear",
+       "ball"
+      ],
+      "boxes": true,
+      "ask": "right",
+      "of": "ball",
+      "thing": "pear",
+      "claim": "right",
+      "who": "Reem"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": ">Teacher words</h5><p>“Left and right are from our hands. The apple is to the left of the ball.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "apple",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "items": [
+       "apple",
+       "ball",
+       "car"
+      ],
+      "boxes": true,
+      "ask": "left",
+      "of": "ball"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "div><h5>Teacher words</h5><p>“Between needs 2 things. The bird is between the cat and the frog.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "items": [
+       "cat",
+       "bird",
+       "frog"
+      ],
+      "boxes": true,
+      "ask": "between",
+      "of": "bird",
+      "find": 1
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "g1-make-tally-charts": [
+  {
+   "q": "colors-27dec warm-1",
+   "pre": "ete (hands-on)</h5><ol><li>Fold a paper circle in half.</li><li>Open it: 2 equal parts.</li><li>Color 1: 1 half.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 1}]\"></div><h5>Visual</h5><ol><li>Point to the circle: 2 equal parts.</li><li>Point to the 1 shaded part: 1 half.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 1}]\"></div><h5>Teacher words</h5><p>“A half is 1 of 2 equal parts.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 2,
+      "shade": 1
+     },
+     "new": {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 2,
+      "shade": 1
+     },
+     "why": "the slide's shape is a circle"
+    }
+   ]
+  }
+ ],
+ "g1-o-clock-and-half-past": [
+  {
+   "q": "colors-27dec warm-1",
+   "pre": "l parts.</li><li>Color 1 part: 1 quarter.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;circle&quot;, &quot;parts&quot;: 4, &quot;shade&quot;: 1}]\"></div><h5>Visual</h5><ol><li>Point to the circle in box 2.</li><li>Count the 4 equal parts.</li><li>Point to the 1 blue part: 1 quarter.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}]\"></div><h5>Teacher words</h5><p>“4 equal parts. 1 is shaded: 1 quarter.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 4,
+      "shade": 1
+     },
+     "new": {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 4,
+      "shade": 1
+     },
+     "why": "the slide's shape is a circle"
+    }
+   ]
+  }
+ ],
+ "g1-order-lengths-and-heights": [
+  {
+   "q": "colors-27dec warm-3",
+   "pre": ">Color 1 part: 1 half.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;circle&quot;, &quot;parts&quot;: 2, &quot;shade&quot;: 1}]\"></div><h5>Visual</h5><ol><li>Point to the circle in box 4.</li><li>Point to the line down the middle: 2 equal parts.</li><li>Point to the 1 blue part: 1 half.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 1}]\"></div><h5>Teacher words</h5><p>“2 equal parts. 1 is shaded: 1 half.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 2,
+      "shade": 1
+     },
+     "new": {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 2,
+      "shade": 1
+     },
+     "why": "the slide's shape is a circle"
+    }
+   ]
+  }
+ ],
+ "g1-recognise-a-half": [
+  {
+   "q": "colors-27dec pre-1",
+   "pre": "details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;circle&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 0}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Cut out a paper circle like the picture.</li><li>Cut it on the line.</li><li>Count the parts.</li></ol><h5>Visual</h5><ol><li>Point to each part of the circle.</li><li>Number each part.</li></ol><h5>Teacher words</h5><p>“2 equal parts.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 2
+     },
+     "new": {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 2
+     },
+     "why": "the slide's shape is a circle"
+    }
+   ]
+  },
+  {
+   "q": "colors-27dec ido-0",
+   "pre": "he 2 parts match exactly: equal.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;circle&quot;, &quot;parts&quot;: 2, &quot;shade&quot;: 1}]\"></div><h5>Visual</h5><ol><li>Point to the 2 parts of the circle.</li><li>Look: the parts are the same size.</li><li>Point to the 1 blue part: one half.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 1}]\"></div><h5>Teacher words</h5><p>“2 equal parts, 1 shaded: 1 half.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 2,
+      "shade": 1
+     },
+     "new": {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 2,
+      "shade": 1
+     },
+     "why": "the slide's shape is a circle"
+    }
+   ]
+  },
+  {
+   "q": "colors-27dec wedo-1",
+   "pre": "ld a paper square on the line.</li><li>The parts match.</li><li>Color 1 part.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;parts&quot;: 2}]\"></div><h5>Visual</h5><ol><li>Point to the line on the square.</li><li>Point to the 2 equal parts.</li><li>Shade 1 part.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;parts&quot;: 2}]\"></div><h5>Teacher words</h5><p>“Color 1 of the 2 equal parts.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, ",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 2,
+      "shade": 1
+     },
+     "new": {
+      "k": "partition",
+      "shape": "square",
+      "parts": 2,
+      "shade": 1
+     },
+     "why": "the slide's shape is a square"
+    },
+    {
+     "old": {
+      "k": "paperfold",
+      "shape": "strip",
+      "parts": 2,
+      "shade": 1
+     },
+     "new": {
+      "k": "paperfold",
+      "shape": "square",
+      "parts": 2,
+      "shade": 1
+     },
+     "why": "the slide's shape is a square"
+    }
+   ]
+  },
+  {
+   "q": "colors-27dec youdo-3",
+   "pre": "<li>Count the equal parts.</li><li>Count the colored parts.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;parts&quot;: 2, &quot;shade&quot;: 1, &quot;shape&quot;: &quot;circle&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the 2 parts of the circle.</li><li>Point to the blue part.</li><li>Count the equal parts.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;den&quot;: 2, &quot;k&quot;: &quot;fractioncircles&quot;, &quot;shaded&quot;: 1}]\"></div><h5>Teacher words</h5><p>“1 of 2 equal parts: one half.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 2,
+      "shade": 1
+     },
+     "new": {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 2,
+      "shade": 1
+     },
+     "why": "the slide's shape is a circle"
+    }
+   ]
+  },
+  {
+   "q": "colors-27dec youdo-1",
+   "pre": "l><li>Fold a paper circle in half.</li><li>Open it.</li><li>Color one half.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;circle&quot;, &quot;parts&quot;: 2}]\"></div><h5>Visual</h5><ol><li>Point to the line on the circle.</li><li>Point to the 2 equal parts.</li><li>Shade one half.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;circle&quot;, &quot;parts&quot;: 2}]\"></div><h5>Teacher words</h5><p>“Color 1 of the 2 equal parts.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, ",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 2,
+      "shade": 1
+     },
+     "new": {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 2,
+      "shade": 1
+     },
+     "why": "the slide's shape is a circle"
+    }
+   ]
+  },
+  {
+   "q": "colors-27dec youdo-4",
+   "pre": "the slide.</li><li>Cut on the lines.</li><li>Count the parts.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;circle&quot;, &quot;parts&quot;: 3, &quot;shade&quot;: 1}]\"></div><h5>Visual</h5><ol><li>Point to each part of the circle.</li><li>Count the parts.</li><li>Point to the 1 blue part.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 1}]\"></div><h5>Teacher words</h5><p>“3 parts, not 2. It is not 1 half.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 3,
+      "shade": 1
+     },
+     "new": {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 3,
+      "shade": 1
+     },
+     "why": "the slide's shape is a circle"
+    }
+   ]
+  }
+ ],
+ "g1-recognise-a-quarter": [
+  {
+   "q": "colors-27dec g1-recognise-a-quarter fourth 1",
+   "pre": " it.</li><li>Put 1 counter on each part.</li><li>Count the counters.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;cols&quot;: 2, &quot;k&quot;: &quot;paperfold&quot;, &quot;rows&quot;: 2, &quot;shape&quot;: &quot;square&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the 2 lines on the square.</li><li>Number the parts.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;cols&quot;: 2, &quot;k&quot;: &quot;paperfold&quot;, &quot;rows&quot;: 2, &quot;shape&quot;: &quot;square&quot;}]\"></div><h5>Teacher words</h5><p>“2 lines make 4 equal parts.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 4
+     },
+     "new": {
+      "k": "partition",
+      "shape": "square",
+      "parts": 4
+     },
+     "why": "the slide's shape is a square"
+    },
+    {
+     "old": {
+      "k": "paperfold",
+      "shape": "strip",
+      "parts": 4
+     },
+     "new": {
+      "k": "paperfold",
+      "shape": "square",
+      "parts": 4
+     },
+     "why": "the slide's shape is a square"
+    }
+   ]
+  },
+  {
+   "q": "colors-27dec g1-recognise-a-quarter fourth 2",
+   "pre": "ll the parts.</li><li>Count the colored parts.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;parts&quot;: 4, &quot;shape&quot;: &quot;circle&quot;}]\"></div><h5>Visual</h5><ol><li>Point to each part of the circle.</li><li>Count the equal parts.</li><li>Count the blue parts.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;den&quot;: 4, &quot;k&quot;: &quot;fractioncircles&quot;, &quot;shaded&quot;: 1}]\"></div><h5>Teacher words</h5><p>“4 equal parts. 1 part is a fourth, because 4 of them make the whole.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 4,
+      "shade": 1
+     },
+     "new": {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 4,
+      "shade": 1
+     },
+     "why": "the slide's shape is a circle"
+    }
+   ]
+  },
+  {
+   "q": "colors-27dec g1-recognise-a-quarter fourth 3",
+   "pre": "e 4 parts.</li><li>Color 1 part.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;parts&quot;: 4}]\"></div><h5>Visual</h5><ol><li>Point to the 4 equal parts of the square.</li><li>Number the parts 1 to 4.</li><li>Shade 1 part.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;parts&quot;: 4}]\"></div><h5>Teacher words</h5><p>“4 equal parts. 1 part is a fourth, because 4 of them make the whole.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, ",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 4,
+      "shade": 1
+     },
+     "new": {
+      "k": "partition",
+      "shape": "square",
+      "parts": 4,
+      "shade": 1
+     },
+     "why": "the slide's shape is a square"
+    },
+    {
+     "old": {
+      "k": "paperfold",
+      "shape": "strip",
+      "parts": 4,
+      "shade": 1
+     },
+     "new": {
+      "k": "paperfold",
+      "shape": "square",
+      "parts": 4,
+      "shade": 1
+     },
+     "why": "the slide's shape is a square"
+    }
+   ]
+  },
+  {
+   "q": "colors-27dec g1-recognise-a-quarter fourth 4",
+   "pre": "/li><li>Count the parts.</li><li>Color 1 fourth.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;circle&quot;, &quot;parts&quot;: 4}]\"></div><h5>Visual</h5><ol><li>Draw a circle.</li><li>Draw 2 lines across it to make 4 equal parts.</li><li>Color 1 fourth.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 0}]\"></div><h5>Teacher words</h5><p>“4 equal parts. 1 part is a fourth, because 4 of them make the whole.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, ",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 4,
+      "shade": 1
+     },
+     "new": {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 4,
+      "shade": 1
+     },
+     "why": "the slide's shape is a circle"
+    }
+   ]
+  },
+  {
+   "q": "colors-27dec g1-recognise-a-quarter fourth 5",
+   "pre": "lored parts.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;parts&quot;: 4}]\"></div><h5>Visual</h5><ol><li>Point to each part of the square.</li><li>Count the equal parts.</li><li>Count the blue parts.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;parts&quot;: 4, &quot;shade&quot;: 1}]\"></div><h5>Teacher words</h5><p>“4 equal parts. 1 part is a fourth, because 4 of them make the whole.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 4,
+      "shade": 1
+     },
+     "new": {
+      "k": "partition",
+      "shape": "square",
+      "parts": 4,
+      "shade": 1
+     },
+     "why": "the slide's shape is a square"
+    },
+    {
+     "old": {
+      "k": "paperfold",
+      "shape": "strip",
+      "parts": 4,
+      "shade": 1
+     },
+     "new": {
+      "k": "paperfold",
+      "shape": "square",
+      "parts": 4,
+      "shade": 1
+     },
+     "why": "the slide's shape is a square"
+    }
+   ]
+  },
+  {
+   "q": "colors-27dec g1-recognise-a-quarter fourth 6",
+   "pre": "ll the parts.</li><li>Count the colored parts.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;parts&quot;: 4}]\"></div><h5>Visual</h5><ol><li>Point to each part of the square.</li><li>Count the equal parts.</li><li>Count the blue parts.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;den&quot;: 4, &quot;k&quot;: &quot;fractioncircles&quot;, &quot;shaded&quot;: 1}]\"></div><h5>Teacher words</h5><p>“4 equal parts. 1 part is a fourth, because 4 of them make the whole.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 4,
+      "shade": 1
+     },
+     "new": {
+      "k": "partition",
+      "shape": "square",
+      "parts": 4,
+      "shade": 1
+     },
+     "why": "the slide's shape is a square"
+    },
+    {
+     "old": {
+      "k": "paperfold",
+      "shape": "strip",
+      "parts": 4,
+      "shade": 1
+     },
+     "new": {
+      "k": "paperfold",
+      "shape": "square",
+      "parts": 4,
+      "shade": 1
+     },
+     "why": "the slide's shape is a square"
+    }
+   ]
+  }
+ ],
+ "g1-recognise-three-quarters": [
+  {
+   "q": "colors-27dec ido-1",
+   "pre": ", saying the fourths.</li><li>Stop at three fourths.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;den&quot;: 4, &quot;k&quot;: &quot;fractioncircles&quot;, &quot;shaded&quot;: 0}]\"></div><h5>Visual</h5><ol><li>Point to the circle.</li><li>Touch each of the 4 equal parts.</li><li>Count the shaded parts in fourths.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 3}]\"></div><h5>Teacher words</h5><p>“4 equal parts make the whole. 3 of them shaded is three fourths.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 4,
+      "shade": 3
+     },
+     "new": {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 4,
+      "shade": 3
+     },
+     "why": "the slide's shape is a circle"
+    }
+   ]
+  },
+  {
+   "q": "colors-27dec wedo-0",
+   "pre": " class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;cols&quot;: 2, &quot;rows&quot;: 2}]\"></div><h5>Visual</h5><ol><li>Point to the square.</li><li>Touch each of the 4 equal parts.</li><li>Count the shaded parts: 3 fourths.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;parts&quot;: 4, &quot;shade&quot;: 3}]\"></div><h5>Teacher words</h5><p>“4 equal parts make the whole. 3 of them shaded is three fourths.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 4,
+      "shade": 3
+     },
+     "new": {
+      "k": "partition",
+      "shape": "square",
+      "parts": 4,
+      "shade": 3
+     },
+     "why": "the slide's shape is a square"
+    },
+    {
+     "old": {
+      "k": "paperfold",
+      "shape": "strip",
+      "parts": 4,
+      "shade": 3
+     },
+     "new": {
+      "k": "paperfold",
+      "shape": "square",
+      "parts": 4,
+      "shade": 3
+     },
+     "why": "the slide's shape is a square"
+    }
+   ]
+  },
+  {
+   "q": "colors-27dec youdo-1",
+   "pre": "/ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;cols&quot;: 2, &quot;rows&quot;: 2}]\"></div><h5>Visual</h5><ol><li>Draw a square with 4 equal parts.</li><li>Shade one part at a time, saying the fourths.</li><li>Stop at three fourths.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;parts&quot;: 4}]\"></div><h5>Teacher words</h5><p>“4 equal parts make the whole. 3 of them shaded is three fourths.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, ",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 4
+     },
+     "new": {
+      "k": "partition",
+      "shape": "square",
+      "parts": 4
+     },
+     "why": "the slide's shape is a square"
+    },
+    {
+     "old": {
+      "k": "paperfold",
+      "shape": "strip",
+      "parts": 4
+     },
+     "new": {
+      "k": "paperfold",
+      "shape": "square",
+      "parts": 4
+     },
+     "why": "the slide's shape is a square"
+    }
+   ]
+  },
+  {
+   "q": "colors-27dec exit-0",
+   "pre": ".</li><li>Stop at three fourths.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 0}]\"></div><h5>Visual</h5><ol><li>Point to the 4 equal parts of the circle.</li><li>Color 1 part at a time, saying the fourths.</li><li>Stop at three fourths.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 0}]\"></div><h5>Teacher words</h5><p>“4 equal parts make the whole. 3 of them shaded is three fourths.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 4,
+      "shade": 3
+     },
+     "new": {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 4,
+      "shade": 3
+     },
+     "why": "the slide's shape is a circle"
+    }
+   ]
+  }
+ ],
+ "g1-shape-patterns-with-turns": [
+  {
+   "q": "colors-27dec warm-2",
+   "pre": "5><ol><li>Fold a paper circle in half, then in half again.</li><li>Color 1 part.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}]\"></div><h5>Visual</h5><ol><li>Point to the circle.</li><li>Touch each of the 4 equal parts.</li><li>Touch the 1 blue part: 1 fourth.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}]\"></div><h5>Teacher words</h5><p>“4 equal parts. 1 is shaded: 1 quarter.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 4,
+      "shade": 1
+     },
+     "new": {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 4,
+      "shade": 1
+     },
+     "why": "the slide's shape is a circle"
+    }
+   ]
+  }
+ ],
+ "g1-tables": [
+  {
+   "q": "colors-27dec warm-2",
+   "pre": "atch.</li><li>Color 1 part: 1 half.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;circle&quot;, &quot;parts&quot;: 2, &quot;shade&quot;: 1}]\"></div><h5>Visual</h5><ol><li>Point to the circle: 1 line cuts it into 2 parts.</li><li>Point to the shaded part: 1 of 2 equal parts.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 1}]\"></div><h5>Teacher words</h5><p>“2 equal parts. 1 part is shaded: that is 1 half.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 2,
+      "shade": 1
+     },
+     "new": {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 2,
+      "shade": 1
+     },
+     "why": "the slide's shape is a circle"
+    }
+   ]
+  }
+ ],
+ "g1-unit-fractions": [
+  {
+   "q": "colors-27dec wedo-3",
+   "pre": "ape&quot;: &quot;square&quot;, &quot;parts&quot;: 2, &quot;shade&quot;: 1}]\"></div><h5>Visual</h5><ol><li>Point to the square on the slide.</li><li>Draw 1 line through the middle.</li><li>Shade 1 part.</li><li>Write 1 over 2.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;parts&quot;: 2, &quot;shade&quot;: 1}]\"></div><h5>Teacher words</h5><p>“The parts fit on top of each other, so they are equal. 1 of 2 is <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span>.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 2,
+      "shade": 1
+     },
+     "new": {
+      "k": "partition",
+      "shape": "square",
+      "parts": 2,
+      "shade": 1
+     },
+     "why": "the slide's shape is a square"
+    },
+    {
+     "old": {
+      "k": "paperfold",
+      "shape": "strip",
+      "parts": 2,
+      "shade": 1
+     },
+     "new": {
+      "k": "paperfold",
+      "shape": "square",
+      "parts": 2,
+      "shade": 1
+     },
+     "why": "the slide's shape is a square"
+    }
+   ]
+  }
+ ],
+ "g2-understand-the-whole": [
+  {
+   "q": "colors-27dec pre-0",
+   "pre": "/li><li>Check if they match.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;circle&quot;, &quot;parts&quot;: 3, &quot;unequal&quot;: true}]\"></div><h5>Visual</h5><ol><li>Point to the circle.</li><li>Point to each part.</li><li>Compare the sizes of the parts.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;circle&quot;, &quot;parts&quot;: 3, &quot;unequal&quot;: true}]\"></div><h5>Teacher words</h5><p>“Equal parts match exactly.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 3,
+      "shade": 0
+     },
+     "new": {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 3,
+      "shade": 0,
+      "unequal": true
+     },
+     "why": "the slide's circle is cut into 3 parts that are not equal"
+    }
+   ]
+  },
+  {
+   "q": "colors-27dec 1 third and 2 thirds",
+   "pre": "a printed circle in 3 equal parts.</li><li>Color 1 part.</li><li>Count the white parts: 2 thirds.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 1}]\"></div><h5>Visual</h5><ol><li>Point to the circle.</li><li>Point to the shaded third.</li><li>Count the white parts: 2.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 1}]\"></div><h5>Teacher words</h5><p>“1 third and 2 thirds make 1 whole.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 3,
+      "shade": 1
+     },
+     "new": {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 3,
+      "shade": 1
+     },
+     "why": "the slide's shape is a circle"
+    }
+   ]
+  },
+  {
+   "q": "colors-27dec youdo-0",
+   "pre": "=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 2}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Fold a paper strip into halves.</li><li>Color every part.</li><li>Count the colored parts.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;strip&quot;, &quot;folds&quot;: [&quot;half&quot;]}]\"></div><h5>Visual</h5><ol><li>Point to the circle.</li><li>Count the shaded parts.</li><li>All of the circle is shaded: 1 whole.</li></ol><h5>Teacher words</h5><p>“2 halves is 1 whole.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 2,
+      "shade": 2
+     },
+     "new": {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 2,
+      "shade": 2
+     },
+     "why": "the slide's shape is a circle"
+    }
+   ]
+  }
+ ],
+ "g3-area-as-multiplication": [
+  {
+   "q": "row-1",
+   "pre": "&quot;rows&quot;: 4, &quot;cols&quot;: 6, &quot;showTotal&quot;: true}]\"></div><h5>Teacher words</h5><p>“4 × 6 is 4 groups of 6.”</p><h5>More ideas</h5><p>Use 2 × 6 = 12, then double it.</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Check 6</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 4,
+      "b": 6,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 6,
+      "b": 4,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-2",
+   "pre": ";: &quot;grid&quot;, &quot;rows&quot;: 2, &quot;cols&quot;: 3}]\"></div><h5>Teacher words</h5><p>“Count each square once.”</p><h5>More ideas</h5><p>Count the top row, then the bottom row.</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Check 7</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, ",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 2,
+      "b": 3,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 3,
+      "b": 2,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-3",
+   "pre": "ot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 5}]\"></div><h5>Teacher words</h5><p>“3 rows of 5 is 3 × 5.”</p><h5>More ideas</h5><p>Count the dots 1 by 1 to check.</p></details>",
+   "post": "</div>",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 3,
+      "b": 5,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 5,
+      "b": 3,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-4",
+   "pre": " &quot;cols&quot;: 5}]\"></div><h5>Teacher words</h5><p>“3 rows of 5 squares. 3 × 5 counts every square.”</p><h5>More ideas</h5><p>Count the tiles 1 by 1 first, then by rows: the same 15.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 3,
+      "b": 5,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 5,
+      "b": 3,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-5",
+   "pre": "s&quot;: 6}]\"></div><h5>Teacher words</h5><p>“The side lengths tell the rows and the squares in each row: 4 × 6.”</p><h5>More ideas</h5><p>Sketch only the first row, then count the rows.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 4,
+      "b": 6,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 6,
+      "b": 4,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-6",
+   "pre": "s&quot;: 7}]\"></div><h5>Teacher words</h5><p>“The side lengths tell the rows and the squares in each row: 3 × 7.”</p><h5>More ideas</h5><p>Sketch only the first row, then count the rows.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 3,
+      "b": 7,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 7,
+      "b": 3,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-7",
+   "pre": " &quot;cols&quot;: 4}]\"></div><h5>Teacher words</h5><p>“5 rows of 4 squares. 5 × 4 counts every square.”</p><h5>More ideas</h5><p>Count the tiles 1 by 1 first, then by rows: the same 20.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 5,
+      "b": 4,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 4,
+      "b": 5,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-8",
+   "pre": "s&quot;: 8}]\"></div><h5>Teacher words</h5><p>“The side lengths tell the rows and the squares in each row: 2 × 8.”</p><h5>More ideas</h5><p>Sketch only the first row, then count the rows.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 2,
+      "b": 8,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 8,
+      "b": 2,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-9",
+   "pre": "ws&quot;: 3, &quot;cols&quot;: 6}]\"></div><h5>Teacher words</h5><p>“Area is the squares inside, not the sides added.”</p><h5>More ideas</h5><p>Count 1 row of 6, then add rows: 6, 12, 18.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 3,
+      "b": 6,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 6,
+      "b": 3,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-10",
+   "pre": "s&quot;: 5}]\"></div><h5>Teacher words</h5><p>“The side lengths tell the rows and the squares in each row: 4 × 5.”</p><h5>More ideas</h5><p>Sketch only the first row, then count the rows.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 4,
+      "b": 5,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 5,
+      "b": 4,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-11",
+   "pre": ": [&quot;area&quot;]}]\"></div><h5>Teacher words</h5><p>“2 rows of 5 squares. 2 × 5 counts every square.”</p><h5>More ideas</h5><p>Count the tiles 1 by 1 first, then by rows: the same 10.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 2,
+      "b": 5,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 5,
+      "b": 2,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-12",
+   "pre": "s&quot;: 4}]\"></div><h5>Teacher words</h5><p>“The side lengths tell the rows and the squares in each row: 3 × 4.”</p><h5>More ideas</h5><p>Sketch only the first row, then count the rows.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 3,
+      "b": 4,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 4,
+      "b": 3,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-13",
+   "pre": "s&quot;: 7}]\"></div><h5>Teacher words</h5><p>“The side lengths tell the rows and the squares in each row: 2 × 7.”</p><h5>More ideas</h5><p>Sketch only the first row, then count the rows.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 2,
+      "b": 7,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 7,
+      "b": 2,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-17",
+   "pre": " &quot;cols&quot;: 6}]\"></div><h5>Teacher words</h5><p>“5 rows of 6 squares. 5 × 6 counts every square.”</p><h5>More ideas</h5><p>Count the tiles 1 by 1 first, then by rows: the same 30.</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">Exit 2</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 5,
+      "b": 6,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 6,
+      "b": 5,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-18",
+   "pre": "uot;a&quot;: 9, &quot;b&quot;: 8}]\"></div><h5>Teacher words</h5><p>“The rug is 9 rows of 8 square feet.”</p><h5>More ideas</h5><p>Exit ticket: support only after the student tries alone.</p></details>",
+   "post": "</div>",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 9,
+      "b": 8,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 8,
+      "b": 9,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-19",
+   "pre": "uot;: 4, &quot;cols&quot;: 7}]\"></div><h5>Teacher words</h5><p>“Area is the squares inside, not the sides added.”</p><h5>More ideas</h5><p>Count 1 row of 7, then add rows: 7, 14, 21, 28.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 4,
+      "b": 7,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 7,
+      "b": 4,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-20",
+   "pre": "s&quot;: 7}]\"></div><h5>Teacher words</h5><p>“The side lengths tell the rows and the squares in each row: 5 × 7.”</p><h5>More ideas</h5><p>Sketch only the first row, then count the rows.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 5,
+      "b": 7,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 7,
+      "b": 5,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-21",
+   "pre": "i>Count the squares in 1 row.</li></ol><h5>Teacher words</h5><p>“3 rows of how many make 24? 24 ÷ 3 = 8.”</p><h5>More ideas</h5><p>Use the 3s column of the multiplication chart: find 24.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 3,
+      "b": 8,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 8,
+      "b": 3,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-22",
+   "pre": "s&quot;: 8}]\"></div><h5>Teacher words</h5><p>“The side lengths tell the rows and the squares in each row: 4 × 8.”</p><h5>More ideas</h5><p>Sketch only the first row, then count the rows.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 4,
+      "b": 8,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 8,
+      "b": 4,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-23",
+   "pre": "&quot;rows&quot;: 4, &quot;cols&quot;: 6, &quot;showTotal&quot;: true}]\"></div><h5>Teacher words</h5><p>“4 × 6 is 4 groups of 6.”</p><h5>More ideas</h5><p>Use 2 × 6 = 12, then double it.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 4,
+      "b": 6,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 6,
+      "b": 4,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-24",
+   "pre": ";: &quot;grid&quot;, &quot;rows&quot;: 2, &quot;cols&quot;: 3}]\"></div><h5>Teacher words</h5><p>“Count each square once.”</p><h5>More ideas</h5><p>Count the top row, then the bottom row.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 2,
+      "b": 3,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 3,
+      "b": 2,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-25",
+   "pre": "ot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 5}]\"></div><h5>Teacher words</h5><p>“3 rows of 5 is 3 × 5.”</p><h5>More ideas</h5><p>Count the dots 1 by 1 to check.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 3,
+      "b": 5,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 5,
+      "b": 3,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-26",
+   "pre": " &quot;cols&quot;: 6}]\"></div><h5>Teacher words</h5><p>“5 rows of 6 squares. 5 × 6 counts every square.”</p><h5>More ideas</h5><p>Count the tiles 1 by 1 first, then by rows: the same 30.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 5,
+      "b": 6,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 6,
+      "b": 5,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  },
+  {
+   "q": "row-27",
+   "pre": "uot;a&quot;: 9, &quot;b&quot;: 8}]\"></div><h5>Teacher words</h5><p>“The rug is 9 rows of 8 square feet.”</p><h5>More ideas</h5><p>Exit ticket: support only after the student tries alone.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 9,
+      "b": 8,
+      "units": true
+     },
+     "new": {
+      "k": "areamodel",
+      "a": 8,
+      "b": 9,
+      "units": true
+     },
+     "why": "rows of squares as on the slide (3 rows of 5, not 5 rows of 3)"
+    }
+   ]
+  }
+ ],
+ "g4-estimate-area": [
+  {
+   "q": "exit-1",
+   "items": [
+    {
+     "old": {
+      "k": "array",
+      "rows": 5,
+      "cols": 7,
+      "showTotal": true
+     },
+     "new": null,
+     "why": "5 rows of 7 dots do not show the lake on the slide"
+    }
+   ],
+   "pre": "“Each square is 100 m².”</p></details>",
+   "post": ""
+  }
+ ],
+ "g5-draw-shapes-accurately": [
+  {
+   "q": "ido-0, ido-1, youdo-0 and the others on the 12 by 8 grid",
+   "items": [
+    {
+     "old": {
+      "k": "array",
+      "rows": 8,
+      "cols": 12,
+      "showTotal": true
+     },
+     "new": null,
+     "why": "96 dots do not show the shape to draw"
+    }
+   ],
+   "pre": "“Count the spaces, not the lines.”</p></details>",
+   "post": ""
+  }
+ ],
+ "k-describe-position-above-and-below": [
+  {
+   "q": "pre-2",
+   "pre": "&quot;square&quot;]}]\"></div><h5>Teacher words</h5><p>“The circle is to the left of the square.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "ask": "word",
+      "items": [
+       "circle",
+       "square",
+       ""
+      ],
+      "thing": "circle",
+      "of": "square",
+      "boxes": true
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "h5>Teacher words</h5><p>“Above means higher than the other thing. The star is above the square.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "spot": "above"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "star",
+      "top": "star",
+      "bottom": "square"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "h5>Teacher words</h5><p>“Below means lower than the other thing. The circle is below the heart.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "circle",
+      "top": "heart",
+      "bottom": "circle"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "iv><h5>Teacher words</h5><p>“Below means lower than the other thing. The cup is below the book.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "cup",
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "cup",
+      "top": "book",
+      "bottom": "cup"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "&quot;]]}]\"></div><h5>Teacher words</h5><p>“The cat is lower than the table. Below, not behind.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cat",
+      "base": "table",
+      "show": [
+       "under"
+      ],
+      "want": "under",
+      "word": "below",
+      "or": [
+       "below",
+       "behind"
+      ]
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": ">Teacher words</h5><p>“Above means higher than the other thing. The triangle is above the star.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "spot": "above"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "triangle",
+      "top": "triangle",
+      "bottom": "star"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "v><h5>Teacher words</h5><p>“Below means lower than the other thing. The apple is below the cup.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "apple",
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "apple",
+      "top": "cup",
+      "bottom": "apple"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "&quot;: 2}]\"></div><h5>Teacher words</h5><p>“Above means higher. The star goes over the circle.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use a toy to s",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "spot": "above"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "draw",
+      "top": "star",
+      "mid": "circle"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "Teacher words</h5><p>“The heart is higher, so it is above the square. Behind means at the back.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "heart",
+      "top": "heart",
+      "bottom": "square"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "k-describe-position-left-and-right": [
+  {
+   "q": "ido-0",
+   "pre": "t;none&quot;}]\"></div><h5>Teacher words</h5><p>“The triangle is on the left side of the circle.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "ask": "word",
+      "items": [
+       "",
+       "triangle",
+       "",
+       "circle",
+       ""
+      ],
+      "thing": "triangle",
+      "of": "circle",
+      "boxes": true
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": ";: &quot;none&quot;}]\"></div><h5>Teacher words</h5><p>“The heart is to the right of the square.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "ask": "word",
+      "items": [
+       "square",
+       "",
+       "",
+       "heart",
+       ""
+      ],
+      "thing": "heart",
+      "of": "square",
+      "boxes": true
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "uot;: [0, 0]}]\"></div><h5>Teacher words</h5><p>“Left is this side ←, the side of our left hand.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use counters t",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "in"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "items": [
+       "",
+       "",
+       "",
+       "triangle",
+       ""
+      ],
+      "boxes": true,
+      "ask": "left",
+      "of": "triangle",
+      "put": "circle"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "</div><h5>Teacher words</h5><p>“The triangle is on the right side of the circle, so it is true.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "items": [
+       "circle",
+       "",
+       "triangle",
+       ""
+      ],
+      "boxes": true,
+      "ask": "right",
+      "of": "circle",
+      "thing": "triangle",
+      "claim": "right"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "ot;: &quot;none&quot;}]\"></div><h5>Teacher words</h5><p>“The star is to the left of the circle.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "ask": "word",
+      "items": [
+       "star",
+       "",
+       "circle",
+       ""
+      ],
+      "thing": "star",
+      "of": "circle",
+      "boxes": true
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": ";: &quot;none&quot;}]\"></div><h5>Teacher words</h5><p>“The square is to the right of the heart.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "ask": "word",
+      "items": [
+       "",
+       "heart",
+       "",
+       "square"
+      ],
+      "thing": "square",
+      "of": "heart",
+      "boxes": true
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": ";: &quot;none&quot;}]\"></div><h5>Teacher words</h5><p>“The circle is to the left of the square.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "ask": "word",
+      "items": [
+       "circle",
+       "square",
+       "",
+       ""
+      ],
+      "thing": "circle",
+      "of": "square",
+      "boxes": true
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "t;}]\"></div><h5>Teacher words</h5><p>“The star is on the left side of the heart, so it is true.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "items": [
+       "",
+       "star",
+       "",
+       "heart"
+      ],
+      "boxes": true,
+      "ask": "left",
+      "of": "heart",
+      "thing": "star",
+      "claim": "left"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "uot;start&quot;: [0, 0]}]\"></div><h5>Teacher words</h5><p>“Right is the side of our right hand.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use counters t",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "next to"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "items": [
+       "",
+       "star",
+       "",
+       "",
+       ""
+      ],
+      "boxes": true,
+      "ask": "right",
+      "of": "star",
+      "put": "square"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "k-recognise-and-name-3d-shapes": [
+  {
+   "q": "warm-1",
+   "pre": "Move your finger up: the orange star.</li></ol><h5>Teacher words</h5><p>“Above means higher up.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the s",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "above"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "star",
+      "top": "star",
+      "bottom": "circle"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "k-sort-objects": [
+  {
+   "q": "youdo-9",
+   "pre": "ot;}]\"></div><h5>Teacher words</h5><p>“The colors and holes are mixed. The shapes are the same.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the r",
+   "items": [
+    {
+     "old": {
+      "k": "objects",
+      "items": [
+       {
+        "kind": "cube",
+        "n": 1,
+        "color": "red"
+       },
+       {
+        "kind": "cube",
+        "n": 1,
+        "color": "blue"
+       },
+       {
+        "kind": "cube",
+        "n": 1,
+        "color": "green"
+       },
+       {
+        "kind": "cube",
+        "n": 1,
+        "color": "blue"
+       },
+       {
+        "kind": "cube",
+        "n": 1,
+        "color": "green"
+       },
+       {
+        "kind": "cube",
+        "n": 1,
+        "color": "red"
+       }
+      ]
+     },
+     "new": {
+      "k": "objects",
+      "own": 1,
+      "items": [
+       {
+        "kind": "heart button",
+        "n": 1,
+        "color": "red"
+       },
+       {
+        "kind": "heart button",
+        "n": 1,
+        "color": "blue"
+       },
+       {
+        "kind": "heart button",
+        "n": 1,
+        "color": "green"
+       },
+       {
+        "kind": "square button",
+        "n": 1,
+        "color": "blue"
+       },
+       {
+        "kind": "square button",
+        "n": 1,
+        "color": "green"
+       },
+       {
+        "kind": "square button",
+        "n": 1,
+        "color": "red"
+       }
+      ]
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "t;, &quot;red&quot;, &quot;yellow&quot;], &quot;groups&quot;: [&quot;red&quot;, &quot;yellow&quot;]}]\"></div><h5>Teacher words</h5><p>“Every cube in this hoop is red. Our rule is color.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "objects",
+      "items": [
+       {
+        "kind": "cube",
+        "n": 4,
+        "color": "red"
+       },
+       {
+        "kind": "cube",
+        "n": 3,
+        "color": "yellow"
+       }
+      ]
+     },
+     "new": {
+      "k": "objects",
+      "items": [
+       {
+        "kind": "cube",
+        "n": 3,
+        "color": "yellow"
+       },
+       {
+        "kind": "cube",
+        "n": 3,
+        "color": "red"
+       }
+      ]
+     },
+     "why": "3 yellow and 3 red cubes on the slide"
+    },
+    {
+     "old": {
+      "k": "sorter",
+      "items": [
+       "red",
+       "red",
+       "yellow",
+       "red",
+       "yellow",
+       "red",
+       "yellow"
+      ],
+      "groups": [
+       "red",
+       "yellow"
+      ]
+     },
+     "new": {
+      "k": "sorter",
+      "items": [
+       "yellow",
+       "red",
+       "red",
+       "yellow",
+       "red",
+       "yellow"
+      ],
+      "groups": [
+       "yellow",
+       "red"
+      ]
+     },
+     "why": "3 yellow and 3 red cubes on the slide"
+    }
+   ]
+  }
+ ],
+ "pk-1-less": [
+  {
+   "q": "warm-2",
+   "pre": " &quot;ball&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under means below.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "table",
+      "show": [
+       "on",
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-1-more": [
+  {
+   "q": "warm-2",
+   "pre": ";: &quot;ball&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“In means inside.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "in"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "box",
+      "show": [
+       "in"
+      ],
+      "want": "in"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-3-d-shapes-in-the-environment": [
+  {
+   "q": "colors-27dec warm-1",
+   "items": [
+    {
+     "old": {
+      "k": "unitmeasure",
+      "items": [
+       {
+        "name": "red",
+        "len": 7,
+        "color": "red"
+       },
+       {
+        "name": "blue",
+        "len": 4,
+        "color": "blue"
+       }
+      ]
+     },
+     "new": {
+      "k": "unitmeasure",
+      "items": [
+       {
+        "name": "pink",
+        "len": 7,
+        "color": "pink"
+       },
+       {
+        "name": "blue",
+        "len": 4,
+        "color": "blue"
+       }
+      ]
+     },
+     "why": "the longer ribbon on the slide is pink, not red"
+    }
+   ],
+   "pre": "ot;: 7, &quot;b&quot;: 4, &quot;mode&quot;: &quot;lengths&quot;}]\"></div><h5>Teacher words</h5><p>“Line up the ends. The shorter one stops first.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the shorter ribbon.&quot;, &quot;correct_when&quot;: &q"
+  }
+ ],
+ "pk-bonds-to-10-3-parts": [
+  {
+   "q": "warm-1",
+   "pre": "&quot;teddy&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under means below.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the c",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true,
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cat",
+      "base": "table",
+      "show": [
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-combine-shapes-with-4-sides": [
+  {
+   "q": "warm-2",
+   "pre": " &quot;ball&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under means below.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "table",
+      "show": [
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-compare-amounts": [
+  {
+   "q": "warm-2",
+   "pre": "&quot;the same&quot;]}]\"></div><h5>Teacher words</h5><p>“3 are the same. The fish is different.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the o",
+   "items": [
+    {
+     "old": {
+      "k": "sorter",
+      "items": [
+       "teddy",
+       "teddy",
+       "fish",
+       "teddy"
+      ],
+      "groups": [
+       "the same",
+       "odd one out"
+      ],
+      "answers": [
+       "the same",
+       "the same",
+       "odd one out",
+       "the same"
+      ]
+     },
+     "new": {
+      "k": "sorter",
+      "items": [
+       "cat",
+       "cat",
+       "fish",
+       "cat"
+      ],
+      "groups": [
+       "the same",
+       "odd one out"
+      ],
+      "answers": [
+       "the same",
+       "the same",
+       "odd one out",
+       "the same"
+      ]
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-compare-circles-and-triangles": [
+  {
+   "q": "colors-27dec pre-1",
+   "items": [
+    {
+     "old": {
+      "k": "matchline",
+      "a": 2,
+      "b": 1,
+      "kind_a": "counter",
+      "kind_b": "counter",
+      "work": {
+       "do": "size",
+       "thing": "circle",
+       "ask": "big",
+       "col": [
+        "blue",
+        "red"
+       ]
+      },
+      "mode": "lengths"
+     },
+     "new": {
+      "k": "matchline",
+      "a": 2,
+      "b": 1,
+      "kind_a": "counter",
+      "kind_b": "counter",
+      "work": {
+       "do": "size",
+       "thing": "circle",
+       "ask": "big",
+       "col": [
+        "blue",
+        "blue"
+       ]
+      },
+      "mode": "lengths"
+     },
+     "why": "both circles on the slide are blue"
+    }
+   ],
+   "pre": "es2d&quot;, &quot;shapes&quot;: [&quot;circle&quot;, &quot;circle&quot;]}]\"></div><h5>Teacher words</h5><p>“The big circle sticks out all around.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the big circle.&quot;, &quot;choices&quot;: [&quot;left"
+  }
+ ],
+ "pk-compare-length": [
+  {
+   "q": "warm-3",
+   "pre": ": &quot;teddy&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“In means inside.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the c",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true,
+      "spot": "in"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cat",
+      "base": "box",
+      "show": [
+       "in front of",
+       "in"
+      ],
+      "want": "in"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-compose-shapes": [
+  {
+   "q": "warm-3",
+   "pre": " &quot;ball&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under means below.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "table",
+      "show": [
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-composition-of-4-and-5": [
+  {
+   "q": "warm-2",
+   "pre": "dy&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“On is on top. In is inside.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the c",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cat",
+      "base": "box",
+      "show": [
+       "on"
+      ],
+      "want": "on"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-composition-of-6-7-and-8": [
+  {
+   "q": "warm-3",
+   "pre": "ll&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“On is on top. In is inside.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "box",
+      "show": [
+       "in",
+       "on"
+      ],
+      "want": "on"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-composition-to-10": [
+  {
+   "q": "warm-2",
+   "pre": "&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under is below. On is on top.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "table",
+      "show": [
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-continue-patterns-beyond-10-14-20": [
+  {
+   "q": "warm-0",
+   "pre": "&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“On is on top. Under is below.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "table",
+      "show": [
+       "on"
+      ],
+      "want": "on"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-create-own-pattern-rules": [
+  {
+   "q": "warm-2",
+   "pre": " &quot;ball&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under means below.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "table",
+      "show": [
+       "on",
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-create-simple-patterns": [
+  {
+   "q": "colors-27dec wedo-1",
+   "items": [
+    {
+     "old": {
+      "k": "cube",
+      "colors": [
+       "ryryrr"
+      ],
+      "towers": [
+       6
+      ],
+      "work": {
+       "do": "seq",
+       "row": [
+        "red cube",
+        "yellow cube",
+        "red cube",
+        "yellow cube",
+        "red cube",
+        "red cube"
+       ],
+       "ask": "missing",
+       "i": 5,
+       "lead": "Let red be a flower and yellow be a star."
+      }
+     },
+     "new": {
+      "k": "cube",
+      "colors": [
+       "kykykk"
+      ],
+      "towers": [
+       6
+      ],
+      "work": {
+       "do": "seq",
+       "row": [
+        "pink cube",
+        "yellow cube",
+        "pink cube",
+        "yellow cube",
+        "pink cube",
+        "pink cube"
+       ],
+       "ask": "missing",
+       "i": 5,
+       "lead": "Let pink be a flower and yellow be a star."
+      }
+     },
+     "why": "the flowers on the slide are pink"
+    }
+   ],
+   "pre": "ot;blanks&quot;: 0, &quot;mistake&quot;: 6, &quot;repeats&quot;: 3}]\"></div><h5>Teacher words</h5><p>“After flower comes star. A star is missing.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the mistake.&quot;, &quot;answer&quot;: 6, &quot;at&quo"
+  }
+ ],
+ "pk-deepen-understanding": [
+  {
+   "q": "warm-3",
+   "pre": " &quot;ball&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under means below.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "table",
+      "show": [
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-describe-position": [
+  {
+   "q": "ido-0",
+   "pre": "quot;: true}]\"></div><h5>Teacher words</h5><p>“The table is on top. Teddy is lower down: under.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Where is teddy?&",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "teddy",
+      "base": "table",
+      "show": [
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "ot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“The box is all around teddy: in.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Where is teddy?&",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "teddy",
+      "base": "box",
+      "show": [
+       "in"
+      ],
+      "want": "in"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "uot;: true}]\"></div><h5>Teacher words</h5><p>“Behind means at the back. We see only part of it.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Where&#x27;s my ",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "teddy",
+      "base": "bush",
+      "show": [
+       "behind"
+      ],
+      "want": "behind"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "up&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“On is on top. In is inside.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the d",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "cup",
+      "hide": true
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "duck",
+      "base": "box",
+      "show": [
+       "on"
+      ],
+      "want": "on"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "quot;: &quot;cup&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“On is on top.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the c",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "cup",
+      "hide": true,
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cat",
+      "base": "table",
+      "show": [
+       "on"
+      ],
+      "want": "on"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "uot;: &quot;ball&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“On is on top.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Put a counter ",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "table",
+      "show": [
+       "on"
+      ],
+      "want": "on",
+      "put": 1
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": " &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under is lower down, below the seat.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the d",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "duck",
+      "base": "chair",
+      "show": [
+       "under"
+      ],
+      "want": "under",
+      "verb": "Color"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-describe-positions": [
+  {
+   "q": "pre-0",
+   "pre": "t;: true}]\"></div><h5>Teacher words</h5><p>“In front of is at the front. Nothing is in the way.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the t",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true,
+      "spot": "in front of"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "teddy",
+      "base": "box",
+      "show": [
+       "in front of"
+      ],
+      "want": "in front of"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": " map&quot;}]\"></div><h5>Teacher words</h5><p>“The trees are at the back: behind the playground.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Find the trees.&",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "behind"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "tree",
+      "base": "slide",
+      "show": [
+       "behind"
+      ],
+      "want": "behind"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "quot;}]\"></div><h5>Teacher words</h5><p>“The apples are higher up than the strawberries: above.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Point to the app",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "apple",
+      "hide": true,
+      "spot": "above"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "apples",
+      "top": "apples",
+      "bottom": "strawberries",
+      "plural": 1
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": ";: &quot;Picture map&quot;}]\"></div><h5>Teacher words</h5><p>“Above is higher up, not touching.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Find the bird.&q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "above"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "bird",
+      "top": "bird",
+      "bottom": "bus"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": ";, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under is lower down than the seat.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the d",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "dog",
+      "base": "bench",
+      "show": [
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-even-and-odd-sharing": [
+  {
+   "q": "warm-2",
+   "pre": "de&quot;: true}]\"></div><h5>Teacher words</h5><p>“The ball is on top of the table, so it is on.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "table",
+      "show": [
+       "under",
+       "on"
+      ],
+      "want": "on"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-explain-shape-arrangements": [
+  {
+   "q": "pre-1",
+   "pre": "hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“The ball is on top of the box, so it is on.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "box",
+      "show": [
+       "in front of",
+       "on"
+      ],
+      "want": "on"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-explore-length": [
+  {
+   "q": "colors-27dec wedo-2",
+   "items": [
+    {
+     "old": {
+      "k": "unitmeasure",
+      "mode": "length",
+      "items": [
+       {
+        "name": "straw",
+        "len": 8,
+        "color": "green"
+       },
+       {
+        "name": "key",
+        "len": 3,
+        "color": "yellow"
+       }
+      ],
+      "unit": "cubes",
+      "units": true,
+      "job": {
+       "t": "pick",
+       "i": 0,
+       "word": "long",
+       "head": "Straw",
+       "res": "long",
+       "say": "The straw is *. Put it in the long box.",
+       "echo": "The straw is <b>long</b>."
+      }
+     },
+     "new": {
+      "k": "unitmeasure",
+      "mode": "length",
+      "items": [
+       {
+        "name": "straw",
+        "len": 8,
+        "color": "pink"
+       },
+       {
+        "name": "key",
+        "len": 3,
+        "color": "yellow"
+       }
+      ],
+      "unit": "cubes",
+      "units": true,
+      "job": {
+       "t": "pick",
+       "i": 0,
+       "word": "long",
+       "head": "Straw",
+       "res": "long",
+       "say": "The straw is *. Put it in the long box.",
+       "echo": "The straw is <b>long</b>."
+      }
+     },
+     "why": "the straw on the slide is pink"
+    }
+   ],
+   "pre": "t;: &quot;blue&quot;}], &quot;units&quot;: true}]\"></div><h5>Teacher words</h5><p>“The straw is long, like the spoon, so it goes in the long box.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;sort&quot;, &quot;prompt&quot;: &quot;Put the straw in its group.&quot;, &quot;groups&quot;: {&quot;lon"
+  },
+  {
+   "q": "warm-3",
+   "pre": ";: true}]\"></div><h5>Teacher words</h5><p>“The cat is at the side of the box, so it is next to.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the c",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cat",
+      "base": "box",
+      "show": [
+       "next to"
+      ],
+      "want": "next to"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-explore-mapping": [
+  {
+   "q": "pre-1",
+   "pre": ": true}}\"></div><h5>Teacher words</h5><p>“The ball is at the side of the box, so it is next to.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "next to"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "box",
+      "show": [
+       "in",
+       "next to"
+      ],
+      "want": "next to"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "</div><h5>Teacher words</h5><p>“They are side by side, so the playground is next to the school.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Find the playgro",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "spot": "next to"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "ask": "word",
+      "items": [
+       "school",
+       "playground"
+      ],
+      "thing": "playground",
+      "of": "school",
+      "boxes": true
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "></div><h5>Teacher words</h5><p>“Higher on the map is above. The parking lot is above the road.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me where th",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "car",
+      "spot": "above"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "parking lot",
+      "top": "parking lot",
+      "bottom": "road"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "uot;soccer field&quot;]]}]\"></div><h5>Teacher words</h5><p>“Next to is at the side: the garden.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the p",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "car"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "ask": "word",
+      "items": [
+       "parking lot",
+       "garden"
+      ],
+      "thing": "garden",
+      "of": "parking lot",
+      "boxes": true
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "r field&quot;]]}]\"></div><h5>Teacher words</h5><p>“Lower on the map is below: the soccer field.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the p",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "soccer field",
+      "top": "school",
+      "bottom": "soccer field"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "occer field&quot;]]}]\"></div><h5>Teacher words</h5><p>“Next to is at the side: the parking lot.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the p",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "car",
+      "spot": "next to"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "ask": "word",
+      "items": [
+       "parking lot",
+       "garden"
+      ],
+      "thing": "parking lot",
+      "of": "garden",
+      "boxes": true
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-find-6-7-and-8": [
+  {
+   "q": "warm-3",
+   "pre": ", &quot;obj&quot;: &quot;teddy&quot;}]\"></div><h5>Teacher words</h5><p>“Under: below the table.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the c",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cat",
+      "base": "table",
+      "show": [
+       "on",
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-give-instructions-to-build": [
+  {
+   "q": "pre-0",
+   "pre": "n: under (cat under the table)&quot;}]\"></div><h5>Teacher words</h5><p>“Under: below the table.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the c",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "label": "Position: under (cat under the table)",
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cat",
+      "base": "table",
+      "show": [
+       "on",
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "div><h5>Teacher words</h5><p>“Next to: at the side. Say the place word, your friend cannot see.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Show the hay n",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "car",
+      "hide": true,
+      "label": "Position word: next to"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "hay",
+      "base": "fence",
+      "show": [
+       "next to"
+      ],
+      "want": "next to"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "ot;: &quot;Position word: under&quot;}]\"></div><h5>Teacher words</h5><p>“Under: below the tree.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Show the cow u",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true,
+      "label": "Position word: under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cow",
+      "base": "tree",
+      "show": [
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "rd: in&quot;}]\"></div><h5>Teacher words</h5><p>“Inside: in the middle, the fence all around it.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Show the sheep",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true,
+      "label": "Position word: in",
+      "spot": "in"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "sheep",
+      "base": "fence",
+      "show": [
+       "in"
+      ],
+      "want": "in"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "el&quot;: &quot;Position word: on&quot;}]\"></div><h5>Teacher words</h5><p>“On top of: up on it.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Show the hen o",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true,
+      "label": "Position word: on",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "hen",
+      "base": "hay",
+      "show": [
+       "on"
+      ],
+      "want": "on"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "ot;: &quot;Position word: under&quot;}]\"></div><h5>Teacher words</h5><p>“Under: below the tree.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the c",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true,
+      "label": "Position word: under",
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cow",
+      "base": "tree",
+      "show": [
+       "under",
+       "next to"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "ont of&quot;}]\"></div><h5>Teacher words</h5><p>“In front of: nearer to me. I can see all of it.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the d",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "label": "Position word: in front of"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "dog",
+      "base": "hay",
+      "show": [
+       "behind",
+       "in front of"
+      ],
+      "want": "in front of"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "el&quot;: &quot;Position word: on&quot;}]\"></div><h5>Teacher words</h5><p>“On top of: up on it.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Put a counter ",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true,
+      "label": "Position word: on",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "hen",
+      "base": "hay",
+      "show": [
+       "on"
+      ],
+      "want": "on",
+      "put": 1
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-identify-and-name-shapes-with-4-sides": [
+  {
+   "q": "warm-3",
+   "pre": "l&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“The ball is under the table.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "table",
+      "show": [
+       "on",
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-identify-more-complex-patterns": [
+  {
+   "q": "warm-3",
+   "pre": "l&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“The ball is under the table.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "table",
+      "show": [
+       "on",
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-my-day-and-night": [
+  {
+   "q": "warm-2",
+   "pre": "t;: &quot;Position: next to, in&quot;}]\"></div><h5>Teacher words</h5><p>“The cat is in the box.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the c",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "label": "Position: next to, in",
+      "spot": "in"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cat",
+      "base": "box",
+      "show": [
+       "next to",
+       "in"
+      ],
+      "want": "in"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-patterns-and-relationships": [
+  {
+   "q": "colors-27dec wedo-1",
+   "items": [
+    {
+     "old": {
+      "k": "unitmeasure",
+      "mode": "length",
+      "items": [
+       {
+        "name": "yellow rod",
+        "len": 5,
+        "color": "yellow"
+       },
+       {
+        "name": "purple rod",
+        "len": 4,
+        "color": "purple"
+       }
+      ],
+      "unit": "cubes",
+      "aligned": false
+     },
+     "new": {
+      "k": "unitmeasure",
+      "mode": "length",
+      "items": [
+       {
+        "name": "yellow rod",
+        "len": 5,
+        "color": "yellow"
+       },
+       {
+        "name": "green rod",
+        "len": 4,
+        "color": "green"
+       }
+      ],
+      "unit": "cubes",
+      "aligned": false
+     },
+     "why": "the short rod on the slide is green, not purple"
+    }
+   ],
+   "pre": "&quot;}], &quot;unit&quot;: &quot;cubes&quot;}]\"></div><h5>Teacher words</h5><p>“A fair compare has the same start. Now the yellow rod is longer.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the longer rod.&quot;, &quot;correct_when&quot;: &quot;"
+  },
+  {
+   "q": "warm-2",
+   "pre": "quot;, &quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“Next to means right beside.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the t",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "tree",
+      "base": "house",
+      "show": [
+       "next to"
+      ],
+      "want": "next to"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-replicate-and-build-scenes-and-constructions": [
+  {
+   "q": "pre-0",
+   "pre": "t;}]\"></div><h5>Teacher words</h5><p>“Behind means at the back. The tree hides part of the cat.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the c",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "spot": "behind"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cat",
+      "base": "tree",
+      "show": [
+       "in front of",
+       "behind"
+      ],
+      "want": "behind"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": "planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“Same places. The cat is behind the tree.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the c",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cat",
+      "base": "tree",
+      "show": [
+       "in front of",
+       "behind"
+      ],
+      "want": "behind"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-represent-4-and-5": [
+  {
+   "q": "warm-3",
+   "pre": ";: &quot;ball&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“In means inside.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "box",
+      "show": [
+       "next to",
+       "in"
+      ],
+      "want": "in"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "a-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 5}]\"></div><h5>Teacher words</h5><p>“5 is still 5 when we move the shells.”</p><h5>More ideas</h5><p>4 and 1 also works.</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "counters",
+      "n": 12,
+      "rows": 6
+     },
+     "new": {
+      "k": "counters",
+      "n": 5
+     },
+     "why": "5 shells to put in 2 groups, not 12 counters"
+    }
+   ]
+  }
+ ],
+ "pk-represent-maps-with-models": [
+  {
+   "q": "pre-0",
+   "pre": "quot;, &quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“Next to means right beside.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the c",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cat",
+      "base": "box",
+      "show": [
+       "in",
+       "next to"
+      ],
+      "want": "next to"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-rotate-shapes": [
+  {
+   "q": "colors-27dec youdo-3",
+   "pre": "to each part of the picture.</li><li>Draw a square on its corner.</li><li>Draw a line below it for a string.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;patternblocks&quot;, &quot;pieces&quot;: [&quot;triangle&quot;]}]\"></div><h5>Teacher words</h5><p>“A turned square is still a square.”</p><h5>More ideas</h5><p>A road sign or a window also works.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &q",
+   "items": [
+    {
+     "old": {
+      "k": "shapes2d",
+      "shapes": [
+       {
+        "name": "triangle",
+        "rotate": 180
+       }
+      ]
+     },
+     "new": {
+      "k": "shapes2d",
+      "shapes": [
+       {
+        "name": "square",
+        "rotate": 45
+       }
+      ]
+     },
+     "why": "the problem asks for a turned square"
+    }
+   ]
+  }
+ ],
+ "pk-sort-objects-to-a-type": [
+  {
+   "q": "wedo-4",
+   "pre": "&quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“Same things, new rule, new groups.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Sort them, then ",
+   "items": [
+    {
+     "old": {
+      "k": "venn",
+      "rules": [
+       "stone"
+      ],
+      "items": [
+       "green leaf",
+       "red leaf",
+       "brown leaf",
+       "stone",
+       "stone",
+       "acorn",
+       "stick",
+       "pine cone"
+      ],
+      "type": "carroll"
+     },
+     "new": {
+      "k": "venn",
+      "rules": [
+       "stone"
+      ],
+      "items": [
+       "acorn",
+       "stone",
+       "stone",
+       "green leaf",
+       "stone",
+       "brown leaf"
+      ],
+      "type": "carroll"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-subitise-4-and-5": [
+  {
+   "q": "warm-2",
+   "pre": "hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“The table is over it, so the ball is under.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "table",
+      "show": [
+       "on",
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-visualise-from-different-positions": [
+  {
+   "q": "pre-0",
+   "pre": "t;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“Next to means at the side, not on top.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "next to"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "box",
+      "show": [
+       "on",
+       "next to"
+      ],
+      "want": "next to"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "></div><h5>Teacher words</h5><p>“In front of: nothing is in the way, so I see all of the teddy.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the t",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true,
+      "spot": "in front of"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "teddy",
+      "base": "log",
+      "show": [
+       "behind",
+       "in front of"
+      ],
+      "want": "in front of"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ]
+}

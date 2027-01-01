@@ -16,21 +16,21 @@
   "answer": "The missing number is 15."
  },
  "warm-1": {
-  "goal": "We find: 5 + 5 = ?",
+  "goal": "We find: 1 more than 19.",
   "steps": [
-   "Count the red counters: 5.",
-   "Keep counting the blue: 6, 7, 8, 9, 10.",
-   "So 5 + 5 = 10."
+   "Start at 19.",
+   "Count on 1: 19, 20.",
+   "So 1 more than 19 is 20."
   ],
-  "why": "5 + 5 is a double. 5 and 5 more make 10.",
+  "why": "20 comes just after 19.",
   "say": [
-   "5 and 5 is a double.",
-   "I count them all.",
-   "5 + 5 = 10."
+   "1 more: 19 + 1.",
+   "1 more than 19 is 20."
   ],
-  "answer": "5 + 5 = 10."
+  "answer": "1 more than 19 is 20."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Which is less: 1 ten or 5 tens?"},
   "goal": "We find: the greater number, 15 or 51.",
   "steps": [
    "Compare the tens: 1 and 5.",
@@ -46,6 +46,7 @@
   "answer": "51 is the greater number."
  },
  "warm-2": {
+  "asks": {"n": 4, "3": "Which shape has square faces?"},
   "goal": "We find: the cube.",
   "steps": [
    "A cube has flat square faces, like a die.",
@@ -78,6 +79,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "Is A round all over?"},
   "goal": "We find: the sphere.",
   "steps": [
    "A sphere is round all over, like a ball.",
@@ -103,6 +105,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "What shape is the top of B?"},
   "goal": "We find: the cylinder.",
   "steps": [
    "A cylinder has 2 flat circle faces, like a can.",
@@ -128,6 +131,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "Does A have a curved surface?"},
   "goal": "We find: which one rolls.",
   "steps": [
    "A curved surface rolls.",
@@ -153,55 +157,27 @@
   }
  },
  "ido-0": {
-  "goal": "We find: how to sort the objects.",
+  "asks": {"n": 5, "2": "Which shape is the odd one out?"},
+  "goal": "We find: the 2 groups and the rule.",
   "steps": [
-   "B is a box. It has only flat faces. Write B.",
-   "C is a can. It has a curved surface. Write C.",
-   "A is a ball. It has a curved surface.",
-   "D is a die. It has only flat faces.",
-   "So only flat faces: B, D. Curved surface: A, C."
+   "A, B and C have a curved surface. Write A, B, C.",
+   "D has only flat faces. Write D.",
+   "D is alone. D is the odd one out.",
+   "Look at the color. All are green. The rule is not color.",
+   "So the rule is by shape. Circle by shape."
   ],
-  "why": "The ball and the can have a curved surface. The box and the dice have only flat faces.",
+  "why": "The hoops tell about the shape: flat or curved.",
   "say": [
-   "I feel each object.",
-   "Only flat faces: B, D.",
-   "Curved surface: A, C."
+   "Curved: A, B, C.",
+   "Only flat faces: D.",
+   "My rule is by shape."
   ],
-  "answer": "B and D have only flat faces, and A and C have a curved surface.",
-  "pic": {
-   "fp": "1fehmgy",
-   "make": [
-    ["Put out 2 hoops. Read the labels.", {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["path", "M0,198 h266 v51 h-266 Z", "g"], ["path", "M283,198 h252 v51 h-252 Z", "g"]]}],
-    ["Hold the box. Is any part curved?", {"k": "own", "crop": [150, 20, 146, 152]}],
-    ["No. It has only flat faces.", {"k": "own", "crop": [150, 20, 146, 152], "marks": [["path", "M168.0,98.7 L252.8,115.6 L252.8,73.6 L168.0,56.8 Z", "r"], ["path", "M278.0,97.8 L278.0,55.9 L252.8,73.6 L252.8,115.6 Z", "r"], ["path", "M193.2,39.0 L278.0,55.9 L252.8,73.6 L168.0,56.8 Z", "r"]]}],
-    ["Hold the can. Is any part curved?", {"k": "own", "crop": [300, -6, 137, 180]}],
-    ["Yes. It has a curved surface.", {"k": "own", "crop": [300, -6, 137, 180], "marks": [["path", "M330,61.0 Q368.5,88.6 407,61.0", "g"]]}]
-   ],
-   "see": [
-    ["Look at the 4 objects and the 2 hoops.", {"k": "own", "crop": [-6, -6, 582, 404]}],
-    ["Point to B. Only flat faces, or curved?", {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["ring", 158, -3, 130, 178]]}],
-    ["B has only flat faces. Write B.", {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["ring", 158, -3, 130, 178], ["t", 93, 305, "B", "b", 34]]}],
-    ["Point to C. Only flat faces, or curved?", {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["ring", 320, -3, 97, 178], ["t", 93, 305, "B", "b", 34]]}],
-    ["C has a curved surface. Write C.", {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["ring", 320, -3, 97, 178], ["path", "M330,61.0 Q368.5,88.6 407,61.0", "g"], ["t", 93, 305, "B", "b", 34], ["t", 369, 305, "C", "b", 34]]}],
-    ["So check A and D. Write them in.", {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["ring", -3, -3, 128, 178], ["ring", 449, -3, 124, 178], ["t", 93, 305, "B", "b", 34], ["t", 369, 305, "C", "b", 34]]}]
-   ],
-   "w": [
-    2,
-    4,
-    5,
-    5,
-    5
-   ],
-   "write": [
-    {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["ring", 158, -3, 130, 178], ["t", 93, 305, "B", "b", 42]]},
-    {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["ring", 320, -3, 97, 178], ["t", 93, 305, "B", "b", 42], ["t", 449, 305, "C", "b", 42]]},
-    {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["ring", -3, -3, 128, 178], ["t", 93, 305, "B", "b", 42], ["t", 369, 305, "A", "b", 42], ["t", 449, 305, "C", "b", 42]]},
-    {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["ring", 449, -3, 124, 178], ["t", 93, 305, "B", "b", 42], ["t", 369, 305, "A", "b", 42], ["t", 449, 305, "C", "b", 42]]},
-    {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["t", 93, 305, "B", "b", 42], ["t", 173, 305, "D", "b", 42], ["t", 369, 305, "A", "b", 42], ["t", 449, 305, "C", "b", 42]]}
-   ]
-  }
+  "answer": "Only flat faces: D. Curved surface: A, B, C. The rule is by shape.",
+  "keep": [{"k": "own", "marks": [["ring", 7, 0, 112, 136, "r"], ["ring", 133, 0, 112, 136, "r"], ["ring", 7, 156, 112, 136, "r"], ["t", 691, 172, "ABC", "b", 56]]}, {"k": "own", "marks": [["ring", 133, 156, 112, 136, "r"], ["t", 415, 172, "D", "b", 56], ["t", 691, 172, "ABC", "b", 56]]}, {"k": "own", "marks": [["ring", 133, 156, 112, 136, "r"], ["t", 415, 172, "D", "b", 56], ["t", 691, 172, "ABC", "b", 56]]}, [{"k": "own", "marks": [["t", 415, 172, "D", "b", 56], ["t", 691, 172, "ABC", "b", 56]], "h": 230}, {"k": "gk", "p": [["opt", ["by color", "by shape"]]]}], [{"k": "own", "marks": [["t", 415, 172, "D", "b", 56], ["t", 691, 172, "ABC", "b", 56]], "h": 230}, {"k": "gk", "p": [["eq", "Rule: {b:by shape}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "Does A have a curved surface?"},
   "goal": "We find: how to sort the shapes.",
   "steps": [
    "B is a cube. It has only flat faces. Write B.",
@@ -251,6 +227,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "Is C a cube too?"},
   "goal": "We find: the odd one out.",
   "steps": [
    "A has square faces. It is a cube.",
@@ -266,31 +243,10 @@
    "C is the odd one out."
   ],
   "answer": "The odd one out is C, the sphere.",
-  "pic": {
-   "fp": "t0j5e",
-   "make": [
-    ["Put out 4 solids like these.", {"k": "own", "crop": [-4, -4, 252, 296]}],
-    ["Hold A. What shape are its faces?", {"k": "own", "crop": [0, 0, 122, 134]}],
-    ["A has square faces. A is a cube.", {"k": "own", "crop": [0, 0, 122, 134], "marks": [["path", "M23.0,111.0 L70.0,122.0 L70.0,70.6 L23.0,59.6 Z", "g"], ["path", "M99.4,104.4 L99.4,53.0 L70.0,70.6 L70.0,122.0 Z", "g"], ["path", "M52.4,42.0 L99.4,53.0 L70.0,70.6 L23.0,59.6 Z", "g"]]}],
-    ["Hold B. Is it a cube too?", {"k": "own", "crop": [122, 0, 122, 134]}]
-   ],
-   "see": [
-    ["Look at the 4 shapes.", {"k": "own", "crop": [-4, -4, 252, 296]}],
-    ["Look at A and B. What shape are they?", {"k": "own", "crop": [-4, -4, 252, 296], "marks": [["ring", 11, 2, 100, 132], ["ring", 133, 2, 100, 132]]}],
-    ["A and B are cubes. They have square faces.", {"k": "own", "crop": [-4, -4, 252, 296], "marks": [["t", 56, 96, "cube", "k", 26], ["t", 178, 96, "cube", "k", 26]]}],
-    ["Now look at C and D. Any square faces?", {"k": "own", "crop": [-4, -4, 252, 296], "marks": [["t", 56, 96, "cube", "k", 26], ["t", 178, 96, "cube", "k", 26], ["ring", 11, 154, 100, 132], ["ring", 133, 154, 100, 132]]}],
-    ["So circle the one that is not like the others.", {"k": "own", "crop": [-4, -4, 252, 296], "marks": [["t", 56, 96, "cube", "k", 26], ["t", 178, 96, "cube", "k", 26]]}]
-   ],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 252, 296], "marks": [["t", 56, 96, "cube", "k", 26], ["ring", 11, 2, 100, 132]]},
-    {"k": "own", "crop": [-4, -4, 252, 296], "marks": [["t", 56, 96, "cube", "k", 26], ["t", 178, 96, "cube", "k", 26], ["ring", 133, 2, 100, 132]]},
-    {"k": "own", "crop": [-4, -4, 252, 296], "marks": [["t", 56, 96, "cube", "k", 26], ["t", 178, 96, "cube", "k", 26], ["t", 178, 248, "cube", "k", 26], ["ring", 133, 154, 100, 132]]},
-    {"k": "own", "crop": [-4, -4, 252, 296], "marks": [["t", 56, 96, "cube", "k", 26], ["t", 178, 96, "cube", "k", 26], ["t", 178, 248, "cube", "k", 26], ["t", 61, 245, "sphere", "k", 24], ["ring", 11, 154, 100, 132]]},
-    {"k": "own", "crop": [-4, -4, 252, 296], "marks": [["t", 56, 96, "cube", "k", 26], ["t", 178, 96, "cube", "k", 26], ["t", 178, 248, "cube", "k", 26], ["t", 61, 245, "sphere", "k", 24], ["path", "M27,154 h68 a16,16 0 0 1 16,16 v100 a16,16 0 0 1 -16,16 h-68 a16,16 0 0 1 -16,-16 v-100 a16,16 0 0 1 16,-16 Z", "b"]]}
-   ]
-  }
+  "pic": {"fp": "t0j5e", "make": [["Put out 4 solids like these.", {"k": "own", "crop": [0, -9, 488, 143]}], ["Hold A. What shape are its faces?", {"k": "own", "crop": [0, -9, 122, 143]}], ["A has square faces. A is a cube.", {"k": "own", "crop": [0, -9, 122, 143], "marks": [["path", "M23.0,111.0 L70.0,122.0 L70.0,70.6 L23.0,59.6 Z", "g"], ["path", "M99.4,104.4 L99.4,53.0 L70.0,70.6 L70.0,122.0 Z", "g"], ["path", "M52.4,42.0 L99.4,53.0 L70.0,70.6 L23.0,59.6 Z", "g"]]}], ["Hold B. Is it a cube too?", {"k": "own", "crop": [122, -9, 122, 143]}]], "see": [["Look at the 4 shapes.", {"k": "own", "crop": [0, -9, 488, 143]}], ["Look at A and B. What shape are they?", {"k": "own", "crop": [0, -9, 488, 143], "marks": [["ring", 11, -6, 100, 137], ["ring", 133, -6, 100, 137]]}], ["A and B are cubes. They have square faces.", {"k": "own", "crop": [0, -9, 488, 143], "marks": [["t", 56, 95, "cube", "k", 24], ["t", 178, 95, "cube", "k", 24]]}], ["Now look at C and D. Any square faces?", {"k": "own", "crop": [0, -9, 488, 143], "marks": [["t", 56, 95, "cube", "k", 24], ["t", 178, 95, "cube", "k", 24], ["ring", 255, -6, 100, 137], ["ring", 377, -6, 100, 137]]}], ["So circle the one that is not like the others.", {"k": "own", "crop": [0, -9, 488, 143], "marks": [["t", 56, 95, "cube", "k", 24], ["t", 178, 95, "cube", "k", 24]]}]], "write": [{"k": "own", "crop": [0, -9, 488, 143], "marks": [["t", 56, 95, "cube", "k", 24], ["ring", 11, -6, 100, 137]]}, {"k": "own", "crop": [0, -9, 488, 143], "marks": [["t", 56, 95, "cube", "k", 24], ["t", 178, 95, "cube", "k", 24], ["ring", 133, -6, 100, 137]]}, {"k": "own", "crop": [0, -9, 488, 143], "marks": [["t", 56, 95, "cube", "k", 24], ["t", 178, 95, "cube", "k", 24], ["t", 422, 95, "cube", "k", 24], ["ring", 377, -6, 100, 137]]}, {"k": "own", "crop": [0, -9, 488, 143], "marks": [["t", 56, 95, "cube", "k", 24], ["t", 178, 95, "cube", "k", 24], ["t", 422, 95, "cube", "k", 24], ["t", 305, 93, "sphere", "k", 22], ["ring", 255, -6, 100, 137]]}, {"k": "own", "crop": [0, -9, 488, 143], "marks": [["t", 56, 95, "cube", "k", 24], ["t", 178, 95, "cube", "k", 24], ["t", 422, 95, "cube", "k", 24], ["t", 305, 93, "sphere", "k", 22], ["path", "M269 -6h72a14 14 0 0 1 14 14v109a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-109a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "Can we stack B?"},
   "goal": "We find: which objects stack.",
   "steps": [
    "Flat faces stack.",
@@ -324,6 +280,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 5, "4": "What is the same in each hoop?"},
   "goal": "We decide: what the rule is.",
   "steps": [
    "The colors in each hoop are mixed. Not by color.",
@@ -356,6 +313,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Does turning change a shape?"},
   "goal": "We decide: is Khadija right?",
   "steps": [
    "The can has 2 flat circle faces.",
@@ -388,6 +346,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Does B have a curved surface?"},
   "goal": "We find: the odd one out.",
   "steps": [
    "A has circle faces. It is a cylinder.",
@@ -419,6 +378,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 5, "2": "Can the box roll?"},
   "goal": "We find: which objects roll.",
   "steps": [
    "A curved surface rolls.",
@@ -454,6 +414,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "Can the die roll like a ball?"},
   "goal": "We find: which objects roll.",
   "steps": [
    "A curved surface rolls.",
@@ -487,6 +448,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Is the other shape round or flat?"},
   "goal": "We find: the shape in the wrong group.",
   "steps": [
    "Look at the cones hoop: 2 cones. This is right.",
@@ -525,6 +487,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "A has a point. Is it a cone?"},
   "goal": "We find: the object that is a cone.",
   "steps": [
    "C is a box. Its top is flat. Not a cone.",
@@ -562,6 +525,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "1": "Is B flat or solid?"},
   "goal": "We find: which shapes are flat and which are solid.",
   "steps": [
    "A is a circle. It is flat. Color it blue.",
@@ -610,40 +574,27 @@
   }
  },
  "youdo-6": {
-  "goal": "We decide: what the rule is.",
+  "asks": {"n": 4, "3": "Which shape is a different color?"},
+  "goal": "We find: 2 different answers for the odd one out.",
   "steps": [
-   "The colors in hoop 1 are mixed. Not by color.",
-   "The sizes are about the same. Not by size.",
-   "Hoop 1: only flat faces.",
-   "Hoop 2: curved surfaces.",
-   "So the rule is flat or curved. Circle b)."
+   "Look at the shapes. A and C are spheres.",
+   "B is a cube. B can be the odd one out.",
+   "Look at the colors. A and B are red.",
+   "So C can be the odd one out too. C is blue."
   ],
-  "why": "All the shapes in hoop 1 have only flat faces. The shapes in hoop 2 have a curved surface.",
+  "why": "A new rule can make a new odd one out.",
   "say": [
-   "Hoop 1: only flat faces.",
-   "Hoop 2: curved surfaces.",
-   "The rule is flat or curved."
+   "Look at the shape.",
+   "Then look at the color.",
+   "C can be",
+   "the odd one out too.",
+   "C is blue."
   ],
-  "answer": "The rule is b) flat faces or curved surface.",
-  "pic": {
-   "fp": "1iv8gru",
-   "make": [
-    ["Copy the 2 hoops with solids.", {"k": "own", "crop": [0, 24, 522, 254]}],
-    ["Take the red solid from hoop 1. Any curved part?", {"k": "own", "crop": [44, 76, 86, 90]}],
-    ["No. It has only flat faces.", {"k": "own", "crop": [44, 76, 86, 90], "marks": [["path", "M53.2,147.1 L94.3,156.7 L94.3,111.7 L53.2,102.1 Z", "g"], ["path", "M120.0,141.3 L120.0,96.3 L94.3,111.7 L94.3,156.7 Z", "g"], ["path", "M78.9,86.7 L120.0,96.3 L94.3,111.7 L53.2,102.1 Z", "g"]]}],
-    ["Feel the other solids in hoop 1. Any curved part?", {"k": "own", "crop": [0, 24, 258, 254], "marks": [["ring", 127, 88, 85, 66], ["ring", 84, 164, 88, 80]]}]
-   ],
-   "see": [
-    ["Look at the 2 hoops.", {"k": "own", "crop": [0, 24, 522, 254]}],
-    ["Look at the colors in hoop 1. Are they the same?", {"k": "own", "crop": [0, 24, 522, 254], "marks": [["path", "M42,74 H214 V244 H42 Z", "g"]]}],
-    ["No. Red, green and blue. Not by color.", [{"k": "own", "crop": [0, 24, 522, 254], "h": 230}, {"k": "gk", "p": [["opt", [["a) by color", "dim"], "b) flat or curved", "c) by size"]]]}]],
-    ["Run a finger over the sphere. Flat or curved?", [{"k": "own", "crop": [0, 24, 522, 254], "h": 230, "marks": [["path", "M318,163 Q353,195 388,163", "g"]]}, {"k": "gk", "p": [["opt", [["a) by color", "dim"], "b) flat or curved", "c) by size"]]]}]],
-    ["It has a curved surface. Feel the cone too.", [{"k": "own", "crop": [0, 24, 522, 254], "h": 230, "marks": [["t", 353, 100, "curved", "k", 22], ["ring", 399, 120, 72, 84]]}, {"k": "gk", "p": [["opt", [["a) by color", "dim"], "b) flat or curved", "c) by size"]]]}]],
-    ["So how is hoop 1 different? Circle the rule.", [{"k": "own", "crop": [0, 24, 522, 254], "h": 230}, {"k": "gk", "p": [["opt", [["a) by color", "dim"], "b) flat or curved", "c) by size"]]]}]]
-   ]
-  }
+  "answer": "C can be the odd one out too. C is blue. B is not a sphere. C is not red.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 117.2, 14.5, 113.6, 95.9], ["ring", 456.3, 14.5, 113.6, 95.9]]}, {"k": "own", "marks": [["ring", 262, 9, 146, 106, "k"]]}, {"k": "own", "marks": [["ring", 262, 9, 146, 106, "k"], ["ring", 117.2, 140.6, 113.6, 95.9], ["ring", 287.6, 140.6, 113.6, 95.9]]}, {"k": "own", "marks": [["ring", 262, 9, 146, 106, "k"], ["ring", 432, 135, 146, 106, "k"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 5, "1": "Is the can round all over?"},
   "goal": "We find: all the spheres.",
   "steps": [
    "A is a ball. It is round all over: a sphere.",
@@ -692,22 +643,26 @@
   }
  },
  "exit-0": {
-  "goal": "We find: the odd one out.",
+  "asks": {"n": 4, "1": "Which shapes have a curved surface?"},
+  "goal": "We find: the 2 groups and the rule.",
   "steps": [
-   "Name each shape: cone, cone, cube.",
-   "A and B are the same shape. Is C the same?",
-   "So C is the odd one out. Circle C."
+   "A and D have only flat faces. Write A, D.",
+   "B and C have a curved surface. Write B, C.",
+   "Look at each hoop. The colors are mixed. The rule is not color.",
+   "So the rule is by shape. Circle by shape."
   ],
-  "why": "The other 2 shapes are cones. C is a cube.",
+  "why": "The hoops tell about the shape: flat or curved.",
   "say": [
-   "Cone, cone, cube.",
-   "2 are cones.",
-   "The cube is different."
+   "Only flat faces: A, D.",
+   "Curved: B, C.",
+   "My rule is by shape."
   ],
-  "answer": "C, the cube",
-  "keep": [{"k": "own", "marks": [["t", 64, 160, "cone", "k", 24], ["t", 192, 160, "cone", "k", 24], ["t", 320, 160, "cube", "k", 24]], "crop": [0, 0, 384, 178]}, {"k": "own", "marks": [["ring", 8, 4, 244, 170], ["t", 64, 160, "cone", "k", 24], ["t", 192, 160, "cone", "k", 24], ["t", 320, 160, "cube", "k", 24], ["t", 320, 160, "cube", "k", 24]], "crop": [0, 0, 384, 178]}, {"k": "own", "marks": [["ring", 262, 4, 116, 170], ["t", 64, 160, "cone", "k", 24], ["t", 192, 160, "cone", "k", 24], ["t", 320, 160, "cube", "k", 24]], "crop": [0, 0, 384, 178]}]
+  "answer": "Only flat faces: A, D. Curved surface: B, C. The rule is by shape.",
+  "keep": [{"k": "own", "marks": [["ring", 7, 0, 112, 136, "r"], ["ring", 133, 156, 112, 136, "r"], ["t", 415, 172, "A D", "b", 56]]}, {"k": "own", "marks": [["ring", 133, 0, 112, 136, "r"], ["ring", 7, 156, 112, 136, "r"], ["t", 415, 172, "A D", "b", 56], ["t", 691, 172, "B C", "b", 56]]}, [{"k": "own", "marks": [["t", 415, 172, "A D", "b", 56], ["t", 691, 172, "B C", "b", 56]], "h": 230}, {"k": "gk", "p": [["opt", ["by color", "by shape"]]]}], [{"k": "own", "marks": [["t", 415, 172, "A D", "b", 56], ["t", 691, 172, "B C", "b", 56]], "h": 230}, {"k": "gk", "p": [["eq", "Rule: {b:by shape}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Does turning change a shape?"},
   "goal": "We decide: is Khalid right?",
   "steps": [
    "The hat has 1 flat circle face.",
@@ -723,5 +678,23 @@
   ],
   "answer": "False. A turned cone is still a cone.",
   "pic": {"fp": "1rgtuvy", "make": [["Stand a cone up. What shape is its bottom?", {"k": "gk", "p": [["sol", "cone"]]}], ["The bottom is a flat circle. The top is a point.", {"k": "gk", "p": [["row", ["sol", "cone"], ["sh", "circle", {"c": "y", "z": 90, "lab": "bottom"}]]]}], ["Lay the cone on its side. Did its face change?", {"k": "own", "h": 260}]], "see": [["Read what Khalid says. Look at the hat.", {"k": "own", "h": 300}], ["Find the flat face. How many are there?", {"k": "own", "h": 300}], ["There is 1: the circle at the end.", {"k": "own", "crop": [-6, -4, 158, 124], "h": 300, "marks": [["path", "M8.6,58 a10.4,52 0 1,0 20.8,0 a10.4,52 0 1,0 -20.8,0", "r"], ["t", 19, 58, "1", "w", 22]]}], ["Run a finger over the side. Flat or curved?", {"k": "own", "h": 300, "marks": [["arrow", 52, 36, 52, 82, "g"]]}], ["It is curved, the same as a cone that stands.", [{"k": "own", "h": 200, "marks": [["path", "M60,28 Q48,58 60,88", "g"]]}, {"k": "gk", "p": [["sol", "cone"]]}]], ["So is Khalid right? Circle True or False.", [{"k": "own", "h": 220}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]]}
+ },
+ "youdo-9": {
+  "asks": {"n": 4, "2": "Is a ball flat or curved?"},
+  "goal": "We find: a thing from home that fits each hoop.",
+  "steps": [
+   "A box has only flat faces.",
+   "Draw the box in the first hoop.",
+   "A ball has a curved surface.",
+   "So the ball goes in the second hoop."
+  ],
+  "why": "We sort by the faces and surfaces.",
+  "say": [
+   "Think of a thing.",
+   "Is it flat all around?",
+   "The ball goes in the second hoop."
+  ],
+  "answer": "The ball goes in the second hoop. Flat faces: box, book. Curved surface: ball, can, party hat.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own", "marks": [["paint", "M98 124h84v76h-84z", "o"], ["paint", "M98 124l34 -34h84l-34 34z", "y"], ["paint", "M182 124l34 -34v76l-34 34z", "o"]]}, {"k": "own", "marks": [["paint", "M98 124h84v76h-84z", "o"], ["paint", "M98 124l34 -34h84l-34 34z", "y"], ["paint", "M182 124l34 -34v76l-34 34z", "o"]]}, {"k": "own", "marks": [["paint", "M98 124h84v76h-84z", "o"], ["paint", "M98 124l34 -34h84l-34 34z", "y"], ["paint", "M182 124l34 -34v76l-34 34z", "o"], ["paint", "M424 142a58 58 0 1 0 116 0a58 58 0 1 0 -116 0z", "b"], ["path", "M428 142Q482 101.4 536 142", "k"]]}]}
  }
 }

@@ -1,0 +1,207 @@
+{
+ "id": "G3_Round_to_the_nearest_100",
+ "module": "g3_round_to_nearest_100",
+ "gap": "The Exit rounds a number under 50 to 0 and a number that is exactly halfway. No I Do shows either.",
+ "new": {
+  "ido-2": {
+   "item": "dict(wide=True, prompt=\"Round 36 and 350 to the nearest 100.\", svg=svg.side_by_side(half(0, 100, 36), half(300, 400, 350), gap=30), work=AN(RS(36) + RS(350), \"0\", \"400\"), a=\"0 · 400\", notes=\"36 is before halfway (50), so it is closer to 0. 350 is exactly halfway, so it goes to the next hundred: 400.\")",
+   "g": {
+    "intro": "In this problem we round a small number and a number that is halfway.",
+    "teach": "36 is before halfway, so it rounds to 0. 350 is exactly halfway, so it goes to the next hundred: 400.",
+    "how": [
+     "36 is between 0 and 100. Halfway is 50.",
+     "36 is before halfway: 0.",
+     "350 is between 300 and 400. It is exactly halfway.",
+     "Halfway goes to the next hundred: 400."
+    ],
+    "say": "36 is before halfway. / 36 rounds to [0]. | *Halfway* goes to the next hundred. / 350 rounds to [400].",
+    "tier": "Fewer: do 36 first with a 0 to 100 line. Choose: 0 or 100.",
+    "watch": "Writing 100 for 36. Response: “Is 36 before or after 50? Then which is closer?”",
+    "concrete": [
+     "Put a counter on 36 on a 0 to 100 line. It is before 50. Slide it to 0.",
+     "Put a counter on 350 on a 300 to 400 line. It is at halfway.",
+     "Slide it to the next hundred: 400."
+    ],
+    "visual": [
+     "Point to the red halfway mark on each line.",
+     "Draw a jump from 36 to 0.",
+     "Draw a jump from 350 to 400."
+    ],
+    "words": "0 is a hundred too: 0, 100, 200. Halfway always goes to the next hundred.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 100,
+      "step": 10,
+      "labels": [
+       0,
+       50,
+       100
+      ],
+      "marks": [
+       36
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 300,
+      "to": 400,
+      "step": 10,
+      "labels": [
+       300,
+       350,
+       400
+      ],
+      "marks": [
+       350
+      ]
+     },
+     {
+      "k": "zoomline",
+      "n": 36,
+      "from": 0,
+      "to": 100,
+      "showHalf": true,
+      "round": "100"
+     }
+    ]
+   },
+   "g3": {
+    "say": "36 is before halfway, so it goes to 0. 350 is at halfway, so it goes to the next hundred.",
+    "ask": "Is 36 before or after 50?",
+    "right": "Before. 0 · 400",
+    "mistake": "Writes 300 for 350: sends halfway back."
+   },
+   "steps": {
+    "goal": "We find: 36 and 350 rounded to the nearest 100.",
+    "steps": [
+     "36 is between 0 and 100. Halfway is 50.",
+     "36 is before halfway. It is closer to 0.",
+     "350 is between 300 and 400. It is exactly halfway.",
+     "Halfway goes to the next hundred: 400.",
+     "So 36 rounds to 0 and 350 rounds to 400."
+    ],
+    "why": "36 is 36 away from 0 and 64 away from 100. A number that is halfway always goes to the next hundred.",
+    "say": [
+     "36 is before halfway: 0.",
+     "350 is halfway.",
+     "Halfway goes to the next hundred."
+    ],
+    "answer": "36 rounds to 0. 350 rounds to 400.",
+    "keep": [
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 100,
+      "step": 10,
+      "lab": [
+       0,
+       100
+      ],
+      "half": 50,
+      "pts": [
+       [
+        36,
+        "36",
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 100,
+      "step": 10,
+      "lab": [
+       0,
+       100
+      ],
+      "half": 50,
+      "pts": [
+       [
+        36,
+        "36",
+        "r"
+       ]
+      ],
+      "jumps": [
+       [
+        36,
+        0,
+        ""
+       ]
+      ],
+      "ring": [
+       0
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 300,
+      "hi": 400,
+      "step": 10,
+      "lab": [
+       300,
+       400
+      ],
+      "half": 350,
+      "pts": [
+       [
+        350,
+        "350",
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 300,
+      "hi": 400,
+      "step": 10,
+      "lab": [
+       300,
+       400
+      ],
+      "half": 350,
+      "pts": [
+       [
+        350,
+        "350",
+        "r"
+       ]
+      ],
+      "jumps": [
+       [
+        350,
+        400,
+        ""
+       ]
+      ],
+      "ring": [
+       400
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "36 → {b:0}",
+         36
+        ],
+        [
+         "eq",
+         "350 → {b:400}",
+         36
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "1 number line 0 to 100, 1 number line 300 to 400, 1 counter"
+  }
+ }
+}

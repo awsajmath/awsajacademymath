@@ -4,7 +4,7 @@
   "22fc832c6c": "I *split* 5 / into 3 and 2. / 13 − 3 = 10. | 10 − 2 = [8]. / So 13 − 5 = [8].",
   "a45d357e37": "4 *equal parts*. / 3 parts are shaded. | [A] has / 3 fourths shaded.",
   "3341d84a4c": "Count in *10s*: / the tens go up 1. | 40, 50, 60, / [70], [80].",
-  "00f6382e64": "Add *tens* like ones. / 4 + 1 = [5]. | 4 tens + 1 ten / = [5] tens / = [50].",
+  "00f6382e64": "Add *tens* like ones. / 4 + 1 = [5]. | 4 tens + 1 ten / = [5] tens / = [50]. / 40 + 10 = [50].",
   "2398e03dc6": "Count in *10s*: / add 10 each time. | 10, 20, 30, / [40].",
   "d0b84b5cbc": "The number on the note / is its *value*. | The note is [QR 5].",
   "57c6b45e8d": "Count in *5s*: / add 5 each time. | 5, 10, 15, / [20].",
@@ -24,6 +24,10 @@
   "d798abee47": "A greater note / is not always *more* money. | Sara has [QR 16], / Omar [QR 15]. / [Sara] has more.",
   "347e4f6be1": "I count the *value*. / I start with / the greatest. | 10, 20, [25], / [30], [31]. / The total is [QR 31].",
   "acd307d035": "I count the *value*, / then add / the new note. | 10, 20, 25, 30, [35]. / [35] + 50 = [85]. / Mona has [QR 85].",
-  "13aa36f548": "I count *each* set, / then compare. | A is [QR 12]. / B is [QR 11]. / [A] has more."
+  "13aa36f548": "I count *each* set, / then compare. | A is [QR 12]. / B is [QR 11]. / [A] has more.",
+  "a74b48dd9b": "Each note is *QR 10*. / I count in 10s. | 10, 20, [30]. / The total is [QR 30].",
+  "827681e46a": "Start with QR 10. / Count on to 26. | [10] + [10] + [5] + [1] / = QR 26",
+  "a1c0da14e9": "Count the 10s first. / Then count on in 5s. | [3] notes of QR 10 / and [2] notes of QR 5",
+  "73dccf69cf": "I start with the *greatest*. | 50, 60, 65, / [66], [67]. / There is [QR 67]."
  }
 }

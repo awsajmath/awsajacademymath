@@ -1,7 +1,7 @@
 {
  "slug": "g2-read-time-on-a-digital-clock",
  "lines": {
-  "88a60c4a91": "Smaller: 3 × 5 first (5, 10, 15). Then count on to 6 × 5.",
+  "a51438e6f4": "Give the split: 7 is 5 and 2 is written. Student does 15 − 5, then 10 − 2.",
   "6ae52f974a": "Smaller: long hand on 2 first (10 minutes past). Then on 4.",
   "6f4dff5119": "Give the fact: 50 + 10 = 60. Then 45 + ? = 60.",
   "533efa9f8c": "Prerequisite first: 3 + 4 = 7. Then 3 tens + 4 tens.",
@@ -28,6 +28,10 @@
   "626f572530": "Fewer: draw the long hand only (count in 5s to 40). Then the short hand.",
   "2499c8831d": "Fewer: draw the long hand only (count in 5s to 50). Then the short hand.",
   "80797089b1": "Pair it: 7:00, then 7:25. Ask, which number comes first?",
-  "870f781d7b": "Fewer: draw the long hand only (count in 5s to 20). Then the short hand."
+  "870f781d7b": "Fewer: draw the long hand only (count in 5s to 20). Then the short hand.",
+  "496041cc6e": "Prerequisite first: half past is 30 minutes. Then write 11:30.",
+  "429c3426df": "Give the first number. The student finds the rest, then tries a different first number.",
+  "8caa30e9f5": "Give the first number. The student finds the rest, then tries a different first number.",
+  "2ed4d8533d": "Say the hour first, then the minutes, on each clock."
  }
 }

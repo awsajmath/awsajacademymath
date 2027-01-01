@@ -36,6 +36,7 @@
   const ray = (R, d) => [R * Math.cos(rad(d)), -R * Math.sin(rad(d))];
   // the place of the vertex that puts the whole angle in the middle of a box
   function vertex(cx, cy, R, ds) { const P = [[0, 0]].concat(ds.map(d => ray(R, d))), X = P.map(p => p[0]), Y = P.map(p => p[1]); return [cx - (Math.min(...X) + Math.max(...X)) / 2, cy - (Math.min(...Y) + Math.max(...Y)) / 2]; }
+  const hour = n => window.AwsajSlide && window.AwsajSlide.hour ? window.AwsajSlide.hour(n) : n;      // I to XII when the slide's clock has them
   const arm = (i, v, R, d, s, w, oo) => { const p = ray(R, d); return line(i, `M${f1(v[0])} ${f1(v[1])} L${f1(v[0] + p[0])} ${f1(v[1] + p[1])}`, s || INK, w || 8, oo); };
   const wedge = (i, v, R, d0, d1, c, oo) => ({ i, t: 'a', x: v[0], y: v[1], R, a0: 90 - d0, a1: 90 - d1, c, ...oo });
   const corner = (i, v, d, s, z, oo) => { const p = ray(z, d), q = ray(z, d + 90); return line(i, `M${f1(v[0] + p[0])} ${f1(v[1] + p[1])} l${f1(q[0])} ${f1(q[1])} l${f1(-p[0])} ${f1(-p[1])}`, s, 6, oo); };
@@ -54,7 +55,7 @@
         { say: fin(c, `180 − ${G} = ${r}. The other angle is ${a(r + '°')}.`, `${G} + ${r} = 180, a half turn.`, `<b>${G}</b> and <b>${r}</b> make <b>180</b>.`), D: { el: [w1, w2, ...T, dot('v', v), ar(0), t('t1', 180 - G / 2, G + '°', 'o'), t('t2', r / 2, r + '°', 'a')] } }].map(x => (x.D.el.find(e => e.i === 'a2').s = BLUE, x)) };
     }
     const show = ask === 'estimate' ? M : 90, all = [B, B + G, B + show].concat(ask === 'draw' ? [B + M] : [], [90, 180, 270].filter(d => d < G).map(d => B + d)), P1 = [[0, 0]].concat(all.map(d => ray(1, d))), ex = k => Math.max(...P1.map(p => p[k])) - Math.min(...P1.map(p => p[k])), R = c.clock ? 195 : Math.min(270, 570 / Math.max(ex(0), 0.1), 300 / Math.max(ex(1), 0.1)), v = vertex(320, 180, R, all), ar = d => ({ i: 'ar', t: 'h', x: v[0], y: v[1], r: 90 - d, len: R - 12, c: 'k' });
-    const ck = c.clock ? [{ i: 'ck', t: 'c', x: v[0], y: v[1], R: 168, c: 'w' }].concat(upto(12).map(n => { const p = up(145, n * 30); return txt('n' + n, v[0] + p[0], v[1] + p[1], n, 26); })) : [];
+    const ck = c.clock ? [{ i: 'ck', t: 'c', x: v[0], y: v[1], R: 168, c: 'w' }].concat(upto(12).map(n => { const p = up(145, n * 30); return txt('n' + n, v[0] + p[0], v[1] + p[1], hour(n), isNaN(hour(n)) ? 21 : 26); })) : [];
     if (c.clock) { v[0] = 320; v[1] = 180; ck.forEach((e, i) => { const p = i ? up(145, i * 30) : [0, 0]; e.x = 320 + p[0]; e.y = 180 + p[1]; }); }
     const len = c.clock ? 112 : R, A1 = arm('a1', v, len, B), A2 = arm('a2', v, len, B + G), w = wedge('w', v, Math.min(R * 0.55, len * 0.7), B, B + G, 'o'), hd = d => ({ ...ar(d), len: len - 8 });
     const qm = [arm('q', v, len + (c.clock ? 0 : 6), B + show, C.g[1], 6, { dash: 1 })].concat(show === 90 ? [corner('sq', v, B, C.g[1], 36, { w: 1 })] : []), qs = G < show ? 1 : -1, qp = ray(len * 0.8, B + show).map((v2, j) => v2 + ray(50, B + show + 90 * qs)[j]), ql = lab('ql', Math.max(90, Math.min(550, v[0] + qp[0])), Math.max(24, v[1] + qp[1]), show + '°', 'g', 26, { w: 1 });
@@ -190,7 +191,7 @@
   ['order', 'onto'].forEach(k => { const f = J[k]; J[k] = c => { const p = f(c); p && p.steps.forEach(s => { s.D.H = c.items.length === 4 ? 404 : 360; }); return p; }; });
   J.time = c => {
     const h = c.h, q = c.q, nx = h % 12 + 1, NM = q === 1 ? `quarter past ${h}` : q === 2 ? `half past ${h}` : `quarter to ${nx}`, X = 320, Y = 180, ask = c.ask || 'read', to = q * 3;
-    const face = { i: 'f', t: 'c', x: X, y: Y, R: 172, c: 'w' }, nums = upto(12).map(n => { const p = up(148, n * 30); return txt('n' + n, X + p[0], Y + p[1], n, 28); }), arc = k => ({ i: 'k' + k, t: 'a', x: X, y: Y, R: 122, a0: (k - 1) * 90, a1: k * 90, c: 'o' }), num = k => { const p = up(82, k * 90 - 45); return lab('u' + k, X + p[0], Y + p[1], k, 'o', 24); };
+    const face = { i: 'f', t: 'c', x: X, y: Y, R: 172, c: 'w' }, nums = upto(12).map(n => { const p = up(148, n * 30); return txt('n' + n, X + p[0], Y + p[1], hour(n), isNaN(hour(n)) ? 23 : 28); }), arc = k => ({ i: 'k' + k, t: 'a', x: X, y: Y, R: 122, a0: (k - 1) * 90, a1: k * 90, c: 'o' }), num = k => { const p = up(82, k * 90 - 45); return lab('u' + k, X + p[0], Y + p[1], k, 'o', 24); };
     const hh = d => ({ i: 'hh', t: 'h', hand: 1, x: X, y: Y, r: d, len: 74, w1: 15, s: BLUE, c: 'k' }), mh = d => ({ i: 'mh', t: 'h', hand: 1, x: X, y: Y, r: d, len: 116, w1: 8, s: '#c02626', c: 'r' }), pin = { i: 'pin', t: 'c', x: X, y: Y, R: 9, c: 'n' }, H0 = h * 30, H1 = (h + q / 4) * 30, Q = upto(q), sec = Q.map(arc), sn = Q.map(num);
     const nr = n => { const p = up(148, n * 30); return ring('rg' + n, X + p[0], Y + p[1], 52, 44); }, hs = q === 1 ? `just past ${o(h)}` : q === 2 ? `halfway between ${o(h)} and ${o(nx)}` : `nearly at ${o(nx)}`, part = q === 1 ? '1 quarter turn' : q === 2 ? '2 quarters: a half turn' : '3 quarters';
     const last = { say: fin(c, `It is ${a(NM)}.`, q === 1 ? 'A quarter turn after the hour is quarter past.' : q === 2 ? 'Halfway round after the hour is half past.' : `1 more quarter turn and it is ${nx} o'clock.`, `The time is <b>${NM}</b>.`), D: { el: [face, ...sec, ...nums, ...sn, hh(H1), mh(q * 90), pin, lab('ans', 556, 338, NM, 'a', 24)] } };
@@ -251,6 +252,7 @@
     return { kind: 'turn it to fit', eq: eqA(n > 1 ? 'We' : 'It fits after', n > 1 ? 'slide and turn' : w), steps: S };
   };
   J.spin = c => {
+    { const S = window.AwsajSlide, h = !c.c && S && S.tone && S.tone(); if (h) c = { ...c, c: h }; }      // the slide's blue flags
     const n = c.shown, nx = c.next || 1, N = n + nx, w = 640 / N, z = Math.min(w - 14, 150), k = z * 0.6 / 115, q = c.q, d = (c.cw === false ? -90 : 90) * q, r0 = { up: 0, right: 90, down: 180, left: 270 }[c.start || 'up'], X = i => w * (i + 0.5), Y = 170, box = upto(N).map((_, i) => ({ i: 'b' + i, t: 'p', x: X(i), y: Y, c: i < n ? 'w' : 'n', dash: i >= n, s: i < n ? INK : GR, p: [[-z / 2, -z / 2], [z / 2, -z / 2], [z / 2, z / 2], [-z / 2, z / 2]] })), it = (i, from, o2) => sh('s' + i, c.sh || 'arrow', X(i), Y, k, { c: c.c || 'O', r: r0 + d * i, ...o2 }), all = upto(n).map((_, i) => it(i)), way = q === 2 ? '' : c.cw === false ? ' counterclockwise' : ' clockwise', nm = an(QN[q]) + way;
     const cp = (i, id) => sh(id, c.sh || 'arrow', X(i), Y, k, { c: 'L', o: 0.75, r: r0 + d * i }), S = [{ say: c.own ? `Draw a shape. This is one way: an arrow that points ${c.start || 'up'}.` : 'Look at the shapes in order. Each one is the same shape, turned.', D: { el: [...box, ...(c.own ? [it(0)] : all)] } }];
     if (c.own) { upto(N - 1).forEach(i => S.push({ say: `Turn it ${o(nm)}. Draw it again.`, D: { el: [...box, ...upto(i + 1).map((_, j) => it(j))] } })); for (let j = 1; j < S.length; j++) S[j].D.el.push({ ...cp(j, 'cp'), o: 0.01 }); }
@@ -288,7 +290,7 @@
   };
   // an o'clock time: the long hand goes 1 full turn, the short hand moves on 1 number
   J.hour = c => {
-    const h = c.h, p = (h + 10) % 12 + 1, X = 320, Y = 180, nums = upto(12).map(n => { const q = up(148, n * 30); return txt('n' + n, X + q[0], Y + q[1], n, 28); }), face = { i: 'f', t: 'c', x: X, y: Y, R: 172, c: 'w' }, hh = d => ({ i: 'hh', t: 'h', hand: 1, x: X, y: Y, r: d, len: 78, w1: 15, s: BLUE, c: 'k', w: 1 }), mh = (d, via) => ({ i: 'mh', t: 'h', hand: 1, x: X, y: Y, r: d, len: 116, w1: 8, s: '#c02626', c: 'r', ...(via ? { via: [90, 180, 270].map(q => [X, Y, q]), ms: 520 } : {}) }), pin = { i: 'pin', t: 'c', x: X, y: Y, R: 9, c: 'n' }, rg = (i, n, s) => { const q = up(148, n * 30); return ring(i, X + q[0], Y + q[1], 54, 46, { s }); };
+    const h = c.h, p = (h + 10) % 12 + 1, X = 320, Y = 180, nums = upto(12).map(n => { const q = up(148, n * 30); return txt('n' + n, X + q[0], Y + q[1], hour(n), isNaN(hour(n)) ? 23 : 28); }), face = { i: 'f', t: 'c', x: X, y: Y, R: 172, c: 'w' }, hh = d => ({ i: 'hh', t: 'h', hand: 1, x: X, y: Y, r: d, len: 78, w1: 15, s: BLUE, c: 'k', w: 1 }), mh = (d, via) => ({ i: 'mh', t: 'h', hand: 1, x: X, y: Y, r: d, len: 116, w1: 8, s: '#c02626', c: 'r', ...(via ? { via: [90, 180, 270].map(q => [X, Y, q]), ms: 520 } : {}) }), pin = { i: 'pin', t: 'c', x: X, y: Y, R: 9, c: 'n' }, rg = (i, n, s) => { const q = up(148, n * 30); return ring(i, X + q[0], Y + q[1], 54, 46, { s }); };
     return { kind: 'one full turn', eq: eqA('The time:', `${h} o'clock`), steps: [{ say: `Look at the long hand. It is on ${o('12')}, so it is an o'clock time.`, D: { el: [face, ...nums, hh(h * 30), mh(0), pin, rg('r1', 12, C.o[1])] } }, { say: `Before this it was ${p} o'clock. The short hand was on ${p}.`, D: { el: [face, ...nums, hh(h * 30 - 30), mh(0), pin] } }, { say: `The long hand goes ${o('1 full turn')}. The short hand moves on ${g('1 number')}.`, D: { el: [face, ...nums, hh(h * 30), mh(360, 1), pin] } }, { say: fin(c, `The short hand is on ${h}. It is ${a(`${h} o'clock`)}.`, 'The long hand is on 12, and the short hand tells the hour.', `Short hand on <b>${h}</b>: <b>${h} o'clock</b>.`), D: { el: [face, ...nums, hh(h * 30), mh(360), pin, rg('g', h, BLUE)] } }] };
   };
 })();
@@ -423,6 +425,9 @@
     }
     /* a pattern of turns: the next shape */
     if (/next/.test(Q) && !/each time/.test(Q.replace(/makes a turn (counter)?clockwise each time/, ''))) {
+      // "Draw the next 2 shapes" of one shape that turns: from the last one shown (cfg.next = 2), 2 turns
+      if (s && s.q && s.next === 2) { const S2 = cs, n1 = m4(S2 + (s.cw ? 1 : -1) * s.q), n2 = m4(S2 + (s.cw ? 2 : -2) * s.q);
+        return { kind: 'next 2 in the pattern', eq: eqA('Next', `${W[n1]}, ${W[n2]}`), steps: [{ say: `The rule is ${o(an(QN[s.q]))}${s.q === 2 ? '' : ' ' + way(s.cw)} each time. The last one points ${y(W[S2])}.`, D: D({ st: S2 }), mo: 'start' }, { say: `Turn it 1 time. The next one points ${g(W[n1])}.`, D: D({ st: S2, q: s.q, cw: s.cw }), mo: 'turn' }, { say: `Turn it again. Now it points ${g(W[n2])}.`, D: D({ st: n1, q: s.q, cw: s.cw }), mo: 'turn' }, { say: `The next 2 are ${a(W[n1])}, then ${a(W[n2])}.` + SM.end('We use the same turn each time.', `Next: <b>${W[n1]}</b>, then <b>${W[n2]}</b>.`), D: D({ st: n1, q: s.q, cw: s.cw, from: s.q, lit: n2 }), mo: 'lit' }] }; }
       const e = ['up', 'right', 'down', 'left'].findIndex(w => new RegExp(`(point\\w*|next is) ${w}\\b`).test(src)); const S = s && m4(e - (s.cw ? 1 : -1) * s.q); if (e < 0 || !s || !s.q) { if (!/circle the turn|complete the sentence/.test(Q)) return null; } else
       return { kind: 'next in the pattern', eq: eqA('Next', W[e]), steps: [{ say: `The rule is ${o(an(QN[s.q]))}${s.q === 2 ? '' : ' ' + way(s.cw)} each time. The last arrow points ${y(W[S])}.`, D: D({ st: S }), mo: 'start' }, { say: 'Turn it 1 more time.', D: D({ st: S, q: s.q, cw: s.cw }), mo: 'turn' }, { say: `The next arrow points ${a(W[e])}.` + SM.end('We use the same turn each time.', `Next: <b>${W[e]}</b>.`), D: D({ st: S, q: s.q, cw: s.cw, from: s.q, lit: e }), mo: 'lit' }] };
     }
@@ -499,7 +504,7 @@
     winW: (ctx, AW) => Math.min(AW * 0.55, 640),
     init(cfg) {
       const t = T2(), start = t.dirOf ? t.dirOf(cfg.start, 0) : 0, q = t.quarters ? t.quarters(cfg.turn) : 0, cw = !/counter|anti|ccw|left/i.test(String(cfg.dir || ''));
-      const s = { start, ang: start * 90, last: null, q, cw, ghost: true, hide: !!cfg.hide, char: String(cfg.char || 'arrow'), around: Array.isArray(cfg.around) ? cfg.around.slice(0, 4).map(x => x ? String(x) : '') : [],
+      const s = { start, ang: start * 90, last: null, q, cw, ghost: true, hide: !!cfg.hide, next: +cfg.next || 0, char: String(cfg.char || 'arrow'), around: Array.isArray(cfg.around) ? cfg.around.slice(0, 4).map(x => x ? String(x) : '') : [],
         anti: /anti/i.test(String(cfg.dir || '')) || !!cfg.anti, ccw: cfg.ways !== 'clockwise' && cfg.ways !== false, rev: {} };
       while (s.around.length < 4) s.around.push('');
       // end: the turn already done; with hide the turn is the answer, so only the start shows until the last step or Show

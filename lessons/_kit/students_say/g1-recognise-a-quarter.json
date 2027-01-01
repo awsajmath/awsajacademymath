@@ -1,10 +1,10 @@
 {
  "slug": "g1-recognise-a-quarter",
  "scripts": {
-  "166c415028": "8 + 8 is a *double*. / 8 needs 2 to make 10. / 8 is 2 and 6. | 8 + 2 = 10. / 10 + 6 = [16].",
+  "166c415028": "8 + 8 is a *double*. / 8 needs 2 to make 10. / 8 is 2 and 6. | 8 + 2 = 10. / 10 + 6 = [16]. / 8 + 8 = [16].",
   "18166c7d62": "5 tens is 50. / 3 *ones* more. | 5 tens and 3 ones / is [53].",
   "f0057a1403": "I count in *5s*. / 5 more each time. | 10, 15, [20].",
-  "b9a1d5cd54": "Subtract *tens* like ones. / 6 − 2 = [4]. | 6 tens − 2 tens / = [4] tens / = [40].",
+  "b9a1d5cd54": "Subtract *tens* like ones. / 6 − 2 = [4]. | 6 tens − 2 tens / = [4] tens / = [40]. / 60 − 20 = [40].",
   "e3d7d36e52": "*Equal parts* / are the same size. | The parts / are [not equal]. / I circle [no].",
   "218e4ead01": "*Equal parts* / are the same size. | There are [4] / equal parts.",
   "ee9835db0e": "A *half* is 1 / of 2 equal parts. | 1 half [is] shaded. / I circle [yes].",
@@ -27,6 +27,10 @@
   "0ff185ac7b": "A fourth needs / 4 *equal* parts. | I circle [No]. / The parts are [not equal].",
   "4201fe6936": "A fourth needs / 4 *equal* parts. | The parts are [not equal]. / I circle [No].",
   "d266b6f162": "*Any 1* of the / 4 equal parts / is a fourth. | They are both right. / I circle [Yes].",
-  "25f1c71ca2": "A *fourth* is 1 / of 4 equal parts. | I circle [C], / [one fourth]."
+  "25f1c71ca2": "A *fourth* is 1 / of 4 equal parts. | I circle [C], / [one fourth].",
+  "0371a93203": "A *fourth* is 1 / of 4 equal parts. | I color [1] / of the 4 parts.",
+  "24e1834c1e": "Make 4 *equal parts* first. / Then color 1 red. | Color 1 part red. / [1] fourth of each flag is red.",
+  "7a90cf184e": "4 *equal* triangles. / 1 is shaded. / I circle [Yes]. | 1 on top, / 4 on the bottom. / It is [1 fourth].",
+  "c88fca9e2c": "4 *equal parts*. / I color [1] part. | 1 on top, / [4] on the bottom. / It is [1 fourth]."
  }
 }

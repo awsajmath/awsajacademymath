@@ -1,0 +1,20 @@
+{
+ "id": "G4_10_100_1000_10000_100000_more_or_less",
+ "module": "g4_10_100_1000_10000_100000_more_or_less",
+ "gap": "The Exit wrote “___ is 10 less than 20,417” with the blank first. The lesson always writes “10 less than ___ is ___”.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, work=frs(\"1,000 less than 20,417 is {B}.\", \"10 less than 20,417 is {B}.\"))",
+   "text": [
+    [
+     "{B} is 10 less than 20,417",
+     "10 less than 20,417 is {B}"
+    ],
+    [
+     "20,407 is 10 less than 20,417",
+     "10 less than 20,417 is 20,407"
+    ]
+   ]
+  }
+ }
+}

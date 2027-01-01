@@ -1,10 +1,10 @@
 {
  "slug": "g2-units-of-time",
  "lines": {
+  "b899fcb3c7": "Give the first step: 73 − 30 = 43 is written. Student adds 2 back.",
   "f9e4e3aeca": "Prerequisite first: 6 + 3 = 9. Then say it as tens: 6 tens + 3 tens.",
   "a9d8a7ee56": "Smaller: read 4 o'clock first. Then move the long hand to 5 and count in 5s to 25.",
   "6076f24404": "Smaller: half of 10 first (5 and 5). Then half of 20.",
-  "7a6f054509": "Smaller: 2 groups of 5 first (10), then 6 groups.",
   "e3bad842a0": "Act it out: count to 60 together while the second hand goes around once.",
   "b39b0431bb": "Give the fact: 1 minute = 60 seconds is written. Student adds 60 + 60.",
   "918fdaf9d6": "Give the fact: 1 hour = 60 minutes is written. Ask, is 60 minutes or 1 minute longer?",
@@ -26,6 +26,10 @@
   "ca1292b47f": "Partly done: C is written as 1 minute and A as 60 minutes. Student orders.",
   "f8bd287d9f": "Give the first step: 1 day = 24 hours is written. Student adds 24 + 24 + 24.",
   "6789d96038": "Partly done: A is written as 120 seconds. Student orders 90, 100, 120.",
-  "7f3bba7dc9": "Partly done: 60 seconds is written under B. Student writes C, then orders."
+  "7f3bba7dc9": "Partly done: 60 seconds is written under B. Student writes C, then orders.",
+  "39cb58742b": "Choice of 2: minutes or hours? Ask, is a night quick or long?",
+  "92f1d89714": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "e8d0ea851c": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "cd206b2114": "Give 1 minute = 60 seconds. The student compares 60 and 70."
  }
 }

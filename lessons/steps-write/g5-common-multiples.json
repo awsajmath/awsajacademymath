@@ -1,5 +1,6 @@
 {
  "pre-1": {
+  "asks": {"n": 3, "1": "How many jumps of 6 make 24?"},
   "goal": "We decide: is 24 a multiple of 6?",
   "steps": [
    "Count in 6s: 6, 12, 18, 24.",
@@ -15,6 +16,7 @@
   "answer": "Yes, 24 is a multiple of 6. 6 × 4 = 24."
  },
  "ido-0": {
+  "asks": {"n": 5, "4": "Which numbers are shaded and ringed?"},
   "goal": "We find: the common multiples of 5 and 6 on the hundred square.",
   "steps": [
    "The multiples of 5 are shaded: 5, 10, 15, 20, 25, 30 ...",
@@ -47,6 +49,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 5, "4": "Which numbers are in both lists? Which is first?"},
   "goal": "We find: the common multiples of 4 and 6, and the first one.",
   "steps": [
    "Count in 4s: 4, 8, 12, 16, 20, 24.",
@@ -174,6 +177,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "Which numbers besides 24 are in both lists?"},
   "goal": "We decide: who is right, Jassim or Reem?",
   "steps": [
    "Count in 6s: 6, 12, 18, 24, 30, 36.",
@@ -207,6 +211,7 @@
   "answer": "The first common multiple of 6 and 8 is 24."
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "Which numbers are in both rows?"},
   "goal": "We find: the common multiples of 2 and 3 from the two rows.",
   "steps": [
    "The 2 row: 2, 4, 6, 8, 10, 12, 14, 16.",
@@ -238,6 +243,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "4 times what number is 36?"},
   "goal": "We decide: is 36 a common multiple of 4 and 9?",
   "steps": [
    "A common multiple is in both times tables.",
@@ -286,6 +292,7 @@
   "makePics": [-1, {"k": "bar", "rows": [{"lab": "12s", "parts": [[12, "12", "r"], [12, "12", "r"]]}, {"lab": "3s", "parts": [[3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"]]}]}, {"k": "bar", "rows": [{"lab": "12s", "parts": [[12, "12", "r"], [12, "12", "r"], [12, "12", "r"], [12, "12", "r"], [12, "12", "r"]]}, {"lab": "3s", "parts": [[3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"]]}]}]
  },
  "youdo-6": {
+  "asks": {"n": 5, "4": "Which common multiples are between 50 and 100?"},
   "goal": "We find: how tall the towers of 3 cm and 8 cm blocks could be.",
   "steps": [
    "The same height is a common multiple of 3 and 8.",
@@ -326,6 +333,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "Which multiples of 8 are also multiples of 4?"},
   "goal": "We find: the first 3 common multiples of 4 and 8.",
   "steps": [
    "Write the multiples of 8 in a row: 8, 16, 24.",
@@ -344,23 +352,22 @@
   "keep": [{"k": "tab", "rows": [["8s", "", "8", "", "16", "", "24"], ["4s", "", "", "", "", "", ""]], "first": true, "ring": []}, {"k": "tab", "rows": [["8s", "", "8", "", "16", "", "24"], ["4s", "4", "8", "12", "16", "20", "24"]], "first": true, "ring": []}, {"k": "tab", "rows": [["8s", "", "8", "", "16", "", "24"], ["4s", "4", "8", "12", "16", "20", "24"]], "first": true, "ring": [[0, 2], [1, 2], [0, 4], [1, 4], [0, 6], [1, 6]]}, [{"k": "tab", "rows": [["8s", "", "8", "", "16", "", "24"], ["4s", "4", "8", "12", "16", "20", "24"]], "first": true, "ring": [[0, 2], [1, 2], [0, 4], [1, 4], [0, 6], [1, 6]]}, {"k": "gk", "p": [["eq", "both: {b:8, 16, 24}", 38]]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "Which number is first in both lists?"},
   "goal": "We find: in how many days Nia and Khadija next play on the same day.",
   "steps": [
    "They both play today. That is day 0.",
    "Nia plays every 4 days. Count in 4s.",
-   "Khadija plays every 6 days. Count in 6s.",
-   "Same day means the first number in both lists. Look for it.",
-   "So the first common multiple of 4 and 6 is 12. They next play on the same day in 12 days."
+   "Khadija plays every 10 days. Count in 10s.",
+   "So the first number in both lists is 20. They next play on the same day in 20 days."
   ],
-  "why": "12 = 4 × 3 = 6 × 2.",
+  "why": "20 = 4 × 5 and 20 = 10 × 2.",
   "say": [
-   "I count in 4s and in 6s.",
+   "I count in 4s and in 10s.",
    "I find the first number in both.",
-   "They play again in 12 days."
+   "They play again in 20 days."
   ],
-  "answer": "They next play on the same day in 12 days.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
-  "keep": [{"k": "line", "lo": 0, "hi": 12, "step": 1, "jumps": [], "lab": [0], "pts": [[0, "today", "g"]]}, [{"k": "line", "lo": 0, "hi": 12, "step": 1, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"]], "lab": [0, 4, 8, 12]}, {"k": "gk", "p": [["t", "Nia: 4, 8, 12", "b", 28]]}], [{"k": "line", "lo": 0, "hi": 12, "step": 1, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [0, 6, "6", "b"], [6, 12, "6", "b"]], "lab": [0, 4, 6, 8, 12]}, {"k": "gk", "p": [["t", "Nia: 4, 8, 12", "b", 28]]}, {"k": "gk", "p": [["t", "Khadija: 6, 12", "b", 28]]}], [{"k": "line", "lo": 0, "hi": 12, "step": 1, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [0, 6, "6", "b"], [6, 12, "6", "b"]], "lab": [0, 4, 6, 8, 12]}, {"k": "gk", "p": [["eq", "first day in both lists: [?]", 32]]}], [{"k": "line", "lo": 0, "hi": 12, "step": 1, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [0, 6, "6", "b"], [6, 12, "6", "b"]], "lab": [0, 4, 6, 8, 12], "ring": [12]}, {"k": "gk", "p": [["eq", "first day in both lists: {b:12}", 32]]}]]
+  "answer": "They next play on the same day in 20 days.",
+  "keep": [{"k": "line", "lo": 0, "hi": 20, "step": 1, "jumps": [], "lab": [0], "pts": [[0, "today", "g"]]}, [{"k": "line", "lo": 0, "hi": 20, "step": 1, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"]], "lab": [0, 4, 8, 12, 16, 20]}, {"k": "gk", "p": [["t", "Nia: 4, 8, 12, 16, 20", "b", 28]]}], [{"k": "line", "lo": 0, "hi": 20, "step": 1, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"], [0, 10, "10", "b"], [10, 20, "10", "b"]], "lab": [0, 4, 8, 10, 12, 16, 20]}, {"k": "gk", "p": [["t", "Nia: 4, 8, 12, 16, 20", "b", 28]]}, {"k": "gk", "p": [["t", "Khadija: 10, 20", "b", 28]]}], [{"k": "line", "lo": 0, "hi": 20, "step": 1, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"], [0, 10, "10", "b"], [10, 20, "10", "b"]], "lab": [0, 4, 8, 10, 12, 16, 20], "ring": [20]}, {"k": "gk", "p": [["eq", "first day in both lists: {b:20}", 32]]}]]
  },
  "youdo-2": {
   "goal": "We decide: which number is the first common multiple of 3 and 4?",
@@ -441,6 +448,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "Can an odd number be in the 6s?"},
   "goal": "We decide: which numbers are common multiples of 6 and 9?",
   "steps": [
    "A common multiple is in the 6s and the 9s.",
@@ -476,38 +484,23 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the smallest number of hot dogs and buns to have the same number.",
+  "asks": {"n": 4, "2": "Which number is in the 3s and the 8s?"},
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The same number is the first common multiple of 10 and 8.",
-   "Count in 10s: 10, 20, 30, 40.",
-   "Count in 8s: 8, 16, 24, 32, 40.",
-   "Find the first number in both lists. Divide it by 10 and by 8 for the packs.",
-   "So the same number is 40. 40 ÷ 10 = 4 packs of hot dogs and 40 ÷ 8 = 5 packs of buns."
+   "Count by 3: 3, 6, 9, 12, 15, 18, 21, 24.",
+   "Count by 8: 8, 16, 24.",
+   "24 is in both lists.",
+   "So 24 is a common multiple of 3 and 8. There are other ways too."
   ],
-  "why": "40 is the first common multiple of 10 and 8.",
+  "why": "A common multiple is in both lists.",
   "say": [
-   "I find the first common multiple.",
-   "It is 40.",
-   "4 hot dog packs, 5 bun packs."
+   "Count by your number.",
+   "Do you say 24?",
+   "24 is a common multiple",
+   "of 3 and 8."
   ],
-  "answer": "The same number is 40: 4 packs of hot dogs and 5 packs of buns.",
-  "pic": {
-   "fp": "1pdrkkw",
-   "make": [
-    ["Lay a pack of 10 hot dogs. Lay a pack of 8 buns under it.", {"k": "bar", "rows": [{"lab": "Hot dogs", "n": [1, 10, "10", "o"]}, {"lab": "Buns", "n": [1, 8, "8", "g"]}]}],
-    ["There are fewer buns. Add 1 pack of buns. Now there are fewer hot dogs.", {"k": "bar", "rows": [{"lab": "Hot dogs", "n": [1, 10, "10", "o"]}, {"lab": "Buns", "n": [2, 8, "8", "g"]}]}],
-    ["Add packs to the shorter row. 3 packs make 30 hot dogs. 4 packs make 32 buns.", {"k": "bar", "rows": [{"lab": "Hot dogs", "n": [3, 10, "10", "o"]}, {"lab": "Buns", "n": [4, 8, "8", "g"]}]}],
-    ["Keep adding a pack to the shorter row. Stop when the rows are the same length.", {"+": 1}]
-   ],
-   "see": [
-    ["Read the story two times. Circle packs of 10 and packs of 8.", {"k": "story", "nums": ["packs of 10", "packs of 8"], "q": "What is the smallest same number?"}],
-    ["Each pack of hot dogs is a jump of 10. Jump above the line.", {"k": "line", "lo": 0, "hi": 44, "step": 2, "lab": [0, 10, 20, 30], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"]]}],
-    ["Each pack of buns is a jump of 8. Jump under the line.", {"+": 1, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [0, 8, "8", "b"], [8, 16, "8", "b"], [16, 24, "8", "b"], [24, 32, "8", "b"], [32, 40, "8", "b"]]}],
-    ["Find the first place where both jumps land. That is the same number.", {"+": 1, "ask": [40]}],
-    ["So write that number. Count the jumps above and the jumps under for the packs.", {"+": 1}]
-   ]
-  },
-  "fill": ["40"]
+  "answer": "24 is a common multiple of 3 and 8 · 24 is a common multiple of 4 and 6 · 24 is a common multiple of 2 and 12. Use any 2 of 2, 3, 4, 6, 8 and 12.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["24 is a common multiple of 3 and ?."]}]], "write": [{"k": "eq", "rows": ["24 is a common multiple of 3 and ?."]}, {"k": "eq", "rows": ["24 is a common multiple of 3 and 8."]}, {"k": "eq", "rows": ["24 is a common multiple of 3 and 8."]}, {"k": "eq", "rows": ["24 is a common multiple of 3 and 8.", "24 is a common multiple of 4 and 6.", "24 is a common multiple of 2 and 12."]}]}
  },
  "warm-0": {
   "goal": "We find: 7 × 9 = ?",
@@ -595,6 +588,7 @@
   }
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Which is more: 60 hundredths or 45 hundredths?"},
   "goal": "We find: the larger decimal, 0.6 or 0.45.",
   "steps": [
    "0.6 is 6 tenths. That is 60 hundredths.",

@@ -1,0 +1,11 @@
+{
+ "id": "G1_Compare_numbers",
+ "module": "g1_compare_numbers",
+ "gap": "In 62 □ 69 the tens are the same, so students compare the ones. Both I Do problems have different tens.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-11"
+  ]
+ ]
+}

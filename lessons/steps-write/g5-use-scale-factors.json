@@ -77,7 +77,7 @@
   "answer": "6 squares. 3 squares."
  },
  "warm-3": {
-  "goal": "We find: 324 × 6 = .",
+  "goal": "We find: 324 × 6 = ?",
   "steps": [
    "Write 324 with 6 under the ones.",
    "Ones: 4 × 6 = 24. Write 4, exchange 2 tens.",
@@ -113,20 +113,22 @@
   "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 3], [0, 3]], "c": "b", "sides": ["5 cm", "3 cm", "", ""], "t": "original"}, {"p": [[0, 0], [20, 0], [20, 12], [0, 12]], "c": "g", "sides": ["?", "?", "", ""], "t": "new"}]}, {"k": "tab", "head": ["", "original", "new"], "rows": [["length", "5 cm", "?"], ["width", "3 cm", "?"]], "first": true, "top": [[1, 2, "× 4"]]}, [{"k": "tab", "head": ["", "original", "new"], "rows": [["length", "5 cm", "?"], ["width", "3 cm", "?"]], "first": true, "top": [[1, 2, "× 4"]]}, {"k": "eq", "rows": ["5 × 4 = ?", "3 × 4 = ?"], "size": 32}], [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 3], [0, 3]], "c": "b", "sides": ["5 cm", "3 cm", "", ""], "t": "original"}, {"p": [[0, 0], [20, 0], [20, 12], [0, 12]], "c": "g", "sides": ["20 cm", "12 cm", "", ""], "t": "new"}]}, {"k": "gk", "p": [["eq", "5 × 4 = {b:20} cm", 32], ["eq", "3 × 4 = {b:12} cm", 32]]}]]
  },
  "ido-2": {
-  "goal": "We find: the sides of the new rectangle.",
+  "goal": "We find: the sides of the original rectangle.",
   "steps": [
-   "The original is 6 cm by 5 cm. Scale factor 4.",
-   "Table: original and new. Write × 4 on the arrow.",
-   "Multiply each side by 4.",
-   "So the new sides are 6 × 4 = 24 cm and 5 × 4 = 20 cm."
+   "The new rectangle is 32 cm by 12 cm. Scale factor 4.",
+   "Original to new is × 4. Go back from new to original: ÷ 4.",
+   "Divide each new side by 4.",
+   "So the original sides are 32 ÷ 4 = 8 cm and 12 ÷ 4 = 3 cm."
   ],
-  "why": "Scale factor 4: every side is 4 times as long.",
+  "why": "Division undoes multiplication. Check: 8 × 4 = 32 and 3 × 4 = 12.",
   "say": [
-   "Scale factor 4.",
-   "Every side × 4.",
-   "24 cm and 20 cm."
+   "The new sides are × 4.",
+   "Go back: ÷ 4.",
+   "8 cm and 3 cm."
   ],
-  "answer": "24 cm; 20 cm"
+  "answer": "8 cm; 3 cm.",
+  "keep": [{"k": "tab", "head": ["", "length", "width"], "rows": [["original", "?", "?"], ["new", "32 cm", "12 cm"]], "first": true}, [{"k": "tab", "head": ["", "length", "width"], "rows": [["original", "?", "?"], ["new", "32 cm", "12 cm"]], "first": true}, {"k": "eq", "rows": ["new ÷ 4 = original"]}], {"k": "bar", "rows": [{"lab": "length", "n": [4, 8, "?", "b"], "top": "32 cm"}, {"lab": "width", "n": [4, 3, "?", "g"], "top": "12 cm"}]}, [{"k": "tab", "head": ["", "length", "width"], "rows": [["original", "8 cm", "3 cm"], ["new", "32 cm", "12 cm"]], "first": true}, {"k": "eq", "rows": ["32 ÷ 4 = 8 cm", "12 ÷ 4 = 3 cm"]}]],
+  "pic": {"make": [["Cut strips of 32 cm and 12 cm. These are the new sides.", {"k": "bar", "rows": [{"lab": "length", "parts": [[32, "32 cm", "b"]]}, {"lab": "width", "parts": [[12, "12 cm", "g"]]}]}], ["Fold each strip into 4 equal parts. How long is 1 part?", {"k": "bar", "rows": [{"lab": "length", "n": [4, 8, "?", "b"]}, {"lab": "width", "n": [4, 3, "?", "g"]}]}]], "see": [["Look at the table. We know the new sides. Which row is empty?", {"k": "tab", "head": ["", "length", "width"], "rows": [["original", "?", "?"], ["new", "32 cm", "12 cm"]], "first": true}], ["Down is × 4. We go back up. What do we do with 32 and 12?", [{"k": "tab", "head": ["", "length", "width"], "rows": [["original", "?", "?"], ["new", "32 cm", "12 cm"]], "first": true}, {"k": "eq", "rows": ["32 ÷ 4 = ?", "12 ÷ 4 = ?"]}]]], "write": [{"k": "tab", "head": ["", "length", "width"], "rows": [["original", "?", "?"], ["new", "32 cm", "12 cm"]], "first": true}, [{"k": "tab", "head": ["", "length", "width"], "rows": [["original", "?", "?"], ["new", "32 cm", "12 cm"]], "first": true}, {"k": "eq", "rows": ["new ÷ 4 = original"]}], {"k": "bar", "rows": [{"lab": "length", "n": [4, 8, "?", "b"], "top": "32 cm"}, {"lab": "width", "n": [4, 3, "?", "g"], "top": "12 cm"}]}, [{"k": "tab", "head": ["", "length", "width"], "rows": [["original", "8 cm", "3 cm"], ["new", "32 cm", "12 cm"]], "first": true}, {"k": "eq", "rows": ["32 ÷ 4 = 8 cm", "12 ÷ 4 = 3 cm"]}]]}
  },
  "youdo-1": {
   "goal": "We find: the sides of the new rectangle.",
@@ -238,6 +240,7 @@
   "fill": ["18"]
  },
  "youdo-2": {
+  "asks": {"n": 3, "0": "What does the scale factor tell us about the new side?"},
   "goal": "We find: the scale factor for each sentence.",
   "steps": [
    "The scale factor tells how many times as long the new side is.",
@@ -297,6 +300,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "Look at c). Do both sides change by the same number?"},
   "goal": "We decide: which are enlargements of 2 cm by 1 cm?",
   "steps": [
    "a) 4 ÷ 2 = 2 and 2 ÷ 1 = 2. Same number. Yes.",
@@ -467,6 +471,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "How many 3s make 9?"},
   "goal": "We find: the scale factor from A to B.",
   "steps": [
    "The long sides are 3 cm and 9 cm. The short sides are 2 cm and 6 cm.",
@@ -498,6 +503,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "How many 5s make 20?"},
   "goal": "We find: the scale factor from A to B.",
   "steps": [
    "The long sides are 5 cm and 20 cm. The short sides are 2 cm and 8 cm.",
@@ -564,20 +570,56 @@
   }
  },
  "exit-1": {
-  "goal": "We find: the original side of shape J.",
+  "goal": "We find: the scale factor from A to B.",
   "steps": [
-   "Scale factor 3: the new side is 3 times as long as the original side.",
-   "The new side of J is 9 cm. The original side × 3 = 9.",
-   "Go back: the inverse of × 3 is ÷ 3. Work out 9 ÷ 3.",
-   "So the original side was 9 ÷ 3 = 3 cm long."
+   "Match the sides. Length: 4 cm and 20 cm. Width: 3 cm and 15 cm.",
+   "Length: 4 × ? = 20. How many 4s make 20?",
+   "4 × 5 = 20. Check the width: 3 × 5 = 15. The same.",
+   "So the scale factor is 5."
   ],
-  "why": "Enlarging does × 3. ÷ 3 undoes it.",
+  "why": "The scale factor tells how many times as long every side is.",
   "say": [
-   "New is 3 times the original.",
-   "The inverse is ÷ 3.",
-   "3 cm."
+   "Match the sides.",
+   "4 times 5 is 20.",
+   "The scale factor is 5."
   ],
-  "answer": "3 cm",
-  "keep": [{"k": "bar", "rows": [{"parts": [[3, "", "b"]], "lab": "original"}, {"parts": [[3, "", "g"], [3, "", "g"], [3, "", "g"]], "lab": "new J", "top": "9 cm"}]}, [{"k": "bar", "rows": [{"parts": [[3, "?", "b"]], "lab": "original"}, {"parts": [[3, "?", "g"], [3, "?", "g"], [3, "?", "g"]], "lab": "new J", "top": "9 cm"}]}, {"k": "eq", "rows": ["? × 3 = 9"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[3, "?", "b"]], "lab": "original"}, {"parts": [[3, "?", "g"], [3, "?", "g"], [3, "?", "g"]], "lab": "new J", "top": "9 cm"}]}, {"k": "eq", "rows": ["9 ÷ 3 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[3, "3 cm", "b"]], "lab": "original"}, {"parts": [[3, "3 cm", "g"], [3, "3 cm", "g"], [3, "3 cm", "g"]], "lab": "new J", "top": "9 cm"}]}, {"k": "gk", "p": [["eq", "9 ÷ 3 = {b:3} cm", 36]]}]]
+  "answer": "The scale factor is 5.",
+  "keep": [[{"k": "own", "h": 230}, {"k": "tab", "head": ["", "A", "B"], "rows": [["length", "4 cm", "20 cm"], ["width", "3 cm", "15 cm"]], "first": true, "side": [], "top": [[1, 2, "? "]]}], [{"k": "bar", "rows": [{"parts": [[4, "4", "b"]], "lab": "A"}, {"parts": [[4, "4", "y"], [4, "4", "y"], [4, "4", "y"], [4, "4", "y"], [4, "4", "y"]], "lab": "B", "top": "20 cm"}]}, {"k": "eq", "rows": ["4 × ? = 20"], "size": 34}], [{"k": "own", "h": 230}, {"k": "eq", "rows": ["4 × 5 = 20", "3 × 5 = 15"], "size": 34}], [{"k": "own", "h": 230}, {"k": "gk", "p": [["eq", "The scale factor is {b:5}", 34]]}]],
+  "pic": {"first": true, "see": []}
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Choose scale factor 2.",
+   "24 ÷ 2 = 12.",
+   "12 ÷ 2 = 6.",
+   "So the original could be 12 cm by 6 cm. There are other ways too."
+  ],
+  "why": "Enlarging multiplies, so we divide to go back.",
+  "say": [
+   "Divide both sides by the scale factor.",
+   "scale factor 2:",
+   "12 cm by 6 cm"
+  ],
+  "answer": "Scale factor 2: 12 cm by 6 cm · scale factor 3: 8 cm by 4 cm · scale factor 4: 6 cm by 3 cm. Scale factors 6 and 12 work too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["scale factor 2: ? cm by ? cm"]}]], "write": [{"k": "eq", "rows": ["scale factor 2: ? cm by ? cm"]}, {"k": "eq", "rows": ["scale factor 2: 12 cm by ? cm"]}, {"k": "eq", "rows": ["scale factor 2: 12 cm by 6 cm"]}, {"k": "eq", "rows": ["scale factor 2: 12 cm by 6 cm", "scale factor 3: 8 cm by 4 cm", "scale factor 4: 6 cm by 3 cm"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: 2 rectangles that could be the original.",
+  "steps": [
+   "Half of 36 is 18. The new length and width add to 18.",
+   "Choose 12 and 6.",
+   "12 ÷ 3 = 4 and 6 ÷ 3 = 2.",
+   "So the original is 4 cm by 2 cm. There are other ways too."
+  ],
+  "why": "Every side is 3 times as long.",
+  "say": [
+   "The new length and width add",
+   "to half of 36.",
+   "original 4 cm by 2 cm,",
+   "new 12 cm by 6 cm"
+  ],
+  "answer": "Original 4 cm by 2 cm, new 12 cm by 6 cm · original 5 cm by 1 cm, new 15 cm by 3 cm. The original length and width add to 6 cm.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["original ? cm by ? cm, new ? cm by ? cm"]}]], "write": [{"k": "eq", "rows": ["original ? cm by ? cm, new ? cm by ? cm"]}, {"k": "eq", "rows": ["original ? cm by ? cm, new 12 cm by 6 cm"]}, {"k": "eq", "rows": ["original 4 cm by 2 cm, new 12 cm by 6 cm"]}, {"k": "eq", "rows": ["original 4 cm by 2 cm, new 12 cm by 6 cm", "original 5 cm by 1 cm, new 15 cm by 3 cm"]}]}
  }
 }

@@ -1,0 +1,132 @@
+{
+ "id": "G3_Properties_of_multiplication",
+ "module": "g3_properties_of_multiplication",
+ "gap": "The exit asks the distributive property 2 times and never the commutative or the identity property. Question 2 splits the second factor, and no I Do shows that.",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-4"
+  ]
+ ],
+ "new": {
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"6 × 8 = 48. Complete.\", work=AN(f'<p class=\"big\">8 × 6 = {SBOX}</p><p class=\"big\">37 × 1 = {SBOX}</p>', \"48\", \"37\"), a=\"48 · 37\", calc=False)",
+   "g": {
+    "intro": "In this problem we use 2 properties: commutative and identity.",
+    "teach": "Switch the factors: the product stays 48. A number × 1 is the same number: 37.",
+    "how": [
+     "6 × 8 = 48, so 8 × 6 = 48.",
+     "37 × 1 = 37."
+    ],
+    "say": "I *switch* the factors. / The product is the same. | 8 × 6 = [48]. / 37 × 1 = [37].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 38 (37 + 1). Response: “37 groups of 1. How many?”",
+    "concrete": [
+     "Make 6 rows of 8 counters.",
+     "Turn the paper: 8 rows of 6. Count again: 48.",
+     "Put 5 cups with 1 counter in each: 5 × 1 = 5."
+    ],
+    "visual": [
+     "Draw 6 rows of 8 dots. Turn the paper.",
+     "Write 6 × 8 = 48 and 8 × 6 = 48."
+    ],
+    "words": "What stays the same?",
+    "best": [
+     {
+      "k": "array",
+      "rows": 8,
+      "cols": 6,
+      "showTotal": true
+     },
+     {
+      "k": "array",
+      "rows": 6,
+      "cols": 8,
+      "showTotal": true
+     },
+     {
+      "k": "multchart",
+      "col": 6,
+      "hit": [
+       8,
+       6
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "What changed? What stays the same?",
+    "right": "1: (5 × 4) + (2 × 4) = 20 + 8 = 28 · 2: 48 and 37",
+    "mistake": "Writes 38 for 37 × 1: adds 1."
+   },
+   "steps": {
+    "goal": "We find: 8 × 6 and 37 × 1.",
+    "steps": [
+     "We know 6 × 8 = 48. That is 6 rows of 8.",
+     "Turn it: 8 rows of 6. The dots are the same: 48.",
+     "37 × 1 is 37 groups of 1. That is 37.",
+     "So 8 × 6 = 48 and 37 × 1 = 37."
+    ],
+    "why": "Turning an array does not change the dots. × 1 keeps the number.",
+    "say": [
+     "Switch the factors.",
+     "The product is the same.",
+     "× 1 keeps the number."
+    ],
+    "answer": "8 × 6 = 48 and 37 × 1 = 37.",
+    "keep": [
+     [
+      {
+       "k": "arr",
+       "r": 6,
+       "c": 8,
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 × 8 = 48"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 8,
+       "c": 6,
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8 × 6 = 48"
+       ]
+      }
+     ],
+     {
+      "k": "eq",
+      "rows": [
+       "5 × 1 = 5",
+       "10 × 1 = 10",
+       "37 × 1 = 37"
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "8 × 6 = 48",
+       "37 × 1 = 37"
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Uses commutative (48) and identity (37).",
+   "materials": "48 counters"
+  }
+ }
+}

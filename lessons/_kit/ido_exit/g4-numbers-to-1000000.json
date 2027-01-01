@@ -1,0 +1,353 @@
+{
+ "id": "G4_Numbers_to_1000000",
+ "module": "g4_numbers_to_1000000",
+ "gap": "The Exit asks for the value of a digit and for a number written from words. The I Do problems only read counters on a chart and add counters.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Write the numeral for four hundred twenty thousand, thirty-six. Then find the value of the 2.\", svg=pvc(None, C6, mode=\"write\"), work=AN(fr(\"The 2 is worth {B}\"), \"20,000\"), a=\"420,036. The 2 is worth 20,000.\", notes=\"Four hundred twenty thousand: 420 before the comma. Thirty-six: 036 after it. The 2 is in the ten thousands: 20,000.\")",
+   "g": {
+    "intro": "In this problem we write a number from words. Then we find the value of a digit.",
+    "teach": "Four hundred twenty thousand is 420 before the comma. Thirty-six needs 3 digits: 036. The 2 is 2 ten thousands: 20,000.",
+    "how": [
+     "Read the number in 2 parts.",
+     "420 goes before the comma.",
+     "036 goes after the comma: 420,036.",
+     "The 2 is in the ten thousands: 20,000."
+    ],
+    "say": "The *0s hold* / the empty places. | The number is [420,036]. / The 2 is worth [20,000].",
+    "tier": "Smaller: write thirty-six as 036 first. Then write 420 before the comma.",
+    "watch": "Writing 42,036 or 420,36. Response: “How many digits come after the comma?”",
+    "concrete": [
+     "Put 4 counters in HTh, 2 in TTh, 3 in T and 6 in O.",
+     "Write 0 in the 2 empty places.",
+     "Point to the 2 counters in TTh: 10,000, 20,000."
+    ],
+    "visual": [
+     "Draw the chart. Write 420 in the thousands, 036 in the ones.",
+     "Ring the 2. Write 20,000 under it."
+    ],
+    "words": "420 thousand, then 036. The place of the 2 gives its value.",
+    "best": [
+     {
+      "k": "pvchart",
+      "digits": 420036,
+      "show": "hidden",
+      "cols": [
+       "HTh",
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "arrowcards",
+      "n": 420036,
+      "split": true
+     },
+     {
+      "k": "datatable",
+      "cols": [
+       "H",
+       "T",
+       "O",
+       "Write"
+      ],
+      "rows": [
+       "Thousands",
+       "Ones"
+      ],
+      "data": [
+       [
+        "4",
+        "2",
+        "0",
+        "?"
+       ],
+       [
+        "0",
+        "3",
+        "6",
+        "?"
+       ]
+      ],
+      "answers": [
+       "420",
+       "036"
+      ],
+      "corner": "Group",
+      "work": {
+       "do": "table",
+       "head": [
+        "Group",
+        "H",
+        "T",
+        "O",
+        "Write"
+       ],
+       "rows": [
+        [
+         "Thousands",
+         "4",
+         "2",
+         "0",
+         "420@1"
+        ],
+        [
+         "Ones",
+         "0",
+         "3",
+         "6",
+         "036@2"
+        ]
+       ],
+       "hl": [
+        -1,
+        0,
+        1,
+        -1
+       ],
+       "say": [
+        "Read the words: four hundred twenty {thousand}, {thirty-six}. Put each part in its group.",
+        "Thousands: |420|. There are 0 ones, so write 0.",
+        "Ones: ~036~. There are 0 hundreds, so write 0.",
+        "Put the groups together with a comma. The number is [420,036]. // The comma comes after the thousands. // 420 thousand: *420,036*."
+       ],
+       "eq": [
+        "The number:",
+        "420,036"
+       ]
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "420 goes before the comma. Thirty-six needs 3 digits: 036.",
+    "ask": "What is the number, and what is the 2 worth?",
+    "right": "420,036; 20,000",
+    "mistake": "Writes 42,036: leaves out a 0."
+   },
+   "steps": {
+    "goal": "We find: the numeral, then the value of the 2.",
+    "steps": [
+     "Four hundred twenty thousand: write 420 before the comma.",
+     "Thirty-six is 3 tens and 6 ones. There are no hundreds: write 0.",
+     "The numeral is 420,036.",
+     "Find the 2. It is in the ten thousands column.",
+     "So the 2 is worth 2 ten thousands: 20,000."
+    ],
+    "why": "After the comma there are always 3 digits. The column of a digit gives its value.",
+    "say": [
+     "420 before the comma.",
+     "036 after it.",
+     "The 2 is worth 20,000."
+    ],
+    "answer": "420,036. The 2 is worth 20,000.",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Put 4 counters in HTh and 2 in TTh: four hundred twenty thousand.",
+       {
+        "k": "pv",
+        "cols": "HTh TTh Th H T O",
+        "cnt": [
+         {
+          "HTh": 4,
+          "TTh": 2
+         }
+        ]
+       }
+      ],
+      [
+       "Put 3 in the tens and 6 in the ones: thirty-six.",
+       {
+        "k": "pv",
+        "cols": "HTh TTh Th H T O",
+        "cnt": [
+         {
+          "HTh": 4,
+          "TTh": 2,
+          "T": 3,
+          "O": 6
+         }
+        ]
+       }
+      ],
+      [
+       "Which 2 places are empty? Write 0 there.",
+       {
+        "k": "pv",
+        "cols": "HTh TTh Th H T O",
+        "cnt": [
+         {
+          "HTh": 4,
+          "TTh": 2,
+          "T": 3,
+          "O": 6
+         }
+        ],
+        "hl": [
+         "Th",
+         "H"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the words. “Thousand” is where the comma goes.",
+       {
+        "k": "tab",
+        "head": [
+         "before the comma",
+         "after the comma"
+        ],
+        "rows": [
+         [
+          "four hundred twenty thousand",
+          "thirty-six"
+         ]
+        ]
+       }
+      ],
+      [
+       "Write 420 before the comma. How many digits come after it?",
+       {
+        "k": "pv",
+        "rows": [
+         "420,???"
+        ],
+        "cols": "HTh TTh Th H T O"
+       }
+      ],
+      [
+       "Always 3 digits. Thirty-six is 036.",
+       {
+        "k": "pv",
+        "rows": [
+         "420,036"
+        ],
+        "cols": "HTh TTh Th H T O",
+        "hl": [
+         "H",
+         "T",
+         "O"
+        ]
+       }
+      ],
+      [
+       "Now ring the 2. Which column is it in?",
+       {
+        "k": "pv",
+        "rows": [
+         "420,036"
+        ],
+        "cols": "HTh TTh Th H T O",
+        "ring": [
+         [
+          0,
+          "TTh"
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "pv",
+       "rows": [
+        "420,???"
+       ],
+       "cols": "HTh TTh Th H T O",
+       "hl": [
+        "HTh",
+        "TTh",
+        "Th"
+       ]
+      },
+      {
+       "k": "pv",
+       "rows": [
+        "420,036"
+       ],
+       "cols": "HTh TTh Th H T O",
+       "hl": [
+        "H",
+        "T",
+        "O"
+       ]
+      },
+      [
+       {
+        "k": "pv",
+        "rows": [
+         "420,036"
+        ],
+        "cols": "HTh TTh Th H T O"
+       },
+       {
+        "k": "tab",
+        "head": [
+         "four hundred twenty thousand",
+         "thirty-six"
+        ],
+        "rows": [
+         [
+          "420",
+          "036"
+         ]
+        ]
+       }
+      ],
+      {
+       "k": "pv",
+       "rows": [
+        "420,036"
+       ],
+       "cols": "HTh TTh Th H T O",
+       "hl": [
+        "TTh"
+       ],
+       "ring": [
+        [
+         0,
+         "TTh"
+        ]
+       ]
+      },
+      [
+       {
+        "k": "pv",
+        "rows": [
+         "420,036",
+         "20,000"
+        ],
+        "cols": "HTh TTh Th H T O",
+        "hl": [
+         "TTh"
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "2 ten thousands = 20,000"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "1 place value chart to 1,000,000, 15 counters",
+   "show": [
+    "4",
+    "2",
+    "0",
+    "0",
+    "3",
+    "6"
+   ]
+  }
+ }
+}

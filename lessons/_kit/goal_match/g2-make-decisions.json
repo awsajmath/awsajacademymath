@@ -1,0 +1,529 @@
+{
+ "id": "G2_Make_decisions",
+ "module": "g2_make_decisions",
+ "gap": "Half of the goal is to pick a quick way. The Exit was an add story only, and no I Do showed a quick way.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"A baker has 64 cookies. The baker sells 29. How many are left? Use a quick way.\", svg=__import__(\"svg\").stack(bm(64, [29, \"?\"], W=370, h=40), chain([64, None, None], [\"− 30\", \"+ 1\"]), gap=6), work=AN(eqn(\"64 {B} 29 = {B}\"), \"−\", \"35\"), a=\"Subtract: 64 − 30 = 34, + 1 = 35. 64 − 29 = 35\")",
+   "g": {
+    "intro": "In this problem we choose add or subtract. Then we pick a quick way.",
+    "teach": "64 is the whole and 29 is a part, so we subtract. 29 is 1 less than 30: take away 30, then put 1 back.",
+    "how": [
+     "64 is the whole. 29 is a part. Subtract.",
+     "29 is close to 30. 64 − 30 = 34.",
+     "We took 1 too many. Put 1 back: 35.",
+     "64 − 29 = 35."
+    ],
+    "say": "64 is the *whole*. / I [subtract]. | 29 is close to 30. / 64 − 30 = [34]. / Put 1 back: [35].",
+    "tier": "Smaller: 20 − 9. Take away 10, put 1 back: 11. Then 64 − 29.",
+    "watch": "Writing 33 (takes 1 more away). Response: “We took 30. That is 1 too many. Put 1 back.”",
+    "concrete": [
+     "Build 64 with 6 rods and 4 cubes.",
+     "Take away 3 rods: 34.",
+     "Put 1 cube back: 35."
+    ],
+    "visual": [
+     "Point to 64 on top of the bar: the whole is known. Subtract.",
+     "Point to − 30. Write 34.",
+     "Point to + 1. Write 35."
+    ],
+    "words": "Whole known: subtract. 29 is close to 30.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 29,
+      "to": 69,
+      "open": true,
+      "jumps": [
+       [
+        64,
+        34,
+        "−30"
+       ],
+       [
+        34,
+        35,
+        "+1"
+       ]
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 64,
+      "parts": [
+       29,
+       35
+      ]
+     },
+     {
+      "k": "base10",
+      "a": 64,
+      "b": 29,
+      "op": "-"
+     }
+    ]
+   },
+   "g3": {
+    "say": "First I choose the sign. Then I look for a close ten.",
+    "ask": "What ten is close to 29?",
+    "right": "−. 34, 35. 64 − 29 = 35",
+    "mistake": "Writes 33: takes 1 more away. We put 1 back."
+   },
+   "steps": {
+    "goal": "We find: how many cookies are left. We use a quick way.",
+    "steps": [
+     "The whole is 64. One part is 29. Find the other part: subtract.",
+     "29 is close to 30. Take away 30: 64 − 30 = 34.",
+     "30 is 1 too many. Put 1 back.",
+     "So 34 + 1 = 35. 64 − 29 = 35."
+    ],
+    "why": "29 is 1 less than 30. We take 30 and put 1 back.",
+    "say": [
+     "64 is the whole: subtract.",
+     "64 − 30 = 34.",
+     "Put 1 back: 35."
+    ],
+    "answer": "Subtract. 64 − 29 = 35. 35 cookies are left.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "",
+          [
+           [
+            29,
+            "29",
+            "r"
+           ],
+           [
+            35,
+            "?",
+            "e"
+           ]
+          ]
+         ]
+        ],
+        {
+         "top": "64"
+        }
+       ],
+       [
+        "eq",
+        "64 − 29 = [?]",
+        36
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         189,
+         140,
+         "34",
+         "b",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "64 − 30 = {b:34}",
+         36
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "",
+          [
+           [
+            30,
+            "30",
+            "b"
+           ]
+          ]
+         ],
+         [
+          "",
+          [
+           [
+            29,
+            "29",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "e"
+           ]
+          ]
+         ]
+        ],
+        {}
+       ],
+       [
+        "eq",
+        "30 is 1 more than 29",
+        30
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         189,
+         140,
+         "34",
+         "b",
+         28
+        ],
+        [
+         "t",
+         343,
+         140,
+         "35",
+         "r",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "64 − 29 = {b:35}",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "−",
+     "35"
+    ]
+   },
+   "materials": "base-ten blocks: 6 rods, 5 cubes",
+   "show": [
+    "−"
+   ],
+   "draw": [
+    [
+     "t",
+     189,
+     140,
+     "34",
+     "r",
+     28
+    ],
+    [
+     "t",
+     343,
+     140,
+     "35",
+     "r",
+     28
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Noor has 73 riyals. Noor spends 49 riyals. How much is left? Show a quick way.\", svg=chain([73, None, None], [\"\", \"\"]), work=AN(eqn(\"73 {B} 49 = {B}\"), \"−\", \"24\"), a=\"Subtract. A quick way: 73 − 50 = 23, + 1 = 24. 24 riyals\")",
+   "g": {
+    "intro": "In this problem Noor spends money. We choose the sign and a quick way.",
+    "teach": "73 is the whole and 49 is a part, so we subtract. 49 is 1 less than 50: take away 50, then put 1 back.",
+    "how": [
+     "The whole is 73. A part is gone. Subtract.",
+     "A quick way: 73 − 50 = 23.",
+     "Put 1 back: 24.",
+     "Another way is right too: 73 − 9 = 64, 64 − 40 = 24."
+    ],
+    "say": "73 is the *whole*. / I [subtract]. | 49 is close to 50. / 73 − 50 = [23]. / Put 1 back: [24].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 122 (adds). Response: “Noor spends money. Does Noor have more or less now?”",
+    "concrete": [
+     "Build 73 with 7 rods and 3 cubes.",
+     "Take away 5 rods: 23.",
+     "Put 1 cube back: 24."
+    ],
+    "visual": [
+     "Write − 50 on the first arrow. Write 23.",
+     "Write + 1 on the next arrow. Write 24."
+    ],
+    "words": "Is the whole known? Is there a close ten?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 18,
+      "to": 78,
+      "open": true,
+      "jumps": [
+       [
+        73,
+        23,
+        "−50"
+       ],
+       [
+        23,
+        24,
+        "+1"
+       ]
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 73,
+      "parts": [
+       49,
+       24
+      ]
+     },
+     {
+      "k": "base10",
+      "a": 73,
+      "b": 49,
+      "op": "-"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "Add or subtract? What is your quick way?",
+    "right": "− · 73 − 50 = 23, 23 + 1 = 24 · 24. Other quick ways are right too.",
+    "mistake": "Writes 22: takes 50, then 1 more away."
+   },
+   "steps": {
+    "goal": "We find: how much money is left. We show a quick way.",
+    "steps": [
+     "The whole is 73. Noor spends 49. Find the part left: subtract.",
+     "49 is close to 50. Take away 50: 73 − 50 = 23.",
+     "50 is 1 too many. Put 1 back.",
+     "So 23 + 1 = 24. 73 − 49 = 24."
+    ],
+    "why": "49 is 1 less than 50. We take 50 and put 1 back.",
+    "say": [
+     "73 is the whole: subtract.",
+     "73 − 50 = 23.",
+     "Put 1 back: 24."
+    ],
+    "answer": "Subtract. 73 − 49 = 24. 24 riyals are left.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "",
+          [
+           [
+            49,
+            "49",
+            "r"
+           ],
+           [
+            24,
+            "?",
+            "e"
+           ]
+          ]
+         ]
+        ],
+        {
+         "top": "73"
+        }
+       ],
+       [
+        "eq",
+        "73 − 49 = [?]",
+        36
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         112,
+         33,
+         "− 50",
+         "r",
+         20
+        ],
+        [
+         "t",
+         189,
+         46,
+         "23",
+         "r",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "73 − 50 = {b:23}",
+         36
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "",
+          [
+           [
+            50,
+            "50",
+            "b"
+           ]
+          ]
+         ],
+         [
+          "",
+          [
+           [
+            49,
+            "49",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "e"
+           ]
+          ]
+         ]
+        ],
+        {}
+       ],
+       [
+        "eq",
+        "50 is 1 more than 49",
+        30
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         112,
+         33,
+         "− 50",
+         "r",
+         20
+        ],
+        [
+         "t",
+         189,
+         46,
+         "23",
+         "r",
+         28
+        ],
+        [
+         "t",
+         266,
+         33,
+         "+ 1",
+         "r",
+         20
+        ],
+        [
+         "t",
+         343,
+         46,
+         "24",
+         "r",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "73 − 49 = {b:24}",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "−",
+     "24"
+    ]
+   },
+   "line": "73 − 49 = 24. Shows: chooses to subtract and uses a quick way.",
+   "materials": "base-ten blocks: 7 rods, 4 cubes",
+   "show": [
+    "−",
+    "23",
+    "24"
+   ],
+   "draw": [
+    [
+     "t",
+     112,
+     33,
+     "− 50",
+     "r",
+     20
+    ],
+    [
+     "t",
+     266,
+     33,
+     "+ 1",
+     "r",
+     20
+    ]
+   ]
+  }
+ }
+}

@@ -1,10 +1,10 @@
 {
  "slug": "g2-add-and-subtract-10s",
  "lines": {
+  "2724b799be": "Give the split: 7 is 5 and 2 is written. Student does 15 − 5, then 10 − 2.",
   "f11d8155b9": "Give the split: 6 is 2 and 4 is written. Student does 8 + 2 = 10, then 10 + 4.",
   "3dba02b49f": "Fewer: 2 coins only, 10 dh and 10 dh. Then add 5 dh, then 1 dh.",
   "f81ebf5ffa": "Choice of 2: show only 3 o'clock and half past 3. Ask, where is the long hand?",
-  "ecf82e5ab8": "Prerequisite first: count in 3s: 3, 6, 9. Then 4 groups of 3.",
   "88d27086e3": "Smaller: 20 = ? tens first. Then 40 = ? tens.",
   "44bf42b961": "Prerequisite first: 4 + 2 = 6, so 4 tens plus 2 tens is 6 tens. Then 45 + 20.",
   "eafdbfe5a9": "Prerequisite first: say 342 as 3 hundreds, 4 tens, 2 ones. Then point to the tens digit.",
@@ -35,6 +35,9 @@
   "fb8c452e77": "Fewer: do step 1 only, 257 + 20. Then give 277 and do step 2.",
   "2646ad0bac": "Prerequisite first: 9 − 7 = 2. Then 694 − 70. Ask, which digits did not change?",
   "c0901e8adb": "Choice of 2: show only 252 and 182. Ask, which has the same hundreds and ones?",
-  "f3c472ee2a": "Fewer: do 863 + 30 only. Give the fact: 6 + 3 = 9."
+  "f3c472ee2a": "Fewer: do 863 + 30 only. Give the fact: 6 + 3 = 9.",
+  "303cf6b67b": "Prerequisite first: 5 − 5 = 0, so 50 − 50 = 0. Then 153 − 50. Ask, what goes in the tens?",
+  "a22574a679": "Give the first number. The student finds the rest, then tries a different first number.",
+  "1d5d5107d9": "Do 1 way together. Then the student makes a different one."
  }
 }

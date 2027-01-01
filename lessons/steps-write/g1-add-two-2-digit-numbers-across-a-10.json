@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 5, "3": "How many corners does the square have?"},
   "goal": "We find: the shape with 4 corners.",
   "steps": [
    "Draw a dot on each corner (vertex).",
@@ -81,6 +82,7 @@
   "answer": "14 = 1 ten and 4 ones."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How many ones make 1 ten?"},
   "goal": "We find: 14 ones = ? ten and ? ones.",
   "steps": [
    "Count 14 ones.",
@@ -97,7 +99,7 @@
   "answer": "14 ones = 1 ten and 4 ones."
  },
  "pre-2": {
-  "goal": "We find: 35 + 21 = .",
+  "goal": "We find: 35 + 21 = ?",
   "steps": [
    "Write 35 and 21 in columns, ones under ones.",
    "Ones: 5 + 1 = 6.",
@@ -114,7 +116,7 @@
   "keep": [{"k": "col", "op": "+", "rows": ["35", "21"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["35", "21"], "ans": "?6", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["35", "21"], "ans": "?6", "heads": true, "hi": [1]}, {"k": "col", "op": "+", "rows": ["35", "21"], "ans": "56", "heads": true}]
  },
  "exit-0": {
-  "goal": "We find: 35 + 26 = .",
+  "goal": "We find: 35 + 26 = ?",
   "steps": [
    "Write 35 over 26, ones under ones.",
    "Ones: 5 + 6 = 11. Exchange 10 ones for 1 ten. 1 one left.",
@@ -132,7 +134,7 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-1": {
-  "goal": "We find: 45 + 37 = .",
+  "goal": "We find: 45 + 37 = ?",
   "steps": [
    "Write 45 over 37, ones under ones.",
    "Ones: 5 + 7 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
@@ -149,7 +151,7 @@
   "answer": "5 + 7 = 12 ones = 1 ten 2 ones. 45 + 37 = 82."
  },
  "wedo-0": {
-  "goal": "We find: 38 + 24 = .",
+  "goal": "We find: 38 + 24 = ?",
   "steps": [
    "Write 38 over 24, ones under ones.",
    "Ones: 8 + 4 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
@@ -166,7 +168,7 @@
   "answer": "8 + 4 = 12 ones = 1 ten 2 ones. 38 + 24 = 62."
  },
  "youdo-1": {
-  "goal": "We find: 47 + 15 = .",
+  "goal": "We find: 47 + 15 = ?",
   "steps": [
    "Write 47 over 15, ones under ones.",
    "Ones: 7 + 5 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
@@ -183,7 +185,7 @@
   "answer": "7 + 5 = 12 ones = 1 ten 2 ones. 47 + 15 = 62."
  },
  "youdo-2": {
-  "goal": "We find: 18 + 64 = .",
+  "goal": "We find: 18 + 64 = ?",
   "steps": [
    "Write 18 over 64, ones under ones.",
    "Ones: 8 + 4 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
@@ -251,6 +253,7 @@
   "answer": "6 tens and 3 ones is 63."
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "Take 10 ones from 12 ones. How many are left?"},
   "boxes": ["1", "2"],
   "goal": "We find: what 10 ones make.",
   "steps": [
@@ -461,5 +464,21 @@
   "box": [
    "7"
   ]
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Choose ones that make 10 or more: 5 and 8.",
+   "Put 3 and 1 in the tens: 35 and 18.",
+   "5 + 8 = 13 ones. Exchange 10 ones for 1 ten.",
+   "So 35 + 18 = 53. There are other ways too."
+  ],
+  "why": "10 ones or more make a new ten.",
+  "say": [
+   "Choose ones that make 10 or more.",
+   "35 + 18 = 53"
+  ],
+  "answer": "35 + 18 = 53 · 13 + 58 = 71. The ones are 8 and 5, or 8 and 3.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? + ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? + ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["35 + 18 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["35 + 18 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["35 + 18 = 53", "13 + 58 = 71"]}]]}
  }
 }

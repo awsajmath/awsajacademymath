@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 4, "2": "Which is less: 4 tenths or 5 tenths?"},
   "goal": "We find: the greater number, 0.45 or 0.5.",
   "steps": [
    "Write 0 in the empty places: 0.50. Now both have 2 decimal places.",
@@ -30,6 +31,7 @@
   "answer": "9 × 6 = 54."
  },
  "pre-1": {
+  "asks": {"n": 4, "3": "What is 360 shared into 4 equal parts?"},
   "goal": "We find: how many degrees in a right angle.",
   "steps": [
    "A full turn is 360°.",
@@ -47,7 +49,7 @@
   "answer": "A right angle is 90 degrees."
  },
  "warm-3": {
-  "goal": "We find: 400 − 125 = .",
+  "goal": "We find: 400 − 125 = ?",
   "steps": [
    "Write 400 over 125, ones under ones.",
    "Ones: 0 is less than 5, and there are no tens.",
@@ -203,27 +205,25 @@
   "seePics": [-1, -1, -1, -1, -1, {"k": "angle", "angles": [{"parts": [[135, "?"]], "t": "bigger"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[135, "?"]], "from": 45, "prot": "l"}]
  },
  "youdo-6": {
-  "goal": "We find: an estimate of the angle, then its measure.",
+  "asks": {"n": 4, "2": "Is an obtuse angle bigger or smaller than a right angle?"},
+  "goal": "We find: the size of our acute angle and our obtuse angle.",
   "steps": [
-   "Hold a square corner (90°) next to the angle. Is the angle smaller or bigger?",
-   "About how much? Write your estimate.",
-   "Put the middle of the protractor on the vertex. Lay its 0 line along one arm.",
-   "Use the scale that starts at the 0 on that arm. Count up in 10s to the other arm.",
-   "The arm is halfway between 2 tens. Count 5 more from the last ten.",
-   "So a good estimate is about 70° to 80°. The measure is 75°."
+   "Draw an angle smaller than a right angle.",
+   "Put one arm on 0. Read that scale: 50°.",
+   "Draw an angle bigger than a right angle. It measures 125°.",
+   "So one angle is 50° and one is 125°."
   ],
-  "why": "A square corner is 90°. The estimate tells us which scale is right.",
+  "why": "An acute angle is less than 90°. An obtuse angle is more.",
   "say": [
-   "I estimate first.",
-   "It is less than 90°.",
-   "Then I measure from 0.",
-   "The angle is 75°."
+   "Put the center",
+   "of the protractor on the vertex.",
+   "acute 50° obtuse 125°"
   ],
-  "answer": "Estimate: about 70° to 80°. Measure: 75°.",
-  "keep": [0, {"k": "angle", "angles": [{"parts": [[75, "?"]], "t": "about ?"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, 3, 5, 6, {"k": "angle", "parts": [[75, "75°"]], "from": 15}],
-  "seePics": [-1, {"k": "angle", "angles": [{"parts": [[75, "?"]], "t": "about how much?"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, -1, -1, -1, -1, -1, {"k": "angle", "angles": [{"parts": [[75, "?"]], "t": "smaller"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[75, "?"]], "from": 15}]
+  "answer": "Acute 50° obtuse 125°. Acute: less than 90°. Obtuse: between 90° and 180°.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["acute ?° obtuse ?°"]}]]], "write": [[{"k": "own", "marks": [["line", 79.0, 173, 229.0, 173.0, "b"], ["line", 79.0, 173, 175.4181414529809, 58.093333532153295, "b"], ["path", "M117 173A38 38 0 0 0 103.43 143.89", "r"], ["t", 157.0, 203, "acute", "k", 25]]}, {"k": "eq", "rows": ["acute ?° obtuse ?°"]}], [{"k": "own", "marks": [["line", 79.0, 173, 229.0, 173.0, "b"], ["line", 79.0, 173, 175.4181414529809, 58.093333532153295, "b"], ["path", "M117 173A38 38 0 0 0 103.43 143.89", "r"], ["t", 149.6920073888587, 140.03577558422543, "50°", "r", 24], ["t", 157.0, 203, "acute", "k", 25]]}, {"k": "eq", "rows": ["acute 50° obtuse ?°"]}], [{"k": "own", "marks": [["line", 79.0, 173, 229.0, 173.0, "b"], ["line", 79.0, 173, 175.4181414529809, 58.093333532153295, "b"], ["path", "M117 173A38 38 0 0 0 103.43 143.89", "r"], ["t", 149.6920073888587, 140.03577558422543, "50°", "r", 24], ["t", 157.0, 203, "acute", "k", 25], ["line", 469.0, 173, 614.0, 173.0, "b"], ["line", 469.0, 173, 385.8314167290983, 54.22295357809621, "b"], ["path", "M507 173A38 38 0 0 0 447.2 141.87", "r"], ["t", 505.01639183233266, 103.8131550120987, "125°", "r", 24], ["t", 483.0, 203, "obtuse", "k", 25]]}, {"k": "eq", "rows": ["acute 50° obtuse ?°"]}], [{"k": "own", "marks": [["line", 79.0, 173, 229.0, 173.0, "b"], ["line", 79.0, 173, 175.4181414529809, 58.093333532153295, "b"], ["path", "M117 173A38 38 0 0 0 103.43 143.89", "r"], ["t", 149.6920073888587, 140.03577558422543, "50°", "r", 24], ["t", 157.0, 203, "acute", "k", 25], ["line", 469.0, 173, 614.0, 173.0, "b"], ["line", 469.0, 173, 385.8314167290983, 54.22295357809621, "b"], ["path", "M507 173A38 38 0 0 0 447.2 141.87", "r"], ["t", 505.01639183233266, 103.8131550120987, "125°", "r", 24], ["t", 483.0, 203, "obtuse", "k", 25]]}, {"k": "eq", "rows": ["acute 50° obtuse 125°"]}]]}
  },
  "exit-0": {
+  "asks": {"n": 6, "4": "Is the angle acute or obtuse?"},
   "goal": "We find: the size of the angle in degrees.",
   "steps": [
    "The middle of the protractor is on the vertex. Its 0 line is on one arm.",
@@ -284,24 +284,25 @@
   "seePics": [-1, -1, -1, -1, -1, {"k": "angle", "angles": [{"parts": [[85, "?"]], "t": "smaller"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[85, "?"]], "from": 0, "prot": true}]
  },
  "exit-1": {
-  "goal": "We find: the size of the angle in degrees.",
+  "asks": {"n": 4, "1": "Can an angle bigger than 90° be 30°?"},
+  "goal": "We decide: is the angle 30°?",
   "steps": [
-   "Put the middle of the protractor on the vertex. Lay its 0 line along one arm.",
-   "Find the 0 on the right. Use the scale that starts at that 0.",
-   "Count up in 10s along that scale to the other arm.",
-   "Check: the angle is bigger than a square corner: obtuse. The number is more than 90.",
-   "So the angle is 120°."
+   "The angle is bigger than a right angle. It is more than 90°.",
+   "30° is less than 90°. It cannot be 30°.",
+   "Start at the 0 on the right arm. Use the blue numbers.",
+   "So the angle is 150°. Circle No. Amna read the other numbers."
   ],
-  "why": "We read the scale that starts at the 0 on the arm. Obtuse tells us we used the right scale.",
+  "why": "A protractor has 2 rows of numbers. Use the row that starts with 0 on the arm.",
   "say": [
-   "I start at the 0.",
-   "I count up in 10s.",
-   "It is obtuse: more than 90°.",
-   "The angle is 120°."
+   "The angle is obtuse.",
+   "It is more than 90 degrees.",
+   "It is 150 degrees, not 30."
   ],
-  "answer": "The angle is 120°."
+  "answer": "No. The angle is 150°. I know because it is obtuse. Amna read the wrong scale.",
+  "pic": {"fp": "1jbm2wu", "make": [["Make this angle with 2 pencils. The dot is the corner of the angle.", {"k": "angle", "parts": [[150, "", "o"]]}], ["Put a paper corner in the angle. Is the angle bigger or smaller than the paper corner?", {"k": "own", "marks": [["path", "M224,224 L224,154 L294,154 L294,224 Z", "g"]]}], ["Put the protractor on the angle: the middle on the red dot, the line on the right arm.", {"k": "own", "marks": [["ring", 206, 206, 36, 28]]}], ["Find the blue 0 on the right arm. Count from this 0 in 10s. Stop at the other arm.", {"k": "own", "marks": [["ring", 355, 206, 24, 15], ["path", "M335.9,220.1 L334.9,208.3 L332.6,196.6 L329.1,185.2 L324.4,174.3 L318.5,164.0 L311.7,154.3 L303.8,145.4 L295.0,137.4 L285.4,130.3 L275.1,124.4 L264.3,119.5 L253.0,115.8 L241.4,113.4 L229.5,112.1 L217.7,112.2 L205.8,113.5 L194.2,116.0 L183.0,119.8 L172.1,124.7 L161.9,130.8 L152.4,137.9 L143.7,146.0 L135.8,154.9 L129.0,164.6", "r"]]}]], "see": [["Read what Amna says. Look at the angle and the protractor.", {"k": "own", "marks": []}], ["Put a paper corner in the angle. Is the angle smaller or bigger than 90°?", {"k": "own", "marks": [["path", "M224,224 L224,154 L294,154 L294,224 Z", "g"], ["t", 272, 171, "90°", "g", 19]]}], ["It is bigger than 90°. It is obtuse. Can it be 30°?", {"k": "own", "marks": [["path", "M224,224 L224,154 L294,154 L294,224 Z", "g"], ["t", 272, 171, "90°", "g", 19], ["path", "M308.0,224.0 L307.5,215.2 L306.2,206.5 L303.9,198.0 L300.7,189.8 L296.7,182.0 L292.0,174.6 L286.4,167.8 L280.2,161.6 L273.4,156.0 L266.0,151.3 L258.2,147.3 L250.0,144.1 L241.5,141.8 L232.8,140.5 L224.0,140.0 L215.2,140.5 L206.5,141.8 L198.0,144.1 L189.8,147.3 L182.0,151.3 L174.6,156.0 L167.8,161.6 L161.6,167.8 L156.0,174.6 L151.3,182.0", "r"]]}], ["Look at the right arm. Find the 0 on this arm. It is a small blue number.", {"k": "own", "marks": [["ring", 355, 206, 24, 15]]}], ["Start at the blue 0. Count on the blue numbers: 10, 20, 30, ... Stop at the other arm.", {"k": "own", "marks": [["ring", 355, 206, 24, 15], ["path", "M335.9,220.1 L334.9,208.3 L332.6,196.6 L329.1,185.2 L324.4,174.3 L318.5,164.0 L311.7,154.3 L303.8,145.4 L295.0,137.4 L285.4,130.3 L275.1,124.4 L264.3,119.5 L253.0,115.8 L241.4,113.4 L229.5,112.1 L217.7,112.2 L205.8,113.5 L194.2,116.0 L183.0,119.8 L172.1,124.7 L161.9,130.8 L152.4,137.9 L143.7,146.0 L135.8,154.9 L129.0,164.6", "r"]]}], ["So find the number at the other arm. The arm covers it, so count on in 10s. Circle Yes or No.", [{"k": "own", "marks": [["ring", 355, 206, 24, 15], ["path", "M335.9,220.1 L334.9,208.3 L332.6,196.6 L329.1,185.2 L324.4,174.3 L318.5,164.0 L311.7,154.3 L303.8,145.4 L295.0,137.4 L285.4,130.3 L275.1,124.4 L264.3,119.5 L253.0,115.8 L241.4,113.4 L229.5,112.1 L217.7,112.2 L205.8,113.5 L194.2,116.0 L183.0,119.8 L172.1,124.7 L161.9,130.8 L152.4,137.9 L143.7,146.0 L135.8,154.9 L129.0,164.6", "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]]}
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Is the angle bigger or smaller than the paper corner?"},
   "goal": "We decide: the name of the angle.",
   "steps": [
    "Put a paper corner on the angle, one side on a line.",
@@ -363,6 +364,7 @@
   "fill": ["5:15"]
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "Which angle is smaller than the paper corner?"},
   "goal": "We find: the acute angle.",
   "steps": [
    "Acute means smaller than a right angle.",
@@ -387,39 +389,25 @@
   }
  },
  "ido-2": {
-  "goal": "We decide: is the angle 30°?",
+  "goal": "We find: the size of the angle in degrees.",
   "steps": [
-   "The angle is bigger than a right angle. It is more than 90°.",
-   "30° is less than 90°. It cannot be 30°.",
-   "Start at the 0 on the right arm. Use the blue numbers.",
-   "So the angle is 150°. Circle No. Amna read the other numbers."
+   "Put the middle of the protractor on the vertex. Lay its 0 line along one arm.",
+   "Find the 0 on the right. Use the scale that starts at that 0.",
+   "Count up in 10s along that scale to the other arm.",
+   "Check: the angle is bigger than a square corner: obtuse. The number is more than 90.",
+   "So the angle is 120°."
   ],
-  "why": "A protractor has 2 rows of numbers. Use the row that starts with 0 on the arm.",
+  "why": "We read the scale that starts at the 0 on the arm. Obtuse tells us we used the right scale.",
   "say": [
-   "The angle is obtuse.",
-   "It is more than 90 degrees.",
-   "It is 150 degrees, not 30."
+   "I start at the 0.",
+   "I count up in 10s.",
+   "It is obtuse: more than 90°.",
+   "The angle is 120°."
   ],
-  "answer": "No. The angle is 150°. I know because it is obtuse. Amna read the wrong scale.",
-  "pic": {
-   "fp": "1jbm2wu",
-   "make": [
-    ["Make this angle with 2 pencils. The dot is the corner of the angle.", {"k": "angle", "parts": [[150, "", "o"]]}],
-    ["Put a paper corner in the angle. Is the angle bigger or smaller than the paper corner?", {"k": "own", "marks": [["path", "M224,224 L224,154 L294,154 L294,224 Z", "g"]]}],
-    ["Put the protractor on the angle: the middle on the red dot, the line on the right arm.", {"k": "own", "marks": [["ring", 206, 206, 36, 28]]}],
-    ["Find the blue 0 on the right arm. Count from this 0 in 10s. Stop at the other arm.", {"k": "own", "marks": [["ring", 355, 206, 24, 15], ["path", "M335.9,220.1 L334.9,208.3 L332.6,196.6 L329.1,185.2 L324.4,174.3 L318.5,164.0 L311.7,154.3 L303.8,145.4 L295.0,137.4 L285.4,130.3 L275.1,124.4 L264.3,119.5 L253.0,115.8 L241.4,113.4 L229.5,112.1 L217.7,112.2 L205.8,113.5 L194.2,116.0 L183.0,119.8 L172.1,124.7 L161.9,130.8 L152.4,137.9 L143.7,146.0 L135.8,154.9 L129.0,164.6", "r"]]}]
-   ],
-   "see": [
-    ["Read what Amna says. Look at the angle and the protractor.", {"k": "own", "marks": []}],
-    ["Put a paper corner in the angle. Is the angle smaller or bigger than 90°?", {"k": "own", "marks": [["path", "M224,224 L224,154 L294,154 L294,224 Z", "g"], ["t", 272, 171, "90°", "g", 19]]}],
-    ["It is bigger than 90°. It is obtuse. Can it be 30°?", {"k": "own", "marks": [["path", "M224,224 L224,154 L294,154 L294,224 Z", "g"], ["t", 272, 171, "90°", "g", 19], ["path", "M308.0,224.0 L307.5,215.2 L306.2,206.5 L303.9,198.0 L300.7,189.8 L296.7,182.0 L292.0,174.6 L286.4,167.8 L280.2,161.6 L273.4,156.0 L266.0,151.3 L258.2,147.3 L250.0,144.1 L241.5,141.8 L232.8,140.5 L224.0,140.0 L215.2,140.5 L206.5,141.8 L198.0,144.1 L189.8,147.3 L182.0,151.3 L174.6,156.0 L167.8,161.6 L161.6,167.8 L156.0,174.6 L151.3,182.0", "r"]]}],
-    ["Look at the right arm. Find the 0 on this arm. It is a small blue number.", {"k": "own", "marks": [["ring", 355, 206, 24, 15]]}],
-    ["Start at the blue 0. Count on the blue numbers: 10, 20, 30, ... Stop at the other arm.", {"k": "own", "marks": [["ring", 355, 206, 24, 15], ["path", "M335.9,220.1 L334.9,208.3 L332.6,196.6 L329.1,185.2 L324.4,174.3 L318.5,164.0 L311.7,154.3 L303.8,145.4 L295.0,137.4 L285.4,130.3 L275.1,124.4 L264.3,119.5 L253.0,115.8 L241.4,113.4 L229.5,112.1 L217.7,112.2 L205.8,113.5 L194.2,116.0 L183.0,119.8 L172.1,124.7 L161.9,130.8 L152.4,137.9 L143.7,146.0 L135.8,154.9 L129.0,164.6", "r"]]}],
-    ["So find the number at the other arm. The arm covers it, so count on in 10s. Circle Yes or No.", [{"k": "own", "marks": [["ring", 355, 206, 24, 15], ["path", "M335.9,220.1 L334.9,208.3 L332.6,196.6 L329.1,185.2 L324.4,174.3 L318.5,164.0 L311.7,154.3 L303.8,145.4 L295.0,137.4 L285.4,130.3 L275.1,124.4 L264.3,119.5 L253.0,115.8 L241.4,113.4 L229.5,112.1 L217.7,112.2 L205.8,113.5 L194.2,116.0 L183.0,119.8 L172.1,124.7 L161.9,130.8 L152.4,137.9 L143.7,146.0 L135.8,154.9 L129.0,164.6", "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
-   ]
-  }
+  "answer": "The angle is 120°."
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Is our angle wider or narrower than a right angle?"},
   "goal": "We find: the best estimate for the angle.",
   "steps": [
    "A right angle is 90°.",
@@ -450,6 +438,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "Does the row with 145 start at this arm?"},
   "goal": "We find: the mistake that Majid made.",
   "steps": [
    "The angle is smaller than a right angle. It is less than 90°. It cannot be 145°.",
@@ -484,36 +473,22 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: all the angles bigger than 90°.",
+  "asks": {"n": 4, "1": "Start at arm A. Which arm makes an obtuse angle?"},
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "A is wider than a right angle. Yes.",
-   "B is smaller than a right angle. No.",
-   "C is wider than a right angle. Yes.",
-   "D is a right angle. It is 90°, not bigger. No.",
-   "So circle A and C."
+   "Start with arm A. It is on 0.",
+   "Arm B is at 40°. That is acute. Arm C is at 110°. That is obtuse.",
+   "Start with arm D. Arm C is at 70°. Arm B is at 140°.",
+   "So A and C is 110°, and B and D is 140°."
   ],
-  "why": "A right angle is 90°. Wider than a right angle means bigger than 90°.",
+  "why": "We count from the 0 that is on the arm.",
   "say": [
-   "I use a paper corner.",
-   "Wider means more than 90 degrees.",
-   "A and C are wider."
+   "Start at the 0 on the arm.",
+   "Read that scale.",
+   "A and C: 110°"
   ],
-  "answer": "Angles A and C are bigger than 90°.",
-  "pic": {
-   "fp": "m8jr37",
-   "make": [
-    ["Make a paper corner. Fold a piece of paper 2 times. This corner is 90°.", {"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [9, 3], [0, 3]], "right": [0], "t": "paper corner = right angle", "c": "g"}]}],
-    ["Put the paper corner on angles A and B. Is a slanted arm outside the paper?", {"k": "own", "marks": [["path", "M57.6,126 L57.6,62 L121.6,62 L121.6,126 Z", "g"], ["path", "M235.6,126 L235.6,62 L299.6,62 L299.6,126 Z", "g"]], "crop": [0, 0, 410, 182]}],
-    ["Put it on angles C and D. Is an arm outside the paper?", {"k": "own", "marks": [["path", "M517,126 L517,62 L581,62 L581,126 Z", "g"], ["path", "M695,126 L695,62 L759,62 L759,126 Z", "g"]], "crop": [395, 0, 430, 182]}]
-   ],
-   "see": [
-    ["Look at the 4 angles. Trace each angle with your finger.", {"k": "own", "marks": []}],
-    ["A right angle is 90°. Draw a right angle on each one in green.", {"k": "own", "marks": [["path", "M57.6,126 L57.6,62 L121.6,62 L121.6,126 Z", "g"], ["path", "M235.6,126 L235.6,62 L299.6,62 L299.6,126 Z", "g"], ["path", "M517,126 L517,62 L581,62 L581,126 Z", "g"], ["path", "M695,126 L695,62 L759,62 L759,126 Z", "g"]]}],
-    ["Look at A and B. Is the angle wider than the green corner?", {"k": "own", "marks": [["path", "M57.6,126 L57.6,62 L121.6,62 L121.6,126 Z", "g"], ["path", "M235.6,126 L235.6,62 L299.6,62 L299.6,126 Z", "g"]], "crop": [0, 0, 410, 182]}],
-    ["Look at C and D. Is the angle wider than the green corner, or the same?", {"k": "own", "marks": [["path", "M517,126 L517,62 L581,62 L581,126 Z", "g"], ["path", "M695,126 L695,62 L759,62 L759,126 Z", "g"]], "crop": [395, 0, 430, 182]}],
-    ["So circle each angle that is wider than the green corner.", [{"k": "own", "marks": [["path", "M57.6,126 L57.6,62 L121.6,62 L121.6,126 Z", "g"], ["path", "M235.6,126 L235.6,62 L299.6,62 L299.6,126 Z", "g"], ["path", "M517,126 L517,62 L581,62 L581,126 Z", "g"], ["path", "M695,126 L695,62 L759,62 L759,126 Z", "g"]], "h": 190}, {"k": "cards", "items": ["A", "B", "C", "D"]}]]
-   ]
-  }
+  "answer": "A and C: 110° · B and D: 140°. Only 2 ways. The other angles are 40° and 70°.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A and ?: ?°"]}]]], "write": [[{"k": "own", "marks": [["ring", 609.5, 300.8, 28.4, 35.5], ["ring", 520.2, 290.7, 24.9, 28.4]]}, {"k": "eq", "rows": ["A and ?: ?°"]}], [{"k": "own", "marks": [["path", "M382 318A62 62 0 0 0 298.79 259.74", "r"], ["t", 422.7141037598766, 284.6261646075057, "110°", "r", 27], ["ring", 465.1, 164.7, 35.5, 32], ["ring", 226.7, 100.8, 42.6, 32]]}, {"k": "eq", "rows": ["A and ?: ?°"]}], [{"k": "own", "marks": [["path", "M382 318A62 62 0 0 0 298.79 259.74", "r"], ["path", "M405.8 246.01A112 112 0 0 0 208 318", "r"], ["t", 422.7141037598766, 284.6261646075057, "110°", "r", 27], ["t", 263.62544506625716, 279.97488256398924, "140°", "r", 27], ["ring", -2.3, 300.8, 35.5, 35.5], ["ring", 69.8, 290.2, 24.9, 28.4], ["ring", 218.9, 78.2, 39.1, 32], ["ring", 480.6, 145.1, 42.6, 39.1]]}, {"k": "eq", "rows": ["A and ?: ?°"]}], [{"k": "own", "marks": [["path", "M382 318A62 62 0 0 0 298.79 259.74", "r"], ["path", "M405.8 246.01A112 112 0 0 0 208 318", "r"], ["t", 422.7141037598766, 284.6261646075057, "110°", "r", 27], ["t", 263.62544506625716, 279.97488256398924, "140°", "r", 27]]}, {"k": "eq", "rows": ["A and C: 110°", "B and D: 140°"]}]]}
  },
  "youdo-8": {
   "goal": "We find: the size of the angle in degrees.",

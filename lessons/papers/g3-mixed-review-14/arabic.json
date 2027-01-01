@@ -1,0 +1,32 @@
+{
+ "Ali has 3 shirts and 4 caps. How many different outfits can he make?": [
+  "لدى علي 3 قمصان و4 قبعات. كم طريقة مختلفة لاختيار قميص واحد وقبعة واحدة؟",
+  0,
+  19457,
+  "40022f34f8"
+ ],
+ "A shop has 4 ice cream flavors and 5 toppings. How many different ways can you choose 1 flavor and 1 topping?": [
+  "في المتجر 4 نكهات من المثلجات و5 إضافات. كم طريقة مختلفة لاختيار نكهة واحدة وإضافة واحدة؟",
+  19457,
+  29765,
+  "59a92bd6d5"
+ ],
+ "A tricycle has 3 wheels. How many wheels do 8 tricycles have?": [
+  "للدراجة الثلاثية 3 عجلات. كم عجلة لـ 8 دراجات ثلاثية؟",
+  49222,
+  14625,
+  "46cf928c7a"
+ ],
+ "A book has 731 pages. Hamad reads 365 pages. How many pages are left?": [
+  "في الكتاب 731 صفحة. يقرأ حمد 365 صفحة. كم صفحة بقيت؟",
+  63847,
+  25804,
+  "3eb2c25228"
+ ],
+ "A pizza has 8 equal slices. The children eat 5 slices. What fraction of the pizza is left?": [
+  "في البيتزا 8 قطع متساوية. يأكل الأطفال 5 قطع. ما الكسر الذي بقي من البيتزا؟",
+  89651,
+  20614,
+  "7c086f9c20"
+ ]
+}

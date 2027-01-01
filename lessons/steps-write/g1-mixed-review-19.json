@@ -1,0 +1,464 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many counters.",
+  "steps": [
+   "Count the tens: 3. 3 tens are 30.",
+   "Count the ones: 9.",
+   "30 and 9 make 39. There are 39 counters."
+  ],
+  "why": "10 ones make 1 ten.",
+  "say": [
+   "3 tens are 30.",
+   "9 more ones.",
+   "There are 39 counters."
+  ],
+  "answer": "There are 39 counters.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 tens = 30"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 tens = 30",
+      "9 ones = 9"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "30 + 9 = [39]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 7 + 4.",
+  "steps": [
+   "7 needs 3 more to make 10.",
+   "Break apart 4: 3 and 1.",
+   "10 + 1 = 11. So 7 + 4 = 11."
+  ],
+  "why": "It is easy to add to 10.",
+  "say": [
+   "Make 10 first.",
+   "7 and 3 make 10.",
+   "7 and 4 make 11."
+  ],
+  "answer": "7 and 4 make 11.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      7,
+      3,
+      {
+       "f": 1
+      }
+     ],
+     [
+      "eq",
+      "7 + 3 = 10"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      7,
+      3,
+      {
+       "f": 1
+      }
+     ],
+     [
+      "eq",
+      "4 = 3 + 1"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      7,
+      4
+     ],
+     [
+      "eq",
+      "7 + 4 = [11]"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many more sides we need.",
+  "steps": [
+   "A pentagon has 5 sides.",
+   "We have 2 sides now.",
+   "5 − 2 = 3. We need 3 more sides."
+  ],
+  "why": "A pentagon has 5 straight sides.",
+  "say": [
+   "A pentagon has 5 sides.",
+   "We have 2 sides.",
+   "We need 3 more sides."
+  ],
+  "answer": "We need 3 more sides.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 sides"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 − 2 = ?"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 − 2 = [3]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "11 is the whole. 5 is 1 part.",
+   "Count on from 5 to 10: 5. Then from 10 to 11: 1.",
+   "5 + 1 = 6. So 5 + 6 = 11."
+  ],
+  "why": "Count on from 5 to 11 to find the other part.",
+  "say": [
+   "Start at 5.",
+   "Count on to 11.",
+   "The missing number is 6."
+  ],
+  "answer": "The missing number is 6.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + ? = 11"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 1 = 6"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190,
+     "marks": [
+      [
+       "svg",
+       "<rect x=\"202.2\" y=\"92.1\" width=\"23.5\" height=\"27.5\" fill=\"#d6ecd0\"/>"
+      ],
+      [
+       "t",
+       214,
+       105.2,
+       "6",
+       "b",
+       68.7
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + [6] = 11"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many birds there are.",
+  "steps": [
+   "9 needs 1 more to make 10.",
+   "Break apart 3: 1 and 2.",
+   "10 + 2 = 12. So 3 + 9 = 12."
+  ],
+  "why": "It is easy to add to 10.",
+  "say": [
+   "Make 10 first.",
+   "9 and 1 make 10.",
+   "3 and 9 make 12."
+  ],
+  "answer": "3 and 9 make 12.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      9,
+      1,
+      {
+       "f": 1
+      }
+     ],
+     [
+      "eq",
+      "9 + 1 = 10"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      9,
+      1,
+      {
+       "f": 1
+      }
+     ],
+     [
+      "eq",
+      "3 = 1 + 2"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      9,
+      3
+     ],
+     [
+      "eq",
+      "3 + 9 = [12]"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "The whole is missing. 4 and 9 are the parts.",
+   "Put the parts together: 9 + 4.",
+   "9 + 4 = 13. So 13 − 4 = 9."
+  ],
+  "why": "The parts together make the whole.",
+  "say": [
+   "The whole is missing.",
+   "Add the 2 parts.",
+   "The missing number is 13."
+  ],
+  "answer": "The missing number is 13.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "? − 4 = 9"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 + 4 = 13"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 190,
+     "marks": [
+      [
+       "svg",
+       "<rect x=\"189.2\" y=\"22.1\" width=\"23.5\" height=\"27.5\" fill=\"#fff8e1\"/>"
+      ],
+      [
+       "t",
+       201,
+       35.2,
+       "13",
+       "b",
+       50.9
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[13] − 4 = 9"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many cubes.",
+  "steps": [
+   "Count the tens: 9. 9 tens are 90.",
+   "Count the ones: 7.",
+   "90 and 7 make 97. There are 97 cubes."
+  ],
+  "why": "10 ones make 1 ten.",
+  "say": [
+   "9 tens are 90.",
+   "7 more ones.",
+   "There are 97 cubes."
+  ],
+  "answer": "There are 97 cubes.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 tens = 90"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 tens = 90",
+      "7 ones = 7"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "90 + 7 = [97]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "asks": {"n": 3, "1": "Do all the sides meet?"},
+  "goal": "We find: the drawing of a triangle.",
+  "steps": [
+   "A triangle has 3 straight sides. It is closed.",
+   "A has 4 sides. B is open: the sides do not meet.",
+   "C has 3 sides and is closed. The answer is C."
+  ],
+  "why": "All 3 sides of a triangle must meet.",
+  "say": [
+   "3 straight sides.",
+   "The sides must meet.",
+   "The answer is drawing C."
+  ],
+  "answer": "The answer is drawing C.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      431.1,
+      123.3,
+      41.8,
+      45.2,
+      "r"
+     ]
+    ]
+   }
+  ]
+ }
+}

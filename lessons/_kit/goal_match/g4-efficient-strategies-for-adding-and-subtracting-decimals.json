@@ -1,0 +1,392 @@
+{
+ "id": "G4_Efficient_strategies_for_adding_and_subtracting_decimals",
+ "module": "g4_efficient_strategies_for_adding_and_subtracting_decimals",
+ "gap": "The goal is to look at the numbers and choose a good way. The Exit asked for 1 answer only, and no I Do showed how to choose.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Which is easier in jumps? Circle it. Then find it.\", svg=\"\", work=choices([\"16.42 − 6.85\", \"16 − 6.33\"]) + AN(fr(\"Answer: {B}\"), \"9.67\"), a=\"16 − 6.33 = 9.67\")",
+   "g": {
+    "intro": "In this problem we look at the numbers. We choose the one that is easy in jumps.",
+    "teach": "16 is a whole number, so jumps are easy. 16.42 − 6.85 needs exchanges, so columns are better.",
+    "how": [
+     "Look for a whole number.",
+     "Circle 16 − 6.33.",
+     "Jump back 0.33: 15.67. Then jump back 6: 9.67."
+    ],
+    "say": "*Look* at the numbers first. | 16 is a whole number. / Jumps are easy. | 16 − 0.33 = [15.67]. / [15.67] − 6 = [9.67].",
+    "tier": "Give the first step: circle 16 − 6.33 together. Then jump back 0.33.",
+    "watch": "Writing 10.33. Response: “Did you take away the 0.33?”",
+    "concrete": [
+     "Play money: put down QR 16.",
+     "Exchange QR 1 for coins. Take away 33 dirhams.",
+     "Then take away QR 6."
+    ],
+    "visual": [
+     "Draw an empty number line. Start at 16.",
+     "Jump back 0.33 to 15.67. Then jump back 6 to 9.67."
+    ],
+    "words": "Look first. Is one number a whole number? Then jumps are easy. Are there many digits? Then use columns.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 9,
+      "to": 16,
+      "step": 1,
+      "labels": "all"
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 16,
+      "parts": [
+       6,
+       0.33,
+       "?"
+      ],
+      "answer": 9.67,
+      "fits": "16 − 6 − 0.33 ="
+     },
+     {
+      "k": "pvchart",
+      "digits": "16"
+     }
+    ]
+   },
+   "g3": {
+    "say": "I look at the numbers first. Then I choose a way.",
+    "ask": "Which one is easier in jumps? How do you know?",
+    "right": "16 − 6.33 = 9.67",
+    "mistake": "Stops at 10: does not take away 0.33."
+   },
+   "steps": {
+    "goal": "We decide: which one is easier in jumps? Then we find it.",
+    "steps": [
+     "Look at the numbers. 16.42 − 6.85 has 2 decimals and needs exchanges. Columns are better.",
+     "16 is a whole number. Jumps are easy. Circle 16 − 6.33.",
+     "Jump back 0.33. 16 is 15 and 1, and 1 − 0.33 = 0.67. You land on 15.67.",
+     "Then jump back 6 from 15.67.",
+     "So 16 − 6.33 = 9.67."
+    ],
+    "why": "Look at the numbers first. Then choose the way that is easy and safe.",
+    "say": [
+     "Look at the numbers first.",
+     "16 is a whole number.",
+     "16 − 6.33 = 9.67."
+    ],
+    "answer": "Circle 16 − 6.33. 16 − 6.33 = 9.67.",
+    "keep": [
+     {
+      "k": "cards",
+      "items": [
+       "16.42 − 6.85",
+       "16 − 6.33"
+      ],
+      "dim": [
+       0
+      ],
+      "w": 2
+     },
+     {
+      "k": "cards",
+      "items": [
+       "16.42 − 6.85",
+       "16 − 6.33"
+      ],
+      "now": [
+       1
+      ],
+      "dim": [
+       0
+      ],
+      "w": 2
+     },
+     {
+      "k": "line",
+      "lo": 9,
+      "hi": 16,
+      "step": 1,
+      "lab": [
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16
+      ],
+      "jumps": [
+       [
+        16,
+        10,
+        "− 6"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 9,
+      "hi": 16,
+      "step": 1,
+      "lab": [
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16
+      ],
+      "jumps": [
+       [
+        16,
+        10,
+        "− 6"
+       ],
+       [
+        10,
+        9.67,
+        "− 0.33"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "line",
+       "lo": 9,
+       "hi": 16,
+       "step": 1,
+       "lab": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ],
+       "jumps": [
+        [
+         16,
+         10,
+         "− 6"
+        ],
+        [
+         10,
+         9.67,
+         "− 0.33"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "16 − 6.33 = 9.67"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "play money: QR 16 in notes and coins",
+   "pick": [
+    1
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Which is easier in jumps? Circle it. Then find it.\", svg=\"\", work=choices([\"15 − 4.25\", \"15.32 − 4.78\"]) + AN(fr(\"Answer: {B}\"), \"10.75\"), a=\"15 − 4.25 = 10.75\")",
+   "g": {
+    "intro": "In this problem we look at the numbers. We choose the one that is easy in jumps.",
+    "teach": "15 is a whole number, so jumps are easy. 15.32 − 4.78 needs exchanges, so columns are better.",
+    "how": [
+     "Look for a whole number.",
+     "Circle 15 − 4.25.",
+     "Jump back 0.25: 14.75. Then jump back 4: 10.75."
+    ],
+    "say": "*Look* at the numbers first. | 15 is a whole number. / Jumps are easy. | 15 − 0.25 = [14.75]. / [14.75] − 4 = [10.75].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 11.25. Response: “Did you take away the 0.25?”",
+    "concrete": [
+     "Play money: put down QR 15.",
+     "Exchange QR 1 for coins. Take away 25 dirhams.",
+     "Then take away QR 4."
+    ],
+    "visual": [
+     "Draw an empty number line. Start at 15.",
+     "Jump back 0.25 to 14.75. Then jump back 4 to 10.75."
+    ],
+    "words": "Look first. Is one number a whole number? Then jumps are easy. Are there many digits? Then use columns.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 10,
+      "to": 15,
+      "step": 1,
+      "labels": "all"
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 15,
+      "parts": [
+       4,
+       0.25,
+       "?"
+      ],
+      "answer": 10.75,
+      "fits": "15 − 4 − 0.25 ="
+     },
+     {
+      "k": "pvchart",
+      "digits": "15"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "Which one is easier in jumps? How do you know?",
+    "right": "15 − 4.25 = 10.75",
+    "mistake": "Writes 11.25: takes 4 from 15 and keeps the 0.25."
+   },
+   "steps": {
+    "goal": "We decide: which one is easier in jumps? Then we find it.",
+    "steps": [
+     "Look at the numbers. 15.32 − 4.78 has 2 decimals and needs exchanges. Columns are better.",
+     "15 is a whole number. Jumps are easy. Circle 15 − 4.25.",
+     "Jump back 0.25. 15 is 14 and 1, and 1 − 0.25 = 0.75. You land on 14.75.",
+     "Then jump back 4 from 14.75.",
+     "So 15 − 4.25 = 10.75."
+    ],
+    "why": "Look at the numbers first. Then choose the way that is easy and safe.",
+    "say": [
+     "Look at the numbers first.",
+     "15 is a whole number.",
+     "15 − 4.25 = 10.75."
+    ],
+    "answer": "Circle 15 − 4.25. 15 − 4.25 = 10.75.",
+    "keep": [
+     {
+      "k": "cards",
+      "items": [
+       "15 − 4.25",
+       "15.32 − 4.78"
+      ],
+      "dim": [
+       1
+      ],
+      "w": 2
+     },
+     {
+      "k": "cards",
+      "items": [
+       "15 − 4.25",
+       "15.32 − 4.78"
+      ],
+      "now": [
+       0
+      ],
+      "dim": [
+       1
+      ],
+      "w": 2
+     },
+     {
+      "k": "line",
+      "lo": 10,
+      "hi": 15,
+      "step": 1,
+      "lab": [
+       10,
+       11,
+       12,
+       13,
+       14,
+       15
+      ],
+      "jumps": [
+       [
+        15,
+        11,
+        "− 4"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 10,
+      "hi": 15,
+      "step": 1,
+      "lab": [
+       10,
+       11,
+       12,
+       13,
+       14,
+       15
+      ],
+      "jumps": [
+       [
+        15,
+        11,
+        "− 4"
+       ],
+       [
+        11,
+        10.75,
+        "− 0.25"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "line",
+       "lo": 10,
+       "hi": 15,
+       "step": 1,
+       "lab": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ],
+       "jumps": [
+        [
+         15,
+         11,
+         "− 4"
+        ],
+        [
+         11,
+         10.75,
+         "− 0.25"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "15 − 4.25 = 10.75"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "play money: QR 15 in notes and coins",
+   "pick": [
+    0
+   ],
+   "line": "Looks at the numbers, chooses jumps, and subtracts both parts."
+  }
+ }
+}

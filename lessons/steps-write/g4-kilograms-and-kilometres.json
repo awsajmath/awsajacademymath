@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 4, "2": "How many times does the paper corner fit?"},
   "goal": "We find: how many right angles a rectangle has.",
   "steps": [
    "Find the 4 vertices of the rectangle.",
@@ -191,6 +192,7 @@
   "answer": "15 km = 15,000 m."
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "How many kg is 4,000 g?"},
   "goal": "We find: 4,750 g = ? kg ? g.",
   "steps": [
    "Split 4,750: 4,000 and 750.",
@@ -206,6 +208,7 @@
   "answer": "4,750 g = 4 kg 750 g."
  },
  "wedo-2": {
+  "asks": {"n": 3, "2": "Which is more: 3,000 g or 2,800 g?"},
   "goal": "We find: the greater mass.",
   "steps": [
    "1 kg = 1,000 g, so 3 kg = 3,000 g.",
@@ -272,6 +275,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "How many m are 1 km and 500 m together?"},
   "goal": "We decide: True or False for each.",
   "steps": [
    "2 kg = 2 × 1,000 = 2,000 g, not 200 g. False.",
@@ -303,24 +307,24 @@
   "fill": ["✗", "✓", "✓"]
  },
  "youdo-6": {
-  "goal": "We find: how many grams of flour are left.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "1 kg = 1,000 g, so 2 kg = 2,000 g.",
-   "Sara uses 750 g: 2,000 − 750.",
-   "So 2 kg = 2,000 g, and 1,250 g are left."
+   "2 kg is 2,000 g.",
+   "Pick 1,250 g.",
+   "2,000 − 1,250 = 750.",
+   "So 1,250 g + 750 g = 2 kg. There are other ways too."
   ],
-  "why": "2,000 − 750 = 1,250. Check: 1,250 + 750 = 2,000.",
+  "why": "1 kg is 1,000 g.",
   "say": [
-   "2 kg = 2,000 g.",
-   "Take away 750 g.",
-   "1,250 g are left."
+   "2 kg is 2,000 g.",
+   "750 g + 1,250 g",
+   "= 2 kg"
   ],
-  "answer": "2 kg = 2,000 g, and 1,250 g are left.",
-  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 kg", "b"], [1, "1 kg", "b"]]}, {"parts": [[1, "1,000 g", "g"], [1, "1,000 g", "g"]], "under": [[0, 1, "2,000 g"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[750, "750 g", "b", "x"], [1250, "?", "y", "d"]], "top": "2,000 g"}]}, {"k": "bar", "rows": [{"parts": [[750, "750 g", "b", "x"], [1250, "1,250 g", "y"]], "top": "2,000 g"}]}],
-  "seePics": [-1, -1, {"k": "col", "op": "−", "rows": ["2000", "750"], "ans": "????", "heads": true, "ex": {"1": "10", "2": "9", "3": "1"}}, {"k": "eq", "rows": ["2,000 g − 750 g = ? g"]}],
-  "makePics": [-1, [{"k": "shape", "shapes": [{"p": [[0, 0], [3.5999999999999996, 0], [3.3000000000000003, 3.0], [1.7999999999999998, 3.4499999999999997], [0.30000000000000004, 3.0]], "c": "o", "in": "1 kg"}, {"p": [[0, 0], [2.64, 0], [2.4200000000000004, 2.2], [1.32, 2.53], [0.22000000000000003, 2.2]], "c": "y", "in": "250 g"}, {"p": [[0, 0], [2.64, 0], [2.4200000000000004, 2.2], [1.32, 2.53], [0.22000000000000003, 2.2]], "c": "w", "t": "250 g off", "cut": [[0, 2], [1, 4]]}, {"p": [[0, 0], [2.64, 0], [2.4200000000000004, 2.2], [1.32, 2.53], [0.22000000000000003, 2.2]], "c": "w", "t": "250 g off", "cut": [[0, 2], [1, 4]]}, {"p": [[0, 0], [2.64, 0], [2.4200000000000004, 2.2], [1.32, 2.53], [0.22000000000000003, 2.2]], "c": "w", "t": "250 g off", "cut": [[0, 2], [1, 4]]}]}, {"k": "eq", "rows": ["open 1 bag: take away 250 g × 3 = 750 g"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [3.5999999999999996, 0], [3.3000000000000003, 3.0], [1.7999999999999998, 3.4499999999999997], [0.30000000000000004, 3.0]], "c": "o", "in": "1 kg"}, {"p": [[0, 0], [2.64, 0], [2.4200000000000004, 2.2], [1.32, 2.53], [0.22000000000000003, 2.2]], "c": "y", "in": "250 g"}, {"p": [[0, 0], [2.64, 0], [2.4200000000000004, 2.2], [1.32, 2.53], [0.22000000000000003, 2.2]], "c": "w", "t": "250 g off", "cut": [[0, 2], [1, 4]]}, {"p": [[0, 0], [2.64, 0], [2.4200000000000004, 2.2], [1.32, 2.53], [0.22000000000000003, 2.2]], "c": "w", "t": "250 g off", "cut": [[0, 2], [1, 4]]}, {"p": [[0, 0], [2.64, 0], [2.4200000000000004, 2.2], [1.32, 2.53], [0.22000000000000003, 2.2]], "c": "w", "t": "250 g off", "cut": [[0, 2], [1, 4]]}]}, {"k": "eq", "rows": ["left: ? g"]}]]
+  "answer": "750 g + 1,250 g = 2 kg · 1 kg + 750 g + 250 g = 2 kg · 250 g + 500 g + 1,250 g = 2 kg. These are the only 3 ways. Order does not matter.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? g + ? g = 2 kg"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? g + ? g = 2 kg"]}], [{"k": "own"}, {"k": "eq", "rows": ["? g + 1,250 g = 2 kg"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["750 g + 1,250 g = 2 kg", "1 kg + 750 g + 250 g = 2 kg", "250 g + 500 g + 1,250 g = 2 kg"]}]]}
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "Can you lift a bag of rice? How does it feel?"},
   "goal": "We decide: the best estimate for a bag of rice.",
   "steps": [
    "1 kg is about a bag of sugar.",
@@ -442,7 +446,7 @@
   "answer": "4,000 ÷ 1,000 = 4."
  },
  "warm-3": {
-  "goal": "We find: 504 − 167 = .",
+  "goal": "We find: 504 − 167 = ?",
   "steps": [
    "Write 504 over 167, ones under ones.",
    "Ones: 4 is less than 7. No tens: exchange 1 hundred for 10 tens.",
@@ -458,5 +462,22 @@
    "504 − 167 = 337."
   ],
   "answer": "504 − 167 = 337."
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick the first part: 3 km.",
+   "5 − 3 = 2, so 2 km is left.",
+   "2 km is 2,000 m.",
+   "So 3 km + 2,000 m = 5 km. There are other ways too."
+  ],
+  "why": "Each km is 1,000 m.",
+  "say": [
+   "1 km is 1,000 m.",
+   "3 km + 2,000 m",
+   "= 5 km"
+  ],
+  "answer": "3 km + 2,000 m = 5 km · 1 km + 4,000 m = 5 km · 4 km + 1,000 m = 5 km. Also 2 km and 3,000 m.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 km + ? m = 5 km"]}]], "write": [{"k": "eq", "rows": ["3 km + ? m = 5 km"]}, {"k": "eq", "rows": ["3 km + ? m = 5 km"]}, {"k": "eq", "rows": ["3 km + 2,000 m = 5 km"]}, {"k": "eq", "rows": ["3 km + 2,000 m = 5 km", "1 km + 4,000 m = 5 km", "4 km + 1,000 m = 5 km"]}]}
  }
 }

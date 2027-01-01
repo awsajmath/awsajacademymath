@@ -1,0 +1,13 @@
+{
+ "slug": "g2-mixed-review-8",
+ "scripts": {
+  "f98afa0fa0": "1 hundred is 10 tens. / 17 tens is 170. | The missing part is [170].",
+  "8e8a935856": "Start with the ones. / Not enough? Exchange. | The answer is [325].",
+  "142c89a171": "Put them in pairs. / 1 is left over. | [17] is odd.",
+  "376fe1a7a0": "It is in the morning. / Morning is a.m. | The time is 7:[15] a.m.",
+  "c38d44e533": "Put them in pairs. / Each one has a partner. | [12] is even.",
+  "a1b0a43424": "It is at night. / Night is p.m. | The time is 9:[45] p.m.",
+  "ba5b3531be": "13 tens is 130. / 100 and 130 is 230. | The number is [237].",
+  "db168ea862": "Some go away, so subtract. / Not enough? Exchange. | The answer is [127] rolls."
+ }
+}

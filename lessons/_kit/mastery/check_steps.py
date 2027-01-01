@@ -34,7 +34,7 @@ def main(names):
     bad = 0
     for f in sorted(glob.glob(H + '/*.py')):
         n = os.path.basename(f)[:-3]
-        if n in ('build', 'draw', 'order', 'check_steps') or names and n not in names: continue
+        if n in ('build', 'draw', 'order', 'check_steps', 'skill') or names and n not in names: continue
         m = importlib.import_module(n); L = m.LESSONS if n == 'content' else getattr(m, 'lessons', dict)()
         G = collections.OrderedDict(); types = 0
         for slug, l in L.items():

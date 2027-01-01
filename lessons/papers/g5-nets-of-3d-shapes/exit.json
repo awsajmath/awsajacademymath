@@ -21,46 +21,46 @@
   {
    "id": "G5_Nets_of_3D_shapes-exit-1",
    "n": 1,
-   "prompt": "How many squares are in the net of a cube?",
-   "kind": "number",
-   "answer_line": "___ squares",
-   "read_aloud": "Say: \"How many squares are in the net of a cube?\"",
+   "prompt": "Circle all the nets that fold to make a cube.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Circle all the nets that fold to make a cube.\" Point to the picture.",
    "ccss": "6.G.A.4",
    "source_lesson": {
     "title": "Nets of 3D shapes",
     "url": "lessons/g5-nets-of-3d-shapes/",
     "problem": "Exit 1"
    },
-   "answer": "6",
-   "answer_full": "6",
-   "work": "<p class=\"frame\"><span class=\"box\"></span> squares</p>",
-   "boxes": 1,
+   "answer": "B and C",
+   "answer_full": "B and C",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 776 212\" width=\"776\" height=\"212\"><svg x=\"22.0\" y=\"22.0\" width=\"192.0\" height=\"104.0\" viewBox=\"0 0 192.0 104.0\"><polygon points=\"8.0,8.0 52.0,8.0 52.0,52.0 8.0,52.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/><polygon points=\"96.0,8.0 140.0,8.0 140.0,52.0 96.0,52.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/><polygon points=\"8.0,52.0 52.0,52.0 52.0,96.0 8.0,96.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/><polygon points=\"52.0,52.0 96.0,52.0 96.0,96.0 52.0,96.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/><polygon points=\"96.0,52.0 140.0,52.0 140.0,96.0 96.0,96.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/><polygon points=\"140.0,52.0 184.0,52.0 184.0,96.0 140.0,96.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/></svg><text x=\"118.0\" y=\"198.0\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text><svg x=\"270.0\" y=\"22.0\" width=\"236.0\" height=\"104.0\" viewBox=\"0 0 236.0 104.0\"><polygon points=\"8.0,8.0 52.0,8.0 52.0,52.0 8.0,52.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/><polygon points=\"52.0,8.0 96.0,8.0 96.0,52.0 52.0,52.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/><polygon points=\"96.0,8.0 140.0,8.0 140.0,52.0 96.0,52.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/><polygon points=\"96.0,52.0 140.0,52.0 140.0,96.0 96.0,96.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/><polygon points=\"140.0,52.0 184.0,52.0 184.0,96.0 140.0,96.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/><polygon points=\"184.0,52.0 228.0,52.0 228.0,96.0 184.0,96.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/></svg><text x=\"388.0\" y=\"198.0\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text><svg x=\"562.0\" y=\"0.0\" width=\"192.0\" height=\"148.0\" viewBox=\"0 0 192.0 148.0\"><polygon points=\"96.0,8.0 140.0,8.0 140.0,52.0 96.0,52.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/><polygon points=\"8.0,52.0 52.0,52.0 52.0,96.0 8.0,96.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/><polygon points=\"52.0,52.0 96.0,52.0 96.0,96.0 52.0,96.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/><polygon points=\"96.0,52.0 140.0,52.0 140.0,96.0 96.0,96.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/><polygon points=\"140.0,52.0 184.0,52.0 184.0,96.0 140.0,96.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/><polygon points=\"8.0,96.0 52.0,96.0 52.0,140.0 8.0,140.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/></svg><text x=\"658.0\" y=\"198.0\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">C</text></svg>",
    "teacher": {
-    "introduce": "In this problem we recall the net of a cube.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we find the nets of a cube.",
+    "ell": "Students say: “A cube has [6] faces. / No 2 squares can *overlap*. | A does not close. / I circle [B] and [C].”",
+    "tier2": "Give a cut-out of net C only. Fold it: does it close?"
    }
   },
   {
    "id": "G5_Nets_of_3D_shapes-exit-2",
    "n": 2,
-   "prompt": "A net has 3 rectangles and 2 triangles. Which 3D shape does it make? Circle.",
+   "prompt": "Which 3D shape does this net make? Circle.",
    "kind": "text",
    "answer_line": "a) cube b) rectangular prism c) triangular prism",
-   "read_aloud": "Say: \"A net has 3 rectangles and 2 triangles. Which 3D shape does it make? Circle.\"",
+   "read_aloud": "Say: \"Which 3D shape does this net make? Circle.\" Point to the picture.",
    "ccss": "6.G.A.4",
    "source_lesson": {
     "title": "Nets of 3D shapes",
     "url": "lessons/g5-nets-of-3d-shapes/",
     "problem": "Exit 2"
    },
-   "answer": "c) triangular prism",
-   "answer_full": "c) triangular prism",
+   "answer": "b) rectangular prism",
+   "answer_full": "b) rectangular prism",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 296 240\" width=\"296\" height=\"240\"><polygon points=\"64.0,8.0 232.0,8.0 232.0,64.0 64.0,64.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/><polygon points=\"64.0,64.0 232.0,64.0 232.0,120.0 64.0,120.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/><polygon points=\"64.0,120.0 232.0,120.0 232.0,176.0 64.0,176.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/><polygon points=\"64.0,176.0 232.0,176.0 232.0,232.0 64.0,232.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/><polygon points=\"8.0,64.0 64.0,64.0 64.0,120.0 8.0,120.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/><polygon points=\"232.0,64.0 288.0,64.0 288.0,120.0 232.0,120.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linejoin=\"round\" data-cell=\"0\"/></svg>",
    "work": "<p class=\"choices\"><span class=\"ch\">a) cube</span><span class=\"ch\">b) rectangular prism</span><span class=\"ch\">c) triangular prism</span></p>",
    "teacher": {
-    "introduce": "In this problem we match faces to a shape.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we match a net to its 3D shape.",
+    "ell": "Students say: “4 rectangles make a tube. / 2 squares close the *ends*. | It makes a / [rectangular prism]. / I circle [b].”",
+    "tier2": "Count the shapes in the net first. Then name it."
    }
   }
  ]

@@ -3,7 +3,7 @@
  "lines": {
   "b6a811ffac": "Give the split: 7 is 4 and 3 is written. Student makes 10, then adds 3.",
   "fc19a51827": "Pattern first: count the steps in 100s from 1 kg: 100, 200, 300, 400. Then say 1 kg 400 g.",
-  "99ca2a0d8f": "Give the first step: 93 − 40 = 53 is written. Student does 53 − 3, then 50 − 5.",
+  "99ca2a0d8f": "Give the first step: 93 − 3 = 90 is written. Student does 90 − 5, then 85 − 40.",
   "2f02e60e11": "Give the first step: the hour is 1. Student counts in 5s to the long hand: 35.",
   "dba0b642c5": "Prerequisite first: 10 − 3 = 7. Then say it as tens: 10 tens − 3 tens.",
   "91e3f5f595": "Say it first: the class says 1 L is 1,000 mL three times. Then fill the box.",
@@ -28,6 +28,8 @@
   "944f27e475": "Give the first step: half of 1,000 is 500 is written. Student halves 500.",
   "a882e08f2a": "Prerequisite first: 75 + 25 = 100. Then 750 + 250 = 1,000.",
   "9d980c4b64": "Fewer: check a) and b) only. Ask, does each pair make 1,000?",
-  "a0d81fa5d4": "Choice of 2: 1 L is 200 mL or 1,000 mL? Point to the pitcher and the cup."
+  "a0d81fa5d4": "Choice of 2: 1 L is 200 mL or 1,000 mL? Point to the pitcher and the cup.",
+  "f32706319a": "Give the first number. The student finds the rest, then tries a different first number.",
+  "4174af9c27": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

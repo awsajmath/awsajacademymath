@@ -74,7 +74,7 @@
     const ms = L.masteryHtml ? L.masteryHtml + '&key' : '', c = (() => { try { return P().slides[P().nav.cur()]; } catch (e) { return null; } })();
     const first = c && c.dataset.ms != null && ms ? ms : c && c.dataset.sec === 'XP' && L.extraHtml ? 'extra.html?key' : 'sheet.html?key';
     const o = document.createElement('div'); o.id = 'sbKey'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-label', 'Answer key');
-    o.innerHTML = '<div class="sbk"><header>' + KEYSVG + '<b>Answer key</b>' + (ms ? '<button type="button" data-k="sheet.html?key">Lesson</button><button type="button" data-k="' + esc(ms) + '">Mastery Practice</button>' : '') + '<button type="button" class="x" data-x="1">Close</button></header><iframe aria-label="Answer key"></iframe></div>';
+    o.innerHTML = '<div class="sbk"><header>' + KEYSVG + '<b>Answer key</b>' + (ms ? '<button type="button" data-k="sheet.html?key">Lesson</button><button type="button" data-k="' + esc(ms) + '">Advanced Practice</button>' : '') + '<button type="button" class="x" data-x="1">Close</button></header><iframe aria-label="Answer key"></iframe></div>';
     const f = o.querySelector('iframe'), show = u => { f.src = u; o.querySelectorAll('[data-k]').forEach(b => b.setAttribute('aria-pressed', String((b.dataset.k === ms) === (u === ms)))); };
     const shut = () => { document.removeEventListener('keydown', esc1, true); o.remove(); if (back && back.isConnected) back.focus({ preventScroll: true }); };
     const esc1 = e => { e.stopPropagation(); if (e.key === 'Escape') { e.preventDefault(); shut(); } };      // the lesson's own keys rest while the key is open
@@ -240,6 +240,7 @@
      when the finger stayed within 40 px of where it went down, and the click that may follow is skipped. */
   const QUICK = { back: 1, next: 1 };
   let tapRec = null, tapSkip = 0;
+  B.tapped = () => Date.now() < tapSkip;      // the press has counted: the click after it is not a second one (probsteps.js asks)
   function quickTap() {
     bar.addEventListener('pointerdown', e => {
       const b = e.target.closest('[data-sb]'); if (!b || !QUICK[b.dataset.sb] || b.disabled || (e.button && e.button !== 0)) return;
@@ -250,7 +251,7 @@
       bar.querySelectorAll('.sb-press').forEach(x => x.classList.remove('sb-press'));
       if (Math.hypot(e.clientX - r.x, e.clientY - r.y) > 40 && e.type !== 'pointercancel') return;
       const it = byId(r.id); if (!it) return;
-      tapSkip = Date.now() + 600; run(it); later();
+      run(it); tapSkip = Date.now() + 600; later();      // counted from AFTER the slide is drawn: on a slow board that took longer than 0.6 s and the click counted too, so one press skipped a slide (27 Dec)
     };
     document.addEventListener('pointerup', end, true); document.addEventListener('pointercancel', end, true);
   }

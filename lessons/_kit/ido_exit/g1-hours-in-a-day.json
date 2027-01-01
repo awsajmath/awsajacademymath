@@ -1,0 +1,441 @@
+{
+ "id": "G1_Hours_in_a_day",
+ "module": "g1_hours_in_a_day",
+ "gap": "The Exit asks when a new day starts. The I Do says 12 at night is midnight, but never that a new day starts then.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"12 o’clock comes 2 times in 1 day. When does a new day start?\", svg=clock(12, 0, r=110), work=choices([\"12 at night\", \"12 in the day\", \"8 in the morning\"]), a=\"12 at night\", notes=\"Both hands are on 12. 12 comes 2 times: at night, when we sleep, and in the day, when we eat lunch. The old day ends and a new day starts at 12 at night, not when we wake up.\")",
+   "g": {
+    "intro": "In this problem 12 o’clock comes 2 times in 1 day.",
+    "teach": "12 comes at night and in the day. A new day starts at 12 at night, when we sleep.",
+    "how": [
+     "Read the clock: 12 o’clock.",
+     "12 comes at night and in the day.",
+     "The old day ends at 12 at night. A new day starts.",
+     "Circle 12 at night."
+    ],
+    "say": "12 o’clock comes / *2 times* a day. | A new day starts / at 12 at [night].",
+    "tier": "Choice of 2: show 12 at night and 12 in the day. Ask, when do we sleep?",
+    "watch": "Circling 8 in the morning. Response: “We are asleep when the new day starts.”",
+    "concrete": [
+     "Set a toy clock to 12. Act out sleep: 12 at night. A new day starts.",
+     "Turn the hour hand around 1 time to 12.",
+     "Act out lunch: 12 in the day."
+    ],
+    "visual": [
+     "Draw a long bar for 1 day. Draw a moon at each end and a sun in the middle.",
+     "Write 12 under each moon and under the sun.",
+     "Point to the first moon: a new day starts here."
+    ],
+    "words": "It is dark. We sleep. At 12 at night the old day ends and a new day starts.",
+    "best": [
+     {
+      "k": "clock",
+      "time": "12:00",
+      "digital": false,
+      "hands": true
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 24,
+      "step": 1,
+      "labels": [
+       0,
+       6,
+       12,
+       18,
+       24
+      ],
+      "jumps": [
+       [
+        0,
+        12,
+        "12 hours"
+       ],
+       [
+        12,
+        24,
+        "12 hours"
+       ]
+      ]
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "night",
+       "day"
+      ],
+      "groups": [
+       "a new day starts",
+       "middle of the day"
+      ],
+      "answers": [
+       0,
+       1
+      ],
+      "work": {
+       "do": "boxes",
+       "items": [
+        [
+         "word night",
+         0,
+         "12 at night: the old day ends"
+        ],
+        [
+         "word day",
+         1,
+         "12 in the day: we eat lunch"
+        ]
+       ],
+       "boxes": [
+        "a new day starts",
+        "middle of the day"
+       ],
+       "ask": "12 comes 2 times in 1 day: at [night] and in the [day].",
+       "fin": "A new day starts at [12 at night].",
+       "why": "After 12 at night it is the next day.",
+       "echo": "A new day starts at 12 at <b>night</b>.",
+       "eq": [
+        "A new day starts:",
+        "12 at night"
+       ],
+       "hot": 0
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "12 comes 2 times a day. A new day starts at 12 at night.",
+    "ask": "When does a new day start?",
+    "right": "12 at night",
+    "mistake": "Circles 8 in the morning: thinks the day starts when we wake up."
+   },
+   "steps": {
+    "goal": "We decide: when a new day starts.",
+    "steps": [
+     "The clock shows 12 o’clock. It comes 2 times in 1 day.",
+     "12 in the day is the middle of the day. We eat lunch. No.",
+     "8 in the morning is after the day starts. No.",
+     "The old day ends at 12 at night, when we sleep. Yes.",
+     "So a new day starts at 12 at night."
+    ],
+    "why": "The old day ends at 12 at night. Then the next day starts.",
+    "say": [
+     "12 o’clock comes 2 times a day.",
+     "A new day starts",
+     "at 12 at night."
+    ],
+    "answer": "A new day starts at 12 at night.",
+    "pic": {
+     "make": [
+      [
+       "Set a toy clock to 12. Act out 12 at night. We sleep.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "clk",
+           12,
+           0,
+           {}
+          ],
+          [
+           "em",
+           "🌙",
+           "night"
+          ],
+          {
+           "gap": 40
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Turn the hour hand around 1 time. It is 12 again.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          12,
+          0,
+          {
+           "a": [
+            0,
+            59.9
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Act out 12 in the day. We eat lunch.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "clk",
+           12,
+           0,
+           {}
+          ],
+          [
+           "em",
+           "☀️",
+           "day"
+          ],
+          {
+           "gap": 40
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Turn the hour hand around 1 more time. It is 12 at night again.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "clk",
+           12,
+           0,
+           {}
+          ],
+          [
+           "em",
+           "🌙",
+           "night"
+          ],
+          {
+           "gap": 40
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the clock. Read the time.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          12,
+          0,
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "12 comes 2 times. Look at 1 day.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "em",
+           "🌙",
+           "12 at night"
+          ],
+          [
+           "em",
+           "☀️",
+           "12 in the day"
+          ],
+          [
+           "em",
+           "🌙",
+           "12 at night"
+          ],
+          {
+           "gap": 40
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "When does the old day end?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "clk",
+           12,
+           0,
+           {
+            "r": 70
+           }
+          ],
+          {
+           "gap": 10
+          }
+         ],
+         [
+          "opt",
+          [
+           "12 at night",
+           "12 in the day",
+           "8 in the morning"
+          ],
+          {}
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          12,
+          0,
+          {
+           "r": 70
+          }
+         ],
+         {
+          "gap": 10
+         }
+        ],
+        [
+         "opt",
+         [
+          "12 at night",
+          "12 in the day",
+          "8 in the morning"
+         ],
+         {}
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          12,
+          0,
+          {}
+         ],
+         [
+          "em",
+          "☀️",
+          "lunch"
+         ],
+         {
+          "gap": 40
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          12,
+          0,
+          {}
+         ],
+         [
+          "em",
+          "🌅",
+          "8 in the morning"
+         ],
+         {
+          "gap": 40
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          12,
+          0,
+          {}
+         ],
+         [
+          "em",
+          "🌙",
+          "we sleep"
+         ],
+         {
+          "gap": 40
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          12,
+          0,
+          {
+           "r": 70
+          }
+         ],
+         {
+          "gap": 10
+         }
+        ],
+        [
+         "opt",
+         [
+          [
+           "12 at night",
+           "now"
+          ],
+          "12 in the day",
+          "8 in the morning"
+         ],
+         {}
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "materials": "1 toy clock, 1 sun card, 1 moon card",
+   "show": {
+    "v": [],
+    "pick": [
+     0
+    ]
+   }
+  }
+ }
+}

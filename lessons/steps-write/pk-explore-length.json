@@ -175,29 +175,20 @@
   }
  },
  "ido-1": {
-  "goal": "We find: the long one.",
+  "goal": "We find: the short one.",
   "steps": [
-   "Look at the clip and the stick.",
-   "Go from end to end. Which goes far?",
-   "So the stick is long. Circle it."
+   "Look at the pencil and the crayon.",
+   "Go from end to end. Which stops first?",
+   "So the crayon is short. Circle it."
   ],
-  "why": "A long thing goes far from end to end.",
+  "why": "A short thing does not go far from end to end.",
   "say": [
-   "The clip stops first.",
-   "The stick goes far.",
-   "The stick is long."
+   "The pencil goes far.",
+   "The crayon stops first.",
+   "The crayon is short."
   ],
-  "answer": "The stick is long.",
-  "pic": {
-   "fp": "riljwc",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-12, 0, 466, 140]},
-    {"k": "own", "crop": [-12, 0, 466, 140], "marks": [["arrow", 3, 42, 88, 42], ["arrow", 3, 126, 438, 126]]},
-    {"k": "own", "crop": [-12, 0, 466, 140], "marks": [["path", "M10 69h421a14 14 0 0 1 14 14v23a14 14 0 0 1 -14 14h-421a14 14 0 0 1 -14 -14v-23a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The crayon is short.",
+  "pic": {"fp": "1fcudns", "first": true, "see": [], "write": [{"k": "own", "crop": [-10, 0, 400, 144]}, {"k": "own", "crop": [-10, 0, 400, 144], "marks": [["arrow", 4, 50, 378, 50], ["arrow", 8, 130, 118, 130]]}, {"k": "own", "crop": [-10, 0, 400, 144], "marks": [["path", "M15 83h97a14 14 0 0 1 14 14v10a14 14 0 0 1 -14 14h-97a14 14 0 0 1 -14 -14v-10a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "wedo-0": {
   "goal": "We find: the short one.",
@@ -275,29 +266,20 @@
   }
  },
  "youdo-1": {
-  "goal": "We find: the short one.",
+  "goal": "We find: the long one.",
   "steps": [
-   "Look at the pencil and the crayon.",
-   "Go from end to end. Which stops first?",
-   "So the crayon is short. Circle it."
+   "Look at the clip and the stick.",
+   "Go from end to end. Which goes far?",
+   "So the stick is long. Circle it."
   ],
-  "why": "A short thing does not go far from end to end.",
+  "why": "A long thing goes far from end to end.",
   "say": [
-   "The pencil goes far.",
-   "The crayon stops first.",
-   "The crayon is short."
+   "The clip stops first.",
+   "The stick goes far.",
+   "The stick is long."
   ],
-  "answer": "The crayon is short.",
-  "pic": {
-   "fp": "1fcudns",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-10, 0, 400, 144]},
-    {"k": "own", "crop": [-10, 0, 400, 144], "marks": [["arrow", 4, 50, 378, 50], ["arrow", 8, 130, 118, 130]]},
-    {"k": "own", "crop": [-10, 0, 400, 144], "marks": [["path", "M15 83h97a14 14 0 0 1 14 14v10a14 14 0 0 1 -14 14h-97a14 14 0 0 1 -14 -14v-10a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The stick is long.",
+  "pic": {"fp": "riljwc", "first": true, "see": [], "write": [{"k": "own", "crop": [-12, 0, 466, 140]}, {"k": "own", "crop": [-12, 0, 466, 140], "marks": [["arrow", 3, 42, 88, 42], ["arrow", 3, 126, 438, 126]]}, {"k": "own", "crop": [-12, 0, 466, 140], "marks": [["path", "M10 69h421a14 14 0 0 1 14 14v23a14 14 0 0 1 -14 14h-421a14 14 0 0 1 -14 -14v-23a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "wedo-2": {
   "goal": "We find: the box for the pink straw.",
@@ -388,18 +370,11 @@
    "Scarf long. Clip short."
   ],
   "answer": "The scarf is long. The clip is short.",
-  "pic": {
-   "fp": "jfzlm4",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-10, -4, 500, 144]},
-    {"k": "own", "crop": [-10, -4, 500, 144], "marks": [["arrow", 2, 60, 478, 60], ["arrow", 3, 130, 97, 130]]},
-    {"k": "own", "crop": [-10, -4, 500, 144], "marks": [["path", "M11 2h458a14 14 0 0 1 14 14v18a14 14 0 0 1 -14 14h-458a14 14 0 0 1 -14 -14v-18a14 14 0 0 1 14 -14Z", "b"], ["path", "M10 94h79a14 14 0 0 1 14 14v3a14 14 0 0 1 -14 14h-79a14 14 0 0 1 -14 -14v-3a14 14 0 0 1 14 -14Z", "b"], ["t", 240, 68, "long", "b", 28], ["t", 142, 110, "short", "b", 28]]}
-   ]
-  }
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [], "crop": [-8, -8, 496, 174.4]}, {"k": "own", "marks": [["arrow", 4, 54, 476, 54, "r"], ["arrow", 4, 128, 98, 128, "r"]], "crop": [-8, -8, 496, 174.4]}, {"k": "own", "marks": [["t", 240, 66, "long", "b", 34], ["t", 50, 146, "short", "b", 34]], "crop": [-8, -8, 496, 174.4]}]
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "How do we draw a short worm?"},
   "goal": "We find: how to draw a long and a short worm.",
   "steps": [
    "Draw a worm that goes far.",
@@ -424,5 +399,24 @@
    ]
   },
   "note": "Any 2 worms are right when one goes clearly farther from end to end."
+ },
+ "youdo-4": {
+  "asks": {"n": 4, "1": "What long thing can you find?"},
+  "goal": "We find: 1 long thing and 1 short thing to draw.",
+  "steps": [
+   "Look around the room.",
+   "A ruler is long. Draw it.",
+   "A clip is short. Draw it.",
+   "So the ruler is long and the clip is short."
+  ],
+  "why": "We see long and short when we compare 2 things.",
+  "say": [
+   "Look around our classroom.",
+   "Put the 2 things together.",
+   "The ruler is long",
+   "and the clip is short."
+  ],
+  "answer": "The ruler is long and the clip is short. A table and a crayon also work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own", "marks": [["paint", "M19 88h270v56h-270z", "y"], ["paint", "M46 88L46 112", "y"], ["paint", "M73 88L73 112", "y"], ["paint", "M100 88L100 112", "y"], ["paint", "M127 88L127 112", "y"], ["paint", "M154 88L154 122", "y"], ["paint", "M181 88L181 112", "y"], ["paint", "M208 88L208 112", "y"], ["paint", "M235 88L235 112", "y"], ["paint", "M262 88L262 112", "y"]]}, {"k": "own", "marks": [["paint", "M19 88h270v56h-270z", "y"], ["paint", "M46 88L46 112", "y"], ["paint", "M73 88L73 112", "y"], ["paint", "M100 88L100 112", "y"], ["paint", "M127 88L127 112", "y"], ["paint", "M154 88L154 122", "y"], ["paint", "M181 88L181 112", "y"], ["paint", "M208 88L208 112", "y"], ["paint", "M235 88L235 112", "y"], ["paint", "M262 88L262 112", "y"], ["path", "M467 104H505a12 12 0 0 1 0 24H457a18 18 0 0 1 0 -36H505", "b"]]}, {"k": "own", "marks": [["paint", "M19 88h270v56h-270z", "y"], ["paint", "M46 88L46 112", "y"], ["paint", "M73 88L73 112", "y"], ["paint", "M100 88L100 112", "y"], ["paint", "M127 88L127 112", "y"], ["paint", "M154 88L154 122", "y"], ["paint", "M181 88L181 112", "y"], ["paint", "M208 88L208 112", "y"], ["paint", "M235 88L235 112", "y"], ["paint", "M262 88L262 112", "y"], ["path", "M467 104H505a12 12 0 0 1 0 24H457a18 18 0 0 1 0 -36H505", "b"]]}]}
  }
 }

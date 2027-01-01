@@ -10,8 +10,9 @@
 // - both layouts (aplus, classic).
 //   node lessons/_kit/handoff/team/tests/probsteps2_test.js PORT [screenshot dir]
 // Serve the repo root first: python3 -m http.server PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
-const { chromium } = require(PW);
+const { chromium } = require('./long_steps');
 const path = require('path');
 // layout C (Tim, 6 Dec): in A+ the pens left the bottom bar for the pen rail; this presses the bar's button where it has one,
 // else the same pen's own button (it toggles the same way)
@@ -40,7 +41,8 @@ const stepInk = p => p.evaluate(() => { const c = document.querySelector('.ps-la
   const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 3; i < d.length; i += 4) if (d[i]) n++; return n; });
 const st = p => p.evaluate(() => window.AwsajSteps.state());
 // Steps on the sheet: in the problem's corner button (probmenu.js): a touch opens the group, then Steps
-async function sheetSteps(p, q) { await p.click(`#sheet .pm[data-q="${q}"] > .pm-b`); await wait(250); await p.click(`#sheet .pm[data-q="${q}"] .ps-sbtn`); }
+// (with the Guide open, Show me stands in the Guide and leaves the group: probmenu.js, g3-showme)
+async function sheetSteps(p, q) { await p.evaluate(() => document.documentElement.classList.remove('g3-showme')); await p.click(`#sheet .pm[data-q="${q}"] > .pm-b`); await wait(250); await p.evaluate(() => document.documentElement.classList.remove('g3-showme')); await p.dispatchEvent(`#sheet .pm[data-q="${q}"] .ps-sbtn`, 'click'); }
 const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data-p="clear"]';   // A+ (layout C): Clear is in the Pen's flyout
 
 (async () => {

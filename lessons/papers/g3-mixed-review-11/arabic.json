@@ -1,0 +1,32 @@
+{
+ "There are 21 tennis balls. One can holds 3 balls. How many cans are there?": [
+  "هناك 21 كرة تنس. في كل علبة 3 كرات. كم عدد العلب؟",
+  0,
+  13554,
+  "d8f5de5f03"
+ ],
+ "Tennis gets 3 more votes than Running. Where does the bar for Tennis stop?": [
+  "يحصل التنس على أصوات أكثر من الجري بـ 3 أصوات. أين ينتهي عمود التنس؟",
+  13554,
+  19179,
+  "520e98b135"
+ ],
+ "Blue gets 10 fewer votes than Red. Where does the bar for Blue stop?": [
+  "يحصل اللون الأزرق على أصوات أقل من اللون الأحمر بـ 10 أصوات. أين ينتهي عمود اللون الأزرق؟",
+  32733,
+  23641,
+  "3b2ddeb872"
+ ],
+ "3 friends share 36 cards equally. How many cards does each friend get?": [
+  "يتقاسم 3 أصدقاء 36 بطاقة بالتساوي. كم بطاقة يأخذ كل صديق؟",
+  56374,
+  20683,
+  "03bc594fa6"
+ ],
+ "A shop has 438 water bottles. It sells 163 bottles. How many bottles are left?": [
+  "في المتجر 438 زجاجة ماء. يبيع المتجر 163 زجاجة. كم زجاجة بقيت؟",
+  77057,
+  27467,
+  "11efb9a238"
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "slug": "g3-mixed-review-11",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the digital time.",
+   "ask": "Which hand shows the hour?",
+   "look_for": {
+    "right": "7:25 a.m.",
+    "mistake": "Writes 7:05: reads the big number, not the minutes."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 572 − 236.",
+   "ask": "Are there enough ones?",
+   "look_for": {
+    "right": "336",
+    "mistake": "Takes the small digit from the big digit in each column."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many cans there are.",
+   "ask": "Do we know the total?",
+   "look_for": {
+    "right": "21 ÷ 3 = 7 cans",
+    "mistake": "Subtracts: 21 − 3 = 18."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find where the bar for Tennis stops.",
+   "ask": "Which bar do we read first?",
+   "look_for": {
+    "right": "9",
+    "mistake": "Stops at 3: does not look at the bar for Running."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find where the bar for Blue stops.",
+   "ask": "Which bar do we read first?",
+   "look_for": {
+    "right": "25",
+    "mistake": "Stops at 10: does not look at the bar for Red."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many cards for each friend.",
+   "ask": "Do we make more, or do we share?",
+   "look_for": {
+    "right": "36 ÷ 3 = 12 cards",
+    "mistake": "Multiplies or subtracts: 36 − 3 = 33."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the digital time.",
+   "ask": "Which hand shows the hour?",
+   "look_for": {
+    "right": "4:45 p.m.",
+    "mistake": "Writes 4:09: reads the big number, not the minutes."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many bottles are left.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "275 bottles",
+    "mistake": "Takes the small digit from the big digit in each column."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 25 · 6: 36 ÷ 3 = 12 cards · 7: 4:45 p.m. · 8: 275 bottles",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

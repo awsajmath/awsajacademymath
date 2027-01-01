@@ -4,7 +4,7 @@
    - pen rail (A+; Tim, 6 Dec, layout C; one-top-bar layout "ly44", 19 Dec): a narrow rail at the left, under the
      lesson-parts bar and clear of the slide, a word under every icon: Pointer, Pen, Magic pen, Zoom + −, Focus, Undo, Redo;
      no page navigation. Under the slide and the Guide one slim bottom bar: Back, the count, Next, Clear, Show answer, all
-     with words; Slides | PDF and More sit in the top bar; the unit strip is a pop-up, not an always-visible strip.
+     with words; Slides | PDF | Both start the bottom bar, More is in the top bar; the unit strip is a pop-up, not an always-visible strip.
      The Pen and the Magic pen carry their colour dot; tapped again each opens its flyout: the colours, the SAME Size and
      Transparency sliders, Eraser and Clear; a stroke takes the size and transparency; both remembered
    - Clear acts at once (no pop-up); Undo brings back a Clear and an eraser drag (ink and Magic marks); Redo does them again
@@ -18,8 +18,9 @@
    - Clear: nothing left after Clear on the slide, a box or picture shown big, the Steps pop-up, a PDF view page and the
      PDF view's Regenerate pop-up */
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
-const { chromium } = require(PW);
+const { chromium } = require('./long_steps');
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8982);
 const BASE = `http://127.0.0.1:${PORT}/`;
 let passes = 0, fails = 0;
@@ -94,18 +95,18 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
     // ly44 (19 Dec, design 44a): the buttons are one slim bottom bar under the slide and the Guide (they were an icon row at
     // the foot of the right panel): one row, at the foot of the screen, clear of the slide, the rail and the Guide
     const foot = await p.evaluate(() => { const bot = document.getElementById('lyBot'), R = e => e.getBoundingClientRect(), r = R(bot);
-      const vis = [...bot.querySelectorAll('#sbar .sb-in > [data-sb], #sbar .sb-in > #sbCount, #lyUnit')].filter(x => x.offsetWidth && !x.hidden);
+      const vis = [...bot.querySelectorAll('#sbar .sb-in > [data-sb], #sbar .sb-in > #sbCount')].filter(x => x.offsetWidth && !x.hidden);
       const bs = vis.map(x => { const q = R(x); return { id: x.dataset.sb || x.id, l: q.left, r: q.right, t: q.top, b: q.bottom, w: (x.querySelector('.sb-w, .ly-ut small, b') || x).textContent.trim() }; });
       const over = el => { const q = R(el); return bs.some(b => b.l < q.right - 1 && q.left < b.r - 1 && b.t < q.bottom - 1 && q.top < b.b - 1); };
       return { inBot: bs.every(b => b.t >= r.top - 1 && b.b <= r.bottom + 1), top: r.top, bt: r.bottom, h: r.height, row: bs.every(b => Math.abs((b.t + b.b) / 2 - (r.top + r.bottom) / 2) < 8),
-        ids: bs.filter(b => b.id !== 'lyUnit').map(b => b.id), order: bs.every((b, i) => !i || b.l >= bs[i - 1].r - 0.5), words: bs.filter(b => b.id !== 'sbCount').map(b => b.w),
+        ids: bs.map(b => b.id), order: bs.every((b, i) => !i || b.l >= bs[i - 1].r - 0.5), words: bs.filter(b => b.id !== 'sbCount').map(b => b.w),
         clear: !over(document.getElementById('stage')) && !over(document.getElementById('apPen')) && !over(document.getElementById('apdeck')),
-        view: [...document.querySelectorAll('#aphdr [data-lv]')].filter(x => x.offsetWidth).map(x => x.dataset.lv), more: !!document.querySelector('#aphdr #sbMoreBtn'),
+        view: [...document.querySelectorAll('#lyBot [data-lv]')].filter(x => x.offsetWidth).map(x => x.dataset.lv), more: !!document.querySelector('#aphdr #sbMoreBtn'),
         strip: (() => { const q = document.getElementById('seqbar'); return !q || !q.offsetWidth || !!q.closest('#lyUnitPop'); })(),
         bar: getComputedStyle(document.documentElement).getPropertyValue('--ap-bar').trim() }; });
     ok(foot.inBot && foot.row && foot.order && foot.clear && Math.abs(foot.bt - 768) < 2 && foot.h <= 60, `${T}: the buttons are one row in the bottom bar, at the foot of the screen, clear of the slide, the rail and the Guide (${JSON.stringify(foot)})`);
     ok(foot.ids.join() === 'back,sbCount,next,clear,answer' && foot.words.join() === 'Back,Next,Clear,Show answer' && foot.view.join() === 'slides,pdf,both' && foot.more,
-      `${T}: Back, the count, Next, Clear (S12, Tim 10 Dec: the word Clear), Show answer, each with its word; Slides | PDF | Both and More in the top bar (${foot.ids} / ${foot.words} / ${foot.view} / More ${foot.more})`);
+      `${T}: Back, the count, Next, Clear (S12, Tim 10 Dec: the word Clear), Show answer, each with its word; Slides | PDF | Both in the bottom bar, More in the top bar (${foot.ids} / ${foot.words} / ${foot.view} / More ${foot.more})`);
     ok(parseFloat(foot.bar) <= 60 && foot.strip, `${T}: a slim bottom bar (--ap-bar ${foot.bar}, 60 px or less); the unit strip is not always on screen (it opens from Unit)`);
     // the two flyouts: the same sliders, laid out the same way
     const flyOf = w => p.evaluate(w => { window.AwsajAplus.fly(w); const pop = document.querySelector('#apPen .ap-fly'), b = pop.getBoundingClientRect();
@@ -195,7 +196,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
   /* ---------------- 2. Magic color on a slide: the bar, a box, a word, a number, a picture part */
   {
     const T = 'Magic color (slide)';
-    const p = await open(b, LES + '#slide=11');
+    const p = await open(b, 'lessons/g1-find-three-quarters/index.html#slide=8');
     await p.evaluate(() => { localStorage.removeItem('awsajPlayer:magicT'); localStorage.setItem('awsajPlayer:magicColor', '#E53935'); });
     await p.evaluate(sbPress, 'mgcolor'); await wait(400); await fly(p);
     const bar = await p.evaluate(() => { const pop = document.querySelector('#apPen .ap-fly'), h = pop.querySelector('.hint'), s = pop.querySelector('[data-sl=mt]');
@@ -215,12 +216,12 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
     ok(m.bg === 0, `${T}: the same colour again clears it`);
     await tap(p, pt);
     // a word: the whole word
-    pt = await wordAt(p, S, 'remaining'); await tap(p, pt);
+    pt = await wordAt(p, S, 'three'); await tap(p, pt);
     m = await marks(p, S);
-    ok(m.tx.includes('word:remaining'), `${T}: a word is highlighted whole (${m.tx})`);
+    ok(m.tx.some(t => /^word:three\b/.test(t)), `${T}: a word is highlighted whole (${m.tx})`);
     // a number
     await fly(p); await p.click('#apPen [data-mgc="#1E88E5"]'); await wait(150);
-    pt = await wordAt(p, S + ' .frame, ' + S, '5'); await tap(p, pt);
+    pt = await wordAt(p, S + ' .frame, ' + S, '8'); await tap(p, pt);
     m = await marks(p, S);
     ok(m.tx.some(t => /^num:\d+$/.test(t)), `${T}: a number's digits are coloured (${m.tx})`);
     // a picture part at half transparency
@@ -240,7 +241,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
     await p.evaluate(() => document.getElementById('clear').click()); await wait(300);
     m = await marks(p, S);
     ok(!m.bg && !m.tx.length && !m.fill.length, `${T}: Clear wipes every Magic color mark (${JSON.stringify(m)})`);
-    ok(await p.evaluate(s => !/mg-tx/.test(document.querySelector(s).innerHTML) && document.querySelector(s).textContent.includes('fifths remaining'), S), `${T}: the words are back as they were`);
+    ok(await p.evaluate(s => !/mg-tx/.test(document.querySelector(s).innerHTML) && document.querySelector(s).textContent.includes('Find three fourths of 8'), S), `${T}: the words are back as they were`);
     ok(!p.errs.length, `${T}: no page errors ${p.errs.join(' | ')}`);
     await p.context().close();
   }
@@ -427,7 +428,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
         await p.click('#sbar [data-sb=answer]'); await wait(250);
         const shown = await p.evaluate(() => { const sec = document.querySelector('#stage section.on'), a = sec.querySelector('.answer');
           if (sec.dataset.wans) return sec.querySelectorAll('.wcell.wshow').length === sec.querySelectorAll('.wcell').length;   // a Warm-up slide (warmans.js): every box's answer
-          return (a && !a.hidden) || sec.getAttribute('data-mg-rev') === '1'; });
+          return (a && !a.hidden) || !!sec.querySelector('[data-mg-rev="1"]') || sec.getAttribute('data-mg-rev') === '1'; });
         const word = await p.$eval('#sbar [data-sb=answer]', e => e.textContent);
         if (shown && /Hide answer/.test(word)) works++; else bad.push('works:' + (i + 1));
         await p.click('#sbar [data-sb=answer]'); await wait(200);
@@ -445,7 +446,8 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
           const bt = document.querySelector('#sbar [data-sb=answer]'); return { key, off: !bt || bt.disabled || bt.hidden }; }, i);
         if (!s.key) continue; pk++; if (s.off) { poff++; continue; }
         await p.click('#sbar [data-sb=answer]'); await wait(300);
-        const n2 = await p.evaluate(i => { const d = document.querySelectorAll('#sheet .spage')[i].querySelector('iframe.hframe').contentDocument; return d.querySelectorAll('[data-mg-on], .mg-circ, [data-mg=note]').length; }, i);
+        const look = () => p.evaluate(i => { const d = document.querySelectorAll('#sheet .spage')[i].querySelector('iframe.hframe').contentDocument; return d.querySelectorAll('[data-mg-on], .mg-circ, [data-mg=note], .mg-note, [data-mg-rev]').length; }, i);
+        let n2 = await look(); for (let n = 0; n < 12 && !n2; n++) { await wait(250); n2 = await look(); }      // a long homework page takes a moment
         if (n2 > 0) pw++;
         await p.click('#sbar [data-sb=answer]'); await wait(200);
       }

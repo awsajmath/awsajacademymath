@@ -15,6 +15,7 @@
   "answer": "10 more than 132 is 142."
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "To find less, what do we do in that place?"},
   "goal": "We find: 1,000, 100, 10 and 1 more and less than 3,615.",
   "steps": [
    "1,000 is thousands. 100 is hundreds. 10 is tens. 1 is ones.",
@@ -31,21 +32,24 @@
   "answer": "More: 4,615, 3,715, 3,625, 3,616. Less: 2,615, 3,515, 3,605, 3,614."
  },
  "ido-1": {
-  "goal": "We find: 100 more than 4,907.",
+  "asks": {"n": 5, "1": "Is the missing number bigger or smaller than 4,907?"},
+  "goal": "We find: ? is 100 more than 4,907, and 4,907 is 10 more than ?.",
   "steps": [
-   "100 is in the hundreds place.",
-   "Add 1 hundred: 9 + 1 = 10 hundreds.",
-   "Exchange 10 hundreds for 1 thousand.",
-   "Now 5 thousands, 0 hundreds, 0 tens, 7 ones.",
-   "So 100 more than 4,907 is 5,007."
+   "Add 1 hundred to 4,907. 10 hundreds: exchange them for 1 thousand. 100 more is 5,007.",
+   "4,907 is 10 more than the missing number. The missing number is smaller. Go back 10.",
+   "4,907 has 0 tens. Exchange 1 hundred for 10 tens.",
+   "Take 1 ten away: 9 tens are left.",
+   "So 100 more than 4,907 is 5,007, and 4,907 is 10 more than 4,897."
   ],
-  "why": "10 hundreds make 1 thousand, so the thousands and hundreds both change.",
+  "why": "10 less undoes 10 more. Check: 4,897 + 10 = 4,907.",
   "say": [
-   "10 hundreds make 1 thousand.",
-   "I exchange.",
-   "100 more than 4,907 is 5,007."
+   "10 more: go back 10.",
+   "0 tens: exchange 1 hundred.",
+   "The number is 4,897."
   ],
-  "answer": "100 more than 4,907 is 5,007."
+  "answer": "100 more than 4,907 is 5,007. 4,907 is 10 more than 4,897.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["start", "4,907"], ["+ 100", "5,007"]], "same": true, "hl": ["Th", "H"]}, {"k": "pv", "cols": "Th H T O", "rows": [["number", "????"], ["+ 10", "4,907"]], "same": true}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [4, 9, 0, 7], {"x": [0, 1, 0, 0], "a": [0, 0, 10, 0]}]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [4, 8, 10, 7], {"x": [0, 0, 1, 0]}]]}, {"k": "gk", "p": [["eq", "4,907 + 100 = {b:5,007}", 36], ["eq", "{b:4,897} + 10 = 4,907", 36]]}]
  },
  "wedo-0": {
   "goal": "We find: 1 more than 1,239.",
@@ -81,6 +85,7 @@
   "answer": "10 less than 1,302 is 1,292."
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "Which digit changes for 10 more? Which changes for 100 more?"},
   "goal": "We find: 100 less, 10 less, 10 more and 100 more than 3,567.",
   "steps": [
    "Read each heading. Find the place that changes.",
@@ -281,6 +286,7 @@
   "note": "Exit answer key is empty; 4,004 is from the guide."
  },
  "exit-1": {
+  "asks": {"n": 5, "1": "Is Rashid's number more or less than 3,942?"},
   "goal": "We find: Rashid's number.",
   "steps": [
    "Rashid's number + 1,000 is 3,942.",
@@ -334,21 +340,23 @@
   "box": ["2,806", "2,896", "2,916", "3,006"]
  },
  "youdo-7": {
-  "goal": "We decide: which numbers Dana could make with 1 more counter on 1,314.",
+  "asks": {"n": 5, "2": "Mona takes away a 10 counter. What number is left?"},
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Add a 1,000 counter: 2,314.",
-   "Add a 100 counter: 1,414.",
-   "Add a 10 counter: 1,324. Add a 1 counter: 1,315.",
-   "1,404 and 1,415 change 2 places, so Dana cannot make them.",
-   "So circle 2,314, 1,324 and 1,315."
+   "Take away a 1,000 counter: 2,241.",
+   "Take away a 100 counter: 3,141.",
+   "Take away a 10 counter: 3,231.",
+   "Take away a 1 counter: 3,240.",
+   "So Mona could make 4 numbers."
   ],
-  "why": "1 more counter changes just 1 place by 1.",
+  "why": "Each counter changes only 1 digit here.",
   "say": [
-   "1 more counter changes 1 place.",
-   "2,314, 1,324 and 1,315."
+   "The counter can be 1,000,",
+   "100, 10 or 1.",
+   "Mona could make 4 numbers."
   ],
-  "answer": "Dana could make 2,314, 1,324 and 1,315.",
-  "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["start", "1,314"], ["+ 1,000", "2,314"]], "hl": ["Th"]}, {"k": "pv", "cols": "Th H T O", "rows": [["start", "1,314"], ["+ 100", "1,414"]], "hl": ["H"]}, {"k": "pv", "cols": "Th H T O", "rows": [["start", "1,314"], ["+ 10", "1,324"], ["+ 1", "1,315"]], "ring": [[1, "T"], [2, "O"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["start", "1,314"], ["card", "1,404"], ["card", "1,415"]], "ring": [[1, "H"], [1, "T"], [2, "H"], [2, "O"]]}, {"k": "cards", "items": ["2,314", "1,404", "1,324", "1,315", "1,415"], "now": [0, 2, 3], "dim": [1, 4]}]
+  "answer": "Mona could make 4 numbers. 2,241, 3,141, 3,231 and 3,240.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["2,241 or 3,141", "3,231 or 3,240"]}]}
  },
  "warm-0": {
   "goal": "We find: 9 × 4 = ?",
@@ -365,6 +373,7 @@
   "answer": "9 × 4 = 36."
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
@@ -435,6 +444,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Put 10 rods together. What are they the same size as?"},
   "goal": "We decide: do ten tens make one ten or one hundred?",
   "steps": [
    "Count 10 tens: 10, 20, 30 ... 100.",
@@ -448,5 +458,21 @@
   ],
   "answer": "Ten tens make one hundred.",
   "keep": [0, 1, {"k": "gk", "p": [["row", ["b10", 0, 10, 0, {"lab": "10 tens"}], ["eq", "=", 50], ["b10", 1, 0, 0, {"lab": "1 hundred"}], {"gap": 40}], ["eq", "10 tens = {b:1 hundred} = 100", 32]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: numbers where 10 more or less changes the hundreds digit.",
+  "steps": [
+   "10 more: start with 9 tens, like 2,495.",
+   "9 tens and 1 ten make 1 hundred: 2,505.",
+   "10 less: start with 0 tens, like 3,607.",
+   "So 10 less than 3,607 is 3,597."
+  ],
+  "why": "10 tens are 1 hundred.",
+  "say": [
+   "10 tens make 1 hundred.",
+   "10 less than 3,607 is 3,597."
+  ],
+  "answer": "10 more than 2,495 is 2,505 · 10 less than 3,607 is 3,597. 10 more: start with 9 tens. 10 less: start with 0 tens.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["10 more than 2,495 is ?."]}]], "write": [{"k": "eq", "rows": ["10 more than 2,495 is ?."]}, {"k": "eq", "rows": ["10 more than 2,495 is 2,505."]}, {"k": "eq", "rows": ["10 more than 2,495 is 2,505."]}, {"k": "eq", "rows": ["10 more than 2,495 is 2,505.", "10 less than 3,607 is 3,597."]}]}
  }
 }

@@ -3,12 +3,13 @@
 //  - the strand assessment (Form A and Form B) is at the top, before the chart
 //  - each grade: the step check Before, its lessons in chain order, the step check After (Version A, and After B for students who missed skills)
 //  - every step of the pathway (pathways.json) is on the page once, on one line; the units together hold every lesson of the grade
-//  - every row: PDF, Slides, Fluency | Print, HW, Extra Practice, Mastery Practice | Group, More resources; no Parts, no Answer key (it is in the lesson)
+//  - every row: PDF, Slides, Fluency | HW, Extra Practice, Advanced Practice | Group, More resources; no Parts, no Answer key (it is in the lesson)
 //  - every link goes to a real file; "Builds on" / "Needed for" links go to a real step; More resources opens and its links are well formed
 //  - Short path hides the steps that are not on it; wording: no em dash, no "TA", "assessment" and never "test"
 // In the home app (index.html), the same chart in the Intervention pathway.
 //   python3 -m http.server PORT   (repo root)   then   node lessons/_kit/handoff/team/tests/intervention_look_test.js PORT
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');
@@ -52,7 +53,7 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
     ok(chk.some(c => c[3]), `${L}: After B, for students who missed skills`);
     const rows = await p.evaluate(() => [...document.querySelectorAll('.pw-rung .pc-row.pc-iv:not(.pc-lh)')].map(r => ({ id: r.dataset.lessonRow, none: !!r.querySelector('.ll-none'), mr: !!r.querySelector('[data-mr-btn]'), parts: !!r.querySelector('[data-parts]'),
       btns: [...r.querySelectorAll('.ll-lb .ll-gb > *:not(.awp-t):not(.ll-sup)')].map(x => (x.dataset.mrBtn !== undefined ? 'More' : x.textContent.trim().replace(/ \u00b7 coming$/, ''))), hrefs: [...r.querySelectorAll('.ll-lb a')].map(a => a.href) })));
-    const built = rows.filter(r => !r.none), want = t => /^(PDF,)?Slides,Group,(Fluency,)?Print,HW,Extra Practice,Mastery( Practice)?,More$/.test(t.join());
+    const built = rows.filter(r => !r.none), want = t => /^(PDF,)?Slides,Group,(Fluency,)?HW,Extra Practice,Advanced( Practice)?,More$/.test(t.join());
     ok(built.length > 10 && built.every(r => want(r.btns)), `${L}: every row's buttons in order (${built.filter(r => !want(r.btns)).slice(0, 2).map(r => r.id + ':' + r.btns.join('|')).join('; ')})`);
     ok(rows.every(r => !r.parts) && built.every(r => r.mr), `${L}: no Parts; every lesson has More resources`);
     const hrefs = [...new Set(await p.$$eval('#pw a[href]', A => A.map(a => a.href)))], badL = [];

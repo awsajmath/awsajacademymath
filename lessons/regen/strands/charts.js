@@ -989,7 +989,8 @@
     chart_tally: def('chart_tally', 'Count tally marks; read a tally chart', ['G1', 'G2', 'G3'])
   };
   Object.keys(D).forEach(function (k) { Regen.register(k, D[k]); });
-  var api = { strand: 'charts', strandId: 'statistics-data', types: Object.keys(D), defs: D, util: { scaleOf: scaleOf, fill: fill, colorName: colorName } };
+  var api = { strand: 'charts', strandId: 'statistics-data', types: Object.keys(D), defs: D, util: { scaleOf: scaleOf, fill: fill, colorName: colorName,
+    draw: { T: T, svg: svg, marks: marks, sym: sym, icons: icons, bar: drawBar, pict: drawPict, tally: drawTallyChart, tallyMarks: drawTallyMarks, dbar: drawDbar } } };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   if (root) { root.RegenStrands = root.RegenStrands || {}; root.RegenStrands.charts = api; }
 })(typeof window !== 'undefined' ? window : (typeof globalThis !== 'undefined' ? globalThis : this));

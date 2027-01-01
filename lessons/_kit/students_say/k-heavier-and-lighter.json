@@ -1,10 +1,10 @@
 {
  "slug": "k-heavier-and-lighter",
  "scripts": {
-  "d032b37fc7": "*Add* puts the parts / together. | 2 + 2 = [4].",
+  "0269d2f0de": "*1 more* is the next number. / 19 and 1 more / make 2 tens. | 1 more than 19 / is [20].",
+  "c9cddc28e0": "Counting back, / each number is *1 less*. | 20, 19, 18, / [17].",
+  "729029ba96": "I touch each cube *once*. / The last number is how many. | There are [6] cubes.",
   "f40456db34": "After 49 / comes a *new ten*. | 47, 48, 49, [50].",
-  "0662940148": "*Take away* 1 / is 1 less. | 6 take away 1 / is [5].",
-  "cde692a5df": "The *difference* is / the extra cubes. | 7 is [3] more / than 4.",
   "b32581e42e": "*Heavy* is / hard to lift. | The [melon] / is heavy.",
   "bdbb656db6": "I *match* red to blue. | [Red] has more.",
   "c516736192": "*Light* is / easy to lift. | The [pencil] / is light.",
@@ -26,6 +26,10 @@
   "fadb2ca86b": "I can circle *2 words*. | A paper clip is [light] / and [small].",
   "1591dbb479": "I can circle *2 words*. | A melon is [heavy] / and [large].",
   "1c81c76bcf": "The *heavier* side / goes down. | A [book] is heavier / than a pencil. / I circle [A].",
-  "b7c1099c27": "I can circle *2 words*. | A camel is [heavy] / and [large]."
+  "b7c1099c27": "I can circle *2 words*. | A camel is [heavy] / and [large].",
+  "c7f77f0818": "The side that goes down / is *heavier*. | The [melon] / is heavier.",
+  "bfc6e91563": "Think of 2 things you / can pick up. | The chair is heavier. / Circle [it].",
+  "88f60a6b1a": "The *heavier* thing goes on side A. | Draw the book on A / and the pencil on [B].",
+  "5ac6741e0c": "Down is *heavier*. / Circle the [bottle]. | Up is *lighter*. / Circle the [ball]."
  }
 }

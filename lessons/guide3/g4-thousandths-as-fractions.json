@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Thin parts are thousandths.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What fraction is shaded?",
    "look_for": {
-    "right": "22/1000",
-    "mistake": "Writes 22 hundredths."
+    "right": "Yousef: 22/1000",
+    "mistake": "Mariam: writes hundredths, not thousandths."
    }
   },
   {
@@ -165,24 +165,33 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What fraction is shaded in problem 1?",
+   "say": "1 hundredth is 10 thousandths.",
+   "ask": "How many thousandths are in 2 hundredths?",
    "look_for": {
-    "right": "1: 35/1000 · 2: 310/1000 · 3: 6/10 + 8/100 + 5/1000 · 4: True. False ( 1/100 = 10/1000 > 7/1000 ).",
-    "mistake": "Writes 35/100 for problem 1: counts the thin parts as hundredths."
+    "right": "1/100 < 15/1000 < 2/100 · 1/100 < 11/1000 < 2/100 · 1/100 < 18/1000 < 2/100. Any whole number from 11 to 19.",
+    "mistake": "Uses a number less than 10."
    }
   },
   {
    "n": 20,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "How do we break apart 243/1000?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What fraction is shaded in problem 1?",
    "look_for": {
-    "right": "2/10 + 4/100 + 3/1000",
-    "mistake": "Writes 243 tenths or puts digits in the wrong parts."
+    "right": "1: 35/1000 · 2: 310/1000 · 3: 6/10 + 8/100 + 5/1000 · 4: True. False ( 1/100 = 10/1000 > 7/1000 ). · 5: 1/100 < 15/1000 < 2/100 · 1/100 < 11/1000 < 2/100 · 1/100 < 18/1000 < 2/100. Any whole number from 11 to 19.",
+    "mistake": "Writes 35/100 for problem 1: counts the thin parts as hundredths."
    }
   },
   {
    "n": 21,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What fraction is shaded? What are its parts?",
+   "look_for": {
+    "right": "326/1000 = 3/10 + 2/100 + 6/1000",
+    "mistake": "Writes 326/100: counts the boxes, not the thin parts."
+   }
+  },
+  {
+   "n": 22,
    "say": "Count the counters in each column.",
    "ask": "What is the fraction, broken apart?",
    "look_for": {
@@ -191,21 +200,12 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Use 10 thousandths = 1 hundredth to help you.",
    "ask": "What are 1/100 and 3/10 in thousandths?",
    "look_for": {
     "right": "10/1000 and 300/1000",
     "mistake": "Writes 30 thousandths for 3/10."
-   }
-  },
-  {
-   "n": 23,
-   "say": "1 hundredth was exchanged for 10 thousandths.",
-   "ask": "What is the missing part?",
-   "look_for": {
-    "right": "16/1000",
-    "mistake": "Writes 6: forgets the exchanged 10."
    }
   },
   {
@@ -242,6 +242,15 @@
    "look_for": {
     "right": "b) 15/1000",
     "mistake": "Circles a) 9/1000: thinks 9 is greater than 1, like Saad."
+   }
+  },
+  {
+   "n": 28,
+   "say": "We can exchange 1 hundredth for 10 thousandths.",
+   "ask": "How many thousandths are in 1 hundredth?",
+   "look_for": {
+    "right": "254/1000 = 2/10 + 5/100 + 4/1000 · 254/1000 = 2/10 + 4/100 + 14/1000 · 254/1000 = 1/10 + 15/100 + 4/1000. There are many ways. Check: the parts make 254 thousandths.",
+    "mistake": "Exchanges 1 hundredth for only 1 thousandth."
    }
   }
  ]

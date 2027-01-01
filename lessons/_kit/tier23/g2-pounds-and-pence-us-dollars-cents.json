@@ -1,7 +1,7 @@
 {
  "slug": "g2-pounds-and-pence-us-dollars-cents",
  "lines": {
-  "6fa400ba62": "Smaller: 4 × 2 first (2, 4, 6, 8). Then count on to 8 × 2.",
+  "6eba852e67": "Give the split: 9 is 1 and 8 is written. Student does 9 + 1, then 10 + 8.",
   "2f222c5b00": "Prerequisite first: 5 + 1 = 6. Then 5 tens + 1 ten.",
   "16dae79103": "Give the first step: 75 + 5 = 80 is written. Student does 80 + 20.",
   "ff35c1ec7c": "Prerequisite first: 10 − 3 = 7. Then 10 tens − 3 tens.",
@@ -25,6 +25,9 @@
   "9d32d7f696": "Give the first step: 50 dh is circled. Student finds the coin that makes 60.",
   "a07c1cee33": "Fewer: check A only. Count the riyals, then the dirhams.",
   "7db8c63b8d": "Pair it: 1 coin of 1 dh and 1 coin of 25 dh. Ask, which is more money? Then the 6 and 3 coins.",
-  "7080e84708": "Prerequisite first: 25 + 25 = 50, 50 + 50 = 100. Then say 100 dirhams is 1 riyal."
+  "7080e84708": "Prerequisite first: 25 + 25 = 50, 50 + 50 = 100. Then say 100 dirhams is 1 riyal.",
+  "48e0091b9d": "Fewer: the 25s only first (50). Then add 10, 10, 5.",
+  "d9b1a0f084": "Give the first number. The student finds the rest, then tries a different first number.",
+  "e4454b7376": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

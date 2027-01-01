@@ -1,0 +1,482 @@
+{
+ "id": "G4_Extend_growing_shape_patterns",
+ "module": "g4_extend_growing_shape_patterns",
+ "gap": "We Do 2 adds 2, then 3, then 4, and no I Do showed this kind. The Exit did not ask what is added each step, the first part of the goal.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Draw step 4. How many squares?\", svg=P(SR(\"line\", 3, a=3, b=-1, s=30, gap=24, draw_next=False), __import__(\"defs._w09_g3g4\", fromlist=[\"_wr\"])._wr(__import__(\"svg\")._svg(460, 44, \"<rect x=\\\"104\\\" y=\\\"3\\\" width=\\\"346\\\" height=\\\"38\\\" rx=\\\"8\\\" fill=\\\"none\\\" stroke=\\\"#888\\\" stroke-width=\\\"2\\\" stroke-dasharray=\\\"7 5\\\"/><text x=\\\"8\\\" y=\\\"30\\\" font-size=\\\"22\\\" font-weight=\\\"700\\\" font-family=\\\"Andika, sans-serif\\\" fill=\\\"#555\\\">Step 4</text>\"))), work=S(\"Each step: + □\", \"Step 4: □\"), a=\"Adds 3. Step 4 has 11 squares (2, 5, 8, 11).\")",
+   "text": [
+    [
+     "Tier 2-3",
+     "Tier 2-3"
+    ]
+   ],
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "How many squares are added each step?",
+    "right": "Adds 3 · Step 4 has 11 squares (2, 5, 8, 11)",
+    "mistake": "Writes 10: adds 2 each step, not 3."
+   },
+   "steps_set": {
+    "goal": "We find: how many squares are added, and how many are in step 4.",
+    "boxes": [
+     "3",
+     "11"
+    ],
+    "answer": "Each step adds 3. Step 4 has 11 squares (2, 5, 8, 11)."
+   },
+   "show": [
+    "3",
+    "11"
+   ],
+   "draw": [
+    [
+     "paint",
+     "M158 101h30v30h-30Z",
+     "b"
+    ],
+    [
+     "paint",
+     "M188 101h30v30h-30Z",
+     "b"
+    ],
+    [
+     "paint",
+     "M218 101h30v30h-30Z",
+     "b"
+    ],
+    [
+     "paint",
+     "M248 101h30v30h-30Z",
+     "b"
+    ],
+    [
+     "paint",
+     "M278 101h30v30h-30Z",
+     "b"
+    ],
+    [
+     "paint",
+     "M308 101h30v30h-30Z",
+     "b"
+    ],
+    [
+     "paint",
+     "M338 101h30v30h-30Z",
+     "b"
+    ],
+    [
+     "paint",
+     "M368 101h30v30h-30Z",
+     "b"
+    ],
+    [
+     "paint",
+     "M398 101h30v30h-30Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M428 101h30v30h-30Z",
+     "r"
+    ],
+    [
+     "paint",
+     "M458 101h30v30h-30Z",
+     "r"
+    ]
+   ],
+   "steps": {
+    "goal": "We find: how many squares are added, and how many are in step 4.",
+    "boxes": [
+     "3",
+     "11"
+    ],
+    "steps": [
+     "Count the squares in each step: 2, 5, 8.",
+     "2 + 3 = 5 and 5 + 3 = 8. Each step adds 3 squares.",
+     "Draw step 4: 8 squares and 3 more.",
+     "So 8 + 3 = 11. Step 4 has 11 squares."
+    ],
+    "why": "Each step adds the same 3 squares. Step 4 is 3 more than step 3.",
+    "say": [
+     "Each step adds 3 squares.",
+     "Add 3 to step 3.",
+     "8 + 3 = 11."
+    ],
+    "answer": "Each step adds 3. Step 4 has 11 squares (2, 5, 8, 11).",
+    "keep": [
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "step 1",
+         "parts": [
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ]
+         ]
+        },
+        {
+         "lab": "step 2",
+         "parts": [
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ]
+         ]
+        },
+        {
+         "lab": "step 3",
+         "parts": [
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2,  5,  8"
+       ]
+      }
+     ],
+     {
+      "k": "open",
+      "stops": [
+       "2",
+       "5",
+       "8"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+3"
+       ],
+       [
+        1,
+        2,
+        "+3"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "step 3",
+         "parts": [
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ]
+         ]
+        },
+        {
+         "lab": "step 4",
+         "parts": [
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "y"
+          ],
+          [
+           1,
+           "",
+           "y"
+          ],
+          [
+           1,
+           "",
+           "y"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8 + 3 = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "step 3",
+         "parts": [
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ]
+         ]
+        },
+        {
+         "lab": "step 4",
+         "parts": [
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "b"
+          ],
+          [
+           1,
+           "",
+           "y"
+          ],
+          [
+           1,
+           "",
+           "y"
+          ],
+          [
+           1,
+           "",
+           "y"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8 + 3 = 11"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   }
+  }
+ }
+}

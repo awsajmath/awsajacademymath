@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-28",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find how much money there is.",
+   "ask": "Which ones are riyals?",
+   "look_for": {
+    "right": "8 riyals and 40 dirhams",
+    "mistake": "Writes 48: adds riyals and dirhams together."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 638 − 275.",
+   "ask": "Which column is first?",
+   "look_for": {
+    "right": "363",
+    "mistake": "Takes the small digit from the big digit."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many toy cars there are.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "3 + 3 + 3 + 3 = 12",
+    "mistake": "Writes 7: adds 4 + 3."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the number at the arrow.",
+   "ask": "How much is 1 space?",
+   "look_for": {
+    "right": "70",
+    "mistake": "Writes 7: counts each space as 1."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the number at the arrow.",
+   "ask": "How much is 1 space?",
+   "look_for": {
+    "right": "54",
+    "mistake": "Writes 47: counts each space as 1."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many eggs there are.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "2 + 2 + 2 + 2 + 2 + 2 = 12",
+    "mistake": "Writes 8: adds 6 + 2."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how much money there is.",
+   "ask": "Which ones are riyals?",
+   "look_for": {
+    "right": "12 riyals and 80 dirhams",
+    "mistake": "Writes 92: adds riyals and dirhams together."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many sheep are left.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "245 sheep",
+    "mistake": "Takes the small digit from the big digit."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 54 · 6: 2 + 2 + 2 + 2 + 2 + 2 = 12 · 7: 12 riyals and 80 dirhams · 8: 245 sheep",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

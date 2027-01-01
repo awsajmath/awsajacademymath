@@ -4,7 +4,7 @@
   "5b84821804": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15]. / So 7 + 8 = [15].",
   "0e6c2418ce": "The digit's *place* / gives its value. | 5 tens and 2 ones / is [52].",
   "d65e234b8c": "I count in *5s*. / Each count is 5 more. | 5, 10, 15, / [20].",
-  "b709f047f3": "Add *tens* like ones. / 4 + 3 = [7]. | 4 tens + 3 tens / = [7] tens / = [70].",
+  "b709f047f3": "Add *tens* like ones. / 4 + 3 = [7]. | 4 tens + 3 tens / = [7] tens / = [70]. / 40 + 30 = [70].",
   "404e372d57": "*Full* means / no more can go in. | [A] is full.",
   "2d991631c8": "I count in *10s*. / Each count is 10 more. | 10, 20, 30, / [40].",
   "9535a5a382": "*Add* makes it more. / I count on 5. | 40 + 5 = [45].",
@@ -25,6 +25,10 @@
   "0a9b547726": "Each line / is worth *5*. / I start at 10. | 10, [15]. / The volume is [15] mL.",
   "890423d22d": "I count / up in *10s* / to 40. | 10, 20, 30, 40. / I draw the line / at [40] mL.",
   "fc1307e4af": "20 to 30 / is *2 jumps*. | Each line is worth [5]. / The volume is [25] mL.",
-  "a7b1969ab4": "Each line / is worth *5*. / I start at 80. | 80, [85]. / The volume is [85] mL."
+  "a7b1969ab4": "Each line / is worth *5*. / I start at 80. | 80, [85]. / The volume is [85] mL.",
+  "2041e6fbb6": "The lines / go up in *10s*. | 10, 20, 30, / 40, 50, [60]. / The volume is [60] mL.",
+  "7adc8d3fd7": "Find 40 and 60 first. / Stay between them. | A [45] mL · B [50] mL",
+  "57f83613a7": "Least is the lowest water. / Most is the highest. | A [20] mL · B / [45] mL · C [80] mL",
+  "0f5c6fb10a": "Each line is *5 mL*. / I start at 60. | 65, 70, [75]. / The volume is [75] mL."
  }
 }

@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "All the sides are equal; now I check the angles.",
-   "ask": "Are all the angles equal?",
+   "say": "In this problem we name a polygon and check if it is regular.",
+   "ask": "Are all the sides equal? Are all the angles equal?",
    "look_for": {
-    "right": "Irregular: the sides are equal but the angles are not.",
-    "mistake": "Says regular: checks only the sides."
+    "right": "hexagon, regular, 6 × 3 = 18 cm",
+    "mistake": "Checks only the sides: regular needs equal angles too."
    }
   },
   {
    "n": 10,
-   "say": "Let's count the sides, then name the shape.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many sides does it have?",
    "look_for": {
-    "right": "8 sides: octagon",
-    "mistake": "Says hexagon: miscounts the sides."
+    "right": "Ali: 8 sides: octagon",
+    "mistake": "Noor: does not count all the sides."
    }
   },
   {
@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "In this problem we name a pentagon.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "pentagon",
     "mistake": "Writes hexagon."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we name an L shape.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "hexagon (6 straight sides)",
     "mistake": "Writes L."
@@ -166,7 +166,7 @@
   {
    "n": 19,
    "say": "In this problem we draw 2 quadrilaterals.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "Any 2 closed shapes with 4 straight sides that are different (for example a square and a kite).",
     "mistake": "Draws 2 squares the same."
@@ -175,7 +175,7 @@
   {
    "n": 20,
    "say": "In this problem we draw 2 shapes that are not quadrilaterals.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "Any 2 polygons that do not have 4 sides (for example a triangle and a pentagon).",
     "mistake": "Draws a rectangle."
@@ -184,7 +184,7 @@
   {
    "n": 21,
    "say": "Let's check your answers.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1: pentagon · 2: No. It has a curved side. · 3: hexagon (6 straight sides) · 4: b) octagon · 5: irregular. The angles are equal but the sides are not. · 6: Any 2 closed shapes with 4 straight sides that are different (for example a square and a kite). · 7: Any 2 polygons that do not have 4 sides (for example a triangle and a pentagon).",
     "mistake": "Writes hexagon."
@@ -193,10 +193,10 @@
   {
    "n": 22,
    "say": "Do the exit ticket on your own.",
-   "ask": "What is 5 × 5?",
+   "ask": "How many sides? Are they all equal?",
    "look_for": {
-    "right": "1: octagon; equal · 2: 25",
-    "mistake": "Writes 10 cm for 2: adds 5 + 5."
+    "right": "1: octagon; irregular · 2: 25",
+    "mistake": "Circles regular for 1: does not check if the sides are equal."
    }
   },
   {
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "The octagon has 8 equal sides of 4 inches.",
-   "ask": "What is 8 × 4?",
+   "say": "3 sides and 6 sides make 9 sides.",
+   "ask": "How many sides does your first shape have?",
    "look_for": {
-    "right": "8 × 4 = 32 inches",
-    "mistake": "Writes 12 inches: adds 8 + 4."
+    "right": "Triangle and hexagon · quadrilateral and pentagon. These are the only 2 ways: 3 + 6 and 4 + 5.",
+    "mistake": "Draws 1 shape with 9 sides."
    }
   }
  ]

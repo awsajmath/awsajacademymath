@@ -325,7 +325,7 @@ L["warm4_guides"] = [
         tools=[{"k": "bundles", "tens": 4, "ones": 6}, {"k": "pvchart", "cols": ["T", "O"], "digits": 46}],
         support=dict(concrete=["Take 4 bundles of 10 straws and 6 single straws.", "Count: 10, 20, 30, 40, 41 ... 46."], visual=["Draw 4 sticks and 6 dots.", "Write 4 under Tens, 6 under Ones."],
                      say="“4 tens and 6 ones is 46.”", tools=[{"k": "bundles", "tens": 4, "ones": 6}])),
-    _gd(intro="In this box we find 57 + 36.", steps=["Add the tens: 50 + 30 = 80.", "Add the ones: 7 + 6 = 13.", "80 + 13 = 93."],
+    _gd(intro="In this box we find 57 + 36.", steps=["Add the ones: 7 + 6 = 13.", "Add the tens: 50 + 30 = 80.", "80 + 13 = 93."],
         point="13 ones is 1 ten and 3 ones, so the tens grow to 9: 93.", ell="Frame: “57 + 36 = ___.”",
         tier2="Build both with base 10; swap 10 cubes for a rod.", watch="Writing 813. Response: “13 ones is 1 ten and 3 ones.”",
         tools=[{"k": "column", "op": "+", "a": 57, "b": 36}, {"k": "numberline", "from": 50, "to": 100, "step": 10, "labels": "all", "open": True, "jumps": [[57, 87, "+30"], [87, 93, "+6"]]}],

@@ -1,0 +1,11 @@
+{
+ "id": "G1_Compare_volume_and_capacity",
+ "module": "g1_compare_volume_and_capacity",
+ "gap": "The Exit and You Do 2 ask for <, > or = between A and B. The I Do problems only use the words more and less.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ]
+}

@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 5, "3": "What do we call a shape with this many sides?"},
   "goal": "We find: how many sides the shape has.",
   "steps": [
    "Put a dot on one side to mark the start.",
@@ -17,6 +18,7 @@
   "answer": "The shape has 8 sides, so it is an octagon."
  },
  "ido-1": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 75 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 7.",
@@ -35,24 +37,26 @@
   "answer": "75 rounds to 80."
  },
  "ido-2": {
-  "goal": "We find: 144 rounded to the nearest 10.",
+  "asks": {"n": 4, "2": "Which numbers round up to 630?"},
+  "goal": "We find: the numbers that round to 620 to the nearest 10.",
   "steps": [
-   "Circle the tens digit: 4.",
-   "Underline its neighbor: 4. The neighbor decides.",
-   "Look at 4. Is it 4 or less, or 5 or more? || 4 is 4 or less. Let it rest.",
-   "The tens digit stays the same: 4.",
-   "The digit to the right of the tens becomes 0.",
-   "So 144 rounds to 140."
+   "Round each number to the nearest 10.",
+   "611 → 610, 615 → 620, 617 → 620.",
+   "623 → 620, 625 → 630, 628 → 630.",
+   "So circle 615, 617 and 623."
   ],
-  "why": "144 is before halfway, 145, so it is closer to 140.",
+  "why": "Only the numbers whose nearer ten is 620 round to it.",
   "say": [
-   "4 is 4 or less.",
-   "Let it rest.",
-   "144 rounds to 140."
+   "Round each number.",
+   "Is it 620?",
+   "Circle the ones that are."
   ],
-  "answer": "144 rounds to 140."
+  "answer": "The numbers that round to 620: 615, 617, 623.",
+  "ask": "Which numbers round to 620 to the nearest 10? Circle all of them. // {611|*615|*617|*623|625|628}",
+  "pic": {"fp": "1t5rl4h", "first": true, "make": [["Write the 6 numbers on cards.", {"k": "cards", "items": ["611", "615", "617", "623", "625", "628"], "w": 6}], ["Make a paper strip from 610 to 630. Mark 610, 620 and 630.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": []}], ["Put a counter on each number.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": [[611, "611", "b"], [615, "615", "r"], [617, "617", "b"], [623, "623", "b"], [625, "625", "r"], [628, "628", "b"]]}], ["Look at each counter. Which ten is it nearest to?", "="]], "see": [["Draw a line from 610 to 630. Mark the tens.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": []}], ["Mark halfway in red: 615 and 625.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": [[615, "615", "r"], [625, "625", "r"]]}], ["Mark the other numbers in blue.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": [[611, "611", "b"], [615, "615", "r"], [617, "617", "b"], [623, "623", "b"], [625, "625", "r"], [628, "628", "b"]]}], ["Halfway rounds up. Which ten does 615 go to? Which ten does 625 go to?", "="], ["So circle each number that rounds to 620.", [{"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": [[611, "611", "b"], [615, "615", "r"], [617, "617", "b"], [623, "623", "b"], [625, "625", "r"], [628, "628", "b"]]}, {"k": "cards", "items": ["611", "615", "617", "623", "625", "628"], "w": 6}]]], "write": [{"k": "gk", "p": [["opt", [["611 → ?"], ["615 → ?"], ["617 → ?"], ["623 → ?"], ["625 → ?"], ["628 → ?"]], {"per": 3}]]}, {"k": "gk", "p": [["opt", [["611 → 610", "now"], ["615 → 620", "now"], ["617 → 620", "now"], ["623 → ?"], ["625 → ?"], ["628 → ?"]], {"per": 3}]]}, {"k": "gk", "p": [["opt", [["611 → 610"], ["615 → 620"], ["617 → 620"], ["623 → 620", "now"], ["625 → 630", "now"], ["628 → 630", "now"]], {"per": 3}]]}, {"k": "gk", "p": [["opt", [["611 → 610"], ["615 → 620", "now"], ["617 → 620", "now"], ["623 → 620", "now"], ["625 → 630"], ["628 → 630"]], {"per": 3}]]}]}
  },
  "wedo-0": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 86 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 8.",
@@ -71,6 +75,7 @@
   "answer": "86 rounds to 90."
  },
  "wedo-1": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 78 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 7.",
@@ -89,6 +94,7 @@
   "answer": "78 is between 70 and 80. It rounds to 80."
  },
  "wedo-2": {
+  "asks": {"n": 6, "2": "Look at 4. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 304 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 0.",
@@ -107,6 +113,7 @@
   "answer": "304 is between 300 and 310. It rounds to 300."
  },
  "wedo-3": {
+  "asks": {"n": 6, "2": "Look at 3. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 153 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 5.",
@@ -125,6 +132,7 @@
   "answer": "153 rounds to 150."
  },
  "wedo-4": {
+  "asks": {"n": 9, "1": "234: look at the digit next to the tens. Up the score, or let it rest?"},
   "goal": "We find: the numbers that round to 240.",
   "steps": [
    "Round each number to the nearest 10.",
@@ -147,6 +155,7 @@
   "keep": [{"k": "rnd", "rd": {"kind": "list", "it": [["234", 1], ["235", 1], ["239", 1], ["244", 1], ["245", 1], ["248", 1]], "target": "240"}, "at": "start"}, {"k": "rnd", "rd": {"kind": "list", "it": [["234", 1], ["235", 1], ["239", 1], ["244", 1], ["245", 1], ["248", 1]], "target": "240"}, "at": 0}, {"k": "rnd", "rd": {"kind": "list", "it": [["234", 1], ["235", 1], ["239", 1], ["244", 1], ["245", 1], ["248", 1]], "target": "240"}, "at": 1}, {"k": "rnd", "rd": {"kind": "list", "it": [["234", 1], ["235", 1], ["239", 1], ["244", 1], ["245", 1], ["248", 1]], "target": "240"}, "at": 2}, {"k": "rnd", "rd": {"kind": "list", "it": [["234", 1], ["235", 1], ["239", 1], ["244", 1], ["245", 1], ["248", 1]], "target": "240"}, "at": 3}, {"k": "rnd", "rd": {"kind": "list", "it": [["234", 1], ["235", 1], ["239", 1], ["244", 1], ["245", 1], ["248", 1]], "target": "240"}, "at": 4}, {"k": "rnd", "rd": {"kind": "list", "it": [["234", 1], ["235", 1], ["239", 1], ["244", 1], ["245", 1], ["248", 1]], "target": "240"}, "at": 5}, {"k": "rnd", "rd": {"kind": "list", "it": [["234", 1], ["235", 1], ["239", 1], ["244", 1], ["245", 1], ["248", 1]], "target": "240"}, "at": 6}, {"k": "rnd", "rd": {"kind": "list", "it": [["234", 1], ["235", 1], ["239", 1], ["244", 1], ["245", 1], ["248", 1]], "target": "240"}, "at": "end"}]
  },
  "youdo-1": {
+  "asks": {"n": 6, "2": "Look at 3. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 23 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 2.",
@@ -165,6 +174,7 @@
   "answer": "23 rounds to 20."
  },
  "youdo-2": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 45 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 4.",
@@ -183,6 +193,7 @@
   "answer": "45 rounds to 50."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "145 is halfway. Does it round up or down?"},
   "goal": "We find: each number rounded to the nearest 10.",
   "steps": [
    "34 is between 30 and 40, before 35. It is nearer 30.",
@@ -202,6 +213,7 @@
   "keep": [[{"k": "line", "lo": 30, "hi": 40, "step": 1.0, "lab": [30, 40], "half": 35.0, "pts": [[34, "34", "r"]], "jumps": [[34, 30, ""]], "ring": [30]}, {"k": "gk", "p": [["eq", "halfway: 35", 28]]}], [{"k": "line", "lo": 140, "hi": 150, "step": 1.0, "lab": [140, 150], "half": 145.0, "pts": [[145, "145", "r"]], "jumps": [[145, 150, ""]], "ring": [150]}, {"k": "gk", "p": [["eq", "halfway: 145", 28]]}], [{"k": "line", "lo": 890, "hi": 900, "step": 1.0, "lab": [890, 900], "half": 895.0, "pts": [[898, "898", "r"]], "jumps": [[898, 900, ""]], "ring": [900]}, {"k": "gk", "p": [["eq", "halfway: 895", 28]]}], [{"k": "tab", "head": ["Number", "Between", "Rounds to"], "rows": [["34", "30 and 40", "30"], ["145", "140 and 150", "150"], ["898", "890 and 900", "900"]], "hc": [2]}, {"k": "gk", "p": [["eq", "34 → {b:30}", 34], ["eq", "145 → {b:150}", 34], ["eq", "898 → {b:900}", 34]]}]]
  },
  "exit-1": {
+  "asks": {"n": 6, "2": "765 is halfway. Which ten does it round to?"},
   "goal": "We find: the numbers that round to 760.",
   "steps": [
    "Round each number to the nearest 10.",
@@ -222,6 +234,7 @@
   "keep": [[{"k": "cards", "items": ["761", "765", "763", "767"], "now": [], "dim": [], "w": 4}, {"k": "line", "lo": 760, "hi": 770, "step": 1, "lab": [760, 770], "half": 765}], [{"k": "cards", "items": ["761", "765", "763", "767"], "now": [0], "dim": [], "w": 4}, {"k": "line", "lo": 760, "hi": 770, "step": 1.0, "lab": [760, 770], "half": 765.0, "pts": [[761, "761", "r"]], "jumps": [[761, 760, ""]], "ring": [760]}], [{"k": "cards", "items": ["761", "765", "763", "767"], "now": [1], "dim": [], "w": 4}, {"k": "line", "lo": 760, "hi": 770, "step": 1.0, "lab": [760, 770], "half": 765.0, "pts": [[765, "765", "r"]], "jumps": [[765, 770, ""]], "ring": [770]}], [{"k": "cards", "items": ["761", "765", "763", "767"], "now": [2], "dim": [1], "w": 4}, {"k": "line", "lo": 760, "hi": 770, "step": 1.0, "lab": [760, 770], "half": 765.0, "pts": [[763, "763", "r"]], "jumps": [[763, 760, ""]], "ring": [760]}], [{"k": "cards", "items": ["761", "765", "763", "767"], "now": [3], "dim": [1], "w": 4}, {"k": "line", "lo": 760, "hi": 770, "step": 1.0, "lab": [760, 770], "half": 765.0, "pts": [[767, "767", "r"]], "jumps": [[767, 770, ""]], "ring": [770]}], [{"k": "cards", "items": ["761", "765", "763", "767"], "now": [0, 2], "dim": [1, 3], "w": 4}, {"k": "line", "lo": 760, "hi": 770, "step": 1, "lab": [760, 770], "half": 765, "pts": [[761, "761", "b"], [763, "763", "b"]], "ring": [760]}]]
  },
  "youdo-3": {
+  "asks": {"n": 8, "5": "The neighbor of the tens digit is 9. What does 99 round to?"},
   "goal": "We find: each number rounded to the nearest 10.",
   "steps": [
    "41: circle the tens digit, 4. Its neighbor is 1.",
@@ -242,6 +255,7 @@
   "answer": "41 rounds to 40, 79 rounds to 80, 99 rounds to 100."
  },
  "youdo-4": {
+  "asks": {"n": 8, "3": "The neighbor is 5. Does 125 round up or down?"},
   "goal": "We find: each number rounded to the nearest 10.",
   "steps": [
    "712: circle the tens digit, 1. Its neighbor is 2.",
@@ -262,6 +276,7 @@
   "answer": "712 rounds to 710, 125 rounds to 130, 697 rounds to 700."
  },
  "youdo-5": {
+  "asks": {"n": 9, "1": "389: look at the digit next to the tens. Up the score, or let it rest?"},
   "goal": "We find: the numbers that round to 380.",
   "steps": [
    "Round each number to the nearest 10.",
@@ -284,6 +299,7 @@
   "keep": [{"k": "rnd", "rd": {"kind": "list", "it": [["389", 1], ["379", 1], ["371", 1], ["381", 1], ["375", 1], ["385", 1]], "target": "380"}, "at": "start"}, {"k": "rnd", "rd": {"kind": "list", "it": [["389", 1], ["379", 1], ["371", 1], ["381", 1], ["375", 1], ["385", 1]], "target": "380"}, "at": 0}, {"k": "rnd", "rd": {"kind": "list", "it": [["389", 1], ["379", 1], ["371", 1], ["381", 1], ["375", 1], ["385", 1]], "target": "380"}, "at": 1}, {"k": "rnd", "rd": {"kind": "list", "it": [["389", 1], ["379", 1], ["371", 1], ["381", 1], ["375", 1], ["385", 1]], "target": "380"}, "at": 2}, {"k": "rnd", "rd": {"kind": "list", "it": [["389", 1], ["379", 1], ["371", 1], ["381", 1], ["375", 1], ["385", 1]], "target": "380"}, "at": 3}, {"k": "rnd", "rd": {"kind": "list", "it": [["389", 1], ["379", 1], ["371", 1], ["381", 1], ["375", 1], ["385", 1]], "target": "380"}, "at": 4}, {"k": "rnd", "rd": {"kind": "list", "it": [["389", 1], ["379", 1], ["371", 1], ["381", 1], ["375", 1], ["385", 1]], "target": "380"}, "at": 5}, {"k": "rnd", "rd": {"kind": "list", "it": [["389", 1], ["379", 1], ["371", 1], ["381", 1], ["375", 1], ["385", 1]], "target": "380"}, "at": 6}, {"k": "rnd", "rd": {"kind": "list", "it": [["389", 1], ["379", 1], ["371", 1], ["381", 1], ["375", 1], ["385", 1]], "target": "380"}, "at": "end"}]
  },
  "youdo-6": {
+  "asks": {"n": 6, "2": "Look at 2. Is it 4 or less, or 5 or more?"},
   "goal": "We decide: is Mona right that 562 rounds to 570?",
   "steps": [
    "Circle the tens digit: 6.",
@@ -321,6 +337,7 @@
   "keep": [0, 1, 2, 3, [{"k": "line", "lo": 40, "hi": 60, "step": 1, "lab": [40, 45, 50, 55, 60], "shade": [[45, 54, "g"]], "pts": [[49, "49", "o"], [54, "54", "b"]]}, {"k": "gk", "p": [["t", "45 up to 54 round to 50.", "k", 24], ["opt", ["True", "False"], {}]]}]]
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Count on 25 and 10 and 10 from 50. Where do we stop?"},
   "goal": "We find: the total of 50 dh, 25 dh, 10 dh and 10 dh.",
   "steps": [
    "Start with the biggest coin: 50 dh.",
@@ -336,20 +353,24 @@
   "answer": "The total is 95 dh."
  },
  "warm-0": {
-  "goal": "We find: 7 × 4 = ?",
+  "goal": "We find: 63 − 27.",
   "steps": [
-   "Count in 4s, 7 times: 4, 8, 12, 16, 20, 24, 28.",
-   "That is 7 jumps.",
-   "So 7 × 4 = 28."
+   "Write 63 over 27, ones under ones.",
+   "Ones: 3 is less than 7. Exchange 1 ten: 13 − 7 = 6.",
+   "Tens: 6 is now 5. 5 − 2 = 3.",
+   "So 63 − 27 = 36."
   ],
-  "why": "7 jumps of 4 land on 28.",
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
   "say": [
-   "Count in 4s, 7 times.",
-   "7 × 4 = 28."
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "13 − 7 = 6.",
+   "63 − 27 = 36."
   ],
-  "answer": "7 × 4 = 28."
+  "answer": "63 − 27 = 36."
  },
  "ido-0": {
+  "asks": {"n": 6, "2": "Look at 3. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 73 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 7.",
@@ -368,6 +389,7 @@
   "answer": "73 is between 70 and 80. It is closer to 70. 73 rounded to the nearest 10 is 70."
  },
  "youdo-0": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 27 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 2.",
@@ -386,23 +408,21 @@
   "answer": "27 rounds to 30."
  },
  "warm-2": {
-  "goal": "We decide: which is greater, 3/7 or 6/7.",
+  "goal": "We find: the number for 3 hundreds, 4 tens and 2 ones.",
   "steps": [
-   "Draw 2 bars the same length, each in 7 equal parts.",
-   "Shade 3 parts and 6 parts.",
-   "The parts are the same size (sevenths).",
-   "Compare the shaded parts: 6 is more than 3.",
-   "So 6/7 is greater. Circle 6/7."
+   "Hundreds: 3. Tens: 4. Ones: 2.",
+   "Read the digits from the left.",
+   "So 3 hundreds, 4 tens and 2 ones = 342."
   ],
-  "why": "The parts are the same size, so the fraction with more parts is greater.",
+  "why": "Each count is the digit in its column: 3 hundreds, 4 tens and 2 ones is 342.",
   "say": [
-   "Both are sevenths.",
-   "More parts is greater.",
-   "6/7 is greater than 3/7."
+   "Each count in its column.",
+   "The number is 342."
   ],
-  "answer": "6/7 (circle 6/7)."
+  "answer": "3 hundreds, 4 tens and 2 ones = 342."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "How many tens and ones are in 73?"},
   "goal": "We find: the ones in 73.",
   "steps": [
    "Write 73 in a place value chart.",
@@ -418,6 +438,7 @@
   "keep": [0, {"k": "gk", "p": [["tbl", [["Tens", "Ones"], ["7", "3"], ["7 tens", "3 ones"]], {}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["7", "3"]], {"hl": 1}], ["eq", "ones digit: {b:3}", 36]]}]
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "What number is 8 tens?"},
   "goal": "We find: 73 is between 70 and which ten?",
   "steps": [
    "73 has 7 tens. The ten before is 70.",
@@ -434,6 +455,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["nl", 70, 80, 1, {"l": [], "m": {"70": "b", "73": "r", "80": "b"}}]]}]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which numbers do not end in 0?"},
   "goal": "We find: the multiples of 10.",
   "steps": [
    "A multiple of 10 has 0 ones. It ends in 0.",
@@ -450,6 +472,7 @@
   "keep": [{"k": "pv", "cols": "H T O", "rows": [["", "35"], ["", "40"], ["", "300"], ["", "304"]], "hl": ["O"]}, {"k": "cards", "items": [["35", "ends in 5"], "40", "300", ["304", "ends in 4"]], "dim": [0, 3]}, {"k": "cards", "items": ["35", "40", "300", "304"], "now": [1, 2], "dim": [0, 3]}]
  },
  "youdo-8": {
+  "asks": {"n": 5, "3": "Is 703 closer to 700 or to 710?"},
   "goal": "We find: 703 rounded to the nearest 10.",
   "steps": [
    "703 is between 700 and 710.",
@@ -468,6 +491,7 @@
   "ask": "Round 703 to the nearest 10. // 703 is between [700] and [710]. 703 rounds to [700]."
  },
  "youdo-9": {
+  "asks": {"n": 5, "2": "Is 252 before or after halfway?"},
   "goal": "We find: 252 rounded to the nearest 10.",
   "steps": [
    "252 is between 250 and 260.",
@@ -485,21 +509,58 @@
   "answer": "252 rounds to 250."
  },
  "youdo-10": {
-  "goal": "We find: the numbers that round to 620 to the nearest 10.",
+  "asks": {"n": 6, "2": "Look at 4. Is it 4 or less, or 5 or more?"},
+  "goal": "We find: 144 rounded to the nearest 10.",
   "steps": [
-   "Round each number to the nearest 10.",
-   "611 → 610, 615 → 620, 617 → 620.",
-   "623 → 620, 625 → 630, 628 → 630.",
-   "So circle 615, 617 and 623."
+   "Circle the tens digit: 4.",
+   "Underline its neighbor: 4. The neighbor decides.",
+   "Look at 4. Is it 4 or less, or 5 or more? || 4 is 4 or less. Let it rest.",
+   "The tens digit stays the same: 4.",
+   "The digit to the right of the tens becomes 0.",
+   "So 144 rounds to 140."
   ],
-  "why": "Only the numbers whose nearer ten is 620 round to it.",
+  "why": "144 is before halfway, 145, so it is closer to 140.",
   "say": [
-   "Round each number.",
-   "Is it 620?",
-   "Circle the ones that are."
+   "4 is 4 or less.",
+   "Let it rest.",
+   "144 rounds to 140."
   ],
-  "answer": "The numbers that round to 620: 615, 617, 623.",
-  "ask": "Which numbers round to 620 to the nearest 10? Circle all of them. // {611|*615|*617|*623|625|628}",
-  "pic": {"fp": "1t5rl4h", "first": true, "make": [["Write the 6 numbers on cards.", {"k": "cards", "items": ["611", "615", "617", "623", "625", "628"], "w": 6}], ["Make a paper strip from 610 to 630. Mark 610, 620 and 630.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": []}], ["Put a counter on each number.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": [[611, "611", "b"], [615, "615", "r"], [617, "617", "b"], [623, "623", "b"], [625, "625", "r"], [628, "628", "b"]]}], ["Look at each counter. Which ten is it nearest to?", "="]], "see": [["Draw a line from 610 to 630. Mark the tens.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": []}], ["Mark halfway in red: 615 and 625.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": [[615, "615", "r"], [625, "625", "r"]]}], ["Mark the other numbers in blue.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": [[611, "611", "b"], [615, "615", "r"], [617, "617", "b"], [623, "623", "b"], [625, "625", "r"], [628, "628", "b"]]}], ["Halfway rounds up. Which ten does 615 go to? Which ten does 625 go to?", "="], ["So circle each number that rounds to 620.", [{"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": [[611, "611", "b"], [615, "615", "r"], [617, "617", "b"], [623, "623", "b"], [625, "625", "r"], [628, "628", "b"]]}, {"k": "cards", "items": ["611", "615", "617", "623", "625", "628"], "w": 6}]]], "write": [{"k": "gk", "p": [["opt", [["611 → ?"], ["615 → ?"], ["617 → ?"], ["623 → ?"], ["625 → ?"], ["628 → ?"]], {"per": 3}]]}, {"k": "gk", "p": [["opt", [["611 → 610", "now"], ["615 → 620", "now"], ["617 → 620", "now"], ["623 → ?"], ["625 → ?"], ["628 → ?"]], {"per": 3}]]}, {"k": "gk", "p": [["opt", [["611 → 610"], ["615 → 620"], ["617 → 620"], ["623 → 620", "now"], ["625 → 630", "now"], ["628 → 630", "now"]], {"per": 3}]]}, {"k": "gk", "p": [["opt", [["611 → 610"], ["615 → 620", "now"], ["617 → 620", "now"], ["623 → 620", "now"], ["625 → 630"], ["628 → 630"]], {"per": 3}]]}]}
+  "answer": "144 rounds to 140."
+ },
+ "youdo-11": {
+  "asks": {"n": 4, "2": "Is 46 closer to 40 or to 50?"},
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Make a number: 46.",
+   "46 is between 40 and 50. Halfway is 45.",
+   "46 is past halfway, so it is closer to 50.",
+   "So 46 rounds to 50. There are other ways too."
+  ],
+  "why": "Numbers from 45 to 54 round to 50.",
+  "say": [
+   "46 is closer",
+   "to 50 than to 40.",
+   "46 rounds to 50."
+  ],
+  "answer": "46 rounds to 50 · 48 rounds to 50 · 54 rounds to 50. Also 45. There are 4 numbers.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?? rounds to 50."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?? rounds to 50."]}], [{"k": "own"}, {"k": "eq", "rows": ["?? rounds to 50."]}], [{"k": "own"}, {"k": "eq", "rows": ["?? rounds to 50."]}], [{"k": "own"}, {"k": "eq", "rows": ["46 rounds to 50.", "48 rounds to 50.", "54 rounds to 50."]}]]}
+ },
+ "youdo-12": {
+  "asks": {"n": 4, "2": "Which numbers after 695 are closer to 700?"},
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "The number is between 690 and 700.",
+   "Halfway is 695. It rounds to 700.",
+   "696, 697, 698 and 699 are closer to 700.",
+   "So the numbers are 695, 696, 697, 698 and 699."
+  ],
+  "why": "Halfway goes to the next ten.",
+  "say": [
+   "Halfway from 690 to 700 is 695.",
+   "The numbers are 695,",
+   "696, 697, 698 and 699."
+  ],
+  "answer": "695, 696, 697, 698 and 699.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["695", "696", "697", "698", "699"]}]}
  }
 }

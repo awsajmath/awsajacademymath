@@ -150,13 +150,16 @@
 
   /* ---------------- the pictures on the cards: shapes, solids, coins and notes, the kit's own pictures (100 × 100 box) */
   window.AwsajSorterArt = t => art(look(t));
+  // the 2nd of the 3 triangles is the slide's 2nd one, in its color
+  const pics = C => { const N = {}; C.forEach(c => { const k = c.base + c.col; c.at = N[k] = k in N ? N[k] + 1 : 0; }); C.forEach(c => { c.of = N[c.base + c.col] + 1; }); return C.map(art); };
   const pt = P => P.map(p => p.join(',')).join(' '), ng = (n, r, rot) => Array.from({ length: n }, (_, i) => { const t = (rot + i * 360 / n) * Math.PI / 180; return [+(50 + r * Math.cos(t)).toFixed(1), +(50 + r * Math.sin(t)).toFixed(1)]; });
   function art(c) {
-    const st = `stroke="${INK}" stroke-width="4" stroke-linejoin="round"`, F = COL[c.col] || '', f = F || (c.s3 ? '#a9d4f2' : '#ffd8a8'), poly = (P, x) => `<polygon points="${pt(P)}" fill="${x || f}" ${st}/>`, L = d => `<path d="${d}" fill="none" ${st}/>`, dash = d => `<path d="${d}" fill="none" stroke="${INK}" stroke-width="2.5" stroke-dasharray="6 5"/>`, dk = x => `<g>${x}</g>`;
+    const SL = window.AwsajSlide, own = c.s2 && SL ? SL.shapeCol(c.s2, COL[c.col], c.at, c.of) : '', st = `stroke="${INK}" stroke-width="4" stroke-linejoin="round"`, F = own || COL[c.col] || '', f = F || (c.s3 ? '#a9d4f2' : '#ffd8a8'), poly = (P, x) => `<polygon points="${pt(P)}" fill="${x || f}" ${st}/>`, L = d => `<path d="${d}" fill="none" ${st}/>`, dash = d => `<path d="${d}" fill="none" stroke="${INK}" stroke-width="2.5" stroke-dasharray="6 5"/>`, dk = x => `<g>${x}</g>`;
+    if (SL && !own && !c.id && /^(circle|square|star|heart|round)$/.test(c.base)) { const b = c.base, bt = /circle|round/.test(b) ? 'button' : b + ' button'; if (SL.things().some(q => q.k === bt) && !(b === 'heart' || b === 'star') || SL.things().some(q => q.k === bt) && !SL.shapeCol(b)) return SL.art(bt, F, c.at); }      // the slide sorts buttons: the hearts are heart buttons
     if (c.qr != null) return `<rect x="4" y="22" width="92" height="56" rx="6" fill="#d8efd9" ${st}/><circle cx="50" cy="50" r="19" fill="#fff" stroke="${INK}" stroke-width="2.5"/><text x="50" y="52" font-size="${c.qr > 99 ? 19 : 25}" font-weight="800" fill="${INK}" text-anchor="middle" dominant-baseline="middle">${c.qr}</text>`;
     if (c.dh != null) return `<circle cx="50" cy="50" r="36" fill="${c.dh > 10 ? '#dfe5ea' : '#e9b872'}" ${st}/><circle cx="50" cy="50" r="28" fill="none" stroke="${INK}" stroke-width="2"/><text x="50" y="52" font-size="30" font-weight="800" fill="${INK}" text-anchor="middle" dominant-baseline="middle">${c.dh}</text>`;
     if (/ holes$/.test(c.t)) { const n = parseInt(c.t, 10); return `<circle cx="50" cy="50" r="40" fill="#ffd8a8" ${st}/>` + ng(n, 16, n === 4 ? 45 : 0).map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="6" fill="#fff" stroke="${INK}" stroke-width="3"/>`).join(''); }
-    const b = c.base;
+    const b = c.base, sa = !c.s2 && SL && (S3[b] && SL.solid(b, F, c.at) || SL.art(b, F, c.at)); if (sa) return sa;      // the slides' own drawing
     if (/^(full|half|empty)$/.test(c.t) || /^(first|second) cup$/.test(c.t)) { const h = c.t === 'full' || c.t === 'first cup' ? 52 : c.t === 'half' ? 28 : 0; return `${h ? `<rect x="26" y="${84 - h}" width="48" height="${h}" fill="#7cc4f0"/>` : ''}<path d="M24 20 V86 H76 V20" fill="none" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>`; }
     if (c.s2) {
       if (b === 'circle') return `<circle cx="50" cy="50" r="38" fill="${f}" ${st}/>`; if (b === 'oval') return `<ellipse cx="50" cy="50" rx="44" ry="27" fill="${f}" ${st}/>`; if (b === 'semicircle') return `<path d="M8 68 A42 42 0 0 1 92 68 Z" fill="${f}" ${st}/>`;
@@ -175,7 +178,7 @@
       if (/pyramid/.test(sh)) return poly([[50, 7], [10, 74], [60, 92]], T[0]) + poly([[50, 7], [60, 92], [93, 64]], T[2]) + (sh === 'triangular pyramid' ? dash('M10 74 L93 64') : dash('M10 74 L43 50 L93 64 M43 50 L50 7'));
       if (sh === 'triangular prism') return poly([[6, 84], [36, 28], [64, 84]], T[0]) + poly([[36, 28], [68, 12], [96, 68], [64, 84]], T[2]);
     }
-    if (c.col && !b) return `<circle cx="50" cy="50" r="36" fill="${F}" ${st}/>`;
+    if (c.col && !b) return SL && (SL.oneOf(c.col) || (L => L.length ? SL.art(L[c.at % L.length].k, F) : '')(SL.things().filter(q => / ?button$/.test(q.k) && SL.name(q.c) === c.col))) || `<circle cx="50" cy="50" r="36" fill="${F}" ${st}/>`;
     const P = window.AwsajPC, k = P && (P.hasKind(b) ? b : ''); void L; void dk; return k ? P.pic(k, F || P.kindCol(k), 4, 4, 92) : '';
   }
   // a card's words on 1 or 2 lines
@@ -187,7 +190,7 @@
   function drawDm(ctx, D) {
     const s = ctx.s, C = s.items.map(look), n = C.length, G = D.G || s.groups.map(gName), rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, W = 900, H = rm.w > 40 && rm.h > 40 ? Math.max(400, Math.min(1000, W * rm.h / rm.w)) : 470, fz = rm.w > 40 ? Math.max(24, Math.min(40, 16.5 * W / rm.w)) : 25;
     const T = (x, y, t, z, col, an) => /\d\/\d/.test(t) && window.AwsajW1 ? window.AwsajW1.textSVG(x, y, t, z, 'w4-t') : `<text x="${x}" y="${y}" font-size="${z}" font-weight="800" fill="${col || INK}" text-anchor="${an || 'middle'}" dominant-baseline="middle">${TK.util.esc(t)}</text>`;
-    const A = C.map(art), lab = C.map(c => wrap(c.id ? c.id + ' ' + c.t : c.n != null || c.ones != null ? nm(c) : c.raw.replace('-', '−'))), pic = A.some(Boolean), num = C.every(c => c.n != null || c.ones != null || c.v), g = [];
+    const A = pics(C), lab = C.map(c => wrap(c.id ? c.id + ' ' + c.t : c.n != null || c.ones != null ? nm(c) : c.raw.replace('-', '−'))), pic = A.some(Boolean), num = C.every(c => c.n != null || c.ones != null || c.v), g = [];
     if (D.scale) return scaleDm(ctx, D, { W, H, T, A, lab, fz, C, G });
     const ngp = G.length, bw = (W - 20 - (ngp - 1) * 12) / ngp, tag = G.map((q, k) => { const t = D.seen ? (D.seen.includes(k) ? cap(q) : '?') : D.hid ? '?' : cap(q); return TW1(cap(q)) * fz * 1.15 > bw - 20 && t !== '?' ? wrap(t) : [t]; }), hd = fz * 1.2 * Math.max(...G.map(q => TW1(cap(q)) * fz * 1.15 > bw - 20 ? wrap(cap(q)).length : 1)) + 14, sb = D.sub ? fz + 8 : 0, ft = D.sum || D.cnt ? fz * 1.5 + 6 : 0, cntIn = k => s.items.filter((_, i) => (D.lab ? 0 : FIN[i]) === k).length;
     const FIN = D.fin || s._at || C.map((_, i) => D.at[i]); let best = null;
@@ -206,8 +209,10 @@
     if (D.sum) Object.keys(D.sum).forEach(k => { const x = 10 + k * (bw + 12) + bw / 2, y = HH - 14 - ft / 2; g.push(`<g data-sum="${k}">${T(x, y, D.sum[k], fz * 1.35)}</g>`); });
     if (D.cnt) G.forEach((_, k) => g.push(`<g data-cnt="${k}">${T(10 + k * (bw + 12) + bw / 2, HH - 14 - ft / 2, String(D.at.filter(q => q === k).length), fz * 1.45, D.num && D.at[D.num[0]] !== k ? '#5b6673' : BLUE)}</g>`));
     if (D.res && D.at.some(k => k >= 0)) { const z = Math.min(ph * 0.6, 50, (W - 60) / TW1(D.res)); if (D.ord) g.push(`<g data-res="1">${D.ord.map((t, i) => { const w = (W - 40) / D.ord.length; return T(20 + w * (i + .5), ph / 2 + 3, t, fz * 1.3, BLUE) + (i ? T(20 + w * i, ph / 2 + 3, D.sg, fz * 1.4, BLUE) : ''); }).join('')}</g>`); else if (D.at.every(k => k >= 0)) g.push(`<g data-res="1">${T(W / 2, ph / 2 + 3, D.res, z, BLUE)}</g>`); }
+    // cards that hold water, side by side: each at its true relative size (a cup is smaller than a bucket)
+    const HOLDS = { spoon: .42, cup: .5, mug: .5, bottle: .62, pitcher: .78, bucket: 1, bath: 1 }, TRUE = new Set(C.map(c => c.base)).size > 1 && C.every(c => HOLDS[c.base] && !c.size);
     const RG = D.ring || [], ord = C.map((_, i) => i), dim = D.only || (RG.length && RG.length < n ? null : null);
-    ord.forEach(i => { const [x, y] = now[i], c = C[i], k = D.at[i], e = k >= 0 ? (KF[KC[k]] || KF.y)[1] : '#d4a514', r = RG.includes(i), lit = (D.lit || []).includes(i), iz = c.size === 'small' ? ih * 0.62 : ih, L = lab[i], ty = y + ch - 6 - (L.length - 0.5) * tz * 1.05, off = dim && !dim.includes(i);
+    ord.forEach(i => { const [x, y] = now[i], c = C[i], k = D.at[i], e = k >= 0 ? (KF[KC[k]] || KF.y)[1] : '#d4a514', r = RG.includes(i), lit = (D.lit || []).includes(i), iz = c.size === 'small' ? ih * 0.62 : ih * (TRUE ? HOLDS[c.base] : 1), L = lab[i], ty = y + ch - 6 - (L.length - 0.5) * tz * 1.05, off = dim && !dim.includes(i);
       let t = L.map((q, j) => T(x + cw / 2, (pic && A[i] ? ty : y + ch / 2 + 1 - (L.length - 1) * tz * 0.53) + j * tz * 1.05, q, Math.min(tz, (cw - 10) / TW1(q)))).join('');
       if (KEYD(s) && c.n != null && !pic) { const q = L[0]; t = `<text x="${x + cw / 2}" y="${y + ch / 2 + 1}" font-size="${tz}" font-weight="800" fill="${INK}" text-anchor="middle" dominant-baseline="middle">${TK.util.esc(q.slice(0, -1))}<tspan fill="#b85a14" text-decoration="underline">${q.slice(-1)}</tspan></text>`; }
       g.push(`<g data-dc="${i}"${off ? ' opacity=".35"' : ''}><rect x="${x + 2}" y="${y + 2}" width="${cw - 4}" height="${ch - 4}" rx="12" fill="${lit ? '#fff3c4' : '#fff'}" stroke="${r ? BLUE : e}" stroke-width="${r ? 8 : 4}"/>${A[i] ? `<svg x="${x + (cw - iz) / 2}" y="${y + 6 + (ih - iz) / 2}" width="${iz}" height="${iz}" viewBox="0 0 100 100" overflow="visible">${A[i]}</svg>` : ''}${t}</g>`);
@@ -464,6 +469,7 @@
       const rule = RULES[cfg.sort] ? cfg.sort : (!Array.isArray(cfg.groups) || !cfg.groups.length ? 'ones' : null);
       const groups = Array.isArray(cfg.groups) && cfg.groups.length ? cfg.groups.slice(0, 4).map(String) : RULES[rule][0].slice();
       const items = (Array.isArray(cfg.items) && cfg.items.length ? cfg.items : [15, 20, 35, 40, 52, 65, 70, 83]).slice(0, 16).map(x => String(x).replace(/\b(?:cuboid|rectangular prism)\b/gi, 'rectangular prism'));
+      if (!rule && window.AwsajSlide) window.AwsajSlide.others(items, groups, cfg.answers);
       const s = { items, groups, answers: Array.isArray(cfg.answers) ? cfg.answers : null };
       if (!rule) s.answers = boxesOf(s, '').at;
       return { items, groups: groups.map(gName), rule, answers: rule ? null : s.answers, where: items.map(() => -1), rev: { n: true } };

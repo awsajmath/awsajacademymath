@@ -1,0 +1,26 @@
+{
+ "8 oranges. We eat 6. How many are left?": [
+  "هناك 8 برتقالات. نأكل 6 برتقالات. كم برتقالة بقيت؟",
+  0,
+  13672,
+  "86a0ba44d4"
+ ],
+ "You have 3 sticks and 3 balls. Which shape can you make?": [
+  "لديك 3 عيدان و3 كرات. ما الشكل الذي يمكن أن تصنعه؟",
+  13672,
+  13185,
+  "9910d7b703"
+ ],
+ "You have 6 sticks and 6 balls. Which shape can you make?": [
+  "لديك 6 عيدان و6 كرات. ما الشكل الذي يمكن أن تصنعه؟",
+  26857,
+  12452,
+  "6a12b5a4e4"
+ ],
+ "9 birds. 6 fly away. How many are left?": [
+  "هناك 9 طيور. يطير 6 طيور بعيدا. كم طائرا بقي؟",
+  39309,
+  11182,
+  "f0eb5ec613"
+ ]
+}

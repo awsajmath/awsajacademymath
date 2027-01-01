@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 3, "1": "How much do 50 dh and 25 dh make?"},
   "goal": "We find: the total of QR 1, 50 dh and 25 dh.",
   "steps": [
    "Start with the note: QR 1.",
@@ -61,22 +62,22 @@
   "answer": "5 × 4 = 20."
  },
  "exit-1": {
-  "goal": "We decide: who has more combinations, Aisha or Khadija?",
+  "goal": "We find: the missing meals, and how many meals in all.",
   "steps": [
-   "Aisha: 3 bands, 5 clips each. 3 × 5 = 15.",
-   "Khadija: 2 bands, 6 clips each. 2 × 6 = 12.",
-   "Compare: 15 is more than 12.",
-   "So Aisha has more combinations: 15, and Khadija has 12."
+   "Look at the rice row. It has no egg yet: rice + egg.",
+   "Look at the corn row. No fish yet: corn + fish.",
+   "The last empty box: corn + beef.",
+   "So 2 rows of 3 is 2 × 3 = 6 meals."
   ],
-  "why": "Each band goes with every clip, so we multiply.",
+  "why": "Rice goes with 3 foods. Corn goes with 3 foods. 2 groups of 3 is 6.",
   "say": [
-   "Aisha: 3 × 5 = 15.",
-   "Khadija: 2 × 6 = 12.",
-   "Aisha has more."
+   "One from the side.",
+   "One from the top.",
+   "2 × 3 = 6 meals."
   ],
-  "answer": "Aisha has more: 15 combinations. Khadija has 12.",
-  "note": "Empty Exit answer key; the answer is from the guide.",
-  "keep": [[{"k": "arr", "r": 3, "c": 5, "top": "Aisha: 5 clips", "side": "3", "h": 170}, {"k": "eq", "rows": ["3 × 5 = 15"]}], [{"k": "arr", "r": 2, "c": 6, "top": "Khadija: 6 clips", "side": "2", "h": 140}, {"k": "eq", "rows": ["2 × 6 = 12"]}], {"k": "bar", "rows": [{"lab": "Aisha", "parts": [[15, "15", "b"]]}, {"lab": "Khadija", "parts": [[12, "12", "g"]]}], "h": 210}, [{"k": "bar", "rows": [{"lab": "Aisha", "parts": [[15, "15", "b"]]}, {"lab": "Khadija", "parts": [[12, "12", "g"]]}], "h": 210}, {"k": "eq", "rows": ["15 [>] 12", ["Aisha: 15", "has more"]]}]]
+  "answer": "rice + egg, corn + fish, corn + beef. 6 meals in all.",
+  "keep": [{"k": "own", "marks": [["t", 281.0, 86.0, "rice + egg", "r", 24]]}, {"k": "own", "marks": [["t", 281.0, 86.0, "rice + egg", "r", 24], ["t", 147.0, 140.0, "corn + fish", "r", 24]]}, {"k": "own", "marks": [["t", 281.0, 86.0, "rice + egg", "r", 24], ["t", 147.0, 140.0, "corn + fish", "r", 24], ["t", 415.0, 140.0, "corn + beef", "r", 24]]}, [{"k": "own", "marks": [["t", 281.0, 86.0, "rice + egg", "r", 24], ["t", 147.0, 140.0, "corn + fish", "r", 24], ["t", 415.0, 140.0, "corn + beef", "r", 24]], "h": 230}, {"k": "eq", "rows": ["2 × 3 = 6"]}]],
+  "pic": {"first": true, "see": []}
  },
  "ido-0": {
   "goal": "We find: all the combinations of 1 shirt and 1 cap.",
@@ -124,6 +125,7 @@
   "answer": "There are 8 choices."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "Does 3 + 2 show equal groups?"},
   "goal": "We decide: which shows 3 groups of 2: 3 + 2 or 3 × 2?",
   "steps": [
    "Equal groups means multiply.",
@@ -227,19 +229,22 @@
   "answer": "There are 10 combinations."
  },
  "youdo-12": {
-  "goal": "We find: how many meals with 3 breads, 2 fillings and 3 drinks.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Bread with filling: 3 × 2 = 6 sandwiches.",
-   "Each sandwich goes with 3 drinks.",
-   "6 × 3: count in 6s, 3 times: 6, 12, 18.",
-   "So 3 × 2 × 3 = 18 meals."
+   "The filling is egg every time.",
+   "White bread can go with milk or juice. That is 2 meals.",
+   "Brown bread can go with milk or juice. That is 2 more.",
+   "So Omar has 2 × 2 = 4 meals."
   ],
-  "why": "6 sandwiches with 3 drinks each make 18.",
+  "why": "2 breads × 1 filling × 2 drinks = 4.",
   "say": [
-   "3 × 2 = 6.",
-   "6 × 3 = 18 meals."
+   "The filling is always egg.",
+   "Change the bread and the drink.",
+   "Omar has 2 × 2",
+   "= 4 meals."
   ],
-  "answer": "3 × 2 × 3 = 18 meals."
+  "answer": "Omar has 2 × 2 = 4 meals. white, egg, milk; white, egg, juice; brown, egg, milk; brown, egg, juice.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]}
  },
  "youdo-2": {
   "goal": "We find: how many combinations with 4 shirts and 3 caps.",
@@ -256,19 +261,20 @@
   "answer": "There are 12 combinations."
  },
  "youdo-6": {
-  "goal": "We find: how many meals with 2 breads, 3 fillings and 2 drinks.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Bread with filling: 2 × 3 = 6 sandwiches.",
-   "Each sandwich goes with 2 drinks.",
-   "6 × 2: count in 6s, 2 times: 6, 12.",
-   "So 2 × 3 × 2 = 12 meals."
+   "Multiply to find the combinations.",
+   "Find 2 numbers that multiply to 18.",
+   "6 × 3 = 18.",
+   "So 6 sandwiches and 3 drinks work. There are other ways too."
   ],
-  "why": "6 sandwiches with 2 drinks each make 12.",
+  "why": "Each sandwich goes with each drink, so we multiply.",
   "say": [
-   "2 × 3 = 6.",
-   "6 × 2 = 12 meals."
+   "Every sandwich can go with every drink.",
+   "6 sandwiches × 3 drinks = 18"
   ],
-  "answer": "2 × 3 × 2 = 12 meals."
+  "answer": "6 sandwiches × 3 drinks = 18 · 9 sandwiches × 2 drinks = 18 · 3 sandwiches × 6 drinks = 18. Also 2 and 9, 18 and 1, or 1 and 18.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? sandwiches × ? drinks = 18"]}]], "write": [{"k": "eq", "rows": ["? sandwiches × ? drinks = 18"]}, {"k": "eq", "rows": ["? sandwiches × ? drinks = 18"]}, {"k": "eq", "rows": ["6 sandwiches × 3 drinks = 18"]}, {"k": "eq", "rows": ["6 sandwiches × 3 drinks = 18", "9 sandwiches × 2 drinks = 18", "3 sandwiches × 6 drinks = 18"]}]}
  },
  "youdo-8": {
   "goal": "We find: how many drinks with 2 cups and 3 juices.",
@@ -299,6 +305,7 @@
   "answer": "There are 12 combinations."
  },
  "warm-1": {
+  "asks": {"n": 5, "3": "Where does the long hand point at 5:10?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
@@ -436,6 +443,7 @@
   "answer": "3 × 6 = 18. We can make 18 ice creams."
  },
  "youdo-7": {
+  "asks": {"n": 5, "3": "What changes: the food or only the order?"},
   "goal": "We decide: are the 2 combinations the same?",
   "steps": [
    "First: the filling is cheese and the bread is white.",

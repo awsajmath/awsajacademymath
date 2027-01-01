@@ -1,7 +1,7 @@
 {
  "slug": "g1-language-of-position",
  "scripts": {
-  "f9088d47cd": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "f9088d47cd": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15]. / 8 + 7 = [15].",
   "ed79f4b1c8": "Each step / adds *5 more*. | 5, 10, 15, / then [20].",
   "3ebd5d7a52": "A *side* is a straight edge. / I count each side once. | A hexagon has / [6] sides.",
   "cc03bcbfb8": "1 *fourth* is 1 / of 4 equal parts. | Shape [A] has / 1 fourth shaded.",
@@ -25,6 +25,10 @@
   "32ed1af0fd": "*Below* means lower down. / Behind means at the back. | The cat is [below] / the table.",
   "675741c71d": "*Right* is the side / that is not the L hand. | I draw the circle / [1 box right] of the car.",
   "8e9f466c6d": "I use *both clues*. / Right of the circle. / Left of the star. | The shape is [C], / the [square].",
-  "d5843d16a1": "*Between* means / in the middle of 2 things. | The ball is between / the [book] and the [can]."
+  "d5843d16a1": "*Between* means / in the middle of 2 things. | The ball is between / the [book] and the [can].",
+  "d99d93e55d": "*Right* is the side / that is not the L hand. | The [cat] is to the right / of the frog.",
+  "7f5f4967ac": "Put blue above red. / Then find a place for green. | The last way is green on top: / green, blue, [red].",
+  "607ee42f91": "*Between* means one thing on each side. | The [ball] is between the [cat] / and the [car].",
+  "6390fc2f79": "Start at the ball. / *Left* is the car: [B]. | *Below* is lower down. / It is the book: [D]."
  }
 }

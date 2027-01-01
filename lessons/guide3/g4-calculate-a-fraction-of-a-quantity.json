@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Find 1/3 of 12, then take 2 of those parts.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 2/3 of 12?",
    "look_for": {
-    "right": "8",
-    "mistake": "Writes 4: forgets to multiply by 2."
+    "right": "Khalid: 8",
+    "mistake": "Fatima: forgets to multiply by 2."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "4/8 is the same as 1/2.",
-   "ask": "What is 4/8 of 20?",
+   "say": "We check with a bar in 7 equal parts.",
+   "ask": "What did Rashid divide by?",
    "look_for": {
-    "right": "No. 4/8 is the same as 1/2. Half of 20 is 10.",
-    "mistake": "Agrees with Rashid: divides 20 by 4."
+    "right": "No. 2/7 of 28 = 8",
+    "mistake": "Says yes: divides by the numerator, 28 ÷ 2 = 14."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Find what Noor spends, then take it from QR 60.",
-   "ask": "How much money does Noor have left?",
+   "say": "Divide by the denominator. Multiply by the numerator.",
+   "ask": "What is 1 fourth of 24?",
    "look_for": {
-    "right": "60 ÷ 3 = 20. Spent 2 × 20 = QR 40. Left: QR 20.",
-    "mistake": "Writes QR 40: finds what Noor spends, not what is left."
+    "right": "1/2 of 24 = 12 · 2/4 of 24 = 12 · 3/6 of 24 = 12. Also 4 eighths, 6 twelfths and 12 twenty-fourths.",
+    "mistake": "Divides only, and forgets the numerator."
    }
   },
   {
@@ -168,17 +168,17 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 6 · 2: 6. 18. · 3: 32 ÷ 8 = 4. 4 × 3 = 12 students. · 4: 60 ÷ 3 = 20. Spent 2 × 20 = QR 40. Left: QR 20.",
+    "right": "1: 6 · 2: 6. 18. · 3: 32 ÷ 8 = 4. 4 × 3 = 12 students. · 4: 1/2 of 24 = 12 · 2/4 of 24 = 12 · 3/6 of 24 = 12. Also 4 eighths, 6 twelfths and 12 twenty-fourths.",
     "mistake": "Divides by the denominator but forgets to multiply by the numerator."
    }
   },
   {
    "n": 20,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is 2/5 of 15?",
+   "ask": "What is 1/5 of 30? What is 3/5 of 30?",
    "look_for": {
-    "right": "6 (2 parts of 3)",
-    "mistake": "Writes 3: forgets to multiply by 2."
+    "right": "6. 18.",
+    "mistake": "Writes 6 two times: forgets to multiply by 3."
    }
   },
   {
@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "Divide by 5, then multiply by 3.",
+   "ask": "Is 3/5 of 15 equal to 5?",
+   "look_for": {
+    "right": "False. 15 ÷ 5 = 3, 3 × 3 = 9. 3/5 is more than half, so it must be more than 7.",
+    "mistake": "Circles True: divides 15 by 3."
+   }
+  },
+  {
+   "n": 25,
    "say": "Find both answers first, then compare.",
    "ask": "Which is more: 3/4 of 20 or 2/3 of 24?",
    "look_for": {
@@ -218,12 +227,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Divide by 5, then multiply by 3.",
-   "ask": "Is 3/5 of 15 equal to 5?",
+   "n": 26,
+   "say": "Choose a number we can divide by 4.",
+   "ask": "Can you share your number into 4 equal parts?",
    "look_for": {
-    "right": "False. 15 ÷ 5 = 3, 3 × 3 = 9. 3/5 is more than half, so it must be more than 7.",
-    "mistake": "Circles True: divides 15 by 3."
+    "right": "3/4 of 8 = 6 · 3/4 of 16 = 12 · 3/4 of 24 = 18. 4, 8, 12, 16, 20 or 24 all work.",
+    "mistake": "Picks a number that does not divide by 4."
    }
   }
  ]

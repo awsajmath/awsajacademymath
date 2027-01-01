@@ -42,7 +42,8 @@ html.aplus :is(#guide,#apSupport) details.gsplit:not(.g3x){display:block!importa
 #guide.g3act .gbest-top .gbh2{display:block;font:700 15px Lexend,sans-serif;margin:0 0 5px}
 #guide.g3act .gbest-top .gbrow{gap:6px}
 #guide.g3act .gbest-top .gbb{min-height:46px;padding:3px 12px 3px 5px;font-size:15.5px}
-#guide.g3act .gbest-top .gbsub,#guide.g3act .gbest-top .gbs{display:none}
+#guide.g3act .gbest-top .gbsub:not(.gbtell),#guide.g3act .gbest-top .gbs{display:none}
+.g3mtb .g3tell{display:block;font:500 .86em/1.15 Andika,sans-serif;opacity:.85}
 :is(#guide,#apSupport) .g3-say p,:is(#guide,#apSupport) .g3-ask p{font-size:19.5px}
 html.aplus :is(#guide,#apSupport) .g3-say p,html.aplus :is(#guide,#apSupport) .g3-ask p{font-size:22px}
 :is(#guide,#apSupport) .g3l .g3lab{display:inline;margin-left:8px;font:700 12.5px Lexend,sans-serif;letter-spacing:.04em;text-transform:none;color:#1F5FA8}
@@ -329,7 +330,6 @@ html.aplus[data-theme=dark] #apSupport .doc{color:#E6EDF7}html.aplus[data-theme=
 /* one Best tools box (Tim, 22 Dec): the other tools are buttons in its row (guide3.js joinTools) */
 #guide .g3moretools.g3joined{display:none!important}
 #guide .gbest .g3xh{font-size:17px;line-height:1;flex:none}
-:is(#guide,#apSupport) .g3matw .g3mat{margin:0 0 8px}
 #apSupport .g3supgrp{margin:0 0 12px}
 html.aplus[data-theme=dark] :is(#guide,#apSupport) .g3idea,html.aplus[data-theme=dark] :is(#guide,#apSupport) .g3moretools{background:#1b2433;color:#E6EDF7}
 :is(#guide,#apSupport) .g3-say .g3tsub p,:is(#guide,#apSupport) .g3-say .g3tsub .tws-say{font-size:17px;font-weight:600;color:#14243a}
@@ -356,3 +356,95 @@ html.aplus[data-theme=dark] #apSupport .g3supsec .g3secn{color:color-mix(in srgb
 #apSupport .g3suph{align-items:center}#apSupport .g3supfb{display:inline-flex;align-items:center;gap:5px;min-height:34px;padding:0 12px;border-radius:17px;border:1.5px solid currentColor;background:transparent;color:#1F4E8C;font:600 13px Lexend,sans-serif;cursor:pointer;opacity:.85;flex:none}
 #apSupport .g3suph .g3supfb{margin-left:auto}#apSupport .g3sup-lab+.g3supfb{margin-left:0}#apSupport .g3supfb:hover,#apSupport .g3supfb:focus-visible{opacity:1}
 html.aplus[data-theme=dark] #apSupport .g3supfb{color:#9cc3ff}@media print{#apSupport .g3supfb{display:none}}
+
+/* A+: Must say | Full guide (Tim, 25 Dec): the short view (Say, Ask, Look for, one common mistake) or everything */
+#guide .g3view{display:flex;align-items:center;gap:8px;margin:2px 0 10px}
+#guide .g3vseg{flex:1;min-width:0;display:flex;border:2px solid #1A1614;border-radius:9px;overflow:hidden;background:#fff}
+#guide .g3vseg button{flex:1;min-width:0;min-height:52px;padding:0 6px;border:0;background:transparent;color:#1A1614;font:700 16px/1.1 Lexend,sans-serif;cursor:pointer}
+#guide .g3vseg button + button{border-left:2px solid #1A1614}
+#guide .g3vseg button[aria-pressed=true]{background:#1A1614;color:#fff}
+#guide .g3vseg button:not([aria-pressed=true]):hover{background:#F6EEDC}
+#guide .g3vseg button:focus-visible{outline:3px solid #F2B705;outline-offset:-4px}
+#guide .g3view .g3fb{flex:none;margin:0}
+#guide:not(.g3mustv) :is(.g3must,.g3view .g3fb){display:none}
+#guide.g3mustv #guideBody > :not(.g3view,.g3must),#guide.g3mustv > :is(.gbest-top,.g3own:not(.g3view,.g3must)){display:none!important}
+#guide .g3must .g3l{margin:0 0 10px;padding:8px 12px;background:#fff;border:2px solid var(--mc);border-left-width:2px;border-radius:12px}
+#guide .g3must .g3k{display:block;float:none;width:auto;margin:0 0 3px;padding:0;background:none;color:var(--mc);font:800 13px/1.2 Lexend,sans-serif;letter-spacing:.05em;text-transform:uppercase}
+#guide .g3must .g3l:has(.g3lab) .g3k{display:inline-block}
+#guide .g3must .g3lab{margin:0 0 0 8px}
+html.ly44.ly-both #guide .g3view{display:none}      /* Slides + PDF has its own "Open the full Guide" button */
+#guide .g3must .g3l p{margin:0;font:600 19px/1.38 Lexend,sans-serif;color:#14243a}
+#guide .g3must .g3l p + p{margin-top:5px}
+#guide .g3must .g3i{color:var(--mc);font-weight:800;margin-right:7px}
+#guide .g3must .g3mfix b{color:var(--mc)}
+#guide .g3m-say{--mc:#1F5FA8}#guide .g3m-ask{--mc:#2E7D32}#guide .g3m-ok{--mc:#8A5A00}#guide .g3m-no{--mc:#B3261E}
+html[data-look=dark] #guide .g3vseg{background:var(--lk-box);border-color:var(--lk-edge)}
+html[data-look=dark] #guide .g3vseg button{color:var(--lk-text);border-color:var(--lk-edge)}
+html[data-look=dark] #guide .g3vseg button[aria-pressed=true]{background:#F6C96A;color:#1A1614}
+html[data-look=dark] #guide .g3vseg button:not([aria-pressed=true]):hover{background:#433A34}
+html[data-look=dark] #guide .g3must .g3l{background:var(--lk-box)}
+html[data-look=dark] #guide .g3must .g3l p{color:var(--lk-text)}
+html[data-look=dark] #guide .g3m-say{--mc:#8FB8F0}html[data-look=dark] #guide .g3m-ask{--mc:#8FD694}html[data-look=dark] #guide .g3m-ok{--mc:#FFC46B}html[data-look=dark] #guide .g3m-no{--mc:#FF9C93}
+html[data-look=dark] #guide .g3must .g3lab{color:#8FB8F0}
+/* The top of Must say (Tim, 26 Dec): Show me and Class echo, two big buttons; Best tools, small buttons; the boxes sit a little closer so it all still fits */
+#guide .g3mt{margin:0 0 6px;padding:6px 9px 8px;background:#FFF8E6;border:2px solid #1A1614;border-radius:12px}
+#guide .g3mth2{margin:0 0 5px;font:800 13px/1.2 Lexend,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#1A1614}
+#guide .g3mth2 i{margin-right:5px;font-style:normal;color:#B77900}
+/* equal buttons, never one by itself: 2 = 2, 3 = 3 in a row, 4 = 2 x 2, 5 = 3 over 2, 6 = 3 x 2 */
+#guide .g3mtr{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+#guide .g3mtr>button{grid-column:span 2}
+#guide .g3mtr[data-n="1"]>button{grid-column:span 6}
+#guide .g3mtr:is([data-n="2"],[data-n="4"])>button,#guide .g3mtr[data-n="5"]>button:nth-child(n+4){grid-column:span 3}
+#guide .g3mtb{display:flex;align-items:center;gap:6px;min-width:0;min-height:44px;padding:3px 12px 3px 6px;border:2px solid #1A1614;border-radius:22px;background:#fff;color:#1A1614;font:700 15px/1.1 Lexend,sans-serif;text-align:left;cursor:pointer}
+#guide .g3mti{flex:none}
+#guide .g3mtr:is([data-n="3"],[data-n="6"])>button,#guide .g3mtr[data-n="5"]>button:nth-child(-n+3){gap:4px;padding:3px 6px 3px 4px;font-size:14px}
+/* a narrow panel (Both): one tool on each line, so the names do not run over each other */
+#guide .g3mt{container-type:inline-size}
+@container (max-width:235px){#guide .g3mtr[data-n]>button.g3mtb:nth-child(n){grid-column:1/-1}}
+#guide .g3mtb:hover{background:#F6EEDC}
+#guide .g3mtb:focus-visible{outline:3px solid #F2B705;outline-offset:1px}
+#guide .g3mtn{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#F6C96A;color:#1A1614;font-weight:800;font-size:14px}
+#guide .g3must:has(.g3mt) .g3l{margin-bottom:6px;padding:4px 11px 5px}
+#guide .g3must:has(.g3mt) .g3k{margin-bottom:1px}
+#guide .g3must:has(.g3mt) .g3l:last-child{margin-bottom:0}
+html[data-look=dark] #guide .g3mt{background:var(--lk-box);border-color:var(--lk-edge)}
+html[data-look=dark] #guide .g3mth2{color:var(--lk-text)}html[data-look=dark] #guide .g3mth2 i{color:#F6C96A}
+html[data-look=dark] #guide .g3mtb{background:transparent;color:var(--lk-text);border-color:var(--lk-edge)}
+html[data-look=dark] #guide .g3mtb:hover{background:#433A34}
+#guide :is(.g3m2,.g3mt)[hidden]{display:none}
+#guide .g3m2{display:flex;gap:8px;margin:0 0 9px}
+#guide .g3m2 button{flex:1;min-width:0;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:3px 10px;border:2px solid #1A1614;border-radius:10px;font:800 16px/1.1 Lexend,sans-serif;cursor:pointer}
+#guide .g3m2 svg{flex:none;width:20px;height:20px}
+#guide .g3m2 button:focus-visible{outline:3px solid #F2B705;outline-offset:2px}
+#guide .g3show{background:#F6C96A;color:#1A1614;box-shadow:0 3px 0 #1A1614}
+#guide .g3show:hover{background:#FFDB8F}
+#guide .g3show[aria-pressed=true]{background:#1A1614;color:#F6C96A;box-shadow:none}
+#guide .g3m2 .g3echob{border-color:#1F5FA8;border-radius:14px 14px 14px 3px;background:#E3EEFB;color:#174A85}
+#guide .g3echob:hover{background:#CFE1F7}
+#guide .g3echob[aria-pressed=true]{background:#1F5FA8;color:#fff}
+html[data-look=dark] #guide .g3show{border-color:#F6C96A;box-shadow:none}
+html[data-look=dark] #guide .g3m2 .g3echob{background:transparent;color:#8FB8F0;border-color:#8FB8F0}
+html[data-look=dark] #guide .g3echob[aria-pressed=true]{background:#8FB8F0;color:#1A1614}
+/* The Class echo words in Must say (Tim, 26 Dec): always there, after Look for; the boxes sit closer and the words are 17 px, so it still fits */
+#guide .g3m-echo{--mc:#1F5FA8}
+#guide .g3must .g3l.g3m-echo{background:#E3EEFB;border-radius:14px 14px 14px 3px}
+#guide .g3must .g3m-echo p + p{margin-top:2px}
+#guide .g3m-echo .st-n{color:#1565C0;font-weight:800}#guide .g3m-echo .st-key{font-weight:800}
+#guide .g3m-echo .st-cut{display:inline-block;width:5px;height:5px;border-radius:50%;background:#7FA9DB;margin:0 7px;vertical-align:.2em}
+#guide.g3mustv .g3view{margin:0 0 6px}
+#guide.g3mustv .g3vseg button{min-height:44px}
+#guide .g3m2{margin-bottom:7px}
+#guide .g3must:has(.g3mt) .g3k{margin-bottom:0}
+#guide .g3must:not(:has(.g3echob)) .g3m-echo{display:none}      /* the words are where the button is: a slide of 4 warm-ups has them once one is picked */
+#guide .g3m2 button{min-height:44px}
+#guide .g3mt{padding:4px 9px 6px;margin-bottom:5px}
+#guide .g3mth2{margin-bottom:3px}
+#guide .g3must:has(.g3mt) .g3l{margin-bottom:5px;padding:3px 11px}
+#guide .g3must .g3l p{font-size:17px;line-height:1.25}
+#guide .g3must .g3l p + p{margin-top:3px}
+html[data-look=dark] #guide .g3m-echo{--mc:#8FB8F0}
+html[data-look=dark] #guide .g3must .g3l.g3m-echo{background:#22344D}
+html[data-look=dark] #guide .g3m-echo .st-n{color:#8FB8F0}
+#guide .g3must.tight .g3m2{margin-bottom:5px}#guide .g3must.tight .g3m2 button{min-height:40px}
+#guide .g3must.tight :is(.g3mt,.g3l){margin-bottom:3px}#guide .g3must.tight .g3l{padding-top:1px;padding-bottom:2px}
+#guide .g3must.tight .g3l p{font-size:16px;line-height:1.2}

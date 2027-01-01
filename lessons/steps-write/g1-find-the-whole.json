@@ -31,6 +31,7 @@
   "answer": "1/2 of 8 is 4."
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Share 8 into 4 equal parts. How many are in each part?"},
   "goal": "We find: 1/4 of 8.",
   "steps": [
    "The whole is 8. It has 4 equal parts.",
@@ -47,6 +48,7 @@
   "answer": "Each part is 2. 1/4 of 8 = 2."
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "1 part is 4. What is in the other parts?"},
   "goal": "We find: how many candies there were.",
   "steps": [
    "Rashid eats 4. That is 1 part, not the whole.",
@@ -64,6 +66,7 @@
   "answer": "There were 12 candies. 1/3 of 12 = 4."
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "How do we find the whole from 4 parts of 5?"},
   "goal": "We find: the whole when 1/4 is 5.",
   "steps": [
    "Draw a bar in 4 equal parts. 1 part is 5.",
@@ -96,6 +99,7 @@
   "answer": "The whole is 6."
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "1 part is 2. What do we write in the other parts?"},
   "goal": "We find: the whole when 1/4 is 2.",
   "steps": [
    "Draw a bar in 4 equal parts. 1 part is 2.",
@@ -144,6 +148,7 @@
   "fill": ["16", "16"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "There are 3 parts of 2. What do they make?"},
   "goal": "We find: the whole when 1/3 is 2.",
   "steps": [
    "Draw a bar in 3 equal parts. 1 part is 2.",
@@ -192,22 +197,24 @@
   "answer": "The whole is 10."
  },
  "youdo-6": {
-  "goal": "We find: the length of the ribbon.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Draw a bar in 3 equal parts. 1 part is 3 cm.",
-   "Each part is 3. Write 3 in every part.",
-   "Count all 3 parts: 3, 6, 9.",
-   "So the ribbon is 9 cm."
+   "Pick 3 equal parts.",
+   "Write 4 in each part.",
+   "4 + 4 + 4 = 12.",
+   "So a third of 12 is 4. There are other ways too."
   ],
-  "why": "Check: 9 ÷ 3 = 3.",
+  "why": "All the equal parts together make the whole.",
   "say": [
-   "1 part is 3.",
-   "3 parts make the whole.",
-   "The whole is 9."
+   "Pick 2, 3 or 4 equal parts.",
+   "Write 4 in each.",
+   "1/3 of 12 = 4"
   ],
-  "answer": "The ribbon is 9 cm."
+  "answer": "1/2 of 8 = 4 · 1/3 of 12 = 4 · 1/4 of 16 = 4. More equal parts make a greater whole.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/? of ? = 4"]}]], "write": [{"k": "eq", "rows": ["1/? of ? = 4"]}, {"k": "eq", "rows": ["1/? of ? = 4"]}, {"k": "eq", "rows": ["1/? of ? = 4"]}, {"k": "eq", "rows": ["1/2 of 8 = 4", "1/3 of 12 = 4", "1/4 of 16 = 4"]}]}
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "What is 5 + 5 + 5?"},
   "goal": "We find: the whole when 1/3 is 5.",
   "steps": [
    "Draw a bar in 3 equal parts. 1 part is 5.",
@@ -226,6 +233,7 @@
   "keep": [{"k": "bar", "rows": [{"parts": [[5, "5", "y"], [5, "?", "w"], [5, "?", "w"]]}]}, {"k": "bar", "rows": [{"parts": [[5, "5", "y"], [5, "5", "y"], [5, "5", "y"]]}]}, {"k": "bar", "rows": [{"parts": [[5, "5", "y"], [5, "5", "y"], [5, "5", "y"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[5, "5", "y"], [5, "5", "y"], [5, "5", "y"]], "top": "15"}]}]
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "1 part is 3. How much are the other parts?"},
   "goal": "We find: the whole when 1/3 is 3.",
   "steps": [
    "Draw a bar in 3 equal parts. 1 part is 3.",
@@ -242,6 +250,7 @@
   "answer": "The whole is 9."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Each of the 4 parts is 1. How much is it altogether?"},
   "goal": "We find: the whole when 1/4 is 1.",
   "steps": [
    "Draw a bar in 4 equal parts. 1 part is 1.",
@@ -258,6 +267,7 @@
   "answer": "The whole is 4."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Count in 6s, 3 times. Where do we stop?"},
   "goal": "We find: the whole when 1/3 is 6.",
   "steps": [
    "Draw a bar in 3 equal parts. 1 part is 6.",
@@ -274,22 +284,20 @@
   "answer": "The whole is 18."
  },
  "youdo-7": {
-  "boxes": ["14", "12"],
-  "goal": "We find: each whole, and the greater whole.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "1/2 of the whole is 7. Add both parts: 7 + 7.",
-   "1/4 of the whole is 3. Add all 4 parts: 3 + 3 + 3 + 3.",
-   "Draw both wholes. Which bar is longer?",
-   "So the wholes are 14 and 12. Circle 14."
+   "Write 2 in each part.",
+   "Add the 4 parts: 2 + 2 + 2 + 2 = 8.",
+   "8 is less than 20.",
+   "So 1 fourth of 8 is 2. There are other ways too."
   ],
-  "why": "2 parts of 7 make 14, and 4 parts of 3 make 12.",
+  "why": "The 4 parts are equal, so 4 times 1 part is the whole.",
   "say": [
-   "2 parts of 7 is 14.",
-   "4 parts of 3 is 12.",
-   "14 is greater."
+   "4 equal parts make the whole.",
+   "1/4 of 8 = 2"
   ],
-  "answer": "The wholes are 14 and 12. 14 is greater.",
-  "keep": [1, 2, 3, {"k": "gk", "p": [["bar", [["first", [[14, "14", "r"]]], ["second", [[12, "12", "b"]]]]], ["opt", [["14", "now"], ["12", "dim"]]]]}]
+  "answer": "1/4 of 8 = 2 · 1/4 of 12 = 3. 4 and 1, and 16 and 4, work too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1/4 of ? = 2"]}]]], "write": [[{"k": "own", "marks": [["t", 95.0, 40, "2", "r", 38], ["t", 245.0, 40, "2", "r", 38], ["t", 395.0, 40, "2", "r", 38], ["t", 545.0, 40, "2", "r", 38]]}, {"k": "eq", "rows": ["1/4 of ? = 2"]}], [{"k": "own", "marks": [["t", 95.0, 40, "2", "r", 38], ["t", 245.0, 40, "2", "r", 38], ["t", 395.0, 40, "2", "r", 38], ["t", 545.0, 40, "2", "r", 38]]}, {"k": "eq", "rows": ["2 + 2 + 2 + 2 = 8"]}], [{"k": "own", "marks": [["t", 95.0, 40, "2", "r", 38], ["t", 245.0, 40, "2", "r", 38], ["t", 395.0, 40, "2", "r", 38], ["t", 545.0, 40, "2", "r", 38]]}, {"k": "eq", "rows": ["8 < 20"]}], [{"k": "own", "marks": [["t", 95.0, 40, "2", "r", 38], ["t", 245.0, 40, "2", "r", 38], ["t", 395.0, 40, "2", "r", 38], ["t", 545.0, 40, "2", "r", 38], ["t", 95.0, 130, "3", "b", 38], ["t", 245.0, 130, "3", "b", 38], ["t", 395.0, 130, "3", "b", 38], ["t", 545.0, 130, "3", "b", 38]]}, {"k": "eq", "rows": ["1/4 of 8 = 2", "1/4 of 12 = 3"]}]]}
  },
  "exit-1": {
   "goal": "We find: the length of the race.",
@@ -309,6 +317,7 @@
   "answer": "The race is 20 m."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Each part is 3. How do we find all 4 parts?"},
   "goal": "We find: the whole when 1/4 is 3.",
   "steps": [
    "Draw a bar in 4 equal parts. 1 part is 3.",
@@ -325,6 +334,7 @@
   "answer": "The whole is 12."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which tower reaches higher?"},
   "goal": "We decide: which tower is taller?",
   "steps": [
    "They stand on the same floor.",
@@ -354,6 +364,7 @@
   "keep": [{"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"a": [0, 0, 0], "lab": "50"}], ["b10", 0, 0, 0, {"a": [0, 0, 6], "lab": "6"}], {"gap": 80}]]}, {"k": "gk", "p": [["b10", 0, 5, 0, {"a": [0, 0, 6]}], ["eq", "50 + 6 = [?]", 38]]}, {"k": "gk", "p": [["nl", 48, 58, 1, {"j": [[50, 56, "+6", 0]], "m": {"50": "r", "56": "b"}, "l": 1}], ["eq", "50 + 6 = {b:56}", 38]]}]
  },
  "warm-3": {
+  "asks": {"n": 3, "2": "The line counts in 10s. What number is at the arrow?"},
   "goal": "We find: the number the arrow is on.",
   "steps": [
    "The line counts in 10s: 0, 10, 20 ...",
@@ -399,6 +410,7 @@
   "fill": ["3"]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Does the line go under one part or both parts?"},
   "goal": "We decide: is 6 the part or the whole?",
   "steps": [
    "The bar has 2 parts. Each part has 3 counters.",
@@ -422,6 +434,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "What is 10 + 10 + 10?"},
   "goal": "We find: the whole when 1/3 is 10.",
   "steps": [
    "Draw a bar in 3 equal parts. 1 part is 10.",

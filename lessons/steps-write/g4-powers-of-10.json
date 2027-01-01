@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 4, "2": "Does the paper corner fit at every vertex?"},
   "goal": "We find: how many right angles are in a square.",
   "steps": [
    "Find the 4 vertices of the square.",
@@ -80,21 +81,20 @@
   "answer": "One-tenth the size of 430 is 43."
  },
  "wedo-4": {
-  "goal": "We find: 10 × 10.",
+  "goal": "We check: is × 10, then × 10 the same as × 20?",
   "steps": [
-   "Write 10 in a place value chart: 1 ten.",
-   "× 10: every digit moves 1 place to the left.",
-   "1 ten becomes 1 hundred.",
-   "Write 0 in each empty place up to the ones.",
-   "So 10 × 10 = 100."
+   "Try it with 6. First × 10: 6 × 10 = 60.",
+   "Then × 10 again: 60 × 10 = 600.",
+   "Now try × 20: 6 × 20 = 120. 120 is not 600.",
+   "So circle False. × 10, then × 10 is × 100. 6 × 10 × 10 = 600."
   ],
-  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 100 ÷ 10 = 10.",
+  "why": "10 × 10 = 100, so × 10 two times is × 100, not × 20.",
   "say": [
-   "× 10: 1 place left.",
-   "Write 0 in the ones.",
-   "10 × 10 = 100."
+   "6 × 10 = 60.",
+   "60 × 10 = 600.",
+   "× 10 two times is × 100."
   ],
-  "answer": "10 × 10 = 100."
+  "answer": "False. 6 × 10 × 10 = 600."
  },
  "youdo-0": {
   "goal": "We find: 10 times the size of 274.",
@@ -261,36 +261,21 @@
   }
  },
  "ido-1": {
-  "goal": "We find: the numbers 1 row up and 3 rows up.",
+  "goal": "We find: how many tens are in 3,600, and one-tenth of 3,600.",
   "steps": [
-   "Find 6 on the chart. Each row up is 10 times the size.",
-   "1 row up is 6 × 10.",
-   "3 rows up is × 10 × 10 × 10. 10 × 10 × 10 = 1,000.",
-   "So 6 × 10 = 60 and 6 × 1,000 = 6,000. Write 60 and 6,000."
+   "Break apart 3,600: 3,000 and 600.",
+   "1 hundred is 10 tens, so 600 is 60 tens.",
+   "1 thousand is 100 tens, so 3,000 is 300 tens.",
+   "One-tenth is ÷ 10: every digit moves 1 place to the right.",
+   "So there are 360 tens, and one-tenth of 3,600 is 360."
   ],
-  "why": "Each row up is × 10, so 3 rows up is × 1,000.",
+  "why": "360 tens is 360 × 10 = 3,600, so one-tenth of 3,600 is 360.",
   "say": [
-   "Each row up is × 10.",
-   "1 row up is 10 times.",
-   "3 rows up is 1,000 times."
+   "1 row down: one-tenth the size.",
+   "3,000 to 300. 600 to 60.",
+   "360."
   ],
-  "answer": "1 row up: 60. 3 rows up: 6,000.",
-  "pic": {
-   "fp": "xynt0b",
-   "make": [
-    ["Put a counter on 6 on the chart.", {"k": "own", "marks": [["fill", 204.6, 113.4, 92.8, 47.2, "w"], ["t", 251.0, 137.0, "?", "r", 25], ["fill", 204.6, 7.0, 92.8, 47.2, "w"], ["t", 251.0, 30.6, "?", "r", 25], ["dot", 228, 190, "r"]], "crop": [-6, -2, 514, 225]}],
-    ["Move the counter up 1 row. Each row up is 10 times the size. What number is under it now?", {"k": "own", "marks": [["fill", 204.6, 113.4, 92.8, 47.2, "w"], ["t", 251.0, 137.0, "?", "r", 25], ["fill", 204.6, 7.0, 92.8, 47.2, "w"], ["t", 251.0, 30.6, "?", "r", 25], ["arrow", 285.6, 185.60000000000002, 285.6, 146.40000000000003, "r"], ["dot", 228, 137, "r"]], "crop": [-6, -2, 514, 225]}],
-    ["Move it up 2 more rows. That is 3 rows up from 6. What number is under it now?", {"k": "own", "marks": [["fill", 204.6, 113.4, 92.8, 47.2, "w"], ["t", 251.0, 137.0, "?", "r", 25], ["fill", 204.6, 7.0, 92.8, 47.2, "w"], ["t", 251.0, 30.6, "?", "r", 25], ["arrow", 285.6, 185.60000000000002, 285.6, 146.40000000000003, "r"], ["arrow", 285.6, 132.4, 285.6, 93.2, "r"], ["arrow", 285.6, 79.2, 285.6, 40.0, "r"], ["dot", 228, 30.6, "r"]], "crop": [-6, -2, 514, 225]}]
-   ],
-   "see": [
-    ["Find 6. Now look at the 4s. Each row up is 10 times the size: 4, 40, 400, 4,000.", {"k": "own", "marks": [["fill", 204.6, 113.4, 92.8, 47.2, "w"], ["t", 251.0, 137.0, "?", "r", 25], ["fill", 204.6, 7.0, 92.8, 47.2, "w"], ["t", 251.0, 30.6, "?", "r", 25], ["arrow", 88.0, 185.60000000000002, 88.0, 146.40000000000003, "r"], ["arrow", 88.0, 132.4, 88.0, 93.2, "r"], ["arrow", 88.0, 79.2, 88.0, 40.0, "r"]], "crop": [-6, -2, 514, 225]}],
-    ["Go 1 row up from 6. 6 × 10 = ?", [{"k": "own", "marks": [["fill", 204.6, 113.4, 92.8, 47.2, "w"], ["t", 251.0, 137.0, "?", "r", 25], ["fill", 204.6, 7.0, 92.8, 47.2, "w"], ["t", 251.0, 30.6, "?", "r", 25], ["arrow", 285.6, 185.60000000000002, 285.6, 146.40000000000003, "r"]], "crop": [-6, -2, 514, 225], "h": 170}, {"k": "eq", "rows": ["6 × 10 = ?"]}]],
-    ["Now 3 rows up. That is × 10, × 10, × 10. 10 × 10 × 10 = ?", [{"k": "own", "marks": [["fill", 204.6, 113.4, 92.8, 47.2, "w"], ["t", 251.0, 137.0, "?", "r", 25], ["fill", 204.6, 7.0, 92.8, 47.2, "w"], ["t", 251.0, 30.6, "?", "r", 25], ["arrow", 285.6, 185.60000000000002, 285.6, 146.40000000000003, "r"], ["arrow", 285.6, 132.4, 285.6, 93.2, "r"], ["arrow", 285.6, 79.2, 285.6, 40.0, "r"]], "crop": [-6, -2, 514, 225], "h": 170}, {"k": "eq", "rows": ["10 × 10 × 10 = ?"]}]],
-    ["10 × 10 × 10 = 1,000. 3 rows up is 1,000 times the size.", [{"k": "own", "marks": [["fill", 204.6, 113.4, 92.8, 47.2, "w"], ["t", 251.0, 137.0, "?", "r", 25], ["fill", 204.6, 7.0, 92.8, 47.2, "w"], ["t", 251.0, 30.6, "?", "r", 25], ["arrow", 285.6, 185.60000000000002, 285.6, 146.40000000000003, "r"], ["arrow", 285.6, 132.4, 285.6, 93.2, "r"], ["arrow", 285.6, 79.2, 285.6, 40.0, "r"]], "crop": [-6, -2, 514, 225], "h": 170}, {"k": "eq", "rows": ["10 × 10 × 10 = 1,000"]}]],
-    ["So write 10 times the size of 6. Then write 1,000 times the size of 6.", [{"k": "own", "marks": [["fill", 204.6, 113.4, 92.8, 47.2, "w"], ["t", 251.0, 137.0, "?", "r", 25], ["fill", 204.6, 7.0, 92.8, 47.2, "w"], ["t", 251.0, 30.6, "?", "r", 25]], "crop": [-6, -2, 514, 225], "h": 170}, {"k": "eq", "rows": [["6 × 10 = ?", "1 row up"], ["6 × 1,000 = ?", "3 rows up"]]}]]
-   ]
-  },
-  "fill": ["60", "6,000", "60", "6,000"]
+  "answer": "3,600 has 360 tens. One-tenth of 3,600 is 360."
  },
  "wedo-1": {
   "goal": "We find: how many tens are in 200 and in 1,000.",
@@ -421,6 +406,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 5, "3": "Is 18 ten times 8, or 10 more than 8?"},
   "goal": "We find: the numbers 10 times the size of 8, 15 and 120.",
   "steps": [
    "80 = 8 × 10: yes.",
@@ -461,34 +447,20 @@
   }
  },
  "youdo-8": {
-  "goal": "We find: how many pencils the school buys.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "30 boxes of 100 pencils: 30 × 100.",
-   "× 100: every digit moves 2 places left.",
-   "3 tens become 3 thousands. Write 0 in each empty place.",
-   "So 30 × 100 = 3,000. The school buys 3,000 pencils."
+   "Pick boxes of 10.",
+   "How many tens are in 4,000? 400 tens.",
+   "400 × 10 = 4,000.",
+   "So the school can buy 400 boxes of 10. There are other ways too."
   ],
-  "why": "100 times as many moves every digit 2 places left.",
+  "why": "When the box is 10 times bigger, we need 10 times fewer.",
   "say": [
-   "30 groups of 100.",
-   "Move 2 places left.",
-   "3 tens become 3 thousands."
+   "Bigger boxes mean fewer boxes.",
+   "400 boxes of 10 = 4,000"
   ],
-  "answer": "The school buys 3,000 pencils.",
-  "pic": {
-   "fp": "1elf0kz",
-   "make": [
-    ["Take 1 hundred flat. It is 1 box of 100 pencils.", {"k": "sq100", "n": 100, "names": ["1 box"]}],
-    ["Put 10 flats together: 10 boxes. 10 × 100 = 1,000 pencils.", {"k": "grp", "n": 10, "as": "txt", "t": "100", "names": "1 box"}],
-    ["Make 3 stacks of 10 boxes. That is 30 boxes. Count the thousands.", {"k": "grp", "n": 3, "as": "txt", "t": "1,000", "names": "10 boxes"}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 100 pencils and 30 boxes.", {"k": "story", "nums": ["100 pencils", "30 boxes"], "q": "How many pencils does the school buy?"}],
-    ["Draw 30 equal parts, one for each box. Each part is 100 pencils.", {"k": "bar", "rows": [{"top": "30 boxes", "n": [30, 100, "100", "o"]}]}],
-    ["Make groups of 10 boxes. 10 boxes have 10 × 100 = 1,000 pencils.", {"k": "bar", "rows": [{"top": "30 boxes", "n": [30, 100, "100", "o"], "under": [[0, 9, "1,000"], [10, 19, "1,000"], [20, 29, "1,000"]]}]}],
-    ["So add the 3 groups of 1,000. Write how many pencils.", [{"k": "bar", "rows": [{"top": "30 boxes", "n": [30, 100, "100", "o"], "under": [[0, 9, "1,000"], [10, 19, "1,000"], [20, 29, "1,000"]]}]}, {"k": "eq", "rows": ["3 × 1,000 = ?"]}]]
-   ]
-  }
+  "answer": "400 boxes of 10 = 4,000 · 40 boxes of 100 = 4,000 · 4 boxes of 1,000 = 4,000. These are the only 3 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? boxes of 10 = 4,000"]}]], "write": [{"k": "eq", "rows": ["? boxes of 10 = 4,000"]}, {"k": "eq", "rows": ["400 boxes of 10 = 4,000"]}, {"k": "eq", "rows": ["400 boxes of 10 = 4,000"]}, {"k": "eq", "rows": ["400 boxes of 10 = 4,000", "40 boxes of 100 = 4,000", "4 boxes of 1,000 = 4,000"]}]}
  },
  "warm-2": {
   "goal": "We find: the perimeter of the square.",
@@ -521,6 +493,7 @@
   "answer": "48 ÷ 6 = 8."
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How many ones are as long as 1 ten?"},
   "goal": "We find: how many ones make 1 ten.",
   "steps": [
    "Put ones next to 1 ten.",
@@ -575,6 +548,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "10 tens make 100. Which place is that?"},
   "goal": "We find: the missing place.",
   "steps": [
    "From the right: O is ones and T is tens.",
@@ -629,5 +603,21 @@
     [{"k": "line", "lo": 435, "hi": 470, "step": 5, "fmt": "t", "jumps": [[435, 465, "30 min"], [465, 470, "5 min"]]}, {"k": "gk", "p": [["eq", "30 + 5 = {b:35} minutes", 34]]}]
    ]
   }
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "3,000 has 30 hundreds.",
+   "I need more than 30. Pick 35.",
+   "35 × 100 = 3,500.",
+   "So there are 35 hundreds in 3,500. There are other ways too."
+  ],
+  "why": "× 100 moves every digit 2 places left.",
+  "say": [
+   "10 hundreds make 1 thousand.",
+   "There are 35 hundreds in 3,500."
+  ],
+  "answer": "There are 35 hundreds in 3,500 · There are 31 hundreds in 3,100 · There are 38 hundreds in 3,800. Any number of hundreds from 31 to 39.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["There are ? hundreds in ?."]}]], "write": [{"k": "eq", "rows": ["There are ? hundreds in ?."]}, {"k": "eq", "rows": ["There are 35 hundreds in ?."]}, {"k": "eq", "rows": ["There are 35 hundreds in 3,500."]}, {"k": "eq", "rows": ["There are 35 hundreds in 3,500.", "There are 31 hundreds in 3,100.", "There are 38 hundreds in 3,800."]}]}
  }
 }

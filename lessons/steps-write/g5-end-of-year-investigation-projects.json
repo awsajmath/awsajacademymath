@@ -69,7 +69,7 @@
   }
  },
  "warm-3": {
-  "goal": "We find: 5,000 − 2,346 = .",
+  "goal": "We find: 5,000 − 2,346 = ?",
   "steps": [
    "Write 5,000 over 2,346. Ones: 0 − 6? No tens or hundreds.",
    "Exchange 1 thousand for 10 hundreds, then 1 hundred for 10 tens.",
@@ -88,7 +88,7 @@
   "answer": "5,000 − 2,346 = 2,654."
  },
  "warm-0": {
-  "goal": "We find: 25 × 4 = .",
+  "goal": "We find: 25 × 4 = ?",
   "steps": [
    "Write 25 with 4 under the ones.",
    "Ones: 5 × 4 = 20. Write 0, exchange 2 tens.",
@@ -104,24 +104,23 @@
   "answer": "25 × 4 = 100."
  },
  "exit-0": {
-  "goal": "We find: the volume of the box.",
+  "goal": "We find: the cost of the water, then the money left.",
   "steps": [
-   "Read the story two times.",
-   "Circle 3, 2 and 5.",
-   "1 layer is 3 by 2: 3 × 2 = 6 cubes.",
-   "There are 5 layers.",
-   "Multiply the cubes in 1 layer by 5: 6 × 5.",
-   "So 6 × 5 = 30. 3 × 2 × 5 = 30 cm³."
+   "30 waters. Each one costs QR 1.50.",
+   "30 × QR 1 = QR 30. 30 × QR 0.50 = QR 15.",
+   "30 + 15 = 45. The cost is QR 45.",
+   "The budget is QR 100. Take away the cost.",
+   "So 100 − 45 = 55. The cost is QR 45. QR 55 is left."
   ],
-  "why": "Length times width counts the cubes in 1 layer. Times the height counts the layers.",
+  "why": "First we find what we pay. Then we take it away from the budget.",
   "say": [
-   "Volume = length × width × height.",
-   "3 × 2 = 6.",
-   "6 × 5 = 30 cm³."
+   "30 × 1.50 = 45.",
+   "100 − 45 = 55.",
+   "QR 55 is left."
   ],
-  "answer": "The volume is 30 cm³.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "box", "l": 3, "w": 2, "h": 5, "labs": ["3 cm", "2 cm", "5 cm"]}, {"k": "story", "nums": ["3 cm long", "2 cm wide", "5 cm tall"], "q": "Find the volume."}, [{"k": "box", "l": 3, "w": 2, "h": 5, "cubes": true, "fill": 1}, {"k": "gk", "p": [["eq", "3 × 2 = 6", 38]]}], {"k": "box", "l": 3, "w": 2, "h": 5, "cubes": true, "fill": 5, "t": "5 layers of 6 cubes"}, [{"k": "box", "l": 3, "w": 2, "h": 5, "cubes": true, "fill": 5}, {"k": "gk", "p": [["eq", "6 × 5 = [?]", 38]]}], [{"k": "box", "l": 3, "w": 2, "h": 5, "cubes": true, "fill": 5, "labs": ["3 cm", "2 cm", "5 cm"]}, {"k": "gk", "p": [["eq", "6 × 5 = {b:30} cm³", 38]]}]]
+  "answer": "The cost is QR 45. QR 55 is left.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "tab", "rows": [["1 water", "QR 1.50"], ["30 waters", "?"]], "first": true}, {"k": "tab", "rows": [["1 water", "1", "0.50"], ["30 waters", "30", "15"]], "first": true, "head": ["", "QR 1", "QR 0.50"]}, {"k": "bar", "rows": [{"parts": [[30, "QR 30", "b"], [15, "QR 15", "g"]], "top": "QR 45"}]}, {"k": "bar", "rows": [{"parts": [[45, "QR 45", "o"], [55, "?", "w"]], "top": "QR 100"}]}, [{"k": "bar", "rows": [{"parts": [[45, "QR 45", "o"], [55, "QR 55", "g"]], "top": "QR 100"}]}, {"k": "gk", "p": [["eq", "100 − 45 = {b:55}", 36]]}]]
  },
  "warm-2": {
   "goal": "We find: the volume of the rectangular prism.",
@@ -209,69 +208,40 @@
   }
  },
  "ido-1": {
-  "goal": "We find: how many pizzas we can buy with QR 140.",
+  "goal": "We find: the fraction of the 24 students who chose basketball.",
   "steps": [
-   "1 pizza is QR 35. How many 35s are in 140?",
-   "2 pizzas: 35 + 35 = 70.",
-   "140 is 70 + 70. That is 2 groups of 2 pizzas.",
-   "So 140 ÷ 35 = 4. We can buy 4 pizzas."
+   "6 of the 24 students chose basketball.",
+   "How many equal parts of 6 make 24? Divide 24 by 6.",
+   "So 24 ÷ 6 = 4. Basketball is 1 of 4 equal parts. The fraction is 1/4."
   ],
-  "why": "We divide to find how many groups of 35 fit in 140.",
+  "why": "The whole is all 24 students. The fraction tells how much of the whole one sport is.",
   "say": [
-   "1 pizza is QR 35.",
-   "How many 35s in 140?",
-   "2 pizzas are QR 70."
+   "The whole is 24 students.",
+   "6 out of 24.",
+   "6 is one fourth of 24."
   ],
-  "answer": "We can buy 4 pizzas.",
-  "pic": {
-   "fp": "frk4qn",
-   "make": [
-    ["Take QR 140: 1 note of QR 100 and 4 notes of QR 10.", {"k": "money", "items": ["QR 100", "QR 10", "QR 10", "QR 10", "QR 10"]}],
-    ["Exchange the money for small notes: 12 notes of QR 10 and 4 notes of QR 5.", {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 5", "QR 5", "QR 5", "QR 5"]}],
-    ["Make a pile of QR 35 for 1 pizza: 10, 10, 10 and 5. Put the pile to the side.", [{"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 5"]}, {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 5", "QR 5", "QR 5"]}]],
-    ["Make a second pile of QR 35. Keep going until no money is left. Count the piles.", [{"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 5", "QR 10", "QR 10", "QR 10", "QR 5"]}, {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 5", "QR 5"]}]]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 140 and QR 35.", {"k": "story", "nums": ["QR 140 left", "1 pizza is QR 35"], "q": "How many pizzas can we buy?"}],
-    ["Draw a bar for QR 140. Cut off 35 for 1 pizza.", {"k": "bar", "rows": [{"top": "QR 140", "parts": [[35, "35", "o"], [105, "105", "w"]]}]}],
-    ["Cut off 35 again. 2 pizzas are QR 70.", {"k": "bar", "rows": [{"top": "QR 140", "parts": [[35, "35", "o"], [35, "35", "o"], [70, "70", "w"]]}]}],
-    ["QR 70 is left. That is the same as the first 70. How many more pizzas is that?", {"k": "bar", "rows": [{"top": "QR 140", "parts": [[35, "35", "o"], [35, "35", "o"], [70, "70", "w"]], "under": [[0, 1, "2 pizzas"], [2, 2, "?"]]}]}],
-    ["So write how many 35s are in 140.", [{"k": "bar", "rows": [{"top": "QR 140", "parts": [[35, "35", "o"], [35, "35", "o"], [70, "70", "w"]], "under": [[0, 1, "2 pizzas"], [2, 2, "?"]]}]}, {"k": "eq", "rows": ["140 ÷ 35 = ?"]}]]
-   ]
-  },
-  "fill": ["2", "4"]
+  "answer": "1/4 of the students chose basketball.",
+  "pic": {"fp": "16igwsz", "make": [["Take 24 counters. 1 counter is 1 student. Put them in rows of 6.", {"k": "arr", "r": 4, "c": 6, "as": "dot", "on": 0}], ["6 students chose basketball. Color 6 counters red.", {"k": "arr", "r": 4, "c": 6, "as": "dot", "on": 6}], ["Every row is the same. Count the rows. How many of the rows are red?", {"k": "arr", "r": 4, "c": 6, "as": "dot", "on": 6, "side": "?", "hr": [0]}]], "see": [["Look at the table. Find basketball. 6 students chose it.", {"k": "own", "marks": [["path", "M6,120 H422 V178 H6 Z", "y"]]}], ["Draw a bar for all the students. Add all 4 sports: 12 + 6 + 4 + 2 = ?", [{"k": "own", "marks": [["path", "M6,120 H422 V178 H6 Z", "y"]], "h": 190}, {"k": "bar", "rows": [{"parts": [[6, "Basketball 6", "g"], [12, "Football 12"], [4, "4", "p"], [2, "2", "w"]], "top": "? students"}]}]], ["12 + 6 + 4 + 2 = 24. The whole bar is 24 students.", [{"k": "own", "marks": [["path", "M6,120 H422 V178 H6 Z", "y"]], "h": 190}, {"k": "bar", "rows": [{"parts": [[6, "Basketball 6", "g"], [12, "Football 12"], [4, "4", "p"], [2, "2", "w"]], "top": "24 students"}]}]], ["Basketball is 6. Cut the bar of 24 into equal parts of 6.", [{"k": "own", "marks": [["path", "M6,120 H422 V178 H6 Z", "y"]], "h": 160, "crop": [0, 0, 428, 180]}, {"k": "bar", "rows": [{"top": "24 students", "n": [4, 6, "6", "g"], "shade": 1}]}]], ["So write 1 for the basketball part on top. Write the number of equal parts under it.", [{"k": "own", "marks": [["path", "M6,120 H422 V178 H6 Z", "y"]], "h": 160, "crop": [0, 0, 428, 180]}, {"k": "bar", "rows": [{"top": "24 students", "n": [4, 6, "6", "g"], "shade": 1, "under": [[0, 0, "?"]]}]}]]]},
+  "fill": [
+   "1/4"
+  ]
  },
  "ido-2": {
-  "goal": "We find: 2 different boxes with a volume of 24 cm³.",
+  "goal": "We decide: is there enough money, and how much is left?",
   "steps": [
-   "Volume = length × width × height.",
-   "Box 1: 1 layer is 3 × 2 = 6 cubes. We need 24 cubes: 24 ÷ 6 layers.",
-   "Box 2: 1 layer is 6 × 1 = 6 cubes. We need 24 cubes: 24 ÷ 6 layers.",
-   "So 3 × 2 × 4 = 24 and 6 × 1 × 4 = 24."
+   "Add the costs: 300 + 36 = 336.",
+   "336 is less than 350.",
+   "Take the costs away from all the money.",
+   "So circle Yes. 350 − 336 = 14. QR 14 is left."
   ],
-  "why": "Boxes with different sides can hold the same number of cubes.",
+  "why": "The money is enough when the total cost is not more than the budget.",
   "say": [
-   "Volume is length × width × height.",
-   "24 cubes fill each box."
+   "The total cost is QR 336.",
+   "336 is less than 350.",
+   "There is enough money."
   ],
-  "answer": "3 × 2 × 4 = 24 and 6 × 1 × 4 = 24.",
-  "pic": {
-   "fp": "1ueh8i2",
-   "make": [
-    ["Take 24 cubes. Each cube is 1 cm³.", {"k": "arr", "r": 2, "c": 12, "as": "cube", "top": "24 cubes"}],
-    ["Box 1: make a bottom layer 3 long and 2 wide. That is 6 cubes.", {"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true, "labs": ["3", "2", "1"]}],
-    ["Add more layers of 6 until all 24 cubes are used. Count the layers.", {"k": "box", "l": 3, "w": 2, "h": 4, "cubes": true, "labs": ["3", "2", "?"]}],
-    ["Box 2: take the cubes apart. Make a new bottom layer, 6 long and 1 wide. Build up again.", {"k": "box", "l": 6, "w": 1, "h": 4, "cubes": true, "labs": ["6", "1", "?"]}]
-   ],
-   "see": [
-    ["Volume = length × width × height. We need 3 numbers that multiply to 24.", {"k": "eq", "rows": ["_ × _ × _ = 24"]}],
-    ["Box 1: draw 1 layer. 3 × 2 = 6 cubes in a layer.", {"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true, "labs": ["3 cm", "2 cm", "1 cm"]}],
-    ["How many layers of 6 make 24? Draw all the layers.", {"k": "box", "l": 3, "w": 2, "h": 4, "cubes": true, "labs": ["3 cm", "2 cm", "?"]}],
-    ["Box 2: draw a different layer. 6 × 1 = 6 cubes. How many layers now?", {"k": "box", "l": 6, "w": 1, "h": 4, "cubes": true, "labs": ["6 cm", "1 cm", "?"]}],
-    ["So write the 3 numbers for each box.", {"k": "eq", "rows": ["3 × 2 × ? = 24", "6 × 1 × ? = 24"]}]
-   ]
-  },
-  "note": "Many answers are right: any 3 whole numbers that multiply to 24, such as 2 × 2 × 6 or 1 × 3 × 8. 2 × 3 × 4 and 4 × 3 × 2 are the same box turned around."
+  "answer": "Yes. QR 14 is left.",
+  "pic": {"fp": "vaj4ix", "make": [["Take QR 350: three QR 100 notes and one QR 50 note.", {"k": "money", "items": ["QR 50", "QR 100", "QR 100", "QR 100"]}], ["Pay QR 300 for the fence. Is there money left for the seeds?", {"k": "money", "items": ["QR 50", "QR 100", "QR 100", "QR 100"], "x": 3}], ["Exchange the QR 50 for smaller notes: 4 tens, 1 five and 5 ones.", {"k": "money", "items": ["QR 10", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 5", "QR 10", "QR 10", "QR 10"]}], ["Pay QR 36 for the seeds: 10 + 10 + 10 + 5 + 1 = 36. Count what is left.", {"k": "money", "items": ["QR 10", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 5", "QR 10", "QR 10", "QR 10"], "x": 5}]], "see": [["Read the story two times. Circle QR 350, QR 300 and QR 36.", {"k": "story", "nums": ["QR 350", "QR 300", "QR 36"], "q": "Is there enough money? How much is left?"}], ["Draw a bar for all the money: QR 350.", {"k": "bar", "rows": [{"top": "QR 350", "parts": [[350, "", "w"]]}]}], ["The fence takes QR 300 of it.", {"k": "bar", "rows": [{"top": "QR 350", "parts": [[300, "300 fence", "o"], [50, "", "w"]]}]}], ["The seeds take QR 36 more. 300 + 36 = 336. Does it fit in the bar?", {"k": "bar", "rows": [{"top": "QR 350", "parts": [[300, "300 fence", "o"], [36, "36", "g"], [14, "", "w"]], "under": [[0, 1, "336"]]}]}], ["So circle Yes or No. Subtract to find the part that is left.", [{"k": "bar", "rows": [{"top": "QR 350", "parts": [[300, "300 fence", "o"], [36, "36", "g"], [14, "", "w"]], "under": [[0, 1, "336"]]}]}, {"k": "eq", "rows": ["350 − 336 = ?"]}]]]}
  },
  "pre-2": {
   "goal": "We find: what fraction 6 is of 24.",
@@ -322,6 +292,7 @@
   "fill": ["15"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Which sport has the greatest number of students?"},
   "goal": "We decide: did most students choose swimming?",
   "steps": [
    "\"Most\" means the greatest number.",
@@ -413,36 +384,21 @@
   "fill": ["8"]
  },
  "youdo-5": {
-  "goal": "We decide: is there enough money, and how much is left?",
+  "goal": "We find: 2 different boxes with a volume of 24 cm³.",
   "steps": [
-   "Add the costs: 300 + 36 = 336.",
-   "336 is less than 350.",
-   "Take the costs away from all the money.",
-   "So circle Yes. 350 − 336 = 14. QR 14 is left."
+   "Volume = length × width × height.",
+   "Box 1: 1 layer is 3 × 2 = 6 cubes. We need 24 cubes: 24 ÷ 6 layers.",
+   "Box 2: 1 layer is 6 × 1 = 6 cubes. We need 24 cubes: 24 ÷ 6 layers.",
+   "So 3 × 2 × 4 = 24 and 6 × 1 × 4 = 24."
   ],
-  "why": "The money is enough when the total cost is not more than the budget.",
+  "why": "Boxes with different sides can hold the same number of cubes.",
   "say": [
-   "The total cost is QR 336.",
-   "336 is less than 350.",
-   "There is enough money."
+   "Volume is length × width × height.",
+   "24 cubes fill each box."
   ],
-  "answer": "Yes. QR 14 is left.",
-  "pic": {
-   "fp": "vaj4ix",
-   "make": [
-    ["Take QR 350: three QR 100 notes and one QR 50 note.", {"k": "money", "items": ["QR 50", "QR 100", "QR 100", "QR 100"]}],
-    ["Pay QR 300 for the fence. Is there money left for the seeds?", {"k": "money", "items": ["QR 50", "QR 100", "QR 100", "QR 100"], "x": 3}],
-    ["Exchange the QR 50 for smaller notes: 4 tens, 1 five and 5 ones.", {"k": "money", "items": ["QR 10", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 5", "QR 10", "QR 10", "QR 10"]}],
-    ["Pay QR 36 for the seeds: 10 + 10 + 10 + 5 + 1 = 36. Count what is left.", {"k": "money", "items": ["QR 10", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 5", "QR 10", "QR 10", "QR 10"], "x": 5}]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 350, QR 300 and QR 36.", {"k": "story", "nums": ["QR 350", "QR 300", "QR 36"], "q": "Is there enough money? How much is left?"}],
-    ["Draw a bar for all the money: QR 350.", {"k": "bar", "rows": [{"top": "QR 350", "parts": [[350, "", "w"]]}]}],
-    ["The fence takes QR 300 of it.", {"k": "bar", "rows": [{"top": "QR 350", "parts": [[300, "300 fence", "o"], [50, "", "w"]]}]}],
-    ["The seeds take QR 36 more. 300 + 36 = 336. Does it fit in the bar?", {"k": "bar", "rows": [{"top": "QR 350", "parts": [[300, "300 fence", "o"], [36, "36", "g"], [14, "", "w"]], "under": [[0, 1, "336"]]}]}],
-    ["So circle Yes or No. Subtract to find the part that is left.", [{"k": "bar", "rows": [{"top": "QR 350", "parts": [[300, "300 fence", "o"], [36, "36", "g"], [14, "", "w"]], "under": [[0, 1, "336"]]}]}, {"k": "eq", "rows": ["350 − 336 = ?"]}]]
-   ]
-  }
+  "answer": "3 × 2 × 4 = 24 and 6 × 1 × 4 = 24.",
+  "pic": {"fp": "1ueh8i2", "make": [["Take 24 cubes. Each cube is 1 cm³.", {"k": "arr", "r": 2, "c": 12, "as": "cube", "top": "24 cubes"}], ["Box 1: make a bottom layer 3 long and 2 wide. That is 6 cubes.", {"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true, "labs": ["3", "2", "1"]}], ["Add more layers of 6 until all 24 cubes are used. Count the layers.", {"k": "box", "l": 3, "w": 2, "h": 4, "cubes": true, "labs": ["3", "2", "?"]}], ["Box 2: take the cubes apart. Make a new bottom layer, 6 long and 1 wide. Build up again.", {"k": "box", "l": 6, "w": 1, "h": 4, "cubes": true, "labs": ["6", "1", "?"]}]], "see": [["Volume = length × width × height. We need 3 numbers that multiply to 24.", {"k": "eq", "rows": ["_ × _ × _ = 24"]}], ["Box 1: draw 1 layer. 3 × 2 = 6 cubes in a layer.", {"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true, "labs": ["3 cm", "2 cm", "1 cm"]}], ["How many layers of 6 make 24? Draw all the layers.", {"k": "box", "l": 3, "w": 2, "h": 4, "cubes": true, "labs": ["3 cm", "2 cm", "?"]}], ["Box 2: draw a different layer. 6 × 1 = 6 cubes. How many layers now?", {"k": "box", "l": 6, "w": 1, "h": 4, "cubes": true, "labs": ["6 cm", "1 cm", "?"]}], ["So write the 3 numbers for each box.", {"k": "eq", "rows": ["3 × 2 × ? = 24", "6 × 1 × ? = 24"]}]]},
+  "note": "Many answers are right: any 3 whole numbers that multiply to 24, such as 2 × 2 × 6 or 1 × 3 × 8. 2 × 3 × 4 and 4 × 3 × 2 are the same box turned around."
  },
  "youdo-6": {
   "goal": "We find: the fraction that chose apples.",
@@ -525,35 +481,25 @@
   "fill": ["1/2"]
  },
  "wedo-1": {
-  "goal": "We find: the fraction of the 24 students who chose basketball.",
+  "goal": "We find: how many pizzas we can buy with QR 140.",
   "steps": [
-   "6 of the 24 students chose basketball.",
-   "How many equal parts of 6 make 24? Divide 24 by 6.",
-   "So 24 ÷ 6 = 4. Basketball is 1 of 4 equal parts. The fraction is 1/4."
+   "1 pizza is QR 35. How many 35s are in 140?",
+   "2 pizzas: 35 + 35 = 70.",
+   "140 is 70 + 70. That is 2 groups of 2 pizzas.",
+   "So 140 ÷ 35 = 4. We can buy 4 pizzas."
   ],
-  "why": "The whole is all 24 students. The fraction tells how much of the whole one sport is.",
+  "why": "We divide to find how many groups of 35 fit in 140.",
   "say": [
-   "The whole is 24 students.",
-   "6 out of 24.",
-   "6 is one fourth of 24."
+   "1 pizza is QR 35.",
+   "How many 35s in 140?",
+   "2 pizzas are QR 70."
   ],
-  "answer": "1/4 of the students chose basketball.",
-  "pic": {
-   "fp": "16igwsz",
-   "make": [
-    ["Take 24 counters. 1 counter is 1 student. Put them in rows of 6.", {"k": "arr", "r": 4, "c": 6, "as": "dot", "on": 0}],
-    ["6 students chose basketball. Color 6 counters red.", {"k": "arr", "r": 4, "c": 6, "as": "dot", "on": 6}],
-    ["Every row is the same. Count the rows. How many of the rows are red?", {"k": "arr", "r": 4, "c": 6, "as": "dot", "on": 6, "side": "?", "hr": [0]}]
-   ],
-   "see": [
-    ["Look at the table. Find basketball. 6 students chose it.", {"k": "own", "marks": [["path", "M6,120 H422 V178 H6 Z", "y"]]}],
-    ["Draw a bar for all the students. Add all 4 sports: 12 + 6 + 4 + 2 = ?", [{"k": "own", "marks": [["path", "M6,120 H422 V178 H6 Z", "y"]], "h": 190}, {"k": "bar", "rows": [{"parts": [[6, "Basketball 6", "g"], [12, "Football 12"], [4, "4", "p"], [2, "2", "w"]], "top": "? students"}]}]],
-    ["12 + 6 + 4 + 2 = 24. The whole bar is 24 students.", [{"k": "own", "marks": [["path", "M6,120 H422 V178 H6 Z", "y"]], "h": 190}, {"k": "bar", "rows": [{"parts": [[6, "Basketball 6", "g"], [12, "Football 12"], [4, "4", "p"], [2, "2", "w"]], "top": "24 students"}]}]],
-    ["Basketball is 6. Cut the bar of 24 into equal parts of 6.", [{"k": "own", "marks": [["path", "M6,120 H422 V178 H6 Z", "y"]], "h": 160, "crop": [0, 0, 428, 180]}, {"k": "bar", "rows": [{"top": "24 students", "n": [4, 6, "6", "g"], "shade": 1}]}]],
-    ["So write 1 for the basketball part on top. Write the number of equal parts under it.", [{"k": "own", "marks": [["path", "M6,120 H422 V178 H6 Z", "y"]], "h": 160, "crop": [0, 0, 428, 180]}, {"k": "bar", "rows": [{"top": "24 students", "n": [4, 6, "6", "g"], "shade": 1, "under": [[0, 0, "?"]]}]}]]
-   ]
-  },
-  "fill": ["1/4"]
+  "answer": "We can buy 4 pizzas.",
+  "pic": {"fp": "frk4qn", "make": [["Take QR 140: 1 note of QR 100 and 4 notes of QR 10.", {"k": "money", "items": ["QR 100", "QR 10", "QR 10", "QR 10", "QR 10"]}], ["Exchange the money for small notes: 12 notes of QR 10 and 4 notes of QR 5.", {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 5", "QR 5", "QR 5", "QR 5"]}], ["Make a pile of QR 35 for 1 pizza: 10, 10, 10 and 5. Put the pile to the side.", [{"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 5"]}, {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 5", "QR 5", "QR 5"]}]], ["Make a second pile of QR 35. Keep going until no money is left. Count the piles.", [{"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 5", "QR 10", "QR 10", "QR 10", "QR 5"]}, {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 5", "QR 5"]}]]], "see": [["Read the story two times. Circle QR 140 and QR 35.", {"k": "story", "nums": ["QR 140 left", "1 pizza is QR 35"], "q": "How many pizzas can we buy?"}], ["Draw a bar for QR 140. Cut off 35 for 1 pizza.", {"k": "bar", "rows": [{"top": "QR 140", "parts": [[35, "35", "o"], [105, "105", "w"]]}]}], ["Cut off 35 again. 2 pizzas are QR 70.", {"k": "bar", "rows": [{"top": "QR 140", "parts": [[35, "35", "o"], [35, "35", "o"], [70, "70", "w"]]}]}], ["QR 70 is left. That is the same as the first 70. How many more pizzas is that?", {"k": "bar", "rows": [{"top": "QR 140", "parts": [[35, "35", "o"], [35, "35", "o"], [70, "70", "w"]], "under": [[0, 1, "2 pizzas"], [2, 2, "?"]]}]}], ["So write how many 35s are in 140.", [{"k": "bar", "rows": [{"top": "QR 140", "parts": [[35, "35", "o"], [35, "35", "o"], [70, "70", "w"]], "under": [[0, 1, "2 pizzas"], [2, 2, "?"]]}]}, {"k": "eq", "rows": ["140 ÷ 35 = ?"]}]]]},
+  "fill": [
+   "2",
+   "4"
+  ]
  },
  "wedo-3": {
   "goal": "We find: how much taller the tallest seedling is than the shortest.",
@@ -588,21 +534,58 @@
   "fill": ["3/4"]
  },
  "exit-1": {
-  "boxes": ["1/4"],
   "goal": "We find: the fraction that chose red.",
   "steps": [
-   "5 of the 20 students chose red. That is 5/20.",
-   "Put the 20 students in groups of 5: 20 ÷ 5 = 4 equal groups.",
-   "1 of the 4 groups chose red. Write it as a fraction.",
-   "So 5/20 = 1/4. 1/4 of the students chose red."
+   "4 of the 20 students chose red. That is 4/20.",
+   "Put the 20 students in groups of 4: 20 ÷ 4 = 5 equal groups.",
+   "1 of the 5 groups chose red. Write it as a fraction.",
+   "So 4/20 = 1/5. 1/5 of the students chose red."
   ],
-  "why": "5 goes into 20 four times, so 5 is one fourth of 20.",
+  "why": "4 goes into 20 five times, so 4 is one fifth of 20.",
   "say": [
-   "5 out of 20 is 5/20.",
-   "20 ÷ 5 = 4.",
-   "1/4 chose red."
+   "4 out of 20 is 4/20.",
+   "20 ÷ 4 = 5.",
+   "1/5 chose red."
   ],
-  "answer": "1/4 (5/20 = 1/4)",
-  "keep": [[{"k": "gk", "p": [["cu", [[5, "r"], [15, "b"]], {"per": 10}]]}, {"k": "gk", "p": [["t", "5 red out of 20 students", "k", 28]]}], [{"k": "gk", "p": [["grp", 4, 5, {"c": ["r", "b", "b", "b"], "k": "ring"}]]}, {"k": "gk", "p": [["eq", "20 ÷ 5 = 4 groups", 32]]}], [{"k": "gk", "p": [["grp", 4, 5, {"c": ["r", "b", "b", "b"], "k": "ring"}]]}, {"k": "gk", "p": [["eq", "5/20 = 1/?", 38]]}], [{"k": "gk", "p": [["grp", 4, 5, {"c": ["r", "b", "b", "b"], "k": "ring"}]]}, {"k": "gk", "p": [["eq", "5/20 = {b:1/4}", 38]]}]]
+  "answer": "1/5 (4/20 = 1/5)",
+  "pic": {"first": true, "see": []},
+  "keep": [[{"k": "gk", "p": [["cu", [[4, "r"], [16, "b"]], {"per": 10}]]}, {"k": "gk", "p": [["t", "4 red out of 20 students", "k", 28]]}], [{"k": "gk", "p": [["grp", 5, 4, {"c": ["r", "b", "b", "b", "b"], "k": "ring"}]]}, {"k": "gk", "p": [["eq", "20 ÷ 4 = 5 groups", 38]]}], [{"k": "gk", "p": [["grp", 5, 4, {"c": ["r", "b", "b", "b", "b"], "k": "ring"}]]}, {"k": "gk", "p": [["eq", "4/20 = 1/?", 38]]}], [{"k": "gk", "p": [["grp", 5, 4, {"c": ["r", "b", "b", "b", "b"], "k": "ring"}]]}, {"k": "gk", "p": [["eq", "4/20 = {b:1/5}", 38]]}]],
+  "boxes": [
+   "1/5"
+  ]
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Try 2 pizzas: 2 × 30 = 60.",
+   "200 − 60 = 140.",
+   "140 ÷ 20 = 7 cakes.",
+   "So 2 pizzas and 7 cakes cost QR 200. There are other ways too."
+  ],
+  "why": "The cost of the parts makes the total cost.",
+  "say": [
+   "Pick the pizzas.",
+   "Then see what is left for cakes.",
+   "2 pizzas + 7 cakes",
+   "= QR 200"
+  ],
+  "answer": "2 pizzas + 7 cakes = QR 200 · 4 pizzas + 4 cakes = QR 200 · 6 pizzas + 1 cake = QR 200. 3 pizzas do not work: QR 110 is left.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 pizzas + ? cakes = QR 200"]}]], "write": [{"k": "eq", "rows": ["2 pizzas + ? cakes = QR 200"]}, {"k": "eq", "rows": ["2 pizzas + ? cakes = QR 200"]}, {"k": "eq", "rows": ["2 pizzas + 7 cakes = QR 200"]}, {"k": "eq", "rows": ["2 pizzas + 7 cakes = QR 200", "4 pizzas + 4 cakes = QR 200", "6 pizzas + 1 cake = QR 200"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "36 ÷ 3 = 12, so length × width = 12.",
+   "4 × 3 = 12.",
+   "3 × 4 × 3 = 36.",
+   "So the box can be 4 cm long and 3 cm wide. There are other ways too."
+  ],
+  "why": "Each layer has the same number of cubes.",
+  "say": [
+   "Volume is height × length × width.",
+   "3 × 4 × 3 = 36"
+  ],
+  "answer": "3 × 4 × 3 = 36 · 3 × 6 × 2 = 36 · 3 × 12 × 1 = 36. Turned-around pairs, like 3 and 4, are the same box.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 × ? × 3 = 36"]}]], "write": [{"k": "eq", "rows": ["3 × ? × 3 = 36"]}, {"k": "eq", "rows": ["3 × 4 × 3 = 36"]}, {"k": "eq", "rows": ["3 × 4 × 3 = 36"]}, {"k": "eq", "rows": ["3 × 4 × 3 = 36", "3 × 6 × 2 = 36", "3 × 12 × 1 = 36"]}]}
  }
 }

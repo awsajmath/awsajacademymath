@@ -47,6 +47,12 @@
   "e72ab21ccf": "Give the first step: 56 to 60 is 4 is written. Student counts 60 to 100.",
   "6f3cc91db4": "Give the first step: 65 to 70 is 5 is written. Student counts 70 to 100.",
   "a8d607e637": "Give the first step: 15 to 20 is 5. Student counts 20 to 100.",
-  "8d67ce15ed": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "8d67ce15ed": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4bb35bdb01": "Prerequisite first: 3 + 7 = 10. Then 30 + 70 = 100.",
+  "5481de3320": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "6ec7ee9f1c": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "a184781173": "Do the cap first: 7 to 10. Then the pear.",
+  "5c79303f25": "Give the first jump: 45 to 50 is 5.",
+  "57e1fff69c": "Do the cap first with 10 counters. Give the first jump for the pear: 54 to 60."
  }
 }

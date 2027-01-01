@@ -1,0 +1,374 @@
+{
+ "id": "G5_Powers_of_10",
+ "module": "g5_powers_of_10",
+ "gap": "The Exit asks if × 10 × 10 is the same as × 20. No I Do shows × 10 twice. I Do 2 must also keep \"one-tenth the size of\".",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Find one-tenth of 37,480. Then: is 52 × 10 × 10 the same as 52 × 20?\", svg=shift(37480, C6, 1, down=True, lab=\"÷ 10\"), work=AN(fr(\"{B} is one-tenth the size of 37,480.\") + TF.replace(\"True\", \"Yes\").replace(\"False\", \"No\") + frs(\"52 × 10 × 10 = {B}\", \"52 × 20 = {B}\"), \"3,748\", \"5,200\", \"1,040\"), a=\"3,748. No: 5,200 and 1,040.\", notes=\"÷ 10: every digit moves 1 place right. × 10, then × 10 is × 100: 5,200. × 20 is only 1,040.\")",
+   "g": {
+    "intro": "In this problem we find one-tenth. Then we compare × 10 × 10 with × 20.",
+    "teach": "One-tenth the size: every digit moves 1 place right. × 10 twice is × 100, because 10 × 10 = 100.",
+    "how": [
+     "37,480 ÷ 10: 1 place right: 3,748.",
+     "52 × 10 = 520. × 10 again = 5,200.",
+     "52 × 20 = 1,040.",
+     "5,200 is not 1,040: circle No."
+    ],
+    "say": "One-tenth: 1 place right. / One-tenth of 37,480 / is [3,748]. | × 10, then × 10 / is × *100*. / 52 × 10 × 10 = [5,200].",
+    "tier": "Smaller: 5 × 10 × 10 = 500 and 5 × 20 = 100 first. Are they the same?",
+    "watch": "Circling Yes because 10 + 10 = 20. Response: “Multiply 10 by 10. What is 10 × 10?”",
+    "concrete": [
+     "Show 37,480 with digit cards on a chart. Slide every card 1 place right: 3,748.",
+     "Show 52 with counters. × 10: move every counter 1 place left. Do it again: 5,200.",
+     "Show 52 × 20 = 1,040. Compare."
+    ],
+    "visual": [
+     "Draw the chart. Write 52, 520, 5,200, one under the other.",
+     "Draw a jump of 1 place left each time."
+    ],
+    "words": "× 10 is 1 place left. × 10 again is 1 more place left. So how many places?",
+    "best": [
+     {
+      "k": "pvslide",
+      "n": "52",
+      "op": "×",
+      "by": 100,
+      "steps": true
+     },
+     {
+      "k": "pvslide",
+      "n": "37,480",
+      "op": "÷",
+      "by": 10,
+      "steps": true
+     },
+     {
+      "k": "pvchart",
+      "digits": 5200,
+      "show": "hidden",
+      "cols": [
+       "HTh",
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "× 10 moves the digits 1 place left. I do it 2 times. That is × 100.",
+    "ask": "Is × 10 × 10 the same as × 20?",
+    "right": "No. It is × 100: 5,200, not 1,040.",
+    "mistake": "Circles Yes: adds 10 + 10 = 20."
+   },
+   "steps": {
+    "goal": "We find: one-tenth of 37,480. Then we compare 52 × 10 × 10 with 52 × 20.",
+    "steps": [
+     "One-tenth the size means ÷ 10. Every digit moves 1 place right: 3,748.",
+     "52 × 10 = 520. Every digit moves 1 place left.",
+     "× 10 again: 520 × 10 = 5,200. That is 2 places left in all.",
+     "52 × 20: 52 × 2 = 104, and 104 × 10 = 1,040.",
+     "So 3,748 is one-tenth of 37,480. 5,200 and 1,040 are not the same: circle No."
+    ],
+    "why": "10 × 10 = 100, so × 10 twice is × 100, not × 20.",
+    "say": [
+     "÷ 10: 1 place right.",
+     "× 10 twice is × 100.",
+     "× 100 is not × 20."
+    ],
+    "answer": "3,748 is one-tenth the size of 37,480. No: 52 × 10 × 10 = 5,200 and 52 × 20 = 1,040.",
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "37,480",
+       [
+        "÷ 10",
+        "3,748"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "52",
+       [
+        "× 10",
+        "520"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "52",
+       [
+        "× 10",
+        "520"
+       ],
+       [
+        "× 10",
+        "5,200"
+       ]
+      ],
+      "move": [
+       1,
+       2
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "52",
+       [
+        "× 2",
+        "104"
+       ],
+       [
+        "× 10",
+        "1,040"
+       ]
+      ],
+      "move": [
+       1,
+       2
+      ]
+     },
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "52 × 10 × 10 = 5,200",
+        "52 × 20 = 1,040"
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "Yes",
+          [
+           "No",
+           "now"
+          ]
+         ],
+         {
+          "per": 4,
+          "z": 34
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "make": [
+      [
+       "Make 37,480 with digit cards. Slide every card 1 place right. What is the number?",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "rows": [
+         "37,480",
+         [
+          "÷ 10",
+          "????"
+         ]
+        ],
+        "move": [
+         0,
+         1
+        ]
+       }
+      ],
+      [
+       "Make 52. × 10: move every counter 1 place left. Do it again. How many places left in all?",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "T": 5,
+          "O": 2
+         },
+         {
+          "H": 5,
+          "T": 2
+         },
+         {
+          "Th": 5,
+          "H": 2
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "10 × 10 = 100, and 10 + 10 = 20. Are they the same?",
+       {
+        "k": "sq100",
+        "n": [
+         100,
+         20
+        ],
+        "names": [
+         "10 × 10",
+         "10 + 10"
+        ]
+       }
+      ],
+      [
+       "Write 52. Do × 10 two times. What is the number?",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "rows": [
+         "52",
+         [
+          "× 10",
+          "520"
+         ],
+         [
+          "× 10",
+          "????"
+         ]
+        ],
+        "move": [
+         1,
+         2
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "pv",
+       "cols": "TTh Th H T O",
+       "rows": [
+        "37,480",
+        [
+         "÷ 10",
+         "3,748"
+        ]
+       ],
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        "52",
+        [
+         "× 10",
+         "520"
+        ]
+       ],
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        "52",
+        [
+         "× 10",
+         "520"
+        ],
+        [
+         "× 10",
+         "5,200"
+        ]
+       ],
+       "move": [
+        1,
+        2
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        "52",
+        [
+         "× 2",
+         "104"
+        ],
+        [
+         "× 10",
+         "1,040"
+        ]
+       ],
+       "move": [
+        1,
+        2
+       ]
+      },
+      [
+       {
+        "k": "eq",
+        "rows": [
+         "52 × 10 × 10 = 5,200",
+         "52 × 20 = 1,040"
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "Yes",
+           [
+            "No",
+            "now"
+           ]
+          ],
+          {
+           "per": 4,
+           "z": 34
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "1 place value chart, digit cards, place value counters",
+   "show": {
+    "v": [
+     "3",
+     "7",
+     "4",
+     "8"
+    ],
+    "pick": [
+     1
+    ]
+   }
+  }
+ }
+}

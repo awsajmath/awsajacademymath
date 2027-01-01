@@ -1,0 +1,26 @@
+{
+ "5 boats. 8 people in each boat. How many people?": [
+  "هناك 5 قوارب. في كل قارب 8 أشخاص. كم عدد الأشخاص كلهم؟",
+  0,
+  15152,
+  "d241aa3e08"
+ ],
+ "9 tables. 8 children at each table. How many children?": [
+  "هناك 9 طاولات. حول كل طاولة 8 أطفال. كم عدد الأطفال كلهم؟",
+  15152,
+  15547,
+  "a96109a753"
+ ],
+ "Ali plants 8 rows of seeds. Each row has 4 seeds. How many seeds does Ali plant?": [
+  "يزرع علي 8 صفوف من البذور. في كل صف 4 بذور. كم بذرة يزرع علي؟",
+  30699,
+  18519,
+  "05b9189884"
+ ],
+ "Big boats hold 8 people. Small boats hold 4. 40 people fill the boats. Find 3 ways.": [
+  "يسع القارب الكبير 8 أشخاص. يسع القارب الصغير 4 أشخاص. يملأ 40 شخصا القوارب. أوجد 3 طرق.",
+  49218,
+  25721,
+  "e575807315"
+ ]
+}

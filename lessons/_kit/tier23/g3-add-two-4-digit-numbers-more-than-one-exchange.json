@@ -1,9 +1,9 @@
 {
  "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
  "lines": {
-  "c5ef1bd32e": "Give the fact: 7 × 6 = 42 is written. Student says 42 ÷ 6.",
+  "2f14c1e380": "Prerequisite first: mark 70, 75 and 80 on a line. Ask, is 74 before or after 75?",
+  "99ca2a0d8f": "Give the first step: 93 − 3 = 90 is written. Student does 90 − 5, then 85 − 40.",
   "a248a14a99": "Say it first: count in 5s to 60 together. Then ask, how many minutes in 1 hour?",
-  "810e20ba37": "Prerequisite first: 1 half or 1 fourth, which is greater? Then 2 fifths and 2 ninths.",
   "51192c7d2d": "Smaller: 51 + 26 first. Then 151 + 426.",
   "fb4f676c0f": "Say it first: count in tens to 100 on fingers. Count the fingers.",
   "d024769f1d": "Smaller: 12 tens first: 1 hundred and 2 tens. Then 16 tens.",
@@ -27,6 +27,9 @@
   "b3fd03592a": "Give the first step: ones 14 and tens 12 are written. Student finds ? + 1 + 1 = 3.",
   "f7ed879c52": "Fewer: check the ones only: 4 + 8 = 12. Then the tens.",
   "eff8360f74": "Partly done: the ones column is done (14, exchange 1 ten). Student does tens and hundreds.",
-  "ccc2093991": "Partly done: the ones column is done (12, exchange 1 ten). Student does tens and hundreds."
+  "ccc2093991": "Partly done: the ones column is done (12, exchange 1 ten). Student does tens and hundreds.",
+  "22d558e36d": "Prerequisite first: 4 + 5 + 1 = 10 tens is 1 hundred. Then 345 + 57.",
+  "e5efc89768": "Give the first number. The student finds the rest, then tries a different first number.",
+  "8a50117dce": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

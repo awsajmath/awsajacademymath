@@ -1,0 +1,11 @@
+{
+ "id": "G4_Efficient_division",
+ "module": "g4_efficient_division",
+ "gap": "The Exit asks students to use a fact (12 ÷ 4 = 3) to find 1,200 ÷ 4. No I Do uses a fact this way.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-5"
+  ]
+ ]
+}

@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 4, "2": "Which shape has 3 straight sides?"},
   "goal": "We find: which shape is the triangle.",
   "steps": [
    "Look at each shape.",
@@ -46,6 +47,7 @@
   "answer": "4 + 3 = 7."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "Count the apples. What numbers do you say?"},
   "goal": "We find: how many apples?",
   "steps": [
    "Touch each apple once.",
@@ -61,6 +63,7 @@
   "answer": "There are 7 apples."
  },
  "pre-1": {
+  "asks": {"n": 6, "5": "We counted 5 tens. What number is that?"},
   "goal": "We find: 5 tens = ?",
   "steps": [
    "Each ten is 10.",
@@ -76,6 +79,7 @@
   "answer": "5 tens is 50."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which is less: 4 or 6?"},
   "goal": "We find: the greater number, 34 or 36.",
   "steps": [
    "The tens are the same. Compare the ones: 4 and 6.",
@@ -91,6 +95,7 @@
   "answer": "36 is the greater number."
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Which is less: 4 tens or 7 tens?"},
   "goal": "We find: <, > or = for 40 and 70.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -107,6 +112,7 @@
   "answer": "40 < 70."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Which is greater: 5 tens or 4 tens?"},
   "goal": "We find: <, > or = for 55 and 44.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -123,6 +129,7 @@
   "answer": "55 > 44."
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "Which has fewer tens: 79 or 80?"},
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -139,6 +146,7 @@
   "answer": "79 < 80 and 100 > 93."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Which is less: 1 ten or 4 tens?"},
   "goal": "We find: <, > or = for 19 and 41.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -155,6 +163,7 @@
   "answer": "19 < 41."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Which has more tens: 75 or 68?"},
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -171,6 +180,7 @@
   "answer": "75 < 86 and 75 > 68."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Which is greater: 5 tens or 2 tens?"},
   "goal": "We decide: which one is true?",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -187,6 +197,7 @@
   "answer": "51 > 24 is true."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which is less: 3 tens or 6 tens?"},
   "goal": "We find: <, > or = for 30 and 60.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -203,6 +214,7 @@
   "answer": "30 < 60."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Which is less: 3 tens or 5 tens?"},
   "goal": "We find: <, > or = for 37 and 52.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -219,6 +231,7 @@
   "answer": "37 < 52."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Which is less: 2 tens or 6 tens?"},
   "goal": "We find: the greater number, 26 or 62.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -235,6 +248,7 @@
   "answer": "62 is the greater number."
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Which has fewer tens: 48 or 84?"},
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -251,6 +265,7 @@
   "answer": "48 < 84 and 90 > 89."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which has more tens: 43 or 34?"},
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -267,6 +282,7 @@
   "answer": "100 > 99 and 43 > 34."
  },
  "youdo-5": {
+  "asks": {"n": 6, "3": "Is 47 greater or less than 45?"},
   "goal": "We find: all the numbers greater than 45.",
   "steps": [
    "Line up each number under 45. Start at the left.",
@@ -285,6 +301,7 @@
   "answer": "54 and 47."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which is greater: 6 tens or 5 tens?"},
   "goal": "We find: <, > or = for 61 and 59.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -301,6 +318,7 @@
   "answer": "61 > 59."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Which is less: 1 ten or 4 tens?"},
   "goal": "We decide: is Tamim right that 19 > 41?",
   "steps": [
    "Tamim compared the ones. Compare the tens first.",
@@ -318,24 +336,30 @@
   "keep": [0, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"a": [0, 0, 0], "lab": "1 ten"}], ["b10", 0, 4, 0, {"a": [0, 0, 0], "lab": "4 tens"}], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"a": [0, 0, 0], "lab": "1 ten"}], ["b10", 0, 4, 0, {"a": [0, 0, 0], "lab": "4 tens"}], {"gap": 60}], ["eq", "1 ten < 4 tens", 32]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 9, {"a": [0, 0, 0], "lab": "19"}], ["b10", 0, 4, 1, {"a": [0, 0, 0], "lab": "41"}], {"gap": 60}], ["eq", "19 {b:<} 41", 38], ["opt", ["True", "False"], {}]]}]
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Which is less, 38 or 71?"},
   "goal": "We find: <, > or = for each pair.",
   "steps": [
-   "Compare the tens.",
-   "9 tens and 2 tens: 9 tens is more.",
-   "70 and 80: 7 tens is less than 8 tens.",
-   "So 9 tens > 2 tens and 70 < 80."
+   "Look at the tens first.",
+   "38 has 3 tens. 71 has 7 tens. 38 is less.",
+   "90 has 9 tens. 84 has 8 tens. 90 is greater.",
+   "So 38 < 71 and 90 > 84."
   ],
   "why": "In each pair, more tens is greater.",
   "say": [
-   "Compare the tens.",
-   "More tens is greater.",
-   "Then write the sign."
+   "I look at the tens first.",
+   "38 is less than 71.",
+   "90 is greater than 84."
   ],
-  "answer": "9 tens > 2 tens and 70 < 80.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [[{"k": "gk", "p": [["row", ["col", ["b10", 0, 9, 0], ["t", "9 tens", "k", 24]], ["col", ["b10", 0, 2, 0], ["t", "2 tens", "k", 24]], {"gap": 70}]]}, {"k": "gk", "p": [["row", ["col", ["b10", 0, 7, 0], ["t", "70", "k", 24]], ["col", ["b10", 0, 8, 0], ["t", "80", "k", 24]], {"gap": 70}]]}], {"k": "gk", "p": [["row", ["col", ["b10", 0, 9, 0], ["t", "9 tens", "k", 24]], ["col", ["b10", 0, 2, 0], ["t", "2 tens", "k", 24]], {"gap": 70}]]}, {"k": "gk", "p": [["row", ["col", ["b10", 0, 7, 0], ["t", "70: 7 tens", "k", 24]], ["col", ["b10", 0, 8, 0], ["t", "80: 8 tens", "k", 24]], {"gap": 70}]]}, {"k": "eq", "rows": ["9 tens > 2 tens", "70 < 80"], "size": 48}]
+  "answer": "38 < 71 and 90 > 84.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "8"], ["7", "1"]], {"hl": 0}]]}, {"k": "gk", "p": [["row", ["col", ["b10", 0, 3, 8], ["t", "38", "k", 24]], ["col", ["b10", 0, 7, 1], ["t", "71", "k", 24]], {"gap": 70}]]}, {"k": "gk", "p": [["row", ["col", ["b10", 0, 9, 0], ["t", "90", "k", 24]], ["col", ["b10", 0, 8, 4], ["t", "84", "k", 24]], {"gap": 70}]]}, {"k": "gk", "p": [["eq", "38 {b:<} 71", 50], ["eq", "90 {b:>} 84", 50]]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "<",
+   ">"
+  ]
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Which has more tens: 62 or 50?"},
   "goal": "We find: a number greater than 50 made with the cards 2 and 6.",
   "steps": [
    "With 2 and 6 we can make 26 or 62.",
@@ -368,6 +392,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 3, "2": "What numbers are between 48 and 61?"},
   "goal": "We find: a number greater than 48 and less than 61.",
   "steps": [
    "Find 48 and 61 on a number line.",
@@ -384,6 +409,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["nl", 45, 65, 1, {"j": [], "m": {"48": "r", "55": "b", "61": "r"}, "l": 5}], ["eq", "48 < {b:55} < 61", 38]]}]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which comes after: 8 or 3?"},
   "goal": "We decide: which is more, 8 or 3?",
   "steps": [
    "Count up: 3, 4, 5, 6, 7, 8.",
@@ -398,6 +424,7 @@
   "answer": "8 > 3."
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Which is less: 2 tens or 7 tens?"},
   "goal": "We decide: which one is true?",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -412,5 +439,22 @@
    "29 is less than 73."
   ],
   "answer": "29 < 73 is true."
+ },
+ "youdo-9": {
+  "asks": {"n": 4, "1": "What number of tens can we try?"},
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "65 has 6 tens.",
+   "Try 7 tens: 73.",
+   "7 tens is more than 6 tens.",
+   "So 73 > 65. There are other ways too."
+  ],
+  "why": "More tens make a greater number.",
+  "say": [
+   "Look at the tens first.",
+   "73 > 65"
+  ],
+  "answer": "73 > 65 · 93 > 65. 8 also works: 83 > 65. 6 does not: 63 < 65.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?3 > 65"]}]], "write": [{"k": "eq", "rows": ["?3 > 65"]}, {"k": "eq", "rows": ["73 > 65"]}, {"k": "eq", "rows": ["73 > 65"]}, {"k": "eq", "rows": ["73 > 65", "93 > 65"]}]}
  }
 }

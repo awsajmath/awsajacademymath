@@ -1,0 +1,661 @@
+{
+ "id": "G5_Multiplication_as_scaling",
+ "module": "g5_multiplication_as_scaling",
+ "gap": "The goal is greater or less. The Exit asked only a factor less than 1. No I Do shows a fraction greater than 1. We Do 4 asked students to multiply.",
+ "new": {
+  "ido-2": {
+   "item": "dict(prompt=\"Do not multiply. Write &lt;, &gt; or =.\", work=AN('<p class=\"big\">3/4 × 8 ' + __import__('lessons').SBOX + ' 8</p><p class=\"big\">3/2 × 8 ' + __import__('lessons').SBOX + ' 8</p>', \"&lt;\", \"&gt;\"), a=\"&lt; (3/4 is less than 1); &gt; (3/2 is greater than 1)\", notes=\"SAY: We do not multiply. 3/4 is less than 1, so 3/4 × 8 is less than 8. 2/2 is 1, so 3/2 is greater than 1 and 3/2 × 8 is greater than 8.\")",
+   "g": {
+    "intro": "We compare 2 products with 8. We do not multiply.",
+    "teach": "Compare the fraction with 1. Less than 1: the product is less. Greater than 1: the product is greater.",
+    "how": [
+     "3/4 is less than 1: 3/4 × 8 < 8.",
+     "3/2 is greater than 1 (2/2 is 1): 3/2 × 8 > 8.",
+     "Write the sign in each box."
+    ],
+    "say": "I compare the factor / with *1*. | 3 fourths is less than 1: / the product is [less]. | 3 halves is greater than 1: / the product is [greater].",
+    "tier": "Start with 1 × 8 = 8. Then ask: is 3/4 more or less than 1?",
+    "watch": "Writing > for both (thinks × makes more). Response: “Is 3/4 a whole? Do we get all of the 8?”",
+    "concrete": [
+     "Make a train of 8 cubes. Keep 3 of 4 parts: shorter than 8.",
+     "Make a train of 8. Add half of it again: longer than 8."
+    ],
+    "visual": [
+     "Draw a bar for 8.",
+     "Draw 3/4 of it: shorter. Draw 3/2 of it: longer."
+    ],
+    "words": "Look at the fraction first. Is it less than 1 or greater than 1?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 2,
+      "den": 4,
+      "labels": "all",
+      "marks": [
+       0.75,
+       1.5
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "start",
+        "value": 8
+       },
+       {
+        "label": "3/4 × 8",
+        "value": 6
+       }
+      ],
+      "diff": "?",
+      "unit": ""
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "start",
+        "value": 8
+       },
+       {
+        "label": "3/2 × 8",
+        "value": 12
+       }
+      ],
+      "diff": "?",
+      "unit": ""
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do not multiply. Compare the fraction with 1.",
+    "ask": "Is 3/2 less than 1 or greater than 1?",
+    "right": "3/4 × 8 < 8 · 3/2 × 8 > 8",
+    "mistake": "Writes > for both: thinks multiplying always makes more."
+   },
+   "steps": {
+    "goal": "We compare 3/4 × 8 and 3/2 × 8 with 8.",
+    "steps": [
+     "Compare each fraction with 1. 3/4 is less than 1. 3/2 is greater than 1.",
+     "3/4 × 8 is only a part of 8. It is less: 3/4 × 8 < 8.",
+     "3/2 × 8 is all of 8 and more. It is greater: 3/2 × 8 > 8.",
+     "So write < in the first box and > in the second box."
+    ],
+    "why": "Less than 1 whole of 8 is less than 8. More than 1 whole of 8 is more than 8.",
+    "say": [
+     "Compare the fraction with 1.",
+     "Less than 1: less.",
+     "Greater than 1: greater."
+    ],
+    "answer": "3/4 × 8 < 8 and 3/2 × 8 > 8.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 2,
+      "step": 0.25,
+      "lab": [
+       0,
+       1,
+       2
+      ],
+      "pts": [
+       [
+        0.75,
+        "3/4",
+        "o"
+       ],
+       [
+        1.5,
+        "3/2",
+        "b"
+       ]
+      ],
+      "ring": [
+       1
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "8",
+         "parts": [
+          [
+           8,
+           "8",
+           "y"
+          ]
+         ]
+        },
+        {
+         "lab": "3/4 × 8",
+         "parts": [
+          [
+           6,
+           "part of 8",
+           "o"
+          ],
+          [
+           2,
+           "",
+           "w",
+           "d"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "3/4 × 8 {b:<} 8",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "8",
+         "parts": [
+          [
+           8,
+           "8",
+           "y"
+          ]
+         ]
+        },
+        {
+         "lab": "3/2 × 8",
+         "parts": [
+          [
+           8,
+           "all of 8",
+           "b"
+          ],
+          [
+           4,
+           "more",
+           "b"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "3/2 × 8 {b:>} 8",
+         36
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "3/4 × 8 {b:<} 8",
+        40
+       ],
+       [
+        "eq",
+        "3/2 × 8 {b:>} 8",
+        40
+       ]
+      ]
+     }
+    ],
+    "boxes": [
+     "<",
+     ">"
+    ]
+   },
+   "materials": "12 connecting cubes",
+   "show": [
+    "<",
+    ">"
+   ]
+  },
+  "wedo-3": {
+   "item": "dict(prompt=\"A red rope is 6 m long. A blue rope is 4/3 as long. Do not multiply. Is the blue rope longer or shorter? Explain.\", svg=\"\", work=choices([\"longer\", \"shorter\"]), a=\"longer (4/3 is greater than 1)\", notes=\"ASK: Is 4/3 greater than 1 or less than 1? 3/3 is 1, so 4/3 is greater. The blue rope is longer. Partners say why.\")",
+   "g": {
+    "intro": "We decide if the blue rope is longer or shorter. We do not multiply.",
+    "teach": "4/3 is greater than 1, so 4/3 as long is longer.",
+    "how": [
+     "3/3 is 1 whole.",
+     "4/3 is 1/3 more than 1.",
+     "So the blue rope is longer than 6 m."
+    ],
+    "say": "3 thirds is 1 whole. / 4 thirds is [greater than 1]. | The blue rope / is [longer] / because 4 thirds is [greater than 1].",
+    "tier": "Ask first: 1/3 as long. Is that longer or shorter?",
+    "watch": "Circling shorter (“it is a fraction”). Response: “How many thirds make 1 whole?”",
+    "concrete": [
+     "Cut a red string. Fold it into 3 equal parts.",
+     "Make a blue string of 4 of these parts. Put them side by side."
+    ],
+    "visual": [
+     "Draw a red bar in 3 parts.",
+     "Draw a blue bar of 4 parts the same size."
+    ],
+    "words": "Is the fraction less than 1 or greater than 1?",
+    "best": [
+     {
+      "k": "fractionbar",
+      "den": 3,
+      "shaded": 4,
+      "bars": 2
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "start",
+        "value": 6
+       },
+       {
+        "label": "4/3 as long",
+        "value": 8
+       }
+      ],
+      "diff": "?",
+      "unit": ""
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 2,
+      "den": 3,
+      "labels": "all",
+      "marks": [
+       {
+        "at": "4/3",
+        "show": "?",
+        "answer": "4/3"
+       }
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do not multiply. Look at the fraction.",
+    "ask": "Is 4/3 less than 1 or greater than 1?",
+    "right": "longer (4/3 is greater than 1)",
+    "mistake": "Circles shorter: thinks every fraction is less than 1."
+   },
+   "steps": {
+    "goal": "We decide: is the blue rope longer or shorter?",
+    "steps": [
+     "Compare 4/3 with 1. 3/3 is 1 whole.",
+     "Draw the red rope: 3 equal parts are 3/3.",
+     "The blue rope is 4/3: 4 parts of the same size.",
+     "So 4/3 is greater than 1. The blue rope is longer."
+    ],
+    "why": "4/3 is all of the red rope and 1/3 more.",
+    "say": [
+     "3 thirds is 1 whole.",
+     "4 thirds is greater than 1.",
+     "The blue rope is longer."
+    ],
+    "answer": "Longer: 4/3 is greater than 1.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 2,
+      "step": 0.3333333333333333,
+      "lab": [
+       0,
+       1,
+       2
+      ],
+      "pts": [
+       [
+        1.3333333333333333,
+        "4/3",
+        "o"
+       ]
+      ],
+      "ring": [
+       1
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "red",
+        "n": [
+         3,
+         2,
+         "1/3",
+         "r"
+        ],
+        "top": "6 m"
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "red",
+        "n": [
+         3,
+         2,
+         "1/3",
+         "r"
+        ],
+        "top": "6 m"
+       },
+       {
+        "lab": "blue",
+        "n": [
+         4,
+         2,
+         "1/3",
+         "b"
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "red",
+         "n": [
+          3,
+          2,
+          "1/3",
+          "r"
+         ],
+         "top": "6 m"
+        },
+        {
+         "lab": "blue",
+         "n": [
+          4,
+          2,
+          "1/3",
+          "b"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "4/3 {b:>} 1",
+         36
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "red and blue string, scissors",
+   "pick": [
+    0
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Do not multiply. Write &lt;, &gt; or =.\", work=AN('<p class=\"big\">7/5 × 40 ' + __import__('lessons').SBOX + ' 40</p><p class=\"big\">3/5 × 40 ' + __import__('lessons').SBOX + ' 40</p>', \"&gt;\", \"&lt;\"), a=\"&gt; (7/5 is greater than 1); &lt; (3/5 is less than 1)\")",
+   "g": {
+    "intro": "We compare 2 products with 40. We do not multiply.",
+    "teach": "7/5 is greater than 1: the product is greater. 3/5 is less than 1: the product is less.",
+    "how": [
+     "5/5 is 1 whole.",
+     "7/5 is greater than 1: 7/5 × 40 > 40.",
+     "3/5 is less than 1: 3/5 × 40 < 40."
+    ],
+    "say": "I compare the factor / with *1*. | 7 fifths is [greater than 1]. / 7 fifths × 40 [>] 40. | 3 fifths is [less than 1]. / 3 fifths × 40 [<] 40.",
+    "tier": "Point to 1 on a number line. Is 7/5 before 1 or after 1?",
+    "watch": "Writing > for both. Response: “Is 3/5 a whole? Do we get all of the 40?”",
+    "concrete": [
+     "Make a bar of 5 equal parts for 40.",
+     "Show 7 parts: longer. Show 3 parts: shorter."
+    ],
+    "visual": [
+     "Draw a bar of 5 parts for 40.",
+     "Draw 7 parts, then 3 parts, under it."
+    ],
+    "words": "Compare the fraction with 1 first.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 2,
+      "den": 5,
+      "labels": "all",
+      "marks": [
+       0.6,
+       1.4
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "start",
+        "value": 40
+       },
+       {
+        "label": "7/5 × 40",
+        "value": 56
+       }
+      ],
+      "diff": "?",
+      "unit": ""
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "start",
+        "value": 40
+       },
+       {
+        "label": "3/5 × 40",
+        "value": 24
+       }
+      ],
+      "diff": "?",
+      "unit": ""
+     }
+    ]
+   },
+   "g3": {
+    "ask": "Is 7/5 more or less than 1? Is 3/5 more or less than 1?",
+    "right": "7/5 × 40 > 40 · 3/5 × 40 < 40",
+    "mistake": "Writes > for both: thinks multiplying always makes more."
+   },
+   "steps": {
+    "goal": "We compare 7/5 × 40 and 3/5 × 40 with 40.",
+    "steps": [
+     "Compare each fraction with 1. 7/5 is greater than 1. 3/5 is less than 1.",
+     "7/5 × 40 is all of 40 and more. It is greater: 7/5 × 40 > 40.",
+     "3/5 × 40 is only a part of 40. It is less: 3/5 × 40 < 40.",
+     "So write > in the first box and < in the second box."
+    ],
+    "why": "More than 1 whole of 40 is more than 40. Less than 1 whole of 40 is less than 40.",
+    "say": [
+     "Compare the fraction with 1.",
+     "7/5 is greater than 1.",
+     "3/5 is less than 1."
+    ],
+    "answer": "7/5 × 40 > 40 and 3/5 × 40 < 40.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 2,
+      "step": 0.2,
+      "lab": [
+       0,
+       1,
+       2
+      ],
+      "pts": [
+       [
+        1.4,
+        "7/5",
+        "b"
+       ],
+       [
+        0.6,
+        "3/5",
+        "o"
+       ]
+      ],
+      "ring": [
+       1
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "40",
+         "parts": [
+          [
+           40,
+           "40",
+           "y"
+          ]
+         ]
+        },
+        {
+         "lab": "7/5 × 40",
+         "parts": [
+          [
+           40,
+           "all of 40",
+           "b"
+          ],
+          [
+           16,
+           "more",
+           "b"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "7/5 × 40 {b:>} 40",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "40",
+         "parts": [
+          [
+           40,
+           "40",
+           "y"
+          ]
+         ]
+        },
+        {
+         "lab": "3/5 × 40",
+         "parts": [
+          [
+           24,
+           "part of 40",
+           "o"
+          ],
+          [
+           16,
+           "",
+           "w",
+           "d"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "3/5 × 40 {b:<} 40",
+         36
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "7/5 × 40 {b:>} 40",
+        40
+       ],
+       [
+        "eq",
+        "3/5 × 40 {b:<} 40",
+        40
+       ]
+      ]
+     }
+    ],
+    "boxes": [
+     ">",
+     "<"
+    ]
+   },
+   "line": "> and <: compares each fraction with 1. Does not multiply.",
+   "materials": "1 paper strip",
+   "show": [
+    ">",
+    "<"
+   ]
+  }
+ }
+}

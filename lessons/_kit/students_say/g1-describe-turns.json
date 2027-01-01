@@ -1,7 +1,7 @@
 {
  "slug": "g1-describe-turns",
  "scripts": {
-  "a160e14c31": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "a160e14c31": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15]. / 9 + 6 = [15].",
   "73a7c508a8": "The digit's place / gives its *value*. | 3 tens and 4 ones / is [34].",
   "90df32c7a9": "4 equal parts / are *fourths*. | 3 parts are shaded: / [3 fourths].",
   "82694f53fe": "Count in 5s / is *5 more* each time. | 5, 10, 15, / [20], [25].",
@@ -25,6 +25,12 @@
   "09a63e0a97": "A *half turn* / faces the opposite way. | Up turns to [down].",
   "7fad71b326": "*Clockwise* is / the way clock hands go. | 3 to 6: / right turns to [down]. / I circle [C].",
   "7bc2937eb7": "Turns the *other way* / can end the same. | A quarter clockwise / ends like a [three-quarter] turn / [counterclockwise].",
-  "96d05c42d5": "A *quarter turn* clockwise / faces right. | A quarter turn counterclockwise / faces left. / It is [False]."
+  "96d05c42d5": "A *quarter turn* clockwise / faces right. | A quarter turn counterclockwise / faces left. / It is [False].",
+  "21f9803df8": "A *half turn* / faces the opposite way. | Up turns to [down].",
+  "e9cd822349": "A quarter turn clockwise: / left turns to [up]. | A *half turn* / faces the *opposite* way. / Left turns to [right].",
+  "1523bfd971": "Use a pencil. / *Turn* it 2 times. | [half turn], then [half turn]",
+  "136fab8279": "A quarter *turn* can go 2 ways. | The arrow can end right or [left].",
+  "0b859d9280": "A *half turn* / faces the opposite way: / left turns to [right]. | Left to up: / a [quarter] turn / [clockwise].",
+  "0c746faeda": "How far? A [quarter] turn. | Which way? / The *other way* from clock hands: / [counterclockwise]."
  }
 }

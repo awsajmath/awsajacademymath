@@ -1,0 +1,82 @@
+{
+ "id": "G2_Measure_perimeter",
+ "module": "g2_measure_perimeter",
+ "gap": "The Exit gives the perimeter of a square and asks for one side. The I Do problems only go from the sides to the perimeter.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"All the sides of the square are equal. The perimeter is 40 m. How long is one side?\", svg=rect_lab(10, 10, \"? m\", None, None, None, ticks=[1, 1, 1, 1], maxh=140), work=AN(fr(\"{B} + {B} + {B} + {B} = 40\") + fr(\"One side is {B} m.\"), \"10\", \"10\", \"10\", \"10\", \"10\"), a=\"10 m (10 + 10 + 10 + 10 = 40)\", notes=\"THINK ALOUD: 40 m is all the way around. There are 4 equal sides. What number, 4 times, makes 40? 10, 20, 30, 40. One side is 10 m.\")",
+   "g": {
+    "intro": "In this problem we know the perimeter and find one side.",
+    "teach": "The perimeter is all 4 equal sides together. Share 40 m into 4 equal sides.",
+    "how": [
+     "All 4 sides together are 40 m.",
+     "The 4 sides are equal.",
+     "10 + 10 + 10 + 10 = 40. One side is 10 m."
+    ],
+    "say": "4 *equal sides* / make 40 m. | [10] + [10] + [10] + [10] / = 40. / One side is [10] m.",
+    "tier": "Smaller: a perimeter of 8 m first (2 + 2 + 2 + 2). Then 40 m.",
+    "watch": "Writing 40 m or 160 m. Response: “40 m is all 4 sides. How long is only one?”",
+    "concrete": [
+     "Put out 40 cubes for the perimeter.",
+     "Share them into 4 equal rows.",
+     "Each row is 10. Make a square with the rows."
+    ],
+    "visual": [
+     "Trace all the way around the square: 40 m.",
+     "Point to the marks: 4 equal sides.",
+     "Write the same number on each side. Add to check: 40."
+    ],
+    "words": "40 m is all 4 sides. I share it into 4.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 40,
+      "groups": 4,
+      "each": "?",
+      "answer": 10
+     },
+     {
+      "k": "countingstick",
+      "step": 10,
+      "ask": [
+       4
+      ],
+      "answer": 40
+     },
+     {
+      "k": "shapes2d",
+      "shape": "square",
+      "show": [
+       "sides"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "40 m is all 4 equal sides, so I share 40 into 4.",
+    "ask": "How long is one side?",
+    "right": "10 m, because 10 + 10 + 10 + 10 = 40",
+    "mistake": "Writes 40 m: gives the perimeter, not one side."
+   },
+   "steps": {
+    "goal": "We find: how long one side of the square is.",
+    "steps": [
+     "The perimeter is 40 m. That is all 4 sides.",
+     "The 4 sides are equal. Share 40 into 4 equal parts.",
+     "40 ÷ 4 = 10.",
+     "Check: 10 + 10 + 10 + 10 = 40.",
+     "So one side is 10 m."
+    ],
+    "why": "4 equal sides make the perimeter, so 1 side is 40 ÷ 4.",
+    "say": [
+     "4 equal sides make 40 m.",
+     "Share 40 into 4.",
+     "One side is 10 m."
+    ],
+    "answer": "One side is 10 m."
+   },
+   "materials": "40 cubes, 4 strips of paper of the same length"
+  }
+ }
+}

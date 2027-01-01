@@ -1,0 +1,225 @@
+{
+ "id": "G2_Multiplication_equal_groups",
+ "module": "g2_multiplication_equal_groups",
+ "gap": "The Exit asks students to make and draw equal groups from words, then find the total. The I Do only describes groups that are already drawn.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Make 5 equal groups of 2. Draw them. Then add.\", svg=rings(5, S=86), work=AN(frame(f'2 + 2 + 2 + 2 + 2 = {BOX}') + frame(f'There are {BOX} altogether.'), \"10\", \"10\"), a=\"2 in each circle. 2 + 2 + 2 + 2 + 2 = 10. 10 altogether\", notes=\"ASK: How many groups? (5 circles.) How many in each? (2.) DO: Draw 2 dots in each circle. SAY: One 2 for each group. Count in 2s: 2, 4, 6, 8, 10.\")",
+   "g": {
+    "intro": "In this problem we make 5 equal groups of 2.",
+    "teach": "The first number is how many groups. The second number is how many in each group.",
+    "how": [
+     "5 groups: 5 circles.",
+     "Draw 2 dots in each circle.",
+     "Count in 2s: 2, 4, 6, 8, 10."
+    ],
+    "say": "5 *equal groups*. / 2 in each group. | 2, 4, 6, 8, [10]. / There are [10] altogether.",
+    "tier": "Smaller: 2 groups of 2 first (4). Then make 5 groups.",
+    "watch": "Drawing 5 dots in each circle. Response: “5 is the groups. How many in each?”",
+    "concrete": [
+     "Put out 5 plates.",
+     "Put 2 counters on each plate.",
+     "Count in 2s: 10 counters."
+    ],
+    "visual": [
+     "Point to the 5 circles: 5 groups.",
+     "Draw 2 dots in each circle.",
+     "Write 2 under each circle. Add."
+    ],
+    "words": "5 groups. 2 in each. Every group is the same.",
+    "best": [
+     {
+      "k": "equalgroups",
+      "groups": 5,
+      "each": 2,
+      "total": 10
+     },
+     {
+      "k": "array",
+      "rows": 5,
+      "cols": 2
+     },
+     {
+      "k": "countingstick",
+      "step": 2,
+      "ask": [
+       5
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "5 is how many groups. 2 is how many in each group.",
+    "ask": "How many dots go in each circle?",
+    "right": "2 in each circle; 10 altogether",
+    "mistake": "Writes 5 + 2 = 7: adds the 2 numbers."
+   },
+   "steps": {
+    "goal": "We find: how many there are in 5 equal groups of 2.",
+    "steps": [
+     "Draw 5 circles for the 5 groups.",
+     "Draw 2 dots in each circle.",
+     "Write one 2 for each group: 2 + 2 + 2 + 2 + 2.",
+     "Count in 2s: 2, 4, 6, 8, ...",
+     "So 2 + 2 + 2 + 2 + 2 = 10. There are 10 altogether."
+    ],
+    "why": "5 groups of 2 is 2 + 2 + 2 + 2 + 2 = 10.",
+    "say": [
+     "5 equal groups of 2.",
+     "2, 4, 6, 8, 10.",
+     "10 altogether."
+    ],
+    "answer": "2 + 2 + 2 + 2 + 2 = 10. There are 10 altogether.",
+    "keep": [
+     {
+      "k": "grp",
+      "n": 5,
+      "each": 2,
+      "as": "dot",
+      "done": 0
+     },
+     {
+      "k": "grp",
+      "n": 5,
+      "each": 2,
+      "as": "dot"
+     },
+     {
+      "k": "grp",
+      "n": 5,
+      "each": 2,
+      "as": "dot",
+      "names": [
+       "2",
+       "2",
+       "2",
+       "2",
+       "2"
+      ]
+     },
+     {
+      "k": "grp",
+      "n": 5,
+      "each": 2,
+      "as": "dot",
+      "names": [
+       "2",
+       "4",
+       "6",
+       "8",
+       "?"
+      ]
+     },
+     [
+      {
+       "k": "grp",
+       "n": 5,
+       "each": 2,
+       "as": "dot",
+       "names": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 + 2 + 2 + 2 + 2 = 10"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Put out 5 plates. These are the 5 groups.",
+       {
+        "k": "grp",
+        "n": 5,
+        "each": 2,
+        "as": "dot",
+        "done": 0
+       }
+      ],
+      [
+       "Put 2 counters on the first plate. Do the same on each plate.",
+       {
+        "k": "grp",
+        "n": 5,
+        "each": 2,
+        "as": "dot",
+        "done": 2
+       }
+      ],
+      [
+       "Count all the counters in 2s: 2, 4, 6, 8, ?",
+       {
+        "k": "grp",
+        "n": 5,
+        "each": 2,
+        "as": "dot",
+        "names": [
+         "2",
+         "4",
+         "6",
+         "8",
+         "?"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Point to the 5 circles. 5 is how many groups.",
+       {
+        "k": "grp",
+        "n": 5,
+        "each": 2,
+        "as": "dot",
+        "done": 0
+       }
+      ],
+      [
+       "Draw 2 dots in each circle.",
+       {
+        "k": "grp",
+        "n": 5,
+        "each": 2,
+        "as": "dot"
+       }
+      ],
+      [
+       "So write one 2 for each group. Then add.",
+       [
+        {
+         "k": "grp",
+         "n": 5,
+         "each": 2,
+         "as": "dot",
+         "names": [
+          "2",
+          "2",
+          "2",
+          "2",
+          "2"
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "2 + 2 + 2 + 2 + 2 = ?"
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "materials": "5 paper plates, 10 counters"
+  }
+ }
+}

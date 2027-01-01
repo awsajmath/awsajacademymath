@@ -99,27 +99,23 @@
   "answer": "0.6 × 4 = 24 tenths = 2.4."
  },
  "ido-1": {
-  "goal": "We find: 2.4 × 3.",
+  "goal": "We find: 32.6 × 3 and 3.26 × 3, using 326 × 3 = 978.",
   "steps": [
-   "Write 2.4. Write 3 under the last digit.",
-   "Tenths: 4 × 3 = 12. Write 2. Exchange 10 tenths for 1 one.",
-   "Ones: 2 × 3 = 6. Add the 1 one: 7.",
-   "Put the point in the answer, under the other point.",
-   "So 2.4 × 3 = 7.2."
+   "We know 326 × 3 = 978.",
+   "32.6 is 10 times smaller than 326. The answer is 10 times smaller too: move each digit 1 place right.",
+   "3.26 is 100 times smaller than 326. The answer is 100 times smaller too: move each digit 2 places right.",
+   "So 32.6 × 3 = 97.8 and 3.26 × 3 = 9.78."
   ],
-  "why": "We multiply each place, and 10 tenths make 1 one.",
+  "why": "32.6 is 326 ÷ 10 and 3.26 is 326 ÷ 100, so the answers are 10 and 100 times smaller than 978.",
   "say": [
-   "I start with the tenths.",
-   "10 or more: I exchange.",
-   "2.4 × 3 = 7.2."
+   "32.6 is 10 times smaller.",
+   "32.6 × 3 = 97.8.",
+   "3.26 is 100 times smaller.",
+   "3.26 × 3 = 9.78."
   ],
-  "answer": "2.4 × 3 = 7.2.",
-  "keep": [
-   {"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "_._", "nopoint": true},
-   {"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "_.2", "nopoint": true, "hi": [-1], "carry": {"0": "1"}},
-   {"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "7.2", "nopoint": true, "hi": [0], "carry": {"0": "1"}},
-   {"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "7.2", "carry": {"0": "1"}},
-   [{"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "7.2", "carry": {"0": "1"}}, {"k": "eq", "rows": ["2.4 × 3 = 7.2"]}]]
+  "answer": "32.6 × 3 = 97.8 and 3.26 × 3 = 9.78.",
+  "ask": "326 × 3 = 978. Use it to work out 32.6 × 3 and 3.26 × 3. // 32.6 × 3 = [97.8], 3.26 × 3 = [9.78]",
+  "keep": [0, 1, 2, {"k": "eq", "rows": ["326 × 3 = 978", "32.6 × 3 = 97.8", "3.26 × 3 = 9.78"]}]
  },
  "wedo-0": {
   "goal": "We find: 0.6 × 7 and 0.06 × 7. We know 7 × 6 = 42.",
@@ -222,6 +218,7 @@
    [{"k": "col", "op": "×", "rows": ["3.2", "3"], "heads": true, "end": true, "ans": "9.6"}, {"k": "eq", "rows": ["3.2 × 3 = 9.6"]}]]
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "What is 6 tenths × 7? Is it 42 ones?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "0.08 × 3: 8 × 3 = 24 hundredths = 0.24. True.",
@@ -351,6 +348,7 @@
   }
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 3,762 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 7.",
@@ -369,7 +367,7 @@
   "answer": "3,762 rounds to 3,800."
  },
  "pre-0": {
-  "goal": "We find: 28 × 3 = .",
+  "goal": "We find: 28 × 3 = ?",
   "steps": [
    "Write 28 with 3 under the ones.",
    "Ones: 8 × 3 = 24. Write 4, exchange 2 tens.",
@@ -493,54 +491,56 @@
   "fill": ["120", "120"]
  },
  "youdo-7": {
-  "goal": "We find: the total mass.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "4 jars: 3.25 × 4 = 13. The jars are 13 kg.",
-   "The bag of rice is 2.5 kg more.",
-   "Add the jars and the rice.",
-   "So 13 + 2.5 = 15.5. The total mass is 15.5 kg."
+   "3 jars: 3.25 × 3 = 9.75 kg. Too small.",
+   "4 jars: 13 kg. 5 jars: 16.25 kg. 6 jars: 19.5 kg.",
+   "7 jars: 22.75 kg. Too much.",
+   "So there could be 4, 5 or 6 jars."
   ],
-  "why": "The total is 4 equal jars and 1 bag of rice.",
+  "why": "Every new jar adds 3.25 kg.",
   "say": [
-   "4 jars are 13 kg.",
-   "Add 2.5 kg of rice.",
-   "The total is 15.5 kg."
+   "Try a number of jars.",
+   "Then multiply.",
+   "There could be 4,",
+   "5 or 6 jars."
   ],
-  "answer": "The 4 jars are 13 kg and the total mass is 15.5 kg.",
-  "pic": {
-   "fp": "c2wun",
-   "make": [
-    ["Make 3.25 with counters, 4 times. These are the 4 jars.", {"k": "pv", "cols": "T O . t h", "cnt": [{"O": 3, "t": 2, "h": 5}, {"O": 3, "t": 2, "h": 5}, {"O": 3, "t": 2, "h": 5}, {"O": 3, "t": 2, "h": 5}]}],
-    ["Put them together. 12 ones, 8 tenths and 20 hundredths.", {"k": "pv", "cols": "T O . t h", "cnt": [{"O": 12, "t": 8, "h": 20}]}],
-    ["Exchange 20 hundredths for 2 tenths. Now 10 tenths make 1 one. The jars are 13 kg.", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 1, "O": 3}]}],
-    ["Put 2.5 under it for the bag of rice. Count all the counters.", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 1, "O": 3}, {"O": 2, "t": 5}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 3.25 kg, 4 jars and 2.5 kg.", {"k": "story", "nums": ["3.25 kg", "4 jars", "2.5 kg"], "q": "Find the total mass."}],
-    ["Draw 4 equal parts for the jars. Draw 1 more part for the rice.", {"k": "bar", "rows": [{"parts": [[3.25, "3.25", "o"], [3.25, "3.25", "o"], [3.25, "3.25", "o"], [3.25, "3.25", "o"], [2.5, "2.5", "g"]], "top": "?", "under": [[0, 3, "4 jars"], [4, 4, "rice"]]}]}],
-    ["Find the 4 jars. 12 + 0.8 + 0.2 = 13 kg.", {"k": "area", "w": [3, 0.9, 0.5], "h": [4], "wl": ["3", "0.2", "0.05"], "cells": [["12", "0.8", "0.20"]]}],
-    ["So add the rice to the jars. Write the total mass.", [{"k": "bar", "rows": [{"parts": [[13, "13", "o"], [2.5, "2.5", "g"]], "top": "?", "under": [[0, 0, "4 jars"], [1, 1, "rice"]]}]}, {"k": "eq", "rows": ["13 + 2.5 = ?"]}]]
-   ]
-  },
-  "fill": ["15.5", "15.5"]
+  "answer": "4, 5 or 6 jars: 13, 16.25 or 19.5 kg.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["There could be ? jars."]}]], "write": [{"k": "eq", "rows": ["There could be ? jars."]}, {"k": "eq", "rows": ["There could be ? jars."]}, {"k": "eq", "rows": ["There could be ? jars."]}, {"k": "eq", "rows": ["There could be 4 jars.", "There could be 5 jars.", "There could be 6 jars."]}]}
  },
  "youdo-8": {
-  "goal": "We find: 32.6 × 3 and 3.26 × 3, using 326 × 3 = 978.",
+  "goal": "We find: 2.4 × 3.",
   "steps": [
-   "We know 326 × 3 = 978.",
-   "32.6 is 10 times smaller than 326. The answer is 10 times smaller too: move each digit 1 place right.",
-   "3.26 is 100 times smaller than 326. The answer is 100 times smaller too: move each digit 2 places right.",
-   "So 32.6 × 3 = 97.8 and 3.26 × 3 = 9.78."
+   "Write 2.4. Write 3 under the last digit.",
+   "Tenths: 4 × 3 = 12. Write 2. Exchange 10 tenths for 1 one.",
+   "Ones: 2 × 3 = 6. Add the 1 one: 7.",
+   "Put the point in the answer, under the other point.",
+   "So 2.4 × 3 = 7.2."
   ],
-  "why": "32.6 is 326 ÷ 10 and 3.26 is 326 ÷ 100, so the answers are 10 and 100 times smaller than 978.",
+  "why": "We multiply each place, and 10 tenths make 1 one.",
   "say": [
-   "32.6 is 10 times smaller.",
-   "32.6 × 3 = 97.8.",
-   "3.26 is 100 times smaller.",
-   "3.26 × 3 = 9.78."
+   "I start with the tenths.",
+   "10 or more: I exchange.",
+   "2.4 × 3 = 7.2."
   ],
-  "answer": "32.6 × 3 = 97.8 and 3.26 × 3 = 9.78.",
-  "ask": "326 × 3 = 978. Use it to work out 32.6 × 3 and 3.26 × 3. // 32.6 × 3 = [97.8], 3.26 × 3 = [9.78]",
-  "keep": [0, 1, 2, {"k": "eq", "rows": ["326 × 3 = 978", "32.6 × 3 = 97.8", "3.26 × 3 = 9.78"]}]
+  "answer": "2.4 × 3 = 7.2.",
+  "keep": [{"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "_._", "nopoint": true}, {"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "_.2", "nopoint": true, "hi": [-1], "carry": {"0": "1"}}, {"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "7.2", "nopoint": true, "hi": [0], "carry": {"0": "1"}}, {"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "7.2", "carry": {"0": "1"}}, [{"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "7.2", "carry": {"0": "1"}}, {"k": "eq", "rows": ["2.4 × 3 = 7.2"]}]]
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Try 4 in the ones place and × 5.",
+   "4 × 5 = 20. This is greater than 10.",
+   "4.2 × 5 = 21.",
+   "So 4.2 × 5 = 21 works. There are other ways too."
+  ],
+  "why": "The ones make most of the product.",
+  "say": [
+   "Look at the ones first.",
+   "Will the product be greater than 10?",
+   "4.2 × 5 = 21"
+  ],
+  "answer": "4.2 × 5 = 21 · 5.2 × 4 = 20.8. Also 2.4 × 5 and 5.4 × 2. 2.5 × 4 is exactly 10.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4.? × 5 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4.? × 5 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["4.? × 5 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["4.? × 5 = 21"]}], [{"k": "own"}, {"k": "eq", "rows": ["4.2 × 5 = 21", "5.2 × 4 = 20.8"]}]]}
  }
 }

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Change 3/5 into tenths.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is 6/10 less than 7/10?",
    "look_for": {
-    "right": "6/10 < 7/10 , so 3/5 < 7/10",
-    "mistake": "Writing > because 5 < 10."
+    "right": "Hamad: 6/10 < 7/10 , so 3/5 < 7/10",
+    "mistake": "Sara: looks only at the denominators."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is 1/2 in eighths?",
    "look_for": {
     "right": "4/8 > 3/8 , so 1/2 > 3/8",
-    "mistake": "Item 2: writes 2/5 < 3/10: compares only the numerators 2 and 3."
+    "mistake": "Writes <: compares only the numerators 1 and 3."
    }
   },
   {
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Find a common multiple of 4, 8 and 12: 24.",
-   "ask": "What is your answer?",
+   "say": "Change all the fractions to twelfths.",
+   "ask": "How many twelfths are in 1 third?",
    "look_for": {
-    "right": "18/24 , 15/24 , 14/24 : 7/12 , 5/8 , 3/4",
-    "mistake": "Ordering by the denominators."
+    "right": "1/3 < 3/6 < 3/4 · 1/3 < 4/6 < 3/4 · 1/3 < 7/12 < 3/4. Also 5, 6 or 8 twelfths.",
+    "mistake": "Looks only at the numerators: 1, 2, 3."
    }
   },
   {
@@ -204,17 +204,17 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "Who eats more cake, Amir or Reem?",
    "look_for": {
-    "right": "1: 4/8 > 3/8 , so 1/2 > 3/8 · 2: 4/10 > 3/10 , so 2/5 > 3/10 · 3: 6/8 < 7/8 , so 3/4 < 7/8 · 4: 5/6 > 4/6 , so 5/6 > 2/3 · 5: 9/12 < 10/12 , so 3/4 < 5/6 · 6: 6/9 , 5/9 , 7/9 : 5/9 , 2/3 , 7/9 · 7: 25/30 > 24/30 . Amir eats more. · 8: 18/24 , 15/24 , 14/24 : 7/12 , 5/8 , 3/4",
+    "right": "1: 4/8 > 3/8 , so 1/2 > 3/8 · 2: 4/10 > 3/10 , so 2/5 > 3/10 · 3: 6/8 < 7/8 , so 3/4 < 7/8 · 4: 5/6 > 4/6 , so 5/6 > 2/3 · 5: 9/12 < 10/12, so 3/4 < 5/6 · 6: 6/9 , 5/9 , 7/9 : 5/9 , 2/3 , 7/9 · 7: 25/30 > 24/30 . Amir eats more. · 8: 1/3 < 3/6 < 3/4 · 1/3 < 4/6 < 3/4 · 1/3 < 7/12 < 3/4. Also 5, 6 or 8 twelfths.",
     "mistake": "Choosing Reem by comparing numerators."
    }
   },
   {
    "n": 24,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "Which is greater, 9/15 or 10/15?",
+   "ask": "Are the denominators the same yet?",
    "look_for": {
-    "right": "1: 9/15 < 10/15 , so 3/5 < 2/3 · 2: True (for example 3/5 > 2/5 )",
-    "mistake": "Writing 3/5 > 2/3 because 3 > 2."
+    "right": "1: 9/15 < 10/15, so 3/5 < 2/3 · 2: 2/5, 1/2, 7/10",
+    "mistake": "Writes 1/2, 2/5, 7/10 for 2: orders the numerators 1, 2, 7 and does not change the denominators."
    }
   },
   {
@@ -255,11 +255,11 @@
   },
   {
    "n": 29,
-   "say": "Change both distances to twentieths.",
-   "ask": "3 fourths is how many twentieths?",
+   "say": "Pick a denominator. Then compare with 3 fourths.",
+   "ask": "How many eighths are the same as 3 fourths?",
    "look_for": {
-    "right": "15/20 < 16/20. Ali runs farther.",
-    "mistake": "Says Noor: fourths are bigger parts, so thinks 3/4 is more."
+    "right": "3/4 < 5/6 < 1 · 3/4 < 7/8 < 1 · 3/4 < 4/5 < 1. Check: write both fractions with the same denominator.",
+    "mistake": "Writes 6 eighths, but that is equal to 3 fourths."
    }
   }
  ]

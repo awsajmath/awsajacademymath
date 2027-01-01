@@ -30,20 +30,30 @@
   "answer": "6 × 4 = 24."
  },
  "ido-0": {
-  "goal": "We find: how many dates are left. 3 bags of 5 dates. Sara eats 4.",
+  "boxes": [
+   "15",
+   "15",
+   "13",
+   "13",
+   "15"
+  ],
+  "goal": "We find: how many dates are left. Then we check.",
   "steps": [
-   "Find all the dates first: 3 bags of 5.",
-   "Count in 5s, 3 times: 5, 10, 15. 3 × 5 = 15.",
-   "Take away the 4 she eats: 15 − 4 = 11.",
-   "So 11 dates are left."
+   "Step 1: find all the dates. 3 × 5 = 15.",
+   "Step 2: she eats 2. 15 − 2 = 13.",
+   "Check: she eats some dates, so the answer must be less than 15.",
+   "So 13 is less than 15. It makes sense."
   ],
-  "why": "3 × 5 = 15 dates, and 15 − 4 = 11.",
+  "why": "When we take some away, there are fewer than at the start.",
   "say": [
-   "3 × 5 = 15.",
-   "15 − 4 = 11.",
-   "11 dates are left."
+   "3 × 5 = 15 at the start.",
+   "15 − 2 = 13 left.",
+   "13 is less than 15.",
+   "It makes sense."
   ],
-  "answer": "3 × 5 = 15. 15 − 4 = 11. 11 dates are left."
+  "answer": "13 dates are left. It makes sense.",
+  "keep": [[{"k": "bar", "rows": [{"n": [3, 5, "5", "o"], "top": "15"}]}, {"k": "eq", "rows": ["3 × 5 = 15"]}], [{"k": "own", "marks": [["x", 332, 58, 30, 50]], "h": 170}, {"k": "eq", "rows": ["15 − 2 = 13"]}], {"k": "bar", "rows": [{"lab": "start", "parts": [[15, "15", "o"]]}, {"lab": "left", "parts": [[13, "13", "b"]]}]}, [{"k": "bar", "rows": [{"lab": "start", "parts": [[15, "15", "o"]]}, {"lab": "left", "parts": [[13, "13", "b"]]}]}, {"k": "gk", "p": [["opt", [["makes sense", "now"], "does not make sense"], {"per": 2}]]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: how many chairs have a student. 4 rows of 6 chairs. 5 are empty.",
@@ -127,7 +137,7 @@
   "answer": "27 ÷ 3 = 9. 9 + 2 = 11 books."
  },
  "pre-1": {
-  "goal": "We find: 35 − 12 = .",
+  "goal": "We find: 35 − 12 = ?",
   "steps": [
    "Write 35 and 12 in columns, ones under ones.",
    "Ones: 5 − 2 = 3.",
@@ -339,168 +349,31 @@
   ]
  },
  "exit-1": {
-  "goal": "We find: 2 × QR 7, then what is left of QR 30.",
+  "boxes": [
+   "45"
+  ],
+  "goal": "We decide: does 51 pens left make sense?",
   "steps": [
-   "Draw a bar model. The whole is QR 30, Huda's money.",
-   "Find the money spent: 2 × QR 7 = QR 14.",
-   "Count up. Jump from QR 14 to QR 20: QR 6.",
-   "Jump from QR 20 to QR 30: QR 10.",
-   "So QR 6 + QR 10 = QR 16. Huda has QR 16 left."
+   "Find the pens at the start: 5 × 9 = 45.",
+   "6 pens are used. So fewer than 45 are left.",
+   "51 is more than 45.",
+   "So it does not make sense."
   ],
-  "why": "First we find the money spent. Then we count up to the money at the start.",
+  "why": "When we use some pens, there are fewer than at the start. 45 − 6 = 39 are left.",
   "say": [
-   "2 pens cost QR 14.",
-   "Count up to QR 30.",
-   "QR 16 is left."
+   "5 × 9 = 45 at the start.",
+   "51 is more than 45.",
+   "It does not make sense."
   ],
-  "answer": "QR 16",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
-  "keep": [
-   {
-    "k": "bar",
-    "rows": [
-     {
-      "lab": "Money",
-      "parts": [
-       [
-        30,
-        "QR 30",
-        "y"
-       ]
-      ]
-     }
-    ]
-   },
-   {
-    "k": "bar",
-    "rows": [
-     {
-      "lab": "Money",
-      "parts": [
-       [
-        30,
-        "QR 30",
-        "y"
-       ]
-      ]
-     },
-     {
-      "lab": "Pens",
-      "parts": [
-       [
-        7,
-        "QR 7",
-        "r"
-       ],
-       [
-        7,
-        "QR 7",
-        "r"
-       ],
-       [
-        16,
-        "?",
-        "b",
-        "d"
-       ]
-      ],
-      "under": [
-       [
-        0,
-        1,
-        "QR 14"
-       ]
-      ]
-     }
-    ]
-   },
-   {
-    "k": "open",
-    "stops": [
-     "QR 14",
-     "QR 20",
-     "QR 30"
-    ],
-    "jumps": [
-     [
-      0,
-      1,
-      "QR 6"
-     ]
-    ],
-    "at": [
-     0,
-     6,
-     16
-    ]
-   },
-   {
-    "k": "open",
-    "stops": [
-     "QR 14",
-     "QR 20",
-     "QR 30"
-    ],
-    "jumps": [
-     [
-      0,
-      1,
-      "QR 6"
-     ],
-     [
-      1,
-      2,
-      "QR 10"
-     ]
-    ],
-    "at": [
-     0,
-     6,
-     16
-    ]
-   },
-   [
-    {
-     "k": "open",
-     "stops": [
-      "QR 14",
-      "QR 20",
-      "QR 30"
-     ],
-     "jumps": [
-      [
-       0,
-       1,
-       "QR 6"
-      ],
-      [
-       1,
-       2,
-       "QR 10"
-      ]
-     ],
-     "at": [
-      0,
-      6,
-      16
-     ],
-     "h": 150
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "6 + 10 = 16"
-     ],
-     "h": 60
-    }
-   ]
-  ]
+  "answer": "It does not make sense. There were 45 pens at the start.",
+  "keep": [[{"k": "bar", "rows": [{"n": [5, 9, "9", "o"], "top": "45"}]}, {"k": "eq", "rows": ["5 × 9 = 45"]}], {"k": "bar", "rows": [{"parts": [[39, "?", "b"], [6, "6", "o", "x"]], "top": "45"}]}, {"k": "bar", "rows": [{"lab": "start", "parts": [[45, "45", "o"]]}, {"lab": "Ali", "parts": [[51, "51", "r"]]}]}, [{"k": "bar", "rows": [{"lab": "start", "parts": [[45, "45", "o"]]}, {"lab": "Ali", "parts": [[51, "51", "r"]]}]}, {"k": "gk", "p": [["opt", ["makes sense", ["does not make sense", "now"]], {"per": 2}]]}]],
+  "pic": {"first": true, "see": []}
  },
  "warm-3": {
   "goal": "We find: 58 + 36 = ?",
   "steps": [
-   "Add the tens: 50 + 30 = 80.",
    "Add the ones: 8 + 6 = 14.",
+   "Add the tens: 50 + 30 = 80.",
    "Put them together: 80 + 14.",
    "So 58 + 36 = 94."
   ],
@@ -530,73 +403,24 @@
         "6"
        ],
        [
-        "8",
-        "0"
-       ],
-       [
-        "",
-        ""
-       ],
-       [
-        "",
-        ""
-       ]
-      ],
-      {
-       "names": [
-        "58",
-        "+ 36",
-        "tens",
-        "ones",
-        "total"
-       ],
-       "hl": 0
-      }
-     ],
-     [
-      "eq",
-      "50 + 30 = {b:80}",
-      34
-     ]
-    ]
-   },
-   {
-    "k": "gk",
-    "p": [
-     [
-      "pv",
-      [
-       "Tens",
-       "Ones"
-      ],
-      [
-       [
-        "5",
-        "8"
-       ],
-       [
-        "3",
-        "6"
-       ],
-       [
-        "8",
-        "0"
-       ],
-       [
         "1",
         "4"
        ],
        [
         "",
         ""
+       ],
+       [
+        "",
+        ""
        ]
       ],
       {
        "names": [
         "58",
         "+ 36",
-        "tens",
         "ones",
+        "tens",
         "total"
        ],
        "hl": 1
@@ -628,12 +452,61 @@
         "6"
        ],
        [
+        "1",
+        "4"
+       ],
+       [
         "8",
         "0"
        ],
        [
+        "",
+        ""
+       ]
+      ],
+      {
+       "names": [
+        "58",
+        "+ 36",
+        "ones",
+        "tens",
+        "total"
+       ],
+       "hl": 0
+      }
+     ],
+     [
+      "eq",
+      "50 + 30 = {b:80}",
+      34
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "pv",
+      [
+       "Tens",
+       "Ones"
+      ],
+      [
+       [
+        "5",
+        "8"
+       ],
+       [
+        "3",
+        "6"
+       ],
+       [
         "1",
         "4"
+       ],
+       [
+        "8",
+        "0"
        ],
        [
         "?",
@@ -644,8 +517,8 @@
        "names": [
         "58",
         "+ 36",
-        "tens",
         "ones",
+        "tens",
         "total"
        ]
       }
@@ -676,12 +549,12 @@
         "6"
        ],
        [
-        "8",
-        "0"
-       ],
-       [
         "1",
         "4"
+       ],
+       [
+        "8",
+        "0"
        ],
        [
         "9",
@@ -692,8 +565,8 @@
        "names": [
         "58",
         "+ 36",
-        "tens",
         "ones",
+        "tens",
         "total"
        ]
       }
@@ -708,99 +581,18 @@
   ]
  },
  "warm-2": {
-  "goal": "We find: what fraction of the bar is shaded.",
+  "goal": "We find: 40 ÷ 5 = ?",
   "steps": [
-   "The bar has 2 equal parts. The bottom number is 2.",
-   "Count the shaded parts for the top number.",
-   "So 1 of the 2 parts is shaded. The fraction is 1/2."
+   "Count up in 5s to 40: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "Count the jumps: 8.",
+   "So 40 ÷ 5 = 8."
   ],
-  "why": "The bottom number is all the equal parts. The top number is the shaded parts.",
+  "why": "8 × 5 = 40.",
   "say": [
-   "2 equal parts.",
-   "1 part is shaded.",
-   "One half."
+   "How many 5s in 40?",
+   "40 ÷ 5 = 8."
   ],
-  "answer": "1/2",
-  "pic": {
-   "fp": "161aq8x",
-   "see": [
-    [
-     "Look at the bar. It is cut into equal parts.",
-     {
-      "k": "own"
-     }
-    ],
-    [
-     "Count all the parts, blue and white. How many? This number goes at the bottom.",
-     [
-      {
-       "k": "own",
-       "marks": [
-        [
-         "path",
-         "M6 6 h200 v64 h-200 Z",
-         "r"
-        ]
-       ],
-       "h": 170
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "?/?"
-       ]
-      }
-     ]
-    ],
-    [
-     "There are 2 equal parts. Write 2 at the bottom.",
-     [
-      {
-       "k": "own",
-       "marks": [
-        [
-         "path",
-         "M6 6 h200 v64 h-200 Z",
-         "r"
-        ]
-       ],
-       "h": 170
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "?/2"
-       ]
-      }
-     ]
-    ],
-    [
-     "So count only the blue parts. Write this number at the top.",
-     [
-      {
-       "k": "own",
-       "marks": [
-        [
-         "path",
-         "M6 6 h100 v64 h-100 Z",
-         "r"
-        ]
-       ],
-       "h": 170
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "?/2"
-       ]
-      }
-     ]
-    ]
-   ]
-  },
-  "fill": [
-   "1"
-  ]
+  "answer": "40 ÷ 5 = 8."
  },
  "pre-2": {
   "goal": "We find: the missing part of the bar.",
@@ -826,7 +618,7 @@
      }
     ],
     [
-     "Take away the 12 from the whole. First take away 10. 20 − 10 = ?",
+     "Take away the 12 from the whole. First take away 2. 20 − 2 = ?",
      [
       {
        "k": "own",
@@ -851,18 +643,18 @@
        "jumps": [
         [
          20,
-         10,
-         "− 10"
+         18,
+         "− 2"
         ]
        ],
        "ask": [
-        10
+        18
        ]
       }
      ]
     ],
     [
-     "20 − 10 = 10. We need to take away 2 more.",
+     "20 − 2 = 18. We need to take away 10 more.",
      [
       {
        "k": "own",
@@ -882,21 +674,21 @@
        "step": 1,
        "lab": [
         0,
-        10,
+        18,
         20
        ],
        "jumps": [
         [
          20,
-         10,
-         "− 10"
+         18,
+         "− 2"
         ]
        ]
       }
      ]
     ],
     [
-     "So take away 2 more. Write the number for the ? part.",
+     "So take away 10 more. Write the number for the ? part.",
      [
       {
        "k": "own",
@@ -916,19 +708,19 @@
        "step": 1,
        "lab": [
         0,
-        10,
+        18,
         20
        ],
        "jumps": [
         [
          20,
-         10,
-         "− 10"
+         18,
+         "− 2"
         ],
         [
-         10,
+         18,
          8,
-         "− 2"
+         "− 10"
         ]
        ],
        "ask": [
@@ -966,12 +758,12 @@
       "jumps": [
        [
         20,
-        10,
-        "− 10"
+        18,
+        "− 2"
        ]
       ],
       "ask": [
-       10
+       18
       ]
      }
     ],
@@ -1022,19 +814,19 @@
       "lab": [
        0,
        8,
-       10,
+       18,
        20
       ],
       "jumps": [
        [
         20,
-        10,
-        "− 10"
+        18,
+        "− 2"
        ],
        [
-        10,
+        18,
         8,
-        "− 2"
+        "− 10"
        ]
       ],
       "pts": [
@@ -2426,234 +2218,21 @@
   }
  },
  "youdo-4": {
-  "goal": "We find: which bar matches, and how many stickers Fatima has.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "The story has 3 groups of 6 and 5 more.",
-   "Bar A has three 6s and one 5. Bar B has only one 6.",
-   "3 × 6 = 18. The packs have 18 stickers.",
-   "So circle A. 18 + 5 = 23. Fatima has 23 stickers."
+   "1 toy: 40 − 6 = 34. That works.",
+   "4 toys: 4 × 6 = 24. 40 − 24 = 16. That works.",
+   "5 toys: 5 × 6 = 30. 40 − 30 = 10. That is not more than 10.",
+   "So Noor can buy 1, 2, 3 or 4 toys."
   ],
-  "why": "The bar must show every part of the story: 3 equal groups and 5 more.",
+  "why": "First multiply. Then subtract.",
   "say": [
-   "3 groups of 6 is 18.",
-   "5 more is 23.",
-   "Bar A matches."
+   "She can spend less than QR 30.",
+   "Noor can buy 1,",
+   "2, 3 or 4 toys."
   ],
-  "answer": "A. 3 × 6 = 18. 18 + 5 = 23 stickers.",
-  "pic": {
-   "fp": "1lne6dx",
-   "make": [
-    [
-     "Make 3 rows of 6 cubes. Each row is 1 pack of stickers.",
-     {
-      "k": "arr",
-      "r": 3,
-      "c": 6,
-      "as": "cube"
-     }
-    ],
-    [
-     "How many cubes are in the 3 rows?",
-     {
-      "k": "arr",
-      "r": 3,
-      "c": 6,
-      "as": "cube",
-      "top": "6",
-      "side": "3 packs"
-     }
-    ],
-    [
-     "There are 18 cubes. Now put out 5 more cubes.",
-     [
-      {
-       "k": "arr",
-       "r": 3,
-       "c": 6,
-       "as": "cube",
-       "top": "18"
-      },
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 5,
-       "as": "cube",
-       "top": "5 more"
-      }
-     ]
-    ],
-    [
-     "Count on 5 from 18. How many cubes in all?",
-     [
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 5,
-       "as": "cube",
-       "top": "5 more cubes"
-      },
-      {
-       "k": "line",
-       "lo": 16,
-       "hi": 26,
-       "step": 1,
-       "lab": [
-        18,
-        19,
-        20
-       ],
-       "jumps": [
-        [
-         18,
-         19,
-         ""
-        ],
-        [
-         19,
-         20,
-         ""
-        ]
-       ]
-      }
-     ]
-    ]
-   ],
-   "see": [
-    [
-     "Read the story two times. Circle 3, 6 and 5. Look at bars A and B.",
-     {
-      "k": "own"
-     }
-    ],
-    [
-     "Fatima has 3 packs of 6. How many 6s must the bar have?",
-     [
-      {
-       "k": "own",
-       "h": 220
-      },
-      {
-       "k": "grp",
-       "n": 3,
-       "each": 6,
-       "as": "star",
-       "names": "6"
-      }
-     ]
-    ],
-    [
-     "It must have three 6s and one 5. Count the 6s in bar A and in bar B.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "path",
-        "M10 54 h180 v56 h-180 Z",
-        "r"
-       ],
-       [
-        "path",
-        "M70 216 h60 v56 h-60 Z",
-        "r"
-       ],
-       [
-        "t",
-        222,
-        142,
-        "?",
-        "r",
-        26
-       ],
-       [
-        "t",
-        222,
-        245,
-        "?",
-        "r",
-        26
-       ]
-      ]
-     }
-    ],
-    [
-     "Now solve. First find the 3 packs. 3 × 6 = ?",
-     [
-      {
-       "k": "own",
-       "h": 170
-      },
-      {
-       "k": "grp",
-       "n": 3,
-       "each": 6,
-       "as": "star",
-       "names": "6"
-      }
-     ]
-    ],
-    [
-     "3 × 6 = 18. The packs have 18 stickers.",
-     [
-      {
-       "k": "own",
-       "h": 230
-      },
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "parts": [
-          [
-           18,
-           "18",
-           "b"
-          ],
-          [
-           5,
-           "5",
-           "g"
-          ]
-         ],
-         "top": "?"
-        }
-       ]
-      }
-     ]
-    ],
-    [
-     "So circle the bar that matches. Then add the 5 more. Write n.",
-     [
-      {
-       "k": "own",
-       "h": 230
-      },
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "parts": [
-          [
-           18,
-           "18",
-           "b"
-          ],
-          [
-           5,
-           "5",
-           "g"
-          ]
-         ],
-         "top": "?"
-        }
-       ]
-      }
-     ]
-    ]
-   ]
-  },
-  "fill": [
-   "23"
-  ]
+  "answer": "1, 2, 3 or 4 toys.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? toys"]}]], "write": [{"k": "eq", "rows": ["? toys"]}, {"k": "eq", "rows": ["? toys"]}, {"k": "eq", "rows": ["? toys"]}, {"k": "eq", "rows": ["1 toy", "2 toys", "3 toys", "4 toys"]}]}
  },
  "exit-0": {
   "goal": "We find: how many dates are left.",
@@ -3440,5 +3019,23 @@
     }
    ]
   }
+ },
+ "youdo-7": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick 4 bags of 5 dates.",
+   "4 × 5 = 20 dates.",
+   "20 − 17 = 3, so Ali eats 3.",
+   "So 4 × 5 − 3 = 17. There are other ways too."
+  ],
+  "why": "The dates at the start = dates left + dates eaten.",
+  "say": [
+   "4 × 5 = 20.",
+   "20 − 3 = 17.",
+   "4 bags of 5 dates.",
+   "Ali eats 3 dates."
+  ],
+  "answer": "4 bags of 5 dates. Ali eats 3 dates · 3 bags of 7 dates. Ali eats 4 dates. Check: multiply, then subtract. The answer is 17.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4 bags of 5 dates. Ali eats ? dates."]}]], "write": [{"k": "eq", "rows": ["4 bags of 5 dates. Ali eats ? dates."]}, {"k": "eq", "rows": ["4 bags of 5 dates. Ali eats ? dates."]}, {"k": "eq", "rows": ["4 bags of 5 dates. Ali eats 3 dates."]}, {"k": "eq", "rows": ["4 bags of 5 dates. Ali eats 3 dates.", "3 bags of 7 dates. Ali eats 4 dates."]}]}
  }
 }

@@ -1,0 +1,11 @@
+{
+ "id": "K_Count_in_2s",
+ "module": "k_count_in_2s",
+ "gap": "Exit question 2 counts back in 2s on a track. Both I Do problems only count forward.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-6"
+  ]
+ ]
+}

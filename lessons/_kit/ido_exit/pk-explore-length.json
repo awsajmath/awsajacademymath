@@ -1,0 +1,11 @@
+{
+ "id": "PK_Explore_length",
+ "module": "pk_explore_length",
+ "gap": "The Exit asks for the long one and the short one. Both I Do problems ask only for the long one.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-1"
+  ]
+ ]
+}

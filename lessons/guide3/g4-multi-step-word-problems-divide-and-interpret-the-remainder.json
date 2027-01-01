@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "The question says full boxes.",
-   "ask": "How many full boxes are there?",
+   "say": "Find c first, then divide by 6.",
+   "ask": "How many pages can Saad fill?",
    "look_for": {
-    "right": "32 ÷ 6 = 5 r 2. Drop it: 5 full boxes.",
-    "mistake": "Writes 6: rounds up."
+    "right": "c = 45. 45 ÷ 6 = 7 r 3. Drop it: 7 full pages.",
+    "mistake": "Writes 8: rounds up."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Divide, then think about the pizza that is left over.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How much pizza does each person get?",
    "look_for": {
-    "right": "5 ÷ 2 = 2 r 1. Share the last pizza: 2 1/2 pizzas each.",
-    "mistake": "Writes 2 r 1: does not share the last pizza."
+    "right": "Noor: 5 ÷ 2 = 2 r 1. Share the last pizza: 2 1/2 pizzas each.",
+    "mistake": "Rashid: does not share the last pizza."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Find c first, then divide by 6.",
-   "ask": "How many pages can Saad fill?",
+   "say": "The question says full boxes.",
+   "ask": "How many full boxes are there?",
    "look_for": {
-    "right": "c = 45. 45 ÷ 6 = 7 r 3. Drop it: 7 full pages.",
-    "mistake": "Writes 8: rounds up."
+    "right": "32 ÷ 6 = 5 r 2. Drop it: 5 full boxes.",
+    "mistake": "Writes 6: rounds up."
    }
   },
   {
@@ -165,24 +165,33 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The eggs left over cannot fill a box.",
+   "ask": "How many eggs are in 4 full boxes?",
    "look_for": {
-    "right": "1: 22 ÷ 6 = 3 r 4. Drop it: 3 full boxes. · 2: 17 ÷ 3 = 5 r 2. Round up: 6 tents. · 3: 7 ÷ 2 = 3 r 1. Share it: 3 1/2 cakes each. · 4: No. 7 vans carry 35 people, so 3 people are left. Round up: 8 vans.",
-    "mistake": "Always drops the remainder, even when everyone must fit."
+    "right": "25 ÷ 6 = 4 r 1 · 26 ÷ 6 = 4 r 2 · 29 ÷ 6 = 4 r 5. Also 27 and 28. With 30 eggs, 5 boxes are full.",
+    "mistake": "Has 6 or more eggs left over."
    }
   },
   {
    "n": 20,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "How many tables are needed?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "51 ÷ 6 = 8 r 3. Round up: 9 tables.",
-    "mistake": "Writes 8 tables: drops the remainder."
+    "right": "1: 22 ÷ 6 = 3 r 4. Drop it: 3 full boxes. · 2: 17 ÷ 3 = 5 r 2. Round up: 6 tents. · 3: 7 ÷ 2 = 3 r 1. Share it: 3 1/2 cakes each. · 4: No. 7 vans carry 35 people, so 3 people are left. Round up: 8 vans. · 5: 25 ÷ 6 = 4 r 1 · 26 ÷ 6 = 4 r 2 · 29 ÷ 6 = 4 r 5. Also 27 and 28. With 30 eggs, 5 boxes are full.",
+    "mistake": "Always drops the remainder, even when everyone must fit."
    }
   },
   {
    "n": 21,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What do we do with the 3 books left?",
+   "look_for": {
+    "right": "8 r 3 · 8 full boxes · 9 boxes for all",
+    "mistake": "Writes 8 boxes for all: 3 books have no box."
+   }
+  },
+  {
+   "n": 22,
    "say": "The question asks what is left.",
    "ask": "How many pencils are left over?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Divide, then read the question again.",
    "ask": "How many trips are needed?",
    "look_for": {
@@ -200,21 +209,12 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "A bracelet needs 8 beads.",
    "ask": "How many bracelets?",
    "look_for": {
     "right": "b = 50. 50 ÷ 8 = 6 r 2. Drop it: 6 bracelets.",
     "mistake": "Writes 7: rounds up."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Answer the buses first, then find the empty seats.",
-   "ask": "How many buses and empty seats?",
-   "look_for": {
-    "right": "75 ÷ 30 = 2 r 15. Round up: 3 buses. 90 − 75 = 15 empty seats.",
-    "mistake": "Writes 2 buses: drops the remainder."
    }
   },
   {
@@ -242,6 +242,15 @@
    "look_for": {
     "right": "c = 76. 76 ÷ 8 = 9 r 4. Drop it: 9 full pages.",
     "mistake": "Writes 10: rounds up."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Find all the pencils first. Then divide by 4.",
+   "ask": "How many pencils are in your packs?",
+   "look_for": {
+    "right": "1 pack: 10 ÷ 4 = 2 r 2 · 3 packs: 30 ÷ 4 = 7 r 2 · 5 packs: 50 ÷ 4 = 12 r 2. Any odd number of packs works.",
+    "mistake": "Divides the packs by 4, not the pencils."
    }
   }
  ]

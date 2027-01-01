@@ -2,7 +2,7 @@
  "slug": "g4-numbers-to-100000",
  "lines": {
   "587f993058": "Give the fact: 5 × 6 = 30 is written. Student adds 3 more sixes.",
-  "6f7b162d86": "Smaller: QR 5 + QR 2 first. Then QR 25 + QR 12, tens then ones.",
+  "6f7b162d86": "Smaller: QR 5 + QR 2 first. Then QR 25 + QR 12, ones then tens.",
   "62b7e8adbb": "Choice of 2: g or kg only. Ask, is an apple light or heavy?",
   "4d248ff436": "Prerequisite first: 1 half and 1 fourth. Ask, which has fewer parts? Then 1 third and 1 fifth.",
   "ea559aadc7": "Smaller: 571 first, 5 hundreds, 7 tens, 1 one. Then add the 2 thousands.",
@@ -31,6 +31,10 @@
   "7265f522ad": "Give the first step: each mark is 1,000 is written. Student counts on from 60,000.",
   "2eb62a7c0f": "Smaller: two hundred six = 206 first. Then forty-one thousand, 206.",
   "497cf83e51": "Give the first step: each mark is 1,000 is written. Student counts on from 70,000.",
-  "14d1e2fd04": "Prerequisite first: 3,000 and 30,000 in a chart. Ask, where is the 3? Then 30,060."
+  "14d1e2fd04": "Prerequisite first: 3,000 and 30,000 in a chart. Ask, where is the 3? Then 30,060.",
+  "ed76000c2b": "Smaller: 1 thousand, 3 hundreds, 1 ten, 4 ones first: 1,314. Then add the 2 ten thousands.",
+  "97a5fe1273": "Smaller: break apart 2,050 first (2,000 + 50). Then 42,050.",
+  "1291dc1e53": "Give the first number. The student finds the rest, then tries a different first number.",
+  "67ff5a7ecf": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

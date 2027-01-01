@@ -277,7 +277,7 @@ L["warm4_guides"] = [
         point="When a place has 0, we exchange from the next place first.", ell="Frame: “703 − 256 = ___.”", tier2="Give base 10 blocks to make 703.",
         watch="Writing 553 (6 − 3 in the ones). Response: “Top number first: 3 − 6. Exchange.”", tools=[{"k": "column", "op": "-", "a": 703, "b": 256}, {"k": "pvchart", "digits": 703}],
         support=S(["Make 703 with 7 hundreds and 3 ones.", "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "Take away 2 hundreds, 5 tens, 6 ones.", "Count what is left: 447."],
-                  ["Draw a number line.", "Jump back 200 to 503, back 50 to 453, back 6 to 447."], "“There are no tens, so we exchange a hundred first.”", "Try 700 − 256 first.",
+                  ["Draw a number line.", "Jump back 6 to 697, back 50 to 647, back 200 to 447."], "“There are no tens, so we exchange a hundred first.”", "Try 700 − 256 first.",
                   [{"k": "column", "op": "-", "a": 703, "b": 256}])),
     _gd(intro="In this box we count money.", steps=["Count the notes: QR 1, QR 2.", "Count the coin: 50 dh.", "Write QR 2 and 50 dh."],
         point="Count the notes first, then the coins. 100 dh make QR 1.", ell="Frame: “QR ___ and ___ dh.”", tier2="Give play notes and coins.",

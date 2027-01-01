@@ -25,6 +25,7 @@
   "92a18064d1": "Left hoop: [curved surface]. / Right hoop: only [flat faces]. | I circle [curved or flat].",
   "a7b9f5bc75": "One shape can fit / *two rules*. | It has [2] flat faces. / It can stack: [Yes].",
   "20aabd328b": "Curved surface: rolls. / *Only flat faces*: / does not roll. | Rolls: [A], [C], [E]. / Does not roll: [B], [D], [F].",
-  "041e450508": "I check each shape / against the *rule*. | The [cone] is / in the cylinders hoop."
+  "041e450508": "I check each shape / against the *rule*. | The [cone] is / in the cylinders hoop.",
+  "558429c45c": "Look for flat faces / or a *curved surface*. | B is the odd one [out]."
  }
 }

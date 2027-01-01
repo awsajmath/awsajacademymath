@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Divide by 3, then multiply by 2.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 2/3 of 27?",
    "look_for": {
-    "right": "9. 18.",
-    "mistake": "Writes 9: forgets to multiply by 2."
+    "right": "Reem: 9. 18.",
+    "mistake": "Hamad: finds 1 part and forgets to multiply by 2."
    }
   },
   {
@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Share 28 into 4 equal parts to find 1/4.",
-   "ask": "What is 1/4 of 28?",
+   "say": "Find 1 part first.",
+   "ask": "What is 2/3 of 18?",
    "look_for": {
-    "right": "7",
-    "mistake": "Writes 24: takes 4 away from 28 instead of sharing."
+    "right": "12 (18 ÷ 3 = 6, 6 × 2 = 12)",
+    "mistake": "Writes 6: forgets to multiply by 2."
    }
   },
   {
@@ -147,33 +147,42 @@
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find 1 eighth of 40 first.",
+   "ask": "What is 1 eighth of 40?",
    "look_for": {
-    "right": "1: 7 · 2: b) 40 (48 ÷ 6 = 8, 8 × 5 = 40) · 3: 2/3 of 30 = 20 and 4/5 of 20 = 16, so 2/3 of 30 is greater.",
-    "mistake": "Picks a) 8 in problem 2: stops after 48 ÷ 6 and does not multiply by 5."
+    "right": "5, 6 and 7. With 4, the answer is exactly 20.",
+    "mistake": "Writes 4, but then the answer equals 20."
    }
   },
   {
    "n": 18,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is 4/5 of 40?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "Which is greater: 2/3 of 30 or 4/5 of 20?",
    "look_for": {
-    "right": "1: 8. 32. · 2: True: both are 40.",
-    "mistake": "Writes 8: forgets to multiply by 4."
+    "right": "1: 12 (18 ÷ 3 = 6, 6 × 2 = 12) · 2: b) 40 (48 ÷ 6 = 8, 8 × 5 = 40) · 3: 2/3 of 30 = 20 and 4/5 of 20 = 16, so 2/3 of 30 is greater. · 4: 5, 6 and 7. With 4, the answer is exactly 20.",
+    "mistake": "3: Picks 4/5 of 20 because 4/5 is bigger: forgets the wholes are different."
    }
   },
   {
    "n": 19,
-   "say": "Find 1 part first.",
-   "ask": "What is 2/3 of 18?",
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 4/5 of 40? Is 3/4 of 32 equal to 8?",
    "look_for": {
-    "right": "12 (18 ÷ 3 = 6, 6 × 2 = 12)",
-    "mistake": "Writes 6: forgets to multiply by 2."
+    "right": "1: 8. 32. · 2: False: 3/4 of 32 = 24.",
+    "mistake": "Writes 8 for 4/5 of 40: forgets to multiply by 4."
    }
   },
   {
    "n": 20,
+   "say": "Share 28 into 4 equal parts to find 1/4.",
+   "ask": "What is 1/4 of 28?",
+   "look_for": {
+    "right": "7",
+    "mistake": "Writes 24: takes 4 away from 28 instead of sharing."
+   }
+  },
+  {
+   "n": 21,
    "say": "Divide, then multiply.",
    "ask": "What is 3/8 of 40?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Work out each one, then compare.",
    "ask": "Which sentences are true?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "The rest are adults, so take the students away.",
    "ask": "How many adults go on the trip?",
    "look_for": {
@@ -200,12 +209,12 @@
    }
   },
   {
-   "n": 23,
-   "say": "The question asks what is left.",
-   "ask": "How much money does Omar have left?",
+   "n": 24,
+   "say": "Divide by the denominator. Multiply by the numerator.",
+   "ask": "Half of which number is 18?",
    "look_for": {
-    "right": "240 ÷ 8 = 30. Books: 30 × 3 = QR 90. Left: 240 − 90 = QR 150.",
-    "mistake": "Writes QR 90: gives what he spent."
+    "right": "1/2 of 36 = 18 · 2/3 of 27 = 18. 3 fourths of 24 and 1 third of 54 work too.",
+    "mistake": "Writes 9 in the first line. That is half of 18."
    }
   }
  ]

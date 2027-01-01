@@ -112,22 +112,22 @@
   "answer": "36 − 10 = 26."
  },
  "youdo-5": {
-  "goal": "We decide: is 74 − 46 the same as 38?",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "74 − 40 = 34. Then 34 − 6 = 28.",
-   "28 is not 38. The total 74 is wrong.",
-   "Fix it. Ones: 6 + 8 = 14.",
-   "Tens: 40 + 30 = 70. Then add the 14.",
-   "So 74 − 46 = 28: circle No. The right total is 84."
+   "Try 2 cards: 28 + 35 = 63.",
+   "63 is a card. It is the whole.",
+   "Take away one part: 63 − 28 = 35.",
+   "So 63 − 28 = 35. Check: 35 + 28 = 63. There are other ways too."
   ],
-  "why": "Talal did not count the new ten from 6 + 8 = 14.",
+  "why": "Addition and subtraction undo each other.",
   "say": [
-   "74 − 46 = 28, not 38.",
-   "Talal is not correct.",
-   "46 + 38 = 84."
+   "35 + 28 = 63,",
+   "so 63 − 28 = 35.",
+   "63 − 28 = 35.",
+   "Check: 35 + 28 = 63"
   ],
-  "answer": "74 − 46 = 28, not 38. No. 46 + 38 = 84.",
-  "keep": [{"k": "gk", "p": [["nl", 20, 80, 2, {"j": [[74, 34, "−40"], [34, 28, "−6"]], "m": {"74": "r", "28": "k"}, "l": []}], ["eq", "74 − 46 = 28", 38]]}, {"k": "gk", "p": [["bar", [["", [[46, "46", "r"], [28, "28", "b"]]]], {"top": "74"}], ["t", "Talal needs 38. Only 28 is left.", "k", 26]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", ""], ["4", "6"], ["3", "8"], ["", "4"]], {"names": ["new ten", "", "+", "total"], "hl": 1}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", ""], ["4", "6"], ["3", "8"], ["?", "4"]], {"names": ["new ten", "", "+", "total"], "hl": 0}]]}, {"k": "gk", "p": [["eq", "74 − 46 = {b:28}, not 38", 38], ["eq", "46 + 38 = {b:84}", 38], ["opt", ["Yes", "No"], {}]]}]
+  "answer": "63 − 28 = 35. Check: 35 + 28 = 63 · 69 − 28 = 41. Check: 41 + 28 = 69 · 76 − 35 = 41. Check: 41 + 35 = 76. You can turn around the 2 parts: 63 − 35 = 28.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["63 − 28 = 35. Check: 35 + 28 = 63", "69 − 28 = 41. Check: 41 + 28 = 69", "76 − 35 = 41. Check: 41 + 35 = 76"]}]]}
  },
  "youdo-6": {
   "goal": "We find: 90 − 35 − 25 = ?",
@@ -263,45 +263,38 @@
   "box": ["9", "8", "17", "8", "9", "17", "17", "9", "8", "17", "8", "9"]
  },
  "ido-1": {
-  "goal": "We decide: is 39 + 43 = 82 correct?",
+  "asks": {"n": 5, "3": "What is 65 + 26? Do we get 81 back?"},
+  "goal": "We decide: which one is correct, A or B?",
   "steps": [
-   "The whole is 82. Take away one part, 39.",
-   "82 − 30 = 52. 52 − 9 = 43.",
-   "82 − 39 = 43. This is the other part.",
-   "So circle Yes. 39 + 43 = 82 is correct."
+   "A adds, so check with subtraction: 82 − 39.",
+   "82 − 39 = 43. We get 43 back. A is correct.",
+   "B subtracts, so check with addition: 65 + 26.",
+   "65 + 26 = 91. We need 81. B is not correct.",
+   "So circle A."
   ],
-  "why": "Subtraction undoes addition. The whole take away one part gives the other part.",
+  "why": "The inverse undoes the problem. It must take us back to the first number.",
   "say": [
-   "The whole is 82.",
-   "82 − 39 = 43.",
-   "43 is the other part."
+   "82 − 39 = 43. A is correct.",
+   "65 + 26 = 91, not 81.",
+   "B is not correct."
   ],
-  "answer": "82 − 39 = 43, so Yes, 39 + 43 = 82 is correct.",
-  "pic": {
-   "fp": "er9s0g",
-   "make": [
-    ["Build 82 with rods and cubes: 8 rods and 2 cubes.", {"k": "gk", "p": [["b10", 0, 8, 2, {"lab": "82"}]]}],
-    ["Exchange 1 rod for 10 cubes. Now there are 7 rods and 12 cubes. It is still 82.", {"k": "gk", "p": [["b10", 0, 7, 12, {"lab": "82"}]]}],
-    ["Take away 39. First take 3 rods away.", {"k": "gk", "p": [["b10", 0, 7, 12, {"x": [0, 3, 0], "lab": "82 − 30"}]]}],
-    ["Now take 9 cubes away too: 1, 2, go on. Count what is left. Is it 43?", {"k": "gk", "p": [["b10", 0, 7, 12, {"x": [0, 3, 2], "lab": "82 − 39 = ?"}]]}]
-   ],
-   "see": [
-    ["Look at the bar. The whole is 82. The parts are 39 and 43.", {"k": "own"}],
-    ["Cover 43. We check it: take 39 away from 82.", {"k": "own", "marks": [["fill", 166.5, 51, 177, 44, "w"], ["t", 255, 73, "?", "r", 26]]}],
-    ["Start at 82. Jump back 30. You are at 52.", [{"k": "own", "marks": [["fill", 166.5, 51, 177, 44, "w"], ["t", 255, 73, "?", "r", 26]], "h": 130}, {"k": "line", "lo": 35, "hi": 85, "step": 1, "lab": [52, 82], "jumps": [[82, 52, "−30"]]}]],
-    ["39 is 30 and 9. Jump back 9 more. The end is the other part.", [{"k": "own", "marks": [["fill", 166.5, 51, 177, 44, "w"], ["t", 255, 73, "?", "r", 26]], "h": 130}, {"k": "line", "lo": 35, "hi": 85, "step": 1, "lab": [52, 82], "jumps": [[82, 52, "−30"], [52, 43, "−9"]], "ask": [43]}]],
-    ["So write 82 − 39. Is it the other part, 43? Circle Yes or No.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "82 − 39 = [?]"], ["opt", ["Yes", "No"], {"per": 2}]]}]]
-   ]
-  },
-  "mid": {"3": ["43"]}
+  "answer": "A is correct. 82 − 39 = 43. For B, 65 + 26 = 91, not 81.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[39, "39", "r"], [43, "?", "e"]]]], {"top": "82"}], ["eq", "82 − 39 = [?]", 36]]}, {"k": "gk", "p": [["bar", [["", [[39, "39", "r"], [43, "43", "b"]]]], {"top": "82"}], ["eq", "82 − 39 = {b:43}", 36], ["t", "A: 39 + 43 = 82 is correct", "k", 26]]}, {"k": "gk", "p": [["bar", [["", [[65, "65", "r"], [26, "26", "b"]]]], {"top": "?"}], ["eq", "65 + 26 = [?]", 36]]}, {"k": "gk", "p": [["bar", [["", [[65, "65", "r"], [26, "26", "b"]]]], {"top": "91"}], ["eq", "65 + 26 = {b:91}", 36], ["t", "B needs 81. It is not correct", "k", 26]]}, {"k": "gk", "p": [["eq", "A. 82 − 39 = 43", 32], ["eq", "B. 65 + 26 = 91, not 81", 32], ["opt", [["A", "now"], "B"]]]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "−",
+   "43",
+   "+",
+   "91"
+  ]
  },
  "wedo-0": {
   "goal": "We find: the missing part.",
   "steps": [
    "The whole is 58. One part is 25.",
    "Take 25 away from 58.",
-   "58 − 20 = 38.",
-   "So 38 − 5 = 33. 58 − 25 = 33 and 33 + 25 = 58."
+   "58 − 5 = 53.",
+   "So 53 − 20 = 33. 58 − 25 = 33 and 33 + 25 = 58."
   ],
   "why": "Subtraction undoes addition. It gives the missing part.",
   "say": [
@@ -314,14 +307,14 @@
    "fp": "owis11",
    "make": [
     ["Build 58: 5 rods and 8 cubes. This is the whole.", {"k": "gk", "p": [["b10", 0, 5, 8, {"lab": "58"}]]}],
-    ["Take away 25. First take 2 rods away.", {"k": "gk", "p": [["b10", 0, 5, 8, {"x": [0, 2, 0], "lab": "58 − 20"}]]}],
-    ["Now take 5 cubes away too: 1, 2, go on. Count what is left.", {"k": "gk", "p": [["b10", 0, 5, 8, {"x": [0, 2, 2], "lab": "58 − 25 = ?"}]]}]
+    ["Take away 25. First take 5 cubes away.", {"k": "gk", "p": [["b10", 0, 5, 8, {"x": [0, 0, 5], "lab": "58 − 5"}]]}],
+    ["Now take 2 rods away too. Count what is left.", {"k": "gk", "p": [["b10", 0, 5, 8, {"x": [0, 2, 5], "lab": "58 − 25 = ?"}]]}]
    ],
    "see": [
     ["Look at the bar. The whole is 58. One part is 25. One part is missing.", {"k": "own", "marks": [["path", "M4,50 H186 V96 H4 Z", "r"]]}],
     ["Take the part 25 away from the whole. The missing part stays.", {"k": "own", "marks": [["path", "M188.0,52.0 L238.0,67.7 M188.0,94.0 L238.0,78.3 M322.0,52.0 L272.0,67.7 M322.0,94.0 L272.0,78.3", "o"]]}],
-    ["Start at 58. Jump back 20 to 38.", [{"k": "own", "marks": [["path", "M188.0,52.0 L238.0,67.7 M188.0,94.0 L238.0,78.3 M322.0,52.0 L272.0,67.7 M322.0,94.0 L272.0,78.3", "o"]], "h": 130}, {"k": "line", "lo": 28, "hi": 60, "step": 1, "lab": [30, 38, 58], "jumps": [[58, 38, "−20"]]}]],
-    ["Jump back 5 more. The end is the missing part.", [{"k": "own", "marks": [["path", "M188.0,52.0 L238.0,67.7 M188.0,94.0 L238.0,78.3 M322.0,52.0 L272.0,67.7 M322.0,94.0 L272.0,78.3", "o"]], "h": 130}, {"k": "line", "lo": 28, "hi": 60, "step": 1, "lab": [30, 38, 58], "jumps": [[58, 38, "−20"], [38, 33, "−5"]], "ask": [33]}]],
+    ["Start at 58. Jump back 5 to 53.", [{"k": "own", "marks": [["path", "M188.0,52.0 L238.0,67.7 M188.0,94.0 L238.0,78.3 M322.0,52.0 L272.0,67.7 M322.0,94.0 L272.0,78.3", "o"]], "h": 130}, {"k": "line", "lo": 28, "hi": 60, "step": 1, "lab": [30, 53, 58], "jumps": [[58, 53, "−5"]]}]],
+    ["Jump back 20 more. The end is the missing part.", [{"k": "own", "marks": [["path", "M188.0,52.0 L238.0,67.7 M188.0,94.0 L238.0,78.3 M322.0,52.0 L272.0,67.7 M322.0,94.0 L272.0,78.3", "o"]], "h": 130}, {"k": "line", "lo": 28, "hi": 60, "step": 1, "lab": [30, 53, 58], "jumps": [[58, 53, "−5"], [53, 33, "−20"]], "ask": [33]}]],
     ["So write the missing part in both facts.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["? + 25 = 58", "58 − 25 = ?"]}]]
    ]
   },
@@ -364,7 +357,7 @@
   "goal": "We decide: is 56 − 23 = 33 correct?",
   "steps": [
    "Add the two parts: 33 + 23.",
-   "33 + 20 = 53. 53 + 3 = 56.",
+   "33 + 3 = 36. 36 + 20 = 56.",
    "56 is the whole in 56 − 23.",
    "So circle Yes. 56 − 23 = 33 is correct."
   ],
@@ -379,13 +372,13 @@
    "fp": "d9qcbz",
    "make": [
     ["Build 33: 3 rods and 3 cubes. Build 23: 2 rods and 3 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 3, 3, {"lab": "33"}], {"gap": 60}], ["row", ["b10", 0, 2, 3, {"lab": "23"}], {"gap": 60}]]}],
-    ["Put the rods together: 30 and 20 make 50.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"a": [0, 2, 0], "lab": "50"}], ["b10", 0, 0, 3, {"lab": "3"}], ["b10", 0, 0, 3, {"lab": "3"}]]]}],
-    ["Now put the cubes together too. Count all. Is it 56?", [{"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"a": [0, 2, 0], "lab": "50"}], ["b10", 0, 0, 3, {"lab": "3"}], ["b10", 0, 0, 3, {"lab": "3"}]]]}, {"k": "eq", "rows": ["33 + 23 = ?"]}]]
+    ["Put the cubes together: 3 and 3 make 6.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 0, 6, {"lab": "6"}]]]}],
+    ["Now put the rods together too. Count all. Is it 56?", [{"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"a": [0, 2, 0], "lab": "50"}], ["b10", 0, 0, 6, {"lab": "6"}]]]}, {"k": "eq", "rows": ["33 + 23 = ?"]}]]
    ],
    "see": [
     ["Look at the bar. The parts are 23 and 33. The whole is empty.", {"k": "own"}],
-    ["Start at 33. Jump 20 to 53.", [{"k": "own", "h": 130}, {"k": "line", "lo": 28, "hi": 60, "step": 1, "lab": [30, 33, 53, 60], "jumps": [[33, 53, "+20"]]}]],
-    ["Jump 3 more. The end is the whole.", [{"k": "own", "h": 130}, {"k": "line", "lo": 28, "hi": 60, "step": 1, "lab": [30, 33, 53, 60], "jumps": [[33, 53, "+20"], [53, 56, "+3"]], "pts": [[56, "?", "r"]]}]],
+    ["Start at 33. Jump 3 to 36.", [{"k": "own", "h": 130}, {"k": "line", "lo": 28, "hi": 60, "step": 1, "lab": [30, 33, 36, 60], "jumps": [[33, 36, "+3"]]}]],
+    ["Jump 20 more. The end is the whole.", [{"k": "own", "h": 130}, {"k": "line", "lo": 28, "hi": 60, "step": 1, "lab": [30, 33, 36, 60], "jumps": [[33, 36, "+3"], [36, 56, "+20"]], "pts": [[56, "?", "r"]]}]],
     ["So write the total. Is it 56, the start of 56 − 23? Circle Yes or No.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "33 + 23 = [?]"], ["opt", ["Yes", "No"], {"per": 2}]]}]]
    ]
   },
@@ -396,8 +389,8 @@
   "steps": [
    "Check with addition: 63 + 32 = 95.",
    "95 is not 85. Saad is not correct.",
-   "Fix it: 85 − 30 = 55. Then take 2 more.",
-   "So circle No. 55 − 2 = 53. 85 − 32 = 53."
+   "Fix it: 85 − 2 = 83. Then take 30 more.",
+   "So circle No. 83 − 30 = 53. 85 − 32 = 53."
   ],
   "why": "The two parts must make the whole, 85.",
   "say": [
@@ -410,18 +403,18 @@
    "fp": "xh379h",
    "make": [
     ["Check. Build 63: 6 rods and 3 cubes. Build 32: 3 rods and 2 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 6, 3, {"lab": "63"}], {"gap": 60}], ["row", ["b10", 0, 3, 2, {"lab": "32"}], {"gap": 60}]]}],
-    ["Put all the rods together. How many now?", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"a": [0, 3, 0], "lab": "?"}], ["b10", 0, 0, 3, {"lab": "3"}], ["b10", 0, 0, 2, {"lab": "2"}]]]}],
-    ["There are 9 rods. That is 90. Is this more than 85?", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"a": [0, 3, 0], "lab": "90"}], ["b10", 0, 0, 3, {"lab": "3"}], ["b10", 0, 0, 2, {"lab": "2"}]]]}],
-    ["Fix. Build 85: 8 rods and 5 cubes. Take 3 rods away.", {"k": "gk", "p": [["b10", 0, 8, 5, {"x": [0, 3, 0], "lab": "85 − 30"}]]}],
-    ["Now take 2 cubes away too. 1 is gone. Take 1 more. Count what is left.", {"k": "gk", "p": [["b10", 0, 8, 5, {"x": [0, 3, 1], "lab": "85 − 32 = ?"}]]}]
+    ["Put all the cubes together. How many now?", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "60"}], ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 0, 3, {"a": [0, 0, 2], "lab": "?"}]]]}],
+    ["There are 5 cubes. Now put the rods together. There are 9 rods. That is 90. Is this more than 85?", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"a": [0, 3, 0], "lab": "90"}], ["b10", 0, 0, 3, {"a": [0, 0, 2], "lab": "5"}]]]}],
+    ["Fix. Build 85: 8 rods and 5 cubes. Take 2 cubes away.", {"k": "gk", "p": [["b10", 0, 8, 5, {"x": [0, 0, 2], "lab": "85 − 2"}]]}],
+    ["Now take 3 rods away too. Count what is left.", {"k": "gk", "p": [["b10", 0, 8, 5, {"x": [0, 3, 2], "lab": "85 − 32 = ?"}]]}]
    ],
    "see": [
     ["Look at the picture. The whole is 85. One part is 32. The other part is empty.", {"k": "own"}],
     ["Saad says the other part is 63. Put 63 in the empty circle.", {"k": "own", "marks": [["t", 118, 119, "63", "r", 40]]}],
-    ["Check: 63 + 32. Jump 30 first. 63 + 30 = ?", [{"k": "own", "marks": [["t", 118, 119, "63", "r", 24]], "h": 150}, {"k": "line", "lo": 60, "hi": 100, "step": 1, "lab": [63, 85], "jumps": [[63, 93, "+30"]], "ring": [85], "ask": [93]}]],
-    ["63 + 30 = 93. Jump 2 more. Do we land on 85?", [{"k": "own", "marks": [["t", 118, 119, "63", "r", 24]], "h": 150}, {"k": "line", "lo": 60, "hi": 100, "step": 1, "lab": [63, 85, 93], "jumps": [[63, 93, "+30"], [93, 95, "+2"]], "ring": [85]}]],
-    ["Fix it. Start at the whole, 85. Jump back 30. 85 − 30 = ?", [{"k": "own", "marks": [["t", 118, 119, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 50, "hi": 90, "step": 1, "lab": [85], "jumps": [[85, 55, "−30"]], "ask": [55]}]],
-    ["85 − 30 = 55. Jump back 2 more. Where do you land?", [{"k": "own", "marks": [["t", 118, 119, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 50, "hi": 90, "step": 1, "lab": [55, 85], "jumps": [[85, 55, "−30"], [55, 53, "−2"]], "pts": [[53, "?", "r"]]}]],
+    ["Check: 63 + 32. Jump 2 first. 63 + 2 = ?", [{"k": "own", "marks": [["t", 118, 119, "63", "r", 24]], "h": 150}, {"k": "line", "lo": 60, "hi": 100, "step": 1, "lab": [63, 85], "jumps": [[63, 65, "+2"]], "ring": [85], "ask": [65]}]],
+    ["63 + 2 = 65. Jump 30 more. Do we land on 85?", [{"k": "own", "marks": [["t", 118, 119, "63", "r", 24]], "h": 150}, {"k": "line", "lo": 60, "hi": 100, "step": 1, "lab": [63, 85, 65], "jumps": [[63, 65, "+2"], [65, 95, "+30"]], "ring": [85]}]],
+    ["Fix it. Start at the whole, 85. Jump back 2. 85 − 2 = ?", [{"k": "own", "marks": [["t", 118, 119, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 50, "hi": 90, "step": 1, "lab": [85], "jumps": [[85, 83, "−2"]], "ask": [83]}]],
+    ["85 − 2 = 83. Jump back 30 more. Where do you land?", [{"k": "own", "marks": [["t", 118, 119, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 50, "hi": 90, "step": 1, "lab": [83, 85], "jumps": [[85, 83, "−2"], [83, 53, "−30"]], "pts": [[53, "?", "r"]]}]],
     ["So circle Yes or No for Saad. Then write the right number in the empty circle.", [{"k": "own", "marks": [["t", 118, 119, "?", "r", 26]], "h": 170}, {"k": "gk", "p": [["eq", "Saad: 85 − 32 = 63"], ["opt", ["Yes", "No"], {"per": 2}]]}]]
    ]
   },
@@ -462,20 +455,46 @@
   "box": ["24", "51", "75", "51", "24", "75", "75", "24", "51", "75", "51", "24"]
  },
  "exit-0": {
-  "goal": "We find: 2 subtractions for the bar.",
+  "goal": "We decide: which one is correct, A or B?",
   "steps": [
-   "The whole is 45. The parts are 32 and 13.",
-   "Take away the part 32. 45 − 32 leaves the other part.",
-   "Take away the part 13. 45 − 13 leaves the other part.",
-   "So 45 − 32 = 13 and 45 − 13 = 32."
+   "A adds, so check with subtraction: 52 − 28.",
+   "52 − 28 = 24. We need 34. A is not correct.",
+   "B subtracts, so check with addition: 36 + 24.",
+   "36 + 24 = 60. We get 60 back.",
+   "So circle B."
   ],
-  "why": "The whole take away 1 part leaves the other part.",
+  "why": "The inverse must take us back to the first number.",
   "say": [
-   "The whole is 45.",
-   "Take away 1 part.",
-   "The other part is left."
+   "52 − 28 = 24, not 34.",
+   "36 + 24 = 60.",
+   "B is correct."
   ],
-  "answer": "45 − 32 = 13 and 45 − 13 = 32.",
-  "keep": [{"k": "own", "marks": [["ring", 4, 4, 300, 46]]}, [{"k": "own", "marks": [["x", 10, 54, 200, 38]], "h": 200}, {"k": "eq", "rows": ["45 − 32 = ?"]}], [{"k": "own", "marks": [["x", 222, 54, 77, 38]], "h": 200}, {"k": "eq", "rows": ["45 − 13 = ?"]}], [{"k": "own", "h": 170}, {"k": "eq", "rows": ["45 − 32 = 13", "45 − 13 = 32"]}]]
+  "answer": "B is correct. 36 + 24 = 60. For A, 52 − 28 = 24, not 34.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[24, "?", "e"], [28, "28", "r"]]]], {"top": "52"}], ["eq", "52 − 28 = [?]", 36]]}, {"k": "gk", "p": [["bar", [["", [[24, "24", "b"], [28, "28", "r"]]]], {"top": "52"}], ["eq", "52 − 28 = {b:24}", 36], ["t", "A needs 34. It is not correct", "k", 26]]}, {"k": "gk", "p": [["bar", [["", [[36, "36", "r"], [24, "24", "b"]]]], {"top": "?"}], ["eq", "36 + 24 = [?]", 36]]}, {"k": "gk", "p": [["bar", [["", [[36, "36", "r"], [24, "24", "b"]]]], {"top": "60"}], ["eq", "36 + 24 = {b:60}", 36]]}, {"k": "gk", "p": [["eq", "A. 52 − 28 = 24, not 34", 32], ["eq", "B. 36 + 24 = 60", 32], ["opt", ["A", ["B", "now"]]]]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "−",
+   "24",
+   "+",
+   "60"
+  ]
+ },
+ "youdo-7": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick one part: 40.",
+   "64 − 40 = 24. The other part is 24.",
+   "Add to check: 40 + 24 = 64.",
+   "So 40 + 24 = 64 and 64 − 24 = 40. There are other ways too."
+  ],
+  "why": "Subtraction undoes addition.",
+  "say": [
+   "40 and 24 make 64.",
+   "Take 24 away. 40 is left.",
+   "40 + 24 = 64",
+   "and 64 − 24 = 40"
+  ],
+  "answer": "40 + 24 = 64 and 64 − 24 = 40 · 33 + 31 = 64 and 64 − 31 = 33. Check: the 2 parts add to 64.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["40 + ? = 64 and 64 − ? = 40"]}]], "write": [{"k": "eq", "rows": ["40 + ? = 64 and 64 − ? = 40"]}, {"k": "eq", "rows": ["40 + 24 = 64 and 64 − 24 = 40"]}, {"k": "eq", "rows": ["40 + 24 = 64 and 64 − 24 = 40"]}, {"k": "eq", "rows": ["40 + 24 = 64 and 64 − 24 = 40", "33 + 31 = 64 and 64 − 31 = 33"]}]}
  }
 }

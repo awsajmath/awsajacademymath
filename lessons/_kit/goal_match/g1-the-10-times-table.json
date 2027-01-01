@@ -1,0 +1,827 @@
+{
+ "id": "G1_The_10_times_table",
+ "module": "g1_the_10_times_table",
+ "gap": "“10 times as old” is a Grade 4 idea and half of the Exit. No I Do found a missing number, which We Do 3 asks.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"How many 10s make 50? Find the missing number.\", svg=tens_line(5, unit=84, fs=28), work=AN(fr(\"{B} × 10 = 50\"), \"5\"), a=\"5 · 5 × 10 = 50\", notes=\"The total is 50. Each jump is 10. Count the jumps from 0 to 50: 5 jumps. So 5 × 10 = 50.\")",
+   "g": {
+    "intro": "In this problem we know the total. We find how many 10s.",
+    "teach": "□ × 10 = 50 asks: how many groups of 10 make 50? Count the jumps, not the marks.",
+    "how": [
+     "Find the total: 50.",
+     "Start at 0. Each jump is 10.",
+     "Count the jumps to 50: 5.",
+     "Write 5. Check: 5 × 10 = 50."
+    ],
+    "say": "How many *jumps* of 10 / make 50? | I count [5] jumps. / [5] × 10 = 50.",
+    "tier": "Smaller: how many 10s make 20? Then 50.",
+    "watch": "Writing 6 (counts the marks). Response: “Start at 0. Count each jump.”",
+    "concrete": [
+     "Put out ten rods, 1 at a time. Count in 10s.",
+     "Stop at 50.",
+     "Count the rods: 5."
+    ],
+    "visual": [
+     "Put a finger on 0.",
+     "Trace each jump. Say 1, 2, 3, 4, 5.",
+     "Stop at 50."
+    ],
+    "words": "How many 10s make 50? Count the jumps.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 50,
+      "step": 10,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        10,
+        "+10"
+       ],
+       [
+        10,
+        20,
+        "+10"
+       ],
+       [
+        20,
+        30,
+        "+10"
+       ],
+       [
+        30,
+        40,
+        "+10"
+       ],
+       [
+        40,
+        50,
+        "+10"
+       ]
+      ]
+     },
+     {
+      "k": "equalgroups",
+      "groups": "?",
+      "each": 10,
+      "total": 50,
+      "answer": 5
+     },
+     {
+      "k": "array",
+      "rows": 5,
+      "cols": 10
+     }
+    ]
+   },
+   "g3": {
+    "say": "How many 10s make 50? Count the jumps.",
+    "ask": "Do we count the jumps or the marks?",
+    "right": "5",
+    "mistake": "Writes 6: counts the marks."
+   },
+   "steps": {
+    "goal": "We find: the missing number in □ × 10 = 50.",
+    "steps": [
+     "□ × 10 = 50 asks: how many 10s make 50?",
+     "Start at 0. Each jump is 10.",
+     "Count the jumps to 50: 1, 2, 3, 4, 5.",
+     "So the missing number is 5. 5 × 10 = 50."
+    ],
+    "why": "5 jumps of 10 land on 50.",
+    "say": [
+     "How many 10s make 50?",
+     "Count the jumps: 5.",
+     "5 × 10 = 50."
+    ],
+    "answer": "The missing number is 5. 5 × 10 = 50.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        50,
+        10,
+        {
+         "m": {
+          "50": "r"
+         },
+         "l": 10
+        }
+       ],
+       [
+        "eq",
+        "? × 10 = 50",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        50,
+        10,
+        {
+         "j": [
+          [
+           0,
+           10,
+           "1",
+           0
+          ]
+         ],
+         "m": {
+          "50": "r"
+         },
+         "l": 10
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        50,
+        10,
+        {
+         "j": [
+          [
+           0,
+           10,
+           "1",
+           0
+          ],
+          [
+           10,
+           20,
+           "2",
+           0
+          ],
+          [
+           20,
+           30,
+           "3",
+           0
+          ],
+          [
+           30,
+           40,
+           "4",
+           0
+          ],
+          [
+           40,
+           50,
+           "5",
+           0
+          ]
+         ],
+         "m": {
+          "50": "r"
+         },
+         "l": 10
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         0,
+         50,
+         10,
+         {
+          "j": [
+           [
+            0,
+            10,
+            "1",
+            0
+           ],
+           [
+            10,
+            20,
+            "2",
+            0
+           ],
+           [
+            20,
+            30,
+            "3",
+            0
+           ],
+           [
+            30,
+            40,
+            "4",
+            0
+           ],
+           [
+            40,
+            50,
+            "5",
+            0
+           ]
+          ],
+          "m": {
+           "50": "r"
+          },
+          "l": 10
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:5} × 10 = 50",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "5 ten rods"
+  },
+  "wedo-3": {
+   "item": "dict(OLD, prompt=\"There are 10 boxes. Each box has 10 dates. How many dates?\", svg=bar10(10, whole=\"\"), work=AN(fr(\"10 × 10 = {B}\"), \"100\"), a=\"100 dates\", notes=\"10 groups of 10. Count in 10s with 10 fingers: 100.\")",
+   "g": {
+    "intro": "In this problem we count 10 boxes of 10 dates.",
+    "teach": "10 groups of 10 is 10 tens: 100.",
+    "how": [
+     "Count the boxes: 10.",
+     "10 dates in each box.",
+     "Count in 10s to 100."
+    ],
+    "say": "There are [10] groups of 10. | I count in 10s. / 10 × 10 = [100].",
+    "tier": "Smaller: 5 boxes first (50). Then 10 boxes.",
+    "watch": "Writing 20 (10 + 10). Response: “10 groups OF 10.”",
+    "concrete": [
+     "Put out 10 ten rods. They are the boxes.",
+     "Count in 10s: 10, 20 ... 100."
+    ],
+    "visual": [
+     "Point to each 10 in the bar.",
+     "Count in 10s to 100."
+    ],
+    "words": "How many boxes? How many in each box? Count in 10s.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 10,
+      "each": 10,
+      "total": "?",
+      "answer": 100
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 100,
+      "step": 10,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        10,
+        "+10"
+       ],
+       [
+        10,
+        20,
+        "+10"
+       ],
+       [
+        20,
+        30,
+        "+10"
+       ],
+       [
+        30,
+        40,
+        "+10"
+       ],
+       [
+        40,
+        50,
+        "+10"
+       ],
+       [
+        50,
+        60,
+        "+10"
+       ],
+       [
+        60,
+        70,
+        "+10"
+       ],
+       [
+        70,
+        80,
+        "+10"
+       ],
+       [
+        80,
+        90,
+        "+10"
+       ],
+       [
+        90,
+        100,
+        "+10"
+       ]
+      ]
+     },
+     {
+      "k": "equalgroups",
+      "groups": 10,
+      "each": 10,
+      "total": "?",
+      "answer": 100
+     }
+    ]
+   },
+   "g3": {
+    "say": "10 boxes. 10 in each box. Count in 10s.",
+    "ask": "How many groups of 10?",
+    "right": "100",
+    "mistake": "Writes 20: adds 10 and 10."
+   },
+   "steps": {
+    "goal": "We find: how many dates in 10 boxes of 10.",
+    "steps": [
+     "There are 10 boxes. Each box has 10 dates.",
+     "10 groups of 10 is 10 × 10.",
+     "Count in 10s, 10 times. Stop at 100.",
+     "So 10 × 10 = 100. There are 100 dates."
+    ],
+    "why": "10 tens make 100.",
+    "say": [
+     "10 groups of 10.",
+     "Count in 10s to 100.",
+     "10 × 10 = 100."
+    ],
+    "answer": "There are 100 dates. 10 × 10 = 100.",
+    "keep": [
+     {
+      "k": "own"
+     },
+     [
+      {
+       "k": "own"
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "10 × 10 = ?",
+         36
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        100,
+        10,
+        {
+         "j": [
+          [
+           0,
+           10,
+           "1",
+           0
+          ],
+          [
+           10,
+           20,
+           "2",
+           0
+          ],
+          [
+           20,
+           30,
+           "3",
+           0
+          ],
+          [
+           30,
+           40,
+           "4",
+           0
+          ],
+          [
+           40,
+           50,
+           "5",
+           0
+          ],
+          [
+           50,
+           60,
+           "6",
+           0
+          ],
+          [
+           60,
+           70,
+           "7",
+           0
+          ],
+          [
+           70,
+           80,
+           "8",
+           0
+          ],
+          [
+           80,
+           90,
+           "9",
+           0
+          ],
+          [
+           90,
+           100,
+           "10",
+           0
+          ]
+         ],
+         "m": {
+          "100": "b"
+         },
+         "l": 10
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         0,
+         100,
+         10,
+         {
+          "j": [
+           [
+            0,
+            10,
+            "1",
+            0
+           ],
+           [
+            10,
+            20,
+            "2",
+            0
+           ],
+           [
+            20,
+            30,
+            "3",
+            0
+           ],
+           [
+            30,
+            40,
+            "4",
+            0
+           ],
+           [
+            40,
+            50,
+            "5",
+            0
+           ],
+           [
+            50,
+            60,
+            "6",
+            0
+           ],
+           [
+            60,
+            70,
+            "7",
+            0
+           ],
+           [
+            70,
+            80,
+            "8",
+            0
+           ],
+           [
+            80,
+            90,
+            "9",
+            0
+           ],
+           [
+            90,
+            100,
+            "10",
+            0
+           ]
+          ],
+          "m": {
+           "100": "b"
+          },
+          "l": 10
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "10 × 10 = {b:100}",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "10 ten rods"
+  },
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"Find the missing number.\", work=AN(fr(\"{B} × 10 = 40\"), \"4\"), a=\"4\")",
+   "g": {
+    "intro": "In this problem we find how many 10s make 40.",
+    "teach": "□ × 10 = 40 asks: how many groups of 10 make 40? 40 is 4 tens.",
+    "how": [
+     "Count in 10s to 40.",
+     "Count the jumps: 4.",
+     "Write 4. Check: 4 × 10 = 40."
+    ],
+    "say": "How many *10s* / make 40? | [4] × 10 = 40.",
+    "tier": "Put out ten rods until you reach 40. Count the rods.",
+    "watch": "Writing 30 (40 − 10). Response: “How many 10s make 40?”",
+    "concrete": [
+     "Put out ten rods. Stop at 40.",
+     "Count the rods."
+    ],
+    "visual": [
+     "Draw jumps of 10 from 0 to 40.",
+     "Count the jumps."
+    ],
+    "words": "How many 10s make 40?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 40,
+      "step": 10,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        10,
+        "+10"
+       ],
+       [
+        10,
+        20,
+        "+10"
+       ],
+       [
+        20,
+        30,
+        "+10"
+       ],
+       [
+        30,
+        40,
+        "+10"
+       ]
+      ]
+     },
+     {
+      "k": "equalgroups",
+      "groups": "?",
+      "each": 10,
+      "total": 40,
+      "answer": 4
+     },
+     {
+      "k": "array",
+      "rows": 4,
+      "cols": 10
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "How many 10s make 40?",
+    "right": "1: 90 · 2: 4",
+    "mistake": "2: writes 30, taking away 10."
+   },
+   "steps": {
+    "goal": "We find: the missing number in □ × 10 = 40.",
+    "steps": [
+     "□ × 10 = 40 asks: how many 10s make 40?",
+     "Start at 0. Each jump is 10.",
+     "Count the jumps to 40: 1, 2, 3, 4.",
+     "So the missing number is 4. 4 × 10 = 40."
+    ],
+    "why": "4 jumps of 10 land on 40.",
+    "say": [
+     "How many 10s make 40?",
+     "Count the jumps: 4.",
+     "4 × 10 = 40."
+    ],
+    "answer": "4 × 10 = 40.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        40,
+        10,
+        {
+         "m": {
+          "40": "r"
+         },
+         "l": 10
+        }
+       ],
+       [
+        "eq",
+        "? × 10 = 40",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        40,
+        10,
+        {
+         "j": [
+          [
+           0,
+           10,
+           "1",
+           0
+          ]
+         ],
+         "m": {
+          "40": "r"
+         },
+         "l": 10
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        40,
+        10,
+        {
+         "j": [
+          [
+           0,
+           10,
+           "1",
+           0
+          ],
+          [
+           10,
+           20,
+           "2",
+           0
+          ],
+          [
+           20,
+           30,
+           "3",
+           0
+          ],
+          [
+           30,
+           40,
+           "4",
+           0
+          ]
+         ],
+         "m": {
+          "40": "r"
+         },
+         "l": 10
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         0,
+         40,
+         10,
+         {
+          "j": [
+           [
+            0,
+            10,
+            "1",
+            0
+           ],
+           [
+            10,
+            20,
+            "2",
+            0
+           ],
+           [
+            20,
+            30,
+            "3",
+            0
+           ],
+           [
+            30,
+            40,
+            "4",
+            0
+           ]
+          ],
+          "m": {
+           "40": "r"
+          },
+          "l": 10
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:4} × 10 = 40",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "4: finds how many 10s make 40.",
+   "materials": "4 ten rods"
+  }
+ }
+}

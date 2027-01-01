@@ -31,7 +31,7 @@
   "answer": "8 × 4 = 32."
  },
  "warm-3": {
-  "goal": "We find: 503 − 268 = .",
+  "goal": "We find: 503 − 268 = ?",
   "steps": [
    "Write 503 over 268, ones under ones.",
    "Ones: 3 − 8? There are no tens to exchange.",
@@ -197,6 +197,7 @@
   "answer": "3 lines of symmetry."
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "A blue square is next to the line. Where is its partner?"},
   "goal": "We find: the squares to shade so the pattern is symmetrical.",
   "steps": [
    "Take 1 blue square. Count to the line: count every square, the blue one too.",
@@ -215,23 +216,26 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-7": {
-  "goal": "We find: how many lines of symmetry a regular octagon has.",
+  "asks": {"n": 4, "2": "2 squares are shaded. Where do the other 2 squares go?"},
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Find the center. Every line of symmetry goes through it.",
-   "Try each line from a corner to the opposite corner. Do the halves fit?",
-   "Try each line from the middle of a side to the middle of the opposite side.",
-   "Draw each line that fits. Count the lines.",
-   "So 4 + 4 = 8. The regular octagon has 8 lines of symmetry."
+   "Draw a line on the grid.",
+   "Shade 2 squares on one side of the line.",
+   "Shade the 2 partner squares on the other side.",
+   "So the 4 squares have a line of symmetry. There are other ways too."
   ],
-  "why": "A regular shape has as many lines of symmetry as sides.",
+  "why": "Partner squares are the same distance from the line.",
   "say": [
-   "I try corner to corner.",
-   "I try side to side.",
-   "It has 8 lines of symmetry."
+   "Each square has a partner",
+   "on the other side.",
+   "The 4 squares have a line",
+   "of symmetry."
   ],
-  "answer": "8 lines of symmetry."
+  "answer": "The 4 squares have a line of symmetry. Check: fold on the line. The shaded squares match.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["line", 173.46666666666667, 44.86666666666667, 173.46666666666667, 212.33333333333334, "r"]]}, {"k": "own", "marks": [["fill", 89.73333333333333, 86.73333333333333, 41.86666666666667, 41.86666666666667, "b"], ["fill", 131.6, 128.6, 41.86666666666667, 41.86666666666667, "b"], ["line", 173.46666666666667, 44.86666666666667, 173.46666666666667, 212.33333333333334, "r"]]}, {"k": "own", "marks": [["fill", 89.73333333333333, 86.73333333333333, 41.86666666666667, 41.86666666666667, "b"], ["fill", 131.6, 128.6, 41.86666666666667, 41.86666666666667, "b"], ["fill", 173.46666666666667, 128.6, 41.86666666666667, 41.86666666666667, "b"], ["fill", 215.33333333333334, 86.73333333333333, 41.86666666666667, 41.86666666666667, "b"], ["line", 173.46666666666667, 44.86666666666667, 173.46666666666667, 212.33333333333334, "r"]]}, {"k": "own", "marks": [["fill", 89.73333333333333, 86.73333333333333, 41.86666666666667, 41.86666666666667, "b"], ["fill", 131.6, 128.6, 41.86666666666667, 41.86666666666667, "b"], ["fill", 173.46666666666667, 128.6, 41.86666666666667, 41.86666666666667, "b"], ["fill", 215.33333333333334, 86.73333333333333, 41.86666666666667, 41.86666666666667, "b"], ["line", 173.46666666666667, 44.86666666666667, 173.46666666666667, 212.33333333333334, "r"], ["fill", 424.6666666666667, 44.86666666666667, 41.86666666666667, 41.86666666666667, "b"], ["fill", 424.6666666666667, 86.73333333333333, 41.86666666666667, 41.86666666666667, "b"], ["fill", 424.6666666666667, 128.6, 41.86666666666667, 41.86666666666667, "b"], ["fill", 466.53333333333336, 86.73333333333333, 41.86666666666667, 41.86666666666667, "b"], ["line", 382.8, 107.66666666666667, 550.2666666666667, 107.66666666666667, "r"]]}]}
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Does a move right change the y-coordinate?"},
   "goal": "We find: the new point when (2, 3) moves 3 right.",
   "steps": [
    "Start at (2, 3). Right changes the x-coordinate: 2 + 3 = 5.",
@@ -247,6 +251,7 @@
   "answer": "(5, 3)"
  },
  "pre-2": {
+  "asks": {"n": 7, "5": "We counted 4 sides. One side is left. What number is next?"},
   "goal": "We find: how many sides a pentagon has.",
   "steps": [
    "Check off each side as you count.",
@@ -261,6 +266,7 @@
   "answer": "A pentagon has 5 sides."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "What does diagonal mean?"},
   "goal": "We decide: which line is diagonal?",
   "steps": [
    "Line A is horizontal. It goes straight across.",
@@ -287,6 +293,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 6, "2": "Fold the pentagon. Do the 2 halves match?"},
   "goal": "We find: the shapes that have a line of symmetry.",
   "steps": [
    "A: yes. The 2 halves of the triangle match.",
@@ -364,6 +371,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Can a slanted line through the center work too?"},
   "goal": "We decide: does a circle have only 2 lines of symmetry?",
   "steps": [
    "Lulwa found 2 lines. Both lines are right.",
@@ -397,6 +405,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Vertical and horizontal do not work. Which other line can we try?"},
   "goal": "We decide: is Ali right that there is no line of symmetry?",
   "steps": [
    "A vertical line does not work.",
@@ -431,6 +440,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Fold the rectangle corner to corner. Do the halves match?"},
   "goal": "We find: how many lines of symmetry a rectangle has.",
   "steps": [
    "Up and down: the halves match. This line works.",
@@ -470,6 +480,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 6, "2": "How many lines of symmetry does the square have?"},
   "goal": "We find: the shapes with more than 1 line of symmetry.",
   "steps": [
    "A: the rectangle has 2 lines.",
@@ -506,32 +517,42 @@
   }
  },
  "exit-0": {
-  "goal": "We decide: which shapes have a line of symmetry.",
+  "asks": {"n": 4, "1": "What if we try corner to corner?"},
+  "goal": "We find: all the lines of symmetry of this shape.",
   "steps": [
-   "Fold each shape in your head. The 2 halves must match.",
-   "Fold A down the middle. The halves match.",
-   "Fold B. The halves do not match. No fold works.",
-   "Fold C from top to bottom. The halves match.",
-   "Fold D. The halves do not match. No fold works.",
-   "So circle A and C."
+   "Try straight down, then straight across. The halves do not match.",
+   "Try corner to corner. The halves match. Draw the line.",
+   "Try the other 2 corners. The halves match. Draw the line.",
+   "So there are 2 lines of symmetry. Both are diagonal."
   ],
-  "why": "On a line of symmetry, the 2 halves match exactly.",
+  "why": "On each diagonal fold the 2 halves fit exactly.",
   "say": [
-   "I fold the shape in my head.",
-   "The 2 halves match.",
-   "A and C have a line of symmetry."
+   "Straight down: no match.",
+   "Corner to corner: match.",
+   "2 diagonal lines."
   ],
-  "answer": "A and C.",
-  "keep": [{"k": "own"}, [{"k": "own", "marks": [["line", 102, 46, 102, 158, "r"], ["ring", 14, 20, 176, 248]]}, {"k": "gk", "p": [["t", "A: the 2 halves match", "k", 30]]}], [{"k": "own", "marks": [["line", 301, 24, 301, 172, "r"], ["ring", 240, 20, 170, 248]]}, {"k": "gk", "p": [["t", "B: no match", "k", 30]]}], [{"k": "own", "marks": [["line", 542, 18, 542, 186, "r"], ["ring", 470, 10, 144, 258]]}, {"k": "gk", "p": [["t", "C: the 2 halves match", "k", 30]]}], [{"k": "own", "marks": [["line", 762, 46, 762, 158, "r"], ["ring", 676, 20, 176, 248]]}, {"k": "gk", "p": [["t", "D: no match", "k", 30]]}], [{"k": "own", "marks": [["line", 102, 46, 102, 158, "r"], ["line", 542, 18, 542, 186, "r"], ["ring", 14, 20, 176, 248], ["ring", 470, 10, 144, 258]]}, {"k": "gk", "p": [["t", "A and C", "b", 30]]}]],
-  "pic": {"fp": "4sxr8v", "make": [
-    ["Cut out the 4 shapes in paper. Look for 2 halves that match.", {"k": "own"}],
-    ["Fold A down the middle. Does one half cover the other half?", {"k": "shape", "shapes": [{"p": [[28, -56], [168, -56], [168, -140], [28, -140]], "c": "o", "t": "A", "cut": [[98, -40, 98, -140]]}, {"p": [[98, -56], [168, -56], [168, -140], [98, -140]], "c": "o", "t": "A folded"}]}],
-    ["Fold B. One part sticks out. Try other folds too.", {"k": "shape", "shapes": [{"p": [[35, -154], [77, -35], [164.5, -154]], "c": "g", "t": "B", "cut": [[77, -35, 77, -154]]}, {"p": [[77, -35], [164.5, -154], [77, -154]], "c": "g", "t": "under"}, {"p": [[77, -35], [119, -154], [77, -154]], "c": "o", "t": "top"}]}],
-    ["Fold C and D the same way. Does one half cover the other half?", {"k": "own", "marks": [["path", "M444 2 h196 v266 h-196 Z", "o"], ["path", "M664 2 h196 v266 h-196 Z", "o"]]}]], "see": [
-    ["Look at the 4 shapes. A line of symmetry makes 2 matching halves.", {"k": "own"}],
-    ["Look at A and C. Fold on the red line. Do the 2 halves match?", {"k": "own", "marks": [["path", "M4 2 h196 v266 h-196 Z", "o"], ["path", "M444 2 h196 v266 h-196 Z", "o"], ["line", 102, 44, 102, 160, "r"], ["line", 542, 18, 542, 186, "r"]]}],
-    ["Look at B. Fold the left part over the line. Does it fit?", [{"k": "own", "marks": [["path", "M224 2 h196 v266 h-196 Z", "o"]], "h": 110}, {"k": "own", "marks": [["line", 301, 20, 301, 176, "n"], ["path", "M301 39 L343 158 L301 158 Z", "r"]], "crop": [216, 0, 212, 212], "h": 240}]],
-    ["Look at D. Fold the left part over the line. Does it fit?", [{"k": "own", "marks": [["path", "M664 2 h196 v266 h-196 Z", "o"]], "h": 110}, {"k": "own", "marks": [["line", 762, 40, 762, 166, "n"], ["path", "M762 60 L800.5 60 L832 144 L762 144 Z", "r"]], "crop": [656, 0, 212, 212], "h": 240}]],
-    ["So circle each shape with 2 halves that match.", {"k": "own"}]]}
+  "answer": "2 lines of symmetry. Both are diagonal.",
+  "pic": {"first": true, "see": []},
+  "keep": [[{"k": "own", "marks": [["line", 140, 20, 140, 260, "k"]], "h": 280}, {"k": "gk", "p": [["t", "no match", "k", 30]]}], {"k": "own", "marks": [["line", 20, 20, 260, 260, "r"]]}, {"k": "own", "marks": [["line", 20, 20, 260, 260, "r"], ["line", 20, 260, 260, 20, "r"]]}, [{"k": "own", "marks": [["line", 20, 20, 260, 260, "r"], ["line", 20, 260, 260, 20, "r"]], "h": 280}, {"k": "eq", "rows": ["2 lines"]}]]
+ },
+ "youdo-8": {
+  "asks": {"n": 5, "3": "Can we fold the heart another way and still match?"},
+  "goal": "We find: 2 different shapes with exactly 1 line of symmetry.",
+  "steps": [
+   "Draw a shape with 2 matching halves: a heart.",
+   "Draw the line down the middle.",
+   "Think of a fold. The 2 halves match.",
+   "No other fold works.",
+   "So the heart has exactly 1 line of symmetry. There are other ways too."
+  ],
+  "why": "A line of symmetry makes 2 matching halves.",
+  "say": [
+   "The 2 halves match",
+   "when we fold on the line.",
+   "The heart has exactly 1 line",
+   "of symmetry."
+  ],
+  "answer": "The heart has exactly 1 line of symmetry. Examples: a heart, or a triangle with only 2 equal sides.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M157 78C143 34 65 30 65 92C65 138 123 164 157 196C191 164 249 138 249 92C249 30 171 34 157 78z", "r"]]}, {"k": "own", "marks": [["path", "M157 78C143 34 65 30 65 92C65 138 123 164 157 196C191 164 249 138 249 92C249 30 171 34 157 78z", "r"], ["line", 157.0, 18, 157.0, 212, "b"]]}, {"k": "own", "marks": [["path", "M157 78C143 34 65 30 65 92C65 138 123 164 157 196C191 164 249 138 249 92C249 30 171 34 157 78z", "r"], ["line", 157.0, 18, 157.0, 212, "b"]]}, {"k": "own", "marks": [["path", "M157 78C143 34 65 30 65 92C65 138 123 164 157 196C191 164 249 138 249 92C249 30 171 34 157 78z", "r"], ["line", 157.0, 18, 157.0, 212, "b"], ["line", 50, 108, 264, 108, "o"], ["x", 272, 94, 28, 28]]}, {"k": "own", "marks": [["path", "M157 78C143 34 65 30 65 92C65 138 123 164 157 196C191 164 249 138 249 92C249 30 171 34 157 78z", "r"], ["line", 157.0, 18, 157.0, 212, "b"], ["path", "M483 38L541 194L425 194z", "r"], ["line", 483.0, 18, 483.0, 212, "b"]]}]}
  }
 }

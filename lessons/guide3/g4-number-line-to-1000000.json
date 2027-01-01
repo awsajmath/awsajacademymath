@@ -84,20 +84,20 @@
   },
   {
    "n": 10,
-   "say": "There are 5 spaces, so divide by 5.",
-   "ask": "What number does the arrow point to?",
+   "say": "Label the marks first.",
+   "ask": "Where does 550,000 go?",
    "look_for": {
-    "right": "2,000; 64,000",
-    "mistake": "Writes 62,000: divides by 10, so counts each space as 1,000."
+    "right": "Arrow halfway between 500,000 and 600,000",
+    "mistake": "Puts the arrow on 500,000."
    }
   },
   {
    "n": 11,
-   "say": "Each space is 50,000, so count up to the arrow.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What number does the arrow point to?",
    "look_for": {
-    "right": "300,000",
-    "mistake": "Writes 6 or 60,000: counts the spaces only."
+    "right": "Mariam: 300,000",
+    "mistake": "Majid: counts 6 spaces as 10,000 each."
    }
   },
   {
@@ -165,29 +165,29 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Equal jumps from 0 must land on 300,000.",
+   "ask": "If each jump is 100,000, how many jumps?",
    "look_for": {
-    "right": "1: 10,000; 70,000 · 2: 400,000 · 3: 10,000; 360,000",
-    "mistake": "Counts the marks, not the spaces."
+    "right": "Each interval is worth 100,000. The arrow is at mark 3 · Each interval is worth 50,000. The arrow is at mark 6 · Each interval is worth 150,000. The arrow is at mark 2. Also 30,000 at mark 10. Do not count 0 as a mark.",
+    "mistake": "Counts the 0 as mark 1."
    }
   },
   {
    "n": 20,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is each interval worth?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "20,000",
-    "mistake": "Writes 16,000: divides 80,000 by the 5 marks, not the 4 spaces."
+    "right": "1: 10,000; 70,000 · 2: 400,000 · 3: 10,000; 360,000 · 4: Each interval is worth 100,000. The arrow is at mark 3 · Each interval is worth 50,000. The arrow is at mark 6 · Each interval is worth 150,000. The arrow is at mark 2. Also 30,000 at mark 10. Do not count 0 as a mark.",
+    "mistake": "Counts the marks, not the spaces."
    }
   },
   {
    "n": 21,
-   "say": "Find the midpoint. Is the arrow to the left or the right of it?",
-   "ask": "About what number is at the arrow?",
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What number is at the arrow? Where is 720,000?",
    "look_for": {
-    "right": "about 64,500",
-    "mistake": "Writes 60,000: reads the mark, not the space."
+    "right": "760,000; arrow at the first mark after 700,000",
+    "mistake": "Writes 730,000: counts each interval as 10,000."
    }
   },
   {
@@ -201,51 +201,6 @@
   },
   {
    "n": 23,
-   "say": "Count the spaces, not the marks.",
-   "ask": "What number does the arrow point to?",
-   "look_for": {
-    "right": "250,000; 750,000",
-    "mistake": "Divides by 5: counts the marks."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Label the marks first.",
-   "ask": "Where does 550,000 go?",
-   "look_for": {
-    "right": "Arrow halfway between 500,000 and 600,000",
-    "mistake": "Puts the arrow on 500,000."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Find the nearest mark.",
-   "ask": "What is the best estimate?",
-   "look_for": {
-    "right": "c) 280,000",
-    "mistake": "Circles 250,000: picks the midpoint."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Halve the difference.",
-   "ask": "Is Noor right?",
-   "look_for": {
-    "right": "False. 1,500",
-    "mistake": "Writes 1,050: halves the wrong place."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Count up in 20,000s, one for each space.",
-   "ask": "What is the end point?",
-   "look_for": {
-    "right": "100,000",
-    "mistake": "Writes 120,000: counts 6 marks."
-   }
-  },
-  {
-   "n": 28,
    "say": "Find one interval first.",
    "ask": "What number does the arrow point to?",
    "look_for": {
@@ -254,7 +209,7 @@
    }
   },
   {
-   "n": 29,
+   "n": 24,
    "say": "Find the difference between the numbers, then halve it.",
    "ask": "What is the midpoint of 800,000 and 900,000?",
    "look_for": {
@@ -263,12 +218,75 @@
    }
   },
   {
-   "n": 30,
+   "n": 25,
+   "say": "Find the midpoint. Is the arrow to the left or the right of it?",
+   "ask": "About what number is at the arrow?",
+   "look_for": {
+    "right": "about 64,500",
+    "mistake": "Writes 60,000: reads the mark, not the space."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Count the spaces, not the marks.",
+   "ask": "What number does the arrow point to?",
+   "look_for": {
+    "right": "250,000; 750,000",
+    "mistake": "Divides by 5: counts the marks."
+   }
+  },
+  {
+   "n": 27,
+   "say": "There are 5 spaces, so divide by 5.",
+   "ask": "What number does the arrow point to?",
+   "look_for": {
+    "right": "2,000; 64,000",
+    "mistake": "Writes 62,000: divides by 10, so counts each space as 1,000."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Find the nearest mark.",
+   "ask": "What is the best estimate?",
+   "look_for": {
+    "right": "c) 280,000",
+    "mistake": "Circles 250,000: picks the midpoint."
+   }
+  },
+  {
+   "n": 29,
    "say": "Count the spaces with your finger.",
    "ask": "Is Yousef right?",
    "look_for": {
     "right": "False. 300,000 ÷ 6 = 50,000. The arrow is at 200,000.",
     "mistake": "Agrees with Yousef: counts the marks."
+   }
+  },
+  {
+   "n": 30,
+   "say": "Halve the difference.",
+   "ask": "Is Noor right?",
+   "look_for": {
+    "right": "False. 1,500",
+    "mistake": "Writes 1,050: halves the wrong place."
+   }
+  },
+  {
+   "n": 31,
+   "say": "Count up in 20,000s, one for each space.",
+   "ask": "What is the end point?",
+   "look_for": {
+    "right": "100,000",
+    "mistake": "Writes 120,000: counts 6 marks."
+   }
+  },
+  {
+   "n": 32,
+   "say": "Go the same distance to the left and to the right.",
+   "ask": "How far is the first end from 500,000?",
+   "look_for": {
+    "right": "400,000 and 600,000 · 0 and 1,000,000 · 450,000 and 550,000. Check: both ends are the same distance from 500,000.",
+    "mistake": "Goes a different distance on each side."
    }
   }
  ]

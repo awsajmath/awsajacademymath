@@ -1,0 +1,247 @@
+{
+ "id": "G1_Add_across_a_10",
+ "module": "g1_add_across_a_10",
+ "gap": "We Do 2 and You Do 2 added in columns. No I Do shows columns, and the goal is to make the ten first.",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-6"
+  ]
+ ],
+ "new": {
+  "wedo-1": {
+   "item": "dict(prompt=\"Find 27 + 6. Make the next ten first.\", svg=pw_split(6, 3, None, r=26), work=AN(eqs(\"27 + 3 = {S}\", \"30 + {S} = {S}\"), \"30\", \"3\", \"33\"), a=\"27 + 3 = 30, 30 + 3 = 33\", notes=\"Ask: 27 needs how many to make 30? 3. 6 is 3 and 3. 30 + 3 = 33.\")",
+   "like": "wedo-2",
+   "g": {
+    "intro": "In this problem we find 27 + 6. We make 30 first.",
+    "teach": "27 needs 3 to make 30. 6 is 3 and 3. Then 30 + 3 = 33.",
+    "how": [
+     "27 needs 3 to make 30.",
+     "Break apart 6: 3 and 3.",
+     "27 + 3 = 30.",
+     "30 + 3 = 33."
+    ],
+    "say": "27 needs 3 / to *make 30*. / 6 is 3 and 3. | 27 + 3 = [30]. / 30 + 3 = [33].",
+    "tier": "Do 7 + 3 = 10 first. Then 27 + 3 = 30.",
+    "watch": "Writing 30 + 6 = 36. Response: “We used 3 of the 6. How many are left?”",
+    "concrete": [
+     "Build 27 with rods and cubes. Get 6 more cubes.",
+     "Move 3 cubes to make a new ten: 30.",
+     "Add the 3 cubes that are left: 33."
+    ],
+    "visual": [
+     "Draw a number line from 27 to 33.",
+     "Jump 3 to 30.",
+     "Jump 3 more to 33."
+    ],
+    "words": "27 needs 3 to make 30. Then I add 3 more.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 27,
+      "to": 33,
+      "step": 1,
+      "jumps": [
+       [
+        27,
+        30,
+        "+3"
+       ],
+       [
+        30,
+        33,
+        "+3"
+       ]
+      ]
+     },
+     {
+      "k": "base10",
+      "a": 27,
+      "b": 6,
+      "op": "+",
+      "cols": [
+       "T",
+       "O"
+      ],
+      "answer": 33
+     },
+     {
+      "k": "partwhole",
+      "whole": 6,
+      "parts": [
+       3,
+       3
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Make the next ten first. Then add the rest.",
+    "ask": "How many does 27 need to make 30?",
+    "right": "27 + 3 = 30, 30 + 3 = 33",
+    "mistake": "Writes 36: adds all 6 again after making 30."
+   },
+   "steps": {
+    "goal": "We find: 27 + 6 = ?",
+    "steps": [
+     "27 needs 3 to make the next ten, 30.",
+     "6 is 3 and 3.",
+     "Start at 27. Jump 3 to 30.",
+     "Jump 3 more.",
+     "So 27 + 3 = 30 and 30 + 3 = 33. 27 + 6 = 33."
+    ],
+    "why": "We make the next ten first. Then we add the rest.",
+    "say": [
+     "27 needs 3 to make 30.",
+     "6 is 3 and 3.",
+     "27 + 6 = 33."
+    ],
+    "answer": "27 + 3 = 30. 30 + 3 = 33. 27 + 6 = 33.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        26,
+        34,
+        1,
+        {
+         "j": [],
+         "m": {
+          "27": "r",
+          "30": "y"
+         },
+         "l": 1
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pw",
+        "6",
+        [
+         "3",
+         "3"
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        26,
+        34,
+        1,
+        {
+         "j": [
+          [
+           27,
+           30,
+           "+3"
+          ]
+         ],
+         "m": {
+          "27": "r",
+          "30": "y"
+         },
+         "l": 1
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        26,
+        34,
+        1,
+        {
+         "j": [
+          [
+           27,
+           30,
+           "+3",
+           0
+          ],
+          [
+           30,
+           33,
+           "+3"
+          ]
+         ],
+         "m": {
+          "27": "r",
+          "30": "y",
+          "33": "?"
+         },
+         "l": 1
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        26,
+        34,
+        1,
+        {
+         "j": [
+          [
+           27,
+           30,
+           "+3",
+           0
+          ],
+          [
+           30,
+           33,
+           "+3",
+           0
+          ]
+         ],
+         "m": {
+          "27": "r",
+          "30": "y",
+          "33": "b"
+         },
+         "l": 1
+        }
+       ],
+       [
+        "eq",
+        "27 + 6 = {b:33}",
+        38
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "t",
+     102,
+     99,
+     "3",
+     "r",
+     48
+    ]
+   ],
+   "materials": "3 ten rods, 13 cubes"
+  }
+ }
+}

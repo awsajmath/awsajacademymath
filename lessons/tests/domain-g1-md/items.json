@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",
@@ -105,7 +105,7 @@
     {
      "id": "G1_Oclock_and_half_past",
      "title": "O'clock and half past",
-     "week": "W16",
+     "week": "W19",
      "codes": [
       "1.MD.B.3"
      ],
@@ -119,7 +119,7 @@
     {
      "id": "G1_Hours_in_a_day",
      "title": "Hours in a day",
-     "week": "W17",
+     "week": "W20",
      "codes": [
       "1.MD.B.3"
      ],
@@ -131,7 +131,7 @@
     {
      "id": "G1_Minutes_in_an_hour",
      "title": "Minutes in an hour",
-     "week": "W17",
+     "week": "W19",
      "codes": [
       "1.MD.B.3",
       "4.MD.A.1"
@@ -146,7 +146,7 @@
     {
      "id": "G1_Make_tally_charts",
      "title": "Make tally charts",
-     "week": "W17",
+     "week": "W20",
      "codes": [
       "1.MD.C.4"
      ],
@@ -160,7 +160,7 @@
     {
      "id": "G1_Tables",
      "title": "Tables",
-     "week": "W18",
+     "week": "W20",
      "codes": [
       "1.MD.C.4"
      ],
@@ -173,7 +173,7 @@
     {
      "id": "G1_Block_diagrams",
      "title": "Block diagrams",
-     "week": "W18",
+     "week": "W21",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -188,7 +188,7 @@
     {
      "id": "G1_Draw_pictograms_1_1",
      "title": "Draw picture graphs (1-1)",
-     "week": "W18",
+     "week": "W21",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -203,7 +203,7 @@
     {
      "id": "G1_Interpret_pictograms_1_1",
      "title": "Interpret picture graphs (1-1)",
-     "week": "W18",
+     "week": "W21",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -218,7 +218,7 @@
     {
      "id": "G1_Bonds_to_10",
      "title": "Bonds to 10",
-     "week": "W19",
+     "week": "W05",
      "codes": [
       "1.OA.C.6",
       "K.OA.A.4"
@@ -361,8 +361,8 @@
      "name": "Version A",
      "paper": "domain-g1-md/domain-pre.pdf",
      "key": "domain-g1-md/domain-pre-key.pdf",
-     "pages": 4,
-     "minutes": 15,
+     "pages": 5,
+     "minutes": 17,
      "items": [
       {
        "id": "DOMAIN_G1_MD-domain-pre-1",
@@ -657,7 +657,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W16",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "clk",
         "slug": "g1-o-clock-and-half-past"
@@ -709,7 +709,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W16",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "clock_digi",
         "slug": "g1-o-clock-and-half-past"
@@ -759,7 +759,7 @@
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
         "url": "/lessons/g1-block-diagrams/",
-        "week": "W18",
+        "week": "W21",
         "problem": "You Do 3",
         "helper": "blocks",
         "slug": "g1-block-diagrams"
@@ -811,7 +811,7 @@
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw picture graphs (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
-        "week": "W18",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "blank",
         "slug": "g1-draw-pictograms-1-1"
@@ -832,16 +832,67 @@
          "weeks": "W15-W19"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-pre-10",
+       "n": 10,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "1 circle is 1 animal. How many more cats than birds?",
+       "form_prompt": "1 circle is 1 animal. How many more cats than birds? ___ more",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"1 circle is 1 animal. How many more cats than birds?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 circle is 1 animal. How many more cats than birds?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-10.png",
+       "source_lesson": {
+        "id": "G1_Interpret_pictograms_1_1",
+        "title": "Interpret picture graphs (1-1)",
+        "url": "/lessons/g1-interpret-pictograms-1-1/",
+        "week": "W21",
+        "problem": "New question",
+        "helper": "Name",
+        "slug": "g1-interpret-pictograms-1-1"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W19"
+        }
+       ]
       }
      ],
-     "week": "W19"
+     "week": "W23"
     },
     "post": {
      "name": "Version B",
      "paper": "domain-g1-md/domain-post.pdf",
      "key": "domain-g1-md/domain-post-key.pdf",
      "pages": 4,
-     "minutes": 15,
+     "minutes": 17,
      "items": [
       {
        "id": "DOMAIN_G1_MD-domain-post-1",
@@ -1140,7 +1191,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W16",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "clk",
         "slug": "g1-o-clock-and-half-past"
@@ -1192,7 +1243,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W16",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "clk",
         "slug": "g1-o-clock-and-half-past"
@@ -1242,7 +1293,7 @@
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
         "url": "/lessons/g1-block-diagrams/",
-        "week": "W18",
+        "week": "W21",
         "problem": "You Do 3",
         "helper": "blocks",
         "slug": "g1-block-diagrams"
@@ -1294,7 +1345,7 @@
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw picture graphs (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
-        "week": "W18",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "blank",
         "slug": "g1-draw-pictograms-1-1"
@@ -1315,9 +1366,60 @@
          "weeks": "W15-W19"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-post-10",
+       "n": 10,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "1 circle is 1 fruit. How many more dates than figs?",
+       "form_prompt": "1 circle is 1 fruit. How many more dates than figs? ___ more",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Say: \"1 circle is 1 fruit. How many more dates than figs?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 circle is 1 fruit. How many more dates than figs?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-10.png",
+       "source_lesson": {
+        "id": "G1_Interpret_pictograms_1_1",
+        "title": "Interpret picture graphs (1-1)",
+        "url": "/lessons/g1-interpret-pictograms-1-1/",
+        "week": "W21",
+        "problem": "New question",
+        "helper": "Name",
+        "slug": "g1-interpret-pictograms-1-1"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W19"
+        }
+       ]
       }
      ],
-     "week": "W19"
+     "week": "W23"
     }
    }
   }
@@ -1328,11 +1430,11 @@
  "blocks": [
   {
    "id": "4",
-   "weeks": "W15-W19"
+   "weeks": "W15-W23"
   }
  ],
  "pre_week": "W15",
- "post_week": "W19",
+ "post_week": "W23",
  "standards_taught": [
   "1.MD.A.1",
   "1.MD.A.2",

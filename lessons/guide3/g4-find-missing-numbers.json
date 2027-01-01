@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Look at how 47 changes, then change 74 the opposite way.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 47 + 74 = 42 + □?",
    "look_for": {
-    "right": "79",
-    "mistake": "Writes 69: moves both numbers down."
+    "right": "Amna: 79",
+    "mistake": "Nasser: moves both numbers down."
    }
   },
   {
@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "105 went down 5, so 783 goes up 5.",
-   "ask": "What number goes in the box?",
+   "say": "Look at how 2,342 changes, then change 676 the same way.",
+   "ask": "What is 2,342 − 676 = 2,542 − □?",
    "look_for": {
-    "right": "788",
-    "mistake": "Writes 778: takes 5 from both numbers, so the total changes."
+    "right": "876",
+    "mistake": "Writes 476: moves the numbers opposite ways."
    }
   },
   {
@@ -156,29 +156,29 @@
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "45 goes down 5, so the other number goes up 5.",
+   "ask": "How much less is 40 than 45?",
    "look_for": {
-    "right": "1: 46 · 2: 788 · 3: False. 199 went up 1 but 5,238 went down 1. For the same difference, both go up 1: 5,239 − 200.",
-    "mistake": "1: writes 44: moves both numbers down 1, so the total changes."
+    "right": "45 + 10 = 40 + 15 · 45 + 20 = 40 + 25 · 45 + 38 = 40 + 43. The second number is always 5 more.",
+    "mistake": "Makes the second number 5 less."
    }
   },
   {
    "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 46 · 2: 876 · 3: False. 199 went up 1 but 5,238 went down 1. For the same difference, both go up 1: 5,239 − 200. · 4: 45 + 10 = 40 + 15 · 45 + 20 = 40 + 25 · 45 + 38 = 40 + 43. The second number is always 5 more.",
+    "mistake": "1: writes 44: moves both numbers down 1, so the total changes."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 536 + 275 = 540 + □?",
    "look_for": {
     "right": "1: 271 (+4 to the first number, so −4 from the second). · 2: 512 (−1 from both numbers).",
     "mistake": "Writes 279: adds 4 to both numbers."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Find both totals and compare them.",
-   "ask": "Is Maryam right?",
-   "look_for": {
-    "right": "No. 62 + 45 = 107, not 113. It is 62 + 51.",
-    "mistake": "Agrees with Maryam: moves both numbers down 3."
    }
   },
   {
@@ -201,15 +201,24 @@
   },
   {
    "n": 23,
-   "say": "Look at how 2,342 changes, then change 676 the same way.",
-   "ask": "What is 2,342 − 676 = 2,542 − □?",
+   "say": "Find both totals and compare them.",
+   "ask": "Is Maryam right?",
    "look_for": {
-    "right": "876",
-    "mistake": "Writes 476: moves the numbers opposite ways."
+    "right": "No. 62 + 45 = 107, not 113. It is 62 + 51.",
+    "mistake": "Agrees with Maryam: moves both numbers down 3."
    }
   },
   {
    "n": 24,
+   "say": "105 went down 5, so 783 goes up 5.",
+   "ask": "What number goes in the box?",
+   "look_for": {
+    "right": "788",
+    "mistake": "Writes 778: takes 5 from both numbers, so the total changes."
+   }
+  },
+  {
+   "n": 25,
    "say": "9,996 is 4 away from 10,000.",
    "ask": "What is 9,996 − 5,016 = 10,000 − □?",
    "look_for": {
@@ -218,12 +227,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Look at how 23 changes, then change 48 the opposite way.",
-   "ask": "What is △?",
+   "n": 26,
+   "say": "Change both numbers by the same amount.",
+   "ask": "If 38 goes up 2, what must 72 do?",
    "look_for": {
-    "right": "△ = 46. 23 went up 2, so 48 goes down 2.",
-    "mistake": "Writes 50: moves both numbers up."
+    "right": "72 − 38 = 74 − 40 · 72 − 38 = 70 − 36 · 72 − 38 = 75 − 41. Check: both numbers go up or down the same amount.",
+    "mistake": "Adds to one number and takes away from the other."
    }
   }
  ]

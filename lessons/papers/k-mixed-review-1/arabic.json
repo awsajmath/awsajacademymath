@@ -1,0 +1,26 @@
+{
+ "5 apples and 3 pears. How many in all?": [
+  "هناك 5 تفاحات و3 حبات كمثرى. كم عدد الفواكه كلها؟",
+  0,
+  14940,
+  "cd2d6b9bcb"
+ ],
+ "Look at Noor and Ali. What does Ali have?": [
+  "انظر إلى نور وعلي. ماذا لدى علي؟",
+  14940,
+  7358,
+  "c77b0a6b6e"
+ ],
+ "2 cats and 7 dogs. How many animals in all?": [
+  "هناك قطتان و7 كلاب. كم عدد الحيوانات كلها؟",
+  22298,
+  10471,
+  "f25882c90f"
+ ],
+ "Look at Omar and Sara. What does Sara have?": [
+  "انظر إلى عمر وسارة. ماذا لدى سارة؟",
+  32769,
+  8457,
+  "e1efaa652a"
+ ]
+}

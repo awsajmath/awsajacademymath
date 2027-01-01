@@ -1,0 +1,87 @@
+{
+ "id": "G5_Write_and_interpret_numerical_expressions",
+ "module": "g5_write_interpret_expressions",
+ "gap": "The Exit picture told students what goes in ( ) and what goes outside. Now they decide.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, svg=\"\", wide=True, work=AN('<p class=\"frame\">Expression: ' + SBOX + '</p>', \"5×(9+6)\"))",
+   "text": [],
+   "cell": [
+    [
+     "<span class=\"sbox\" style=\"display:inline-block;width:1.5em;height:1em;border:3px solid #111;border-radius:4px;vertical-align:middle;margin:0 .12em;background:#fff\"></span>",
+     "<span class=\"jbox\" data-an=\"5 × (9 + 6)\" style=\"--js:clamp(70px, 1.5em, 140px)\"><span class=\"jd\" style=\"width:calc(var(--js) * 4.05)\"><span class=\"kd ans\" style=\"font-size:calc(var(--js) * 0.52);white-space:nowrap\">5 × (9 + 6)</span></span></span>"
+    ]
+   ],
+   "keep": [
+    [
+     {
+      "k": "eq",
+      "rows": [
+       "[add 9 and 6], then multiply by 5"
+      ],
+      "size": 30
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "9 + 6"
+      ],
+      "size": 36
+     }
+    ],
+    [
+     {
+      "k": "eq",
+      "rows": [
+       "add 9 and 6, [then multiply by 5]"
+      ],
+      "size": 30
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "9 + 6      × 5"
+      ],
+      "size": 36
+     }
+    ],
+    [
+     {
+      "k": "eq",
+      "rows": [
+       "[add 9 and 6], then multiply by 5"
+      ],
+      "size": 30
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "(9 + 6)      × 5"
+      ],
+      "size": 36
+     }
+    ],
+    [
+     {
+      "k": "eq",
+      "rows": [
+       "add 9 and 6, then multiply by 5"
+      ],
+      "size": 30
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "{b:5 × (9 + 6)}",
+        44
+       ]
+      ]
+     }
+    ]
+   ],
+   "line": "5 × (9 + 6): decides alone what goes in ( )."
+  }
+ }
+}

@@ -1,0 +1,412 @@
+{
+ "id": "PK_Conceptual_subitising_to_10",
+ "module": "pk_conceptual_subitising_to_10",
+ "gap": "Exit question 2 asks students to show 10 in 2 parts on a ten frame, with colors. No I Do shows a ten frame or makes 2 parts.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Color the ten frame. Show 10 in 2 parts.\", svg=tenframe(0, s=90), work=AN('<p class=\"frame\">I see <span class=\"box\"></span> and <span class=\"box\"></span>. There are 10 in all.</p>', \"7\", \"3\"), a=\"I see 7 and 3. There are 10 in all.\", notes=\"Count the boxes: 10. Color 7 boxes red. Color the rest yellow: 3. Point to each part. SAY: 'I see 7 and 3. There are 10 in all.' ASK: 'Is there another way?' Any 2 parts of 10 are right.\")",
+   "g": {
+    "intro": "In this problem we show 10 in 2 parts with 2 colors.",
+    "teach": "A full ten frame is 10. Each color is a part: 7 and 3.",
+    "how": [
+     "Color 7 boxes red.",
+     "Color the rest yellow: 3.",
+     "Say: “I see 7 and 3.”"
+    ],
+    "say": "I see [7] and [3]. | There are / [10] *in all*.",
+    "tier": "Easier: color the top row red and the bottom row yellow: 5 and 5. Then do 7 and 3.",
+    "watch": "Leaving boxes white. Response: “Is the ten frame full? Color all the rest.”",
+    "concrete": [
+     "Put 7 red counters on a ten frame.",
+     "Fill the rest with yellow counters: 3.",
+     "Count all: 10."
+    ],
+    "visual": [
+     "Draw a ten frame.",
+     "Color 7 boxes red and 3 boxes yellow."
+    ],
+    "words": "How many red? How many yellow? How many in all?",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 7,
+      "count2": 3
+     },
+     {
+      "k": "partwhole",
+      "whole": 10,
+      "parts": [
+       7,
+       3
+      ]
+     },
+     {
+      "k": "partmat",
+      "whole": 10,
+      "parts": [
+       7,
+       3
+      ],
+      "start": "whole"
+     }
+    ]
+   },
+   "g3": {
+    "say": "A full ten frame is 10.",
+    "ask": "What 2 parts do you see?",
+    "right": "I see 7 and 3. There are 10 in all.",
+    "mistake": "Says 7 only: forgets the other color."
+   },
+   "steps": {
+    "goal": "We find: 2 parts that make 10.",
+    "steps": [
+     "Look. There are 10 boxes.",
+     "Color 7 boxes red. How many are left?",
+     "So color 3 yellow. 7 and 3 make 10."
+    ],
+    "why": "Each color is a part. All 10 boxes are the whole.",
+    "say": [
+     "I see 7 and 3.",
+     "There are 10 in all."
+    ],
+    "answer": "I see 7 and 3. There are 10 in all.",
+    "note": "Any 2 parts of 10 are right.",
+    "keep": [
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -4,
+       466,
+       196
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -4,
+       466,
+       250
+      ],
+      "marks": [
+       [
+        "paint",
+        "M4 4h90v90h-90Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M94 4h90v90h-90Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M184 4h90v90h-90Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M274 4h90v90h-90Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M364 4h90v90h-90Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M4 94h90v90h-90Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M94 94h90v90h-90Z",
+        "r",
+        1
+       ],
+       [
+        "t",
+        100,
+        218,
+        "7 red",
+        "k",
+        34
+       ],
+       [
+        "t",
+        330,
+        218,
+        "?",
+        "k",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -4,
+       466,
+       250
+      ],
+      "marks": [
+       [
+        "paint",
+        "M4 4h90v90h-90Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M94 4h90v90h-90Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M184 4h90v90h-90Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M274 4h90v90h-90Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M364 4h90v90h-90Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M4 94h90v90h-90Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M94 94h90v90h-90Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M184 94h90v90h-90Z",
+        "y",
+        1
+       ],
+       [
+        "paint",
+        "M274 94h90v90h-90Z",
+        "y",
+        1
+       ],
+       [
+        "paint",
+        "M364 94h90v90h-90Z",
+        "y",
+        1
+       ],
+       [
+        "t",
+        100,
+        218,
+        "7 red",
+        "b",
+        34
+       ],
+       [
+        "t",
+        330,
+        218,
+        "3 yellow",
+        "b",
+        34
+       ]
+      ]
+     }
+    ]
+   },
+   "keep": [
+    {
+     "k": "own",
+     "crop": [
+      -4,
+      -4,
+      466,
+      196
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      -4,
+      -4,
+      466,
+      250
+     ],
+     "marks": [
+      [
+       "paint",
+       "M4 4h90v90h-90Z",
+       "r",
+       1
+      ],
+      [
+       "paint",
+       "M94 4h90v90h-90Z",
+       "r",
+       1
+      ],
+      [
+       "paint",
+       "M184 4h90v90h-90Z",
+       "r",
+       1
+      ],
+      [
+       "paint",
+       "M274 4h90v90h-90Z",
+       "r",
+       1
+      ],
+      [
+       "paint",
+       "M364 4h90v90h-90Z",
+       "r",
+       1
+      ],
+      [
+       "paint",
+       "M4 94h90v90h-90Z",
+       "r",
+       1
+      ],
+      [
+       "paint",
+       "M94 94h90v90h-90Z",
+       "r",
+       1
+      ],
+      [
+       "t",
+       100,
+       218,
+       "7 red",
+       "k",
+       34
+      ],
+      [
+       "t",
+       330,
+       218,
+       "?",
+       "k",
+       34
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      -4,
+      -4,
+      466,
+      250
+     ],
+     "marks": [
+      [
+       "paint",
+       "M4 4h90v90h-90Z",
+       "r",
+       1
+      ],
+      [
+       "paint",
+       "M94 4h90v90h-90Z",
+       "r",
+       1
+      ],
+      [
+       "paint",
+       "M184 4h90v90h-90Z",
+       "r",
+       1
+      ],
+      [
+       "paint",
+       "M274 4h90v90h-90Z",
+       "r",
+       1
+      ],
+      [
+       "paint",
+       "M364 4h90v90h-90Z",
+       "r",
+       1
+      ],
+      [
+       "paint",
+       "M4 94h90v90h-90Z",
+       "r",
+       1
+      ],
+      [
+       "paint",
+       "M94 94h90v90h-90Z",
+       "r",
+       1
+      ],
+      [
+       "paint",
+       "M184 94h90v90h-90Z",
+       "y",
+       1
+      ],
+      [
+       "paint",
+       "M274 94h90v90h-90Z",
+       "y",
+       1
+      ],
+      [
+       "paint",
+       "M364 94h90v90h-90Z",
+       "y",
+       1
+      ],
+      [
+       "t",
+       100,
+       218,
+       "7 red",
+       "b",
+       34
+      ],
+      [
+       "t",
+       330,
+       218,
+       "3 yellow",
+       "b",
+       34
+      ]
+     ]
+    }
+   ],
+   "materials": "1 ten frame, 10 two-color counters"
+  }
+ }
+}

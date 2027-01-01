@@ -83,20 +83,23 @@
   "answer": "256 × 100 = 25,600 and 256 × 1,000 = 256,000."
  },
  "ido-1": {
-  "goal": "We find: one-tenth the size of 48,310.",
+  "goal": "We find: one-tenth of 37,480. Then we compare 52 × 10 × 10 with 52 × 20.",
   "steps": [
-   "One-tenth the size means ÷ 10.",
-   "Write 48,310 in a place value chart.",
-   "÷ 10: every digit moves 1 place to the right.",
-   "So one-tenth the size of 48,310 is 4,831."
+   "One-tenth the size means ÷ 10. Every digit moves 1 place right: 3,748.",
+   "52 × 10 = 520. Every digit moves 1 place left.",
+   "× 10 again: 520 × 10 = 5,200. That is 2 places left in all.",
+   "52 × 20: 52 × 2 = 104, and 104 × 10 = 1,040.",
+   "So 3,748 is one-tenth of 37,480. 5,200 and 1,040 are not the same: circle No."
   ],
-  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 4,831 × 10 = 48,310.",
+  "why": "10 × 10 = 100, so × 10 twice is × 100, not × 20.",
   "say": [
    "÷ 10: 1 place right.",
-   "The digits move.",
-   "48,310 ÷ 10 = 4,831."
+   "× 10 twice is × 100.",
+   "× 100 is not × 20."
   ],
-  "answer": "One-tenth the size of 48,310 is 4,831."
+  "answer": "3,748 is one-tenth the size of 37,480. No: 52 × 10 × 10 = 5,200 and 52 × 20 = 1,040.",
+  "keep": [{"k": "pv", "cols": "TTh Th H T O", "rows": ["37,480", ["÷ 10", "3,748"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["52", ["× 10", "520"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["52", ["× 10", "520"], ["× 10", "5,200"]], "move": [1, 2]}, {"k": "pv", "cols": "Th H T O", "rows": ["52", ["× 2", "104"], ["× 10", "1,040"]], "move": [1, 2]}, [{"k": "eq", "rows": ["52 × 10 × 10 = 5,200", "52 × 20 = 1,040"]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4, "z": 34}]]}]],
+  "pic": {"make": [["Make 37,480 with digit cards. Slide every card 1 place right. What is the number?", {"k": "pv", "cols": "TTh Th H T O", "rows": ["37,480", ["÷ 10", "????"]], "move": [0, 1]}], ["Make 52. × 10: move every counter 1 place left. Do it again. How many places left in all?", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 5, "O": 2}, {"H": 5, "T": 2}, {"Th": 5, "H": 2}]}]], "see": [["10 × 10 = 100, and 10 + 10 = 20. Are they the same?", {"k": "sq100", "n": [100, 20], "names": ["10 × 10", "10 + 10"]}], ["Write 52. Do × 10 two times. What is the number?", {"k": "pv", "cols": "Th H T O", "rows": ["52", ["× 10", "520"], ["× 10", "????"]], "move": [1, 2]}]], "write": [{"k": "pv", "cols": "TTh Th H T O", "rows": ["37,480", ["÷ 10", "3,748"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["52", ["× 10", "520"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["52", ["× 10", "520"], ["× 10", "5,200"]], "move": [1, 2]}, {"k": "pv", "cols": "Th H T O", "rows": ["52", ["× 2", "104"], ["× 10", "1,040"]], "move": [1, 2]}, [{"k": "eq", "rows": ["52 × 10 × 10 = 5,200", "52 × 20 = 1,040"]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4, "z": 34}]]}]]}
  },
  "wedo-1": {
   "goal": "We find: 78,500 ÷ 100.",
@@ -356,6 +359,7 @@
   "fill": ["4", "0", "0", "0", "314,000"]
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "How many places did the 9 move? Which way?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "63 × ? = 6,300: the digits moved 2 places left. × 100.",
@@ -458,6 +462,7 @@
   "makePics": [-1, [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 5, "Th": 2}]}, {"k": "eq", "rows": ["? × 100 = 52,000", "52,000 ÷ 100 = ?"]}], {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 5, "Th": 2}, {"H": 1, "T": 1}], "gone": {"TTh": 1, "Th": 1}}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 5, "Th": 2}, {"H": 5, "T": 2}], "gone": {"TTh": 5, "Th": 2}}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"H": 5, "T": 2}], "rows": ["???"]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["????", ["÷ 10", "306"]]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["306", ["× 10", "???_"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["306", ["× 10", "306?"]]}]
  },
  "youdo-7": {
+  "asks": {"n": 5, "2": "What do we do to 6 × 100 to get 6 × 1,000?"},
   "goal": "We find: why the 6 moves left in the pattern.",
   "steps": [
    "6 × 10 = 60. The 6 ones become 6 tens.",
@@ -577,6 +582,7 @@
   "fill": ["30"]
  },
  "youdo-9": {
+  "asks": {"n": 3, "1": "How many places did the digits move? Which way?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "7 × ? = 7,000: the 7 moved 3 places left. × 1,000.",
@@ -630,5 +636,42 @@
   "answer": "False. 26 × 10 × 10 = 2,600, the same as 26 × 100.",
   "pic": {"fp": "10tnnc", "make": [["Build 26: 2 tens and 6 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 2, "O": 6}]}], ["× 10: exchange each counter for one worth 10 times as much. It moves 1 place left.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 2, "T": 6}]}], ["× 10 again: move the counters to the yellow columns. Read your number.", {"+": 1, "hl": ["Th", "H"]}], ["Now build Hamad's 26 × 20 = 520. Is it the same as your number?", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 5, "T": 2}]}]], "see": [["Hamad adds 10 + 10 = 20. But × 10, then × 10 is 10 × 10 = 100.", {"k": "sq100", "n": [100, 20], "names": ["10 × 10", "10 + 10"]}], ["26 × 10: every digit moves 1 place left.", {"k": "pv", "cols": "Th H T O", "rows": ["26", "260"], "move": [0, 1]}], ["× 10 again: every digit moves 1 more place left. That is 2 places in all.", {"k": "pv", "cols": "Th H T O", "rows": ["26", "260", "????"], "move": [1, 2]}], ["Hamad's way: 26 × 2 = 52, then 52 × 10 = 520. The digits of 52 move only 1 place.", {"k": "pv", "cols": "Th H T O", "rows": ["26", "52", "520"], "move": [1, 2]}], ["So compare the 2 ways. Circle True or False, then write 26 × 10 × 10.", {"k": "eq", "rows": ["26 × 20 = 520", "26 × 10 × 10 = ?"]}]], "write": [{"k": "sq100", "n": [100, 20], "names": ["10 × 10", "10 + 10"]}, {"k": "pv", "cols": "Th H T O", "rows": ["26", "260", "2,600"], "move": [1, 2]}, {"k": "pv", "cols": "Th H T O", "rows": ["26", "52", "520"], "move": [1, 2]}, [{"k": "eq", "rows": ["26 × 20 = 520", "26 × 10 × 10 = 2,600"]}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]]]]}]]},
   "ask": "Hamad says: “× 10, then × 10 is × 20.” Circle True or False. {True|*False} // 26 × 10 × 10 = [2,600]"
+ },
+ "youdo-12": {
+  "asks": {"n": 4, "2": "What is 3,600 × 10? Is it less than 100,000?"},
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a number more than 1,000: 3,600.",
+   "Multiply by 10: every digit moves 1 place left.",
+   "We get 36,000. It is less than 100,000.",
+   "So 3,600 is one-tenth the size of 36,000. There are other ways too."
+  ],
+  "why": "÷ 10 undoes × 10.",
+  "say": [
+   "Pick the small number first.",
+   "Then multiply by 10.",
+   "3,600 is one-tenth the size",
+   "of 36,000."
+  ],
+  "answer": "3,600 is one-tenth the size of 36,000 · 1,250 is one-tenth the size of 12,500. The second number is 10 times the first number.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3,600 is one-tenth the size of ?."]}]], "write": [{"k": "eq", "rows": ["3,600 is one-tenth the size of ?."]}, {"k": "eq", "rows": ["3,600 is one-tenth the size of ?."]}, {"k": "eq", "rows": ["3,600 is one-tenth the size of 36,000."]}, {"k": "eq", "rows": ["3,600 is one-tenth the size of 36,000.", "1,250 is one-tenth the size of 12,500."]}]}
+ },
+ "youdo-13": {
+  "boxes": ["41", "42", "43", "44"], "goal": "We find: all the answers that work.",
+  "steps": [
+   "4,000 ÷ 100 = 40 and 4,500 ÷ 100 = 45.",
+   "The km in 1 week are between 40 and 45.",
+   "Check: 41 × 100 = 4,100.",
+   "So it could be 41, 42, 43 or 44 km."
+  ],
+  "why": "× 100 moves every digit 2 places left.",
+  "say": [
+   "1 week is one-hundredth",
+   "of 100 weeks.",
+   "It could be 41,",
+   "42, 43 or 44 km."
+  ],
+  "answer": "41, 42, 43 or 44 km. There are 4 answers.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["It could drive ? km in 1 week."]}]], "write": [{"k": "eq", "rows": ["It could drive ? km in 1 week."]}, {"k": "eq", "rows": ["It could drive ? km in 1 week."]}, {"k": "eq", "rows": ["It could drive ? km in 1 week."]}, {"k": "eq", "rows": ["It could drive 41 km in 1 week.", "It could drive 42 km in 1 week.", "It could drive 43 km in 1 week.", "It could drive 44 km in 1 week."]}]}
  }
 }

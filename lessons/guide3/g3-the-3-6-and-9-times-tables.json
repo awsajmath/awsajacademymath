@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "I split 9 into 6 and 3.",
-   "ask": "What is 24 + 12?",
+   "say": "I split 9 into 6 and 3. Then I use 9 × 4 to divide.",
+   "ask": "How many rows of 9 make 36?",
    "look_for": {
-    "right": "24; 12; 36",
-    "mistake": "Writes 24 for 9 × 4: forgets the 3 × 4 part."
+    "right": "24; 12; 36; 4",
+    "mistake": "Writes 9 for 36 ÷ 9: gives the number in each row."
    }
   },
   {
    "n": 10,
-   "say": "5 × 3 = 15, so let's double and triple it.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is double 15?",
    "look_for": {
-    "right": "30; 45",
-    "mistake": "Writes 18 for 5 × 6: adds 3."
+    "right": "Aisha: 30; 45",
+    "mistake": "Hamad: adds 3 to 15 and does not double."
    }
   },
   {
@@ -174,20 +174,20 @@
   },
   {
    "n": 20,
-   "say": "In this problem we solve a 2-step problem.",
-   "ask": "How many are left?",
+   "say": "8 groups of 3 is 24. 4 groups of 6 is 24.",
+   "ask": "How many 3s are in 1 group of 6?",
    "look_for": {
-    "right": "42; 42 − 12 = 30 muffins",
-    "mistake": "Stops at 42."
+    "right": "8 × 3 = 4 × 6 · 10 × 3 = 5 × 6 · 6 × 3 = 3 × 6. The first number is double the second number.",
+    "mistake": "Writes the same number on both sides."
    }
   },
   {
    "n": 21,
    "say": "Let's check your answers.",
-   "ask": "How many muffins are in 7 boxes?",
+   "ask": "Problem 1: What is 2 × 3?",
    "look_for": {
-    "right": "1: 12; 18 · 2: 42; 27 · 3: 60; 90 · 4: 6; 7 · 5: b) 6 × 6 · 6: True; False (36); True · 7: 30 muffins",
-    "mistake": "Writes 42 for 7: forgets to take away 12."
+    "right": "1: 12; 18 · 2: 42; 27 · 3: 60; 90 · 4: 6; 7 · 5: b) 6 × 6 · 6: True; False (36); True · 7: 8 × 3 = 4 × 6 · 10 × 3 = 5 × 6 · 6 × 3 = 3 × 6. The first number is double the second number.",
+    "mistake": "Problem 1: Writes 3."
    }
   },
   {
@@ -224,6 +224,15 @@
    "look_for": {
     "right": "48: the 6s are double the 3s, so double 24.",
     "mistake": "Agrees with Esraa: halves instead of doubles."
+   }
+  },
+  {
+   "n": 26,
+   "say": "5 groups of 3 is 15, so 15 ÷ 3 = 5.",
+   "ask": "What is 5 × 3?",
+   "look_for": {
+    "right": "15 ÷ 3 = 5 · 30 ÷ 6 = 5 · 45 ÷ 9 = 5. 30 is double 15. 45 is 15 + 30.",
+    "mistake": "Uses the same first number 3 times."
    }
   }
  ]

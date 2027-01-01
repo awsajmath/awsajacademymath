@@ -1,7 +1,7 @@
 {
  "slug": "g1-recognise-2d-and-3d-shapes",
  "scripts": {
-  "4620d0886b": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "4620d0886b": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15]. / 8 + 7 = [15].",
   "c0b76e83da": "Counting in *10s*: / the tens digit / goes up 1. | 40, 50, [60].",
   "b73e06b312": "5 tens is 50. / 3 *ones* more. | 5 tens and 3 ones / is [53].",
   "dad9011ddf": "I take away *tens*. / The ones stay 6. | 4 tens − 2 tens / = [2] tens. / 46 − 20 = [26].",
@@ -25,6 +25,10 @@
   "a42892e1e8": "Flat is *2D*. / Solid is *3D*. | 2D: [B], [D], [F]. / 3D: [A], [C], [E].",
   "f26e173fb7": "A *triangle* has 3 sides. / Turned, it is / still a triangle. | I circle [A], [B] / and [D].",
   "e06332aba4": "I *check* each one / as I count it. | Triangles [5], circles [4], / squares [3], rectangles [2].",
-  "d9e2332d48": "I *check* each one / as I count it. | Triangles [5], circles [4], / squares [3], rectangles [2]."
+  "d9e2332d48": "I *check* each one / as I count it. | Triangles [5], circles [4], / squares [3], rectangles [2].",
+  "e577038d0e": "Flat is *2D*. / Solid is *3D*. | 2D: [A], [E], [F]. / 3D: [B], [C], [D].",
+  "1870b3db66": "Count the sides as you draw. | A pentagon and a hexagon both [work].",
+  "42e61a711e": "*3D shapes* are solid. / We can pick them up. | The [ball] is a [sphere].",
+  "2e84632e23": "The *cone* has a point: [B]. / The *square* is flat: [C]. / The *cube* is solid: [A]."
  }
 }

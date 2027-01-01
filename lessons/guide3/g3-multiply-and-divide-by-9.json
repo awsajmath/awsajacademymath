@@ -75,29 +75,29 @@
   },
   {
    "n": 9,
+   "say": "3 rows of 10 is 30. Each row has 1 less, so I take away 3.",
+   "ask": "3 × 10 is 30. How many do we take away?",
+   "look_for": {
+    "right": "27; 27; 9; 3",
+    "mistake": "Writes 29: takes away 1, not 1 from each row."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Talk to your partner about who is right and why.",
+   "ask": "How many fish in each tank?",
+   "look_for": {
+    "right": "Hessa: 3",
+    "mistake": "Rashid: gives the number of tanks."
+   }
+  },
+  {
+   "n": 11,
    "say": "I find 6 × 10, then take away 1 from each of the 6 rows.",
    "ask": "What is 60 − 6?",
    "look_for": {
     "right": "60; 54",
     "mistake": "Takes away 1: 60 − 1 = 59."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Let's share 27 fish into 9 tanks.",
-   "ask": "How many fish in each tank?",
-   "look_for": {
-    "right": "3",
-    "mistake": "Writes 9: gives the number of tanks."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Let's write the fact family for the array.",
-   "ask": "Which number goes first in a division fact?",
-   "look_for": {
-    "right": "27; 27; 9; 3",
-    "mistake": "Writes 9 ÷ 27: starts division with the small number."
    }
   },
   {
@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we divide by 9.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "10",
     "mistake": "Writes 81 (90 − 9)."
@@ -165,20 +165,20 @@
   },
   {
    "n": 19,
-   "say": "In this problem we multiply, then subtract.",
-   "ask": "How many pens does Sara have now?",
+   "say": "Think of 10s first. Then take away.",
+   "ask": "What is 6 × 9?",
    "look_for": {
-    "right": "36; 30",
-    "mistake": "Stops at 36."
+    "right": "7, 8, 9 and 10.",
+    "mistake": "Writes 6, but 6 × 9 is only 54."
    }
   },
   {
    "n": 20,
    "say": "Let's check your answers.",
-   "ask": "How many pens does Sara have now?",
+   "ask": "Problem 1: What is 2 × 9?",
    "look_for": {
-    "right": "1: 18 · 2: 63 · 3: 10 · 4: 45 · 5: 9 · 6: c) 99 · 7: 36; 30",
-    "mistake": "Stops at 36 pens: forgets Sara gives 6 away."
+    "right": "1: 18 · 2: 63 · 3: 10 · 4: 45 · 5: 9 · 6: c) 99 · 7: 7, 8, 9 and 10.",
+    "mistake": "Problem 1: Writes 20."
    }
   },
   {
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "True: 7 × 10 = 70, take 1 from each group of 10, 70 − 7 = 63.",
     "mistake": "Circles False: thinks you take away 1, so 70 − 1."
+   }
+  },
+  {
+   "n": 25,
+   "say": "5 tens is 50. Take away 5.",
+   "ask": "How many do you take away from the 10s fact?",
+   "look_for": {
+    "right": "5 × 9 = 50 − 5 = 45 · 8 × 9 = 80 − 8 = 72. Check: take away the number you picked.",
+    "mistake": "Takes away 1 or 9, not 1 for each group."
    }
   }
  ]

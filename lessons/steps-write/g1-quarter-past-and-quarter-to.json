@@ -33,6 +33,7 @@
   "answer": "70 − 30 = 40."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which number has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",
@@ -48,6 +49,7 @@
   "answer": "The time is half past 5."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",
@@ -63,6 +65,7 @@
   "answer": "The time is half past 7."
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "Which number has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 3. It has gone a quarter of the way around: quarter past.",
@@ -78,36 +81,41 @@
   "answer": "The time is quarter past 4."
  },
  "ido-1": {
+  "asks": {"n": 3, "1": "Is the short hand at 6 yet?"},
+  "goal": "We find: where the hands go for quarter to 6.",
+  "steps": [
+   "Quarter to: draw the long hand to 9.",
+   "It is not 6 o’clock yet. The short hand is not at 6 yet.",
+   "So draw the short hand between 5 and 6, nearly at 6."
+  ],
+  "why": "Quarter to is 15 minutes before 6 o’clock.",
+  "say": [
+   "The long hand points to 9.",
+   "The short hand is nearly at 6.",
+   "It is quarter to 6."
+  ],
+  "answer": "The long hand points to 9. The short hand is nearly at 6."
+ },
+ "wedo-1": {
+  "asks": {"n": 3, "1": "The short hand is between 7 and 8. Which hour is next?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand points to 9. It has a quarter of the way to go to 12: quarter to.",
-   "The short hand is nearly at 5. That is the hour it is going to.",
-   "So the time is quarter to 5."
+   "The long hand is on 9. A quarter to go: quarter to.",
+   "The short hand is between 7 and 8. The next hour is 8.",
+   "So the time is quarter to 8."
   ],
-  "why": "A quarter of the way to go is 15 minutes, so it is 15 minutes to 5. Check: 45 + 15 = 60.",
+  "why": "It is 15 minutes before 8 o’clock.",
   "say": [
    "The long hand is on 9.",
    "That means quarter to.",
-   "It is quarter to 5."
+   "It is quarter to 8."
   ],
-  "answer": "The time is quarter to 5."
- },
- "wedo-1": {
-  "goal": "We find: what time the clock shows.",
-  "steps": [
-   "The long hand points to 3. It has gone a quarter of the way around: quarter past.",
-   "The short hand is between 8 and 9. It has gone past 8.",
-   "So the time is quarter past 8."
-  ],
-  "why": "A quarter of the way around is 15 minutes, so it is 15 minutes past 8.",
-  "say": [
-   "The long hand is on 3.",
-   "That means quarter past.",
-   "It is quarter past 8."
-  ],
-  "answer": "The time is quarter past 8."
+  "answer": "The time is quarter to 8.",
+  "keep": [{"k": "own", "marks": [["path", "M100 9A91 91 0 0 0 9 100", "y"]]}, {"k": "own", "marks": [["path", "M100 9A91 91 0 0 0 9 100", "y"], ["ring", 24, 114, 38, 38, "r"]]}, [{"k": "own", "marks": [["path", "M100 9A91 91 0 0 0 9 100", "y"]], "h": 260}, {"k": "gk", "p": [["eq", "quarter to {b:8}", 38]]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-2": {
+  "asks": {"n": 3, "2": "Which number does the long hand point to at quarter past?"},
   "goal": "We find: where the hands go for quarter past 3.",
   "steps": [
    "Quarter past: the long hand goes a quarter of the way around from 12.",
@@ -123,6 +131,7 @@
   "answer": "The long hand points to 3. The short hand is between 3 and 4."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "At quarter to 5, has the hour hand reached 5?"},
   "goal": "We find: where the hands are at quarter to 5.",
   "steps": [
    "Quarter to: the minute hand has a quarter of the way to go to 12.",
@@ -139,6 +148,7 @@
   "answer": "The minute hand points to 9. The hour hand is between 4 and 5."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "The short hand is between 2 numbers. Which has it passed?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 3. It has gone a quarter of the way around: quarter past.",
@@ -154,6 +164,7 @@
   "answer": "The time is quarter past 2."
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Which hour is the short hand going to?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 9. It has a quarter of the way to go to 12: quarter to.",
@@ -169,6 +180,7 @@
   "answer": "The time is quarter to 11."
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "Is it 9 o’clock yet? Where is the short hand?"},
   "goal": "We find: where the hands go for quarter to 9.",
   "steps": [
    "Quarter to: the long hand stops a quarter of the way before 12.",
@@ -184,23 +196,25 @@
   "answer": "The long hand points to 9. The short hand is nearly at 9."
  },
  "exit-0": {
-  "goal": "We find: where the hands go for quarter past 12.",
+  "asks": {"n": 4, "3": "Is it 3 o’clock yet at quarter to 3?"},
+  "goal": "We find: the time on clock A, and the hands for clock B.",
   "steps": [
-   "Quarter past: the long hand goes a quarter of the way around from 12.",
-   "The short hand has gone past the hour. It is between the hour and the next number.",
-   "So draw both hands: the long hand points to 3, and the short hand is between 12 and 1."
+   "A: the long hand is on 3. That is quarter past.",
+   "The short hand is just past 10. So it is quarter past 10.",
+   "B: quarter to. Draw the long hand to 9.",
+   "It is not 3 yet. So draw the short hand between 2 and 3, nearly at 3."
   ],
-  "why": "Quarter past is 15 minutes past the hour.",
+  "why": "Quarter past is after the hour. Quarter to is before the hour.",
   "say": [
-   "The long hand shows the minutes.",
-   "The short hand shows the hour.",
-   "Draw quarter past 12."
+   "Long hand on 3: quarter past 10.",
+   "Long hand on 9: quarter to 3."
   ],
-  "answer": "The long hand points to 3. The short hand is between 12 and 1.",
-  "note": "Exit key is empty on the card; the time 12:15 is read from the card’s clock.",
-  "keep": [{"k": "own", "marks": [["path", "M124.0 13.0A91 91 0 0 1 215.0 104.0", "y"], ["line", 124, 104, 187.9, 104.0, "r"]]}, {"k": "own", "marks": [["ring", 110, 14, 64, 40], ["line", 124, 104, 129.9, 59.3, "b"], ["line", 124, 104, 187.9, 104.0, "r"]]}, {"k": "own", "marks": [["line", 124, 104, 129.9, 59.3, "b"], ["line", 124, 104, 187.9, 104.0, "r"]]}]
+  "answer": "A shows quarter past 10. On B the long hand is on 9 and the short hand is nearly at 3.",
+  "keep": [{"k": "own", "marks": [["path", "M104 9A91 91 0 0 1 195 100", "y"]]}, [{"k": "own", "marks": [["path", "M104 9A91 91 0 0 1 195 100", "y"], ["ring", 12, 42, 40, 36, "r"]]}, {"k": "gk", "p": [["eq", "quarter past {b:10}", 36]]}], {"k": "own", "marks": [["line", 344, 100, 282, 100, "r"]]}, {"k": "own", "marks": [["line", 344, 100, 282, 100, "r"], ["line", 344, 100, 383.7, 94.8, "b"]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-2": {
+  "asks": {"n": 5, "1": "Which hour is the short hand going to?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 9. It has a quarter of the way to go to 12: quarter to.",
@@ -218,6 +232,7 @@
   "answer": "The time is quarter to 7. Circle quarter to 7."
  },
  "youdo-4": {
+  "asks": {"n": 6, "1": "Which number has the short hand gone past?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 3. It has gone a quarter of the way around: quarter past.",
@@ -236,6 +251,7 @@
   "answer": "The time is quarter past 11. Circle a) quarter past 11."
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "Which hour is the short hand going to?"},
   "goal": "We decide: quarter past or quarter to, and the hour.",
   "steps": [
    "The long hand points to 9. It is on the left: the “to” side.",
@@ -253,22 +269,25 @@
   "answer": "Circle quarter to. Write 2: quarter to 2."
  },
  "youdo-6": {
-  "goal": "We find: the 3 times in order, earliest first.",
+  "asks": {"n": 4, "1": "Which quarter time comes just before 4 o'clock?"},
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Quarter to 4 is 15 minutes before 4 o’clock.",
-   "4 o’clock is next.",
-   "Quarter past 4 is 15 minutes after 4 o’clock.",
-   "So the order is quarter to 4, 4 o’clock, quarter past 4."
+   "After 3 o'clock comes quarter past 3.",
+   "Before 4 o'clock comes quarter to 4.",
+   "Then quarter past 4 and quarter to 5.",
+   "So there are 2 quarter past times and 2 quarter to times."
   ],
-  "why": "“To” is before the hour. “Past” is after the hour.",
+  "why": "Quarter past is after the hour. Quarter to is before the next hour.",
   "say": [
-   "Quarter to is before.",
-   "Quarter past is after."
+   "Start at 3 o'clock.",
+   "Move the minute hand to 3.",
+   "quarter past 3, quarter past 4"
   ],
-  "answer": "The order is quarter to 4, 4 o’clock, quarter past 4.",
-  "keep": [1, {"k": "gk", "p": [["row", ["clk", 3, 45, {"lab": "quarter to 4", "r": 80}], ["clk", 4, 0, {"lab": "4 o’clock", "r": 80}], {"gap": 40}]]}, 2, {"k": "gk", "p": [["row", ["clk", 3, 45, {"lab": "quarter to 4", "r": 80}], ["clk", 4, 0, {"lab": "4 o’clock", "r": 80}], ["clk", 4, 15, {"lab": "quarter past 4", "r": 80}], {"gap": 24}], ["t", "quarter to 4  →  4 o’clock  →  quarter past 4", "b", 22]]}]
+  "answer": "Quarter past 3, quarter past 4 · quarter to 4, quarter to 5. There are 4 times. Quarter to 5 is before 5.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["quarter past 3, quarter past ?"]}]], "write": [{"k": "eq", "rows": ["quarter past 3, quarter past ?"]}, {"k": "eq", "rows": ["quarter past 3, quarter past 4"]}, {"k": "eq", "rows": ["quarter past 3, quarter past 4"]}, {"k": "eq", "rows": ["quarter past 3, quarter past 4", "quarter to 4, quarter to 5"]}]}
  },
  "warm-2": {
+  "asks": {"n": 4, "3": "Count all the parts. How many quarters are there?"},
   "goal": "We find: how many quarters make a whole.",
   "steps": [
    "The circle has equal parts.",
@@ -293,6 +312,7 @@
   "fill": ["2", "3", "4"]
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "What do we call 4 equal parts?"},
   "goal": "We decide: is 1 quarter of the circle shaded?",
   "steps": [
    "There are 4 equal parts.",
@@ -319,6 +339,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Go a quarter around from 12. Which number is there?"},
   "goal": "We find: the number on the right side of the clock.",
   "steps": [
    "12 is at the top.",
@@ -341,6 +362,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Is the short hand before or after 5 at quarter to 5?"},
   "goal": "We find: the clock that shows quarter to 5.",
   "steps": [
    "Quarter to: the long hand is on 9.",
@@ -374,6 +396,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 6, "2": "Where is the long hand on B? Is it quarter past?"},
   "goal": "We find: all the clocks that show quarter past.",
   "steps": [
    "Quarter past: the long hand is on 3.",
@@ -410,6 +433,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "How much is left to 12? Is it past or to?"},
   "goal": "We find: the right time, and why Joud is wrong.",
   "steps": [
    "The long hand is not on 3. It is not quarter past.",
@@ -441,5 +465,22 @@
    ]
   },
   "fill": ["4", "9"]
+ },
+ "youdo-8": {
+  "asks": {"n": 4, "1": "Keep the 2. What time can we make with to?"},
+  "goal": "We find: 3 times to make with the word and number cards.",
+  "steps": [
+   "Pick past. Use 2: quarter past 2.",
+   "Pick to. Use 2: quarter to 2.",
+   "Now use 7: quarter to 7.",
+   "So we have 3 times. Show them on a clock to check. There are other ways too."
+  ],
+  "why": "Past is after the hour and to is before the hour.",
+  "say": [
+   "Use each word with each number.",
+   "quarter past 2"
+  ],
+  "answer": "Quarter past 2 · quarter to 2 · quarter to 7. Quarter past 7 also works. There are 4 times.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["quarter past 2", "quarter to 2", "quarter to 7"]}]]}
  }
 }

@@ -14,6 +14,7 @@
   "answer": "0.7 = 7 tenths."
  },
  "youdo-6": {
+  "asks": {"n": 5, "2": "The hundred thousands are the same. Which place do we compare next?"},
   "goal": "We find: < or > for 409,999 and 410,000.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -31,6 +32,7 @@
   "answer": "409,999 < 410,000."
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "Which place does the 4 hold in 472,692?"},
   "goal": "We find: the value of the 4 in 472,692.",
   "steps": [
    "Write 472,692 in a place value chart.",
@@ -47,6 +49,7 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which place is the 8 in? What is it worth?"},
   "goal": "We find: the missing parts of 604,821.",
   "steps": [
    "Write 604,821 in a place value chart.",
@@ -112,6 +115,7 @@
   "answer": "The missing part is 2,000."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which place is the 3 in?"},
   "goal": "We find: the value of the 3 in 42,305.",
   "steps": [
    "Write 42,305 in a place value chart.",
@@ -143,6 +147,8 @@
   "answer": "326,158"
  },
  "wedo-1": {
+   "boxes": ["308,105"],
+  "asks": {"n": 3, "1": "Which place is empty? What do we write there?"},
   "goal": "We decide: is the number 38,105?",
   "steps": [
    "Count each place in the chart.",
@@ -225,6 +231,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-4": {
+  "asks": {"n": 3, "1": "Which place in the chart has the 6?"},
   "goal": "We find: the value of the 6 in 362,415.",
   "steps": [
    "Write 362,415 in a place value chart.",
@@ -270,6 +277,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "How much are 9 ten thousands worth?"},
   "goal": "We find: the value of the 9 in 591,036.",
   "steps": [
    "Write 591,036 in a place value chart.",
@@ -285,6 +293,7 @@
   "answer": "The 9 in 591,036 is worth 90,000."
  },
  "youdo-2": {
+  "asks": {"n": 6, "4": "The ones digit is 0. Does it get a part?"},
   "goal": "We find: 352,140 in parts by place.",
   "steps": [
    "Write 352,140 in a place value chart.",
@@ -335,6 +344,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which digit is in the ten thousands place of 324,001?"},
   "goal": "We decide: which numbers have a 4 worth 40,000?",
   "steps": [
    "142,300: 5th from the right is 4: yes.",
@@ -397,6 +407,7 @@
   "fill": ["100,000", "100,000"]
  },
  "youdo-8": {
+  "asks": {"n": 3, "1": "Which places are empty and need a 0?"},
   "goal": "We decide: is 5,000 + 40 + 300,000 + 7 = 305,047?",
   "steps": [
    "Put each part in its place: 300,000, 5,000, 40, 7.",
@@ -427,6 +438,7 @@
   "fill": ["7", "4", "0", "5", "0", "3"]
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "Which place is the 7 in now, in 27,481?"},
   "goal": "We find: why the 7 has a different value in 274,815 and 27,481.",
   "steps": [
    "In 274,815 the 7 is in the ten thousands place.",
@@ -473,6 +485,7 @@
   "answer": "3 fifths (3/5)"
  },
  "warm-2": {
+  "asks": {"n": 4, "1": "How many right angles make a full turn?"},
   "goal": "We find: how many degrees in a right angle.",
   "steps": [
    "A full turn is 360°.",
@@ -490,7 +503,7 @@
   "answer": "A right angle is 90 degrees."
  },
  "warm-0": {
-  "goal": "We find: 36 × 4 = .",
+  "goal": "We find: 36 × 4 = ?",
   "steps": [
    "Write 36 with 4 under the ones.",
    "Ones: 6 × 4 = 24. Write 4, exchange 2 tens.",
@@ -521,5 +534,40 @@
   ],
   "answer": "31,043",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-10": {
+  "asks": {"n": 4, "1": "The 3 is worth 300. Which column does it go in?"},
+  "goal": "We find: 3 numbers we can make with the cards.",
+  "steps": [
+   "70,000 is in the ten thousands column. Put 7 there.",
+   "300 is in the hundreds column. Put 3 there.",
+   "Put 2, 0, 1 and 8 in the empty columns.",
+   "So 270,318 is one number. There are other ways too."
+  ],
+  "why": "The place of a digit gives its value.",
+  "say": [
+   "Put 7 and 3",
+   "in their places first.",
+   "270,318"
+  ],
+  "answer": "270,318 · 871,320 · 172,308. Check: _7_,3_ _. The first digit cannot be 0.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own", "h": 80}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["_7____"]}], [{"k": "own", "h": 80}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["_7_3__"]}], [{"k": "own", "h": 80}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["270318"]}], [{"k": "own"}, {"k": "eq", "rows": ["270,318", "871,320", "172,308"]}]]}
+ },
+ "youdo-11": {
+  "asks": {"n": 4, "2": "3 columns are empty. What do we put there?"},
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick 3 digits that are not 0: 5, 3 and 9.",
+   "Put 5 in the hundred thousands, 3 in the thousands, 9 in the hundreds.",
+   "Put 0 in the 3 empty columns.",
+   "So 503,900 = 500,000 + 3,000 + 900. There are other ways too."
+  ],
+  "why": "0 in a column is worth 0, so it adds nothing.",
+  "say": [
+   "A zero gives no part.",
+   "503,900 = 500,000 + 3,000 + 900"
+  ],
+  "answer": "503,900 = 500,000 + 3,000 + 900 · 420,006 = 400,000 + 20,000 + 6. Check: 1 part for each digit that is not 0.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ? + ? + ?"]}]], "write": [[{"k": "pad", "h": 112, "marks": [["paint", "M194 8h72v94h-72z", "y"], ["t", 230, 56, "5", "k", 44], ["paint", "M284 8h72v94h-72z", "y"], ["t", 320, 56, "3", "k", 44], ["paint", "M374 8h72v94h-72z", "y"], ["t", 410, 56, "9", "k", 44]]}, {"k": "eq", "rows": ["? = ? + ? + ?"]}], [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["5_39__"]}, {"k": "eq", "rows": ["? = ? + ? + ?"]}], [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["503900"]}, {"k": "eq", "rows": ["? = ? + ? + ?"]}], {"k": "eq", "rows": ["503,900 = 500,000 + 3,000 + 900", "420,006 = 400,000 + 20,000 + 6"]}]}
  }
 }

@@ -1,0 +1,329 @@
+{
+ "id": "G3_Round_to_the_nearest_1000",
+ "module": "g3_round_to_the_nearest_1000",
+ "gap": "Exit question 2 and I Do 2 also round to the nearest 10 and 100. The goal is only the nearest 1,000. No I Do shows a number that is exactly halfway.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Round 6,500 to the nearest 1,000.\", svg=RL(6000, 6500), work=fr(\"It is exactly halfway.\") + AN(fr(f\"It rounds to {BOX}.\"), \"7,000\"), a=\"7,000 (halfway goes to the next thousand)\")",
+   "g": {
+    "intro": "In this problem we round a number that is exactly halfway.",
+    "teach": "6,500 is exactly halfway. Halfway goes to the next thousand: 7,000.",
+    "how": [
+     "The two thousands: 6,000 and 7,000.",
+     "6,500 is exactly halfway.",
+     "Halfway goes to the next thousand: 7,000."
+    ],
+    "say": "6,500 is *exactly halfway*. / Halfway goes / to the next thousand. | 6,500 rounds to [7,000].",
+    "tier": "Round 6,600 first: it is closer to 7,000. Then 6,500.",
+    "watch": "Writing 6,000 for 6,500. Response: “Halfway goes to the next thousand.”",
+    "concrete": [
+     "Put a counter on 6,500 on a desk number line, 6,000 to 7,000.",
+     "Count 5 jumps of 100 to each end: the same.",
+     "Slide the counter to 7,000."
+    ],
+    "visual": [
+     "Point to the arrow at 6,500. It is on the red halfway mark.",
+     "Look at the hundreds digit: 5.",
+     "5 or more: circle 7,000."
+    ],
+    "words": "The hundreds digit is 5. Go to the next thousand.",
+    "best": [
+     {
+      "k": "zoomline",
+      "n": 6500,
+      "from": 6000,
+      "to": 7000,
+      "round": "1000",
+      "showHalf": true,
+      "answer": 7000
+     },
+     {
+      "k": "numberline",
+      "from": 6000,
+      "to": 7000,
+      "step": 100,
+      "labels": [
+       6000,
+       6500,
+       7000
+      ],
+      "marks": [
+       6500
+      ]
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": "6,500"
+     }
+    ]
+   },
+   "g3": {
+    "say": "6,500 is exactly halfway. We all use the same rule: go to the next thousand.",
+    "ask": "How many jumps of 100 to each end?",
+    "right": "7,000",
+    "mistake": "Writes 6,000: thinks halfway goes back."
+   },
+   "steps": {
+    "goal": "We find: 6,500 rounded to the nearest 1,000.",
+    "steps": [
+     "6,500 is between 6,000 and 7,000.",
+     "Halfway is 6,500. The number is exactly halfway.",
+     "Look at the hundreds digit: 5. 5 or more goes to the next thousand.",
+     "So 6,500 rounds to 7,000."
+    ],
+    "why": "6,500 is 500 from each end. The rule is: halfway goes to the next thousand.",
+    "say": [
+     "6,500 is exactly halfway.",
+     "5 or more goes up.",
+     "6,500 rounds to 7,000."
+    ],
+    "answer": "6,500 rounds to 7,000.",
+    "keep": [
+     {
+      "k": "line",
+      "lo": 6000,
+      "hi": 7000,
+      "step": 100,
+      "lab": [
+       6000,
+       7000
+      ],
+      "pts": [
+       [
+        6500,
+        "6,500",
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 6000,
+      "hi": 7000,
+      "step": 100,
+      "lab": [
+       6000,
+       7000
+      ],
+      "half": 6500,
+      "pts": [
+       [
+        6500,
+        "6,500",
+        "r"
+       ]
+      ],
+      "jumps": [
+       [
+        6500,
+        6000,
+        "500"
+       ],
+       [
+        6500,
+        7000,
+        "500"
+       ]
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "6,500"
+      ],
+      "hl": [
+       "H"
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 6000,
+      "hi": 7000,
+      "step": 100,
+      "lab": [
+       6000,
+       7000
+      ],
+      "half": 6500,
+      "pts": [
+       [
+        6500,
+        "6,500",
+        "r"
+       ]
+      ],
+      "ring": [
+       7000
+      ],
+      "jumps": [
+       [
+        6500,
+        7000,
+        ""
+       ]
+      ]
+     }
+    ]
+   },
+   "materials": "1 number line from 6,000 to 7,000, 1 counter"
+  },
+  "exit-1": {
+   "item": "dict(prompt=\"Round each number to the nearest 1,000.\", work=AN(fr(f\"8,500 → {BOX}\") + fr(f\"2,904 → {BOX}\"), \"9,000\", \"3,000\"), a=\"9,000 · 3,000\")",
+   "g": {
+    "intro": "In this problem we round 2 numbers to the nearest 1,000.",
+    "teach": "8,500 is exactly halfway: 9,000. 2,904 is after halfway: 3,000.",
+    "how": [
+     "Look at the hundreds digit.",
+     "5 or more: go to the next thousand.",
+     "4 or less: go to the thousand before."
+    ],
+    "say": "I check the *hundreds digit*. / 5 or more goes up. | 8,500 rounds to [9,000]. / 2,904 rounds to [3,000].",
+    "tier": "Write the 2 thousands first: 8,000 and 9,000. Then find halfway.",
+    "watch": "Writing 8,000 for 8,500. Response: “It is exactly halfway. Which way do we go?”",
+    "concrete": [
+     "Put a counter on 8,500 on a line from 8,000 to 9,000.",
+     "Put a counter on 2,904 on a line from 2,000 to 3,000.",
+     "Slide each counter. Halfway goes to the next thousand."
+    ],
+    "visual": [
+     "Underline the hundreds digit in each number: 5 and 9.",
+     "5 or more: write the next thousand."
+    ],
+    "words": "Look at the hundreds digit. Is it 5 or more?",
+    "best": [
+     {
+      "k": "zoomline",
+      "n": 8500,
+      "from": 8000,
+      "to": 9000,
+      "round": "1000",
+      "showHalf": true,
+      "answer": 9000
+     },
+     {
+      "k": "numberline",
+      "from": 8000,
+      "to": 9000,
+      "step": 100,
+      "labels": [
+       8000,
+       8500,
+       9000
+      ],
+      "marks": [
+       8500
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 2000,
+      "to": 3000,
+      "step": 100,
+      "labels": [
+       2000,
+       2500,
+       3000
+      ],
+      "marks": [
+       2904
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "Which number is exactly halfway?",
+    "right": "1: 5,000 and 6,000. It rounds to 5,000. · 2: 9,000 · 3,000",
+    "mistake": "Writes 8,000 for 8,500: thinks halfway goes back."
+   },
+   "steps": {
+    "goal": "We find: 8,500 and 2,904 rounded to the nearest 1,000.",
+    "steps": [
+     "8,500 is exactly halfway from 8,000 to 9,000. Its hundreds digit is 5. It goes to 9,000.",
+     "2,904 is after halfway, 2,500. Its hundreds digit is 9. It goes to 3,000.",
+     "So 8,500 → 9,000 and 2,904 → 3,000."
+    ],
+    "why": "5 or more in the hundreds goes to the next thousand.",
+    "say": [
+     "Look at the hundreds digit.",
+     "5 or more goes up."
+    ],
+    "answer": "8,500 rounds to 9,000. 2,904 rounds to 3,000.",
+    "keep": [
+     {
+      "k": "line",
+      "lo": 8000,
+      "hi": 9000,
+      "step": 100,
+      "lab": [
+       8000,
+       9000
+      ],
+      "half": 8500,
+      "pts": [
+       [
+        8500,
+        "8,500",
+        "r"
+       ]
+      ],
+      "ring": [
+       9000
+      ],
+      "jumps": [
+       [
+        8500,
+        9000,
+        ""
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 2000,
+      "hi": 3000,
+      "step": 100,
+      "lab": [
+       2000,
+       3000
+      ],
+      "half": 2500,
+      "pts": [
+       [
+        2904,
+        "2,904",
+        "r"
+       ]
+      ],
+      "ring": [
+       3000
+      ],
+      "jumps": [
+       [
+        2904,
+        3000,
+        ""
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "8,500 → [9,000]",
+       "2,904 → [3,000]"
+      ]
+     }
+    ]
+   },
+   "line": "Rounds a halfway number and a number after halfway.",
+   "materials": "2 number lines, 2 counters"
+  }
+ }
+}

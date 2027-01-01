@@ -150,21 +150,20 @@
   "answer": "No. 487 − 50 = 437."
  },
  "youdo-6": {
-  "goal": "We find: 736 − 30 and 60 + 927.",
+  "goal": "We find: an addition and a subtraction of tens that make 457.",
   "steps": [
-   "736 − 30: 3 tens − 3 tens = 0 tens.",
-   "Write 0 in the tens place. The 0 holds the place.",
-   "60 + 927: 2 tens + 6 tens = 8 tens.",
-   "The hundreds and ones stay.",
-   "So 736 − 30 = 706 and 60 + 927 = 987."
+   "457 has 5 tens.",
+   "To add 3 tens, start at 2 tens: 427.",
+   "To subtract 4 tens, start at 9 tens: 497.",
+   "So 427 + 30 = 457 and 497 − 40 = 457."
   ],
-  "why": "Only the tens change. 0 tens is written as 0 in the tens place.",
+  "why": "Adding or subtracting tens changes the tens digit.",
   "say": [
-   "0 holds the tens place.",
-   "736 − 30 = 706.",
-   "60 + 927 = 987."
+   "Only the tens digit changes.",
+   "427 + 30 = 457"
   ],
-  "answer": "736 − 30 = 706 and 60 + 927 = 987."
+  "answer": "427 + 30 = 457 · 497 − 40 = 457. Check: the first number has 4 hundreds and 7 ones.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? + ? = 457"]}]], "write": [{"k": "eq", "rows": ["? + ? = 457"]}, {"k": "eq", "rows": ["427 + ? = 457"]}, {"k": "eq", "rows": ["427 + ? = 457"]}, {"k": "eq", "rows": ["427 + 30 = 457", "497 − 40 = 457"]}]}
  },
  "exit-0": {
   "goal": "We find: 523 + 40 and 368 − 50.",
@@ -251,20 +250,21 @@
   "keep": [0, 1, {"k": "gk", "p": [["eq", "255 + 40 = [?]", 34], ["eq", "7 jumps of 10 = [?]", 34]]}, {"k": "gk", "p": [["eq", "[295] − 40 = 255", 34], ["eq", "487 − [70] = 417", 34]]}]
  },
  "youdo-7": {
-  "goal": "We find: how many riyals Mona has now.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Mona has 257 riyals.",
-   "Mona gets 20: 257 + 20 = 277.",
-   "Then Mona spends 40: 277 − 40 = 237.",
-   "So Mona has 237 riyals now."
+   "257 − 10 = 247. This works.",
+   "257 − 20 = 237. 257 − 30 = 227.",
+   "257 − 40 = 217. 257 − 50 = 207 is too small.",
+   "So Mona can spend QR 10, 20, 30 or 40."
   ],
-  "why": "Add 2 tens, then take 4 tens: only the tens digit changes.",
+  "why": "Each ten we take away makes the tens digit 1 less.",
   "say": [
-   "257 + 20 = 277.",
-   "277 − 40 = 237.",
-   "Mona has 237 riyals."
+   "257 take away 4 tens is 217.",
+   "Mona can spend QR 10,",
+   "20, 30 or 40."
   ],
-  "answer": "Mona has 237 riyals now."
+  "answer": "QR 10, QR 20, QR 30 and QR 40.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["QR 257 − QR ? > QR 210"]}]], "write": [{"k": "eq", "rows": ["QR 257 − QR ? > QR 210"]}, {"k": "eq", "rows": ["QR 257 − QR ? > QR 210"]}, {"k": "eq", "rows": ["QR 257 − QR ? > QR 210"]}, {"k": "eq", "rows": ["QR 257 − QR 10 > QR 210", "QR 257 − QR 20 > QR 210", "QR 257 − QR 30 > QR 210", "QR 257 − QR 40 > QR 210"]}]}
  },
  "exit-1": {
   "goal": "We find: 694 − 70, and the digits that stay the same.",
@@ -316,6 +316,7 @@
   "answer": "8 + 6 = 14."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Count on from 10. What do we say for the other coins?"},
   "goal": "We find: the total of 10 dh, 10 dh, 5 dh and 1 dh.",
   "steps": [
    "Start with the biggest coin: 10 dh.",
@@ -346,21 +347,23 @@
   "answer": "40 = 4 tens."
  },
  "warm-3": {
-  "goal": "We find: 4 groups of 3. 4 × 3 = ?",
+  "goal": "We find: 15 − 7 = ?",
   "steps": [
-   "Count in 3s, 4 times: 3, 6, 9, 12.",
-   "That is 4 jumps.",
-   "So 4 × 3 = 12."
+   "Start at 15.",
+   "Jump back 5 to 10. 7 is 5 and 2.",
+   "10 − 2 = 8.",
+   "So 15 − 7 = 8."
   ],
-  "why": "4 jumps of 3 land on 12.",
+  "why": "We jumped back to 10 first. Check: 8 + 7 = 15.",
   "say": [
-   "Count in 3s, 4 times.",
-   "3, 6, 9, 12.",
-   "4 × 3 = 12."
+   "Jump back 5 to 10.",
+   "2 more back is 8.",
+   "15 − 7 = 8."
   ],
-  "answer": "4 × 3 = 12."
+  "answer": "15 − 7 = 8."
  },
  "warm-2": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",

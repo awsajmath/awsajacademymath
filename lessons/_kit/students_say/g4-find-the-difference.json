@@ -30,6 +30,10 @@
   "82272aa1c4": "I count *jumps*, / not numbers. | 2 to 6 is [4] jumps.",
   "e3d73cf950": "I count the *jumps* / from −3 to 2. | 3 + 2 = [5]. / The difference is [5].",
   "eef32f0d31": "Both are *below 0*. / I count the jumps. | −11 to −7: / [4] jumps.",
-  "c52421df4c": "Both are *below 0*. / A difference is never negative. | −14 to −8: / [6] jumps. / I circle [b) 6]."
+  "c52421df4c": "Both are *below 0*. / A difference is never negative. | −14 to −8: / [6] jumps. / I circle [b) 6].",
+  "54d7494d45": "I count the *jumps* / from −1 to 2. | 0, 1, 2. / The difference is [3].",
+  "1f2aab19d8": "*Jump* to 0. / Then jump from 0. | [−3] and [5]",
+  "9985034971": "You can *jump* right / or left from −3. | The difference between −3 / and [3] is 6.",
+  "227b977f77": "I *jump to 0*, / then from 0. | 7 + 11 = [18]. / The difference is [18]."
  }
 }

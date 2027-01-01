@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 4, "1": "How many of the 4 parts are shaded?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "Count all the equal parts: 4. That is the denominator.",
@@ -16,6 +17,7 @@
   "answer": "3/4 is shaded."
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Row 1 ends on 3. Where does row 2 end?"},
   "goal": "We find: how many squares.",
   "steps": [
    "2 rows of 3 squares.",
@@ -184,20 +186,21 @@
   "keep": [{"k": "arr", "r": 2, "c": 7, "as": "sq", "top": "7 cm", "side": "2 cm"}, [{"k": "arr", "r": 2, "c": 7, "as": "sq", "top": "7 cm", "side": "2 cm"}, {"k": "eq", "rows": ["2 × 7 = ?"], "size": 36}], 1, [{"k": "arr", "r": 2, "c": 7, "as": "sq", "top": "7 cm", "side": "2 cm"}, {"k": "eq", "rows": ["2 × 7 = 14", "Area = 14 square cm"], "size": 32}]]
  },
  "youdo-6": {
-  "goal": "We find: the shapes with an area of 12 square units.",
+  "goal": "We find: 2 different rectangles with an area of 18 square units.",
   "steps": [
-   "Shape A: 3 rows of 4. Count in 4s: 4, 8, 12 square units. Yes.",
-   "Shape B: 2 rows of 6. Count in 6s: 6, 12 square units. Yes.",
-   "Shape C: 3 rows of 5. Count in 5s: 5, 10, 15 square units. No.",
-   "So circle A and B."
+   "Find 2 numbers that multiply to 18: 3 and 6.",
+   "Draw 3 rows of 6 squares.",
+   "2 × 9 = 18 too. Draw 2 rows of 9 squares.",
+   "So 3 × 6 and 2 × 9 both work."
   ],
-  "why": "We count the squares in each shape and check if it is 12.",
+  "why": "Different rows can use the same number of squares.",
   "say": [
-   "Count each shape.",
-   "Is it 12?",
-   "I circle A and B."
+   "Rows times squares",
+   "in each row makes the area.",
+   "3 × 6 = 18 square units"
   ],
-  "answer": "Shape A and Shape B have an area of 12 square units."
+  "answer": "3 × 6 = 18 square units · 2 × 9 = 18 square units. A turned rectangle (6 × 3) is the same rectangle.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 173.46666666666667, 65.8, "3 × 6", "k", 26]]}, {"k": "own", "marks": [["fill", 47.86666666666667, 3.0, 251.2, 125.6, "y"], ["path", "M47.87 3h251.2v125.6h-251.2z", "r"], ["t", 173.46666666666667, 65.8, "3 × 6", "k", 26]]}, {"k": "own", "marks": [["fill", 47.86666666666667, 3.0, 251.2, 125.6, "y"], ["path", "M47.87 3h251.2v125.6h-251.2z", "r"], ["t", 173.46666666666667, 65.8, "3 × 6", "k", 26], ["fill", 47.86666666666667, 170.46666666666667, 376.8, 83.73333333333333, "y"], ["path", "M47.87 170.47h376.8v83.73h-376.8z", "r"], ["t", 236.26666666666668, 212.33333333333334, "2 × 9", "k", 26]]}, [{"k": "own", "marks": [["fill", 47.86666666666667, 3.0, 251.2, 125.6, "y"], ["path", "M47.87 3h251.2v125.6h-251.2z", "r"], ["t", 173.46666666666667, 65.8, "3 × 6", "k", 26], ["fill", 47.86666666666667, 170.46666666666667, 376.8, 83.73333333333333, "y"], ["path", "M47.87 170.47h376.8v83.73h-376.8z", "r"], ["t", 236.26666666666668, 212.33333333333334, "2 × 9", "k", 26]]}, {"k": "eq", "rows": ["3 × 6 = 18 square units", "2 × 9 = 18 square units"]}]]}
  },
  "exit-0": {
   "goal": "We find: the area of the rectangle.",
@@ -218,22 +221,21 @@
   "keep": [{"k": "arr", "r": 5, "c": 6, "as": "sq", "top": "5 rows of 6"}, {"k": "arr", "r": 5, "c": 6, "as": "sq", "rcuts": [1, 2, 3, 4], "top": "5 × 6"}, {"k": "line", "lo": 0, "hi": 30, "step": 6, "lab": [0, 6, 12, 18, 24, 30], "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"]], "ask": [30]}, [{"k": "arr", "r": 5, "c": 6, "as": "sq", "h": 150}, {"k": "eq", "rows": ["5 × 6 = 30"], "h": 60}]]
  },
  "exit-1": {
-  "goal": "We find: the area of the rug.",
+  "goal": "We find: the area of the room.",
   "steps": [
-   "The sides are 8 feet and 9 feet. That makes 9 rows of 8 squares.",
-   "9 rows of 8: 9 × 8.",
-   "Count in 8s on the number line, 9 jumps: 8, 16, 24, 32, 40, 48, 56, 64.",
-   "So 9 × 8 = 72. The area is 72 square feet."
+   "The sides are 6 m and 8 m. That makes 6 rows of 8 squares.",
+   "6 rows of 8: 6 × 8.",
+   "Count in 8s, 6 jumps: 8, 16, 24, 32, 40.",
+   "So 6 × 8 = 48. The area is 48 square m."
   ],
-  "why": "9 rows of 8 squares is 9 × 8. Area counts every square inside.",
+  "why": "6 rows of 8 squares is 6 × 8. Area counts every square inside.",
   "say": [
-   "9 rows of 8.",
-   "Count in 8s, 9 jumps.",
-   "The area is 72 square feet."
+   "6 rows of 8.",
+   "Count in 8s, 6 jumps.",
+   "The area is 48 square m."
   ],
-  "answer": "The area is 72 square feet.",
-  "note": "The answer key is empty. The answer (72 square feet) is worked out from the card's numbers.",
-  "keep": [{"k": "arr", "r": 9, "c": 8, "as": "sq", "top": "8 feet", "side": "9 feet"}, [{"k": "arr", "r": 9, "c": 8, "as": "sq", "rcuts": [1, 2, 3, 4, 5, 6, 7, 8], "h": 210}, {"k": "eq", "rows": ["9 × 8 = ?"]}], {"k": "line", "lo": 0, "hi": 72, "step": 8, "jumps": [[0, 8, "+8"], [8, 16, "+8"], [16, 24, "+8"], [24, 32, "+8"], [32, 40, "+8"], [40, 48, "+8"], [48, 56, "+8"], [56, 64, "+8"], [64, 72, "+8"]], "ask": [72]}, [{"k": "arr", "r": 9, "c": 8, "as": "sq", "top": "8 feet", "side": "9 feet", "h": 230}, {"k": "eq", "rows": ["9 × 8 = 72 square feet"]}]]
+  "answer": "The area is 48 square m.",
+  "keep": [{"k": "arr", "r": 6, "c": 8, "as": "sq", "top": "8 m", "side": "6 m"}, [{"k": "arr", "r": 6, "c": 8, "as": "sq", "top": "8 m", "side": "6 m", "h": 210}, {"k": "eq", "rows": ["6 × 8 = ?"]}], {"k": "line", "lo": 0, "hi": 48, "step": 8, "jumps": [[0, 8, "+8"], [8, 16, "+8"], [16, 24, "+8"], [24, 32, "+8"], [32, 40, "+8"], [40, 48, "+8"]], "ask": [48]}, [{"k": "arr", "r": 6, "c": 8, "as": "sq", "top": "8 m", "side": "6 m", "h": 210}, {"k": "eq", "rows": ["6 × 8 = 48 square m"]}]]
  },
  "youdo-2": {
   "goal": "We find: the area of the square.",
@@ -286,21 +288,23 @@
   "keep": [0, {"k": "line", "lo": 0, "hi": 24, "step": 3, "lab": 3, "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"], [15, 18, "+3"], [18, 21, "+3"], [21, 24, "+3"]]}, [{"k": "arr", "r": 3, "c": 8, "as": "sq", "top": "8 cm", "side": "3 cm"}, {"k": "eq", "rows": ["3 × 8 = 24", "Side = 8 cm"], "size": 32}]]
  },
  "youdo-7": {
-  "goal": "We find: how many tiles cover the floor.",
+   "boxes": ["6", "7", "8"],
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "The sides are 9 m and 6 m. That makes 6 rows of 9 squares.",
-   "6 rows of 9: 6 × 9.",
-   "Count in 9s on the number line, 6 jumps: 9, 18, 27, 36, 45.",
-   "So 6 × 9 = 54. It takes 54 tiles."
+   "Area = 4 × length.",
+   "4 × 5 = 20 is not greater than 20.",
+   "4 × 6 = 24, 4 × 7 = 28 and 4 × 8 = 32 work.",
+   "4 × 9 = 36 is too big.",
+   "So the lengths are 6 m, 7 m and 8 m."
   ],
-  "why": "6 rows of 9 squares is 6 × 9. Area counts every square inside.",
+  "why": "Area is width times length.",
   "say": [
-   "6 rows of 9.",
-   "Count in 9s, 6 jumps.",
-   "It takes 54 tiles."
+   "The area is 4 times the length.",
+   "The lengths are 6 m,",
+   "7 m and 8 m."
   ],
-  "answer": "It takes 54 tiles.",
-  "keep": [{"k": "arr", "r": 6, "c": 9, "as": "sq", "top": "9 m", "side": "6 m"}, [{"k": "arr", "r": 6, "c": 9, "as": "sq", "top": "9 m", "side": "6 m"}, {"k": "eq", "rows": ["6 × 9 = ?"], "size": 36}], 1, [{"k": "arr", "r": 6, "c": 9, "as": "sq", "top": "9 m", "side": "6 m"}, {"k": "eq", "rows": ["6 × 9 = 54", "54 tiles"], "size": 32}]]
+  "answer": "6 m, 7 m and 8 m. 5 m makes exactly 20.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? m"]}]], "write": [{"k": "eq", "rows": ["? m"]}, {"k": "eq", "rows": ["? m"]}, {"k": "eq", "rows": ["? m"]}, {"k": "eq", "rows": ["? m"]}, {"k": "eq", "rows": ["6 m", "7 m", "8 m"]}]}
  },
  "warm-0": {
   "goal": "We find: 48 ÷ 4 = ?",

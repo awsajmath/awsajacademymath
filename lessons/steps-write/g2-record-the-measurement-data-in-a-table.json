@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 3, "1": "Start at 25. How do we count on with the other coins?"},
   "goal": "We find: the total of 25 dh, 5 dh and 1 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -15,19 +16,20 @@
   "answer": "The total is 31 dirhams."
  },
  "warm-2": {
-  "goal": "We find: 5 × 7 = ?",
+  "goal": "We find: 7 + 9 = ?",
   "steps": [
-   "Turn it: 5 × 7 = 7 × 5.",
-   "Count in 5s, 7 times: 5, 10, 15, 20, 25, 30, 35.",
-   "That is 7 jumps.",
-   "So 5 × 7 = 35."
+   "Start at 9, the bigger number.",
+   "9 and 1 make 10. 7 is 1 and 6.",
+   "10 and 6 more is 16.",
+   "So 7 + 9 = 16."
   ],
-  "why": "7 jumps of 5 land on 35.",
+  "why": "We made 10 first. 10 and 6 make 16.",
   "say": [
-   "Count in 5s, 7 times.",
-   "5 × 7 = 35."
+   "9 and 1 make 10.",
+   "7 is 1 and 6.",
+   "10 and 6 is 16."
   ],
-  "answer": "5 × 7 = 35."
+  "answer": "7 + 9 = 16."
  },
  "pre-1": {
   "goal": "We find: how long the crayon is.",
@@ -47,20 +49,23 @@
   "keep": [[{"k": "rule", "hi": 4, "unit": "in", "obj": [0, 3, "crayon"]}, {"k": "line", "lo": 0, "hi": 4, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 4, "unit": "in", "obj": [0, 3, "crayon"]}, {"k": "line", "lo": 0, "hi": 4, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "?"]]}], [{"k": "rule", "hi": 4, "unit": "in", "obj": [0, 3, "crayon"]}, {"k": "line", "lo": 0, "hi": 4, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"]]}]]
  },
  "ido-2": {
-  "goal": "We find: how many children write 9 inches.",
+  "asks": {"n": 6, "3": "How many times do you see 6 in the list?"},
+  "goal": "We find: how many of each length.",
   "steps": [
-   "Each row is one child.",
-   "Look down the Length column. Find each 9.",
-   "Touch each 9 and count.",
-   "So there are 3 rows with 9. 3 children write 9 inches."
+   "The lengths are 6, 4, 6, 5, 6.",
+   "Find each 4 and check it off. 4 is there 1 time.",
+   "Find each 5 and check it off. 5 is there 1 time.",
+   "Find each 6 and check it off. 6 is there 3 times.",
+   "Check: 1 + 1 + 3 = 5 lengths.",
+   "So 4 inches: 1, 5 inches: 1 and 6 inches: 3."
   ],
-  "why": "Each row is one child, so counting the 9s counts the children.",
+  "why": "We count each length once, so the counts add up to all 5 lengths.",
   "say": [
-   "Each row is one child.",
-   "I count the 9s.",
-   "3 children write 9 inches."
+   "Count each length.",
+   "Check off each one you count.",
+   "1 + 1 + 3 = 5 lengths."
   ],
-  "answer": "3 children write 9 inches."
+  "answer": "4 inches: 1. 5 inches: 1. 6 inches: 3."
  },
  "pre-0": {
   "goal": "We find: how many toys Noor has.",
@@ -94,22 +99,20 @@
   "answer": "2 pencils are 7 inches long."
  },
  "wedo-3": {
-  "goal": "We find: how many of each length.",
+  "goal": "We find: how many children write 9 inches.",
   "steps": [
-   "The lengths are 6, 4, 6, 5, 6.",
-   "Find each 4 and check it off. 4 is there 1 time.",
-   "Find each 5 and check it off. 5 is there 1 time.",
-   "Find each 6 and check it off. 6 is there 3 times.",
-   "Check: 1 + 1 + 3 = 5 lengths.",
-   "So 4 inches: 1, 5 inches: 1 and 6 inches: 3."
+   "Each row is one child.",
+   "Look down the Length column. Find each 9.",
+   "Touch each 9 and count.",
+   "So there are 3 rows with 9. 3 children write 9 inches."
   ],
-  "why": "We count each length once, so the counts add up to all 5 lengths.",
+  "why": "Each row is one child, so counting the 9s counts the children.",
   "say": [
-   "Count each length.",
-   "Check off each one you count.",
-   "1 + 1 + 3 = 5 lengths."
+   "Each row is one child.",
+   "I count the 9s.",
+   "3 children write 9 inches."
   ],
-  "answer": "4 inches: 1. 5 inches: 1. 6 inches: 3."
+  "answer": "3 children write 9 inches."
  },
  "youdo-2": {
   "goal": "We find: the length of the marker.",
@@ -130,6 +133,7 @@
   "seePics": [{"k": "own", "h": 320, "marks": [["fill", 156.0, 106.0, 142.0, 42.0, "w"], ["t", 227.0, 127.0, "?", "r", 26], ["path", "M5.0 105.0L149.0 105.0L149.0 149.0L5.0 149.0z", "o"], ["path", "M155.0 5.0L299.0 5.0L299.0 49.0L155.0 49.0z", "o"], ["arrow", 126.0, 143.0, 174.0, 143.0]]}, {"k": "own", "h": 320, "marks": [["fill", 156.0, 106.0, 142.0, 42.0, "w"], ["t", 227.0, 127.0, "?", "r", 26], ["path", "M155.0 105.0L299.0 105.0L299.0 149.0L155.0 149.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 156.0, 106.0, 142.0, 42.0, "w"], ["t", 227.0, 127.0, "?", "r", 26], ["path", "M155.0 105.0L299.0 105.0L299.0 149.0L155.0 149.0z", "o"]]}]
  },
  "youdo-4": {
+  "asks": {"n": 6, "4": "How can we check that we counted all 5 lengths?"},
   "goal": "We find: how many of each length.",
   "steps": [
    "The lengths are 3, 5, 3, 4, 3.",
@@ -168,43 +172,40 @@
   "seePics": [{"k": "own", "h": 320, "marks": [["path", "M5.0 55.0L149.0 55.0L149.0 99.0L5.0 99.0z", "o"], ["path", "M5.0 105.0L149.0 105.0L149.0 149.0L5.0 149.0z", "o"], ["path", "M155.0 55.0L299.0 55.0L299.0 99.0L155.0 99.0z", "o"], ["path", "M155.0 105.0L299.0 105.0L299.0 149.0L155.0 149.0z", "o"]]}, {"k": "bar", "rows": [{"lab": "Mariam", "parts": [[8, "8", "r"]]}, {"lab": "Hamad", "parts": [[6, "6", "b"], [2, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "Mariam", "parts": [[8, "8", "r"]]}, {"lab": "Hamad", "parts": [[6, "6", "b"], [2, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["8 − 6 = ?"]}], [{"k": "bar", "rows": [{"lab": "Mariam", "parts": [[8, "8", "r"]]}, {"lab": "Hamad", "parts": [[6, "6", "b"], [2, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["8 − 6 = ?"]}]]
  },
  "youdo-6": {
-  "goal": "We find: the length that most children write.",
+  "asks": {"n": 4, "1": "There are 5 children. Is 3 children more than half?"},
+  "goal": "We find: a length for each child to write in the table.",
   "steps": [
-   "Each row is one child.",
-   "Look down the Length column: 24, 25, 24, 24, 23.",
-   "Check off the same lengths together. How many times is one there?",
-   "Find the length that is there the most times.",
-   "So 24 is there 3 times. Most children write 24 inches."
+   "There are 5 children.",
+   "3 is more than half of 5.",
+   "Write 24 for 3 children.",
+   "So 24, 24, 24, 23 and 25 works."
   ],
-  "why": "Most means the length that comes up the most times, not the longest.",
+  "why": "The table shows which length comes most often.",
   "say": [
-   "Each row is one child.",
-   "24 is there 3 times.",
-   "Most write 24 inches."
+   "Most means more than half",
+   "of the 5 children.",
+   "Ali 24 Sara 24 Noor 24",
+   "Hamad 23 Mona 25"
   ],
-  "answer": "24 inches (3 children write it).",
-  "keep": [{"k": "own", "h": 340, "marks": [["path", "M4.0 44.0L150.0 44.0L150.0 240.0L4.0 240.0z", "o"]]}, {"k": "own", "h": 340, "marks": [["path", "M154.0 4.0L300.0 4.0L300.0 240.0L154.0 240.0z", "o"]]}, {"k": "own", "h": 340, "marks": [["path", "M157.0 47.0L297.0 47.0L297.0 77.0L157.0 77.0z", "b"], ["path", "M157.0 87.0L297.0 87.0L297.0 117.0L157.0 117.0z", "o"], ["path", "M157.0 127.0L297.0 127.0L297.0 157.0L157.0 157.0z", "b"], ["path", "M157.0 167.0L297.0 167.0L297.0 197.0L157.0 197.0z", "b"], ["path", "M157.0 207.0L297.0 207.0L297.0 237.0L157.0 237.0z", "g"]]}, {"k": "own", "h": 340, "marks": [["path", "M157.0 47.0L297.0 47.0L297.0 77.0L157.0 77.0z", "b"], ["path", "M157.0 87.0L297.0 87.0L297.0 117.0L157.0 117.0z", "o"], ["path", "M157.0 127.0L297.0 127.0L297.0 157.0L157.0 157.0z", "b"], ["path", "M157.0 167.0L297.0 167.0L297.0 197.0L157.0 197.0z", "b"], ["path", "M157.0 207.0L297.0 207.0L297.0 237.0L157.0 237.0z", "g"], ["t", 278.0, 62.0, "1", "b", 26], ["t", 278.0, 102.0, "1", "o", 26], ["t", 278.0, 142.0, "2", "b", 26], ["t", 278.0, 182.0, "3", "b", 26], ["t", 278.0, 222.0, "1", "g", 26]]}, {"k": "own", "h": 340, "marks": [["path", "M157.0 47.0L297.0 47.0L297.0 77.0L157.0 77.0z", "b"], ["path", "M157.0 127.0L297.0 127.0L297.0 157.0L157.0 157.0z", "b"], ["path", "M157.0 167.0L297.0 167.0L297.0 197.0L157.0 197.0z", "b"], ["t", 278.0, 62.0, "1", "b", 26], ["t", 278.0, 142.0, "2", "b", 26], ["t", 278.0, 182.0, "3", "b", 26]]}],
-  "seePics": [{"k": "own", "h": 340, "marks": [["path", "M154.0 4.0L300.0 4.0L300.0 240.0L154.0 240.0z", "o"]]}, {"k": "own", "h": 340, "marks": [["path", "M157.0 47.0L297.0 47.0L297.0 77.0L157.0 77.0z", "b"], ["path", "M157.0 87.0L297.0 87.0L297.0 117.0L157.0 117.0z", "o"], ["path", "M157.0 127.0L297.0 127.0L297.0 157.0L157.0 157.0z", "b"], ["path", "M157.0 167.0L297.0 167.0L297.0 197.0L157.0 197.0z", "b"], ["path", "M157.0 207.0L297.0 207.0L297.0 237.0L157.0 237.0z", "g"]]}, {"k": "own", "h": 340, "marks": [["path", "M157.0 47.0L297.0 47.0L297.0 77.0L157.0 77.0z", "b"], ["path", "M157.0 87.0L297.0 87.0L297.0 117.0L157.0 117.0z", "o"], ["path", "M157.0 127.0L297.0 127.0L297.0 157.0L157.0 157.0z", "b"], ["path", "M157.0 167.0L297.0 167.0L297.0 197.0L157.0 197.0z", "b"], ["path", "M157.0 207.0L297.0 207.0L297.0 237.0L157.0 237.0z", "g"], ["t", 278.0, 62.0, "1", "b", 26], ["t", 278.0, 102.0, "1", "o", 26], ["t", 278.0, 142.0, "2", "b", 26], ["t", 278.0, 182.0, "3", "b", 26], ["t", 278.0, 222.0, "1", "g", 26]]}, {"k": "own", "h": 340, "marks": [["path", "M157.0 47.0L297.0 47.0L297.0 77.0L157.0 77.0z", "b"], ["path", "M157.0 87.0L297.0 87.0L297.0 117.0L157.0 117.0z", "o"], ["path", "M157.0 127.0L297.0 127.0L297.0 157.0L157.0 157.0z", "b"], ["path", "M157.0 167.0L297.0 167.0L297.0 197.0L157.0 197.0z", "b"], ["path", "M157.0 207.0L297.0 207.0L297.0 237.0L157.0 237.0z", "g"], ["t", 278.0, 62.0, "1", "b", 26], ["t", 278.0, 102.0, "1", "o", 26], ["t", 278.0, 142.0, "2", "b", 26], ["t", 278.0, 182.0, "3", "b", 26], ["t", 278.0, 222.0, "1", "g", 26]]}]
+  "answer": "Ali 24 Sara 24 Noor 24 Hamad 23 Mona 25. 3, 4 or 5 children write 24.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Ali ? Sara ? Noor ? Hamad ? Mona ?"]}]]], "write": [[{"k": "own", "marks": [["t", 143.8, 78.1, "1", "k", 30], ["t", 143.8, 127.8, "2", "k", 30], ["t", 143.8, 177.5, "3", "k", 30], ["t", 143.8, 227.2, "4", "k", 30], ["t", 143.8, 278.7, "5", "k", 30]]}, {"k": "eq", "rows": ["Ali ? Sara ? Noor ? Hamad ? Mona ?"]}], [{"k": "own", "marks": [["ring", 126, 56.8, 179.3, 145.6]]}, {"k": "eq", "rows": ["Ali ? Sara ? Noor ? Hamad ? Mona ?"]}], [{"k": "own", "marks": [["t", 415.0, 78.0, 24, "r", 30], ["t", 415.0, 128.0, 24, "r", 30], ["t", 415.0, 178.0, 24, "r", 30]]}, {"k": "eq", "rows": ["Ali 24 Sara 24 Noor 24 Hamad ? Mona ?"]}], [{"k": "own", "marks": [["t", 415.0, 78.0, 24, "r", 30], ["t", 415.0, 128.0, 24, "r", 30], ["t", 415.0, 178.0, 24, "r", 30], ["t", 415.0, 228.0, 23, "r", 30], ["t", 415.0, 278.0, 25, "r", 30]]}, {"k": "eq", "rows": ["Ali 24 Sara 24 Noor 24 Hamad 23 Mona 25"]}]]}
  },
  "youdo-7": {
-  "goal": "We find: how much shorter the crayon is than the pencil.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Find pencil and crayon in the table.",
-   "Pencil is 7 and crayon is 4.",
-   "Draw 2 bars. Line them up. Find the extra part.",
-   "Subtract: 7 − 4.",
-   "So 7 − 4 = 3. The crayon is 3 inches shorter than the pencil."
+   "Pick a length for the key: 2 inches.",
+   "The brush is 3 inches longer.",
+   "2 + 3 = 5.",
+   "So the brush is 5 inches. There are other ways too."
   ],
-  "why": "We match the 4 with 4. The part left over is the extra part.",
+  "why": "Longer means the number is greater.",
   "say": [
-   "I line up the 2 bars.",
-   "I find the extra part.",
-   "7 − 4 = 3.",
-   "The crayon is 3 inches shorter."
+   "Pick the key first.",
+   "Then add 3.",
+   "The brush is 5 inches."
   ],
-  "answer": "7 − 4 = 3. The crayon is 3 inches shorter.",
-  "keep": [{"k": "own", "h": 320, "marks": [["path", "M5.0 55.0L149.0 55.0L149.0 99.0L5.0 99.0z", "o"], ["path", "M5.0 105.0L149.0 105.0L149.0 149.0L5.0 149.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["path", "M5.0 55.0L149.0 55.0L149.0 99.0L5.0 99.0z", "o"], ["path", "M5.0 105.0L149.0 105.0L149.0 149.0L5.0 149.0z", "o"], ["path", "M155.0 55.0L299.0 55.0L299.0 99.0L155.0 99.0z", "o"], ["path", "M155.0 105.0L299.0 105.0L299.0 149.0L155.0 149.0z", "o"]]}, {"k": "bar", "rows": [{"lab": "pencil", "parts": [[7, "7", "r"]]}, {"lab": "crayon", "parts": [[4, "4", "b"], [3, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "pencil", "parts": [[7, "7", "r"]]}, {"lab": "crayon", "parts": [[4, "4", "b"], [3, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["7 − 4 = ?"]}], [{"k": "bar", "rows": [{"lab": "pencil", "parts": [[7, "7", "r"]]}, {"lab": "crayon", "parts": [[4, "4", "b"], [3, "3", "w", "d"]]}]}, {"k": "eq", "rows": ["7 − 4 = 3"]}]],
-  "seePics": [{"k": "own", "h": 320, "marks": [["path", "M5.0 55.0L149.0 55.0L149.0 99.0L5.0 99.0z", "o"], ["path", "M5.0 105.0L149.0 105.0L149.0 149.0L5.0 149.0z", "o"], ["path", "M155.0 55.0L299.0 55.0L299.0 99.0L155.0 99.0z", "o"], ["path", "M155.0 105.0L299.0 105.0L299.0 149.0L155.0 149.0z", "o"]]}, {"k": "bar", "rows": [{"lab": "pencil", "parts": [[7, "7", "r"]]}, {"lab": "crayon", "parts": [[4, "4", "b"], [3, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "pencil", "parts": [[7, "7", "r"]]}, {"lab": "crayon", "parts": [[4, "4", "b"], [3, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["7 − 4 = ?"]}], [{"k": "bar", "rows": [{"lab": "pencil", "parts": [[7, "7", "r"]]}, {"lab": "crayon", "parts": [[4, "4", "b"], [3, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["7 − 4 = ?"]}]]
+  "answer": "The brush is 5 inches. Key 2 and brush 5, or key 4 and brush 7. Check: brush − key = 3 inches.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 305.0, 193.0, 2, "r", 36]]}, {"k": "own", "marks": [["t", 305.0, 193.0, 2, "r", 36]]}, {"k": "own", "marks": [["t", 305.0, 193.0, 2, "r", 36], ["t", 305.0, 117.0, 5, "r", 36]]}, {"k": "own", "marks": [["t", 305.0, 117.0, 5, "r", 36], ["t", 505.0, 117.0, 7, "r", 36], ["t", 305.0, 193.0, 2, "r", 36], ["t", 505.0, 193.0, 4, "r", 36]]}]}
  },
  "pre-2": {
   "goal": "We find: the length of the marker to the nearest inch.",
@@ -255,6 +256,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 6, 5, {"x": [0, 4, 0]}], ["eq", "6 tens − 4 tens = {b:2} tens", 30]]}, {"k": "gk", "p": [["b10", 0, 6, 5, {"x": [0, 4, 0]}], ["eq", "2 tens and {r:5} ones", 30]]}, {"k": "gk", "p": [["nl", 20, 70, 10, {"j": [[65, 55, "−10"], [55, 45, "−10"], [45, 35, "−10"], [35, 25, "−10"]], "m": {"65": "r", "25": "b"}, "l": [20, 30, 40, 50, 60, 70]}], ["eq", "65 − 40 = {b:25}", 38]]}]
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "How long is the crayon?"},
   "goal": "We find: the length of each object in inches.",
   "steps": [
    "Each object starts at 0. Read the mark closest to the other end.",
@@ -393,6 +395,7 @@
   "fill": ["4", "7", "9"]
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "Compare 6 and 3. Which is longer: the pencil or the crayon?"},
   "goal": "We find: the longest object in the table.",
   "steps": [
    "All the lengths are in inches. We can compare the numbers.",
@@ -424,6 +427,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Whose pencil is shorter: Ali’s or Omar’s?"},
   "goal": "We find: who has the shortest pencil.",
   "steps": [
    "All the lengths are in inches. We can compare the numbers.",
@@ -455,6 +459,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Which is longer: the ribbon or the glue?"},
   "goal": "We find: the longest object in the table.",
   "steps": [
    "All the lengths are in centimeters. We can compare the numbers.",
@@ -486,6 +491,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which is shorter: the key or the brush?"},
   "goal": "We find: the shortest object in the table.",
   "steps": [
    "All the lengths are in inches. We can compare the numbers.",
@@ -517,6 +523,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Each object starts at 0. Where do we read its length?"},
   "goal": "We find: the length of each object.",
   "steps": [
    "Look at the start of each object. It is lined up with 0.",

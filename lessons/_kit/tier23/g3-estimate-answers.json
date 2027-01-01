@@ -26,6 +26,8 @@
   "2c95b08187": "Give the first step: 791 rounds to 800, written. Student rounds 312 and subtracts.",
   "63d2c6ed47": "Give the first step: 4,762 rounds to 5,000, written. Student rounds 3,195 and adds.",
   "1254fcf79a": "Fewer: check 615 + 287 only. Round both numbers first.",
-  "7885d289fd": "Give the first step: the estimate 4,300 is written. Student compares it with 3,213."
+  "7885d289fd": "Give the first step: the estimate 4,300 is written. Student compares it with 3,213.",
+  "0e94f44286": "Give the first number. The student finds the rest, then tries a different first number.",
+  "711bb81b1b": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

@@ -1,0 +1,13 @@
+{
+ "slug": "g3-mixed-review-23",
+ "scripts": {
+  "74c16564cc": "There are 7 squares now. / We need 12 squares. | We need [5] more squares.",
+  "ca33435fb0": "The total goes first. / 36 ÷ 9 = [4]. | 36 ÷ 4 = [9].",
+  "8fd84475b8": "Find each part. / Add the 2 parts. | 7 × 6 = [42].",
+  "5ed1f15218": "Look at the shaded parts. / The longer part is greater. | [1/3] is greater than 1/8.",
+  "5576b2ccb1": "72 in all. / Groups of 9, so divide. | There are [8] rows.",
+  "3792c6badc": "1 part of each bar. / More parts, smaller parts. | [1/10], then [1/5], then [1/2].",
+  "e4bcc80ea2": "Share equally, so divide. / 18 shared into 3 groups. | [6] squares in each row.",
+  "28643ebf2c": "4 rows of 6 is 24. / Turn it. The dots stay. | 6 × 4 = [24]."
+ }
+}

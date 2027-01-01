@@ -164,7 +164,9 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
     book: `<rect x="16" y="22" width="68" height="76" rx="4" fill="#4a90e2" ${ST2}/><path d="M28 22V98" ${ST2}/><rect x="40" y="38" width="32" height="12" rx="2" fill="#fff"/>`,
     feather: `<path d="M22 88C24 50 48 14 84 10C88 44 66 74 34 78Z" fill="#9fd3f0" ${ST2}/><path d="M12 98L70 26" ${ST2}/>`,
     spoon: `<path d="M50 48V94" stroke="#1d2733" stroke-width="13" stroke-linecap="round"/><path d="M50 48V94" stroke="#c3cbd4" stroke-width="6" stroke-linecap="round"/><ellipse cx="50" cy="28" rx="19" ry="24" fill="#c3cbd4" ${ST2}/>` };
-  const PIC = (k, x, y, sz, lab) => { const n = k === 'leaf' && /feather/i.test(lab || '') ? 'feather' : k, z = !ART[n] && !KINDS.includes(n) && window.AwsajThings[n]; if (z) { const q = Array.isArray(z) ? sz / Math.max(z[0], z[1]) : sz / 100; return `<g transform="translate(${x + (Array.isArray(z) ? (sz - z[0] * q) / 2 : 0)} ${y + (Array.isArray(z) ? sz - z[1] * q : 0)}) scale(${q})">${Array.isArray(z) ? z[2] : z}</g>`; } return ART[n] ? `<g transform="translate(${x} ${y}) scale(${sz / 100})">${ART[n]}</g>` : W3.pic(k, KC(k), x, y, sz); };
+  const PIC = (k, x, y, sz, lab) => { const n = k === 'leaf' && /feather/i.test(lab || '') ? 'feather' : k, sa = window.AwsajSlide && window.AwsajSlide.art(n); if (sa) return `<svg x="${x}" y="${y}" width="${sz}" height="${sz}" viewBox="0 0 100 100" overflow="visible">${sa}</svg>`; const z = !ART[n] && !KINDS.includes(n) && window.AwsajThings[n]; if (z) { const q = Array.isArray(z) ? sz / Math.max(z[0], z[1]) : sz / 100; return `<g transform="translate(${x + (Array.isArray(z) ? (sz - z[0] * q) / 2 : 0)} ${y + (Array.isArray(z) ? sz - z[1] * q : 0)}) scale(${q})">${Array.isArray(z) ? z[2] : z}</g>`; } return ART[n] ? `<g transform="translate(${x} ${y}) scale(${sz / 100})">${ART[n]}</g>` : W3.pic(k, KC(k), x, y, sz); };
+  // a flat thing (a pencil, a fish) has empty room under it in its square: this much lower it stands on the pan (of 88)
+  const GAP = {}, gapOf = k => { if (GAP[k] != null) return GAP[k]; const d = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); d.setAttribute('viewBox', '0 0 88 88'); d.setAttribute('width', 88); d.setAttribute('height', 88); d.style.cssText = 'position:fixed;left:-999px;top:0;overflow:visible'; d.innerHTML = PIC(k, 0, 0, 88); document.body.appendChild(d); let g = 0; try { const top = d.getBoundingClientRect().top, b = Math.max(...[...d.querySelectorAll('path,rect,circle,ellipse,line,polygon,polyline,image,use')].map(e => e.getBoundingClientRect().bottom)); if (isFinite(b)) g = Math.max(-10, Math.min(60, 88 - (b - top))); } catch (e) { } d.remove(); return GAP[k] = g; };
   const KC = k => (window.AwsajW2.COLN[(window.AwsajW2.KIND_COL || {})[k] || 'red']) || '#e5484d';
   const isQ = v => typeof v === 'string' && v.trim() === '?';
   const fix3 = v => Math.round(v * 1000) / 1000;
@@ -276,6 +278,17 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
   const tx = (t, x, yy, fs, c, an, dt) => `<text x="${x.toFixed(1)}" y="${(yy + 1).toFixed(1)}" font-size="${fs.toFixed(1)}" font-weight="800" fill="${c || INK}" text-anchor="${an || 'middle'}" dominant-baseline="middle"${dt || ''}>${esc(t)}</text>`, fit = (t, w, m) => Math.max(15, Math.min(m, w / (String(t).length * 0.57 + 0.3)));
   const pill = (t, x, yy, fs, dt) => { const w = String(t).length * fs * 0.58 + 30; return `<g${dt || ''}><rect x="${x - w / 2}" y="${yy - fs * 0.72}" width="${w}" height="${fs * 1.44}" rx="9" fill="#fff" stroke="${BL}" stroke-width="4"/>${tx(t, x, yy, fs, BL)}</g>`; };
   const DCX = 300, DCY = 282, DR = 262, TH = (Z, v) => Math.PI * (1 + v / Z.max), DP = (Z, v, r) => [DCX + r * Math.cos(TH(Z, v)), DCY + r * Math.sin(TH(Z, v))];
+  // the slide's own two things on the scale (tk/slidecolors.js), [left, right] of the tool; only when the slide's low side is the tool's low side
+  function pans(ctx, Z) {
+    const S = window.AwsajSlide; if (!S || !S.pieces) return []; if (ctx._pans && ctx._pans.k === ctx.dplan) return ctx._pans; let P = [];
+    try { const R = S.read(), Q = R ? R.S.map(v => { const L = S.pieces(v), mx = Math.max(0, ...L.map(g => Math.max(g.w, g.h))); return L.filter(g => g.n && g.n !== 'gray' && Math.max(g.w, g.h) > mx * .3); }).filter(L => L.length === 2 && L.every(g => g.E.length < 90)) : [];
+      if (Q.length === 1) { const [a, b] = Q[0].sort((p, q) => p.x - q.x), low = (b.b - a.b) / Math.max(a.w, a.h, b.w, b.h), d = Math.abs(low) < .08 ? 0 : Math.sign(low), t = Math.sign(ctx._tilt || 0), cb = [Z.L, Z.R].map(z => z.length && z.every(q => q.k === 'cube')), sq = [a, b].map(g => { const n = g.E.filter(e => e.tagName !== 'line'); return n.length > 0 && n.every(e => e.tagName === 'rect' && Math.abs(e.getAttribute('width') / e.getAttribute('height') - 1) < .3); });
+        if (d && t && (!cb[0] && !cb[1] || !sq[0] && !sq[1] && Z.L.length === 1 && Z.R.length === 1)) { P = d === t ? [a, b] : [b, a]; P.w = 1; } else if (cb[0] !== cb[1] && sq[0] !== sq[1]) P = cb[0] === sq[0] ? [a, b] : [b, a]; }
+      // one thing on the slide's scale and an empty pan: it is the tool's one thing
+      else if (R && !Q.length) { const L = R.S.flatMap(v => S.pieces(v)).filter(g => g.n && g.n !== 'gray' && g.E.length < 90), cb = [Z.L, Z.R].map(z => z.every(q => q.k === 'cube')), i = cb[0] ? 1 : 0; if (L.length === 1 && cb[0] !== cb[1] && [Z.L, Z.R][i].length === 1 && L[0].E.some(e => e.tagName !== 'rect' && e.tagName !== 'line')) { P = [null, null]; P[i] = L[0]; } } } catch (e) { P = []; }
+    P.k = ctx.dplan; const C = S.read(), c = C && C.cube.length === 1 ? C.cube[0].c : ''; P.c = c || ''; return ctx._pans = P;
+  }
+  const artOf = q => { const S = window.AwsajSlide, w = String(q.box || '').toLowerCase().replace(/^(the|a|an) /, ''); return q.box && S && S.has && S.has(w) ? w : ''; };
   function drawDm(ctx, Z, ov, eh) {
     let g = '', HH = 320; const P = (v, r) => DP(Z, v, r);
     if (Z.t === 'dial') {
@@ -291,16 +304,18 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
       if (Z.kg1) g += tx('= 1 kg', 584, DCY + 44, 25, GR, 'end'); if (Z.over) g += `<g data-ov="1">${tx(`${Z.over} is off this scale`, 16, DCY + 44, 25, GR, 'start')}</g>`;
       if (Z.ans) g += pill(Z.ans, DCX, DCY - (Z.ans.length > 9 ? 62 : 78), Z.ans.length > 9 ? 27 : 34, ' data-ans="1"'); HH = Z.kg1 || Z.over ? 342 : 310;
     } else if (Z.t === 'rows') {
-      const mx = Math.max(Z.P[0][1], Z.P[1][1]), u = Math.min(64, 420 / mx); HH = 270; Z.P.slice(0, Z.n).forEach((p, i) => { const yy = 30 + i * 128, w = Z.win === i; g += `<g data-rw="${i}">${thingSVG({ box: p[0] }, 74, yy + 80, 126, w)}`; g += tx('=', 158, yy + 40, 40); for (let k = 0; k < p[1]; k++) g += `<g data-c${i}="1"><rect x="${180 + k * u}" y="${yy + 40 - u / 2}" width="${u}" height="${u}" rx="4" fill="${i ? '#cdeedb' : '#ffd8b5'}" stroke="${i ? GR : OR}" stroke-width="3"/>${tx(String(k + 1), 180 + (k + 0.5) * u, yy + 40, Math.min(28, u * 0.55))}</g>`; g += '</g>'; });
+      const mx = Math.max(Z.P[0][1], Z.P[1][1]), u = Math.min(64, 420 / mx); HH = 270; const RQ = window.AwsajSlide && window.AwsajSlide.read && window.AwsajSlide.read(), RC = RQ && RQ.cube.length === 1 && RQ.cube[0].k > 1 ? RQ.cube[0].c : ''; Z.P.slice(0, Z.n).forEach((p, i) => { const yy = 30 + i * 128, w = Z.win === i; g += `<g data-rw="${i}">${thingSVG({ box: p[0] }, 74, yy + 80, 126, w)}`; g += tx('=', 158, yy + 40, 40); for (let k = 0; k < p[1]; k++) g += `<g data-c${i}="1"><rect x="${180 + k * u}" y="${yy + 40 - u / 2}" width="${u}" height="${u}" rx="4" fill="${RC || (i ? '#cdeedb' : '#ffd8b5')}" stroke="${RC ? INK : i ? GR : OR}" stroke-width="3"/>${tx(String(k + 1), 180 + (k + 0.5) * u, yy + 40, Math.min(28, u * 0.55), RC && /red|blue|purple|brown|green/.test(window.AwsajSlide.name(RC)) ? '#fff' : null)}</g>`; g += '</g>'; });
       if (Z.dif) { const i = Z.P[0][1] > Z.P[1][1] ? 0 : 1, yy = 30 + i * 128 + 40; g += `<rect data-df="1" x="${180 + Z.dif[0] * u - 3}" y="${yy - u / 2 - 6}" width="${(Z.dif[1] - Z.dif[0]) * u + 6}" height="${u + 12}" rx="6" fill="none" stroke="${BL}" stroke-width="7"/>`; }
     } else {
-      const a = Z.d * 0.17, cx = 300, cy = 66, arm = 176, PX = i => i ? cx + arm : cx - arm, PY = i => cy + (i ? 1 : -1) * arm * Math.sin(a);
+      const a = Z.d * 0.17, cx = 300, cy = 66, arm = 176, PX = i => i ? cx + arm : cx - arm, PY = i => cy + (i ? 1 : -1) * arm * Math.sin(a), MP = pans(ctx, Z), SC = MP.c, SL = window.AwsajSlide;
       g += `<path d="M${cx - 34} 296L${cx} ${cy}L${cx + 34} 296Z" fill="#e4e9ef" stroke="${INK}" stroke-width="4"/><rect x="${cx - 76}" y="292" width="152" height="18" rx="6" fill="${INK}"/>`;
       g += `<g data-beam="1"><line x1="${PX(0)}" y1="${PY(0)}" x2="${PX(1)}" y2="${PY(1)}" stroke="${INK}" stroke-width="12" stroke-linecap="round"/></g><circle cx="${cx}" cy="${cy}" r="13" fill="#f2b705" stroke="${INK}" stroke-width="4"/>`; if (Z.lv) g += `<line data-lv="1" x1="20" y1="${PY(0) + 160}" x2="580" y2="${PY(1) + 160}" stroke="${GR}" stroke-width="6" stroke-dasharray="12 8"/>`;
       [Z.L, Z.R].forEach((z, i) => { const x = PX(i), py = PY(i) + 160, w = Z.win === i || Z.win === 2, n = z.length, cb = z.every(q => q.k === 'cube'), wt = z.some(q => q.w != null || q.n === 1 && !q.k);
         g += `<g data-side="${i}"><path d="M${x} ${PY(i)}L${x - 104} ${py}M${x} ${PY(i)}L${x + 104} ${py}" stroke="#7b8896" stroke-width="4" fill="none"/><path d="M${x - 112} ${py}h224q-20 30 -112 30q-92 0 -112 -30z" fill="${w ? '#bcd5f8' : '#cfd8e3'}" stroke="${w ? BL : INK}" stroke-width="${w ? 7 : 4}"/>`;
         z.forEach((q, j) => { const per = cb ? (n > 4 ? Math.ceil(n / 2) : n) : wt ? (n > 3 ? Math.ceil(n / 2) : n) : n, sz = cb ? Math.min(46, 170 / per) : wt ? Math.min(n === 1 && !q.n ? 124 : 82, 186 / per) : Math.min(86, 180 / per), rw = Math.floor(j / per), inR = Math.min(per, n - rw * per), X1 = x + (j % per - (inR - 1) / 2) * sz, hS = cb ? sz : wt ? (n > 3 ? 46 : 62) : 86, Y1 = py - rw * hS; g += `<g data-t="${i}:${j}"${q.off ? ' data-off="1" opacity=".35"' : ''}>`;
-          if (cb) g += `<rect x="${X1 - sz / 2}" y="${Y1 - sz}" width="${sz}" height="${sz}" rx="4" fill="#ffd8b5" stroke="${OR}" stroke-width="3"/>${q.n ? tx(String(q.n), X1, Y1 - sz / 2, sz * 0.58) : ''}`;
+          const m = n === 1 && MP[i] && (!cb || MP.w) ? MP[i] : null, k = n === 1 && !cb ? artOf(q) : '';      // the slide's own thing
+          if (m || k) { const h = m ? Math.min(110, 150 * m.h / m.w) : 88, cw = m ? h * m.w / m.h : 88, own = m && SL.cut(m, x - cw / 2, py - h + 2, cw, h); if (own || k || q.k) { g += (own || PIC(k || q.k, x - 44, py - 88 + gapOf(k || q.k), 88)) + (q.box && [Z.L, Z.R].every(z => z.every(p => p.box || p.k === 'cube' && !MP.w)) ? tx(cap(q.box), x, py + 46, fit(cap(q.box), 190, 26), w ? BL : INK) : ''); g += '</g>'; return; } }
+          if (cb) g += `<rect x="${X1 - sz / 2}" y="${Y1 - sz}" width="${sz}" height="${sz}" rx="4" fill="${SC || '#ffd8b5'}" stroke="${SC ? INK : OR}" stroke-width="3"/>${q.n ? tx(String(q.n), X1, Y1 - sz / 2, sz * 0.58, SC && /red|blue|purple|brown|green/.test(SL.name(SC)) ? '#fff' : null) : ''}`;
           else if (q.w != null || q.n) { const c = q.a ? ['#dbe8fb', BL] : q.n ? ['#e6d9fb', '#7b4fd1'] : { o: ['#ffd8b5', OR], g: ['#cdeedb', GR], y: ['#fde68a', '#d4a514'], p: ['#e6d9fb', '#7b4fd1'] }[q.c || 'o'], on = Z.hi ? j < Z.hi : true, t = q.n ? 'n' : String(q.w); g += `<rect x="${X1 - sz / 2 + 2}" y="${Y1 - hS + 2}" width="${sz - 4}" height="${hS - 3}" rx="7" fill="${on ? c[0] : '#fff'}" stroke="${c[1]}" stroke-width="${j === Z.hi - 1 ? 7 : 4}"/>${tx(t, X1, Y1 - hS / 2, fit(t, sz - 8, 34))}`; }
           else g += thingSVG(q, X1, Y1, sz + (q.box ? 60 : 0), w);
           g += '</g>'; }); g += '</g>'; });
@@ -309,7 +324,7 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
     HH += eh || 0; ctx.v.box.innerHTML = `<svg viewBox="0 0 600 ${HH}" xmlns="${NS}" role="img" aria-label="Scale">${g}${ov || ''}</svg>`; size(ctx, 600, HH);
   }
   function thingSVG(q, x, y, sz, win) {
-    if (q.k) return PIC(q.k, x - sz / 2, y - sz, sz); const t = cap(q.box), ws = t.split(' '), two = t.length > 9 && ws.length > 1, w = Math.min(sz, 146), L = two ? [ws.slice(0, -1).join(' '), ws[ws.length - 1]] : [t], fs = Math.min(...L.map(l => fit(l, w - 6, 28)));
+    if (q.k) return PIC(q.k, x - sz / 2, y - sz + gapOf(q.k) * sz / 88, sz); if (artOf(q)) return PIC(artOf(q), x - 40, y - 80 + gapOf(artOf(q)) * 80 / 88, 80); const t = cap(q.box), ws = t.split(' '), two = t.length > 9 && ws.length > 1, w = Math.min(sz, 146), L = two ? [ws.slice(0, -1).join(' '), ws[ws.length - 1]] : [t], fs = Math.min(...L.map(l => fit(l, w - 6, 28)));
     return `<rect x="${x - w / 2}" y="${y - 76}" width="${w}" height="74" rx="10" fill="#fde68a" stroke="${win ? BL : '#b8860b'}" stroke-width="${win ? 6 : 4}"/>${L.map((l, i) => tx(l, x, y - 39 + (i - (L.length - 1) / 2) * fs * 1.1, fs)).join('')}`;
   }
   // the needle turns, the spaces come one by one, a pan sinks, cubes drop in one at a time
@@ -330,6 +345,7 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
   }
   function demo(ctx, Pb) {
     if (!ctx.start || !SM) return null; const s = JSON.parse(ctx.start); let p = null; try { p = planOf(s, SM.info(Pb)); } catch (e) { p = null; }
+    ctx._tilt = p ? (p.steps.map(x => x.D).filter(D => D && D.t === 'bal' && D.d).pop() || { d: 0 }).d : 0; ctx._pans = null;
     const pl = p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = x.D; }, mo: moveDm(x.D) })) });
     if (pl) tryOf(p).forEach((t, i) => { if (t) { pl.steps[i].try = t; if (t.hand) { const an = pl.steps[i].anim; pl.steps[i].anim = c => c.tr && c.tr.move && c.tr.done ? null : an(c); } } });
     const Y = window.AwsajTry; if (pl && Y) {
@@ -611,7 +627,9 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
     if (typeof z === 'string') return `<g transform="translate(${cx - s / 2} ${base - s * 0.98}) scale(${s / 100})">${z}</g>`;
     const q = s / Math.max(z[0], z[1]); return `<g transform="translate(${cx - z[0] * q / 2} ${base - z[1] * q}) scale(${q})">${z[2]}</g>`;
   }
-  const cube = (x, yy, u, c, t) => `<rect x="${x}" y="${yy}" width="${u}" height="${u}" rx="4" fill="${PC[c][0]}" stroke="${PC[c][1]}" stroke-width="3"/>${t ? T(t, x + u / 2, yy + u / 2, u * 0.56) : ''}`;
+  // the cubes have the color of the slide's cubes, when those have one color
+  const cubeC = () => { const S = window.AwsajSlide; try { const R = S && S.read && S.read(); return R && R.cube.length === 1 && R.cube[0].k > 1 ? R.cube[0].c : ''; } catch (e) { return ''; } };
+  const cube = (x, yy, u, c, t) => { const k = c === 'o' || c === 'g' ? cubeC() : ''; return `<rect x="${x}" y="${yy}" width="${u}" height="${u}" rx="4" fill="${k || PC[c][0]}" stroke="${k ? INK : PC[c][1]}" stroke-width="3"/>${t ? T(t, x + u / 2, yy + u / 2, u * 0.56, k && /red|blue|purple|brown|green/.test(window.AwsajSlide.name(k)) ? '#fff' : undefined) : ''}`; };
   const pt = (cx, cy, deg, r) => [cx + r * Math.sin(deg * Math.PI / 180), cy - r * Math.cos(deg * Math.PI / 180)];
   const wedge = (cx, cy, p, z, r) => { if (z - p >= 359.9) z = p + 359.9; const A = pt(cx, cy, p, r), B = pt(cx, cy, z, r); return `M${cx} ${cy}L${A}A${r} ${r} 0 ${z - p > 180 ? 1 : 0} 1 ${B}Z`; };
   // a clock face: v = minutes (null: no time), sec = the thin hand; sw: wedges [{ a, b, c }] in degrees; only: 'm' = one arrow

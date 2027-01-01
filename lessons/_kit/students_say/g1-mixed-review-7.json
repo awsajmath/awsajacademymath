@@ -1,0 +1,13 @@
+{
+ "slug": "g1-mixed-review-7",
+ "scripts": {
+  "bd5c5f7824": "67 is 6 tens and 7 ones. / We have 60. | The missing part is [7].",
+  "129c40ec71": "9 and 1 make 10. / Then add 4. | The sum is [14].",
+  "2142b8d9b6": "It looks like a can. / It has 2 circle faces. | The answer is shape [B].",
+  "8ca1a63ed6": "Blue is 3. Green is 5. / Add the 2 numbers. | The answer is [8] children.",
+  "32b0344d3c": "Bird is 9. Cat is 4. / Find the difference. | [5] more children like birds.",
+  "d758f95165": "3D shapes are solid. / Count the solid shapes. | There are [3] shapes.",
+  "23772da2e0": "5 and 5 make 10. / Then add 7. | There are [17] counters.",
+  "f8085c66b6": "95 is 9 tens and 5 ones. / 9 tens are 90. | The missing part is [90]."
+ }
+}

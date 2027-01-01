@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 5, "2": "Count each side once. How many sides are there?"},
   "goal": "We find: how many sides the shape has.",
   "steps": [
    "Put a finger on one side. Mark it as the start.",
@@ -33,6 +34,7 @@
   "answer": "9 + 6 = 15."
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "Count on in 10s from 10. Which numbers come next?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "The marks go up in 10s.",
@@ -65,21 +67,23 @@
   "keep": [{"k": "own"}, {"k": "gk", "p": [["nl", 0, 90, 10, {"j": [[0, 10, "+10", 0], [10, 20, "+10", 0], [20, 30, "+10", 0], [30, 40, "+10", 0], [40, 50, "+10", 0], [50, 60, "+10", 0], [60, 70, "+10", 0], [70, 80, "+10", 0], [80, 90, "+10", 0]], "l": 10}]]}, {"k": "gk", "p": [["nl", 0, 90, 10, {"j": [[0, 10, "1", 0], [10, 20, "2", 0], [20, 30, "3", 0], [30, 40, "4", 0], [40, 50, "5", 0], [50, 60, "6", 0], [60, 70, "7", 0], [70, 80, "8", 0], [80, 90, "9", 0]], "l": 10}], ["eq", "9 × 10 = [?]", 38]]}, {"k": "gk", "p": [["nl", 0, 90, 10, {"j": [[0, 10, "1", 0], [10, 20, "2", 0], [20, 30, "3", 0], [30, 40, "4", 0], [40, 50, "5", 0], [50, 60, "6", 0], [60, 70, "7", 0], [70, 80, "8", 0], [80, 90, "9", 0]], "l": 10}], ["eq", "9 × 10 = {b:90}", 38]]}]
  },
  "exit-1": {
-  "goal": "We find: how old is Grandma? Khadija is 6. Grandma is 10 times as old.",
+  "asks": {"n": 4, "2": "How many jumps of 10 make 40?"},
+  "goal": "We find: the missing number in □ × 10 = 40.",
   "steps": [
-   "Khadija is 6. 10 times as old means × 10.",
-   "6 × 10 is 6 groups of 10.",
-   "Count in 10s, 6 times: 10, 20, 30, 40, 50, 60.",
-   "So 6 × 10 = 60. Grandma is 60 years old."
+   "□ × 10 = 40 asks: how many 10s make 40?",
+   "Start at 0. Each jump is 10.",
+   "Count the jumps to 40: 1, 2, 3, 4.",
+   "So the missing number is 4. 4 × 10 = 40."
   ],
-  "why": "6 tens make 60.",
+  "why": "4 jumps of 10 land on 40.",
   "say": [
-   "6 × 10 = 60.",
-   "Grandma is 60 years old."
+   "How many 10s make 40?",
+   "Count the jumps: 4.",
+   "4 × 10 = 40."
   ],
-  "answer": "Grandma is 60 years old.",
-  "note": "Empty Exit answer key; the answer is from the guide.",
-  "keep": [{"k": "bar", "rows": [{"lab": "Khadija", "parts": [[6, "6", "r"]]}, {"lab": "Grandma", "n": [10, 6, "6", "b"], "top": "?"}]}, {"k": "gk", "p": [["grp", 6, 10, {"k": "box", "t": "10"}], ["eq", "6 × 10 = ?", 38]]}, {"k": "gk", "p": [["nl", 0, 60, 10, {"j": [[0, 10, "+10", 0], [10, 20, "+10", 0], [20, 30, "+10", 0], [30, 40, "+10", 0], [40, 50, "+10", 0], [50, 60, "+10", 0]], "m": {}, "l": 10}]]}, [{"k": "gk", "p": [["nl", 0, 60, 10, {"j": [[0, 10, "+10", 0], [10, 20, "+10", 0], [20, 30, "+10", 0], [30, 40, "+10", 0], [40, 50, "+10", 0], [50, 60, "+10", 0]], "m": {"60": "b"}, "l": 10}]]}, {"k": "gk", "p": [["eq", "6 × 10 = {b:60} years old", 36]]}]]
+  "answer": "4 × 10 = 40.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 40, 10, {"m": {"40": "r"}, "l": 10}], ["eq", "? × 10 = 40", 36]]}, {"k": "gk", "p": [["nl", 0, 40, 10, {"j": [[0, 10, "1", 0]], "m": {"40": "r"}, "l": 10}]]}, {"k": "gk", "p": [["nl", 0, 40, 10, {"j": [[0, 10, "1", 0], [10, 20, "2", 0], [20, 30, "3", 0], [30, 40, "4", 0]], "m": {"40": "r"}, "l": 10}]]}, [{"k": "gk", "p": [["nl", 0, 40, 10, {"j": [[0, 10, "1", 0], [10, 20, "2", 0], [20, 30, "3", 0], [30, 40, "4", 0]], "m": {"40": "r"}, "l": 10}]]}, {"k": "gk", "p": [["eq", "{b:4} × 10 = 40", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "ido-2": {
   "goal": "We find: the missing numbers on the number line and 7 × 10.",
@@ -129,6 +133,7 @@
   "answer": "There are 50 cubes. 5 × 10 = 50."
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Count in 10s, 7 times. Where do we land?"},
   "goal": "We find: the whole of the bar. 7 × 10 = ?",
   "steps": [
    "Count the parts: 7. Each part is 10.",
@@ -144,19 +149,22 @@
   "answer": "The whole is 70. 7 × 10 = 70."
  },
  "wedo-3": {
-  "goal": "We find: how old is Grandma? Khadija is 7. Grandma is 10 times as old.",
+  "goal": "We find: how many dates in 10 boxes of 10.",
   "steps": [
-   "Khadija is 7. 10 times as old means × 10.",
-   "7 × 10 is 7 groups of 10.",
-   "Count in 10s, 7 times: 10, 20, 30, 40, 50, 60, 70.",
-   "So 7 × 10 = 70. Grandma is 70 years old."
+   "There are 10 boxes. Each box has 10 dates.",
+   "10 groups of 10 is 10 × 10.",
+   "Count in 10s, 10 times. Stop at 100.",
+   "So 10 × 10 = 100. There are 100 dates."
   ],
-  "why": "7 tens make 70.",
+  "why": "10 tens make 100.",
   "say": [
-   "7 × 10 = 70.",
-   "Grandma is 70 years old."
+   "10 groups of 10.",
+   "Count in 10s to 100.",
+   "10 × 10 = 100."
   ],
-  "answer": "Grandma is 70 years old."
+  "answer": "There are 100 dates. 10 × 10 = 100.",
+  "keep": [{"k": "own"}, [{"k": "own"}, {"k": "gk", "p": [["eq", "10 × 10 = ?", 36]]}], {"k": "gk", "p": [["nl", 0, 100, 10, {"j": [[0, 10, "1", 0], [10, 20, "2", 0], [20, 30, "3", 0], [30, 40, "4", 0], [40, 50, "5", 0], [50, 60, "6", 0], [60, 70, "7", 0], [70, 80, "8", 0], [80, 90, "9", 0], [90, 100, "10", 0]], "m": {"100": "b"}, "l": 10}]]}, [{"k": "gk", "p": [["nl", 0, 100, 10, {"j": [[0, 10, "1", 0], [10, 20, "2", 0], [20, 30, "3", 0], [30, 40, "4", 0], [40, 50, "5", 0], [50, 60, "6", 0], [60, 70, "7", 0], [70, 80, "8", 0], [80, 90, "9", 0], [90, 100, "10", 0]], "m": {"100": "b"}, "l": 10}]]}, {"k": "gk", "p": [["eq", "10 × 10 = {b:100}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
   "goal": "We find: how many cookies in 3 jars of 10.",
@@ -187,6 +195,7 @@
   "answer": "2 × 10 = 20."
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "How much do 5 tens make?"},
   "goal": "We find: the whole of the bar. 5 × 10 = ?",
   "steps": [
    "Count the parts: 5. Each part is 10.",
@@ -202,6 +211,7 @@
   "answer": "The whole is 50. 5 × 10 = 50."
  },
  "youdo-4": {
+  "asks": {"n": 3, "0": "Count in 10s, 9 times. Where do we land?"},
   "goal": "We find: 9 × 10 = ? We circle it.",
   "steps": [
    "Count in 10s, 9 times: 10, 20, 30, 40, 50, 60, 70, 80, 90.",
@@ -216,20 +226,21 @@
   "answer": "9 × 10 = 90."
  },
  "youdo-7": {
-  "goal": "We find: how many pens altogether? Ali has 3 bags of 10. Sara has 2 bags of 10.",
+  "goal": "We find: 2 ways Ali and Sara can have the bags.",
   "steps": [
-   "Ali: 3 bags of 10. 3 × 10 = 30.",
-   "Sara: 2 bags of 10. 2 × 10 = 20.",
-   "Add: 30 + 20 = 50.",
-   "So there are 50 pens altogether."
+   "Count in 10s to 60: 6 bags.",
+   "Break apart 6: 4 and 2.",
+   "4 × 10 = 40 and 2 × 10 = 20. 40 + 20 = 60.",
+   "So Ali has 4 bags and Sara has 2 bags. There are other ways too."
   ],
-  "why": "3 bags and 2 bags are 5 bags of 10: 50.",
+  "why": "6 groups of 10 make 60.",
   "say": [
-   "3 × 10 = 30.",
-   "2 × 10 = 20.",
-   "30 + 20 = 50 pens."
+   "Count in 10s to 60.",
+   "That is all the bags.",
+   "Ali 4 bags · Sara 2 bags"
   ],
-  "answer": "30 + 20 = 50. There are 50 pens altogether."
+  "answer": "Ali 4 bags · Sara 2 bags · Ali 3 bags · Sara 3 bags. Any 2 numbers that make 6 bags are right.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Ali ? bags · Sara ? bags"]}]], "write": [{"k": "eq", "rows": ["Ali ? bags · Sara ? bags"]}, {"k": "eq", "rows": ["Ali 4 bags · Sara 2 bags"]}, {"k": "eq", "rows": ["Ali 4 bags · Sara 2 bags"]}, {"k": "eq", "rows": ["Ali 4 bags · Sara 2 bags", "Ali 3 bags · Sara 3 bags"]}]}
  },
  "warm-1": {
   "goal": "We find: double 7.",
@@ -291,6 +302,7 @@
   "answer": "8 × 10 = 80."
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "What is in each group of 0?"},
   "goal": "We decide: is 10 × 0 = 10?",
   "steps": [
    "10 × 0 is 10 groups of 0.",
@@ -368,76 +380,39 @@
   "fill": ["60"]
  },
  "ido-1": {
-  "goal": "We find: the fact for the bar.",
+  "asks": {"n": 4, "2": "How many jumps of 10 make 50?"},
+  "goal": "We find: the missing number in □ × 10 = 50.",
   "steps": [
-   "Count the small boxes: 4.",
-   "Each small box is 10.",
-   "The big box is the whole: 4 tens.",
-   "So 4 × 10 = 40."
+   "□ × 10 = 50 asks: how many 10s make 50?",
+   "Start at 0. Each jump is 10.",
+   "Count the jumps to 50: 1, 2, 3, 4, 5.",
+   "So the missing number is 5. 5 × 10 = 50."
   ],
-  "why": "4 groups of 10 make the whole bar.",
+  "why": "5 jumps of 10 land on 50.",
   "say": [
-   "4 boxes of 10.",
-   "4 groups of 10.",
-   "4 × 10 = 40."
+   "How many 10s make 50?",
+   "Count the jumps: 5.",
+   "5 × 10 = 50."
   ],
-  "answer": "4 × 10 = 40.",
-  "pic": {
-   "fp": "jb8kq8",
-   "make": [
-    ["Put out rods of 10 for the 4 small boxes.", {"k": "gk", "p": [["b10", 0, 4, 0, {}]]}],
-    ["Count the rods. How many tens?", "="],
-    ["There are 4 tens.", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "4 tens"}]]}],
-    ["Count in 10s. Touch each rod. What comes last?", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "20"}], ["b10", 0, 1, 0, {"lab": "30"}], ["b10", 0, 1, 0, {"lab": "?"}]]]}]
-   ],
-   "see": [
-    ["Look at the bar. The small boxes make the big box.", {"k": "own"}],
-    ["Point to one small box. It is 10.", {"k": "own", "marks": [["ring", 6, 50, 52, 46]]}],
-    ["Count the small boxes. How many 10s?", {"k": "own", "marks": [["t", 32, 120, "1", "b", 28], ["t", 88, 120, "2", "b", 28], ["t", 144, 120, "?", "b", 28], ["t", 200, 120, "?", "b", 28]], "crop": [0, 0, 232, 136]}],
-    ["There are 4 boxes. Each box is 10.", {"k": "own", "marks": [["t", 32, 120, "1", "b", 28], ["t", 88, 120, "2", "b", 28], ["t", 144, 120, "3", "b", 28], ["t", 200, 120, "4", "b", 28]], "crop": [0, 0, 232, 136]}],
-    ["Point to the big box. It is the whole.", {"k": "own", "marks": [["ring", 6, 6, 220, 36]]}],
-    ["So write how many boxes, then the whole.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["? × 10 = ?"]}]]
-   ]
-  }
+  "answer": "The missing number is 5. 5 × 10 = 50.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 50, 10, {"m": {"50": "r"}, "l": 10}], ["eq", "? × 10 = 50", 36]]}, {"k": "gk", "p": [["nl", 0, 50, 10, {"j": [[0, 10, "1", 0]], "m": {"50": "r"}, "l": 10}]]}, {"k": "gk", "p": [["nl", 0, 50, 10, {"j": [[0, 10, "1", 0], [10, 20, "2", 0], [20, 30, "3", 0], [30, 40, "4", 0], [40, 50, "5", 0]], "m": {"50": "r"}, "l": 10}]]}, [{"k": "gk", "p": [["nl", 0, 50, 10, {"j": [[0, 10, "1", 0], [10, 20, "2", 0], [20, 30, "3", 0], [30, 40, "4", 0], [40, 50, "5", 0]], "m": {"50": "r"}, "l": 10}]]}, {"k": "gk", "p": [["eq", "{b:5} × 10 = 50", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-6": {
-  "goal": "We find: the numbers in the 10 times-table.",
+  "goal": "We find: 3 facts with answers between 40 and 80.",
   "steps": [
-   "10, 20 and 30 end in 0.",
-   "Top row: 35 ends in 5. 40 and 70 end in 0.",
-   "Next row: 15 ends in 5. 100 ends in 0. 64 ends in 4.",
-   "So circle 40, 70 and 100. They end in 0."
+   "4 × 10 = 40. That is too small.",
+   "5 × 10 = 50, 6 × 10 = 60 and 7 × 10 = 70.",
+   "8 × 10 = 80. That is too big.",
+   "So the facts are 5 × 10, 6 × 10 and 7 × 10."
   ],
-  "why": "A number in the 10 times-table is all tens. It has 0 ones.",
+  "why": "Each new group of 10 makes the answer 10 more.",
   "say": [
-   "Look at the ones digit.",
-   "It must be 0.",
-   "I circle 40, 70 and 100."
+   "Count in 10s.",
+   "Start after 40.",
+   "5 × 10 = 50"
   ],
-  "answer": "40, 70 and 100 are in the 10 times-table.",
-  "pic": {
-   "fp": "1y0ci9y",
-   "make": [
-    ["Put a counter on 10, 20 and 30 on a hundred square.", {"k": "sq100", "nums": true, "ring": [10, 20, 30]}],
-    ["Look at the ones digits. What are they?", {"k": "cards", "items": ["10", "20", "30"]}],
-    ["The ones digit is always 0.", {"k": "cards", "items": [["10", "1 ten, 0 ones"], ["20", "2 tens, 0 ones"], ["30", "3 tens, 0 ones"]]}],
-    ["Build 35. Are there ones left over?", {"k": "gk", "p": [["b10", 0, 3, 5, {"lab": "35"}]]}],
-    ["Build 40. Are there ones left over?", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "40"}]]}]
-   ],
-   "see": [
-    ["Read the 6 numbers.", {"k": "own"}],
-    ["Count in 10s: 10, 20, 30. What is the ones digit?", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["10,  20,  30", "ones digit: ?"]}]],
-    ["The ones digit is 0.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["10,  20,  30", "ones digit: 0"]}]],
-    ["Look at the top row. Read each ones digit.", {"k": "own", "marks": [["line", 50.6, 63, 68.6, 63, "r"], ["line", 177.9, 63, 195.9, 63, "r"], ["line", 305.1, 63, 323.1, 63, "r"]]}],
-    ["Look at the next row. Read each ones digit.", {"k": "own", "marks": [["line", 50.6, 125, 68.6, 125, "r"], ["line", 188, 125, 206, 125, "r"], ["line", 305.1, 125, 323.1, 125, "r"]], "crop": [0, 0, 354, 134]}],
-    ["So circle each number that ends in 0.", {"k": "own"}]
-   ],
-   "w": [
-    2,
-    3,
-    4,
-    5
-   ]
-  }
+  "answer": "5 × 10 = 50 · 6 × 10 = 60 · 7 × 10 = 70. There are only 3 facts.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 10 = ?"]}]], "write": [{"k": "eq", "rows": ["? × 10 = ?"]}, {"k": "eq", "rows": ["5 × 10 = 50"]}, {"k": "eq", "rows": ["5 × 10 = 50"]}, {"k": "eq", "rows": ["5 × 10 = 50", "6 × 10 = 60", "7 × 10 = 70"]}]}
  }
 }

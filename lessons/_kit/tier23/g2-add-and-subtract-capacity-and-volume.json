@@ -26,6 +26,8 @@
   "a587452be7": "Choice of 2: show only a) 750 mL and c) 1,250 mL. Ask, is the answer less than 1,000?",
   "1eeb7301b8": "Fewer: subtract the liters only, 5 L − 2 L. Then the mL.",
   "38f5ba0b7b": "Fewer: check a) and b) only. Give the fact: 6 + 4 = 10, so 600 + 400 = 1,000.",
-  "c6008723bb": "Prerequisite first: 10 − 8 = 2, so 1,000 − 800 = 200."
+  "c6008723bb": "Prerequisite first: 10 − 8 = 2, so 1,000 − 800 = 200.",
+  "183828da28": "Give the first number. The student finds the rest, then tries a different first number.",
+  "36e44e447a": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

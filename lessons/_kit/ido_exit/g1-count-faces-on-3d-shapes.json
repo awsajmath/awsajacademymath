@@ -1,0 +1,473 @@
+{
+ "id": "G1_Count_faces_on_3D_shapes",
+ "module": "g1_count_faces_on_3d_shapes",
+ "gap": "The Exit asks for the faces of a cylinder, so students must count flat faces and leave out the curved surface. No I Do shows a curved shape.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"How many faces on each?\", svg=solids([\"pyramid\", \"cone\"], 170, [\"green\", \"purple\"], label_text=[\"square-based pyramid\", \"cone\"], gap=110), work=AN(frame(f\"A {BOX} &nbsp; B {BOX}\"), \"5\", \"1\"), a=\"A 5 faces · B 1 face (and 1 curved surface)\", notes=\"Hold a real pyramid and touch each face: 1 square on the bottom and 4 triangles. Hold a cone. The bottom is a flat circle: 1 face. The side is curved, so it is not a face.\")",
+   "g": {
+    "intro": "In this problem we count the faces of a pyramid and a cone.",
+    "teach": "A face is flat. The curved side of the cone is not a face.",
+    "how": [
+     "Pyramid: 1 square on the bottom and 4 triangles.",
+     "1 + 4 = 5 faces.",
+     "Cone: 1 flat circle on the bottom. Its side is curved.",
+     "The cone has 1 face and 1 curved surface."
+    ],
+    "say": "A face is *flat*. / A curved surface / is not a face. | The pyramid has [5] faces. / The cone has [1] face.",
+    "tier": "Do the pyramid only: the square on the bottom is 1. Count on the 4 triangles.",
+    "watch": "Counting the curved side as a face. Response: “Is it flat? Feel it.”",
+    "concrete": [
+     "Hold a square-based pyramid. Put a dot on each flat face: 5.",
+     "Hold a cone. Put a dot on the flat circle: 1.",
+     "Slide your hand around the cone. The side is curved: no dot."
+    ],
+    "visual": [
+     "Draw the faces of the pyramid: 1 square and 4 triangles.",
+     "Draw the face of the cone: 1 circle."
+    ],
+    "words": "Is it flat or curved? We count only the flat faces.",
+    "best": [
+     {
+      "k": "shapes3d",
+      "shapes": [
+       "square pyramid",
+       "cone"
+      ],
+      "show": [
+       "faces",
+       "faces2d"
+      ]
+     },
+     {
+      "k": "nets",
+      "shape": "square pyramid"
+     },
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "square",
+       "circle",
+       "triangle"
+      ],
+      "show": [
+       "sides"
+      ],
+      "task": {
+       "t": "faces",
+       "list": [
+        "pyramid green",
+        "cone purple"
+       ]
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Touch each flat face. The curved side is not a face.",
+    "ask": "How many flat faces does the cone have?",
+    "right": "A 5 faces, B 1 face. The cone also has 1 curved surface.",
+    "mistake": "Says the cone has 2 faces: counts the curved surface."
+   },
+   "steps": {
+    "goal": "We find: how many faces each shape has.",
+    "steps": [
+     "A face is flat.",
+     "The pyramid: 1 square face on the bottom.",
+     "Count the 4 triangle faces. 1 + 4 = 5.",
+     "The cone: 1 flat circle on the bottom. The side is curved. It is not a face.",
+     "So A has 5 faces. B has 1 face."
+    ],
+    "why": "A face is a flat surface.",
+    "say": [
+     "A face is flat.",
+     "The pyramid has 5 faces.",
+     "The cone has 1 face."
+    ],
+    "answer": "A has 5 faces. B has 1 face and 1 curved surface.",
+    "pic": {
+     "make": [
+      [
+       "Hold a square-based pyramid. Touch the face on the bottom. What shape is it?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "sol",
+           "pyramid",
+           "A"
+          ],
+          [
+           "sh",
+           "square",
+           {
+            "z": 80
+           }
+          ],
+          {
+           "gap": 30
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Put a dot on each side face. How many triangles?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "sol",
+           "pyramid",
+           "A"
+          ],
+          [
+           "sh",
+           "square",
+           {
+            "z": 80
+           }
+          ],
+          {
+           "gap": 30
+          }
+         ],
+         [
+          "row",
+          [
+           "sh",
+           "triangle",
+           {
+            "z": 80
+           }
+          ],
+          [
+           "sh",
+           "triangle",
+           {
+            "z": 80
+           }
+          ],
+          [
+           "sh",
+           "triangle",
+           {
+            "z": 80
+           }
+          ],
+          [
+           "sh",
+           "triangle",
+           {
+            "z": 80
+           }
+          ],
+          {
+           "gap": 20
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Hold a cone. Slide your hand around the side. Is it flat?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "sol",
+          "cone",
+          "B"
+         ]
+        ]
+       }
+      ],
+      [
+       "Stand the cone on paper. Draw around it.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "sol",
+           "cone",
+           "B"
+          ],
+          [
+           "sh",
+           "circle",
+           {
+            "z": 80
+           }
+          ],
+          {
+           "gap": 30
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the pyramid. Count all its faces.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "sol",
+           "pyramid",
+           "A"
+          ],
+          [
+           "sh",
+           "square",
+           {
+            "z": 80
+           }
+          ],
+          {
+           "gap": 30
+          }
+         ],
+         [
+          "row",
+          [
+           "sh",
+           "triangle",
+           {
+            "z": 80
+           }
+          ],
+          [
+           "sh",
+           "triangle",
+           {
+            "z": 80
+           }
+          ],
+          [
+           "sh",
+           "triangle",
+           {
+            "z": 80
+           }
+          ],
+          [
+           "sh",
+           "triangle",
+           {
+            "z": 80
+           }
+          ],
+          {
+           "gap": 20
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the cone. Find its flat face.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "sol",
+           "cone",
+           "B"
+          ],
+          [
+           "sh",
+           "circle",
+           {
+            "z": 80
+           }
+          ],
+          {
+           "gap": 30
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "sol",
+          "pyramid",
+          "A"
+         ],
+         [
+          "sol",
+          "cone",
+          "B"
+         ],
+         {
+          "gap": 70
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "sol",
+          "pyramid",
+          "A"
+         ],
+         [
+          "sh",
+          "square",
+          {
+           "z": 80,
+           "lab": "1"
+          }
+         ],
+         {
+          "gap": 30
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "sol",
+          "pyramid",
+          "A"
+         ],
+         [
+          "sh",
+          "square",
+          {
+           "z": 80,
+           "lab": "1"
+          }
+         ],
+         {
+          "gap": 30
+         }
+        ],
+        [
+         "row",
+         [
+          "sh",
+          "triangle",
+          {
+           "z": 80,
+           "lab": "2"
+          }
+         ],
+         [
+          "sh",
+          "triangle",
+          {
+           "z": 80,
+           "lab": "3"
+          }
+         ],
+         [
+          "sh",
+          "triangle",
+          {
+           "z": 80,
+           "lab": "4"
+          }
+         ],
+         [
+          "sh",
+          "triangle",
+          {
+           "z": 80,
+           "lab": "5"
+          }
+         ],
+         {
+          "gap": 20
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "sol",
+          "cone",
+          "B"
+         ],
+         [
+          "sh",
+          "circle",
+          {
+           "z": 80,
+           "lab": "flat"
+          }
+         ],
+         {
+          "gap": 30
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "sol",
+          "pyramid",
+          "A"
+         ],
+         [
+          "sol",
+          "cone",
+          "B"
+         ],
+         {
+          "gap": 70
+         }
+        ],
+        [
+         "eq",
+         "A {b:5} faces",
+         34
+        ],
+        [
+         "eq",
+         "B {b:1} face",
+         34
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "materials": "1 square-based pyramid, 1 cone, sticky dots"
+  }
+ }
+}

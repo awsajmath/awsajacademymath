@@ -1,0 +1,83 @@
+{
+ "id": "K_Find_a_half_of_a_quantity",
+ "module": "k_find_a_half_of_a_quantity",
+ "gap": "Exit 2 gives the half and asks for the whole (4 is half of □). The only I Do shows just half of a group.",
+ "new": {
+  "ido-0": {
+   "item": "dict(prompt=\"Share 18 candies into 2 equal groups. Find half.\", svg=share_h(18, 2, \"sweet\", s=30, r=58), work=AN(HALF(18) + fr(\"{B} is half of {B}.\"), \"9\", \"9\", \"18\"), a=\"Half of 18 is 9. 9 is half of 18.\", notes=\"Put 1 candy on each plate until none are left: 9 and 9. 1 group is half. 9 and 9 make the whole, 18.\")",
+   "g": {
+    "intro": "In this problem we find half of 18 candies. We say it 2 ways.",
+    "teach": "Share 18 into 2 equal groups: 9 and 9. Half of 18 is 9. 9 is half, so 9 and 9 make the whole: 18.",
+    "how": [
+     "Put 1 candy on each plate until none are left.",
+     "Check: 9 and 9, equal. Write half: 9.",
+     "Put the 2 groups back together: 9 and 9 make 18.",
+     "Say it the other way: 9 is half of 18."
+    ],
+    "say": "*Half* is 1 of / 2 equal groups. | Half of 18 / is [9]. | [9] is half / of [18].",
+    "tier": "Smaller: share 2 candies first. Half of 2 is 1. 1 is half of 2.",
+    "watch": "Saying 18 is half of 9. Response: “The whole is all of them: 18. Half is 1 group: 9.”",
+    "concrete": [
+     "Give 2 paper plates and 18 counters.",
+     "Put 1 counter on each plate, again and again. Count 1 plate: 9.",
+     "Push the 2 plates together. Count the whole: 18."
+    ],
+    "visual": [
+     "Point to the 18 candies, then to a plate, taking turns.",
+     "Draw 9 dots on each plate. Circle 1 plate: half.",
+     "Circle both plates: the whole, 18."
+    ],
+    "words": "1 group is half. 2 groups are the whole. If I know half, I can make the whole.",
+    "best": [
+     {
+      "k": "fractionofset",
+      "total": 18,
+      "num": 1,
+      "den": 2,
+      "answer": 9
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 18,
+      "groups": 2,
+      "each": "?",
+      "unit": "candies"
+     },
+     {
+      "k": "equalgroups",
+      "groups": 2,
+      "each": 9,
+      "total": "?",
+      "answer": 18
+     }
+    ]
+   },
+   "g3": {
+    "say": "I share into 2 equal groups. 1 group is half. 2 groups are the whole.",
+    "ask": "What is half of 18? 9 is half of what?",
+    "right": "Half of 18 is 9. 9 is half of 18.",
+    "mistake": "Writes 18 is half of 9: mixes up half and whole."
+   },
+   "steps": {
+    "goal": "We find: half of 18. Then we say it another way.",
+    "steps": [
+     "Count the candies: 18. This is the whole.",
+     "Put 1 candy on each plate. Keep going until none are left.",
+     "Check: 9 and 9. The groups are equal.",
+     "1 group is half. Half of 18 is 9.",
+     "Put the groups together: 9 and 9 make 18.",
+     "So 9 is half of 18."
+    ],
+    "why": "Half is 1 of 2 equal groups. The 2 groups together make the whole.",
+    "say": [
+     "Half of 18 is 9.",
+     "9 and 9 make 18.",
+     "9 is half of 18."
+    ],
+    "answer": "Half of 18 is 9. 9 is half of 18."
+   },
+   "materials": "2 paper plates, 18 counters"
+  }
+ }
+}

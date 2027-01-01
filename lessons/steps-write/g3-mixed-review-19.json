@@ -1,0 +1,406 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many stickers for each friend.",
+  "steps": [
+   "All the stickers: 18. Equal groups: 6.",
+   "Share equally, so divide: 18 ÷ 6.",
+   "3 × 6 = 18, so 18 ÷ 6 = 3."
+  ],
+  "why": "To share equally is to divide.",
+  "say": [
+   "Share equally, so divide.",
+   "18 shared into 6 groups.",
+   "3 stickers for each friend."
+  ],
+  "answer": "3 stickers for each friend.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       6,
+       3,
+       "3"
+      ],
+      "top": "18"
+     }
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "asks": {"n": 3, "0": "How many equal parts are there in all?"},
+  "goal": "We find: the fraction of the area that is shaded.",
+  "steps": [
+   "Count the equal parts: 4. That is the bottom number.",
+   "Count 1 part. That is the top number.",
+   "The shaded part is 1/4 of the area."
+  ],
+  "why": "The bottom number counts all the equal parts.",
+  "say": [
+   "4 equal parts in all.",
+   "1 part.",
+   "It is 1/4."
+  ],
+  "answer": "It is 1/4.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 equal parts"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 shaded part"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 part of 4 = [1/4]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many oranges in each basket.",
+  "steps": [
+   "All the oranges: 36. Equal groups: 4.",
+   "Share equally, so divide: 36 ÷ 4.",
+   "9 × 4 = 36, so 36 ÷ 4 = 9."
+  ],
+  "why": "To share equally is to divide.",
+  "say": [
+   "Share equally, so divide.",
+   "36 shared into 4 groups.",
+   "9 oranges in each basket."
+  ],
+  "answer": "9 oranges in each basket.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       4,
+       9,
+       "9"
+      ],
+      "top": "36"
+     }
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the total mass.",
+  "steps": [
+   "The 2 parts are 350 g and 270 g.",
+   "Put them together, so add: 350 + 270.",
+   "350 + 270 = 620. The total mass is 620 g."
+  ],
+  "why": "When we know the 2 parts, we add to find the whole.",
+  "say": [
+   "We know the 2 parts.",
+   "Put together, so add.",
+   "The total is 620 g."
+  ],
+  "answer": "The total is 620 g."
+ },
+ "youdo-0": {
+  "goal": "We find: how many squares in each part.",
+  "steps": [
+   "All the squares: 15. Equal groups: 5.",
+   "Share equally, so divide: 15 ÷ 5.",
+   "3 × 5 = 15, so 15 ÷ 5 = 3."
+  ],
+  "why": "To share equally is to divide.",
+  "say": [
+   "Share equally, so divide.",
+   "15 shared into 5 groups.",
+   "3 squares in each part."
+  ],
+  "answer": "3 squares in each part.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       5,
+       3,
+       "?"
+      ],
+      "top": "15"
+     }
+    ]
+   },
+   [
+    {
+     "k": "arr",
+     "r": 3,
+     "c": 5,
+     "as": "sq",
+     "cuts": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "15 ÷ 5 = [3]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how much heavier the cat is.",
+  "steps": [
+   "Find the difference, so subtract.",
+   "Grams: 300 − 100 = 200. Kilograms: 4 − 2 = 2.",
+   "The cat is 2 kg 200 g heavier."
+  ],
+  "why": "Subtract grams from grams and kilograms from kilograms.",
+  "say": [
+   "How much heavier? Subtract.",
+   "Grams first. Then kilograms.",
+   "It is 2 kg 200 g heavier."
+  ],
+  "answer": "It is 2 kg 200 g heavier.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "Cat",
+      "parts": [
+       [
+        4300,
+        "4 kg 300 g",
+        "b"
+       ]
+      ]
+     },
+     {
+      "lab": "Rabbit",
+      "parts": [
+       [
+        2100,
+        "2 kg 100 g",
+        "o"
+       ],
+       [
+        2200,
+        "?",
+        "w",
+        "d"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "Cat",
+      "parts": [
+       [
+        4300,
+        "4 kg 300 g",
+        "b"
+       ]
+      ]
+     },
+     {
+      "lab": "Rabbit",
+      "parts": [
+       [
+        2100,
+        "2 kg 100 g",
+        "o"
+       ],
+       [
+        2200,
+        "?",
+        "w",
+        "d"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "Cat",
+      "parts": [
+       [
+        4300,
+        "4 kg 300 g",
+        "b"
+       ]
+      ]
+     },
+     {
+      "lab": "Rabbit",
+      "parts": [
+       [
+        2100,
+        "2 kg 100 g",
+        "o"
+       ],
+       [
+        2200,
+        "2 kg 200 g",
+        "w",
+        "d"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many shelves there are.",
+  "steps": [
+   "There are 24 in all. There are 8 on each shelf.",
+   "Make equal groups of 8, so divide: 24 ÷ 8.",
+   "3 × 8 = 24, so 24 ÷ 8 = 3. There are 3 shelves."
+  ],
+  "why": "We know the total and the size of 1 group. We divide.",
+  "say": [
+   "24 in all.",
+   "Groups of 8, so divide.",
+   "There are 3 shelves."
+  ],
+  "answer": "There are 3 shelves.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       3,
+       8,
+       "8"
+      ],
+      "top": "24"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: 32 ÷ 4.",
+  "steps": [
+   "Halve 32: 32 ÷ 2 = 16.",
+   "Halve again: 16 ÷ 2 = 8.",
+   "Halving 2 times makes 4 equal parts, so 32 ÷ 4 = 8."
+  ],
+  "why": "To divide by 4, halve and then halve again.",
+  "say": [
+   "Half of 32 is 16.",
+   "Half of 16 is 8.",
+   "32 ÷ 4 = 8."
+  ],
+  "answer": "32 ÷ 4 = 8.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       2,
+       16,
+       "16"
+      ],
+      "top": "32"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       4,
+       8,
+       "8"
+      ],
+      "top": "32"
+     }
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "n": [
+        4,
+        8,
+        "8"
+       ],
+       "top": "32"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "32 ÷ 4 = [8]"
+     ]
+    }
+   ]
+  ]
+ }
+}

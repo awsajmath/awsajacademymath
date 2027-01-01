@@ -9,7 +9,8 @@ and writes ONE small data file for the player (no problem text):
     {"v": 1, "lessons": {lessonId: [[part, n, type, params, hide], ...]}}
     (a word problem tagged by hand in lessons/regen/banks/wp_tags.json gets the word-problem bank's type: wp_tagged)
     lessonId = the lesson def's id (= window.LESSON.id on the lesson page)
-    part     = "prereq" | "ido" | "wedo" | "youdo" | "exit";  n = the problem's index in that list of the def
+    part     = "prereq" | "ido" | "wedo" | "youdo" | "exit";  n = the problem's index in that list of the def (-1: no buttons,
+               only the Extra practice sheet reads it)
     params   = the engine params: grade, the wording's parameters and tier (the lesson problem's own size: coverage.py
                params_for / tiers_for for CPV, coverage_strands.py params_for / tiers_for for the strands)
     hide     = "" or "e" (Regen.canEasier is false: no Easier button), "h" (Regen.canHarder is false: no Harder button), "eh"
@@ -52,6 +53,7 @@ process.stdin.on('end', () => {
     try {
       if (!R.TYPES[it.type]) return 'no type';
       const P = it.params, same = R.generate(it.type, P, 'same', 'v1');
+      if (P.fit) { R.generate(it.type, P, 'same', 'v2'); return { e: true, h: true }; }   // its other levels come from its ladder, which leaves out the ones without the lesson's operation
       if (R.canEasier(same)) R.generate(it.type, Object.assign({}, P, { tier: same.tier }), 'easier', 'v1');
       if (R.canHarder(same)) R.generate(it.type, Object.assign({}, P, { tier: same.tier }), 'harder', 'v1');
       R.generate(it.type, P, 'same', 'v2');
@@ -95,6 +97,8 @@ def collect():
             # the lesson problem's own level (coverage_strands.params_for: its wording and size; a CPV type in a strand's
             # rules reads its wording and number like the CPV lessons do)
             out.append((r["grade"], r["lesson"], r["part"], r["n"], t, cs.params_for(t, r["text"], r["grade"], r.get("answer", ""), r.get("pic", ())), r["text"]))
+    out += measure2_matches(seen)
+    out += review_matches()
     # the warm-up boxes of every lesson (Tim, 5 Dec, "Regenerate buttons everywhere"): matched like lesson problems
     wrows = warm_rows()
     witems = []
@@ -119,10 +123,137 @@ def collect():
     k = [i for i, it in enumerate(out) if "key" in it[5] or "n" in it[5]]
     for i, Q in zip(k, cs.tiers_for([(out[i][4], out[i][5]) for i in k])):
         out[i] = out[i][:5] + (Q,) + out[i][6:]
-    return wp_tagged(out), skipped
+    now = lesson_words()
+    return closed(hand_tagged(wp_tagged(out, now), now)), skipped
 
 
-def wp_tagged(out):
+REVIEW_NOT = [  # read by a person, 27 Dec: the type's new problem trains another skill than the review problem, so no buttons: (type, words)
+    ("addsub_bond", r"Make 10 first"), ("addsub_missing", r"\bfirst\b"), ("addsub_tens", r"\b2 \w*\s?(?:facts|missing)|Find the missing number"),
+    ("addsub_objects", r"\bleft\b|not blue|2 facts"), ("addsub_numberline", r"not blue|\bleft\b"), ("count", r"\btens?\b|bundle|\bpack\b|full row"),
+    ("tensones", r"Circle the word|\?.*Write the tens"), ("fractions_shaded", r"1 whole"), ("multdiv_column", r"Use \d+ ="),
+    ("times10", r"Break"), ("multdiv_divide", r"Break|parts"),
+]
+REVIEW_OF = {}  # (review day, part, n) -> the old lesson the problem comes from
+
+
+def measure2_matches(seen):
+    """measurement problems the older rules leave out (round 2, Dec 2026: strands/measure2_params.py), then the warm-up
+    boxes that practice an earlier number skill"""
+    import measure2_params as m2
+    out, rules = [], [cs.load_rules(f) for f in cs.rules_files()]
+    for r in cs.strand_rows("measurement")[0]:
+        k = (r["lesson"], r["part"], r["n"])
+        if k in seen:
+            continue
+        hit = m2.match(r)
+        if hit:
+            t, P = hit[0], m2.finish(hit[0], hit[1], r, cs)
+        else:
+            t = m2.warm(r, cs, rules, cpv.classify)
+            if not t:
+                continue
+            P = cs.params_for(t, r["text"], r["grade"], r.get("answer", ""), r.get("pic", ()))
+        seen.add(k)
+        out.append((r["grade"], r["lesson"], r["part"], r["n"], t, P, r["text"]))
+    return out
+
+
+def review_matches():
+    """the mixed review days (index.json "review_days"): each problem names the old lesson it comes from (_r.src), and is matched
+    with the rules of that lesson's strand"""
+    idx = json.loads((ROOT / "lessons" / "index.json").read_text(encoding="utf-8"))
+    days = [(d["grade"], d["id"]) for d in idx.get("review_days", [])]
+    if not days:
+        return []
+    lesson = {(x["grade"], html.unescape(x["title"])): x["id"] for x in idx["lessons"]}
+    cpv_ids, files = {l for g, l in cpv.cpv_lessons()}, [cs.load_rules(f) for f in cs.rules_files()]
+    strands = {s: {l for g, l in cs.strand_lessons(s)} for s, nyet, rules in files}
+    out, seen, items, rows, srows, old = [], set(), [], [], [], {}
+    import contextlib, io
+    sys.path.insert(0, str(cpv.KIT))
+    with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+        import lessons as LS
+    for L in LS.LESSONS:                 # the same reading as coverage.rows() and coverage_strands.strand_rows()
+        g = next((g for g, l in days if l == L["id"]), None)
+        for part, n, p in [(part, n, p) for part in ("wedo", "youdo") for n, p in enumerate(L.get(part) or [])] if g else []:
+            old[(L["id"], part, n)] = lesson.get((g, html.unescape((p.get("_r") or {}).get("src", ""))))
+            t = cs._text(p.get("prompt")) + " | " + cs._text(p.get("work") or p.get("q"))
+            svg = cs._text(p.get("svg")) + " " + " ".join(re.findall(r"<svg.*?</svg>", t, flags=re.S))
+            pic = cs.PicNums(cs.pic_numbers(svg)); pic.svg = svg
+            t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<svg.*?</svg>", "[PIC]", t, flags=re.S)))).strip()
+            r = dict(grade=g, lesson=L["id"], part=part, n=n, text=t, answer="" if p.get("a") is None else html.unescape(str(p["a"])))
+            rows.append(dict(r, pic=bool(p.get("svg")) or "[PIC]" in t))
+            srows.append(dict(r, pic=pic, pictext=cs.PicText(cs.pic_text(svg), svg)))
+            srows[-1]["pictext"].answer = r["answer"]
+    REVIEW_OF.update(old)
+    for r in rows:
+        k = (r["lesson"], r["part"], r["n"])
+        t = cpv.classify(r["text"], r["grade"], r["answer"]) if old.get(k) in cpv_ids else None
+        if t:
+            items.append((r, t, cpv.params_for(t, r["text"], r["grade"], r["answer"])))
+    for (r, t, P), Q in zip(items, cpv.tiers_for([(t, P) for r, t, P in items])):
+        seen.add((r["lesson"], r["part"], r["n"]))
+        out.append((r["grade"], r["lesson"], r["part"], r["n"], t, Q, r["text"]))
+    for strand, nyet, rules in files:
+        for r in srows:
+            k = (r["lesson"], r["part"], r["n"])
+            if k in seen or old.get(k) not in strands[strand]:
+                continue
+            t = cs.classify(r["text"], r["grade"], nyet, rules, r.get("pictext", ""))
+            if t:
+                seen.add(k)
+                out.append((r["grade"], r["lesson"], r["part"], r["n"], t, cs.params_for(t, r["text"], r["grade"], r.get("answer", ""), r.get("pic", ())), r["text"]))
+    return [x for x in out if not any(x[4] == t and re.search(w, x[6], re.I) for t, w in REVIEW_NOT)]
+
+
+def lesson_words():
+    """{(lesson, part, n): "the prompt | the work"} of every problem as the lessons have it now"""
+    import contextlib, io
+    sys.path.insert(0, str(cpv.KIT))
+    with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+        import lessons as LS
+    clean = lambda t: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<svg.*?</svg>", "[PIC]", t, flags=re.S)))).strip()
+    return {(L["id"], part, n): clean(cs._text(p.get("prompt")) + " | " + cs._text(p.get("work") or p.get("q")))
+            for L in LS.LESSONS for part in PARTS for n, p in enumerate(L.get(part) or [])}
+
+
+def words(s):
+    return re.sub(r"[^a-z0-9]+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s.replace("[PIC]", " "))).lower()).strip()
+
+
+def same_problem(q, text):
+    """is a tag's own copy of its problem (q) still the problem the lesson has (text)? Names and small wording edits are fine."""
+    a, b = words(q), words(text)
+    if not a or not b or a in b or b in a:
+        return True
+    A, B = set(a.split()), set(b.split())
+    return len(A & B) > 0.8 * len(A | B) and re.findall(r"\d+", a) == re.findall(r"\d+", b)
+
+
+# an open problem ("Find 3 ways.", "Use 2 cards to make ..."): the engine's types ask for one answer, so a new problem would be
+# another, easier kind. No buttons, except for a type that asks for ways itself
+OPEN = re.compile(r"\bfind (?:all |all the )?(?:\d )?(?:different )?ways\b|\bfind both ways|\bfind all \d\b|\bfind \d (?:numbers|ways)\b|\bin 2 different ways|"
+                  r"\buse (?:all )?\d (?:blue |red )?cards?\b|\buse the cards\. make|\bchoose \d cards|\bpick a (?:whole|number)|\bwhat could\b|"
+                  r"\bmake \d+\. add one time|\bone (?:is 1 more than|comes just after) the other|\bmake \d facts|\bfind all the (?:numbers|ways|numerators|points|equivalent)", re.I)
+OPEN_OK = {"pv_ways", "match_ways", "fractions_twoways", "fl_open", "multdiv_combos", "est_arrow"}
+NOT = [("pk_draw", r"^\W*Circle"), ("addsub_objects", r"\btake some away")]  # read by a person, 27 Dec: the type makes another kind: (type, words)
+
+
+def closed(out):
+    """the matches without the open problems. A lesson whose only taught match was an open one keeps it as n = -1: no slide has
+    it, so no buttons, and the Extra practice sheet (xpsheet.js) still knows the lesson's skill"""
+    ok = lambda it: (it[4] in OPEN_OK or not OPEN.search(it[6])) and not any(it[4] == t and re.search(w, it[6], re.I) for t, w in NOT)
+    taught = lambda it: it[2] in PARTS[1:]
+    left = [it for it in out if ok(it)]
+    have = {it[1] for it in left if taught(it)}
+    for it in out:
+        if not ok(it) and taught(it) and it[1] not in have:
+            have.add(it[1])
+            left.append(it[:3] + (-1,) + it[4:])
+    return left
+
+
+def wp_tagged(out, now):
     """the word-problem bank (L1, Tim 11 Dec): a word problem tagged BY HAND in lessons/regen/banks/wp_tags.json gets the
     bank's type for its schema (wp_puttogether ...), its unknown and its band; the tag replaces any match the wording rules
     made. No regex picks a bank type: an untagged problem never gets one (lessons/regen/wp_audit.py checks this)."""
@@ -130,8 +261,30 @@ def wp_tagged(out):
     at = {(it[1], it[2], it[3]): i for i, it in enumerate(out)}
     for key, tg in tags.items():
         l, part, n = key.split("|")
+        if not same_problem(tg["q"], now.get((l, part, int(n)), "")):
+            print(f"  old tag, not used (the lesson has another problem there now): {key}")
+            continue
         g = "K" if l.startswith("K_") else l.split("_")[0]
         row = (g, l, part, int(n), tg["type"], {"grade": g, "tier": tg["band"], "unknown": tg["unknown"]}, tg["q"])
+        i = at.get((l, part, int(n)))
+        if i is None:
+            out.append(row)
+        else:
+            out[i] = row
+    return out
+
+
+def hand_tagged(out, now):
+    """number problems matched BY HAND in lessons/regen/banks/hand_tags.json (the wording rules do not know their words):
+    the engine type and its params as written there; the tag replaces any match the wording rules made."""
+    tags = json.loads((REGEN / "banks" / "hand_tags.json").read_text(encoding="utf-8"))["tags"]
+    at = {(it[1], it[2], it[3]): i for i, it in enumerate(out)}
+    for key, tg in tags.items():
+        l, part, n = key.split("|")
+        if not same_problem(tg["q"], now.get((l, part, int(n)), "")):
+            print(f"  old tag, not used (the lesson has another problem there now): {key}")
+            continue
+        row = (tg["params"]["grade"], l, part, int(n), tg["type"], dict(tg["params"]), tg["q"])
         i = at.get((l, part, int(n)))
         if i is None:
             out.append(row)
@@ -151,7 +304,7 @@ def warm_rows():
     with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
         import lessons as LS
         import render_html as RH
-    out = []
+    out, other = [], page_other()
     clean = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x))).strip()
     for L in LS.LESSONS:
         g = str(L.get("grade", ""))
@@ -165,8 +318,131 @@ def warm_rows():
             q = re.sub(r"<svg.*?</svg>", "[PIC]", q, flags=re.S)
             cut = re.search(r"<(p|div)\b", q)
             head, rest = (q[:cut.start()], q[cut.start():]) if cut else ("", q)
-            out.append(dict(grade=grade, lesson=L["id"], part="warm", n=i, text=clean(head) + " | " + clean(rest), answer=html.unescape(str(w.get("a", ""))), pic=pic))
+            row = dict(grade=grade, lesson=L["id"], part="warm", n=i, text=clean(head) + " | " + clean(rest), answer=html.unescape(str(w.get("a", ""))), pic=pic)
+            shown = other.get(f"{L['id']}|warm|{i}", {}).get("as")
+            if shown:   # the slide shows another problem than the def: matched by the slide's
+                row.update(text=shown[0], answer=shown[1], pic=[])
+            row["pictext"] = cs.PicText("", "")  # no picture is read here; the geometry types read the answer from it
+            row["pictext"].answer = row["answer"]
+            out.append(row)
     return out
+
+
+def page_other():
+    """{"lesson|part|n": {"slide", "as"}}: the problems whose slide shows another problem than the def (banks/page_other.json)"""
+    return json.loads((REGEN / "banks" / "page_other.json").read_text(encoding="utf-8"))["pages"]
+
+
+# the operations of the lesson's own problem (30 Dec 2026: "4/8 − 2/8" must not become "1/10 × 5"): params.fit, read by
+# Regen.generate. Only the types that mix operations need it, so it is written only where a made problem leaves the lesson's
+OP_WORDS = [("−", r"\bsubtract|\btake (?:some |\d+ )?away|\btaken away|\bhow many (?:are |is )?left|\bdifference\b|\bminus\b|\bcross out \d"), ("+", r"\badd\b|\bin all\b|\baltogether\b|\bplus\b|\bcount on\b"),
+            ("÷", r"\bdivide\b|\bshare\b"), ("×", r"\bmultiply\b|\btimes\b|\bfactor\.")]
+DIMS = [("length", r"\bmm\b|\bcm\b|\bk?m\b|meters?\b|\binch|\bfoot\b|\bfeet\b|\byards?\b|\bmiles?\b|\blong\b|\bwide\b|length|\btall\b"), ("mass", r"\bk?g\b|grams?\b|\bounces?\b|\bpounds?\b|\blb\b|\boz\b|mass|heav|weigh"),
+        ("capacity", r"\bmL\b|\bL\b|liters?\b|\bpints?\b|\bquarts?\b|\bgallons?\b|\bcups?\b|capacity"), ("time", r"\bseconds?\b|\bminutes?\b|\bhours?\b|\bdays?\b|\bweeks?\b|\bmonths?\b|\byears?\b|o'clock")]
+
+
+def dims_of(text):
+    """what the problem measures: a time problem's easier problem is about time, never the mass of a chair"""
+    return [d for d, w in DIMS if re.search(w, text)]
+
+
+# problems whose words fit a type of another number kind (read by a person, 30 Dec): (type, question, answer, new type or None for no buttons, params)
+REMAP = [
+    ("fractions_dec_partwhole", r"^(?!.*\d\.\d)", r"^\D*\d+/\d+\D*$", "fractions_decompose", {}),
+    ("fractions_dec_numline", r"^(?!.*\d\.\d)", r"^\D*(?:\d+ )?\d+/\d+\D*$", "fractions_numline", {}),
+    ("fractions_dec_missing", r"^(?!.*\d\.\d)(?!.*÷ 10)", r"^\d+$", "multdiv_missing", {}),
+    ("fractions_dec_shift", r"^(?!.*\d\.\d)(?!.*[Ff]raction)\D*\d+0 [×÷] 1", r"^(?!.*\d\.\d)", "times10", {}),
+    ("fractions_dec_pv", r"XIV|% of a number", r"", None, {}),
+    ("fractions_missing", r"Then subtract", r"", "fractions_addsub", {"tier": 0, "op": "−"}),
+    ("addsub_missing", r"missing digits", r"", "addsub_digits", {}),
+    ("multdiv_share", r"[Hh]ow many groups of", r"", "same", {"kind": "group"}),
+]
+
+
+def remapped(items):
+    import contextlib, io
+    sys.path.insert(0, str(cpv.KIT))
+    with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+        import lessons as LS
+    ans = {(L["id"], part, n): re.sub(r"<[^>]+>", "", str(p.get("answer") or p.get("a") or "")).strip() for L in LS.LESSONS for part in PARTS for n, p in enumerate(L.get(part) or [])}
+    out, n = [], Counter()
+    for it in items:
+        a = ans.get((it[1], it[2], it[3]), "")
+        for t, q, w, to, P in REMAP:
+            if it[4] == t and re.search(q, it[6]) and re.search(w, a):
+                n[t] += 1
+                if to == "same":
+                    it = it[:5] + ({**it[5], **P},) + it[6:]
+                elif to:
+                    it = it[:4] + (to, {"grade": it[5]["grade"], **P}) + it[6:]
+                else:
+                    it = None
+                break
+        if it:
+            out.append(it + (a,) if len(it) == 7 else it)
+    print(f"  moved to the type of their own kind of number: {dict(n)}")
+    return out
+
+
+def ops_of(text, answer="", P=None):
+    """the operations in the question; in its answer when the question shows none (True or False lines drawn as pictures)"""
+    got = _ops(text) or _ops(re.sub(r"[(].*", "", answer) if "=" in answer.split("(")[0] else answer)
+    return got or (P or {}).get("op") if (P or {}).get("op") in ("+", "−", "×", "÷") else got
+
+
+def _ops(text):
+    s = re.sub(r"(?<=[\d\s])[-–](?=\s*\d)", "−", text)
+    got = "".join(c for c in "+−×÷" if c in s)
+    if "÷" in got and "×" in got or "+" in got and "×" in got:  # 3 × 4 with its addition 4 + 4 + 4, a division checked by multiplying: both are the lesson's
+        return got
+    return got or "".join(c for c, w in OP_WORDS if re.search(w, s, re.I))
+
+
+FIT_JS = r"""
+const path = require('path'), fs = require('fs'), D = process.argv[1];
+const R = require(path.join(D, 'regen.js'));
+for (const dir of ['types', 'strands']) for (const f of fs.readdirSync(path.join(D, dir)).filter(f => /^[a-z0-9]+\.js$/.test(f)).sort()) require(path.join(D, dir, f));
+const LD = require(path.join(D, 'ladder.js')), S = require(path.join(D, 'skills.js'));
+let input = ''; process.stdin.on('data', d => input += d);
+process.stdin.on('end', () => { const M = {};
+  const made = (t, P) => { const k = t + JSON.stringify(P); if (!M[k]) { M[k] = []; for (let i = 1; i <= 6; i++) try { M[k].push(R.generate(t, P, 'same', 'v' + i * 7)); } catch (e) { M[k].push(null); } } return M[k]; };
+  const FIT = {};
+  const out = JSON.parse(input).map(([t, P, ops]) => {
+    const k = t + JSON.stringify(P) + ops; if (k in FIT) return FIT[k];
+    return (FIT[k] = (() => { try {
+      if (!ops || /^wp_/.test(t) || !['add', 'mul', 'frac', 'dec', 'units', 'money'].includes(S.of(t)[0])) return null;
+      const bad = Q => made(t, Q).some(p => p && R.opsOf(p).some(o => o && ![...ops].some(c => o.includes(c))));
+      const C = LD.core(t, P), tiers = C.tiers;
+      if (!bad(Object.assign({}, P, { tier: tiers[C.at] })) && !tiers.some(x => bad(Object.assign({}, P, { tier: x })))) return null;
+      // the lesson's own level with its operation; else the nearest level that has it
+      const n = R.tiers(t, P).length, at = tiers[C.at], order = [...Array(n).keys()].sort((a, b) => Math.abs(a - at) - Math.abs(b - at) || a - b);
+      for (const x of order) { const Q = Object.assign({}, P, { fit: ops, tier: x }); if (made(t, Q).every(Boolean)) return x === at && P.tier == null ? { fit: ops } : { fit: ops, tier: x }; }
+      return 'none';
+    } catch (e) { return null; } })()); });
+  process.stdout.write(JSON.stringify(out)); });
+"""
+
+
+def fitted(items):
+    """the matches with params.fit (and the level that has the operation) where the type would leave the lesson's operation"""
+    items = remapped(items)
+    r = subprocess.run(["node", "-e", FIT_JS, str(REGEN)], input=json.dumps([[it[4], {k: v for k, v in it[5].items() if v is not None}, ops_of(it[6], it[7], it[5])] for it in items]), capture_output=True, text=True, check=True)
+    out, miss, n = [], Counter(), 0
+    for it in items:
+        OPS[(it[1], it[2], it[3])] = (ops_of(it[6], it[7], it[5]), dims_of(it[6]))
+    for it, f in zip(items, json.loads(r.stdout)):
+        if f == "none":
+            miss[it[4]] += 1
+            FIT_MISS.append([it[1], it[2], it[3], it[4], it[6]])
+        elif f:
+            n += 1
+            it = it[:5] + ({**it[5], **f},) + it[6:]
+        out.append(it[:7])
+    print(f"  kept to the lesson's operation: {n} problems; a type that cannot make it: {dict(miss.most_common(12))}")
+    return out
+
+
+FIT_MISS, OPS = [], {}
 
 
 def check(items):
@@ -220,8 +496,9 @@ def page_slots(path):
     lis = yl[0].select(".ylist > li") if yl else []
     single = [x for x in secs if x.get("data-sec") == "You Do" and x.select(":scope > .badge.pb") and not bar(x).startswith("Extra Practice")]
     yd = [k for k in GP if k.startswith("youdo-") and re.match(r"You Do \d+", GP[k]["label"])]
+    y0 = min((num(k, "You Do") for k in yd), default=0)   # a mixed review day numbers its You Do 5 to 8
     for k in yd:
-        i, n = num(k, "You Do"), int(k.split("-")[1])
+        i, n = num(k, "You Do") - y0, int(k.split("-")[1])
         if len(lis) == len(yd): at[("youdo", n)] = [lis[i]] + yl[0].select("template.ypop")[i:i + 1]   # a row shows its prompt; its big copy has the rest
         elif len(single) == len(yd): at[("youdo", n)] = single[i]
     # Exit: the exit slide's boxes ("Exit 2" is box 2)
@@ -251,7 +528,7 @@ const path = require('path'), fs = require('fs');
 const D = process.argv[1];
 const R = require(path.join(D, 'regen.js'));
 for (const dir of ['types', 'strands']) for (const f of fs.readdirSync(path.join(D, dir)).filter(f => /^[a-z0-9]+\.js$/.test(f)).sort()) require(path.join(D, dir, f));
-const LD = require(path.join(D, 'ladder.js'));
+const LD = require(path.join(D, 'ladder.js')), SK = require(path.join(D, 'skills.js'));
 const ORDER = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5', 'G6'], gi = g => ORDER.indexOf(g);
 let input = ''; process.stdin.on('data', d => input += d);
 process.stdin.on('end', () => {
@@ -259,8 +536,33 @@ process.stdin.on('end', () => {
   const make = (type, P, code) => { const k = type + JSON.stringify(P) + code; if (!(k in MK)) { try { MK[k] = R.generate(type, P, 'same', code); } catch (e) { MK[k] = null; } } return MK[k]; };
   const big = (type, P) => Math.max(...['v1', 'v2', 'v3'].map(c => { const p = make(type, P, c); return p ? LD.measure(p).max : 0; }));
   const deep = (type, P) => Math.max(...['v1', 'v2', 'v3'].map(c => { const p = make(type, P, c); return p ? LD.measure(p).dp : 0; }));
-  const out = JSON.parse(input).map(it => {
+  const IN = JSON.parse(input), POOL = IN.pool, PC = {};
+  // the lessons' own problems of the same skill (30 Dec 2026, "Easier and Harder stay in the lesson"): for the levels below, this
+  // grade's and the grades before (the nearest first); for the levels above, this grade's and the ones after
+  const pool = (it, up) => { const k = kin(it) + it.grade + up; if (!PC[k]) { const g = gi(it.grade);
+      PC[k] = POOL.map(([type, params, grade, n]) => ({ type, params, grade, n, near: SK.near(kin(it), type), kind: up ? 'enr' : 'pre', std: '', label: (up ? 'Enrichment' : 'Prerequisite') + ': {label} (' + LD.GNAME[grade] + ')' }))
+        .filter(c => c.near >= 2 && (up ? gi(c.grade) >= g && gi(c.grade) <= g + 2 : gi(c.grade) <= g && gi(c.grade) >= g - 2) && !/^(wp_|ms_plot)/.test(c.type))
+        .sort((a, b) => b.near - a.near || Math.abs(gi(a.grade) - g) - Math.abs(gi(b.grade) - g) || b.n - a.n);
+      const per = {}; PC[k] = PC[k].filter(c => (per[c.type + c.grade] = (per[c.type + c.grade] || 0) + 1) <= 6).slice(0, 120); }
+    return PC[k]; };
+  const CALC = { add: 1, mul: 1, frac: 1, dec: 1 };
+  // how close a level is to the lesson problem's skill (skills.js near), with the lesson's operation when the level's type has it
+  const DIM = { length: /\b(mm|cm|k?m|\w*meters?|inch(es)?|foot|feet|yards?|miles?|long|wide|length|tall)\b/, mass: /\b(k?g|\w*grams?|ounces?|pounds?|lb|oz|mass|heav\w*|weigh\w*)\b/, capacity: /\b(mL|L|\w*liters?|pints?|quarts?|gallons?|cups?|capacity)\b/, time: /\b(seconds?|minutes?|hours?|days?|weeks?|months?|years?)\b|o'clock/ };
+  const words = p => [p.story, p.prompt, p.frame, p.choices && (p.choices.items || []).join(' '), p.choices && (p.choices.rows || []).map(x => x.text).join(' ')].join(' ');
+  // counting ten ones as 1 ten, or the next number in 10s, is place value (the type also has sums)
+  const kin = it => it.type === 'addsub_fill' && !it.ops ? 'pv_units' : it.type;
+  const close = (it, cs) => cs.map(c => { let near = c.near != null ? c.near : SK.near(kin(it), c.type), params = c.params; const ops = it.ops;
+      if (it.dims.length && ['units', 'length', 'mass', 'capacity', 'time'].includes(SK.of(it.type)[0])) { const ps = ['v1', 'v2', 'v3'].map(k => make(c.type, params, k)).filter(Boolean); if (ps.some(p => { const w = words(p), d = Object.keys(DIM).filter(k => DIM[k].test(w)); return d.length && !d.some(k => it.dims.includes(k)); })) near = 0; }
+      if (ops && CALC[SK.of(c.type)[0]] && !/^wp_/.test(c.type)) { const ps = ['v1', 'v2', 'v3'].map(k => make(c.type, params, k)).filter(Boolean), off = p => R.opsOf(p).some(o => o && ![...ops].some(x => o.includes(x)));
+        if (ps.some(off)) { const Q = Object.assign({}, params, { fit: ops }); if (['v1', 'v2', 'v3'].every(k => make(c.type, Q, k))) params = Q; else near = Math.min(near, 1); } }
+      // a story has no signs, its steps say what to do: "2/3 of 45 palms" is no level of a problem that subtracts
+      if (ops && !ops.includes('<') && /^(multdiv|fractions)_(\w*story2?)$/.test(c.type)) { const ps = ['v1', 'v2', 'v3'].map(k => make(c.type, params, k)).filter(Boolean); if (ps.some(p => { const t = JSON.stringify([p.steps, p.key]); const o = [...'+\u2212×÷'].filter(x => t.includes(x)); return o.length && !o.some(x => ops.includes(x)); })) near = Math.min(near, 1); }
+      // a claim that only compares or names fractions is no level of a problem that adds, subtracts, multiplies or divides
+      if (ops && !ops.includes('<') && /^fractions_(claim|tfrows)$/.test(c.type)) { const ps = ['v1', 'v2', 'v3'].map(k => make(c.type, params, k)).filter(Boolean); if (ps.some(p => R.opsOf(p).every(o => !/[+\u2212×÷]/.test(o)))) near = Math.min(near, 1); }
+      return Object.assign({}, c, { params, near }); });
+  const out = IN.items.map(it => {
     try {
+      it.ops = it.params.fit || it.ops || '';
       // the core levels, cut above the lesson's own where they climb more than one grade past the lesson (audit, 22 Dec: a
       // Kindergarten "order 3 numbers" climbed to 10,000,000); the lesson's own level and all below it always stay
       it.next = (it.next || []).filter(c => R.TYPES[c.type].grades.includes(c.grade));
@@ -298,9 +600,11 @@ process.stdin.on('end', () => {
       // and no more decimal places (audit, 22 Dec: "8.5 × 10" came before whole-number place value)
       const floorDp = deep(it.type, tp(C.tiers[0]));
       const easy = (c, p, P) => unitsOk(c, false) && gi(c.grade) <= gi(it.grade) && big(c.type, P) <= Math.max(floorMax, 10) && deep(c.type, P) <= floorDp;
-      const pre = pick(it.pre, 2, easy);
-      if (pre.length < 2) pre.push(...pick(it.fallback, 2 - pre.length, easy));
-      if (pre.length < 2) pre.push(...pick(it.fallback, 2 - pre.length));
+      // the same skill first: this lesson's own Check and the lessons before it, then any lesson's; a skill that comes just
+      // before it only when there is no more; another topic never
+      const PRE = close(it, it.pre.concat(it.fallback)), PP = close(it, pool(it, false)), at3 = (cs, n) => cs.filter(c => c.near === n);
+      const pre = [];
+      for (const [cs, t] of [[at3(PRE, 3), easy], [at3(PP, 3), easy], [at3(PRE, 2), easy], [at3(PP, 2), easy], [at3(PRE, 1), easy], [at3(PRE, 1), null]]) if (pre.length < 2) pre.push(...pick(cs, 2 - pre.length, t));
       // Enrichment, above the core levels (bigger numbers or more steps in the same model), in Tim's order (6 Dec):
       // reasoning with the same model at the top level's size (explain, missing number, true or false); the next lessons
       // only where truly harder; then Grade 6 CCSS (always 2 levels for Grade 5, else to fill 2)
@@ -308,8 +612,10 @@ process.stdin.on('end', () => {
       // one skill with units: change one unit (measure_convert), then compare or join two units, then split into two. A level
       // below never asks for more of them, a level above never for fewer (22 Dec audit: "3 hours and 50 minutes = [] minutes"
       // was the Prerequisite of "3 hours = [] minutes")
-      if (it.reason && R.TYPES[it.reason]) {
-        const base = Object.assign({ grade: it.grade }, it.reasonParams || {}), rl = R.tiers(it.reason, base); let best = null;
+      const rfit = it.reason && R.TYPES[it.reason] && Object.assign(close(it, [{ type: it.reason, params: Object.assign({ grade: it.grade }, it.reasonParams || {}) }])[0]);
+      if (rfit && it.ops && CALC[SK.of(it.reason)[0]]) rfit.params = Object.assign({}, rfit.params, { fit: it.ops });
+      if (rfit && (rfit.near === 3 || rfit.near === 2 && it.ops)) {
+        const base = rfit.params, rl = R.tiers(it.reason, base); let best = null;
         for (let t = rl.length - 1; t >= 0; t--) {
           const P = Object.assign({}, base, { tier: t }), p = make(it.reason, P, 'v1');
           if (!p || !make(it.reason, P, 'v2')) continue;
@@ -325,7 +631,10 @@ process.stdin.on('end', () => {
       // only reasoning; after a missing number, a missing number or reasoning
       const rank = t => /^(check|checkall|tiny|tf)_/.test(t) ? 2 : /_(missing|balance)$/.test(t) ? 1 : 0;
       const harder = (c, p, P) => unitsOk(c, true) && c.type !== it.type && gi(c.grade) >= gi(it.grade) && rank(c.type) >= rank(it.type) && big(c.type, P) >= topMax;
-      enr.push(...pick(it.enr, 2, harder));
+      const ENR = close(it, it.enr.concat(it.next)), PE = close(it, pool(it, true)), G6 = close(it, it.g6);
+      const own0 = LD.measure(same).max, onward0 = (c, p, P) => unitsOk(c, true) && c.type !== it.type && gi(c.grade) >= gi(it.grade) && rank(c.type) >= rank(it.type) && big(c.type, P) >= own0;
+      for (const [cs, t] of [[at3(ENR, 3), harder], [at3(PE, 3), harder], [at3(PE, 3), onward0], [at3(G6, 3), null], [at3(ENR, 2), harder], [at3(PE, 2), harder], [at3(ENR, 2), onward0], [at3(PE, 2), onward0], [at3(ENR.concat(PE), 3), c => unitsOk(c, true) && c.type !== it.type && gi(c.grade) >= gi(it.grade)]]) if (enr.length < 2) enr.push(...pick(cs, 2 - enr.length, t));
+      it.enr = at3(ENR, 1); it.next = []; it.g6 = G6.filter(c => c.near >= 2);   // no Harder button is better than another topic
       // Grade 6 is for Grades 4 and 5 (audit, 22 Dec: PK "1 more" ended at "Find 10²"). PK to Grade 3: the next lessons past
       // this lesson's own size, then the next grades' levels in the same strand; Grade 6 only when nothing else can be made
       if (gi(it.grade) <= gi('G3')) {
@@ -336,12 +645,12 @@ process.stdin.on('end', () => {
       } else {
         // Grade 4: a later level of the same skill (NEXT_TYPE) before a Grade 6 one
         if (it.grade === 'G4' && enr.length < 2) enr.push(...pick(it.next, 2 - enr.length, (c, p, P) => gi(c.grade) >= gi(it.grade) && rank(c.type) >= rank(it.type) && big(c.type, P) >= Math.min(topMax, 10) && unitsOk(c, true)));
-        enr.push(...pick(it.g6, it.grade === 'G5' ? 2 : Math.max(0, 2 - enr.length)));
+        enr.push(...pick(it.g6, Math.max(0, 2 - enr.length)));
       }
       if (enr.length < 2) enr.push(...pick(it.g6, 2 - enr.length));
       // easiest first: the lower grade, then the smaller numbers (Prerequisite levels climb to the lesson, Enrichment on from it)
       const ease = (x, y) => (gi(x.grade) - gi(y.grade)) || (big(x.type, x.params) - big(y.type, y.params));
-      const L = { c: C.tiers, a: C.at, p: pre.sort(ease), e: enr.map((x, i) => [x, i]).sort((x, y) => (gi(x[0].grade) - gi(y[0].grade)) || (x[1] - y[1])).map(x => x[0]) };
+      const L = { c: C.tiers, a: C.at, p: pre.sort((x, y) => (x.near - y.near) || ease(x, y)), e: enr.map((x, i) => [x, i]).sort((x, y) => ((y[0].near || 3) - (x[0].near || 3)) || (gi(x[0].grade) - gi(y[0].grade)) || (x[1] - y[1])).map(x => x[0]) };   // the closest skill next to the lesson's own level
       if (g.some(x => x !== it.grade)) L.g = g;
       return L;
     } catch (e) { return String(e.message || e).slice(0, 120); }
@@ -360,6 +669,7 @@ G6 = {  # Grade 6 CCSS levels: (type, tier, label)
     "multdiv": [("g6_longdiv", 1, "6.NS.B.2 Long division"), ("g6_gcf", 0, "6.NS.B.4 Greatest common factor"), ("g6_exponent", 1, "6.EE.A.1 Exponents")],
     "fractions": [("g6_fracdiv", 1, "6.NS.A.1 Divide fractions by fractions"), ("g6_percent", 0, "6.RP.A.3c Percent of a number"), ("g6_ratio", 0, "6.RP.A.3a Equivalent ratios")],
     "measure": [("g6_ratio", 0, "6.RP.A.3a Equivalent ratios"), ("g6_decimal", 2, "6.NS.B.3 Multiply decimals")],
+    "geo": [("g6_triangle", 0, "6.G.A.1 Area of a triangle"), ("g6_triangle", 1, "6.G.A.1 Area of a triangle")],
     "stats": [("g6_mean", 0, "6.SP.B.5c The mean of a data set"), ("g6_mean", 1, "6.SP.B.5c The mean of a data set")],
 }
 G6_TYPE = {
@@ -427,6 +737,8 @@ FALLBACK = {  # when the chain has no Prerequisite that can be made: (type, para
     "fractions": [("fractions_parts", {"grade": "G1", "tier": 0}, "Equal parts"), ("multdiv_share", {"grade": "G2", "tier": 0}, "Share equally")],
     "measure": [("count", {"grade": "K", "tier": 2}, "Count objects to 10"), ("compare", {"grade": "PK", "tier": 0}, "Which group has more?")],
     "stats": [("addsub_three", {"grade": "G1", "tier": 0}, "Add three numbers"), ("multdiv_share", {"grade": "G2", "tier": 0}, "Share equally")],
+    "geo": [("geo_pick", {"grade": "PK", "t": "circle", "tier": 0}, "Find the circle"), ("geo_pick", {"grade": "PK", "t": "triangle", "tier": 0}, "Find the triangle"),
+            ("geo_sides", {"grade": "K", "tier": 0}, "Count the sides")],
 }
 
 NEXT = {  # PK to Grade 3, when the chain has no harder lesson: the same strand in the next grades (type, params, label); one of each type
@@ -438,6 +750,8 @@ NEXT = {  # PK to Grade 3, when the chain has no harder lesson: the same strand 
     "fractions": [("fractions_compare", {}, "Compare fractions"), ("check_fraction", {}, "Is it right?"), ("fractions_of_amount", {}, "A fraction of an amount"), ("fractions_order", {}, "Order fractions"), ("check_decimal", {}, "Is it right?")],
     "measure": [("compare", {}, "Compare numbers"), ("order", {"dir": "up"}, "Order numbers"), ("addsub_missing", {}, "Find the missing number"), ("check_addsub", {}, "Is it right?")],
     "stats": [("addsub_missing", {}, "Find the missing number"), ("addsub_three", {}, "Add three numbers"), ("check_addsub", {}, "Is it right?"), ("order", {"dir": "up"}, "Order numbers")],
+    "geo": [("geo_sides", {}, "Count the sides"), ("geo_name", {}, "Name the shape"), ("geo_solidcount", {}, "Faces, edges and vertices"), ("geo_pick", {"t": "right angle"}, "Find the right angle"),
+            ("geo_measure", {}, "Measure angles"), ("geo_angle", {"k": "line"}, "Find the missing angle"), ("geo_coord", {}, "Coordinates")],
 }
 
 
@@ -451,9 +765,11 @@ def next_levels(fam, g):
 
 
 def family(t):
-    if t.startswith(("measure_", "rj_", "tt_", "clock_", "time_", "money_")):
+    if t.startswith("geo_"):
+        return "geo"
+    if t.startswith(("ms_", "measure_", "rj_", "tt_", "clock_", "time_", "money_")):
         return "measure"
-    if t.startswith(("stats_", "chart_")):
+    if t.startswith(("stats_", "chart_", "data_")):
         return "stats"
     if t.startswith("addsub_") or t in ("check_addsub", "checkall_addsub"):
         return "addsub"
@@ -524,14 +840,17 @@ def ladders(data, grades):
             frontier = new
         return out
 
+    # a review day teaches no new skill: it never decides another problem's levels, and its own follow the old lesson
+    days = {k[0] for k in REVIEW_OF}
+    taught = {l: ms for l, ms in data.items() if l not in days}
     cnt = Counter()
-    for l, ms in data.items():
+    for l, ms in taught.items():
         for m in ms:
             if m[0] not in ("warm", "prereq"):
                 cnt[(m[3].get("grade"), m[2], l)] += 1
     home, wps = {}, {}
     later = defaultdict(list)  # (type, grade) -> the lessons' own levels, the ones used most first (NEXT_TYPE)
-    seenp = Counter((m[2], m[3].get("grade") or grades.get(l), json.dumps(m[3], sort_keys=True)) for l, ms in data.items() for m in ms)
+    seenp = Counter((m[2], m[3].get("grade") or grades.get(l), json.dumps(m[3], sort_keys=True)) for l, ms in taught.items() for m in ms)
     for (a, b, q), _c in sorted(seenp.items(), key=lambda kv: (-kv[1], kv[0])):
         later[(a, b)].append(json.loads(q))
     for (g, t, l), c in sorted(cnt.items(), key=lambda kv: -kv[1]):
@@ -548,7 +867,7 @@ def ladders(data, grades):
                         label="Prerequisite: {label} (this lesson's Check)") for x in ms if x[0] == "prereq" and not (x[0] == part and x[1] == n)]
             # a warm-up or Check problem reviews an earlier skill: its ladder follows the lesson that teaches that skill
             # (the lesson of that grade with the most problems of its type), not this lesson
-            st = lstep.get(l)
+            st = lstep.get(REVIEW_OF.get((l, part, n)) or l)
             if part in ("warm", "prereq"):
                 h = home.get((g, t))
                 st = lstep.get(h, st) if h else (None if part == "warm" else st)
@@ -559,7 +878,7 @@ def ladders(data, grades):
             fb = [dict(type=a, params=dict(b), kind="pre", grade=b["grade"], label="Prerequisite: " + c, std="") for a, b, c in FALLBACK[fam]]
             ahead = walk(st, lambda k: fwd.get(k, []), "enr") if st else []
             g6 = [dict(type=a, params={"grade": "G5", "tier": b}, kind="enr", grade="G6", label="Enrichment: Grade 6, " + c, std=c.split(" ")[0])
-                  for a, b, c in G6_TYPE.get(t, []) + G6[fam]]
+                  for a, b, c in G6_TYPE.get(t, []) + G6[fam] + [x for f in G6 if f != fam for x in G6[f]]]
             nxt = [dict(type=a, params=dict(q), kind="enr", grade=b, std="", label="Enrichment: {label} (" + GNAME[b] + ")")
                    for a, b in NEXT_TYPE.get(t, []) if g != "G5"
                    for q in [q for q in later[(a, b)] if not units(P) or units(P) & units(q)][:4]]
@@ -568,9 +887,10 @@ def ladders(data, grades):
             if fam == "multdiv" and g in UP_MULTDIV:  # the next grades' own levels first
                 nxt = [dict(type=a, params=dict(b), kind="enr", grade=b["grade"], label="Enrichment: " + c, std="") for a, b, c in UP_MULTDIV[g]] + nxt
             rt, rp, rl = reason_for(t, P)
-            req.append(dict(type=t, params=P, grade=g, pre=own + prev + chain, fallback=fb, enr=ahead, next=nxt + next_levels(fam, g), g6=g6, reason=rt, reasonParams=rp, reasonLabel=rl))
+            req.append(dict(type=t, params=P, grade=g, ops=OPS.get((l, part, n), ("",))[0], dims=OPS.get((l, part, n), ("", []))[1], pre=own + prev + chain, fallback=fb, enr=ahead, next=nxt + next_levels(fam, g), g6=g6, reason=rt, reasonParams=rp, reasonLabel=rl))
     def part(L):  # in parts: all problems in one text is more than node can hold (512 MB)
-        return json.loads(subprocess.run(["node", "-e", LADDER_JS, str(REGEN)], input=json.dumps(L), capture_output=True, text=True, check=True).stdout)
+        return json.loads(subprocess.run(["node", "-e", LADDER_JS, str(REGEN)], input=json.dumps(dict(items=L, pool=pool)), capture_output=True, text=True, check=True).stdout)
+    pool = [[t, {k: v for k, v in json.loads(q).items() if k != "fit"}, g, c] for (t, g, q), c in sorted(seenp.items(), key=lambda kv: (-kv[1], kv[0])) if not t.startswith("wp_") and g and "edge" not in q]
     with ThreadPoolExecutor(3) as ex:
         lads = [x for r in ex.map(part, [req[i:i + 1500] for i in range(0, len(req), 1500)]) for x in r]
     for i in sorted(wps):
@@ -627,6 +947,15 @@ def wp_ladder(t, P, g):
         pre = [edge(e, "pre") for e in WP_BELOW[(t, g)]]
     if len(enr) < 2 and g == "G5":
         enr = [edge(e, "enr") for e in ("g6n", "g6d")]
+    # "8 birds. 3 are big. The rest are small." is taken away: its easier story is a Take away one, not "4 more come", and its
+    # own levels are the bands that ask for a part (30 Dec 2026)
+    if t == "wp_puttogether" and u == "part":
+        fr = json.loads((REGEN / "banks" / "wp_puttogether.json").read_text(encoding="utf-8"))["frames"]
+        c = [b for b in (0, 1, 2) if b == P["tier"] or any(f["grade"] == g and f["band"] == b and f["unknown"] == "part" for f in fr)]
+        if c[0] == P["tier"]:
+            pre = [edge("w5", "pre")] if g == "K" else [lvl("wp_takeaway", WP_ORDER[i - 1], 0, "pre")]
+            pre = [dict(x, type="wp_takeaway", label=x["label"].replace(style[t]["schema"], style["wp_takeaway"]["schema"])) for x in pre] + [lvl("wp_takeaway", g, 0, "pre")]
+        return {"p": pre, "c": c, "a": c.index(P["tier"]), "e": [x for x in enr if x["params"].get("edge") or any(f["grade"] == x["grade"] and f["band"] == x["params"]["tier"] and f["unknown"] == "part" for f in fr)] or enr}
     return {"p": pre, "c": [0, 1, 2], "a": P["tier"], "e": enr}
 
 
@@ -634,20 +963,50 @@ def wp_ladder(t, P, g):
 WP_BELOW = {("wp_puttogether", "K"): ["w3", "w5"], ("wp_takeaway", "K"): ["w3", "w5"], ("wp_equalgroups", "G2"): ["pic", "small"]}
 
 
+def slide_words(el):
+    """the words on the slide, no pictures (lessons/regen/banks/page_other.json keeps them)"""
+    e = el[0] if isinstance(el, list) else el
+    t = " ".join(x for x in e.find_all(string=True) if x.find_parent("svg") is None)
+    return re.sub(r"[^a-z0-9+×÷−]+", " ", t.lower()).strip()[:160]
+
+
 def nums(s):
     return {x.replace(",", "") for x in re.findall(r"\d[\d,]*\d|\d", s)}
+
+
+def keep_others(data, specs):
+    """--review: puts every lesson that is not a review day back as the file on disk has it. Returns the specs of both."""
+    old = json.loads(OUT.read_text(encoding="utf-8"))
+    days, rows = {k[0] for k in REVIEW_OF}, list(old["specs"])
+    at = {json.dumps(x, sort_keys=True): i for i, x in enumerate(rows)}
+    def ref(i):
+        k = json.dumps(specs[i], sort_keys=True)
+        if k not in at:
+            at[k] = len(rows); rows.append(specs[i])
+        return at[k]
+    for l in days & set(data):
+        for m in data[l]:
+            if len(m) > 5:
+                m[5] = {**m[5], "p": [ref(i) for i in m[5]["p"]], "e": [ref(i) for i in m[5]["e"]]}
+    for l in [l for l in data if l not in days]:
+        del data[l]
+    data.update({l: v for l, v in old["lessons"].items() if l not in days})
+    return rows
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--report")
+    ap.add_argument("--review", action="store_true", help="write the mixed review days only; every other lesson keeps what the file has")
     a = ap.parse_args()
     items, skipped = collect()
+    items = fitted(items)
     errs = check(items)
     bad = Counter(e for e in errs if isinstance(e, str))
     pages = lesson_pages()
     slots = {}
     by = defaultdict(Counter)
+    other = page_other()
     data = defaultdict(list)
     for (g, l, part, n, t, P, text), e in zip(items, errs):
         if isinstance(e, str):
@@ -657,6 +1016,9 @@ def main():
         if l not in slots:
             slots.clear()  # one lesson's page at a time (every page at once took 4.7 GB)
             slots[l] = page_slots(pages[l]) if l in pages else None
+        if n < 0:   # for the Extra practice sheet only (closed)
+            data[l].append([part, n, t, {k: v for k, v in P.items() if v is not None}, ""])
+            continue
         el = (slots[l] or {}).get((part, n))
         if el is None:
             why = "no page" if l not in pages else "no map" if slots[l] is None else "not placed"
@@ -668,6 +1030,12 @@ def main():
         have = set().union(*(nums(x.get_text(" ")) for x in (el if isinstance(el, list) else [el])))
         if len(want - have) > len(want) // 2:
             by[g]["text differs"] += 1
+            continue
+        o = other.get(f"{l}|{part}|{n}")
+        if o and (o["slide"] != slide_words(el) or "as" not in o):
+            by[g]["other problem"] += 1
+            if o["slide"] != slide_words(el):
+                print(f"  page_other.json: {l}|{part}|{n} has new words on its slide, read it again: no buttons")
             continue
         by[g]["on screen"] += 1
         # the 5th item: what to hide ("e": no Easier, the lesson problem is already the easiest kind; "h": no Harder)
@@ -685,6 +1053,8 @@ def main():
         data[l][i] = data[l][i][:4] + [("" if below else "e") + ("" if above else "h"), L]
     if nolad:
         print("  no ladder:", dict(nolad.most_common(5)))
+    if a.review:
+        specs = keep_others(data, specs)
     OUT.write_text(json.dumps({"v": 2, "specs": specs, "lessons": {k: data[k] for k in sorted(data)}}, separators=(",", ":"), ensure_ascii=False) + "\n")
     order = ["PK", "K", "G1", "G2", "G3", "G4", "G5"]
     tot = Counter()
@@ -697,7 +1067,7 @@ def main():
             un = by[g]["not placed"] + by[g]["text differs"] + by[g]["no page"] + by[g]["no map"]
             print(f"  {g:3} matched {by[g]['matched']:5}  on screen {by[g]['on screen']:5}  unmatched {un:4}"
                   f" (count off {by[g]['not placed']}, numbers differ {by[g]['text differs']}, no page {by[g]['no page']},"
-                  f" no problem map {by[g]['no map']})  engine failed {by[g]['engine']}")
+                  f" no problem map {by[g]['no map']}), another problem on the slide {by[g]['other problem']}  engine failed {by[g]['engine']}")
     print(f"  all: matched {tot['matched']}  on screen {tot['on screen']}  count off {tot['not placed']}  numbers differ {tot['text differs']}"
           f"  no page {tot['no page']}  no map {tot['no map']}  engine failed {tot['engine']}")
     if a.report:

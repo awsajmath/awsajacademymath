@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",
@@ -27,12 +27,22 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W29",
+   "test_week": "W33",
    "lessons": [
+    {
+     "id": "G2_Draw_bar_charts",
+     "title": "Draw bar charts",
+     "week": "W31",
+     "codes": [
+      "3.MD.B.3",
+      "2.MD.D.10"
+     ],
+     "tested": true
+    },
     {
      "id": "G3_Interpret_charts",
      "title": "Interpret charts",
-     "week": "W29",
+     "week": "W32",
      "codes": [
       "3.MD.B.3"
      ],
@@ -41,7 +51,7 @@
     {
      "id": "G3_Draw_scaled_picture_and_bar_graphs",
      "title": "Draw scaled picture and bar graphs",
-     "week": "W29",
+     "week": "W32",
      "codes": [
       "3.MD.B.3"
      ],
@@ -50,7 +60,7 @@
     {
      "id": "G3_Comparison_sum_and_difference",
      "title": "Comparison, sum and difference",
-     "week": "W29",
+     "week": "W33",
      "codes": [
       "3.MD.B.3"
      ],
@@ -59,7 +69,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
@@ -93,6 +103,12 @@
      },
      {
       "level": "WARN",
+      "where": "G3.MD.5 Standard pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Draw_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G3.MD.5 Standard post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G3_Interpret_charts as the lesson has it"
@@ -120,6 +136,12 @@
       "where": "G3.MD.5 Standard post 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G3_Comparison_sum_and_difference as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Standard post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Draw_bar_charts as the lesson has it"
      }
     ]
    },
@@ -129,7 +151,7 @@
      "paper": "g3-statistics/standard-pre.pdf",
      "key": "g3-statistics/standard-pre-key.pdf",
      "pages": 4,
-     "minutes": 6,
+     "minutes": 13,
      "items": [
       {
        "id": "G3_MD_5-standard-pre-1",
@@ -162,7 +184,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 1",
         "helper": "picgraph"
        },
@@ -201,7 +223,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 2",
         "helper": "picgraph"
        },
@@ -239,7 +261,7 @@
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
         "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 1",
         "helper": "picgraph"
        },
@@ -281,7 +303,7 @@
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
         "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 2",
         "helper": "bar_graph"
        },
@@ -319,7 +341,7 @@
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W29",
+        "week": "W33",
         "problem": "Exit ticket 1",
         "helper": "SUN"
        },
@@ -357,23 +379,61 @@
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W29",
+        "week": "W33",
         "problem": "Exit ticket 2",
         "helper": "SUN"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_5-standard-pre-7",
+       "n": 7,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
+       "prompt": "How many more chose Red than Blue?",
+       "form_prompt": "How many more chose Red than Blue? ___ more",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-standard-pre-7.png",
+       "source_lesson": {
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "week": "W31",
+        "problem": "Exit ticket 2",
+        "helper": "bar_graph"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
      ],
      "part1_items": 6,
-     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 12"
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 13"
     },
     "post": {
      "name": "Version B",
      "paper": "g3-statistics/standard-post.pdf",
      "key": "g3-statistics/standard-post-key.pdf",
      "pages": 2,
-     "minutes": 6,
+     "minutes": 7,
      "items": [
       {
        "id": "G3_MD_5-standard-post-1",
@@ -406,7 +466,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "picgraph"
        },
@@ -444,7 +504,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 2",
         "helper": "bar_graph"
        },
@@ -482,7 +542,7 @@
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
         "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 1",
         "helper": "picgraph"
        },
@@ -524,7 +584,7 @@
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
         "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "side"
        },
@@ -562,7 +622,7 @@
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 1",
         "helper": "FRUIT"
        },
@@ -600,9 +660,47 @@
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 2",
         "helper": "FRUIT"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_5-standard-post-7",
+       "n": 7,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
+       "prompt": "Draw the bar for Fish. 4 children chose fish.",
+       "form_prompt": "Draw the bar for Fish. 4 children chose fish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a bar up to 4",
+       "answer_full": "a bar up to 4",
+       "points": 1,
+       "help": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-standard-post-7.png",
+       "source_lesson": {
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "week": "W31",
+        "problem": "You Do 1",
+        "helper": "bar_graph"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -614,12 +712,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W29",
+   "test_week": "W32",
    "lessons": [
     {
      "id": "G3_Interpret_charts",
      "title": "Interpret charts",
-     "week": "W28",
+     "week": "W31",
      "codes": [
       "3.MD.B.3"
      ],
@@ -628,7 +726,7 @@
     {
      "id": "G3_Draw_scaled_picture_and_bar_graphs",
      "title": "Draw scaled picture and bar graphs",
-     "week": "W28",
+     "week": "W31",
      "codes": [
       "3.MD.B.3"
      ],
@@ -637,7 +735,7 @@
     {
      "id": "G3_Comparison_sum_and_difference",
      "title": "Comparison, sum and difference",
-     "week": "W29",
+     "week": "W32",
      "codes": [
       "3.MD.B.3"
      ],
@@ -716,7 +814,7 @@
      "paper": "g3-statistics/priority-pre.pdf",
      "key": "g3-statistics/priority-pre-key.pdf",
      "pages": 4,
-     "minutes": 6,
+     "minutes": 12,
      "items": [
       {
        "id": "G3_MD_5-priority-pre-1",
@@ -749,7 +847,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W28",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": "picgraph"
        },
@@ -788,7 +886,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W28",
+        "week": "W31",
         "problem": "Exit ticket 2",
         "helper": "picgraph"
        },
@@ -826,7 +924,7 @@
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
         "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W28",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": "picgraph"
        },
@@ -868,7 +966,7 @@
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
         "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W28",
+        "week": "W31",
         "problem": "Exit ticket 2",
         "helper": "bar_graph"
        },
@@ -906,7 +1004,7 @@
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 1",
         "helper": "SUN"
        },
@@ -944,7 +1042,7 @@
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 2",
         "helper": "SUN"
        },
@@ -993,7 +1091,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W28",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "picgraph"
        },
@@ -1031,7 +1129,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W28",
+        "week": "W31",
         "problem": "You Do 2",
         "helper": "bar_graph"
        },
@@ -1069,7 +1167,7 @@
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
         "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W28",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": "picgraph"
        },
@@ -1111,7 +1209,7 @@
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
         "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W28",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "side"
        },
@@ -1149,7 +1247,7 @@
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "FRUIT"
        },
@@ -1187,7 +1285,7 @@
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 2",
         "helper": "FRUIT"
        },
@@ -1201,12 +1299,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W29",
+   "test_week": "W32",
    "lessons": [
     {
      "id": "G3_Interpret_charts",
      "title": "Interpret charts",
-     "week": "W29",
+     "week": "W31",
      "codes": [
       "3.MD.B.3"
      ],
@@ -1215,7 +1313,7 @@
     {
      "id": "G3_Comparison_sum_and_difference",
      "title": "Comparison, sum and difference",
-     "week": "W29",
+     "week": "W32",
      "codes": [
       "3.MD.B.3"
      ],
@@ -1224,7 +1322,7 @@
     {
      "id": "G3_Draw_scaled_picture_and_bar_graphs",
      "title": "Draw scaled picture and bar graphs",
-     "week": "W29",
+     "week": "W32",
      "codes": [
       "3.MD.B.3"
      ],
@@ -1303,7 +1401,7 @@
      "paper": "g3-statistics/essential-pre.pdf",
      "key": "g3-statistics/essential-pre-key.pdf",
      "pages": 4,
-     "minutes": 6,
+     "minutes": 12,
      "items": [
       {
        "id": "G3_MD_5-essential-pre-1",
@@ -1336,7 +1434,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W29",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": "picgraph"
        },
@@ -1375,7 +1473,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W29",
+        "week": "W31",
         "problem": "Exit ticket 2",
         "helper": "picgraph"
        },
@@ -1413,7 +1511,7 @@
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 1",
         "helper": "SUN"
        },
@@ -1451,7 +1549,7 @@
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 2",
         "helper": "SUN"
        },
@@ -1489,7 +1587,7 @@
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
         "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 1",
         "helper": "picgraph"
        },
@@ -1531,7 +1629,7 @@
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
         "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 2",
         "helper": "bar_graph"
        },
@@ -1580,7 +1678,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "picgraph"
        },
@@ -1618,7 +1716,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 2",
         "helper": "bar_graph"
        },
@@ -1656,7 +1754,7 @@
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "FRUIT"
        },
@@ -1694,7 +1792,7 @@
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 2",
         "helper": "FRUIT"
        },
@@ -1732,7 +1830,7 @@
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
         "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 1",
         "helper": "picgraph"
        },
@@ -1774,7 +1872,7 @@
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
         "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "side"
        },
@@ -1842,12 +1940,12 @@
      "G1": {
       "slug": "g1-interpret-pictograms-1-1",
       "lesson": "G1_Interpret_pictograms_1_1",
-      "title": "Interpret picture graphs (1-1)"
+      "title": "Interpret pictograms (1-1)"
      },
      "G2": {
       "slug": "g2-interpret-pictograms",
       "lesson": "G2_Interpret_pictograms",
-      "title": "Interpret picture graphs"
+      "title": "Interpret pictograms"
      }
     }
    }
@@ -1872,7 +1970,7 @@
      "level": "WARN",
      "where": "G3.MD.5 Part 1 5",
      "rule": "numbers",
-     "msg": "no number to change: Exit ticket 1 of G2_Interpret_bar_charts as the lesson has it"
+     "msg": "no number to change: Exit ticket 2 of G2_Interpret_bar_charts as the lesson has it"
     },
     {
      "level": "WARN",
@@ -2047,7 +2145,7 @@
     "image": "/lessons/tests/g3-statistics/img/G3_MD_5-part1-G1-2.png",
     "source_lesson": {
      "id": "G1_Interpret_pictograms_1_1",
-     "title": "Interpret picture graphs (1-1)",
+     "title": "Interpret pictograms (1-1)",
      "url": "/lessons/g1-interpret-pictograms-1-1/",
      "week": "W00",
      "problem": "Exit ticket 1",
@@ -2067,22 +2165,23 @@
     ],
     "review": false,
     "ccss_label": "2.MD.D.10",
-    "prompt": "Find how many points Ali got.",
-    "form_prompt": "Find how many points Ali got. ___ points",
-    "form": "as on paper",
-    "kind": "number",
+    "prompt": "Find how many more points Saad got than Talal.",
+    "form_prompt": "Find how many more points Saad got than Talal. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
     "choices": [],
-    "answer": "45",
+    "answer": "70; 40; 30",
     "accept": [
-     "45"
+     "70; 40; 30",
+     "70, 40, 30"
     ],
-    "paper_answer": "45",
-    "answer_full": "45 (halfway between 40 and 50)",
+    "paper_answer": "70 − 40 = 30 more",
+    "answer_full": "70 − 40 = 30 more",
     "points": 1,
-    "help": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Find how many more points Saad got than Talal.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find how many more points Saad got than Talal.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "___ points",
+    "answer_line": null,
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g3-statistics/img/G3_MD_5-part1-G2-1.png",
@@ -2091,7 +2190,7 @@
      "title": "Interpret bar charts",
      "url": "/lessons/g2-interpret-bar-charts/",
      "week": "W00",
-     "problem": "Exit ticket 1",
+     "problem": "Exit ticket 2",
      "helper": "C6"
     },
     "how": "as in the lesson, no number to change",
@@ -2129,7 +2228,7 @@
     "image": "/lessons/tests/g3-statistics/img/G3_MD_5-part1-G2-2.png",
     "source_lesson": {
      "id": "G2_Interpret_pictograms",
-     "title": "Interpret picture graphs",
+     "title": "Interpret pictograms",
      "url": "/lessons/g2-interpret-pictograms/",
      "week": "W00",
      "problem": "Exit ticket 1",

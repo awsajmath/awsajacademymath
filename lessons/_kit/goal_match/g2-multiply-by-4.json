@@ -1,0 +1,138 @@
+{
+ "id": "G2_Multiply_by_4",
+ "module": "g2_multiply_by_4",
+ "gap": "Half of the goal is doubling. The Exit only asked for two facts for 4 rows of 5, a fact students had seen.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Double 12 for 2 rows. Double again for 4 rows. Then write the × 4 fact.\", svg=array(4, 12, r=11, gap=28, color=BLUE), work=AN(frame(f\"2 rows = {BOX} &nbsp;&nbsp; 4 rows = {BOX}\") + frame(f\"{BOX} × 4 = {BOX}\"), \"24\", \"48\", \"12\", \"48\"), a=\"2 rows = 24, 4 rows = 48. 12 × 4 = 48\")",
+   "g": {
+    "intro": "In this problem we double twice. Then we write the fact for 12 groups of 4.",
+    "teach": "4 rows is 2 rows, two times, so we double twice. Each column is a group of 4: 12 groups of 4.",
+    "how": [
+     "1 row is 12. Double: 2 rows is 24.",
+     "Double 24: 4 rows is 48.",
+     "Count the columns: 12 groups of 4.",
+     "12 × 4 = 48."
+    ],
+    "say": "Double 12 is [24]. / *Double again*: [48]. | 12 columns of 4. / [12] × 4 = [48].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Stopping at 24. Response: “That is 2 rows. How many rows are there?”",
+    "concrete": [
+     "Make 1 row of 12 cubes. Make the same again: 24.",
+     "Make 2 more rows: 48.",
+     "Point to each column: 12 groups of 4."
+    ],
+    "visual": [
+     "Ring the top 2 rows: 24.",
+     "Ring all 4 rows: 48.",
+     "Trace one column of 4. Count the columns: 12."
+    ],
+    "words": "Double, then double again.",
+    "best": [
+     {
+      "k": "array",
+      "rows": 4,
+      "cols": 12,
+      "showTotal": true
+     },
+     {
+      "k": "equalgroups",
+      "groups": 12,
+      "each": 4,
+      "total": "?",
+      "answer": 48
+     },
+     {
+      "k": "base10",
+      "a": 24,
+      "b": 24,
+      "op": "+"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "Double 12 is 24. What is double 24?",
+    "right": "24 · 48 · 12 × 4 = 48",
+    "mistake": "Writes 24 for 4 rows: doubles one time only."
+   },
+   "steps": {
+    "goal": "We find: 4 rows of 12 by doubling twice. Then the × 4 fact.",
+    "steps": [
+     "1 row is 12. Double 12 for 2 rows: 24.",
+     "Double again for 4 rows: 24 + 24 = 48.",
+     "Look at the columns: 12 groups of 4.",
+     "So 12 × 4 = 48."
+    ],
+    "why": "4 rows is 2 rows, two times. The rows and the columns are the same 48 counters.",
+    "say": [
+     "Double 12 is 24.",
+     "Double 24 is 48.",
+     "12 × 4 = 48."
+    ],
+    "answer": "12 → 24 → 48. 12 × 4 = 48.",
+    "keep": [
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 12,
+      "as": "dot",
+      "top": "2 rows = 24"
+     },
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 12,
+      "as": "dot",
+      "rcuts": [
+       2
+      ],
+      "top": "24 + 24 = 48"
+     },
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 12,
+      "as": "dot",
+      "cuts": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      "top": "12 groups of 4"
+     },
+     [
+      {
+       "k": "arr",
+       "r": 4,
+       "c": 12,
+       "as": "dot",
+       "h": 150
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "12 × 4 = 48"
+       ],
+       "h": 60
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "24, 48, 12 × 4 = 48. Shows: doubles twice and writes the fact for groups of 4.",
+   "materials": "48 counters"
+  }
+ }
+}

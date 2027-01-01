@@ -1,0 +1,471 @@
+{
+ "wedo-0": {
+  "goal": "We find: 43 × 26.",
+  "steps": [
+   "Multiply by the ones: 43 × 6 = 258.",
+   "Multiply by the tens: 43 × 20 = 860.",
+   "Add the 2 rows: 258 + 860 = 1,118. The answer is 1,118."
+  ],
+  "why": "26 is 20 + 6, so we multiply 2 times and add.",
+  "say": [
+   "Multiply by the ones.",
+   "Then multiply by the tens.",
+   "The answer is 1,118."
+  ],
+  "answer": "The answer is 1,118.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "×",
+    "rows": [
+     "43",
+     "26"
+    ],
+    "heads": true,
+    "more": [
+     "258"
+    ],
+    "ans": ""
+   },
+   {
+    "k": "col",
+    "op": "×",
+    "rows": [
+     "43",
+     "26"
+    ],
+    "heads": true,
+    "more": [
+     "258",
+     "860"
+    ],
+    "ans": ""
+   },
+   {
+    "k": "col",
+    "op": "×",
+    "rows": [
+     "43",
+     "26"
+    ],
+    "heads": true,
+    "more": [
+     "258",
+     "860"
+    ],
+    "ans": "1,118"
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: which fraction is greater.",
+  "steps": [
+   "Look at the bars for 5/12 and 2/3.",
+   "2/3 = 8/12. 8 twelfths is more than 5 twelfths.",
+   "2/3 is greater than 5/12."
+  ],
+  "why": "The longer shaded part is the greater fraction.",
+  "say": [
+   "Look at the shaded parts.",
+   "The longer part is greater.",
+   "2/3 is greater than 5/12."
+  ],
+  "answer": "2/3 is greater than 5/12.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      206.4,
+      267.2,
+      "<",
+      "b",
+      53.6
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: angle a.",
+  "steps": [
+   "The angles on a straight line make 180°.",
+   "We know 1 angle: 65°.",
+   "180 − 65 = 115. Angle a is 115°."
+  ],
+  "why": "Half a full turn is 180°.",
+  "say": [
+   "A straight line is 180°.",
+   "Take away what we know.",
+   "Angle a is 115°."
+  ],
+  "answer": "Angle a is 115°.",
+  "keep": [
+   {
+    "k": "angle",
+    "from": 0,
+    "parts": [
+     [
+      115,
+      "?",
+      "o"
+     ],
+     [
+      65,
+      "65°",
+      "b"
+     ]
+    ]
+   },
+   {
+    "k": "angle",
+    "from": 0,
+    "parts": [
+     [
+      115,
+      "?",
+      "o"
+     ],
+     [
+      65,
+      "65°",
+      "b"
+     ]
+    ]
+   },
+   {
+    "k": "angle",
+    "from": 0,
+    "parts": [
+     [
+      115,
+      "115°",
+      "o"
+     ],
+     [
+      65,
+      "65°",
+      "b"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 3, "0": "Which 2 ten thousands is it between?"},
+  "goal": "We find: 638,415 rounded to the nearest 10,000.",
+  "steps": [
+   "638,415 is between 630,000 and 640,000.",
+   "Halfway is 635,000. 638,415 is more than halfway.",
+   "638,415 rounds to 640,000."
+  ],
+  "why": "5 or more goes up. 4 or less stays down.",
+  "say": [
+   "Find the 2 ends.",
+   "Is it past halfway?",
+   "638,415 rounds to 640,000."
+  ],
+  "answer": "638,415 rounds to 640,000.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 630000,
+    "hi": 640000,
+    "step": 1000,
+    "lab": "ends",
+    "half": 635000,
+    "pts": [
+     [
+      638415,
+      "638,415",
+      "r"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 630000,
+    "hi": 640000,
+    "step": 1000,
+    "lab": "ends",
+    "half": 635000,
+    "pts": [
+     [
+      638415,
+      "638,415",
+      "r"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 630000,
+    "hi": 640000,
+    "step": 1000,
+    "lab": "ends",
+    "half": 635000,
+    "pts": [
+     [
+      638415,
+      "638,415",
+      "r"
+     ]
+    ],
+    "ring": [
+     640000
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: angle a.",
+  "steps": [
+   "The angles on a straight line make 180°.",
+   "The square corner is 90°. We know 35° and 90°: 35 + 90 = 125.",
+   "180 − 125 = 55. Angle a is 55°."
+  ],
+  "why": "Half a full turn is 180°.",
+  "say": [
+   "A straight line is 180°.",
+   "Take away what we know.",
+   "Angle a is 55°."
+  ],
+  "answer": "Angle a is 55°.",
+  "keep": [
+   {
+    "k": "angle",
+    "from": 0,
+    "parts": [
+     [
+      90,
+      "90°",
+      "b"
+     ],
+     [
+      55,
+      "?",
+      "o"
+     ],
+     [
+      35,
+      "35°",
+      "b"
+     ]
+    ]
+   },
+   {
+    "k": "angle",
+    "from": 0,
+    "parts": [
+     [
+      90,
+      "90°",
+      "b"
+     ],
+     [
+      55,
+      "?",
+      "o"
+     ],
+     [
+      35,
+      "35°",
+      "b"
+     ]
+    ]
+   },
+   {
+    "k": "angle",
+    "from": 0,
+    "parts": [
+     [
+      90,
+      "90°",
+      "b"
+     ],
+     [
+      55,
+      "55°",
+      "o"
+     ],
+     [
+      35,
+      "35°",
+      "b"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "asks": {"n": 3, "0": "Which 2 hundred thousands is it between?"},
+  "goal": "We find: 452,700 rounded to the nearest 100,000.",
+  "steps": [
+   "452,700 is between 400,000 and 500,000.",
+   "Halfway is 450,000. 452,700 is more than halfway.",
+   "452,700 rounds to 500,000."
+  ],
+  "why": "5 or more goes up. 4 or less stays down.",
+  "say": [
+   "Find the 2 ends.",
+   "Is it past halfway?",
+   "452,700 rounds to 500,000."
+  ],
+  "answer": "452,700 rounds to 500,000.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 400000,
+    "hi": 500000,
+    "step": 10000,
+    "lab": "ends",
+    "half": 450000,
+    "pts": [
+     [
+      452700,
+      "452,700",
+      "r"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 400000,
+    "hi": 500000,
+    "step": 10000,
+    "lab": "ends",
+    "half": 450000,
+    "pts": [
+     [
+      452700,
+      "452,700",
+      "r"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 400000,
+    "hi": 500000,
+    "step": 10000,
+    "lab": "ends",
+    "half": 450000,
+    "pts": [
+     [
+      452700,
+      "452,700",
+      "r"
+     ]
+    ],
+    "ring": [
+     500000
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many chairs there are.",
+  "steps": [
+   "There are equal groups, so multiply: 27 × 34.",
+   "Multiply by the ones: 27 × 4 = 108.",
+   "Multiply by the tens: 27 × 30 = 810.",
+   "Add the 2 rows: 108 + 810 = 918. There are 918 chairs."
+  ],
+  "why": "34 is 30 + 4, so we multiply 2 times and add.",
+  "say": [
+   "Multiply by the ones.",
+   "Then multiply by the tens.",
+   "There are 918 chairs."
+  ],
+  "answer": "There are 918 chairs.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "col",
+    "op": "×",
+    "rows": [
+     "27",
+     "34"
+    ],
+    "heads": true,
+    "more": [
+     "108"
+    ],
+    "ans": ""
+   },
+   {
+    "k": "col",
+    "op": "×",
+    "rows": [
+     "27",
+     "34"
+    ],
+    "heads": true,
+    "more": [
+     "108",
+     "810"
+    ],
+    "ans": ""
+   },
+   {
+    "k": "col",
+    "op": "×",
+    "rows": [
+     "27",
+     "34"
+    ],
+    "heads": true,
+    "more": [
+     "108",
+     "810"
+    ],
+    "ans": "918"
+   }
+  ]
+ },
+ "youdo-3": {
+  "asks": {"n": 3, "1": "Are the parts the same size?"},
+  "goal": "We find: who reads more.",
+  "steps": [
+   "Look at the bars for 3/5 and 3/4.",
+   "Both have 3 parts. Fourths are bigger parts than fifths.",
+   "Sara reads more: 3/4 is greater than 3/5."
+  ],
+  "why": "The longer shaded part is the greater fraction.",
+  "say": [
+   "Look at the shaded parts.",
+   "The longer part is greater.",
+   "Sara reads more."
+  ],
+  "answer": "Sara reads more.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[3/4] > 3/5"
+     ]
+    }
+   ]
+  ]
+ }
+}

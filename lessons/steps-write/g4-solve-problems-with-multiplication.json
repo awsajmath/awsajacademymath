@@ -19,6 +19,7 @@
   "keep": [{"k": "eq", "rows": ["100 × 35 = 35 × 100"]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "35"], ["× 100", ""]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "35"], ["× 100", "??__"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "35"], ["× 100", "35__"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "35"], ["× 100", "35??"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "35"], ["× 100", "3,500"]], "ring": [[1, "Th"], [1, "H"], [1, "T"], [1, "O"]]}]
  },
  "warm-1": {
+  "asks": {"n": 6, "3": "Do we say 18 when we count in 4s?"},
   "goal": "We decide: which numbers are multiples of 4?",
   "steps": [
    "Count in 4s: 4, 8, 12, 16, 20, 24.",
@@ -45,6 +46,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 5, "3": "We found 3 × 4. Do we need to try 4?"},
   "goal": "We find: all the factors of 12.",
   "steps": [
    "Go in order. Start at 1: 1 × 12 = 12.",
@@ -94,7 +96,7 @@
   "answer": "134 × 5 = 670 dinners."
  },
  "warm-2": {
-  "goal": "We find: 470 + 299 = .",
+  "goal": "We find: 470 + 299 = ?",
   "steps": [
    "Write 470 over 299, ones under ones.",
    "Ones: 0 + 9 = 9.",
@@ -132,6 +134,7 @@
   "makePics": [-1, -1, -1, -1, {"k": "tab", "head": ["", "TTh", "Th", "H", "T", "O"], "rows": [["× 2", "", "2", "8", "18", "14"], ["× 10", "1", "4", "9", "7", ""], ["together", "1", "6", "17", "25", "14"]], "first": true, "hr": [2]}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"O": 4, "T": 6, "H": 9, "Th": 7, "TTh": 1}], "rows": ["?????"]}]
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "Which operation gives the total of equal groups?"},
   "goal": "We decide: which operation finds all the miles?",
   "steps": [
    "Each flight is the same: 1,497 miles.",
@@ -157,6 +160,7 @@
   "fill": ["×"]
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "How many jumps of 10 minutes make 40 minutes?"},
   "goal": "We find: the time Ali stops.",
   "steps": [
    "Start at 5:05.",
@@ -215,36 +219,24 @@
   "fill": ["1,340"]
  },
  "youdo-3": {
-  "goal": "We find: 21 × 999.",
+  "goal": "We find: how much all the children raise.",
   "steps": [
-   "Use an easy number: 21 × 1,000 = 21,000.",
-   "999 is 1 less than 1,000.",
-   "21 groups have 1 too many each. Take away 21.",
-   "So 21,000 − 21 = 20,979. 21 × 999 = 20,979."
+   "14 children: 14 × 65 = 910.",
+   "6 children: 6 × 70 = 420.",
+   "Add the two amounts.",
+   "So 910 + 420 = 1,330. They raise QR 1,330."
   ],
-  "why": "999 is 1 less than 1,000. We counted 1 extra group of 21.",
+  "why": "Each group of children has equal amounts. Multiply each group, then add.",
   "say": [
-   "21 groups of 1,000.",
-   "That is 21 too many.",
-   "Take away 21."
+   "14 groups of 65.",
+   "6 groups of 70.",
+   "Then add the two totals."
   ],
-  "answer": "21 × 999 = 21,000 − 21 = 20,979.",
-  "pic": {
-   "fp": "mxr81g",
-   "make": [
-    ["Put digit cards 2 and 1 in the chart. Multiply by 1,000: each digit moves 3 places to the left.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["21", "21,000"], "move": [0, 1]}],
-    ["999 is 1 less than 1,000. We made 21 groups of 1,000. Each group has 1 too many.", {"k": "grp", "n": 21, "each": 1, "as": "txt", "t": "999 + 1"}],
-    ["We must take 21 away. Exchange 1 thousand for 9 hundreds, 9 tens and 10 ones.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 2, "H": 9, "T": 9, "O": 10}]}],
-    ["Take away 2 tens and 1 one. Read the number that is left.", {"+": 1, "gone": {"T": 2, "O": 1}}]
-   ],
-   "see": [
-    ["Draw 21 rows of 1,000. 21 × 1,000 = 21,000.", {"k": "area", "w": [1000], "h": [21], "cells": [["21,000"]]}],
-    ["We want only 999 in each row. Cut off a strip that is 1 wide.", {"k": "area", "w": [999, 1], "h": [21], "cells": [["21 × 999", "21 × 1"]]}],
-    ["The strip has 21 rows of 1. That is 21 too many.", {"k": "area", "w": [999, 1], "h": [21], "cells": [["?", "21"]], "hi": [[0, 1]]}],
-    ["So jump back 21 from 21,000 and write where you land.", {"k": "line", "lo": 20970, "hi": 21000, "step": 1, "lab": [20970, 21000], "ask": [20979], "jumps": [[21000, 20979, "− 21"]]}]
-   ]
-  },
-  "fill": ["20,979"]
+  "answer": "They raise QR 1,330 altogether.",
+  "pic": {"fp": "12yqcyf", "make": [["Make QR 65 for 1 child: 50 + 10 + 5.", {"k": "money", "items": ["QR 50", "QR 10", "QR 5"]}], ["Make 14 piles of QR 65. 10 piles are 650. 4 piles are 260. Altogether 910.", {"k": "grp", "n": 14, "each": 1, "as": "txt", "t": "QR 65"}], ["Make 6 piles of QR 70. Count in 70s to 420.", {"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "QR 70"}], ["Push the two amounts together. How much is there?", {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": ["QR 910", "QR 420"], "names": ["14 children", "6 children"]}]], "see": [["Read the story two times. Circle all 4 numbers.", {"k": "story", "nums": ["14 children", "QR 65", "6 children", "QR 70"], "q": "How much do they raise altogether?"}], ["Draw 14 parts of 65. Draw 6 parts of 70.", {"k": "bar", "rows": [{"lab": "14 children", "n": [14, 65, "65", "o"]}, {"lab": "6 children", "n": [6, 70, "", "g"], "under": [[0, 5, "6 parts of 70"]]}]}], ["Find 14 × 65. Cut it up: 600 + 50 + 240 + 20 = 910.", {"k": "area", "w": [60, 5], "h": [10, 4], "cells": [["600", "50"], ["240", "20"]]}], ["Find 6 × 70 = 420. Write both totals.", {"k": "bar", "rows": [{"lab": "14 children", "n": [14, 65, "65", "o"], "under": [[0, 13, "910"]]}, {"lab": "6 children", "n": [6, 70, "", "g"], "under": [[0, 5, "420"]]}]}], ["So put the two totals in one bar. Add to find the money altogether.", {"k": "bar", "rows": [{"top": "?", "parts": [[910, "910", "o"], [420, "420", "g"]]}]}]]},
+  "fill": [
+   "1,330"
+  ]
  },
  "youdo-4": {
   "goal": "We find: 235 × 8 with a factor pair.",
@@ -311,84 +303,39 @@
   }
  },
  "youdo-7": {
-  "goal": "We decide: which goes farther, the truck or the train?",
+  "goal": "We find: 3 new facts from 35 × 20 = 700.",
   "steps": [
-   "Truck: 123 × 43 = 5,289 km.",
-   "Train: 132 × 34 = 4,488 km.",
-   "Compare: 5,289 > 4,488. Take away to find the gap.",
-   "So 5,289 − 4,488 = 801. The truck goes 801 km further."
+   "Start with 20 groups: 700.",
+   "Add 1 more group of 35.",
+   "700 + 35 = 735.",
+   "So 35 × 21 = 735. There are other ways too."
   ],
-  "why": "Find each distance first. Then compare and take away.",
+  "why": "1 more group adds 35.",
   "say": [
-   "Truck: 43 groups of 123.",
-   "Train: 34 groups of 132.",
-   "Then compare and take away."
+   "21 groups",
+   "is 1 group more than 20.",
+   "35 × 21 = 735"
   ],
-  "answer": "The truck goes 801 km further than the train.",
-  "pic": {
-   "fp": "s58lgz",
-   "make": [
-    ["Truck cards: 40 days and 3 days. 40 × 123 = 4,920 and 3 × 123 = 369. Together 5,289.", {"k": "tab", "rows": [["40 days", "4,920"], ["3 days", "369"], ["43 days", "5,289"]], "head": ["Truck", "km"], "hr": [2]}],
-    ["Train cards: 30 days and 4 days. 30 × 132 = 3,960 and 4 × 132 = 528. Together 4,488.", {"k": "tab", "rows": [["30 days", "3,960"], ["4 days", "528"], ["34 days", "4,488"]], "head": ["Train", "km"], "hr": [2]}],
-    ["Cut 2 paper strips. 1 cm is 100 km. Truck: about 53 cm. Train: about 45 cm.", {"k": "bar", "rows": [{"lab": "truck", "parts": [[52.89, "5,289 km", "o"]]}, {"lab": "train", "parts": [[44.88, "4,488 km", "g"]]}]}],
-    ["Put the strips together at the left. Find the longer strip. Look at the gap.", {"k": "bar", "rows": [{"lab": "truck", "parts": [[52.89, "5,289 km", "o"]]}, {"lab": "train", "parts": [[44.88, "4,488 km", "g"], [8.01, "?", "y", "d"]]}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle all 4 numbers.", {"k": "story", "nums": ["123 km", "43 days", "132 km", "34 days"], "q": "Which goes further? How much further?"}],
-    ["Truck: find 123 × 43. Add the 6 parts: 5,289 km.", {"k": "area", "w": [100, 20, 3], "h": [40, 3], "cells": [["4,000", "800", "120"], ["300", "60", "9"]]}],
-    ["Train: find 132 × 34. Add the 6 parts: 4,488 km.", {"k": "area", "w": [100, 30, 2], "h": [30, 4], "cells": [["3,000", "900", "60"], ["400", "120", "8"]]}],
-    ["Draw 2 bars to compare. The gap is how much further.", {"k": "bar", "rows": [{"lab": "truck", "parts": [[5289, "5,289", "o"]]}, {"lab": "train", "parts": [[4488, "4,488", "g"], [801, "?", "y", "d"]]}]}],
-    ["So write the name of the longer bar. Take away to find the gap.", [{"k": "bar", "rows": [{"lab": "truck", "parts": [[5289, "5,289", "o"]]}, {"lab": "train", "parts": [[4488, "4,488", "g"], [801, "?", "y", "d"]]}]}, {"k": "eq", "rows": ["5,289 − 4,488 = ?"]}]]
-   ]
-  },
-  "fill": ["801", "801"]
+  "answer": "35 × 21 = 735 · 35 × 19 = 665 · 35 × 22 = 770. Check: 1 group more is 35 more.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["35 × ? = ?"]}]], "write": [{"k": "eq", "rows": ["35 × ? = ?"]}, {"k": "eq", "rows": ["35 × ? = ?"]}, {"k": "eq", "rows": ["35 × ? = 735"]}, {"k": "eq", "rows": ["35 × 21 = 735", "35 × 19 = 665", "35 × 22 = 770"]}]}
  },
  "ido-1": {
-  "goal": "We find: 37 × 99.",
+  "goal": "We find: 34 × 99, then 1,254 × 17.",
   "steps": [
-   "99 groups of 37 is 1 group less than 100 groups.",
-   "37 × 100 = 3,700.",
-   "Take away 1 group of 37.",
-   "So 3,700 − 37 = 3,663. 37 × 99 = 3,663."
+   "34 × 100 = 3,400. 99 groups is 1 group less.",
+   "Take away 1 group of 34: 3,400 − 34 = 3,366.",
+   "16 groups of 1,254 make 20,064. 17 groups is 1 group more.",
+   "Add 1 more group: 20,064 + 1,254.",
+   "So 34 × 99 = 3,366 and 1,254 × 17 = 21,318."
   ],
-  "why": "99 is 1 less than 100. Multiply by 100, then take away 1 group.",
+  "why": "× 99 is 1 group less than × 100. × 17 is 1 group more than × 16.",
   "say": [
-   "37 times 100 is 3,700.",
-   "99 groups is 1 group less.",
-   "Take away 37."
+   "1 group less: take away 34.",
+   "1 group more: add 1,254.",
+   "21,318."
   ],
-  "answer": "37 × 99 = 3,663.",
-  "pic": {
-   "fp": "17gq5wq",
-   "make": [
-    ["Take place value counters. Build 37: 3 tens and 7 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 3, "O": 7}]}],
-    ["Now make 100 groups of 37. 100 groups of 1 ten is 1 thousand. 100 groups of 1 one is 1 hundred. What do you need?", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 3, "O": 7}], "hl": ["Th", "H"]}],
-    ["You need 3 thousands and 7 hundreds. This is 37 × 100.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 7}]}],
-    ["99 groups is 1 group less. Take away 37. First exchange 1 hundred for 10 tens and 1 ten for 10 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 6, "T": 9, "O": 10}]}],
-    ["Take away 7 ones. Then you take 3 tens. Count what is left.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 6, "T": 9, "O": 10}], "gone": {"O": 7}}]
-   ],
-   "see": [
-    ["Look at the bar. The whole bar is 37 × 100. The blue part is 37 × 99.", {"k": "own", "marks": []}],
-    ["The red part is 1 group of 37. 100 groups take away 1 group is 99 groups.", {"k": "own", "marks": [["ring", 446, 38, 56, 102]]}],
-    ["First find the whole bar. 37 × 100 = ?", [{"k": "own", "marks": [["ring", 190, 160, 172, 34]], "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": ["37", ""]}]],
-    ["37 × 100 = 3,700. Each digit moves 2 places to the left.", [{"k": "own", "marks": [["ring", 190, 160, 172, 34]], "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": ["37", "3,700"], "move": [0, 1]}]],
-    ["Now take away the red part, 37. First jump back 30. 3,700 − 30 = ?", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 3650, "hi": 3700, "step": 10, "lab": [3700], "pts": [[3670, "?", "o"]], "jumps": [[3700, 3670, "− 30"]]}]],
-    ["3,700 − 30 = 3,670. Next, jump back 7 more.", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 3650, "hi": 3700, "step": 10, "lab": [3700], "pts": [[3670, "3,670", "o"]], "jumps": [[3700, 3670, "− 30"]]}]],
-    ["So write the number where you land.", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 3650, "hi": 3700, "step": 10, "lab": [3700], "pts": [[3670, "3,670", "o"], [3663, "", "r"]], "jumps": [[3700, 3670, "− 30"], [3670, 3663, "− 7", "b"]]}]]
-   ],
-   "w": [
-    1,
-    3,
-    4,
-    6
-   ],
-   "write": [
-    {"k": "own", "marks": [["ring", 446, 38, 56, 102]]},
-    [{"k": "own", "marks": [["ring", 190, 160, 172, 34]], "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": ["37", "3,700"], "move": [0, 1]}],
-    [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 3650, "hi": 3700, "step": 10, "lab": [3700], "pts": [[3670, "?", "o"]], "jumps": [[3700, 3670, "− 30"]]}],
-    [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 140}, {"k": "open", "stops": ["3,663", "3,670", "3,700"], "at": [0, 16, 60], "jumps": [[2, 1, "− 30"], [1, 0, "− 7"]]}, {"k": "gk", "p": [["eq", "3,700 − 37 = {b:3,663}", 34]]}]
-   ]
-  }
+  "answer": "34 × 99 = 3,366. 1,254 × 17 = 21,318.",
+  "pic": {"first": 1, "make": [["Put out 5 cards. Each card says 20. 5 × 20 = 100.", {"k": "grp", "n": 5, "each": 1, "t": "20", "as": "txt"}], ["Take 1 card away. 4 groups is 1 group less. 100 − 20 = ?", [{"k": "grp", "n": 4, "each": 1, "t": "20", "as": "txt"}, {"k": "eq", "rows": ["100 − 20 = ?"]}]], ["Now put 6 cards. 6 groups is 1 group more. 100 + 20 = ?", [{"k": "grp", "n": 6, "each": 1, "t": "20", "as": "txt"}, {"k": "eq", "rows": ["100 + 20 = ?"]}]]], "see": [["34 × 99: go to 100 groups first. 34 × 100 = ?", {"k": "open", "stops": ["0", "?"], "jumps": [[0, 1, "100 groups of 34"]], "at": [0, 100]}], ["99 groups is 1 group less. Jump back 34.", {"k": "open", "stops": ["0", "?", "3,400"], "jumps": [[0, 2, "100 groups of 34"], [2, 1, "− 34", "b"]], "at": [0, 80, 100]}], ["Now look at 1,254. 16 groups make 20,064. How many groups do we want?", {"k": "bar", "rows": [{"parts": [[78, "16 groups: 20,064", "b"], [22, "?", "w"]]}]}], ["17 groups. It is 1 group more. How much is 1 group?", {"k": "bar", "rows": [{"parts": [[78, "16 groups: 20,064", "b"], [22, "1,254", "g"]]}]}]], "write": [{"k": "open", "stops": ["0", "?", "3,400"], "jumps": [[0, 2, "100 groups of 34"], [2, 1, "− 34", "b"]], "at": [0, 80, 100]}, [{"k": "open", "stops": ["0", "3,366", "3,400"], "jumps": [[0, 2, "100 groups of 34"], [2, 1, "− 34", "b"]], "at": [0, 80, 100]}, {"k": "eq", "rows": ["3,400 − 34 = 3,366"]}], {"k": "open", "stops": ["0", "20,064", "?"], "jumps": [[0, 1, "16 groups of 1,254"], [1, 2, "+ 1,254"]], "at": [0, 78, 100]}, {"k": "col", "op": "+", "rows": ["20,064", "1,254"], "ans": "?", "heads": true}, [{"k": "col", "op": "+", "rows": ["20,064", "1,254"], "ans": "21,318", "heads": true}, {"k": "eq", "rows": ["34 × 99 = 3,366", "1,254 × 17 = 21,318"]}]]}
  },
  "wedo-0": {
   "goal": "We find: 23 × 99.",
@@ -419,9 +366,9 @@
     ["The red part is 1 group of 23. 100 groups take away 1 group is 99 groups.", {"k": "own", "marks": [["ring", 446, 38, 56, 102]]}],
     ["First find the whole bar. 23 × 100 = ?", [{"k": "own", "marks": [["ring", 190, 160, 172, 34]], "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": ["23", ""]}]],
     ["23 × 100 = 2,300. Each digit moves 2 places to the left.", [{"k": "own", "marks": [["ring", 190, 160, 172, 34]], "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": ["23", "2,300"], "move": [0, 1]}]],
-    ["Now take away the red part, 23. First jump back 20. 2,300 − 20 = ?", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 2250, "hi": 2300, "step": 10, "lab": [2300], "pts": [[2280, "?", "o"]], "jumps": [[2300, 2280, "− 20"]]}]],
-    ["2,300 − 20 = 2,280. Next, jump back 3 more.", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 2250, "hi": 2300, "step": 10, "lab": [2300], "pts": [[2280, "2,280", "o"]], "jumps": [[2300, 2280, "− 20"]]}]],
-    ["So write the number where you land.", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 2250, "hi": 2300, "step": 10, "lab": [2300], "pts": [[2280, "2,280", "o"], [2277, "", "r"]], "jumps": [[2300, 2280, "− 20"], [2280, 2277, "− 3", "b"]]}]]
+    ["Now take away the red part, 23. First jump back 3. 2,300 − 3 = ?", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 2250, "hi": 2300, "step": 10, "lab": [2300], "pts": [[2297, "?", "o"]], "jumps": [[2300, 2297, "− 3"]]}]],
+    ["2,300 − 3 = 2,297. Next, jump back 20 more.", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 2250, "hi": 2300, "step": 10, "lab": [2300], "pts": [[2297, "2,297", "o"]], "jumps": [[2300, 2297, "− 3"]]}]],
+    ["So write the number where you land.", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 2250, "hi": 2300, "step": 10, "lab": [2300], "pts": [[2297, "2,297", "o"], [2277, "", "r"]], "jumps": [[2300, 2297, "− 3"], [2297, 2277, "− 20", "b"]]}]]
    ],
    "w": [
     1,
@@ -432,8 +379,8 @@
    "write": [
     {"k": "own", "marks": [["ring", 446, 38, 56, 102]]},
     [{"k": "own", "marks": [["ring", 190, 160, 172, 34]], "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": ["23", "2,300"], "move": [0, 1]}],
-    [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 2250, "hi": 2300, "step": 10, "lab": [2300], "pts": [[2280, "?", "o"]], "jumps": [[2300, 2280, "− 20"]]}],
-    [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 140}, {"k": "open", "stops": ["2,277", "2,280", "2,300"], "at": [0, 16, 60], "jumps": [[2, 1, "− 20"], [1, 0, "− 3"]]}, {"k": "gk", "p": [["eq", "2,300 − 23 = {b:2,277}", 34]]}]
+    [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 2250, "hi": 2300, "step": 10, "lab": [2300], "pts": [[2297, "?", "o"]], "jumps": [[2300, 2297, "− 3"]]}],
+    [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 140}, {"k": "open", "stops": ["2,277", "2,297", "2,300"], "at": [0, 44, 60], "jumps": [[2, 1, "− 3"], [1, 0, "− 20"]]}, {"k": "gk", "p": [["eq", "2,300 − 23 = {b:2,277}", 34]]}]
    ]
   }
  },
@@ -466,9 +413,9 @@
     ["The red part is 1 group of 41. 100 groups take away 1 group is 99 groups.", {"k": "own", "marks": [["ring", 446, 38, 56, 102]]}],
     ["First find the whole bar. 41 × 100 = ?", [{"k": "own", "marks": [["ring", 190, 160, 172, 34]], "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": ["41", ""]}]],
     ["41 × 100 = 4,100. Each digit moves 2 places to the left.", [{"k": "own", "marks": [["ring", 190, 160, 172, 34]], "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": ["41", "4,100"], "move": [0, 1]}]],
-    ["Now take away the red part, 41. First jump back 40. 4,100 − 40 = ?", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 4050, "hi": 4100, "step": 10, "lab": [4100], "pts": [[4060, "?", "o"]], "jumps": [[4100, 4060, "− 40"]]}]],
-    ["4,100 − 40 = 4,060. Next, jump back 1 more.", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 4050, "hi": 4100, "step": 10, "lab": [4100], "pts": [[4060, "4,060", "o"]], "jumps": [[4100, 4060, "− 40"]]}]],
-    ["So write the number where you land.", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 4050, "hi": 4100, "step": 10, "lab": [4100], "pts": [[4060, "4,060", "o"], [4059, "", "r"]], "jumps": [[4100, 4060, "− 40"], [4060, 4059, "− 1", "b"]]}]]
+    ["Now take away the red part, 41. First jump back 1. 4,100 − 1 = ?", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 4050, "hi": 4100, "step": 10, "lab": [4100], "pts": [[4099, "?", "o"]], "jumps": [[4100, 4099, "− 1"]]}]],
+    ["4,100 − 1 = 4,099. Next, jump back 40 more.", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 4050, "hi": 4100, "step": 10, "lab": [4100], "pts": [[4099, "4,099", "o"]], "jumps": [[4100, 4099, "− 1"]]}]],
+    ["So write the number where you land.", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 4050, "hi": 4100, "step": 10, "lab": [4100], "pts": [[4099, "4,099", "o"], [4059, "", "r"]], "jumps": [[4100, 4099, "− 1"], [4099, 4059, "− 40", "b"]]}]]
    ],
    "w": [
     1,
@@ -479,8 +426,8 @@
    "write": [
     {"k": "own", "marks": [["ring", 446, 38, 56, 102]]},
     [{"k": "own", "marks": [["ring", 190, 160, 172, 34]], "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": ["41", "4,100"], "move": [0, 1]}],
-    [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 4050, "hi": 4100, "step": 10, "lab": [4100], "pts": [[4060, "?", "o"]], "jumps": [[4100, 4060, "− 40"]]}],
-    [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 140}, {"k": "open", "stops": ["4,059", "4,060", "4,100"], "at": [0, 16, 60], "jumps": [[2, 1, "− 40"], [1, 0, "− 1"]]}, {"k": "gk", "p": [["eq", "4,100 − 41 = {b:4,059}", 34]]}]
+    [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 4050, "hi": 4100, "step": 10, "lab": [4100], "pts": [[4099, "?", "o"]], "jumps": [[4100, 4099, "− 1"]]}],
+    [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 140}, {"k": "open", "stops": ["4,059", "4,099", "4,100"], "at": [0, 44, 60], "jumps": [[2, 1, "− 1"], [1, 0, "− 40"]]}, {"k": "gk", "p": [["eq", "4,100 − 41 = {b:4,059}", 34]]}]
    ]
   }
  },
@@ -513,9 +460,9 @@
     ["The red part is 1 group of 32. 100 groups take away 1 group is 99 groups.", {"k": "own", "marks": [["ring", 446, 38, 56, 102]]}],
     ["First find the whole bar. 32 × 100 = ?", [{"k": "own", "marks": [["ring", 190, 160, 172, 34]], "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": ["32", ""]}]],
     ["32 × 100 = 3,200. Each digit moves 2 places to the left.", [{"k": "own", "marks": [["ring", 190, 160, 172, 34]], "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": ["32", "3,200"], "move": [0, 1]}]],
-    ["Now take away the red part, 32. First jump back 30. 3,200 − 30 = ?", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 3150, "hi": 3200, "step": 10, "lab": [3200], "pts": [[3170, "?", "o"]], "jumps": [[3200, 3170, "− 30"]]}]],
-    ["3,200 − 30 = 3,170. Next, jump back 2 more.", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 3150, "hi": 3200, "step": 10, "lab": [3200], "pts": [[3170, "3,170", "o"]], "jumps": [[3200, 3170, "− 30"]]}]],
-    ["So jump back 2 more. Find where you land. Circle a, b, c or d.", [{"k": "line", "lo": 3150, "hi": 3200, "step": 10, "lab": [3200], "pts": [[3170, "3,170", "o"], [3168, "", "r"]], "jumps": [[3200, 3170, "− 30"], [3170, 3168, "− 2", "b"]]}, {"k": "cards", "items": ["a) 3,199", "b) 3,168", "c) 3,232", "d) 3,100"]}]]
+    ["Now take away the red part, 32. First jump back 2. 3,200 − 2 = ?", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 3150, "hi": 3200, "step": 10, "lab": [3200], "pts": [[3198, "?", "o"]], "jumps": [[3200, 3198, "− 2"]]}]],
+    ["3,200 − 2 = 3,198. Next, jump back 30 more.", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 3150, "hi": 3200, "step": 10, "lab": [3200], "pts": [[3198, "3,198", "o"]], "jumps": [[3200, 3198, "− 2"]]}]],
+    ["So jump back 30 more. Find where you land. Circle a, b, c or d.", [{"k": "line", "lo": 3150, "hi": 3200, "step": 10, "lab": [3200], "pts": [[3198, "3,198", "o"], [3168, "", "r"]], "jumps": [[3200, 3198, "− 2"], [3198, 3168, "− 30", "b"]]}, {"k": "cards", "items": ["a) 3,199", "b) 3,168", "c) 3,232", "d) 3,100"]}]]
    ],
    "w": [
     1,
@@ -546,22 +493,22 @@
     ["Take place value counters. Build 43: 4 tens and 3 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 4, "O": 3}]}],
     ["Now make 100 groups of 43. 100 groups of 1 ten is 1 thousand. 100 groups of 1 one is 1 hundred. What do you need?", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 4, "O": 3}], "hl": ["Th", "H"]}],
     ["You need 4 thousands and 3 hundreds. This is 43 × 100.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 3}]}],
-    ["101 groups is 1 group more. Put in 4 tens. Now you put in 3 ones. Count all the counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 3, "T": 4}], "add": {"T": 4}}]
+    ["101 groups is 1 group more. Put in 3 ones. Now you put in 4 tens. Count all the counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 3, "T": 4}], "add": {"T": 4}}]
    ],
    "see": [
     ["Look at the bar. The blue part is 43 × 100. The whole bar is 43 × 101.", {"k": "own", "marks": []}],
     ["The green part is 1 group of 43. 100 groups and 1 more group is 101 groups.", {"k": "own", "marks": [["ring", 446, 38, 56, 102]]}],
     ["First find the blue part. 43 × 100 = ?", [{"k": "own", "marks": [["ring", 150, 64, 210, 50]], "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": ["43", ""]}]],
     ["43 × 100 = 4,300. Each digit moves 2 places to the left.", [{"k": "own", "marks": [["ring", 150, 64, 210, 50]], "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": ["43", "4,300"], "move": [0, 1]}]],
-    ["Now add the green part, 43. First jump 40. 4,300 + 40 = ?", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 4300, "hi": 4350, "step": 10, "lab": [4300], "pts": [[4340, "?", "o"]], "jumps": [[4300, 4340, "+ 40"]]}]],
-    ["4,300 + 40 = 4,340. Next, jump 3 more.", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 4300, "hi": 4350, "step": 10, "lab": [4300], "pts": [[4340, "4,340", "o"]], "jumps": [[4300, 4340, "+ 40"]]}]],
-    ["So write the number where you land.", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 4300, "hi": 4350, "step": 10, "lab": [4300], "pts": [[4340, "4,340", "o"], [4343, "", "r"]], "jumps": [[4300, 4340, "+ 40"], [4340, 4343, "+ 3", "b"]]}]]
+    ["Now add the green part, 43. First jump 3. 4,300 + 3 = ?", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 4300, "hi": 4350, "step": 10, "lab": [4300], "pts": [[4303, "?", "o"]], "jumps": [[4300, 4303, "+ 3"]]}]],
+    ["4,300 + 3 = 4,303. Next, jump 40 more.", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 4300, "hi": 4350, "step": 10, "lab": [4300], "pts": [[4303, "4,303", "o"]], "jumps": [[4300, 4303, "+ 3"]]}]],
+    ["So write the number where you land.", [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 4300, "hi": 4350, "step": 10, "lab": [4300], "pts": [[4303, "4,303", "o"], [4343, "", "r"]], "jumps": [[4300, 4303, "+ 3"], [4303, 4343, "+ 40", "b"]]}]]
    ],
    "write": [
     {"k": "own", "marks": [["ring", 446, 38, 56, 102]]},
     [{"k": "own", "marks": [["ring", 150, 64, 210, 50]], "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": ["43", "4,300"], "move": [0, 1]}],
-    [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 4300, "hi": 4350, "step": 10, "lab": [4300], "pts": [[4340, "?", "o"]], "jumps": [[4300, 4340, "+ 40"]]}],
-    [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 140}, {"k": "open", "stops": ["4,300", "4,340", "4,343"], "at": [0, 44, 60], "jumps": [[0, 1, "+ 40"], [1, 2, "+ 3"]]}, {"k": "gk", "p": [["eq", "4,300 + 43 = {b:4,343}", 34]]}]
+    [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 150}, {"k": "line", "lo": 4300, "hi": 4350, "step": 10, "lab": [4300], "pts": [[4303, "?", "o"]], "jumps": [[4300, 4303, "+ 3"]]}],
+    [{"k": "own", "marks": [["ring", 446, 38, 56, 102]], "h": 140}, {"k": "open", "stops": ["4,300", "4,303", "4,343"], "at": [0, 16, 60], "jumps": [[0, 1, "+ 3"], [1, 2, "+ 40"]]}, {"k": "gk", "p": [["eq", "4,300 + 43 = {b:4,343}", 34]]}]
    ]
   }
  },
@@ -662,30 +609,32 @@
     ["Look at the bar. Each box is 26. The blue boxes are 15 groups of 26.", {"k": "own", "marks": [["path", "M10,64 V70 H335 V64", "b"], ["t", 172, 86, "15 groups of 26 = 390", "b", 22]], "crop": [0, 0, 436, 112]}],
     ["The orange box is 1 more group of 26. How many groups are in the whole bar?", {"k": "own", "marks": [["ring", 334, 3, 97, 56], ["path", "M10,64 V70 H426 V64", "r"], ["t", 218, 86, "? groups of 26", "r", 22]], "crop": [0, 0, 436, 112]}],
     ["15 + 1 = 16 groups. The whole bar is 26 × 16.", {"k": "own", "marks": [["ring", 334, 3, 97, 56], ["path", "M10,64 V70 H426 V64", "r"], ["t", 218, 86, "26 × 16", "r", 22]], "crop": [0, 0, 436, 112]}],
-    ["Start at 390. Add 26. First jump 20. 390 + 20 = ?", [{"k": "own", "marks": [["ring", 334, 3, 97, 56]], "crop": [0, 0, 436, 112], "h": 130}, {"k": "line", "lo": 390, "hi": 420, "step": 5, "lab": [390], "pts": [[410, "?", "o"]], "jumps": [[390, 410, "+ 20"]]}]],
-    ["390 + 20 = 410. Next, jump 6 more.", [{"k": "own", "marks": [["ring", 334, 3, 97, 56]], "crop": [0, 0, 436, 112], "h": 130}, {"k": "line", "lo": 390, "hi": 420, "step": 5, "lab": [390], "pts": [[410, "410", "o"]], "jumps": [[390, 410, "+ 20"]]}]],
-    ["So write 26 in the first box. Then write the number where you land.", [{"k": "own", "marks": [["ring", 334, 3, 97, 56]], "crop": [0, 0, 436, 112], "h": 130}, {"k": "line", "lo": 390, "hi": 420, "step": 5, "lab": [390], "pts": [[410, "410", "o"], [416, "?", "r"]], "jumps": [[390, 410, "+ 20"], [410, 416, "+ 6"]]}]]
+    ["Start at 390. Add 26. First jump 6. 390 + 6 = ?", [{"k": "own", "marks": [["ring", 334, 3, 97, 56]], "crop": [0, 0, 436, 112], "h": 130}, {"k": "line", "lo": 390, "hi": 420, "step": 5, "lab": [390], "pts": [[396, "?", "o"]], "jumps": [[390, 396, "+ 6"]]}]],
+    ["390 + 6 = 396. Next, jump 20 more.", [{"k": "own", "marks": [["ring", 334, 3, 97, 56]], "crop": [0, 0, 436, 112], "h": 130}, {"k": "line", "lo": 390, "hi": 420, "step": 5, "lab": [390], "pts": [[396, "396", "o"]], "jumps": [[390, 396, "+ 6"]]}]],
+    ["So write 26 in the first box. Then write the number where you land.", [{"k": "own", "marks": [["ring", 334, 3, 97, 56]], "crop": [0, 0, 436, 112], "h": 130}, {"k": "line", "lo": 390, "hi": 420, "step": 5, "lab": [390], "pts": [[396, "396", "o"], [416, "?", "r"]], "jumps": [[390, 396, "+ 6"], [396, 416, "+ 20"]]}]]
    ]
   },
   "fill": ["416"]
  },
  "exit-0": {
-  "boxes": ["5,100", "5,100", "51", "5,049"],
-  "goal": "We find: 51 × 99 in a quick way.",
+  "boxes": [
+   "5,148"
+  ],
+  "goal": "We find: the cost of 99 tickets.",
   "steps": [
-   "99 is 1 less than 100. Use 100 groups first.",
-   "100 groups of 51: 51 × 100 = 5,100.",
-   "That is 1 group of 51 too many. Take away 51.",
-   "So 51 × 99 = 5,100 − 51 = 5,049."
+   "99 tickets, QR 52 each. The groups are equal: multiply.",
+   "99 is close to 100. 100 tickets: 52 × 100 = 5,200.",
+   "That is 1 ticket too many. Take away 52.",
+   "So 5,200 − 52 = 5,148. 99 tickets cost QR 5,148."
   ],
-  "why": "99 groups is 1 group less than 100 groups.",
+  "why": "99 tickets is 1 ticket less than 100 tickets.",
   "say": [
-   "51 × 100 = 5,100.",
-   "Take away 1 group of 51.",
-   "5,100 − 51 = 5,049."
+   "100 tickets is quick to find.",
+   "Take away 1 ticket.",
+   "5,200 − 52 = 5,148."
   ],
-  "answer": "51 × 100 = 5,100. 51 × 99 = 5,100 − 51 = 5,049.",
-  "keep": [{"k": "eq", "rows": ["99 = 100 − 1", "51 × 99 = 51 × 100 − 51 × 1"], "size": 30}, {"k": "open", "stops": ["0", "", "5,100"], "jumps": [[0, 2, "100 groups of 51"]], "at": [0, 80, 100]}, {"k": "open", "stops": ["0", "?", "5,100"], "jumps": [[0, 2, "100 groups of 51"], [2, 1, "− 51", "b"]], "at": [0, 80, 100]}, [{"k": "open", "stops": ["0", "5,049", "5,100"], "jumps": [[0, 2, "100 groups of 51"], [2, 1, "− 51", "b"]], "at": [0, 80, 100], "h": 210}, {"k": "eq", "rows": ["51 × 99 = 5,100 − 51 = 5,049"], "size": 32}]]
+  "answer": "52 × 100 = 5,200. 5,200 − 52 = 5,148. 99 tickets cost QR 5,148.",
+  "keep": [{"k": "eq", "rows": ["99 tickets × QR 52 = ?"], "size": 34}, {"k": "open", "stops": ["0", "", "5,200"], "jumps": [[0, 2, "100 tickets"]], "at": [0, 80, 100]}, {"k": "open", "stops": ["0", "?", "5,200"], "jumps": [[0, 2, "100 tickets"], [2, 1, "− 52", "b"]], "at": [0, 80, 100]}, [{"k": "open", "stops": ["0", "5,148", "5,200"], "jumps": [[0, 2, "100 tickets"], [2, 1, "− 52", "b"]], "at": [0, 80, 100], "h": 210}, {"k": "eq", "rows": ["5,200 − 52 = 5,148"], "size": 32}]]
  },
  "exit-1": {
   "goal": "We find: 1,462 × 28, using 1,462 × 27 = 39,474.",
@@ -725,23 +674,39 @@
   ]
  },
  "youdo-9": {
-  "goal": "We find: how much all the children raise.",
+  "goal": "We find: 21 × 999.",
   "steps": [
-   "14 children: 14 × 65 = 910.",
-   "6 children: 6 × 70 = 420.",
-   "Add the two amounts.",
-   "So 910 + 420 = 1,330. They raise QR 1,330."
+   "Use an easy number: 21 × 1,000 = 21,000.",
+   "999 is 1 less than 1,000.",
+   "21 groups have 1 too many each. Take away 21.",
+   "So 21,000 − 21 = 20,979. 21 × 999 = 20,979."
   ],
-  "why": "Each group of children has equal amounts. Multiply each group, then add.",
+  "why": "999 is 1 less than 1,000. We counted 1 extra group of 21.",
   "say": [
-   "14 groups of 65.",
-   "6 groups of 70.",
-   "Then add the two totals."
+   "21 groups of 1,000.",
+   "That is 21 too many.",
+   "Take away 21."
   ],
-  "answer": "They raise QR 1,330 altogether.",
-  "pic": {"fp": "12yqcyf", "make": [["Make QR 65 for 1 child: 50 + 10 + 5.", {"k": "money", "items": ["QR 50", "QR 10", "QR 5"]}], ["Make 14 piles of QR 65. 10 piles are 650. 4 piles are 260. Altogether 910.", {"k": "grp", "n": 14, "each": 1, "as": "txt", "t": "QR 65"}], ["Make 6 piles of QR 70. Count in 70s to 420.", {"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "QR 70"}], ["Push the two amounts together. How much is there?", {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": ["QR 910", "QR 420"], "names": ["14 children", "6 children"]}]], "see": [["Read the story two times. Circle all 4 numbers.", {"k": "story", "nums": ["14 children", "QR 65", "6 children", "QR 70"], "q": "How much do they raise altogether?"}], ["Draw 14 parts of 65. Draw 6 parts of 70.", {"k": "bar", "rows": [{"lab": "14 children", "n": [14, 65, "65", "o"]}, {"lab": "6 children", "n": [6, 70, "", "g"], "under": [[0, 5, "6 parts of 70"]]}]}], ["Find 14 × 65. Cut it up: 600 + 50 + 240 + 20 = 910.", {"k": "area", "w": [60, 5], "h": [10, 4], "cells": [["600", "50"], ["240", "20"]]}], ["Find 6 × 70 = 420. Write both totals.", {"k": "bar", "rows": [{"lab": "14 children", "n": [14, 65, "65", "o"], "under": [[0, 13, "910"]]}, {"lab": "6 children", "n": [6, 70, "", "g"], "under": [[0, 5, "420"]]}]}], ["So put the two totals in one bar. Add to find the money altogether.", {"k": "bar", "rows": [{"top": "?", "parts": [[910, "910", "o"], [420, "420", "g"]]}]}]]},
+  "answer": "21 × 999 = 21,000 − 21 = 20,979.",
+  "pic": {"fp": "mxr81g", "make": [["Put digit cards 2 and 1 in the chart. Multiply by 1,000: each digit moves 3 places to the left.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["21", "21,000"], "move": [0, 1]}], ["999 is 1 less than 1,000. We made 21 groups of 1,000. Each group has 1 too many.", {"k": "grp", "n": 21, "each": 1, "as": "txt", "t": "999 + 1"}], ["We must take 21 away. Exchange 1 thousand for 9 hundreds, 9 tens and 10 ones.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 2, "H": 9, "T": 9, "O": 10}]}], ["Take away 2 tens and 1 one. Read the number that is left.", {"+": 1, "gone": {"T": 2, "O": 1}}]], "see": [["Draw 21 rows of 1,000. 21 × 1,000 = 21,000.", {"k": "area", "w": [1000], "h": [21], "cells": [["21,000"]]}], ["We want only 999 in each row. Cut off a strip that is 1 wide.", {"k": "area", "w": [999, 1], "h": [21], "cells": [["21 × 999", "21 × 1"]]}], ["The strip has 21 rows of 1. That is 21 too many.", {"k": "area", "w": [999, 1], "h": [21], "cells": [["?", "21"]], "hi": [[0, 1]]}], ["So jump back 21 from 21,000 and write where you land.", {"k": "line", "lo": 20970, "hi": 21000, "step": 1, "lab": [20970, 21000], "ask": [20979], "jumps": [[21000, 20979, "− 21"]]}]]},
   "fill": [
-   "1,330"
+   "20,979"
   ]
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a factor pair: 24 = 4 × 6.",
+   "125 × 4 = 500.",
+   "500 × 6 = 3,000.",
+   "So 125 × 24 = 3,000. There are other ways too."
+  ],
+  "why": "× 4 and then × 6 is the same as × 24.",
+  "say": [
+   "Break 24 into 2 factors.",
+   "125 × 4 × 6 = 3,000"
+  ],
+  "answer": "125 × 4 × 6 = 3,000 · 125 × 8 × 3 = 3,000. Also 2 × 12. Both ways must give the same answer.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["125 × 4 × 6 = ?"]}]], "write": [{"k": "eq", "rows": ["125 × 4 × 6 = ?"]}, {"k": "eq", "rows": ["125 × 4 × 6 = ?"]}, {"k": "eq", "rows": ["125 × 4 × 6 = 3,000"]}, {"k": "eq", "rows": ["125 × 4 × 6 = 3,000", "125 × 8 × 3 = 3,000"]}]}
  }
 }

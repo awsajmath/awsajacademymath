@@ -1,0 +1,88 @@
+{
+ "id": "K_Recognise_notes",
+ "module": "k_recognise_notes",
+ "gap": "The Exit asks if 1 note or 3 notes are worth more. The I Do only compares 1 note with 1 note.",
+ "new": {
+  "ido-1": {
+   "show": {
+    "v": [],
+    "pick": [
+     1
+    ]
+   },
+   "item": "dict(prompt=\"Which is worth more? Circle A or B.\", svg=lab([[1, 1, 1, 1], [5]], [\"A\", \"B\"]), work=AN(frs(\"A: QR {B}\", \"B: QR {B}\"), \"4\", \"5\") + choices([\"A\", \"B\"]), a=\"A is 4 riyals. B is 5 riyals. B is worth more.\", notes=\"Count A: 1, 2, 3, 4 riyals. Read B: 5 riyals. 5 is greater than 4. More notes does not mean more money.\")",
+   "g": {
+    "intro": "In this problem we compare 4 notes and 1 note.",
+    "teach": "Read the number on each note. 4 QR 1 notes are 4 riyals. 1 QR 5 note is 5 riyals. 5 is more.",
+    "how": [
+     "A: count the QR 1 notes: 1, 2, 3, 4. Write 4.",
+     "B: read the number: 5. Write 5.",
+     "5 is greater than 4. Circle B."
+    ],
+    "say": "*Value* is the number, / not how many notes. | A is [4] riyals. / B is [5] riyals. | [B] is worth more.",
+    "tier": "Start with 1 QR 1 note and 1 QR 5 note. Which is worth more? Then use 4 QR 1 notes.",
+    "watch": "Circling A. Response: “A has more notes. Count the riyals: 4. B is 5.”",
+    "concrete": [
+     "Put 1 cube on each play QR 1 note. Put 5 cubes on the QR 5 note.",
+     "Build a tower for A and a tower for B.",
+     "Compare the towers: 4 and 5."
+    ],
+    "visual": [
+     "Point to each QR 1 note. Count 1, 2, 3, 4.",
+     "Point to the 5 on the QR 5 note.",
+     "Write 4 and 5. Circle the greater number."
+    ],
+    "words": "I do not count how many notes. I count how many riyals.",
+    "best": [
+     {
+      "k": "coins",
+      "bills": [
+       1,
+       1,
+       1,
+       1,
+       5
+      ],
+      "grade": "K"
+     },
+     {
+      "k": "cube",
+      "towers": [
+       4,
+       5
+      ]
+     },
+     {
+      "k": "compare",
+      "a": 4,
+      "b": 5,
+      "towers": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "I count the riyals, not the notes.",
+    "ask": "How many riyals is A? How many is B?",
+    "right": "A is 4. B is 5. B is worth more.",
+    "mistake": "Circles A: A has more notes."
+   },
+   "steps": {
+    "goal": "We decide: which is worth more, A or B?",
+    "steps": [
+     "A has 4 QR 1 notes. Count: 1, 2, 3, 4. A is 4 riyals.",
+     "B is 1 note. It says 5. B is 5 riyals.",
+     "5 is greater than 4.",
+     "So B is worth more. Circle B."
+    ],
+    "why": "4 notes can be worth less than 1 note. Count the riyals.",
+    "say": [
+     "A is 4 riyals.",
+     "B is 5 riyals.",
+     "B is worth more."
+    ],
+    "answer": "B is worth more. A is 4 riyals and B is 5 riyals."
+   },
+   "materials": "4 play QR 1 notes, 1 play QR 5 note, 9 cubes"
+  }
+ }
+}

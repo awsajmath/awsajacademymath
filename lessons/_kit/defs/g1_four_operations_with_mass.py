@@ -141,7 +141,7 @@ attach(L, {
         N("In this problem we compare masses.", "24 g is more than 12 g, so it is heavier.", ["Compare 24 and 12.", "Circle 24 g."], "Frame: “___ is heavier.”",
           "Number line: 24 is further along.", "Circling 12 g. Response: “Which number is bigger?”",
           tools=[{"k": "numberline", "from": 0, "to": 30, "step": 2, "marks": [12, 24]}]),
-        N("In this problem we add.", "24 + 12: 2 tens and 1 ten is 3 tens, 4 and 2 is 6: 36.", ["Add the tens.", "Add the ones.", "36."],
+        N("In this problem we add.", "24 + 12: 2 tens and 1 ten is 3 tens, 4 and 2 is 6: 36.", ["Add the ones.", "Add the tens.", "36."],
           "Frame: “24 + 12 = ___.”", "Base ten rods and cubes.", "Writing 312. Response: “Tens with tens, ones with ones.”", tools=[COL("+", 24, 12)]),
     ],
     "ido": [

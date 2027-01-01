@@ -1,7 +1,7 @@
 """Mastery Practice for Pre-K, group ps (shapes, patterns, position, maps): drawings and problem makers. No lessons here.
 The child circles, colors, joins with a line or draws; the teacher reads the words. Plain pictures are black on white."""
 import math
-from pa_count import pk, ty
+from pa_count import pk, ty, new
 from qg_kit import *
 from qg_count import IC, ic, C_, P_, E_
 from qc_solid import solid, MESH

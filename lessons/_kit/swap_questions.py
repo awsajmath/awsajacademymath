@@ -45,6 +45,7 @@ def scaled(c, fit):
     if t != 1:
         small = lambda m: re.sub(r'var\(--bh\)', f'(var(--bh) * {t:g})', re.sub(r'([\d.]+)mm', lambda n: f'{float(n.group(1)) * t:.2f}mm', m.group(0)))
         c = re.sub(r'<p class="ans\b.*?</p>', small, c, flags=re.S)
+        c = re.sub(r'(--csq:|6\.4 \* )([\d.]+)mm', lambda n: f'{n.group(1)}{float(n.group(2)) * t:g}mm', c)      # the squared paper of the question
         c = re.sub(r'(<span class="ch[^"]*")>', rf'\1 style="font-size:calc(20pt * var(--fs) * var(--k) * {t:g})">', c)
     return c
 
@@ -64,7 +65,7 @@ def cell(old, new, fit, g, gap=0):
     chip = re.search(r'(<span class="ccss[^"]*"[^>]*>)([^<]*)', new)
     if chip:
         codes = re.sub(r'^Review · ', '', chip.group(2))
-        if max(grade(x) for x in codes.split(' · ')) >= g: new = new[:chip.start(2)] + codes + new[chip.end(2):]
+        if max(grade(x) for x in codes.split(' · ')) >= g and f'>Review · {codes}<' not in old: new = new[:chip.start(2)] + codes + new[chip.end(2):]
     return new
 
 
@@ -85,8 +86,9 @@ def item(it, p, slug):
     for k, v in Q.items():
         if k not in KEEP and k not in ('source_lesson', 'image', 'review', 'ccss_label', 'help', 'read_aloud'): it[k] = v
     line = say(Q, old.get('read_aloud')); it['help'] = it['read_aloud'] = line
-    if 'ccss_label' in old: it['ccss_label'] = ' · '.join(Q['ccss'])
-    if 'review' in old: it['review'] = False
+    rev = bool(old.get('review')) and old.get('ccss') == Q['ccss']         # still a review question: the same standard, new numbers
+    if 'ccss_label' in old: it['ccss_label'] = ('Review · ' if rev else '') + ' · '.join(Q['ccss'])
+    if 'review' in old: it['review'] = rev
     L = {k: Q['source_lesson'].get(k) for k in old['source_lesson'] if k in Q['source_lesson'] or k == 'slug'}
     if 'slug' in old['source_lesson']: L['slug'] = Q['source_lesson']['url'].strip('/').split('/')[-1]
     L['week'] = old['source_lesson'].get('week') if same else p.get('week') or ''
@@ -158,7 +160,7 @@ def row(h, num, it, old, p):
 
 def swap_form(g, h, its, places, slug, tg):
     """swap the questions of one form: (student page, key page, [item ids swapped])."""
-    from fix_test_keys import cells, sig, number
+    from fix_test_keys import cells, sig, number, FILLED
     done = []
     cg, ch = cells(g), cells(h)
     again = {(sig(p['Q']['student']), str(p['n'])): p for p in places.values() if p.get('refit')}
@@ -168,7 +170,8 @@ def swap_form(g, h, its, places, slug, tg):
         if r:                                                          # already swapped, its size corrected since
             gr = grade(its[n].get('grade') or tg)
             g = g[:a] + cell(c, r['Q']['student'], r['fit'], gr, r.get('gap')) + g[z:]
-            h = h[:ka] + cell(h[ka:kz], r['Q']['key'], r['kfit'], gr, r.get('kgap')) + h[kz:]
+            k = h[ka:kz]; bare = FILLED.sub('', k); k2 = cell(bare, r['Q']['key'], r['kfit'], gr, r.get('kgap'))
+            h = h[:ka] + (k if k2 == bare else k2) + h[kz:]            # (the answers key_fill wrote in the picture's boxes stay)
             continue
         if not p or n >= len(its) or str(p.get('at') or number(c)) != str(number(c)): continue
         num = number(c); old = item(its[n], p, slug); gr = grade(its[n].get('grade') or tg)

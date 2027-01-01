@@ -1,0 +1,80 @@
+{
+ "id": "G2_Equivalent_masses_kilograms_and_grams",
+ "module": "g2_equivalent_masses_kilograms_and_grams",
+ "gap": "The Exit asks for the missing grams to make 1 kg. The I Do problems only find a total or compare.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Complete.\", svg=bar1000([700, None], whole=\"1 kg = 1,000 g\"), work=AN(fr(\"700 g + {B} g = 1 kg\"), \"300\"), a=\"300\", notes=\"THINK ALOUD: The whole is 1 kg. That is 1,000 g. One part is 700 g. Count on in 100s: 800, 900, 1,000. That is 300 g.\")",
+   "g": {
+    "intro": "In this problem we find the grams that are missing from 1 kg.",
+    "teach": "1 kg is 1,000 g. The 2 parts must make 1,000 g.",
+    "how": [
+     "1 kg = 1,000 g.",
+     "Start at 700. Count on in 100s: 800, 900, 1,000.",
+     "3 hundreds is 300. Write 300."
+    ],
+    "say": "The whole is / *1,000 g*. | 800, 900, [1,000]. / 700 g + [300] g / = 1 kg.",
+    "tier": "Smaller: 7 + ? = 10 first. Then 700 + ? = 1,000.",
+    "watch": "Writing 400. Response: “Start at 700. Count on: 800 is 1 hundred.”",
+    "concrete": [
+     "Put 700 g of weights on a scale.",
+     "Add 100 g weights until it shows 1,000 g.",
+     "Count the weights you added: 3. That is 300 g."
+    ],
+    "visual": [
+     "Point to the whole bar: 1,000 g.",
+     "Point to the 700 part. Point to the ? part.",
+     "Count on in 100s from 700 to 1,000."
+    ],
+    "words": "1 kg is 1,000 g. How many more from 700?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 1000,
+      "parts": [
+       700,
+       "?"
+      ],
+      "unit": "g"
+     },
+     {
+      "k": "numberline",
+      "from": 700,
+      "to": 1000,
+      "step": 100
+     },
+     {
+      "k": "base10",
+      "a": 1000,
+      "b": 700,
+      "op": "-"
+     }
+    ]
+   },
+   "g3": {
+    "say": "1 kg is 1,000 g, so I count on from 700 to 1,000.",
+    "ask": "How many more grams make 1 kg?",
+    "right": "300 g",
+    "mistake": "Writes 400: counts 700 as the first hundred."
+   },
+   "steps": {
+    "goal": "We find: 700 g + ? g = 1 kg.",
+    "steps": [
+     "1 kg = 1,000 g. That is the whole.",
+     "One part is 700 g. The other part is missing.",
+     "Count on in 100s from 700: 800, 900, 1,000. That is 3 hundreds.",
+     "So 700 g + 300 g = 1 kg."
+    ],
+    "why": "7 hundreds and 3 hundreds make 10 hundreds. 10 hundreds is 1,000.",
+    "say": [
+     "The whole is 1,000 g.",
+     "Count on from 700.",
+     "The missing part is 300 g."
+    ],
+    "answer": "700 g + 300 g = 1 kg."
+   },
+   "materials": "1 kitchen scale, ten 100 g weights"
+  }
+ }
+}

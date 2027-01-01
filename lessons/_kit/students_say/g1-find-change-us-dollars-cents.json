@@ -1,7 +1,7 @@
 {
  "slug": "g1-find-change-us-dollars-cents",
  "scripts": {
-  "ecb6a721ec": "Take 2 / to *make 10*. / 5 is 2 and 3. | 12 − 2 = 10. / 10 − 3 = [7].",
+  "ecb6a721ec": "Take 2 / to *make 10*. / 5 is 2 and 3. | 12 − 2 = 10. / 10 − 3 = [7]. / 12 − 5 = [7].",
   "b85c0636fe": "Long hand on 6 / means *half past*. | It is half past [4].",
   "2d44ffad3f": "I count / in *10s*. | 30, 40, 50, / [60], [70].",
   "c395a8cd04": "*Half* means / 2 equal parts. | [7] and [7] make 14. / Half of 14 is [7].",
@@ -47,6 +47,12 @@
   "e72ab21ccf": "I *count on* / from 56 to 100. | 56 to 60 is [4]. / 60 to 100 is [40]. / The change is [44] dh.",
   "6f3cc91db4": "I *count on* / from 65 to 100. | 65 to 70 is [5]. / 70 to 100 is [30]. / The change is [35] dh.",
   "a8d607e637": "15 and [85] / *make 100*. | The change is [85] dh. / It is [false].",
-  "8d67ce15ed": "QR 1 is 100 dh. / 80 and [20] *make 100*. | 100 − 80 = [20] / The change is [20] dh."
+  "8d67ce15ed": "QR 1 is 100 dh. / 80 and [20] *make 100*. | 100 − 80 = [20] / The change is [20] dh.",
+  "4bb35bdb01": "30 and [70] / *make 100*. | 100 − 30 = [70]. / The change is [70] dh.",
+  "5481de3320": "Pick a price. / Count on to 100. | 100 dh − [30] dh / = [70] dh",
+  "6ec7ee9f1c": "First find how much you spend. | Prices: [35] dh and [25] dh",
+  "a184781173": "I *count on* from the price. | 28 to 30 is 2. / 30 to 100 is 70. / The change is [72] dh. | 7 to 10 is 3. / The change is [QR 3].",
+  "5c79303f25": "I *count on* / from 45 to 100. | 45 to 50 is [5]. / 50 to 100 is [50]. / The change is [55] dh.",
+  "57e1fff69c": "I *count on* from the price. | 54 to 60 is 6. / 60 to 100 is 40. / The change is [46] dh. | 3 to 10 is 7. / The change is [QR 7]."
  }
 }

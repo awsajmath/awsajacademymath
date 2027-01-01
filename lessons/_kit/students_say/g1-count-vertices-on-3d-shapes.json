@@ -4,7 +4,7 @@
   "10541c88cd": "7 and 3 make [10]. | 7 + 3 = [10].",
   "619523b6f4": "I count each side *once*. | A hexagon has [6] sides.",
   "e959cc663a": "A rod is *1 ten*. / A cube is *1 one*. | [5] tens / and [2] ones / is [52].",
-  "8e87be732b": "Add *tens* like ones. / 3 + 2 = [5]. | 3 tens + 2 tens / = [5] tens / = [50].",
+  "8e87be732b": "Add *tens* like ones. / 3 + 2 = [5]. | 3 tens + 2 tens / = [5] tens / = [50]. / 30 + 20 = [50].",
   "7ec0511b81": "A *face* is / a flat side. / I turn the cube. | A cube has [6] faces.",
   "53149b0338": "A cylinder has / 2 *circle faces*. | The cylinder is [B].",
   "bf5d60ef64": "A *vertex* is / where 2 sides meet. | A triangle has [3] vertices.",
@@ -27,6 +27,11 @@
   "d1f63485dd": "I count, / then *compare*. | Cylinder [0], cube [8]. / [0] is [less] than [8]. / A cylinder has [fewer].",
   "0d9464c437": "The cone's *point* / is a vertex. | Sphere [0], cone [1]. / [0] is [less] than [1]. / A sphere has [fewer].",
   "4f2b07d836": "3 on the front, / 3 on the *back*. | 3 + 3 = [6]. / Aisha is [not right].",
-  "4b3a33d2aa": "Vertices should / *go up* in order. | The cone has [1]. / It goes first. / I circle [D]."
+  "4b3a33d2aa": "Vertices should / *go up* in order. | The cone has [1]. / It goes first. / I circle [D].",
+  "5a1cc0efa2": "A picture *hides* / a vertex at the back. | A cube has [8] vertices, / not 7. / Rashid is [not right].",
+  "57e19fde22": "Count the vertices. / Look for the same number. | [cube] and [rectangular prism]: [8] vertices",
+  "e2a29d90a1": "Think of a shape. / Count its vertices. | a [cube]",
+  "398039c357": "[3] at the *bottom*, / [1] at the *top*. | 3 + 1 = [4]. / It has [4] vertices.",
+  "9eede555ab": "3 at the *front*, / 3 at the *back*. | 3 + 3 = [6]. / It has [6] vertices."
  }
 }

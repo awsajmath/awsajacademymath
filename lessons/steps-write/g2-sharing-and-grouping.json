@@ -172,7 +172,7 @@
   "answer": "18 ÷ 2 = 9."
  },
  "warm-3": {
-  "goal": "We find: 36 + 27 = .",
+  "goal": "We find: 36 + 27 = ?",
   "steps": [
    "Write 36 over 27, ones under ones.",
    "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
@@ -260,22 +260,21 @@
   "makePics": [-1, {"k": "arr", "r": 7, "c": 5, "hr": [0]}, {"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}]
  },
  "youdo-6": {
-  "goal": "We find: how many stickers each person gets, and the division.",
+  "asks": {"n": 4, "1": "4 bags have 3 dates each. How many dates in all?"},
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 16 and 1.",
-   "Dana and 1 friend: draw 1 plate for each. Draw 16 dots.",
-   "Deal 1 dot onto each plate. Keep going until all 16 dots are dealt.",
-   "Count the dots on 1 plate.",
-   "So each person gets 8 stickers: 16 ÷ 2 = 8."
+   "Put 3 dates in each of the 4 bags.",
+   "Count all: 3, 6, 9, 12.",
+   "12 dates are shared and none are left.",
+   "So 12 ÷ 4 = 3. There are other ways too."
   ],
-  "why": "Dealing 1 at a time keeps every plate the same.",
+  "why": "Equal sharing gives every bag the same number.",
   "say": [
-   "Deal 1 at a time.",
-   "Count 1 plate.",
-   "16 ÷ 2 = 8."
+   "Put the same number in each bag.",
+   "12 ÷ 4 = 3"
   ],
-  "answer": "16 ÷ 2 = 8. Each person gets 8 stickers."
+  "answer": "12 ÷ 4 = 3 · 20 ÷ 4 = 5 · 32 ÷ 4 = 8. The first number must be in the 4s: 4, 8, 12.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 4 = 3"]}]], "write": [[{"k": "pad", "h": 152, "marks": [["path", "M24 26l10 118h100l10 -118zM60 26a24 24 0 0 1 48 0", "k"], ["path", "M181 26l10 118h100l10 -118zM217 26a24 24 0 0 1 48 0", "k"], ["path", "M338 26l10 118h100l10 -118zM374 26a24 24 0 0 1 48 0", "k"], ["path", "M495 26l10 118h100l10 -118zM531 26a24 24 0 0 1 48 0", "k"], ["paint", "M43 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M91 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M67 110a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M200 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M248 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M224 110a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M357 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M405 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M381 110a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M514 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M562 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M538 110a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"]]}, {"k": "eq", "rows": ["? ÷ 4 = 3"]}], [{"k": "pad", "h": 182, "marks": [["path", "M24 26l10 118h100l10 -118zM60 26a24 24 0 0 1 48 0", "k"], ["path", "M181 26l10 118h100l10 -118zM217 26a24 24 0 0 1 48 0", "k"], ["path", "M338 26l10 118h100l10 -118zM374 26a24 24 0 0 1 48 0", "k"], ["path", "M495 26l10 118h100l10 -118zM531 26a24 24 0 0 1 48 0", "k"], ["paint", "M43 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M91 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M67 110a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M200 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M248 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M224 110a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M357 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M405 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M381 110a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M514 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M562 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M538 110a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["t", 84, 166, "3", "k", 30], ["t", 241, 166, "6", "k", 30], ["t", 398, 166, "9", "k", 30], ["t", 555, 166, "12", "k", 30]]}, {"k": "eq", "rows": ["12 ÷ 4 = 3"]}], [{"k": "pad", "h": 152, "marks": [["path", "M24 26l10 118h100l10 -118zM60 26a24 24 0 0 1 48 0", "k"], ["path", "M181 26l10 118h100l10 -118zM217 26a24 24 0 0 1 48 0", "k"], ["path", "M338 26l10 118h100l10 -118zM374 26a24 24 0 0 1 48 0", "k"], ["path", "M495 26l10 118h100l10 -118zM531 26a24 24 0 0 1 48 0", "k"], ["paint", "M43 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M91 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M67 110a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M200 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M248 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M224 110a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M357 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M405 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M381 110a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M514 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M562 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M538 110a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"]]}, {"k": "eq", "rows": ["12 ÷ 4 = 3"]}], [{"k": "pad", "h": 152, "marks": [["path", "M24 26l10 118h100l10 -118zM60 26a24 24 0 0 1 48 0", "k"], ["path", "M181 26l10 118h100l10 -118zM217 26a24 24 0 0 1 48 0", "k"], ["path", "M338 26l10 118h100l10 -118zM374 26a24 24 0 0 1 48 0", "k"], ["path", "M495 26l10 118h100l10 -118zM531 26a24 24 0 0 1 48 0", "k"], ["paint", "M43 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M91 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M67 110a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M200 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M248 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M224 110a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M357 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M405 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M381 110a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M514 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M562 64a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"], ["paint", "M538 110a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "o"]]}, {"k": "eq", "rows": ["12 ÷ 4 = 3", "20 ÷ 4 = 5", "32 ÷ 4 = 8"]}]]}
  },
  "warm-1": {
   "goal": "We find: 15, ?, 25",
@@ -293,6 +292,7 @@
   "answer": "The missing number is 20."
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "How can we count to 40 to find the boxes?"},
   "goal": "We find: how many boxes of 10 for 40 cakes.",
   "steps": [
    "Each box holds 10 cakes.",
@@ -310,6 +310,8 @@
   "keep": [{"k": "gk", "p": [["opt", ["4", "10", "30", "50"], {}]]}, {"k": "gk", "p": [["nl", 0, 50, 10, {"j": [[0, 10, "box 1", 1]], "m": {}, "l": 1}]]}, {"k": "gk", "p": [["nl", 0, 50, 10, {"j": [[0, 10, "box 1", 1], [10, 20, "box 2", 1], [20, 30, "box 3", 1], [30, 40, "box 4", 1]], "m": {"40": "r"}, "l": 1}]]}, {"k": "gk", "p": [["nl", 0, 50, 10, {"j": [[0, 10, "box 1", 1], [10, 20, "box 2", 1], [20, 30, "box 3", 1], [30, 40, "box 4", 1]], "m": {"40": "r"}, "l": 1}], ["eq", "40 ÷ 10 = [?]", 38]]}, {"k": "gk", "p": [["nl", 0, 50, 10, {"j": [[0, 10, "box 1", 0], [10, 20, "box 2", 0], [20, 30, "box 3", 0], [30, 40, "box 4", 0]], "m": {"40": "r"}, "l": 1}], ["eq", "40 ÷ 10 = {b:4}", 38], ["opt", ["4", "10", "30", "50"], {}]]}]
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "How can we check with adding?"},
+  "mid": {"1": ["3", "3", "3", "3"]},
   "goal": "We decide: is 12 shared into 4 groups 3 in each?",
   "steps": [
    "Share 12 into 4 equal groups: 12 ÷ 4 = 3.",
@@ -370,6 +372,7 @@
   "fill": ["4", "3"]
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "Which group is different from the others?"},
   "goal": "We decide: are the groups equal?",
   "steps": [
    "Count the dots in each group: 3, 3 and 2.",

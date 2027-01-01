@@ -1,0 +1,11 @@
+{
+ "id": "G3_Equivalent_lengths_kilometres_and_metres",
+ "module": "g3_equivalent_lengths_km_and_m",
+ "gap": "The Exit changes meters to km (9,000 m, and 6,450 m to km and m). Every I Do goes from km to m.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ]
+}

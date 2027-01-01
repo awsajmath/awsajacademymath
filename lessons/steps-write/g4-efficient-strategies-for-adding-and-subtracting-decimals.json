@@ -2,20 +2,21 @@
  "youdo-3": {
   "goal": "We find: 12 − 3.6.",
   "steps": [
-   "Start at 12. Jump back 3: 12 − 3 = 9.",
-   "Then jump back 0.6 from 9.",
-   "9 is 8 and 1. 1 − 0.6 = 0.4.",
+   "Start at 12. Jump back 0.6.",
+   "12 is 11 and 1. 1 − 0.6 = 0.4. So 12 − 0.6 = 11.4.",
+   "Then jump back 3 from 11.4.",
    "So 12 − 3.6 = 8.4."
   ],
-  "why": "Whole numbers are easy jumps. The decimal part is one more jump.",
+  "why": "The decimal part is one small jump. Then the whole number is an easy jump.",
   "say": [
-   "Jump the ones first.",
-   "Then jump the decimal part.",
+   "Jump the decimal part first.",
+   "Then jump the ones.",
    "12 − 3.6 = 8.4."
   ],
-  "answer": "12 − 3 = 9, then 9 − 0.6 = 8.4. 12 − 3.6 = 8.4."
+  "answer": "12 − 0.6 = 11.4, then 11.4 − 3 = 8.4. 12 − 3.6 = 8.4."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "What is the 3 in 2.3 worth?"},
   "goal": "We find: the missing part in 2.3 = 2 + ?.",
   "steps": [
    "Write 2.3 in a place value chart.",
@@ -47,6 +48,7 @@
   "answer": "6 × 8 = 48."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 2. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 682 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 8.",
@@ -65,45 +67,23 @@
   "answer": "682 rounds to 680."
  },
  "youdo-6": {
-  "goal": "We find: the total cost, then the change.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "10 + 2.50 = 12.50.",
-   "QR 9.99 is 1 dh less than QR 10. Go back 1 dh to the total.",
-   "Count on from the total to 20: 1 dh, 50 dh, then QR 7.",
-   "So 12.50 − 0.01 = 12.49 and 20 − 12.49 = 7.51. The total is QR 12.49 and the change is QR 7.51."
+   "Pick a whole number: 8.",
+   "8 − 0.6 = 7.4.",
+   "7.4 − 2 = 5.4.",
+   "So 8 − 2.6 = 5.4. There are other ways too."
   ],
-  "why": "The change is the money paid minus the total cost.",
+  "why": "We can subtract the tenths first, then the ones.",
   "say": [
-   "QR 9.99 is almost QR 10.",
-   "Find the total first.",
-   "Then find the change."
+   "Subtract the tenths, then the ones.",
+   "8 − 2.6 = 5.4"
   ],
-  "answer": "1. QR 12.49 2. QR 7.51",
-  "pic": {
-   "fp": "12s7bsh",
-   "make": [
-    ["Put QR 10 for the book and QR 2.50 for the pen. That is QR 12.50.", {"k": "money", "items": ["QR 10", "QR 1", "QR 1", "50 dh"]}],
-    ["The book is QR 9.99. That is 1 dh less than QR 10. Take 1 dh off the total.", [{"k": "money", "items": ["QR 10", "QR 1", "QR 1", "50 dh"]}, {"k": "money", "items": ["1 dh"], "x": 1}]],
-    ["Sara pays QR 20. Count on from the total: 1 dh, 50 dh, then QR 7. This is the change.", {"k": "money", "items": ["1 dh", "50 dh", "QR 5", "QR 1", "QR 1"]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 9.99, QR 2.50 and QR 20.", {"k": "story", "nums": ["book QR 9.99", "pen QR 2.50", "pays QR 20"], "q": "Find the total cost. Then find the change."}],
-    ["Draw a bar for QR 20. The parts are the book, the pen and the change.", {"k": "bar", "rows": [{"top": "QR 20", "parts": [[9.99, "book 9.99", "o"], [2.5, "pen 2.50", "g"], [7.51, "change ?", "w"]]}]}],
-    ["Total: 9.99 is 1 dh less than 10. Add 10 + 2.50. Then go back 1 dh.", {"k": "open", "stops": ["0", "?", "12.50"], "jumps": [[0, 2, "10 + 2.50"], [2, 1, "back 1 dh", "b"]], "at": [0, 8, 12.5]}],
-    ["Change: count on from the total to QR 20.", {"k": "open", "stops": ["total", "12.50", "13", "20"], "jumps": [[0, 1, "1 dh"], [1, 2, "50 dh"], [2, 3, "QR 7"]]}],
-    ["So write the total. Then count on from the total to 20. Write the change.", {"k": "eq", "rows": ["9.99 + 2.50 = ?", "20 − total = ?"]}]
-   ],
-   "w": [
-    2,
-    2,
-    3,
-    4
-   ]
-  },
-  "fill": ["12.49", "7.51"]
+  "answer": "8 − 2.6 = 5.4 · 10 − 4.6 = 5.4 · 7 − 1.6 = 5.4. The decimal must end in 6 tenths.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["8 − ? = 5.4"]}]], "write": [{"k": "eq", "rows": ["8 − ? = 5.4"]}, {"k": "eq", "rows": ["8 − ? = 5.4"]}, {"k": "eq", "rows": ["8 − ? = 5.4"]}, {"k": "eq", "rows": ["8 − 2.6 = 5.4", "10 − 4.6 = 5.4", "7 − 1.6 = 5.4"]}]}
  },
  "warm-1": {
-  "goal": "We find: 845 − 321 = .",
+  "goal": "We find: 845 − 321 = ?",
   "steps": [
    "Write 845 and 321 in columns, ones under ones.",
    "Ones: 5 − 1 = 4.",
@@ -120,7 +100,7 @@
   "answer": "845 − 321 = 524."
  },
  "warm-3": {
-  "goal": "We find: 406 + 295 = .",
+  "goal": "We find: 406 + 295 = ?",
   "steps": [
    "Write 406 over 295, ones under ones.",
    "Ones: 6 + 5 = 11. Exchange 10 ones for 1 ten. 1 one left.",
@@ -139,22 +119,23 @@
   "answer": "406 + 295 = 701."
  },
  "exit-0": {
-  "goal": "We find: 15 − 4.25.",
+  "goal": "We decide: which one is easier in jumps? Then we find it.",
   "steps": [
-   "Start at 15. Jump back 4: 15 − 4 = 11.",
-   "Then jump back 0.25 from 11.",
-   "11 is 10 and 1. 1 − 0.25 = 0.75.",
+   "Look at the numbers. 15.32 − 4.78 has 2 decimals and needs exchanges. Columns are better.",
+   "15 is a whole number. Jumps are easy. Circle 15 − 4.25.",
+   "Jump back 0.25. 15 is 14 and 1, and 1 − 0.25 = 0.75. You land on 14.75.",
+   "Then jump back 4 from 14.75.",
    "So 15 − 4.25 = 10.75."
   ],
-  "why": "Whole numbers are easy jumps. The decimal part is one more jump.",
+  "why": "Look at the numbers first. Then choose the way that is easy and safe.",
   "say": [
-   "Jump the ones first.",
-   "Then jump the decimal part.",
+   "Look at the numbers first.",
+   "15 is a whole number.",
    "15 − 4.25 = 10.75."
   ],
-  "answer": "15 − 4.25 = 10.75.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "line", "lo": 10, "hi": 15, "step": 1, "lab": [10, 11, 12, 13, 14, 15], "jumps": [[15, 11, "− 4"]]}, {"k": "line", "lo": 10, "hi": 15, "step": 1, "lab": [10, 11, 12, 13, 14, 15], "jumps": [[15, 11, "− 4"], [11, 10.75, "− 0.25"]]}, [{"k": "line", "lo": 10, "hi": 15, "step": 1, "lab": [10, 11, 12, 13, 14, 15], "jumps": [[15, 11, "− 4"], [11, 10.75, "− 0.25"]]}, {"k": "eq", "rows": ["1 − 0.25 = 0.75", "11 − 0.25 = ?"]}], [{"k": "line", "lo": 10, "hi": 15, "step": 1, "lab": [10, 11, 12, 13, 14, 15], "jumps": [[15, 11, "− 4"], [11, 10.75, "− 0.25"]]}, {"k": "eq", "rows": ["15 − 4.25 = 10.75"]}]]
+  "answer": "Circle 15 − 4.25. 15 − 4.25 = 10.75.",
+  "keep": [{"k": "cards", "items": ["15 − 4.25", "15.32 − 4.78"], "dim": [1], "w": 2}, {"k": "cards", "items": ["15 − 4.25", "15.32 − 4.78"], "now": [0], "dim": [1], "w": 2}, {"k": "line", "lo": 10, "hi": 15, "step": 1, "lab": [10, 11, 12, 13, 14, 15], "jumps": [[15, 14.75, "− 0.25"]]}, {"k": "line", "lo": 10, "hi": 15, "step": 1, "lab": [10, 11, 12, 13, 14, 15], "jumps": [[15, 14.75, "− 0.25"], [14.75, 10.75, "− 4"]]}, [{"k": "line", "lo": 10, "hi": 15, "step": 1, "lab": [10, 11, 12, 13, 14, 15], "jumps": [[15, 14.75, "− 0.25"], [14.75, 10.75, "− 4"]]}, {"k": "eq", "rows": ["15 − 4.25 = 10.75"]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "boxes": ["4.4", "4.4", "4.39"],
@@ -178,46 +159,49 @@
  "ido-0": {
   "goal": "We find: 3 + 1.76.",
   "steps": [
-   "Start at 3. Jump 1: 3 + 1 = 4.",
+   "Start at 3. Jump 0.06: 3 + 0.06 = 3.06.",
    "Then jump 0.7.",
-   "Then jump 0.06.",
+   "Then jump 1.",
    "So 3 + 1.76 = 4.76."
   ],
-  "why": "Whole numbers are easy jumps. The decimal part is one more jump.",
+  "why": "Small parts first. Then the whole number is an easy jump.",
   "say": [
-   "Jump the ones first.",
-   "Then the tenths, then the hundredths.",
+   "Jump the hundredths first.",
+   "Then the tenths, then the ones.",
    "3 + 1.76 = 4.76."
   ],
   "answer": "3 + 1.76 = 4.76."
  },
  "ido-1": {
-  "goal": "We find: 16 − 6.33.",
+  "goal": "We decide: which one is easier in jumps? Then we find it.",
   "steps": [
-   "Start at 16. Jump back 6: 16 − 6 = 10.",
-   "Then jump back 0.33 from 10.",
-   "10 is 9 and 1. 1 − 0.33 = 0.67.",
+   "Look at the numbers. 16.42 − 6.85 has 2 decimals and needs exchanges. Columns are better.",
+   "16 is a whole number. Jumps are easy. Circle 16 − 6.33.",
+   "Jump back 0.33. 16 is 15 and 1, and 1 − 0.33 = 0.67. You land on 15.67.",
+   "Then jump back 6 from 15.67.",
    "So 16 − 6.33 = 9.67."
   ],
-  "why": "Whole numbers are easy jumps. The decimal part is one more jump.",
+  "why": "Look at the numbers first. Then choose the way that is easy and safe.",
   "say": [
-   "Jump the ones first.",
-   "Then jump the decimal part.",
+   "Look at the numbers first.",
+   "16 is a whole number.",
    "16 − 6.33 = 9.67."
   ],
-  "answer": "16 − 6 = 10, then 10 − 0.33 = 9.67. 16 − 6.33 = 9.67."
+  "answer": "Circle 16 − 6.33. 16 − 6.33 = 9.67.",
+  "keep": [{"k": "cards", "items": ["16.42 − 6.85", "16 − 6.33"], "dim": [0], "w": 2}, {"k": "cards", "items": ["16.42 − 6.85", "16 − 6.33"], "now": [1], "dim": [0], "w": 2}, {"k": "line", "lo": 9, "hi": 16, "step": 1, "lab": [9, 10, 11, 12, 13, 14, 15, 16], "jumps": [[16, 15.67, "− 0.33"]]}, {"k": "line", "lo": 9, "hi": 16, "step": 1, "lab": [9, 10, 11, 12, 13, 14, 15, 16], "jumps": [[16, 15.67, "− 0.33"], [15.67, 9.67, "− 6"]]}, [{"k": "line", "lo": 9, "hi": 16, "step": 1, "lab": [9, 10, 11, 12, 13, 14, 15, 16], "jumps": [[16, 15.67, "− 0.33"], [15.67, 9.67, "− 6"]]}, {"k": "eq", "rows": ["16 − 6.33 = 9.67"]}]],
+  "pic": {"first": true, "see": []}
  },
  "pre-1": {
   "goal": "We find: 6 + 3.4.",
   "steps": [
-   "Start at 6. Jump 3: 6 + 3 = 9.",
-   "Then jump 0.4.",
+   "Start at 6. Jump 0.4: 6 + 0.4 = 6.4.",
+   "Then jump 3.",
    "So 6 + 3.4 = 9.4."
   ],
-  "why": "Whole numbers are easy jumps. The decimal part is one more jump.",
+  "why": "The decimal part is one small jump. Then the whole number is an easy jump.",
   "say": [
-   "Jump the ones first.",
-   "Then jump the decimal part.",
+   "Jump the decimal part first.",
+   "Then jump the ones.",
    "6 + 3.4 = 9.4."
   ],
   "answer": "6 + 3.4 = 9.4."
@@ -241,17 +225,17 @@
   "goal": "We find: 3.1 + 8.",
   "steps": [
    "Start at 8. It is the greater number.",
-   "Jump 3: 8 + 3 = 11.",
-   "Then jump 0.1.",
+   "Jump 0.1: 8 + 0.1 = 8.1.",
+   "Then jump 3.",
    "So 3.1 + 8 = 11.1."
   ],
-  "why": "Whole numbers are easy jumps. The decimal part is one more jump.",
+  "why": "The decimal part is one small jump. Then the whole number is an easy jump.",
   "say": [
-   "Jump the ones first.",
-   "Then jump the decimal part.",
+   "Jump the decimal part first.",
+   "Then jump the ones.",
    "3.1 + 8 = 11.1."
   ],
-  "answer": "8 + 3 = 11, then 11 + 0.1 = 11.1. 3.1 + 8 is 11.1."
+  "answer": "8 + 0.1 = 8.1, then 8.1 + 3 = 11.1. 3.1 + 8 is 11.1."
  },
  "wedo-2": {
   "goal": "We find: 4.99 + 2.3.",
@@ -274,17 +258,17 @@
  "youdo-0": {
   "goal": "We find: 6 + 3.5.",
   "steps": [
-   "Start at 6. Jump 3: 6 + 3 = 9.",
-   "Then jump 0.5.",
+   "Start at 6. Jump 0.5: 6 + 0.5 = 6.5.",
+   "Then jump 3.",
    "So 6 + 3.5 = 9.5."
   ],
-  "why": "Whole numbers are easy jumps. The decimal part is one more jump.",
+  "why": "The decimal part is one small jump. Then the whole number is an easy jump.",
   "say": [
-   "Jump the ones first.",
-   "Then jump the decimal part.",
+   "Jump the decimal part first.",
+   "Then jump the ones.",
    "6 + 3.5 = 9.5."
   ],
-  "answer": "6 + 3 = 9, then 9 + 0.5 = 9.5. 6 + 3.5 = 9.5."
+  "answer": "6 + 0.5 = 6.5, then 6.5 + 3 = 9.5. 6 + 3.5 = 9.5."
  },
  "youdo-1": {
   "goal": "We find: 7 − 0.5.",
@@ -420,33 +404,34 @@
   "goal": "We decide: is Dhiyab right that 8 − 2.7 = 6.3?",
   "steps": [
    "2.7 is 2 and 0.7.",
-   "8 − 2 = 6.",
-   "Take 0.7 more away. The answer must be less than 6.",
-   "So the answer is No. 6 − 0.7 = 5.3, not 6.3."
+   "Take 0.7 away first: 8 − 0.7 = 7.3.",
+   "Take 2 more away. The answer must be less than 6.",
+   "So the answer is No. 7.3 − 2 = 5.3, not 6.3."
   ],
-  "why": "We take away 2 and then 0.7 more, so the answer is less than 6.",
+  "why": "We take away 0.7 and then 2 more. 8 − 2 is 6, so the answer is less than 6.",
   "say": [
-   "First take away 2.",
-   "Then take away 7 tenths.",
+   "First take away 7 tenths.",
+   "Then take away 2.",
    "The answer is less than 6."
   ],
   "answer": "No. 8 − 2.7 = 5.3, not 6.3.",
-  "pic": {
-   "fp": "4rcuss",
-   "make": [
-    ["Put down QR 8.", {"k": "money", "items": ["QR 5", "QR 1", "QR 1", "QR 1"]}],
-    ["Take QR 2 away. How much is left?", [{"k": "money", "items": ["QR 5", "QR 1", "QR 1", "QR 1"], "x": 2}, {"k": "eq", "rows": ["QR 8 − QR 2 = QR ?"]}]],
-    ["QR 6 is left.", [{"k": "money", "items": ["QR 5", "QR 1", "QR 1", "QR 1"], "x": 2}, {"k": "eq", "rows": ["QR 8 − QR 2 = QR 6"]}]],
-    ["Exchange 1 riyal for 100 dirhams. It is still QR 6.", {"k": "money", "items": ["QR 5", "50 dh", "10 dh", "10 dh", "10 dh", "10 dh", "10 dh"]}],
-    ["Now take 70 dirhams away. Start with the 50 dh. Will you have more than QR 6 or less?", {"k": "money", "items": ["QR 5", "10 dh", "10 dh", "10 dh", "10 dh", "10 dh", "50 dh"], "x": 1}]
-   ],
-   "see": [
-    ["Look at the line. Start at 8. Jump back 2. Then jump back 0.7.", {"k": "own", "marks": []}],
-    ["Look at the first jump: 8 − 2 = 6. We still have to jump back 0.7.", {"k": "own", "marks": [["ring", 290, 160, 60, 56], ["ring", 147, 26, 96, 48]]}],
-    ["Put Dhiyab's 6.3 on a line. Look at 6. Do we jump to the left or to the right?", [{"k": "own", "marks": [["ring", 147, 26, 96, 48]], "h": 140}, {"k": "line", "lo": 5, "hi": 8, "step": 0.1, "lab": [5, 6, 7, 8], "jumps": [[8, 6, "− 2"], [6, 5.3, "− 0.7"]], "pts": [[6.3, "6.3", "p"]], "ask": [5.3]}]],
-    ["So is Dhiyab right? Circle Yes or No. Write why.", [{"k": "line", "lo": 5, "hi": 8, "step": 0.1, "lab": [5, 6, 7, 8], "jumps": [[8, 6, "− 2"], [6, 5.3, "− 0.7"]], "pts": [[6.3, "6.3", "p"]], "ask": [5.3]}, {"k": "cards", "items": ["Yes", "No"]}]]
-   ]
-  },
+  "pic": {"fp": "4rcuss", "make": [["Put down QR 8.", {"k": "money", "items": ["QR 5", "QR 1", "QR 1", "QR 1"]}], ["Exchange 1 riyal for 100 dirhams. It is still QR 8.", {"k": "money", "items": ["QR 5", "QR 1", "QR 1", "50 dh", "10 dh", "10 dh", "10 dh", "10 dh", "10 dh"]}], ["Take 70 dirhams away. Start with the 50 dh.", {"k": "money", "items": ["QR 5", "QR 1", "QR 1", "10 dh", "10 dh", "10 dh", "10 dh", "10 dh", "50 dh"], "x": 3}], ["QR 7 and 30 dirhams are left.", {"k": "money", "items": ["QR 5", "QR 1", "QR 1", "10 dh", "10 dh", "10 dh"]}], ["Now take QR 2 away. Will you have more than QR 6 or less?", {"k": "money", "items": ["QR 5", "10 dh", "10 dh", "10 dh", "QR 1", "QR 1"], "x": 2}]], "see": [["Look at the line. Start at 8. Jump back 0.7. Then jump back 2.", {"k": "own", "marks": []}], ["Look at the first jump: 8 − 0.7 = 7.3. We still have to jump back 2.", {"k": "own", "marks": [["ring", 274, 156, 92, 60], ["ring", 147, 26, 96, 48]]}], ["Put Dhiyab's 6.3 on a line. Look at 7.3. Do we land on 6.3 when we jump back 2?", [{"k": "own", "marks": [["ring", 147, 26, 96, 48]], "h": 140}, {"k": "line", "lo": 5, "hi": 8, "step": 0.1, "lab": [5, 6, 7, 8], "jumps": [[8, 7.3, "− 0.7"], [7.3, 5.3, "− 2"]], "pts": [[6.3, "6.3", "p"]], "ask": [5.3]}]], ["So is Dhiyab right? Circle Yes or No. Write why.", [{"k": "line", "lo": 5, "hi": 8, "step": 0.1, "lab": [5, 6, 7, 8], "jumps": [[8, 7.3, "− 0.7"], [7.3, 5.3, "− 2"]], "pts": [[6.3, "6.3", "p"]], "ask": [5.3]}, {"k": "cards", "items": ["Yes", "No"]}]]]},
   "fill": ["5.3"]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick 4.99. It is close to 5.",
+   "Pick a number to add: 3.2.",
+   "5 + 3.2 = 8.2, and 8.2 − 0.01 = 8.19.",
+   "So 4.99 + 3.2 = 8.19. There are other ways too."
+  ],
+  "why": "4.99 is 0.01 less than 5.",
+  "say": [
+   "4.99 is close to 5.",
+   "4.99 + 3.2 = 8.19"
+  ],
+  "answer": "4.99 + 3.2 = 8.19 · 1.99 + 6.5 = 8.49. Check: add the next whole number, then take away 0.01.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4.99 + ? = ?"]}]], "write": [{"k": "eq", "rows": ["4.99 + ? = ?"]}, {"k": "eq", "rows": ["4.99 + 3.2 = ?"]}, {"k": "eq", "rows": ["4.99 + 3.2 = 8.19"]}, {"k": "eq", "rows": ["4.99 + 3.2 = 8.19", "1.99 + 6.5 = 8.49"]}]}
  }
 }

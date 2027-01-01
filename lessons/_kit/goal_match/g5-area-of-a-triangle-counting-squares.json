@@ -1,0 +1,11 @@
+{
+ "id": "G5_Area_of_a_triangle_counting_squares",
+ "module": "g5_area_of_a_triangle_counting_squares",
+ "gap": "We Do 3 and 4 ask for an estimate, but no I Do showed how to count when squares are not cut in half.",
+ "swap": [
+  [
+   "ido-2",
+   "wedo-2"
+  ]
+ ]
+}

@@ -59,7 +59,7 @@ L = dict(
         dict(prompt="True or false? More ice creams were sold on Monday and Tuesday together than on Wednesday.", svg=ICE, work=TF,
              a="True. 30 + 20 = 50. 50 is more than 40.", notes="Find each day, add Monday and Tuesday, then compare."),
         dict(prompt="Find how many ice creams were sold in total.", svg=ICE_S, work=True, a="30 + 20 + 40 + 15 + 25 = 130 ice creams",
-             notes="Write each day's value first: 30, 20, 40, 15, 25. Add tens first: 30 + 20 + 40 = 90; 15 + 25 = 40; 90 + 40 = 130."),
+             notes="Write each day's value first: 30, 20, 40, 15, 25. Add 15 + 25 = 40 first; 30 + 20 + 40 = 90; 40 + 90 = 130."),
     ],
     youdo=[
         dict(stars=1, prompt="Find how many cars are red.", svg=CARS, work=big("{B} cars"), a="10 cars"),
@@ -79,7 +79,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will read pictograms with a key. We will compare rows and find totals."
-finish_warm(L, WARM4, "Count in 5s on a number track; use a clock for box 2; add the tens first; count the coins with real dirham coins.")
+finish_warm(L, WARM4, "Count in 5s on a number track; use a clock for box 2; add the ones first; count the coins with real dirham coins.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 5 · Step 1 · Interpret pictograms"
 L["guide_url"] = "https://drive.google.com/file/d/1xe7RY0IoDrT1uEmsbEfFhRB_03TzpRBs/view"
@@ -122,7 +122,7 @@ attach(L, {
           "4 ten rods.", "Writing 14. Response: “4 groups of 10.”", tools=[SC(10, 50)]),
         N("In this problem we halve 10.", "Half means 2 equal parts, so 10 shared into 2 is 5 and 5.", ["Share 10 into 2.", "5 each."], "Frame: “Half of 10 is 5.”",
           "10 cubes, 2 plates.", "Writing 20. Response: “Half: share into 2.”", tools=[CT(10)]),
-        N("In this problem we subtract 15 from 40.", "15 is 10 and 5, so we take away the 10, then the 5: 40 − 10 = 30, 30 − 5 = 25.", ["Take 10: 30.", "Take 5: 25."], "Frame: “40 take away 15 is 25.”",
+        N("In this problem we subtract 15 from 40.", "15 is 10 and 5, so we take away the 5, then the 10: 40 − 5 = 35, 35 − 10 = 25.", ["Take 5: 35.", "Take 10: 25."], "Frame: “40 take away 15 is 25.”",
           "Number line jumps.", "Writing 35. Response: “Take the 10 and the 5.”", tools=[CMP(40, 15, "40", "15")],
           stuck="Gate: if skip counting by the key is not secure, practice on a number track first."),
     ],
@@ -215,8 +215,8 @@ _add_support(L, {
         _S(["Lay out 4 tens rods.", "Count in 10s: 10, 20, 30, 40."], ["Draw 4 bars of 10.", "Count in 10s."], "“4 groups of 10 is 40.”", [SC(10, 50), {"k": "bundles", "tens": 4, "ones": 0}]),
         _S(["Put 10 cubes on 2 plates, 1 at a time.", "Count 1 plate: 5."], ["Draw a bar of 10 split into 2 equal parts.", "Each part is 5."], "“Half is 1 of 2 equal parts.”",
            [{"k": "barmodel", "mode": "share", "total": 10, "groups": 2, "each": "?", "answer": 5}]),
-        _S(["Make 40 with 4 rods.", "Take away 1 rod: 30.", "Swap 1 rod for 10 cubes; take away 5: 25."], ["Number line 0 to 40: start at 40, jump back 10, then back 5: 25."],
-           "“Take away the 10, then the 5.”", [{"k": "numberline", "from": 20, "to": 40, "step": 5, "labels": "all", "jumps": [[40, 30, "−10"], [30, 25, "−5"]]}]),
+        _S(["Make 40 with 4 rods.", "Take away 1 rod: 30.", "Swap 1 rod for 10 cubes; take away 5: 25."], ["Number line 0 to 40: start at 40, jump back 5, then back 10: 25."],
+           "“Take away the 5, then the 10.”", [{"k": "numberline", "from": 20, "to": 40, "step": 5, "labels": "all", "jumps": [[40, 30, "−10"], [30, 25, "−5"]]}]),
     ],
     "ido": [
         _S(["Put 4 paper stars on the table. Put 10 cubes on each star.", "Count the cubes in 10s: 40."], ["Write 10, 20, 30, 40 above the 4 stars."], "“1 star is 10, so 4 stars is 40.”", [PIC_ICE, SC(10, 50)]),
@@ -230,7 +230,7 @@ _add_support(L, {
            "“How many more? Look at the extra.”", [PIC_ICE, CMP(40, 20, "Wednesday", "Tuesday")]),
         _S(["Make Monday (3 rods) and Tuesday (2 rods) into one tower: 5 rods, 50.", "Make Wednesday: 4 rods, 40.", "50 is taller: true."], ["Bar: 30 + 20 = 50 above a bar of 40."],
            "“Add the 2 days first. Then compare.”", [PIC_ICE, CMP(50, 40, "Mon + Tue", "Wed")]),
-        _S(["Make each day with tens rods and fives: 30, 20, 40, 15, 25.", "Push the rods together: 9 tens. 15 + 25 makes 4 tens.", "13 tens: 130."], ["Write each value at the end of its row.", "Add tens first: 30 + 20 + 40 = 90. 15 + 25 = 40. 90 + 40 = 130."],
+        _S(["Make each day with tens rods and fives: 30, 20, 40, 15, 25.", "Push the rods together: 9 tens. 15 + 25 makes 4 tens.", "13 tens: 130."], ["Write each value at the end of its row.", "Add 15 + 25 = 40 first. 30 + 20 + 40 = 90. 40 + 90 = 130."],
            "“Total: every day together. Tick each day.”", [PIC_ICE, PT([30, 20, 40, 15, 25])]),
     ],
     "youdo": [

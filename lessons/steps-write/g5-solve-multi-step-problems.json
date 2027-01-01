@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 5, "2": "Which numbers multiply to make 23?"},
   "goal": "We decide: which number is prime?",
   "steps": [
    "A prime has exactly 2 factors: 1 and itself.",
@@ -99,7 +100,7 @@
   "answer": "9 × 12 = 108. 108 − 85 = 23 seats."
  },
  "pre-0": {
-  "goal": "We find: 55 × 6 = .",
+  "goal": "We find: 55 × 6 = ?",
   "steps": [
    "Write 55 with 6 under the ones.",
    "Ones: 5 × 6 = 30. Write 0, exchange 3 tens.",
@@ -236,72 +237,40 @@
   "fill": ["41", "41"]
  },
  "youdo-8": {
-  "goal": "We find: how many more stickers Book B holds.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Book A, 1 page: 5 × 12 = 60.",
-   "Book A, 6 pages: 60 × 6 = 360.",
-   "Book B, 1 page: 9 × 16 = 144.",
-   "Book B, 8 pages: 144 × 8 = 1,152.",
-   "So 1,152 − 360 = 792. Book B holds 792 more stickers."
+   "5 packs: 40 − 26 = 14 left. Too few.",
+   "6 packs: 48 − 26 = 22. 7 packs: 56 − 26 = 30. 8 packs: 64 − 26 = 38.",
+   "9 packs: 72 − 26 = 46. Too many.",
+   "So Noor could buy 6, 7 or 8 packs."
   ],
-  "why": "First find the total for each book. Then compare the totals.",
+  "why": "Each new pack adds 8 pencils.",
   "say": [
-   "Book A holds 360 stickers.",
-   "Book B holds 1,152 stickers.",
-   "How many more: subtract."
+   "Multiply first.",
+   "Then subtract 26.",
+   "Noor could buy 6,",
+   "7 or 8 packs."
   ],
-  "answer": "Book B holds 792 more stickers.",
-  "pic": {
-   "fp": "h0i327",
-   "make": [
-    ["Make 1 page of Book A: 5 columns and 12 rows. 5 × 12 = 60 stickers.", {"k": "arr", "r": 12, "c": 5, "as": "sq", "top": "5", "side": "12", "c1": "o"}],
-    ["Make 1 page of Book B: 9 columns and 16 rows. 9 × 16 = 144 stickers.", {"k": "arr", "r": 16, "c": 9, "as": "sq", "top": "9", "side": "16", "c1": "g"}],
-    ["Put out 6 pages for Book A. 6 × 60 = 360.", {"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "60", "names": "A page"}],
-    ["Put out 8 pages for Book B. 8 × 144 = 1,152. How many more is that?", {"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "144", "names": "B page"}]
-   ],
-   "see": [
-    ["Read the story two times. Circle the numbers for Book A and for Book B.", {"k": "story", "nums": ["A: 6 pages of 5 × 12", "B: 8 pages of 9 × 16"], "q": "How many more stickers does B hold?"}],
-    ["Book A: 1 page is 5 × 12 = 60. Draw 6 pages: 6 × 60 = 360.", {"k": "bar", "rows": [{"lab": "A", "n": [6, 60, "60", "o"], "under": [[0, 5, "360"]]}, {"lab": "B", "parts": [[1152, "", "w", "d"]]}]}],
-    ["Book B: 1 page is 9 × 16 = 144. Draw 8 pages: 8 × 144 = 1,152.", {"k": "bar", "rows": [{"lab": "A", "n": [6, 60, "60", "o"], "under": [[0, 5, "360"]]}, {"lab": "B", "n": [8, 144, "144", "g"], "under": [[0, 7, "1,152"]]}]}],
-    ["Compare the 2 bars. The part that is missing in A is how many more B holds.", {"k": "bar", "rows": [{"lab": "A", "parts": [[360, "360", "o"], [792, "?", "w", "d"]]}, {"lab": "B", "parts": [[1152, "1,152", "g"]]}]}],
-    ["So subtract to find the missing part.", [{"k": "bar", "rows": [{"lab": "A", "parts": [[360, "360", "o"], [792, "?", "w", "d"]]}, {"lab": "B", "parts": [[1152, "1,152", "g"]]}]}, {"k": "eq", "rows": ["1,152 − 360 = ?"]}]]
-   ]
-  },
-  "fill": ["792", "792"]
+  "answer": "6, 7 or 8 packs. She has 22, 30 or 38 left.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Noor could buy ? packs."]}]], "write": [{"k": "eq", "rows": ["Noor could buy ? packs."]}, {"k": "eq", "rows": ["Noor could buy ? packs."]}, {"k": "eq", "rows": ["Noor could buy ? packs."]}, {"k": "eq", "rows": ["Noor could buy 6 packs.", "Noor could buy 7 packs.", "Noor could buy 8 packs."]}]}
  },
  "youdo-9": {
-  "goal": "We find: which packs are cheaper, and how much cheaper.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Packs of 6: 268 ÷ 6 = 44 r 4. We need 45 packs.",
-   "45 × 4 = 180. They cost QR 180.",
-   "Packs of 9: 268 ÷ 9 = 29 r 7. We need 30 packs.",
-   "30 × 5 = 150. They cost QR 150.",
-   "So circle packs of 9. 180 − 150 = 30. They are QR 30 cheaper."
+   "3 packs of 6 are 18 bottles.",
+   "72 − 18 = 54. 54 ÷ 9 = 6 packs of 9.",
+   "Cost: 3 × 4 = 12 and 6 × 5 = 30. 12 + 30 = 42.",
+   "So 3 packs of 6 and 6 packs of 9 cost QR 42. There are other ways too."
   ],
-  "why": "Every child needs a bottle. The children left over need 1 more pack.",
+  "why": "The 2 kinds of packs together make 72 bottles.",
   "say": [
-   "Every child needs a bottle.",
-   "Get 1 more pack.",
-   "Then compare the costs."
+   "Choose packs of 6 first.",
+   "How many bottles are left?",
+   "3 packs of 6 and 6 packs",
+   "of 9 cost QR 42"
   ],
-  "answer": "Packs of 9 are QR 30 cheaper.",
-  "pic": {
-   "fp": "eupm57",
-   "make": [
-    ["Look at the packs. A pack of 6 costs QR 4. A pack of 9 costs QR 5.", {"k": "grp", "n": 2, "each": [6, 9], "as": "cube", "names": ["QR 4", "QR 5"], "c": "b"}],
-    ["44 packs of 6 hold 264 bottles. 4 children still need water. Get pack 45.", {"k": "arr", "r": 1, "c": 6, "as": "cube", "on": 4, "top": "pack 45: 4 children"}],
-    ["29 packs of 9 hold 261 bottles. 7 children still need water. Get pack 30.", {"k": "arr", "r": 1, "c": 9, "as": "cube", "on": 7, "top": "pack 30: 7 children"}],
-    ["Pay for the packs: 45 × QR 4 = QR 180 and 30 × QR 5 = QR 150. Compare the money.", [{"k": "money", "items": ["QR 100", "QR 50", "QR 10", "QR 10", "QR 10"]}, {"k": "money", "items": ["QR 100", "QR 50"]}]]
-   ],
-   "see": [
-    ["Read the story two times. Circle 268 children and the 2 packs.", {"k": "story", "nums": ["268 children", "pack of 6: QR 4", "pack of 9: QR 5"], "q": "Which packs are cheaper? How much cheaper?"}],
-    ["268 ÷ 6 = 44 r 4. The 4 children need water too: 44 + 1 = 45 packs.", {"k": "tab", "first": true, "head": ["", "packs of 6", "packs of 9"], "rows": [["cost of 1 pack", "QR 4", "QR 5"], ["packs we need", "45", ""], ["cost", "", ""]]}],
-    ["268 ÷ 9 = 29 r 7. The 7 children need water too: 29 + 1 = 30 packs.", {"k": "tab", "first": true, "head": ["", "packs of 6", "packs of 9"], "rows": [["cost of 1 pack", "QR 4", "QR 5"], ["packs we need", "45", "30"], ["cost", "", ""]]}],
-    ["Find each cost: 45 × 4 = 180 and 30 × 5 = 150.", {"k": "tab", "first": true, "head": ["", "packs of 6", "packs of 9"], "rows": [["cost of 1 pack", "QR 4", "QR 5"], ["packs we need", "45", "30"], ["cost", "QR 180", "QR 150"]]}],
-    ["So circle the cheaper packs. Subtract to find how much cheaper.", {"k": "bar", "rows": [{"lab": "packs of 6", "parts": [[180, "QR 180", "o"]]}, {"lab": "packs of 9", "parts": [[150, "QR 150", "g"], [30, "?", "w", "d"]]}]}]
-   ]
-  },
-  "fill": ["30"]
+  "answer": "3 packs of 6 and 6 packs of 9 cost QR 42 · 6 packs of 6 and 4 packs of 9 cost QR 44. 9 packs of 6 and 2 packs of 9 cost QR 46.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 packs of 6 and 6 packs of 9 cost QR ?"]}]], "write": [{"k": "eq", "rows": ["3 packs of 6 and 6 packs of 9 cost QR ?"]}, {"k": "eq", "rows": ["3 packs of 6 and 6 packs of 9 cost QR ?"]}, {"k": "eq", "rows": ["3 packs of 6 and 6 packs of 9 cost QR 42"]}, {"k": "eq", "rows": ["3 packs of 6 and 6 packs of 9 cost QR 42", "6 packs of 6 and 4 packs of 9 cost QR 44"]}]}
  },
  "warm-3": {
   "goal": "We find: the missing angle.",
@@ -332,6 +301,7 @@
   }
  },
  "ido-0": {
+  "mid": {"1": ["12", "12"]},
   "goal": "We find: how many boxes altogether.",
   "steps": [
    "300 ÷ 25 = 12. There are 12 boxes of apples.",
@@ -365,41 +335,26 @@
   "fill": ["37", "37", "37"]
  },
  "ido-1": {
-  "goal": "We find: how many seats are spare.",
+  "goal": "We find: how many FULL boxes.",
   "steps": [
-   "55 × 6 = 330. The buses have 330 seats.",
-   "17 × 8 = 136. The vans have 136 seats.",
-   "330 + 136 = 466. There are 466 seats in all.",
-   "431 people sit down. Take them away.",
-   "So 466 − 431 = 35. There are 35 spare seats."
+   "Step 1: find all the pencils. 18 × 25 = 450.",
+   "Step 2: 75 are given out. 450 − 75 = 375.",
+   "Step 3: put 375 pencils in boxes of 24.",
+   "15 boxes hold 360. 15 pencils are left over.",
+   "So there are 15 FULL boxes. 15 pencils do not fill a box."
   ],
-  "why": "Spare seats are the seats with no person. Find all the seats first.",
+  "why": "Only full boxes count, so we leave out the remainder.",
   "say": [
-   "330 seats and 136 seats.",
-   "466 seats in all.",
-   "Take away 431 people."
+   "450 pencils in all.",
+   "375 pencils are left.",
+   "15 full boxes."
   ],
-  "answer": "There are 35 spare seats.",
-  "pic": {
-   "fp": "139pf8h",
-   "make": [
-    ["Put down 6 cards of 55 seats for the 6 buses. 6 × 55 = ?", {"k": "cards", "items": ["55", "55", "55", "55", "55", "55"], "w": 6}],
-    ["6 × 55 = 330. Now put down 8 cards of 17 seats for the 8 vans. 8 × 17 = ?", {"k": "cards", "items": ["17", "17", "17", "17", "17", "17", "17", "17"], "w": 8}],
-    ["8 × 17 = 136. Put all the seats in 1 row. 330 + 136 = ?", {"k": "bar", "rows": [{"parts": [[330, "330 bus seats", "o"], [136, "136", "g"]], "top": "? seats", "under": [[1, 1, "vans"]]}]}],
-    ["330 + 136 = 466. Seat the 431 people. Which seats are spare?", {"k": "bar", "rows": [{"parts": [[431, "431 people", "b"], [35, "?", "w", "d"]], "top": "466 seats"}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle the 5 numbers. What do we find?", {"k": "story", "nums": ["55 seats", "17 seats", "6 buses", "8 vans", "431 people"], "q": "How many spare seats?"}],
-    ["Step 1: bus seats. Draw 6 groups of 55. 55 × 6 = ?", [{"k": "own", "marks": [["t", 116.8, 53, "55 × 6 = ?", "r", 20]], "crop": [0, 18, 412, 68], "h": 100}, {"k": "bar", "rows": [{"lab": "buses", "n": [6, 55, "55", "o"], "top": "? seats"}]}]],
-    ["55 × 6 = 330. Step 2: van seats. Draw 8 groups of 17. 17 × 8 = ?", [{"k": "own", "marks": [["t", 116.8, 53, "55 × 6 = 330", "b", 20], ["t", 333.3, 53, "17 × 8 = ?", "r", 20]], "crop": [0, 18, 412, 68], "h": 100}, {"k": "bar", "rows": [{"lab": "buses", "n": [6, 55, "55", "o"], "top": "330 seats"}, {"lab": "vans", "n": [8, 17, "17", "g"], "top": "? seats"}]}]],
-    ["17 × 8 = 136. Step 3: put all the seats together. 330 + 136 = ?", [{"k": "own", "marks": [["t", 116.8, 147, "330 + 136 = ?", "r", 20]], "crop": [0, 112, 412, 68], "h": 100}, {"k": "bar", "rows": [{"parts": [[330, "330", "o"], [136, "136", "g"]], "top": "? seats", "under": [[0, 0, "buses"], [1, 1, "vans"]]}]}]],
-    ["330 + 136 = 466. 431 people sit down. The other seats are spare.", [{"k": "own", "marks": [["t", 116.8, 147, "330 + 136 = 466", "b", 20], ["t", 333.3, 147, "466 − 431 = ?", "r", 20]], "crop": [0, 112, 412, 68], "h": 100}, {"k": "bar", "rows": [{"parts": [[431, "431 people", "b"], [35, "?", "w", "d"]], "top": "466 seats"}]}]],
-    ["So take 431 from 466. Write how many seats are spare.", [{"k": "own", "marks": [["t", 116.8, 147, "330 + 136 = 466", "b", 20], ["t", 333.3, 147, "466 − 431 = ?", "r", 20]], "crop": [0, 112, 412, 68], "h": 100}, {"k": "bar", "rows": [{"parts": [[431, "431 people", "b", "x"], [35, "?", "w", "d"]], "top": "466 seats"}]}]]
-   ]
-  },
-  "fill": ["35", "35"]
+  "answer": "15 full boxes",
+  "keep": [[{"k": "tab", "head": ["packs", "pencils"], "rows": [["1", "18"], ["25", "450"]]}, {"k": "eq", "rows": ["18 × 25 = 450"], "size": 36}], {"k": "bar", "rows": [{"parts": [[75, "75", "y"], [375, "375 left", "b"]], "top": "450 pencils"}]}, [{"k": "bar", "rows": [{"parts": [[24, "24", "b"], [24, "24", "b"], [24, "24", "b"], [90, "...", "w", "d"]], "top": "375"}]}, {"k": "eq", "rows": ["375 ÷ 24 = ?"], "size": 36}], {"k": "tab", "head": ["boxes", "pencils", "pencils left"], "rows": [["10", "240", "135"], ["5 more", "120", "15"]]}, [{"k": "tab", "head": ["boxes", "pencils", "pencils left"], "rows": [["10", "240", "135"], ["5 more", "120", "15"]], "h": 200}, {"k": "gk", "p": [["eq", "375 ÷ 24 = 15 r 15", 36], ["eq", "{b:15} FULL boxes", 36]]}]],
+  "pic": {"make": [["Try it with small numbers. Take 14 counters. Put 4 in each cup.", {"k": "gk", "p": [["cu", [[14, "b"]], {"per": 7}]]}], ["3 cups are full. 2 counters are left over. How many FULL cups?", {"k": "grp", "n": 3, "each": 4, "left": 2, "as": "dot"}], ["The last 2 counters do not fill a cup. Now do the same with 375 pencils and boxes of 24.", {"k": "tab", "head": ["", "full", "left over"], "rows": [["14 in cups of 4", "3 cups", "2"], ["375 in boxes of 24", "? boxes", "?"]], "first": true}]], "see": [["Read the story 2 times. Circle the 4 numbers. What do we find?", {"k": "story", "nums": ["18 pencils", "25 packs", "75 given out", "boxes of 24"], "q": "How many FULL boxes?"}], ["Step 1: find all the pencils. 18 × 25 = ?", {"k": "area", "w": [20, 5], "h": [18], "wl": ["20", "5"], "hl": ["18"], "cells": [["360", "90"]]}], ["360 + 90 = 450 pencils. Step 2: 75 are given out. How many are left?", {"k": "bar", "rows": [{"top": "450 pencils", "parts": [[75, "75", "y"], [375, "? left", "b"]]}]}], ["375 are left. Step 3: put them in boxes of 24. 10 boxes hold 240.", {"k": "tab", "head": ["boxes", "pencils", "pencils left"], "rows": [["10", "240", "135"], ["? more", "?", "?"]]}], ["135 are left. 5 boxes hold 120. Do the last pencils fill a box?", {"k": "tab", "head": ["boxes", "pencils", "pencils left"], "rows": [["10", "240", "135"], ["5 more", "120", "?"]]}]]}
  },
  "wedo-0": {
+  "mid": {"1": ["8", null, "8"]},
   "goal": "We find: how many tiles make a strip 4 m long.",
   "steps": [
    "40 ÷ 5 = 8. 1 tile is 8 cm long.",
@@ -471,6 +426,7 @@
   "fill": ["156", "156"]
  },
  "youdo-5": {
+  "mid": {"1": ["21", "21"], "2": ["6", "6"]},
   "goal": "We decide: is QR 20 enough money?",
   "steps": [
    "7 × 3 = 21. The pens cost QR 21.",

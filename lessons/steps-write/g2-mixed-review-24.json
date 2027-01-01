@@ -1,0 +1,407 @@
+{
+ "wedo-0": {
+  "goal": "We find: 16 − 9.",
+  "steps": [
+   "The whole is 16. One part is 9.",
+   "Think: 9 + what = 16? 9 + 7 = 16.",
+   "So 16 − 9 = 7."
+  ],
+  "why": "Adding and subtracting use the same 3 numbers.",
+  "say": [
+   "9 and what makes 16?",
+   "9 + 7 = 16.",
+   "16 − 9 = 7."
+  ],
+  "answer": "16 − 9 = 7.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 + [7] = 16"
+     ]
+    }
+   ],
+   {
+    "k": "eq",
+    "rows": [
+     "9 + 7 = 16",
+     "16 − 9 = [7]"
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "asks": {"n": 3, "0": "What does each X show?"},
+  "goal": "We find: how many crayons are 6 inches long.",
+  "steps": [
+   "Each X is 1 crayon. Find 6 on the line.",
+   "Count the X marks above 6: 1, 2, 3, 4.",
+   "There are 4 crayons."
+  ],
+  "why": "The number line shows the length. The X marks show how many.",
+  "say": [
+   "Find 6 on the line.",
+   "Count the X marks above it.",
+   "There are 4 crayons."
+  ],
+  "answer": "There are 4 crayons.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 X marks above 6"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[4] crayons"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how much money there is.",
+  "steps": [
+   "Put the money together, so add.",
+   "Dirhams: 30 + 45 = 75. Riyals: 4 + 2 = 6.",
+   "The answer is QR 6 and 75 dh."
+  ],
+  "why": "Add riyals and riyals. Add dirhams and dirhams.",
+  "say": [
+   "Dirhams: 30 + 45 = 75.",
+   "Riyals: 4 + 2 = 6.",
+   "QR 6 and 75 dh."
+  ],
+  "answer": "QR 6 and 75 dh.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "tab",
+    "head": [
+     "riyals",
+     "dirhams"
+    ],
+    "rows": [
+     [
+      "4",
+      "30"
+     ],
+     [
+      "+ 2",
+      "+ 45"
+     ],
+     [
+      "6",
+      "75"
+     ]
+    ],
+    "hr": [
+     2
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230,
+     "marks": [
+      [
+       "svg",
+       "<rect x=\"254.7\" y=\"22.3\" width=\"18.7\" height=\"20.6\" fill=\"#fff1c9\"/>"
+      ],
+      [
+       "t",
+       264,
+       32.1,
+       "QR 6 and 75 dh",
+       "b",
+       29.1
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "QR [6] and [75] dh"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 3, "0": "Which column do we compare first?"},
+  "goal": "We find: the order of the 3 numbers.",
+  "steps": [
+   "The hundreds are the same. Compare the tens: 4, 6 and 0.",
+   "So the smallest number is 204. The next number is 246.",
+   "The order is 204, 246, 264."
+  ],
+  "why": "Compare the hundreds first, then the tens, then the ones.",
+  "say": [
+   "Compare the hundreds first.",
+   "Then compare the tens.",
+   "204, 246, 264."
+  ],
+  "answer": "204, 246, 264.",
+  "keep": [
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "246",
+     "264",
+     "204"
+    ],
+    "hl": [
+     "T"
+    ]
+   },
+   {
+    "k": "cards",
+    "items": [
+     "246",
+     "264",
+     "204"
+    ],
+    "now": [
+     2
+    ]
+   },
+   {
+    "k": "cards",
+    "items": [
+     "204",
+     "246",
+     "264"
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 3, "0": "Which column do we compare first?"},
+  "goal": "We find: the order of the 3 numbers.",
+  "steps": [
+   "Compare the hundreds: 3, 8 and 3. 830 has the most hundreds.",
+   "So the greatest number is 830. The next number is 380.",
+   "The order is 830, 380, 308."
+  ],
+  "why": "Compare the hundreds first, then the tens, then the ones.",
+  "say": [
+   "Compare the hundreds first.",
+   "Then compare the tens.",
+   "830, 380, 308."
+  ],
+  "answer": "830, 380, 308.",
+  "keep": [
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     "380",
+     "830",
+     "308"
+    ],
+    "hl": [
+     "H"
+    ]
+   },
+   {
+    "k": "cards",
+    "items": [
+     "380",
+     "830",
+     "308"
+    ],
+    "now": [
+     1
+    ]
+   },
+   {
+    "k": "cards",
+    "items": [
+     "830",
+     "380",
+     "308"
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: 14 − 5.",
+  "steps": [
+   "The whole is 14. One part is 5.",
+   "Think: 5 + what = 14? 5 + 9 = 14.",
+   "So 14 − 5 = 9."
+  ],
+  "why": "Adding and subtracting use the same 3 numbers.",
+  "say": [
+   "5 and what makes 14?",
+   "5 + 9 = 14.",
+   "14 − 5 = 9."
+  ],
+  "answer": "14 − 5 = 9.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + [9] = 14"
+     ]
+    }
+   ],
+   {
+    "k": "eq",
+    "rows": [
+     "5 + 9 = 14",
+     "14 − 5 = [9]"
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many ribbons there are in all.",
+  "steps": [
+   "Each X is 1 ribbon.",
+   "Count all the X marks: 1 + 3 + 2 = 6.",
+   "There are 6 ribbons in all."
+  ],
+  "why": "In all means every X on the line plot.",
+  "say": [
+   "Each X is 1 ribbon.",
+   "Count every X.",
+   "There are 6 ribbons."
+  ],
+  "answer": "There are 6 ribbons.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 + 3 + 2 = [6]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[6] ribbons in all"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how much money there is.",
+  "steps": [
+   "Put the money together, so add.",
+   "Dirhams: 25 + 50 = 75. Riyals: 8 + 6 = 14.",
+   "The answer is QR 14 and 75 dh."
+  ],
+  "why": "Add riyals and riyals. Add dirhams and dirhams.",
+  "say": [
+   "Dirhams: 25 + 50 = 75.",
+   "Riyals: 8 + 6 = 14.",
+   "QR 14 and 75 dh."
+  ],
+  "answer": "QR 14 and 75 dh.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "tab",
+    "head": [
+     "riyals",
+     "dirhams"
+    ],
+    "rows": [
+     [
+      "8",
+      "25"
+     ],
+     [
+      "+ 6",
+      "+ 50"
+     ],
+     [
+      "14",
+      "75"
+     ]
+    ],
+    "hr": [
+     2
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230,
+     "marks": [
+      [
+       "svg",
+       "<rect x=\"254.7\" y=\"22.3\" width=\"18.7\" height=\"20.6\" fill=\"#fff1c9\"/>"
+      ],
+      [
+       "t",
+       264,
+       32.1,
+       "QR 14 and 75 dh",
+       "b",
+       29.1
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "QR [14] and [75] dh"
+     ]
+    }
+   ]
+  ]
+ }
+}

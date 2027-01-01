@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",
@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W17",
+   "test_week": "W20",
    "lessons": [
     {
      "id": "G1_Oclock_and_half_past",
      "title": "O'clock and half past",
-     "week": "W16",
+     "week": "W19",
      "codes": [
       "1.MD.B.3"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G1_Hours_in_a_day",
      "title": "Hours in a day",
-     "week": "W17",
+     "week": "W20",
      "codes": [
       "1.MD.B.3 (readiness)",
       "2.MD.C.7 (readiness)",
@@ -52,7 +52,7 @@
     {
      "id": "G1_Minutes_in_an_hour",
      "title": "Minutes in an hour",
-     "week": "W17",
+     "week": "W20",
      "codes": [
       "1.MD.B.3 (readiness)",
       "2.MD.C.7 (readiness)",
@@ -110,7 +110,7 @@
      "paper": "g1-time/standard-pre.pdf",
      "key": "g1-time/standard-pre-key.pdf",
      "pages": 3,
-     "minutes": 3,
+     "minutes": 5,
      "items": [
       {
        "id": "G1_MD_4-standard-pre-1",
@@ -148,7 +148,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W16",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "clk"
        },
@@ -188,7 +188,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W16",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "clock_digi"
        },
@@ -226,7 +226,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W16",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "clk"
        },
@@ -280,7 +280,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W16",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "clk"
        },
@@ -320,7 +320,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W16",
+        "week": "W19",
         "problem": "You Do 2",
         "helper": "clk"
        },
@@ -359,7 +359,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W16",
+        "week": "W19",
         "problem": "You Do 3",
         "helper": "clk"
        },
@@ -373,12 +373,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W17",
+   "test_week": "W20",
    "lessons": [
     {
      "id": "G1_Oclock_and_half_past",
      "title": "O'clock and half past",
-     "week": "W16",
+     "week": "W19",
      "codes": [
       "1.MD.B.3"
      ],
@@ -387,7 +387,7 @@
     {
      "id": "G1_Minutes_in_an_hour",
      "title": "Minutes in an hour",
-     "week": "W17",
+     "week": "W19",
      "codes": [
       "1.MD.B.3 (readiness)",
       "2.MD.C.7 (readiness)",
@@ -439,7 +439,7 @@
      "paper": "g1-time/priority-pre.pdf",
      "key": "g1-time/priority-pre-key.pdf",
      "pages": 3,
-     "minutes": 3,
+     "minutes": 5,
      "items": [
       {
        "id": "G1_MD_4-priority-pre-1",
@@ -477,7 +477,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W16",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "clk"
        },
@@ -517,7 +517,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W16",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "clock_digi"
        },
@@ -555,7 +555,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W16",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "clk"
        },
@@ -609,7 +609,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W16",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "clk"
        },
@@ -649,7 +649,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W16",
+        "week": "W19",
         "problem": "You Do 2",
         "helper": "clk"
        },
@@ -688,7 +688,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W16",
+        "week": "W19",
         "problem": "You Do 3",
         "helper": "clk"
        },
@@ -702,12 +702,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W17",
+   "test_week": "W20",
    "lessons": [
     {
      "id": "G1_Oclock_and_half_past",
      "title": "O'clock and half past",
-     "week": "W17",
+     "week": "W19",
      "codes": [
       "1.MD.B.3"
      ],
@@ -716,7 +716,7 @@
     {
      "id": "G1_Minutes_in_an_hour",
      "title": "Minutes in an hour",
-     "week": "W17",
+     "week": "W20",
      "codes": [
       "1.MD.B.3 (readiness)",
       "2.MD.C.7 (readiness)",
@@ -768,7 +768,7 @@
      "paper": "g1-time/essential-pre.pdf",
      "key": "g1-time/essential-pre-key.pdf",
      "pages": 3,
-     "minutes": 3,
+     "minutes": 5,
      "items": [
       {
        "id": "G1_MD_4-essential-pre-1",
@@ -806,7 +806,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W17",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "clk"
        },
@@ -846,7 +846,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W17",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "clock_digi"
        },
@@ -884,7 +884,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W17",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "clk"
        },
@@ -938,7 +938,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W17",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "clk"
        },
@@ -978,7 +978,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W17",
+        "week": "W19",
         "problem": "You Do 2",
         "helper": "clk"
        },
@@ -1017,7 +1017,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W17",
+        "week": "W19",
         "problem": "You Do 3",
         "helper": "clk"
        },

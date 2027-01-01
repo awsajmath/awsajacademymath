@@ -1,0 +1,415 @@
+{
+ "id": "G3_Two_step_word_problems_with_the_four_operations",
+ "module": "g3_two_step_word_problems_four_operations",
+ "gap": "Exit question 2 starts with the money and takes away the total cost. The only I Do starts with the groups and takes away a number.",
+ "new": {
+  "ido-0": {
+   "item": "dict(wide=True, multistep=False, prompt=\"Sara has QR 20. She buys 3 bags of 5 dates. Each bag costs QR 4. 1. She eats 2 dates. Find how many dates are left. 2. Find how much money is left.\", svg=__import__(\"svg\").side_by_side(bar([(13, \"?\"), (2, \"2\", G)], whole=\"1. Dates: 3 × 5\", w=250, h=60), bar([(4, \"4\"), (4, \"4\"), (4, \"4\"), (8, \"?\", G)], whole=\"2. Money: QR 20\", w=290, h=60), gap=50), work=AN(STEP(f'3 × 5 = {BOX} &nbsp; {BOX} − 2 = {BOX}', f'3 × 4 = {BOX} &nbsp; 20 − {BOX} = {BOX}'), \"15\", \"15\", \"13\", \"12\", \"12\", \"8\"), a=\"1. 3 × 5 = 15. 15 − 2 = 13 dates. 2. 3 × 4 = 12. 20 − 12 = 8. QR 8.\", notes=\"1: find all the dates first, then take away 2. 2: find the cost of the 3 bags first, then take it away from the QR 20.\")",
+   "g": {
+    "intro": "In this problem we solve 2 questions about 1 story. Each question has 2 steps.",
+    "teach": "Dates: find all the dates, then take away 2. Money: find the cost of 3 bags, then take it away from QR 20.",
+    "how": [
+     "Dates: 3 × 5 = 15. Then 15 − 2 = 13.",
+     "Money: the whole is QR 20.",
+     "Find the cost first: 3 × 4 = 12.",
+     "Take away the cost: 20 − 12 = 8."
+    ],
+    "say": "*First* I multiply. *Then* I subtract. | 15 − 2 = [13] dates. / 3 × 4 = [12]. / 20 − 12 = [8]. / QR [8] is left.",
+    "tier": "One question at a time: cover question 2. Do the dates first with counters.",
+    "watch": "Writing 20 − 4 = 16. Response: “How many bags does Sara buy? What do all 3 bags cost?”",
+    "concrete": [
+     "Put 5 date counters in each of 3 cups: 15. Take 2 away: 13.",
+     "Put out QR 20 in QR 1 notes.",
+     "Pay QR 4 for each cup: QR 12. Count what is left: QR 8."
+    ],
+    "visual": [
+     "Point to the first bar: 15 dates, 2 eaten.",
+     "Point to the second bar: QR 20 is the whole. Each part of 4 is 1 bag.",
+     "The part that is left is the answer."
+    ],
+    "words": "What do we start with? What is taken away? For the money, we start with QR 20 and take away the cost of all 3 bags.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 20,
+      "parts": [
+       4,
+       4,
+       4,
+       "?"
+      ],
+      "answer": 8,
+      "unit": "QR"
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 15,
+      "parts": [
+       "?",
+       2
+      ],
+      "answer": 13,
+      "unit": "dates"
+     },
+     {
+      "k": "array",
+      "rows": 3,
+      "cols": 5,
+      "showTotal": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "First I multiply. Then I subtract. The money starts at QR 20.",
+    "ask": "What do all 3 bags cost?",
+    "right": "QR 12. 13 dates and QR 8 are left.",
+    "mistake": "Writes 20 − 4 = 16: pays for only 1 bag."
+   },
+   "steps": {
+    "goal": "We find: how many dates are left and how much money is left.",
+    "steps": [
+     "Dates: 3 bags of 5. 3 × 5 = 15.",
+     "Take away the 2 she eats: 15 − 2 = 13.",
+     "Money: Sara starts with QR 20. 3 bags cost 3 × 4 = 12.",
+     "Take away the cost: 20 − 12 = 8.",
+     "So 13 dates are left and QR 8 is left."
+    ],
+    "why": "We find all the dates, or all the cost, first. Then we can subtract.",
+    "say": [
+     "First multiply. Then subtract.",
+     "15 − 2 = 13 dates.",
+     "20 − 12 = 8 riyals."
+    ],
+    "answer": "3 × 5 = 15. 15 − 2 = 13 dates. 3 × 4 = 12. 20 − 12 = 8. QR 8 is left.",
+    "keep": [
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Dates",
+         "parts": [
+          [
+           5,
+           "5",
+           "o"
+          ],
+          [
+           5,
+           "5",
+           "o"
+          ],
+          [
+           5,
+           "5",
+           "o"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "3 × 5 = {b:15}",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Dates",
+         "parts": [
+          [
+           13,
+           "?",
+           "o"
+          ],
+          [
+           2,
+           "2",
+           "g"
+          ]
+         ],
+         "top": "15"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "15 − 2 = {b:13}",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Money",
+         "parts": [
+          [
+           4,
+           "QR 4",
+           "r"
+          ],
+          [
+           4,
+           "QR 4",
+           "r"
+          ],
+          [
+           4,
+           "QR 4",
+           "r"
+          ],
+          [
+           8,
+           "?",
+           "b"
+          ]
+         ],
+         "top": "QR 20",
+         "under": [
+          [
+           0,
+           2,
+           "QR ?"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "3 × 4 = {b:12}",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Money",
+         "parts": [
+          [
+           12,
+           "QR 12",
+           "r"
+          ],
+          [
+           8,
+           "?",
+           "b"
+          ]
+         ],
+         "top": "QR 20"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "20 − 12 = {b:8}",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "15 − 2 = {b:13} dates",
+         36
+        ],
+        [
+         "eq",
+         "20 − 12 = {b:8} riyals",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Put 5 counters in each of 3 cups. These are the dates.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Dates",
+          "parts": [
+           [
+            5,
+            "5",
+            "o"
+           ],
+           [
+            5,
+            "5",
+            "o"
+           ],
+           [
+            5,
+            "5",
+            "o"
+           ]
+          ],
+          "top": "3 × 5"
+         }
+        ]
+       }
+      ],
+      [
+       "Take away 2 counters. Sara eats 2 dates.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Dates",
+          "parts": [
+           [
+            13,
+            "?",
+            "o"
+           ],
+           [
+            2,
+            "2",
+            "g"
+           ]
+          ],
+          "top": "3 × 5"
+         }
+        ]
+       }
+      ],
+      [
+       "Put out QR 20. Pay QR 4 for each bag. How much is left?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Money",
+          "parts": [
+           [
+            4,
+            "QR 4",
+            "r"
+           ],
+           [
+            4,
+            "QR 4",
+            "r"
+           ],
+           [
+            4,
+            "QR 4",
+            "r"
+           ],
+           [
+            8,
+            "?",
+            "b"
+           ]
+          ],
+          "top": "QR 20"
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the dates bar. The whole is 3 bags of 5. She eats 2.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Dates",
+          "parts": [
+           [
+            13,
+            "?",
+            "o"
+           ],
+           [
+            2,
+            "2",
+            "g"
+           ]
+          ],
+          "top": "3 × 5"
+         }
+        ]
+       }
+      ],
+      [
+       "Look at the money bar. The whole is QR 20. Each bag is QR 4.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Money",
+          "parts": [
+           [
+            4,
+            "QR 4",
+            "r"
+           ],
+           [
+            4,
+            "QR 4",
+            "r"
+           ],
+           [
+            4,
+            "QR 4",
+            "r"
+           ],
+           [
+            8,
+            "?",
+            "b"
+           ]
+          ],
+          "top": "QR 20"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "15 counters, 3 cups, QR 20 in play money (QR 1 notes)"
+  }
+ }
+}

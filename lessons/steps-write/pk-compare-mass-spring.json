@@ -197,29 +197,21 @@
   }
  },
  "exit-0": {
-  "goal": "We find: which one is heavier.",
+  "goal": "We find: which one is lighter and which one is heavier.",
   "steps": [
-   "Look at the brick and the ball.",
-   "Look at the scale. Which side is down?",
-   "So the brick is heavier. Circle it."
+   "Look at the ball and the brick.",
+   "Which side is up? That is lighter.",
+   "The ball is lighter. Circle it.",
+   "So the brick is heavier. It is down."
   ],
-  "why": "The heavier side goes down.",
+  "why": "The lighter side goes up. The heavier side goes down.",
   "say": [
-   "Look at the scale.",
-   "The brick side is down.",
-   "The brick is heavier."
+   "The ball is up: lighter.",
+   "The brick is down: heavier."
   ],
-  "answer": "The brick is heavier than the ball.",
-  "pic": {
-   "fp": "j1mvk9",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4.7, 0, 405.5, 264]},
-    {"k": "own", "crop": [-4.7, 0, 405.5, 264], "marks": [["oval", 0, 203, 178, 27], ["oval", 218, 155, 178, 27]]},
-    {"k": "own", "crop": [-4.7, 0, 405.5, 264], "marks": [["path", "M45 128h87a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-87a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The ball is lighter. The brick is heavier.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [], "crop": [-8, -8, 412, 280]}, {"k": "own", "marks": [["arrow", 28, 170, 28, 110, "r"]], "crop": [-8, -8, 412, 280]}, {"k": "own", "marks": [["arrow", 28, 170, 28, 110, "r"], ["ring", 38, 62, 101, 101, "b"]], "crop": [-8, -8, 412, 280]}, {"k": "own", "marks": [["ring", 38, 62, 101, 101, "b"], ["arrow", 378, 130, 378, 190, "r"]], "crop": [-8, -8, 412, 280]}]
  },
  "wedo-0": {
   "goal": "We find: which one is heavier.",
@@ -297,31 +289,6 @@
   }
  },
  "youdo-2": {
-  "goal": "We find: which one is heavier.",
-  "steps": [
-   "Look at the shell and the feather.",
-   "Look at the scale. Which side is down?",
-   "So the shell is heavier. Circle it."
-  ],
-  "why": "The heavier side goes down.",
-  "say": [
-   "Look at the scale.",
-   "The shell side is down.",
-   "The shell is heavier."
-  ],
-  "answer": "The shell is heavier than the feather.",
-  "pic": {
-   "fp": "j1mvk9",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4.5, 0, 332.9, 224]},
-    {"k": "own", "crop": [-4.5, 0, 332.9, 224], "marks": [["oval", 0, 175, 148, 27], ["oval", 176, 135, 148, 27]]},
-    {"k": "own", "crop": [-4.5, 0, 332.9, 224], "marks": [["path", "M40 105h67a14 14 0 0 1 14 14v54a14 14 0 0 1 -14 14h-67a14 14 0 0 1 -14 -14v-54a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
- },
- "youdo-1": {
   "goal": "We find: which one is lighter.",
   "steps": [
    "Look at the teddy and the brick.",
@@ -335,16 +302,23 @@
    "The teddy is lighter."
   ],
   "answer": "The teddy is lighter than the brick.",
-  "pic": {
-   "fp": "3g3vht",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4.5, 0, 332.9, 224]},
-    {"k": "own", "crop": [-4.5, 0, 332.9, 224], "marks": [["oval", 0, 135, 148, 27], ["oval", 176, 175, 148, 27]]},
-    {"k": "own", "crop": [-4.5, 0, 332.9, 224], "marks": [["path", "M49 53h49a14 14 0 0 1 14 14v75a14 14 0 0 1 -14 14h-49a14 14 0 0 1 -14 -14v-75a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "pic": {"fp": "3g3vht", "first": true, "see": [], "write": [{"k": "own", "crop": [-4.5, 0, 332.9, 224]}, {"k": "own", "crop": [-4.5, 0, 332.9, 224], "marks": [["oval", 0, 135, 148, 27], ["oval", 176, 175, 148, 27]]}, {"k": "own", "crop": [-4.5, 0, 332.9, 224], "marks": [["path", "M49 53h49a14 14 0 0 1 14 14v75a14 14 0 0 1 -14 14h-49a14 14 0 0 1 -14 -14v-75a14 14 0 0 1 14 -14Z", "b"]]}]}
+ },
+ "youdo-1": {
+  "goal": "We find: which one is heavier.",
+  "steps": [
+   "Look at the shell and the feather.",
+   "Look at the scale. Which side is down?",
+   "So the shell is heavier. Circle it."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "Look at the scale.",
+   "The shell side is down.",
+   "The shell is heavier."
+  ],
+  "answer": "The shell is heavier than the feather.",
+  "pic": {"fp": "j1mvk9", "first": true, "see": [], "write": [{"k": "own", "crop": [-4.5, 0, 332.9, 224]}, {"k": "own", "crop": [-4.5, 0, 332.9, 224], "marks": [["oval", 0, 175, 148, 27], ["oval", 176, 135, 148, 27]]}, {"k": "own", "crop": [-4.5, 0, 332.9, 224], "marks": [["path", "M40 105h67a14 14 0 0 1 14 14v54a14 14 0 0 1 -14 14h-67a14 14 0 0 1 -14 -14v-54a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "wedo-2": {
   "goal": "We find: which one is heavier.",
@@ -422,5 +396,23 @@
    ]
   },
   "note": "Any heavier thing is right, such as a book, a bag or a brick."
+ },
+ "youdo-4": {
+  "asks": {"n": 4, "1": "Is the low thing heavy or light?"},
+  "goal": "We find: 2 things to draw so one side is low.",
+  "steps": [
+   "Look at the balance. The left side is low.",
+   "Draw a heavy object there: a brick.",
+   "Draw a lighter object on the high side: a leaf.",
+   "So the brick is heavier than the leaf."
+  ],
+  "why": "The heavier object makes its side go down.",
+  "say": [
+   "The heavier object goes",
+   "on the low side.",
+   "The brick is heavier than the leaf."
+  ],
+  "answer": "The brick is heavier than the leaf. A book and a key also work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["ring", 17.8, 122.5, 223.7, 103]]}, {"k": "own", "marks": [["paint", "M55 130h150v68h-150z", "o"], ["paint", "M55 164L205 164", "o"], ["paint", "M130 130L130 164", "o"], ["paint", "M92.5 164L92.5 198", "o"], ["paint", "M167.5 164L167.5 198", "o"]]}, {"k": "own", "marks": [["paint", "M55 130h150v68h-150z", "o"], ["paint", "M55 164L205 164", "o"], ["paint", "M130 130L130 164", "o"], ["paint", "M92.5 164L92.5 198", "o"], ["paint", "M167.5 164L167.5 198", "o"], ["paint", "M440 104Q470 44 560 66Q540 128 440 104z", "g"], ["paint", "M424 110L520 80", "g"]]}, {"k": "own", "marks": [["paint", "M55 130h150v68h-150z", "o"], ["paint", "M55 164L205 164", "o"], ["paint", "M130 130L130 164", "o"], ["paint", "M92.5 164L92.5 198", "o"], ["paint", "M167.5 164L167.5 198", "o"], ["paint", "M440 104Q470 44 560 66Q540 128 440 104z", "g"], ["paint", "M424 110L520 80", "g"]]}]}
  }
 }

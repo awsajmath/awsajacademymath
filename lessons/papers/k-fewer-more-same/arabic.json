@@ -1,0 +1,26 @@
+{
+ "Noor has 3 stars. Rami has 3 stars. Circle the word.": [
+  "لدى نور 3 نجوم. لدى رامي 3 نجوم. ضع دائرة حول الكلمة الصحيحة.",
+  0,
+  15680,
+  "3a56a8e7d3"
+ ],
+ "Noor has 6 balls. Rami has 6 balls. Does Noor have fewer, more or the same? Circle the word.": [
+  "لدى نور 6 كرات. لدى رامي 6 كرات. هل لدى نور أقل أو أكثر أو العدد نفسه؟ ضع دائرة حول الكلمة الصحيحة.",
+  15680,
+  26268,
+  "8ff9eb428c"
+ ],
+ "Hamad has more than 3 cubes. Hamad has fewer than 6 cubes. How many cubes could Hamad have?": [
+  "لدى حمد أكثر من 3 مكعبات. لدى حمد أقل من 6 مكعبات. كم مكعبا يمكن أن يكون لدى حمد؟",
+  41948,
+  24447,
+  "9bda4731c7"
+ ],
+ "Circle all the boxes with fewer than 5 balls.": [
+  "ضع دائرة حول كل الصناديق التي فيها أقل من 5 كرات.",
+  66395,
+  15533,
+  "63ccbc9db7"
+ ]
+}

@@ -1,0 +1,37 @@
+# The answer slide check (Tim, 26 Dec 2026): opens every slide of the lessons that changed, presses Show answer and looks for a
+# wrong, missing or covered answer. Faults that were there before are listed in lessons/_kit/slide_check.json; it names only new
+# ones, in the summary of the run. It only reports: it is apart from the publish, and never slows or stops it.
+# Runs on every push to main, and by hand from the Actions tab ("Run workflow").
+name: Answer slide check (report only)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: slide-check
+  cancel-in-progress: true
+
+jobs:
+  slides:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Read the answer slides that changed
+        env:
+          NODE_PATH: ${{ runner.temp }}/pw/node_modules
+        run: |
+          [ "$(node lessons/_kit/slide_check.js --changed | grep -c .)" != 0 ] || { echo "No lesson changed." | tee -a "$GITHUB_STEP_SUMMARY"; exit 0; }
+          npm install --silent --no-save --prefix "$RUNNER_TEMP/pw" playwright@1
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps --only-shell chromium
+          node lessons/_kit/slide_check.js --publish | tee "$RUNNER_TEMP/slides.txt"
+          { grep '^NEW ' "$RUNNER_TEMP/slides.txt" | sed 's/^NEW /- /'; tail -1 "$RUNNER_TEMP/slides.txt"; } >> "$GITHUB_STEP_SUMMARY"
+          n=$(grep -c '^NEW ' "$RUNNER_TEMP/slides.txt" || true); [ "$n" = 0 ] || echo "::warning::$n new faults on answer slides. The summary of this run names them."

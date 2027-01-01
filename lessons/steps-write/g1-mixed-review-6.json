@@ -1,0 +1,411 @@
+{
+ "wedo-0": {
+  "asks": {"n": 3, "2": "What number comes after 99?"},
+  "goal": "We find: the 2 missing numbers.",
+  "steps": [
+   "Start at 97. Count on in 1s.",
+   "After 98 comes 99.",
+   "After 99 comes 100. The numbers are 99 and 100."
+  ],
+  "why": "Each number is 1 more.",
+  "say": [
+   "Count on in 1s.",
+   "After 99 comes 100.",
+   "The numbers are 99 and 100."
+  ],
+  "answer": "The numbers are 99 and 100.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       97,
+       98,
+       99,
+       "?",
+       "?"
+      ],
+      {
+       "now": 2
+      }
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      270,
+      44,
+      "99",
+      "b",
+      65.9
+     ],
+     [
+      "t",
+      378,
+      44,
+      "100",
+      "b",
+      58.6
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many more make 10.",
+  "steps": [
+   "We have 7. We need 10.",
+   "Count on from 7 to 10: 8, 9, 10.",
+   "7 + 3 = 10. We need 3 more."
+  ],
+  "why": "A full ten frame is 10.",
+  "say": [
+   "Start at 7.",
+   "Count on to 10.",
+   "We need 3 more."
+  ],
+  "answer": "We need 3 more.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      7,
+      3,
+      {
+       "f": 1
+      }
+     ],
+     [
+      "eq",
+      "7 + ? = 10"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      7,
+      3,
+      {
+       "f": 1
+      }
+     ],
+     [
+      "eq",
+      "7 + [3] = 10"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "asks": {"n": 3, "1": "Are the 2 parts the same size?"},
+  "goal": "We find: the shape that shows one half.",
+  "steps": [
+   "One half is 1 of 2 equal parts.",
+   "A has parts that are not equal. C has 3 equal parts.",
+   "B shows one half. The answer is B."
+  ],
+  "why": "One half is 1 of 2 equal parts.",
+  "say": [
+   "We need 2 equal parts.",
+   "1 part is colored.",
+   "The answer is shape B."
+  ],
+  "answer": "The answer is shape B.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      265.1,
+      131.3,
+      41.8,
+      45.2,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 3, "0": "Do they start at the same line?"},
+  "goal": "We find: the longer one.",
+  "steps": [
+   "Both start at the same line.",
+   "A is 7 cubes long. B is 9 cubes long.",
+   "9 is more than 7. The answer is B."
+  ],
+  "why": "Start at the same line. The one that goes on more is longer.",
+  "say": [
+   "Start at the same line.",
+   "A is 7. B is 9.",
+   "The answer is B."
+  ],
+  "answer": "The answer is B.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "A: 7   B: 9"
+     ]
+    }
+   ],
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      -3.8,
+      93.8,
+      43.8,
+      47.9,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many more cars can park.",
+  "steps": [
+   "We have 5. We need 10.",
+   "Count on from 5 to 10: 6, 7, 8, 9, 10.",
+   "5 + 5 = 10. 5 more can park."
+  ],
+  "why": "A full ten frame is 10.",
+  "say": [
+   "Start at 5.",
+   "Count on to 10.",
+   "5 more can park."
+  ],
+  "answer": "5 more can park.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      5,
+      5,
+      {
+       "f": 1
+      }
+     ],
+     [
+      "eq",
+      "5 + ? = 10"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      5,
+      5,
+      {
+       "f": 1
+      }
+     ],
+     [
+      "eq",
+      "5 + [5] = 10"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "asks": {"n": 3, "1": "What number comes just after 113?"},
+  "goal": "We find: the 2 missing numbers.",
+  "steps": [
+   "Start at 113. Count on in 1s.",
+   "After 113 comes 114.",
+   "After 115 comes 116. The numbers are 114 and 116."
+  ],
+  "why": "Each number is 1 more.",
+  "say": [
+   "Count on in 1s.",
+   "Say 113, 114, 115.",
+   "The numbers are 114 and 116."
+  ],
+  "answer": "The numbers are 114 and 116.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       113,
+       114,
+       "?",
+       "?",
+       "?"
+      ],
+      {
+       "now": 1
+      }
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      162,
+      44,
+      "114",
+      "b",
+      58.6
+     ],
+     [
+      "t",
+      378,
+      44,
+      "116",
+      "b",
+      58.6
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many cubes taller the red tower is.",
+  "steps": [
+   "Count the cubes. Red is 11. Blue is 6.",
+   "How many more? Find 11 − 6.",
+   "11 − 6 = 5. The red tower is 5 cubes taller."
+  ],
+  "why": "The cubes with no partner show how many more.",
+  "say": [
+   "Red is 11. Blue is 6.",
+   "Find the difference.",
+   "Red is 5 cubes taller."
+  ],
+  "answer": "Red is 5 cubes taller.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "11 and 6"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "11 − 6 = ?"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "11 − 6 = [5]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "asks": {"n": 3, "0": "How many equal parts are there?"},
+  "goal": "We find: the fraction.",
+  "steps": [
+   "The rectangle has 2 equal parts.",
+   "1 part is colored.",
+   "1 of 2 equal parts is one half: 1/2."
+  ],
+  "why": "One half is 1 of 2 equal parts.",
+  "say": [
+   "2 equal parts.",
+   "1 part is colored.",
+   "The fraction is 1/2."
+  ],
+  "answer": "The fraction is 1/2.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 equal parts"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[1/2]"
+     ]
+    }
+   ]
+  ]
+ }
+}

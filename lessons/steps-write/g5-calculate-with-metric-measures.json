@@ -96,6 +96,7 @@
   "answer": "9 × 7 = 63."
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "Which amount is the whole bar: 3,000 g or 500 g?"},
   "goal": "We find: how much rice is left, in g.",
   "steps": [
    "Change 3 kg to g: 1 kg is 1,000 g. 3 kg = 3,000 g.",
@@ -217,38 +218,28 @@
   "fill": ["300"]
  },
  "wedo-1": {
-  "goal": "We find: how much water is left.",
+  "mid": {"2": ["1,704"]},
+  "goal": "We find: the mass of 4 packages in kilograms.",
   "steps": [
-   "Use the same unit: 1 L = 1,000 mL and 0.5 L = 500 mL.",
-   "Take away the first part: 1,000 − 250 = 750.",
-   "Take away the second part, 500 mL.",
-   "So 750 − 500 = 250. 250 mL is left."
+   "There are 4 equal packages. Each is 426 g.",
+   "4 × 426 = 1,704. The packages are 1,704 g.",
+   "1,000 g = 1 kg. Divide the grams by 1,000.",
+   "So 1,704 ÷ 1,000 = 1.704. The mass is 1.704 kg."
   ],
-  "why": "The whole is 1,000 mL. Take away the 2 parts that Sara pours out.",
+  "why": "1,704 g is 1 whole kilogram and 704 g more.",
   "say": [
-   "Change to mL first.",
-   "Take away the first part.",
-   "Take away the second part."
+   "4 times 426 is 1,704.",
+   "1,000 grams is 1 kilogram.",
+   "The mass is 1.704 kilograms."
   ],
-  "answer": "250 mL is left.",
-  "pic": {
-   "fp": "f126dt",
-   "make": [
-    ["Fill a pitcher with 1 L of water. 1 L is 1,000 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 L"}]}],
-    ["Pour out 250 mL. Now the pitcher shows 750 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 500, "lev": 750, "unit": "mL", "t": "750 mL"}]}],
-    ["0.5 L is 500 mL. Pour out 500 mL more. Read the pitcher.", {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 500, "lev": 250, "unit": "mL", "t": "?"}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 1 L, 250 mL and 0.5 L.", {"k": "story", "nums": ["1 L", "250 mL", "0.5 L"], "q": "How much water is left, in mL?"}],
-    ["Change liters to mL. 1 L is 1,000 mL. 0.5 L is half of that: 500 mL.", {"k": "dline", "top": ["L", 0, "0.5", 1], "bot": ["mL", 0, 500, "1,000"], "at": [0, 0.5, 1]}],
-    ["Draw a bar of 1,000 mL. Sara pours out 250 mL. Cross it out.", {"k": "bar", "rows": [{"top": "1,000 mL", "parts": [[250, "250", "o", "x"], [750, "", "w"]]}]}],
-    ["Sara pours out 500 mL more. Cross it out too.", {"k": "bar", "rows": [{"top": "1,000 mL", "parts": [[250, "250", "o", "x"], [500, "500", "g", "x"], [250, "", "w"]]}]}],
-    ["So take 250 and 500 away from 1,000. Write how many mL are left.", {"k": "bar", "rows": [{"top": "1,000 mL", "parts": [[250, "250", "o", "x"], [500, "500", "g", "x"], [250, "", "w"]], "under": [[2, 2, "?"]]}]}]
-   ]
-  },
-  "fill": ["250"]
+  "answer": "The mass of 4 packages is 1,704 g = 1.704 kg.",
+  "pic": {"fp": "162vv9y", "make": [["Put 1 package on a scale. It shows 426 g.", {"k": "dial", "max": 500, "step": 10, "lab": 100, "val": 426, "unit": "g"}], ["Build 426 with counters for each of the 4 packages: 4 hundreds, 2 tens, 6 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 4, "T": 2, "O": 6}, {"H": 4, "T": 2, "O": 6}, {"H": 4, "T": 2, "O": 6}, {"H": 4, "T": 2, "O": 6}]}], ["Push the counters together in each column. How many hundreds now?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 16, "T": 8, "O": 24}]}, {"k": "eq", "rows": ["4 × 4 hundreds = ? hundreds"]}]], ["Now there are 16 hundreds.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 16, "T": 8, "O": 24}]}, {"k": "eq", "rows": ["4 × 4 hundreds = 16 hundreds"]}]], ["Exchange 10 hundreds for 1 thousand. 1,000 g is 1 kg. Do the same with the ones and the tens.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 16, "T": 8, "O": 24}], "add": {"Th": 1}, "gone": {"H": 10}}, {"k": "eq", "rows": ["1,000 g = 1 kg"]}]]], "see": [["Look at the 4 packages. Each one is 426 g. We want the whole bar.", {"k": "own", "marks": [["t", 280, 24, "? g", "b", 24]]}], ["Split 426 into 400, 20 and 6. Multiply each part by 4.", [{"k": "own", "marks": [["ring", 8, 54, 139, 72], ["t", 280, 24, "? g", "b", 24]], "h": 120}, {"k": "area", "w": [400, 20, 6], "h": [4], "cells": [["?", "?", "?"]]}]], ["4 × 400 = 1,600. 4 × 20 = 80. 4 × 6 = 24.", [{"k": "own", "marks": [["ring", 8, 54, 139, 72], ["t", 280, 24, "? g", "b", 24]], "h": 120}, {"k": "area", "w": [400, 20, 6], "h": [4], "cells": [["1,600", "80", "24"]]}]], ["Add the 3 parts to find the grams.", [{"k": "own", "marks": [["t", 280, 24, "? g", "b", 24]], "h": 120}, {"k": "eq", "rows": ["1,600 + 80 + 24 = ? g"]}]], ["1,600 + 80 + 24 = 1,704. The 4 packages are 1,704 g.", [{"k": "own", "marks": [["t", 280, 24, "1,704 g", "b", 24]], "h": 120}, {"k": "eq", "rows": ["1,600 + 80 + 24 = 1,704 g"]}]], ["Find 1,000 g in the bar. 1,000 g is 1 kg.", [{"k": "own", "marks": [["t", 280, 24, "1,704 g", "b", 24]], "h": 120}, {"k": "bar", "rows": [{"top": "1,704 g", "parts": [[1000, "1,000 g", "g"], [704, "704 g", "y"]], "under": [[0, 0, "1 kg"], [1, 1, "part of 1 kg"]]}]}]], ["So divide the grams by 1,000. Write the kilograms with a decimal point.", [{"k": "own", "marks": [["t", 280, 24, "1,704 g", "b", 24]], "h": 120}, {"k": "eq", "rows": ["1,704 g ÷ 1,000 = ? kg"]}]]]},
+  "fill": [
+   "1.704"
+  ]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "How many mL are in 3 L?"},
   "goal": "We decide: is each sentence True or False?",
   "steps": [
    "1.5 m = 150 cm. 150 + 50 = 200 cm = 2 m. True.",
@@ -378,6 +369,7 @@
   }
  },
  "youdo-5": {
+  "mid": {"2": ["2,000 g"]},
   "goal": "We find: the total of 1.2 kg and 800 g.",
   "steps": [
    "Change to grams: 1.2 kg = 1,200 g.",
@@ -409,103 +401,59 @@
   "fill": ["2,000"]
  },
  "youdo-6": {
-  "goal": "We find: the mass of the suitcase.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The scale shows Jassim and the suitcase: 47.2 kg.",
-   "Jassim is 34.5 kg.",
-   "Take Jassim away from the whole.",
-   "So 47.2 − 34.5 = 12.7. The suitcase is 12.7 kg."
+   "1 kg is 1,000 g. 2 kg is 2,000 g.",
+   "Try 400 g: 3 × 400 = 1,200 g.",
+   "1,200 ÷ 1,000 = 1.2.",
+   "So 3 packages of 400 g are 1.2 kg. There are other ways too."
   ],
-  "why": "The whole is 47.2 kg. One part is Jassim, and the other part is the suitcase.",
+  "why": "1,000 g is the same mass as 1 kg.",
   "say": [
-   "The whole is 47.2 kg.",
-   "Jassim is one part.",
-   "Whole take away part."
+   "Multiply by 3.",
+   "Then change g to kg.",
+   "3 × 400 g",
+   "= 1,200 g = 1.2 kg"
   ],
-  "answer": "The mass of the suitcase is 12.7 kg.",
-  "pic": {
-   "fp": "1mp1ute",
-   "make": [
-    ["Make the scale number, 47.2, with counters. This is Jassim and the suitcase.", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 4, "O": 7, "t": 2}]}],
-    ["Jassim has a mass of 34.5. We need 5 tenths but have only 2. Exchange 1 one for 10 tenths.", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 4, "O": 6, "t": 12}], "add": {"t": 10}}],
-    ["Take away Jassim: 3 tens, 4 ones and 5 tenths. The rest is the suitcase. Count it.", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 4, "O": 6, "t": 12}], "gone": {"T": 3, "O": 4, "t": 5}}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 34.5 kg and 47.2 kg.", {"k": "story", "nums": ["34.5 kg", "47.2 kg"], "q": "What is the mass of the suitcase?"}],
-    ["Draw a bar. The whole is 47.2 kg: Jassim and the suitcase together.", {"k": "bar", "rows": [{"top": "47.2 kg", "parts": [[47.2, "Jassim + suitcase", "n"]]}]}],
-    ["Jassim is one part: 34.5 kg. The suitcase is the other part.", {"k": "bar", "rows": [{"top": "47.2 kg", "parts": [[34.5, "Jassim: 34.5 kg", "o"], [12.7, "?", "g"]]}]}],
-    ["Count on from 34.5 to 47.2: first to 35, then to 47, then to 47.2.", {"k": "open", "stops": ["34.5", "35", "47", "47.2"], "at": [0, 2.5, 9.5, 12], "jumps": [[0, 1, "0.5"], [1, 2, "12"], [2, 3, "0.2"]]}],
-    ["So add the 3 jumps. Write the mass of the suitcase in kg.", "="]
-   ]
-  }
+  "answer": "3 × 400 g = 1,200 g = 1.2 kg · 3 × 500 g = 1,500 g = 1.5 kg · 3 × 620 g = 1,860 g = 1.86 kg. 1 package is from 334 g to 666 g.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 × ? g = ? g = ? kg"]}]], "write": [{"k": "eq", "rows": ["3 × ? g = ? g = ? kg"]}, {"k": "eq", "rows": ["3 × 400 g = 1,200 g = ? kg"]}, {"k": "eq", "rows": ["3 × 400 g = 1,200 g = 1.2 kg"]}, {"k": "eq", "rows": ["3 × 400 g = 1,200 g = 1.2 kg", "3 × 500 g = 1,500 g = 1.5 kg", "3 × 620 g = 1,860 g = 1.86 kg"]}]}
  },
  "youdo-7": {
-  "goal": "We find: how much flour Mona needs, in kg.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "24 cupcakes is 3 groups of 8: 24 ÷ 8 = 3.",
-   "Multiply the flour by 3 too: 3 × 120 = 360 g.",
-   "1 kg = 1,000 g. Small to big: divide by 1,000.",
-   "So 360 ÷ 1,000 = 0.36. Mona needs 0.36 kg of flour."
+   "2.5 m = 250 cm.",
+   "Pick 1.2 m. That is 120 cm.",
+   "250 − 120 = 130.",
+   "So the pieces are 1.2 m and 130 cm. There are other ways too."
   ],
-  "why": "3 times the cupcakes needs 3 times the flour.",
+  "why": "100 cm is the same length as 1 m.",
   "say": [
-   "24 is 3 groups of 8.",
-   "3 × 120 g = 360 g.",
-   "360 g = 0.36 kg."
+   "Change 2.5 m to cm first.",
+   "1.2 m + 130 cm",
+   "= 2.5 m"
   ],
-  "answer": "Mona needs 360 g = 0.36 kg of flour.",
-  "pic": {
-   "fp": "1pibde2",
-   "make": [
-    ["Take 8 paper cupcakes. This group needs 120 g of flour.", {"k": "grp", "n": 1, "each": 8, "names": "120 g"}],
-    ["Make groups of 8 until you have 24 cupcakes: 8, 16, 24.", {"k": "grp", "n": 3, "each": 8, "names": ["120 g", "", ""]}],
-    ["Put 120 g of flour beside each group. How much flour is that?", [{"k": "grp", "n": 3, "each": 8, "names": "120 g"}, {"k": "eq", "rows": ["120 + 120 + 120 = ? g"]}]]
-   ],
-   "see": [
-    ["Read the story two times. Circle 8 cupcakes, 120 g and 24 cupcakes.", {"k": "story", "nums": ["8 cupcakes", "120 g", "24 cupcakes"], "q": "How much flour does Mona need, in kg?"}],
-    ["Draw a double number line. 24 cupcakes is 3 groups of 8.", {"k": "dline", "top": ["cupcakes", 0, 8, 16, 24], "bot": ["flour (g)", 0, 120, "", "?"], "jumps": [[1, 3, "× 3"]]}],
-    ["Do the same to the flour: 3 groups of 120 g make 360 g.", {"+": 1, "bot": ["flour (g)", 0, 120, 240, 360], "jumps": [[1, 3, "× 3"], [1, 3, "× 3", "b"]]}],
-    ["1 kg is 1,000 g. 360 g is less than 1 kg.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": "ends", "pts": [[360, "360 g", "o"], [1000, "1 kg", "g"]], "u": " g"}],
-    ["So write the grams in kg. Divide by 1,000: each digit moves 3 places right.", {"k": "pv", "cols": "H T O . t h th", "rows": [["g", "360"], ["kg", "?.???"]]}]
-   ]
-  },
-  "fill": ["0", "3", "6", "0"]
+  "answer": "1.2 m + 130 cm = 2.5 m · 2 m + 50 cm = 2.5 m · 0.75 m + 175 cm = 2.5 m. Check: change m to cm. The total is 250 cm.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? m + ? cm = 2.5 m"]}]], "write": [{"k": "eq", "rows": ["? m + ? cm = 2.5 m"]}, {"k": "eq", "rows": ["1.2 m + ? cm = 2.5 m"]}, {"k": "eq", "rows": ["1.2 m + 130 cm = 2.5 m"]}, {"k": "eq", "rows": ["1.2 m + 130 cm = 2.5 m", "2 m + 50 cm = 2.5 m", "0.75 m + 175 cm = 2.5 m"]}]}
  },
  "ido-1": {
-  "goal": "We find: the mass of 4 packages in kilograms.",
+  "goal": "We find: how much water is left.",
   "steps": [
-   "There are 4 equal packages. Each is 426 g.",
-   "4 × 426 = 1,704. The packages are 1,704 g.",
-   "1,000 g = 1 kg. Divide the grams by 1,000.",
-   "So 1,704 ÷ 1,000 = 1.704. The mass is 1.704 kg."
+   "Use the same unit: 1 L = 1,000 mL and 0.5 L = 500 mL.",
+   "Take away the first part: 1,000 − 250 = 750.",
+   "Take away the second part, 500 mL.",
+   "So 750 − 500 = 250. 250 mL is left."
   ],
-  "why": "1,704 g is 1 whole kilogram and 704 g more.",
+  "why": "The whole is 1,000 mL. Take away the 2 parts that Sara pours out.",
   "say": [
-   "4 times 426 is 1,704.",
-   "1,000 grams is 1 kilogram.",
-   "The mass is 1.704 kilograms."
+   "Change to mL first.",
+   "Take away the first part.",
+   "Take away the second part."
   ],
-  "answer": "The mass of 4 packages is 1,704 g = 1.704 kg.",
-  "pic": {
-   "fp": "162vv9y",
-   "make": [
-    ["Put 1 package on a scale. It shows 426 g.", {"k": "dial", "max": 500, "step": 10, "lab": 100, "val": 426, "unit": "g"}],
-    ["Build 426 with counters for each of the 4 packages: 4 hundreds, 2 tens, 6 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 4, "T": 2, "O": 6}, {"H": 4, "T": 2, "O": 6}, {"H": 4, "T": 2, "O": 6}, {"H": 4, "T": 2, "O": 6}]}],
-    ["Push the counters together in each column. How many hundreds now?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 16, "T": 8, "O": 24}]}, {"k": "eq", "rows": ["4 × 4 hundreds = ? hundreds"]}]],
-    ["Now there are 16 hundreds.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 16, "T": 8, "O": 24}]}, {"k": "eq", "rows": ["4 × 4 hundreds = 16 hundreds"]}]],
-    ["Exchange 10 hundreds for 1 thousand. 1,000 g is 1 kg. Do the same with the ones and the tens.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 16, "T": 8, "O": 24}], "add": {"Th": 1}, "gone": {"H": 10}}, {"k": "eq", "rows": ["1,000 g = 1 kg"]}]]
-   ],
-   "see": [
-    ["Look at the 4 packages. Each one is 426 g. We want the whole bar.", {"k": "own", "marks": [["t", 280, 24, "? g", "b", 24]]}],
-    ["Split 426 into 400, 20 and 6. Multiply each part by 4.", [{"k": "own", "marks": [["ring", 8, 54, 139, 72], ["t", 280, 24, "? g", "b", 24]], "h": 120}, {"k": "area", "w": [400, 20, 6], "h": [4], "cells": [["?", "?", "?"]]}]],
-    ["4 × 400 = 1,600. 4 × 20 = 80. 4 × 6 = 24.", [{"k": "own", "marks": [["ring", 8, 54, 139, 72], ["t", 280, 24, "? g", "b", 24]], "h": 120}, {"k": "area", "w": [400, 20, 6], "h": [4], "cells": [["1,600", "80", "24"]]}]],
-    ["Add the 3 parts to find the grams.", [{"k": "own", "marks": [["t", 280, 24, "? g", "b", 24]], "h": 120}, {"k": "eq", "rows": ["1,600 + 80 + 24 = ? g"]}]],
-    ["1,600 + 80 + 24 = 1,704. The 4 packages are 1,704 g.", [{"k": "own", "marks": [["t", 280, 24, "1,704 g", "b", 24]], "h": 120}, {"k": "eq", "rows": ["1,600 + 80 + 24 = 1,704 g"]}]],
-    ["Find 1,000 g in the bar. 1,000 g is 1 kg.", [{"k": "own", "marks": [["t", 280, 24, "1,704 g", "b", 24]], "h": 120}, {"k": "bar", "rows": [{"top": "1,704 g", "parts": [[1000, "1,000 g", "g"], [704, "704 g", "y"]], "under": [[0, 0, "1 kg"], [1, 1, "part of 1 kg"]]}]}]],
-    ["So divide the grams by 1,000. Write the kilograms with a decimal point.", [{"k": "own", "marks": [["t", 280, 24, "1,704 g", "b", 24]], "h": 120}, {"k": "eq", "rows": ["1,704 g ÷ 1,000 = ? kg"]}]]
-   ]
-  },
-  "fill": ["1.704"]
+  "answer": "250 mL is left.",
+  "pic": {"fp": "f126dt", "make": [["Fill a pitcher with 1 L of water. 1 L is 1,000 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 L"}]}], ["Pour out 250 mL. Now the pitcher shows 750 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 500, "lev": 750, "unit": "mL", "t": "750 mL"}]}], ["0.5 L is 500 mL. Pour out 500 mL more. Read the pitcher.", {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 500, "lev": 250, "unit": "mL", "t": "?"}]}]], "see": [["Read the story two times. Circle 1 L, 250 mL and 0.5 L.", {"k": "story", "nums": ["1 L", "250 mL", "0.5 L"], "q": "How much water is left, in mL?"}], ["Change liters to mL. 1 L is 1,000 mL. 0.5 L is half of that: 500 mL.", {"k": "dline", "top": ["L", 0, "0.5", 1], "bot": ["mL", 0, 500, "1,000"], "at": [0, 0.5, 1]}], ["Draw a bar of 1,000 mL. Sara pours out 250 mL. Cross it out.", {"k": "bar", "rows": [{"top": "1,000 mL", "parts": [[250, "250", "o", "x"], [750, "", "w"]]}]}], ["Sara pours out 500 mL more. Cross it out too.", {"k": "bar", "rows": [{"top": "1,000 mL", "parts": [[250, "250", "o", "x"], [500, "500", "g", "x"], [250, "", "w"]]}]}], ["So take 250 and 500 away from 1,000. Write how many mL are left.", {"k": "bar", "rows": [{"top": "1,000 mL", "parts": [[250, "250", "o", "x"], [500, "500", "g", "x"], [250, "", "w"]], "under": [[2, 2, "?"]]}]}]]},
+  "fill": [
+   "250"
+  ]
  },
  "wedo-2": {
   "boxes": ["228", "228", "2.28"],
@@ -594,6 +542,7 @@
   "ask": "A fish is 58 cm long. A dolphin is 4 times as long as the fish. How long is the dolphin? Write the answer in meters. // 4 × 58 cm = [232] cm, [232] cm = [2.32] m"
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "What is 2 L + 600 mL in mL?"},
   "goal": "We decide: is each sentence True or False?",
   "steps": [
    "1.2 m = 120 cm. 120 + 80 = 200 cm = 2 m. True.",

@@ -1,10 +1,10 @@
 {
  "slug": "k-measure-mass",
  "scripts": {
+  "fd7854bfbe": "1 *less* is 1 step back. | 1 less than 16 / is [15].",
   "37321427f3": "The *last number* / tells how many. | There are [7] apples.",
   "a9f2ee9ba7": "Counting on, / each number is *1 more*. | 16, 17, 18, [19].",
   "1cc152147a": "The *heavier* side / goes down. | The [melon] / is heavier.",
-  "e8d56b6cb3": "*Add* makes it more. / I count on from 3. | 3 and 4 make [7].",
   "a03008b8d1": "The *heavier* side / goes down. | The [book] / is heavier.",
   "49bafb0dc5": "*Level* means / both sides are / the same height. | It is [level]. / I circle [Yes].",
   "c361aff414": "I touch each cube *once*. | There are [6] cubes.",
@@ -25,6 +25,9 @@
   "b39603672c": "Only a *level* scale / shows the mass. | [A] and [C] are level. / [B] is not.",
   "a4f7a864bb": "7 cubes balance the book. / Take away 2: / [5 cubes] are [lighter]. | The [book] side / goes down.",
   "86b34a6716": "The ball side / is down. / It is *heavier*. | The mass is [not] 4 cubes. / I circle [No].",
-  "03ea4a6643": "*More cubes* / means heavier. | 5 cubes is more / than 3 cubes. / The [car] is heavier."
+  "03ea4a6643": "*More cubes* / means heavier. | 5 cubes is more / than 3 cubes. / The [car] is heavier.",
+  "ed1adcac0f": "*Level* means / the same mass. | The mass of the book / is [6] cubes.",
+  "7bfff2244d": "The ball is 6 cubes. / Draw fewer than 6. | I drew [4] cubes.",
+  "79baf7f554": "Use 2 cards. / The can needs the greater number. | apple [3] cubes · can [5] cubes"
  }
 }

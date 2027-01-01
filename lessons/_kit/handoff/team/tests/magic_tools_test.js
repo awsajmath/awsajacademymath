@@ -4,6 +4,8 @@
 // 2. The same tap again takes the color off
 // 3. A closed loop drawn with the pen on a tool fills; the same tap again clears it
 // 4. A PDF-only sheet page: a tap inside a shape printed on the page fills it; a tap on the open page does not
+require('./teacher_view.js');
+require('./tools_ready.js');
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || '8000', BASE = `http://127.0.0.1:${PORT}/`;
 let passes = 0, fails = 0; const failList = [];
@@ -14,7 +16,7 @@ const C = k => `window.AwsajTK.live().find(x => x.def === window.AwsajTK.defs['$
 async function openTool(b, k) {
   const p = await b.newPage({ viewport: { width: 1366, height: 768 } }); p.errs = [];
   p.on('pageerror', e => p.errs.push(String(e)));
-  await p.goto(BASE + LESSON + '#slide=12'); await p.waitForTimeout(2500);
+  await p.goto(BASE + LESSON + '#slide=1'); await p.waitForTimeout(2500);   // the title page: the tool opens free, not on the steps of a problem
   await p.evaluate(k => window.AwsajAplus.openTool(k), k); await p.waitForTimeout(1500);
   await p.evaluate(() => { window.AwsajMagic.set('color'); window.AwsajMagic.setColor('#E53935'); }); await p.waitForTimeout(300);
   return p;

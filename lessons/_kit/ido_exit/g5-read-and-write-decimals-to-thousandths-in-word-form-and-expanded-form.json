@@ -1,0 +1,11 @@
+{
+ "id": "G5_Read_write_decimals_thousandths",
+ "module": "g5_read_write_decimals_thousandths",
+ "gap": "The Exit asks for expanded form with fractions (□ × 1/10). The I Dos only use decimals like 0.4 + 0.05.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-4"
+  ]
+ ]
+}

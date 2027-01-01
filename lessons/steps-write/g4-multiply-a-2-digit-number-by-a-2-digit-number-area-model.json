@@ -1,5 +1,6 @@
 {
  "pre-2": {
+  "asks": {"n": 4, "2": "20 is the tens part. Which digit is the other part?"},
   "goal": "We find: 26 = 20 + ?",
   "steps": [
    "The whole is 26. One part is 20.",
@@ -70,6 +71,7 @@
   }
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,368 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 3.",
@@ -88,7 +90,7 @@
   "answer": "4,368 rounds to 4,400."
  },
  "warm-1": {
-  "goal": "We find: 46 × 3 = .",
+  "goal": "We find: 46 × 3 = ?",
   "steps": [
    "Write 46 with 3 under the ones.",
    "Ones: 6 × 3 = 18. Write 8, exchange 1 ten.",
@@ -161,22 +163,22 @@
   "answer": "26 × 15 = 200 + 60 + 100 + 30 = 390."
  },
  "ido-2": {
-  "goal": "We find: 14 × 21 with the area model.",
+  "goal": "We find: the 2 missing parts of 24 × 35, then the total.",
   "steps": [
-   "Split 14: 10 + 4. Split 21: 20 + 1.",
-   "Draw a grid: 10 and 4 on top, 20 and 1 at the side.",
-   "Top row: 10 × 20 = 200. 4 × 20 = 80.",
-   "Bottom row: 10 × 1 = 10. 4 × 1 = 4.",
-   "Add the 4 parts: 200 + 80 + 10 + 4.",
-   "So 200 + 80 + 10 + 4 = 294. 14 × 21 = 294."
+   "Split 24 into 20 and 4. Split 35 into 30 and 5. There are 4 parts.",
+   "Noor has 20 × 30 = 600 and 4 × 5 = 20.",
+   "2 boxes are empty. Read the top and the side: 4 × 30 and 20 × 5.",
+   "4 × 30 = 120. 20 × 5 = 100.",
+   "So 600 + 120 + 100 + 20 = 840. 24 × 35 = 840."
   ],
-  "why": "14 is 10 + 4 and 21 is 20 + 1. The 4 boxes make the whole rectangle.",
+  "why": "24 × 35 is the whole rectangle. All 4 parts make the whole.",
   "say": [
-   "I split both numbers.",
-   "I multiply in each box.",
-   "I add the 4 parts."
+   "There are 4 parts.",
+   "4 × 30 and 20 × 5 are missing.",
+   "Add all 4 parts."
   ],
-  "answer": "14 × 21 = 200 + 80 + 10 + 4 = 294."
+  "answer": "Missing: 4 × 30 = 120 and 20 × 5 = 100. 24 × 35 = 840.",
+  "pic": {"first": 1, "make": [["Cut a paper rectangle: 24 across and 35 down.", {"k": "area", "w": [30], "h": [36], "wl": ["24"], "hl": ["35"], "cells": [["24 × 35"]]}], ["Cut it into tens and ones. How many parts do you have?", {"k": "area", "w": [26, 10], "h": [26, 10], "wl": ["20", "4"], "hl": ["30", "5"], "cells": [["", ""], ["", ""]]}], ["There are 4 parts. Write Noor's 2 parts: 600 and 20.", {"k": "area", "w": [26, 10], "h": [26, 10], "wl": ["20", "4"], "hl": ["30", "5"], "cells": [["600", ""], ["", "20"]], "hi": [[0, 0], [1, 1]]}], ["2 parts have no number. How big is each one?", {"k": "area", "w": [26, 10], "h": [26, 10], "wl": ["20", "4"], "hl": ["30", "5"], "cells": [["600", "?"], ["?", "20"]], "hi": [[0, 1], [1, 0]]}]], "see": [["Look at the grid. Noor filled 2 boxes.", {"k": "area", "w": [26, 10], "h": [26, 10], "wl": ["20", "4"], "hl": ["30", "5"], "cells": [["600", ""], ["", "20"]], "hi": [[0, 0], [1, 1]]}], ["2 boxes are empty. Read the top and the side of each one.", {"k": "area", "w": [26, 10], "h": [26, 10], "wl": ["20", "4"], "hl": ["30", "5"], "cells": [["600", "?"], ["?", "20"]], "hi": [[0, 1], [1, 0]]}], ["The parts are 4 × 30 and 20 × 5. Find each one.", [{"k": "area", "w": [26, 10], "h": [26, 10], "wl": ["20", "4"], "hl": ["30", "5"], "cells": [["600", "4 × 30"], ["20 × 5", "20"]], "hi": [[0, 1], [1, 0]]}, {"k": "eq", "rows": ["4 × 30 = ?", "20 × 5 = ?"]}]], ["4 × 30 = 120 and 20 × 5 = 100. Now add all 4 parts.", [{"k": "area", "w": [26, 10], "h": [26, 10], "wl": ["20", "4"], "hl": ["30", "5"], "cells": [["600", "120"], ["100", "20"]]}, {"k": "eq", "rows": ["600 + 120 + 100 + 20 = ?"]}]]], "write": [{"k": "area", "w": [26, 10], "h": [26, 10], "wl": ["20", "4"], "hl": ["30", "5"], "cells": [["", ""], ["", ""]]}, {"k": "area", "w": [26, 10], "h": [26, 10], "wl": ["20", "4"], "hl": ["30", "5"], "cells": [["600", ""], ["", "20"]], "hi": [[0, 0], [1, 1]]}, {"k": "area", "w": [26, 10], "h": [26, 10], "wl": ["20", "4"], "hl": ["30", "5"], "cells": [["600", "4 × 30"], ["20 × 5", "20"]], "hi": [[0, 1], [1, 0]]}, {"k": "area", "w": [26, 10], "h": [26, 10], "wl": ["20", "4"], "hl": ["30", "5"], "cells": [["600", "120"], ["100", "20"]], "hi": [[0, 1], [1, 0]]}, [{"k": "area", "w": [26, 10], "h": [26, 10], "wl": ["20", "4"], "hl": ["30", "5"], "cells": [["600", "120"], ["100", "20"]]}, {"k": "eq", "rows": ["600 + 120 + 100 + 20 = 840"]}]]}
  },
  "wedo-0": {
   "goal": "We find: 42 × 32 with the area model.",
@@ -333,14 +335,14 @@
  "pre-0": {
   "goal": "We find: the total of 4 parts.",
   "steps": [
-   "Hundreds: 200 + 100 = 300.",
    "Tens: 60 + 30 = 90.",
+   "Hundreds: 200 + 100 = 300.",
    "So 300 + 90 = 390."
   ],
   "why": "Add hundreds to hundreds and tens to tens.",
   "say": [
-   "3 hundreds.",
    "9 tens.",
+   "3 hundreds.",
    "The total is 390."
   ],
   "answer": "200 + 100 + 60 + 30 = 390.",
@@ -348,7 +350,7 @@
    "fp": "13mn08m",
    "see": [
     ["Make each number: 200, 100, 60 and 30.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2}, {"H": 1}, {"T": 6}, {"T": 3}]}],
-    ["Put the hundreds together. Put the tens together.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 9}]}],
+    ["Put the tens together. Put the hundreds together.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 9}]}],
     ["So count the hundreds, then the tens. Write the total.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 9}]}, {"k": "eq", "rows": ["200 + 100 + 60 + 30 = ?"]}]]
    ]
   }
@@ -436,71 +438,40 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: how much the class pays for tickets and drinks.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Tickets: 15 × 24 = 360.",
-   "Drinks: 12 × 18 = 216.",
-   "Add the 2 costs.",
-   "So 360 + 216 = 576. The class pays QR 576."
+   "Put the big cards in the tens: 4 and 3.",
+   "41 is 40 + 1. 32 is 30 + 2.",
+   "The parts are 1,200, 80, 30 and 2.",
+   "So 41 × 32 = 1,312. There are other ways too."
   ],
-  "why": "There are 2 different costs. Find each cost, then add.",
+  "why": "Big tens make a big product.",
   "say": [
-   "The tickets cost 360.",
-   "The drinks cost 216.",
-   "The class pays 576 riyals."
+   "Break both numbers into tens and ones.",
+   "41 × 32 = 1,312"
   ],
-  "answer": "The class pays QR 576.",
-  "pic": {
-   "fp": "o68biw",
-   "make": [
-    ["10 tickets at QR 24 cost QR 240. Put down the notes.", {"k": "money", "items": ["QR 100", "QR 100", "QR 10", "QR 10", "QR 10", "QR 10"]}],
-    ["5 more tickets cost half as much: QR 120. Put down the notes.", {"k": "money", "items": ["QR 100", "QR 100", "QR 100", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10"]}],
-    ["12 drinks at QR 18: 10 cost QR 180, 2 cost QR 36. Make a new pile.", {"k": "money", "items": ["QR 100", "QR 50", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 5", "QR 1"]}],
-    ["Put the ticket money and the drink money together. Count it.", [{"k": "money", "items": ["QR 100", "QR 100", "QR 100", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10"]}, {"k": "money", "items": ["QR 100", "QR 50", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 5", "QR 1"]}]]
-   ],
-   "see": [
-    ["Read the story two times. Circle 15 tickets, QR 24, 12 drinks and QR 18.", {"k": "story", "nums": ["15 tickets", "QR 24", "12 drinks", "QR 18"], "q": "How much does the class pay?"}],
-    ["Tickets: draw 15 × 24. Add the parts: 200 + 40 + 100 + 20 = 360.", {"k": "area", "w": [20, 4], "h": [10, 5], "cells": [["200", "40"], ["100", "20"]]}],
-    ["Drinks: draw 12 × 18. Add the parts: 100 + 80 + 20 + 16 = 216.", {"k": "area", "w": [10, 8], "h": [10, 2], "cells": [["100", "80"], ["20", "16"]]}],
-    ["So put the 2 costs together. Write how much the class pays.", {"k": "bar", "rows": [{"top": "?", "parts": [[360, "tickets: 360", "o"], [216, "drinks: 216", "g"]]}]}]
-   ]
-  },
-  "fill": ["576"]
+  "answer": "41 × 32 = 1,312 · 43 × 21 = 903. Also 42 × 31 = 1,302 and 41 × 23 = 943.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4? × 3? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4? × 3? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["41 × 32 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["41 × 32 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["41 × 32 = 1,312", "43 × 21 = 903"]}]]}
  },
  "youdo-6": {
-  "goal": "We find: the missing number in 23 × ? = 506.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The first box: 20 × 20 = 400.",
-   "Check it with 60: 20 × 3 = 60.",
-   "The second box: 2 × 3 = 6.",
-   "Add the 2 boxes.",
-   "So 20 + 2 = 22. The missing number is 22."
+   "Pick tens: 20 × 30 = 600.",
+   "Pick ones: 3 and 4. The numbers are 23 and 34.",
+   "The parts are 600, 80, 90 and 12.",
+   "So 23 × 34 = 782. There are other ways too."
   ],
-  "why": "The side is made of tens and ones. 460 and 46 make 506.",
+  "why": "The tens part is only 1 of the 4 parts.",
   "say": [
-   "What times 20 is 400?",
-   "What times 3 is 6?",
-   "I add the 2 boxes."
+   "Choose the tens first.",
+   "You choose the ones.",
+   "23 × 34 = 782"
   ],
-  "answer": "The missing number is 22. 23 × 22 = 506.",
-  "pic": {
-   "fp": "att8r8",
-   "make": [
-    ["Make 400 with 4 hundreds squares. Put 2 squares across: 20. How long is the side?", {"k": "area", "w": [10, 10], "h": [10, 10], "cells": [["100", "100"], ["100", "100"]], "wl": ["10", "10"], "hl": ["?", "?"]}],
-    ["Each square has a side of 10. 10 + 10 = 20. The side is 20.", [{"k": "area", "w": [10, 10], "h": [10, 10], "cells": [["100", "100"], ["100", "100"]], "wl": ["10", "10"], "hl": ["10", "10"]}, {"k": "eq", "rows": ["20 × 20 = 400"]}]],
-    ["Now take 6 ones cubes. Put 3 cubes across. How many rows can you make?", [{"k": "arr", "r": 1, "c": 6, "as": "cube"}, {"k": "eq", "rows": ["? rows of 3 = 6"]}]]
-   ],
-   "see": [
-    ["Look at the grid. The 4 parts make 506. The numbers at the side are missing.", {"k": "own", "marks": [["ring", 8, 94, 102, 84], ["ring", 8, 182, 102, 84]]}],
-    ["Start with the 400 part. What times 20 is 400?", [{"k": "own", "marks": [["ring", 116, 94, 146, 84], ["t", 59, 136, "?", "b", 34]]}, {"k": "eq", "rows": ["? × 20 = 400"]}]],
-    ["20 × 20 = 400. Write 20 in the first box. Check: 20 × 3 = 60.", [{"k": "own", "marks": [["ring", 266, 94, 146, 84], ["t", 59, 136, "20", "b", 34]]}, {"k": "eq", "rows": ["20 × 20 = 400"]}]],
-    ["Now look at the 6 part. What times 3 is 6?", [{"k": "own", "marks": [["ring", 266, 182, 146, 84], ["t", 59, 136, "20", "b", 34], ["t", 59, 224, "?", "b", 34]]}, {"k": "eq", "rows": ["? × 3 = 6"]}]],
-    ["So write the second box. Add the 2 boxes. This is the missing number.", [{"k": "own", "marks": [["t", 59, 136, "20", "b", 34], ["t", 59, 224, "?", "b", 34]]}, {"k": "eq", "rows": ["20 + ? = ?"]}]]
-   ]
-  },
-  "fill": ["2", "2", "22"]
+  "answer": "23 × 34 = 782 · 12 × 61 = 732. The tens can be 20 and 30, or 10 and 60.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × ? = ?"]}]], "write": [{"k": "eq", "rows": ["? × ? = ?"]}, {"k": "eq", "rows": ["23 × 34 = ?"]}, {"k": "eq", "rows": ["23 × 34 = ?"]}, {"k": "eq", "rows": ["23 × 34 = 782", "12 × 61 = 732"]}]}
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "How many boxes are still empty?"},
   "goal": "We decide: what is missing in Fatima's work.",
   "steps": [
    "Split 34 into 30 and 4. Split 26 into 20 and 6. Draw the area model: 4 boxes.",

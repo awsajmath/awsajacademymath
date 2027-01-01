@@ -353,14 +353,14 @@ def notes_html(E, form, its, P):
             f'About {round(len(its) * MIN_PER[g])} minutes. {when} No timer, no calculator.</p>'
             f'<ul class="rules"><li>{ra}Point to the pictures; do not read out numbers that are only in a picture.</li>'
             f'<li><b>Score:</b> 1 point per question; a question with 2 or more boxes scores 1 only when every box is right. '
-            f'<b>Per standard:</b> Secure 80% or more, Developing 50% or more, else Not yet.</li>'
+            f'<b>Per standard:</b> At Target 80% or more, Approaching 60 to 79%, Emerging 59% or less.</li>'
             f'<li><b>Standards on this assessment:</b> {", ".join(st["covered"])}.</li>'
             + (f'<li><b>Taught in the block but not on this assessment:</b><ul>{miss}</ul></li>' if miss else '') + '</ul>')
     title = f'Domain assessment: {H.escape(DNAME[E["domain"]])} · {fname} · Key'
     cols = ''.join(f'<th>{n}</th>' for n in range(1, len(its) + 1))
     body = ''.join(f'<tr><td class="nm"></td>{"<td></td>" * (len(its) + 2)}</tr>' for _ in range(18))
     rec = (f'<div class="pg"><h1>{title}: class record<small>1 point per question. First names or class numbers only.</small></h1>'
-           f'<table class="rec"><tr><th class="nm">Student (first name or number)</th>{cols}<th>Score<br>/ {len(its)}</th><th>Band</th></tr>{body}</table></div>')
+           f'<table class="rec"><tr><th class="nm">Student (first name or number)</th>{cols}<th>Score<br>/ {len(its)}</th><th>Level</th></tr>{body}</table></div>')
     return (f'<h1>{title}<small>{RU.GNAME[g]} · {E["slug"]} · answers, accepted forms, CCSS, pacings, source lessons, read-aloud</small></h1>'
             f'{lead}<table class="kt">{head}{"".join(rows)}</table>{rec}')
 
@@ -404,7 +404,8 @@ def build_form(E, form, its, P, fc, report):
     pdf = os.path.join(d, f'{form}.pdf'); kpdf = os.path.join(d, f'{form}-key-answers.pdf')
     rep, krep, doc, kdoc = RT.print_pair(sh, kh, cap, pdf, kpdf, fc, design)
     npdf = os.path.join(d, f'{form}-key-notes.pdf')
-    ndoc = RT.render_notes(notes_html(E, form, its, P), npdf, fc)
+    import key_actions as KA                       # the "Recommended action" table (Tim, 25 Dec)
+    ndoc = RT.render_notes(KA.add(notes_html(E, form, its, P), 'domain-' + form, E['slug']), npdf, fc)
     RT.merge_pdfs([kpdf, npdf], os.path.join(d, f'{form}-key.pdf'))
     os.replace(os.path.join(d, f'{form}-key-answers.html'), os.path.join(d, f'{form}-key.html'))
     RT.append_notes_to_html(os.path.join(d, f'{form}-key.html'), ndoc)
@@ -554,6 +555,7 @@ def write_page(gate_rows=None):
             f'{"".join(rows)}</table></div><p>Standards taught but not tested, and why: <a href="DOMAIN_EXAMS_REPORT.md">DOMAIN_EXAMS_REPORT.md</a>.</p>'
             f'</main></body></html>')
     open(os.path.join(OUT, 'domain-exams.html'), 'w', encoding='utf-8').write(page)
+    import add_sitefb; add_sitefb.add(os.path.join(OUT, 'domain-exams.html'))     # Help and Feedback buttons: a rebuilt page keeps them
     json.dump(dict(about='CCSS domain exams (pre + post), one per grade-level domain block K-G5, all pacings. Built by '
                          'lessons/_kit/render_domain_exam.py.', generated=time.strftime('%Y-%m-%d'), exams=js),
               open(os.path.join(OUT, 'domain-exams.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)

@@ -7,6 +7,7 @@
 //  - Whole class: every slide again; #slides opens the full lesson even after a Group lesson in the same tab
 //  - the row never runs off its place; the opening slide and the title bars show the standard
 // usage: node group_lesson_test.js PORT [slug,slug,...]      (no slugs: three lessons of every grade, about 1 minute)
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || 8000, BASE = `http://localhost:${PORT}/`;
 const DEF = ['pk-create-simple-patterns', 'pk-3-d-shapes-in-the-environment', 'k-sort-3d-shapes', 'k-order-objects-and-numbers', 'k-the-number-line', 'g1-subtract-from-a-10', 'g1-add-by-making-10', 'g1-10-more-10-less',
@@ -26,7 +27,7 @@ async function lesson(b, s) {
     over: (t => t.scrollWidth - t.clientWidth)(document.querySelector('.pb-track')), all: AwsajPlayer.slides.length, sec: AwsajShort.keep().map(i => AwsajPlayer.slides[i].dataset.sec).join() }));
   // Next until the slide changes (Next first shows the rest of an answer)
   const next = () => p.evaluate(() => { const c = AwsajPlayer.nav.cur(); for (let i = 0; i < 80 && AwsajPlayer.nav.cur() === c; i++) document.getElementById('next').click(); return AwsajPlayer.nav.cur(); });
-  const tap = async sel => { await p.click(sel); await p.waitForTimeout(250); };
+  const tap = async sel => { await p.click(sel); await p.waitForTimeout(250); const s = await p.$('#gpPop .gp-s'); if (s) { await s.click(); await p.waitForTimeout(250); } };   // Show or Print: Show
   await open('#slides&group=2');
   let x = await st(); const names = x.parts.map(y => y[0]).join();
   ok(x.n === 2 && x.keep.length >= 7 && x.keep.length <= 9 && x.min === 20 && /20 MIN/i.test(x.chip), `${s}: 2 groups = up to 9 slides, 20 minutes (${x.keep.length}, ${x.min}, ${x.chip})`);
@@ -47,6 +48,17 @@ async function lesson(b, s) {
   await tap('[data-who]'); ok(await p.evaluate(() => { const w = document.getElementById('shWho'); return !!w && /3 groups/.test(w.innerText) && w.querySelectorAll('.w-you').length === 3; }), `${s}: Who does what, 3 groups`); await p.keyboard.press('Escape');
   await tap('[data-groups="1"]'); x = await st(); ok(x.n === 1 && x.parts.every(y => !y[1]) && x.over <= 1, `${s}: Whole class, nothing gray (${x.over})`);
   await p.evaluate(() => AwsajPlayer.nav.go(0)); ok(await next() === 1, `${s}: Whole class: Next goes to slide 2`);
+  // the end of a group's turn (second audit, 26 Dec): a card, the next group from slide 1, the clock at 0; a Group link opens on slide 1
+  const card = () => p.evaluate(() => { const e = document.querySelector('#flEnd:not([hidden]) .fe-in'); return e ? e.innerText.replace(/\s+/g, ' ') : ''; }), toEnd = async () => { for (let i = 0; i < 90 && !(await card()); i++) { await p.click('#lyBot [data-sb=next]'); await p.waitForTimeout(i < 25 ? 120 : 330); } return card(); };
+  for (const [g, a, z] of [[2, 'Group 1', 'Group 2'], [3, 'Group 1', 'Group 2']]) {
+    await open('#slides&group=' + g); await p.evaluate(() => AwsajPlayer.nav.go(AwsajShort.keep().slice(-1)[0])); let t = await toEnd();
+    ok(t.includes(a + ' is done.') && t.includes('Start ' + z + ' at slide 1'), `${s}: ${g} groups, Next at the end opens the card (${t.slice(0, 80)})`);
+    ok(await p.evaluate(() => { const r = document.querySelector('#flEnd .fe-in').getBoundingClientRect(); return r.top >= 0 && r.bottom <= innerHeight && document.querySelector('#flEnd .fe-in').scrollHeight <= r.height + 8; }), `${s}: ${g} groups, the card is whole on the screen`);
+    await open('#slides&group=' + g); x = await st(); ok(x.cur === 0, `${s}: ${g} groups, opened again: slide 1 (${x.cur})`);
+    await p.evaluate(() => AwsajPlayer.nav.go(AwsajShort.keep().slice(-1)[0])); t = await toEnd(); ok(t.includes(z + ' is done.'), `${s}: ${g} groups, the second turn is ${z} (${t.slice(0, 80)})`);
+    await p.click('[data-fe=' + (g === 3 ? 'gnext' : 'gagain') + ']'); await p.waitForTimeout(250); x = await st(); ok(x.cur === 0 && !(await card()) && await p.evaluate(() => AwsajCoach.clock().all < 2000), `${s}: ${g} groups, the button goes to slide 1 with the clock at 0 (${x.cur})`);
+  }
+  await p.evaluate(() => { AwsajShort.setOn(false); AwsajPlayer.nav.go(AwsajPlayer.slides.findIndex(q => q.dataset.sec === 'Exit')); }); await tap('[data-groups="2"]'); await p.waitForTimeout(100); await tap('[data-groups="3"]'); c = await next(); ok((await st()).keep.includes(c), `${s}: 3 groups picked on the exit ticket: Next is not dead (${c})`);
   await tap('[data-groups="2"]'); await open('#slides'); x = await st(); ok(x.n === 1, `${s}: Slides opens the whole lesson after a Group lesson`);
   const sd = await p.evaluate(() => { const S = AwsajPlayer.slides, t = getComputedStyle(S[0].querySelector('.ican'), '::after').content, bars = S.map(q => q.querySelector('.bar')).filter(Boolean); return { t, bad: bars.filter(q => !/\.[A-Z]/.test(getComputedStyle(q, '::after').content)).length, n: bars.length, dup: / · (K|\d)\.[A-Z]+\./.test((S[0].querySelector('.meta') || {}).textContent || '') }; });
   ok(/tandards?: (K|\d)\.[A-Z]+/.test(sd.t) && !sd.dup && sd.n > 9 && !sd.bad, `${s}: the standard is on every slide (${JSON.stringify(sd)})`);

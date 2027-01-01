@@ -17,6 +17,7 @@
   "keep": [{"k": "arr", "r": 5, "c": 8, "as": "sq", "top": "8 m", "side": "5 m"}, [{"k": "arr", "r": 5, "c": 8, "as": "sq", "top": "8 m", "side": "5 m"}, {"k": "eq", "rows": ["5 × 8 = ?"], "size": 36}], 0, [{"k": "arr", "r": 5, "c": 8, "as": "sq", "top": "8 m", "side": "5 m"}, {"k": "eq", "rows": ["5 × 8 = 40", "Area = 40 square meters"], "size": 32}]]
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Twenty thousand has no hundred thousands. Which 3 digits do we write?"},
   "goal": "We find: the numeral for three million, twenty thousand, five hundred three.",
   "steps": [
    "Millions: three. Write 3.",
@@ -35,6 +36,7 @@
   "keep": [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["3,???,???"], "same": true}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["3,020,???"], "same": true}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["3,020,503"], "same": true}, [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["3,020,503"], "same": true}, {"k": "gk", "p": [["eq", "{b:3,020,503}", 36]]}]]
  },
  "exit-1": {
+  "asks": {"n": 3, "2": "How much are 4 ten thousands worth?"},
   "goal": "We find: the value of the 4 in 2,741,906.",
   "steps": [
    "Write 2,741,906 in a place value chart.",
@@ -68,39 +70,27 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
-  "goal": "We find: where the comma goes in 367842.",
+  "asks": {"n": 5, "2": "Seventy-two has no hundreds. Which 3 digits do we write?"},
+  "goal": "We find: the numeral and the value of the 3.",
   "steps": [
-   "Start at the ones, on the right.",
-   "Count 3 digits: 842.",
-   "The digits 367 are left. They are the thousands.",
-   "So put 1 comma: 367,842."
+   "Millions: six. Write 6.",
+   "Thousands: three hundred five. Write 3, 0, 5.",
+   "Ones: seventy-two. No hundreds. Write 0, 7, 2.",
+   "Now ring the 3. It is in the hundred thousands place.",
+   "So the numeral is 6,305,072 and the 3 is worth 300,000."
   ],
-  "why": "We count 3 digits from the ones, not from the left.",
+  "why": "Each group after a comma has 3 digits. A 0 holds each empty place.",
   "say": [
-   "Start at the ones.",
-   "Count 3 digits.",
-   "Then write a comma."
+   "Millions: 6.",
+   "Thousands: 305.",
+   "Ones: 072."
   ],
-  "answer": "367,842.",
-  "pic": {
-   "fp": "14byuk4",
-   "make": [
-    ["Make 367842 with 6 digit cards.", {"k": "cards", "items": ["3", "6", "7", "8", "4", "2"], "w": 6}],
-    ["Amir makes these groups. Start on the right. How many digits are in the last group?", {"k": "cards", "items": ["3", "678", ["42", "? digits"]], "now": [2]}],
-    ["The last group has only 2 digits. Every group on the right needs 3 digits.", {"k": "cards", "items": ["3", "678", ["42", "2 digits"]], "now": [2]}],
-    ["Put the cards together again. Start at the ones. Slide 3 cards to the right.", {"k": "cards", "items": ["3", "6", "7", "8", "4", "2"], "w": 6, "now": [3, 4, 5]}]
-   ],
-   "see": [
-    ["Look at the 6 digits in the chart. There is no comma yet.", {"k": "own", "marks": []}],
-    ["Find the ones on the right. Count 3 digits to the left. Which 3 digits?", {"k": "own", "marks": [["path", "M324,38 H388 V100 H324 Z", "r"], ["arrow", 380, 112, 200, 112, "r"]], "crop": [-10, -8, 412, 120]}],
-    ["The 3 digits are 842. This group is complete.", {"k": "own", "marks": [["path", "M196,38 H388 V100 H196 Z", "r"]], "crop": [-10, -8, 412, 120]}],
-    ["Which digits are left? They are the thousands.", {"k": "own", "marks": [["path", "M196,38 H388 V100 H196 Z", "r"], ["path", "M4,38 H194 V100 H4 Z", "p"]], "crop": [-10, -8, 412, 120]}],
-    ["So put a comma between the two groups. Write the number.", [{"k": "own", "marks": [["path", "M196,38 H388 V100 H196 Z", "r"], ["path", "M4,38 H194 V100 H4 Z", "p"]], "crop": [-10, -8, 412, 120], "h": 170}, {"k": "cards", "items": [["3,678,42", "Amir's commas"], ["?", "your comma"]]}]]
-   ]
-  },
-  "fill": ["367,842"]
+  "answer": "6,305,072. The 3 is worth 300,000.",
+  "keep": [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,???,???"], "same": true}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,???"], "same": true}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,072"], "same": true}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,072"], "same": true, "ring": [[0, "HTh"]]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,072", "300,000"], "same": true, "ring": [[0, "HTh"]]}],
+  "pic": {"make": [["Lay a 6 card in the millions.", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,???,???"], "same": true}], ["Lay 3, 0 and 5 in the thousands group. No ten thousands: use a 0 card.", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,???"], "same": true}], ["Seventy-two has no hundreds. What card goes in the hundreds place?", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,?72"], "same": true}]], "see": [["Read one group at a time. Write 1 digit in each place.", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,072"], "same": true}], ["Find the 3. What place is it in?", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,072"], "same": true, "ring": [[0, "HTh"]]}]], "write": [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,???,???"], "same": true}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,???"], "same": true}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,072"], "same": true}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,072"], "same": true, "ring": [[0, "HTh"]]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,305,072", "300,000"], "same": true, "ring": [[0, "HTh"]]}]}
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How much are 4 hundred thousands worth?"},
   "goal": "We find: the value of the 4 in 415,208.",
   "steps": [
    "Write 415,208 in a place value chart.",
@@ -132,6 +122,7 @@
   "answer": "4,317,052"
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "Which place is the 4 in: hundred thousands or ten thousands?"},
   "goal": "We find: the value of the 4 in 1,432,310.",
   "steps": [
    "Write 1,432,310 in a place value chart.",
@@ -180,6 +171,7 @@
   "answer": "4,104,053"
  },
  "wedo-4": {
+  "asks": {"n": 3, "1": "How many hundred thousands are in 5 millions?"},
   "goal": "We decide: are there 52 hundred thousands in 5,200,000?",
   "steps": [
    "1 million is 10 hundred thousands.",
@@ -245,6 +237,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Which place is the first digit in?"},
   "goal": "We find: the value of the 6 in 6,051,327.",
   "steps": [
    "Write 6,051,327 in a place value chart.",
@@ -294,6 +287,7 @@
   "answer": "1,360,325"
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Which digit goes in the ten thousands column?"},
   "goal": "We find: the digit for each place of 1,204,514 in the chart.",
   "steps": [
    "Millions: 1. Hundred thousands: 2.",
@@ -310,6 +304,7 @@
   "answer": "1 2 0 4 5 1 4"
  },
  "youdo-6": {
+  "asks": {"n": 5, "2": "Does 3,300,000 have a 3 in the ten thousands place?"},
   "goal": "We decide: which numbers have a 3 worth 30,000?",
   "steps": [
    "30,000 is 3 ten thousands. Look at the 5th place from the right.",
@@ -342,6 +337,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Which place is the 3 in? What is it worth?"},
   "goal": "We find: the missing parts of 6,040,300.",
   "steps": [
    "Write 6,040,300 in a place value chart.",
@@ -358,24 +354,26 @@
   "answer": "The missing parts are 6,000,000 and 300."
  },
  "youdo-8": {
-  "goal": "We find: 7,305,062 in parts by place.",
+  "asks": {"n": 4, "2": "How many columns are empty? What goes in them?"},
+  "goal": "We find: 2 numbers to make with 5,000,000 and 3 more cards.",
   "steps": [
-   "Write 7,305,062 in a place value chart.",
-   "7 millions is 7,000,000. 3 hundred thousands is 300,000.",
-   "5 thousands is 5,000. 6 tens is 60.",
-   "2 ones is 2.",
-   "The ten thousands and hundreds digits are 0: they get no part.",
-   "So 7,305,062 = 7,000,000 + 300,000 + 5,000 + 60 + 2."
+   "Pick 70,000, 400 and 6.",
+   "Put 5 in millions, 7 in ten thousands, 4 in hundreds and 6 in ones.",
+   "Put 0 in the 3 empty columns.",
+   "So the number is 5,070,406. There are other ways too."
   ],
-  "why": "Each digit is worth its place, so the parts add up to 7,305,062.",
+  "why": "Zeros hold the empty places.",
   "say": [
-   "Find each digit.",
-   "Say what it is worth.",
-   "Add the parts to check."
+   "Each card goes in its own column.",
+   "Empty columns get 0.",
+   "5,000,000 + 70,000 + 400 + 6",
+   "= 5,070,406"
   ],
-  "answer": "7,305,062 = 7,000,000 + 300,000 + 5,000 + 60 + 2."
+  "answer": "5,000,000 + 70,000 + 400 + 6 = 5,070,406 · 5,000,000 + 200,000 + 3,000 + 400 = 5,203,400. There are 10 ways. Every number has 3 zeros.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? + 70,000 + 400 + 6 = ?"]}]]], "write": [[{"k": "own", "h": 210, "marks": [["ring", 107, 94, 211, 92], ["ring", 107, 190, 211, 92], ["ring", 322, 190, 211, 92]]}, {"k": "eq", "rows": ["? + 70,000 + 400 + 6 = ?"]}], [{"k": "own", "h": 150}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["5_7_4_6"]}], [{"k": "own", "h": 150}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["5070406"]}], [{"k": "own"}, {"k": "eq", "rows": ["5,000,000 + 70,000 + 400 + 6 = 5,070,406", "5,000,000 + 200,000 + 3,000 + 400 = 5,203,400"]}]]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "What number do we read without the 2 zeros?"},
   "boxes": ["hundred thousands", "ten thousands"],
   "goal": "We find: why 5,002,000 needs 2 zeros between the 5 and the 2.",
   "steps": [
@@ -409,10 +407,10 @@
  "warm-3": {
   "goal": "We find: QR 4.75 + QR 2.50 = ?",
   "steps": [
-   "Add the riyals: QR 4 + QR 2 = QR 6.",
    "Add the dirhams: 75 dh + 50 dh = 125 dh.",
    "125 dh is QR 1 and 25 dh. Exchange 100 dh for QR 1.",
-   "So QR 6 + QR 1 = QR 7. QR 7 and 25 dh is QR 7.25."
+   "Add the riyals: QR 4 + QR 2 + QR 1 = QR 7.",
+   "So QR 7 and 25 dh is QR 7.25."
   ],
   "why": "100 dh make QR 1. We exchange 100 dh for a QR 1 note.",
   "say": [
@@ -423,7 +421,7 @@
   "answer": "QR 7.25"
  },
  "warm-0": {
-  "goal": "We find: 245 × 3 = .",
+  "goal": "We find: 245 × 3 = ?",
   "steps": [
    "Write 245 with 3 under the ones.",
    "Ones: 5 × 3 = 15. Write 5, exchange 1 ten.",
@@ -465,6 +463,7 @@
   "fill": ["millions"]
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "Which place is just to the right of the hundred thousands?"},
   "goal": "We find: the place of the first 0 in 302,530.",
   "steps": [
    "Write 302,530 in a place value chart.",
@@ -510,5 +509,22 @@
     ["So circle the fraction with the same shaded length as 1 half.", [{"k": "frac", "items": [[1, 2, "1/2"], [2, 4, "2/4"], [2, 3, "2/3"], [3, 4, "3/4"]]}, {"k": "cards", "items": ["2 fourths", "2 thirds", "3 fourths"]}]]
    ]
   }
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Choose 3 for the millions.",
+   "The digits add to 5, so 2 more is left.",
+   "Put 2 in the ones. Put 0 in all the other columns.",
+   "So 3,000,002 works: 3 + 2 = 5. There are other ways too."
+  ],
+  "why": "Zeros keep each digit in its place.",
+  "say": [
+   "The number has 7 digits.",
+   "Many can be 0.",
+   "3,000,002"
+  ],
+  "answer": "3,000,002 · 4,010,000 · 3,100,100. The first digit is 3, 4 or 5. Many digits are 0.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["3______"]}, [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["3______"]}, {"k": "eq", "rows": ["3 + 2 = 5"]}], {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["3000002"]}, {"k": "eq", "rows": ["3,000,002", "4,010,000", "3,100,100"]}]}
  }
 }

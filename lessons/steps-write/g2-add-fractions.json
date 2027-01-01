@@ -1,5 +1,6 @@
 {
  "pre-1": {
+  "asks": {"n": 5, "3": "4 parts are shaded. Is 4 the top or bottom number?"},
   "goal": "We find: what fraction of the bar is shaded.",
   "steps": [
    "Count all the equal parts in the bar: 5.",
@@ -18,6 +19,7 @@
   "answer": "4/5 (4 fifths) of the bar is shaded."
  },
  "pre-2": {
+  "asks": {"n": 6, "2": "What does the top number 3 tell us to do?"},
   "goal": "We find: how to shade 3 sevenths of the bar.",
   "steps": [
    "Count the equal parts in the bar: 7.",
@@ -36,6 +38,7 @@
   "answer": "Any 3 of the 7 parts are shaded."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Count on from 50. What do we say for the other coins?"},
   "goal": "We find: the total of 50 dh, 10 dh, 10 dh, 5 dh and 1 dh.",
   "steps": [
    "Start with the biggest coin: 50 dh.",
@@ -65,6 +68,7 @@
   "answer": "6 hundreds, 3 tens and 2 ones = 632."
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "Look at the short hand. Is the hour 8 or 9?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
@@ -184,24 +188,23 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-7": {
-  "goal": "We find: the total of the 3 fractions in sevenths.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Draw a bar in 7 equal parts. Shade 2 sevenths in orange.",
-   "Shade 3 sevenths more in green and 1 seventh more in purple, next to the orange parts.",
-   "The parts are all sevenths. Add the numerators. The denominator stays 7.",
-   "So 2 + 3 + 1 = 6: 2/7 + 3/7 + 1/7 = 6/7."
+   "The denominators are all 8.",
+   "The numerators must add to 7.",
+   "1 + 2 + 4 = 7.",
+   "So 1 eighth + 2 eighths + 4 eighths = 7 eighths. There are other ways too."
   ],
-  "why": "The parts are all sevenths. We count them, and the denominator stays 7.",
+  "why": "The denominator stays the same.",
   "say": [
-   "Sevenths stay sevenths.",
-   "I add the numerators.",
-   "The denominator stays 7."
+   "1, 2 and 4 make 7 eighths.",
+   "1/8 + 2/8 + 4/8 = 7/8"
   ],
-  "answer": "2/7 + 3/7 + 1/7 = 6/7 (6 sevenths)",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "1/8 + 2/8 + 4/8 = 7/8 · 3/8 + 3/8 + 1/8 = 7/8. The 3 numerators add to 7.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/8 + ?/8 + ?/8 = 7/8"]}]], "write": [{"k": "eq", "rows": ["?/8 + ?/8 + ?/8 = 7/8"]}, {"k": "eq", "rows": ["?/8 + ?/8 + ?/8 = 7/8"]}, {"k": "eq", "rows": ["1/8 + 2/8 + 4/8 = 7/8"]}, {"k": "eq", "rows": ["1/8 + 2/8 + 4/8 = 7/8", "3/8 + 3/8 + 1/8 = 7/8"]}]}
  },
  "warm-1": {
-  "goal": "We find: 45 + 38 = .",
+  "goal": "We find: 45 + 38 = ?",
   "steps": [
    "Write 45 over 38, ones under ones.",
    "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
@@ -430,35 +433,21 @@
   "fill": ["6"]
  },
  "youdo-6": {
-  "goal": "We find: the missing top number.",
+  "goal": "We find: the 2 fractions we color to make 9 tenths.",
   "steps": [
-   "The total is 7/9. One part is 4/9.",
-   "All the bottom numbers are 9. Look at the top numbers.",
-   "Take the part away from the total.",
-   "So 7 − 4 = 3. Write 3 in the box."
+   "The bar has 10 parts.",
+   "Color 4 parts red. That is 4 tenths.",
+   "Color 5 parts blue. That is 5 tenths.",
+   "So 4 tenths + 5 tenths = 9 tenths."
   ],
-  "why": "The parts are all ninths. The top numbers tell how many ninths.",
+  "why": "The parts are the same size, so we add the numerators.",
   "say": [
-   "The total is 7 ninths.",
-   "Take away 4 ninths.",
-   "3 ninths are left."
+   "The bar has 10 equal parts.",
+   "Each part is 1 tenth.",
+   "4/10 + 5/10 = 9/10"
   ],
-  "answer": "The missing top number is 3. 3/9 + 4/9 = 7/9.",
-  "pic": {
-   "fp": "106hqwr",
-   "make": [
-    ["Take a strip of 9 equal parts. Cover 7 parts. This is the total.", {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "w"], [1, "1/9", "w"]], "lab": "total"}]}],
-    ["Put 4 pieces under it. These are the 4 ninths we have.", {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "w"], [1, "1/9", "w"]], "lab": "total"}, {"lab": "part", "parts": [[1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "g"]]}]}],
-    ["Which pieces are missing? Add ninths until the 2 rows match. Count the pieces you add.", {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "w"], [1, "1/9", "w"]], "lab": "total"}, {"lab": "part", "parts": [[1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "g"], [3, "?", "w", "d"]]}]}]
-   ],
-   "see": [
-    ["Look at the total. It is 7 ninths.", {"k": "own", "marks": [["ring", 222, 4, 41, 96]]}],
-    ["One part is 4 ninths. The other part has an empty box.", {"k": "own", "marks": [["ring", 119, 4, 41, 96]]}],
-    ["Draw a bar for 7/9. Mark the part 4/9. Find the other part.", [{"k": "own", "h": 120, "marks": [["path", "M119,4 H160 V100 H119 Z", "r"]]}, {"k": "bar", "rows": [{"top": "7/9", "parts": [[3, "?", "w"], [4, "4/9", "g"]]}]}]],
-    ["So find what goes with 4 to make 7. Write the top number.", [{"k": "own", "h": 120, "marks": [["t", 34.6, 27, "?", "r", 28]]}, {"k": "bar", "rows": [{"top": "7/9", "parts": [[3, "?", "w"], [4, "4/9", "g"]]}]}]]
-   ]
-  },
-  "fill": ["3", "3/9"]
+  "answer": "4/10 + 5/10 = 9/10. The 2 numerators add to 9.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/10 + ?/10 = 9/10"]}]]], "write": [[{"k": "own", "marks": [["t", 37.4, 34.4, "1", "k", 34], ["t", 100.2, 34.4, "2", "k", 34], ["t", 163, 34.4, "3", "k", 34], ["t", 225.8, 34.4, "4", "k", 34], ["t", 288.6, 34.4, "5", "k", 34], ["t", 351.4, 34.4, "6", "k", 34], ["t", 414.2, 34.4, "7", "k", 34], ["t", 477, 34.4, "8", "k", 34], ["t", 539.8, 34.4, "9", "k", 34], ["t", 603.6, 33.7, "10", "k", 30]]}, {"k": "eq", "rows": ["?/10 + ?/10 = 9/10"]}], [{"k": "own", "marks": [["paint", "M6 3h62.8v62.8h-62.8z", "r"], ["paint", "M68.8 3h62.8v62.8h-62.8z", "r"], ["paint", "M131.6 3h62.8v62.8h-62.8z", "r"], ["paint", "M194.4 3h62.8v62.8h-62.8z", "r"]]}, {"k": "eq", "rows": ["4/10 + ?/10 = 9/10"]}], [{"k": "own", "marks": [["paint", "M6 3h62.8v62.8h-62.8z", "r"], ["paint", "M68.8 3h62.8v62.8h-62.8z", "r"], ["paint", "M131.6 3h62.8v62.8h-62.8z", "r"], ["paint", "M194.4 3h62.8v62.8h-62.8z", "r"], ["paint", "M257.2 3h62.8v62.8h-62.8z", "b"], ["paint", "M320 3h62.8v62.8h-62.8z", "b"], ["paint", "M382.8 3h62.8v62.8h-62.8z", "b"], ["paint", "M445.6 3h62.8v62.8h-62.8z", "b"], ["paint", "M508.4 3h62.8v62.8h-62.8z", "b"]]}, {"k": "eq", "rows": ["4/10 + ?/10 = 9/10"]}], [{"k": "own", "marks": [["paint", "M6 3h62.8v62.8h-62.8z", "r"], ["paint", "M68.8 3h62.8v62.8h-62.8z", "r"], ["paint", "M131.6 3h62.8v62.8h-62.8z", "r"], ["paint", "M194.4 3h62.8v62.8h-62.8z", "r"], ["paint", "M257.2 3h62.8v62.8h-62.8z", "b"], ["paint", "M320 3h62.8v62.8h-62.8z", "b"], ["paint", "M382.8 3h62.8v62.8h-62.8z", "b"], ["paint", "M445.6 3h62.8v62.8h-62.8z", "b"], ["paint", "M508.4 3h62.8v62.8h-62.8z", "b"]]}, {"k": "eq", "rows": ["4/10 + 5/10 = 9/10"]}]]}
  },
  "youdo-4": {
   "goal": "We find: the total of 1/4 and 2/4.",
@@ -492,6 +481,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Which numbers do we add: the top or the bottom?"},
   "goal": "We decide: is 2/5 + 1/5 = 3/10 true or false?",
   "steps": [
    "Both fractions are fifths. The parts stay fifths.",

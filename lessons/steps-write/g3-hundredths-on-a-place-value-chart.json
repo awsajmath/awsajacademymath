@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 4, "2": "How many riyals and dirhams is 130 dh?"},
   "goal": "We find: the total of 50 dh, 50 dh, 25 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 50 dh.",
@@ -100,24 +101,25 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "ido-2": {
-  "goal": "We find: 87 hundredths as tenths and hundredths.",
+  "goal": "We find: 6 tenths and 3 hundredths as hundredths.",
   "steps": [
-   "Put the 87 hundredths in groups of 10.",
-   "Ring each group of 10. Exchange each ring for 1 tenth.",
-   "Count the rings. That is the tenths.",
-   "Count the hundredths not in a ring: 7.",
-   "Write 0 ones, the decimal point, then the tenths and the hundredths.",
-   "So 87 hundredths = 8 tenths and 7 hundredths = 0.87."
+   "Shade 6 tenths and 3 hundredths: 6 columns and 3 small squares.",
+   "Each column is 10 hundredths. Count in 10s: 6 tenths is 60 hundredths.",
+   "Then count on the 3 small squares.",
+   "So 6 tenths and 3 hundredths = 63 hundredths."
   ],
-  "why": "10 hundredths make 1 tenth. 87 hundredths is 8 groups of 10 and 7 more.",
+  "why": "Each tenth is 10 hundredths. 60 hundredths and 3 hundredths is 63 hundredths.",
   "say": [
-   "Ring each 10 hundredths.",
-   "Exchange each ring for 1 tenth.",
-   "8 tenths and 7 hundredths: 0.87."
+   "Each tenth is 10 hundredths.",
+   "Count in 10s, then in 1s.",
+   "It is 63 hundredths."
   ],
-  "answer": "87 hundredths = 8 tenths and 7 hundredths = 0.87."
+  "answer": "6 tenths = 60 hundredths. In all: 63 hundredths.",
+  "keep": [{"k": "sq100", "n": 60, "n2": 3}, [{"k": "sq100", "n": 60, "n2": 3}, {"k": "gk", "p": [["eq", "10, 20, 30, 40, 50, 60", 34]]}], [{"k": "sq100", "n": 60, "n2": 3}, {"k": "gk", "p": [["eq", "60,  61,  62,  [?]", 36]]}], [{"k": "sq100", "n": 60, "n2": 3}, {"k": "gk", "p": [["eq", "60 + 3 = {b:63} hundredths", 36]]}]],
+  "pic": {"first": true, "make": [["Take 6 ten rods and 3 small cubes. A rod is 1 tenth. A cube is 1 hundredth.", {"k": "gk", "p": [["b10", 0, 6, 3, {}]]}], ["Lay 10 cubes on 1 rod. 1 tenth is 10 hundredths.", {"k": "gk", "p": [["b10", 0, 1, 0, {}], ["t", "1 tenth = 10 hundredths", "b", 28]]}], ["Count the rods in 10s. Then count the cubes. How many hundredths?", {"k": "gk", "p": [["b10", 0, 6, 3, {}], ["t", "10, 20, 30 ...", "k", 28]]}]], "see": [["Shade 1 tenth of a hundred square. How many small squares is that?", {"k": "sq100", "n": 10}], ["1 tenth is 10 hundredths. Shade 6 tenths. Count in 10s.", [{"k": "sq100", "n": 60}, {"k": "gk", "p": [["eq", "6 tenths = [?] hundredths", 32]]}]], ["6 tenths is 60 hundredths. Shade 3 more small squares.", [{"k": "sq100", "n": 60, "n2": 3}, {"k": "gk", "p": [["eq", "60 + 3 = [?]", 34]]}]], ["So write how many hundredths in all.", [{"k": "sq100", "n": 60, "n2": 3}, {"k": "gk", "p": [["eq", "In all: [?] hundredths", 32]]}]]]}
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "How many counters of 0.1 and of 0.01 do we draw?"},
   "goal": "We find: the counters that show 0.24.",
   "steps": [
    "Write 0.24 in a place value chart.",
@@ -134,6 +136,7 @@
   "answer": "0.24 is 2 tenths and 4 hundredths: 2 counters of 0.1 and 4 counters of 0.01."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Which place is the 6 in? How do we write it?"},
   "goal": "We find: the missing part of 0.96.",
   "steps": [
    "Write 0.96 in a place value chart.",
@@ -220,6 +223,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-3": {
+  "asks": {"n": 5, "4": "How many counters do we draw in each place for 1.72?"},
   "goal": "We find: the counters that show 1.72.",
   "steps": [
    "Write 1.72 in a place value chart.",
@@ -237,6 +241,7 @@
   "answer": "1.72 is 1 one, 7 tenths and 2 hundredths: 1 counter of 1, 7 counters of 0.1 and 2 counters of 0.01."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which place is the 4 in? How do we write it?"},
   "goal": "We find: the missing part of 0.47.",
   "steps": [
    "Write 0.47 in a place value chart.",
@@ -268,23 +273,24 @@
   "answer": "2 tenths = 20 hundredths."
  },
  "youdo-6": {
-  "goal": "We find: 26 hundredths as tenths and hundredths.",
+  "asks": {"n": 4, "2": "4 counters are in the ones. Where do the other counters go?"},
+  "goal": "We find: 3 numbers to make with 6 counters and empty tenths.",
   "steps": [
-   "Put the 26 hundredths in groups of 10.",
-   "Ring each group of 10. Exchange each ring for 1 tenth.",
-   "Count the rings. That is the tenths.",
-   "Count the hundredths not in a ring.",
-   "So 26 hundredths = 2 tenths and 6 hundredths."
+   "Draw 4 counters in the ones.",
+   "Leave the tenths empty.",
+   "Draw 2 counters in the hundredths. That is 6 counters.",
+   "So the number is 4.02. There are other ways too."
   ],
-  "why": "10 hundredths make 1 tenth. 26 hundredths is 2 groups of 10 and 6 more.",
+  "why": "The 0 shows that there are no tenths.",
   "say": [
-   "Ring each 10 hundredths.",
-   "Each ring is 1 tenth.",
-   "2 tenths and 6 hundredths."
+   "Write 0 in the tenths place.",
+   "4.02"
   ],
-  "answer": "26 hundredths = 2 tenths and 6 hundredths (or 1 tenth and 16 hundredths)."
+  "answer": "4.02 · 3.03 · 1.05. Also 5.01, 2.04, 6 and 0.06.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own", "marks": [["paint", "M44 92a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 74.0, 92.0, "1", "k", 22], ["paint", "M112 92a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 142.0, 92.0, "1", "k", 22], ["paint", "M44 160a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 74.0, 160.0, "1", "k", 22], ["paint", "M112 160a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 142.0, 160.0, "1", "k", 22]]}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M44 92a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 74.0, 92.0, "1", "k", 22], ["paint", "M112 92a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 142.0, 92.0, "1", "k", 22], ["paint", "M44 160a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 74.0, 160.0, "1", "k", 22], ["paint", "M112 160a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 142.0, 160.0, "1", "k", 22], ["ring", 228.1, 56.1, 184.6, 138.5]]}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M44 92a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 74.0, 92.0, "1", "k", 22], ["paint", "M112 92a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 142.0, 92.0, "1", "k", 22], ["paint", "M44 160a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 74.0, 160.0, "1", "k", 22], ["paint", "M112 160a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 142.0, 160.0, "1", "k", 22], ["paint", "M468 126a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 498.0, 126.0, "0.01", "k", 22], ["paint", "M536 126a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 566.0, 126.0, "0.01", "k", 22]]}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M44 92a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 74.0, 92.0, "1", "k", 22], ["paint", "M112 92a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 142.0, 92.0, "1", "k", 22], ["paint", "M44 160a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 74.0, 160.0, "1", "k", 22], ["paint", "M112 160a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 142.0, 160.0, "1", "k", 22], ["paint", "M468 126a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 498.0, 126.0, "0.01", "k", 22], ["paint", "M536 126a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 566.0, 126.0, "0.01", "k", 22]]}, {"k": "eq", "rows": ["4.02", "3.03", "1.05"]}]]}
  },
  "exit-0": {
+  "asks": {"n": 5, "2": "There are no tenths. What do we write in that place?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count the counters in each column.",
@@ -337,6 +343,7 @@
   "answer": "7 × 8 = 56."
  },
  "warm-2": {
+  "asks": {"n": 5, "3": "Which parts are smaller: eighths or fourths?"},
   "goal": "We decide: which is greater, 3 fourths or 3 eighths.",
   "steps": [
    "Draw 2 bars the same length, in 4 and 8 equal parts.",
@@ -368,6 +375,7 @@
   "answer": "450 is halfway between 400 and 500."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How much do 0 hundredths add to a number?"},
   "goal": "We decide: is Rashid right that 3.50 is not the same as 3.5?",
   "steps": [
    "3.50 has 3 ones, 5 tenths and 0 hundredths.",
@@ -400,37 +408,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the greatest number with the cards 0, 3 and 6.",
+  "asks": {"n": 4, "1": "Put 0 in the ones. Which 2 numbers can we make?"},
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "The ones place has the greatest value.",
-   "6 is the greatest digit. Put 6 in the ones.",
-   "3 is greater than 0. Put 3 in the tenths.",
-   "So 0 goes in the hundredths. The greatest number is 6.30."
+   "The ones can be 0 or 2, not 7.",
+   "With 0 ones: 0.27 and 0.72.",
+   "With 2 ones: 2.07 and 2.70.",
+   "So there are 4 numbers."
   ],
-  "why": "The greatest digit goes in the place with the greatest value.",
+  "why": "The ones digit is worth the most here.",
   "say": [
-   "6 goes in the ones.",
-   "3 goes in the tenths.",
-   "0 goes in the hundredths."
+   "Look at the ones first.",
+   "There are 4 numbers."
   ],
-  "answer": "The greatest number is 6.30.",
-  "pic": {
-   "fp": "a0lb65",
-   "make": [
-    ["Make number cards 0, 3 and 6. Put them on the table.", {"k": "cards", "items": ["0", "3", "6"]}],
-    ["Make a number. Try 0 in the ones: 0.36. This is less than 1.", {"k": "pv", "cols": "O . t h", "rows": ["0.36"], "hl": ["O"]}],
-    ["Try 3 in the ones: 3.06. This is greater. Can you make a greater number?", {"k": "pv", "cols": "O . t h", "rows": ["0.36", "3.06"], "hl": ["O"]}]
-   ],
-   "see": [
-    ["Look at the 3 cards: 0, 3 and 6. Each card goes in one column.", {"k": "own"}],
-    ["Look at the 3 columns. Which place has the greatest value?", {"k": "own", "marks": [["t", 54, 170, "1", "b", 32], ["t", 154, 170, "0.1", "b", 32], ["t", 254, 170, "0.01", "b", 32]]}],
-    ["The ones place has the greatest value. 1 is greater than 0.1 and 0.01.", {"k": "own", "marks": [["path", "M4 90H104V208H4Z", "r"], ["t", 54, 170, "1", "b", 32], ["t", 154, 170, "0.1", "b", 32], ["t", 254, 170, "0.01", "b", 32]]}],
-    ["Look at the cards. Find the greatest digit. Put it in the ones.", {"k": "own", "marks": [["path", "M4 90H104V208H4Z", "r"], ["path", "M-1 -1H199V77H-1Z", "o"], ["t", 54, 170, "?", "r", 40]], "crop": [-6, -6, 320, 220]}],
-    ["Look at the 2 cards that are left. Put the greater digit in the tenths.", {"k": "own", "marks": [["path", "M104 90H204V208H104Z", "r"], ["t", 54, 170, "?", "r", 40], ["t", 154, 170, "?", "r", 40]], "crop": [-6, -6, 320, 220]}],
-    ["So put the last card in the hundredths. Write your number.", {"k": "own", "marks": [["path", "M204 90H304V208H204Z", "r"], ["t", 54, 170, "?", "r", 40], ["t", 154, 170, "?", "r", 40], ["t", 254, 170, "?", "r", 40]], "crop": [-6, -6, 320, 220]}]
-   ]
-  },
-  "fill": ["6", "3", "0"]
+  "answer": "There are 4 numbers. 0.27, 0.72, 2.07 and 2.70.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?.??"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?.??"]}], [{"k": "own"}, {"k": "eq", "rows": ["?.??"]}], [{"k": "own"}, {"k": "eq", "rows": ["?.??"]}], [{"k": "own"}, {"k": "eq", "rows": ["0.27, 0.72", "2.07, 2.70"]}]]}
  },
  "youdo-8": {
   "goal": "We find: the number shown.",

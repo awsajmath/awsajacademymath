@@ -1,0 +1,38 @@
+{
+ "A gym costs QR 10 to join. Then it costs QR 3 for each visit (v). Write a formula for the cost (c). Then find c when v = 8.": [
+  "يدفع الشخص 10 ريالات للاشتراك في النادي الرياضي. ثم يدفع 3 ريالات عن كل زيارة. عدد الزيارات v. اكتب صيغة للثمن c. ثم أوجد c عندما يكون v يساوي 8.",
+  0,
+  40051,
+  "5477ef77f3"
+ ],
+ "A bike costs c = 9h + 3 to rent. c represents the cost in QR. h represents hours. Find c when h = 4.": [
+  "ثمن استئجار الدراجة هو c = 9h + 3. الحرف c هو الثمن بالريال. الحرف h هو عدد الساعات. أوجد c عندما h = 4.",
+  40051,
+  36193,
+  "747db575fc"
+ ],
+ "A phone card costs QR 5. Then it costs QR 2 for each day (d). Write a formula for the cost (c).": [
+  "ثمن بطاقة الهاتف 5 ريالات. ثم ندفع ريالين عن كل يوم. عدد الأيام d. اكتب صيغة للثمن c.",
+  76244,
+  22490,
+  "9de7a6f478"
+ ],
+ "An ant has 6 legs. a represents ants. Write a formula for the legs (l).": [
+  "للنملة 6 أرجل. الحرف a يمثل عدد النمل. اكتب صيغة لعدد الأرجل l.",
+  98734,
+  16284,
+  "74aac5fed1"
+ ],
+ "A school trip costs c = 5p + 20. c is the cost in QR. p represents students. Find c when p = 10.": [
+  "ثمن رحلة المدرسة هو c = 5p + 20. الحرف c هو الثمن بالريال. الحرف p هو عدد الطلاب. أوجد c عندما p = 10.",
+  115018,
+  33166,
+  "814d1e47e6"
+ ],
+ "A bicycle has 2 wheels. b represents bicycles. Write a formula for the wheels (w).": [
+  "للدراجة عجلتان. الحرف b يمثل عدد الدراجات. اكتب صيغة لعدد العجلات w.",
+  148184,
+  17206,
+  "476f361079"
+ ]
+}

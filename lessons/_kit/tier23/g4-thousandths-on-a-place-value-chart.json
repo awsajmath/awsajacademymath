@@ -15,7 +15,7 @@
   "f25e2a4709": "Give the first step: 0.016 = 0.01 + 0.006 is written. Student says 0.01 = 10 thousandths.",
   "e0c86f4641": "Smaller: 5 thousandths first (0.005). Then 45 thousandths.",
   "e7688e8e7a": "Smaller: draw 0.5 first. Then add 8 thousandths, with no hundredths.",
-  "29bb189057": "Fewer: write the tenths first (0.2). Then add hundredths, then thousandths.",
+  "29bb189057": "Fewer: write the tenths first (0.2). Then add thousandths, then hundredths.",
   "1f3ae708f1": "Smaller: 5 tenths first (0.5). Then add 7 thousandths, with a 0 hundredths.",
   "7d56a6742b": "Fewer: the first way only, by column. Then exchange 1 hundredth.",
   "57b1f3d043": "Fewer: make the greatest number only. Ask, which card goes in the ones?",
@@ -25,6 +25,13 @@
   "f2aa943600": "Fewer: check 0.004 and 0.4 only. Ask, is the 4 in the third place?",
   "886a5b5886": "Fewer: do 0.006 only. Name its column first.",
   "55cd42bdf2": "Fewer: the first line only, 0.4 = 0.400. Build both with counters.",
-  "d52064052b": "Smaller: draw 0.4 first. Then add 9 thousandths, with no hundredths."
+  "d52064052b": "Smaller: draw 0.4 first. Then add 9 thousandths, with no hundredths.",
+  "2eb3949ea2": "Prerequisite first: 10 ones make 1 ten. Then 10 thousandths make 1 ?",
+  "7fa6dc5afd": "Smaller: break apart 0.064 first: 0.06 + 0.004. Then 0.05 + 0.014.",
+  "28be17632a": "Give the first number. The student finds the rest, then tries a different first number.",
+  "9909c7e412": "Give the first number. The student finds the rest, then tries a different first number.",
+  "c9884ca0dc": "Smaller: show 1.2 first. Then add 3 thousandths.",
+  "6b3c231712": "Give the chart with 2 in the ones. Student writes the other 3 digits.",
+  "40a30ae191": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

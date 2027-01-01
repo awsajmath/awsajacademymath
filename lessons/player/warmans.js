@@ -1,7 +1,7 @@
 /* Warm-up answers after each problem (Tim, 5 Dec, night, "Warm-ups: answer after each problem"): on a lesson's Warm-up
    slide (the 4 boxes, .w4grid .wcell), each box's corner button (Answer) shows that problem's answer in its own box (its
-   answer digits fill in red, the answer under it). Show answer (the player's Answer button) toggles (Tim, 6 Dec): every
-   box's answer, then Hide hides them. The answers come from the lesson's "Warm-up answers" slide (the next
+   answer digits fill in red, the answer under it). Show answer (the player's Answer button) toggles (Tim, 6 Dec): the
+   answer of the box in focus, or every box's on the whole slide; then Hide hides them. The answers come from the lesson's "Warm-up answers" slide (the next
    slide, .acell .aval, in the same order), which stays for a teacher who wants them all at once.
    window.AwsajWarmAns = {show(cellIndex), hide(), state()} (the problem corner menu's Answer uses show). */
 (function () {
@@ -25,6 +25,8 @@
       if (ans.length !== cells.length) return;
       cells.forEach((c, k) => { if (c.querySelector('.wansv') || c.querySelector('.kd.ans')) return;      /* the answer boxes fill in: no answer line too */ const v = document.createElement('div'); v.className = 'wansv'; v.innerHTML = ans[k]; c.appendChild(v); });
       s.dataset.wans = cells.length;
+      // a box that changes its size after its answer shows (the slide is laid out again): the answer finds its place again (27 Dec)
+      if (window.ResizeObserver) { const ro = new ResizeObserver(E => E.forEach(e => { const c = e.target, v = c.querySelector('.wansv'); if (v && c.classList.contains('wshow') && v.style.display !== 'none') place(c, v); })); cells.forEach(c => ro.observe(c)); }
     });
   }
   /* The answer never covers its problem: it goes in the problem's own empty box, or rings the right card (magic.js cellShow);
@@ -57,7 +59,8 @@
     const M = window.AwsajMagic && window.AwsajMagic.ans, v = c.querySelector('.wansv'), area = c.querySelector(':scope > .fillarea');
     if (!yes) { c.classList.remove('wshow'); if (area) area.style.transform = ''; if (M && M.cellHide) M.cellHide(c); if (v) v.style.display = ''; return; }
     if (c.classList.contains('wshow')) return;
-    c.classList.add('wshow'); if (!v) return;
+    c.classList.add('wshow');
+    if (!v) { try { if (M && M.cellTrack) M.cellTrack(c); } catch (e) { } return; }      // the answer stands in its own boxes: the drawn number track under them fills too
     let inBox = false; try { inBox = !!(M && M.cellShow && M.cellShow(c)); } catch (e) { }
     v.style.setProperty('display', inBox ? 'none' : '', inBox ? 'important' : '');
     if (!inBox) place(c, v);
@@ -65,7 +68,7 @@
   const cur = () => P.slides[P.nav.cur()];
   const cellsOf = s => s && s.dataset.wans ? [...s.querySelectorAll('.w4grid .wcell')] : [];
   function label() {
-    const s = cur(), c = cellsOf(s), b = document.getElementById('ansBtn'); if (!b || !c.length) return;
+    const c = scope(), b = document.getElementById('ansBtn'); if (!b || !c.length) return;
     const n = c.filter(x => x.classList.contains('wshow')).length;
     b.style.display = '';
     b.innerHTML = (n ? '<span>Hide</span>' : '<span>Answer</span>');
@@ -73,7 +76,15 @@
   }
   API.show = k => { const c = cellsOf(cur()); if (c[k]) { on(c[k], true); label(); return true; } return false; };
   API.hide = () => { cellsOf(cur()).forEach(x => on(x, false)); label(); };
-  API.state = () => cellsOf(cur()).map(x => x.classList.contains('wshow'));
+  // the boxes Show answer works on: the problem in focus, or every box of the whole slide (Tim, 26 Dec)
+  const scope = () => { if (P.popOpen && P.popOpen()) return []; const c = cellsOf(cur()), M = window.AwsajMagic && window.AwsajMagic.ans, k = M && M.one ? M.one() : -1; return c[k] ? [c[k]] : c; };
+  // Show answer toggles (Tim, 6 Dec): the answers, then hidden again: every box's on the whole slide, or only the box in focus
+  // (Tim, 26 Dec). False when the slide is no Warm-up. The button and the A key both use it
+  API.toggle = () => {
+    if (!API.ready || P.nav.mode && P.nav.mode() !== 'slides') return false; const c = scope(); if (!c.length) return false;
+    const any = c.some(x => x.classList.contains('wshow')); c.forEach(x => on(x, !any)); label(); return true;
+  };
+  API.state = () => scope().map(x => x.classList.contains('wshow'));
   (function wait() {
     P = window.AwsajPlayer;
     if (!(P && P.nav && P.slides) && tries++ < 300) return setTimeout(wait, 50);
@@ -82,12 +93,8 @@
     // the Answer button on a Warm-up slide: the next problem's answer, in its box (before the player's own handler)
     const b = document.getElementById('ansBtn');
     if (b) b.addEventListener('click', e => {
-      const c = cellsOf(cur()); if (!c.length) return;
+      if (!API.toggle()) return;
       e.stopImmediatePropagation(); e.preventDefault();
-      // Show answer toggles (Tim, 6 Dec): every box's answer, then hidden again (one box: its corner button's Answer)
-      const any = c.some(x => x.classList.contains('wshow'));
-      c.forEach(x => on(x, !any));
-      label();
     }, true);
     // a new slide: the boxes start hidden again; the button reads "Answer 1 of 4"
     const mo = new MutationObserver(() => { P.slides.forEach(s => { if (!s.classList.contains('on')) s.querySelectorAll('.wshow').forEach(x => on(x, false)); }); label(); });

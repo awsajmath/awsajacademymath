@@ -287,7 +287,7 @@ L["warm4_guides"] = [
         point="There are not enough ones, so we exchange 1 ten for 10 ones.", ell="Frame: “62 − 28 = ___.”", tier2="Give base 10 blocks to make 62.",
         watch="Writing 46 (8 − 2 in the ones). Response: “Top number first: 2 − 8. Exchange a ten.”", tools=[{"k": "column", "op": "−", "a": 62, "b": 28}],
         support=dict(concrete=["Make 62 with 6 tens and 2 ones.", "Exchange 1 ten for 10 ones.", "Take away 2 tens and 8 ones.", "Count what is left: 34."],
-                     visual=["Draw a number line.", "Jump back 20 from 62 to 42.", "Jump back 8 from 42 to 34."], say="“We need 8 ones but have 2, so we exchange a ten.”",
+                     visual=["Draw a number line.", "Jump back 8 from 62 to 54.", "Jump back 20 from 54 to 34."], say="“We need 8 ones but have 2, so we exchange a ten.”",
                      ideas="Count on from 28 to 62 instead.", tools=[{"k": "numberline", "from": 30, "to": 65, "step": 5, "open": True, "jumps": [[62, 42, "−20"], [42, 34, "−8"]]}])),
     _gd(intro="In this box we compare 1 third and 1 fifth.", steps=["Both have 1 part.", "Thirds are bigger parts than fifths.", "Write >."],
         point="The whole is cut into fewer parts for thirds, so each third is bigger than each fifth.", ell="Frame: “1 third is greater than 1 fifth.”", tier2="Give fraction strips: thirds and fifths.",

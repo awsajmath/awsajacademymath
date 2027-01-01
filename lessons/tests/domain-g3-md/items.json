@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",
@@ -60,7 +60,7 @@
     {
      "id": "G3_Make_shapes",
      "title": "Make shapes",
-     "week": "W20",
+     "week": "W21",
      "codes": [
       "3.MD.C.5",
       "3.MD.C.6"
@@ -74,7 +74,7 @@
     {
      "id": "G3_Compare_areas",
      "title": "Compare areas",
-     "week": "W20",
+     "week": "W21",
      "codes": [
       "3.MD.C.6"
      ],
@@ -88,7 +88,7 @@
     {
      "id": "G3_Area_as_multiplication",
      "title": "Area as multiplication",
-     "week": "W21",
+     "week": "W22",
      "codes": [
       "3.MD.C.7",
       "3.MD.C.7.A",
@@ -104,7 +104,7 @@
     {
      "id": "G3_Distributive_and_additive_area",
      "title": "Distributive and additive area",
-     "week": "W21",
+     "week": "W22",
      "codes": [
       "3.MD.C.7",
       "3.MD.C.7.C",
@@ -120,7 +120,7 @@
     {
      "id": "G2_What_is_perimeter",
      "title": "What is perimeter?",
-     "week": "W21",
+     "week": "W22",
      "codes": [
       "3.MD.D.8"
      ],
@@ -134,7 +134,7 @@
     {
      "id": "G3_Perimeter_on_a_grid",
      "title": "Perimeter on a grid",
-     "week": "W21",
+     "week": "W23",
      "codes": [
       "3.MD.D.8"
      ],
@@ -148,7 +148,7 @@
     {
      "id": "G3_Perimeter_of_a_rectangle",
      "title": "Perimeter of a rectangle",
-     "week": "W22",
+     "week": "W23",
      "codes": [
       "3.MD.D.8"
      ],
@@ -162,7 +162,7 @@
     {
      "id": "G3_Perimeter_of_rectilinear_shapes",
      "title": "Perimeter of rectilinear shapes",
-     "week": "W22",
+     "week": "W23",
      "codes": [
       "3.MD.D.8"
      ],
@@ -175,7 +175,7 @@
     {
      "id": "G3_Find_missing_lengths_in_rectilinear_shapes",
      "title": "Find missing lengths in rectilinear shapes",
-     "week": "W22",
+     "week": "W23",
      "codes": [
       "3.MD.D.8"
      ],
@@ -187,7 +187,7 @@
     {
      "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
      "title": "Calculate the perimeter of rectilinear shapes",
-     "week": "W22",
+     "week": "W24",
      "codes": [
       "3.MD.D.8"
      ],
@@ -200,7 +200,7 @@
     {
      "id": "G3_Perimeter_of_regular_polygons",
      "title": "Perimeter of regular polygons",
-     "week": "W23",
+     "week": "W25",
      "codes": [
       "3.MD.D.8"
      ],
@@ -212,7 +212,7 @@
     {
      "id": "G3_Perimeter_of_polygons",
      "title": "Perimeter of polygons",
-     "week": "W23",
+     "week": "W25",
      "codes": [
       "3.MD.D.8"
      ],
@@ -224,7 +224,7 @@
     {
      "id": "G2_Use_scales",
      "title": "Use scales",
-     "week": "W23",
+     "week": "W25",
      "codes": [
       "3.MD.A.2"
      ],
@@ -238,7 +238,7 @@
     {
      "id": "G2_Measure_mass_in_kilograms_and_grams",
      "title": "Measure mass in kilograms and grams",
-     "week": "W23",
+     "week": "W26",
      "codes": [
       "3.MD.A.2"
      ],
@@ -251,7 +251,7 @@
     {
      "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
      "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
-     "week": "W23",
+     "week": "W26",
      "codes": [
       "3.MD.A.2"
      ],
@@ -265,7 +265,7 @@
     {
      "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
      "title": "Measure capacity and volume in liters and milliliters",
-     "week": "W23",
+     "week": "W26",
      "codes": [
       "3.MD.A.2"
      ],
@@ -278,7 +278,7 @@
     {
      "id": "G3_Measure_to_the_half_and_quarter_inch",
      "title": "Measure to the half and quarter inch",
-     "week": "W24",
+     "week": "W27",
      "codes": [
       "3.MD.B.4"
      ],
@@ -292,7 +292,7 @@
     {
      "id": "G2_Add_and_subtract_mass",
      "title": "Add and subtract mass",
-     "week": "W25",
+     "week": "W26",
      "codes": [
       "3.MD.A.2"
      ],
@@ -304,7 +304,7 @@
     {
      "id": "G3_Build_a_line_plot_from_inch_measurements",
      "title": "Build a line plot from inch measurements",
-     "week": "W25",
+     "week": "W27",
      "codes": [
       "3.MD.B.4"
      ],
@@ -318,7 +318,7 @@
     {
      "id": "G1_Four_operations_with_volume_and_capacity",
      "title": "Four operations with volume and capacity",
-     "week": "W25",
+     "week": "W27",
      "codes": [
       "3.MD.A.2"
      ],
@@ -330,7 +330,7 @@
     {
      "id": "G3_Years_months_weeks_and_days",
      "title": "Years, months, weeks and days",
-     "week": "W25",
+     "week": "W28",
      "codes": [
       "3.MD.A.1"
      ],
@@ -344,7 +344,7 @@
     {
      "id": "G3_Hours_minutes_and_seconds",
      "title": "Hours, minutes and seconds",
-     "week": "W26",
+     "week": "W28",
      "codes": [
       "3.MD.A.1"
      ],
@@ -358,7 +358,7 @@
     {
      "id": "G2_Tell_the_time_to_the_minute",
      "title": "Tell the time to the minute",
-     "week": "W26",
+     "week": "W28",
      "codes": [
       "3.MD.A.1"
      ],
@@ -372,7 +372,7 @@
     {
      "id": "G3_Convert_between_analogue_and_digital_times",
      "title": "Convert between analogue and digital times",
-     "week": "W26",
+     "week": "W29",
      "codes": [
       "3.MD.A.1"
      ],
@@ -386,7 +386,7 @@
     {
      "id": "G2_Hours_and_minutes_use_start_and_end_times",
      "title": "Hours and minutes - use start and end times",
-     "week": "W26",
+     "week": "W29",
      "codes": [
       "3.MD.A.1"
      ],
@@ -400,7 +400,7 @@
     {
      "id": "G3_Convert_to_the_24_hour_clock",
      "title": "Convert to the 24 hour clock",
-     "week": "W27",
+     "week": "W29",
      "codes": [
       "3.MD.A.1"
      ],
@@ -414,7 +414,7 @@
     {
      "id": "G3_Convert_from_the_24_hour_clock",
      "title": "Convert from the 24 hour clock",
-     "week": "W27",
+     "week": "W30",
      "codes": [
       "3.MD.A.1"
      ],
@@ -426,7 +426,7 @@
     {
      "id": "G2_Solve_problems_with_time",
      "title": "Solve problems with time",
-     "week": "W28",
+     "week": "W30",
      "codes": [
       "3.MD.A.1"
      ],
@@ -438,7 +438,7 @@
     {
      "id": "G3_Interpret_charts",
      "title": "Interpret charts",
-     "week": "W28",
+     "week": "W31",
      "codes": [
       "3.MD.B.3"
      ],
@@ -452,7 +452,7 @@
     {
      "id": "G3_Draw_scaled_picture_and_bar_graphs",
      "title": "Draw scaled picture and bar graphs",
-     "week": "W28",
+     "week": "W31",
      "codes": [
       "3.MD.B.3"
      ],
@@ -466,7 +466,7 @@
     {
      "id": "G2_Draw_bar_charts",
      "title": "Draw bar charts",
-     "week": "W28",
+     "week": "W31",
      "codes": [
       "3.MD.B.3"
      ],
@@ -478,7 +478,7 @@
     {
      "id": "G2_Draw_pictograms",
      "title": "Draw picture graphs",
-     "week": "W29",
+     "week": "W32",
      "codes": [
       "3.MD.B.3"
      ],
@@ -490,7 +490,7 @@
     {
      "id": "G3_Comparison_sum_and_difference",
      "title": "Comparison, sum and difference",
-     "week": "W29",
+     "week": "W32",
      "codes": [
       "3.MD.B.3"
      ],
@@ -504,7 +504,7 @@
     {
      "id": "G2_Interpret_pictograms",
      "title": "Interpret picture graphs",
-     "week": "W29",
+     "week": "W32",
      "codes": [
       "3.MD.B.3"
      ],
@@ -516,7 +516,7 @@
     {
      "id": "G3_Polygons",
      "title": "Polygons",
-     "week": "W30",
+     "week": "W33",
      "codes": [
       "3.G.A.1"
      ],
@@ -530,7 +530,7 @@
     {
      "id": "G3_Triangles",
      "title": "Triangles",
-     "week": "W30",
+     "week": "W33",
      "codes": [
       "3.G.A.1"
      ],
@@ -827,8 +827,8 @@
      "name": "Version A",
      "paper": "domain-g3-md/domain-pre.pdf",
      "key": "domain-g3-md/domain-pre-key.pdf",
-     "pages": 5,
-     "minutes": 30,
+     "pages": 7,
+     "minutes": 42,
      "items": [
       {
        "id": "DOMAIN_G3_MD-domain-pre-1",
@@ -1012,7 +1012,7 @@
         "id": "G3_Compare_areas",
         "title": "Compare areas",
         "url": "/lessons/g3-compare-areas/",
-        "week": "W20",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "shapes",
         "slug": "g3-compare-areas"
@@ -1063,7 +1063,7 @@
         "id": "G3_Area_as_multiplication",
         "title": "Area as multiplication",
         "url": "/lessons/g3-area-as-multiplication/",
-        "week": "W21",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "area",
         "slug": "g3-area-as-multiplication"
@@ -1117,7 +1117,7 @@
         "id": "G3_Perimeter_of_a_rectangle",
         "title": "Perimeter of a rectangle",
         "url": "/lessons/g3-perimeter-of-a-rectangle/",
-        "week": "W22",
+        "week": "W23",
         "problem": "Exit ticket 2",
         "helper": "rect",
         "slug": "g3-perimeter-of-a-rectangle"
@@ -1167,7 +1167,7 @@
         "id": "G2_Use_scales",
         "title": "Use scales",
         "url": "/lessons/g2-use-scales/",
-        "week": "W23",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "nline",
         "slug": "g2-use-scales"
@@ -1220,7 +1220,7 @@
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
         "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
-        "week": "W23",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "dial",
         "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
@@ -1273,7 +1273,7 @@
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
         "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
-        "week": "W24",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "R",
         "slug": "g3-measure-to-the-half-and-quarter-inch"
@@ -1303,42 +1303,41 @@
        ],
        "review": false,
        "ccss_label": "3.MD.A.2",
-       "prompt": "Find the total mass.",
-       "form_prompt": "Find the total mass. 100 g + 800 g = ___ g",
+       "prompt": "Read the jug. Then pour in 200 ml more. How much water now?",
+       "form_prompt": "Read the jug. Then pour in 200 ml more. How much water now? ___ ml",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "900",
+       "answer": "800",
        "accept": [
-        "900"
+        "800",
+        "800 ml"
        ],
-       "paper_answer": "900 g",
-       "answer_full": "900 g",
+       "paper_answer": "800",
+       "answer_full": "600 ml + 200 ml = 800 ml",
        "points": 1,
-       "help": "Say: \"Find the total mass.\" Read the answer line: \"100 g + 800 g = blank g\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total mass.\" Read the answer line: \"100 g + 800 g = blank g\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Read the jug. Then pour in 200 ml more. How much water now?\" Point to the picture. Read the answer line: \"blank ml\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Read the jug. Then pour in 200 ml more. How much water now?\" Point to the picture. Read the answer line: \"blank ml\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "100 g + 800 g = ___ g",
+       "answer_line": "___ ml",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-10.png",
        "source_lesson": {
-        "id": "G2_Add_and_subtract_mass",
-        "title": "Add and subtract mass",
-        "url": "/lessons/g2-add-and-subtract-mass/",
-        "week": "W25",
-        "problem": "You Do 1",
+        "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+        "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+        "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
+        "week": "W26",
+        "problem": "New question",
         "helper": "",
-        "slug": "g2-add-and-subtract-mass"
+        "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "300": "100",
-        "500": "800",
-        "800": "900"
-       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
        "pacings": [
-        "S"
+        "S",
+        "P",
+        "E"
        ],
        "blocks": [
         {
@@ -1378,7 +1377,7 @@
         "id": "G3_Build_a_line_plot_from_inch_measurements",
         "title": "Build a line plot from inch measurements",
         "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
-        "week": "W25",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": "lplot",
         "slug": "g3-build-a-line-plot-from-inch-measurements"
@@ -1429,7 +1428,7 @@
         "id": "G2_Tell_the_time_to_the_minute",
         "title": "Tell the time to the minute",
         "url": "/lessons/g2-tell-the-time-to-the-minute/",
-        "week": "W26",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "clock",
         "slug": "g2-tell-the-time-to-the-minute"
@@ -1482,7 +1481,7 @@
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
         "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "Constant",
         "slug": "g3-convert-to-the-24-hour-clock"
@@ -1534,7 +1533,7 @@
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
         "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W28",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": "picgraph",
         "slug": "g3-draw-scaled-picture-and-bar-graphs"
@@ -1588,7 +1587,7 @@
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 1",
         "helper": "SUN",
         "slug": "g3-comparison-sum-and-difference"
@@ -1611,37 +1610,37 @@
        "id": "DOMAIN_G3_MD-domain-pre-16",
        "n": 16,
        "ccss": [
-        "3.MD.D.8"
+        "3.MD.B.3"
        ],
        "review": false,
-       "ccss_label": "3.MD.D.8",
-       "prompt": "A regular pentagon has sides of 5 cm. Find the perimeter.",
-       "form_prompt": "A regular pentagon has sides of 5 cm. Find the perimeter. ___ cm",
+       "ccss_label": "3.MD.B.3",
+       "prompt": "1 circle = 2 children. How many children?",
+       "form_prompt": "1 circle = 2 children. How many children? ___ children",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "25",
+       "answer": "8",
        "accept": [
-        "25"
+        "8"
        ],
-       "paper_answer": "25",
-       "answer_full": "25",
+       "paper_answer": "8",
+       "answer_full": "8",
        "points": 1,
-       "help": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"1 circle = 2 children. How many children?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 circle = 2 children. How many children?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ cm",
+       "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-16.png",
        "source_lesson": {
-        "id": "G3_Polygons",
-        "title": "Polygons",
-        "url": "/lessons/g3-polygons/",
-        "week": "W30",
-        "problem": "Exit ticket 2",
-        "helper": "pshape",
-        "slug": "g3-polygons"
+        "id": "G3_Interpret_charts",
+        "title": "Interpret charts",
+        "url": "/lessons/g3-interpret-charts/",
+        "week": "W31",
+        "problem": "Exit ticket 1",
+        "helper": "picgraph",
+        "slug": "g3-interpret-charts"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1656,16 +1655,330 @@
          "weeks": "W20-W31"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-17",
+       "n": 17,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "A game starts at 3:15 and ends at 3:50. How many minutes is the game?",
+       "form_prompt": "A game starts at 3:15 and ends at 3:50. How many minutes is the game? ___ minutes",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "35",
+       "accept": [
+        "35"
+       ],
+       "paper_answer": "35",
+       "answer_full": "35",
+       "points": 1,
+       "help": "Say: \"A game starts at 3:15 and ends at 3:50. How many minutes is the game?\" Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A game starts at 3:15 and ends at 3:50. How many minutes is the game?\" Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Hours_and_minutes_use_start_and_end_times",
+        "title": "Hours and minutes - use start and end times",
+        "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
+        "week": "W29",
+        "problem": "New question",
+        "helper": "se_clocks",
+        "slug": "g2-hours-and-minutes-use-start-and-end-times"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-18",
+       "n": 18,
+       "ccss": [
+        "3.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.7",
+       "prompt": "A garden is 6 m long and 4 m wide. Find its area.",
+       "form_prompt": "A garden is 6 m long and 4 m wide. Find its area. (a) ___ × (b) ___ = (c) ___ square m Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 4; 24",
+       "accept": [
+        "6; 4; 24",
+        "6, 4, 24"
+       ],
+       "paper_answer": "24",
+       "answer_full": "6; 4; 24",
+       "points": 1,
+       "help": "Say: \"A garden is 6 m long and 4 m wide. Find its area.\" Read the answer line: \"blank × blank = blank square m\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A garden is 6 m long and 4 m wide. Find its area.\" Read the answer line: \"blank × blank = blank square m\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ × ___ = ___ square m",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Area_as_multiplication",
+        "title": "Area as multiplication",
+        "url": "/lessons/g3-area-as-multiplication/",
+        "week": "W22",
+        "problem": "New question",
+        "helper": "area",
+        "slug": "g3-area-as-multiplication"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-19",
+       "n": 19,
+       "ccss": [
+        "3.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
+       "prompt": "Draw an X for each ribbon.",
+       "form_prompt": "Draw an X for each ribbon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2 inches: 1 X",
+       "answer_full": "2 inches: 1 X. 2 1/2 inches: 2 Xs. 3 inches: 3 Xs.",
+       "points": 1,
+       "help": "Say: \"Draw an X for each ribbon.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw an X for each ribbon.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-19.png",
+       "source_lesson": {
+        "id": "G3_Build_a_line_plot_from_inch_measurements",
+        "title": "Build a line plot from inch measurements",
+        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
+        "week": "W27",
+        "problem": "New question",
+        "helper": "lplot",
+        "slug": "g3-build-a-line-plot-from-inch-measurements"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-20",
+       "n": 20,
+       "ccss": [
+        "3.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.7",
+       "prompt": "Add the two areas.",
+       "form_prompt": "Add the two areas. 35 + (a) ___ = (b) ___ square units Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "14; 49",
+       "accept": [
+        "14; 49",
+        "14, 49"
+       ],
+       "paper_answer": "49",
+       "answer_full": "14; 49",
+       "points": 1,
+       "help": "Say: \"Add the two areas.\" Point to the picture. Read the answer line: \"35 + blank = blank square units\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add the two areas.\" Point to the picture. Read the answer line: \"35 + blank = blank square units\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "35 + ___ = ___ square units",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-20.png",
+       "source_lesson": {
+        "id": "G3_Distributive_and_additive_area",
+        "title": "Distributive and additive area",
+        "url": "/lessons/g3-distributive-and-additive-area/",
+        "week": "W22",
+        "problem": "New question",
+        "helper": "SPL",
+        "slug": "g3-distributive-and-additive-area"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-21",
+       "n": 21,
+       "ccss": [
+        "3.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.7",
+       "prompt": "Find the area of A and B. Then add.",
+       "form_prompt": "Find the area of A and B. Then add. A = (a) ___ B = (b) ___ Total = (c) ___ square m Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "8; 24; 32",
+       "accept": [
+        "8; 24; 32",
+        "8, 24, 32"
+       ],
+       "paper_answer": "32",
+       "answer_full": "8; 24; 32",
+       "points": 1,
+       "help": "Say: \"Find the area of A and B. Then add.\" Point to the picture. Read the answer line: \"A = blank B = blank Total = blank square m\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area of A and B. Then add.\" Point to the picture. Read the answer line: \"A = blank B = blank Total = blank square m\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A = ___ B = ___ Total = ___ square m",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-21.png",
+       "source_lesson": {
+        "id": "G3_Distributive_and_additive_area",
+        "title": "Distributive and additive area",
+        "url": "/lessons/g3-distributive-and-additive-area/",
+        "week": "W22",
+        "problem": "New question",
+        "helper": "SPL",
+        "slug": "g3-distributive-and-additive-area"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-22",
+       "n": 22,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.D.8",
+       "prompt": "Both shapes have a perimeter of 14 cm. Which has the greater area?",
+       "form_prompt": "Both shapes have a perimeter of 14 cm. Which has the greater area?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "They are the same."
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Say: \"Both shapes have a perimeter of 14 cm. Which has the greater area?\" Point to the picture. Read the choices: \"A\", \"B\", \"They are the same.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Both shapes have a perimeter of 14 cm. Which has the greater area?\" Point to the picture. Read the choices: \"A\", \"B\", \"They are the same.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A B They are the same.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-22.png",
+       "source_lesson": {
+        "id": "G3_Perimeter_of_a_rectangle",
+        "title": "Perimeter of a rectangle",
+        "url": "/lessons/g3-perimeter-of-a-rectangle/",
+        "week": "W23",
+        "problem": "New question",
+        "helper": "rect",
+        "slug": "g3-perimeter-of-a-rectangle"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
       }
      ],
-     "week": "W31"
+     "week": "W33"
     },
     "post": {
      "name": "Version B",
      "paper": "domain-g3-md/domain-post.pdf",
      "key": "domain-g3-md/domain-post-key.pdf",
-     "pages": 5,
-     "minutes": 30,
+     "pages": 7,
+     "minutes": 42,
      "items": [
       {
        "id": "DOMAIN_G3_MD-domain-post-1",
@@ -1848,7 +2161,7 @@
         "id": "G3_Compare_areas",
         "title": "Compare areas",
         "url": "/lessons/g3-compare-areas/",
-        "week": "W20",
+        "week": "W21",
         "problem": "Exit ticket 2",
         "helper": "shapes",
         "slug": "g3-compare-areas"
@@ -1899,7 +2212,7 @@
         "id": "G3_Area_as_multiplication",
         "title": "Area as multiplication",
         "url": "/lessons/g3-area-as-multiplication/",
-        "week": "W21",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "area",
         "slug": "g3-area-as-multiplication"
@@ -1953,7 +2266,7 @@
         "id": "G3_Perimeter_of_a_rectangle",
         "title": "Perimeter of a rectangle",
         "url": "/lessons/g3-perimeter-of-a-rectangle/",
-        "week": "W22",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "rect",
         "slug": "g3-perimeter-of-a-rectangle"
@@ -2003,7 +2316,7 @@
         "id": "G2_Use_scales",
         "title": "Use scales",
         "url": "/lessons/g2-use-scales/",
-        "week": "W23",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "nline",
         "slug": "g2-use-scales"
@@ -2056,7 +2369,7 @@
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
         "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
-        "week": "W23",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "dial",
         "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
@@ -2109,7 +2422,7 @@
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
         "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
-        "week": "W24",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "R",
         "slug": "g3-measure-to-the-half-and-quarter-inch"
@@ -2139,42 +2452,41 @@
        ],
        "review": false,
        "ccss_label": "3.MD.A.2",
-       "prompt": "Find the total mass.",
-       "form_prompt": "Find the total mass. 200 g + 700 g = ___ g",
+       "prompt": "Read the jug. Then pour in 300 ml more. How much water now?",
+       "form_prompt": "Read the jug. Then pour in 300 ml more. How much water now? ___ ml",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "900",
+       "answer": "700",
        "accept": [
-        "900"
+        "700",
+        "700 ml"
        ],
-       "paper_answer": "900 g",
-       "answer_full": "900 g",
+       "paper_answer": "700",
+       "answer_full": "400 ml + 300 ml = 700 ml",
        "points": 1,
-       "help": "Say: \"Find the total mass.\" Read the answer line: \"200 g + 700 g = blank g\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total mass.\" Read the answer line: \"200 g + 700 g = blank g\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Read the jug. Then pour in 300 ml more. How much water now?\" Point to the picture. Read the answer line: \"blank ml\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Read the jug. Then pour in 300 ml more. How much water now?\" Point to the picture. Read the answer line: \"blank ml\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "200 g + 700 g = ___ g",
+       "answer_line": "___ ml",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-10.png",
        "source_lesson": {
-        "id": "G2_Add_and_subtract_mass",
-        "title": "Add and subtract mass",
-        "url": "/lessons/g2-add-and-subtract-mass/",
-        "week": "W25",
-        "problem": "You Do 1",
+        "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+        "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+        "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
+        "week": "W26",
+        "problem": "New question",
         "helper": "",
-        "slug": "g2-add-and-subtract-mass"
+        "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "300": "200",
-        "500": "700",
-        "800": "900"
-       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
        "pacings": [
-        "S"
+        "S",
+        "P",
+        "E"
        ],
        "blocks": [
         {
@@ -2214,7 +2526,7 @@
         "id": "G3_Build_a_line_plot_from_inch_measurements",
         "title": "Build a line plot from inch measurements",
         "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
-        "week": "W25",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "lplot",
         "slug": "g3-build-a-line-plot-from-inch-measurements"
@@ -2265,7 +2577,7 @@
         "id": "G2_Tell_the_time_to_the_minute",
         "title": "Tell the time to the minute",
         "url": "/lessons/g2-tell-the-time-to-the-minute/",
-        "week": "W26",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "clock",
         "slug": "g2-tell-the-time-to-the-minute"
@@ -2318,7 +2630,7 @@
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
         "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "Constant",
         "slug": "g3-convert-to-the-24-hour-clock"
@@ -2370,7 +2682,7 @@
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
         "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W28",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": "picgraph",
         "slug": "g3-draw-scaled-picture-and-bar-graphs"
@@ -2424,7 +2736,7 @@
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 2",
         "helper": "SUN",
         "slug": "g3-comparison-sum-and-difference"
@@ -2447,37 +2759,37 @@
        "id": "DOMAIN_G3_MD-domain-post-16",
        "n": 16,
        "ccss": [
-        "3.MD.D.8"
+        "3.MD.B.3"
        ],
        "review": false,
-       "ccss_label": "3.MD.D.8",
-       "prompt": "A regular pentagon has sides of 5 cm. Find the perimeter.",
-       "form_prompt": "A regular pentagon has sides of 5 cm. Find the perimeter. ___ cm",
+       "ccss_label": "3.MD.B.3",
+       "prompt": "How many children chose apples?",
+       "form_prompt": "How many children chose apples? ___ children",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "25",
+       "answer": "8",
        "accept": [
-        "25"
+        "8"
        ],
-       "paper_answer": "25",
-       "answer_full": "25",
+       "paper_answer": "8",
+       "answer_full": "8",
        "points": 1,
-       "help": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How many children chose apples?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many children chose apples?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ cm",
+       "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-16.png",
        "source_lesson": {
-        "id": "G3_Polygons",
-        "title": "Polygons",
-        "url": "/lessons/g3-polygons/",
-        "week": "W30",
-        "problem": "Exit ticket 2",
-        "helper": "pshape",
-        "slug": "g3-polygons"
+        "id": "G3_Interpret_charts",
+        "title": "Interpret charts",
+        "url": "/lessons/g3-interpret-charts/",
+        "week": "W31",
+        "problem": "You Do 1",
+        "helper": "picgraph",
+        "slug": "g3-interpret-charts"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -2492,9 +2804,323 @@
          "weeks": "W20-W31"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-17",
+       "n": 17,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "A show starts at 4:20 and ends at 4:45. How many minutes is the show?",
+       "form_prompt": "A show starts at 4:20 and ends at 4:45. How many minutes is the show? ___ minutes",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "25",
+       "accept": [
+        "25"
+       ],
+       "paper_answer": "25",
+       "answer_full": "25",
+       "points": 1,
+       "help": "Say: \"A show starts at 4:20 and ends at 4:45. How many minutes is the show?\" Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A show starts at 4:20 and ends at 4:45. How many minutes is the show?\" Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Hours_and_minutes_use_start_and_end_times",
+        "title": "Hours and minutes - use start and end times",
+        "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
+        "week": "W29",
+        "problem": "New question",
+        "helper": "se_clocks",
+        "slug": "g2-hours-and-minutes-use-start-and-end-times"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-18",
+       "n": 18,
+       "ccss": [
+        "3.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.7",
+       "prompt": "A room is 7 m long and 5 m wide. Find its area.",
+       "form_prompt": "A room is 7 m long and 5 m wide. Find its area. (a) ___ × (b) ___ = (c) ___ square m Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 5; 35",
+       "accept": [
+        "7; 5; 35",
+        "7, 5, 35"
+       ],
+       "paper_answer": "35",
+       "answer_full": "7; 5; 35",
+       "points": 1,
+       "help": "Say: \"A room is 7 m long and 5 m wide. Find its area.\" Read the answer line: \"blank × blank = blank square m\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A room is 7 m long and 5 m wide. Find its area.\" Read the answer line: \"blank × blank = blank square m\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ × ___ = ___ square m",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Area_as_multiplication",
+        "title": "Area as multiplication",
+        "url": "/lessons/g3-area-as-multiplication/",
+        "week": "W22",
+        "problem": "New question",
+        "helper": "area",
+        "slug": "g3-area-as-multiplication"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-19",
+       "n": 19,
+       "ccss": [
+        "3.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
+       "prompt": "Draw an X for each pencil.",
+       "form_prompt": "Draw an X for each pencil. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "4 inches: 3 Xs",
+       "answer_full": "4 inches: 3 Xs. 4 1/2 inches: 1 X. 5 inches: 2 Xs.",
+       "points": 1,
+       "help": "Say: \"Draw an X for each pencil.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw an X for each pencil.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-19.png",
+       "source_lesson": {
+        "id": "G3_Build_a_line_plot_from_inch_measurements",
+        "title": "Build a line plot from inch measurements",
+        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
+        "week": "W27",
+        "problem": "New question",
+        "helper": "lplot",
+        "slug": "g3-build-a-line-plot-from-inch-measurements"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-20",
+       "n": 20,
+       "ccss": [
+        "3.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.7",
+       "prompt": "Add the two areas.",
+       "form_prompt": "Add the two areas. 30 + (a) ___ = (b) ___ square units Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "18; 48",
+       "accept": [
+        "18; 48",
+        "18, 48"
+       ],
+       "paper_answer": "48",
+       "answer_full": "18; 48",
+       "points": 1,
+       "help": "Say: \"Add the two areas.\" Point to the picture. Read the answer line: \"30 + blank = blank square units\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add the two areas.\" Point to the picture. Read the answer line: \"30 + blank = blank square units\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "30 + ___ = ___ square units",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-20.png",
+       "source_lesson": {
+        "id": "G3_Distributive_and_additive_area",
+        "title": "Distributive and additive area",
+        "url": "/lessons/g3-distributive-and-additive-area/",
+        "week": "W22",
+        "problem": "New question",
+        "helper": "SPL",
+        "slug": "g3-distributive-and-additive-area"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-21",
+       "n": 21,
+       "ccss": [
+        "3.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.7",
+       "prompt": "Find the area of A and B. Then add.",
+       "form_prompt": "Find the area of A and B. Then add. A = (a) ___ B = (b) ___ Total = (c) ___ square m Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 28; 34",
+       "accept": [
+        "6; 28; 34",
+        "6, 28, 34"
+       ],
+       "paper_answer": "34",
+       "answer_full": "6; 28; 34",
+       "points": 1,
+       "help": "Say: \"Find the area of A and B. Then add.\" Point to the picture. Read the answer line: \"A = blank B = blank Total = blank square m\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area of A and B. Then add.\" Point to the picture. Read the answer line: \"A = blank B = blank Total = blank square m\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A = ___ B = ___ Total = ___ square m",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-21.png",
+       "source_lesson": {
+        "id": "G3_Distributive_and_additive_area",
+        "title": "Distributive and additive area",
+        "url": "/lessons/g3-distributive-and-additive-area/",
+        "week": "W22",
+        "problem": "New question",
+        "helper": "SPL",
+        "slug": "g3-distributive-and-additive-area"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-22",
+       "n": 22,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.D.8",
+       "prompt": "Both shapes have a perimeter of 16 cm. Which has the greater area?",
+       "form_prompt": "Both shapes have a perimeter of 16 cm. Which has the greater area?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "They are the same."
+       ],
+       "answer": "A",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "paper_answer": "A",
+       "answer_full": "A",
+       "points": 1,
+       "help": "Say: \"Both shapes have a perimeter of 16 cm. Which has the greater area?\" Point to the picture. Read the choices: \"A\", \"B\", \"They are the same.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Both shapes have a perimeter of 16 cm. Which has the greater area?\" Point to the picture. Read the choices: \"A\", \"B\", \"They are the same.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A B They are the same.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-22.png",
+       "source_lesson": {
+        "id": "G3_Perimeter_of_a_rectangle",
+        "title": "Perimeter of a rectangle",
+        "url": "/lessons/g3-perimeter-of-a-rectangle/",
+        "week": "W23",
+        "problem": "New question",
+        "helper": "rect",
+        "slug": "g3-perimeter-of-a-rectangle"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
       }
      ],
-     "week": "W31"
+     "week": "W33"
     }
    }
   }
@@ -2505,11 +3131,11 @@
  "blocks": [
   {
    "id": "4",
-   "weeks": "W20-W31"
+   "weeks": "W20-W33"
   }
  ],
  "pre_week": "W20",
- "post_week": "W31",
+ "post_week": "W33",
  "standards_taught": [
   "3.MD.A.1",
   "3.MD.A.2",

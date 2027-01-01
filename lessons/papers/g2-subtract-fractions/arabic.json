@@ -1,0 +1,20 @@
+{
+ "Amir did 9 10 of his homework. Mo did 3 10 . Find how much more Amir did.": [
+  "أنجز أمير 9/10 واجبه. أنجز مو 3/10 واجبه. بكم يزيد ما أنجزه أمير على ما أنجزه مو؟",
+  0,
+  27401,
+  "297f55adeb"
+ ],
+ "Khadija read 5 6 of a book. Tariq read 2 6 . Find how much more Khadija read.": [
+  "قرأت خديجة 5/6 الكتاب. قرأ طارق 2/6 الكتاب. ما الفرق بين ما قرأته خديجة وما قرأه طارق؟ اكتب الإجابة كسرا.",
+  27401,
+  32387,
+  "0906b69f92"
+ ],
+ "Jassim has 7 8 of a bar. Jassim eats 4 8 . Find the fraction left.": [
+  "لدى جاسم 7/8 لوح الشوكولاتة. يأكل جاسم 4/8 اللوح. ما الكسر الذي بقي؟",
+  59788,
+  22425,
+  "fbb8f331bb"
+ ]
+}

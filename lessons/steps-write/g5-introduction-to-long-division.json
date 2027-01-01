@@ -60,6 +60,7 @@
   "answer": "72 ÷ 8 = 9."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 356,812 rounded to the nearest 1,000.",
   "steps": [
    "Circle the thousands digit: 6.",
@@ -78,6 +79,7 @@
   "answer": "356,812 rounds to 357,000."
  },
  "pre-1": {
+  "mid": {"2": ["2", "5"]},
   "goal": "We find: 13 × 40.",
   "steps": [
    "40 is 4 tens.",
@@ -101,6 +103,7 @@
   "fill": ["520"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "Which cards have the same answer: a), b) or c)?"},
   "goal": "We find: the cards with the same answer.",
   "steps": [
    "a) 70 and 8 groups of 35 make 2,730. The answer is 78.",
@@ -133,70 +136,42 @@
   "fill": ["78", "87", "78"]
  },
  "youdo-11": {
-  "goal": "We find: the price of 1 shirt.",
+  "goal": "We find: how much each student pays.",
   "steps": [
-   "67 tens hold two 28s: 2 tens. 2 × 28 = 56.",
-   "67 − 56 = 11 tens left. Bring down the 2: 112.",
-   "28 × 4 = 112. 4 ones, 0 left.",
-   "So 672 ÷ 28 = 24. 1 shirt costs QR 24."
+   "32 hundreds ÷ 32 is 1 hundred.",
+   "6 tens cannot be shared by 32. Write 0 tens.",
+   "64 ones: 64 ÷ 32 = 2.",
+   "So 3,264 ÷ 32 = 102. Each student pays QR 102."
   ],
-  "why": "28 equal prices make QR 672. We share the tens first, then the ones.",
+  "why": "When a place is too small to share, we write 0 there. The 0 keeps the other digits in their places.",
   "say": [
-   "I share 672 by 28.",
-   "2 tens and 4 ones.",
-   "1 shirt costs 24 riyals."
+   "1 hundred each.",
+   "0 tens each.",
+   "2 ones each."
   ],
-  "answer": "1 shirt costs QR 24.",
-  "pic": {
-   "fp": "i8rsyw",
-   "make": [
-    ["Make QR 672 with counters: 6 hundreds, 7 tens, 2 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 7, "O": 2}]}],
-    ["Pay QR 10 for each of 28 shirts: QR 280. Exchange 1 hundred for 10 tens. Take 280 away.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 17, "O": 2}], "gone": {"H": 2, "T": 8}}],
-    ["Pay QR 10 more for each shirt. Take 280 away again.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 9, "O": 2}], "gone": {"H": 2, "T": 8}}],
-    ["QR 112 is left. Share it by the 28 shirts. How many more riyals for each shirt?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 1, "O": 2}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 672 and 28 shirts.", {"k": "story", "nums": ["QR 672", "28 shirts"], "q": "How much is 1 shirt?"}],
-    ["Draw a bar for all the money. 28 equal prices make QR 672.", {"k": "bar", "rows": [{"top": "QR 672", "parts": [[672, "28 × ?", "w"]]}]}],
-    ["28 × 20 = 560. Cut off 560. 112 is left.", {"k": "bar", "rows": [{"top": "QR 672", "parts": [[560, "28 × 20 = 560", "o"], [112, "112", "w"]]}]}],
-    ["How many 28s make 112? Jump in 28s.", {"k": "line", "lo": 0, "hi": 112, "step": 28, "jumps": [[0, 28, "28"], [28, 56, "28"], [56, 84, "28"], [84, 112, "28"]]}],
-    ["So count the jumps. Add them to 20. Write the price of 1 shirt.", {"k": "bar", "rows": [{"top": "QR 672", "parts": [[560, "28 × 20", "o"], [112, "28 × ?", "g"]]}]}]
-   ]
-  },
-  "fill": ["4"]
+  "answer": "Each student pays QR 102.",
+  "pic": {"fp": "8hz718", "make": [["Make QR 3,264 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 2, "T": 6, "O": 4}]}], ["32 students pay QR 100 each: QR 3,200. Take 3,200 away.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 2, "T": 6, "O": 4}], "gone": {"Th": 3, "H": 2}}], ["QR 64 is left. If each of 32 students pays QR 10, that is 320. Is there enough?", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 6, "O": 4}]}], ["Exchange the tens for ones: 64 ones. Give 1 to each student until all are gone.", {"k": "arr", "r": 2, "c": 32, "top": "32 students"}]], "see": [["Read the story two times. Circle QR 3,264 and 32 students.", {"k": "story", "nums": ["QR 3,264", "32 students"], "q": "How much does each student pay?"}], ["Draw a bar for all the money. 32 equal shares make QR 3,264.", {"k": "bar", "rows": [{"top": "QR 3,264", "parts": [[3264, "32 × ?", "w"]]}]}], ["32 × 100 = 3,200. Cut off 3,200. Zoom in on the thin part: 64 is left.", {"k": "bar", "rows": [{"top": "QR 3,264", "parts": [[3200, "32 × 100 = 3,200", "o"], [64, "", "g"]]}, {"parts": [[64, "64 left", "g"]]}], "fit": 1}], ["64 is less than 320. No tens for each student. Write 0 in the tens.", {"k": "pv", "cols": "H T O", "rows": [["Each", "10?"]], "hl": ["T"]}], ["So find how many 32s make 64. Write it in the ones. Read the share.", {"k": "pv", "cols": "H T O", "rows": [["Each", "10?"]], "hl": ["O"]}]]},
+  "fill": [
+   "2"
+  ],
+  "mid": {"3": ["2"]}
  },
  "youdo-12": {
-  "goal": "We find: how many people go on each trip.",
+  "goal": "We find: the 2 digits that leave no remainder.",
   "steps": [
-   "39 hundreds hold two 17s: 2 hundreds. 39 − 34 = 5 left.",
-   "Bring down the 7: 57 tens. 3 × 17 = 51. 57 − 51 = 6 left.",
-   "Bring down the 8: 68 ones. 4 × 17 = 68. 0 left.",
-   "So 3,978 ÷ 17 = 234. 234 people go on each trip."
+   "12 × 30 = 360. What is left ends in 8.",
+   "12 × 4 = 48 and 12 × 9 = 108 end in 8.",
+   "360 + 48 = 408. 360 + 108 = 468.",
+   "So the digit is 0 or 6."
   ],
-  "why": "Share the hundreds, then the tens, then the ones. What is left goes to the next place.",
+  "why": "Every multiple of 12 divides by 12 with nothing left.",
   "say": [
-   "2 hundreds, 3 tens, 4 ones.",
-   "I bring down each digit.",
-   "234 people on each trip."
+   "With no remainder,",
+   "the number is a multiple of 12.",
+   "408 ÷ 12 = 34"
   ],
-  "answer": "234 people go on each trip.",
-  "pic": {
-   "fp": "tm4zun",
-   "make": [
-    ["Show 3,978 people with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 9, "T": 7, "O": 8}]}],
-    ["200 people on each of 17 trips is 3,400. Take 3,400 away.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 9, "T": 7, "O": 8}], "gone": {"Th": 3, "H": 4}}],
-    ["578 is left. 30 more people on each trip is 510. Take 510 away.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 5, "T": 7, "O": 8}], "gone": {"H": 5, "T": 1}}],
-    ["68 people are left. Share them by the 17 trips. How many more on each trip?", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 6, "O": 8}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 3,978 people and 17 trips.", {"k": "story", "nums": ["3,978 people", "17 trips"], "q": "How many people go on each trip?"}],
-    ["Draw a bar for all the people. 17 equal trips make 3,978.", {"k": "bar", "rows": [{"top": "3,978", "parts": [[3978, "17 × ?", "w"]]}]}],
-    ["17 × 200 = 3,400. Cut off 3,400. 578 is left.", {"k": "bar", "rows": [{"top": "3,978", "parts": [[3400, "17 × 200 = 3,400", "o"], [578, "578", "w"]]}]}],
-    ["Zoom in on 578. 17 × 30 = 510. 68 is left.", {"k": "bar", "rows": [{"top": "3,978", "parts": [[3400, "17 × 200", "o"], [578, "578", "w"]]}, {"parts": [[510, "17 × 30 = 510", "g"], [68, "68", "w"]]}], "fit": 1}],
-    ["So find how many 17s make 68. Add the 3 parts. Write the people on each trip.", {"k": "bar", "rows": [{"top": "3,978", "parts": [[3400, "17 × 200", "o"], [578, "578", "w"]]}, {"parts": [[510, "17 × 30", "g"], [68, "17 × ?", "p"]]}], "fit": 1}]
-   ]
-  },
-  "fill": ["4"]
+  "answer": "408 ÷ 12 = 34 · 468 ÷ 12 = 39. Only 408 and 468 work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4?8 ÷ 12 = ?"]}]], "write": [{"k": "eq", "rows": ["4?8 ÷ 12 = ?"]}, {"k": "eq", "rows": ["4?8 ÷ 12 = ?"]}, {"k": "eq", "rows": ["4?8 ÷ 12 = ?"]}, {"k": "eq", "rows": ["408 ÷ 12 = 34", "468 ÷ 12 = 39"]}]}
  },
  "youdo-4": {
   "goal": "We decide: is 832 ÷ 16 = 52?",
@@ -230,72 +205,40 @@
   "fill": ["832"]
  },
  "youdo-5": {
-  "goal": "We find: how much each student pays.",
+  "goal": "We find: the price of 1 shirt.",
   "steps": [
-   "32 hundreds ÷ 32 is 1 hundred.",
-   "6 tens cannot be shared by 32. Write 0 tens.",
-   "64 ones: 64 ÷ 32 = 2.",
-   "So 3,264 ÷ 32 = 102. Each student pays QR 102."
+   "67 tens hold two 28s: 2 tens. 2 × 28 = 56.",
+   "67 − 56 = 11 tens left. Bring down the 2: 112.",
+   "28 × 4 = 112. 4 ones, 0 left.",
+   "So 672 ÷ 28 = 24. 1 shirt costs QR 24."
   ],
-  "why": "When a place is too small to share, we write 0 there. The 0 keeps the other digits in their places.",
+  "why": "28 equal prices make QR 672. We share the tens first, then the ones.",
   "say": [
-   "1 hundred each.",
-   "0 tens each.",
-   "2 ones each."
+   "I share 672 by 28.",
+   "2 tens and 4 ones.",
+   "1 shirt costs 24 riyals."
   ],
-  "answer": "Each student pays QR 102.",
-  "pic": {
-   "fp": "8hz718",
-   "make": [
-    ["Make QR 3,264 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 2, "T": 6, "O": 4}]}],
-    ["32 students pay QR 100 each: QR 3,200. Take 3,200 away.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 2, "T": 6, "O": 4}], "gone": {"Th": 3, "H": 2}}],
-    ["QR 64 is left. If each of 32 students pays QR 10, that is 320. Is there enough?", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 6, "O": 4}]}],
-    ["Exchange the tens for ones: 64 ones. Give 1 to each student until all are gone.", {"k": "arr", "r": 2, "c": 32, "top": "32 students"}]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 3,264 and 32 students.", {"k": "story", "nums": ["QR 3,264", "32 students"], "q": "How much does each student pay?"}],
-    ["Draw a bar for all the money. 32 equal shares make QR 3,264.", {"k": "bar", "rows": [{"top": "QR 3,264", "parts": [[3264, "32 × ?", "w"]]}]}],
-    ["32 × 100 = 3,200. Cut off 3,200. Zoom in on the thin part: 64 is left.", {"k": "bar", "rows": [{"top": "QR 3,264", "parts": [[3200, "32 × 100 = 3,200", "o"], [64, "", "g"]]}, {"parts": [[64, "64 left", "g"]]}], "fit": 1}],
-    ["64 is less than 320. No tens for each student. Write 0 in the tens.", {"k": "pv", "cols": "H T O", "rows": [["Each", "10?"]], "hl": ["T"]}],
-    ["So find how many 32s make 64. Write it in the ones. Read the share.", {"k": "pv", "cols": "H T O", "rows": [["Each", "10?"]], "hl": ["O"]}]
-   ]
-  },
-  "fill": ["2"],
-  "mid": {"3": ["2"]}
+  "answer": "1 shirt costs QR 24.",
+  "pic": {"fp": "i8rsyw", "make": [["Make QR 672 with counters: 6 hundreds, 7 tens, 2 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 7, "O": 2}]}], ["Pay QR 10 for each of 28 shirts: QR 280. Exchange 1 hundred for 10 tens. Take 280 away.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 17, "O": 2}], "gone": {"H": 2, "T": 8}}], ["Pay QR 10 more for each shirt. Take 280 away again.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 9, "O": 2}], "gone": {"H": 2, "T": 8}}], ["QR 112 is left. Share it by the 28 shirts. How many more riyals for each shirt?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 1, "O": 2}]}]], "see": [["Read the story two times. Circle QR 672 and 28 shirts.", {"k": "story", "nums": ["QR 672", "28 shirts"], "q": "How much is 1 shirt?"}], ["Draw a bar for all the money. 28 equal prices make QR 672.", {"k": "bar", "rows": [{"top": "QR 672", "parts": [[672, "28 × ?", "w"]]}]}], ["28 × 20 = 560. Cut off 560. 112 is left.", {"k": "bar", "rows": [{"top": "QR 672", "parts": [[560, "28 × 20 = 560", "o"], [112, "112", "w"]]}]}], ["How many 28s make 112? Jump in 28s.", {"k": "line", "lo": 0, "hi": 112, "step": 28, "jumps": [[0, 28, "28"], [28, 56, "28"], [56, 84, "28"], [84, 112, "28"]]}], ["So count the jumps. Add them to 20. Write the price of 1 shirt.", {"k": "bar", "rows": [{"top": "QR 672", "parts": [[560, "28 × 20", "o"], [112, "28 × ?", "g"]]}]}]]},
+  "fill": [
+   "4"
+  ]
  },
  "youdo-6": {
-  "goal": "We find: how many flags Amir can make.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Stars: 589 ÷ 19 = 31. Enough for 31 flags.",
-   "Hearts: 899 ÷ 31. 20 × 31 = 620 and 899 − 620 = 279.",
-   "279 = 9 × 31. The hearts make 20 + 9 flags.",
-   "A flag needs both. The hearts run out first.",
-   "So Amir can make 29 flags."
+   "Try 24. Multiples: 24, 48, 72.",
+   "72 tens ÷ 24 = 3 tens.",
+   "0 ones ÷ 24 = 0 ones.",
+   "So 720 ÷ 24 = 30. There are other ways too."
   ],
-  "why": "Each flag needs stars and hearts. The part that runs out first decides.",
+  "why": "24 × 30 = 720 checks the division.",
   "say": [
-   "The stars make 31 flags.",
-   "The hearts run out first.",
-   "Amir can make 29 flags."
+   "Write the multiples of your number first.",
+   "720 ÷ 24 = 30"
   ],
-  "answer": "Amir can make 29 flags.",
-  "pic": {
-   "fp": "ztenb8",
-   "make": [
-    ["Make 1 flag. Put down 19 stars and 31 hearts.", [{"k": "arr", "r": 1, "c": 19, "top": "19 stars", "c1": "o"}, {"k": "arr", "r": 1, "c": 31, "top": "31 hearts"}]],
-    ["Make 589 stars. 30 flags use 570 stars. Take them away. 19 stars are left: 1 more flag.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 8, "O": 9}], "gone": {"H": 5, "T": 7}}],
-    ["Make 899 hearts. 20 flags use 620 hearts. Take them away. 279 hearts are left.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 8, "T": 9, "O": 9}], "gone": {"H": 6, "T": 2}}],
-    ["1 flag uses 31 hearts. Can the 279 hearts make 10 more flags?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 7, "O": 9}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 19 stars, 31 hearts, 589 stars and 899 hearts.", {"k": "story", "nums": ["19 stars", "31 hearts", "589 stars", "899 hearts"], "q": "How many flags can Amir make?"}],
-    ["Stars: 30 flags use 570 stars. 1 more flag uses 19. The stars make 31 flags.", {"k": "bar", "rows": [{"lab": "stars", "top": "589", "parts": [[570, "30 flags: 570", "o"], [19, "", "g"]]}]}],
-    ["Hearts: 20 flags use 620 hearts. 279 hearts are left.", {"k": "bar", "rows": [{"lab": "hearts", "top": "899", "parts": [[620, "20 flags: 620", "o"], [279, "279", "w"]]}]}],
-    ["31 flags need 961 hearts. Amir has 899. Which runs out first?", {"k": "bar", "rows": [{"lab": "need", "parts": [[961, "31 flags: 961 hearts", "w"]]}, {"lab": "has", "parts": [[899, "899 hearts", "o"]]}]}],
-    ["So find how many 31s make 279. Add them to 20. Write the number of flags.", {"k": "bar", "rows": [{"lab": "hearts", "top": "899", "parts": [[620, "20 flags: 620", "o"], [279, "? flags", "g"]]}]}]
-   ]
-  },
-  "fill": ["9"]
+  "answer": "720 ÷ 24 = 30 · 720 ÷ 12 = 60 · 720 ÷ 15 = 48. Also 16, 18, 20, 30, 36 and 40.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["720 ÷ 24 = ?"]}]], "write": [{"k": "eq", "rows": ["720 ÷ 24 = ?"]}, {"k": "eq", "rows": ["720 ÷ 24 = ?"]}, {"k": "eq", "rows": ["720 ÷ 24 = ?"]}, {"k": "eq", "rows": ["720 ÷ 24 = 30", "720 ÷ 12 = 60", "720 ÷ 15 = 48"]}]}
  },
  "youdo-7": {
   "goal": "We find: the missing number.",
@@ -333,13 +276,13 @@
   "goal": "We find: the next five multiples of 13.",
   "steps": [
    "Start at 39. Add 13 each time.",
-   "Adding 13 is the same as adding 10, then adding 3.",
-   "First empty box: 39 + 10 = 49. Then add 3.",
+   "Adding 13 is the same as adding 3, then adding 10.",
+   "First empty box: 39 + 3 = 42. Then add 10.",
    "So the multiples are 52, 65, 78, 91 and 104."
   ],
   "why": "Each multiple of 13 is one more group of 13.",
   "say": [
-   "Add 10, then add 3.",
+   "Add 3, then add 10.",
    "52, 65, 78, 91, 104."
   ],
   "answer": "52, 65, 78, 91, 104.",
@@ -347,13 +290,13 @@
    "fp": "1tusw7u",
    "see": [
     ["Look at 13, 26 and 39. Start at 0. Jump 13 three times.", [{"k": "own", "h": 130, "marks": [["path", "M4,4 H225 V70 H4 Z", "o"]]}, {"k": "line", "lo": 0, "hi": 104, "step": 13, "jumps": [[0, 13, "+ 13"], [13, 26, "+ 13"], [26, 39, "+ 13"]], "ask": [52, 65, 78, 91, 104]}]],
-    ["Add 13 to 39 in two jumps: add 10, then add 3.", [{"k": "own", "h": 130, "marks": [["ring", 224, 2, 77, 70]]}, {"k": "open", "stops": ["39", "49", "?"], "at": [0, 10, 13], "jumps": [[0, 1, "+ 10"], [1, 2, "+ 3"]]}]],
+    ["Add 13 to 39 in two jumps: add 3, then add 10.", [{"k": "own", "h": 130, "marks": [["ring", 224, 2, 77, 70]]}, {"k": "open", "stops": ["39", "42", "?"], "at": [0, 3, 13], "jumps": [[0, 1, "+ 3"], [1, 2, "+ 10"]]}]],
     ["So keep adding 13. Write a number for each empty box.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 104, "step": 13, "jumps": [[0, 13, "+ 13"], [13, 26, "+ 13"], [26, 39, "+ 13"], [39, 52, "+ 13"], [52, 65, "+ 13"], [65, 78, "+ 13"], [78, 91, "+ 13"], [91, 104, "+ 13"]], "ask": [52, 65, 78, 91, 104]}]]
    ],
    "write": [
     [{"k": "own", "h": 130, "marks": [["path", "M4,4 H225 V70 H4 Z", "o"]]}, {"k": "line", "lo": 0, "hi": 104, "step": 13, "jumps": [[0, 13, "+ 13"], [13, 26, "+ 13"], [26, 39, "+ 13"]], "ask": [52, 65, 78, 91, 104]}],
-    [{"k": "own", "h": 130, "marks": [["ring", 224, 2, 77, 70]]}, {"k": "open", "stops": ["39", "49", "?"], "at": [0, 10, 13], "jumps": [[0, 1, "+ 10"], [1, 2, "+ 3"]]}],
-    [{"k": "own", "h": 130, "marks": [["ring", 224, 2, 77, 70]]}, {"k": "open", "stops": ["39", "49", "?"], "at": [0, 10, 13], "jumps": [[0, 1, "+ 10"], [1, 2, "+ 3"]]}],
+    [{"k": "own", "h": 130, "marks": [["ring", 224, 2, 77, 70]]}, {"k": "open", "stops": ["39", "42", "?"], "at": [0, 3, 13], "jumps": [[0, 1, "+ 3"], [1, 2, "+ 10"]]}],
+    [{"k": "own", "h": 130, "marks": [["ring", 224, 2, 77, 70]]}, {"k": "open", "stops": ["39", "42", "?"], "at": [0, 3, 13], "jumps": [[0, 1, "+ 3"], [1, 2, "+ 10"]]}],
     [{"k": "own", "marks": [["t", 262.3, 38, "52", "b", 30], ["t", 40.9, 118, "65", "b", 30], ["t", 114.7, 118, "78", "b", 30], ["t", 188.5, 118, "91", "b", 30], ["t", 262.3, 118, "104", "b", 30]], "h": 160}, {"k": "line", "lo": 0, "hi": 104, "step": 13, "jumps": [[0, 13, "+ 13"], [13, 26, "+ 13"], [26, 39, "+ 13"], [39, 52, "+ 13"], [52, 65, "+ 13"], [65, 78, "+ 13"], [78, 91, "+ 13"], [91, 104, "+ 13"]]}]
    ]
   }
@@ -397,46 +340,23 @@
   "fill": ["46"]
  },
  "ido-1": {
-  "goal": "We find: 589 ÷ 19.",
+  "goal": "We find: the missing number in 594 ÷ ? = 22.",
   "steps": [
-   "58 ÷ 19: 3 × 19 = 57. Write 3 in the tens place.",
-   "Subtract: 58 − 57 = 1.",
-   "Bring down the 9. Now we have 19.",
-   "19 is 1 group of 19. Nothing is left.",
-   "So write 1 in the ones place. 589 ÷ 19 = 31."
+   "594 ÷ ? = 22 means ? × 22 = 594. Divide 594 by 22.",
+   "59 ÷ 22: 2 × 22 = 44. Write 2 in the tens place.",
+   "59 − 44 = 15. Bring down the 4: 154.",
+   "154 ÷ 22: 7 × 22 = 154. Write 7 in the ones place.",
+   "So 594 ÷ 22 = 27, and 594 ÷ 27 = 22."
   ],
-  "why": "The 1 ten that is left goes with the 9 ones to make 19 ones.",
+  "why": "Division facts come in pairs: 12 ÷ 3 = 4 and 12 ÷ 4 = 3. Check: 22 × 27 = 594.",
   "say": [
-   "30 groups of 19 make 570.",
-   "1 more group makes 19.",
-   "31 groups in all."
+   "The whole is 594.",
+   "Divide it by 22.",
+   "The missing number is 27."
   ],
-  "answer": "589 ÷ 19 = 31.",
-  "pic": {
-   "fp": "lut6nv",
-   "make": [
-    ["Show 589 with place value counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 8, "O": 9}]}],
-    ["Take away 30 groups of 19: 19 × 30 = ?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 8, "O": 9}]}, {"k": "eq", "rows": ["19 × 30 = ?"]}]],
-    ["19 × 30 = 570. Take away 5 hundreds and 7 tens. What is left?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 8, "O": 9}], "gone": {"H": 5, "T": 7}}, {"k": "eq", "rows": ["19 × 30 = 570"]}]],
-    ["19 is left. How many more groups of 19 can you make?", {"k": "pv", "cols": "H T O", "cnt": [{"T": 1, "O": 9}]}]
-   ],
-   "see": [
-    ["Look at the first digits: 58 tens. Find the biggest multiple of 19 that is not more than 58.", {"k": "own", "marks": [["fill", 163, 83.6, 46, 46, "w"], ["t", 186, 106.6, "?", "r", 30], ["fill", 215, 83.6, 46, 46, "w"], ["t", 238, 106.6, "?", "r", 30]], "crop": [0, -2, 461, 177]}],
-    ["57 fits. It is 3 × 19. Write 3 in the tens place.", {"k": "own", "marks": [["ring", 154, 3, 77, 56], ["fill", 215, 83.6, 46, 46, "w"], ["t", 238, 106.6, "?", "r", 30]], "crop": [0, -2, 461, 177]}],
-    ["Take 57 tens from 58 tens. 58 − 57 = ?", {"k": "own", "marks": [["ring", 110, 135, 102, 98], ["fill", 215, 83.6, 46, 46, "w"], ["t", 238, 106.6, "?", "r", 30], ["fill", 163, 239.6, 46, 46, "w"], ["fill", 215, 239.6, 46, 46, "w"], ["t", 186, 262.6, "?", "r", 30]], "crop": [0, -2, 461, 293]}],
-    ["58 − 57 = 1. 1 ten is left.", {"k": "own", "marks": [["ring", 110, 135, 102, 98], ["fill", 215, 83.6, 46, 46, "w"], ["t", 238, 106.6, "?", "r", 30], ["fill", 215, 239.6, 46, 46, "w"]], "crop": [0, -2, 461, 293]}],
-    ["Bring down the 9 ones. 1 ten and 9 ones make 19.", {"k": "own", "marks": [["fill", 215, 83.6, 46, 46, "w"], ["t", 238, 106.6, "?", "r", 30], ["arrow", 256, 181, 256, 240, "b"], ["ring", 162, 239, 102, 48]], "crop": [0, -2, 461, 293]}],
-    ["The bar shows the same thing: 570 is gone and 19 is left.", {"k": "bar", "rows": [{"top": "589", "parts": [[570, "570", "o"], [19, "19", "g"]], "under": [[0, 0, "19 × 30"], [1, 1, "19 × ?"]]}]}],
-    ["So find how many 19s make 19. Add it to 30 and write the answer.", [{"k": "own", "h": 200, "marks": [["fill", 215, 83.6, 46, 46, "w"], ["t", 238, 106.6, "?", "r", 30]], "crop": [0, -2, 461, 293]}, {"k": "eq", "rows": ["589 ÷ 19 = 30 + ?"]}]]
-   ],
-   "write": [
-    {"k": "own", "marks": [["ring", 154, 3, 77, 56], ["fill", 215, 83.6, 46, 46, "w"], ["t", 238, 106.6, "?", "r", 30]], "crop": [0, -2, 461, 177]},
-    {"k": "own", "marks": [["ring", 110, 135, 102, 98], ["fill", 215, 83.6, 46, 46, "w"], ["t", 238, 106.6, "?", "r", 30], ["fill", 215, 239.6, 46, 46, "w"]], "crop": [0, -2, 461, 293]},
-    {"k": "own", "marks": [["fill", 215, 83.6, 46, 46, "w"], ["t", 238, 106.6, "?", "r", 30], ["arrow", 256, 181, 256, 240, "b"], ["ring", 162, 239, 102, 48]], "crop": [0, -2, 461, 293]},
-    {"k": "own", "marks": [["fill", 215, 83.6, 46, 46, "w"], ["t", 238, 106.6, "?", "r", 30], ["arrow", 256, 181, 256, 240, "b"], ["ring", 162, 239, 102, 48]], "crop": [0, -2, 461, 293]},
-    {"k": "own", "marks": []}
-   ]
-  }
+  "answer": "The missing number is 27: 594 ÷ 27 = 22.",
+  "pic": {"make": [["Put 12 counters in groups of 3. There are 4 groups. 12 ÷ 3 = 4.", {"k": "grp", "n": 4, "each": 3, "as": "dot"}], ["Now put the 12 counters in groups of 4. How many groups? 12 ÷ 4 = ?", {"k": "grp", "n": 3, "each": 4, "as": "dot"}], ["12 ÷ ? = 4 has the same answer as 12 ÷ 4. So what can we do for 594 ÷ ? = 22?", {"k": "tab", "head": ["missing number", "divide"], "rows": [["12 ÷ ? = 4", "12 ÷ 4"], ["594 ÷ ? = 22", "594 ÷ ?"]]}]], "see": [["594 is the whole. Draw it as groups of 22. How many groups?", {"k": "bar", "rows": [{"top": "594", "parts": [[60, "22", "o"], [60, "22", "o"], [60, "22", "o"], [300, "? groups of 22 in all", "w", "d"]]}]}], ["Look at 59 tens. Which multiple of 22 is the biggest one up to 59?", {"k": "tab", "head": ["groups of 22", "total"], "rows": [["1 × 22", "22"], ["2 × 22", "44"], ["3 × 22", "66"]], "hl": []}], ["44 fits. It is 2 × 22. Take away 44 from 59. What is left?", [{"k": "tab", "head": ["groups of 22", "total"], "rows": [["1 × 22", "22"], ["2 × 22", "44"], ["3 × 22", "66"]], "hl": [[1, 0], [1, 1]]}, {"k": "eq", "rows": ["59 − 44 = ?"], "size": 36}]], ["15 is left. Bring down the 4. Now we have 154. How many 22s make 154?", [{"k": "bar", "rows": [{"top": "154", "parts": [[60, "22", "o"], [60, "22", "o"], [300, "? groups of 22 in all", "w", "d"]]}]}, {"k": "eq", "rows": ["154 ÷ 22 = ?"], "size": 36}]]]},
+  "keep": [{"k": "eq", "rows": ["594 ÷ ? = 22", "594 ÷ 22 = ?"], "size": 36}, {"k": "tab", "head": ["groups of 22", "total"], "rows": [["1 × 22", "22"], ["2 × 22", "44"], ["3 × 22", "66"]], "hl": [[1, 0], [1, 1]]}, {"k": "eq", "rows": ["59 − 44 = 15", "Bring down 4: 154"], "size": 36}, {"k": "tab", "head": ["groups of 22", "total"], "rows": [["1 × 22", "22"], ["2 × 22", "44"], ["3 × 22", "66"], ["4 × 22", "88"], ["5 × 22", "110"], ["6 × 22", "132"], ["7 × 22", "154"]], "hl": [[6, 0], [6, 1]]}, {"k": "eq", "rows": ["594 ÷ 22 = 27", "594 ÷ 27 = 22"], "size": 36}]
  },
  "ido-2": {
   "goal": "We find: 4,320 ÷ 32.",
@@ -697,13 +617,13 @@
   "goal": "We find: the next five multiples of 23.",
   "steps": [
    "Start at 69. Add 23 each time.",
-   "Adding 23 is the same as adding 20, then adding 3.",
-   "First empty box: 69 + 20 = 89. Then add 3.",
+   "Adding 23 is the same as adding 3, then adding 20.",
+   "First empty box: 69 + 3 = 72. Then add 20.",
    "So the multiples are 92, 115, 138, 161 and 184."
   ],
   "why": "Each multiple of 23 is one more group of 23.",
   "say": [
-   "Add 20, then add 3.",
+   "Add 3, then add 20.",
    "92, 115, 138, 161, 184."
   ],
   "answer": "92, 115, 138, 161, 184.",
@@ -716,14 +636,14 @@
    ],
    "see": [
     ["Look at 23, 46 and 69. Start at 0. Jump 23 three times.", [{"k": "own", "h": 130, "marks": [["path", "M4,4 H225 V70 H4 Z", "o"]]}, {"k": "line", "lo": 0, "hi": 184, "step": 23, "jumps": [[0, 23, "+ 23"], [23, 46, "+ 23"], [46, 69, "+ 23"]], "ask": [92, 115, 138, 161, 184]}]],
-    ["Add 23 to 69 in two jumps: add 20, then add 3.", [{"k": "own", "h": 130, "marks": [["ring", 224, 2, 77, 70]]}, {"k": "open", "stops": ["69", "89", "?"], "at": [0, 20, 23], "jumps": [[0, 1, "+ 20"], [1, 2, "+ 3"]]}]],
+    ["Add 23 to 69 in two jumps: add 3, then add 20.", [{"k": "own", "h": 130, "marks": [["ring", 224, 2, 77, 70]]}, {"k": "open", "stops": ["69", "72", "?"], "at": [0, 3, 23], "jumps": [[0, 1, "+ 3"], [1, 2, "+ 20"]]}]],
     ["Keep going. Make one jump of 23 for each empty box.", {"k": "line", "lo": 0, "hi": 184, "step": 23, "jumps": [[0, 23, "+ 23"], [23, 46, "+ 23"], [46, 69, "+ 23"], [69, 92, "+ 23"], [92, 115, "+ 23"], [115, 138, "+ 23"], [138, 161, "+ 23"], [161, 184, "+ 23"]], "ask": [92, 115, 138, 161, 184]}],
     ["So write the five numbers in the empty boxes.", {"k": "own", "marks": [["ring", 224, 2, 77, 70], ["ring", 2, 82, 299, 70]]}]
    ],
    "write": [
     [{"k": "own", "h": 130, "marks": [["path", "M4,4 H225 V70 H4 Z", "o"]]}, {"k": "line", "lo": 0, "hi": 184, "step": 23, "jumps": [[0, 23, "+ 23"], [23, 46, "+ 23"], [46, 69, "+ 23"]], "ask": [92, 115, 138, 161, 184]}],
-    [{"k": "own", "h": 130, "marks": [["ring", 224, 2, 77, 70]]}, {"k": "open", "stops": ["69", "89", "?"], "at": [0, 20, 23], "jumps": [[0, 1, "+ 20"], [1, 2, "+ 3"]]}],
-    [{"k": "own", "h": 130, "marks": [["ring", 224, 2, 77, 70]]}, {"k": "open", "stops": ["69", "89", "?"], "at": [0, 20, 23], "jumps": [[0, 1, "+ 20"], [1, 2, "+ 3"]]}],
+    [{"k": "own", "h": 130, "marks": [["ring", 224, 2, 77, 70]]}, {"k": "open", "stops": ["69", "72", "?"], "at": [0, 3, 23], "jumps": [[0, 1, "+ 3"], [1, 2, "+ 20"]]}],
+    [{"k": "own", "h": 130, "marks": [["ring", 224, 2, 77, 70]]}, {"k": "open", "stops": ["69", "72", "?"], "at": [0, 3, 23], "jumps": [[0, 1, "+ 3"], [1, 2, "+ 20"]]}],
     [{"k": "own", "marks": [["t", 262.3, 38, "92", "b", 30], ["t", 40.9, 118, "115", "b", 30], ["t", 114.7, 118, "138", "b", 30], ["t", 188.5, 118, "161", "b", 30], ["t", 262.3, 118, "184", "b", 30]], "h": 160}, {"k": "line", "lo": 0, "hi": 184, "step": 23, "jumps": [[0, 23, "+ 23"], [23, 46, "+ 23"], [46, 69, "+ 23"], [69, 92, "+ 23"], [92, 115, "+ 23"], [115, 138, "+ 23"], [138, 161, "+ 23"], [161, 184, "+ 23"]]}]
    ]
   }
@@ -898,29 +818,22 @@
   }
  },
  "exit-1": {
-  "goal": "We find: the missing number in 6,480 ÷ ☐ = 360.",
+  "goal": "We find: the missing number in 812 ÷ ? = 29.",
   "steps": [
-   "6,120 ÷ 17 = 360. This means 17 groups of 360 make 6,120.",
-   "6,480 is 360 more than 6,120.",
-   "360 more is 1 more group of 360: 17 + 1.",
-   "So 17 + 1 = 18, and 6,480 ÷ 18 = 360."
+   "812 ÷ ? = 29 means ? × 29 = 812. Divide 812 by 29.",
+   "81 ÷ 29: 2 × 29 = 58. Write 2 in the tens place.",
+   "81 − 58 = 23. Bring down the 2: 232.",
+   "232 ÷ 29: 8 × 29 = 232. Write 8 in the ones place.",
+   "So 812 ÷ 29 = 28, and 812 ÷ 28 = 29."
   ],
-  "why": "1 more group of 360 is 360 more. Check: 360 × 18 = 6,480.",
+  "why": "Division facts come in pairs: 12 ÷ 3 = 4 and 12 ÷ 4 = 3. Check: 28 × 29 = 812.",
   "say": [
-   "17 groups make 6,120.",
-   "6,480 is 1 more group.",
-   "It is 18 groups."
+   "The whole is 812.",
+   "Divide it by 29.",
+   "The missing number is 28."
   ],
-  "answer": "6,480 ÷ 18 = 360.",
-  "keep": [{"k": "eq", "rows": ["17 groups of 360 = 6,120", "? groups of 360 = 6,480"], "size": 30}, {"k": "bar", "rows": [{"parts": [[6120, "6,120", "r"], [1500, "360", "b"]], "top": "6,480"}]}, [{"k": "bar", "rows": [{"parts": [[6120, "17 groups", "r"], [1500, "1 group", "b"]], "top": "6,480"}]}, {"k": "eq", "rows": ["17 + 1 = ?"]}], {"k": "eq", "rows": ["6,480 ÷ 18 = 360"]}],
-  "pic": {"fp": "17aerqs", "make": [
-    ["Make 17 bags. Put a 360 card in each bag. This is 6,120.", [{"k": "grp", "n": 17, "each": 1, "as": "txt", "t": "360"}, {"k": "eq", "rows": ["17 groups of 360 = 6,120"], "size": 30}]],
-    ["We need 6,480. How much more do we need?", [{"k": "grp", "n": 17, "each": 1, "as": "txt", "t": "360"}, {"k": "eq", "rows": ["6,480 − 6,120 = ?"], "size": 30}]],
-    ["We need 360 more. Make 1 more bag. How many bags now?", [{"k": "grp", "n": 17, "each": 1, "as": "txt", "t": "360"}, {"k": "bar", "rows": [{"parts": [[6120, "17 bags", "o"], [360, "", "g"]], "under": [[1, 1, "+ 1"]], "top": "? bags"}]}]]], "see": [
-    ["17 groups of 360 make 6,120.", {"k": "bar", "rows": [{"top": "6,120", "n": [17, 360, "", "o"], "under": [[0, 16, "17 groups of 360"]]}]}],
-    ["The new total is 6,480. How much greater is it?", {"k": "bar", "rows": [{"top": "6,480", "parts": [[6120, "6,120", "o"], [360, "", "g"]], "under": [[1, 1, "?"]]}]}],
-    ["6,480 is 360 greater. How many more groups of 360 is that?", {"k": "bar", "rows": [{"top": "6,480", "parts": [[360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "g"]], "under": [[0, 16, "17 groups of 360"], [17, 17, "360"]]}]}],
-    ["So add the extra group to 17. Write the missing number.", [{"k": "bar", "rows": [{"top": "6,480", "parts": [[360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "o"], [360, "", "g"]], "under": [[0, 16, "17 groups"], [17, 17, "+ 1"]]}]}, {"k": "eq", "rows": ["6,480 ÷ ? = 360"]}]]]}
+  "answer": "The missing number is 28: 812 ÷ 28 = 29.",
+  "keep": [{"k": "eq", "rows": ["812 ÷ ? = 29", "812 ÷ 29 = ?"], "size": 36}, {"k": "tab", "head": ["groups of 29", "total"], "rows": [["1 × 29", "29"], ["2 × 29", "58"], ["3 × 29", "87"]], "hl": [[1, 0], [1, 1]]}, {"k": "eq", "rows": ["81 − 58 = 23", "Bring down 2: 232"], "size": 36}, {"k": "tab", "head": ["groups of 29", "total"], "rows": [["1 × 29", "29"], ["2 × 29", "58"], ["3 × 29", "87"], ["4 × 29", "116"], ["5 × 29", "145"], ["6 × 29", "174"], ["7 × 29", "203"], ["8 × 29", "232"]], "hl": [[7, 0], [7, 1]]}, {"k": "eq", "rows": ["812 ÷ 29 = 28", "812 ÷ 28 = 29"], "size": 36}]
  },
  "exit-0": {
   "goal": "We find: 714 ÷ 42 with long division.",

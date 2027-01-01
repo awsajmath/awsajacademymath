@@ -1,0 +1,85 @@
+{
+ "id": "G4_Multiples_of_10_100_and_1000",
+ "module": "g4_multiples_of_10_100_1000",
+ "gap": "The Exit printed the 2 steps on the arrows (× 100, × 3), so students did not have to split 300 or 70. You Do had no division. I Do 2 now shows how to fill the 2 steps.",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-5"
+  ]
+ ],
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, svg='<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 556 140\" width=\"556\" height=\"140\"><rect x=\"4\" y=\"66\" width=\"112\" height=\"70\" rx=\"10\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"/><rect x=\"124\" y=\"4\" width=\"90\" height=\"50\" rx=\"6\" fill=\"white\" stroke=\"#1A1614\" stroke-width=\"2.5\"/><line x1=\"122\" y1=\"101\" x2=\"206\" y2=\"101\" stroke=\"#E08214\" stroke-width=\"4\"/><polygon points=\"204,91 218,101 204,111\" fill=\"#E08214\"/><rect x=\"222\" y=\"66\" width=\"112\" height=\"70\" rx=\"10\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><rect x=\"342\" y=\"4\" width=\"90\" height=\"50\" rx=\"6\" fill=\"white\" stroke=\"#1A1614\" stroke-width=\"2.5\"/><line x1=\"340\" y1=\"101\" x2=\"424\" y2=\"101\" stroke=\"#E08214\" stroke-width=\"4\"/><polygon points=\"422,91 436,101 422,111\" fill=\"#E08214\"/><rect x=\"440\" y=\"66\" width=\"112\" height=\"70\" rx=\"10\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><text x=\"60\" y=\"112\" font-family=\"Andika,Lexend,sans-serif\" font-weight=\"700\" text-anchor=\"middle\" font-size=\"32\" fill=\"#1A1614\">14</text></svg>')",
+   "num": {
+    "14": "14"
+   },
+   "draw": [
+    [
+     "t",
+     169,
+     29,
+     "× 100",
+     "r",
+     26
+    ],
+    [
+     "t",
+     278,
+     101,
+     "1,400",
+     "r",
+     30
+    ],
+    [
+     "t",
+     387,
+     29,
+     "× 3",
+     "r",
+     26
+    ],
+    [
+     "t",
+     496,
+     101,
+     "4,200",
+     "r",
+     30
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(OLD, svg='<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 556 140\" width=\"556\" height=\"140\"><rect x=\"4\" y=\"66\" width=\"112\" height=\"70\" rx=\"10\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"/><rect x=\"124\" y=\"4\" width=\"90\" height=\"50\" rx=\"6\" fill=\"white\" stroke=\"#1A1614\" stroke-width=\"2.5\"/><line x1=\"122\" y1=\"101\" x2=\"206\" y2=\"101\" stroke=\"#E08214\" stroke-width=\"4\"/><polygon points=\"204,91 218,101 204,111\" fill=\"#E08214\"/><rect x=\"222\" y=\"66\" width=\"112\" height=\"70\" rx=\"10\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><rect x=\"342\" y=\"4\" width=\"90\" height=\"50\" rx=\"6\" fill=\"white\" stroke=\"#1A1614\" stroke-width=\"2.5\"/><line x1=\"340\" y1=\"101\" x2=\"424\" y2=\"101\" stroke=\"#E08214\" stroke-width=\"4\"/><polygon points=\"422,91 436,101 422,111\" fill=\"#E08214\"/><rect x=\"440\" y=\"66\" width=\"112\" height=\"70\" rx=\"10\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><text x=\"60\" y=\"112\" font-family=\"Andika,Lexend,sans-serif\" font-weight=\"700\" text-anchor=\"middle\" font-size=\"32\" fill=\"#1A1614\">13</text></svg>')",
+   "num": {
+    "13": "13"
+   },
+   "show": [
+    "× 100",
+    "× 3",
+    "1,300",
+    "3,900",
+    "÷ 10",
+    "÷ 7",
+    "420",
+    "60"
+   ]
+  },
+  "exit-1": {
+   "item": "dict(OLD, svg='<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 556 140\" width=\"556\" height=\"140\"><rect x=\"4\" y=\"66\" width=\"112\" height=\"70\" rx=\"10\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"/><rect x=\"124\" y=\"4\" width=\"90\" height=\"50\" rx=\"6\" fill=\"white\" stroke=\"#1A1614\" stroke-width=\"2.5\"/><line x1=\"122\" y1=\"101\" x2=\"206\" y2=\"101\" stroke=\"#E08214\" stroke-width=\"4\"/><polygon points=\"204,91 218,101 204,111\" fill=\"#E08214\"/><rect x=\"222\" y=\"66\" width=\"112\" height=\"70\" rx=\"10\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><rect x=\"342\" y=\"4\" width=\"90\" height=\"50\" rx=\"6\" fill=\"white\" stroke=\"#1A1614\" stroke-width=\"2.5\"/><line x1=\"340\" y1=\"101\" x2=\"424\" y2=\"101\" stroke=\"#E08214\" stroke-width=\"4\"/><polygon points=\"422,91 436,101 422,111\" fill=\"#E08214\"/><rect x=\"440\" y=\"66\" width=\"112\" height=\"70\" rx=\"10\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"/><text x=\"60\" y=\"112\" font-family=\"Andika,Lexend,sans-serif\" font-weight=\"700\" text-anchor=\"middle\" font-size=\"32\" fill=\"#1A1614\">4,200</text></svg>')",
+   "num": {
+    "70": "70"
+   },
+   "show": [
+    "× 100",
+    "× 3",
+    "1,300",
+    "3,900",
+    "÷ 10",
+    "÷ 7",
+    "420",
+    "60"
+   ]
+  }
+ }
+}

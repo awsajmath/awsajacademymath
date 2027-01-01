@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Halve first, then divide by 3.",
-   "ask": "What is 138 ÷ 6?",
+   "say": "Use 18 ÷ 3 = 6 each time.",
+   "ask": "What is 1,818 ÷ 3?",
    "look_for": {
-    "right": "138 ÷ 6 = 23",
-    "mistake": "Divides by 3 twice: that is ÷ 9."
+    "right": "60",
+    "mistake": "Writes 66: forgets the 0 in the middle."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "9 is 3 times 3.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 36 ÷ 9?",
    "look_for": {
-    "right": "36 ÷ 9 = 4",
-    "mistake": "Divides by 3 only: writes 12."
+    "right": "Mariam: 36 ÷ 9 = 4",
+    "mistake": "Saad: divides by 3, not by 9."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Split 4 as 2 × 2 and 9 as 3 × 3.",
-   "ask": "What are 3,224 ÷ 4 and 567 ÷ 9?",
+   "say": "The 2 steps multiply to make the first number.",
+   "ask": "2 times what makes 6?",
    "look_for": {
-    "right": "3,224 ÷ 4: halve twice: 1,612, then 806 · 567 ÷ 9: ÷ 3 twice: 189, then 63",
-    "mistake": "Writes 86 for 3,224 ÷ 4: drops the 0 in 806."
+    "right": "240 ÷ 4 = 240 ÷ 2 ÷ 2 · 240 ÷ 6 = 240 ÷ 2 ÷ 3 · 240 ÷ 8 = 240 ÷ 2 ÷ 4. These are the only 3 ways.",
+    "mistake": "Adds: 6 = 2 + 4, so writes 4."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 12 · 12 ÷ 3 = 4 · 4 · 2: ÷ 2, then ÷ 4 (2 × 4 = 8) · 3: 48, then 16 · 4: ÷ 2 then ÷ 4: 108, then 27 (or halve three times: 108, 54, 27). 216 ÷ 8 = 27 · 5: 3,224 ÷ 4: halve twice: 1,612, then 806 · 567 ÷ 9: ÷ 3 twice: 189, then 63",
+    "right": "1: 12 · 12 ÷ 3 = 4 · 4 · 2: ÷ 2, then ÷ 4 (2 × 4 = 8) · 3: 48, then 16 · 4: ÷ 2 then ÷ 4: 108, then 27 (or halve three times: 108, 54, 27). 216 ÷ 8 = 27 · 5: 240 ÷ 4 = 240 ÷ 2 ÷ 2 · 240 ÷ 6 = 240 ÷ 2 ÷ 3 · 240 ÷ 8 = 240 ÷ 2 ÷ 4. These are the only 3 ways.",
     "mistake": "Splits the divisor with plus, not times."
    }
   },
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Use 18 ÷ 3 = 6 each time.",
-   "ask": "What is 1,818 ÷ 3?",
+   "say": "Halve first, then divide by 3.",
+   "ask": "What is 138 ÷ 6?",
    "look_for": {
-    "right": "60",
-    "mistake": "Writes 66: forgets the 0 in the middle."
+    "right": "138 ÷ 6 = 23",
+    "mistake": "Divides by 3 twice: that is ÷ 9."
    }
   },
   {

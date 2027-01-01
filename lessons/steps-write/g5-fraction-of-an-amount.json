@@ -129,37 +129,22 @@
   "answer": "7/10 of 490 g = 343 g."
  },
  "wedo-3": {
-  "goal": "We find: how much money Dana has now.",
+  "goal": "We find: how much Dana spends, then how much is left.",
   "steps": [
-   "1/2 of 120: 120 ÷ 2 = 60. QR 60 is left.",
-   "1/4 of the 60 that is left: 60 ÷ 4 = 15.",
-   "Take the 15 away from the 60.",
-   "So 60 − 15 = 45. Dana has QR 45 now."
+   "The whole is QR 120. It has 4 equal parts.",
+   "Find 1 part: 120 ÷ 4 = 30.",
+   "She spends 3 parts: 3 × 30 = 90.",
+   "So 120 − 90 = 30. QR 30 is left."
   ],
-  "why": "The second fraction is of what is left, not of QR 120.",
+  "why": "3 parts are spent, so 1 part of 30 is left.",
   "say": [
-   "Half of 120 is 60.",
-   "1/4 of 60 is 15.",
-   "60 − 15 = 45."
+   "1 part: 120 ÷ 4 = 30.",
+   "3 parts: QR 90.",
+   "1 part is left: QR 30."
   ],
-  "answer": "Dana has QR 45 now.",
-  "pic": {
-   "fp": "esi8fa",
-   "make": [
-    ["Take QR 120: 12 notes of QR 10.", {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10"]}],
-    ["Dana spends 1/2. Share the notes into 2 equal groups. Move 1 group away.", {"k": "grp", "n": 2, "each": 6, "as": "txt", "t": "QR 60", "names": ["left", "spent"], "ring": [0]}],
-    ["Exchange 2 notes of QR 10 for 4 notes of QR 5. Now QR 60 makes 4 equal groups.", {"k": "grp", "n": 4, "each": 0, "as": "txt", "t": "10 + 5", "names": "1/4"}],
-    ["Dana spends 1 of the 4 groups. Count the money that is left.", {"+": 1, "names": ["left", "left", "left", "spent"], "ring": [0, 1, 2]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 120, 1/2 and 1/4 of what is left.", {"k": "story", "nums": ["QR 120", "1/2", "1/4"], "q": "How much does Dana have now?"}],
-    ["Draw a bar for QR 120. Cut it in 2 equal parts. Cross out the half Dana spends.", {"k": "bar", "rows": [{"top": "QR 120", "parts": [[60, "60", "o"], [60, "60", "o", "x"]], "under": [[0, 0, "left"], [1, 1, "spent"]]}]}],
-    ["Draw a new bar for the QR 60 left. Cut it into 4 equal parts: 60 ÷ 4 = 15.", {"k": "bar", "rows": [{"top": "QR 120", "parts": [[60, "60", "o"], [60, "60", "o", "x"]]}, {"n": [4, 15, "15", "g"]}]}],
-    ["Dana spends 1/4 of the new bar. Cross out 1 part.", {"k": "bar", "rows": [{"top": "QR 120", "parts": [[60, "60", "o"], [60, "60", "o", "x"]]}, {"n": [4, 15, "15", "g"], "gone": 1}]}],
-    ["So write how much money is in the 3 parts that are left.", {"k": "bar", "rows": [{"top": "QR 120", "parts": [[60, "60", "o"], [60, "60", "o", "x"]]}, {"n": [4, 15, "15", "g"], "gone": 1, "under": [[0, 2, "?"]]}]}]
-   ]
-  },
-  "fill": ["45"]
+  "answer": "She spends QR 90. QR 30 is left.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"]], "top": "QR 120"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "30", "b"], [1, "30", "b"], [1, "30", "b"], [1, "30", "b"]], "top": "QR 120"}]}, {"k": "eq", "rows": ["120 ÷ 4 = 30"]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "30", "o"], [1, "30", "o"], [1, "30", "o"], [1, "30", "w"]], "top": "QR 120", "under": [[0, 2, "spends 90"]]}]}, {"k": "eq", "rows": ["3 × 30 = 90"]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "30", "o"], [1, "30", "o"], [1, "30", "o"], [1, "30", "g"]], "top": "QR 120", "under": [[0, 2, "spends 90"], [3, 3, "left"]]}]}, {"k": "eq", "rows": ["120 − 90 = 30"]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
   "goal": "We find: 1/4 of 28.",
@@ -193,37 +178,21 @@
   "answer": "5/8 of 96 = 60."
  },
  "youdo-6": {
-  "goal": "We find: how many boys play football.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Girls: 540 ÷ 9 = 60, and 4 × 60 = 240.",
-   "Boys: 540 − 240 = 300.",
-   "Half of the boys play football.",
-   "So 300 ÷ 2 = 150. 150 boys play football."
+   "Pick 8. 8 ÷ 4 = 2 and 2 × 3 = 6.",
+   "So 3 fourths of 8 is 6.",
+   "6 is half of 12.",
+   "So 3 fourths of 8 = 1 half of 12. There are other ways too."
   ],
-  "why": "The half is half of the boys, not half of the school.",
+  "why": "A smaller fraction needs a bigger whole.",
   "say": [
-   "240 girls.",
-   "300 boys.",
-   "Half of 300 is 150."
+   "Pick the first number.",
+   "Find 3 fourths of it.",
+   "3/4 of 8 = 1/2 of 12"
   ],
-  "answer": "150 boys play football.",
-  "pic": {
-   "fp": "1dzcntd",
-   "make": [
-    ["Put out 9 plates for 540 students. Share: 540 ÷ 9 = 60 on each plate.", {"k": "grp", "n": 9, "each": 0, "as": "txt", "t": "60"}],
-    ["4/9 are girls. Mark 4 plates for girls. The other 5 plates are boys.", {"+": 1, "names": ["boys", "boys", "boys", "boys", "boys", "girls", "girls", "girls", "girls"], "ring": [0, 1, 2, 3, 4]}],
-    ["Take a paper strip for the boys: 5 × 60 = 300.", {"k": "bar", "rows": [{"top": "300 boys", "parts": [[300, "", "g"]]}]}],
-    ["Fold the strip in half. 1 half is the boys who play football.", {"k": "bar", "rows": [{"top": "300 boys", "n": [2, 150, ["?", ""], "g"], "shade": 1, "under": [[0, 0, "football"]]}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 540, 4/9 and 1/2 of the boys.", {"k": "story", "nums": ["540", "4/9", "1/2"], "q": "How many boys play football?"}],
-    ["Draw a bar for 540 in 9 equal parts. Find 1 part: 540 ÷ 9 = 60.", {"k": "bar", "rows": [{"top": "540 students", "parts": [[60, "60", "w"], [60, "60", "w"], [60, "60", "w"], [60, "60", "w"], [60, "60", "w"], [60, "60", "w"], [60, "60", "w"], [60, "60", "w"], [60, "60", "w"]]}]}],
-    ["4 parts are girls. The other 5 parts are boys: 5 × 60 = 300.", {"k": "bar", "rows": [{"top": "540 students", "parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "o"], [60, "60", "o"], [60, "60", "o"], [60, "60", "o"]], "under": [[0, 4, "boys"], [5, 8, "girls"]]}]}],
-    ["Draw a new bar for the 300 boys. Cut it in half.", {"k": "bar", "rows": [{"top": "540 students", "parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "o"], [60, "60", "o"], [60, "60", "o"], [60, "60", "o"]]}, {"n": [2, 150, "", "g"], "shade": 1, "under": [[0, 1, "300 boys"]]}]}],
-    ["So find half of 300. Write how many boys play football.", {"k": "bar", "rows": [{"top": "540 students", "parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "o"], [60, "60", "o"], [60, "60", "o"], [60, "60", "o"]]}, {"n": [2, 150, "", "g"], "shade": 1, "under": [[0, 0, "?"]]}]}]
-   ]
-  },
-  "fill": ["150"]
+  "answer": "3/4 of 8 = 1/2 of 12 · 3/4 of 16 = 1/2 of 24 · 3/4 of 40 = 1/2 of 60. Check: find both answers. They must be the same.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3/4 of 8 = 1/2 of ?"]}]], "write": [{"k": "eq", "rows": ["3/4 of 8 = 1/2 of ?"]}, {"k": "eq", "rows": ["3/4 of 8 = 1/2 of ?"]}, {"k": "eq", "rows": ["3/4 of 8 = 1/2 of 12"]}, {"k": "eq", "rows": ["3/4 of 8 = 1/2 of 12", "3/4 of 16 = 1/2 of 24", "3/4 of 40 = 1/2 of 60"]}]}
  },
  "exit-0": {
   "goal": "We find: 3/5 of 200.",
@@ -357,6 +326,7 @@
   "fill": ["7"]
  },
  "youdo-7": {
+  "asks": {"n": 3, "1": "What is 3⁄4 of 20?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "2/3 of 18: 18 ÷ 3 = 6. 2 × 6 = 12. Same: true.",
@@ -500,5 +470,22 @@
    ]
   },
   "fill": ["6"]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Try 2 thirds.",
+   "60 ÷ 3 = 20.",
+   "20 × 2 = 40.",
+   "So 40 is between 35 and 50. 2 thirds works. There are other ways too."
+  ],
+  "why": "The denominator tells how many equal parts.",
+  "say": [
+   "Divide 60 by the bottom.",
+   "Multiply by the top.",
+   "2/3 of 60 = 40"
+  ],
+  "answer": "2/3 of 60 = 40 · 3/4 of 60 = 45 · 3/5 of 60 = 36. Also 4 fifths of 60 = 48. There are 4 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2/? of 60 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2/? of 60 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["2/3 of 60 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["2/3 of 60 = 40", "3/4 of 60 = 45", "3/5 of 60 = 36"]}]]}
  }
 }

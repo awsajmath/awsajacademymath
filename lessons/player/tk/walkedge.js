@@ -173,7 +173,7 @@
     const xs = s.pts.map(p => p[0]), ys = s.pts.map(p => p[1]), x0 = Math.min(...xs), y0 = Math.min(...ys);
     const wU = Math.max(...xs) - x0 || 1, hU = Math.max(...ys) - y0 || 1, aw = W - 2 * PADX, ah = H - 2 * PADY;
     let sx = aw / wU, sy = ah / hU;
-    if (s.kind === 'poly' || s.tru) { const k = Math.min(sx, sy); sx = sy = k; }
+    if (s.kind === 'poly' || s.tru || s.sides && s.sides.length === 4 && s.sides.every(v => +v === +s.sides[0])) { const k = Math.min(sx, sy); sx = sy = k; }
     else { const k = Math.min(sx, sy); sx = Math.min(sx, k * 2); sy = Math.min(sy, k * 2); }
     const ox = (W - wU * sx) / 2, oy = (H - hU * sy) / 2;
     const P = s.pts.map(p => [ox + (p[0] - x0) * sx, oy + (p[1] - y0) * sy]);

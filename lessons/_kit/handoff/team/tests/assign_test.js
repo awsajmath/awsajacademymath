@@ -2,6 +2,7 @@
 // link, and the student page (write, type, undo, erase, reload, save as PDF; no Guide, no answers).
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/assign_test.js PORT [--shots DIR]
 'use strict';
+require('./teacher_view.js');
 const { chromium } = require('playwright'), fs = require('fs');
 const PORT = process.argv[2] || '8741', BASE = `http://127.0.0.1:${PORT}/`, si = process.argv.indexOf('--shots'), DIR = si > 0 ? process.argv[si + 1] : '';
 const S = 'g5-multiply-fractions-by-integers';
@@ -9,7 +10,7 @@ let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; con
 const pagesOf = async d => (fs.readFileSync(await d.path(), 'latin1').match(/\/Type\/Page\//g) || []).length;
 (async () => {
   const b = await chromium.launch(), ctx = await b.newContext({ viewport: { width: 1440, height: 860 }, deviceScaleFactor: DIR ? 2 : 1, permissions: ['clipboard-read', 'clipboard-write'] });
-  await ctx.addInitScript(() => { window.AWSAJ_TODAY = '2027-01-05'; });
+  await ctx.addInitScript(() => { window.AWSAJ_TODAY = '2026-12-08'; });   // the week this lesson is taught: the grade page opens on this week
   await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
   const errs = [], page = async (u, vp) => { const p = await ctx.newPage(); if (vp) await p.setViewportSize(vp); p.on('pageerror', e => errs.push(u + ' ' + e.message)); await p.goto(BASE + u); return p; };
   const shot = (p, n) => (DIR ? p.screenshot({ path: `${DIR}/${n}.png` }) : null);
@@ -21,14 +22,14 @@ const pagesOf = async d => (fs.readFileSync(await d.path(), 'latin1').match(/\/T
     const cnt = await p.evaluate(() => [document.querySelectorAll('[data-assign-lesson]').length, document.querySelectorAll('.ll-g-practice .ll-b:first-child').length]); ok(cnt[0] > 5 && cnt[0] === cnt[1], 'every lesson row has Assign: ' + cnt);
     await p.evaluate(S => { const e = document.querySelector(`[data-assign-lesson*="${S}"]`); window.scrollBy(0, e.getBoundingClientRect().top - 140); }, S); await p.waitForTimeout(300);
     const row = await B.evaluate(e => { const g = e.parentElement, r = g.getBoundingClientRect(), x = e.getBoundingClientRect(); return { names: [...g.children].map(c => c.innerText.trim()), inside: x.right <= r.right + 1 && g.scrollWidth <= g.clientWidth + 1 }; });
-    ok(row.names.join() === 'Print,HW,Extra,Mastery,Assign' && row.inside, 'the row fits: ' + JSON.stringify(row)); await shot(p, 'row');
+    ok(row.names.join() === 'HW,Extra,Advanced,Assign' && row.inside, 'the row fits: ' + JSON.stringify(row)); await shot(p, 'row');
     await B.click(); await p.waitForSelector('.asg-g label'); await p.waitForTimeout(200);
     const P = await p.evaluate(() => ({ t: document.querySelector('#asgT').textContent, l: [...document.querySelectorAll('.asg-g label')].map(l => l.innerText.replace(/\n/g, ': ') + (l.querySelector('input').checked ? ' ✓' : '')), k: document.querySelector('.asg-k').textContent, g: document.querySelector('[data-go=google]').href, s: document.querySelector('[data-go=page]').href }));
-    ok(P.t === 'Assign · Multiply fractions by integers' && P.l.length === 8 && P.k === '2 parts · 5 problems', 'panel: ' + JSON.stringify(P));
+    ok(P.t === 'Assign · Multiply fractions by integers' && P.l.length === 8 && P.k === '2 parts · 6 problems', 'panel: ' + JSON.stringify(P));
     const g = new URL(P.g); ok(g.host === 'classroom.google.com' && g.pathname === '/share' && g.searchParams.get('url') === P.s && /\?l=g5-[a-z0-9-]+&p=youdo,exit$/.test(P.s), 'Classroom link: ' + P.g); await shot(p, 'panel');
     await p.click('[data-go=copy]'); await p.waitForSelector('.asg-m p'); ok(await p.evaluate(() => navigator.clipboard.readText()) === P.s, 'copy the link');
     const [d] = await Promise.all([p.waitForEvent('download', { timeout: 30000 }), p.click('[data-go=seesaw]')]);
-    ok(d.suggestedFilename() === 'Multiply fractions by integers.pdf' && await pagesOf(d) === 2, 'PDF: ' + d.suggestedFilename() + ' ' + await pagesOf(d));
+    ok(d.suggestedFilename() === 'Multiply fractions by integers.pdf' && await pagesOf(d) === 3, 'PDF: ' + d.suggestedFilename() + ' ' + await pagesOf(d));
     await p.waitForSelector('.asg-open'); await p.waitForTimeout(150); await shot(p, 'seesaw');
     await p.waitForSelector('.asg-g input:not(:disabled)'); while (await p.locator('.asg-g input:checked').count()) await p.locator('.asg-g input:checked').first().uncheck();
     ok(await p.locator('[data-go=seesaw]').isDisabled() && !(await p.getAttribute('[data-go=google]', 'href')), 'nothing ticked: nothing to send');
@@ -49,11 +50,11 @@ const pagesOf = async d => (fs.readFileSync(await d.path(), 'latin1').match(/\/T
     await p.click('[data-tool=type]'); await p.mouse.click(...at(.8, .573)); await p.keyboard.type('7'); await p.keyboard.press('Enter'); ok(await n() === 2, 'type'); await shot(p, 'student');
     await p.mouse.click(...at(.81, .573)); await p.keyboard.type('1'); await p.keyboard.press('Enter'); ok(await n() === 2 && await p.evaluate(() => Object.values(JSON.parse(sessionStorage.getItem('awsajWork:' + location.search))).flat().pop().t) === '71', 'typed words open again');
     await p.keyboard.press('Control+z'); ok(await n() === 1, 'undo'); await p.mouse.click(...at(.8, .573)); await p.keyboard.type('7'); await p.click('#next'); ok(await n() === 2, 'words still being typed are kept on Next');
-    await p.keyboard.press('ArrowLeft'); ok(/1 of 5/.test(await p.innerText('#count')), 'left arrow'); await p.keyboard.press('ArrowRight');
-    ok(/2 of 5/.test(await p.innerText('#count')), 'Next'); await p.reload(); await p.waitForFunction(() => window.__ready); await p.waitForTimeout(200); ok(await n() === 2, 'the writing is still there after a reload');
+    await p.keyboard.press('ArrowLeft'); ok(/1 of 6/.test(await p.innerText('#count')), 'left arrow'); await p.keyboard.press('ArrowRight');
+    ok(/2 of 6/.test(await p.innerText('#count')), 'Next'); await p.reload(); await p.waitForFunction(() => window.__ready); await p.waitForTimeout(200); ok(await n() === 2, 'the writing is still there after a reload');
     const blue = await p.evaluate(() => { const c = document.querySelector('#ink'), a = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let k = 0; for (let i = 3; i < a.length; i += 4) if (a[i]) k++; return k; }); ok(blue > 200, 'and drawn');
     await p.click('[data-tool=erase]'); r = await box(); await p.mouse.click(...at(.8, .49)); ok(await n() === 1, 'eraser');
-    const [d] = await Promise.all([p.waitForEvent('download'), p.click('#save')]); ok(/my work\.pdf$/.test(d.suggestedFilename()) && await pagesOf(d) === 2, 'save my work'); if (DIR) await d.saveAs(DIR + '/work.pdf');
+    const [d] = await Promise.all([p.waitForEvent('download'), p.click('#save')]); ok(/my work\.pdf$/.test(d.suggestedFilename()) && await pagesOf(d) === 3, 'save my work'); if (DIR) await d.saveAs(DIR + '/work.pdf');
     await p.waitForSelector('#done:not([hidden])'); await shot(p, 'done'); await p.click('#close'); await p.close();
   }
   async function others() {

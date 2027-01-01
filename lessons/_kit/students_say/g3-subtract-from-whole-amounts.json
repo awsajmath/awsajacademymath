@@ -11,9 +11,9 @@
   "255ed47775": "I change each *whole* / into equal parts. / 1 whole is 8 eighths. | 2 = [16] eighths. / [16] − 7 = [9] eighths. / That is [1 and 1 eighth].",
   "7c5d539535": "1 whole is *10 tenths*. | 10 tenths − 3 tenths / = [7] tenths.",
   "d5a3c18943": "One bar for each *whole*. / 2 wholes is 10 fifths. | 10 fifths − 3 fifths / = [7] fifths. / That is [1 and 2 fifths].",
-  "c58ff3d67d": "10 eighths is *more than 1*. / It is 1 whole and 2 eighths. | 2 − 1 = 1. / 1 − 2 eighths / = [6] eighths.",
+  "c58ff3d67d": "10 eighths is *more than 1*. / 2 wholes is 16 eighths. | 16 eighths − 10 eighths / = [6] eighths.",
   "96cf5da0d1": "1 whole is *8 eighths*. | 8 eighths − 5 eighths / = [3] eighths.",
-  "d746cd8f3c": "5 thirds is *more than 1*. / It is 1 whole and 2 thirds. | 3 − 1 = 2. / 2 − 2 thirds / = [1 and 1 third].",
+  "d746cd8f3c": "5 thirds is *more than 1*. / 3 wholes is 9 thirds. | 9 thirds − 5 thirds / = [4] thirds. / That is [1 and 1 third].",
   "3922adfba4": "3 wholes is *15 fifths*. | 15 − 2 = [13] fifths. / = [2 and 3 fifths]. / Hamad is [not right].",
   "a4ff27414b": "I *count back* / from 2 in eighths. | [3] jumps back / to 1 and 5 eighths. / The missing fraction is [3 eighths].",
   "ecb9ae75d7": "1 whole is *3 thirds*. | 3 thirds − 2 thirds / = [1] third.",
@@ -22,12 +22,16 @@
   "cbebab271a": "*Two steps*. / 3 × 3 fourths = [9] fourths. / Then I subtract from 4. | Poured: [2 and 1 fourth] liters. / Left: [1 and 3 fourths] liters.",
   "49abd62e6c": "2 wholes is [16 eighths]. | [16] − 5 = [11] eighths. / That is [1 and 3 eighths].",
   "eb7266f6e9": "I take from / the *second bar*. / One whole bar stays. | 1 − 5 sevenths = [2] sevenths. / 2 − 5 sevenths / = [1 and 2 sevenths].",
-  "df21181812": "8 fifths is *more than 1*. / It is 1 whole and 3 fifths. | 3 − 1 = [2]. / [2] − 3 fifths / = [1 and 2 fifths].",
+  "df21181812": "8 fifths is *more than 1*. / 3 wholes is [15] fifths. | [15] − 8 = [7] fifths. / That is [1 and 2 fifths].",
   "7ba8cf708d": "I cut *one pie* / into 8 eighths. | 1 − 5 eighths = [3] eighths. / [3] pies stay. / Aisha has [3 and 3 eighths] pies.",
   "02811c78dc": "I *count back* from 4 / to 3 and 3 eighths. | [5] jumps back. / The missing fraction / is [5 eighths].",
   "e0c2d18e60": "I *count back* from 3 / to 2 and 3 tenths. | [7] jumps back. / The missing fraction / is [7 tenths].",
   "5202ddeb9c": "I *count back* from 3 / to 2 and 3 tenths. | [7] jumps back. / The missing fraction / is [7 tenths].",
   "08e167d5a5": "3 wholes is *18 sixths*. | 18 − 2 = [16] sixths. / = [2 and 4 sixths]. / Noor is [not right].",
-  "334cb778f7": "I *count back* / from 3 in sevenths. | [4] jumps back / to 2 and 3 sevenths. / The missing fraction is [4 sevenths]."
+  "334cb778f7": "I *count back* / from 3 in sevenths. | [4] jumps back / to 2 and 3 sevenths. / The missing fraction is [4 sevenths].",
+  "3190b19d8f": "1 whole is *8 eighths*. | 8 eighths − 5 eighths / = [3] eighths.",
+  "d3625d1a36": "5 fourths is more than 1 *whole*. | 2 − [5/4] = [3/4]",
+  "e929f21719": "Sara and Noor drink 6 sixths / in all. | 2 − [1/6] − [5/6] = 1",
+  "7eb88b6c52": "5 wholes = [20] fourths. | I break *1 whole*. / 4 wholes stay. | 5 − 3 fourths / = [4 and 1 fourth]."
  }
 }

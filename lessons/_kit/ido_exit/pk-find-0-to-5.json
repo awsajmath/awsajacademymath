@@ -1,0 +1,11 @@
+{
+ "id": "PK_Find_0_to_5",
+ "module": "pk_find_0_to_5",
+ "gap": "The Exit and You Do 2 ask for zero. The I Do problems show only 5 and 4.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ]
+}

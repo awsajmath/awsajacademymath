@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Let's match small rods to the green rod.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many small rods?",
    "look_for": {
-    "right": "6. 6 small rods measure the same as 1 dark green rod.",
-    "mistake": "Counts the long rod too and says 7."
+    "right": "Jassim: 6. 6 small rods measure the same as 1 dark green rod.",
+    "mistake": "Aisha: counts the long rod too."
    }
   },
   {
@@ -121,41 +121,50 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many small rods did you touch?",
    "look_for": {
     "right": "3",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Counts the long rod too."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which row ends at the same place?",
    "look_for": {
     "right": "the bottom row (4 small rods)",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks a row that is too short or too long."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How long are 2 red rods?",
    "look_for": {
     "right": "the purple rod (the third rod: 2 red rods measure the same)",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks the longest rod."
    }
   },
   {
    "n": 17,
-   "say": "Let's check our answers.",
-   "ask": "Which rod is double the red rod?",
+   "say": "Use small rods or red rods.",
+   "ask": "Do they measure the same as purple?",
    "look_for": {
-    "right": "1: 3 · 2: the bottom row (4 small rods) · 3: the purple rod",
-    "mistake": "Circles the green rod: it is longer, not double."
+    "right": "4 small rods or 2 red rods match. 1 red rod and 2 small rods also work.",
+    "mistake": "Stops too soon, so the row is too short."
    }
   },
   {
    "n": 18,
+   "say": "Let's check our answers.",
+   "ask": "Which rod is double the red rod?",
+   "look_for": {
+    "right": "1: 3 · 2: the bottom row (4 small rods) · 3: the purple rod · 4: 4 small rods or 2 red rods match. 1 red rod and 2 small rods also work.",
+    "mistake": "Circles the green rod: it is longer, not double."
+   }
+  },
+  {
+   "n": 19,
    "say": "Line up the red rods, then count.",
    "ask": "How many red rods?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Count the small rods. Circle the number.",
    "ask": "Do the ends match?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Find the small rods that match the long rod.",
    "ask": "Which row has ends that match?",
    "look_for": {
@@ -182,12 +191,12 @@
    }
   },
   {
-   "n": 21,
-   "say": "Draw red rods to match the long rod.",
-   "ask": "When do you stop?",
+   "n": 22,
+   "say": "Double means 2 of the first rod.",
+   "ask": "How long is your first rod?",
    "look_for": {
-    "right": "2 more red rods; 3 red rods match the long rod.",
-    "mistake": "Draws past the end of the long rod."
+    "right": "The long rod is double the first rod. 1 and 2, 2 and 4, or 4 and 8.",
+    "mistake": "Adds 1 square, not the same length again."
    }
   }
  ]

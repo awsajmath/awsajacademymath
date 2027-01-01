@@ -1,0 +1,15 @@
+{
+ "id": "G3_Thousands",
+ "module": "g3_thousands",
+ "gap": "The Exit counts back in 1,000s and asks how many hundreds are in many thousands. The I Dos only count forward and only show 10 hundreds = 1 thousand.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ],
+  [
+   "ido-2",
+   "youdo-4"
+  ]
+ ]
+}

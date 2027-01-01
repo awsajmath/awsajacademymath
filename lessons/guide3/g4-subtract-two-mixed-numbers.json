@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Subtract the wholes, then the sixths.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 4 5/6 − 2 1/6?",
    "look_for": {
-    "right": "2 4/6",
-    "mistake": "Writes 2 4/0: subtracts the bottoms too, 6 − 6."
+    "right": "Hamad: 2 4/6",
+    "mistake": "Hessa: subtracts the denominators too."
    }
   },
   {
@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Subtract the wholes, then the fifths.",
-   "ask": "What is 4 4/5 − 1 1/5?",
+   "say": "2/5 is not enough to take 4/5, so break a whole.",
+   "ask": "What is 4 2/5 − 2 4/5?",
    "look_for": {
-    "right": "4 − 1 = 3; 4/5 − 1/5 = 3/5 ; 3 3/5",
-    "mistake": "Writes 3 3/0: subtracts the bottoms too, 5 − 5."
+    "right": "1 3/5",
+    "mistake": "Takes 2 from 4 in the fifths: writes 2 2/5."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Take away the first cut, then the second cut.",
-   "ask": "How much ribbon is left?",
+   "say": "Break 1 whole into 6 sixths.",
+   "ask": "How many sixths are 1 whole and 1 sixth?",
    "look_for": {
-    "right": "6 1/4 − 2 3/4 = 3 2/4 ; 3 2/4 − 1 2/4 = 2 m",
-    "mistake": "Writes 3 m: takes 1/4 from 3/4 instead of breaking a whole."
+    "right": "5 1/6 − 2 3/6 = 2 4/6 · 5 2/6 − 2 4/6 = 2 4/6. 3 sixths and 5 sixths work too.",
+    "mistake": "Writes 5, because 5 − 1 = 4."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 5 7/8 − 2 3/8?",
    "look_for": {
-    "right": "1: 5 − 2 = 3; 7/8 − 3/8 = 4/8 ; 3 4/8 · 2: 4 − 1 = 3; 4/5 − 1/5 = 3/5 ; 3 3/5 · 3: 3/4 = 6/8 ; 6 − 2 = 4; 6/8 − 1/8 = 5/8 ; 4 5/8 · 4: 6 1/4 − 2 3/4 = 3 2/4 ; 3 2/4 − 1 2/4 = 2 m",
+    "right": "1: 5 − 2 = 3; 7/8 − 3/8 = 4/8 ; 3 4/8 · 2: 4 2/5 = 3 7/5; 3 − 2 = 1; 7/5 − 4/5 = 3/5; 1 3/5 · 3: 3/4 = 6/8 ; 6 − 2 = 4; 6/8 − 1/8 = 5/8 ; 4 5/8 · 4: 5 1/6 − 2 3/6 = 2 4/6 · 5 2/6 − 2 4/6 = 2 4/6. 3 sixths and 5 sixths work too.",
     "mistake": "1: Writes 3 4/0: subtracts the bottoms too, 8 − 8."
    }
   },
@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Check if 2/12 is enough to take 11/12.",
-   "ask": "Is Maryam right?",
-   "look_for": {
-    "right": "No. 2 3/12",
-    "mistake": "Agrees with Maryam: takes 2 from 11."
-   }
-  },
-  {
-   "n": 22,
    "say": "Look at the sign: take away.",
    "ask": "What is 3 5/6 − 1 1/6?",
    "look_for": {
@@ -200,7 +191,25 @@
    }
   },
   {
+   "n": 22,
+   "say": "Subtract the wholes, then the fifths.",
+   "ask": "What is 4 4/5 − 1 1/5?",
+   "look_for": {
+    "right": "4 − 1 = 3; 4/5 − 1/5 = 3/5 ; 3 3/5",
+    "mistake": "Writes 3 3/0: subtracts the bottoms too, 5 − 5."
+   }
+  },
+  {
    "n": 23,
+   "say": "Check if 2/12 is enough to take 11/12.",
+   "ask": "Is Maryam right?",
+   "look_for": {
+    "right": "No. 2 3/12",
+    "mistake": "Agrees with Maryam: takes 2 from 11."
+   }
+  },
+  {
+   "n": 24,
    "say": "Change 1/4 into eighths, then break a whole.",
    "ask": "What is 2 1/4 − 1 5/8?",
    "look_for": {
@@ -209,30 +218,21 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "1/3 is not enough to take 2/3, so break a whole.",
-   "ask": "How much dog food is left?",
+   "ask": "How much cat food is left?",
    "look_for": {
     "right": "2 2/3",
     "mistake": "Takes 1 from 2: writes 3 1/3."
    }
   },
   {
-   "n": 25,
-   "say": "Compare the parts in each one.",
-   "ask": "Which subtractions break a whole?",
-   "look_for": {
-    "right": "A and C",
-    "mistake": "Circles only A: does not rename 1/2 as 2/4 in C."
-   }
-  },
-  {
    "n": 26,
-   "say": "2/5 is not enough to take 4/5, so break a whole.",
-   "ask": "What is 4 2/5 − 2 4/5?",
+   "say": "Change 3 fourths to eighths first.",
+   "ask": "How many eighths are in 3 fourths?",
    "look_for": {
-    "right": "1 3/5",
-    "mistake": "Takes 2 from 4 in the fifths: writes 2 2/5."
+    "right": "6 3/4 − 4 1/8 = 2 5/8 · 6 3/4 − 3 7/8 = 2 7/8. Also 4 and 2, 3, 4 or 5 eighths.",
+    "mistake": "Takes 1 from 3 without making eighths."
    }
   }
  ]

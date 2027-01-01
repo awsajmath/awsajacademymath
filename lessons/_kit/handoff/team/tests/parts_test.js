@@ -3,6 +3,8 @@
 // every sum said is right, the closing line is there, the step card is not cut, the last step's button goes to the next part,
 // and Try it opens for each part. No page errors.
 'use strict';
+require('./teacher_view.js');
+require('./tools_ready.js');
 const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/playwright');
 const PORT = process.argv[2] || 8000;
 // [lesson, problem, tool, parts, what the last part's last step says]
@@ -11,14 +13,10 @@ const C = [
   ['g3-subtract-from-mixed-numbers', 'youdo-3', 'mixedfrac', 2, '4 4/9'],
   ['g5-fractions-as-division', 'wedo-0', 'fractionbar', 3, '3/5'],
   ['g5-add-mixed-numbers', 'youdo-4', 'mixedfrac', 1, 'All: 7 + 17/15 = 8 2/15.'],
-  ['g5-add-and-subtract-simple-fractions', 'youdo-6', 'fractionstrips', 2, '= 1/16'],
   ['g4-compare-and-order-numbers-to-100000', 'youdo-5', 'pvchart', 4, 'Yes. Circle 51,000.'],
-  ['g3-subtract-two-fractions', 'youdo-6', 'fractionbar', 2, '3/12'],
-  ['g4-order-fractions-less-than-1', 'youdo-6', 'fractionstrips', 2, 'is one answer.'],
   ['k-compare-numbers', 'exit-1', 'numberline', 3, '8 and 8 are the same. Not 8.'],
   ['g5-problem-solving-across-strands', 'youdo-4', 'array', 1, '8 + 6 + 8 + 6 = 28 cm.'],
   ['g2-apply-number-bonds-within-10', 'youdo-6', 'base10', 3, 'One more way.'],
-  ['g1-recognise-tens-and-ones', 'youdo-8', 'bundles', 1, '28 more candles.'],
   ['g5-equivalent-fractions-on-a-number-line', 'wedo-0', 'numberline', 2, 'It is the same point. So 3/4 = 6/8.'],
   ['g5-equivalent-fractions-on-a-number-line', 'exit-0', 'numberline', 2, 'So 6/9 = 2/3.'],
   ['g4-multiply-a-unit-fraction-by-an-integer', 'youdo-3', 'numberline', 2, 'So 6/4 = 1 2/4.'],

@@ -1,0 +1,78 @@
+{
+ "id": "G3_Hundredths_as_fractions",
+ "module": "g3_hundredths_as_fractions",
+ "gap": "The Exit (and You Do 1) asks what fraction of the hundred square is shaded. No I Do reads a fraction from the picture.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"What fraction is shaded?\", svg=hsq(26, cell=20), work=AN(fr(\"{B} tenths and {B} hundredths = {F}\"), \"2\", \"6\", \"26\", \"100\"), a=\"2 tenths and 6 hundredths. 26/100\", notes=\"2 full columns are 2 tenths: 20 squares. 6 more squares are 6 hundredths. 26 of the 100 squares are shaded: 26/100.\")",
+   "g": {
+    "intro": "In this problem we write the fraction that is shaded.",
+    "teach": "The whole is 100 equal squares, so the bottom number is 100. The top number tells how many squares are shaded.",
+    "how": [
+     "Count the full columns: 2 tenths. That is 20 squares.",
+     "Count the extra squares: 6 hundredths.",
+     "Count on: 20 and 6 more is 26.",
+     "Write 26 on top and 100 at the bottom."
+    ],
+    "say": "The whole is *100 squares*. | [2] tenths and [6] hundredths. / 26 hundredths are shaded.",
+    "tier": "Fewer: count the full columns only: 10, 20. Then count on the extra squares in 1s.",
+    "watch": "Writing 26 over 10. Response: “How many small squares are in the whole?”",
+    "concrete": [
+     "Shade 2 columns and 6 more squares on a printed hundred square.",
+     "Count the shaded squares in 10s, then in 1s: 26.",
+     "Count all the squares: 100."
+    ],
+    "visual": [
+     "Point to the 2 full columns: 10, 20.",
+     "Count on the extra squares: 21, 22, 23, 24, 25, 26.",
+     "Write 26 on top and 100 at the bottom."
+    ],
+    "words": "How many squares are in the whole? How many are shaded? Count the columns in 10s first.",
+    "best": [
+     {
+      "k": "decimalgrid",
+      "shaded": 26
+     },
+     {
+      "k": "decimalgrid",
+      "shaded": 20,
+      "shaded2": 6
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h"
+      ],
+      "digits": "0.26"
+     }
+    ]
+   },
+   "g3": {
+    "say": "I count full columns in 10s, then the extra squares. The whole is 100 squares.",
+    "ask": "How many squares are shaded?",
+    "right": "26, so 26/100",
+    "mistake": "Writes 26/10: does not count all the squares in the whole."
+   },
+   "steps": {
+    "goal": "We find: the fraction that is shaded.",
+    "steps": [
+     "Count the full columns: 2. That is 2 tenths, or 20 squares.",
+     "Count the extra squares: 6. That is 6 hundredths.",
+     "20 and 6 more is 26 shaded squares.",
+     "The whole has 100 equal squares.",
+     "So 26/100 is shaded."
+    ],
+    "why": "26 of the 100 equal squares are shaded.",
+    "say": [
+     "2 tenths and 6 hundredths.",
+     "26 out of 100 squares.",
+     "26/100 is shaded."
+    ],
+    "answer": "2 tenths and 6 hundredths. 26/100 is shaded."
+   },
+   "materials": "1 printed hundred square, 1 crayon"
+  }
+ }
+}

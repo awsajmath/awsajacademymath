@@ -70,6 +70,13 @@ VCOLOR = {'standard': '#1f5fa8', 'priority': '#a86a00', 'essential': '#2e7d4f', 
 FORMS = (('pre', 'Pre-assessment', 'Before the unit'), ('post', 'Post-assessment', 'After the unit'))
 CAP = {'PK': 6, 'K': 8, 'G1': 8, 'G2': 8, 'G3': 8, 'G4': 8, 'G5': 8}       # about 8 minutes
 MIN_PER_ITEM = {'PK': 1.2, 'K': 1.0, 'G1': 1.0, 'G2': 1.0, 'G3': 1.0, 'G4': 1.0, 'G5': 1.0}
+
+
+def about_minutes(part2, part1, grade):
+    """the time on the key, for the whole paper. Part 1 has a stop rule, so with a Part 1 it is the longest time: "Up to about 17 minutes"
+    (the same words on the board: lessons/paper/paper.js timeOf)."""
+    return f'{"Up to about" if part1 else "About"} {(part1 + part2) * MIN_PER_ITEM[grade]:.0f} minutes'
+
 PAGE_CAP = {'PK': 5, 'K': 5, 'G1': 5, 'G2': 5, 'G3': 4, 'G4': 4, 'G5': 4}
 DESIGN_PAGES = {'PK': 3, 'K': 3, 'G1': 3, 'G2': 3, 'G3': 3, 'G4': 3, 'G5': 3}
 GNAME = {'PK': 'PK4', 'K': 'Kindergarten', 'G1': 'Grade 1', 'G2': 'Grade 2', 'G3': 'Grade 3', 'G4': 'Grade 4', 'G5': 'Grade 5'}
@@ -434,9 +441,27 @@ def per_lesson(n):
 # lessons added after a unit or domain test was made (Tim, 23 Dec): their questions come ON TOP, every question the test
 # already had stays. {unit or domain exam: {lesson id: the lesson problems to ask}}. render_domain_exam.py uses it too.
 ADDED = {'G1.MD.2': {'G1_Compare_lengths_with_a_string': ['Exit ticket 2', 'You Do 2']},
+         'G1.OA.1': {'G1_Word_problems_join_and_take_away': ['Exit ticket 1'], 'G1_Word_problems_how_many_more_how_many_fewer': ['Exit ticket 1'],   # 25 Dec
+                     'G1_Find_the_missing_number_within_20': [], 'G1_Word_problems_put_together_and_take_apart': []},   # [] = not asked: the test already has this skill
+         'G2.NBT.2': {'G2_Add_within_20_pick_a_fast_way': ['Exit ticket 1'], 'G2_Subtract_within_20_think_of_the_add_fact': ['Exit ticket 1']},
          'G4.G.1': {'G4_Sort_shapes_by_lines_and_angles': ['Exit ticket 1']},
          'DOMAIN.G1.MD': {'G1_Compare_lengths_with_a_string': ['You Do 4']},
          'DOMAIN.G4.G': {'G4_Sort_shapes_by_lines_and_angles': ['Exit ticket 2']}}
+
+
+# one lesson's question in place of another's, on one version only (27 Dec): with the lessons across a 100 on Priority, its test
+# would ask three column additions and no column subtraction. {(unit, version): {lesson chosen: lesson asked instead}}
+INSTEAD = {('G2.NBT.2', 'priority'): {'G2_Add_two_numbers_no_exchange': 'G2_Subtract_two_numbers_across_a_10'}}
+
+
+def with_instead(uid, tr, ls, chosen, untested):
+    """chosen and untested with the INSTEAD lessons changed over, in calendar order."""
+    new = INSTEAD.get((uid, tr)) or {}; by = {l.L['id']: l for l in ls}; chosen, untested = list(chosen), list(untested)
+    for a, b in new.items():
+        i = next((i for i, (l, _k) in enumerate(chosen) if l.L['id'] == a), None)
+        if i is None or by.get(b) not in untested: continue
+        untested[untested.index(by[b])] = chosen[i][0]; chosen[i] = (by[b], chosen[i][1])
+    return sorted(chosen, key=lambda x: ls.index(x[0])), sorted(untested, key=ls.index)
 
 
 def with_added(uid, tr, ls, g, pick):
@@ -445,8 +470,8 @@ def with_added(uid, tr, ls, g, pick):
     more = [l for l in ls if l.L['id'] in new and lesson_candidates(l, uid)]
     if not more: return pick(uid, tr, ls, g)
     res, left = pick(uid, tr, [l for l in ls if l not in more], g)
-    res = list(res) + [(l, len(new[l.L['id']])) for l in more]
-    return sorted(res, key=lambda x: ls.index(x[0])), left
+    res = list(res) + [(l, len(new[l.L['id']])) for l in more if new[l.L['id']]]
+    return sorted(res, key=lambda x: ls.index(x[0])), list(left) + [l for l in more if not new[l.L['id']]]
 
 
 def choose(uid, tr, ls, g):
@@ -491,6 +516,26 @@ def choose(uid, tr, ls, g):
     return [(l, 1) for l in pick], [l for l in ls if l not in pick]
 
 
+BORROWED_MAX = 6          # Tim, 25 Dec: "up to 6 more questions" on a Grade 3, 4 or 5 unit test
+
+
+def choose_borrowed(uid, bor, chosen, g):
+    """the borrowed lessons that get a question (one each, at most BORROWED_MAX): first the ones whose standard the unit's own
+    questions miss, then the others spread over the unit."""
+    usable = [l for l in bor if lesson_candidates(l, uid) and any(on_grade(c, g) for c in item_codes(l, g, uid))]
+    codes = lambda l: {RT.base_code(c) for c in top_codes(l, g, uid) if on_grade(c, g)}
+    have = {c for l, _k in chosen for c in codes(l)}
+    pick = []
+    while len(pick) < min(BORROWED_MAX, len(usable)):
+        best = max((l for l in usable if l not in pick), key=lambda l: len(codes(l) - have))
+        if not codes(best) - have: break
+        pick.append(best); have |= codes(best)
+    rest = [l for l in usable if l not in pick]
+    slots = min(BORROWED_MAX - len(pick), len(rest))
+    pick += [rest[int((i + .5) * len(rest) / slots)] for i in range(slots)]
+    return sorted(pick, key=bor.index)
+
+
 def _ans_sig(d):
     """an item's answer, plain and lower case ('' when it has none)."""
     return re.sub(r'\s+', ' ', plain(str(d.get('a') or ''))).strip().lower()
@@ -512,12 +557,18 @@ def p2_off_grade(d, g):
     return False
 
 
-def build_items(uid, tr, by, tw):
-    """({'pre': [...], 'post': [...]}, untested lessons) for one version."""
+def build_items(uid, tr, by, tw, bor=()):
+    """({'pre': [...], 'post': [...]}, untested lessons) for one version. bor: the lessons borrowed from another grade that this
+    pacing taught in the unit; their questions come after the unit's own."""
     from render_domain_exam import fix_words          # "groups of" never "lots of", "jump" never "hop"
     u = unit_info(uid); g = u['grade']
     ls = by[tr]
     chosen, untested = with_added(uid, tr, ls, g, choose)
+    if (uid, tr) in INSTEAD: chosen, untested = with_instead(uid, tr, ls, chosen, untested)
+    if bor:
+        more = choose_borrowed(uid, bor, chosen, g)
+        untested = list(untested) + [l for l in bor if l not in more]
+        chosen = list(chosen) + [(l, 1) for l in more]        # last: the unit's own questions keep their numbers (test_swaps.json)
     forms = {'pre': [], 'post': []}
     for l, k in chosen:
         cands = lesson_candidates(l, uid)
@@ -710,6 +761,8 @@ def fix_machine(a, full):
         short = [(re.match(r'[−-]?\d[\d.]*(?:/\d+)?', t) or re.fullmatch(r'[A-Za-z]', t)) for t in toks]
         if len(toks) > len(parts) and all(short): parts = [m.group(0) for m in short]
     whole = [m.group(0) for m in NUM_FULL.finditer(full or '')]
+    if len(parts) == len(whole) > 1 and re.fullmatch(r'\d+', parts[-1]) and whole[-1].startswith(parts[-1] + '.'):
+        parts[-1] = whole[-1]                             # "0.205; 0.35; 0.576; 0" from "..., 0.664" (25 Dec)
     big = [w for w in whole if ',' in w]
     frag = lambda x: re.fullmatch(r'\d{1,3}', x) and x not in whole and any(x in w.split(',') for w in big)
     if big and any(frag(x) for x in parts):
@@ -822,7 +875,7 @@ BANNED = re.compile(r'\b(pigs?|piglets?|hogs?|hams?|pork|lard|sows?|bacon)\b', r
 NOT_FOR_TEXT = re.compile(r'\b(intervention|reteach)\b', re.I)
 
 
-def gate(uid, tr, forms, by, tw, untested):
+def gate(uid, tr, forms, by, tw, untested, borrowed=()):
     from tests import lesson_items as LI
     F = []
     def add(level, where, rule, msg): F.append(dict(level=level, where=where, rule=rule, msg=msg))
@@ -830,6 +883,7 @@ def gate(uid, tr, forms, by, tw, untested):
     name = f'{uid} {VSHORT[tr]}'
     std = RT.school_standards()
     taught = {l.L['id']: l for l in by[tr]}
+    lent = {l.L['id'] for l in borrowed}
     for form in ('pre', 'post'):
         its = forms[form]
         if not its: add('FAIL', f'{name} {form}', 'items', 'no item'); continue
@@ -838,11 +892,12 @@ def gate(uid, tr, forms, by, tw, untested):
             l = taught.get(it['lesson'])
             if not l: add('FAIL', w, 'alignment', f'{it["lesson"]} is not a lesson {VSHORT[tr]} pacing taught in {uid} by W{tw[tr]:02d}'); continue
             L = l.L
-            if L.get('enrichment'): add('FAIL', w, 'alignment', f'{L["id"]} is an enrichment lesson: never tested')
+            loan = L['id'] in lent             # borrowed from another grade: "enrichment" there, on level here
+            if L.get('enrichment') and not loan: add('FAIL', w, 'alignment', f'{L["id"]} is an enrichment lesson: never tested')
             if not l.published: add('FAIL', w, 'alignment', f'{L["id"]} is not published')
             if l.week > tw[tr]: add('FAIL', w, 'alignment', f'{L["id"]} is taught in W{l.week:02d}, after the assessment week W{tw[tr]:02d}')
             lg = {'PK4': 'PK', 'Kindergarten': 'K'}.get(L['grade'], L['grade'].replace('Grade ', 'G'))
-            if lg != g: add('FAIL', w, 'alignment', f'{L["id"]} is a {lg} lesson, not {g}')
+            if lg != g and not loan: add('FAIL', w, 'alignment', f'{L["id"]} is a {lg} lesson, not {g}')
             if not it['ccss']: add('FAIL', w, 'ccss', 'no CCSS code')
             for c in it['ccss']:
                 if not CODE_RE.match(c): add('FAIL', w, 'ccss', f'{c} is not a CCSS code')
@@ -1188,6 +1243,14 @@ def p1_item(uid, s, h, used, doms=None):
     return (l, (num or cands)[0], puid), None
 
 
+# Part 1 kept as it was when a reordered calendar or a newer map would pick weaker questions (25 Dec): key lesson -> its
+# lesson at each earlier grade, in the order of the skills. A grade left out has no question for that skill.
+P1_PIN = {'G4.G.1': {'g4-points-lines-line-segments-and-rays': {'G1': 'g1-draw-2d-shapes', 'G2': 'g2-recognise-and-describe-2d-shapes', 'G3': 'g3-quadrilaterals'},
+                     'g4-regular-and-irregular-polygons': {'G1': 'g1-count-sides-on-2d-shapes', 'G2': 'g2-draw-polygons', 'G3': 'g3-polygons'},
+                     'g4-understand-and-use-degrees': {'G1': 'g1-measure-in-centimetres'},
+                     'g4-measure-angles-up-to-180': {'G1': 'g1-count-vertices-on-2d-shapes'}}}
+
+
 def p1_plan(uid, by):
     """Part 1 of a unit (shared by its 3 versions): dict(grades, skills, items, notes) or None when there is no grade
     below the unit's grade (PK)."""
@@ -1244,6 +1307,9 @@ def p1_plan(uid, by):
         if len(pick) >= want: break
         add(k)
     pick.sort(key=lambda k: order[k['lesson'].L['id']])
+    pin = P1_PIN.get(uid)
+    if pin and all(any(k['slug'] == s for k in keys) for s in pin): pick = [next(k for k in keys if k['slug'] == s) for s in pin]
+    else: pin = None
     # the items: per grade, per skill; a lower-grade lesson is used once on Part 1 (the next rung candidate otherwise)
     used = {h: set() for h in hs}
     items, skills = [], []
@@ -1252,7 +1318,7 @@ def p1_plan(uid, by):
                   map_skills=(maps().get(k['slug']) or {}).get('skills') or [], rungs={}, skipped={})
         for h in hs:
             got = None
-            for c in rung_candidates(k['slug'], h):
+            for c in ([x for x in [pin[k['slug']].get(h)] if x] if pin else rung_candidates(k['slug'], h)):
                 r, why = p1_item(uid, c, h, used[h], k['doms'])
                 if r: got = (c, r); break
             if not got:
@@ -1802,7 +1868,8 @@ def key_accept(it):
     if multi and full and ans != full and it.get('kind') != 'choice':
         whole = [a for a in fa if ';' in a] or [full.rstrip('.')]
         return list(dict.fromkeys(whole))
-    return acc
+    from tests import whole_counts as WC                          # a form cut at the first bracket, full stop or "·" (27 Dec)
+    return [WC.whole(full)] if full and WC.cut(full, ' · '.join(str(a) for a in acc)) else acc
 
 
 def svg_cells_of(it):
@@ -1934,28 +2001,28 @@ def notes_html(uid, tr, form, its, by, tw, untested, part1=None):
     when = ('Give it on the first day of the unit, before the first lesson.' if form == 'pre'
             else 'Give it on the last day of the unit, after the last lesson.')
     lead = (f'<p class="lead"><b>{VNAME[tr]}</b> ({VPACE[tr]} new lessons a week). This {fname.lower()} covers the {n_l} lessons of '
-            f'{uid} that {VNAME[tr]} teaches by W{tw[tr]:02d}, and nothing else.{samp} About {len(its) * MIN_PER_ITEM[g]:.0f} minutes. '
+            f'{uid} that {VNAME[tr]} teaches by W{tw[tr]:02d}, and nothing else.{samp} {about_minutes(len(its), k0, g)}. '
             f'{when} No timer, no calculator.</p>'
             f'<ul class="rules"><li><b>Three ways to take it</b> (one Google Form for all three): <b>Student online</b>: the student types their ID '
             f'and name and answers. <b>Teacher entered paper copy</b>: after the student finishes this paper copy, you type the student\'s ID and '
             f'name and enter their answers. <b>Teacher read aloud</b>: read each question from the script below and enter the student\'s answer.</li>'
             f'<li>{ra}Point to the pictures; do not read out numbers that are only in a picture.</li>'
             f'<li><b>Score:</b> 1 point per question; a question with 2 or more boxes scores 1 only when every box is right. Score out of '
-            f'{len(its)}. <b>Secure</b> 80% or more, <b>Developing</b> 50% or more, else <b>Beginning</b>.</li>'
+            f'{len(its)}. <b>At Target</b> 80% or more, <b>Approaching</b> 60 to 79%, <b>Emerging</b> 59% or less.</li>'
             f'<li>Every question is a problem from the lesson named in the table, drawn the same way, with new numbers. When a question is '
             f'wrong, that lesson teaches the skill.</li></ul>')
     if u.get('kind') == 'rung':
         lead = (f'<p class="lead"><b>Intervention pathway rung assessment</b>: {H.escape(u["name"])}. This {fname.lower()} covers only the Short '
                 f'path of the rung: its {n_l} lessons, and nothing '
-                f'else.{samp} About {len(its) * MIN_PER_ITEM[g]:.0f} minutes. '
+                f'else.{samp} {about_minutes(len(its), k0, g)}. '
                 f'{"Give it before the rung lessons start." if form == "pre" else "Give it after the last rung lesson."} No timer, no calculator.</p>'
                 + lead[lead.index('<ul class="rules">'):])
     title = f'{u.get("kind_title", "Unit assessment")}: {H.escape(u["name"])} · {VNAME[tr]} · {fname} · Key'
     cols = ''.join(f'<th>{k0 + n}</th>' for n in range(1, len(its) + 1))
     body = ''.join(f'<tr><td class="nm"></td>{"<td></td>" * (len(its) + 2)}</tr>' for _ in range(18))
-    rec = (f'<div class="pg"><h1>{title}: {"Part 2 " if p1 else ""}class record<small>1 point per question. Secure 80% or more, Developing 50% or more, '
-           f'else Beginning. First names or class numbers only.</small></h1><table class="rec"><tr><th class="nm">Student (first name or number)</th>{cols}'
-           f'<th>Score<br>/ {len(its)}</th><th>Band</th></tr>{body}</table></div>')
+    rec = (f'<div class="pg"><h1>{title}: {"Part 2 " if p1 else ""}class record<small>1 point per question. At Target 80% or more, Approaching 60 to 79%, '
+           f'Emerging 59% or less. First names or class numbers only.</small></h1><table class="rec"><tr><th class="nm">Student (first name or number)</th>{cols}'
+           f'<th>Score<br>/ {len(its)}</th><th>Level</th></tr>{body}</table></div>')
     if form == 'pre' and not p1 and (part1 or {}).get('none_why'):
         lead = lead.replace('</p>', f' <b>No Part 1 on this pre-assessment:</b> {H.escape(part1["none_why"])}. Give it as one part.</p>', 1)
     if p1:
@@ -1975,10 +2042,12 @@ def build_test(uid, tr, form, its, by, tw, untested, fc, report, part1=None, _re
     sh = build_html(uid, tr, form, its, part1=part1); kh = build_html(uid, tr, form, its, key=True, part1=part1)
     pdf = os.path.join(d, f'{f}.pdf'); kpdf = os.path.join(d, f'{f}-key-answers.pdf')
     extra = math.ceil(len(p1) * DESIGN_PAGES[g] / CAP[g]) + 1 if p1 else 0     # Part 1's pages on top of the unit's
+    extra += math.ceil(max(0, len(its) - CAP[g]) / 3)      # the borrowed lessons' questions (up to 6)
     cap, design = PAGE_CAP[g] + extra, DESIGN_PAGES[g] + extra
     rep, krep, doc, kdoc = RT.print_pair(sh, kh, cap, pdf, kpdf, fc, design)
     npdf = os.path.join(d, f'{f}-key-notes.pdf')
-    ndoc = RT.render_notes(notes_html(uid, tr, form, its, by, tw, untested, part1), npdf, fc)
+    import key_actions as KA                       # the "Recommended action" table (Tim, 25 Dec)
+    ndoc = RT.render_notes(KA.add(notes_html(uid, tr, form, its, by, tw, untested, part1), form), npdf, fc)
     RT.merge_pdfs([kpdf, npdf], os.path.join(d, f'{f}-key.pdf'))
     os.replace(os.path.join(d, f'{f}-key-answers.html'), os.path.join(d, f'{f}-key.html'))
     RT.append_notes_to_html(os.path.join(d, f'{f}-key.html'), ndoc)
@@ -2115,7 +2184,7 @@ def forms_json(uid, plans, part1=None):
                      'copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.',
                unit=uid, name=u['name'], grade=u['grade'], strand=u['strand'], slug=slug(uid),
                ways=['Student online', 'Teacher entered paper copy', 'Teacher read aloud'],
-               bands=dict(secure=0.8, developing=0.5),
+               bands=dict(target=0.8, approaching=0.6),
                normalize=['strip', 'lowercase', 'collapse_spaces', 'remove_commas_in_numbers', 'unicode_fractions',
                           'units_long_or_short', 'money_QR_either_side'], versions={})
     for tr, P in plans.items():
@@ -2130,7 +2199,7 @@ def forms_json(uid, plans, part1=None):
                                     items=[item_json(it) for it in P['forms'][form]])
             if form == 'pre' and part1 and part1.get('items'):
                 k0 = len(part1['items'])
-                v['forms'][form].update(part1_items=k0, paper_numbers=f'Part 1: 1 to {k0}; Part 2 (these items): {k0 + 1} to {k0 + len(P["forms"][form])}')
+                v['forms'][form].update(part1_items=k0, minutes=round((k0 + len(P['forms'][form])) * MIN_PER_ITEM[u['grade']]), paper_numbers=f'Part 1: 1 to {k0}; Part 2 (these items): {k0 + 1} to {k0 + len(P["forms"][form])}')
         out['versions'][tr] = v
     if part1 is not None:
         gt = part1.get('gate') or {}
@@ -2153,12 +2222,14 @@ def plan_unit(uid):
     um = T.unit_map()
     if uid not in um: return None, 'no lessons of its own on the calendar (its weeks review other units, or its lessons are enrichment)'
     by, tw, _sk = T.lessons_by_track(uid)
+    bor = T.borrowed_by_track(uid)
     plans = {}
     for tr in VERSIONS:
         if not by[tr]: continue
-        forms, untested = build_items(uid, tr, by, tw)
+        forms, untested = build_items(uid, tr, by, tw, bor.get(tr) or ())
         if not forms['pre']: continue
-        plans[tr] = dict(by=by, tw=tw[tr], twall=tw, lessons=by[tr], forms=forms, untested=untested)
+        taught = sorted(by[tr] + bor[tr], key=lambda l: l.week)
+        plans[tr] = dict(by=by, tw=tw[tr], twall=tw, lessons=taught, forms=forms, untested=untested, borrowed=bor[tr])
     if not plans: return None, 'no lesson of the unit on any pacing by its assessment week'
     return plans, None
 
@@ -2188,7 +2259,8 @@ def run_unit(uid, check_only, fc, report):
             print(f'SKIP  {uid} {VSHORT[tr]:<9} no lesson of the unit on this pacing by W{tw[tr]:02d}: no version', flush=True)
             continue
         P = plans[tr]
-        F = gate(uid, tr, P['forms'], by, tw, P['untested'])
+        byt = dict(by, **{tr: P['lessons']})              # with the lessons borrowed from other grades
+        F = gate(uid, tr, P['forms'], byt, tw, P['untested'], P['borrowed'])
         nf = sum(f['level'] == 'FAIL' for f in F)
         nfail += nf
         P['gate'] = dict(fail=nf, warn=len(F) - nf, findings=F)
@@ -2200,7 +2272,7 @@ def run_unit(uid, check_only, fc, report):
         if not check_only and not nf:
             P['pages'] = {}
             for form, _n, _x in FORMS:
-                P['pages'][form] = build_test(uid, tr, form, P['forms'][form], by, tw, P['untested'], fc, report,
+                P['pages'][form] = build_test(uid, tr, form, P['forms'][form], byt, tw, P['untested'], fc, report,
                                               part1=P1 if form == 'pre' and not n1 else None)
     if not check_only:
         nimg = add_images(uid, {tr: P for tr, P in plans.items() if not (P.get('gate') or {}).get('fail')}, fc,
@@ -2270,7 +2342,7 @@ def write_page():
             f'<h1>Unit assessments: three pacings, pre and post</h1><p class="sub">Lesson-focused tests for every unit, PK4 to Grade 5. Each version '
             f'covers only the lessons that pacing teaches in the unit (Standard pacing 4 new lessons a week, Priority 3, Essential 2). Every '
             f'question is a problem from one of those lessons, drawn with the lesson\'s own picture, with new numbers; the CCSS code is printed '
-            f'on every question. About 8 minutes each. Pre-assessments from Kindergarten up start with Part 1 (the same on the 3 pacings; PK has no grade below, and a unit whose key skills have no lower-grade question says so on its key): the unit\'s 2 to 4 key '
+            f'on every question. About 8 minutes each (a pre-assessment with Part 1: up to about 26 minutes, its key says how long). Pre-assessments from Kindergarten up start with Part 1 (the same on the 3 pacings; PK has no grade below, and a unit whose key skills have no lower-grade question says so on its key): the unit\'s 2 to 4 key '
             f'skills at the 3 grades below, one question per skill per grade, with a stop rule that gives the student\'s level on each skill. '
             f'Keys: answers, accepted forms, source lesson, read-aloud script, class record. '
             f'{tot["units"]} units, {tot["tests"]} assessments, {tot["items"]} questions ({tot["numbers"]} with new numbers), plus {{P1}} Part 1 questions. '
@@ -2280,6 +2352,7 @@ def write_page():
             f'<p class="muted">Alignment report: <a href="ALIGNMENT.md">ALIGNMENT.md</a>.</p></main></body></html>')
     page = page.replace('{P1}', str(tot.get('p1', 0)))
     open(os.path.join(OUT, 'unit-tests.html'), 'w', encoding='utf-8').write(page)
+    import add_sitefb; add_sitefb.add(os.path.join(OUT, 'unit-tests.html'))     # Help and Feedback buttons: a rebuilt page keeps them
     p = os.path.join(OUT, 'index.json')
     data = json.load(open(p, encoding='utf-8')) if os.path.isfile(p) else {}
     data['unit_tests'] = dict(

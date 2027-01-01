@@ -21,11 +21,15 @@
   "da2a7854b7": "2 − 8: not enough. / I *exchange* 1 ten / for 10 ones. | 12 − 8 = [4]. / 5 − 1 = [4]. / 62 − 18 = [44].",
   "cafb68d3d9": "2 − 6: not enough. / I *exchange* 1 ten / for 10 ones. | 7 tens and [12] ones. / [12] − 6 = [6]. / 482 − 136 = [346].",
   "e891800a52": "5 − 9: not enough. / I *exchange* 1 ten. / 0 tens are left. | 15 − 9 = [6]. / 0 − 0 = [0]. / 415 − 109 = [306].",
-  "8c960fa33a": "Top take away bottom, / *not* 8 − 3. | 13 − 8 = [5]. / It is [235]. / Yousef is [not right].",
+  "8c960fa33a": "Top take away bottom, / *not* 8 − 3. | 13 − 8 = [5]. / It is [235]. / Yousef is [not right]. / 453 − 218 = [235].",
   "e8548c24d9": "The *difference* is / the gap between the bars. / 2 − 9: I exchange. | 12 − 9 = [3]. / 262 − 129 = [133]. / The difference is [133] cm.",
   "a7555c501a": "*Less* means subtract. / *Both* means add. | 426 − 118 = [308]. / 426 + 308 = [734]. / The total is [734] dirhams.",
   "c00ec472fa": "5 − 9: [not enough], / so I [exchange]. | It needs an exchange: [Yes]. / 15 − 9 = [6]. / 325 − 119 = [206].",
   "531c27c0dc": "*Less* means subtract. / *Both* means add. | 426 − 118 = [308]. / 426 + [308] = [734]. / The total is [734] riyals.",
-  "0e46043977": "5 + 8 = 13 ones, / so there was / an *exchange*. | 13 − 8 = 5: digit [3]. / 5 − [4] = 1. / 763 − 348 = [415]."
+  "0e46043977": "5 + 8 = 13 ones, / so there was / an *exchange*. | 13 − 8 = 5: digit [3]. / 5 − [4] = 1. / 763 − 348 = [415].",
+  "a85de4513f": "2 − 7: not enough. / I *exchange* 1 ten / for 10 ones. | 12 − 7 = [5]. / [5] − 4 = [1]. / 362 − 147 = [215].",
+  "7e5d850b0e": "Look at the ones in 452. | The digits are 3, 4, / 5, 6, 7, 8 and [9].",
+  "28e4d0ee05": "The answer ends in 8. / Look at the ones. | [345] − [217] = 128",
+  "cb93b68138": "2 − 8: not enough. / I *exchange* 1 ten / for 10 ones. | 12 − 8 = [4]. 5 − 1 = [4]. / 4 − 2 = [2]. / 462 − 218 = [244]."
  }
 }

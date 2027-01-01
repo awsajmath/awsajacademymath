@@ -1,9 +1,9 @@
 {
  "slug": "g1-block-diagrams",
  "scripts": {
-  "94d17b0977": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "94d17b0977": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15]. / 8 + 7 = [15].",
   "9283697b18": "A gate is *5*. / Count in 5s, / then count on. | 5, 10, [11]. / There are [11] tally marks.",
-  "79f28cafbe": "5 is 2 and 3. / Take 2 to get / *back to 10*. | 12 − 2 = 10. / 10 − 3 = [7].",
+  "79f28cafbe": "5 is 2 and 3. / Take 2 to get / *back to 10*. | 12 − 2 = 10. / 10 − 3 = [7]. / 12 − 5 = [7].",
   "f8ae614752": "*Double* means / the same number again. | 4 + 4 = [8]. / Double 4 is [8].",
   "ce554e668c": "Each block is *1*. | There are [6] blocks.",
   "7b93929eb5": "The *tallest* tower / has the most blocks. | [B] is the tallest.",
@@ -25,6 +25,11 @@
   "97daec0e32": "Count the *tally* first. / Then shade up to it. | Scissors [4], / eraser [9], / pen [6] blocks.",
   "592978ad3f": "*More than* 5 / means 6 or more. | [Cat] is 6. [Dog] is 8. / I circle [cat] and [dog].",
   "f7f06a8789": "The *gap* between the tops / is the difference. | 9 − 5 = [4]. / Dawood is [not right].",
-  "39c34dd278": "The *gap* between the tops / is the difference. | 10 − 3 = [7]. / [7] more like yellow."
+  "39c34dd278": "The *gap* between the tops / is the difference. | 10 − 3 = [7]. / [7] more like yellow.",
+  "dedcf01a6c": "No blocks shaded / means *0*. | [Lemon] has 0 blocks. / 0 children chose lemon.",
+  "889f22e44e": "Shade the cat blocks first. | cat [3] · dog [5]",
+  "a467be33ff": "Shade 10 blocks in all. / Give red the most. | red [5] · blue [3] · green [2]",
+  "746950dd6c": "Rice is [9] blocks. / Soup is [4] blocks. | The *gap* is how many more. / 9 − 4 = [5].",
+  "8fbdf337e2": "*1 block* is 1 child. | Apple: shade [6]. / Banana: shade [8]."
  }
 }

@@ -15,6 +15,7 @@
   "answer": "6 + 2 = 8."
  },
  "warm-0": {
+  "asks": {"n": 4, "2": "What numbers come after 6?"},
   "goal": "We find: how many balls?",
   "steps": [
    "Touch each ball once.",
@@ -31,6 +32,7 @@
   "answer": "There are 8 balls."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Where does the short hand point?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 12. That means o’clock.",
@@ -46,6 +48,7 @@
   "answer": "The time is 4 o’clock."
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "Which number has the hour hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The minute hand points to 6. It has gone half way around: half past.",
@@ -61,6 +64,7 @@
   "answer": "The hour hand is between 1 and 2. It is half past 1."
  },
  "ido-1": {
+  "asks": {"n": 3, "1": "Which number has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",
@@ -76,6 +80,7 @@
   "answer": "The time is half past 7."
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "Which number has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",
@@ -91,6 +96,7 @@
   "answer": "The time is half past 9."
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "Does the short hand move too? How far?"},
   "goal": "We find: where the hands go for half past 2.",
   "steps": [
    "Half past: the long hand goes half way around from 12.",
@@ -106,6 +112,7 @@
   "answer": "The long hand points to 6. The short hand is halfway between 2 and 3."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Which number has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",
@@ -121,6 +128,7 @@
   "answer": "The time is half past 4."
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Which number has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",
@@ -136,6 +144,7 @@
   "answer": "The time is half past 10."
  },
  "youdo-2": {
+  "asks": {"n": 5, "2": "Can it be 6 o’clock? Why?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",
@@ -153,6 +162,7 @@
   "answer": "The time is half past 6. Circle half past 6."
  },
  "youdo-3": {
+  "asks": {"n": 3, "2": "Where do both hands point?"},
   "goal": "We find: where the hands go for half past 5.",
   "steps": [
    "Half past: the long hand goes half way around from 12.",
@@ -168,6 +178,7 @@
   "answer": "The long hand points to 6. The short hand is halfway between 5 and 6."
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "Which number has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",
@@ -185,6 +196,7 @@
   "keep": [{"k": "own", "marks": [["ring", 84, 150, 32, 32], ["path", "M100,-4 A104,104 0 0 1 100,204", "b"]], "crop": [-8, -10, 224, 220]}, {"k": "own", "marks": [["ring", 27, 117, 32, 32], ["ring", 18, 84, 32, 32]], "crop": [0, 0, 200, 200]}, [{"k": "own", "crop": [0, 0, 200, 200], "h": 210}, {"k": "gk", "p": [["t", "half past 8", "b", 34]]}]]
  },
  "youdo-5": {
+  "asks": {"n": 6, "3": "Which number is half way around from 12?"},
   "goal": "We decide: where the minute hand points at half past.",
   "steps": [
    "Half past: the minute hand goes half way around from 12.",
@@ -202,6 +214,7 @@
   "answer": "At half past, the minute hand points to 6."
  },
  "exit-1": {
+  "asks": {"n": 3, "2": "Where do both hands point?"},
   "goal": "We find: where the hands go for half past 11.",
   "steps": [
    "Half past: the long hand goes half way around from 12.",
@@ -235,6 +248,7 @@
   "keep": [-1, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "9"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "4"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [839, -59, 30, "r"], [939, -59, 30, "r"], [1039, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "9"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "4"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [839, -59, 30, "r"], [939, -59, 30, "r"], [1039, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[1065, -18], [1082, -25], [1089, -41], [1089, -77], [1082, -93], [1065, -100], [572, -100], [556, -93], [549, -77], [549, -41], [556, -25], [572, -18]], "c": "y"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "9"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "4"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [839, -59, 30, "r"], [939, -59, 30, "r"], [1039, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[1065, -18], [1082, -25], [1089, -41], [1089, -77], [1082, -93], [1065, -100], [572, -100], [556, -93], [549, -77], [549, -41], [556, -25], [572, -18]], "c": "y"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "9"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "4"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [839, -59, 30, "r"], [939, -59, 30, "r"], [1039, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[1065, -18], [1082, -25], [1089, -41], [1089, -77], [1082, -93], [1065, -100], [572, -100], [556, -93], [549, -77], [549, -41], [556, -25], [572, -18]], "c": "y"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[106, -8], [122, -15], [129, -31], [129, -86], [122, -103], [106, -110], [23, -110], [6, -103], [-1, -86], [-1, -31], [6, -15], [23, -8]], "c": "y"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "9"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "4"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [839, -59, 30, "r"], [939, -59, 30, "r"], [1039, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"]]}]
  },
  "warm-1": {
+  "asks": {"n": 4, "3": "What do we call 2 quarter turns?"},
   "goal": "We decide: is it a quarter turn or a half turn.",
   "steps": [
    "Start at the gray arrow.",
@@ -251,6 +265,7 @@
   "answer": "Half turn."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which hand is longer: red or blue?"},
   "goal": "We find: the minute hand.",
   "steps": [
    "The minute hand is red.",
@@ -274,6 +289,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "What number is 1 more than 5?"},
   "goal": "We find: the arrow is halfway between 5 and which number?",
   "steps": [
    "The arrow is in the middle of 2 numbers.",
@@ -298,6 +314,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Which clocks have the long hand on 6?"},
   "goal": "We find: the clock that shows half past 3.",
   "steps": [
    "At half past, the long hand points to 6.",
@@ -332,6 +349,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Half past 8: where is the short hand?"},
   "goal": "We find: the clock that shows half past 8.",
   "steps": [
    "At half past, the long hand points to 6.",
@@ -366,6 +384,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Which 2 numbers is the short hand between?"},
   "goal": "We decide: is it half past 2?",
   "steps": [
    "The long hand points to 6. It is half past.",
@@ -402,41 +421,25 @@
   "fill": ["1"]
  },
  "youdo-6": {
-  "goal": "We decide: is Nouf’s clock right for half past 11?",
+  "asks": {"n": 4, "2": "Can we use half past 9? Why?"},
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "The long hand points to 6. That is right.",
-   "The short hand points to 11.",
-   "At half past 11, it must be halfway between 11 and 12.",
-   "So circle False. The short hand is in the wrong place."
+   "Half past 6 is after 6 o’clock.",
+   "Next is half past 7. Then half past 8.",
+   "Half past 9 is after 9 o’clock. It is too late.",
+   "So the times are half past 6, 7 and 8."
   ],
-  "why": "At half past, the short hand is halfway to the next hour.",
+  "why": "Half past comes after the o’clock time.",
   "say": [
-   "Long hand on 6 is right.",
-   "Short hand on 11 is wrong.",
-   "I circle False."
+   "Start at 6 o’clock.",
+   "Say the half past times.",
+   "half past 6"
   ],
-  "answer": "False. The hour hand must be halfway between 11 and 12.",
-  "pic": {
-   "fp": "e97cy0",
-   "make": [
-    ["Set a clock to 11 o’clock.", {"k": "gk", "p": [["row", ["clk", 11, 0, {"lab": "11 o’clock"}]]]}],
-    ["Turn the long hand halfway around. Watch the short hand.", {"k": "gk", "p": [["row", ["clk", 11, 30, {"a": [0, 30]}]]]}],
-    ["Where is the short hand now?", {"k": "gk", "p": [["row", ["clk", 11, 30, {}]]]}],
-    ["It is halfway between 11 and 12. This is half past 11.", {"k": "gk", "p": [["row", ["clk", 11, 30, {"lab": "half past 11"}]]]}],
-    ["Look at Nouf’s clock. Is it the same as your clock?", [{"k": "own", "h": 190}, {"k": "gk", "p": [["row", ["clk", 11, 30, {"r": 70, "lab": "half past 11"}]]]}]]
-   ],
-   "see": [
-    ["Look at Nouf’s clock. Find the long hand and the short hand.", {"k": "own"}],
-    ["Look at the long hand. Where does it point?", {"k": "own", "marks": [["path", "M90,152 L90,109 L110,109 L110,152", "g"]]}],
-    ["It points to 6. That is right for half past.", {"k": "own", "marks": [["path", "M87.0,155.0 h26 v26 h-26 Z", "g"]]}],
-    ["Look at the short hand. Where does it point?", {"k": "own", "marks": [["path", "M86.8,97.2 L68.3,65.2 L85.7,55.2 L104.2,87.2 Z", "g"]]}],
-    ["It points to 11.", {"k": "own", "marks": [["path", "M53.0,28.1 h26 v26 h-26 Z", "g"]]}],
-    ["At half past 11, it must be halfway between 11 and 12.", {"k": "own", "marks": [["path", "M53.0,28.1 h26 v26 h-26 Z", "g"], ["path", "M87.0,19.0 h26 v26 h-26 Z", "g"]]}],
-    ["So is Nouf’s clock right? Circle True or False.", [{"k": "own", "h": 230}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
-   ]
-  }
+  "answer": "Half past 6 · half past 7 · half past 8. Half past 9 is too late. It is after 9 o’clock.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["half past 6"]}]], "write": [{"k": "eq", "rows": ["half past 6"]}, {"k": "eq", "rows": ["half past 6"]}, {"k": "eq", "rows": ["half past 6"]}, {"k": "eq", "rows": ["half past 6", "half past 7", "half past 8"]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Which is later: 7 or half past 7?"},
   "goal": "We find: who wakes up first?",
   "steps": [
    "Saad wakes up at 7 o’clock.",
@@ -469,6 +472,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Is the short hand at 11 yet?"},
   "goal": "We decide: is it half past 11?",
   "steps": [
    "The long hand points to 6. It is half past.",
@@ -487,5 +491,22 @@
   "fill": [
    "10"
   ]
+ },
+ "youdo-9": {
+  "asks": {"n": 4, "2": "Where does the hour hand go?"},
+  "goal": "We find: 2 different half past times to draw.",
+  "steps": [
+   "Pick half past 3.",
+   "Draw the minute hand to 6.",
+   "Draw the hour hand halfway between 3 and 4.",
+   "So it is half past 3. There are other ways too."
+  ],
+  "why": "At half past, the hour hand is halfway to the next number.",
+  "say": [
+   "Put the minute hand on 6.",
+   "It is half past 3."
+  ],
+  "answer": "It is half past 3 · It is half past 9. Minute hand on 6. Hour hand halfway to the next number.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own", "marks": [["line", 172.0, 134, 172.00000000000006, 235.4, "r"]]}, {"k": "own", "marks": [["line", 172.0, 134, 234.78517870878943, 150.82323793166384, "b"], ["line", 172.0, 134, 172.00000000000006, 235.4, "r"]]}, [{"k": "own", "marks": [["line", 172.0, 134, 234.78517870878943, 150.82323793166384, "b"], ["line", 172.0, 134, 172.00000000000006, 235.4, "r"], ["line", 468.0, 134, 405.21482129121057, 117.17676206833619, "b"], ["line", 468.0, 134, 468.00000000000006, 235.4, "r"]]}, {"k": "eq", "rows": ["It is half past 3.", "It is half past 9."]}]]}
  }
 }

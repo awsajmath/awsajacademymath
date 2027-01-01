@@ -1,8 +1,8 @@
 {
  "slug": "g3-divide-a-number-by-1-and-itself",
  "lines": {
+  "240d92bc62": "Prerequisite first: count in 5s to 30 on fingers. Then say 6 × 5.",
   "5d05767cc7": "Give the first step: 3 + 5 = 8 is written. Student adds the tens.",
-  "9e91b2933f": "Smaller: 1 eighth or 2 eighths first. Ask, which has more parts?",
   "5dcf391fb5": "Prerequisite first: show 4:00, then move the minute hand to 6. Say half past.",
   "9270a06c68": "Fewer: count the 2 coins only first: 25 + 10. Then add the note.",
   "dc118e9a88": "Pattern first: 2 × 1, 5 × 1, then 8 × 1. Ask, what do you notice?",
@@ -27,6 +27,10 @@
   "175fabfd44": "Smaller: 4 cards, 1 for each child, first. Then 16.",
   "34539fb1fa": "Choice of 2: 14 ÷ 1 or 1 ÷ 14? Ask, which number is the whole?",
   "257430e1a8": "Smaller: 3 cookies, 1 on each plate, first. Then 5.",
-  "f58ca80f01": "Smaller: 4 cards, 1 for each child, first. Then 16."
+  "f58ca80f01": "Smaller: 4 cards, 1 for each child, first. Then 16.",
+  "f5b3e2eaf4": "Smaller: 3 ÷ 1 first. Then 8 ÷ 1.",
+  "0b68fbbf51": "Do 2 ÷ 1 only first: 2 cookies on 1 plate. How many on the plate?",
+  "272379ec72": "Give the first number. The student finds the rest, then tries a different first number.",
+  "d582243dcd": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

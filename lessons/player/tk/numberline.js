@@ -293,7 +293,7 @@
   /* ---------------- Show me (M18, Tim 11 Dec; all kinds 22 Dec): the line works through the problem on screen. think() finds
      what the line has to do (its kind, the jumps) from the problem's own words and numbers, and gives a plan only when it
      lands on the problem's answer; no plan is better than a wrong one. Kinds:
-       add, sub (through the next ten, or hundreds, tens, then ones)   up (a difference: count up)   gap (a missing part)
+       add, sub (through the next ten, or ones, tens, then hundreds)   up (a difference: count up)   gap (a missing part)
        total (3 or more parts)   times, divide, share (equal jumps)    count (a number pattern)      more (N more or less than)
        read (the number at the arrow, missing numbers)   place (where a number goes)   half (halfway between 2 numbers)
        order (compare or order numbers)   space (what 1 space is worth)   parts (a mixed number and its parts)
@@ -309,12 +309,17 @@
   function splitOf(a, b, d, grade, D) {
     if (D) { const up = d > 0 ? Math.ceil(a + 1e-9) : Math.floor(a - 1e-9), f = Math.abs(up - a); if (b >= 1 && !near(b, Math.floor(b + 1e-9))) return [Math.floor(b + 1e-9), rnd(b - Math.floor(b + 1e-9))]; return b < 1 && f < b - 1e-9 && !near(f, 0) && f > 1e-9 && !isI(a) ? [rnd(f), rnd(b - f)] : [b]; }
     if (!isI(a) || !isI(b)) { const k = Math.pow(10, Math.max(dpl(rnd(a)), dpl(rnd(b)))); const A = Math.round(a * k), B = Math.round(b * k);
-      if (B > k && B % k) return [Math.floor(b), rnd(b - Math.floor(b))];
+      if (B > k && B % k) { const w = Math.floor(b), p = rnd(b - w); return TK.util.bigFirst() ? [w, p] : [p, w]; }
       const t = d > 0 ? Math.ceil(A / k) * k : Math.floor(A / k) * k, f = Math.abs(t - A); return f > 0 && f < B && B < k ? [rnd(f / k), rnd((B - f) / k)] : [b]; }
     if (b < 10) { const f = d > 0 ? (10 - a % 10) % 10 : a % 10; return f > 0 && f < b ? [f, b - f] : [b]; }
     const p = [], S = String(b); for (let i = 0; i < S.length; i++) if (+S[i]) p.push(+S[i] * Math.pow(10, S.length - 1 - i));
     if (p.length === 1 && b % 10 === 0 && b < 100 && a >= 100) { const f = d > 0 ? (100 - a % 100) % 100 : a % 100; if (f > 0 && f < b && f % 10 === 0) return [f, b - f]; }
-    return p.length <= 3 ? p : [b];
+    return p.length <= 3 ? TK.util.onesFirst(p) : [b];
+  }
+  // the places the jumps go through, in their order: [7, 50] -> ": ones, then tens"; jumps of one place: " part by part"
+  function placesOf(l) {
+    const n = l.map(v => /^\d0*$/.test(String(v)) ? ['ones', 'tens', 'hundreds', 'thousands'][String(v).length - 1] || 'the rest' : 'the rest');
+    return new Set(n).size < n.length ? ' part by part' : ': ' + (n.length === 2 ? n.join(', then ') : n.join(', '));
   }
   // count up: to the next ten, the next hundred, then by hundreds, tens and ones (252 to 500: 8, 40, 200)
   function upBy(a, b) { const out = []; let x = a; const go = t => { if (t > x + 1e-9 && t <= b + 1e-9) { out.push(rnd(t - x)); x = t; } };
@@ -322,6 +327,15 @@
     while (out.length > 4) { const i = out.indexOf(Math.min(...out)), k = i + 1 < out.length ? i : i - 1; out.splice(k, 2, rnd(out[k] + out[k + 1])); } return out; }
   // one jump of 17 says nothing: it is worked out in easy parts instead
   const lazy = J => J.length === 1 && (() => { const d = rnd(Math.abs(J[0].b - J[0].a)); return isI(J[0].a) && isI(d) && d > 10 && !/^\d0*$/.test(String(d)) || isI(J[0].a) && isI(d) && d >= 10 && J[0].a % 10 && true; })();
+  // a set-up's own jumps for one sum (234 + 57: + 50, then + 7) go smallest place first: + 7, then + 50. Counting coins stays
+  // biggest first, and so do the lessons that jump the tens first (TK.util.bigFirst)
+  const COINS = [1, 5, 10, 25, 50, 100, 500, 1000, 2000];
+  function smallFirst(J) {
+    const d = J.map(j => rnd(j.b - j.a)); if (J.length < 2 || !J[0].a || J.some((j, i) => (i && !near(j.a, J[i - 1].b)) || !/^([+−-] ?[\d,.]+)?$/.test(j.t) || j.ans != null || d[i] * d[0] <= 0)) return;
+    if (d[0] > 0 && COINS.includes(J[0].a) && d.every(x => COINS.includes(x))) return;
+    const l = TK.util.onesFirst(d); if (l === d) return; const t = d.map((x, i) => [x, J[i].t]); let x = J[0].a;
+    J.forEach((j, i) => { const k = t.findIndex(z => z[0] === l[i]); j.t = t.splice(k, 1)[0][1]; j.a = x; x = j.b = rnd(x + l[i]); });
+  }
   const chain = (a, l, d) => { let x = a; return l.map(z => { const j = { a: rnd(x), b: rnd(x + d * z) }; x = j.b; return j; }); };
   // the line for these numbers: the set-up's own when they are on it (and a jump is wide enough to see), else an open line
   function lineFor(C, S, pts, J) {
@@ -401,7 +415,7 @@
     // riyals and dirhams: QR 6 and 30 dh + QR 1 and 41 dh, worked in dirhams on an open line
     { const M1 = 'QR\\s*(\\d+)(?:\\s+and\\s+(\\d+)\\s*dh)?', m = new RegExp(M1 + '\\s*([+−])\\s*' + M1, 'i').exec(W);
       if (m && /dh/.test(W) && (m[2] || m[5])) { const a = +m[1] * 100 + +(m[2] || 0), b = +m[4] * 100 + +(m[5] || 0), up = m[3] === '+', v = up ? a + b : a - b;
-        if (hit(v) && v > 0) { const c0 = { k: C.k, from: 0, to: 100, open: true }, sg = up ? 1 : -1, h = Math.floor(b / 100) * 100, l = [h, b - h].filter(Boolean), J = chain(a, l, sg), lo = Math.min(a, v), hi = Math.max(a, v), pad = Math.max(10, Math.round((hi - lo) * .08));
+        if (hit(v) && v > 0) { const c0 = { k: C.k, from: 0, to: 100, open: true }, sg = up ? 1 : -1, h = Math.floor(b / 100) * 100, l = [b - h, h].filter(Boolean), J = chain(a, l, sg), lo = Math.min(a, v), hi = Math.max(a, v), pad = Math.max(10, Math.round((hi - lo) * .08));
           return mk('money', { cfg: Object.assign(c0, { from: lo - pad, to: hi + pad, label: 'dirhams' }), a, b, v, up, jumps: J, hide: [v] }); } } }
     for (const E of cand) { const x = sumPlan(E); if (x) return x; }
     function fits(l) { return !D || l.every(v => Math.abs(v * D - Math.round(v * D)) < 1e-6); }
@@ -593,7 +607,7 @@
     /* a bar on a scale, or circles in a picture graph: count in the scale to the number */
     { const s = /the scale counts in (\d+)s/i.exec(W), b = s && /\bbar for (\w+): (\d+)/i.exec(W), c = /1 circle stands for (\d+) (\w+)/i.exec(W), x = c && (/: (\d+) \w+ = □ circles/i.exec(W) || /circles for (\d+) \w+/i.exec(W)), k = b ? +s[1] : x ? +c[1] : 0, v = b ? +b[2] : x ? +x[1] : 0, n = v / k;
       if (k && isI(n) && n >= 2 && n <= 12 && hit(b ? v : n)) { const J = [...Array(n)].map((_, i) => arc(i * k, (i + 1) * k)), L = J.map(j => j.b); return T({ from: 0, to: Math.max(v + k, S0to(C)), step: k }, [{ s: b ? `The scale counts in {o:${k}s}. Start at {y:0}.` : `1 circle is {o:${k}} ${c[2]}. Start at {y:0}.`, J, n: 0, hi: { 0: Y } }, { s: `Count in ${k}s to ${v}: ${L.join(', ')}.`, J, hi: { 0: Y } }],
-        b ? { s: `Stop at {a:${v}}. The bar is ${n} spaces tall.`, why: `${n} jumps of ${k} make ${v}.`, echo: `Count in ${k}s. Stop at {b:${v}}.`, J, hi: { [v]: AN } } : { s: `Count the jumps: {a:${n}}. We need {a:${n}} circles.`, why: `${n} × ${k} = ${v}.`, echo: `${v} ÷ ${k} = {b:${n}}.`, J: J.map((j, i) => Object.assign({}, j, { t: String(i + 1) })), hi: { [v]: Y }, lb: 1 }); } }
+        b ? { s: `Stop at {a:${v}}. The bar is ${n} spaces tall.`, why: `${n} jumps of ${k} make ${v}.`, echo: `Count in ${k}s. Stop at {b:${v}}.`, J, hi: { [v]: AN } } : { s: `Count the jumps: {a:${n}}. We need {a:${n}} circles.`, why: `Every jump is the same size, so we count by ${k}s.`, echo: `${v} ÷ ${k} = {b:${n}}.`, J: J.map((j, i) => Object.assign({}, j, { t: String(i + 1) })), hi: { [v]: Y }, lb: 1 }); } }
     /* 25 minutes after 3:40 ; from 1:20 to 2:45 (minutes past the hour on the line) */
     if ((m = /(\d+) minutes after (\d+):(\d\d)/i.exec(W))) {
       const d = +m[1], h = +m[2], a = +m[3], b = a + d, h2 = h === 12 ? 1 : h + 1, two = x => String(x).padStart(2, '0'), v = b >= 60 ? `${h2}:${two(b - 60)}` : `${h}:${two(b)}`; if (b > 90 || d % 5 || a % 5 || !An.includes(v)) return null; const J = a < 60 && b > 60 ? [arc(a, 60, 0), arc(60, b, 1)] : [arc(a, b, 0)], c = J.length > 1;
@@ -773,6 +787,7 @@
     if (!(v >= a && v <= z)) return null;
     const near = lo ? a : z, d = +Math.abs(v - (m === 'near' ? near : h)).toFixed(6), nm = (S, x) => { S.names = Object.assign({}, S.names, { [key(x)]: F(x) }); if (S.hide) delete S.hide[key(x)]; };
     const quarter = Math.abs(v - near) < (z - a) / 8 ? `very close to ${F(near)}` : Math.abs(v - h) < (z - a) / 8 ? `just ${lo ? 'before' : 'after'} halfway` : `${lo ? 'before' : 'after'} halfway, between ${F(Math.min(h, near))} and ${F(Math.max(h, near))}`;
+    if (m === 'near' && !d) return null;      // the number stands on a mark: nothing is closer
     const steps = [
       { say: `The line goes from ${SP('o', F(a))} to ${SP('o', F(z))}.`, run: S => { S.marks = []; [a, z].forEach(x => { nm(S, x); S.col['v' + key(x)] = C_P[0]; }); } },
       { say: `Halfway is ${SP('g', F(h))}.`, run: S => { nm(S, h); S.col['v' + key(h)] = C_P[1]; S.marker = h; } },
@@ -843,12 +858,12 @@
       const same = fr ? [[wA, F(T.s0)], [wB, fw(by) === '0' ? F(by) : F(by)]].filter(x => x[0].replace(/\s+/g, ' ') !== x[1]).map(x => `${x[0]} = ${x[1]}`) : [];
       if (E.more) add(`${Yy(E.s[1])} ${E.more}${E.inv ? '' : ' than'} ${E.inv ? '' : Yy(E.s[0])}`.trim() + (E.inv ? `: ${E.inv}. Go the other way. Start at ${Yy(E.s[0])}.` : `: start at ${E.s[0]}.`), V(0));
       else add(same.length ? `Use ${unit}: ${same.join(' and ')}. Start at ${Yy(F(T.s0))}.` : T.bigFirst ? `Start at the greater number: ${Yy(F(T.s0))}.` : `Start at ${Yy(F(T.s0))}.`, V(0));
-      const cross10 = !fr && G.length === 2 && isI(by) && by < 10, crossT = !fr && G.length === 2 && isI(by) && by >= 10 && Math.abs(G[0].s) < Math.abs(G[1].s) , wh = G.length === 2 && isI(J0[G[0].i.length - 1].b) && (fr || !isI(T.s0));
+      const cross10 = !fr && G.length === 2 && isI(by) && by < 10, crossT = !fr && G.length === 2 && isI(by) && by >= 10 && Math.abs(G[0].s) < Math.abs(G[1].s) && near(ends(G[0]) % 100, 0), wh = G.length === 2 && isI(J0[G[0].i.length - 1].b) && (fr || !isI(T.s0));
       if (T.adj) { add(`Jump ${G[0].s > 0 ? 'on' : 'back'} ${gs(G[0])}. It is an easy number.`, V(1)); add(`${F(Math.abs(G[0].s))} is ${F(Math.abs(G[1].s))} too many. Jump ${G[1].s > 0 ? 'on' : 'back'} ${gs(G[1])}.`, V(2)); }
       else walk(G.length > 1 && G.length <= 3 ? `${Yy(fr ? F(by) : E.s[near(E.v[1], by) ? 1 : 0])} is ${andL(G.map(gs))}.` : E.more ? `${E.more === 'more' && !E.inv || E.inv && op === '+' ? 'More' : 'Less'} means go ${on}.`.replace(/^(More|Less) means go (on|back)\.$/, (m, a, b) => E.inv ? '' : `${a} means jump ${b}.`) : '');
       const bad = E.bad != null ? `, not ${esc(F(E.bad))}` : '', a1 = `${esc(E.s[0])} ${op} ${esc(E.s[1])}`, r = F(E.res);
       const why = T.adj ? `${E.s[1]} is ${F(Math.abs(G[1].s))} less than ${F(Math.abs(G[0].s))}, so we fix it at the end.` : cross10 || crossT || wh ? `${andL(G.map(g => fw(rnd(Math.abs(g.s) * g.i.length))))} make ${fr ? F(by) : E.s[near(E.v[1], by) ? 1 : 0]}. We stopped at ${F(ends(G[0]))} because it is easy to jump from.` : G.length > 1 ? `${andL(G.map(g => F(rnd(Math.abs(g.s) * g.i.length))))} make ${F(by)}.` : fr ? `All the parts are ${unit}, so we can count them.` : T.kind === 'add' ? 'Adding makes more, so we jump on.' : 'Subtracting makes less, so we jump back.';
-      const ec = T.adj ? 'Jump too far. Then fix it.' : cross10 ? `Jump to ${near(ends(G[0]), 0) ? '0' : 'the ten'}. Then jump ${on === 'on' ? 'on' : 'back'} more.` : crossT ? 'Jump to the hundred. Then jump more.' : wh ? 'Jump to the whole. Then jump more.' : G.length > 1 && (fr || !isI(by)) ? (isI(G[0].s) ? 'Jump the wholes. Then jump the parts.' : `Jump ${on} part by part.`) : G.length > 1 ? `Jump ${on}: ${G.length === 3 ? 'hundreds, tens, ones' : G[0].s % 100 === 0 ? 'hundreds, then the rest' : 'tens, then ones'}.`.replace('hundreds, tens, ones', Math.abs(G[0].s) < 1000 && Math.abs(G[0].s) >= 100 ? 'hundreds, tens, ones' : 'biggest part first') : `${T.kind === 'add' ? 'Add' : 'Subtract'}: jump ${on}.`;
+      const ec = T.adj ? 'Jump too far. Then fix it.' : cross10 ? `Jump to ${near(ends(G[0]), 0) ? '0' : 'the ten'}. Then jump ${on === 'on' ? 'on' : 'back'} more.` : crossT ? 'Jump to the hundred. Then jump more.' : wh ? 'Jump to the whole. Then jump more.' : G.length > 1 && (fr || !isI(by)) ? (isI(G[0].s) ? 'Jump the wholes. Then jump the parts.' : G.length === 2 && isI(G[1].s) && Math.abs(G[1].s) >= 1 ? 'Jump the part. Then jump the wholes.' : `Jump ${on} part by part.`) : G.length > 1 ? `Jump ${on}${placesOf(G.map(g => rnd(Math.abs(g.s) * g.i.length)))}.` : `${T.kind === 'add' ? 'Add' : 'Subtract'}: jump ${on}.`;
       fin(`We land on ${Aa(r)}.` + (E.inv ? '' : E.more ? ` ${esc(E.s[1])} ${E.more} than ${esc(E.s[0])} is ${Aa(r)}.` : ` So ${a1} = ${Aa(r)}${bad}.`), why, E.more && !E.inv ? `${E.s[1]} ${E.more}: jump ${on}. ${Bb(r)}.` : E.inv ? `Go the other way. ${Bb(r)}.` : `${ec} ${a1} = ${Bb(r)}.`, V(J0.length, { hi: { [begin]: C_Y, [E.res]: C_A }, w: [E.res] }));
       if (E.more) eq = null;
       hint = `Drag from ${F(T.s0)} to jump ${on}.`;
@@ -964,13 +979,13 @@
       const q = v => `QR ${Math.floor(v / 100)}${v % 100 ? ` and ${v % 100} dh` : ''}`, d = T.up ? 'on' : 'back', o = T.up ? '+' : '−'; G.forEach((g, k) => { const v = Math.abs(g.s) * g.i.length; g.i.forEach(i => { J0[i].t = `${o} ${q(Math.abs(g.s)).replace('QR 0 and ', '')}`; }); void v; void k; });
       const nm = g => SP(PC[g.c], q(Math.abs(g.s)).replace('QR 0 and ', '')); eq = done => TK.EQ.g(q(T.a)) + TK.EQ.op(o) + TK.EQ.g(q(T.b)) + '<span class="eq-op">=</span>' + TK.EQ.a(q(T.v), done);
       add(`${q(T.a)} is ${Yy(F(T.a))} dh. Start there.`, V(0)); G.forEach((g, k) => { const last = g.i[g.i.length - 1]; add(`${k ? 'Then jump' : 'Jump'} ${d} ${nm(g)}${k < G.length - 1 ? ` to ${F(J0[last].b)}` : ''}.`, V(last + 1)); });
-      fin(`We land on ${Aa(F(T.v))} dh. That is ${Aa(q(T.v))}.`, 'QR 1 is 100 dh, so we can work in dirhams.', `Jump ${d} the riyals. Then the dirhams. ${Bb(q(T.v))}.`, V(J0.length, { hi: { [begin]: C_Y, [end]: C_A }, w: [end] })); hint = `Drag from ${F(T.a)} to jump ${d}.`;
+      fin(`We land on ${Aa(F(T.v))} dh. That is ${Aa(q(T.v))}.`, 'QR 1 is 100 dh, so we can work in dirhams.', `Jump ${d} the dirhams. Then the riyals. ${Bb(q(T.v))}.`, V(J0.length, { hi: { [begin]: C_Y, [end]: C_A }, w: [end] })); hint = `Drag from ${F(T.a)} to jump ${d}.`;
     } else if (T.kind === 'part') {
       const q = T.q, JJ = J0.map((j, i) => Object.assign({}, j, i === q ? { t: '?', ans: fw(T.d) } : {})), hi = { [begin]: C_Y, [end]: C_Y }, first = q === 0 && near(begin, 0), X = n => ({ J: JJ, n, at: n ? null : begin, hi, quiet: first && n < JJ.length + 1 });
       add(`The whole is ${Yy(F(rnd(Math.abs(end - begin))))}. Start at ${F(begin)}.`, X(0)); JJ.forEach((j, i) => add(i === q ? first ? 'Jump for the first part. How long is it?' : `Jump to ${F(j.b)}. How long is this part?` : `Jump ${SP(PC[C_P.indexOf(j.c)], fw(sizes[i]))} for ${i ? 'the next' : 'the first'} part.`, X(i + 1)));
       const oth = JJ.map((j, i) => i).filter(i => i !== q).map(i => fw(sizes[i])); fin(`${F(rnd(Math.abs(end - begin)))} − ${oth.join(' − ')} = ${Aa(fw(T.d))}.${T.chg ? ` The change is ${Aa(fw(T.d) + ' dh')}${T.tf && !T.tf.ok ? `, not ${T.tf.c} dh` : ''}.` : ''}${T.tf && T.tf.w ? ` The answer is ${Aa(T.tf.w)}.` : ''}`, `The parts make the whole: ${sizes.map(fw).join(' + ')} = ${F(rnd(Math.abs(end - begin)))}.`, `Whole take away part is the other part. ${Bb(fw(T.d))}.`.replace('Whole take away part is the other part', 'Take the part from the whole'), Object.assign(X(JJ.length), { quiet: 0 })); hint = 'Drag from the end of one jump to make the next.';
     } else if (T.kind === 'told') {
-      const col = x => x === '#Y' ? C_Y : x === '#A' ? C_A : x, tk = s => esc(s).replace(/\{([yogab]):([^}]*)\}/g, (_, c, t) => c === 'y' ? Yy(t) : c === 'a' ? Aa(t) : c === 'b' ? `<b>${t}</b>` : SP(c, t)), VV = o => { const J = (o.J || []).map(j => ({ a: j.a, b: j.b, t: j.t, c: C_P[j.c || 0], ans: j.ans })); return { J, n: o.n == null ? J.length : o.n, at: o.n === 0 && J.length ? J[0].a : null, hi: Object.fromEntries(Object.entries(o.hi || {}).map(([k, c]) => [k, col(c)])), lb: o.lb }; };
+      const col = x => x === '#Y' ? C_Y : x === '#A' ? C_A : /^#\d$/.test(x) ? C_P[+x[1]] : x, tk = s => esc(s).replace(/\{([yogab]):([^}]*)\}/g, (_, c, t) => { if (c === 'b') return `<b>${t}</b>`; t = t.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'); return c === 'y' ? Yy(t) : c === 'a' ? Aa(t) : SP(c, t); }), VV = o => { const J = (o.J || []).map(j => ({ a: j.a, b: j.b, t: j.t, c: C_P[j.c || 0], ans: j.ans })); return { J, n: o.n == null ? J.length : o.n, at: o.n === 0 && J.length ? J[0].a : null, hi: Object.fromEntries(Object.entries(o.hi || {}).map(([k, c]) => [k, col(c)])), lb: o.lb, quiet: o.qt }; };
       T.st.forEach(o => add(tk(o.s), VV(o))); fin(tk(T.end.s), tk(T.end.why), tk(T.end.echo), VV(T.end), T.q ? { w: T.q } : {}); hint = 'Drag to make each jump.';
     } else if (T.kind === 'next') {
       const on = T.w === 'after' ? 'on' : 'back'; J0[0].c = C_P[0]; J0[0].t = (on === 'on' ? '+' : '−') + (T.k || 1);
@@ -1038,6 +1053,7 @@
       const jumps = (Array.isArray(C.jumps) ? C.jumps : []).filter(j => Array.isArray(j))
         .map(j => ({ a: parseNum(j[0]), b: parseNum(j[1]), t: j[2] == null ? '' : String(j[2]), ans: j[3] == null ? null : j[3] }))
         .filter(j => Number.isFinite(j.a) && Number.isFinite(j.b));
+      smallFirst(jumps);
       const marks = (Array.isArray(C.marks) ? C.marks : C.marks == null ? [] : [C.marks])
         .map(m => m && typeof m === 'object' ? { v: parseNum(m.at), q: m.show === '?', t: m.label == null ? null : String(m.label), ans: m.answer == null ? null : m.answer } : { v: parseNum(m), q: false, t: null, ans: null })
         .filter(m => Number.isFinite(m.v));

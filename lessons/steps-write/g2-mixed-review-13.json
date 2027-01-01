@@ -1,0 +1,464 @@
+{
+ "wedo-0": {
+  "asks": {"n": 3, "0": "What is 1 space worth?"},
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "The line goes from 0 to 1,000. It has 10 equal spaces.",
+   "1,000 in 10 spaces: each space is 100.",
+   "Count back from 1,000: 900. The arrow is at 900."
+  ],
+  "why": "Every space on the line is worth the same.",
+  "say": [
+   "Each space is 100.",
+   "Count back in 100s.",
+   "The arrow is at 900."
+  ],
+  "answer": "The arrow is at 900.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 1000,
+    "step": 100,
+    "lab": "ends"
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 1000,
+    "step": 100,
+    "lab": "ends",
+    "jumps": [
+     [
+      0,
+      100,
+      "+100"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 1000,
+    "step": 100,
+    "lab": "ends",
+    "pts": [
+     [
+      900,
+      "900",
+      "b"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 31 + 14 + 22.",
+  "steps": [
+   "Add the ones: 1 + 4 + 2 = 7.",
+   "Add the tens: 30 + 10 + 20 = 60.",
+   "60 + 7 = 67. The total is 67."
+  ],
+  "why": "We can add numbers in any order. Tens go with tens. Ones go with ones.",
+  "say": [
+   "Add all the ones.",
+   "Add all the tens.",
+   "The total is 67."
+  ],
+  "answer": "The total is 67.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "60 + 7 = ?"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "60 + 7 = [67]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many more thirds make 1 whole.",
+  "steps": [
+   "The whole is cut into 3 equal parts: thirds.",
+   "Count the shaded parts: 2 thirds.",
+   "2 and 1 make 3. We need 1 more third."
+  ],
+  "why": "3 thirds make 1 whole.",
+  "say": [
+   "3 thirds make 1 whole.",
+   "2 are shaded.",
+   "1 more third."
+  ],
+  "answer": "1 more third.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "1 whole",
+       "parts": [
+        [
+         1,
+         "",
+         "o"
+        ],
+        [
+         1,
+         "",
+         "o"
+        ],
+        [
+         1,
+         "",
+         "g"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 + [1] = 3"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how long the 2 ribbons are in all.",
+  "steps": [
+   "The 2 groups go together, so add: 57 + 34.",
+   "7 + 4 = 11 ones. Write 1. Exchange 10 ones for 1 ten.",
+   "5 + 3 + 1 = 9 tens. They are 91 cm in all."
+  ],
+  "why": "10 in a column make 1 in the next column.",
+  "say": [
+   "Put together, so add.",
+   "10 ones or tens? Exchange.",
+   "The total is 91 cm."
+  ],
+  "answer": "The total is 91 cm.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        57,
+        "57",
+        "o"
+       ],
+       [
+        34,
+        "34",
+        "b"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "57",
+     "34"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "_1",
+    "carry": {
+     "1": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "57",
+     "34"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "91",
+    "carry": {
+     "1": "1"
+    }
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many more fourths make 1 whole.",
+  "steps": [
+   "The whole is cut into 4 equal parts: fourths.",
+   "Count the shaded parts: 1 fourth.",
+   "1 and 3 make 4. We need 3 more fourths."
+  ],
+  "why": "4 fourths make 1 whole.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "1 is shaded.",
+   "3 more fourths."
+  ],
+  "answer": "3 more fourths.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "pie",
+     "pies": [
+      {
+       "parts": [
+        [
+         1,
+         "",
+         "o"
+        ],
+        [
+         1,
+         "",
+         "g"
+        ],
+        [
+         1,
+         "",
+         "g"
+        ],
+        [
+         1,
+         "",
+         "g"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 + [3] = 4"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how tall the plant is now.",
+  "steps": [
+   "The 2 groups go together, so add: 35 + 19.",
+   "5 + 9 = 14 ones. Write 4. Exchange 10 ones for 1 ten.",
+   "3 + 1 + 1 = 5 tens. It is 54 cm tall."
+  ],
+  "why": "10 in a column make 1 in the next column.",
+  "say": [
+   "Put together, so add.",
+   "10 ones or tens? Exchange.",
+   "The total is 54 cm."
+  ],
+  "answer": "The total is 54 cm.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        35,
+        "35",
+        "o"
+       ],
+       [
+        19,
+        "19",
+        "b"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "35",
+     "19"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "_4",
+    "carry": {
+     "1": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "35",
+     "19"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "54",
+    "carry": {
+     "1": "1"
+    }
+   }
+  ]
+ },
+ "youdo-2": {
+  "asks": {"n": 3, "0": "What is 1 space worth?"},
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "The line goes from 750 to 760. It has 10 equal spaces.",
+   "10 in 10 spaces: each space is 1.",
+   "Count on from 750: 751, 752, 753. The arrow is at 753."
+  ],
+  "why": "Every space on the line is worth the same.",
+  "say": [
+   "Each space is 1.",
+   "Count on in 1s.",
+   "The arrow is at 753."
+  ],
+  "answer": "The arrow is at 753.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 750,
+    "hi": 760,
+    "step": 1,
+    "lab": "ends"
+   },
+   {
+    "k": "line",
+    "lo": 750,
+    "hi": 760,
+    "step": 1,
+    "lab": "ends",
+    "jumps": [
+     [
+      750,
+      751,
+      "+1"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 750,
+    "hi": 760,
+    "step": 1,
+    "lab": "ends",
+    "pts": [
+     [
+      753,
+      "753",
+      "b"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many dates there are in all.",
+  "steps": [
+   "Add the ones: 5 + 5 + 3 + 1 = 14.",
+   "Add the tens: 10 + 20 + 10 + 20 = 60.",
+   "60 + 14 = 74. The total is 74 dates."
+  ],
+  "why": "We can add numbers in any order. Tens go with tens. Ones go with ones.",
+  "say": [
+   "Add all the ones.",
+   "Add all the tens.",
+   "The total is 74 dates."
+  ],
+  "answer": "The total is 74 dates.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "60 + 14 = ?"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230,
+     "marks": [
+      [
+       "svg",
+       "<rect x=\"274.7\" y=\"24.3\" width=\"18.7\" height=\"20.6\" fill=\"#fff1c9\"/>"
+      ],
+      [
+       "t",
+       284,
+       34.1,
+       "74",
+       "b",
+       27
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "60 + 14 = [74]"
+     ]
+    }
+   ]
+  ]
+ }
+}

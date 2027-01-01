@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Start with the ones digit, then go right.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which digit goes in the tenths?",
    "look_for": {
-    "right": "7, 0, 8",
-    "mistake": "Writing 7.8 with no 0."
+    "right": "Reem: 7, 0, 8",
+    "mistake": "Talal: puts the 8 in the tenths."
    }
   },
   {
@@ -115,16 +115,16 @@
    "ask": "What is the number?",
    "look_for": {
     "right": "1 ten, 4 ones, 0 tenths, 6 hundredths, 2 thousandths",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Leaves out the 0 tenths."
    }
   },
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which place is the digit in?",
    "look_for": {
     "right": "0.2",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes the digit, not its value."
    }
   },
   {
@@ -138,15 +138,24 @@
   },
   {
    "n": 16,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is the 8 worth in 2.381?",
+   "say": "Two places are not in the clues. You choose them.",
+   "ask": "Which places are not in the clues?",
    "look_for": {
-    "right": "1: 1, 4, 0, 6, 2. 14.062. · 2: 0.2; 0.4 + 0.07 · 3: 0.08",
-    "mistake": "Writes 0.8 for the 8 in 2.381: does not count the places after the point."
+    "right": "41.026 · 40.006 · 45.096. Check: 4_.0_6. Any digits work in the 2 empty places.",
+    "mistake": "Writes 6 in the hundredths place."
    }
   },
   {
    "n": 17,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is the 8 worth in 2.381?",
+   "look_for": {
+    "right": "1: 1, 4, 0, 6, 2. 14.062. · 2: 0.2; 0.4 + 0.07 · 3: 0.08 · 4: 41.026 · 40.006 · 45.096. Check: 4_.0_6. Any digits work in the 2 empty places.",
+    "mistake": "Writes 0.8 for the 8 in 2.381: does not count the places after the point."
+   }
+  },
+  {
+   "n": 18,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is the 3 worth in 70.36?",
    "look_for": {
@@ -155,21 +164,12 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Write one digit in each place, in order.",
    "ask": "What is the number?",
    "look_for": {
     "right": "50.38",
     "mistake": "Writes 5.38: puts the 5 in the ones and leaves out the 0 ones."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "5",
-    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -192,11 +192,29 @@
   },
   {
    "n": 22,
+   "say": "Now try this one on your own.",
+   "ask": "How many hundredths is 4.5?",
+   "look_for": {
+    "right": "5",
+    "mistake": "Says more digits always means a greater number."
+   }
+  },
+  {
+   "n": 23,
    "say": "Remember that only 1 digit fits in each column.",
    "ask": "What is the number?",
    "look_for": {
     "right": "1; 3. 20.73.",
     "mistake": "Writes 20.613: puts 13 in one place instead of exchanging 10 hundredths for 1 tenth."
+   }
+  },
+  {
+   "n": 24,
+   "say": "1 tenth is the same as 10 hundredths.",
+   "ask": "How many hundredths make 1 tenth?",
+   "look_for": {
+    "right": "0.45 = 4 tenths and 5 hundredths · 0.45 = 3 tenths and 15 hundredths · 0.45 = 2 tenths and 25 hundredths. Also 1 and 35, or 0 and 45.",
+    "mistake": "Takes 1 tenth away and adds only 1 hundredth."
    }
   }
  ]

@@ -1,0 +1,874 @@
+{
+ "id": "G1_Compare_number_sentences",
+ "module": "g1_compare_number_sentences",
+ "gap": "The Exit asks True or False for 20 − 7 = 8 + 5. No I Do works out a subtraction side, or shows two equal sides with =.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"1. Write &lt;, &gt; or =. 2. Circle True or False.\", wide=True, work=AN(eq(\"11 + 3 {S} 11 + 8\"), \"&lt;\") + eq(\"18 − 6 = 7 + 5\") + '<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>', a=\"11 + 3 < 11 + 8 · True (12 = 12)\", notes=\"Part 1: both sides start with 11, and 3 is less than 8. Part 2: work out each side. 12 and 12 are the same, so it is true.\")",
+   "g": {
+    "intro": "In this problem we compare 2 sides. Then we decide True or False.",
+    "teach": "= means “is the same as”. Work out each side. If both sides are the same number, it is true.",
+    "how": [
+     "11 is the same. 3 is less than 8. Write &lt;.",
+     "Left side: 18 − 6 = 12.",
+     "Right side: 7 + 5 = 12.",
+     "12 and 12 are the same. Circle True."
+    ],
+    "say": "18 − 6 is [12]. / 7 + 5 is [12]. | Both sides are the *same*. / It is [True].",
+    "tier": "Smaller: 6 − 1 = 3 + 2 first. Make 2 towers of 5. Then 18 − 6 = 7 + 5.",
+    "watch": "Circling False because the numbers look different. Response: “Work out each side. What is each side worth?”",
+    "concrete": [
+     "Build a tower of 18 cubes. Take 6 off: 12 left.",
+     "Join 7 cubes and 5 cubes: 12.",
+     "Stand the 2 towers side by side: the same."
+    ],
+    "visual": [
+     "Draw a bar of 18. Cross out 6: 12.",
+     "Draw a bar with parts 7 and 5: 12.",
+     "The bars are the same length."
+    ],
+    "words": "Work out one side. Then work out the other side. Are they the same?",
+    "best": [
+     {
+      "k": "compare",
+      "a": 12,
+      "b": 12
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "18 − 6",
+        "value": 12
+       },
+       {
+        "label": "7 + 5",
+        "value": 12
+       }
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "11 + 3",
+        "value": 14
+       },
+       {
+        "label": "11 + 8",
+        "value": 19
+       }
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "= means the same as. I work out each side.",
+    "ask": "What is 18 − 6? What is 7 + 5?",
+    "right": "11 + 3 < 11 + 8. True: 12 = 12.",
+    "mistake": "Circles False: looks at the numbers, not at the value of each side."
+   },
+   "steps": {
+    "goal": "We decide: <, > or = for part 1, and True or False for part 2.",
+    "steps": [
+     "Part 1. Both sides have 11.",
+     "Look at 3 and 8. 3 is less. Write <.",
+     "Part 2. Left side: 18 − 6 = 12.",
+     "Right side: 7 + 5 = 12.",
+     "So both sides are 12. Circle True."
+    ],
+    "why": "= means both sides are worth the same. 12 is the same as 12.",
+    "say": [
+     "11 is the same. 3 is less than 8.",
+     "18 − 6 is 12. 7 + 5 is 12.",
+     "The same. It is true."
+    ],
+    "answer": "11 + 3 < 11 + 8. True: 18 − 6 = 12 and 7 + 5 = 12.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "11 + 3",
+          [
+           [
+            11,
+            "11",
+            "r"
+           ],
+           [
+            3,
+            "3",
+            "k"
+           ]
+          ]
+         ],
+         [
+          "11 + 8",
+          [
+           [
+            11,
+            "11",
+            "r"
+           ],
+           [
+            8,
+            "8",
+            "k"
+           ]
+          ]
+         ]
+        ]
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "bar",
+         [
+          [
+           "11 + 3",
+           [
+            [
+             11,
+             "11",
+             "r"
+            ],
+            [
+             3,
+             "3",
+             "b"
+            ]
+           ]
+          ],
+          [
+           "11 + 8",
+           [
+            [
+             11,
+             "11",
+             "r"
+            ],
+            [
+             8,
+             "8",
+             "b"
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "11 + 3 {b:<} 11 + 8",
+         36
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "18",
+          [
+           [
+            12,
+            "?",
+            "r"
+           ],
+           [
+            6,
+            "− 6",
+            "k"
+           ]
+          ]
+         ]
+        ]
+       ],
+       [
+        "eq",
+        "18 − 6 = {b:12}",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "7 + 5",
+          [
+           [
+            7,
+            "7",
+            "r"
+           ],
+           [
+            5,
+            "5",
+            "b"
+           ]
+          ]
+         ]
+        ]
+       ],
+       [
+        "eq",
+        "7 + 5 = {b:12}",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "18 − 6",
+          [
+           [
+            12,
+            "12",
+            "r"
+           ]
+          ]
+         ],
+         [
+          "7 + 5",
+          [
+           [
+            7,
+            "7",
+            "r"
+           ],
+           [
+            5,
+            "5",
+            "b"
+           ]
+          ]
+         ]
+        ]
+       ],
+       [
+        "eq",
+        "12 = 12",
+        38
+       ],
+       [
+        "opt",
+        [
+         [
+          "True",
+          "now"
+         ],
+         "False"
+        ],
+        {
+         "per": 4
+        }
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Build a tower of 18 cubes.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "18",
+          "parts": [
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Take 6 off. How many are left?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "18 − 6",
+          "parts": [
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "k"
+           ],
+           [
+            1,
+            "",
+            "k"
+           ],
+           [
+            1,
+            "",
+            "k"
+           ],
+           [
+            1,
+            "",
+            "k"
+           ],
+           [
+            1,
+            "",
+            "k"
+           ],
+           [
+            1,
+            "",
+            "k"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Join 7 cubes and 5 cubes. How many?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "7 + 5",
+          "parts": [
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "b"
+           ],
+           [
+            1,
+            "",
+            "b"
+           ],
+           [
+            1,
+            "",
+            "b"
+           ],
+           [
+            1,
+            "",
+            "b"
+           ],
+           [
+            1,
+            "",
+            "b"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Stand them side by side. Are they the same?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "18 − 6",
+          "parts": [
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ]
+          ]
+         },
+         {
+          "lab": "7 + 5",
+          "parts": [
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "b"
+           ],
+           [
+            1,
+            "",
+            "b"
+           ],
+           [
+            1,
+            "",
+            "b"
+           ],
+           [
+            1,
+            "",
+            "b"
+           ],
+           [
+            1,
+            "",
+            "b"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Part 1. Point to 11 in both bars. This part is the same.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bar",
+          [
+           [
+            "11 + 3",
+            [
+             [
+              11,
+              "11",
+              "b"
+             ],
+             [
+              3,
+              "3",
+              "k"
+             ]
+            ]
+           ],
+           [
+            "11 + 8",
+            [
+             [
+              11,
+              "11",
+              "b"
+             ],
+             [
+              8,
+              "8",
+              "k"
+             ]
+            ]
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Now look at 3 and 8. Which is less?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bar",
+          [
+           [
+            "11 + 3",
+            [
+             [
+              11,
+              "11",
+              "k"
+             ],
+             [
+              3,
+              "3",
+              "b"
+             ]
+            ]
+           ],
+           [
+            "11 + 8",
+            [
+             [
+              11,
+              "11",
+              "k"
+             ],
+             [
+              8,
+              "8",
+              "b"
+             ]
+            ]
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Part 2. Work out each side.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "18 − 6 = ?",
+          38
+         ],
+         [
+          "eq",
+          "7 + 5 = ?",
+          38
+         ]
+        ]
+       }
+      ],
+      [
+       "Are the 2 bars the same length?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bar",
+          [
+           [
+            "18 − 6",
+            [
+             [
+              12,
+              "?",
+              "r"
+             ]
+            ]
+           ],
+           [
+            "7 + 5",
+            [
+             [
+              7,
+              "7",
+              "r"
+             ],
+             [
+              5,
+              "5",
+              "b"
+             ]
+            ]
+           ]
+          ]
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "40 cubes in 2 colors",
+   "show": {
+    "v": [
+     "<"
+    ],
+    "pick": [
+     0
+    ]
+   }
+  }
+ }
+}

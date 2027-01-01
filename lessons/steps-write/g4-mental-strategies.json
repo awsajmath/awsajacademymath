@@ -31,6 +31,7 @@
   "answer": "9 + 7 = 16."
  },
  "warm-2": {
+  "asks": {"n": 4, "3": "How many m are 10 parts of 100 m?"},
   "goal": "We find: 1 km = ? m. Is it 10, 100 or 1,000?",
   "steps": [
    "Kilo means 1,000.",
@@ -102,7 +103,7 @@
   "fill": ["7,000"]
  },
  "youdo-5": {
-  "goal": "We find: 6,254 − 2,138 = .",
+  "goal": "We find: 6,254 − 2,138 = ?",
   "steps": [
    "Write 6,254 over 2,138, ones under ones.",
    "Ones: 4 − 8? Exchange 1 ten for 10 ones. 14 − 8 = 6.",
@@ -120,23 +121,22 @@
   "answer": "6,254 − 2,138 = 4,116."
  },
  "youdo-0": {
-  "goal": "We find: 3,425 + 2,316.",
+  "goal": "We find: 6,040 + 2,030. We break apart.",
   "steps": [
-   "Write 3,425 and 2,316 in columns, ones under ones.",
-   "Ones: 5 + 6 = 11. Write 1. Exchange 10 ones for 1 ten: a small 1 under the tens.",
-   "Tens: 2 + 1 + the exchanged 1 = 4. Write 4.",
-   "Hundreds: 4 + 3 = 7. Write 7.",
-   "Thousands: 3 + 2 = 5. Write 5.",
-   "So 3,425 + 2,316 = 5,741."
+   "6,040 is 6,000 and 40. 2,030 is 2,000 and 30.",
+   "Add the tens: 40 + 30 = 70.",
+   "Add the thousands: 6,000 + 2,000 = 8,000.",
+   "So 70 + 8,000 = 8,070. 6,040 + 2,030 = 8,070."
   ],
-  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "why": "Add the tens and the thousands by themselves. Then put the parts together.",
   "say": [
-   "Line up the ones.",
-   "Start with the ones.",
-   "10 or more: exchange 10 for 1.",
-   "3,425 + 2,316 = 5,741."
+   "Add the tens.",
+   "Add the thousands.",
+   "Put the parts together."
   ],
-  "answer": "3,425 + 2,316 = 5,741."
+  "answer": "6,040 + 2,030 = 8,070.",
+  "keep": [{"k": "tab", "head": ["", "thousands", "tens"], "rows": [["6,040", "6,000", "40"], ["2,030", "2,000", "30"]], "first": true}, {"k": "tab", "head": ["", "thousands", "tens"], "rows": [["6,040", "6,000", "40"], ["2,030", "2,000", "30"], ["sum", "", "70"]], "first": true, "hc": [2]}, {"k": "tab", "head": ["", "thousands", "tens"], "rows": [["6,040", "6,000", "40"], ["2,030", "2,000", "30"], ["sum", "8,000", "70"]], "first": true, "hc": [1]}, [{"k": "tab", "head": ["thousands", "tens"], "rows": [["8,000", "70"]]}, {"k": "eq", "rows": ["6,040 + 2,030 = 8,070"]}]],
+  "pic": {"first": true, "see": []}
  },
  "ido-0": {
   "goal": "We find: 3 totals. We use 8 + 4 = 12.",
@@ -176,34 +176,35 @@
   "goal": "We find: 502 + 305. We break apart.",
   "steps": [
    "502 is 500 and 2. 305 is 300 and 5.",
-   "Add the hundreds: 500 + 300 = 800.",
    "Add the ones: 2 + 5 = 7.",
-   "So 800 + 7 = 807. 502 + 305 = 807."
+   "Add the hundreds: 500 + 300 = 800.",
+   "So 7 + 800 = 807. 502 + 305 = 807."
   ],
-  "why": "Add the hundreds and the ones by themselves. Then put the parts together.",
+  "why": "Add the ones and the hundreds by themselves. Then put the parts together.",
   "say": [
-   "Add the hundreds.",
    "Add the ones.",
+   "Add the hundreds.",
    "Put the parts together."
   ],
   "answer": "502 + 305 = 807.",
   "pic": {
-   "fp": "18tt2zn",
+   "fp": "x7m8o7",
    "make": [
     ["Build 502: 5 hundreds and 2 ones. Build 305 under it: 3 hundreds and 5 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "O": 2}, {"H": 3, "O": 5}]}],
-    ["Put the hundreds together: 5 hundreds and 3 hundreds are 8 hundreds, 800.", {"+": 1, "hl": ["H"]}],
-    ["Put the ones together: 2 ones and 5 ones are 7 ones. Now read all the counters.", {"+": 1, "hl": ["O"]}]
+    ["Put the ones together: 2 ones and 5 ones are 7 ones.", {"+": 1, "hl": ["O"]}],
+    ["Put the hundreds together: 5 hundreds and 3 hundreds are 8 hundreds, 800. Now read all the counters.", {"+": 1, "hl": ["H"]}]
    ],
    "see": [
     ["Break apart 502 into 500 and 2. Break apart 305 into 300 and 5.", {"k": "tab", "head": ["number", "hundreds", "ones"], "rows": [["502", "500", "2"], ["305", "300", "5"]], "first": true}],
-    ["Add the hundreds. 500 + 300 = 800.", {"k": "tab", "head": ["number", "hundreds", "ones"], "rows": [["502", "500", "2"], ["305", "300", "5"], ["total", "800", ""]], "first": true, "hc": [1]}],
-    ["Add the ones. 2 + 5 = 7.", {"k": "tab", "head": ["number", "hundreds", "ones"], "rows": [["502", "500", "2"], ["305", "300", "5"], ["total", "800", "7"]], "first": true, "hc": [2]}],
+    ["Add the ones. 2 + 5 = 7.", {"k": "tab", "head": ["number", "hundreds", "ones"], "rows": [["502", "500", "2"], ["305", "300", "5"], ["total", "", "7"]], "first": true, "hc": [2]}],
+    ["Add the hundreds. 500 + 300 = 800.", {"k": "tab", "head": ["number", "hundreds", "ones"], "rows": [["502", "500", "2"], ["305", "300", "5"], ["total", "800", "7"]], "first": true, "hc": [1]}],
     ["So put the 2 parts together. Write the total.", {"k": "tab", "head": ["hundreds", "ones", "all together"], "rows": [["800", "7", "?"]]}]
    ]
   },
   "fill": ["807"]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "3 tens are 30. What is the other part?"},
   "goal": "We find: the missing part of 8,030.",
   "steps": [
    "8,030 has 8 thousands and 3 tens.",
@@ -260,28 +261,28 @@
   "goal": "We find: 9,070 − 3,060. We break apart.",
   "steps": [
    "9,070 is 9,000 and 70. 3,060 is 3,000 and 60.",
-   "Subtract the thousands: 9,000 − 3,000 = 6,000.",
    "Subtract the tens: 70 − 60 = 10.",
-   "So 6,000 + 10 = 6,010. 9,070 − 3,060 = 6,010."
+   "Subtract the thousands: 9,000 − 3,000 = 6,000.",
+   "So 10 + 6,000 = 6,010. 9,070 − 3,060 = 6,010."
   ],
-  "why": "Subtract the thousands and the tens by themselves. Then put the parts together.",
+  "why": "Subtract the tens and the thousands by themselves. Then put the parts together.",
   "say": [
-   "Subtract the thousands.",
    "Subtract the tens.",
+   "Subtract the thousands.",
    "Put the parts together."
   ],
   "answer": "9,070 − 3,060 = 6,010.",
   "pic": {
-   "fp": "1mzn9o4",
+   "fp": "ay1nhi",
    "make": [
     ["Build 9,070: 9 thousands and 7 tens.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 9, "T": 7}]}],
-    ["Take away 3 thousands. 6 thousands are left.", {"+": 1, "gone": {"Th": 3}, "hl": ["Th"]}],
-    ["Take away 6 tens. How many tens are left? Now read all that is left.", {"+": 1, "gone": {"Th": 3, "T": 6}, "hl": ["T"]}]
+    ["Take away 6 tens. 1 ten is left.", {"+": 1, "gone": {"T": 6}, "hl": ["T"]}],
+    ["Take away 3 thousands. How many thousands are left? Now read all that is left.", {"+": 1, "gone": {"Th": 3, "T": 6}, "hl": ["Th"]}]
    ],
    "see": [
     ["Break apart 9,070 and 3,060 into thousands and tens.", {"k": "tab", "head": ["number", "thousands", "tens"], "rows": [["9,070", "9,000", "70"], ["3,060", "3,000", "60"]], "first": true}],
-    ["Subtract the thousands: 9,000 − 3,000 = 6,000.", {"k": "tab", "head": ["number", "thousands", "tens"], "rows": [["9,070", "9,000", "70"], ["3,060", "3,000", "60"], ["left", "6,000", ""]], "first": true, "hc": [1]}],
-    ["Subtract the tens: 70 − 60 = 10.", {"k": "tab", "head": ["number", "thousands", "tens"], "rows": [["9,070", "9,000", "70"], ["3,060", "3,000", "60"], ["left", "6,000", "10"]], "first": true, "hc": [2]}],
+    ["Subtract the tens: 70 − 60 = 10.", {"k": "tab", "head": ["number", "thousands", "tens"], "rows": [["9,070", "9,000", "70"], ["3,060", "3,000", "60"], ["left", "", "10"]], "first": true, "hc": [2]}],
+    ["Subtract the thousands: 9,000 − 3,000 = 6,000.", {"k": "tab", "head": ["number", "thousands", "tens"], "rows": [["9,070", "9,000", "70"], ["3,060", "3,000", "60"], ["left", "6,000", "10"]], "first": true, "hc": [1]}],
     ["So put the 2 parts together. Write what is left.", {"k": "tab", "head": ["thousands", "tens", "all together"], "rows": [["6,000", "10", "?"]]}]
    ]
   },
@@ -290,7 +291,7 @@
  "wedo-3": {
   "goal": "We decide: mental or column for each calculation.",
   "steps": [
-   "5,020 + 9,060 has many zeros. 5,000 + 9,000 = 14,000 and 20 + 60 = 80.",
+   "5,020 + 9,060 has many zeros. 20 + 60 = 80 and 5,000 + 9,000 = 14,000.",
    "That is easy in your head: 14,080. Mental.",
    "2,456 + 1,378 has exchanges in the ones and the tens.",
    "A column keeps the digits in line: 3,834. Column.",
@@ -307,13 +308,13 @@
    "fp": "1r42ohg",
    "make": [
     ["Build 5,020 and 9,060. You need only thousands and tens.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "T": 2}, {"Th": 9, "T": 6}]}],
-    ["Put the tens together: 2 and 6 are 8 tens. No exchange in the tens. Is this easy in your head?", {"+": 1, "hl": ["T"]}],
+    ["Look at the tens: 2 and 6 are 8 tens. No exchange in the tens. Is this easy in your head?", {"+": 1, "hl": ["T"]}],
     ["Build 2,456 and 1,378. You need all 4 places.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 4, "T": 5, "O": 6}, {"Th": 1, "H": 3, "T": 7, "O": 8}]}],
     ["Put the ones together: 6 + 8 = 14. That is more than 9, so exchange. Look at the tens too.", {"+": 1, "hl": ["O", "T"]}]
    ],
    "see": [
     ["Look at 5,020 and 9,060. The hundreds and the ones are all 0.", {"k": "pv", "cols": "Th H T O", "rows": ["5,020", "9,060"], "hl": ["H", "O"]}],
-    ["Only 2 small sums are left: 5,000 + 9,000 and 20 + 60.", {"k": "pv", "cols": "Th H T O", "rows": ["5,020", "9,060"], "hl": ["Th", "T"]}],
+    ["Only 2 small sums are left: 20 + 60 and 5,000 + 9,000.", {"k": "pv", "cols": "Th H T O", "rows": ["5,020", "9,060"], "hl": ["Th", "T"]}],
     ["Look at 2,456 and 1,378. No digit is 0. 6 + 8 = 14: exchange in the ones.", {"k": "pv", "cols": "Th H T O", "rows": ["2,456", "1,378"], "hl": ["O"]}],
     ["The tens are 5 + 7 and 1 more: 13. Exchange again.", {"k": "pv", "cols": "Th H T O", "rows": ["2,456", "1,378"], "hl": ["T", "O"]}],
     ["So circle the better way for each one: mental or column.", {"k": "tab", "head": ["calculation", "what to add"], "rows": [["5,020 + 9,060", "2 easy parts"], ["2,456 + 1,378", "4 parts, 2 exchanges"]]}]
@@ -413,6 +414,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "We take away 100, not 98. How many do we give back?"},
   "goal": "We decide: True or False for each equation.",
   "steps": [
    "5,000 − 1,000 = 4,000, then 1 back: 4,001. True.",
@@ -511,37 +513,22 @@
   "fill": ["add"]
  },
  "ido-2": {
-  "goal": "We find: 4,368 + 99.",
+  "goal": "We find: 4,250 + 99 and 4,250 − 99.",
   "steps": [
-   "99 is close to 100. Add 100 first.",
-   "4,368 + 100 = 4,468.",
-   "100 is 1 more than 99. We added 1 too many.",
-   "So 4,468 − 1 = 4,467. 4,368 + 99 = 4,467."
+   "99 is 1 less than 100. Use 100: it is easy.",
+   "Add 100: 4,250 + 100 = 4,350. That is 1 too many.",
+   "Take 1 away: 4,350 − 1 = 4,349.",
+   "Take away 100: 4,250 − 100 = 4,150. That is 1 too many gone.",
+   "So add 1 back: 4,150 + 1 = 4,151. The answers are 4,349 and 4,151."
   ],
-  "why": "Adding 100 is easy. Then we take away the extra 1.",
+  "why": "We used 100, not 99, so we fix the answer by 1.",
   "say": [
-   "99 is 1 less than 100.",
-   "Add 100.",
-   "Then take away 1."
+   "Add 100, then take 1 away.",
+   "Take away 100, then add 1.",
+   "4,349 and 4,151."
   ],
-  "answer": "4,368 + 99 = 4,467.",
-  "pic": {
-   "fp": "9wic1o",
-   "make": [
-    ["Make 4,368 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 3, "T": 6, "O": 8}]}],
-    ["99 is hard to add. 100 is easy. Add 1 hundred counter. What is the number now?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 4, "T": 6, "O": 8}], "add": {"H": 1}}],
-    ["The number is 4,468. How much more than 99 is 100?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 4, "T": 6, "O": 8}]}, {"k": "eq", "rows": ["99 + ? = 100"]}]],
-    ["100 is 1 more than 99. We added 1 too many. Take 1 one away. What is the number?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 4, "T": 6, "O": 8}]}, {"k": "eq", "rows": ["99 + 1 = 100", "4,468 − 1 = ?"]}]]
-   ],
-   "see": [
-    ["Look at the number line. We start at 4,368. Point to the 2 jumps.", {"k": "own", "marks": [["ring", 10, 192, 100, 48]]}],
-    ["99 is close to 100. Make the big jump first: 4,368 + 100 = ?", {"k": "own", "marks": [["t", 580, 214, "?", "g", 30]]}],
-    ["4,368 + 100 = 4,468. Only the hundreds digit changes.", {"k": "own", "marks": [["t", 580, 214, "4,468", "r", 28]]}],
-    ["100 is 1 more than 99. We jumped 1 too far. Look at the small jump back.", {"k": "own", "marks": [["t", 580, 214, "4,468", "r", 28], ["ring", 482, 160, 66, 26]]}],
-    ["So take away 1 from 4,468. Write the number where the small jump ends.", {"k": "own", "marks": [["t", 580, 214, "4,468", "r", 28], ["t", 450, 214, "?", "g", 30]]}]
-   ]
-  },
-  "fill": ["4,467"]
+  "answer": "4,250 + 99 = 4,349 and 4,250 − 99 = 4,151.",
+  "pic": {"first": 1, "make": [["Make 4,250 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 2, "T": 5}]}], ["Add 1 hundred. That is 1 more than 99.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 3, "T": 5}], "add": {"H": 1}}], ["Exchange 1 ten for 10 ones. Take 1 one away. What is the number?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 3, "T": 4, "O": 10}], "gone": {"O": 1}}], ["Make 4,250 again. Take away 1 hundred. That is 1 more than 99.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 2, "T": 5}], "gone": {"H": 1}}], ["We took away 1 too many. Put 1 one back. What is the number?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 1, "T": 5, "O": 1}], "add": {"O": 1}}]], "see": [["99 is close to 100. Make a big jump: 4,250 + 100.", {"k": "open", "stops": ["4,250", "4,350"], "jumps": [[0, 1, "+ 100"]]}], ["100 is 1 more than 99. Jump back 1.", {"k": "open", "stops": ["4,250", "?", "4,350"], "jumps": [[0, 2, "+ 100"], [2, 1, "− 1", "b"]], "at": [0, 75, 100]}], ["Now take away: 4,250 − 100.", {"k": "open", "stops": ["4,150", "4,250"], "jumps": [[1, 0, "− 100"]]}], ["So we took away 1 too many. Jump forward 1.", {"k": "open", "stops": ["4,150", "?", "4,250"], "jumps": [[2, 0, "− 100"], [0, 1, "+ 1", "b"]], "at": [0, 25, 100]}]], "write": [{"k": "eq", "rows": ["99 = 100 − 1"]}, {"k": "open", "stops": ["4,250", "4,350"], "jumps": [[0, 1, "+ 100"]]}, {"k": "open", "stops": ["4,250", "4,349", "4,350"], "jumps": [[0, 2, "+ 100"], [2, 1, "− 1", "b"]], "at": [0, 75, 100]}, {"k": "open", "stops": ["4,150", "4,250"], "jumps": [[1, 0, "− 100"]]}, [{"k": "open", "stops": ["4,150", "4,151", "4,250"], "jumps": [[2, 0, "− 100"], [0, 1, "+ 1", "b"]], "at": [0, 25, 100]}, {"k": "eq", "rows": ["4,250 + 99 = 4,349", "4,250 − 99 = 4,151"]}]]}
  },
  "wedo-2": {
   "goal": "We find: 3,241 − 999.",
@@ -610,5 +597,39 @@
   ],
   "answer": "70,000 + 30,000 = 100,000.",
   "keep": [[{"k": "bar", "rows": [{"parts": [[7, "7", "o"], [3, "3", "g"]], "top": "10 ones"}]}, {"k": "eq", "rows": ["7 + 3 = 10"]}], {"k": "bar", "rows": [{"parts": [[7, "7 ten thousands", "o"], [3, "3 ten thousands", "g"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[7, "7 ten thousands", "o"], [3, "3 ten thousands", "g"]], "top": "10 ten thousands"}]}, [{"k": "bar", "rows": [{"parts": [[7, "70,000", "o"], [3, "30,000", "g"]], "top": "100,000"}]}, {"k": "eq", "rows": ["70,000 + 30,000 = 100,000"], "size": 34}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a number that ends in 99: 2,999.",
+   "Round it to 3,000. 6,250 − 3,000 = 3,250.",
+   "I took away 1 too many. Add 1: 3,251.",
+   "So 6,250 − 2,999 = 3,251. There are other ways too."
+  ],
+  "why": "2,999 is 3,000 − 1, so we add 1 back.",
+  "say": [
+   "2,999 is 1 less than 3,000.",
+   "Round and adjust.",
+   "6,250 − 2,999 = 3,251"
+  ],
+  "answer": "6,250 − 2,999 = 3,251 · 6,250 − 2,499 = 3,751. Any number from 2,299 to 3,199 that ends in 99.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6,250 − 2,999 = ?"]}]], "write": [{"k": "eq", "rows": ["6,250 − 2,999 = ?"]}, {"k": "eq", "rows": ["6,250 − 2,999 = ?"]}, {"k": "eq", "rows": ["6,250 − 2,999 = 3,251"]}, {"k": "eq", "rows": ["6,250 − 2,999 = 3,251", "6,250 − 2,499 = 3,751"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a number that ends in 99: 1,999.",
+   "It is 1 less than 2,000.",
+   "2,000 + 3,000 = 5,000, so add 1 to 3,000.",
+   "So 1,999 + 3,001 = 5,000. There are other ways too."
+  ],
+  "why": "1 less in one number is 1 more in the other number.",
+  "say": [
+   "Round and adjust.",
+   "1,999 is almost 2,000.",
+   "1,999 + 3,001 = 5,000"
+  ],
+  "answer": "1,999 + 3,001 = 5,000 · 2,499 + 2,501 = 5,000. The other number always ends in 01.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1,999 + ? = 5,000"]}]], "write": [{"k": "eq", "rows": ["1,999 + ? = 5,000"]}, {"k": "eq", "rows": ["1,999 + ? = 5,000"]}, {"k": "eq", "rows": ["1,999 + ? = 5,000"]}, {"k": "eq", "rows": ["1,999 + 3,001 = 5,000", "2,499 + 2,501 = 5,000"]}]}
  }
 }

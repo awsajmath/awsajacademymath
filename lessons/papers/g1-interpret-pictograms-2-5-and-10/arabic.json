@@ -1,0 +1,20 @@
+{
+ "Find how many more children chose apple than pear.": [
+  "بكم يزيد عدد الأطفال الذين اختاروا التفاح على عدد الأطفال الذين اختاروا الكمثرى؟",
+  0,
+  22932,
+  "e99ebaed29"
+ ],
+ "One sport has 10 more children than the other. Find 2 ways.": [
+  "عدد الأطفال في إحدى الرياضتين أكثر من عدد الأطفال في الرياضة الأخرى بـ 10 أطفال. أوجد طريقتين.",
+  22932,
+  26535,
+  "008d296b6f"
+ ],
+ "Circle all the sports chosen by more than 20 children.": [
+  "ضع دائرة حول كل الرياضات التي اختارها أكثر من 20 طفلا.",
+  49467,
+  15597,
+  "7f8daa5ded"
+ ]
+}

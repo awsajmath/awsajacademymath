@@ -1,0 +1,264 @@
+{
+ "id": "G2_Find_1_10_or_100_more_or_less",
+ "module": "g2_find_1_10_or_100_more_or_less",
+ "gap": "The Exit finds 10 less than a number with 0 tens, so 1 hundred must be exchanged. No I Do does this for 10 less.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"What is 1 less than 305? What is 10 less than 305?\", svg=hto_chart(3, 0, 5), work=AN(fr(f'1 less: {BOX}') + fr(f'10 less: {BOX}'), \"304\", \"295\"), a=\"304 · 295\", notes=\"DO: Take away 1 one: 304. Put it back. ASK: Are there any tens? (No.) Exchange 1 hundred for 10 tens. Take 1 ten away: 2 hundreds, 9 tens, 5 ones. SAY: 10 less than 305 is 295.\")",
+   "g": {
+    "intro": "In this problem we find 1 less and 10 less than 305.",
+    "teach": "305 has 0 tens. To take 1 ten away, exchange 1 hundred for 10 tens.",
+    "how": [
+     "1 less: 5 ones become 4 ones: 304.",
+     "Go back to 305. There are 0 tens.",
+     "Exchange 1 hundred for 10 tens.",
+     "Take 1 ten away: 2 hundreds, 9 tens, 5 ones: 295."
+    ],
+    "say": "There are 0 tens. / I *exchange* 1 hundred. | 1 less is [304]. / 10 less is [295].",
+    "tier": "Smaller: 10 less than 105 first (95). Then 305.",
+    "watch": "Writing 205 or 395. Response: “Exchange 1 hundred for 10 tens. How many tens are left?”",
+    "concrete": [
+     "Build 305: 3 flats and 5 cubes.",
+     "Exchange 1 flat for 10 rods.",
+     "Take 1 rod away. Read it: 295."
+    ],
+    "visual": [
+     "Point to the empty Tens column.",
+     "Cross out one 100. Draw ten 10s.",
+     "Cross out one 10. Count: 2 hundreds, 9 tens, 5 ones."
+    ],
+    "words": "No tens to take. I exchange 1 hundred for 10 tens.",
+    "best": [
+     {
+      "k": "base10",
+      "a": 305,
+      "b": 10,
+      "op": "-"
+     },
+     {
+      "k": "pvchart",
+      "digits": 305,
+      "show": "number"
+     },
+     {
+      "k": "numberline",
+      "from": 295,
+      "to": 305,
+      "step": 1,
+      "labels": "all",
+      "jumps": [
+       [
+        305,
+        304,
+        "−1"
+       ],
+       [
+        305,
+        295,
+        "−10"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "There are 0 tens, so I exchange 1 hundred for 10 tens.",
+    "ask": "What is 10 less than 305?",
+    "right": "304 · 295",
+    "mistake": "Writes 205: takes away 1 hundred, not 1 ten."
+   },
+   "steps": {
+    "goal": "We find: 1 less and 10 less than 305.",
+    "steps": [
+     "1 less: take 1 one away. 5 ones become 4 ones. 304.",
+     "Go back to 305. 10 less: there are 0 tens to take.",
+     "Exchange 1 hundred for 10 tens: 2 hundreds, 10 tens, 5 ones.",
+     "Take 1 ten away: 9 tens are left.",
+     "So 1 less is 304, and 10 less is 295."
+    ],
+    "why": "1 hundred is 10 tens. We take 1 ten, so 9 tens are left.",
+    "say": [
+     "0 tens: exchange 1 hundred.",
+     "10 tens take 1 ten is 9 tens.",
+     "10 less is 295."
+    ],
+    "answer": "1 less than 305 is 304, and 10 less than 305 is 295.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        3,
+        0,
+        5,
+        {
+         "x": [
+          0,
+          0,
+          1
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        3,
+        0,
+        5,
+        {}
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        2,
+        10,
+        5,
+        {}
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        2,
+        10,
+        5,
+        {
+         "x": [
+          0,
+          1,
+          0
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "305 − 1 = 304",
+       "305 − 10 = 295"
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Make 305: 3 hundred flats and 5 cubes. Take 1 cube away.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          3,
+          0,
+          5,
+          {
+           "x": [
+            0,
+            0,
+            1
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Make 305 again. There are no tens. Exchange 1 flat for 10 rods.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          2,
+          10,
+          5,
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "Take 1 rod away. What is left?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          2,
+          10,
+          5,
+          {
+           "x": [
+            0,
+            1,
+            0
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the ones. 1 less changes only the ones.",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "rows": [
+         "305"
+        ],
+        "hl": [
+         "O"
+        ]
+       }
+      ],
+      [
+       "Now 10 less. Look at the tens: 0 tens.",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "rows": [
+         "305"
+        ],
+        "hl": [
+         "T"
+        ]
+       }
+      ],
+      [
+       "So exchange 1 hundred. The hundreds and the tens change.",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "rows": [
+         "305",
+         "2??"
+        ],
+        "hl": [
+         "H",
+         "T"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "Base 10: 3 flats, 10 rods, 5 cubes, 1 place value chart"
+  }
+ }
+}

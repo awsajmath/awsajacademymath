@@ -3,6 +3,7 @@
 // ringed, "slide k of n"), pill Assessment (Today only; Homework is a part) from lessons/papers/<slug>/parts.json
 // ("coming" without a deck); it replaces Contents; the slide keeps its size; nothing cut off at 1366 px.
 //   node lessons/_kit/handoff/team/tests/simplify_partbar_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 // a lesson's one data file (lessons/bundles/<slug>.z: "AWZ1", length, deflated JSON; databundles.js), changed by fn
@@ -16,7 +17,7 @@ const editBundle = async (r, fn) => {
 const PORT = +(process.argv[2] || 8977);
 let fails = 0, passes = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
-const FOLD = { Check: 'Warm-up', Learn: 'I Do' };
+const FOLD = { Check: 'Warm-up', 'Where we are': 'Warm-up', Learn: 'I Do' };
 const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, parts: [
   { key: 'warmup', name: 'Warm-up', slides: 11, levels: { core: `lessons/papers/${slug}/warmup-core.json` } },
   { key: 'homework', name: 'Homework', slides: 9, levels: { core: `lessons/papers/${slug}/homework-core.json` } }]
@@ -34,7 +35,7 @@ const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, part
     await p.route('**/lessons/papers/*/parts.json', r => mf === 'none' ? r.fulfill({ status: 404, body: '' }) : r.fulfill({ contentType: 'application/json', body: JSON.stringify(manifest(slug, mf === 'today')) }));
     await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=simple`); await p.waitForTimeout(2800);
     const st = await p.evaluate(() => {
-      const secs = window.AwsajPlayer.slides.map(s => ({ sec: s.dataset.sec, part: s.dataset.part, xp: /Extra Practice/i.test((s.querySelector('.bar') || {}).textContent || '') }));
+      const secs = window.AwsajPlayer.slides.map(s => ({ sec: s.dataset.sec, part: s.dataset.part, ms: s.dataset.ms || '', xp: /Extra Practice/i.test((s.querySelector('.bar') || {}).textContent || '') }));
       const parts = [...document.querySelectorAll('#partbar .pb-part')].map(x => ({ n: x.dataset.name, dots: x.querySelectorAll('.pb-dot').length }));
       const r = document.querySelector('#partbar').getBoundingClientRect(), hdr = document.querySelector(document.querySelector('#coachRow #partbar') ? '#coachRow' : document.documentElement.classList.contains('aplus') ? '#aphdr' : '#navbar').getBoundingClientRect();   // A+: the Coach layout's row under the top bar
       const kids = [...document.querySelectorAll('#partbar .pb-part, #partbar .pb-pill')].map(x => x.getBoundingClientRect());
@@ -47,11 +48,13 @@ const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, part
     });
     // the track: the 5 parts in order with one dot per slide (Check -> Warm-up, Learn -> I Do; no title), then Extra
     // Practice with a dot per Extra Practice slide when the lesson has them (Tim, 15 Dec)
-    const want = {}; st.secs.forEach(s => { if (s.xp) return; const k = FOLD[s.sec] || s.sec; if (['Warm-up', 'I Do', 'We Do', 'You Do', 'Exit'].includes(k)) want[k] = (want[k] || 0) + 1; });
+    const want = {}; st.secs.forEach(s => { if (s.xp || s.ms) return; const k = FOLD[s.sec] || s.sec; if (['Warm-up', 'I Do', 'We Do', 'You Do', 'Exit'].includes(k)) want[k] = (want[k] || 0) + 1; });
     const nxp = st.secs.filter(s => s.xp).length; if (nxp) want['Extra Practice'] = nxp;
+    // Advanced Practice (mastery.js): a dot for each type of problem (its chart) and one for its skill page
+    const ms = st.secs.filter(s => s.ms).map(s => s.ms), nms = ms.filter((k, i) => k === 'chart' || (k === 'skill' && ms[i - 1] !== 'skill')).length; if (nms) want['Advanced Practice'] = nms;
     // Homework is the lesson's last part (Tim, 23 Dec), a dot for each of its sections (Facts, This year, Before)
     const nhw = new Set(st.secs.filter(s => s.sec === 'Homework').map(s => s.part)).size; if (nhw) want.Homework = nhw;
-    ok(st.parts.map(x => x.n).join() === Object.keys(want).join() && Object.keys(want).join() === 'Warm-up,I Do,We Do,You Do,Exit' + (nxp ? ',Extra Practice' : '') + ',Homework', `${tag}: parts ${st.parts.map(x => x.n)}`);
+    ok(st.parts.map(x => x.n).join() === Object.keys(want).join() && Object.keys(want).join() === 'Warm-up,I Do,We Do,You Do,Exit' + (nxp ? ',Extra Practice' : '') + (nms ? ',Advanced Practice' : '') + ',Homework', `${tag}: parts ${st.parts.map(x => x.n)}`);
     ok(st.parts.every(x => x.dots === want[x.n]), `${tag}: one dot per slide ${JSON.stringify(st.parts)} vs ${JSON.stringify(want)}`);
     ok(st.r[0] >= 0 && st.r[1] <= st.printR + 1 && st.r[2] >= st.hdr[0] - 1 && st.r[3] <= st.hdr[1] + 1, `${tag}: inside the top bar (A+: the Coach row under it), before Print ${st.r}`);
     ok(!st.over, `${tag}: no part or pill overlaps another`);
@@ -71,8 +74,12 @@ const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, part
       ring: [...document.querySelectorAll('#partbar .pb-part.here .pb-dot')].findIndex(d => d.classList.contains('c')), filled: document.querySelectorAll('#partbar .pb-dot.f').length }));
     ok(w.sec === 'We Do' && w.here === 'We Do' && /^slide 1 of \d+$/.test(w.badge) && w.ring === 0, `${tag}: tap We Do -> its first slide, ringed, badge ${w.badge}`);
     ok(w.filled === want['Warm-up'] + want['I Do'], `${tag}: the earlier dots are filled (${w.filled})`);
-    await p.click('#partbar .pb-part.here .pb-dot:nth-child(2)'); await p.waitForTimeout(400);
-    ok(await p.$eval('#partbar .pb-badge', e => e.textContent) === 'slide 2 of ' + want['We Do'], `${tag}: tap a dot -> that slide`);
+    await p.click('#partbar .pb-part.here .pb-name'); await p.waitForTimeout(300);       // audit #38: the part you are in opens its slides as big numbers
+    const pk = await p.evaluate(() => [...document.querySelectorAll('#pbPick button')].map(x => { const r = x.getBoundingClientRect(); return Math.min(r.width, r.height); }));
+    ok(pk.length === want['We Do'] && pk.every(x => x >= 44), `${tag}: a tap on We Do again -> ${pk.length} numbers, ${Math.min(...pk)} px`);
+    await p.keyboard.press('Escape'); ok(!(await p.$('#pbPick')), `${tag}: Escape closes the numbers`);
+    await p.click('#partbar .pb-part.here .pb-name'); await p.click('#pbPick button:nth-child(2)'); await p.waitForTimeout(400);
+    ok(await p.$eval('#partbar .pb-badge', e => e.textContent) === 'slide 2 of ' + want['We Do'], `${tag}: tap a number -> that slide, the numbers close`);
     await p.click('#sbar [data-sb=next]'); await p.waitForTimeout(300);
     ok(await p.evaluate(() => document.querySelectorAll('#partbar .pb-dot.c').length) === 1, `${tag}: Next moves the ring`);
     // the slide keeps its full size: same stage height as without the bar
@@ -84,8 +91,8 @@ const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, part
     console.log(`${tag}: ${passes} pass, ${fails} fail so far`);
   }
   // the old layout (no simple bar): Contents stays, no part bar
-  const p = await b.newPage(); await p.goto(`http://localhost:${PORT}/lessons/pk-compare-mass/index.html?layout=classic`); await p.waitForTimeout(2000);
-  ok(!(await p.$('#partbar')) && await p.$eval('#navToc', e => !!e.offsetParent), 'webdriver without ?bar=simple: Contents stays, no part bar');
+  const p = await b.newPage(); await p.goto(`http://localhost:${PORT}/lessons/pk-compare-mass/index.html?layout=classic&bar=full`); await p.waitForTimeout(2000);
+  ok(!(await p.$('#partbar')) && await p.$eval('#navToc', e => !!e.offsetParent), '?bar=full: Contents stays, no part bar');
   await b.close();
   console.log(`simplify_partbar: ${passes} passed, ${fails} failed`);
   process.exit(fails ? 1 : 0);

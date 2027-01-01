@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",
@@ -1145,7 +1145,7 @@
   {
    "skill": 1,
    "step": "g1-recognise-a-third",
-   "title": "Recognise a third",
+   "title": "Recognize a third",
    "ccss": "",
    "role": "core step",
    "lessons": [

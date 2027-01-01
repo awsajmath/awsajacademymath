@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",
@@ -267,7 +267,7 @@
     {
      "id": "G5_Metric_measures",
      "title": "Metric measures",
-     "week": "W16",
+     "week": "W15",
      "codes": [
       "5.MD.A.1"
      ],
@@ -501,8 +501,8 @@
      "name": "Version A",
      "paper": "domain-g5-nf/domain-pre.pdf",
      "key": "domain-g5-nf/domain-pre-key.pdf",
-     "pages": 5,
-     "minutes": 28,
+     "pages": 6,
+     "minutes": 32,
      "items": [
       {
        "id": "DOMAIN_G5_NF-domain-pre-1",
@@ -716,48 +716,41 @@
        "id": "DOMAIN_G5_NF-domain-pre-5",
        "n": 5,
        "ccss": [
-        "5.NF.B.5",
-        "5.NF.B.5.A"
+        "5.NF.B.5"
        ],
        "review": false,
-       "ccss_label": "5.NF.B.5 · 5.NF.B.5.A",
-       "prompt": "Compare. Do not multiply. Circle >, < or =.",
-       "form_prompt": "Compare. Do not multiply. Circle >, < or =.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "<",
-        ">",
-        "="
-       ],
-       "answer": "<",
+       "ccss_label": "5.NF.B.5",
+       "prompt": "Compare. Do not multiply. Write <, > or =.",
+       "form_prompt": "Compare. Do not multiply. Write <, > or =. 4/7 × 40 ___ 40. 5/4 × 40 ___ 40 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "<; >",
        "accept": [
-        "<"
+        "<; >",
+        "<, >"
        ],
-       "paper_answer": "<",
-       "answer_full": "< (4/7 is less than 1)",
+       "paper_answer": "<; >",
+       "answer_full": "< (4/7 is less than 1). > (5/4 is greater than 1)",
        "points": 1,
-       "help": "Say: \"Compare. Do not multiply. Circle >, < or =.\" Read the choices: \"<\", \">\", \"=\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Compare. Do not multiply. Circle >, < or =.\" Read the choices: \"<\", \">\", \"=\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Compare. Do not multiply. Write <, > or =.\" Read the answer line: \"4/7 × 40 blank 40. 5/4 × 40 blank 40\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare. Do not multiply. Write <, > or =.\" Read the answer line: \"4/7 × 40 blank 40. 5/4 × 40 blank 40\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4/7 × 40 ○ 40 < > =",
+       "answer_line": "4/7 × 40 ___ 40. 5/4 × 40 ___ 40",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-pre-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Multiplication_as_scaling",
         "title": "Multiplication as scaling",
         "url": "/lessons/g5-multiplication-as-scaling/",
         "week": "W12",
-        "problem": "Exit ticket 1",
+        "problem": "New question",
         "helper": "",
         "slug": "g5-multiplication-as-scaling"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "4",
-        "5": "7"
-       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -985,8 +978,8 @@
        ],
        "review": false,
        "ccss_label": "5.NF.B.6",
-       "prompt": "Find the answer.",
-       "form_prompt": "Find the answer. 2/5 × 3 = ___",
+       "prompt": "One bag holds 2/5 kg of rice. How much rice do 3 bags hold?",
+       "form_prompt": "One bag holds 2/5 kg of rice. How much rice do 3 bags hold? 2/5 × 3 = ___ kg",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -995,26 +988,26 @@
         "1 1/5",
         "6/5"
        ],
-       "paper_answer": "6/5 = 1 1/5",
-       "answer_full": "6/5 = 1 1/5",
+       "paper_answer": "1 1/5",
+       "answer_full": "1 1/5 (or 6/5)",
        "points": 1,
-       "help": "Say: \"Find the answer.\" Read the answer line: \"2/5 × 3 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"2/5 × 3 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"One bag holds 2/5 kg of rice. How much rice do 3 bags hold?\" Read the answer line: \"2/5 × 3 = blank kg\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"One bag holds 2/5 kg of rice. How much rice do 3 bags hold?\" Read the answer line: \"2/5 × 3 = blank kg\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2/5 × 3 = ___",
+       "answer_line": "2/5 × 3 = ___ kg",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-pre-10.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
         "url": "/lessons/g5-mixed-questions-with-fractions/",
         "week": "W13",
-        "problem": "You Do 1",
+        "problem": "New question",
         "helper": "",
         "slug": "g5-mixed-questions-with-fractions"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "pacings": [
         "S",
@@ -1085,44 +1078,36 @@
        ],
        "review": false,
        "ccss_label": "5.NF.B.3",
-       "prompt": "Write 137/500 as a decimal.",
-       "form_prompt": "Write 137/500 as a decimal. 137/500 = (a) ___ /1,000 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "3 children share 7 cakes equally. How much cake does each child get?",
+       "form_prompt": "3 children share 7 cakes equally. How much cake does each child get? 7 ÷ 3 = ___ = ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "274; 0.274",
+       "answer": "7/3; 2 1/3",
        "accept": [
-        "274; 0.274",
-        "274, 0.274",
-        "274; .274",
-        "274, .274",
-        "274/1000; 0.274",
-        "274/1000, 0.274",
-        "274 and 0.274",
-        "274 and .274",
-        "274/1000 and 0.274",
-        "274/1000 = 0.274"
+        "7/3; 2 1/3",
+        "7/3, 2 1/3"
        ],
-       "paper_answer": "274/1000 = 0.274",
-       "answer_full": "274/1000 = 0.274",
+       "paper_answer": "7/3; 2 1/3",
+       "answer_full": "7/3 = 2 1/3",
        "points": 1,
-       "help": "Say: \"Write 137/500 as a decimal.\" Read the answer line: \"137/500 = blank /1,000 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write 137/500 as a decimal.\" Read the answer line: \"137/500 = blank /1,000 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"3 children share 7 cakes equally. How much cake does each child get?\" Read the answer line: \"7 ÷ 3 = blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"3 children share 7 cakes equally. How much cake does each child get?\" Read the answer line: \"7 ÷ 3 = blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "137/500 = ___ /1,000 = ___",
+       "answer_line": "7 ÷ 3 = ___ = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-pre-12.png",
+       "image": null,
        "source_lesson": {
-        "id": "G5_Decimal_and_fraction_equivalents",
-        "title": "Decimal and fraction equivalents",
-        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
+        "id": "G5_Fractions_as_division",
+        "title": "Fractions as division",
+        "url": "/lessons/g5-fractions-as-division/",
         "week": "W14",
-        "problem": "Exit ticket 2",
+        "problem": "New question",
         "helper": "",
-        "slug": "g5-decimal-and-fraction-equivalents"
+        "slug": "g5-fractions-as-division"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "pacings": [
         "S",
@@ -1249,6 +1234,109 @@
          "weeks": "W11-W16"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G5_NF-domain-pre-15",
+       "n": 15,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.3",
+       "prompt": "5 children share 3 pizzas equally. How much pizza does each child get?",
+       "form_prompt": "5 children share 3 pizzas equally. How much pizza does each child get? 3 ÷ 5 = ___ of a pizza",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "3/5",
+       "accept": [
+        "3/5",
+        "0.6"
+       ],
+       "paper_answer": "3/5",
+       "answer_full": "3/5",
+       "points": 1,
+       "help": "Say: \"5 children share 3 pizzas equally. How much pizza does each child get?\" Read the answer line: \"3 ÷ 5 = blank of a pizza\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"5 children share 3 pizzas equally. How much pizza does each child get?\" Read the answer line: \"3 ÷ 5 = blank of a pizza\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 ÷ 5 = ___ of a pizza",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Fractions_as_division",
+        "title": "Fractions as division",
+        "url": "/lessons/g5-fractions-as-division/",
+        "week": "W14",
+        "problem": "New question",
+        "helper": "",
+        "slug": "g5-fractions-as-division"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W16"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NF-domain-pre-16",
+       "n": 16,
+       "ccss": [
+        "5.NF.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.7",
+       "prompt": "A rope is 4 m long. Each piece is 1/3 m. How many pieces are there?",
+       "form_prompt": "A rope is 4 m long. Each piece is 1/3 m. How many pieces are there? 4 ÷ 1/3 = ___ pieces",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "12",
+       "points": 1,
+       "help": "Say: \"A rope is 4 m long. Each piece is 1/3 m. How many pieces are there?\" Read the answer line: \"4 ÷ 1/3 = blank pieces\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A rope is 4 m long. Each piece is 1/3 m. How many pieces are there?\" Read the answer line: \"4 ÷ 1/3 = blank pieces\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4 ÷ 1/3 = ___ pieces",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Divide_whole_by_unit_fraction",
+        "title": "Divide a whole number by a unit fraction",
+        "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
+        "week": "W14",
+        "problem": "New question",
+        "helper": "whole_bars",
+        "slug": "g5-divide-a-whole-number-by-a-unit-fraction"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W16"
+        }
+       ]
       }
      ],
      "week": "W16"
@@ -1257,8 +1345,8 @@
      "name": "Version B",
      "paper": "domain-g5-nf/domain-post.pdf",
      "key": "domain-g5-nf/domain-post-key.pdf",
-     "pages": 5,
-     "minutes": 28,
+     "pages": 6,
+     "minutes": 32,
      "items": [
       {
        "id": "DOMAIN_G5_NF-domain-post-1",
@@ -1422,35 +1510,36 @@
        ],
        "review": false,
        "ccss_label": "5.NF.A.2",
-       "prompt": "Find the answer.",
-       "form_prompt": "Find the answer.",
+       "prompt": "A rope is 3 1/2 m long. Huda cuts off 1 1/4 m. How much rope is left?",
+       "form_prompt": "A rope is 3 1/2 m long. Huda cuts off 1 1/4 m. How much rope is left? 3 1/2 − 1 1/4 = ___ m",
        "form": "as on paper",
-       "kind": "fraction",
+       "kind": "text",
        "choices": [],
        "answer": "2 1/4",
        "accept": [
-        "2 1/4"
+        "2 1/4",
+        "9/4"
        ],
        "paper_answer": "2 1/4",
-       "answer_full": "2 1/4",
+       "answer_full": "2 1/4 (or 9/4)",
        "points": 1,
-       "help": "Say: \"Find the answer.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the answer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"A rope is 3 1/2 m long. Huda cuts off 1 1/4 m. How much rope is left?\" Read the answer line: \"3 1/2 − 1 1/4 = blank m\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A rope is 3 1/2 m long. Huda cuts off 1 1/4 m. How much rope is left?\" Read the answer line: \"3 1/2 − 1 1/4 = blank m\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "3 1/2 − 1 1/4 = ___ m",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-post-4.png",
+       "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Multi_step_problems",
         "title": "Multi-step problems",
         "url": "/lessons/g5-multi-step-problems/",
         "week": "W11",
-        "problem": "You Do 2",
+        "problem": "New question",
         "helper": "Constant",
         "slug": "g5-multi-step-problems"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "pacings": [
         "S"
@@ -1466,48 +1555,41 @@
        "id": "DOMAIN_G5_NF-domain-post-5",
        "n": 5,
        "ccss": [
-        "5.NF.B.5",
-        "5.NF.B.5.A"
+        "5.NF.B.5"
        ],
        "review": false,
-       "ccss_label": "5.NF.B.5 · 5.NF.B.5.A",
-       "prompt": "Compare. Do not multiply. Circle >, < or =.",
-       "form_prompt": "Compare. Do not multiply. Circle >, < or =.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "<",
-        ">",
-        "="
-       ],
-       "answer": "<",
+       "ccss_label": "5.NF.B.5",
+       "prompt": "Compare. Do not multiply. Write <, > or =.",
+       "form_prompt": "Compare. Do not multiply. Write <, > or =. 2/3 × 60 ___ 60. 3/2 × 60 ___ 60 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "<; >",
        "accept": [
-        "<"
+        "<; >",
+        "<, >"
        ],
-       "paper_answer": "<",
-       "answer_full": "< (2/3 is less than 1)",
+       "paper_answer": "<; >",
+       "answer_full": "< (2/3 is less than 1). > (3/2 is greater than 1)",
        "points": 1,
-       "help": "Say: \"Compare. Do not multiply. Circle >, < or =.\" Read the choices: \"<\", \">\", \"=\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Compare. Do not multiply. Circle >, < or =.\" Read the choices: \"<\", \">\", \"=\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Compare. Do not multiply. Write <, > or =.\" Read the answer line: \"2/3 × 60 blank 60. 3/2 × 60 blank 60\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare. Do not multiply. Write <, > or =.\" Read the answer line: \"2/3 × 60 blank 60. 3/2 × 60 blank 60\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2/3 × 40 ○ 40 < > =",
+       "answer_line": "2/3 × 60 ___ 60. 3/2 × 60 ___ 60",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-post-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Multiplication_as_scaling",
         "title": "Multiplication as scaling",
         "url": "/lessons/g5-multiplication-as-scaling/",
         "week": "W12",
-        "problem": "Exit ticket 1",
+        "problem": "New question",
         "helper": "",
         "slug": "g5-multiplication-as-scaling"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "5": "3"
-       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -1836,36 +1918,36 @@
        ],
        "review": false,
        "ccss_label": "5.NF.B.3",
-       "prompt": "Write each fraction as a decimal.",
-       "form_prompt": "Write each fraction as a decimal. 3/10 = (a) ___ 9/100 = (b) ___ 41/100 = (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "4 children share 9 pizzas equally. How much pizza does each child get?",
+       "form_prompt": "4 children share 9 pizzas equally. How much pizza does each child get? 9 ÷ 4 = ___ = ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0.3; 0.09; 0.41",
+       "answer": "9/4; 2 1/4",
        "accept": [
-        "0.3; 0.09; 0.41",
-        "0.3, 0.09, 0.41"
+        "9/4; 2 1/4",
+        "9/4, 2 1/4"
        ],
-       "paper_answer": "0.3",
-       "answer_full": "0.3. 0.09. 0.41.",
+       "paper_answer": "9/4; 2 1/4",
+       "answer_full": "9/4 = 2 1/4",
        "points": 1,
-       "help": "Say: \"Write each fraction as a decimal.\" Read the answer line: \"3/10 = blank 9/100 = blank 41/100 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write each fraction as a decimal.\" Read the answer line: \"3/10 = blank 9/100 = blank 41/100 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"4 children share 9 pizzas equally. How much pizza does each child get?\" Read the answer line: \"9 ÷ 4 = blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"4 children share 9 pizzas equally. How much pizza does each child get?\" Read the answer line: \"9 ÷ 4 = blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3/10 = ___ 9/100 = ___ 41/100 = ___",
-       "scoring": "teacher",
+       "answer_line": "9 ÷ 4 = ___ = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-post-12.png",
+       "image": null,
        "source_lesson": {
-        "id": "G5_Decimal_and_fraction_equivalents",
-        "title": "Decimal and fraction equivalents",
-        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
+        "id": "G5_Fractions_as_division",
+        "title": "Fractions as division",
+        "url": "/lessons/g5-fractions-as-division/",
         "week": "W14",
-        "problem": "You Do 2",
+        "problem": "New question",
         "helper": "",
-        "slug": "g5-decimal-and-fraction-equivalents"
+        "slug": "g5-fractions-as-division"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "pacings": [
         "S",
@@ -1980,6 +2062,108 @@
         "4": "5",
         "12": "20"
        },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W16"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NF-domain-post-15",
+       "n": 15,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.3",
+       "prompt": "6 children share 5 melons equally. How much melon does each child get?",
+       "form_prompt": "6 children share 5 melons equally. How much melon does each child get? 5 ÷ 6 = ___ of a melon",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "5/6",
+       "accept": [
+        "5/6"
+       ],
+       "paper_answer": "5/6",
+       "answer_full": "5/6",
+       "points": 1,
+       "help": "Say: \"6 children share 5 melons equally. How much melon does each child get?\" Read the answer line: \"5 ÷ 6 = blank of a melon\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"6 children share 5 melons equally. How much melon does each child get?\" Read the answer line: \"5 ÷ 6 = blank of a melon\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5 ÷ 6 = ___ of a melon",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Fractions_as_division",
+        "title": "Fractions as division",
+        "url": "/lessons/g5-fractions-as-division/",
+        "week": "W14",
+        "problem": "New question",
+        "helper": "",
+        "slug": "g5-fractions-as-division"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W16"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NF-domain-post-16",
+       "n": 16,
+       "ccss": [
+        "5.NF.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.7",
+       "prompt": "A jug holds 3 liters of juice. Each cup holds 1/5 liter. How many cups can you fill?",
+       "form_prompt": "A jug holds 3 liters of juice. Each cup holds 1/5 liter. How many cups can you fill? 3 ÷ 1/5 = ___ cups",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "15",
+       "points": 1,
+       "help": "Say: \"A jug holds 3 liters of juice. Each cup holds 1/5 liter. How many cups can you fill?\" Read the answer line: \"3 ÷ 1/5 = blank cups\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A jug holds 3 liters of juice. Each cup holds 1/5 liter. How many cups can you fill?\" Read the answer line: \"3 ÷ 1/5 = blank cups\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 ÷ 1/5 = ___ cups",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Divide_whole_by_unit_fraction",
+        "title": "Divide a whole number by a unit fraction",
+        "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
+        "week": "W14",
+        "problem": "New question",
+        "helper": "whole_bars",
+        "slug": "g5-divide-a-whole-number-by-a-unit-fraction"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
        "pacings": [
         "S",
         "P",

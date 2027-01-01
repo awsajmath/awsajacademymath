@@ -252,9 +252,9 @@ class Many(K):
     def show(s): return s.e
     def key(s): return tuple(sorted(s.L))
     def ok(s): return s.r < 100 and len(set(s.L)) == len(s.L) and all(v % 10 for v in s.L)
-    def how(s): return [f'Add the tens: {" + ".join(str(v // 10) for v in s.L)} = [[{s.t}]] tens', f'Add the ones: {" + ".join(str(v % 10) for v in s.L)} = [[{s.o}]]', f'Put them together: {s.t * 10} + {s.o} = [[{s.a}]]']
-    def say(s): return 'I add all the tens. / Then I add all the ones. / I put them together.'
-    def cv(s): return (['Build each number with base 10 blocks.', 'Put all the tens together. Put all the ones together.', 'Exchange 10 ones for 1 ten.' if s.o > 9 else 'Count the tens and the ones.'], [f'Draw a bar with {len(s.L)} parts.', 'Write a number in each part.', 'Add the tens, then the ones.'])
+    def how(s): return [f'Add the ones: {" + ".join(str(v % 10) for v in s.L)} = [[{s.o}]]', f'Add the tens: {" + ".join(str(v // 10) for v in s.L)} = [[{s.t}]] tens', f'Put them together: {s.t * 10} + {s.o} = [[{s.a}]]']
+    def say(s): return 'I add all the ones. / Then I add all the tens. / I put them together.'
+    def cv(s): return (['Build each number with base 10 blocks.', 'Put all the ones together. Put all the tens together.', 'Exchange 10 ones for 1 ten.' if s.o > 9 else 'Count the tens and the ones.'], [f'Draw a bar with {len(s.L)} parts.', 'Write a number in each part.', 'Add the ones, then the tens.'])
     def tools(s): return [bm('?', s.L, s.r), dict(k='column', op='+', rows=s.L, mode='steps'), pw('?', s.L, s.r)]
     def bar(s, q, y=54):
         o, x = '', 10; k = sum(max(v, 14) for v in s.L)
@@ -267,7 +267,7 @@ class Many(K):
         if ones: o += hl(128, 20, 36, g * k + 2, LO)
         for i, v in enumerate(s.L): o += tx(74, 20 + g * (i + .8), v // 10, 19, BL) + tx(146, 20 + g * (i + .8), v % 10, 19, OR)
         y = 24 + g * k; o += f'<path d="M50 {y}H170" stroke="#111" stroke-width="2"/>' + (tx(74, y + 19, s.t, 19) if tens else '') + (tx(146, y + 19, s.o, 19) if ones else ''); return o
-    def cards(s): return [('Add the tens', f'{{b:{" + ".join(str(v // 10) for v in s.L)}}} = {{y:{s.t} tens}}. That is {s.t * 10}.', s.grid(1, 0)), ('Add the ones', f'{{o:{" + ".join(str(v % 10) for v in s.L)}}} = {{y:{s.o} ones}}.', s.grid(1, 1)), ('Put them together', f'{s.t * 10} + {s.o} = {{y:{s.a}}}. {{g:✓}}', lines((f'{s.t * 10} + {s.o}', '#111'), (f'= {s.a}', '#111', 1), z=30, y=56, g=50))], (f'{s.o} ones is 1 ten and {s.o - 10} ones. Do <b>not</b> write {s.t}{s.o}.' if s.o > 9 else 'Do not leave a number out. Add <b>all</b> of them.'), f'“{s.t} tens and {s.o} ones make {s.a}.”'
+    def cards(s): return [('Add the ones', f'{{o:{" + ".join(str(v % 10) for v in s.L)}}} = {{y:{s.o} ones}}.', s.grid(0, 1)), ('Add the tens', f'{{b:{" + ".join(str(v // 10) for v in s.L)}}} = {{y:{s.t} tens}}. That is {s.t * 10}.', s.grid(1, 1)), ('Put them together', f'{s.t * 10} + {s.o} = {{y:{s.a}}}. {{g:✓}}', lines((f'{s.t * 10} + {s.o}', '#111'), (f'= {s.a}', '#111', 1), z=30, y=56, g=50))], (f'{s.o} ones is 1 ten and {s.o - 10} ones. Do <b>not</b> write {s.t}{s.o}.' if s.o > 9 else 'Do not leave a number out. Add <b>all</b> of them.'), f'“{s.t} tens and {s.o} ones make {s.a}.”'
 
 class ManyW(Many):
     """a story with 3 amounts"""
@@ -278,7 +278,7 @@ class ManyW(Many):
         for k, v, w in zip('abc', s.L, 'bog'): t = t.replace('QR {' + k + '}', '{' + w + f':QR {v}' + '}' if c else f'QR {v}').replace('{' + k + '}', '{' + w + f':{v}' + '}' if c else str(v))
         return t + ' ' + ('{y:' + s.st[2] + '}' if c else s.st[2])
     def how(s): return ['Read and color: draw a bar', f'Add: {s.e} = [[{s.num}]]', f'Write the unit: [[{s.a}]]']
-    def chart(s, name): return chart(name, s.words(True), [('Read and color', 'Color the {b:first}, the {o:second} and the {g:third} amount.', svg(130, s.bar(True))), ('Add', f'Tens: {s.t}. Ones: {s.o}. {s.t * 10} + {s.o} = {{y:{s.num}}}.', svg(130, s.grid(1, 1))), ('Write the unit', f'Look at the question again. The answer is {{y:{s.a}}}. {{g:✓}}', svg(130, s.bar(False)))], 'Do not leave a number out. The story has <b>3 amounts</b>.', f'“{s.e} = {s.num}. The answer is {s.a}.”')
+    def chart(s, name): return chart(name, s.words(True), [('Read and color', 'Color the {b:first}, the {o:second} and the {g:third} amount.', svg(130, s.bar(True))), ('Add', f'Ones: {s.o}. Tens: {s.t}. {s.t * 10} + {s.o} = {{y:{s.num}}}.', svg(130, s.grid(1, 1))), ('Write the unit', f'Look at the question again. The answer is {{y:{s.a}}}. {{g:✓}}', svg(130, s.bar(False)))], 'Do not leave a number out. The story has <b>3 amounts</b>.', f'“{s.e} = {s.num}. The answer is {s.a}.”')
 def wordM(s, done=0):
     p = P_(s.words(bool(done)), s.how(), s.a, s.tools(), ('I put 3 amounts together, / so I add.', f'{s.e} = [{s.num}]. / The answer is [{s.a}].'), s.cv(), q=True, done=done, pic=svg(130, s.bar(True)) if done else ''); return fig(summed(p, f'{s.e} = ?', s.num, f'{s.e} = {s.num}.'), *s.figs())
 from content import P as P_

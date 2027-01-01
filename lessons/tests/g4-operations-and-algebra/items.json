@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",
@@ -169,7 +169,7 @@
      "paper": "g4-operations-and-algebra/standard-pre.pdf",
      "key": "g4-operations-and-algebra/standard-pre-key.pdf",
      "pages": 7,
-     "minutes": 9,
+     "minutes": 15,
      "items": [
       {
        "id": "G4_OA_3-standard-pre-1",
@@ -1124,7 +1124,7 @@
      "paper": "g4-operations-and-algebra/priority-pre.pdf",
      "key": "g4-operations-and-algebra/priority-pre-key.pdf",
      "pages": 7,
-     "minutes": 9,
+     "minutes": 15,
      "items": [
       {
        "id": "G4_OA_3-priority-pre-1",
@@ -2079,7 +2079,7 @@
      "paper": "g4-operations-and-algebra/essential-pre.pdf",
      "key": "g4-operations-and-algebra/essential-pre-key.pdf",
      "pages": 7,
-     "minutes": 9,
+     "minutes": 15,
      "items": [
       {
        "id": "G4_OA_3-essential-pre-1",

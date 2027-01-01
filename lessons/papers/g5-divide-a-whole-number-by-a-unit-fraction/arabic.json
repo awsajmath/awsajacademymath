@@ -1,0 +1,26 @@
+{
+ "There are 2 cups of rice. Each person eats 1 4 cup. Find the number of people.": [
+  "هناك كوبان من الأرز. يأكل كل شخص 1/4 كوب. كم شخصا يكفيهم الأرز؟",
+  0,
+  14965,
+  "c2d965a948"
+ ],
+ "There are 4 cups of rice. Each person eats 1 4 cup. Find the number of people.": [
+  "هناك 4 أكواب من الأرز. يأكل كل شخص 1/4 كوب. كم شخصا يكفيهم الأرز؟",
+  14965,
+  17693,
+  "675df6c5e6"
+ ],
+ "A ribbon is 3 m long. Each piece is 1 5 m long. Find the number of pieces.": [
+  "طول الشريط 3 أمتار. طول كل قطعة 1/5 متر. كم عدد القطع؟",
+  32658,
+  13901,
+  "1d09d9db50"
+ ],
+ "A rope is a whole number of meters. Mona cuts pieces of 1 third m. She gets between 10 and 20 pieces. Find 3 ways.": [
+  "طول الحبل عدد كامل من الأمتار. تقطع منى قطعا طول كل منها 1/3 متر. تحصل منى على عدد من القطع بين 10 و20. أوجد 3 طرق.",
+  46559,
+  32648,
+  "6eceec92b2"
+ ]
+}

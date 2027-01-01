@@ -1,0 +1,95 @@
+{
+ "slug": "g3-mixed-review-20",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the perimeter of the shape.",
+   "ask": "How many sides does the shape have?",
+   "look_for": {
+    "right": "26 cm",
+    "mistake": "Forgets 1 side: 22."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find all the multiples of 3.",
+   "ask": "What numbers do we say when we count in 3s?",
+   "look_for": {
+    "right": "12, 21 and 30",
+    "mistake": "Circles 17: does not count in 3s."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the length of the missing side.",
+   "ask": "Which sides go the same way?",
+   "look_for": {
+    "right": "5 cm",
+    "mistake": "Adds: 9 + 4 = 13."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many tables there are.",
+   "ask": "Do we know the total?",
+   "look_for": {
+    "right": "48 ÷ 8 = 6 tables",
+    "mistake": "Subtracts: 48 − 8 = 40."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the length of the missing side.",
+   "ask": "Which sides go the same way?",
+   "look_for": {
+    "right": "13 m",
+    "mistake": "Subtracts: 7 − 6 = 1."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the length of the missing side.",
+   "ask": "Do we know the perimeter, or do we find it?",
+   "look_for": {
+    "right": "7 m",
+    "mistake": "Writes 23: adds the sides and stops."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many beads for each child.",
+   "ask": "Do we make more, or do we share?",
+   "look_for": {
+    "right": "64 ÷ 8 = 8 beads",
+    "mistake": "Multiplies or subtracts: 64 − 8 = 56."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the 2 missing numbers.",
+   "ask": "How much bigger is the next number?",
+   "look_for": {
+    "right": "39 and 45",
+    "mistake": "Adds 1: writes 37."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 13 m · 6: 7 m · 7: 64 ÷ 8 = 8 beads · 8: 39 and 45",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

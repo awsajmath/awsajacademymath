@@ -29,23 +29,24 @@
   "answer": "48 ÷ 6 = 8."
  },
  "exit-0": {
-  "goal": "We find: how many squares are in the net of a cube.",
+  "asks": {"n": 5, "2": "Does B fold to make a cube?"},
+  "goal": "We find: the nets that fold to make a cube.",
   "steps": [
-   "The net folds up to make a cube. Each square becomes one face.",
-   "Count the squares in the long row: 4.",
-   "Count the square above it and the square below it: 2.",
-   "Add the 2 numbers.",
-   "So 4 + 2 = 6. The net of a cube has 6 squares."
+   "A cube has 6 faces. Count the squares: each net has 6.",
+   "Fold A. The 2 top squares land on the same face. A is open at the bottom.",
+   "Fold B. Each square gets its own face.",
+   "Fold C. 1 square is the top and 1 is the bottom.",
+   "So circle B and C."
   ],
-  "why": "Each square in the net becomes one face of the cube.",
+  "why": "Each face of the cube must be covered once: no overlap and no gap.",
   "say": [
-   "4 in the row.",
-   "1 above, 1 below.",
-   "4 + 2 = 6."
+   "6 squares.",
+   "No overlap and no gap.",
+   "B and C make a cube."
   ],
-  "answer": "The net of a cube has 6 squares.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "gk", "p": [["grid", 4, 3, {"f": []}]]}, {"k": "gk", "p": [["grid", 4, 3, {"f": [[0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"]]}]]}, {"k": "gk", "p": [["grid", 4, 3, {"f": [[0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"], [1, 0, "o"], [1, 2, "o"]]}]]}, [{"k": "gk", "p": [["grid", 4, 3, {"f": [[0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"], [1, 0, "o"], [1, 2, "o"]]}]]}, {"k": "eq", "rows": ["4 + 2 = ?"]}], [{"k": "gk", "p": [["grid", 4, 3, {"f": [[0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"], [1, 0, "o"], [1, 2, "o"]]}]]}, {"k": "gk", "p": [["eq", "4 + 2 = {b:6} squares", 36]]}]]
+  "answer": "B and C fold to make a cube.",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["ring", 28, 28, 48, 48, "r"], ["ring", 116, 28, 48, 48, "r"]]}, {"k": "own", "marks": [["x", 12, 18, 212, 112], ["ring", 272, 3, 232, 206, "r"]]}, {"k": "own", "marks": [["x", 12, 18, 212, 112], ["ring", 272, 3, 232, 206, "r"], ["ring", 542, 3, 232, 206, "r"]]}, {"k": "own", "marks": [["x", 12, 18, 212, 112], ["ring", 272, 3, 232, 206, "r"], ["ring", 542, 3, 232, 206, "r"]]}],
+  "pic": {"first": true, "see": []}
  },
  "pre-0": {
   "goal": "We find: how many faces a cube has.",
@@ -65,6 +66,7 @@
   "answer": "A cube has 6 faces."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "What do you see about the sides and the corners?"},
   "goal": "We find: what shape the faces of a cube are.",
   "steps": [
    "Look at one face of the cube.",
@@ -145,6 +147,7 @@
   "answer": "6 faces."
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "Which shape has 6 faces, and 2 of them can be squares?"},
   "goal": "We find: the 3D shape that the net makes.",
   "steps": [
    "The net has 4 rectangles and 2 squares. That is 6 faces.",
@@ -177,6 +180,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 5, "2": "Where can the last square go to make the bottom?"},
   "goal": "We find: a net of a cube that is not a cross.",
   "steps": [
    "A cube has 6 faces. Draw 4 squares in a row for the 4 sides.",
@@ -218,6 +222,7 @@
   "note": "Many answers. A cube has 11 different nets. With 4 squares in a row, the top can go above any square and the bottom below any square. The cross has both on the second (or third) square."
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "What shape are the faces between the 2 ends?"},
   "goal": "We find: the name of this 3D shape.",
   "steps": [
    "Look at the 2 ends. They are the same: 2 triangles.",
@@ -245,6 +250,7 @@
   "fill": ["triangular"]
  },
  "ido-0": {
+  "asks": {"n": 5, "1": "Fold the row of 5 in B. Do any squares land together?"},
   "goal": "We find: all the nets that make a cube.",
   "steps": [
    "A has a row of 4 and 1 square on each side. It closes. Yes.",
@@ -280,6 +286,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "Fold the net. Which faces close the ends?"},
   "goal": "We find: which 3D shape this net makes.",
   "steps": [
    "Count the rectangles: 3.",
@@ -350,6 +357,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Fold the triangles up. Where do they meet?"},
   "goal": "We find: which 3D shape this net makes.",
   "steps": [
    "Count the squares: 1. It is the base.",
@@ -381,6 +389,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Are all these faces squares, or are they rectangles?"},
   "goal": "We find: how many faces, and which shape the net makes.",
   "steps": [
    "Count the faces of the net: 6.",
@@ -413,6 +422,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Can 4 squares around one corner fold to a cube?"},
   "goal": "We find: all the nets of a cube.",
   "steps": [
    "A has a column of 4 and 1 square on each side. It closes. Yes.",
@@ -446,6 +456,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "Does D have enough squares to cover a cube?"},
   "goal": "We find: all the nets of a cube.",
   "steps": [
    "A has a row of 5. Square 5 lands on square 1. No.",
@@ -481,6 +492,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "The net has 3 triangles. Will the shape close?"},
   "goal": "We decide: does Dhiyab's net make a square-based pyramid?",
   "steps": [
    "A square has 4 sides. The pyramid needs 1 triangle on each side: 4 triangles.",
@@ -512,6 +524,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "1 triangle is the base. What do the 3 others do?"},
   "goal": "We find: which 3D shape this net makes.",
   "steps": [
    "Count the faces: 4 triangles.",
@@ -543,6 +556,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "Which choice does not have 6 faces?"},
   "goal": "We find: which 3D shape this net makes.",
   "steps": [
    "Count the faces of the net: 6.",
@@ -575,6 +589,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which shape has 1 square base and 4 triangles?"},
   "goal": "We find: the shape with 1 square and 4 triangles.",
   "steps": [
    "A has 6 squares and no triangles. No.",
@@ -607,22 +622,26 @@
   }
  },
  "exit-1": {
-  "goal": "We decide: the 3D shape with 3 rectangles and 2 triangles.",
+  "goal": "We find: which 3D shape this net makes.",
   "steps": [
-   "Count the faces: 3 + 2 = 5 faces.",
-   "A cube and a rectangular prism have 6 faces. They have no triangles.",
-   "So circle triangular prism. 3 rectangles and 2 triangles fold into a triangular prism."
+   "Count the long rectangles: 4.",
+   "Count the squares: 2.",
+   "4 + 2 = 6 faces. A cube has 6 squares, so it is not a cube.",
+   "There are no triangles, so it is not a triangular prism.",
+   "So circle b) rectangular prism."
   ],
-  "why": "A triangular prism has 5 faces: 3 rectangles and 2 triangles.",
+  "why": "The 4 rectangles fold into a tube. The same square closes each end.",
   "say": [
-   "5 faces.",
-   "2 are triangles.",
-   "A triangular prism."
+   "4 long rectangles.",
+   "2 squares.",
+   "A rectangular prism."
   ],
-  "answer": "c) triangular prism",
-  "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [1, 1.7]], "t": "2 triangles"}, {"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "t": "3 rectangles"}]}, {"k": "eq", "rows": ["3 + 2 = 5 faces"]}], {"k": "gk", "p": [["row", ["sol", "cube", "cube: 6 faces"], ["sol", "cuboid", "rectangular prism: 6 faces"]]]}, {"k": "gk", "p": [["sol", "prism", "triangular prism: 5 faces"]]}]
+  "answer": "b) rectangular prism",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": []}, {"k": "own", "marks": []}, {"k": "own", "marks": []}, {"k": "own", "marks": []}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
+  "asks": {"n": 5, "2": "Does a square-based pyramid have only triangles?"},
   "goal": "We find: the 3D shape that the net makes.",
   "steps": [
    "The net has 4 triangles. That is 4 faces.",
@@ -639,5 +658,24 @@
   "answer": "d) triangular-based pyramid",
   "pic": {"fp": "1mqvtps", "make": [["Cut out 4 triangles the same size, with equal sides. Put 1 triangle in the middle.", {"k": "grid", "x": [0, 12], "y": [0, 8], "noax": true, "polys": [{"p": [[6, 0.5], [8, 3.96], [4, 3.96]], "c": "p", "t": "1"}]}], ["Tape the other 3 triangles to the 3 sides of triangle 1.", {"k": "grid", "x": [0, 12], "y": [0, 8], "noax": true, "polys": [{"p": [[6, 0.5], [8, 3.96], [4, 3.96]], "c": "p", "t": "1"}, {"p": [[2, 0.5], [6, 0.5], [4, 3.96]], "c": "p", "t": "2"}, {"p": [[6, 0.5], [10, 0.5], [8, 3.96]], "c": "p", "t": "3"}, {"p": [[4, 3.96], [8, 3.96], [6, 7.43]], "c": "p", "t": "4"}]}], ["Fold up the 3 triangles. The 3 points meet at the top. Touch every face.", {"+": 1}]], "see": [["Draw the net. Count the faces: 4 triangles. That is 4 faces.", {"k": "grid", "x": [0, 12], "y": [0, 8], "noax": true, "polys": [{"p": [[6, 0.5], [8, 3.96], [4, 3.96]], "c": "p", "t": "1"}, {"p": [[2, 0.5], [6, 0.5], [4, 3.96]], "c": "p", "t": "2"}, {"p": [[6, 0.5], [10, 0.5], [8, 3.96]], "c": "p", "t": "3"}, {"p": [[4, 3.96], [8, 3.96], [6, 7.43]], "c": "p", "t": "4"}]}], ["Look at a) and c). Top row: the faces of a square-based pyramid. Under it: the faces of a cube.", [{"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}]}]], ["Look at b) and d). Top row: the faces of a triangular prism. Under it: the faces of a triangular-based pyramid.", [{"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 4], [0, 4]], "c": "o"}, {"p": [[0, 0], [2, 0], [2, 4], [0, 4]], "c": "o"}, {"p": [[0, 0], [2, 0], [2, 4], [0, 4]], "c": "o"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}]}]], ["Write the faces of each shape in a table.", {"k": "tab", "head": ["shape", "faces"], "first": true, "rows": [["a) square-based pyramid", "1 square, 4 triangles"], ["b) triangular prism", "3 rectangles, 2 triangles"], ["c) cube", "6 squares"], ["d) triangular-based pyramid", "4 triangles"]]}], ["So circle the shape with the same faces as the net.", {"k": "grid", "x": [-4, 16], "y": [0, 8], "noax": true, "polys": [{"p": [[6, 0.5], [8, 3.96], [4, 3.96]], "c": "p", "t": "1"}, {"p": [[2, 0.5], [6, 0.5], [4, 3.96]], "c": "p", "t": "2"}, {"p": [[6, 0.5], [10, 0.5], [8, 3.96]], "c": "p", "t": "3"}, {"p": [[4, 3.96], [8, 3.96], [6, 7.43]], "c": "p", "t": "4"}]}]], "write": [{"k": "grid", "x": [0, 12], "y": [0, 8], "noax": true, "polys": [{"p": [[6, 0.5], [8, 3.96], [4, 3.96]], "c": "p", "t": "1"}, {"p": [[2, 0.5], [6, 0.5], [4, 3.96]], "c": "p", "t": "2"}, {"p": [[6, 0.5], [10, 0.5], [8, 3.96]], "c": "p", "t": "3"}, {"p": [[4, 3.96], [8, 3.96], [6, 7.43]], "c": "p", "t": "4"}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 4], [0, 4]], "c": "o"}, {"p": [[0, 0], [2, 0], [2, 4], [0, 4]], "c": "o"}, {"p": [[0, 0], [2, 0], [2, 4], [0, 4]], "c": "o"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}]}], {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}, {"p": [[0, 0], [2, 0], [1, 1.73]], "c": "p"}]}, {"k": "grid", "x": [-4, 16], "y": [0, 8], "noax": true, "polys": [{"p": [[6, 0.5], [8, 3.96], [4, 3.96]], "c": "p", "t": "1"}, {"p": [[2, 0.5], [6, 0.5], [4, 3.96]], "c": "p", "t": "2"}, {"p": [[6, 0.5], [10, 0.5], [8, 3.96]], "c": "p", "t": "3"}, {"p": [[4, 3.96], [8, 3.96], [6, 7.43]], "c": "p", "t": "4"}]}]},
   "ask": "A net has 4 triangles and no other faces. Which 3D shape does it make? Circle. // {a) square-based pyramid|b) triangular prism|c) cube|*d) triangular-based pyramid}"
+ },
+ "youdo-9": {
+  "asks": {"n": 4, "2": "Which face of the cube is missing?"},
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "4 squares in a row fold around the cube.",
+   "The square on top makes the top face.",
+   "The bottom face is missing.",
+   "So draw the new square under any square in the row. There are other ways too."
+  ],
+  "why": "The top and the bottom are on opposite sides of the row.",
+  "say": [
+   "A cube net has 6 squares.",
+   "We have 5.",
+   "Draw the new square under any square",
+   "in the row."
+  ],
+  "answer": "Draw the new square under any square in the row. Put the square under any 1 of the 4 squares.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 52, 95, 202, 57], ["ring", 389, 95, 202, 57]]}, {"k": "own", "marks": [["ring", 51, 46, 58, 58], ["ring", 388, 46, 58, 58]]}, {"k": "own", "marks": [["t", 153, 174, "?", "k", 34], ["t", 490, 174, "?", "k", 34]]}, {"k": "own", "marks": [["paint", "M56 148h48v48h-48z", "r"], ["paint", "M488 148h48v48h-48z", "r"]]}]}
  }
 }

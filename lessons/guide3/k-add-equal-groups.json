@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "Let's add 4 groups of 5.",
-   "ask": "What is 5 + 5 + 5 + 5?",
+   "say": "Let's write a number sentence for 3 groups of 5.",
+   "ask": "What is the number sentence?",
    "look_for": {
-    "right": "20",
-    "mistake": "Writes 4: counts the plates, not the apples."
+    "right": "5 + 5 + 5 = 15",
+    "mistake": "Writes 5 + 5 = 10: misses a group."
    }
   },
   {
    "n": 10,
-   "say": "Each rod is 10 cubes.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 10 + 10 + 10?",
    "look_for": {
-    "right": "30",
-    "mistake": "Writes 3: counts the rods, not the cubes."
+    "right": "Rashid: 30",
+    "mistake": "Reem: counts the rods, not the cubes."
    }
   },
   {
@@ -112,10 +112,10 @@
   {
    "n": 13,
    "say": "Let's finish this one together.",
-   "ask": "What is the answer?",
+   "ask": "How many are on each plate?",
    "look_for": {
     "right": "False. The groups are not equal. 2 + 3 + 2 +",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles True: looks at the first plate only."
    }
   },
   {
@@ -156,42 +156,51 @@
   },
   {
    "n": 18,
-   "say": "Mark your work with a colored pen.",
-   "ask": "Which problems did you get right?",
+   "say": "Put the same number of dots in each box.",
+   "ask": "Does each group have the same number?",
    "look_for": {
-    "right": "1: 8 · 2: 10 · 3: 3 groups of 3 · 4: 40",
-    "mistake": "Writes 4 for 1: counts the plates, not the candies."
+    "right": "2 + 2 + 2 = 6. 5 + 5 + 5 = 15 also works.",
+    "mistake": "Draws groups that are not equal."
    }
   },
   {
    "n": 19,
-   "say": "Show me what you learned today.",
-   "ask": "What is the number sentence?",
+   "say": "Mark your work with a colored pen.",
+   "ask": "Which problems did you get right?",
    "look_for": {
-    "right": "2 + 2 + 2 = 6",
-    "mistake": "Writes 3 + 2 = 5: adds the plates to one group."
+    "right": "1: 8 · 2: 10 · 3: 3 groups of 3 · 4: 40 · 5: 2 + 2 + 2 = 6. 5 + 5 + 5 = 15 also works.",
+    "mistake": "Writes 4 for 1: counts the plates, not the candies."
    }
   },
   {
    "n": 20,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Show me what you learned today.",
+   "ask": "What is the number sentence?",
    "look_for": {
-    "right": "False. The groups are not equal. 3 + 2 + 3 = 8.",
-    "mistake": "Guesses without looking at the picture."
+    "right": "4 + 4 = 8",
+    "mistake": "Writes 2 + 4 = 6: adds the plates to one group."
    }
   },
   {
    "n": 21,
-   "say": "Let's write a number sentence for 3 groups of 5.",
-   "ask": "What is the number sentence?",
+   "say": "Now try this one on your own.",
+   "ask": "How many are on each plate?",
    "look_for": {
-    "right": "5 + 5 + 5 = 15",
-    "mistake": "Writes 5 + 5 = 10: misses a group."
+    "right": "False. The groups are not equal. 3 + 2 + 3 = 8.",
+    "mistake": "Circles True: looks at the first plate only."
    }
   },
   {
    "n": 22,
+   "say": "Let's add 4 groups of 5.",
+   "ask": "What is 5 + 5 + 5 + 5?",
+   "look_for": {
+    "right": "20",
+    "mistake": "Writes 4: counts the plates, not the apples."
+   }
+  },
+  {
+   "n": 23,
    "say": "Let's find all the equal groups.",
    "ask": "Which pictures have equal groups?",
    "look_for": {
@@ -200,30 +209,30 @@
    }
   },
   {
-   "n": 23,
-   "say": "Let's compare 2 number sentences.",
-   "ask": "Is Laith right?",
-   "look_for": {
-    "right": "True. Both make 20.",
-    "mistake": "Circles False: thinks more groups make more."
-   }
-  },
-  {
    "n": 24,
-   "say": "Let's count 7 groups of 5 in 5s.",
-   "ask": "How many in all?",
-   "look_for": {
-    "right": "35",
-    "mistake": "Writes 12: adds 7 and 5."
-   }
-  },
-  {
-   "n": 25,
    "say": "Let's count the fingers in 5s.",
    "ask": "How many fingers in all?",
    "look_for": {
     "right": "20",
     "mistake": "Writes 4: counts the hands, not the fingers."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Use 10 dots each time. Make the groups equal.",
+   "ask": "Can you make groups of 5? Groups of 2?",
+   "look_for": {
+    "right": "2 groups of 5 · 5 groups of 2. 10 groups of 1 and 1 group of 10 also work.",
+    "mistake": "Makes 10, but the groups are not equal."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Let's count 7 groups of 5 in 5s.",
+   "ask": "How many in all?",
+   "look_for": {
+    "right": "35",
+    "mistake": "Writes 12: adds 7 and 5."
    }
   }
  ]

@@ -1,5 +1,6 @@
 {
  "pre-1": {
+  "asks": {"n": 4, "1": "Start at 5. What numbers come next?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -16,6 +17,7 @@
   "answer": "There are 9 counters."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which pencil goes further?"},
   "goal": "We decide: which pencil is longer?",
   "steps": [
    "They start at the same line.",
@@ -30,6 +32,7 @@
   "answer": "The top pencil is longer."
  },
  "warm-3": {
+  "asks": {"n": 7, "6": "What number is 4 tens and 2 ones?"},
   "goal": "We find: the number the tens and ones show.",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40.",
@@ -46,6 +49,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "How many more from 5 to 7?"},
   "goal": "We find: the other part when the whole is 7 and one part is 5.",
   "steps": [
    "Point to the whole: 7. Point to the part: 5.",
@@ -62,6 +66,7 @@
   "answer": "The other part is 2."
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "Start at 5. Count on 4. What number?"},
   "goal": "We find: the whole when the parts are 4 and 5.",
   "steps": [
    "Point to the parts: 4 and 5.",
@@ -187,22 +192,21 @@
   "answer": "1 + 8 = 9. There are 9 cars."
  },
  "youdo-5": {
-  "goal": "We find: how many pets Rashid has.",
+  "goal": "We find: how many animals in all.",
   "steps": [
-   "Read it two times. Teacher reads, class says it back.",
-   "Circle 1 and 4.",
-   "The parts are 1 and 4.",
-   "Draw 1 red dot and 4 blue dots.",
-   "Count the red dot. Count on the blue. Say each number.",
-   "So 1 + 4 = 5. Rashid has 5 pets."
+   "There are 5 dogs. The top row is full.",
+   "There is 1 cat.",
+   "Start at 5. Count on 1.",
+   "So 5 + 1 = 6. There are 6 animals in all."
   ],
-  "why": "The whole is both parts together: 1 and 4 make 5.",
+  "why": "In all means both groups together.",
   "say": [
-   "The parts are 1 and 4.",
-   "Count all the dots.",
-   "The whole is 5."
+   "5 dogs.",
+   "1 cat.",
+   "6 animals in all."
   ],
-  "answer": "1 + 4 = 5. Rashid has 5 pets."
+  "answer": "5 dogs and 1 cat. 5 + 1 = 6. There are 6 animals in all.",
+  "pic": {"fp": "gepby1", "make": [["Put 5 red counters for the dogs.", {"k": "gk", "p": [["tf", 5, 0]]}], ["Put 1 blue counter for the cat.", {"k": "gk", "p": [["tf", 5, 1]]}], ["Start at 5. Count on.", {"k": "gk", "p": [["tf", 5, 1], ["eq", "5 + 1 = [?]", 44]]}]], "see": [["Count the dogs. The top row is full: 5.", {"k": "own", "crop": [-4, -4, 246, 108], "marks": [["path", "M4,4 H234 V50 H4 Z", "b"]]}], ["Count the cats. There is 1.", {"k": "own", "crop": [-4, -4, 246, 108], "marks": [["path", "M4,50 H50 V96 H4 Z", "b"]]}], ["Start at 5 dogs. Count on 1 for the cat.", {"k": "own", "crop": [-4, -4, 246, 108], "marks": [["t", 211, 27, "5", "w", 24], ["t", 27, 73, "?", "b", 24]]}], ["So write how many animals in all.", [{"k": "own"}, {"k": "gk", "p": [["eq", "5 + 1 = [?]", 44]]}]]]}
  },
  "warm-0": {
   "goal": "We find: the number after 17.",
@@ -283,34 +287,22 @@
   }
  },
  "ido-1": {
-  "goal": "We find: how many animals in all.",
+  "goal": "We find: how many pets Rashid has.",
   "steps": [
-   "There are 5 dogs. The top row is full.",
-   "There is 1 cat.",
-   "Start at 5. Count on 1.",
-   "So 5 + 1 = 6. There are 6 animals in all."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 1 and 4.",
+   "The parts are 1 and 4.",
+   "Draw 1 red dot and 4 blue dots.",
+   "Count the red dot. Count on the blue. Say each number.",
+   "So 1 + 4 = 5. Rashid has 5 pets."
   ],
-  "why": "In all means both groups together.",
+  "why": "The whole is both parts together: 1 and 4 make 5.",
   "say": [
-   "5 dogs.",
-   "1 cat.",
-   "6 animals in all."
+   "The parts are 1 and 4.",
+   "Count all the dots.",
+   "The whole is 5."
   ],
-  "answer": "5 dogs and 1 cat. 5 + 1 = 6. There are 6 animals in all.",
-  "pic": {
-   "fp": "gepby1",
-   "make": [
-    ["Put 5 red counters for the dogs.", {"k": "gk", "p": [["tf", 5, 0]]}],
-    ["Put 1 blue counter for the cat.", {"k": "gk", "p": [["tf", 5, 1]]}],
-    ["Start at 5. Count on.", {"k": "gk", "p": [["tf", 5, 1], ["eq", "5 + 1 = [?]", 44]]}]
-   ],
-   "see": [
-    ["Count the dogs. The top row is full: 5.", {"k": "own", "crop": [-4, -4, 246, 108], "marks": [["path", "M4,4 H234 V50 H4 Z", "b"]]}],
-    ["Count the cats. There is 1.", {"k": "own", "crop": [-4, -4, 246, 108], "marks": [["path", "M4,50 H50 V96 H4 Z", "b"]]}],
-    ["Start at 5 dogs. Count on 1 for the cat.", {"k": "own", "crop": [-4, -4, 246, 108], "marks": [["t", 211, 27, "5", "w", 24], ["t", 27, 73, "?", "b", 24]]}],
-    ["So write how many animals in all.", [{"k": "own"}, {"k": "gk", "p": [["eq", "5 + 1 = [?]", 44]]}]]
-   ]
-  }
+  "answer": "1 + 4 = 5. Rashid has 5 pets."
  },
  "wedo-0": {
   "goal": "We find: how many candies in all.",
@@ -343,6 +335,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Is 10 too many or too few?"},
   "goal": "We find: the whole. Is Lulwa right?",
   "steps": [
    "The parts are 2 and 3.",
@@ -499,6 +492,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 5, "4": "What 2 parts can make 6?"},
   "goal": "We find: 2 parts that make 6.",
   "steps": [
    "The whole is 6. We use 6 boxes.",
@@ -546,6 +540,7 @@
   "note": "Many answers are possible: any 2 parts that make 6."
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Is 12 too many or too few?"},
   "goal": "We find: the whole. Is Noor right?",
   "steps": [
    "The parts are 3 and 3.",
@@ -564,5 +559,23 @@
   "fill": [
    "6"
   ]
+ },
+ "youdo-9": {
+  "asks": {"n": 4, "1": "What goes with 2 to make 7?"},
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick card 2.",
+   "Try 5 with it.",
+   "Count all: 7.",
+   "So 2 + 5 = 7. There are other ways too."
+  ],
+  "why": "Different parts can make the same whole.",
+  "say": [
+   "Pick 2 cards.",
+   "Put the parts together.",
+   "2 + 5 = 7"
+  ],
+  "answer": "2 + 5 = 7 · 1 + 6 = 7. Turned around, 5 + 2 and 6 + 1, is right too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 + ? = 7"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 + ? = 7"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["2 + 5 = 7", "1 + 6 = 7"]}]]}
  }
 }

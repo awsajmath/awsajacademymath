@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Count the cubes in each shape and compare.",
-   "ask": "Is the volume the same or different?",
+   "say": "First I build it with 7 cubes. Then I draw it on the dots.",
+   "ask": "How many cubes must the solid have?",
    "look_for": {
-    "right": "A 4, B 4, C 4 cubes. Same cubes, different shapes: the volume is the same.",
-    "mistake": "Thinks a different shape has a different volume."
+    "right": "7 cubes. Any shape is right.",
+    "mistake": "Draws 7 faces, not 7 cubes."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count every cube: each one is 1 cm³.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the volume?",
    "look_for": {
-    "right": "5 cm³",
-    "mistake": "Writes 6 cm³: counts the corner cube twice, once in each arm."
+    "right": "Rashid: 5 cm³",
+    "mistake": "Mariam: counts the corner cube 2 times."
    }
   },
   {
@@ -205,7 +205,7 @@
    "ask": "What is the volume of the shape in problem 1?",
    "look_for": {
     "right": "1: 10 cm³ · 2: Any solid of 11 cubes, e.g. a 4 by 2 layer and 3 cubes on top.",
-    "mistake": "Counts only the cubes it can see."
+    "mistake": "Writes 8 for 1: misses the 2 cubes on top."
    }
   },
   {
@@ -228,11 +228,11 @@
   },
   {
    "n": 26,
-   "say": "Count the cubes in A and in B.",
-   "ask": "How many more cubes does B need?",
+   "say": "Each cube is 1 cm³. We need 18 cubes.",
+   "ask": "How many cubes are in 1 layer?",
    "look_for": {
-    "right": "A 10 cm³, B 6 cm³. B needs 4 more cubes.",
-    "mistake": "Writes 6: gives the volume of B."
+    "right": "2 layers of 9 cubes = 18 cm³ · 3 layers of 6 cubes = 18 cm³ · 6 layers of 3 cubes = 18 cm³. Also 1 layer of 18, 9 of 2 or 18 of 1.",
+    "mistake": "Makes the 2 numbers add to 18."
    }
   }
  ]

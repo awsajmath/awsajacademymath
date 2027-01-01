@@ -63,6 +63,9 @@
   const NUM = '\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+(?:\\.\\d+)?';
   const NUM_RE = new RegExp(NUM, 'g');
   const nums = s => (String(s || '').match(NUM_RE) || []).map(x => +x.replace(/,/g, ''));
+  // the same numbers with their minus sign: "−18, −12" and "(4, −3)", not "7 − 3" or "5-10" (a minus right before a number, after a space or a bracket)
+  const SNUM_RE = new RegExp('(^|[\\s(\\[,:;=<>])[−-](?=\\d)|(?:' + NUM + ')', 'g');
+  const snums = s => { const out = []; let neg = false; String(s || '').replace(SNUM_RE, (m) => { if (/\d/.test(m)) { const n = +m.replace(/,/g, ''); out.push(neg && n ? -n : n); neg = false; } else neg = true; return m; }); return out; };
   const fmt = n => { if (n == null || isNaN(n)) return ''; const r = Math.round(n * 1000) / 1000, s = String(Math.abs(r)), [w, d] = s.split('.');
     return (r < 0 ? '−' : '') + w.replace(/\B(?=(\d{3})+(?!\d))/g, ',') + (d ? '.' + d : ''); };
   const normOps = s => String(s || '').replace(/[−–]/g, '-').replace(/×/g, '*').replace(/÷/g, '/').replace(/(\d)\s*[xX]\s*(\d)/g, '$1 * $2');
@@ -182,7 +185,7 @@
           w.push(j);
           step({ text: `Exchange 10 ${NAME[j]} for 1 ${NAME[j + 1].replace(/s$/, '')}. Write ${sum - 10}.`, say: `${sum} ${NAME[j]} make 1 ${NAME[j + 1].replace(/s$/, '')} and ${sum - 10} ${NAME[j]}. We write ${sum - 10} in the ${NAME[j]} column.`, ask: `How many ${NAME[j]} are left after we make a ten?`, look: { right: `Write ${sum - 10}, not ${sum}.`, mistake: `Writing ${sum} in one column.` }, lit: [sum - 10] }, { now: [j] });
           c.push(j);
-          step({ text: `Write the new 1 above the ${NAME[j + 1]}.`, say: `The new ${NAME[j + 1].replace(/s$/, '')} goes to the ${NAME[j + 1]} column: a small 1 on top.`, ask: `Where does the 1 go?`, lit: [] }, { now: [j + 1] });
+          step({ text: `Write a small 1 under the ${NAME[j + 1]}.`, say: `The new ${NAME[j + 1].replace(/s$/, '')} goes to the ${NAME[j + 1]} column: a small 1 under the line.`, ask: `Where does the 1 go?`, lit: [] }, { now: [j + 1] });
           done.push(j); carry = 1;
         } else {
           w.push(j);
@@ -211,8 +214,8 @@
       }
       if (!exch || A2.some((x, j) => x - dig(b, j) < 0)) return null;
     }
-    const L = views[views.length - 1]; L.final = true; L.now = []; L.done = done.slice();
-    script[script.length - 1].fill = [0];
+    // the answer is a step of its own: the last column keeps its words (Audit 3.0: "Tens: 3 + 2 + 1 = 6" was never said)
+    step({ text: `So ${fmt(a)} ${OPS[op]} ${fmt(b)} = ${fmt(r)}.`, say: `So ${fmt(a)} ${OPS[op]} ${fmt(b)} = ${fmt(r)}.`, ask: op === '+' ? 'Which column did we add last?' : 'How can we check the answer?', lit: [r], fill: [0] }, { now: [], final: true });
     return { kind: 'column', vis: 'column', a, b, r, op, views, script, ans: String(r), atoms: true };
   }
   /* M16 (Tim, 8 Dec): money and decimal addition and subtraction in columns. The points lined up (riyals under riyals,
@@ -330,9 +333,7 @@
         step({ text: inB ? `${Cap(NM(j))}: ${A2[j]} − ${y} = ${d}.` : `${Cap(NM(j))}: bring down the ${d}.`, say: inB ? `Take away the ${NM(j)}: ${A2[j]} − ${y} is ${d}.` : `Nothing to take from the ${NM(j)}: we write ${d}.`, lit: [] }, { lit: j });
       }
     }
-    const L = script[script.length - 1], LV = views[views.length - 1];
-    L.text = L.text.replace(/\s*$/, ' ') + So; L.say = (L.say || '').replace(/\s*$/, ' ') + So; L.fill = [0]; LV.final = true;
-    L.ask = op === '+' ? 'Why do we line up the points?' : 'How can we check the answer?';
+    step({ text: So, say: So, ask: op === '+' ? 'Why do we line up the points?' : 'How can we check the answer?', lit: [], fill: [0] }, { final: true });   // a step of its own, as in colAtoms
     const why = op === '+' ? (money ? 'We line up the points, so riyals add to riyals and dirhams to dirhams.' : `We line up the points, so ones add to ones and ${NM(dp - 1)} to ${NM(dp - 1)}.`)
       : `Check: ${sR} + ${sB} = ${sA}.`;
     return { kind: 'column', vis: 'column', dec: true, money, dp, D, op, a: +A, b: +B, r: ir / sc, sA, sB, sR, views, script, why, ans: Q + keyS };
@@ -764,7 +765,7 @@
     const low = (P + ' ' + A).toLowerCase(), all = (P + ' ' + A + ' ' + S);
     const allLow = all.toLowerCase();
     const type = src.type || '';
-    const picM = () => ({ kind: 'pic', pic: src.pic, acts: picActs(src.pic, src.steps, A), ans: ansCore(A) });
+    const picM = () => ({ kind: 'pic', pic: src.pic, acts: picActs(src.pic, src.steps, A), deal: dealOf(src.pic, src.steps), ans: ansCore(A) });
     // rounding: mockup D on every rounding problem, whatever its source's own steps say (M14)
     { const rm = roundModel(src); if (rm) return rm; }
     // scripted: a number sequence from its first number; base-ten pieces counted one by one (Tim, 5 Dec, night)
@@ -846,17 +847,20 @@
     // more / less than
     const ml = /(\d[\d,]*)\s+(more|less|fewer)\s+than\s+(\d[\d,]*)/i.exec(P) || /(\d[\d,]*)\s+(more|less|fewer)\s+than\s+(\d[\d,]*)/i.exec(S);
     if (ml) { const d = nv(ml[1]), s0 = nv(ml[3]), op = /more/i.test(ml[2]) ? '+' : '-'; return { kind: 'parts', parts: [partOf({ a: s0, op, b: d, r: calc(s0, op, d) }, type, colSteps)] }; }
-    const pn = nums(P), an = nums(A);
+    // a problem with a number below 0 keeps every minus sign ("Count on in 6s": the 6 is the jump, not one of the numbers)
+    const signed = snums(P).some(x => x < 0), pn = signed ? snums(P.replace(/\b(?:in|by) \d+s\b/g, '')) : nums(P), an = signed ? snums(A) : nums(A);
     // a counting sequence: equal jumps between the numbers shown
-    if (pn.length >= 3) { const d = pn[1] - pn[0]; if (d && pn.every((x, i) => !i || near(x - pn[i - 1], d)) && Math.abs(d) <= 1000 && pn.length <= 12)
-      return { kind: 'parts', parts: [{ vis: 'hops', start: pn[0], hops: pn.slice(1).map((x, i) => ({ from: pn[i], to: x, size: d })), ans: pn[pn.length - 1] + d, seq: true, op: d > 0 ? '+' : '-' }] }; }
+    if (pn.length >= 3) { const d = pn[1] - pn[0];
+      if (signed && an.length === 1 && near(an[0], pn[pn.length - 1] + d)) pn.push(an[0]);   // the last jump lands on the answer, on its own step
+      if (d && pn.every((x, i) => !i || near(x - pn[i - 1], d)) && Math.abs(d) <= 1000 && pn.length <= 12)
+      return { kind: 'parts', parts: [{ vis: 'hops', start: pn[0], hops: pn.slice(1).map((x, i) => ({ from: pn[i], to: x, size: d })), ans: pn[pn.length - 1] + d, seq: true, signed, op: d > 0 ? '+' : '-' }] }; }
     // compare / order: the numbers in a place-value chart
     const ints = arr => [...new Set(arr.filter(x => Number.isInteger(x) && x < 1e6))];
     let cmpNums = ints(pn).filter(x => x >= 10); if (cmpNums.length < 2) cmpNums = ints(nums(A + ' ' + S)).filter(x => x >= 10).slice(0, 4);
-    if (/compare|greater|less|smallest|greatest|largest|order|<|>/.test(low) && cmpNums.length >= 2 && cmpNums.length <= 4 && cmpNums.every(x => x >= 10))
+    if (!signed && /compare|greater|less|smallest|greatest|largest|order|<|>/.test(low) && cmpNums.length >= 2 && cmpNums.length <= 4 && cmpNums.every(x => x >= 10))
       return { kind: 'pv', list: cmpNums, ans: A, sign: signAns ? signAns[0] : null };
     // place value: one number (tens and ones, partition, digit value, write the number)
-    if (/tens|ones|hundreds|thousands|digit|value|(?:partition|break (?:it |them )?apart)|write the number|place/.test(allLow)) {
+    if (!signed && /tens|ones|hundreds|thousands|digit|value|(?:partition|break (?:it |them )?apart)|write the number|place/.test(allLow)) {
       if (src.from === 'write') { const w = pvWrite(src, P, A); if (w && (src.pvType || !w.none)) return w.none ? { kind: 'words', ans: ansCore(A), html: '' } : w; }
       const n = ints(an.length ? an : pn).concat(ints(nums(S))).find(x => x >= 10 && x < 1e6);
       if (n != null) return { kind: 'pv', list: [n], ans: A, blocks: n < 1000, hide: !pn.some(x => near(x, n)) };
@@ -873,7 +877,7 @@
     if (src.pic) return picM();
     // otherwise: the problem's numbers as boxes, each lit when its step uses it
     const chips = ints(pn.length ? pn : nums(S)).slice(0, 8);
-    return { kind: 'chips', list: chips, ans: A || (last.length ? fmt(last[last.length - 1]) : '') };
+    return { kind: 'chips', signed, list: chips, ans: A || (last.length ? fmt(last[last.length - 1]) : '') };
   }
   // a coordinate pair "(3, 2)" (or "(−3, 2)") with plane words: the point, its name, the plane's range (from the card's own
   // grid when it has one: src.grid {x: [lo, hi], y: [lo, hi]})
@@ -1383,7 +1387,9 @@
     }
     if (best && /[+×÷=]|\s[-−]\s|\bof\b/.test(P.replace(SEQ_RE, ' '))) best = null;   // a sum, not a list
     // no list in the words: a number track in the picture (its boxes in order, the empty ones to fill)
-    if (!best && src.pic && /count|missing|track|next|pattern|sequence|fill/i.test(P)) best = trackOf(src.pic);
+    // (a Kindergarten mixed review day has its own 2 short steps for a track)
+    const L = window.LESSON || {}, short = L.review && /^K_/.test(L.id || '');
+    if (!best && !short && src.pic && /count|missing|track|next|pattern|sequence|fill/i.test(P)) best = trackOf(src.pic);
     if (!best || best.length > 14) return null;
     const kn = best.map((v, i) => [i, v]).filter(x => x[1] != null);
     let d = null;
@@ -1398,7 +1404,9 @@
     return seqScript(vals, blanks, d);
   }
   function trackOf(pic) {
-    const O = pic.objs.filter(o => o.label === '' || /^[\d,.]+$/.test(String(o.label).trim()));
+    let O = pic.objs.filter(o => o.label === '' || /^[\d,.]+$/.test(String(o.label).trim()));
+    // cubes drawn over the track have no number: they are not boxes to fill (audit 3: 5 cubes over "2, 4, 6" counted back to −8)
+    { const rowOf = o => Math.round((o.y + o.h / 2) / 10), R = {}; O.forEach(o => { (R[rowOf(o)] = R[rowOf(o)] || []).push(o); }); const L = Object.values(R).filter(r => r.some(o => o.label !== '')); if (L.length === 1 && Object.keys(R).length > 1 && L[0].length >= 3) O = L[0]; }
     if (O.length < 3) return null;
     const med = a => a.slice().sort((x, y) => x - y)[Math.floor(a.length / 2)], mw = med(O.map(o => o.w)), mh = med(O.map(o => o.h));
     const cells = O.filter(o => Math.abs(o.w - mw) <= mw * 0.35 && Math.abs(o.h - mh) <= mh * 0.35);
@@ -1779,6 +1787,9 @@
         if ((b.w * b.h > area * 0.5 && /^(rect|image)$/.test(tg)) || (b.w > vb.width * 0.9 && b.h < vb.height * 0.1 && tg !== 'text') || (b.h > vb.height * 0.6 && b.w < vb.width * 0.02 && /^(line|path|polyline)$/.test(tg))) return;     // the background, a frame, a base line
         items.push({ e, b, tag: e.tagName.toLowerCase() }); });
       if (!items.length || items.length > 400) return null;
+      // the plates, pots and bar parts with nothing on them yet (dealOf fills them)
+      const deep = [...c.querySelectorAll('circle, ellipse, rect, polygon, path, image, use, text')].filter(e => !e.closest('defs, clipPath, mask, marker, pattern, symbol')).slice(0, 400).map(e => ({ e, b: bb(e), tag: e.tagName.toLowerCase() })).filter(i => i.b.w * i.b.h < area * .5);
+      const boxes = emptyBoxes(deep, area), dots = deep.filter(i => i.tag === 'circle' && !boxes.light(i.e)).map(i => Object.assign({ color: colorName(getComputedStyle(i.e).fill) }, i.b));
       // a chart or a grid of cells: the empty (white) cells and the axis numbers are not things to find or count
       const fillOf = e => { const f = getComputedStyle(e).fill || ''; return /^none$|rgba\([^)]*,\s*0\)/.test(f) ? 'none' : f; };
       if (items.filter(i => i.tag === 'rect').length > 12) {
@@ -1830,8 +1841,17 @@
       const parts = [].concat(...objs.map(o => o.parts)).filter(q => q.w * q.h > area * 0.0004);
       parts.sort((a, b) => Math.abs((a.y + a.h / 2) - (b.y + b.h / 2)) > Math.min(a.h, b.h) * 0.6 ? (a.y + a.h / 2) - (b.y + b.h / 2) : a.x - b.x);
       objs.forEach(o => { delete o.parts; });
-      return { vb: [vb.x, vb.y, vb.width, vb.height], inner: sv.innerHTML, objs, parts };
+      return { vb: [vb.x, vb.y, vb.width, vb.height], inner: sv.innerHTML, objs, parts, boxes: boxes.list, dots };
     } catch (e) { return null; } finally { box.remove(); }
+  }
+  function emptyBoxes(items, area) {
+    const light = e => { const c = getComputedStyle(e), f = c.fill || ''; if (/^none$|rgba\([^)]*,\s*0\)/.test(f)) return true; const m = /rgba?\((\d+)[, ]+(\d+)[, ]+(\d+)/.exec(f); return !!m && Math.min(+m[1], +m[2], +m[3]) > 205; };
+    const round = i => /^(circle|ellipse)$/.test(i.tag), box = items.filter(i => (round(i) || i.tag === 'rect') && light(i.e) && i.b.w > 3 && i.b.h > 3);
+    const inside = (i, o) => { const x = i.b.x + i.b.w / 2, y = i.b.y + i.b.h / 2; return x > o.b.x && x < o.b.x + o.b.w && y > o.b.y && y < o.b.y + o.b.h; };
+    // a rim (a second light oval or box on the same middle) does not make a plate full
+    const rim = (i, o) => box.includes(i) && Math.abs(i.b.x + i.b.w / 2 - o.b.x - o.b.w / 2) < o.b.w * .06 && Math.abs(i.b.y + i.b.h / 2 - o.b.y - o.b.h / 2) < o.b.h * .06;
+    const list = box.filter(o => o.b.w * o.b.h > area * .01 && !items.some(i => i !== o && inside(i, o) && !rim(i, o))).map(o => ({ x: o.b.x, y: o.b.y, w: o.b.w, h: o.b.h, round: round(o) }));
+    return { list, light };
   }
   // a fill colour's everyday name (for "Find a red button", "Count the blue ones")
   const COLW = ['red', 'orange', 'yellow', 'green', 'blue', 'purple', 'pink', 'brown', 'black', 'white', 'grey', 'gray'];
@@ -1953,6 +1973,117 @@
     });
     return acts;
   }
+  /* SHARING AND GROUPING ON THE PROBLEM'S OWN PICTURE (audit 26-04a-02, 27 Dec). The plates stayed empty while the words said
+     "5 in each group", and a ring went round every single counter while the words said "5 groups".
+     share: { g plates, each } -> counters on every plate, one round at a time, then all of them, then plate 1 is counted
+     group: { sets, size } -> a ring round each group, numbered 1, 2, 3 or with the running count 3, 6, 9
+     Only when the numbers of the picture and of the steps agree; else null and the picture works as before. */
+  function dealOf(pic, steps) {
+    const T = steps.map(s => String(s.text || '') + ' ' + String(s.change || '')), all = T.join(' '), low = T.map(t => t.toLowerCase());
+    const eq = [...all.matchAll(/(\d+) ÷ (\d+) = (\d+)/g)].map(m => m.slice(1).map(Number)).filter(([a, b, c]) => a === b * c && b > 0 && c > 0), O = pic.objs;
+    // "Share equally means divide: 27 ÷ 9." and later "Each tank has 3."
+    if (!eq.length) [...all.matchAll(/(\d+) ÷ (\d+)/g)].forEach(m => { const a = +m[1], b = +m[2]; if (b > 1 && a % b === 0 && new RegExp('\\b' + a / b + '\\b').test(all)) eq.push([a, b, a / b]); });
+    // a number split into parts (60 ÷ 2 and 6 ÷ 2), short division, or a grid cut by lines has its own picture and its own words
+    if (new Set(eq.map(e => e[0])).size > 1 || /\bunder the (division )?bar\b|\bdraw (\d+ )?lines?\b|\bL shapes?\b|\bby \d+ square\b/i.test(all)) return null;
+    const same = L => L.length && Math.max(...L.map(o => o.w)) < 1.15 * Math.min(...L.map(o => o.w)) && Math.max(...L.map(o => o.h)) < 1.15 * Math.min(...L.map(o => o.h));
+    // the things of one size together
+    const alike = L => { const G = []; L.forEach(o => { const g = G.find(z => Math.abs(z[0].w - o.w) < .06 * o.w && Math.abs(z[0].h - o.h) < .06 * o.h); if (g) g.push(o); else G.push([o]); }); return G; };
+    const plain = O.filter(o => !o.label), loose = (() => { if (!plain.length) return []; return alike(plain).sort((a, b) => b.length - a.length)[0]; })();
+    // 1 shared onto the empty plates, or into the empty parts of a bar
+    const dealt = /\b(deal|dealt|shared?|draw 1|put 1|1 at a time|around)\b/;
+    for (const [a, b, c] of eq.slice(-1)) {
+      const P = alike(pic.boxes || []).filter(L => L.length === b).sort((x, y) => y[0].w * y[0].h - x[0].w * x[0].h)[0];
+      if (!P || b < 2 || /\b(circle|ring) \d+\b|\bgroups of\b/i.test(all) && !dealt.test(low.join(' '))) continue;
+      const deals = low.some(t => dealt.test(t) || /\bcount 1 (box|group|plate|part|bag|pot|team)\b/.test(t)), num = c > 12 || !deals || /\bput 1 ten\b/i.test(all); let lev = 0, seen = false;
+      const at = low.map((t, k) => { const last = k === T.length - 1;
+        if (num) { if (last || new RegExp('\\b(write|put|try|draw) ' + c + ' (in|on) (each|every)\\b').test(t) || /\bfind 1 part\b/.test(t) || new RegExp('\\beach (part|group|plate|box) (is|has|gets) ' + c + '\\b').test(t)) lev = c; return lev; }
+        if (lev === c) return lev;
+        if (dealt.test(t) && !seen && !/^(so|share equally means)\b/.test(t) && !/\bcount (1|one|the)\b|\buntil\b|\bstop\b|\bnone\b|\ball \d+/.test(t)) { seen = true; lev = 1; }
+        else if (seen || last || /\bcount 1 (box|group|plate|part|bag|pot|team)\b/.test(t) || dealt.test(t) && !/^share equally means/.test(t) && /\bcount\b|\buntil\b|\bstop\b|\bnone\b|\ball \d+/.test(t)) { seen = true; lev = c; }
+        return lev; });
+      // the counters that wait above the plates fade as they are dealt
+      const wait = [loose].concat(alike(pic.dots || [])).find(L => L.length === a && L.every(o => !P.some(z => o.x < z.x + z.w && o.x + o.w > z.x && o.y < z.y + z.h && o.y + o.h > z.y))) || [];
+      return { kind: 'share', P: P.slice().sort((x, y) => Math.abs(x.y - y.y) > x.h / 2 ? x.y - y.y : x.x - y.x), each: c, num, at, used: wait, count: low.map(t => /\bcount (1|one|the \w+ (in|on) (1|one))\b/.test(t)) };
+    }
+    // 2 rings round equal groups of the loose counters. Tens and ones: a group of 12 is 1 ten and 2 ones, both rings with the same number
+    const tens = O.filter(o => o.label === '10'), ones = O.filter(o => o.label === '1'), e10 = eq.find(e => e[0] === tens.length * 10 + ones.length && tens.length === e[2] && ones.length === (e[1] - 10) * e[2]);
+    if (e10 && tens.length > 1 && ones.length) { const u = e10[1] - 10, sets = tens.map((t, i) => [t].concat(ones.slice(i * u, i * u + u))); let n = 0;
+      const at = low.map((t, k) => (n = /\buntil\b|\bhow many groups\b/.test(t) || k === T.length - 1 ? sets.length : /\bmake a group\b/.test(t) ? Math.max(1, n) : n));
+      return { kind: 'group', sets, over: [], at, tags: at.map((v, k) => v > 1 && !/\buntil\b/.test(low[k]) ? 'n' : ''), left: [], split: true }; }
+    if (loose.length < 4 || !same(loose)) return null;
+    const rows = []; loose.slice().sort((x, y) => x.y - y.y).forEach(o => { const r = rows[rows.length - 1]; if (r && Math.abs(r[0].y - o.y) < o.h / 2) r.push(o); else rows.push([o]); }); rows.forEach(r => r.sort((x, y) => x.x - y.x));
+    const N = loose.length, R = rows.length, W = rows[0].length, full = rows.every(r => r.length === W), pairs = !eq.length && /\b(in pairs|(around|round) each pair)\b/i.test(all) && /\b(loop|ring|circle)\b/i.test(all) && new RegExp('\\b' + N + ' (dots|counters)\\b').test(all);
+    const E = eq.find(e => e[0] === N), byRow = !!E && /\brows?\b/i.test(all) && full && R > 1 && (E[1] === R || E[1] === W);
+    if (!E && !pairs) return null;
+    const ringing = /\b(circle|ring) (\d|groups?|each|every)|\b(circled|ringed|loop|groups? of|put a ring)\b/i.test(all), shared = !!E && !ringing && /\b(share|deal)/i.test(all);
+    if (!byRow && !pairs && !ringing && !shared) return null;
+    const size = pairs ? 2 : byRow ? W : shared ? E[2] : E[1]; if (size < 2) return null;
+    let sets = null, over = [];
+    if (byRow || shared && full && R === E[1]) sets = rows;
+    else if (R === size && full) sets = rows[0].map((_, i) => rows.map(r => r[i]));
+    else if (pairs && R === 2 && Math.abs(rows[1][0].x - rows[0][0].x) < rows[0][0].w / 2) { sets = rows[1].map((o, i) => [rows[0][i], o]); over = rows[0].slice(rows[1].length); }
+    else if (rows.every(r => r.length % size === 0)) sets = [].concat(...rows.map(r => Array.from({ length: r.length / size }, (_, i) => r.slice(i * size, i * size + size))));
+    else if (full) for (let h = Math.min(R, size); h > 1 && !sets; h--) { const w = size / h; if (R % h || !Number.isInteger(w) || W % w) continue;
+      sets = []; for (let y = 0; y < R; y += h) for (let x = 0; x < W; x += w) sets.push([].concat(...rows.slice(y, y + h).map(r => r.slice(x, x + w)))); }
+    if (!sets) return null;
+    let on = false, one = false;
+    const at = low.map((t, k) => { if (!on && (byRow ? /\brows?\b|÷/ : shared ? /\b(share|deal)/ : /\b(circle|ring|loop|make|count)\b/).test(t)) {
+      const nx = low[k + 1] || ''; one = !byRow && !pairs && /\b(circle|ring) \d+\b/.test(t) && !/\bmore\b|\buntil\b|:|\bat a time\b/.test(t) && /\bmore\b|\buntil\b/.test(nx); on = true; return one ? 1 : sets.length; }
+      return on || k === T.length - 1 ? sets.length : 0; });
+    // the numbers on the rings: the running count while the step counts in 3s, else 1, 2, 3
+    const run = Array.from({ length: sets.length }, (_, i) => (i + 1) * size).join(', '), tags = low.map((t, k) => at[k] < 2 ? '' : t.includes(run) ? 'run' : /\bcount\b|\brows?: \d|^so\b/.test(t) && !pairs && !shared ? 'n' : '');
+    // "4 columns of 3" of the same array: that step rings the columns
+    const cols = byRow ? low.map(t => /\bcolumns?\b/.test(t) && !/\brows?\b/.test(t)) : [], up = cols.some(Boolean) ? rows[0].map((_, i) => rows.map(r => r[i])) : null;
+    return { kind: 'group', sets, up, cols, over, at, tags, left: low.map(t => /\bleft over\b|\bat the end\b/.test(t)) };
+  }
+  const DEALROWS = { 1: [1], 2: [2], 3: [1, 2], 4: [2, 2], 5: [2, 1, 2], 6: [3, 3], 7: [2, 3, 2], 8: [3, 2, 3], 9: [3, 3, 3], 10: [3, 4, 3], 11: [4, 3, 4], 12: [4, 4, 4] };
+  // where the n counters of one plate lie: like the dots of a dice, inside the plate
+  function dealSpots(o, n) {
+    // a long flat box: one row, or two
+    const wide = o.round ? 1 : o.w / o.h, rows = wide > n * .8 && n > 3 ? [n] : wide > 2.2 && n > 4 ? [Math.ceil(n / 2), Math.floor(n / 2)] : DEALROWS[n], pts = []; rows.forEach((c, r) => { for (let i = 0; i < c; i++) pts.push([i - (c - 1) / 2, (r - (rows.length - 1) / 2) * (rows.length > 2 && n === 5 ? 1 : .95)]); });
+    if (n === 5 && rows.length > 2) pts.forEach(q => { q[0] *= 1.6; });
+    const A = o.w / 2, B = o.h / 2, fits = d => pts.every(q => { const x = Math.abs(q[0] * d) + d * .42, y = Math.abs(q[1] * d) + d * .42; return o.round ? (x / A) ** 2 + (y / B) ** 2 <= .92 : x <= A * .92 && y <= B * .9; });
+    let d = Math.min(A, B) * (n === 1 ? .9 : 1.05); while (d > .5 && !fits(d)) d *= .97;
+    return pts.map(q => ({ x: o.x + A + q[0] * d, y: o.y + B + q[1] * d, r: d * .42 }));
+  }
+  function drawDeal(p, st, k, U, fs) {
+    const D = p.deal, f1 = v => v.toFixed(1), DK = '#1A1614', FILL = { blue: '#2A6FDB', yellow: '#F2B807', green: '#2E9E5B', orange: '#F08A24', purple: '#8250C4' };
+    const num = (x, y, f, t, role) => `<text class="ps-cnt" x="${f1(x)}" y="${f1(y + f * .36)}" text-anchor="middle" font-size="${f1(f)}"${roleTxt(role)}>${esc(t)}</text>`;
+    // a step that is done keeps what it drew
+    const kk = k >= 0 ? k : st.done.length ? Math.max(...st.done) : -1; if (kk < 0) return '';
+    let h = '';
+    if (D.kind === 'share') {
+      const n = D.at[kk], cnt = D.count[kk] && n === D.each && k >= 0; if (!n) return '';
+      if (D.num && kk === D.at.length - 1 && !st.final && k >= 0) return '';   // the answer still waits for "See the answer"
+      if (D.num) { D.P.forEach(o => { h += num(o.x + o.w / 2, o.y + o.h / 2, Math.min(o.h * .6, o.w * .5), D.each, st.final ? 'res' : 'now'); }); return h; }
+      D.used.slice(0, n * D.P.length).forEach(o => { h += `<rect class="ps-used" x="${f1(o.x - U * .4)}" y="${f1(o.y - U * .4)}" width="${f1(o.w + U * .8)}" height="${f1(o.h + U * .8)}" fill="#fff" opacity=".72"/>`; });
+      const fill = FILL[(D.used[0] || {}).color] || '#D92B2B';
+      D.P.forEach((o, j) => { dealSpots(o, D.each).slice(0, n).forEach((c, i) => { h += `<circle class="ps-dealt" cx="${f1(c.x)}" cy="${f1(c.y)}" r="${f1(c.r)}" fill="${fill}" stroke="${DK}" stroke-width="${f1(Math.max(U * .25, c.r * .1))}"/>`;
+        if (cnt && !j) { const f = c.r * 1.4; h += `<text class="ps-dn" x="${f1(c.x)}" y="${f1(c.y + f * .36)}" text-anchor="middle" font-size="${f1(f)}" font-weight="800" fill="#fff">${i + 1}</text>`; } }); });
+      if (cnt) { const o = D.P[0], g = U * 1.2; h += o.round ? `<ellipse class="ps-ring" cx="${f1(o.x + o.w / 2)}" cy="${f1(o.y + o.h / 2)}" rx="${f1(o.w / 2 + g)}" ry="${f1(o.h / 2 + g)}" fill="none" stroke="${C.now}" stroke-width="${f1(U * 1.1)}"/>`
+        : `<rect class="ps-ring" x="${f1(o.x)}" y="${f1(o.y)}" width="${f1(o.w)}" height="${f1(o.h)}" fill="none" stroke="${C.now}" stroke-width="${f1(U * 1.1)}"/>`; }
+      return h;
+    }
+    // the space between the counters is shared by the rings on both sides, so two rings never cross
+    const L = [].concat(...D.sets), gap = (a, w) => { let g = 1e9; L.forEach(q => L.forEach(z => { const d = z[a] - q[a] - q[w]; if (d > -q[w] * .2 && d < g) g = d; })); return g === 1e9 ? U * 3 : Math.max(0, g); };
+    const px = Math.min(U * 1.6, gap('x', 'w') * .42), py = Math.min(U * 1.6, gap('y', 'h') * .42), w = Math.max(U * .5, Math.min(U * 1, Math.min(px, py) * .7));
+    const col = k < 0 ? C.done : st.final ? C.res : C.now, turn = !!D.up && D.cols[kk], sets = turn ? D.up : D.sets;
+    if (D.split) { const box = L => { const x = Math.min(...L.map(o => o.x)) - px, y = Math.min(...L.map(o => o.y)) - py, X = Math.max(...L.map(o => o.x + o.w)) + px, Y = Math.max(...L.map(o => o.y + o.h)) + py; return { x, y, X, Y, c: (x + X) / 2 }; };
+      D.sets.slice(0, D.at[kk]).forEach((S, i) => { const a = box(S.slice(0, 1)), b = box(S.slice(1)), r = z => `<rect class="ps-ring ps-group" x="${f1(z.x)}" y="${f1(z.y)}" width="${f1(z.X - z.x)}" height="${f1(z.Y - z.y)}" rx="${f1((z.Y - z.y) * .32)}" fill="none" stroke="${col}" stroke-width="${f1(w)}"/>`;
+        const f = S[0].h * .42, tag = z => `<rect x="${f1(z.x - f * .3)}" y="${f1(z.y - f * .4)}" width="${f1(f * 1.3)}" height="${f1(f * 1.24)}" rx="${f1(f * .35)}" fill="#fff" stroke="${col}" stroke-width="${f1(f * .1)}"/>` + num(z.x + f * .35, z.y + f * .22, f, String(i + 1), st.final ? 'res' : k < 0 ? 'done' : 'now');
+        h += r(a) + r(b) + tag(a) + tag(b); });
+      return h; }
+    sets.slice(0, turn ? sets.length : D.at[kk]).forEach(S => { const x = Math.min(...S.map(o => o.x)) - px, y = Math.min(...S.map(o => o.y)) - py, X = Math.max(...S.map(o => o.x + o.w)) + px, Y = Math.max(...S.map(o => o.y + o.h)) + py;
+      h += `<rect class="ps-ring ps-group" x="${f1(x)}" y="${f1(y)}" width="${f1(X - x)}" height="${f1(Y - y)}" rx="${f1(Math.min(X - x, Y - y) * .32)}" fill="none" stroke="${col}" stroke-width="${f1(w)}"/>`; });
+    // the number of a group never covers a counter: under the ring when all the rings stand side by side, else on its corner
+    const line = sets.every(S => Math.abs(S[0].y - sets[0][0].y) < S[0].h / 2);
+    if (D.tags[kk] || turn) sets.forEach((S, i) => { const t = String(!turn && D.tags[kk] === 'run' ? (i + 1) * S.length : i + 1), o = S[0], x0 = Math.min(...S.map(q => q.x)), x1 = Math.max(...S.map(q => q.x + q.w)), y0 = Math.min(...S.map(q => q.y)), y1 = Math.max(...S.map(q => q.y + q.h)), role = st.final ? 'res' : k < 0 ? 'done' : 'now';
+      if (line) { const f = Math.min(fs * 1.1, (x1 - x0) * (t.length > 1 ? .75 : 1)); h += num((x0 + x1) / 2, y1 + py + f * .75, f, t, role); return; }
+      const f = Math.min(o.h * .42, fs * .9), W = f * (.7 + .6 * t.length), x = x0 - px + W * .28, y = y0 - py + f * .3;
+      h += `<rect x="${f1(x - W / 2)}" y="${f1(y - f * .62)}" width="${f1(W)}" height="${f1(f * 1.24)}" rx="${f1(f * .35)}" fill="#fff" stroke="${col}" stroke-width="${f1(f * .1)}"/>` + num(x, y, f, t, role); });
+    if (D.left[kk] && D.over.length && k >= 0) D.over.forEach(o => { h += `<rect class="ps-ring" x="${f1(o.x - px)}" y="${f1(o.y - py)}" width="${f1(o.w + 2 * px)}" height="${f1(o.h + 2 * py)}" rx="${f1(o.w * .3)}" fill="none" stroke="${C.now}" stroke-width="${f1(w)}" stroke-dasharray="${f1(U * 2)} ${f1(U * 1.4)}"/>`; });
+    return h;
+  }
   function drawPic(p, st) {
     const [x0, y0, W, H0] = p.pic.vb, O0 = p.pic.objs, U = Math.max(W, H0) / 100;
     const fs = Math.max(4 * U, Math.min(8 * U, H0 / 6)), band = fs * 3.5, H = H0 + band, m = U * 3.6;   // m: room for the rings
@@ -1984,6 +2115,7 @@
       else if (a.type === 'all' || a.type === 'name') { const NM = a.type === 'name' ? named(a) : []; a.objs.forEach(i => { h += ring(O[i], role === 'now' ? C.now : C.done, sw * 0.6, true) + (NM.includes(i) ? under(O[i], O[i].shape, role === 'now' ? 'now' : 'done') : ''); }); }
       return h;
     };
+    if (p.deal) { s += drawDeal(p, st, k, U, fs); if (st.final && p.ans && String(p.ans).length <= 24) s += tag(x0 + W / 2, y0 + H - fs * 0.45, String(p.ans), 'res', fs); return s + '</svg>'; }
     // the steps before: muted (only the last ring stays, so the picture does not fill up)
     const lastDone = past.length ? Math.max(...past) : -1;
     if (k < 0 || p.acts[k].type === 'none') s += show(p.acts[lastDone], 'done');
@@ -2057,8 +2189,14 @@
     BRIDGE = /bridg|make (a )?(10|ten)\b|making (a )?(10|ten)\b|(across|through|crossing|cross) (a |the )?(10|ten)\b|(across|through) (tens|10s)\b|number bonds? to 10.*(add|subtract)|(?:partition|break (?:it |them )?apart)(ing)? to (10|ten)\b/.test(t);
     return BRIDGE;
   }
-  // hops for a ± b: the place-value chunks of b, biggest first (45 + 28: +20 then +8); a missing part: from a to the whole
+  // hops for a ± b: the place-value chunks of b, smallest place first (45 + 28: +8 then +20), or the hops the step words name; a missing part: from a to the whole
   let CUR_S = '';   // the steps being built (their own words can ask for a bridge through 10)
+  // the hops the steps' own words go through: "72 − 2 = 70. 70 − 6 = 64. 64 − 20 = 44." -> [2, 6, 20]; null when the words do not get there
+  function saidHops(start, sign, amount) {
+    const eqs = [...CUR_S.replace(/(\d),(?=\d{3})/g, '$1').matchAll(/(\d+) ([+−-]) (\d+)(?= = (\d+)|)/g)].filter(m => (m[2] === '+' ? 1 : -1) === sign), out = []; let x = start, left = amount;
+    eqs.forEach(m => { const n = +m[3]; if (+m[1] === x && n && n <= left && n !== amount) { out.push(n); x += sign * n; left -= n; } });
+    return left === 0 && out.length > 1 ? out : null;
+  }
   function hopsPart(e) {
     let { a, op, b, r, blank } = e;
     let start = a, sign = op === '+' ? 1 : -1, amount = b;
@@ -2068,7 +2206,8 @@
     if (op === '+' && !blank && b > a) { start = b; amount = a; }
     const chunks = []; let rest = Math.abs(amount), p = Math.pow(10, Math.max(0, String(Math.floor(rest)).length - 1));
     if (rest <= 10) chunks.push(rest);
-    else { while (rest > 0 && p >= 1) { const c = Math.floor(rest / p) * p; if (c) chunks.push(c); rest -= c; p /= 10; } }
+    else { while (rest > 0 && p >= 1) { const c = Math.floor(rest / p) * p; if (c) chunks.unshift(c); rest -= c; p /= 10; } }
+    const said = chunks.length > 1 && saidHops(start, sign, Math.abs(amount)); if (said) chunks.splice(0, chunks.length, ...said);
     // bridge through a ten (68 + 6: +2 then +4) when a one-digit jump crosses a ten
     if (chunks.length === 1 && chunks[0] < 10 && chunks[0] > 1 && (teachesBridge() || /\b(make|makes|made) (a )?(10|ten)\b|\bbridg/i.test(CUR_S))) { const t = sign > 0 ? Math.ceil((start + 0.5) / 10) * 10 : Math.floor((start - 0.5) / 10) * 10, d = Math.abs(t - start);
       if (d > 0 && d < chunks[0] && start % 10 !== 0) { chunks.splice(0, 1, d, chunks[0] - d); } }
@@ -2080,9 +2219,9 @@
   /* ---------------------------------------------------------------- which step shows which change */
   // each picture has an ordered list of events (one change each) with the numbers or words that name it; a step that
   // names an event shows it; events no step names are spread between their neighbors; the answer is always last
-  function mentions(st) {
+  function mentions(st, signed) {
     const t = (st.text || '') + ' ' + (st.change || '');
-    return { n: nums(t), w: words(t), t: t.toLowerCase() };
+    return { n: (signed === true ? snums : nums)(t), w: words(t), t: t.toLowerCase() };
   }
   function assign(events, M, ms) {
     let cur = 0;
@@ -2121,7 +2260,7 @@
       const evs = sub.evs.filter(e => !e.final).concat([{ part: oc, what: 'whole', keys: [], i: 'whole', step: M - 2 }, { part: oc, what: 'check', keys: [], i: 'check', step: M - 1 }, { part: oc, what: 'answer', keys: [], final: true, step: M - 1 }]);
       return { model, parts: model.parts, evs, ms: steps.map(mentions), M };
     }
-    const M = steps.length, ms = steps.map(mentions), evs = [];
+    const M = steps.length, sg = !!(model.signed || (model.parts || []).some(p => p && p.signed)), ms = steps.map(s => mentions(s, sg)), evs = [];
     const add = (part, what, keys, extra) => evs.push(Object.assign({ part, what, keys: keys.filter(x => x != null && x !== '') }, extra || {}));
     const parts = model.kind === 'parts' ? model.parts : [model];
     parts.forEach((p, pi) => {
@@ -2176,7 +2315,7 @@
         add(pi, 'point', ['point', 'dot', 'lands', 'land '], { lastOk: true });
       } else if (v === 'chips') {
         p.list.forEach((x, i) => add(pi, 'chip', [x], { i }));
-      } else if (v === 'pic') {
+      } else if (v === 'pic' || v === 'frac') {
         for (let i = 0; i < M; i++) add(pi, 'pstep', [], { i });
       }
     });
@@ -2194,7 +2333,7 @@
     // the plane: one move per step (start, across, up, the point) when the steps' words put two moves on one step
     if (model.kind === 'plane') { const pe = evs.filter(e => !e.final);
       if (pe.some((e, i) => i && e.step <= pe[i - 1].step)) pe.forEach((e, i) => { e.step = Math.min(M - 1, Math.floor(i * Math.max(1, M - (M > pe.length ? 1 : 0)) / pe.length)); }); }
-    if (model.kind === 'pic') evs.forEach(e => { if (!e.final) e.step = e.i; });       // the card's picture: one change per step
+    if (model.kind === 'pic' || (parts[0] || {}).vis === 'frac') evs.forEach(e => { if (!e.final) e.step = e.i; });       // the card's picture: one change per step
     // a line rebuilt from the words: each jump on the step that says it, the start on the step that names it
     parts.forEach((p, pi) => { if (p && p.vis === 'hops' && p.words) evs.forEach(e => { if (e.part !== pi) return;
       if (e.what === 'hop') e.step = Math.min(M - 1, p.hops[e.hop].step); else if (e.what === 'start') e.step = Math.min(M - 1, p.startStep || 0); }); });
@@ -2396,7 +2535,7 @@
       const LT = /(\d+) (?:is less than|- (\d+)[.?]|is smaller than)/g; while ((m = LT.exec(t))) put(m.index, m.index + m[0].length, { t: 'less' });
       if (OP === '-') { const X = new RegExp(`\\b1 ${COLPL}\\b( for 10\\b)?`, 'gi'); while ((m = X.exec(t))) if (m[2] || /\bexchange\b[^.?:]*$/i.test(t.slice(0, m.index))) put(m.index, m.index + m[0].length, { t: 'ex', q: COLIX[m[1].toLowerCase()] });
         const now = [...t.matchAll(new RegExp(`(?<![\\d,])(\\d+) ${COLPL}\\b`, 'gi'))].map(z => [COLIX[z[2].toLowerCase()], +z[1]]); if (now.length > 1 && !L.some(e => e.t === 'ex') && /\b(?:now|is)\b/i.test(t)) put(0, 0, { t: 'now', now }); }   // "Now 9 hundreds, 9 tens, 10 ones."
-      else { const X = /\bexchange (?:\d+ \w+(?: \w+)? for )?(\d)\b(?! ?\d)/gi; while ((m = X.exec(t))) if (!/\bwrite the new 1\b/i.test(tx[k + 1] || '')) put(m.index, m.index + m[0].length, { t: 'c' });   // "Write the new 1 above the tens." has its own step
+      else { const X = /\bexchange (?:\d+ \w+(?: \w+)? for )?(\d)\b(?! ?\d)/gi; while ((m = X.exec(t))) if (!/\bwrite (?:the new|a small) 1\b/i.test(tx[k + 1] || '')) put(m.index, m.index + m[0].length, { t: 'c' });   // "Write the new 1 above the tens." has its own step
         const X2 = /\b(?:new|small|exchanged) 1\b (?:above|on|under|goes)|\b1 (?:ten|hundred|thousand) goes\b/gi; while ((m = X2.exec(t))) put(m.index, m.index + m[0].length, { t: 'c' });
         if (OP === '*') { const A = /\badd (?:the )?(\d)\b[^:.]*: (\d+)/gi; while ((m = A.exec(t))) put(m.index, m.index + m[0].length, { t: 'add', v: +m[2] }); } }
       L.sort((x, y) => x.s - y.s);
@@ -2422,7 +2561,7 @@
           if (j < 0 && rows && e.v === F.r && e.ops.every(o => o[0] === '+')) { E.push(Object.assign(e, { t: 'sum', j: -1 })); continue; }
           if (j < 0) { if (named >= 0 && named < F.n && !w.has(named) && e.ops[0][0] === OP) bad++; continue; }
           cur = j; const f = fits(j);
-          if (f === 2 && F.cols[j].c && (j < F.n - 1 || OP === '+' && tx.slice(k + 1).some(z => new RegExp(`\\bexchange\\b.*\\bwrite ${F.cols[j].v % 10}\\b`, 'i').test(z)) && tx.slice(k + 1).some(z => /\bwrite the new 1\b/i.test(z) && z.includes(['one', 'ten', 'hundred', 'thousand', 'ten thousand', 'hundred thousand', 'million'][j + 1]))) && !/\b(?:write|exchange)\b/i.test(t.slice(e.e)) && tx.slice(k + 1).some(z => new RegExp(`\\bwrite ${F.cols[j].v % 10}\\b`, 'i').test(z))) { tot = j; E.push(Object.assign(e, { t: 'tot', j })); continue; }
+          if (f === 2 && F.cols[j].c && (j < F.n - 1 || OP === '+' && tx.slice(k + 1).some(z => new RegExp(`\\bexchange\\b.*\\bwrite ${F.cols[j].v % 10}\\b`, 'i').test(z)) && tx.slice(k + 1).some(z => /\bwrite (?:the new|a small) 1\b/i.test(z) && z.includes(['one', 'ten', 'hundred', 'thousand', 'ten thousand', 'hundred thousand', 'million'][j + 1]))) && !/\b(?:write|exchange)\b/i.test(t.slice(e.e)) && tx.slice(k + 1).some(z => new RegExp(`\\bwrite ${F.cols[j].v % 10}\\b`, 'i').test(z))) { tot = j; E.push(Object.assign(e, { t: 'tot', j })); continue; }
           if (f === 2) { w.add(j); let last = -1; F.EX.forEach((x, i) => { if (x.j <= j) last = i + 1; }); ex = Math.max(ex, last); }
           E.push(Object.assign(e, { t: f === 2 ? 'eq' : 'raw', j })); } } });
     // a carry no words name goes up with its own sum; the last column writes all of its sum
@@ -2458,7 +2597,7 @@
     const D = String(Math.max(p.a, p.b, p.r)).length, cw = 92, W = D * cw + cw, x0 = 500 - W / 2 + cw, F = wv ? wv.F : colFacts(p), rows = !!(wv && wv.rows);
     const rest = ASKEND && !st.final && !rows ? Array.from({ length: Math.min(D, String(p.r).length) }, (_, j) => j).filter(j => !wOn(j)) : [], asks = j => rest.length ? rest.includes(j) : wv ? wv.ask === j : ASKING && st.now.includes(j) && wOn(j);
     if (rest.length) st = Object.assign({}, st, { now: rest, done: Array.from({ length: D }, (_, j) => j).filter(j => wOn(j)), c: st.c || st.done.concat(st.now), ex: st.ex || st.done.concat(st.now), sum: null });
-    const RO = rows ? wv.order : [], RL = rows ? F.cols.map((c, j) => [j, c.raw * Math.pow(10, j)]).filter(x => x[1]).sort((x, y) => RO.indexOf(x[0]) - RO.indexOf(y[0])) : [], yR = 326, und = !rows && p.op === '+' && !!steps && steps.some(x => /\ba small 1 under\b/i.test(x.text)), H = 380 + (rows ? RL.length * 66 : und ? 28 : 0), dig = (n, j) => { const t = String(n); return j < t.length ? +t[t.length - 1 - j] : null; };
+    const RO = rows ? wv.order : [], RL = rows ? F.cols.map((c, j) => [j, c.raw * Math.pow(10, j)]).filter(x => x[1]).sort((x, y) => RO.indexOf(x[0]) - RO.indexOf(y[0])) : [], yR = 326, und = !rows && p.op === '+' && (!!p.atoms || !!steps && steps.some(x => /\ba small 1 under\b/i.test(x.text))), H = 380 + (rows ? RL.length * 66 : und ? 28 : 0), dig = (n, j) => { const t = String(n); return j < t.length ? +t[t.length - 1 - j] : null; };
     let s = svgOpen(H, 'ps-col' + (wv && (wv.ask != null || rest.length) ? ' ps-colw' : ''), 'column method'); const X = j => x0 + (D - 1 - j) * cw + cw / 2;
     // place headers; the columns of this step gold, the worked ones gray
     for (let j = 0; j < D; j++) { const lit = st.now.includes(j);
@@ -3026,7 +3165,14 @@
   }
   // the problem's numbers as boxes: the ones the step uses lit, the answer box filled on the last step
   function drawChips(p, st) {
-    if (p.fig) return p.fig[st.final ? 1 : 0].replace('<svg', '<svg class="ps-svg ps-chips" role="img"');
+    if (p.fig) {
+      let f = p.fig[st.final ? 1 : 0]; const pl = !st.final && /count (\d+) from the right/i.exec(st.text || '');
+      if (pl) {   // "Find the place: count 2 from the right": that place of the chart is lit, as on the last step
+        const R = [...f.matchAll(/<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)" fill="none" stroke="#444"[^>]*>/g)].sort((a, b) => b[1] - a[1]), c = R[pl[1] - 1];
+        if (c) f = f.slice(0, c.index) + `<rect x="${+c[1] + 1}" y="${+c[2] + 1}" width="${c[3] - 2}" height="${c[4] - 2}" rx="5" fill="#FFE45C"/>` + f.slice(c.index);
+      }
+      return f.replace('<svg', '<svg class="ps-svg ps-chips" role="img"');
+    }
     const n = p.list.length + 1, cw = Math.min(200, 940 / n), H = 150; let s = svgOpen(H, 'ps-chips', 'numbers');
     p.list.forEach((x, i) => { const cx = 500 - n * cw / 2 + cw * i + cw / 2, now = st.now.includes(i) || st.lit.some(y => near(y, x)), done = st.done.includes(i);
       s += `<rect x="${cx - cw / 2 + 8}" y="30" width="${cw - 16}" height="86" rx="14" fill="${now ? C.nowFill : '#fff'}" stroke="${now ? C.now : done ? C.done : C.given}" stroke-width="${now ? 6 : 3}"/>` + T(cx, 90, fmt(x), ` text-anchor="middle" font-size="${Math.min(44, cw / (String(x).length * 0.62 + 0.5))}"` + roleTxt(now ? 'now' : 'given')); });
@@ -3080,8 +3226,146 @@
       n.innerHTML = `${q.slice(0, -1)}<tspan fill="#B77900" text-decoration="underline">${q.slice(-1)}</tspan>`; });
     return d.innerHTML;
   }
+  /* ---------------------------------------------------------------- fractions: pieces on fraction bars */
+  /* A problem that is shown with a fraction (1⁄5 × 6) could reach the picture maker without its line ("1 5 × 6"), so its picture showed
+     5 groups of 6, 29 counters for 2⁄9, or a fraction as two number boxes. When the picture of such a problem would be number boxes,
+     counters or groups, it is made here from the problem as shown (fracModel): one scene each, drawn by drawFrac.
+     add/times/whole/parts: pieces put on bars · take: pieces crossed out · share: 1 share of a bar · area: a part of a part · two: two
+     bars to compare · of: a fraction of an amount · nums: the numbers in boxes, each fraction whole */
+  const FTOK = /(?<![\d.,/])(?:(\d+)\s+)?(\d+)\/(\d+)(?![\d/])|(?<![\d.,/])(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?![\d/]|[.,]\d)/g;
+  const fslash = t => clean(t).replace(/\s*\u2044\s*/g, '/').replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').replace(/(\d+)\s+(?=\d+\/)/g, '$1 ').trim();
+  const fToks = t => [...String(t).matchAll(FTOK)].filter(m => !m[3] || +m[3] > 0).map(m => m[3] ? { s: m[0], w: +(m[1] || 0), n: +m[2], d: +m[3], v: +(m[1] || 0) + m[2] / m[3], i: m.index } : { s: m[0], w: 0, n: +m[0].replace(/,/g, ''), d: 1, v: +m[0].replace(/,/g, ''), i: m.index });
+  const fgcd = (a, b) => b ? fgcd(b, a % b) : a, flcm = (a, b) => a * b / fgcd(a, b);
+  const fSay = (n, d) => { const g = fgcd(n, d) || 1, N = n / g, D = d / g, w = Math.floor(N / D), r = N % D; return !r ? String(w) : (w ? w + ' ' : '') + r + '/' + D; };   // 6, 5: "1 1/5"
+  // a picture of groups that is right beside a fraction: its two numbers stand in the problem as whole numbers ("5 oranges, each cut into
+  // 2 halves": 5 groups of 2; "1⁄4 of 24": 24 shared into 4), never the bottom of a fraction (1⁄5 × 6: 5 groups of 6)
+  function fWhole(p, P) {
+    const L = fToks(P).filter(t => t.d === 1).map(t => t.v), take = v => { const i = L.findIndex(x => near(x, v)); return i >= 0 && L.splice(i, 1).length > 0; }, div = p.op === '/', A = p.total != null ? p.total : p.a;
+    return div ? take(A) && (/ of /.test(' ' + P) || take(A / p.r)) : !/ right\?/.test(P) && take(p.g != null ? p.g : p.a) && take(p.each != null ? p.each : p.b);
+  }
+  function fracModel(src, shownAns) {
+    const P = fslash(src.shownPrompt || src.prompt || ''), S = src.steps.map(x => fslash((x.text || '') + ' ' + (x.change || ''))).join(' ; '), A = fslash(shownAns || src.answer || '').replace(/^answer:\s*/i, '');
+    if (!/\d\/\d|(?<!\d)\/\d/.test(P + ' ' + A)) return null;
+    const M = x => ({ kind: 'parts', parts: [Object.assign({ vis: 'frac' }, x)] }), int = x => x.d === 1 && Number.isInteger(x.n), un = x => (x.w * x.d + x.n);   // 2 3/5: 13 fifths
+    const says = /^[^\d]*? says (?:that )?(.*?)\.?\s+Is [^\d]*? right\?/i.exec(P), B = (says ? says[1] : P).trim(), a1 = fToks(A)[0], av = a1 ? a1.v : null, T = fToks(B);
+    // 3/10 of 120; 3/5 of a number is 42
+    const of = /(?<![\d/])(\d+)\/(\d+) of (?:(\d[\d,]*)\b(?!\/)|(?:a|the) number is (\d[\d,]*)\b)/.exec(B); if (of && !(says && /\d\/\d/.test(B.slice(of.index + of[0].length)))) {
+      const a = +of[1], b = +of[2], N = of[3] ? nums(of[3])[0] : nums(of[4])[0] / a * b; if (a <= b && b <= 12 && Number.isInteger(N / b)) return M({ scene: 'of', b, a, N, find: of[3] ? 'part' : 'whole', ans: fmt(of[3] ? N / b * a : N) }); }
+    // a problem of 2 numbers and a sign, or a story that its steps work out with one
+    const op1 = /^(\S+(?: \d+\/\d+)?) ([×÷+−-]) (\S+(?: \d+\/\d+)?) =/.exec(B.replace(/^(?:Work out|Find|Multiply|Divide|Add|Subtract)[.:]?\s+/i, ''));
+    let op = '', X = null, Y = null, blank = '';
+    if (op1 && !/□/.test(op1[1] + op1[3])) { const a = fToks(op1[1])[0], b = fToks(op1[3])[0]; if (a && b && a.s === op1[1] && b.s === op1[3]) { op = op1[2]; X = a; Y = b; } }
+    else if (op1 && /[+]/.test(op1[2]) && a1 && T.length === 2) { const k = T[0], t = T[1]; if (Math.abs(av + k.v - t.v) < 1e-9) { op = '+'; blank = op1[1] === '□' ? 'x' : 'y'; X = blank === 'x' ? a1 : k; Y = blank === 'x' ? k : a1; } }
+    else if (!op1 && !says && T.length === 2 && av != null && !/□/.test(B)) {
+      const [a, b] = T, is = v => Math.abs(v - av) < 1e-9;
+      if (a.d > 1 || b.d > 1) {
+        if (/ [+] |\badd\b/i.test(S) && is(a.v + b.v)) { op = '+'; X = a; Y = b; }
+        else if (/ [−-] |\bsubtract\b/i.test(S) && is(a.v - b.v)) { op = '-'; X = a; Y = b; }
+        else if (/ [−-] |\bsubtract\b/i.test(S) && is(b.v - a.v)) { op = '-'; X = b; Y = a; }
+        else if (/ × |\bmultiply\b/i.test(S) && is(a.v * b.v)) { op = '×'; X = a; Y = b; }
+        else if (/ ÷ |\bdivide\b/i.test(S) && b.v && is(a.v / b.v)) { op = '÷'; X = a; Y = b; }
+        else if (/ ÷ |\bdivide\b/i.test(S) && a.v && is(b.v / a.v)) { op = '÷'; X = b; Y = a; }
+      } else if (a1.d > 1 && int(a) && int(b)) {
+        // "One pitcher fills 2 cups. Sara fills 7 cups.": 7 halves, a bar for each pitcher; "gives away 8 of 40": 1 part of 5
+        if (av > 1 && is(b.v / a.v) && a.n > 1 && a.n <= 12 && b.n <= 72) return M({ scene: 'parts', D: a.n, G: Array.from({ length: Math.ceil(b.n / a.n) }, (_, i) => Math.min(a.n, b.n - i * a.n)), ans: a1.s });
+        const tot = Math.max(a.n, b.n), part = Math.min(a.n, b.n); if (av < 1 && is(part / tot) && a1.d <= 12) return M({ scene: 'of', b: a1.d, a: a1.n, N: tot, find: 'fr', ans: a1.s }); }
+    }
+    if (op === '−') op = '-';
+    if (op) { const r = op === '×' ? X.v * Y.v : op === '÷' ? X.v / Y.v : op === '+' ? X.v + Y.v : X.v - Y.v, D = flcm(X.d, Y.d);
+      const eq = [X.s, op === '-' ? '−' : op, Y.s];
+      if (op === '×') { const f = X.d > 1 ? X : Y, w = f === X ? Y : X;
+        const part = int(w) && f.d > 1 && !f.w && f.n < f.d && f.d <= 12 && w.n % f.d === 0 && (!/groups? of/i.test(S) && / ÷ /.test(S));   // steps that find 1 part of 24, not 24 groups
+        if (!part && int(w) && f.d > 1 && f.d <= 12 && un(f) * w.n <= 72 && w.n >= 1 && Math.ceil(r) <= 15 && !(f.w && w.n === f.d && !op1)) return M({ scene: 'times', D: f.d, G: Array(w.n).fill(un(f)), eq, ans: fSay(un(f) * w.n, f.d) });
+        if (int(w) && f.d > 1 && !f.w && f.n < f.d && f.d <= 12 && w.n % f.d === 0) return M({ scene: 'of', b: f.d, a: f.n, N: w.n, find: 'part', ans: fmt(w.n / f.d * f.n) });
+        if (X.d > 1 && Y.d > 1 && X.v < 1 && Y.v < 1 && X.d <= 12 && Y.d <= 12) return M({ scene: 'area', x: X, y: Y, eq, ans: fSay(X.n * Y.n, X.d * Y.d) }); }
+      if (op === '+' && D <= 24 && r <= 12) { const p = Math.round(X.v * D), q = Math.round(Y.v * D); if (p > 0 && q > 0) return M({ scene: 'add', D, G: [p, q], eq: blank ? (blank === 'x' ? ['?', '+', Y.s, '=', fSay(p + q, D)] : [X.s, '+', '?', '=', fSay(p + q, D)]) : eq, blank, ans: blank ? a1.s : fSay(p + q, D) }); }
+      if (op === '-' && D <= 24 && X.v <= 12 && r >= 0) { const p = Math.round(X.v * D), q = Math.round(Y.v * D); if (p > 0 && q > 0) return M({ scene: 'take', D, G: [p], off: q, eq, ans: fSay(p - q, D) }); }
+      if (op === '÷' && int(X) && Y.d > 1 && Y.w === 0 && Y.n === 1 && Y.d <= 12 && X.n <= 12) return M({ scene: 'whole', D: Y.d, G: Array(X.n).fill(Y.d), eq, ans: fmt(X.n * Y.d) });
+      if (op === '÷' && int(Y) && X.d > 1 && Y.n > 1) { const u = un(X), z = u % Y.n ? Y.n : 1; if (X.d <= 12 && X.v <= 4 && X.d * z <= 72) return M({ scene: 'share', b: X.d, a: u, z, n: Y.n, eq, ans: fSay(u, X.d * Y.n) }); }
+    }
+    // two amounts to compare, or said to be the same; a number not known yet ("□/10 = 50/100", "10/100 = □/10") is found by the end
+    const Q = B.replace(/^(?:Write (?:the sign:?|<, > or =)|Compare|Fill in the box|Circle the sign)[.:]?\s*/i, '').replace(/\?\/(?=\d)/g, '□/').replace(/(^|[=\s])\/(\d+)/g, '$1□/$2').replace(/□\s*\/\s*/g, '□/').replace(/[.]$/, '').trim(), F2 = '(?:\\d+ )?\\d+\\/\\d+|\\d+';
+    const tw = new RegExp(`^(${F2}|□\\/\\d+) ?([□=<>]) ?(${F2}|□\\/\\d+)$`).exec(Q);
+    if (tw && /\//.test(tw[1] + tw[3])) { const z = [tw[1], tw[3]].map(s => { const m = /^□\/(\d+)$/.exec(s); return m ? { q: true, d: +m[1] } : fToks(s)[0]; }), i = z.findIndex(x => x.q);
+      if (i >= 0 && !z[1 - i].q) { const u = z[1 - i].v * z[i].d; if (Math.abs(u - Math.round(u)) < 1e-9) z[i] = { q: true, d: z[i].d, w: 0, n: Math.round(u), v: z[1 - i].v, s: Math.round(u) + '/' + z[i].d }; }
+      if (z.every(x => x && x.v != null && x.d <= 100 && x.v > 0) && Math.ceil(Math.max(z[0].v, z[1].v)) <= 8 && !(z.some(x => x.d > 24) && z.some(x => x.v > 1))) return M({ scene: 'two', z, sign: z[0].v > z[1].v + 1e-9 ? '>' : z[0].v < z[1].v - 1e-9 ? '<' : '=', said: tw[2] === '□' || says ? '' : tw[2], q: tw[2] === '□', ans: i >= 0 ? fmt(z[i].n) : ansCore(A) }); }
+    // the numbers of the problem in boxes, each fraction whole
+    const seen = {}, list = fToks(Q.replace(/□\/\d+/g, m => ' '.repeat(m.length))).concat([...Q.matchAll(/□(\/\d+)/g)].map(m => ({ s: '?' + m[1], i: m.index }))).sort((x, y) => x.i - y.i).map(t => t.s).filter(t => !seen[t] && (seen[t] = 1)).slice(0, 6);
+    return list.length ? M({ scene: 'nums', list, ans: ansCore(A).replace(/\s+/g, ' ') }) : null;
+  }
+  const FR = { ink: '#1A1614', a: '#90CAF9', b: '#FFCC80', c: '#A5D6A7', off: '#8A96A8' };
+  // a number as it is read, its fraction with the line: "1 1/5 km"; x: its middle; z: the size of its letters
+  function frText(x, y, t, z, col, cls) {
+    const P = String(t).split(/((?:□|\?|\d+)\/(?:□|\?|\d+))/).filter(p => p.trim()), wd = p => /^[\d?□]+\/[\d?□]+$/.test(p) ? Math.max(...p.split('/').map(q => q.length)) * z * .66 + z * .2 : p.trim().length * z * .58 + z * .12, W = P.reduce((a, p) => a + wd(p), 0) + (P.length - 1) * z * .14;
+    let X = x - W / 2, s = `<g${cls ? ` class="${cls}"` : ''} font-weight="700" fill="${col}">`;
+    P.forEach(p => { const w = wd(p), m = X + w / 2; X += w + z * .14; if (/^[\d?□]+\/[\d?□]+$/.test(p)) { const [n, d] = p.split('/'); s += T(m, y - z * .2, n, ` text-anchor="middle" font-size="${z.toFixed(1)}"`) + `<line x1="${(m - w / 2).toFixed(1)}" x2="${(m + w / 2).toFixed(1)}" y1="${y.toFixed(1)}" y2="${y.toFixed(1)}" stroke="${col}" stroke-width="${Math.max(2, z / 11).toFixed(1)}"/>` + T(m, y + z * .9, d, ` text-anchor="middle" font-size="${z.toFixed(1)}"`); } else s += T(m, y + z * .36, p.trim(), ` text-anchor="middle" font-size="${(z * 1.15).toFixed(1)}"`); });
+    return { s: s + '</g>', w: W };
+  }
+  const frAt = (x, y, t, z, col, cls) => frText(x, y, t, z, col, cls).s;
+  // a number sentence under a picture: [text, color] one after the other
+  function frLine(y, L, z) { const g = z * .5, W = L.map(l => frText(0, 0, l[0], z, '#000').w), tot = W.reduce((a, w) => a + w, 0) + g * (L.length - 1); if (tot > 960) return frLine(y, L, z * 940 / tot); let X = 500 - tot / 2; return L.map((l, i) => { const s = frAt(X + W[i] / 2, y, l[0], z, l[1]); X += W[i] + g; return s; }).join(''); }
+  function drawFrac(p, st) {
+    const k = st.k, fin = st.final && !st.asking, txt = (st.steps || []).map(x => fslash((x.text || '') + ' ' + (x.change || ''))), said = txt.slice(0, st.asking ? k : k + 1).join(' ; ');
+    const has = v => new RegExp('(?<![\\d.,/])(?<!\\d )' + String(v).replace(/[.]/g, '\\.') + '(?![\\d/]|[.,]\\d)').test(said), know = fin || has(p.ans), go = k >= 1 || know, INK = FR.ink, rect = (x, y, w, h, f, o) => `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" fill="${f}"${o || ` stroke="${INK}" stroke-width="3"`}/>`;
+    const dash = ` stroke="${FR.off}" stroke-width="2.5" stroke-dasharray="8 6"`, res = C.res, name = p.scene === 'nums' ? 'the numbers of the problem' : p.scene === 'area' ? 'a square cut into equal parts' : 'fraction bars', cls = 'ps-frac ps-frac-' + p.scene + (p.top ? ' ps-frac-top' : '');   // top: shown over the tool picture (cpa.js)
+
+    if (/^(times|add|take|whole|parts)$/.test(p.scene)) {
+      const D = p.D, t = p.G.reduce((a, g) => a + g, 0), B = Math.ceil(t / D), cols = B > 8 ? 3 : B > 4 ? 2 : 1, R = Math.ceil(B / cols), bw = [900, 455, 300][cols - 1], x0 = cols > 1 ? 20 : 50, w = bw / D, h = R > 4 ? 76 : 100, runs = p.scene === 'times' || p.scene === 'whole' || p.scene === 'parts', gap = h + (runs || t > D && t % D ? 96 : 62), top = 84;
+      const base = top + R * gap, H = base + (p.eq ? 70 : 0) - (runs ? 6 : 0), z = Math.min(36, w * .42), at = i => { const b = Math.floor(i / D); return [x0 + Math.floor(b / R) * (bw + (cols > 2 ? 30 : 50)) + (i % D) * w, top + (b % R) * gap]; };
+      let s = svgOpen(H, cls, name), i = 0; const tm = Math.min(.45, 3.6 / p.G.length), off = p.scene === 'take' ? t - p.off : t;
+      for (let b = 0; b < B; b++) for (let c = 0; c < D; c++) { const [x, y] = at(b * D + c); s += rect(x, y, w, h, '#fff', dash); }
+      // the pieces go on one group at a time, on the first step
+      p.G.forEach((n, g) => { s += `<g class="ps-pc${k === 0 ? ' ps-pcin' : ''}" style="--d:${(g * tm).toFixed(2)}s">`; for (let c = 0; c < n; c++, i++) { const [x, y] = at(i), gone = i >= off && go; if (p.blank && !know && (p.blank === 'x') === (g === 0)) { s += rect(x, y, w, h, '#fff', dash); continue; }
+        s += rect(x, y, w, h, gone ? '#F4F5F7' : g % 2 ? FR.b : FR.a) + (z >= 26 ? frAt(x + w / 2, y + h / 2, '1/' + D, z, gone ? FR.off : INK) : '') + (gone ? `<path d="M${(x + 5).toFixed(1)} ${y + h - 5}L${(x + w - 5).toFixed(1)} ${y + 5}" stroke="${C.now}" stroke-width="5" stroke-linecap="round"/>` : ''); } s += '</g>'; });
+      for (let b = 0; b < B; b++) { const [x, y] = at(b * D); s += rect(x, y, bw, h, 'none', ` stroke="${INK}" stroke-width="5"`); }
+      const m = off % D, W = Math.floor(off / D), whole = p.scene === 'whole', last = p.G.length - 1, full = W > 0 && !whole && (know || st.final), cnt = !(st.asking && k < 2);
+      if (runs && go) { let u = 0; p.G.forEach((n, g) => { u += n; const [x, y] = at(u - 1); if (full && g !== last) return; const lab = whole ? fmt(u) : g === last && !cnt ? '?/' + D : u + '/' + D; s += frAt(x + w / 2, y + h + 40, whole && g === last && !know ? '?' : lab, whole ? 36 : Math.max(15, Math.min(33, n * w * .4)), g === last ? res : C.done); }); }
+      // the bars that are full, and the part past them
+      if (full) { for (let b = 0; b < W; b++) { const [x, y] = at(b * D); s += `<rect x="${x - 7}" y="${y - 7}" width="${bw + 14}" height="${h + 14}" rx="10" fill="none" stroke="${res}" stroke-width="7"/>` + T(x + bw / 2, y - 20, '1 whole', ` text-anchor="middle" font-size="38" font-weight="700" fill="${res}"`); }
+        if (m) { const [x, y] = at(W * D); s += frAt(x + m * w / 2, y - 42, m + '/' + D, 31, res); } }
+      if (whole && !go) for (let b = 0; b < B; b++) { const [x, y] = at(b * D); s += T(x + bw / 2, y - 18, '1 whole', ` text-anchor="middle" font-size="34" font-weight="700" fill="${C.done}"`); }
+      if (p.eq) { const c = q => q === p.eq[0] ? '#1565C0' : q === p.eq[2] ? (p.scene === 'take' ? C.now : '#A85B00') : INK, L = p.eq.map((q, j) => [q === '?' && know ? p.ans : q, q === '?' ? (know ? res : INK) : p.scene === 'add' || p.scene === 'take' ? c(q) : INK]); if (!p.blank) L.push(['=', INK], [know ? p.ans : '?', res]); s += frLine(base + 20, L, 38); }
+      return s + '</svg>';
+    }
+    if (p.scene === 'share') {
+      const { b, a, z, n } = p, B = Math.ceil(a / b), bw = 900, x0 = 50, h = 110, gap = 170, w = bw / b, c = w / z, u = a * z / n, cut = go; let s = svgOpen(60 + B * gap + 80, cls, name);
+      const xy = i => { const q = Math.floor(i / (b * z)); return [x0 + (i % (b * z)) * c, 50 + q * gap]; }, col = [FR.a, FR.b, FR.c, '#CE93D8'];
+      for (let i = 0; i < B * b * z; i++) { const [x, y] = xy(i), g = Math.floor(i / u); s += rect(x, y, c, h, i < a * z ? cut ? col[g % 4] : FR.a : '#fff', cut && z > 1 ? ` stroke="${INK}" stroke-width="1.5" stroke-dasharray="6 5"` : ' stroke="none"'); }
+      for (let i = 0; i < B * b; i++) { const [x, y] = xy(i * z); s += rect(x, y, w, h, 'none') + (w > 44 && !(cut && z > 1) ? frAt(x + w / 2, y + h / 2, '1/' + b, Math.min(34, w * .4), INK) : ''); }
+      if (cut) { for (let i = 0; i < u; i++) { const [x, y] = xy(i); if (!(i % (b * z)) || !i) { const e = Math.min(u - i, b * z - i % (b * z)); s += `<rect x="${(x - 5).toFixed(1)}" y="${y - 5}" width="${(c * e + 10).toFixed(1)}" height="${h + 10}" rx="8" fill="none" stroke="${res}" stroke-width="7"/>`; } } const [x, y] = xy(0); s += T(Math.max(x0 + 60, x + u * c / 2), y + h + 42, '1 share', ` text-anchor="middle" font-size="32" font-weight="700" fill="${res}"`); }
+      return s + frLine(50 + B * gap + 50, p.eq.map(q => [q, INK]).concat([['=', INK], [know ? p.ans : '?', res]]), 40) + '</svg>';
+    }
+    if (p.scene === 'area') {
+      const X = p.x, Y = p.y, q = 420, x0 = 290, y0 = 70, cw = q / X.d, rh = q / Y.d, on = go; let s = svgOpen(q + y0 + 130, cls, name);
+      for (let r = 0; r < Y.d; r++) for (let c = 0; c < X.d; c++) { const cx = c < X.n, ry = on && r < Y.n; s += rect(x0 + c * cw, y0 + r * rh, cw, rh, cx && ry ? '#81C784' : cx ? FR.a : ry ? '#FFE0B2' : '#fff', on ? ` stroke="${INK}" stroke-width="2"` : ' stroke="none"'); }
+      for (let c = 1; c < X.d; c++) s += `<line x1="${(x0 + c * cw).toFixed(1)}" x2="${(x0 + c * cw).toFixed(1)}" y1="${y0}" y2="${y0 + q}" stroke="${INK}" stroke-width="3"/>`;
+      s += rect(x0, y0, q, q, 'none', ` stroke="${INK}" stroke-width="5"`) + frAt(x0 + X.n * cw / 2, y0 - 34, X.s, 28, '#1565C0'); if (on) s += frAt(x0 - 44, y0 + Y.n * rh / 2, Y.s, 32, '#A85B00');
+      return s + frLine(y0 + q + 62, [[X.s, '#1565C0'], ['×', INK], [Y.s, '#A85B00'], ['=', INK], [know ? p.ans : '?', res]], 40) + '</svg>';
+    }
+    if (p.scene === 'two') {
+      const W = Math.ceil(Math.max(p.z[0].v, p.z[1].v) - 1e-9), bw = Math.min(830, (850 - (W - 1) * 14) / W), h = 100, y0 = 26; let s = svgOpen(390, cls, name);
+      p.z.forEach((x, r) => { const y = y0 + r * 140, u = x.w * x.d + x.n, hide = x.q && !know, wh = Math.max(W, 1); s += frAt(62, y + h / 2, hide ? '?/' + x.d : x.s, 34, r ? '#A85B00' : '#1565C0');
+        for (let b = 0; b < wh; b++) { const X0 = 130 + b * (bw + 14), w = bw / x.d; if (!hide) s += rect(X0, y, Math.max(0, Math.min(x.d, u - b * x.d)) * w, h, r ? FR.b : FR.a, ' stroke="none"');
+          for (let c = 1; c < x.d; c++) s += `<line x1="${(X0 + c * w).toFixed(1)}" x2="${(X0 + c * w).toFixed(1)}" y1="${y}" y2="${y + h}" stroke="${INK}" stroke-width="${w < 14 ? 1 : 2.5}"/>`; s += rect(X0, y, bw, h, 'none', ` stroke="${INK}" stroke-width="4"`); } });
+      const [a, b] = p.z, L = x => x.q && !know ? '?/' + x.d : x.s, sg = p.q || !p.said ? (know ? p.sign : '?') : p.said; return s + frLine(345, [[L(a), '#1565C0'], [sg, know ? res : INK], [L(b), '#A85B00']], 38) + '</svg>';
+    }
+    if (p.scene === 'of') {
+      const { a, b, N } = p, one = N / b, w = 900 / b, h = 120, y = 100, s1 = fin || know || has(fmt(one)), tot = p.find !== 'whole' || know, part = p.find === 'fr' || p.find === 'whole' || know; let s = svgOpen(400, cls, name);
+      const br = (x, x2, yy, up, t, c) => `<path d="M${x} ${yy + up * 14}V${yy}H${x2.toFixed(1)}V${yy + up * 14}" fill="none" stroke="${c}" stroke-width="4"/>` + T((x + x2) / 2, yy + (up > 0 ? -14 : 42), t, ` text-anchor="middle" font-size="38" font-weight="700" fill="${c}"`);
+      for (let i = 0; i < b; i++) s += rect(50 + i * w, y, w, h, i < a ? FR.a : '#fff') + (s1 ? T(50 + i * w + w / 2, y + h / 2 + 13, fmt(one), ` text-anchor="middle" font-size="${Math.min(38, w / (fmt(one).length * .62 + .6)).toFixed(1)}" font-weight="700" fill="${INK}"`) : '');
+      s += rect(50, y, 900, h, 'none', ` stroke="${INK}" stroke-width="5"`) + br(50, 950, 74, 1, tot ? fmt(N) : '?', p.find === 'whole' ? res : INK) + br(50, 50 + a * w, y + h + 26, -1, part ? fmt(one * a) : '?', p.find === 'part' ? res : INK);
+      return s + frLine(355, [[p.find === 'fr' && !know ? '?' : a + '/' + b, p.find === 'fr' ? res : '#1565C0'], ['of ' + (tot ? fmt(N) : '?') + ' = ' + (part ? fmt(one * a) : '?'), INK]], 38) + '</svg>';
+    }
+    // the numbers in boxes: a fraction keeps its line; the one that the step uses is lit
+    const L = p.list, n = L.length + 1, cw = Math.min(220, 940 / n), H = 190, now = fslash(((st.steps || [])[k] || {}).text || ''), lit = x => new RegExp('(?<![\\d.,/])(?<!\\d )' + x.replace(/[?.]/g, '\\$&') + '(?![\\d/]|[.,]\\d)').test(now); let s = svgOpen(H, cls, name);
+    const fit = (x, W) => { const w = frText(0, 0, x, 44, '#000').w; return Math.min(44, 44 * (W - 34) / w); };
+    L.concat([null]).forEach((x, i) => { const e = x == null, X0 = 500 - n * cw / 2 + cw * i, on = !e && lit(x), show = e ? (fin ? p.ans : '?') : x.includes('?') && fin && /^\d+$/.test(p.ans) ? x.replace('?', p.ans) : x;
+      s += `<rect x="${(X0 + 8).toFixed(1)}" y="25" width="${(cw - 16).toFixed(1)}" height="140" rx="14" fill="${on ? C.nowFill : '#fff'}" stroke="${e ? (fin ? res : '#9AA5B4') : on ? C.now : C.given}" stroke-width="${on || e && fin ? 6 : 3}"${e && !fin ? ' stroke-dasharray="10 8"' : ''}/>` + frAt(X0 + cw / 2, 95, show, fit(show, cw), e && fin ? res : INK); });
+    return s + '</svg>';
+  }
   function drawPart(p, st, color) {
     const v = p.vis || p.kind;
+    if (v === 'frac') return drawFrac(p, st);
     if (v === 'hops') return drawHops(p, st, color);
     if (v === 'column') return drawColumn(p, st, st.steps, st.M);
     if (v === 'pwb') return drawPwb(p, st);
@@ -3153,7 +3437,8 @@
     const lis = yl ? [...yl.querySelectorAll('.ylist > li')] : [], yas = ya ? [...ya.querySelectorAll('.ylist.ans > li')] : [];
     const single = sl('You Do', s => s.querySelector(':scope > .badge.pb') && !s.dataset.ms && !/^Extra Practice/.test(bar(s)));
     const yd = Object.keys(GP).filter(k => k.startsWith('youdo-') && /^You Do \d+/.test(GP[k].label));
-    yd.forEach(k => { const i = num(k, 'You Do'), key = 'youdo-' + k.split('-')[1];
+    const y0 = yd.length ? Math.min(...yd.map(k => num(k, 'You Do'))) : 0;   // a mixed review day numbers its You Do 5 to 8
+    yd.forEach(k => { const i = num(k, 'You Do') - y0, key = 'youdo-' + k.split('-')[1];
       if (lis.length === yd.length) at[key] = { el: lis[i], kind: 'row', ans: yas[i] ? (yas[i].querySelector('.a') || {}).textContent || '' : '', ansEl: yas[i] ? yas[i].querySelector('.a') : null, tpl: [...yl.querySelectorAll('template.ypop')][i] };
       else if (single.length === yd.length) at[key] = { el: single[i], kind: 'slide' }; });
     const ex = Object.keys(GP).filter(k => k.startsWith('exit-') && /^Exit \d+/.test(GP[k].label));
@@ -3170,7 +3455,7 @@
     return at;
   }
   // the problem's own words (blanks as □; not the badge, tag, buttons, the hidden answer)
-  const SKIP = '.bar, .badge, .pp-n, .wtag, .rgb, .psb, .pm, .ps-layer, template, .answer, .aval, style, script, svg, .ican, .st, .lead, .np-strip, .stems, .fillwork, .say, .ms-n, .ms-ck, .ms-key, .wk';
+  const SKIP = '.bar, .badge, .pp-n, .wtag, .rgb, .psb, .pm, .nnb, .ps-layer, template, .answer, .aval, style, script, svg, .ican, .st, .lead, .np-strip, .stems, .fillwork, .say, .ms-n, .ms-ck, .ms-key, .wk';
   // raw: as main reads it (what decides the steps, the picture and their sources stays the same); else as shown: its
   // fractions as 1⁄4, its decimals whole
   function textOf(el, raw) {
@@ -3184,7 +3469,10 @@
       fracNodes(c);
       c.querySelectorAll('.mglue').forEach(x => x.replaceWith(...x.childNodes));   // the player's no-break wrap can start inside a decimal: 0.<348 = 0>.3
     }
-    return (raw ? cleanRaw : clean)(c.innerHTML.replace(/<\/(div|p|li)>/g, ' ')).replace(/★/g, '').replace(/(^|[.?!:]\s)\d{1,2}\.(?=\s)/g, '$1 ').replace(/\s+/g, ' ').trim();   // no list numbers ("1." at the start or after a sentence; keep "than 45.")
+    const t = (raw ? cleanRaw : clean)(c.innerHTML.replace(/<\/(div|p|li)>/g, ' ')).replace(/★/g, '');
+    // raw: no list numbers ("1." at the start or after a sentence; keep "than 45."). As shown: every number stays, a list's too. The 5 of
+    // "Juice : water = 2 : 5. There are 6 cups" and the 0 of "0. □ □" look the same, and the top of the Steps lost them (Audit 3.0)
+    return (raw ? t.replace(/(^|[.?!:]\s)\d{1,2}\.(?=\s)/g, '$1 ') : t).replace(/\s+/g, ' ').trim();
   }
   // the problem's answer boxes, in the order of its □ (the joined digit box, its key in data-an)
   function boxesOf(el) {
@@ -3192,6 +3480,113 @@
     const c = el.cloneNode(true); c.querySelectorAll(SKIP).forEach(x => x.remove());
     return [...c.querySelectorAll('.sbox, .jbox, .kd')].filter(b => !(b.parentElement && b.parentElement.closest('.sbox, .jbox, .kd')))
       .map(b => ({ an: b.dataset.an || '', cells: b.classList.contains('jbox') ? b.querySelectorAll(':scope > .jd').length : 0, html: b.classList.contains('jbox') ? b.outerHTML : '' }));
+  }
+  // the problem as its card or its own window (a You Do row's template) holds it, or as its lesson shows it (an assessment question)
+  function nodeOf(it) { const a = it.ask, t = a ? a.tpl : it.tpl; if (!t) return a ? a.el : it.el; const d = document.createElement('div'); d.appendChild(t.content.cloneNode(true)); return d; }
+  /* the whole problem at the top of the Steps (Ana, 28 Dec: "the problem should still be shown as reference"). A slide often draws its
+     number sentence, its story, its table or its chart as a picture, and textOf reads words only, so the top said "Write the answer as a
+     mixed number in simplest form" with no 3/4 × 2. headPics: copies of the problem's own pictures, never the finished one (.ms-kp) or a
+     mark of Show answer ([data-mg]). kind 'line': words, numbers, signs and empty boxes only, always shown; 'pic': a picture or a table,
+     shown unless the step already has the same one large (headSync). lessons/_kit/steps_head_check.js reads every lesson for it. */
+  const HEAD_NOT = '.ps-layer, .ps-btn, .talkf, .answer, .aval, .wansv, .ican, .stems, .say, .np-strip, .lead, .bar, .badge, .pp-n, .pm, .nnb, .rgb, .psb, .mg-a, button, template, .ms-kp, .ms-key, .ms-ck, .ms-aid';   // .ms-aid: the first step of a "finish it" problem, worked already (mastery.js, pic)
+  const headOut = (v, node) => { const c = v.closest(HEAD_NOT); return !!c && c !== node && node.contains(c); };   // only inside the problem: the page itself has a class stems
+  const headTok = t => String(t || '').replace(/\u2044/g, ' ').replace(/[−–]/g, '-').replace(/(\d),(?=\d{3})/g, '$1').toLowerCase().match(/\d+(?:\.\d+)?|[a-z]+|[+×÷=<>%-]/g) || [];
+  const headTexts = v => v.tagName.toLowerCase() === 'svg' ? [...v.querySelectorAll('text')].filter(t => !t.querySelector('text') && !t.closest('[data-mg]')) : [];
+  const picTok = v => v.tagName.toLowerCase() === 'svg' ? headTexts(v).flatMap(t => headTok(t.textContent)) : headTok(textOf(v));
+  // how many of the tokens A are in B, each one used once
+  const tokIn = (A, B) => { const c = {}; B.forEach(x => { c[x] = (c[x] || 0) + 1; }); return A.filter(x => c[x]-- > 0).length; };
+  // what a drawn number sentence adds to the words: nothing when only its signs, or one number that the words have too, are left ("3/7 + 2/7 = □" drawn again)
+  const adds = (A, B) => { const c = {}; B.forEach(x => { c[x] = (c[x] || 0) + 1; }); const l = A.filter(x => !(c[x]-- > 0)), n = l.filter(x => /[\da-z]/.test(x)); return n.length > 1 || n.length === 1 && (l.length > 1 || !B.includes(n[0])); };
+  const attr = (e, k) => +e.getAttribute(k) || 0;
+  // only words, numbers, signs, fraction bars and empty boxes: a number sentence or a story, not a table, a chart or a number line
+  function isLine(v) {
+    if (v.tagName.toLowerCase() !== 'svg') return false;
+    const T = headTexts(v); if (!T.length || v.querySelector('path, circle, ellipse, polygon, polyline, image, use, foreignObject')) return false;
+    const W = v.viewBox.baseVal && v.viewBox.baseVal.width || attr(v, 'width') || 1, sets = v.querySelector('svg, g[transform], text[transform]');
+    if (sets) return /[=×÷+−]/.test(T.map(t => t.textContent).join('')) && !v.querySelector('rect');
+    if ([...v.querySelectorAll('line')].some(l => Math.abs(attr(l, 'y1') - attr(l, 'y2')) > 1 || Math.abs(attr(l, 'x1') - attr(l, 'x2')) > W * .45)) return false;
+    const R = [...v.querySelectorAll('rect')]; if (R.some(r => T.some(t => { const x = attr(t, 'x'), y = attr(t, 'y') - 6; return x > attr(r, 'x') && x < attr(r, 'x') + attr(r, 'width') && y > attr(r, 'y') && y < attr(r, 'y') + attr(r, 'height'); }))) return false;
+    return !R.length || T.some(t => /[=×÷+−<>]/.test(t.textContent));   // empty boxes with no sign: a number track
+  }
+  function headPics(it, said) {
+    const node = nodeOf(it), words = headTok(said);
+    return [...node.querySelectorAll('svg, img, table')].filter(v => { const o = v.parentElement && v.parentElement.closest('svg, table');
+      return !headOut(v, node) && !(o && node.contains(o)) && v.style.display !== 'none' && !v.closest('[data-mg]'); }).map(v => {
+      const tok = picTok(v), line = isLine(v), kind = line ? 'line' : 'pic', all = tok.length && tokIn(tok, words) === tok.length;
+      if (line && !adds(tok, words) || !line && all && v.closest('.wk') && tok.some(t => /\d/.test(t))) return null;   // the words say it all already; a work space that only repeats its numbers
+      return { el: v, kind, tok };
+    }).filter(Boolean);
+  }
+  // the words of the problem line without its tables, which are drawn (headPics), not read out as a row of words; \u0003: a table's box keeps its place
+  function headWords(it, t) { const node = nodeOf(it); node.querySelectorAll('table').forEach(e => { const w = textOf(e); if (w && !headOut(e, node) && t.includes(w)) t = t.replace(w, () => w.replace(/[^□]/g, '').replace(/□/g, '\u0003') + ' ').trim(); }); return t; }
+  /* the problem line keeps the lines of its slide (Audit 3.0: "128 + □ = □ 128 + □ = □" ran together and broke in the middle). q: the words
+     as they come to the window; the same words back with \u0002 ... \u0005 round each line that is a number sentence, a line with answer boxes
+     or a line with choices, and \u000e ... \u000f round a choice. A slide that starts with Talk first hides its sentence frame (.tfone, player.css),
+     so a frame line that only gives the thinking away ("There are 5 intervals. 500 ÷ 5 = 100 each") is not at the top either; one with a box stays.
+     null: the words do not match the slide's, the line stays as it was. */
+  function headLines(it, q) {
+    const n0 = nodeOf(it); if (!n0) return null;
+    const d = n0.cloneNode(true), hid = d.classList.contains('tfone') && !!d.querySelector(':scope > .talkf') && !!d.querySelector('.pvis svg, .pvis img, .pvis table, .gside, .vis');
+    d.querySelectorAll('table br, table div, table p, .sfrac br, .jbox br').forEach(e => e.setAttribute('data-nl', ''));
+    d.querySelectorAll('.sch, .spick').forEach(e => { e.prepend('\u000e'); e.append('\u000f'); });
+    d.querySelectorAll('.tfr > span:nth-child(even)').forEach(e => e.after(' \u0002 '));   // a statement and its True, False
+    d.querySelectorAll('br:not([data-nl])').forEach(e => e.replaceWith(' \u0002 '));
+    d.querySelectorAll('div:not([data-nl]), p:not([data-nl]), li').forEach(e => { if (hid && e.classList.contains('frame') && !e.classList.contains('tfinfo')) { e.prepend('\u0007 '); e.append(' \u0008'); } e.before(' \u0002 '); e.after(' \u0002 '); });
+    const M = []; let line = 0, fr = false; textOf(d).split(' ').forEach(w => { if (w === '\u0002') line++; else if (w === '\u0007') fr = true; else if (w === '\u0008') fr = false; else if (w) M.push({ w, line, fr }); });
+    const bare = w => w.replace(/[\u000e\u000f]/g, ''), Q = q.replace(/[\u0002]/g, ' ').split(/\s+/).filter(Boolean), out = []; let m = 0;
+    for (const w of Q) {
+      if (/^[\u0001\u0003]+$/.test(w)) { out.push({ w, line: out.length ? out[out.length - 1].line : 0 }); continue; }
+      let k = m; while (k < M.length && bare(M[k].w) !== w) k++;
+      if (k >= M.length || k > m && !/[\u0001\u0003]/.test(q)) return null;
+      out.push(M[k]); m = k + 1;
+    }
+    const L = []; out.forEach(o => { const l = L[L.length - 1]; if (l && l.line === o.line) l.w.push(o.w); else L.push({ line: o.line, fr: o.fr, w: [o.w] }); });
+    // a line the slide only broke for room ("50 more than 150" / "is □", "400 → □ →" / "□ → □") is one line here
+    for (let i = L.length - 1; i > 0; i--) if (L[i].fr === L[i - 1].fr && (/^(is|are|and|or|=|→)$/.test(L[i].w[0]) || /^[→=+−×÷]$/.test(L[i - 1].w[L[i - 1].w.length - 1]))) { L[i - 1].w.push(...L[i].w); L.splice(i, 1); }
+    const has = l => /[□\u000e\u0001\u0003]/.test(l.t); L.forEach(l => { l.t = l.w.join(' '); });
+    const F = L.filter(l => l.fr), box = F.some(has), keep = L.filter(l => !l.fr || has(l) || box && /=/.test(l.t));
+    if (!keep.length || L.length < 2) return null;
+    // a line of numbers (or of choices), short enough to stay whole; a story or an instruction runs on
+    const eq = l => l.line !== keep[0].line && /[=→<>≈□\u000e]/.test(l.t) && l.t.length <= (/\u000e/.test(l.t) ? 90 : 60);
+    // two sums on one line ("12 + 15 = 27 50 − 27 = 23") are two pieces
+    const two = s => s.replace(/(= (?:QR )?(?:□|[\d,.]*\d)(?: (?:dh|cm|m|g|kg|mL|L))?) (?=(?:□|[\d,.]*\d) [+−×÷] [^=]*=)/g, '$1\u0005 \u0002');
+    // one long number sentence alone would take 2 lines there anyway: it runs on, so the cards keep their room
+    const one = keep.filter(eq), on = l => eq(l) && !(one.length === 1 && l.t.length > 42 && !/\u000e/.test(l.t));
+    return keep.map(l => on(l) ? `\u0002${two(l.t.replace(/[\s.]+$/, ''))}\u0005` : l.t).join(' ');
+  }
+  // the choices of each line as chips, the right one ringed on the last step when the answer names one for each line ("Yes · No (110) · Yes")
+  function headChips(h, ans) {
+    const G = []; h = h.replace(/\u000e([^\u000f]*)\u000f(?:\s*\u000e[^\u000f]*\u000f)*/g, g => { G.push(g.split('\u000f').map(x => x.replace(/\u000e/g, '').trim()).filter(Boolean)); return `\u000e${G.length - 1}\u000f`; });
+    if (!G.length) return h;
+    const A = clean(ans || '').replace(/^answer:\s*/i, '').split(/\s*·\s*|[.;]\s+/).map(x => x.trim().toLowerCase()).filter(Boolean), txt = x => x.replace(/<[^>]*>/g, '').trim().toLowerCase();
+    const on = G.map((g, i) => A.length === G.length && G.length > 1 || G.length === 1 && g.length === 2 && A.length ? g.findIndex(x => A[i] === txt(x) || A[i].startsWith(txt(x)) && /^[\s.,(:]/.test(A[i].slice(txt(x).length))) : -1), all = on.every(x => x >= 0);
+    return h.replace(/\u000e(\d+)\u000f/g, (m, i) => `<span class="ps-chs">${G[i].map((c, j) => `<span class="ps-ch"${all && on[i] === j ? ' data-on="1"' : ''}>${c}</span>`).join('')}</span>`);
+  }
+  let headN = 0;
+  function headCopy(p) {
+    const c = p.el.cloneNode(true), n = 'psh' + (++headN) + '-', all = [c, ...c.querySelectorAll('*')], svg = c.tagName.toLowerCase() === 'svg';
+    c.querySelectorAll('[data-mg]').forEach(e => e.remove());
+    const ids = new Set(all.map(e => e.id).filter(Boolean));   // its own names for its patterns and arrow heads: the slide's are not on screen
+    all.forEach(e => { if (e.id) e.id = n + e.id; [...e.classList].filter(x => /^mg-/.test(x)).forEach(x => e.classList.remove(x));
+      if (ids.size) [...e.attributes].forEach(a => { const v = a.value.replace(/url\((['"]?)#([^)'"]+)\1\)/g, (m, q, i) => ids.has(i) ? `url(#${n + i})` : m).replace(/^#(.+)$/, (m, i) => /href$/.test(a.name) && ids.has(i) ? '#' + n + i : m); if (v !== a.value) a.value = v; }); });
+    c.classList.add('ps-hp');
+    // its size, in the letters of the problem line: a number sentence as large as the words, a picture no higher than about 5 lines
+    if (svg) {
+      const b = p.el.viewBox.baseVal, W = b && b.width || attr(p.el, 'width') || 100, H = b && b.height || attr(p.el, 'height') || 100;
+      if (!c.getAttribute('viewBox')) c.setAttribute('viewBox', `0 0 ${W} ${H}`);
+      const F = headTexts(p.el).map(t => parseFloat(t.getAttribute('font-size') || (t.closest('[font-size]') || t).getAttribute('font-size') || t.style.fontSize) || 0).filter(Boolean).sort((x, y) => x - y), story = p.kind === 'line' && headTexts(p.el).some(t => /[a-z]{3}/i.test(t.textContent)), f = (story ? F[0] : F[F.length >> 1]) || H / 4;   // a story's words, not its larger fractions, are as large as the line
+      const k = Math.min((story ? .95 : p.kind === 'line' ? 1.15 : .8) / f, (story ? 7 : p.kind === 'line' ? 7.2 : p.tok.includes('=') ? 6.6 : 5.2) / H);
+      c.removeAttribute('width'); c.removeAttribute('height'); c.setAttribute('style', `width:${(W * k).toFixed(2)}em;aspect-ratio:${W}/${H}`);
+    } else c.removeAttribute('style');
+    return c;
+  }
+  // the pictures of the step on screen that hold this one already: its labels, or (a picture with few labels) its shapes
+  const shapesOf = v => [...v.querySelectorAll('path, circle, ellipse, polygon, polyline, rect, line, image')].filter(e => !e.closest('defs, [data-mg]')).map(e => e.tagName + ['d', 'points', 'x', 'y', 'cx', 'cy', 'r', 'rx', 'x1', 'y1', 'x2', 'y2', 'width', 'height'].map(a => e.getAttribute(a) || '').join());
+  function headSync(st) {
+    const L = st.head || []; if (!L.some(p => p.kind === 'pic' && p.node.hidden)) return;
+    const seen = [...st.box.querySelectorAll('.ps-parts svg, .ps-parts table, .ps-parts img, .ps-cardpic svg, .ps-cardpic img')].filter(v => !(v.parentElement && v.parentElement.closest('svg, table')) && v.getClientRects().length), all = seen.flatMap(picTok), sh = seen.flatMap(shapesOf);
+    L.forEach(p => { if (p.kind !== 'pic' || !p.node.hidden) return;   // once it is needed it stays, so the top does not jump at each step
+      const on = p.tok.length >= 4 ? tokIn(p.tok, all) >= p.tok.length * .85 : p.shapes.length > 0 && tokIn(p.shapes, sh) >= p.shapes.length * .85; if (!on) p.node.hidden = false; });
   }
   // the steps the lesson guide gives for this problem ("How to do it"); fr: read with its fractions as shown; card: the
   // problem ({el, tpl, ans}), to check they fit it. The reading chosen for a problem (S.reading) is kept, so the shown
@@ -3202,7 +3597,7 @@
     const SS = window.AwsajStems; if (!SS || !SS.sayOf || !SS.sayHtml) return '';
     const m = /<h4>ELL access<\/h4>\s*<p>([\s\S]*?)<\/p>/.exec((GP[q] || {}).html || ''); if (!m) return '';
     const t = document.createElement('textarea'); t.innerHTML = m[1].replace(/<[^>]+>/g, '');
-    const say = SS.sayOf(t.value); return say ? `<span class="ps-sayt">Class echo</span> ${SS.sayHtml(say, true)}` : '';
+    const say = SS.sayOf(t.value), hw = window.AwsajCPA && AwsajCPA.homeWhy ? AwsajCPA.homeWhy(q) : ''; return say ? `<span class="ps-sayt">Class echo</span> ${SS.sayHtml(say, true)}${hw}` : '';   // a homework question: its reason under it
   }
   function guideSteps(q, fr, card) {
     const cl = x => fr ? clean(unfrac(x)) : cleanRaw(x);
@@ -3446,7 +3841,9 @@
     const big = n => Math.abs(n) > 12;
     const all = [...new Set(nums(steps.map(s => s.text).join(' ')))].filter(big), bad = all.filter(n => !fits(n));
     const lastT = steps[steps.length - 1].text, lastBad = [...lastT.matchAll(/(?:=|\bwrite\b|:)\s*(\d[\d,]*(?:\.\d+)?)/gi)].map(m => +m[1].replace(/,/g, '')).filter(n => big(n) && !fits(n));
-    if (lastBad.length || (bad.length >= 3 && bad.length * 3 > all.length * 2)) return 'numbers';
+    // Advanced Practice and homework steps are written with their problem, so a number the card does not show is their own working
+    // ("6 yards = 18 feet", "7/20 = 35/100", the primes from 40 to 50), never another problem's
+    if (!(card.own && /^(guide|paper)$/.test(src.from)) && (lastBad.length || (bad.length >= 3 && bad.length * 3 > all.length * 2))) return 'numbers';
     let pic = ''; try { pic = guideMisfit(steps, card, true); } catch (e) { }
     return pic === 'picture' ? 'picture' : '';
   }
@@ -3457,6 +3854,8 @@
   function cardExtras(src, el) {
     const v = el.querySelector('.wvis, .pvis, .cvis, .evis, .vis');
     try { const g = gridOf(v || el); if (g) src.grid = g; } catch (e) { }
+    // homework and warm-up papers name the one solid they draw ("How many edges?" under a picture)
+    { const so = v ? [...v.querySelectorAll('[data-solid]')] : []; if (so.length === 1) src.solid = so[0].getAttribute('data-solid'); }
     try { const pc = picOf(v); if (pc) src.pic = pc; } catch (e) { }
     try { const sp = splitOf(v); if (sp) src.split = sp; } catch (e) { }
     try { const rc = rcOf(v); if (rc) src.rc = rc; } catch (e) { }
@@ -3476,7 +3875,7 @@
     papers = (async () => {
       const out = new Map();
       // only a lesson page has a parts.json (the paper player, lessons/paper/, does not: a 404 is a console error there)
-      if (!slug || /^papers?$/.test(slug) || !document.querySelector('#stage section[data-sec="Title"]')) return out;
+      if (!slug || (window.LESSON || {}).review || /^papers?$/.test(slug) || !document.querySelector('#stage section[data-sec="Title"]')) return out;
       try {
         const r = await fetch(DIR + '../papers/' + slug + '/parts.json'); if (!r.ok) return out;
         const d = await r.json(), files = [];
@@ -3515,7 +3914,7 @@
   // fractions in the notes stacked (numerator over denominator), the numbers keep their colours
   const stackFr = h => String(h).replace(/((?:<(?:b|span)[^>]*>)?\d+(?:<\/(?:b|span)>)?)[\/\u2044]((?:<(?:b|span)[^>]*>)?\d+(?:<\/(?:b|span)>)?)(?![\d/\u2044])/g, (m, n, d) => `<span class="ps-fr"><span class="ps-fn">${n}</span><span class="ps-fd">${d}</span></span>`)
     .replace(/((?:<(?:b|span)[^>]*>)?(?:\d+|□|\?)(?:<\/(?:b|span)>)?)\s*\u2044\s*((?:<(?:b|span)[^>]*>)?(?:\d+|□|\?)(?:<\/(?:b|span)>)?)/g, (m, n, d) => `<span class="ps-fr"><span class="ps-fn">${n}</span><span class="ps-fd">${d}</span></span>`)
-    .replace(/\u2044/g, '/');
+    .replace(/\u2044/g, '/').replace(/((?:<b[^>]*>)?\d+(?:<\/b>)?)[ \u00a0](<span class="ps-fr"><span class="ps-fn">(?:<b[^>]*>)?[^<]*(?:<\/b>)?<\/span><span class="ps-fd">(?:<b[^>]*>)?[^<]*(?:<\/b>)?<\/span><\/span>)/g, '<span class="st-mx">$1 $2</span>');   // 2 1/8 stays on one line
   function stepOf(s) {
     s = s || {};
     const o = { text: house(s.text || s.do || ''), change: house(s.change || ''), say: house(s.say || '') };
@@ -3623,14 +4022,17 @@
   // L5 (13 Dec): the rewritten Write it steps, goal and Why for a problem, from lessons/steps-write/<slug>.json
   // ({"<q>": {goal, steps[], why}}); a problem listed there uses them first, as its own source
   const WRITE = {};
-  function writeOf(q) { if (L.paper && L.paper.write && L.paper.write[q]) return Promise.resolve(L.paper.write[q]); const slug = (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1]; if (!slug) return Promise.resolve(null);
+  function writeOf(q) { const nn = window.AwsajNewNums && window.AwsajNewNums.write && window.AwsajNewNums.write(q); if (nn) return Promise.resolve(nn);   // new numbers in the slide
+    if (L.paper && L.paper.write && L.paper.write[q]) return Promise.resolve(L.paper.write[q]); const slug = (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1]; if (!slug) return Promise.resolve(null);
     if (!WRITE[slug]) WRITE[slug] = fetch(DIR + '../steps-write/' + slug + '.json').then(r => r.ok ? r.json() : {}).catch(() => ({}));
     return WRITE[slug].then(m => (m && m[q]) || null); }
   async function resolve(it) {
     if (it.data) return it.data;
     // the problem types load beside the page (cpa.js): a problem worked out before them would keep plain words in place of its own steps
     for (let t = 0; !window.AwsajCPA && t < 60 && document.querySelector('script[src*="player/cpa.js"]'); t++) await new Promise(ok => setTimeout(ok, 50));
-    if (window.AwsajTypesReady && !window.AwsajCPATypes) await window.AwsajTypesReady;
+    if (window.AwsajTypesReady && !window.AwsajCPATypes) await (window.AwsajTypesLoad ? window.AwsajTypesLoad() : window.AwsajTypesReady);
+    // the Steps of a rounding or estimating problem draw the Rounding tool's own work (tk/rounding.js), which comes with the tools (tk/later.js)
+    if (window.AwsajToolsLoad && !window.AwsajRounding && /\bround(?!ed corner)|\bestimat|\bnearest\b/i.test(document.title + ' ' + document.body.textContent)) await window.AwsajToolsLoad();
     if (it.data) return it.data;
     try { it.el.awsajQ = it.q; } catch (e) { }   // the type gaps-g4-g5 finds the problem's own pictures by it
     const ask = it.ask, from = ask ? ask.el : it.el, tpl = ask ? ask.tpl : it.tpl;   // an assessment question is read as its lesson shows it
@@ -3644,7 +4046,7 @@
     // the sources in turn (engine, paper, guide, the problem itself); one whose steps do not fit the card (another problem's
     // numbers, an answer that is not the card's) is skipped; when none fits the problem has no Steps and is listed to fix
     // (S.hidden). One whose picture does not fit keeps its steps in words, with the card's own picture (Tim, 11 Dec: split)
-    const card = { el: from, tpl, ans };
+    const card = { el: from, tpl, ans, own: /^(mastery|hw)-/.test(it.q) };
     const cands = [
       async () => { const w = await writeOf(it.q); return w && (w.steps || []).length ? { from: 'write', label: 'Steps', prompt: text, answer: ans.replace(/^\s*answer:\s*/i, ''), steps: w.steps.map(t => { const p = String(t).split(/\s*\|\|\s*/); return p.length > 1 ? { text: p.join(' '), split: p[0] } : { text: t }; }), type: it.m ? it.m.type : '', write: w } : null; },
       async () => { if (!it.m) return null; const p = await ownProblem(it.m, text).catch(() => null);
@@ -3705,7 +4107,7 @@
     if (own && own.all && !pvw) { if (inv && src.lesson) src.steps = src.lesson; words = true; inv = null; dcm = null; }
     // a bare fact whose written steps count jumps ("Count in 10s, 3 times", "That is 3 jumps") draws those jumps, not the turned fact's
     if (words && !own && !inv && !dcm && src.from === 'write' && bareFact(it, src)) { words = false; delete S.words[it.q]; }
-    SHARES = src.from === 'write' && src.steps.some(x => /\b(deal|share|shared)\b/i.test(String(x.text || '')));
+    SHARES = src.from === 'write' && (src.steps.some(x => /\b(deal|share|shared)\b/i.test(String(x.text || ''))) || /\bshared?\b/i.test(src.goal || '') || /\bequally (in|into|on|onto|between|among)\b|\bhow many\b[^.?]*\b(in|on) each\b/i.test(String(src.prompt || '')));   // "32 pencils equally into 4 boxes": 4 boxes of 8, not 8 groups of 4
     SKIPN = skipOf(src); ASK = ask || null; let model; try { model = inv || (words ? { kind: 'words', ans: ansCore(src.answer), html: own ? own.html : cardPicHTML(it) || seeOf(it, src) } : dcm || buildModel(src)); } finally { SKIPN = 0; SHARES = false; ASK = null; }
     // steps that count the card's rods, rows or jars keep that picture: the "digits move left" chart is another way
     if (!pvw && src.from === 'write' && !src.example && (modelVis(model) === 'eq' || (modelVis(model) === 'shift' && !/\b(digits?|zero|place value)\b/i.test(src.steps.map(x => x.text).join(' '))))) { const cp = cardPicHTML(it) || seeOf(it, src); if (cp) { words = true; model = { kind: 'words', ans: ansCore(src.answer), html: cp }; } }
@@ -3799,10 +4201,17 @@
     // a Mastery Practice problem with its own picture (the percent bar, the hundred square): in place of number boxes or bare words;
     // fg[2]: the last step is a column subtraction, so the column stays
     { const fg = !src.example && window.AwsajMastery && window.AwsajMastery.fig && window.AwsajMastery.fig(it.q); if (fg && it.data && !(fg[2] && modelVis(it.data.model) === 'column')) { model = { kind: 'chips', list: [], ans: ansCore(src.answer), fig: fg }; it.data = { src, model, plan: plan(model, src.steps), it }; delete S.words[it.q]; } }
+    // a problem with a fraction, and a picture made of its loose numbers (number boxes, counters, groups): drawn again with its fractions whole
+    try { const m0 = it.data && it.data.model, mk = modelVis(m0), p0 = m0 && m0.parts && m0.parts[0] || {}, a0 = fToks(fslash(shownAns || src.answer || '').replace(/^answer:\s*/i, ''))[0];
+      let fr = !src.example && !gp && (/^(chips|count|groups|eq)$/.test(mk) || mk === 'words' && !m0.html && src.from === 'guide') && !m0.fig ? fracModel(src, shownAns) : null; if (fr && mk === 'words' && fr.parts[0].scene !== 'times') fr = null;   // words only: every fraction × whole number gets its bars
+      if (fr && (mk === 'count' && a0 && near(a0.v, m0.n) || /^(groups|eq)$/.test(mk) && fWhole(p0, fslash(src.shownPrompt || src.prompt || '')))) fr = null;   // 5 of the 30 loaves counted, 24 shared into 4 groups: these pictures are right
+      if (fr) { if (fr.parts[0].scene === 'times' && src.from === 'guide') fr.parts[0].top = 1; model = fr; it.data = { src, model, plan: plan(model, src.steps), it }; delete S.words[it.q]; } } catch (e) { }
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
     // question in the problem's own words ("So 7 children chose strawberry.")
     try { src.why = whyFit(it, whyOf(it.data)); if (src.steps.some(x => /\bwhy\?/i.test(x.text || ''))) src.why = null;   // the lesson asks its own Why
       const L = src.steps[src.steps.length - 1]; if (src.why && L && !L.ask && !/\bwhy\?/i.test(L.text || '')) askKnow(L, src.why.replace(/^Why\? /, '')); } catch (e) { }
+    // a homework question has its own reason (lessons/_kit/homework_why.py): it wins over "Point to ..."
+    try { const own = !src.write && (((window.LESSON || {}).guideProblems || {})[it.q] || {}).why, L = src.steps[src.steps.length - 1]; if (own && L) { src.why = 'Why? ' + own; askKnow(L, own); } } catch (e) { }
     try { src.goal = msGoal(it, src) || (model.kind === 'round' || (model.inv && model.goal) ? model.goal : goalOf(src)); const L = src.steps[src.steps.length - 1], so = msSo(it, src, L) || soOf(it.data);
       const flat = t => String(t || '').toLowerCase().replace(/^so\s+/, '').replace(/[^a-z0-9=+−×÷]+/g, ' ').trim();
       if (so && L && flat(L.text).includes(flat(so))) { /* the last step already says it ("1 more than 14 is 15."; round 4) */ }
@@ -3826,6 +4235,10 @@
       if (both && L) { const seen = (L.text + ' ' + (L.change || '')).replace(/\s*[\/\u2044]\s*/g, '\u2044').replace(/\s+/g, ' ');
         if (!both.split(' = ').every(x => seen.includes(x.replace(/\s+[A-Za-z]+$/, '')))) { const c = L.change || '', a = ansCore(src.answer);
           L.change = c.endsWith(a) ? c.slice(0, c.length - a.length) + both : c ? c + ' · ' + both : both; if (L.say) L.say = L.say.replace(/\s*$/, '') + ' ' + both + '.'; } } } catch (e) { }
+    // a question written for one step (steps-write "asks": {"n": how many steps, "2": the question of the third step}): the class
+    // answers before the step shows. Left out when the steps are not the ones it was written for (lessons/_kit/steps_ask.py)
+    { const Z = src.steps, m = Z.length; if (m > 2 && Z[m - 1].text && Z[m - 1].text === Z[m - 2].text) Z.splice(m - 2, 1); }   // the answer is said once
+    try { const A = src.example ? null : ((src.write || await writeOf(it.q)) || {}).asks; if (A && A.n === src.steps.length) src.steps.forEach((x, i) => { if (A[i]) x.own = A[i]; }); } catch (e) { }
     return it.data;
   }
   // the last step's line in the Guide: ASK is a question, and the reason is what the teacher listens for (it stood in ASK itself)
@@ -3940,7 +4353,7 @@
     if (m.kind === 'column' && m.atoms) {
       const cv = m.views.find(x => x.c && x.c.length), ev = m.views.find(x => x.ex && x.ex.length), j = cv ? cv.c[0] : ev ? ev.ex[0] : 0;
       const up = ['ten', 'hundred', 'thousand', 'ten thousand', 'hundred thousand'][j] || 'ten';
-      return W(m.op === '+' ? `the 1 we wrote above the ${up}s` : `the ${up} we exchanged`);
+      return W(m.op === '+' ? `the 1 we wrote under the ${up}s` : `the ${up} we exchanged`);
     }
     if (v === 'hops' && p.hops && p.hops.length) {
       if (p.seq) return W('one jump of the rule');
@@ -3963,6 +4376,7 @@
     if (v === 'cmp') return /=/.test(A) ? W('the two bars') : W('the longer bar');
     if (v === 'tally') return W('one group of 5');
     if (v === 'rcgrid') return W('one row');
+    if (v === 'frac') return W({ times: p.G && p.G.length * p.G[0] > p.D ? 'the part that is past 1 whole' : 'one group', parts: 'the part that is past the full bars', whole: 'one piece', take: 'the part we took away', add: 'the piece we added', share: 'one share', two: /=/.test(p.sign) ? 'the two bars' : 'the longer bar', area: 'the part with both colors', of: 'one equal part', nums: 'the fraction' }[p.scene]);
     if (v === 'groups') return W('one group');
     if (v === 'choice') return W('the right answer');
     if (m.kind === 'clock') return W('the hour hand');
@@ -4062,10 +4476,10 @@
   const noChoices = (src, cs) => Object.assign({}, src, { prompt: (cs.stem + ' ' + cs.after).trim() });
   function goalOf(src) { const g = goalOf1(src); if (g !== 'We find the answer.') return g;
     // round 6: never the empty "We find the answer." when the line has a number sentence or an order to follow
-    const eg = eqGoal(src.prompt); if (eg) return eg; const P = clean(src.prompt || '');
+    const eg = eqGoal(/\u2044/.test(src.shownPrompt || '') ? src.shownPrompt : src.prompt); if (eg) return eg; const P = clean(src.prompt || '');
     const m = /(?:^|[.!?]\s+)((?:write|find|work out|count|say|draw|show|make)\b[^.!?□]{3,60})[.!?]/i.exec(P);
     return m ? 'We ' + lowF(m[1]).trim() + '.' : g; }
-  function eqGoal(P0) { const e = /(\d[\d,.]*(?:\s*[+−\-×÷x*\/]\s*\d[\d,.]*)+)\s*(?:=\s*(?:□|$)|:)/.exec(clean(P0 || '')); return e ? 'We find: ' + e[1].trim() + ' = ?' : ''; }
+  function eqGoal(P0) { const f = /^\s*((?:\d+ )?\d+\s*(?:\u2044\s*\d+)?\s*[+−×÷]\s*(?:\d+ )?\d+\s*(?:\u2044\s*\d+)?)\s*=\s*$/.exec(clean(P0 || '')); if (f && /\u2044/.test(f[1])) return 'We find: ' + f[1].replace(/\s*\u2044\s*/g, '\u2044') + ' = ?'; const e = /(\d[\d,.]*(?:\s*[+−\-×÷x*\/]\s*\d[\d,.]*)+)\s*(?:=\s*(?:□|$)|:)/.exec(clean(P0 || '')); return e ? 'We find: ' + e[1].trim() + ' = ?' : ''; }
   function goalOf1(src) { const cs = chSplit(src); if (cs) { const g = goalOf0(noChoices(src, cs)) || eqGoal(cs.stem); return g ? (/\?$/.test(g) ? g : g.replace(/[.]?$/, '.')) + (cs.right >= 0 ? ' Then we circle it.' : '') : 'We find the answer and circle it.'; } return goalOf0(src) || (src.example ? 'We look at a worked example.' : 'We find the answer.'); }   // every run has a goal line (Tim, 6 Dec)
   function goalOf0(src) {
     if (src.example) return '';
@@ -4136,7 +4550,7 @@
     if ((m = /^how (?:much|many \w+) (longer|shorter|taller|heavier|lighter|more|less|fewer|older|younger|further|farther|wider)\s+(?:is|are|was|were)\s+(.+?)(\s+than\s+.+?)?\?$/i.exec(Q))) return `So ${m[2]} ${/^(is|are)$/i.test(m[2]) ? '' : /s$/.test(m[2].split(' ').pop()) && !/ss$/.test(m[2]) ? 'are' : 'is'} ${vu} ${m[1].toLowerCase()}${m[3] || ''}.`.replace(/\s+/g, ' ');
     if ((m = /how (?:many|much)\s+([a-z]+)\s+(are there|is there|were there|was there)\s*(.*?)[?.]$/i.exec(Q))) return `So there ${m[2].split(' ')[0].toLowerCase()} ${v} ${m[1]}${m[3] ? ' ' + m[3] : ''}.`;
     if ((m = /how (?:many|much)\s+([a-z]+(?: [a-z]+)?)\s+(do|does|did)\s+(.+)\s+([a-z]+)\s*[?.]$/i.exec(Q))) { const d = m[2].toLowerCase(), w = m[4].toLowerCase(), vb = d === 'does' ? (w === 'have' ? 'has' : w.replace(/(s|sh|ch|x)$/, '$1e') + 's') : w; return `So ${m[3]} ${vb} ${v} ${m[1]}.`; }
-    if ((m = /how (?:many|much)\s+(.+?)[?.]$/i.exec(Q)) && m[1].split(' ').length <= 3 && !/\b(are|is|were|was|have|has|had|do|does|did|can|will|make|makes|chose|like|likes|left|in|on|of|to|from|than)\b|ed\b/i.test(m[1])) return `So there ${/^(much)/i.test(Q.replace(/^.*?how /i, '')) ? 'is' : 'are'} ${v} ${m[1]}.`;
+    if ((m = /how (?:many|much)\s+(.+?)[?.]$/i.exec(Q)) && m[1].split(' ').length <= 3 && !/\b(are|is|were|was|have|has|had|do|does|did|can|will|make|makes|chose|like|likes|left|in|on|of|to|from|than)\b|ed\b/i.test(m[1])) return String(v).trim() === '1' && /[^s]s$/.test(m[1]) && !/ies$|ves$|ices$/.test(m[1]) ? `So there is 1 ${m[1].replace(/([a-z])s$/, '$1')}.` : `So there ${/^(much)/i.test(Q.replace(/^.*?how /i, '')) ? 'is' : 'are'} ${v} ${m[1]}.`;
     if ((m = /how (?:many|much)\s+([a-z]+)\s+(.+?)[?.]$/i.exec(Q))) return `So ${v} ${m[1]} ${m[2]}.`;
     if ((m = /^how (long|tall|heavy|wide|far|high|old|deep|light|short)\s+(?:is|are|was)\s+(.+?)\?$/i.exec(Q))) return `So ${m[2]} is ${vu} ${m[1].toLowerCase()}.`;
     if ((m = /^what is (.+?) worth\?$/i.exec(Q))) return `So ${m[1]} is worth ${vu}.`;
@@ -4188,7 +4602,8 @@
     let i = 0; const go = () => { const it = S.list[i++]; if (!it) { window.AwsajSteps.pruned = true; return; }
       if (it.data || it.hidden) return setTimeout(go, 0);
       resolve(it).then(d => { if (!d && S.hidden[it.q]) hideSteps(it); }, () => { }).then(() => setTimeout(go, 30)); };
-    setTimeout(go, 1200);
+    const start = () => setTimeout(go, 1200);   // after the page has loaded, so the problem types (1.7 MB) do not slow it
+    if (document.readyState === 'complete') start(); else window.addEventListener('load', start);
   }
   // while the steps play in place, the layer follows the slide's size
   function sizeOwn() {
@@ -4217,15 +4632,18 @@
     const r = it.el.getBoundingClientRect();
     const small = r.width < SMALL_W || r.height < SMALL_H || it.kind === 'row';
     // rounding plays full screen, as in mockup D (M14): the number, the rhyme, the mountain, the chart and the line need the room
-    const mode = sheet ? 'popup' : opts.mode || (data.src.example || small || data.model.kind === 'round' ? 'popup' : 'inplace');
+    const brief = !opts.long && isShort(it, data);   // the shorter Steps (shortLook): always in its own window over the slide
+    const mode = sheet || brief ? 'popup' : opts.mode || (data.src.example || small || data.model.kind === 'round' ? 'popup' : 'inplace');
     const sb = document.getElementById('sheet');
     const st = S.open = { it, data, k: 0, mode, from: sheet ? 'sheet' : 'slides', sheetBtn: sheet ? opts.btn || null : null,
       sheetPos: sheet && sb ? [sb.scrollTop, sb.scrollLeft] : null };
     build(st);
     // Make it, See it, Write it (L6, cpa.js): the Make it and See it steps run before these steps; opts.stage opens there
     const CPA = window.AwsajCPA; try { it.el.awsajQ = it.q; } catch (e) { } st.pre = CPA && CPA.pre && !data.src.example ? CPA.pre(it.el) : null; st.pi = -1;   // a worked example of another problem: Write it only
+    if (brief) shortStart(st);
     if (st.pre && opts.step == null && opts.stage !== 'write') { const f = opts.stage ? st.pre.lines.findIndex(x => x.stage === opts.stage) : 0; if (f >= 0 && st.pre.lines.length) st.pi = f; }
-    st.first = true; if (st.pi >= 0) showPre(st); else show(st, opts.step != null ? opts.step : 0, opts.step == null);
+    st.first = true; if (st.pi >= 0) showPre(st); else if (st.short) shGroup(st, opts.step == null ? 0 : shOf(st, opts.step), opts.step == null); else show(st, opts.step != null ? opts.step : 0, opts.step == null);
+    if (brief) { st.box.tabIndex = -1; try { st.box.focus({ preventScroll: true }); } catch (e) { } }   // Tab goes on to the window's own buttons
     document.body.classList.add('ps-open');
     document.body.classList.toggle('ps-inplace', mode === 'inplace');
     return true;
@@ -4277,11 +4695,21 @@
     let qtext = cs ? (cs.stem + ' \u0001 ' + cs.after).trim() : data.src.prompt;   // \u0001: where the choices go
     // a number sentence with nothing after its = ("10 + 10 + 10 ="; round 6): an answer box there, filled on the last step
     if (!/□/.test(qtext) && !data.src.example && nums(ansCore(data.src.answer || '')).length === 1 && !/[⁄\/%]/.test(qtext + ' ' + (data.src.answer || '')) && /\d\s*[+−\-×÷*]\s*\d[\d\s+−\-×÷*]*=\s*$/.test(qtext.trim())) qtext = qtext.trim() + ' □';
-    qline.innerHTML = `<span class="ps-qt">${stackFr(noteHTML(qtext.replace(/\s*\.\s*\./g, '.').replace(/^[\s.]+|[\s.]+$/g, ''), given, [], false)).replace(/□/g, () => ansBox(boxes[bi], bi++, data))}</span>`;
+    // number sentences on their own lines on the slide ("8 + □ = 15", "7 + □ = 15") come here as one line: each keeps together, with a gap before it
+    qtext = qtext.replace(/(=\s*(?:\d[\d,]*(?:\.\d+)?|□))\s+(?=(?:\d[\d,]*(?:\.\d+)?|□)\s*[+−×÷]\s*(?:\d|□))/g, '$1 \u0002 ');
+    if (!data.src.example) qtext = headWords(it, qtext);
+    const own = !data.src.example && !ask ? headLines(it, qtext) : null; if (own) qtext = own;   // the slide's own lines
+    const qh = stackFr(noteHTML(qtext.replace(/\s*\.\s*\./g, '.').replace(/^[\s.]+|[\s.]+$/g, ''), given, [], false)).replace(/[□\u0003]/g, c => c === '□' ? ansBox(boxes[bi], bi++, data) : `<span hidden>${ansBox(boxes[bi], bi++, data)}</span>`);
+    if (own) { const h = headChips(qh, data.src.answer).replace(/\u0002([^\u0005]*)\u0005/g, '<span class="ps-eqs">$1</span>'), many = (h.match(/class="ps-eqs"/g) || []).length > 1;
+      qline.innerHTML = `<span class="ps-qt${many ? ' ps-many' : ''}">${many ? h.replace('<span class="ps-eqs">', '<br><span class="ps-eqs">') : h}</span>`; }
+    else qline.innerHTML = `<span class="ps-qt">${qh.split(/\s*\u0002\s*/).map((t, j) => j ? `<span class="ps-eqs">${t}</span>` : t).join(' ')}</span>`;
     if (cs) { const qt = qline.querySelector('.ps-qt'); qt.innerHTML = qt.innerHTML.replace('\u0001', `<span class="ps-chs">${cs.ch.map((t, j) => `<span class="ps-ch" data-i="${j}">${esc(t)}</span>`).join('')}</span>`); }
     // a box after a whole sentence ("Multiply 24 × 15."): room before it, and wide enough to look like a place for the answer
     qline.querySelectorAll('.ps-abox').forEach(b => { const t = b.previousSibling; if (t && t.nodeType === 3 && /[.!?]\s*$/.test(t.data) && b.querySelectorAll(':scope>.jd').length === 1) b.classList.add('ps-after'); });
     if (ask) { st.cs = null; qline.innerHTML = askLine(ask, given); }
+    st.head = data.src.example ? [] : headPics(it, qline.textContent);
+    if (st.head.length) { const w = document.createElement('span'); w.className = 'ps-qpics'; st.head.forEach(p => { p.node = document.createElement('span'); p.node.className = 'ps-qh ps-qh-' + p.kind; p.node.hidden = p.kind === 'pic'; p.shapes = p.kind === 'pic' ? shapesOf(p.el) : []; p.node.appendChild(headCopy(p)); w.appendChild(p.node); });
+      qline.appendChild(w); qline.classList.add('ps-qhas'); }
     st.boxes = [...qline.querySelectorAll('.ps-abox')].map(b => ({ el: b, empty: b.innerHTML }));
     // the problem's own picture beside the steps only when the steps draw another model of it (never a thumbnail: a number line,
     // a clock, the plane, a sequence or the picture itself are drawn big in the steps)
@@ -4384,7 +4812,14 @@
     // steps-write "boxes": what goes in each □ of the problem line, in order, written by hand ("" = leave it to the rules below)
     const own = data.src.write && data.src.write.boxes; if (own && own[i] && own.length === (String(data.src.prompt || '').match(/□/g) || []).length) return own[i];
     const P = data.src.prompt, sg = signAt(P, i); if (sg) return sg;   // 4 × 3 □ 3 × 4: always the true sign, whatever the slide keyed
-    const v = inBox(keyVal(data, i), P, i), eq = data.model.kind === 'round' || data.model.kind === 'cmp' ? '' : sumAt(P, i), ns = nums(String(v));
+    let v = inBox(keyVal(data, i), P, i);
+    // "Find all": the answer is a list, then a sentence ("5, 6 and 7. With 8, the number is 5"). One box holds the list only; as many boxes as
+    // numbers hold one each (Audit 3.0: a whole sentence stood in the box, or the boxes stayed empty)
+    const list = x => { const m = /^\s*((?:QR\s*)?\d[\d,.]*(?:(?:\s*,\s*(?:and\s+|or\s+)?|\s+(?:and|or)\s+)(?:QR\s*)?\d[\d,.]*)*)(?=\s*$|\.\s+\S|\s+[A-Za-z(]|\.$)/.exec(String(x || '')); return m ? m[1].replace(/[.,]+$/, '') : ''; };
+    const nB = (String(P || '').match(/□/g) || []).length, l0 = nB > 1 ? list(data.src.answer) : '', l1 = l0 ? l0.replace(/(\d),(?=\d{3}(?!\d))/g, '$1\u0001').split(/\s*,\s*(?:and\s+|or\s+)?|\s+(?:and|or)\s+/).map(x => x.replace(/\u0001/g, ',').trim()).filter(Boolean) : [];
+    if (l1.length === nB && nB > 2 && (!v || /[a-z✓]/i.test(v))) v = l1[i];
+    else if (/^\s*\d[\d,.]*(?:\s*,|\s+(?:and|or)\s|\.\s+[A-Z])/.test(String(v)) && /\.\s+[A-Z\d]/.test(String(v))) v = list(v) || v;
+    const eq = data.model.kind === 'round' || data.model.kind === 'cmp' ? '' : sumAt(P, i), ns = nums(String(v));
     return eq && !(ns.length === 1 && ns[0] === +eq) ? fmt(+eq) : v;   // 8 × 7 = □ 7 × 8 = □: never the next answer, a tick or nothing
   }
   // boxes whose written answer is a sentence, a letter or a unit too many, read one by one (23 Dec). The key is a hash of the
@@ -4727,7 +5162,7 @@
       if (want && !has) {
         const v = String(b.el.dataset.v || ''), d = v.replace(/[^0-9]/g, ''), cells = [...b.el.querySelectorAll(':scope > .jd')];
         cells.forEach(c => { if (!c.querySelector('.kd')) c.insertAdjacentHTML('beforeend', '<span class="kd"></span>'); });   // a digit cell written with no digit inside
-        if (d && d.length === cells.length && !/[^0-9,.\s]/.test(v) && !(/[.]/.test(v) && !b.el.querySelector('.ps-sep'))) cells.forEach((c, q) => { c.querySelector('.kd').textContent = d[q]; });
+        if (d && d.length === cells.length && !/[^0-9,.\s]/.test(v) && !/\d,?\s+\d/.test(v) && !(/[.]/.test(v) && !b.el.querySelector('.ps-sep'))) cells.forEach((c, q) => { c.querySelector('.kd').textContent = d[q]; });      // never a list: 25, 25 read 2525 in its 4 cells (Audit 3.0)
         else if (!v && st.boxes.length > 1) { b.el.classList.add('ps-filled'); return; }      // which part goes here is not known: it stays empty
         else b.el.innerHTML = `<span class="jd ps-wide"><span class="kd">${stackFr(esc(v || '✓'))}</span></span>`;
         b.el.querySelectorAll('.ps-sep').forEach(x => x.classList.add('on'));
@@ -4736,7 +5171,7 @@
       b.el.classList.toggle('ps-fill-now', want && at === k);
     });
     if (st.cs && st.cs.rights.length) { (st.box || document).querySelectorAll('.ps-q .ps-ch').forEach(c => c.classList.toggle('ps-ch-on', st.cs.rights.includes(+c.dataset.i) && k >= M - 1)); }
-    st.box.querySelectorAll('.ps-ask .ps-ch[data-on]').forEach(c => c.classList.toggle('ps-ch-on', k >= M - 1));
+    st.box.querySelectorAll('.ps-qt .ps-ch[data-on]').forEach(c => { const at = steps.findIndex(x => x.text === `Circle ${c.textContent}.`); c.classList.toggle('ps-ch-on', k >= (at < 0 ? M - 1 : at)); });   // "Circle 4." as a step of its own: ringed right there
     // the given numbers the step uses light up in the problem line too
     const s = steps[k] || {}, lit = s.lit ? s.lit : nums(s.text + ' ' + (s.change || ''));
     st.box.querySelectorAll('.ps-q .ps-r-given').forEach(e => { const v = +e.textContent.replace(/,/g, ''); e.classList.toggle('ps-lit', lit.some(x => near(x, v))); });
@@ -4745,6 +5180,7 @@
   // top bar (it sits above the pop-up)
   function placePop(st) {
     if (!st || !st.pop) return;
+    if (st.short && shortPlace(st)) return;
     let bot = 0, top = 0;
     // a bar in the lower half counts even when it does not touch the screen's bottom (the sequence timeline, seqbar.js, sits under it)
     ['#apbar', '#sbar', '#bar', '#lyBot', '#seqbar', '#navbar'].forEach(sel => { const e = document.querySelector(sel); if (!e) return; const cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden') return;
@@ -4768,8 +5204,8 @@
   const inkOf = st => (INK[st.it.q] = INK[st.it.q] || {});
   const inkAt = st => st.kn ? 'know' : st.pi >= 0 ? 'p' + st.pi : st.k;   // a Make it / See it step (cpa.js) keeps its own ink too
   // a Make it / See it step (L6, cpa.js): drawn by cpa.js, then this step's ink
-  function showPre(st) { window.AwsajCPA.paintPre(st, show); requestAnimationFrame(() => sizeInk(st)); }
-  function showKnow(st) { st.pi = -1; st.ask = null; st.view = 'step'; st.kn = true; window.AwsajCPA.paintKnow(st, show); requestAnimationFrame(() => sizeInk(st)); }   // Know it, after Write it
+  function showPre(st) { window.AwsajCPA.paintPre(st, show); headSync(st); if (st.short) shortLook(st); requestAnimationFrame(() => sizeInk(st)); }
+  function showKnow(st) { st.pi = -1; st.ask = null; st.view = 'step'; st.kn = true; window.AwsajCPA.paintKnow(st, show); headSync(st); if (st.short) shortLook(st); requestAnimationFrame(() => sizeInk(st)); }   // Know it, after Write it
   const LW = 1000;                                  // the ink's own width (its height follows the steps' height)
   function bindStepInk(st) {
     const api = P.inkApi; if (!api || !api.bind) return;
@@ -4855,7 +5291,7 @@
     pl.parts.forEach((p, i) => {
       const first = pl.evs.filter(e => e.part === i && !e.final).reduce((m, e) => Math.min(m, e.step), Infinity);
       if (i > 0 && first > k && i > part) return;
-      const stt = partState(pl, i, k), cur = i === Math.min(part, pl.parts.length - 1) && part < pl.parts.length;
+      const stt = Object.assign(partState(pl, i, k), { asking: ASKING }), cur = i === Math.min(part, pl.parts.length - 1) && part < pl.parts.length;
       const col = pl.parts.length > 1 ? C.part[i % 3] : C.given;
       out.push({ i, cur, head: `<div class="ps-part${cur ? ' ps-cur' : ' ps-was'}" data-p="${i}" style="--pc:${col}">` +
         (pl.parts.length > 1 ? `<div class="ps-pt">Part ${i + 1}: ${esc(partTitle(p))}</div>` : '') + `<div class="ps-vis" data-vis="${esc(p.vis || p.kind)}">`,
@@ -4913,6 +5349,8 @@
   function askOf(text, o) {
     if (window.AWSAJ_ASK_OFF) return null;   // checks that go one step a click
     o = o || {}; const t0 = String(text || ''), t = t0.replace(/\u00a0/g, ' '), from = o.from || 0;
+    if (o.own) return from ? null : { text: o.own, res: null, more: [], at: t.length, own: true };   // a question written for this step (steps-write "asks")
+    { const z = from ? null : /^(Multiply the top: \d+ × \d+ = )(\d+)( [a-z]+)\.?$/.exec(t.trim()); if (z) return { text: z[1] + '?' + z[3], res: z[2], more: [], at: z[1].length + z[2].length }; }   // "1 × 6 = 6 fifths": the product is asked, not the 1
     if (o.split) return from ? null : { text: o.split, res: null, more: nums(t.slice(o.split.length)).map(fmt), at: t.length };
     if (/^\s*check\b/i.test(t) || /\b(true|false|wrong|right|correct|mistake|we know)\b/i.test(t)) return null;
     const val = x => String(x).replace(/^(?:QR |\$)/, '').replace(/\u2044/g, '/').replace(/[%\u00b0]$/, ''), said = String(o.said || '').replace(/\u00a0/g, ' ').replace(/\u2044/g, '/'), NV = /\d+ \d+\/\d+|\d+\/\d+|(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?/g, vals = x => String(x || '').replace(/\u2044/g, '/').match(NV) || [], P = vals(o.prompt), A = vals(o.ans).concat(nums(o.ans || '').map(fmt));
@@ -4944,6 +5382,24 @@
       if (m) { const a = +m[1].replace(/,/g, ''), b = +m[3].replace(/,/g, ''), v = (m[2] === '+' ? a + b : m[2] === '\u2212' ? a - b : m[2] === '\u00d7' ? a * b : a / b) + (m[4] ? 1 : 0), at = m.index + m[0].length;
         if (Number.isInteger(v) && v >= 0 && !was(fmt(v), t.slice(0, at), true)) best = { text: t.slice(0, at) + ' = ?', res: fmt(v), more: v > 9 && v < 100 ? [String(v % 10), String(Math.floor(v / 10))] : [], at: t.length, only: true }; } }
     return best;
+  }
+  // The question comes where the answer is found, not after it (audit 3, 27 Dec): "Count in 4s, 6 times: 4, 8, 12, 16, 20, ?" and then
+  // "So 6 × 4 = 24." with no question, because 24 was said already. S: the steps, k: this step. The last step's own ask says what is found
+  function askEarly(S, src) {
+    const M = S.length, last = S[M - 1] || {}; if (M < 2 || S.some(x => x.own || x.split || x.decide)) return null;
+    const flat = x => String(x || '').replace(/ /g, ' ').replace(/⁄/g, '/'), L = askOf(last.text, { said: S.slice(0, M - 1).map(x => x.text).join(' '), prompt: src.prompt, ans: ansCore(src.answer), known: false, last: true });
+    if (!L || L.res == null) return null;
+    const r = String(L.res), e = r.replace(/[.\/]/g, '\\$&'), re = new RegExp(`(?<![\\d.,/])${e}(?!\\d|[.,/]\\d)`); if (re.test(flat(src.prompt))) return null;
+    const past = t => /\bcount\b/i.test(t) ? t.replace(/(?:\d[\d,]*, ){2,}(?=\d)/g, '') : t;   // "Count in 3s to 27: 3, 6, 9, 12 ... 27." goes past the 9: "Count the jumps: ?" still asks for it
+    const k = S.findIndex(x => re.test(past(flat(x.text)))); if (k < 0 || k >= M - 1) return null;
+    const t = flat(S[k].text), m = new RegExp(`(?:: (?:(?:\\d[\\d,]*(?:[./]\\d+)?, )+(?:and )?)?|(?:^|[ (])(?:\\d[\\d,]*(?:[./]\\d+)?, ){2,}(?:and )?|(?:^|\\. )(?=${e} in each\\b))${e}(?=[.;]|$| (?!left over)[a-z])`).exec(t); if (!m || re.test(t.slice(0, m.index + m[0].length - r.length))) return null;
+    if (/\b(?:pick|choose|try|check|look for|start at|first pair)\b[^.]*$/i.test(t.slice(0, m.index + m[0].length - r.length))) return null;   // a number the class chooses, or was given, is not found
+    const at = m.index + m[0].length, u = /^ [a-z]+(?: [a-z]+){0,3}(?=[.;,]|$)/.exec(t.slice(at));
+    return { k, ask: { text: t.slice(0, at - r.length) + '?' + (u ? u[0] : ''), res: r, more: [], at, early: true } };
+  }
+  function askAt(S, k, src, from) {
+    const E = askEarly(S, src), sk = S[k] || {}; if (E && k === S.length - 1) return null; if (E && k === E.k && !from) return E.ask;
+    return askOf(sk.text, { own: sk.own, split: sk.split, said: S.slice(0, k).map(x => x.text).join(' '), prompt: src.prompt, ans: ansCore(src.answer), known: k < S.length - 1, last: k === S.length - 1, from: from || 0 });
   }
   // where a number stands in its drawing (0 to 1 across and down), so that a 1 that was there is told from a new 1 of the same picture
   const textAt = (host, t) => { const v = t.closest('svg'), o = v.ownerSVGElement || v, r = o.getBoundingClientRect(), b = t.getBoundingClientRect(); return [[...host.querySelectorAll('svg')].indexOf(o), (b.x + b.width / 2 - r.x) / (r.width || 1), (b.y + b.height / 2 - r.y) / (r.height || 1)]; };
@@ -4982,8 +5438,8 @@
     cuStop(st);
     k = Math.max(0, Math.min(M - 1, k)); st.k = k;
     const wasAsk = !!st.ask, S0 = data.src.steps, sk = S0[k] || {};
-    const ask = st.ask = first && st.view !== 'all' && !sk.decide && !(MGC[st.it.q] || {})[k] ? askOf(sk.text, { split: sk.split, said: S0.slice(0, k).map(x => x.text).join(' '), prompt: data.src.prompt, ans: ansCore(data.src.answer), known: k < M - 1, last: k === M - 1, from: +first === first ? first : 0 }) : null;
-    const kp = ask && k === M - 1 && k ? k - 1 : k, atEnd = k === M - 1 && !ask;   // the last step asks over the work done so far
+    const ask = st.ask = first && st.view !== 'all' && !sk.decide && !(MGC[st.it.q] || {})[k] ? askAt(S0, k, data.src, +first === first ? first : 0) : null;
+    const kp = ask && (k === M - 1 || ask.own) && k ? k - 1 : k, atEnd = k === M - 1 && !ask;   // the last step, and a question written by hand, ask over the work done so far
     const part = partOfStep(pl, k), ansNums = nums(ansCore(data.src.answer));   // the answer itself, not its working in brackets
     // the pictures: one per part, up to the current part (a later part shows from its first step)
     const wrap = box.querySelector('.ps-parts');
@@ -5054,13 +5510,14 @@
     layoutSide(st);
     sizeInk(st);
     requestAnimationFrame(() => { layoutSide(st); sizeInk(st); into(st); });
-    if (!mg[k] && st.view !== 'all' && (prevK == null || k > prevK) && wrap.querySelector('svg.ps-arraychk')) requestAnimationFrame(() => { if (st.k === k && !st.cu) cuStart(st); });
+    if (!mg[k] && st.view !== 'all' && !st.short && (prevK == null || k > prevK) && wrap.querySelector('svg.ps-arraychk')) requestAnimationFrame(() => { if (st.k === k && !st.cu) cuStart(st); });
     if (st.pre && window.AwsajCPA) window.AwsajCPA.paintWrite(st, show);
     if (ask && kp === k && !wrap.querySelector('.ps-colw')) try { askMask(wrap, ask, st.picTx); } catch (e) { }
     if (!ask) st.picTx = picTexts(wrap);
+    headSync(st); if (st.short) shortLook(st);
     const gl = stepGuide(data)[k] || {}, P1 = st.pre && window.AwsajCPA ? st.pre.lines.length : 0;   // the Guide (guide3.js) follows the whole walk: Make it, See it, Write it, Know it
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: gl.part || part + 1, step: k + 1, total: M, guide: gl,
-      stage: 'write', at: P1 + k + 1, of: P1 ? P1 + M + 1 : M, stAt: k + 1, stOf: M, text: sk.text, ask: ask ? ask.text : '' } }));
+      stage: 'write', at: P1 + k + 1, of: P1 ? P1 + M + 1 : M, stAt: k + 1, stOf: M, text: sk.text, ask: ask ? ask.text : '', own: !!(ask && ask.own) } }));
   }
   // rounding's "You decide" (M14, mockup D from A step 3): Rest or Up, tapped before the next step shows what happens; the
   // choice is answered (Yes, or Look again) and kept while the steps are open
@@ -5185,7 +5642,8 @@
     let t = '';
     if (words) { t = words.textContent.trim().replace(/[.:!]+$/, ''); words.remove(); }
     else if (part) t = `Part ${part}`;
-    else { const x = m.textContent; t = /\b(true|false)\b/i.test(x) && /^\s*so\b/i.test(x) ? 'Answer' : /\b(true|false)\b/i.test(x) || /^\s*check\b/i.test(x) ? 'Check' : /^\s*so\b/i.test(x) && m.classList.contains('ps-so') ? 'Answer' : /[<>]/.test(x) ? 'Compare' : /×|\d\s*(?:[a-z²]+\s+)?by\s+\d/.test(x) ? 'Multiply' : /÷/.test(x) ? 'Divide' : /\+/.test(x) ? 'Add' : /−|\d\s*-\s*\d/.test(x) ? 'Subtract' : ''; }
+    else { const x = m.textContent.replace(/(^|[\s(,=<>])[−-](?=\d)/g, '$1');   // the minus of −3 is a sign, not "Subtract"
+      t = /\b(true|false)\b/i.test(x) && /^\s*so\b/i.test(x) ? 'Answer' : /\b(true|false)\b/i.test(x) || /^\s*check\b/i.test(x) ? 'Check' : /^\s*so\b/i.test(x) && m.classList.contains('ps-so') ? 'Answer' : /[<>]/.test(x) ? 'Compare' : /×|\d\s*(?:[a-z²]+\s+)?by\s+\d/.test(x) ? 'Multiply' : /÷/.test(x) ? 'Divide' : /\+/.test(x) ? 'Add' : /−|\d\s*-\s*\d/.test(x) ? 'Subtract' : ''; }
     if (t) w.insertAdjacentHTML('afterbegin', `<span class="ps-st">${esc(t)}</span>`);
   }
   // the last step ends in a "So" sentence (clarity idea 9): built from the goal ("We find the area." gives "So the area is
@@ -5203,6 +5661,175 @@
     mm = /^We find:\s+(.+?)\s*=\s*\?\s*\.?$/.exec(g);
     if (mm && /\d/.test(mm[1]) && !/[a-z]{3,}/i.test(mm[1].replace(/\b(cm|mm|km|kg|ml|QR)\b/g, ''))) return `So ${mm[1]} = ${A}.`;
     return '';
+  }
+  /* ---------------------------------------------------------------- the shorter Steps (Tim, 25 Dec, look B)
+     One card for each step, and the earlier cards stay on screen beside one large picture. The written steps (Write it) are
+     the walk, with the type's own picture; the See it steps say the same words, so they wait behind "More steps" (the long
+     version). Steps that belong together share one card. Make it is one card on the first We Do, else it is behind "More
+     steps" too. The engine draws each step as before (show, paintPre, paintKnow); shortLook puts the cards on top. */
+  // every type since 25 Dec (Tim: "Yes, and do the rest without asking"); a type put here keeps the long version
+  const LONG_TYPES = new Set([]);
+  // a step that goes on the card of the next one / of the one before
+  const SH_NEXT = [/^Read (it|the (story|problem)) (two|2) times/, /“to” side\.$/, /^10+ times the size means/, /^Each (X|dot|gate|tally|block|square|circle|star|picture) (is|=|means) /, /^Write the hour, then :/, /^\d+ \S+ show \d+ \S+\.$/, /^(Add|Take away|Subtract|Find the difference|Find what is left)[^=]*: \d[\d,]* [+−] \d[\d,]*( [+−] \d[\d,]*)*\.$/, /^Line up the digits/, /^Build \d[\d,]*\.?$/, /^Draw a number line\. Start at/, /^\d+ is \d+ and \d+\.$/, /^Split \d+ into \d+ and \d+\.$/, /^Start at \d+\.$/, /= \?$/];
+  const SH_MAX = 6, SH_BARE = /^\d[\d,]*\.?( \d+ (tens?|ones?|hundreds?)\.)?$/, SH_COUNT = /\d[\d,]*\.?$/;
+  const SH_PREV = [/^Exchange \d/, /^Write (?:the new|a small) /, /^Write 0 in /, /^Then count on /];
+  function shortType(it) {
+    try { const c = window.AwsajCPA && AwsajCPA.pre ? AwsajCPA.pre(it.el) : null; if (c && c.type) return c.type; const T = window.AwsajCPATypes, t = T && T.forProblem ? T.forProblem(it.el, {}) : null; return (t && t.type) || ''; } catch (e) { return ''; }
+  }
+  function isShort(it, data) {
+    if (window.AWSAJ_STEPS_LONG || window.AWSAJ_CPA_OFF || data.src.example || data.plan.M < 2 && !(((window.LESSON || {}).guideProblems || {})[it.q] || {}).why || ((window.LESSON || {}).paper || {}).help || (data.src.steps || []).some(x => x.decide)) return false;   // not on an assessment
+    try { it.el.awsajQ = it.q; } catch (e) { }
+    return shortOn(shortType(it));
+  }
+  const shortOn = t => window.AWSAJ_STEPS_SHORT ? new RegExp(window.AWSAJ_STEPS_SHORT).test(t) : !LONG_TYPES.has(t);   // AWSAJ_STEPS_SHORT: look at some types only
+  // the written steps in cards: [[0, 1], [2], [3]] (never more than 3 steps or about 30 words on a card)
+  function shortGroups(steps, max) {
+    const T = steps.map(x => clean(String(x.text || '')).replace(/[\u00a0\u202f]/g, ' ').trim()), G = [], words = L => L.reduce((n, i) => n + T[i].split(/\s+/).length, 0);
+    T.forEach((t, i) => {
+      const g = G[G.length - 1], last = i === T.length - 1, prev = i ? T[i - 1] : '';
+      const join = g && !last && g.length < (/^Write (?:the new|a small) /.test(t) ? 4 : 3) && words(g.concat(i)) <= (/^Write (?:the new|a small) /.test(t) ? 36 : 30) && (SH_NEXT.some(r => r.test(prev)) || SH_PREV.some(r => r.test(t)));
+      if (join) g.push(i); else G.push([i]);
+    });
+    // a run of bare counts ("20", "30", "40") is one card
+    for (let i = G.length - 2; i > 0; i--) if (G[i].every(k => SH_BARE.test(T[k])) && SH_COUNT.test(T[G[i - 1][G[i - 1].length - 1]])) G.splice(i - 1, 2, G[i - 1].concat(G[i]));
+    // more than 6 cards: the shortest neighbors share a card; the answer keeps its own
+    while (G.length > (max || SH_MAX)) {
+      let b = -1, bw = 29; for (let i = 0; i < G.length - 2; i++) { const J = G[i].concat(G[i + 1]), w = words(J) + (J.length > 3 ? 8 : 0); if (w < bw) { bw = w; b = i; } }
+      if (b < 0) break; G.splice(b, 2, G[b].concat(G[b + 1]));
+    }
+    return G;
+  }
+  function shortStart(st) {
+    st.short = true;
+    const p = st.pre;
+    if (p) { const make = p.fold.concat(p.lines).filter(x => x.stage === 'make'); p.keep = p.lines.concat(p.fold).filter(x => x.stage === 'see');
+      p.lines = p.mode === 'full' && make.length ? [make[0]] : []; p.fold = p.lines.length ? [] : make; }
+    st.grp = shortGroups(st.data.src.steps, p && p.lines.length ? SH_MAX - 1 : SH_MAX);
+    st.know = !!(p && !p.hold && window.AwsajCPA && AwsajCPA.paintKnow);
+    const box = st.box, head = box.querySelector('.ps-head'), sc = box.querySelector('.ps-scroll'), nav = box.querySelector('.ps-stepnav');
+    box.classList.add('ps-short'); st.pop.classList.add('ps-short-pop');
+    const n = shortNum(st.it);
+    head.insertAdjacentHTML('afterbegin', (n ? `<b class="ps-shn">${n}</b>` : '') + '<span class="ps-shof"></span>'); head.insertBefore(box.querySelector('.ps-q'), head.querySelector('.ps-shof'));
+    sc.insertAdjacentHTML('beforeend', '<ol class="ps-cards"></ol><div class="ps-know" hidden></div>');
+    nav.insertAdjacentHTML('beforeend', `<button type="button" class="ps-more"${p && (p.keep.length || p.fold.length || p.lines.length) ? '' : ' hidden'}>More steps</button>`);   // nothing more to see: no link
+    nav.appendChild(box.querySelector('.ps-ctl'));   // its Feedback button
+    nav.querySelector('.ps-back').insertAdjacentHTML('beforeend', '<span class="ps-bt">Back</span>');
+    nav.querySelector('.ps-more').onclick = () => open(st.it.q, { long: true, btn: st.sheetBtn });
+    sc.querySelector('.ps-cards').addEventListener('click', e => { const c = e.target.closest('.ps-card'); if (c && !c.classList.contains('ps-cnow')) shTo(st, +c.dataset.at); });
+    placePop(st);
+  }
+  function lineHTML(src) {
+    const f = t => stackFr(esc(String(t || '').replace(/\s+/g, ' ').trim())).replace(/□/g, '<span class="tw-b"></span>'), cs = chSplit(src);
+    return cs ? [f(cs.stem), `<span class="ps-chs">${cs.ch.map(t => `<span class="ps-ch">${esc(t)}</span>`).join('')}</span>`, f(cs.after)].filter(Boolean).join(' ') : f(src.prompt);
+  }
+  // the problem's number as the slide shows it
+  // the number the class sees on the slide: Extra Practice 6 is key youdo-8, and showed a blue 9 (27 Dec); the same for every part
+  // with its number in its label (Mastery Practice 9 showed 10, Homework 1 showed 2, Check 5 showed 1)
+  function shortNum(it) { const lb = /^[^\d]*(\d+)(?=\s|$)/.exec(((((window.LESSON || {}).guideProblems || {})[it.q]) || {}).label || ''); if (lb) return lb[1]; const e = it.el.querySelector((window.LESSON || {}).review ? '.badge.pb' : '.num, .qn, .pnum'), m = e && /\d+/.exec(e.textContent) || /^[a-z]+-(\d+)$/.exec(it.q); return !m ? '' : e && m[1] === undefined ? m[0] : String(+m[1] + 1); }
+  // the part of the slide's room in sight: a slide that is zoomed in (Focus) runs on under the pens, the Guide and the bars, and the
+  // window with it, so its buttons were cut off (26 Dec)
+  function shortRoom(w) {
+    const V = { l: w.left + 4, t: w.top + 6, r: w.right - 4, b: w.bottom - 6 }, mid = (w.left + w.right) / 2;
+    ['apPen', 'apdeck'].forEach(id => { const e = document.getElementById(id), g = e && e.getBoundingClientRect(); if (!g || !g.width || g.height < w.height / 2 || g.width > w.width * .7 || getComputedStyle(e).visibility === 'hidden') return;
+      if ((g.left + g.right) / 2 < mid) V.l = Math.max(V.l, g.right + 4); else V.r = Math.min(V.r, g.left - 4); });
+    return V;
+  }
+  // over the slide, so the Guide beside it stays in view; the sheet view and a very small slide keep the whole screen
+  function shortPlace(st) {
+    const sg = document.getElementById('stage'), r = sg && sg.getBoundingClientRect(), on = st.from !== 'sheet' && r && r.width > 560 && r.height > 320, s = st.pop.style;
+    st.pop.classList.toggle('ps-short-full', !on);
+    if (on) { const wr = document.getElementById('wrap'), w = wr && wr.contains(sg) ? wr.getBoundingClientRect() : r, V = shortRoom(w),
+        x = r.width > V.r - V.l ? V.l : Math.max(V.l, r.left - 10), y = Math.max(V.t, Math.min(r.top - 10, w.top + 6)), R = r.width > V.r - V.l ? V.r : Math.min(V.r, r.right + 10), B = Math.min(V.b, Math.max(r.bottom + 10, w.bottom - 6)); [['left', x], ['top', y], ['right', Math.max(4, innerWidth - R)], ['bottom', Math.max(4, innerHeight - B)]].forEach(([k, v]) => { const p = Math.round(v) + 'px'; if (s[k] !== p) s.setProperty(k, p, 'important'); }); }
+    else { s.removeProperty('left'); s.removeProperty('right'); }
+    const b = st.pop.getBoundingClientRect(), f = Math.max(15, Math.min(36, b.height / 25, b.width / 38)).toFixed(1) + 'px';
+    if (st.box.style.getPropertyValue('--psf') !== f) { st.box.style.setProperty('--psf', f); shortFit(st); }
+    return on;
+  }
+  const shOf = (st, k) => Math.max(0, st.grp.findIndex(g => g.indexOf(k) >= 0));
+  const shAsk = (st, k) => { return askAt(st.data.src.steps, k, st.data.src, 0); };
+  // a card: its question first (when one of its steps asks), else the whole card
+  function shGroup(st, g, first) { const G = st.grp[Math.max(0, Math.min(st.grp.length - 1, g))], j = first ? G.find(k => shAsk(st, k)) : null; st.kn = false; st.pi = -1; if (j != null) show(st, j, true); else show(st, G[G.length - 1], false); }
+  function shNext(st) {
+    if (st.pi >= 0) { if (st.ask) { st.first = st.ask.at; showPre(st); } else shGroup(st, 0, true); return state(); }
+    if (st.kn) { close(); return state(); }
+    const g = shOf(st, st.k), G = st.grp[g], end = G[G.length - 1];
+    if (st.ask) { show(st, st.k, st.ask.at); if (!st.ask && st.k < end) show(st, end, false); return state(); }
+    if (g < st.grp.length - 1) shGroup(st, g + 1, true); else if (st.know) showKnow(st); else close();
+    return state();
+  }
+  function shBack(st) {
+    if (st.kn) shGroup(st, st.grp.length - 1); else if (st.pi < 0) { const g = shOf(st, st.k); if (g > 0) shGroup(st, g - 1); else shTo(st, 0); }
+    return state();
+  }
+  function shTo(st, at) { const P0 = st.pre ? st.pre.lines.length : 0; if (at < P0) { st.kn = false; st.pi = at; st.first = false; showPre(st); } else shGroup(st, at - P0); }
+  // a run of counts on one card reads as one line: 10, 20, 30, 40, 50.
+  function shortRun(T) {
+    const out = []; T.forEach(t => { let p = out[out.length - 1]; const q = p != null && /(^|\s)([^\s=?.!]+(?: [+−×÷] [^\s=?.!]+)+ =) \?$/.exec(p.trim()); if (q && t.trim().startsWith(q[2])) out[out.length - 1] = p = p.trim().slice(0, q.index).trim();   // asked and answered on one card: the question mark goes
+      if (p != null && /^\d[\d,]*\b/.test(t) && SH_BARE.test(t.trim()) && /\d\.?$/.test(p.trim())) out[out.length - 1] = p.trim().replace(/\.$/, '') + ', ' + t.trim(); else out.push(t); }); return out.filter(Boolean);
+  }
+  // the words of a step as the card shows them: short words, then the number sentence large
+  const SH_NB = '\u00a0', shTie = t => t.replace(/(\d) ([+−×÷]) (?=[\d?□])/g, '$1' + SH_NB + '$2' + SH_NB).replace(/\b(QR|[a-f]\)) (?=\d)/g, '$1' + SH_NB).replace(/(\d) (?=(dh|mm|cm|m|km|g|kg|ml|L|°C)\b)/g, '$1' + SH_NB).replace(/ (\d[\d,]*\.?)$/, SH_NB + '$1');   // 40 − 3 never breaks over two lines
+  const shDone = t => t.replace(/(^|\s)(\d[\d,]*) ([+−×]) (\d[\d,]*) = \?$/, (m, w, a, o, b) => { const x = +a.replace(/,/g, ''), y = +b.replace(/,/g, ''), z = o === '+' ? x + y : o === '×' ? x * y : x - y; return w + a + ' ' + o + ' ' + b + ' = ' + z.toLocaleString('en-US') + '.'; });
+  function shortWords(st, texts, last, past) {
+    texts = shortRun(texts.map(t => String(t || ''))); if (past) texts = texts.map(shDone);   // an earlier card keeps no open question
+    const an = nums(ansCore(st.data.src.answer)), H = (x, l) => { x = shTie(x); const e = x.lastIndexOf('='), f = (y, a) => stackFr(noteHTML(y, st.given, a, l, true)); return e > 0 ? f(x.slice(0, e + 1), []) + f(x.slice(e + 1), an) : f(x, an); }, out = [];   // blue: only what comes after the =
+    const isM = x => /\d/.test(x) && (/\d[\d,.\u2044\/]*\s*[+−×÷]\s*[\d?□]/.test(x) || /=/.test(x) || /^[\d,.\s?☐□]+$/.test(x));
+    texts.forEach((t, ti) => String(t || '').replace(/^Read (it|the story|the problem) two times\. Teacher reads, class says it back\./, 'Read $1 two times.').split(/(?<=(?:^|[^.])[.!?])\s+(?=(?:So\b|[A-Z\d][^.]*))/).forEach(x => {
+      x = x.trim(); if (!x) return; const l = last && ti === texts.length - 1;
+      const c = /^([^:]{3,}?):\s+(.+)$/.exec(x), math = c && isM(c[2]) ? c[2] : null;
+      if (math && !isM(c[1]) && /^[\d,]+\.?$/.test(math)) { out.push(`<span class="ps-cw">${H(c[1], l)}: <span class="ps-cbn">${H(math.replace(/(^|[^.])\.$/, '$1'), l)}</span></span>`); return; }   // one number stays beside its words
+      if (math && !isM(c[1])) { out.push(`<span class="ps-cw">${H(c[1], l)}:</span> <span class="ps-cm">${H(math.replace(/(^|[^.])\.$/, '$1'), l)}</span>`); return; }
+      const two = /^So ([^a-z]*=[^a-z]*) and ([^a-z]*=[^a-z]*)$/.exec(x);   // two number sentences: a line each
+      if (two) { two.slice(1).forEach(y => out.push(`<span class="ps-cm">${H(y.replace(/(^|[^.])\.$/, '$1'), l)}</span>`)); return; }
+      if (/^(So )?[^a-z]*$/.test(x) && isM(x)) { out.push(`<span class="ps-cm">${H(x.replace(/^So /, '').replace(/(^|[^.])\.$/, '$1'), l)}</span>`); return; }
+      out.push(`<span class="${l && /^So\b/.test(x) ? 'ps-cm ps-cso' : 'ps-cw'}">${H(x, l)}</span>`); }));
+    return out.join(' ');
+  }
+  function shortLook(st) {
+    const box = st.box, src = st.data.src.steps, M = src.length, L = box.querySelector('.ps-cards'), pre = st.pre ? st.pre.lines : [], P0 = pre.length, N = P0 + st.grp.length + (st.know ? 1 : 0);
+    const g = st.kn ? st.grp.length : st.pi >= 0 ? -1 : shOf(st, st.k), at = st.kn ? N - 1 : st.pi >= 0 ? st.pi : P0 + g, C = [], K0 = box.querySelector('.ps-know');
+    const card = (i, html, x) => `<li class="ps-card${i === at ? ' ps-cnow' : ''}${x || ''}" data-at="${i}"${i === at ? '' : ' role="button" tabindex="0" title="Go back to this step"'}><b class="ps-cn">${i + 1}</b><span class="ps-cb">${html}</span></li>`;
+    // a homework step keeps its number work in "change" ("Take 2 more." 10 − 2 = 8): the card says it too, unless the words hold it already
+    const hw = !!(((window.LESSON || {}).guideProblems || {})[st.it.q] || {}).why, flat = t => String(t || '').replace(/[\s.,\u2044\/]/g, '').toLowerCase();
+    const work = x => { const t = String(x.text || ''), c = String(x.change || '').trim(); return !hw || !/\d/.test(c) || /…/.test(c) || flat(t).includes(flat(c)) ? t : (t.trim() + ' ' + c).trim(); };
+    pre.forEach((x, i) => { if (i <= at) C.push(card(i, `<b class="ps-cmk">Make it</b> <span class="ps-cw">${stackFr(esc(st.pi === i && st.ask ? st.ask.text : x.text))}</span>`)); });
+    st.grp.forEach((G, i) => { if (i > g) return; const now = i === g, K = now ? G.filter(k => k <= st.k) : G;
+      C.push(card(P0 + i, shortWords(st, K.map(k => now && st.ask && k === st.k ? st.ask.text : work(src[k])), K[K.length - 1] === M - 1 && !(now && st.ask), !now), K[K.length - 1] === M - 1 && !(now && st.ask) ? ' ps-clast' : '')); });
+    if (st.kn) { const w = box.querySelector('.ps-big .ps-w'), c = w ? w.cloneNode(true) : null; if (c) c.querySelectorAll('.cpa-tag').forEach(e => e.remove()); K0.innerHTML = c ? `<b class="ps-cn">${N}</b><span class="ps-cb">${c.innerHTML}</span>` : ''; }
+    // no Know it card after the answer (exit tickets and others): its reason comes with the last step
+    const why = !st.kn && !st.know && !st.ask && g === st.grp.length - 1 && st.k === M - 1 && window.AwsajCPA && AwsajCPA.whyH ? AwsajCPA.whyH(st) : ''; if (why) K0.innerHTML = `<span class="ps-cb">${why}</span>`;
+    K0.classList.toggle('ps-whyonly', !!why); K0.hidden = !st.kn && !why; box.classList.toggle('ps-shknow', !!st.kn || !!why);   // Know it: a strip under the picture and the cards, so every step stays on screen
+    if (at < P0 + st.grp.length - 1) C.push('<li class="ps-cnext" aria-hidden="true"></li>');
+    L.innerHTML = C.join('');
+    { const pa = box.querySelector('.ps-parts'); box.classList.toggle('ps-shnop', !pa.querySelector('svg, img, table') && !pa.textContent.trim() && !box.querySelector('.ps-cardpic')); }   // no picture: the cards in the middle
+    box.querySelector('.ps-shof').textContent = `Step ${at + 1} of ${N}`; st.shAt = at + 1; st.shN = N;
+    const nav = box.querySelector('.ps-stepnav'), nt = nav.querySelector('.ps-nt'), end = at === N - 1 && !st.ask;
+    if (nt) nt.textContent = end ? 'Done' : st.ask ? 'See the answer' : 'Next step'; nav.querySelector('.ps-next').disabled = false; nav.querySelector('.ps-back').disabled = at === 0;
+    shortTies(box.querySelector('.ps-q')); shortTies(K0); shortCrop(box);
+    shortFit(st);
+  }
+  function shortTies(q) { if (!q) return; const w = document.createTreeWalker(q, NodeFilter.SHOW_TEXT); while (w.nextNode()) { const n = w.currentNode, t = shTie(n.data); if (t !== n.data) n.data = t; } }
+  // a small column sum in a wide drawing: the empty sides are cut, so its digits are large
+  function shortCrop(box) {
+    box.querySelectorAll('.ps-parts .cpa-pic > svg.ps-col').forEach(v => {
+      if (v.dataset.shcrop) return; let b; try { b = v.getBBox(); } catch (e) { return; } const vb = v.viewBox.baseVal; if (!vb || !vb.width || !b.width || !b.height) return;
+      v.dataset.shcrop = 1; const m = Math.max(b.width, b.height) * .06, w = b.width + 2 * m, h = b.height + 2 * m; if (w < vb.width * .85 || h < vb.height * .85) v.setAttribute('viewBox', [b.x - m, b.y - m, w, h].map(n => Math.round(n * 10) / 10).join(' '));
+    });
+  }
+  // every card stays in view: the words get smaller only as far as they can still be read from the back, then the cards scroll
+  function shortFit(st) {
+    const L = st.box && st.box.querySelector('.ps-cards'); if (!L || !L.firstChild) return;
+    L.classList.remove('ps-ctight'); st.box.classList.remove('ps-shlow', 'ps-qlow'); L.style.fontSize = L.style.paddingBottom = ''; const over = () => L.scrollHeight > L.clientHeight + 1; if (!over()) return;
+    if ((st.head || []).some(p => p.kind === 'pic' && !p.node.hidden)) { st.box.classList.add('ps-qlow'); if (!over()) return; }   // the picture at the top gives way before the words of the steps
+    L.classList.add('ps-ctight'); for (let f = .95; f > .76 && over(); f -= .05) L.style.fontSize = f.toFixed(2) + 'em';
+    if (over()) st.box.classList.add('ps-shlow');   // many steps: the empty place and the Why line give way (the Why is in the Guide too)
+    if (over()) { const n = L.querySelector('.ps-cnow'); L.scrollTop = n ? n.offsetTop + n.offsetHeight - L.clientHeight + 6 : L.scrollHeight; shortSnap(L); }
+  }
+  // no card is cut in half at the top: the list moves on to the next whole card (the first steps are one scroll up)
+  function shortSnap(L) {
+    L.style.paddingBottom = ''; const top = L.getBoundingClientRect().top, cut = [...L.querySelectorAll('.ps-card')].find(c => { const r = c.getBoundingClientRect(); return r.top < top - 2 && r.bottom > top + 2; }), nx = cut && cut.nextElementSibling;
+    if (!nx) return; const k = stageScale(L) || 1, d = (nx.getBoundingClientRect().top - top) / k;
+    L.style.paddingBottom = Math.ceil(d) + 'px'; L.scrollTop += d;
   }
   function allSteps() { const st = S.open; if (!st) return state(); st.view = 'all'; st.fromAll = false; show(st, st.data.plan.M - 1); return state(); }
   function layoutSide(st) {
@@ -5259,7 +5886,7 @@
     else want = relBot - h + 4;                     // taller than the room: the note (and as much of the picture as fits)
     if (Math.abs(want - sc.scrollTop) > 1) sc.scrollTo({ top: Math.max(0, want), behavior: 'smooth' });
   }
-  function next() { const st = S.open; if (!st) return state(); const M = st.data.plan.M;
+  function next() { const st = S.open; if (!st) return state(); if (st.short) return shNext(st); const M = st.data.plan.M;
     if (st.pi >= 0) { if (st.ask) { st.first = st.ask.at; showPre(st); } else if (st.pi < st.pre.lines.length - 1) { st.pi++; st.first = true; showPre(st); } else { st.pi = -1; show(st, 0, true); } return state(); }   // Make it, See it (cpa.js)
     if (st.ask && !st.kn) { show(st, st.k, st.ask.at); return state(); }   // the step asked: now its answer
     if (st.cu) { cuTap(st); return state(); }               // the big count-up: Next shows the next fact
@@ -5268,13 +5895,13 @@
     else if (st.k >= M - 1 && st.pre && !st.pre.hold && !st.fromAll && window.AwsajCPA && window.AwsajCPA.paintKnow) { showKnow(st); return state(); }   // after Write it: Know it
     if (st.k < M - 1) show(st, st.k + 1, true); else if (!st.fromAll && st.box.classList.contains('ps-new')) { st.view = 'all'; show(st, M - 1); }   // after the answer: all the steps
     return state(); }
-  function back() { const st = S.open; if (!st) return state();
+  function back() { const st = S.open; if (!st) return state(); if (st.short) return shBack(st);
     if (st.view === 'all') { st.view = 'step'; if (st.pre && !st.pre.hold && window.AwsajCPA && window.AwsajCPA.paintKnow) { showKnow(st); return state(); } show(st, st.data.plan.M - 1); return state(); }
     if (st.kn) { st.kn = false; show(st, st.data.plan.M - 1); return state(); }
     if (st.pi >= 0) { if (st.pi > 0) { st.pi--; showPre(st); } return state(); }   // Make it, See it (cpa.js)
     if (st.k === 0 && st.pre && st.pre.lines.length) { st.pi = st.pre.lines.length - 1; showPre(st); return state(); }
     if (st.k > 0) show(st, st.k - 1); return state(); }
-  function startOver() { const st = S.open; if (st) { st.choice = {}; st.view = 'step'; st.fromAll = false; st.kn = false; if (st.pre && st.pre.lines.length) { st.pi = 0; st.first = true; showPre(st); return state(); } show(st, 0, true); } return state(); }
+  function startOver() { const st = S.open; if (st) { st.choice = {}; st.view = 'step'; st.fromAll = false; st.kn = false; if (st.pre && st.pre.lines.length) { st.pi = 0; st.first = true; showPre(st); return state(); } if (st.short) shGroup(st, 0, true); else show(st, 0, true); } return state(); }
   function close(quiet) {
     const st = S.open; if (!st) return false;
     S.open = null; cuStop(st);
@@ -5296,12 +5923,13 @@
     const st = S.open; if (!st) return { open: false };
     const pl = st.data.plan, part = partOfStep(pl, st.k);
     const pre = st.pre ? st.pre.lines.length : 0, stage = st.kn ? 'know' : st.pi >= 0 ? st.pre.lines[st.pi].stage : 'write';
-    return { open: true, ask: st.ask || null, problem: st.it.q, part: part + 1, parts: pl.parts.length, step: st.k + 1, total: pl.M, stage, pre: st.pi >= 0 ? st.pi + 1 : 0, preTotal: pre, mode: st.mode, view: st.view || 'step', count: st.cu ? { fact: st.cu.i + 1, of: st.cu.gs.length, answer: st.cu.ph === 1 } : null, source: st.data.src.from, why: st.data.src.why || '',
-      visual: (pl.parts[Math.min(part, pl.parts.length - 1)] || {}).vis || pl.model.kind, pic: pl.model.kind === 'pic' ? { objs: pl.model.pic.objs.length, parts: pl.model.pic.parts.map(x => x.color).join(','), acts: pl.model.acts.map(x => x.type + (x.objs.length ? ' ' + x.objs.join('+') : '')) } : null, steps: st.data.src.steps.map(s => s.text), goal: st.data.src.goal || '', lmodel: lessonModel() };
+    return { open: true, ask: st.ask || null, problem: st.it.q, part: part + 1, parts: pl.parts.length, step: st.k + 1, total: pl.M, stage, pre: st.pi >= 0 ? st.pi + 1 : 0, preTotal: pre, mode: st.mode, short: st.short ? { at: st.pi >= 0 ? st.pi + 1 : (st.pre ? st.pre.lines.length : 0) + (st.kn ? st.grp.length : shOf(st, st.k)) + 1, of: (st.pre ? st.pre.lines.length : 0) + st.grp.length + (st.know ? 1 : 0), cards: st.grp } : null, view: st.view || 'step', count: st.cu ? { fact: st.cu.i + 1, of: st.cu.gs.length, answer: st.cu.ph === 1 } : null, source: st.data.src.from, why: st.data.src.why || '',
+      visual: (pl.parts[Math.min(part, pl.parts.length - 1)] || {}).vis || pl.model.kind, pic: pl.model.kind === 'pic' ? { objs: pl.model.pic.objs.length, parts: pl.model.pic.parts.map(x => x.color).join(','), deal: pl.model.deal ? { kind: pl.model.deal.kind, groups: (pl.model.deal.P || pl.model.deal.sets).length, each: pl.model.deal.each || pl.model.deal.sets[0].length, at: pl.model.deal.at } : null, acts: pl.model.acts.map(x => x.type + (x.objs.length ? ' ' + x.objs.join('+') : '')) } : null, steps: st.data.src.steps.map(s => s.text), goal: st.data.src.goal || '', lmodel: lessonModel() };
   }
   document.addEventListener('keydown', e => {
     if (!S.open) return;
     if (e.key === 'Escape') { close(); e.stopPropagation(); e.preventDefault(); }
+    else if ((e.key === 'Enter' || e.key === ' ') && S.open.short && e.target.closest && e.target.closest('.ps-card[role="button"]')) { shTo(S.open, +e.target.closest('.ps-card').dataset.at); S.open.box.focus({ preventScroll: true }); e.stopPropagation(); e.preventDefault(); }
     else if (e.key === 'ArrowRight' || e.key === 'PageDown') { next(); e.stopPropagation(); e.preventDefault(); }
     else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { back(); e.stopPropagation(); e.preventDefault(); }
   }, true);
@@ -5312,6 +5940,7 @@
     const n = e.target.closest('#next, #apNext, #sbar [data-sb="next"]'), b = !n && e.target.closest('#prev, #apPrev, #sbar [data-sb="prev"], #sbar [data-sb="back"]');
     if (!n && !b) return;
     e.stopPropagation(); e.preventDefault();
+    if (e.target.closest('#sbar') && window.AwsajBar && window.AwsajBar.tapped && window.AwsajBar.tapped()) return;      // one press of the bar's button is one step (30 Dec: it was two)
     if (n) next(); else back();
   }, true);
   // a new slide or the sheet view: the steps close
@@ -5491,16 +6120,20 @@
     const st = S.open; if (!st) return state();
     const P1 = st.pre && window.AwsajCPA ? st.pre.lines.length : 0, M = st.data.plan.M;
     if (n <= P1) { st.kn = false; st.pi = Math.max(0, n - 1); st.first = false; showPre(st); return state(); }
-    if (P1 && n > P1 + M) { showKnow(st); return state(); }
+    if (P1 && n > P1 + M || st.short && n > P1 + M && st.know) { showKnow(st); return state(); }
     return go(n - P1);
   }
-  function go(k) { if (S.open) { S.open.pi = -1; S.open.kn = false; show(S.open, (+k || 1) - 1); } return state(); }
+  function go(k) { if (S.open) { S.open.pi = -1; S.open.kn = false; if (S.open.short) shGroup(S.open, shOf(S.open, (+k || 1) - 1), false); else show(S.open, (+k || 1) - 1); } return state(); }
 
   window.AwsajSteps = {
+    forget: q => { ['words', 'inv', 'skipped', 'rebuilt', 'picBad', 'bars', 'facts', 'unfitWhy'].forEach(k => { if (S[k] && typeof S[k] === 'object') delete S[k][q]; }); },   // the problem has new numbers (newnums.js)
     open: (q, o) => open(q, o), next, back, startOver, close: () => close(), state, go, goAt,
+    card: () => { const st = S.open; return st && st.short && st.shN ? { at: st.shAt, of: st.shN } : null; },   // the step count the shorter window shows: some of its cards hold two steps (guide3.js says the same count)
     _ask: askOf, _askMask: askMask, _col: colPic, _picTexts: picTexts, _fitQ: fitQ, _showPre: () => { if (S.open && S.open.pi >= 0) showPre(S.open); },
     _know: () => { const st = S.open; if (st && st.pre && window.AwsajCPA) showKnow(st); },   // cpa.js: the Know it chip   // cpa.js: a stage chip inside the Steps
     guide: q => guideOf(q), current,
+    // the problem's words on one line, for the large tool window (aplus.js): { n: its number, html }
+    line: q => { const it = S.byQ[q] || (P && P.nav && P.nav.mode() === 'sheet' ? sheetItem(q) : null); return it ? resolve(it).then(d => d && !d.src.example ? { n: shortNum(it), html: lineHTML(d.src) } : null, () => null) : Promise.resolve(null); },
     has: q => !!(S.byQ[q] || SH.items[q]), sheet: () => sheetList(),
     // counts from a sheet.html document (no sheet view needed): {with, without, slide, own}
     _sheetCount: doc => { const keep = SH.items; SH.items = {}; SH.doc = doc; try { return sheetList([...doc.querySelectorAll('[data-q]')].map(x => x.dataset.q)); } finally { SH.doc = null; SH.items = keep; } },
@@ -5508,11 +6141,13 @@
     _resolve: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { inv: (S.inv || {})[q] || '', invSkip: d.src.invSkip || '', key: d.src.example ? '' : String((d.src.keys || [])[0] || ansCore(d.src.pageAns || '')), from: d.src.from, vis: d.model.kind === 'parts' ? d.model.parts.map(x => x && x.vis).join('+') : d.model.kind } : null, () => null) : Promise.resolve(null),
     _boxes: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { a: d.src.answer, p: d.src.prompt, an: (d.it.boxes || []).map(b => b.an || ''), v: (d.it.boxes || []).map((b, i) => String(ansVal(d, i) || '')) } : null, () => null) : Promise.resolve(null),
     // what every step asks before it answers (checks): {prompt, answer, steps: [{t, ask}]}
-    _asks: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { prompt: d.src.prompt, answer: d.src.answer, steps: d.src.steps.map((x, k, A) => ({ t: x.text, ask: x.decide ? null : askOf(x.text, { split: x.split, said: A.slice(0, k).map(y => y.text).join(' '), prompt: d.src.prompt, ans: ansCore(d.src.answer), known: k < A.length - 1, last: k === A.length - 1 }) })) } : null, () => null) : Promise.resolve(null),
+    _why: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? String(d.src.why || '') : '', () => '') : Promise.resolve(''),
+    _node: q => S.byQ[q] ? nodeOf(S.byQ[q]) : null, _headTok: headTok, _picTok: picTok, _isLine: isLine, _adds: adds, _head: async q => { const it = S.byQ[q], w = await writeOf(q), t = w && w.ask ? askLine(w.ask, []).replace(/<[^>]*>/g, ' ') : headWords(it, textOf(nodeOf(it))); return { text: t, pics: headPics(it, t) }; },   // the check of the problem line (lessons/_kit/steps_head_check.js)
+    _asks: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { prompt: d.src.prompt, answer: d.src.answer, steps: d.src.steps.map((x, k, A) => ({ t: x.text, ask: x.decide ? null : askAt(A, k, d.src, 0) })) } : null, () => null) : Promise.resolve(null),
     picBad: () => Object.assign({}, S.picBad || {}), bars: () => Object.assign({}, S.bars || {}), facts: () => Object.assign({}, S.facts || {}),
     unfit: () => S.unfit.slice(), unfitWhy: () => Object.assign({}, S.unfitWhy), guideNew: () => S.guideNew.slice(), dropped: () => S.dropped.slice(),
     list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),
-    _model: src => buildModel(src), _plan: (m, s) => plan(m, s), _round: { tasks: rpTasks, item: rpItem, model: roundModel }, _pic: el => picOf(el), _item: q => S.byQ[q], _boxes: async q => { const it = S.byQ[q], d = await resolve(it), P = String(d.src.prompt || ''); return { P, keyed: (it.boxes || []).map(b => b && b.an || ''), v: [...P.matchAll(/□/g)].map((_, i) => ansVal(d, i)) }; }, colors: C, ready: false
+    _type: q => S.byQ[q] ? shortType((S.byQ[q].el.awsajQ = q, S.byQ[q])) : '', _short: q => !!S.byQ[q] && shortOn(AwsajSteps._type(q)), _model: src => buildModel(src), _plan: (m, s) => plan(m, s), _round: { tasks: rpTasks, item: rpItem, model: roundModel }, _pic: el => picOf(el), _item: q => S.byQ[q], _boxes: async q => { const it = S.byQ[q], d = await resolve(it), P = String(d.src.prompt || ''); return { P, keyed: (it.boxes || []).map(b => b && b.an || ''), v: [...P.matchAll(/□/g)].map((_, i) => ansVal(d, i)) }; }, colors: C, ready: false
   };
 
   /* ---------------------------------------------------------------- start */
@@ -5537,8 +6172,8 @@
       S.byQ[q] = it; S.list.push(it);
     });
     const finish = async () => {
-      // no steps in the lesson itself, but checked ones with pictures in steps-write: they are its source (resolve reads them first)
-      for (const it of S.list) if (!(it.m || it.guide || it.paper)) { const w = await writeOf(it.q); it.write = !!(w && (w.pic || L.paper) && (w.steps || []).length); }
+      // no steps in the lesson itself, but checked ones with pictures (or "show": true) in steps-write: they are its source (resolve reads them first)
+      for (const it of S.list) if (!(it.m || it.guide || it.paper)) { const w = await writeOf(it.q); it.write = !!(w && (w.pic || w.show || L.paper) && (w.steps || []).length); }
       S.list = S.list.filter(it => { if (it.m || it.guide || it.paper || it.write || ownSrc(it)) return true; delete S.byQ[it.q]; return false; });
       S.list.forEach(placeButton);
       window.AwsajSteps.ready = true;

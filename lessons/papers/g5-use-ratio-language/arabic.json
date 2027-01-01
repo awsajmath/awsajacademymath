@@ -1,0 +1,20 @@
+{
+ "For every 1 blue counter, there are 6 orange counters. There are 18 orange counters. How many blue counters?": [
+  "مقابل كل قرص أزرق واحد هناك 6 أقراص برتقالية. هناك 18 قرصا برتقاليا. كم عدد الأقراص الزرقاء؟",
+  0,
+  30126,
+  "41c7947220"
+ ],
+ "For every 1 blue counter, there are 4 yellow counters. There are 20 yellow counters. How many blue counters?": [
+  "مقابل كل قرص أزرق واحد هناك 4 أقراص صفراء. هناك 20 قرصا أصفر. كم عدد الأقراص الزرقاء؟",
+  30126,
+  27577,
+  "22bec864e4"
+ ],
+ "There are 24 red beads. How many blue beads could there be? Find 3 ways.": [
+  "هناك 24 خرزة حمراء. كم خرزة زرقاء يمكن أن تكون هناك؟ أوجد 3 طرق.",
+  57703,
+  22171,
+  "25d03689cd"
+ ]
+}

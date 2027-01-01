@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Each step adds a column of 2.",
-   "ask": "How many squares are in step 4 and step 5?",
+   "say": "Count the new squares in each step.",
+   "ask": "How many are added each step?",
    "look_for": {
-    "right": "Each step adds a column of 2. Step 4: 8, step 5: 10",
-    "mistake": "Adds 1 each step: writes 7 and 8."
+    "right": "+ 2, then + 3, then + 4: step 4 has 10",
+    "mistake": "Adds 2 every time: writes 8 for step 4."
    }
   },
   {
@@ -93,20 +93,20 @@
   },
   {
    "n": 11,
-   "say": "Count each step and see what is added.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many squares are in step 4?",
    "look_for": {
-    "right": "Step 4 has 5 squares (adds 1)",
-    "mistake": "Writes 6: adds 2."
+    "right": "Fatima: Step 4 has 5 squares (adds 1)",
+    "mistake": "Ali: adds 2 squares, not 1."
    }
   },
   {
    "n": 12,
-   "say": "Count the new squares in each step.",
-   "ask": "How many are added each step?",
+   "say": "Each step adds a column of 2.",
+   "ask": "How many squares are in step 4 and step 5?",
    "look_for": {
-    "right": "+ 2, then + 3, then + 4: step 4 has 10",
-    "mistake": "Adds 2 every time: writes 8 for step 4."
+    "right": "Each step adds a column of 2. Step 4: 8, step 5: 10",
+    "mistake": "Adds 1 each step: writes 7 and 8."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "How many squares are in step 5?",
    "look_for": {
     "right": "True. False (step 5 has 10). True.",
-    "mistake": "Writes 13: adds 2 five times to 3."
+    "mistake": "Circles True for 11 squares: adds 3, not 2."
    }
   },
   {
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Fill the table step by step.",
-   "ask": "How many squares are in step 5?",
+   "say": "Every step adds the same number.",
+   "ask": "If each step adds 3, how many in step 3?",
    "look_for": {
-    "right": "11 (3, 5, 7, 9, 11)",
-    "mistake": "Writes 13: adds 2 five times to 3."
+    "right": "Steps 1 to 4: 2, 6, 10, 14 · Steps 1 to 4: 5, 8, 11, 14 · Steps 1 to 4: 8, 10, 12, 14. Also 11, 12, 13. There are 4 ways.",
+    "mistake": "Adds different numbers in the steps."
    }
   },
   {
@@ -186,16 +186,16 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 7 (adds 2) · 2: True. False (step 5 has 10). True. · 3: Step 4: 16 · 4: 9, 12, 15 (adds 3) · 5: b) 13 (4, 7, 10, 13) · 6: Step 7 (3, 5, 7, 9, 11, 13, 15)",
+    "right": "1: 7 (adds 2) · 2: True. False (step 5 has 10). True. · 3: Step 4: 16 · 4: 9, 12, 15 (adds 3) · 5: b) 13 (4, 7, 10, 13) · 6: Steps 1 to 4: 2, 6, 10, 14 · Steps 1 to 4: 5, 8, 11, 14 · Steps 1 to 4: 8, 10, 12, 14. Also 11, 12, 13. There are 4 ways.",
     "mistake": "5: Picks c) 16: adds 3 four times to 4, not three times."
    }
   },
   {
    "n": 22,
    "say": "Work alone and show me what you learned today.",
-   "ask": "How many squares are in step 4?",
+   "ask": "How many squares are added each step?",
    "look_for": {
-    "right": "11 (2, 5, 8, 11: adds 3)",
+    "right": "Adds 3 · Step 4 has 11 squares (2, 5, 8, 11)",
     "mistake": "Writes 10: adds 2 each step, not 3."
    }
   },
@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
-   "look_for": {
-    "right": "15",
-    "mistake": "5: Picks c) 16: adds 3 four times to 4, not three times."
-   }
-  },
-  {
-   "n": 25,
    "say": "Fill the table step by step.",
    "ask": "How many squares are in step 5?",
    "look_for": {
     "right": "11 (3, 5, 7, 9, 11)",
     "mistake": "Writes 13: adds 2 five times to 3."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Draw the old shape. Then add 3 squares.",
+   "ask": "Where will your 3 new squares go?",
+   "look_for": {
+    "right": "Step 1: 4 Step 2: 7 Step 3: 10. Check: the new squares go in the same places each time.",
+    "mistake": "Adds 3, then 4, then 5."
    }
   }
  ]

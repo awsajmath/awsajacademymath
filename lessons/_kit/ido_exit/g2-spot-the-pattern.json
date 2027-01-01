@@ -1,0 +1,11 @@
+{
+ "id": "G2_Spot_the_pattern",
+ "module": "g2_spot_the_pattern",
+ "gap": "Exit question 2 gives the number that comes out and asks what went in. The I Do machine only goes forward.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ]
+}

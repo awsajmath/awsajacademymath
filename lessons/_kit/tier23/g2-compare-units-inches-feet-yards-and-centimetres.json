@@ -1,8 +1,8 @@
 {
  "slug": "g2-compare-units-inches-feet-yards-and-centimetres",
  "lines": {
+  "9bbe0585f8": "Give the split: 6 is 3 and 3 is written. Student does 13 − 3, then 10 − 3.",
   "c166c048dc": "Smaller: count the sides of a triangle first (3). Then the hexagon.",
-  "137ee2b449": "Smaller: 2 groups of 5, then 4 groups of 5. Count in 5s each time.",
   "a03d7b69f4": "Smaller: 40 + 6 first (46). Then put 300 in front.",
   "a397a4fd9d": "Prerequisite first: 6 + 7 = 13. Ask, how many tens in 13? Then 46 + 27.",
   "8af50ba380": "Point: student puts a finger on 0, slides to the end, and reads the number.",
@@ -25,6 +25,10 @@
   "2e99afeffb": "Give the fact: 1 foot = 12 inches. Student does 12 + 12.",
   "5fe98e4a76": "Prerequisite first: which is smaller, a foot or a yard? Then bigger or smaller number.",
   "316379cf1c": "Give the fact: 1 yard = 3 feet. Ask, is 3 feet longer, shorter or the same?",
-  "505be11fd5": "Choice of 2: inches or centimeters. Ask first, which unit is smaller?"
+  "505be11fd5": "Choice of 2: inches or centimeters. Ask first, which unit is smaller?",
+  "fe1a03c3d3": "Fewer: count the big cubes only (5). Then the small cubes.",
+  "819c230949": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "de5832bf6d": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "74f5615aeb": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

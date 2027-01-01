@@ -1,0 +1,187 @@
+{
+ "id": "G3_The_3_6_and_9_times_tables",
+ "module": "g3_the_3_6_and_9_timestables",
+ "gap": "Exit question 2 asks students to divide by 6 and by 9. No I Do shows a division.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Split the array: 9 = 6 + 3. Then divide.\", work=vis(sarr(4, 6, 3, r=14, gap=8)) + AN(fr(\"6 × 4 = {B}\" + SP + \"3 × 4 = {B}\") + fr(\"9 × 4 = {B}\" + SP + \"36 ÷ 9 = {B}\"), \"24\", \"12\", \"36\", \"4\"), a=\"24; 12; 36; 4\", notes=\"Red part: 6 × 4 = 24. Blue part: 3 × 4 = 12. Together 9 × 4 = 36. 4 rows of 9 make 36, so 36 ÷ 9 = 4.\")",
+   "g": {
+    "intro": "In this problem we split an array. Then we use it to divide by 9.",
+    "teach": "9 × 4 is 6 × 4 and 3 × 4: 24 + 12 = 36. 4 rows of 9 make 36, so 36 ÷ 9 = 4.",
+    "how": [
+     "Red: 6 × 4 = 24. Blue: 3 × 4 = 12.",
+     "Add: 24 + 12 = 36, so 9 × 4 = 36.",
+     "36 ÷ 9: how many 9s make 36? 4 rows of 9. Write 4."
+    ],
+    "say": "I *split* 9 into 6 and 3. / 24 and 12 make [36]. / 9 × 4 = [36]. | How many 9s make 36? / 36 *divided by* 9 is [4].",
+    "tier": "Give the split: 6 × 4 = 24 is written. Student finds 3 × 4, adds, then counts the rows of 9.",
+    "watch": "Writing 9 for 36 ÷ 9. Response: “9 is in each row. How many rows?”",
+    "concrete": [
+     "Make 4 rows of 9: 6 red counters and 3 blue counters in each row.",
+     "Count each part: 24 and 12. Add: 36.",
+     "Ring each row of 9. Count the rows: 4."
+    ],
+    "visual": [
+     "Point to the 6 red columns and the 3 blue columns.",
+     "Write 24 and 12. Add them: 36.",
+     "Run a finger along each row of 9: 9, 18, 27, 36."
+    ],
+    "words": "4 rows of 9 make 36. So how many 9s are in 36?",
+    "best": [
+     {
+      "k": "array",
+      "rows": 4,
+      "cols": 9,
+      "showTotal": true
+     },
+     {
+      "k": "countingstick",
+      "step": 9,
+      "ask": [
+       4
+      ]
+     },
+     {
+      "k": "multchart",
+      "col": 9,
+      "hit": [
+       4,
+       9
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I split 9 into 6 and 3. Then I use 9 × 4 to divide.",
+    "ask": "How many rows of 9 make 36?",
+    "right": "24; 12; 36; 4",
+    "mistake": "Writes 9 for 36 ÷ 9: gives the number in each row."
+   },
+   "steps": {
+    "goal": "We find: 9 × 4, then 36 ÷ 9.",
+    "steps": [
+     "Split the array: 9 = 6 + 3.",
+     "Red part: 6 × 4 = 24. Blue part: 3 × 4 = 12.",
+     "24 + 12 = 36, so 9 × 4 = 36.",
+     "36 ÷ 9: how many rows of 9 make 36?",
+     "So 9 × 4 = 36 and 36 ÷ 9 = 4."
+    ],
+    "why": "4 rows of 9 make 36, so 36 ÷ 9 = 4.",
+    "say": [
+     "24 + 12 = 36.",
+     "9 × 4 = 36.",
+     "36 ÷ 9 = 4."
+    ],
+    "answer": "6 × 4 = 24, 3 × 4 = 12, 9 × 4 = 36 and 36 ÷ 9 = 4.",
+    "keep": [
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 9,
+      "as": "dot",
+      "cuts": [
+       6
+      ]
+     },
+     [
+      {
+       "k": "arr",
+       "r": 4,
+       "c": 9,
+       "as": "dot",
+       "cuts": [
+        6
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "6 × 4 = 24",
+         36
+        ],
+        [
+         "eq",
+         "3 × 4 = 12",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           24,
+           "24",
+           "r"
+          ],
+          [
+           12,
+           "12",
+           "b"
+          ]
+         ],
+         "top": "36"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "9 × 4 = 36",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 4,
+       "c": 9,
+       "as": "dot",
+       "cuts": [
+        6
+       ],
+       "side": "? rows",
+       "top": "9 in each row"
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "36 ÷ 9 = [?]",
+         36
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "9 × 4 = {b:36}",
+        48
+       ],
+       [
+        "eq",
+        "36 ÷ 9 = {b:4}",
+        48
+       ]
+      ]
+     }
+    ]
+   },
+   "materials": "24 red counters and 12 blue counters"
+  }
+ }
+}

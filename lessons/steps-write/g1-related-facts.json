@@ -61,6 +61,7 @@
   "answer": "8 − 3 = 5."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "What is 10 and 10 more?"},
   "goal": "We find: 2 tens = ?",
   "steps": [
    "Each ten is 10.",
@@ -76,6 +77,7 @@
   "answer": "2 tens is 20."
  },
  "pre-1": {
+  "asks": {"n": 5, "3": "We have 30. What is one more ten?"},
   "goal": "We find: 4 ten rods = ?",
   "steps": [
    "Each ten is 10.",
@@ -91,6 +93,7 @@
   "answer": "4 tens is 40."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which is less: 3 tens or 9 tens?"},
   "goal": "We find: the greater number, 39 or 93.",
   "steps": [
    "Compare the tens: 3 and 9.",
@@ -123,21 +126,22 @@
   "keep": [1, 2, -1, {"k": "gk", "p": [["bar", [["", [[7, "7", "b"], [4, "4", "r"]]]], {"top": "11"}], ["eq", "{b:7} + {r:4} = 11", 36], ["eq", "11 − {r:4} = {b:7}", 36]]}]
  },
  "wedo-2": {
-  "goal": "We find: ? + 7 = 13 and 13 − 7 = ?",
+  "goal": "We find: 8 − 5 and 80 − 50.",
   "steps": [
-   "7 and 3 more make 10.",
-   "10 and 3 more make 13.",
-   "Add the 2 jumps: 3 + 3.",
-   "So 6 + 7 = 13 and 13 − 7 = 6."
+   "8 − 5: take 5 ones from 8 ones.",
+   "3 ones are left. 8 − 5 = 3.",
+   "80 − 50: take 5 tens from 8 tens.",
+   "So 3 tens are left. 80 − 50 = 30."
   ],
-  "why": "Both use the same 3 numbers: 6, 7 and 13.",
+  "why": "The facts match: one is in ones, the other is in tens.",
   "say": [
-   "6 + 7 = 13.",
-   "13 − 7 = 6.",
-   "The same 3 numbers."
+   "8 minus 5 is 3.",
+   "8 tens minus 5 tens",
+   "is 3 tens: 30."
   ],
-  "answer": "6 + 7 = 13 and 13 − 7 = 6.",
-  "keep": [1, 2, {"k": "gk", "p": [["nl", 6, 14, 1, {"j": [[7, 10, "+3", 1], [10, 13, "+3", 1]], "m": {"7": "r", "13": "b"}, "l": 1}], ["eq", "3 + 3 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[6, "6", "y"], [7, "7", "r"]]]], {"top": "13"}], ["eq", "[6] + {r:7} = 13", 34], ["eq", "13 − {r:7} = [6]", 34]]}]
+  "answer": "8 − 5 = 3 and 80 − 50 = 30.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 0, 8, {"x": [0, 0, 5]}], ["eq", "8 − 5 = ?", 38]]}, {"k": "gk", "p": [["b10", 0, 0, 8, {"x": [0, 0, 5]}], ["eq", "8 − 5 = {b:3}", 38]]}, {"k": "gk", "p": [["b10", 0, 8, 0, {"x": [0, 5, 0]}], ["eq", "80 − 50 = ?", 38]]}, {"k": "gk", "p": [["b10", 0, 8, 0, {"x": [0, 5, 0]}], ["eq", "8 − 5 = {b:3}", 34], ["eq", "80 − 50 = {b:30}", 34]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-1": {
   "goal": "We find: 1 + 8 = ? and ? + 10 = 90",
@@ -190,6 +194,22 @@
   "answer": "4 + 2 = 6 and 40 + 20 = 60."
  },
  "youdo-1": {
+  "goal": "We find: ? + 8 = 15, 15 − 8, ? + 9 = 12, 12 − 9",
+  "steps": [
+   "8 + 2 = 10 and 10 + 5 = 15.",
+   "2 + 5 = 7. The first missing part is 7.",
+   "9 + 1 = 10 and 10 + 2 = 12.",
+   "1 + 2 = 3. The next missing part is 3.",
+   "So 7 + 8 = 15, 15 − 8 = 7, 3 + 9 = 12, 12 − 9 = 3."
+  ],
+  "why": "Adding and taking away use the same 3 numbers.",
+  "say": [
+   "7 + 8 = 15. 15 − 8 = 7.",
+   "3 + 9 = 12. 12 − 9 = 3."
+  ],
+  "answer": "7 + 8 = 15 and 15 − 8 = 7. 3 + 9 = 12 and 12 − 9 = 3."
+ },
+ "youdo-3": {
   "goal": "We find: 50 − 30 = ?",
   "steps": [
    "We know 5 − 3 = 2.",
@@ -205,22 +225,6 @@
   ],
   "answer": "50 − 30 = 20.",
   "keep": [0, 1, {"k": "gk", "p": [["b10", 0, 5, 0, {"x": [0, 3, 0]}], ["eq", "5 tens − 3 tens = [2] tens", 34]]}, {"k": "gk", "p": [["b10", 0, 5, 0, {"x": [0, 3, 0]}], ["eq", "50 − 30 = [20]", 34]]}]
- },
- "youdo-3": {
-  "goal": "We find: ? + 8 = 15, 15 − 8, ? + 9 = 12, 12 − 9",
-  "steps": [
-   "8 + 2 = 10 and 10 + 5 = 15.",
-   "2 + 5 = 7. The first missing part is 7.",
-   "9 + 1 = 10 and 10 + 2 = 12.",
-   "1 + 2 = 3. The next missing part is 3.",
-   "So 7 + 8 = 15, 15 − 8 = 7, 3 + 9 = 12, 12 − 9 = 3."
-  ],
-  "why": "Adding and taking away use the same 3 numbers.",
-  "say": [
-   "7 + 8 = 15. 15 − 8 = 7.",
-   "3 + 9 = 12. 12 − 9 = 3."
-  ],
-  "answer": "7 + 8 = 15 and 15 − 8 = 7. 3 + 9 = 12 and 12 − 9 = 3."
  },
  "youdo-4": {
   "goal": "We find: the fact related to 4 + 5 = 9.",
@@ -240,21 +244,22 @@
   "keep": [{"k": "gk", "p": [["cu", [[4, "r"], [5, "b"]], {"per": 11}], ["eq", "{r:4} + {b:5} = 9", 34]]}, 0, {"k": "gk", "p": [["row", ["col", ["b10", 0, 4, 5], ["t", "40 + 5 = 45"]], ["col", ["b10", 0, 5, 4], ["t", "4 + 50 = 54"]]]]}, {"k": "gk", "p": [["opt", [["a) 40 + 50 = 90", "now"], "b) 40 + 5 = 90", "c) 4 + 50 = 90"], {"per": 1}]]}]
  },
  "youdo-5": {
-  "goal": "We find: how many dates Sara has now.",
+  "goal": "We find: a fact with ones and its matching tens fact.",
   "steps": [
-   "3 tens + 5 tens = 8 tens. 30 + 50 = 80.",
-   "Sara eats 10, which is 1 ten.",
-   "Take 1 ten away: 80 − 10.",
-   "So Sara has 70 dates now."
+   "Pick 2 numbers with a total less than 10: 2 and 5.",
+   "2 + 5 = 7.",
+   "Change ones to tens: 20 and 50.",
+   "So 20 + 50 = 70."
   ],
-  "why": "First more dates come. Then some are eaten.",
+  "why": "2 tens and 5 tens make 7 tens.",
   "say": [
-   "30 + 50 = 80.",
-   "80 − 10 = 70.",
-   "Sara has 70 dates."
+   "2 ones and 5 ones.",
+   "Then 2 tens and 5 tens.",
+   "2 + 5",
+   "= 7 → 20 + 50 = 70"
   ],
-  "answer": "Sara has 70 dates now.",
-  "keep": [{"k": "gk", "p": [["bar", [["", [[30, "30", "r"], [50, "50", "b"]]]], {"top": "80"}]]}, {"k": "gk", "p": [["bar", [["", [[70, "?", "y"], [10, "10", "g"]]]], {"top": "80"}]]}, {"k": "gk", "p": [["bar", [["", [[70, "?", "y"], [10, "10", "g"]]]], {"top": "80"}], ["eq", "80 − 10 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[70, "70", "y"], [10, "10", "g"]]]], {"top": "80"}], ["eq", "80 − 10 = [70]", 34]]}]
+  "answer": "2 + 5 = 7 → 20 + 50 = 70. Check: each number in the tens fact is 10 times bigger.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 + 5 = ? → ? + ? = ?"]}]], "write": [{"k": "eq", "rows": ["2 + 5 = ? → ? + ? = ?"]}, {"k": "eq", "rows": ["2 + 5 = 7 → ? + ? = ?"]}, {"k": "eq", "rows": ["2 + 5 = 7 → 20 + 50 = ?"]}, {"k": "eq", "rows": ["2 + 5 = 7 → 20 + 50 = 70"]}]}
  },
  "youdo-6": {
   "goal": "We decide: is each tens fact true?",
@@ -459,5 +464,22 @@
   "answer": "9 + 5 = 14 and 14 − 5 = 9.",
   "ask": "Complete. Use the same 3 numbers. // [9] + 5 = 14     14 − 5 = [9]",
   "pic": {"fp": "9mbggr", "first": true, "make": [["Put down 5 red counters.", {"k": "gk", "p": [["cu", [[5, "r"]], {}]]}], ["Add blue counters until you have 14. How many blue ones?", {"k": "gk", "p": [["cu", [[5, "r"]], {}], ["cu", [[9, "b"]], {"per": 10}]]}], ["Now take away the 5 red ones. How many are left?", {"k": "gk", "p": [["cu", [[5, "r"]], {"x": 5}], ["cu", [[9, "b"]], {"per": 10}]]}]], "see": [["Start at 5. We want to land on 14.", {"k": "gk", "p": [["nl", 4, 15, 1, {"j": [], "m": {"5": "r", "14": "b"}, "l": 1}]]}], ["Jump to 10 first. How big is the jump?", {"k": "gk", "p": [["nl", 4, 15, 1, {"j": [[5, 10, "+?", 1]], "m": {"5": "r", "14": "b"}, "l": 1}]]}], ["That jump is 5. Now jump from 10 to 14. How big?", {"k": "gk", "p": [["nl", 4, 15, 1, {"j": [[5, 10, "+5", 0], [10, 14, "+?", 1]], "m": {"5": "r", "14": "b"}, "l": 1}]]}], ["So add the 2 jumps. Write the same number in both boxes.", {"k": "gk", "p": [["nl", 4, 15, 1, {"j": [[5, 10, "+5", 0], [10, 14, "+4", 0]], "m": {"5": "r", "14": "b"}, "l": 1}], ["eq", "[?] + 5 = 14", 36], ["eq", "14 − 5 = [?]", 36]]}]], "write": [{"k": "gk", "p": [["nl", 4, 15, 1, {"j": [[5, 10, "+5", 1]], "m": {"5": "r", "14": "b"}, "l": 1}]]}, {"k": "gk", "p": [["nl", 4, 15, 1, {"j": [[5, 10, "+5", 0], [10, 14, "+4", 1]], "m": {"5": "r", "14": "b"}, "l": 1}]]}, {"k": "gk", "p": [["nl", 4, 15, 1, {"j": [[5, 10, "+5", 1], [10, 14, "+4", 1]], "m": {"5": "r", "14": "b"}, "l": 1}], ["eq", "5 + 4 = [9]", 36]]}, {"k": "gk", "p": [["nl", 4, 15, 1, {"j": [[5, 10, "+5", 0], [10, 14, "+4", 0]], "m": {"5": "r", "14": "b"}, "l": 1}], ["eq", "[9] + 5 = 14", 36], ["eq", "14 − 5 = [9]", 36]]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: related facts we can make with 3 cards.",
+  "steps": [
+   "Look for 2 cards that make another card.",
+   "5 + 6 = 11.",
+   "Start with the whole. Take away 1 part: 11 − 6 = 5.",
+   "So the 2 facts use 5, 6 and 11."
+  ],
+  "why": "Adding puts the 2 parts together. Subtracting takes 1 part away.",
+  "say": [
+   "The biggest number is the whole.",
+   "5 + 6",
+   "= 11 · 11 − 6 = 5"
+  ],
+  "answer": "5 + 6 = 11 · 11 − 6 = 5 · 8 + 9 = 17 · 17 − 9 = 8. Check: both facts use the same 3 cards.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? + ? = ? · ? − ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? + ? = ? · ? − ? = ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["5 + 6 = 11 · 11 − 6 = 5", "8 + 9 = 17 · 17 − 9 = 8"]}]]}
  }
 }

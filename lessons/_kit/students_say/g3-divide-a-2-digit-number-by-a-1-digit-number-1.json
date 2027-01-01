@@ -1,9 +1,9 @@
 {
  "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
  "scripts": {
+  "be562f72c7": "*Divide* undoes multiply. | 3 × [9] = 27. / 27 ÷ 3 = [9].",
   "a25db8178a": "I add the *ones*, / then the tens. | 6 + 8 = [14]. / 40 + 30 = [70]. / [70] + [14] = [84].",
   "652afba96e": "The digit's *place* / gives its value. | [3] hundreds, [4] tens, [2] ones / is [342].",
-  "517e5f59d5": "The parts are / the *same size*. / The denominator stays. | 1 fifth + 2 fifths / = [3 fifths].",
   "f840e74d59": "I count the *greatest* coin first, / then count on. | 50, 75, 85, [95]. / The total is [95] dh.",
   "dddd647c57": "84 is *8 tens* / and [4] ones. | 84 = 80 + [4].",
   "55ecfe7a4c": "80 is *8 tens*. / I know 8 ÷ 4 = 2. | 8 tens ÷ 4 / = [2] tens. / 80 ÷ 4 = [20].",
@@ -25,6 +25,12 @@
   "ac19aa223b": "Tens and ones / *both divide* by 3. | 63 is [60] and [3]. / [20] + [1] = [21]. / 63 ÷ 3 = [21].",
   "1d6f2e4073": "*Share equally* / means divide. / I use parts in the 6s. | 60 ÷ 6 = [10]. / 24 ÷ 6 = [4]. / Each gets [14] beads.",
   "077cdc974d": "The best parts / are in the *6 times table*. | I circle [60 and 18]. / [10] + [3] = [13]. / 78 ÷ 6 = [13].",
-  "d970244e4e": "I *divide each part*, / then add. | 30 ÷ 3 = [10]. / 24 ÷ 3 = [8]. / 54 ÷ 3 = [18]."
+  "d970244e4e": "I *divide each part*, / then add. | 30 ÷ 3 = [10]. / 24 ÷ 3 = [8]. / 54 ÷ 3 = [18].",
+  "167a24b79f": "I share the *tens* first, / then the ones. / One row is the answer. | [2] tens and [2] ones / in each row. / 66 ÷ 3 = [22].",
+  "85ecab1e63": "The answer can be 16, / 17, 18 or 19. | The numbers are 64, / 68, 72 and [76].",
+  "998be3e67a": "4 must *divide* each part / with nothing left over. | [40] ÷ 4 + [32] ÷ 4 / = [18]",
+  "0c994f4c98": "I add the *ones*, / then the tens. | 6 + 8 = [14]. / 40 + 30 = [70]. / [70] + [14] = [84]. / 46 + 38 = [84].",
+  "5061c91af6": "68 is 40 and 28. / *Both parts divide* by 4. | 40 ÷ 4 = [10]. / 28 ÷ 4 = [7]. / [10] + [7] = [17].",
+  "8abc2749c9": "1 ten is left. / I *exchange* it / for 10 ones. | 78 is [60] and [18]. / [20] + [6] = [26]. / 78 ÷ 3 = [26]."
  }
 }

@@ -14,6 +14,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 from clock import clock_svg  # noqa: E402
+import jump_heads  # noqa: E402
 
 INK, RED, BLUE, GREEN = '#222', '#C62828', '#1F4E8C', '#2e7d32'
 F = 'font-family="Andika, sans-serif"'
@@ -620,7 +621,7 @@ def jumps_line(start, jumps, W=400):
         mid = (x + x2) / 2
         hgt = min(70, 18 + abs(x2 - x) * .45)
         b += f'<path d="M{x:.1f},{y - 4} Q{mid:.1f},{y - 4 - 2 * hgt:.1f} {x2:.1f},{y - 4}" fill="none" stroke="{BLUE}" stroke-width="2.6"/>'
-        b += f'<polygon points="{x2:.1f},{y - 4} {x2 - (5 if j > 0 else -5) - 4:.1f},{y - 14} {x2 + 4 - (5 if j > 0 else -5):.1f},{y - 16}" fill="{BLUE}"/>'
+        b += f'<polygon points="{jump_heads.points(x, y - 4, mid, y - 4 - 2 * hgt, x2, y - 4, 2.6)}" fill="{BLUE}"/>'
         b += T(mid, y - 10 - hgt, f'{"+" if j > 0 else "−"}{abs(j)}', 20 if abs(j) >= 10 else 18, fill=BLUE, bold=True, cls='jj')
         b += f'<line x1="{x2:.1f}" y1="{y - 8}" x2="{x2:.1f}" y2="{y + 8}" stroke="{INK}" stroke-width="2"/>'
         x = x2

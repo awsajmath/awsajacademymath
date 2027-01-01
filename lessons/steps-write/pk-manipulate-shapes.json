@@ -24,6 +24,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How can we make the corners match?"},
   "goal": "We find: which way to turn the triangle.",
   "steps": [
    "Look at the space. Find its square corner.",
@@ -78,28 +79,21 @@
   }
  },
  "youdo-1": {
-  "goal": "We find: the slot for the square.",
+  "goal": "We find: the shape we flip to fit.",
   "steps": [
-   "Count the sides of the square. How many?",
-   "4 sides. Which slot has 4 sides?",
-   "So circle the slot on the right."
+   "Look at the space. It leans.",
+   "Which shape leans too?",
+   "So circle the blue shape. Flip it to fit."
   ],
-  "why": "A square has 4 sides, all the same.",
+  "why": "A flip turns the shape over. Now it leans the other way.",
   "say": [
-   "The square has 4 sides.",
-   "This slot has 4 sides."
+   "This one leans too.",
+   "Flip it over.",
+   "Now it fits."
   ],
-  "answer": "The square goes in the slot on the right.",
-  "pic": {
-   "fp": "1rl8q73",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-7.4, -7.4, 306.8, 311.6], "marks": [["t", 146, 20, "1", "k", 26], ["t", 174, 48, "2", "k", 26], ["t", 146, 76, "3", "k", 26], ["t", 118, 48, "?", "k", 20]]},
-    {"k": "own", "crop": [-7.4, -7.4, 306.8, 311.6], "marks": [["t", 146, 20, "1", "k", 26], ["t", 174, 48, "2", "k", 26], ["t", 146, 76, "3", "k", 26], ["t", 118, 48, "4", "k", 26], ["ring", 30.7, 171.1, 70.6, 70.6], ["ring", 114.7, 171.1, 70.6, 70.6], ["ring", 198.7, 171.1, 70.6, 70.6]]},
-    {"k": "own", "crop": [-7.4, -7.4, 306.8, 311.6], "marks": [["fill", 100, 2, 92, 92, "w"], ["fill", 194, 166, 80, 80, "w"], ["paint", "M205.2 177.6h57.6v57.6h-57.6Z", "b", 1], ["arrow", 146, 40, 215, 112, "o"], ["path", "M204 166h60a10 10 0 0 1 10 10v60a10 10 0 0 1 -10 10h-60a10 10 0 0 1 -10 -10v-60a10 10 0 0 1 10 -10Z", "b"]]}
-   ]
-  }
+  "answer": "The blue shape in the middle. Flip it over, and it fits.",
+  "keep": [{"k": "own", "marks": [["path", "M161 8L321 8L401 88L241 88Z", "y"]]}, {"k": "own", "marks": [["path", "M161 8L321 8L401 88L241 88Z", "y"], ["path", "M241 141L401 141L321 221L161 221Z", "y"]]}, {"k": "own", "marks": [["paint", "M161 8L321 8L401 88L241 88Z", "b", 1], ["ring", 146, 123, 276, 117, "b"]]}],
+  "pic": {"first": true, "see": []}
  },
  "warm-0": {
   "goal": "We find: how many dots there are.",
@@ -225,6 +219,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Which space fits the square?"},
   "goal": "We find: how to move the shapes to make the house.",
   "steps": [
    "Look at the 2 spaces in the house.",
@@ -252,6 +247,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "Slide the piece in. Does it fit?"},
   "goal": "We find: how to move the shape to make the boat.",
   "steps": [
    "Look at the space under the boat.",
@@ -304,29 +300,23 @@
   }
  },
  "exit-0": {
-  "goal": "We find: the shape that fits the space.",
+  "asks": {"n": 4, "1": "How do we move the triangle?"},
+  "goal": "We find: how to move each shape to make the roof.",
   "steps": [
-   "Count the sides of the space. How many?",
-   "3 sides. Which shape has 3 sides?",
-   "So the triangle fits. Turn it. Circle it."
+   "Look at the 2 spaces in the roof.",
+   "The point is down. Turn the triangle.",
+   "The blue shape leans the wrong way. Flip it.",
+   "So put both in. The roof is done!"
   ],
-  "why": "The space has 3 sides, so it needs a shape with 3 sides.",
+  "why": "A turn or a flip changes the way a shape points. It is still the same shape.",
   "say": [
-   "The space has 3 sides.",
-   "The triangle has 3 sides.",
-   "Turn it. It fits."
+   "Turn the triangle.",
+   "Flip the blue shape.",
+   "Now they fit."
   ],
-  "answer": "The triangle fits the space. Turn it to fit.",
-  "pic": {
-   "fp": "19va5u3",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-13.7, -27.7, 939.7, 173.4], "marks": [["path", "M8 21L188 21L188 111Z", "r"], ["t", 98, 0, "1", "k", 26], ["t", 208, 66, "2", "k", 26], ["t", 112, 56, "?", "k", 17]]},
-    {"k": "own", "crop": [-13.7, -27.7, 939.7, 173.4], "marks": [["path", "M8 21L188 21L188 111Z", "r"], ["t", 98, 0, "1", "k", 26], ["t", 208, 66, "2", "k", 26], ["t", 112, 56, "3", "k", 26], ["path", "M306.0 1.9h87.99999999999999a20.1 20.1 0 0 1 20.1 20.1v87.99999999999999a20.1 20.1 0 0 1 -20.1 20.1h-87.99999999999999a20.1 20.1 0 0 1 -20.1 -20.1v-87.99999999999999a20.1 20.1 0 0 1 20.1 -20.1Z", "y"], ["path", "M505.1 1.9h87.99999999999999a20.1 20.1 0 0 1 20.1 20.1v87.99999999999999a20.1 20.1 0 0 1 -20.1 20.1h-87.99999999999999a20.1 20.1 0 0 1 -20.1 -20.1v-87.99999999999999a20.1 20.1 0 0 1 20.1 -20.1Z", "y"], ["path", "M707.3000000000001 -3.1h188.0a20.1 20.1 0 0 1 20.1 20.1v97.99999999999999a20.1 20.1 0 0 1 -20.1 20.1h-188.0a20.1 20.1 0 0 1 -20.1 -20.1v-97.99999999999999a20.1 20.1 0 0 1 20.1 -20.1Z", "y"]]},
-    {"k": "own", "crop": [-13.7, -27.7, 939.7, 173.4], "marks": [["paint", "M8 21L188 21L188 111Z", "p", 1], ["path", "M707.3000000000001 -3.1h188.0a20.1 20.1 0 0 1 20.1 20.1v97.99999999999999a20.1 20.1 0 0 1 -20.1 20.1h-188.0a20.1 20.1 0 0 1 -20.1 -20.1v-97.99999999999999a20.1 20.1 0 0 1 20.1 -20.1Z", "b"]]}
-   ]
-  }
+  "answer": "Turn the triangle. Flip the blue shape. Then they fit the roof.",
+  "keep": [{"k": "own", "crop": [-6, -6, 906, 209], "marks": [["path", "M8 94L180 94L94 8Z", "y"], ["path", "M94 8L266 8L352 94L180 94Z", "y"]]}, {"k": "own", "crop": [-6, -6, 906, 209], "marks": [["fill", 398, 50, 184, 96, "w"], ["paint", "M404 141.3L576 141.3L490 55.3Z", "r", 1], ["t", 490, 172, "turn", "r", 28]]}, {"k": "own", "crop": [-6, -6, 906, 209], "marks": [["fill", 398, 50, 184, 96, "w"], ["paint", "M404 141.3L576 141.3L490 55.3Z", "r", 1], ["fill", 622, 50, 270, 96, "w"], ["paint", "M628 55.3L800 55.3L886 141.3L714 141.3Z", "b", 1], ["t", 757, 172, "flip", "b", 28]]}, {"k": "own", "crop": [-6, -6, 906, 209], "marks": [["fill", 398, 50, 184, 96, "w"], ["fill", 622, 50, 270, 96, "w"], ["paint", "M8 94L180 94L94 8Z", "r", 1], ["paint", "M94 8L266 8L352 94L180 94Z", "b", 1], ["arrow", 560, 98, 370, 60, "o"]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
   "goal": "We find: the shape that fits the space.",
@@ -367,44 +357,27 @@
    "The roof is a triangle."
   ],
   "answer": "The square and the triangle make the house.",
-  "pic": {
-   "fp": "8zi79q",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-10.7, -10.7, 325.6, 450.1]},
-    {"k": "own", "crop": [-10.7, -10.7, 325.6, 450.1], "marks": [["path", "M112.1 88L192.1 88L192.1 168L112.1 168Z", "r"]]},
-    {"k": "own", "crop": [-10.7, -10.7, 325.6, 450.1], "marks": [["paint", "M112.1 88L192.1 88L192.1 168L112.1 168Z", "o", 1], ["path", "M72.1 88L232.1 88L152.1 8Z", "r"]]},
-    {"k": "own", "crop": [-10.7, -10.7, 325.6, 450.1], "marks": [["paint", "M112.1 88L192.1 88L192.1 168L112.1 168Z", "o", 1], ["paint", "M72.1 88L232.1 88L152.1 8Z", "r", 1], ["fill", 151.1, 9, 2.0, 3, "p"], ["fill", 148.1, 12, 8.0, 3, "p"], ["fill", 145.1, 15, 14.0, 3, "p"], ["fill", 142.1, 18, 20.0, 3, "p"], ["fill", 139.1, 21, 26.0, 3, "p"], ["fill", 136.1, 24, 32.0, 3, "p"], ["fill", 133.1, 27, 38.0, 3, "p"], ["fill", 130.1, 30, 44.0, 3, "p"], ["fill", 127.1, 33, 50.0, 3, "p"], ["fill", 124.1, 36, 56.0, 3, "p"], ["fill", 121.1, 39, 62.0, 3, "p"], ["fill", 118.1, 42, 68.0, 3, "p"], ["fill", 115.1, 45, 74.0, 3, "p"], ["fill", 112.1, 48, 80.0, 3, "p"], ["fill", 109.1, 51, 86.0, 3, "p"], ["fill", 106.1, 54, 92.0, 3, "p"], ["fill", 103.1, 57, 98.0, 3, "p"], ["fill", 100.1, 60, 104.0, 3, "p"], ["fill", 97.1, 63, 110.0, 3, "p"], ["fill", 94.1, 66, 116.0, 3, "p"], ["fill", 91.1, 69, 122.0, 3, "p"], ["fill", 88.1, 72, 128.0, 3, "p"], ["fill", 85.1, 75, 134.0, 3, "p"], ["fill", 82.1, 78, 140.0, 3, "p"], ["fill", 79.1, 81, 146.0, 3, "p"], ["fill", 76.1, 84, 152.0, 3, "p"], ["fill", 151.8, 9, 0.5, 1.5, "r"], ["fill", 149.6, 10.5, 5.0, 3.0, "r"], ["fill", 146.6, 13.5, 11.0, 3.0, "r"], ["fill", 143.6, 16.5, 17.0, 3.0, "r"], ["fill", 140.6, 19.5, 23.0, 3.0, "r"], ["fill", 137.6, 22.5, 29.0, 3.0, "r"], ["fill", 134.6, 25.5, 35.0, 3.0, "r"], ["fill", 131.6, 28.5, 41.0, 3.0, "r"], ["fill", 128.6, 31.5, 47.0, 3.0, "r"], ["fill", 125.6, 34.5, 53.0, 3.0, "r"], ["fill", 122.6, 37.5, 59.0, 3.0, "r"], ["fill", 119.6, 40.5, 65.0, 3.0, "r"], ["fill", 116.6, 43.5, 71.0, 3.0, "r"], ["fill", 113.6, 46.5, 77.0, 3.0, "r"], ["fill", 110.6, 49.5, 83.0, 3.0, "r"], ["fill", 107.6, 52.5, 89.0, 3.0, "r"], ["fill", 104.6, 55.5, 95.0, 3.0, "r"], ["fill", 101.6, 58.5, 101.0, 3.0, "r"], ["fill", 98.6, 61.5, 107.0, 3.0, "r"], ["fill", 95.6, 64.5, 113.0, 3.0, "r"], ["fill", 92.6, 67.5, 119.0, 3.0, "r"], ["fill", 89.6, 70.5, 125.0, 3.0, "r"], ["fill", 86.6, 73.5, 131.0, 3.0, "r"], ["fill", 83.6, 76.5, 137.0, 3.0, "r"], ["fill", 80.6, 79.5, 143.0, 3.0, "r"], ["fill", 77.6, 82.5, 149.0, 3.0, "r"], ["fill", 75.3, 85.5, 153.5, 1.5, "r"], ["path", "M179.10000000000002 196.2h73.9a18.8 18.8 0 0 1 18.8 18.8v73.9a18.8 18.8 0 0 1 -18.8 18.8h-73.9a18.8 18.8 0 0 1 -18.8 -18.8v-73.9a18.8 18.8 0 0 1 18.8 -18.8Z", "b"], ["path", "M17.0 330.6h99.9a18.8 18.8 0 0 1 18.8 18.8v53.9a18.8 18.8 0 0 1 -18.8 18.8h-99.9a18.8 18.8 0 0 1 -18.8 -18.8v-53.9a18.8 18.8 0 0 1 18.8 -18.8Z", "b"]]}
-   ]
-  }
+  "pic": {"fp": "8zi79q", "first": true, "see": [], "write": [{"k": "own", "crop": [0, 0, 640, 262], "marks": []}, {"k": "own", "crop": [0, 0, 640, 262], "marks": [["path", "M68 128L148 128L148 208L68 208Z", "r"]]}, {"k": "own", "crop": [0, 0, 640, 262], "marks": [["paint", "M68 128L148 128L148 208L68 208Z", "o", 1], ["path", "M28 128L188 128L108 48Z", "r"]]}, {"k": "own", "crop": [0, 0, 640, 262], "marks": [["paint", "M68 128L148 128L148 208L68 208Z", "o", 1], ["paint", "M28 128L188 128L108 48Z", "r", 1], ["fill", 107.0, 49, 2.0, 3, "p"], ["fill", 104.0, 52, 8.0, 3, "p"], ["fill", 101.0, 55, 14.0, 3, "p"], ["fill", 98.0, 58, 20.0, 3, "p"], ["fill", 95.0, 61, 26.0, 3, "p"], ["fill", 92.0, 64, 32.0, 3, "p"], ["fill", 89.0, 67, 38.0, 3, "p"], ["fill", 86.0, 70, 44.0, 3, "p"], ["fill", 83.0, 73, 50.0, 3, "p"], ["fill", 80.0, 76, 56.0, 3, "p"], ["fill", 77.0, 79, 62.0, 3, "p"], ["fill", 74.0, 82, 68.0, 3, "p"], ["fill", 71.0, 85, 74.0, 3, "p"], ["fill", 68.0, 88, 80.0, 3, "p"], ["fill", 65.0, 91, 86.0, 3, "p"], ["fill", 62.0, 94, 92.0, 3, "p"], ["fill", 59.0, 97, 98.0, 3, "p"], ["fill", 56.0, 100, 104.0, 3, "p"], ["fill", 53.0, 103, 110.0, 3, "p"], ["fill", 50.0, 106, 116.0, 3, "p"], ["fill", 47.0, 109, 122.0, 3, "p"], ["fill", 44.0, 112, 128.0, 3, "p"], ["fill", 41.0, 115, 134.0, 3, "p"], ["fill", 38.0, 118, 140.0, 3, "p"], ["fill", 35.0, 121, 146.0, 3, "p"], ["fill", 32.0, 124, 152.0, 3, "p"], ["fill", 107.7, 49, 0.5, 1.5, "r"], ["fill", 105.5, 50.5, 5.0, 3.0, "r"], ["fill", 102.5, 53.5, 11.0, 3.0, "r"], ["fill", 99.5, 56.5, 17.0, 3.0, "r"], ["fill", 96.5, 59.5, 23.0, 3.0, "r"], ["fill", 93.5, 62.5, 29.0, 3.0, "r"], ["fill", 90.5, 65.5, 35.0, 3.0, "r"], ["fill", 87.5, 68.5, 41.0, 3.0, "r"], ["fill", 84.5, 71.5, 47.0, 3.0, "r"], ["fill", 81.5, 74.5, 53.0, 3.0, "r"], ["fill", 78.5, 77.5, 59.0, 3.0, "r"], ["fill", 75.5, 80.5, 65.0, 3.0, "r"], ["fill", 72.5, 83.5, 71.0, 3.0, "r"], ["fill", 69.5, 86.5, 77.0, 3.0, "r"], ["fill", 66.5, 89.5, 83.0, 3.0, "r"], ["fill", 63.5, 92.5, 89.0, 3.0, "r"], ["fill", 60.5, 95.5, 95.0, 3.0, "r"], ["fill", 57.5, 98.5, 101.0, 3.0, "r"], ["fill", 54.5, 101.5, 107.0, 3.0, "r"], ["fill", 51.5, 104.5, 113.0, 3.0, "r"], ["fill", 48.5, 107.5, 119.0, 3.0, "r"], ["fill", 45.5, 110.5, 125.0, 3.0, "r"], ["fill", 42.5, 113.5, 131.0, 3.0, "r"], ["fill", 39.5, 116.5, 137.0, 3.0, "r"], ["fill", 36.5, 119.5, 143.0, 3.0, "r"], ["fill", 33.5, 122.5, 149.0, 3.0, "r"], ["fill", 31.2, 125.5, 153.5, 1.5, "r"], ["path", "M427 8h90a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-90a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "b"], ["path", "M266 138h169a14 14 0 0 1 14 14v90a14 14 0 0 1 -14 14h-169a14 14 0 0 1 -14 -14v-90a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "youdo-3": {
-  "goal": "We find: the piece that fits the space.",
+  "asks": {"n": 4, "2": "How can the other triangles fit?"},
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Look at the space. 2 sides lean.",
-   "Which piece has 2 sides that lean?",
-   "So circle this piece. Flip it to fit."
+   "The space is a triangle.",
+   "One triangle fits now.",
+   "The other 2 triangles fit when we turn them.",
+   "So 3 pieces fit."
   ],
-  "why": "A flipped shape is still the same shape.",
+  "why": "A turned triangle is still the same triangle.",
   "say": [
-   "2 sides lean.",
-   "Flip it over.",
-   "It fits."
+   "Turn each piece in your head.",
+   "3 pieces fit."
   ],
-  "answer": "The blue-green piece fits. Flip it over.",
-  "pic": {
-   "fp": "n5awxh",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-9.5, -9.5, 417.0, 399.0], "marks": [["line", 234, 8, 304, 78], ["line", 94, 8, 164, 78]]},
-    {"k": "own", "crop": [-9.5, -9.5, 417.0, 399.0], "marks": [["line", 234, 8, 304, 78], ["line", 94, 8, 164, 78], ["path", "M17.0 115.8h218.0a18.2 18.2 0 0 1 18.2 18.2v78.0a18.2 18.2 0 0 1 -18.2 18.2h-218.0a18.2 18.2 0 0 1 -18.2 -18.2v-78.0a18.2 18.2 0 0 1 18.2 -18.2Z", "y"], ["path", "M293.0 110.8h88.0a18.2 18.2 0 0 1 18.2 18.2v88.0a18.2 18.2 0 0 1 -18.2 18.2h-88.0a18.2 18.2 0 0 1 -18.2 -18.2v-88.0a18.2 18.2 0 0 1 18.2 -18.2Z", "y"], ["path", "M155.0 256.8h88.0a18.2 18.2 0 0 1 18.2 18.2v88.0a18.2 18.2 0 0 1 -18.2 18.2h-88.0a18.2 18.2 0 0 1 -18.2 -18.2v-88.0a18.2 18.2 0 0 1 18.2 -18.2Z", "y"]]},
-    {"k": "own", "crop": [-9.5, -9.5, 417.0, 399.0], "marks": [["paint", "M94 8L234 8L304 78L164 78Z", "g", 1], ["fill", 98.0, 9, 137.0, 3, "g"], ["fill", 101.0, 12, 137.0, 3, "g"], ["fill", 104.0, 15, 137.0, 3, "g"], ["fill", 107.0, 18, 137.0, 3, "g"], ["fill", 110.0, 21, 137.0, 3, "g"], ["fill", 113.0, 24, 137.0, 3, "g"], ["fill", 116.0, 27, 137.0, 3, "g"], ["fill", 119.0, 30, 137.0, 3, "g"], ["fill", 122.0, 33, 137.0, 3, "g"], ["fill", 125.0, 36, 137.0, 3, "g"], ["fill", 128.0, 39, 137.0, 3, "g"], ["fill", 131.0, 42, 137.0, 3, "g"], ["fill", 134.0, 45, 137.0, 3, "g"], ["fill", 137.0, 48, 137.0, 3, "g"], ["fill", 140.0, 51, 137.0, 3, "g"], ["fill", 143.0, 54, 137.0, 3, "g"], ["fill", 146.0, 57, 137.0, 3, "g"], ["fill", 149.0, 60, 137.0, 3, "g"], ["fill", 152.0, 63, 137.0, 3, "g"], ["fill", 155.0, 66, 137.0, 3, "g"], ["fill", 158.0, 69, 137.0, 3, "g"], ["fill", 161.0, 72, 137.0, 3, "g"], ["fill", 163.5, 75, 137.0, 2, "g"], ["fill", 97.2, 9, 137.0, 1.5, "b"], ["fill", 99.5, 10.5, 137.0, 3.0, "b"], ["fill", 102.5, 13.5, 137.0, 3.0, "b"], ["fill", 105.5, 16.5, 137.0, 3.0, "b"], ["fill", 108.5, 19.5, 137.0, 3.0, "b"], ["fill", 111.5, 22.5, 137.0, 3.0, "b"], ["fill", 114.5, 25.5, 137.0, 3.0, "b"], ["fill", 117.5, 28.5, 137.0, 3.0, "b"], ["fill", 120.5, 31.5, 137.0, 3.0, "b"], ["fill", 123.5, 34.5, 137.0, 3.0, "b"], ["fill", 126.5, 37.5, 137.0, 3.0, "b"], ["fill", 129.5, 40.5, 137.0, 3.0, "b"], ["fill", 132.5, 43.5, 137.0, 3.0, "b"], ["fill", 135.5, 46.5, 137.0, 3.0, "b"], ["fill", 138.5, 49.5, 137.0, 3.0, "b"], ["fill", 141.5, 52.5, 137.0, 3.0, "b"], ["fill", 144.5, 55.5, 137.0, 3.0, "b"], ["fill", 147.5, 58.5, 137.0, 3.0, "b"], ["fill", 150.5, 61.5, 137.0, 3.0, "b"], ["fill", 153.5, 64.5, 137.0, 3.0, "b"], ["fill", 156.5, 67.5, 137.0, 3.0, "b"], ["fill", 159.5, 70.5, 137.0, 3.0, "b"], ["fill", 162.5, 73.5, 137.0, 3.0, "b"], ["fill", 164.2, 76.5, 137.0, 0.5, "b"], ["path", "M17.0 115.8h218.0a18.2 18.2 0 0 1 18.2 18.2v78.0a18.2 18.2 0 0 1 -18.2 18.2h-218.0a18.2 18.2 0 0 1 -18.2 -18.2v-78.0a18.2 18.2 0 0 1 18.2 -18.2Z", "b"]]}
-   ]
-  }
+  "answer": "There are 3 pieces: all the triangles.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["ring", 60.4, 98.2, 106.5, 92.3]]}, {"k": "own", "marks": [["oval", 457, 149, 126, 126, "r"]]}, {"k": "own", "marks": [["oval", 267, 15, 126, 126, "r"], ["oval", 509, 15, 126, 126, "r"], ["oval", 457, 149, 126, 126, "r"]]}, {"k": "own", "marks": [["oval", 267, 15, 126, 126, "r"], ["oval", 509, 15, 126, 126, "r"], ["oval", 457, 149, 126, 126, "r"]]}]}
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "How can the triangles move to fit?"},
   "goal": "We find: how each shape moves to make a picture.",
   "steps": [
    "Here are 4 pieces.",
@@ -462,5 +435,22 @@
   ],
   "answer": "The square fits the space. Slide it in.",
   "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-9, -9, 564, 336], "marks": [["path", "M232.8 88h80v80h-80Z", "r"], ["t", 272, 106, "1", "k", 26], ["t", 298, 130, "2", "k", 26], ["t", 272, 154, "3", "k", 26], ["t", 248, 130, "?", "k", 22]]}, {"k": "own", "crop": [-9, -9, 564, 336], "marks": [["path", "M232.8 88h80v80h-80Z", "r"], ["t", 272, 106, "1", "k", 26], ["t", 298, 130, "2", "k", 26], ["t", 272, 154, "3", "k", 26], ["t", 248, 130, "4", "k", 26], ["path", "M77 215h58a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-58a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "y"], ["path", "M256 215h72a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "y"], ["path", "M451 211h64a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "y"]]}, {"k": "own", "crop": [-9, -9, 564, 336], "marks": [["paint", "M232.8 88h80v80h-80Z", "o", 1], ["path", "M451 211h64a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"]]}]}
+ },
+ "youdo-6": {
+  "asks": {"n": 4, "1": "What can a square and triangle make?"},
+  "goal": "We find: a picture with 1 square and 2 triangles.",
+  "steps": [
+   "Draw 1 square.",
+   "Put a triangle on top. It is a house.",
+   "Draw 1 more triangle next to it. It is a tree.",
+   "So I made a house and a tree."
+  ],
+  "why": "The same shapes can make many pictures.",
+  "say": [
+   "Slide, turn or flip the shapes.",
+   "I made a house and a tree."
+  ],
+  "answer": "I made a house and a tree. A boat, a fish or a kite also works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M292 118L292 222L188 222L188 118z", "y"]]}, {"k": "own", "marks": [["paint", "M292 118L292 222L188 222L188 118z", "y"], ["paint", "M172 118L240 34L308 118z", "r"]]}, {"k": "own", "marks": [["paint", "M292 118L292 222L188 222L188 118z", "y"], ["paint", "M172 118L240 34L308 118z", "r"], ["line", 430, 176, 430, 222, "k"], ["paint", "M366 176L430 48L494 176z", "g"]]}, {"k": "own", "marks": [["paint", "M292 118L292 222L188 222L188 118z", "y"], ["paint", "M172 118L240 34L308 118z", "r"], ["line", 430, 176, 430, 222, "k"], ["paint", "M366 176L430 48L494 176z", "g"]]}]}
  }
 }

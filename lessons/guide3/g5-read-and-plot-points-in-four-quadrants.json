@@ -75,29 +75,29 @@
   },
   {
    "n": 9,
-   "say": "Left is negative.",
-   "ask": "What are the coordinates of B?",
+   "say": "Look at the sign of each number in (−4, 5).",
+   "ask": "Which quadrant is (−4, 5) in?",
    "look_for": {
-    "right": "(−4, 2)",
-    "mistake": "Writing (4, 2) and missing the minus sign."
+    "right": "b) 2nd (x negative, y positive)",
+    "mistake": "Chooses the 4th: mixes up the signs; the 4th is right and down."
    }
   },
   {
    "n": 10,
-   "say": "Left and down are both negative.",
-   "ask": "What are the coordinates of C?",
+   "say": "C is left 2, down 3. To plot S, I go right 4, then down 5.",
+   "ask": "Which number tells left or right?",
    "look_for": {
-    "right": "(−2, −3)",
-    "mistake": "Writes (−3, −2): reads down first, then across."
+    "right": "C (−2, −3). S is right 4, down 5.",
+    "mistake": "Plots S at (−5, 4): uses the second number first."
    }
   },
   {
    "n": 11,
-   "say": "Start at 0 and go across first.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are the coordinates of D?",
    "look_for": {
-    "right": "(4, −1)",
-    "mistake": "Writes (−1, 4): reads down first, then across."
+    "right": "Lulwa: (4, −1)",
+    "mistake": "Rashid: reads down first, then across."
    }
   },
   {
@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Look at the sign of each number in (−4, 5).",
-   "ask": "Which quadrant is (−4, 5) in?",
+   "say": "Left is negative.",
+   "ask": "What are the coordinates of B?",
    "look_for": {
-    "right": "b) 2nd (x negative, y positive)",
-    "mistake": "Chooses the 4th: mixes up the signs; the 4th is right and down."
+    "right": "(−4, 2)",
+    "mistake": "Writing (4, 2) and missing the minus sign."
    }
   },
   {
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Plot the 4 points, join them in order and name the shape.",
-   "ask": "What shape do the 4 points make?",
+   "say": "Go across first. Then go up or down.",
+   "ask": "Which quadrant has 2 negative numbers?",
    "look_for": {
-    "right": "A rectangle.",
-    "mistake": "Plots (3, −2) at (−2, 3): reads up first, then across."
+    "right": "(4, 2), (−3, 2), (−3, −1), (4, −1). Check: the 4 points have different signs.",
+    "mistake": "Draws the rectangle in only 1 quadrant."
    }
   },
   {
@@ -186,17 +186,17 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "Which quadrant is (−3, −2) in?",
    "look_for": {
-    "right": "1: (−1, 3) · 2: (2, −5) · 3: c) 3rd · 4: J: left 4, down 4. K: on the y axis, up 3. · 5: (3, −2) and (5, −1) · 6: rectangle",
+    "right": "1: (−1, 3) · 2: (2, −5) · 3: c) 3rd · 4: J: left 4, down 4. K: on the y axis, up 3. · 5: (3, −2) and (5, −1) · 6: (4, 2), (−3, 2), (−3, −1), (4, −1). Check: the 4 points have different signs.",
     "mistake": "Chooses the 2nd: sees only the negative x and forgets y is negative too."
    }
   },
   {
    "n": 22,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What are the coordinates of T?",
+   "ask": "Which way is −2: left or right?",
    "look_for": {
-    "right": "1: (−3, −4) · 2: d) 4th",
-    "mistake": "Writes (−4, −3) for 1: reads down first, then across."
+    "right": "1: T (−3, −4); V is left 2, up 5 · 2: d) 4th",
+    "mistake": "Plots V at (2, 5) for 1: goes right, forgets the minus sign."
    }
   },
   {
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "first; (−2, 4)",
     "mistake": "Agrees with Mo: reads up first, then across."
+   }
+  },
+  {
+   "n": 25,
+   "say": "In the 4th quadrant, go right and then down.",
+   "ask": "Is x positive or negative in the 4th quadrant?",
+   "look_for": {
+    "right": "(1, −1), (1, −2), (2, −1) and (2, −2). There are 4.",
+    "mistake": "Writes y first, like (−2, 1)."
    }
   }
  ]

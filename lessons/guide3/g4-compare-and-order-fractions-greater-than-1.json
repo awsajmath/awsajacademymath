@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The denominators are the same, so compare the numerators.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which sign goes between 7/4 and 9/4?",
    "look_for": {
-    "right": "7/4 < 9/4",
-    "mistake": "Writes >: reads the sign the wrong way."
+    "right": "Aisha: 7/4 < 9/4",
+    "mistake": "Khalid: reads the sign the wrong way."
    }
   },
   {
@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "The numerators are the same, so look at the size of the parts.",
-   "ask": "Is Sara right?",
+   "say": "Work with a partner. Look at the bars. Is Sara right?",
+   "ask": "Are thirds and sixths the same size?",
    "look_for": {
-    "right": "No. Fifths are bigger than eighths, so 12/5 > 12/8.",
-    "mistake": "Agrees with Sara because 12 = 12."
+    "right": "No. 8/3 = 16/6, so 8/3 > 8/6",
+    "mistake": "Circles Yes: 8 and 8 are the same."
    }
   },
   {
@@ -165,29 +165,29 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Change all the fractions to eighths.",
+   "ask": "How many eighths are the same as 7 fourths?",
    "look_for": {
-    "right": "1: 5/3 = 10/6 , so 5/3 > 9/6 · 2: 7/4 < 11/4 and 13/9 > 10/9 · 3: 7/4 = 21/12 , so 7/4 < 22/12 . 9/5 = 18/10 , so 18/10 = 9/5 · 4: Fourths are bigger than eighths. 7/4 = 14/8 , so 7/4 m > 7/8 m.",
-    "mistake": "1: writes 5/3 < 9/6: compares only the numerators, 5 and 9."
+    "right": "15, 16, 17, 18 and 19.",
+    "mistake": "Compares 7 and 5, not eighths."
    }
   },
   {
    "n": 20,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "Which is greater, 5/2 or 9/4?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "5/2 = 10/4, so 5/2 > 9/4",
-    "mistake": "Says 9/4: compares only the numerators."
+    "right": "1: 5/3 = 10/6 , so 5/3 > 9/6 · 2: 7/4 < 11/4 and 13/9 > 10/9 · 3: 7/4 = 21/12 , so 7/4 < 22/12 . 9/5 = 18/10 , so 18/10 = 9/5 · 4: Fourths are bigger than eighths. 7/4 = 14/8 , so 7/4 m > 7/8 m. · 5: 15, 16, 17, 18 and 19.",
+    "mistake": "1: writes 5/3 < 9/6: compares only the numerators, 5 and 9."
    }
   },
   {
    "n": 21,
-   "say": "Same numerators, so look at the size of each part.",
-   "ask": "Which is bigger, 1/4 or 1/6?",
+   "say": "Work alone and show me what you learned today.",
+   "ask": "Which is greater, 5/2 or 9/4? Which mixed number is the smallest?",
    "look_for": {
-    "right": "No. Fourths are bigger than sixths, so 11/4 > 11/6.",
-    "mistake": "Says yes: sees 11 on top of both and thinks they are equal."
+    "right": "5/2 > 9/4. 1 5/6, 2 3/8, 3 1/4",
+    "mistake": "Puts 3 1/4 first: looks at the fractions and not at the wholes."
    }
   },
   {
@@ -201,6 +201,15 @@
   },
   {
    "n": 23,
+   "say": "Same numerators, so look at the size of each part.",
+   "ask": "Which is bigger, 1/4 or 1/6?",
+   "look_for": {
+    "right": "No. Fourths are bigger than sixths, so 11/4 > 11/6.",
+    "mistake": "Says yes: sees 11 on top of both and thinks they are equal."
+   }
+  },
+  {
+   "n": 24,
    "say": "Descending means start with the greatest.",
    "ask": "What is the order from greatest to smallest?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Ascending means start with the smallest.",
    "ask": "What is the order from smallest to greatest?",
    "look_for": {
     "right": "1 3/8, 3/2, 9/4, 2 1/2 (in eighths: 11, 12, 18, 20)",
     "mistake": "Puts 3/2 first: thinks small numbers make a small fraction."
-   }
-  },
-  {
-   "n": 25,
-   "say": "A bigger top number can still be a smaller fraction.",
-   "ask": "Is 9/8 greater than 5/3?",
-   "look_for": {
-    "right": "9/8 = 1 1/8 and 5/3 = 1 2/3, so 9/8 < 5/3 even though 9 > 5.",
-    "mistake": "Agrees with Omar because 9 is greater than 5."
    }
   },
   {
@@ -233,6 +233,24 @@
    "look_for": {
     "right": "3/7 = 6/14, so 2 3/7 < 2 9/14",
     "mistake": "Writes > without changing 3/7 to fourteenths."
+   }
+  },
+  {
+   "n": 27,
+   "say": "A bigger top number can still be a smaller fraction.",
+   "ask": "Is 9/8 greater than 5/3?",
+   "look_for": {
+    "right": "9/8 = 1 1/8 and 5/3 = 1 2/3, so 9/8 < 5/3 even though 9 > 5.",
+    "mistake": "Agrees with Omar because 9 is greater than 5."
+   }
+  },
+  {
+   "n": 28,
+   "say": "5 halves is 2 and 1 half.",
+   "ask": "How many fourths are the same as 1 half?",
+   "look_for": {
+    "right": "5/2 < 2 3/4 < 3 · 5/2 < 2 5/8 < 3 · 5/2 < 2 4/6 < 3. The whole is 2. The fraction is more than 1 half.",
+    "mistake": "Writes 2 and 1 fourth, which is too small."
    }
   }
  ]

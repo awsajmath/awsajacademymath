@@ -111,19 +111,20 @@
   "answer": "20 students walk."
  },
  "youdo-0": {
-  "goal": "We find: 1/4 of 28.",
+  "goal": "We find: 2/3 of 18.",
   "steps": [
-   "Draw a bar for 28 in 4 equal parts.",
-   "1/4 is 1 part. Find 28 ÷ 4 = 7.",
-   "So 1/4 of 28 = 7."
+   "Draw a bar for 18 in 3 equal parts.",
+   "Find 1 part: 18 ÷ 3 = 6.",
+   "2/3 is 2 parts: 2 × 6 = 12.",
+   "So 2/3 of 18 = 12."
   ],
-  "why": "4 equal parts of 7 make 28.",
+  "why": "1 part is 6, and 2/3 is 2 parts: 2 × 6 = 12.",
   "say": [
-   "1/4 is 1 part.",
-   "28 ÷ 4 = 7.",
-   "1/4 of 28 is 7."
+   "1 part: 18 ÷ 3 = 6.",
+   "2 parts: 2 × 6 = 12.",
+   "2/3 of 18 is 12."
   ],
-  "answer": "1/4 of 28 = 7."
+  "answer": "2/3 of 18 = 12."
  },
  "youdo-3": {
   "goal": "We find: 5/6 of 48, and circle it.",
@@ -207,38 +208,37 @@
   "keep": [{"k": "bar", "rows": [{"parts": [[1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"]], "top": "40"}]}, [{"k": "bar", "rows": [{"parts": [[1, "8", "r"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "40"}]}, {"k": "eq", "rows": ["40 ÷ 5 = 8"]}], [{"k": "bar", "rows": [{"parts": [[1, "8", "r"], [1, "8", "r"], [1, "8", "r"], [1, "8", "r"], [1, "", "w"]], "top": "40"}]}, {"k": "eq", "rows": ["4 × 8 = ?"]}], [{"k": "bar", "rows": [{"parts": [[1, "8", "r"], [1, "8", "r"], [1, "8", "r"], [1, "8", "r"], [1, "", "w"]], "top": "40"}]}, {"k": "eq", "rows": ["40 ÷ 5 = 8", "4/5 of 40 = 32"]}]]
  },
  "exit-1": {
-  "goal": "We decide: is 2/3 of 60 the same as 1/3 of 120?",
+  "goal": "We decide: is 3/4 of 32 equal to 8?",
   "steps": [
-   "2/3 of 60: 60 ÷ 3 = 20. 2 × 20 = 40.",
-   "1/3 of 120: 120 ÷ 3 = 40.",
-   "Both are 40.",
-   "So circle True. Both are 40."
+   "Draw a bar for 32 in 4 equal parts.",
+   "Find 1 part: 32 ÷ 4 = 8.",
+   "3/4 is 3 parts: 3 × 8 = 24.",
+   "So 3/4 of 32 = 24, not 8. Circle False."
   ],
-  "why": "2/3 of 60 is 40 and 1/3 of 120 is 40.",
+  "why": "8 is only 1 part. 3/4 is 3 parts.",
   "say": [
-   "2/3 of 60 is 40.",
-   "1/3 of 120 is 40.",
-   "It is true."
+   "1 part: 32 ÷ 4 = 8.",
+   "3 parts: 3 × 8 = 24.",
+   "It is false."
   ],
-  "answer": "True. Both are 40.",
-  "note": "Exit answer key and guide are empty; True is worked out (both are 40).",
-  "keep": [[{"k": "bar", "rows": [{"lab": "2/3 of 60", "parts": [[20, "20", "b"], [20, "20", "b"], [20, "20", "w"]], "top": "40"}]}, {"k": "gk", "p": [["eq", "60 ÷ 3 = 20", 34], ["eq", "2 × 20 = 40", 34]]}], [{"k": "bar", "rows": [{"lab": "2/3 of 60", "parts": [[20, "20", "b"], [20, "20", "b"], [20, "20", "w"]], "top": "40"}, {"lab": "1/3 of 120", "parts": [[40, "40", "g"], [40, "40", "w"], [40, "40", "w"]], "top": "40"}]}, {"k": "gk", "p": [["eq", "120 ÷ 3 = 40", 34]]}], [{"k": "bar", "rows": [{"lab": "2/3 of 60", "parts": [[20, "20", "b"], [20, "20", "b"], [20, "20", "w"]], "top": "40"}, {"lab": "1/3 of 120", "parts": [[40, "40", "g"], [40, "40", "w"], [40, "40", "w"]], "top": "40"}]}, {"k": "gk", "p": [["eq", "40 = 40", 34]]}], [{"k": "gk", "p": [["eq", "2/3 of 60 = 1/3 of 120", 34]]}, {"k": "gk", "p": [["opt", [["True", "now"], "False"], {"per": 2}]]}]]
+  "answer": "False. 3/4 of 32 = 24.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"]], "top": "32"}]}, [{"k": "bar", "rows": [{"parts": [[1, "8", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "32"}]}, {"k": "eq", "rows": ["32 ÷ 4 = 8"]}], [{"k": "bar", "rows": [{"parts": [[1, "8", "o"], [1, "8", "o"], [1, "8", "o"], [1, "", "w"]], "top": "32"}]}, {"k": "eq", "rows": ["3 × 8 = 24"]}], [{"k": "bar", "rows": [{"parts": [[1, "8", "o"], [1, "8", "o"], [1, "8", "o"], [1, "", "w"]], "top": "32"}]}, {"k": "eq", "rows": ["3/4 of 32 = 24"]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
-  "goal": "We find: 2/3 of 18.",
+  "goal": "We find: 1/4 of 28.",
   "steps": [
-   "Draw a bar for 18 in 3 equal parts.",
-   "Find 1 part: 18 ÷ 3 = 6.",
-   "2/3 is 2 parts: 2 × 6 = 12.",
-   "So 2/3 of 18 = 12."
+   "Draw a bar for 28 in 4 equal parts.",
+   "1/4 is 1 part. Find 28 ÷ 4 = 7.",
+   "So 1/4 of 28 = 7."
   ],
-  "why": "1 part is 6, and 2/3 is 2 parts: 2 × 6 = 12.",
+  "why": "4 equal parts of 7 make 28.",
   "say": [
-   "1 part: 18 ÷ 3 = 6.",
-   "2 parts: 2 × 6 = 12.",
-   "2/3 of 18 is 12."
+   "1/4 is 1 part.",
+   "28 ÷ 4 = 7.",
+   "1/4 of 28 is 7."
   ],
-  "answer": "2/3 of 18 = 12."
+  "answer": "1/4 of 28 = 7."
  },
  "youdo-2": {
   "goal": "We find: 3/8 of 40.",
@@ -257,6 +257,7 @@
   "answer": "3/8 of 40 = 15."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "1 fifth of 25 is 5. How much is 2 fifths?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "1/3 of 33: 33 ÷ 3 = 11. Same: true.",
@@ -326,36 +327,21 @@
   "fill": ["55"]
  },
  "youdo-7": {
-  "goal": "We find: how much money Omar has left.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Draw a bar for QR 240 in 8 equal parts.",
-   "Find 1 part: 240 ÷ 8 = 30.",
-   "Books are 3 parts. 5 parts are left.",
-   "So 5 × 30 = 150. Omar has QR 150 left."
+   "1 half of the number is 18.",
+   "The other half is 18 too.",
+   "18 + 18 = 36.",
+   "So 1/2 of 36 = 18. There are other ways too."
   ],
-  "why": "8 parts make all the money, and 8 − 3 = 5 parts are left.",
+  "why": "Equal parts make the whole.",
   "say": [
-   "1 part: 240 ÷ 8 = 30.",
-   "5 parts are left.",
-   "Omar has QR 150 left."
+   "Divide by the denominator.",
+   "Multiply by the numerator.",
+   "1/2 of 36 = 18"
   ],
-  "answer": "Omar has QR 150 left.",
-  "pic": {
-   "fp": "1dfkefz",
-   "make": [
-    ["Take QR 240: 24 notes of QR 10.", {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10"]}],
-    ["The bottom number is 8. Share the notes into 8 equal groups: 3 notes in each.", {"k": "grp", "n": 8, "each": 0, "as": "txt", "t": "QR 30", "names": "1/8"}],
-    ["Omar spends 3 groups on books. Move them away. Count the money that is left.", {"+": 1, "names": ["left", "left", "left", "left", "left", "books", "books", "books"], "ring": [0, 1, 2, 3, 4]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 240 and 3/8.", {"k": "story", "nums": ["QR 240", "3/8"], "q": "How much money does Omar have left?"}],
-    ["Draw a bar for QR 240. Cut it into 8 equal parts.", {"k": "bar", "rows": [{"top": "QR 240", "n": [8, 30, "", "o"], "under": []}]}],
-    ["Find 1 part: 240 ÷ 8 = 30.", {"k": "bar", "rows": [{"top": "QR 240", "n": [8, 30, "30", "o"], "under": []}]}],
-    ["Books cost 3 parts. Cross them out.", {"k": "bar", "rows": [{"top": "QR 240", "n": [8, 30, "30", "o"], "gone": 3, "under": [[5, 7, "books"]]}]}],
-    ["So write how much money is in the 5 parts that are left.", {"k": "bar", "rows": [{"top": "QR 240", "n": [8, 30, "30", "o"], "gone": 3, "under": [[5, 7, "books"], [0, 4, "?"]]}]}]
-   ]
-  },
-  "fill": ["150"]
+  "answer": "1/2 of 36 = 18 · 2/3 of 27 = 18. 3 fourths of 24 and 1 third of 54 work too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/2 of ? = 18"]}]], "write": [{"k": "eq", "rows": ["1/2 of ? = 18"]}, {"k": "eq", "rows": ["1/2 of ? = 18"]}, {"k": "eq", "rows": ["1/2 of 36 = 18"]}, {"k": "eq", "rows": ["1/2 of 36 = 18", "2/3 of 27 = 18"]}]}
  },
  "warm-1": {
   "goal": "We find: the perimeter of the square.",
@@ -417,7 +403,7 @@
   "answer": "7 × 3 = 21."
  },
  "warm-2": {
-  "goal": "We find: 526 − 318 = .",
+  "goal": "We find: 526 − 318 = ?",
   "steps": [
    "Write 526 over 318, ones under ones.",
    "Ones: 6 is less than 8. Exchange 1 ten for 10 ones.",
@@ -434,6 +420,7 @@
   "answer": "526 − 318 = 208."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "What does the denominator tell us about the whole?"},
   "goal": "We find: the denominator of 3/4.",
   "steps": [
    "The denominator is the bottom number.",
@@ -479,5 +466,21 @@
     ["So look for 26, 36 and 46 on the grid. Circle the one that is shaded.", [{"k": "sq100", "nums": true, "upto": 50, "shade": [6, 12, 18, 24, 30, 36, 42, 48]}, {"k": "cards", "items": ["26", "36", "46"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "40 ÷ 8 = 5, so 1 part is 5.",
+   "4 parts are 20. That is not more than 20.",
+   "5 parts are 25.",
+   "So the numerators are 5, 6 and 7."
+  ],
+  "why": "Each eighth of 40 is 5.",
+  "say": [
+   "Find 1 eighth of 40 first.",
+   "The numerators are 5, 6 and 7."
+  ],
+  "answer": "5, 6 and 7. With 4, the answer is exactly 20.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/8 of 40 > 20"]}]], "write": [{"k": "eq", "rows": ["?/8 of 40 > 20"]}, {"k": "eq", "rows": ["?/8 of 40 > 20"]}, {"k": "eq", "rows": ["?/8 of 40 > 20"]}, {"k": "eq", "rows": ["5/8 of 40 > 20", "6/8 of 40 > 20", "7/8 of 40 > 20"]}]}
  }
 }

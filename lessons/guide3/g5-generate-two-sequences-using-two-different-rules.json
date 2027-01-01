@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Let's finish this one together.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many times the A term is each B term?",
    "look_for": {
-    "right": "0, 2, 4, 6, 8",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Majid: 0, 2, 4, 6, 8",
+    "mistake": "Sara: looks at only one column and adds 2."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "How many times the A term is each B term?",
    "look_for": {
     "right": "0, 1, 2, 3, 4",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 6 times: mixes up the rule with how many times."
    }
   },
   {
@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What does pattern A add each time?",
    "look_for": {
     "right": "15, 20",
     "mistake": "Guesses without looking at the picture."
@@ -159,35 +159,35 @@
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
-    "right": "Pattern A: Add 6",
+    "right": "Pattern A: Add 6 · Pattern B: Add 12 · Each B term is 2 times the A term",
     "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 19,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Pick rule A. Then multiply it by 3.",
+   "ask": "If A is Add 2, what is the 2nd term of B?",
    "look_for": {
-    "right": "70, because each B term is 2 times the A term: 2 × 35 = 70.",
-    "mistake": "Guesses without looking at the picture."
+    "right": "A: Add 2 B: Add 6 · A: Add 5 B: Add 15 · A: Add 10 B: Add 30. The B rule is 3 times the A rule.",
+    "mistake": "Makes B add 3 more: Add 2 and Add 5."
    }
   },
   {
    "n": 20,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "What is the B term when the A term is 35?",
+   "ask": "Problem 1: What is 10 + 5?",
    "look_for": {
-    "right": "1: 15, 20 · 2: 0, 4, 8, 12, 16 · 0, 12, 24, 36, 48 · 3 times · 3: 2 times · 4: Pattern A: Add 6. Pattern B: Add 12. Each B term is 2 times the A term. · 5: 70, because each B term is 2 times the A term: 2 × 35 = 70.",
-    "mistake": "Writes 42 for 5: adds 7 to 35 instead of doubling it."
+    "right": "1: 15, 20 · 2: 0, 4, 8, 12, 16 · 0, 12, 24, 36, 48 · 3 times · 3: 2 times · 4: Pattern A: Add 6. Pattern B: Add 12. Each B term is 2 times the A term. · 5: A: Add 2 B: Add 6 · A: Add 5 B: Add 15 · A: Add 10 B: Add 30. The B rule is 3 times the A rule.",
+    "mistake": "Problem 1: Writes 11, 12: adds 1, not 5."
    }
   },
   {
    "n": 21,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "How many times the Add 4 term is each Add 8 term?",
+   "ask": "How many times the Add 2 term is each Add 8 term?",
    "look_for": {
-    "right": "1: 0, 4, 8, 12 · 0, 8, 16, 24 · 2: 2 times",
-    "mistake": "Says 4 more for 2: checks only column 2 (4 and 8), not every column."
+    "right": "1: 0, 2, 4, 6 · 0, 8, 16, 24 · 2: 4 times",
+    "mistake": "Says 6 more for 2: checks only 2 and 8, not every column."
    }
   },
   {
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Each B term must be 4 times the A term.",
-   "ask": "What rule gives B?",
+   "say": "From the 1st term to the 5th there are 4 jumps.",
+   "ask": "How many times do you add to get the 5th term?",
    "look_for": {
-    "right": "Add 8: 0, 8, 16, 24, 32",
-    "mistake": "Writes Add 4: uses the × 4, not 4 times the jump of 2."
+    "right": "Add 6: 0, 6, 12, 18, 24 · Add 9: 0, 9, 18, 27, 36. Also Add 7 (28) and Add 8 (32).",
+    "mistake": "Counts 5 jumps: 5 × 6 = 30."
    }
   }
  ]

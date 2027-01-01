@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 3, "1": "Start at 25. Where do 10 and 5 more take us?"},
   "goal": "We find: the total of 25 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -15,21 +16,24 @@
   "answer": "The total is 40 dirhams."
  },
  "warm-2": {
-  "goal": "We find: 2 × 9 = ?",
+  "goal": "We find: 75 − 32 = ?",
   "steps": [
-   "Count in 9s, 2 times: 9, 18.",
-   "That is 2 jumps.",
-   "So 2 × 9 = 18."
+   "Write 75 and 32 in columns, ones under ones.",
+   "Ones: 5 − 2 = 3.",
+   "Tens: 7 − 3 = 4. That is 40.",
+   "So 75 − 32 = 43."
   ],
-  "why": "2 jumps of 9 land on 18.",
+  "why": "We take away ones from ones and tens from tens. Check: 43 + 32 = 75.",
   "say": [
-   "Count in 9s, 2 times.",
-   "9, 18.",
-   "2 × 9 = 18."
+   "Ones first, then tens.",
+   "5 − 2 = 3 ones.",
+   "7 − 3 = 4 tens.",
+   "75 − 32 = 43."
   ],
-  "answer": "2 × 9 = 18."
+  "answer": "75 − 32 = 43."
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "How many Xs are above 7?"},
   "goal": "We find: how many spoons are 7 inches long.",
   "steps": [
    "Each X is 1 spoon.",
@@ -230,6 +234,7 @@
   "answer": "2 sticks are 6 inches long."
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "Which stack shows the most ribbons: the tallest or the shortest?"},
   "goal": "We find: the length with the most Xs.",
   "steps": [
    "Each X is 1 ribbon. Look at the stacks of Xs.",
@@ -246,6 +251,7 @@
   "answer": "8 inches has the most Xs."
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "What number is under the tallest stack?"},
   "goal": "We find: the length with the most Xs.",
   "steps": [
    "Each X is 1 object. Look at the stacks of Xs.",
@@ -278,38 +284,42 @@
   "answer": "There are 7 leaves."
  },
  "youdo-6": {
-  "goal": "We find: how many more pencils are 7 inches than 5 inches.",
+  "goal": "We find: how many X marks to draw at each length.",
   "steps": [
-   "Each X is 1 pencil.",
-   "Find 7 and 5 on the number line.",
-   "Count the Xs above 7 and above 5.",
-   "Subtract to find how many more.",
-   "So 3 − 1 = 2. 2 more pencils are 7 inches than 5 inches."
+   "Put 1 X at 5.",
+   "1 + 2 = 3, so put 3 X at 7.",
+   "That is 4 X. 8 − 4 = 4 more.",
+   "Put 2 X at 6 and 2 X at 8.",
+   "So there are 8 X, with 2 more at 7 than at 5."
   ],
-  "why": "The difference between the two stacks tells how many more.",
+  "why": "Each X is 1 object.",
   "say": [
-   "Count the Xs above 7.",
-   "Count the Xs above 5.",
-   "3 − 1 = 2.",
-   "2 more pencils."
+   "Start with 5 inches.",
+   "Then do 7 inches.",
+   "There are 8 X,",
+   "with 2 more at 7",
+   "than at 5."
   ],
-  "answer": "2 more pencils are 7 inches than 5 inches."
+  "answer": "There are 8 X, with 2 more at 7 than at 5. Count: 8 X in all. The other X can go anywhere.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M197 146l26 26m0 -26l-26 26", "r"]]}, {"k": "own", "marks": [["path", "M197 146l26 26m0 -26l-26 26", "r"], ["path", "M417 146l26 26m0 -26l-26 26", "r"], ["path", "M417 104l26 26m0 -26l-26 26", "r"], ["path", "M417 62l26 26m0 -26l-26 26", "r"]]}, {"k": "own", "marks": [["path", "M197 146l26 26m0 -26l-26 26", "r"], ["path", "M417 146l26 26m0 -26l-26 26", "r"], ["path", "M417 104l26 26m0 -26l-26 26", "r"], ["path", "M417 62l26 26m0 -26l-26 26", "r"], ["t", 241.4, 157.3, "1", "k", 30], ["t", 465.1, 157.3, "2", "k", 30], ["t", 465.1, 116.5, "3", "k", 30], ["t", 465.1, 73.9, "4", "k", 30]]}, {"k": "own", "marks": [["path", "M197 146l26 26m0 -26l-26 26", "r"], ["path", "M307 146l26 26m0 -26l-26 26", "r"], ["path", "M307 104l26 26m0 -26l-26 26", "r"], ["path", "M417 146l26 26m0 -26l-26 26", "r"], ["path", "M417 104l26 26m0 -26l-26 26", "r"], ["path", "M417 62l26 26m0 -26l-26 26", "r"], ["path", "M527 146l26 26m0 -26l-26 26", "r"], ["path", "M527 104l26 26m0 -26l-26 26", "r"]]}, {"k": "own", "marks": [["path", "M197 146l26 26m0 -26l-26 26", "r"], ["path", "M307 146l26 26m0 -26l-26 26", "r"], ["path", "M307 104l26 26m0 -26l-26 26", "r"], ["path", "M417 146l26 26m0 -26l-26 26", "r"], ["path", "M417 104l26 26m0 -26l-26 26", "r"], ["path", "M417 62l26 26m0 -26l-26 26", "r"], ["path", "M527 146l26 26m0 -26l-26 26", "r"], ["path", "M527 104l26 26m0 -26l-26 26", "r"]]}]}
  },
  "youdo-7": {
-  "goal": "We find: how many objects are longer than 5 inches.",
+  "goal": "We find: where to draw 7 X marks on the line plot.",
   "steps": [
-   "Each X is 1 object.",
-   "Longer than 5 inches means the numbers to the right of 5: 6, 7 and 8.",
-   "Count the Xs above each one.",
-   "So 1 + 2 + 1 = 4. 4 objects are longer than 5 inches."
+   "Longer than 5 is 6, 7 or 8.",
+   "Put 4 X there: 2 at 6, 1 at 7 and 1 at 8.",
+   "7 − 4 = 3 X are left.",
+   "So put 3 X at 3, 4 or 5."
   ],
-  "why": "Longer than 5 means every number to the right of 5, so we add those stacks.",
+  "why": "Every X is above the length of 1 object.",
   "say": [
-   "Longer than 5 is right of 5.",
-   "1 + 2 + 1 = 4.",
-   "4 objects are longer."
+   "5 inches is not longer",
+   "than 5 inches.",
+   "Put 3 X at 3,",
+   "4 or 5."
   ],
-  "answer": "4 objects are longer than 5 inches."
+  "answer": "Put 3 X at 3, 4 or 5. 4 X are above 6, 7 or 8. The others are not.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 350.6, 207, 46.2, 35.5], ["ring", 458.9, 207, 46.2, 35.5], ["ring", 567.2, 207, 46.2, 35.5]]}, {"k": "own", "marks": [["path", "M361 146l26 26m0 -26l-26 26", "r"], ["path", "M361 104l26 26m0 -26l-26 26", "r"], ["path", "M469 146l26 26m0 -26l-26 26", "r"], ["path", "M577 146l26 26m0 -26l-26 26", "r"]]}, {"k": "own", "marks": [["path", "M361 146l26 26m0 -26l-26 26", "r"], ["path", "M361 104l26 26m0 -26l-26 26", "r"], ["path", "M469 146l26 26m0 -26l-26 26", "r"], ["path", "M577 146l26 26m0 -26l-26 26", "r"], ["t", 158.9, 65, "3 left", "k", 30]]}, {"k": "own", "marks": [["path", "M145 146l26 26m0 -26l-26 26", "r"], ["path", "M253 146l26 26m0 -26l-26 26", "r"], ["path", "M253 104l26 26m0 -26l-26 26", "r"], ["path", "M361 146l26 26m0 -26l-26 26", "r"], ["path", "M361 104l26 26m0 -26l-26 26", "r"], ["path", "M469 146l26 26m0 -26l-26 26", "r"], ["path", "M577 146l26 26m0 -26l-26 26", "r"]]}]}
  },
  "pre-0": {
   "goal": "We find: how long the pencil is.",
@@ -367,6 +377,7 @@
   ]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "How many times do you see 4 in the list?"},
   "goal": "We find: how many 4s are in the list.",
   "steps": [
    "Point to each number: 4, 6, 4, 5, 4.",
@@ -382,6 +393,7 @@
   "answer": "There are 3 fours."
  },
  "pre-1": {
+  "asks": {"n": 4, "3": "We count 2, 3, 4. What number is at the next mark?"},
   "goal": "We find: the number under the arrow.",
   "steps": [
    "Start at 2. Count on 1 for each mark.",
@@ -663,6 +675,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "Which length has the most Xs? How many Xs?"},
   "goal": "We find: where to draw the X for each crayon.",
   "steps": [
    "Count the crayons. 5 crayons need 5 Xs.",
@@ -1431,6 +1444,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "0": "How many Xs do we need for all the straws?"},
   "goal": "We find: where to draw the X for each straw.",
   "steps": [
    "Count the straws. 5 straws need 5 Xs.",
@@ -2199,6 +2213,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "2 erasers are the same length. Where do their Xs go?"},
   "goal": "We find: where to draw the X for each eraser.",
   "steps": [
    "Count the erasers. 4 erasers need 4 Xs.",
@@ -2797,6 +2812,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "How many Xs go above 6, 7 and 8?"},
   "goal": "We find: where to draw the X for each marker.",
   "steps": [
    "Count the markers. 6 markers need 6 Xs.",
@@ -3576,6 +3592,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "How many Xs go above 6? How many above 8?"},
   "goal": "We find: where to draw the X for each pencil.",
   "steps": [
    "Count the names. 3 pencils need 3 Xs.",
@@ -4082,6 +4099,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "Which length needs 2 Xs?"},
   "goal": "We find: where to draw the X for each pencil.",
   "steps": [
    "Count the names. 4 pencils need 4 Xs.",
@@ -4619,6 +4637,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "Which length has the most Xs? How many Xs?"},
   "goal": "We find: where each X goes on the line plot.",
   "steps": [
    "Read the first length: 3. Draw an X above 3.",
@@ -5367,6 +5386,7 @@
   "answer": "There are 8 shells."
  },
  "youdo-9": {
+  "asks": {"n": 4, "3": "Which length has more Xs: 5 or 7?"},
   "goal": "We find: where to draw the X for each pencil.",
   "steps": [
    "Count the names. 3 pencils need 3 Xs.",

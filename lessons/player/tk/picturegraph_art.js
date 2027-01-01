@@ -75,7 +75,8 @@
       return ball(r, '#FFE9C7', '#F2CF97') + `<clipPath id="${id}"><path d="${d}"/></clipPath><path d="${d}" fill="#F27C66"/><g clip-path="url(#${id})"><path d="${d}" transform="translate(${f2(-3 * k)} ${f2(-3 * k)})" fill="#FFA08C"/></g>`
         + `<path d="${rid}" fill="none" stroke="#C9503B" stroke-width="${f2(2 * k)}" stroke-linecap="round"/><path d="${d}" fill="none" ${ln(r)}/>`
         + `<path d="M${f2(-8 * k)} ${f2(15 * k)}H${f2(8 * k)}L${f2(5 * k)} ${f2(20 * k)}H${f2(-5 * k)}Z" fill="#F27C66" ${ln(r, 0.06)}/>` + shine(r); },
-    dot: r => ball(r, '#5DADF5', '#3A86D6') + shine(r),
+    // a plain circle, in the color of the slide's circles
+    dot: r => { let c = ''; try { c = (window.AwsajSlide && (window.AwsajSlide.circles() || {}).c) || ''; } catch (e) { /* blue */ } return (c ? ball(r, c, c) : ball(r, '#5DADF5', '#3A86D6')) + shine(r); },
   };
   const NOUN = { coin: 'coin', ball: 'ball', kid: 'child', book: 'book', pear: 'pear', apple: 'apple', sticker: 'sticker', shell: 'shell', dot: 'circle' };
   // one picture (or part of one) at x, y. f < 1: a pie piece; the rest is a light dashed ghost so it reads as a cut piece
@@ -127,7 +128,7 @@
     let o = '', prev = startX == null ? xs[0] - 40 : startX;
     xs.forEach(x => {
       const mid = (prev + x) / 2, top = y - Math.min(26, Math.abs(x - prev) * 0.4) - 4;
-      o += `<path d="M${f2(prev + 5)} ${f2(y)}Q${f2(mid)} ${f2(top - 14)} ${f2(x - 5)} ${f2(y)}" fill="none" stroke="${c}" stroke-width="3.5" stroke-linecap="round"/><path d="M${f2(x - 5)} ${f2(y)}l-9 -5l2 9z" fill="${c}" stroke="${c}" stroke-width="2" stroke-linejoin="round"/>`;
+      o += `<path d="M${f2(prev + 5)} ${f2(y)}Q${f2(mid)} ${f2(top - 14)} ${f2(x - 5)} ${f2(y)}" fill="none" stroke="${c}" stroke-width="3.5" stroke-linecap="round"/><path d="${window.AwsajTK.util.jumpHead(prev + 5, y, mid, top - 14, x - 5, y, 3)}" fill="${c}" stroke="${c}" stroke-width="2" stroke-linejoin="round"/>`;
       prev = x;
     });
     return o;

@@ -1,0 +1,11 @@
+{
+ "id": "G3_Tenths_as_fractions",
+ "module": "g3_tenths_as_fractions",
+ "gap": "The Exit also asks for the fraction that is not shaded. No I Do shows this.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ]
+}

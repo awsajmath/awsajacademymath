@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",
@@ -45,7 +45,7 @@
     {
      "id": "G2_Apply_number_bonds_within_10",
      "title": "Apply number bonds within 10",
-     "week": "W28",
+     "week": "W31",
      "codes": [
       "2.OA.B.2"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G2_Multiplication_equal_groups",
      "title": "Multiplication - equal groups",
-     "week": "W28",
+     "week": "W31",
      "codes": [
       "2.OA.C.4",
       "3.OA.A.1"
@@ -74,7 +74,7 @@
     {
      "id": "G1_Make_equal_groups",
      "title": "Make equal groups",
-     "week": "W29",
+     "week": "W32",
      "codes": [
       "2.OA.C.4"
      ],
@@ -88,7 +88,7 @@
     {
      "id": "G1_Add_equal_groups",
      "title": "Add equal groups",
-     "week": "W29",
+     "week": "W32",
      "codes": [
       "2.OA.C.4"
      ],
@@ -102,7 +102,7 @@
     {
      "id": "K_Make_arrays",
      "title": "Make arrays",
-     "week": "W29",
+     "week": "W32",
      "codes": [
       "2.OA.C.4"
      ],
@@ -116,7 +116,7 @@
     {
      "id": "G2_Odd_and_even_numbers",
      "title": "Odd and even numbers",
-     "week": "W29",
+     "week": "W33",
      "codes": [
       "2.OA.C.3"
      ],
@@ -130,7 +130,7 @@
     {
      "id": "G2_One_step_word_problems_bar_models",
      "title": "Solve one-step word problems using bar models",
-     "week": "W30",
+     "week": "W34",
      "codes": [
       "2.OA.A.1"
      ],
@@ -144,7 +144,7 @@
     {
      "id": "G2_Two_step_word_problems",
      "title": "Solve two-step word problems identifying both operations",
-     "week": "W31",
+     "week": "W35",
      "codes": [
       "2.OA.A.1"
      ],
@@ -351,7 +351,7 @@
         "id": "G1_Make_equal_groups",
         "title": "Make equal groups",
         "url": "/lessons/g1-make-equal-groups/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 2",
         "helper": "plates",
         "slug": "g1-make-equal-groups"
@@ -405,7 +405,7 @@
         "id": "G1_Add_equal_groups",
         "title": "Add equal groups",
         "url": "/lessons/g1-add-equal-groups/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 2",
         "helper": "grp",
         "slug": "g1-add-equal-groups"
@@ -455,7 +455,7 @@
         "id": "K_Make_arrays",
         "title": "Make arrays",
         "url": "/lessons/k-make-arrays/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "objarr",
         "slug": "k-make-arrays"
@@ -511,7 +511,7 @@
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
         "url": "/lessons/g2-odd-and-even-numbers/",
-        "week": "W29",
+        "week": "W33",
         "problem": "Exit ticket 1",
         "helper": "pairs",
         "slug": "g2-odd-and-even-numbers"
@@ -564,7 +564,7 @@
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
         "url": "/lessons/g2-odd-and-even-numbers/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 1",
         "helper": "pairs",
         "slug": "g2-odd-and-even-numbers"
@@ -614,7 +614,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 1",
         "helper": "bm",
         "slug": "g2-solve-one-step-word-problems-using-bar-models"
@@ -669,7 +669,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W31",
+        "week": "W35",
         "problem": "You Do 1",
         "helper": "steps2",
         "slug": "g2-solve-two-step-word-problems-identifying-both-operations"
@@ -689,7 +689,7 @@
        ]
       }
      ],
-     "week": "W31"
+     "week": "W35"
     },
     "post": {
      "name": "Version B",
@@ -783,7 +783,7 @@
         "id": "G1_Make_equal_groups",
         "title": "Make equal groups",
         "url": "/lessons/g1-make-equal-groups/",
-        "week": "W29",
+        "week": "W32",
         "problem": "Exit ticket 2",
         "helper": "plates",
         "slug": "g1-make-equal-groups"
@@ -837,7 +837,7 @@
         "id": "G1_Add_equal_groups",
         "title": "Add equal groups",
         "url": "/lessons/g1-add-equal-groups/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "grp",
         "slug": "g1-add-equal-groups"
@@ -887,7 +887,7 @@
         "id": "K_Make_arrays",
         "title": "Make arrays",
         "url": "/lessons/k-make-arrays/",
-        "week": "W29",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "objarr",
         "slug": "k-make-arrays"
@@ -943,7 +943,7 @@
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
         "url": "/lessons/g2-odd-and-even-numbers/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 2",
         "helper": "tower",
         "slug": "g2-odd-and-even-numbers"
@@ -994,7 +994,7 @@
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
         "url": "/lessons/g2-odd-and-even-numbers/",
-        "week": "W29",
+        "week": "W33",
         "problem": "Exit ticket 2",
         "helper": "",
         "slug": "g2-odd-and-even-numbers"
@@ -1044,7 +1044,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 1",
         "helper": "bm",
         "slug": "g2-solve-one-step-word-problems-using-bar-models"
@@ -1104,7 +1104,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W31",
+        "week": "W35",
         "problem": "You Do 3",
         "helper": "cmp",
         "slug": "g2-solve-two-step-word-problems-identifying-both-operations"
@@ -1124,7 +1124,7 @@
        ]
       }
      ],
-     "week": "W31"
+     "week": "W35"
     }
    }
   }
@@ -1135,11 +1135,11 @@
  "blocks": [
   {
    "id": "2",
-   "weeks": "W28-W31"
+   "weeks": "W31-W35"
   }
  ],
- "pre_week": "W28",
- "post_week": "W31",
+ "pre_week": "W31",
+ "post_week": "W35",
  "standards_taught": [
   "2.OA.A.1",
   "2.OA.B.2",

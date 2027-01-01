@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PD book · Elementary Math</title>
+<!-- The PD book, page by page, for PD mode (pd-mode.html): a PDF in the browser's own viewer cannot be written on. The pictures are
+     made from pd/session/book/book.pdf by pd/session/deck/book_pages.py; run it again when the book changes. -->
+<style>
+@font-face{font-family:Archivo;font-weight:100 900;src:url(../fonts/Archivo-normal.woff2)}
+html,body{margin:0;background:#6B6158;font:700 18px Archivo,system-ui,sans-serif;scroll-behavior:auto}
+.pg{position:relative;width:min(1180px,calc(100vw - 40px));aspect-ratio:1000/1414;margin:18px auto;background:#fff;box-shadow:0 4px 18px #0006}.pg img{display:block;width:100%;height:100%}
+.pg a{position:absolute}main{padding-bottom:62px}
+#nav{position:fixed;left:0;right:0;bottom:0;height:60px;z-index:9;display:flex;align-items:center;gap:12px;background:#1A1614;color:#fff;padding:0 12px}#nav>button{flex:none;font:800 19px Archivo;color:#1A1614;background:#F6C96A;border:0;border-radius:11px;min-width:88px;height:46px;cursor:pointer}#nav #bk{background:#3a3532;color:#fff}#nav>span{flex:none;min-width:62px;text-align:right;font-size:16px}
+#acts{flex:1;min-width:0;display:flex;justify-content:center;gap:6px;overflow-x:auto}#acts button{flex:none;min-width:44px;height:44px;padding:0 8px;border:2px solid #6B6158;border-radius:22px;background:none;color:#fff;font:800 17px Archivo;cursor:pointer}#acts .on{background:#F6C96A;border-color:#F6C96A;color:#1A1614}
+</style></head><body><main id="book"></main>
+<div id="nav"><button type="button" id="bk">Back</button><div id="acts" role="group" aria-label="Go to an activity"></div><span id="no" aria-live="polite"></span><button type="button" id="nx">Next</button></div>
+<script>
+(function () {
+  var N = 0, book = document.getElementById('book'), P = [], K = 'awsaj_pd_page', cur = 1;
+  fetch('book/pages/pages.json').then(function (r) { return r.json(); }).then(function (j) {
+    N = j.pages; for (var i = 1; i <= N; i++) { var s = document.createElement('section'); s.className = 'pg'; s.dataset.n = i; s.innerHTML = '<img loading="lazy" alt="PD book, page ' + i + '" src="book/pages/' + ('0' + i).slice(-2) + '.webp?v=' + j.v + '">'; book.appendChild(s); P.push(s);
+      (j.links[i - 1] || []).forEach(function (l) { var a = document.createElement('a'); a.style.cssText = 'left:' + l[0] + '%;top:' + l[1] + '%;width:' + l[2] + '%;height:' + l[3] + '%'; a.href = typeof l[4] === 'number' ? '#' + l[4] : l[4]; a.setAttribute('aria-label', typeof l[4] === 'number' ? 'Page ' + l[4] : 'Open the site'); a.onclick = function (e) { e.preventDefault(); if (typeof l[4] === 'number') go(l[4]); else try { parent.AwsajPD.show('site'); } catch (x) { open(l[4]); } }; s.appendChild(a); }); }
+    (j.nums || []).forEach(function (x) { var b = document.createElement('button'); b.type = 'button'; b.textContent = x[0]; b.dataset.n = x[1]; b.onclick = function () { go(x[1]); }; document.getElementById('acts').appendChild(b); });
+    var at = 1; try { at = +sessionStorage.getItem(K) || 1; } catch (e) { } at = parseInt(location.hash.slice(1), 10) || at; go(at); see(); addEventListener('scroll', see, { passive: true }); addEventListener('resize', function () { go(cur); });
+    try { parent.AwsajPD && parent.AwsajPD.pen.refresh(); } catch (e) { }
+  });
+  function go(n) { n = Math.max(1, Math.min(N, n)); P[n - 1].scrollIntoView(); cur = n; mark(); }
+  function mark() { document.getElementById('no').textContent = cur + ' / ' + N; [].forEach.call(document.querySelectorAll('#acts button'), function (b) { b.className = +b.dataset.n === cur ? 'on' : ''; }); try { sessionStorage.setItem(K, cur); } catch (e) { } }
+  function see() { var y = innerHeight * .4; P.some(function (p, i) { var r = p.getBoundingClientRect(); if (r.bottom > y) { if (cur !== i + 1) { cur = i + 1; mark(); } return true; } }); }
+  document.getElementById('bk').onclick = function () { go(cur - 1); }; document.getElementById('nx').onclick = function () { go(cur + 1); };
+  document.addEventListener('keydown', function (e) { if (e.altKey || e.ctrlKey || e.metaKey) return; if (e.key === 'ArrowRight' || e.key === 'PageDown') go(cur + 1); else if (e.key === 'ArrowLeft' || e.key === 'PageUp') go(cur - 1); else return; e.preventDefault(); });
+})();
+</script></body></html>

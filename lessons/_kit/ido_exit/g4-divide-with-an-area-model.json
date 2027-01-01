@@ -1,0 +1,11 @@
+{
+ "id": "G4_Divide_with_an_area_model",
+ "module": "g4_divide_with_an_area_model",
+ "gap": "In the Exit, 345 ÷ 5 has not enough hundreds to share, so the first part is tens (60). The 3-digit I Do starts with a part of 100.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-4"
+  ]
+ ]
+}

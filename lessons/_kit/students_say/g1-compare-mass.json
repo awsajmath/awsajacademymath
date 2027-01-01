@@ -1,7 +1,7 @@
 {
  "slug": "g1-compare-mass",
  "scripts": {
-  "16f7d0f49c": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "16f7d0f49c": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15]. / 9 + 6 = [15].",
   "b4fe497238": "A rod is *1 ten*. / Count tens, then ones. | 10, 20, / then on to [25]. / There are [25].",
   "afed52a7f5": "I count in *5s*. / Each count is 5 more. | 30, 35, 40, / [45], [50].",
   "2cae474669": "I compare / the *tens* first. | 4 tens is [less] / than 5 tens. / 45 [<] 54.",
@@ -25,6 +25,11 @@
   "858532e20e": "Fewer cubes / means *lighter*. | 2 is [less] than 6. / The [cup] is lighter.",
   "4e6ebdc7de": "Heavier goes *down*. / Lighter goes *up*. | [The bottle is heavier]. / [The pencil is lighter].",
   "94d136bbe3": "Heavier goes *down*. / Lighter goes *up*. | The [book] side is down. / The ball is [lighter]. / I circle [No].",
-  "4270f63fc8": "More cubes / means *heavier*. | 5 is [greater] than 3. / The [melon] is heavier."
+  "4270f63fc8": "More cubes / means *heavier*. | 5 is [greater] than 3. / The [melon] is heavier.",
+  "08be531ea3": "The *lighter* side / goes up. | The pencil side / is up. / The pencil is [lighter].",
+  "e7245aefb6": "*Heavier* needs more cubes. | The can could balance 4, / 5 or [6] cubes.",
+  "2db21ac1f1": "The *heavier* side goes down. | The [melon] is heavier than the [spoon].",
+  "397e587603": "The can is [heavier] / than the cup. | I know *because* / its side is [down].",
+  "f62fa57d2b": "The cup is [lighter] / than the book. | I know *because* / its side is [up]."
  }
 }

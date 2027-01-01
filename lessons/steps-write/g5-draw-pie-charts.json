@@ -33,24 +33,23 @@
   "answer": "The mean is 7."
  },
  "exit-0": {
-  "goal": "We find: the degrees for each color.",
+  "goal": "We find: the degrees for each color. Then we draw the pie chart.",
   "steps": [
-   "A full turn is 360°. There are 24 children. Each child gets the same angle.",
-   "Find the angle for 1 child: 360 ÷ 24 = 15. That is 15°.",
-   "Red: 8 × 15 = 120°. Blue: 10 × 15 = 150°.",
-   "Green: 6 × 15 = 90°.",
-   "Check: 120 + 150 + 90 = 360.",
-   "So 1 child is 15°: red 120°, blue 150°, green 90°."
+   "24 children share 360°. 360 ÷ 24 = 15, so 1 child is 15°.",
+   "Multiply each number by 15. Red is 120°, blue is 150° and green is 90°.",
+   "Put 0 of the protractor on the line. Mark 120° and draw a line: red.",
+   "Turn the protractor to the new line. Mark 150° and draw a line: blue.",
+   "So the part left is green, 90°."
   ],
-  "why": "24 children share the full turn, so each child gets 360° ÷ 24 = 15°.",
+  "why": "Each child gets the same angle, and the angles fill the 360° circle.",
   "say": [
-   "360 ÷ 24 = 15.",
-   "Red 120, blue 150.",
-   "Green 90 degrees."
+   "1 child is 15 degrees.",
+   "Red 120, blue 150, green 90.",
+   "Start from the last line."
   ],
-  "answer": "360° ÷ 24 = 15°. Red 120°, blue 150°, green 90°.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own", "marks": [["ring", 124, 244, 316, 60]]}, [{"k": "own", "h": 240}, {"k": "gk", "p": [["eq", "360 ÷ 24 = {b:15}", 38], ["eq", "1 child = 15°", 38]]}], [{"k": "own", "marks": [["t", 364.8, 94, "120°", "b", 30], ["t", 364.8, 154, "150°", "b", 30]], "h": 250}, {"k": "gk", "p": [["eq", "8 × 15 = 120", 34], ["eq", "10 × 15 = 150", 34]]}], [{"k": "own", "marks": [["t", 364.8, 94, "120°", "b", 30], ["t", 364.8, 154, "150°", "b", 30], ["t", 364.8, 214, "90°", "b", 30]], "h": 250}, {"k": "gk", "p": [["eq", "6 × 15 = 90", 34]]}], [{"k": "own", "marks": [["t", 364.8, 94, "120°", "b", 30], ["t", 364.8, 154, "150°", "b", 30], ["t", 364.8, 214, "90°", "b", 30]], "h": 250}, {"k": "gk", "p": [["eq", "120 + 150 + 90 = 360", 34]]}], [{"k": "own", "marks": [["t", 364.8, 94, "120°", "b", 30], ["t", 364.8, 154, "150°", "b", 30], ["t", 364.8, 214, "90°", "b", 30]], "h": 230}, {"k": "pie", "pies": [{"parts": [[8, "120°", "r"], [10, "150°", "b"], [6, "90°", "g"]]}], "h": 230}]]
+  "answer": "red 120°, blue 150°, green 90°. The 3 sectors fill the circle.",
+  "keep": [[{"k": "own", "marks": []}, {"k": "eq", "rows": ["360 ÷ 24 = 15"]}], {"k": "eq", "rows": ["red: 8 × 15 = 120", "blue: 10 × 15 = 150", "green: 6 × 15 = 90"]}, {"k": "own", "marks": [["t", 697, 120, "120°", "r", 28], ["t", 697, 180, "150°", "r", 28], ["t", 697, 240, "90°", "r", 28], ["line", 180, 180, 327.2, 265.0, "r"], ["t", 268.3, 123.0, "red", "r", 24], ["t", 268.3, 149.0, "120°", "r", 24]]}, {"k": "own", "marks": [["t", 697, 120, "120°", "r", 28], ["t", 697, 180, "150°", "r", 28], ["t", 697, 240, "90°", "r", 28], ["line", 180, 180, 327.2, 265.0, "r"], ["t", 268.3, 123.0, "red", "r", 24], ["t", 268.3, 149.0, "120°", "r", 24], ["line", 180, 180, 10.0, 180.0, "r"], ["t", 153.6, 272.5, "blue", "r", 24], ["t", 153.6, 298.5, "150°", "r", 24]]}, {"k": "own", "marks": [["t", 697, 120, "120°", "r", 28], ["t", 697, 180, "150°", "r", 28], ["t", 697, 240, "90°", "r", 28], ["line", 180, 180, 327.2, 265.0, "r"], ["t", 268.3, 123.0, "red", "r", 24], ["t", 268.3, 149.0, "120°", "r", 24], ["line", 180, 180, 10.0, 180.0, "r"], ["t", 153.6, 272.5, "blue", "r", 24], ["t", 153.6, 298.5, "150°", "r", 24], ["t", 107.9, 101.9, "green", "r", 24], ["t", 107.9, 127.9, "90°", "r", 24]]}],
+  "pic": {"first": true, "see": []}
  },
  "ido-0": {
   "goal": "We find: the degrees for each fruit.",
@@ -74,6 +73,7 @@
   "seePics": [{"k": "own", "h": 300, "marks": [["ring", 140.0, 307.0, 160.0, 54.0], ["ring", 306.0, 307.0, 259.0, 54.0]]}, [{"k": "own", "h": 300, "marks": [["ring", 140.0, 307.0, 160.0, 54.0], ["ring", 306.0, 307.0, 259.0, 54.0]]}, {"k": "eq", "rows": ["360° ÷ 36 = ?"]}], {"k": "own", "h": 300, "marks": [["ring", 6.0, 66.0, 560.0, 56.0], ["t", 435.5, 154.0, "5 × 10° = ?", "b", 26], ["t", 435.5, 214.0, "3 × 10° = ?", "b", 26], ["t", 435.5, 274.0, "18 × 10° = ?", "b", 26]]}, [{"k": "own", "h": 300, "marks": [["path", "M306.0 67.0L565.0 67.0L565.0 361.0L306.0 361.0z", "o"], ["t", 435.5, 154.0, "5 × 10° = ?", "b", 26], ["t", 435.5, 214.0, "3 × 10° = ?", "b", 26], ["t", 435.5, 274.0, "18 × 10° = ?", "b", 26]]}, {"k": "eq", "rows": ["100° + ? + ? + ? = 360°"]}], {"k": "own", "h": 300, "marks": [["t", 435.5, 154.0, "5 × 10° = ?", "b", 26], ["t", 435.5, 214.0, "3 × 10° = ?", "b", 26], ["t", 435.5, 274.0, "18 × 10° = ?", "b", 26], ["ring", 306.0, 127.0, 259.0, 54.0], ["ring", 306.0, 187.0, 259.0, 54.0], ["ring", 306.0, 247.0, 259.0, 54.0]]}]
  },
  "ido-1": {
+  "asks": {"n": 6, "4": "After grapes, which fruit gets the part left?"},
   "goal": "We find: how to draw the 4 sectors.",
   "steps": [
    "Check: 100 + 50 + 30 + 180 = 360, a full turn.",
@@ -166,6 +166,7 @@
   "seePics": [{"k": "own", "h": 300, "marks": [["ring", 206.0, 307.0, 160.0, 54.0], ["ring", 372.0, 307.0, 259.0, 54.0]]}, [{"k": "own", "h": 300, "marks": [["ring", 206.0, 307.0, 160.0, 54.0], ["ring", 372.0, 307.0, 259.0, 54.0]]}, {"k": "eq", "rows": ["360° ÷ 36 = ?"]}], {"k": "own", "h": 300, "marks": [["ring", 6.0, 66.0, 626.0, 56.0], ["t", 501.5, 154.0, "9 × 10° = ?", "b", 26], ["t", 501.5, 214.0, "8 × 10° = ?", "b", 26], ["t", 501.5, 274.0, "7 × 10° = ?", "b", 26]]}, [{"k": "own", "h": 300, "marks": [["path", "M372.0 67.0L631.0 67.0L631.0 361.0L372.0 361.0z", "o"], ["t", 501.5, 154.0, "9 × 10° = ?", "b", 26], ["t", 501.5, 214.0, "8 × 10° = ?", "b", 26], ["t", 501.5, 274.0, "7 × 10° = ?", "b", 26]]}, {"k": "eq", "rows": ["120° + ? + ? + ? = 360°"]}], {"k": "own", "h": 300, "marks": [["t", 501.5, 154.0, "9 × 10° = ?", "b", 26], ["t", 501.5, 214.0, "8 × 10° = ?", "b", 26], ["t", 501.5, 274.0, "7 × 10° = ?", "b", 26], ["ring", 372.0, 127.0, 259.0, 54.0], ["ring", 372.0, 187.0, 259.0, 54.0], ["ring", 372.0, 247.0, 259.0, 54.0]]}]
  },
  "youdo-5": {
+  "asks": {"n": 6, "4": "After running, which sport gets the part left?"},
   "goal": "We find: how to draw the 4 sectors.",
   "steps": [
    "Check: 120 + 90 + 80 + 70 = 360, a full turn.",
@@ -306,37 +307,23 @@
   "fill": ["204"]
  },
  "youdo-1": {
-  "goal": "We find: the degrees in a full turn, a half and a fourth.",
+  "asks": {"n": 4, "0": "Do the 3 angles make a full turn?"},
+  "goal": "We find: how to draw the 3 sectors.",
   "steps": [
-   "A full turn is 4 right angles: 4 × 90 = 360°.",
-   "Half of the circle: 360 ÷ 2 = 180°.",
-   "A fourth of the circle: 360 ÷ 4 = 90°.",
-   "So write 360, 180 and 90."
+   "Check: 90 + 110 + 160 = 360, a full turn.",
+   "Put the center of the protractor on the dot. Put 0 on the line. Mark 90° and draw a line: tea.",
+   "Turn the protractor to the new line. Measure 110° for juice.",
+   "So the part left is water: 160°. Write the names."
   ],
-  "why": "A full turn is 360°. Equal parts of the circle share it equally.",
+  "why": "Each sector starts where the last one ends, so the 3 angles fill the 360° circle.",
   "say": [
-   "A full turn is 360°.",
-   "Half is 360 ÷ 2.",
-   "A fourth is 360 ÷ 4."
+   "Tea is 90 degrees.",
+   "Start from the last line.",
+   "Juice 110, water 160."
   ],
-  "answer": "A full turn is 360°. Half is 180°. A fourth is 90°.",
-  "pic": {
-   "fp": "19e5j92",
-   "make": [
-    ["Cut out a paper circle. Fold it in half.", {"k": "frac", "items": [[2, 2]], "as": "circle"}],
-    ["Fold it in half again. Open it. You see 4 equal parts.", {"k": "frac", "items": [[4, 4]], "as": "circle"}],
-    ["Put the corner of a sheet of paper on 1 part. It fits: 1 right angle.", {"k": "angle", "parts": [[90, "right angle", "o"]], "turn": 360}],
-    ["Count the corners in half the circle. Count the corners in the full circle.", {"k": "angle", "parts": [[90, "", "o"], [90, "", "g"], [90, "", "p"], [90, "", "y"]], "turn": 360}]
-   ],
-   "see": [
-    ["Draw a full turn. It has 4 right angles.", [{"k": "angle", "parts": [[90, "", "o"], [90, "", "g"], [90, "", "p"], [90, "", "y"]], "turn": 360}, {"k": "tab", "head": ["Part of the circle", "Right angles", "Degrees"], "rows": [["full turn", "4", "?"], ["half", "", "?"], ["a fourth", "", "?"]]}]],
-    ["Draw half. It has 2 right angles.", [{"k": "angle", "parts": [[90, "", "o"], [90, "", "g"]], "turn": 360}, {"k": "tab", "head": ["Part of the circle", "Right angles", "Degrees"], "rows": [["full turn", "4", "?"], ["half", "2", "?"], ["a fourth", "", "?"]]}]],
-    ["Draw a fourth. It has 1 right angle. How many degrees is a right angle?", [{"k": "angle", "parts": [[90, "", "o"]], "turn": 360}, {"k": "tab", "head": ["Part of the circle", "Right angles", "Degrees"], "rows": [["full turn", "4", "?"], ["half", "2", "?"], ["a fourth", "1", "?"]]}]],
-    ["So multiply each number of right angles by 90. Write the degrees.", {"k": "tab", "head": ["Part of the circle", "Right angles", "Degrees"], "rows": [["full turn", "4", "?"], ["half", "2", "?"], ["a fourth", "1", "?"]]}]
-   ]
-  },
-  "fill": ["360", "180", "90"],
-  "mid": {"3": [null, null, "90"]}
+  "answer": "3 sectors: tea 90°, juice 110°, water 160°.",
+  "keep": [[{"k": "own", "marks": []}, {"k": "eq", "rows": ["90 + 110 + 160 = 360"]}], {"k": "own", "marks": [["line", 180, 180, 350.0, 180.0, "r"], ["t", 252.1, 101.9, "tea", "r", 24], ["t", 252.1, 127.9, "90°", "r", 24]]}, {"k": "own", "marks": [["line", 180, 180, 350.0, 180.0, "r"], ["t", 252.1, 101.9, "tea", "r", 24], ["t", 252.1, 127.9, "90°", "r", 24], ["line", 180, 180, 121.9, 339.7, "r"], ["t", 238.5, 257.6, "juice", "r", 24], ["t", 238.5, 283.6, "110°", "r", 24]]}, {"k": "own", "marks": [["line", 180, 180, 350.0, 180.0, "r"], ["t", 252.1, 101.9, "tea", "r", 24], ["t", 252.1, 127.9, "90°", "r", 24], ["line", 180, 180, 121.9, 339.7, "r"], ["t", 238.5, 257.6, "juice", "r", 24], ["t", 238.5, 283.6, "110°", "r", 24], ["t", 79.5, 156.3, "water", "r", 24], ["t", 79.5, 182.3, "160°", "r", 24]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-4": {
   "goal": "We find: the angle of the fish sector.",
@@ -370,37 +357,23 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the chicken angle and the number of people for fish.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "1 person: 360 ÷ 60 = 6°.",
-   "Chicken: 20 people. 20 × 6 = 120°.",
-   "Fish: 96°. Find how many 6s are in 96.",
-   "So 96 ÷ 6 = 16. Chicken is 120°. 16 people chose fish."
+   "Half of 36 is 18. Pick 20 for football.",
+   "36 − 20 = 16. Pick 10 and 6.",
+   "Each child is 360 ÷ 36 = 10°.",
+   "So the angles are 200°, 100° and 60°. There are other ways too."
   ],
-  "why": "Each person is 6°. People to degrees: multiply. Degrees to people: divide.",
+  "why": "All the children together make the full circle, 360°.",
   "say": [
-   "1 person is 6°.",
-   "People to degrees: multiply.",
-   "Degrees to people: divide."
+   "360° ÷ 36",
+   "= 10° for each child.",
+   "football: 20 children, 200°",
+   "swimming: 10 children, 100°",
+   "running: 6 children, 60°"
   ],
-  "answer": "Chicken is 120°. Fish is 16 people.",
-  "pic": {
-   "fp": "1o2luu5",
-   "make": [
-    ["Cut a paper circle into 6 equal slices. 60 people: 10 people in each slice.", {"k": "pie", "pies": [{"parts": [[10, "10", "w"], [10, "10", "w"], [10, "10", "w"], [10, "10", "w"], [10, "10", "w"], [10, "10", "w"]], "t": "60 people"}]}],
-    ["6 slices make 360°. 1 slice is 360 ÷ 6 = 60°.", {"k": "pie", "pies": [{"parts": [[10, "60°", "w"], [10, "60°", "w"], [10, "60°", "w"], [10, "60°", "w"], [10, "60°", "w"], [10, "60°", "w"]], "t": "60 people"}]}],
-    ["Chicken is 20 people. Color 2 slices. Add their degrees.", {"k": "pie", "pies": [{"parts": [[10, "60°", "o"], [10, "60°", "o"], [10, "60°", "w"], [10, "60°", "w"], [10, "60°", "w"], [10, "60°", "w"]], "t": "60 people"}]}],
-    ["Make the fish angle: 96°. 1 slice of 60° fits. 36° is left. Each 6° is 1 person.", {"k": "angle", "parts": [[60, "60°", "o"], [36, "36°", "g"]], "prot": true}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 60 people, 20 and 96°.", {"k": "story", "nums": ["60 people", "20 chose chicken", "fish is 96°"], "q": "What is the chicken angle? How many people chose fish?"}],
-    ["60 people share 360°. 1 person is 360 ÷ 60 = 6°.", {"k": "tab", "head": ["", "People", "Degrees"], "rows": [["All", "60", "360°"], ["1 person", "1", "6°"]], "first": true, "side": [[0, 1, "÷ 60"]]}],
-    ["Chicken: 20 people. We know the people. Multiply 6° by 20.", {"k": "tab", "head": ["", "People", "Degrees"], "rows": [["All", "60", "360°"], ["1 person", "1", "6°"], ["Chicken", "20", "?"]], "first": true, "side": [[0, 1, "÷ 60"], [1, 2, "× 20"]]}],
-    ["Fish: 96°. We know the degrees. How many 6s are in 96? 60 is 10 sixes. Then 36 more.", [{"k": "tab", "head": ["", "People", "Degrees"], "rows": [["All", "60", "360°"], ["1 person", "1", "6°"], ["Chicken", "20", "?"], ["Fish", "?", "96°"]], "first": true, "hr": [3]}, {"k": "bar", "rows": [{"top": "96°", "parts": [[60, "60° = 10 people", "o"], [36, "36° = ? people", "g"]]}]}]],
-    ["So multiply for chicken and divide for fish. Write both answers.", [{"k": "tab", "head": ["", "People", "Degrees"], "rows": [["All", "60", "360°"], ["1 person", "1", "6°"], ["Chicken", "20", "?"], ["Fish", "?", "96°"]], "first": true}, {"k": "eq", "rows": ["20 × 6 = ?", "96 ÷ 6 = ?"]}]]
-   ]
-  },
-  "fill": ["120", "16", "120", "16"]
+  "answer": "Football: 20 children, 200° swimming: 10 children, 100° running: 6 children, 60° · football: 24 children, 240° swimming: 8 children, 80° running: 4 children, 40°. Check: children add to 36. Degrees add to 360.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["football: 20 children, ?°", "swimming: ? children, ?°", "running: ? children, ?°"]}]], "write": [{"k": "eq", "rows": ["football: 20 children, ?°", "swimming: ? children, ?°", "running: ? children, ?°"]}, {"k": "eq", "rows": ["football: 20 children, ?°", "swimming: 10 children, ?°", "running: 6 children, ?°"]}, {"k": "eq", "rows": ["football: 20 children, ?°", "swimming: 10 children, ?°", "running: 6 children, ?°"]}, {"k": "eq", "rows": ["football: 20 children, 200°", "swimming: 10 children, 100°", "running: 6 children, 60°", "football: 24 children, 240°", "swimming: 8 children, 80°", "running: 4 children, 40°"]}]}
  },
  "youdo-7": {
   "goal": "We find: why Omar's pie chart is wrong.",
@@ -433,6 +406,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 5, "2": "Which number can divide both 15 and 40?"},
   "goal": "We find: the fraction of the 40 children for each fruit.",
   "steps": [
    "The whole is 40 children.",
@@ -464,5 +438,22 @@
    ]
   },
   "fill": ["10", "15", "10"]
+ },
+ "youdo-8": {
+  "goal": "We find: 4 different angles that add to 360°.",
+  "steps": [
+   "360 − 90 = 270° is left.",
+   "Pick 120° and 100°. They add to 220°.",
+   "270 − 220 = 50°.",
+   "So the angles are 90°, 120°, 100° and 50°."
+  ],
+  "why": "The sectors fill the circle, so they add to 360°.",
+  "say": [
+   "The full circle is 360°.",
+   "90° + 120° + 100° + 50°",
+   "= 360°"
+  ],
+  "answer": "90° + 120° + 100° + 50° = 360°. Check: the 4 angles add to 360°. No 2 are equal.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["90° + ?° + ?° + ?° = 360°"]}]]], "write": [[{"k": "own", "marks": [["line", 320, 158, 320.0, 8.0, "r"], ["t", 385.76093065034894, 92.23906934965109, "90°", "k", 28], ["line", 320, 158, 470.0, 158.0, "r"], ["t", 270, 215, "270° left", "k", 28]]}, {"k": "eq", "rows": ["90° + ?° + ?° + ?° = 360°"]}], [{"k": "own", "marks": [["line", 320, 158, 320.0, 8.0, "r"], ["t", 385.76093065034894, 92.23906934965109, "90°", "k", 28], ["line", 320, 158, 470.0, 158.0, "r"], ["t", 366.5, 238.5403625519528, "120°", "k", 28], ["line", 320, 158, 245.00000000000003, 287.9038105676658, "r"], ["t", 228.41287896986466, 174.14928052302452, "100°", "k", 28], ["line", 320, 158, 205.09333353215328, 61.58185854701911, "r"]]}, {"k": "eq", "rows": ["90° + 120° + 100° + ?° = 360°"]}], [{"k": "own", "marks": [["line", 320, 158, 320.0, 8.0, "r"], ["t", 385.76093065034894, 92.23906934965109, "90°", "k", 28], ["line", 320, 158, 470.0, 158.0, "r"], ["t", 366.5, 238.5403625519528, "120°", "k", 28], ["line", 320, 158, 245.00000000000003, 287.9038105676658, "r"], ["t", 228.41287896986466, 174.14928052302452, "100°", "k", 28], ["line", 320, 158, 205.09333353215328, 61.58185854701911, "r"], ["t", 280.696501658115, 73.71337580559154, "50°", "k", 28]]}, {"k": "eq", "rows": ["90° + 120° + 100° + 50° = 360°"]}], [{"k": "own", "marks": [["line", 320, 158, 320.0, 8.0, "r"], ["t", 385.76093065034894, 92.23906934965109, "90°", "k", 28], ["line", 320, 158, 470.0, 158.0, "r"], ["t", 366.5, 238.5403625519528, "120°", "k", 28], ["line", 320, 158, 245.00000000000003, 287.9038105676658, "r"], ["t", 228.41287896986466, 174.14928052302452, "100°", "k", 28], ["line", 320, 158, 205.09333353215328, 61.58185854701911, "r"], ["t", 280.696501658115, 73.71337580559154, "50°", "k", 28]]}, {"k": "eq", "rows": ["90° + 120° + 100° + 50° = 360°"]}]]}
  }
 }

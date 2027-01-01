@@ -310,7 +310,7 @@ _SUP = {
     "ido": [
         S(["Hold a square card on a rhombus card.", "Sides match, corners do not."], ["Mark equal sides with tick marks.", "Draw a square corner in each angle that fits."], "“Regular: equal sides AND equal angles.”",
           "Use a paper square corner to test each angle.", [S2("rhombus", "square", "kite", show=["sides", "angles"])]),
-        S([STRAW, "Count: 3 + 10 + 6 + 10 = 29 cm."], TICK, "“Add every side once: 29 cm.”", "Add the 2 tens first: 10 + 10 = 20.", [S2("trapezoid"), NL(0, 30, [[0, 20, "+20"], [20, 23, "+3"], [23, 29, "+6"]])]),
+        S([STRAW, "Count: 3 + 10 + 6 + 10 = 29 cm."], TICK, "“Add every side once: 29 cm.”", "Add the 3 and the 6 first: 3 + 6 = 9.", [S2("trapezoid"), NL(0, 30, [[0, 20, "+20"], [20, 23, "+3"], [23, 29, "+6"]])]),
         S(["Take a 38 cm string.", "Lay the 5 known sides along it: 34 cm.", "The rest is 4 cm."], ["Draw a bar of 38.", "Write 34 and ? under it."], "“The perimeter is the whole. Take away the parts you know.”",
           "Add the known sides in pairs first.", [PW(38, [34, "?"])]),
     ],

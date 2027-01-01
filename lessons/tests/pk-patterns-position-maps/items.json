@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",
@@ -27,7 +27,7 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W39",
+   "test_week": "W38",
    "lessons": [
     {
      "id": "PK_Identify_units_of_repeating_patterns",
@@ -112,7 +112,7 @@
     {
      "id": "PK_Create_own_maps_and_plans_from_story_situations",
      "title": "Create own maps and plans from story situations",
-     "week": "W39",
+     "week": "W38",
      "codes": [],
      "tested": true
     }
@@ -545,7 +545,7 @@
         "id": "PK_Create_own_maps_and_plans_from_story_situations",
         "title": "Create own maps and plans from story situations",
         "url": "/lessons/pk-create-own-maps-and-plans-from-story-situations/",
-        "week": "W39",
+        "week": "W38",
         "problem": "Exit ticket 1",
         "helper": "_sm"
        },
@@ -791,7 +791,7 @@
         "id": "PK_Create_own_maps_and_plans_from_story_situations",
         "title": "Create own maps and plans from story situations",
         "url": "/lessons/pk-create-own-maps-and-plans-from-story-situations/",
-        "week": "W39",
+        "week": "W38",
         "problem": "You Do 1",
         "helper": "story_map2"
        },
@@ -805,7 +805,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W39",
+   "test_week": "W38",
    "lessons": [
     {
      "id": "PK_Identify_units_of_repeating_patterns",
@@ -842,7 +842,7 @@
     {
      "id": "PK_Explore_mapping",
      "title": "Explore mapping",
-     "week": "W39",
+     "week": "W38",
      "codes": [
       "K.G.A.1"
      ],
@@ -1156,7 +1156,7 @@
         "id": "PK_Explore_mapping",
         "title": "Explore mapping",
         "url": "/lessons/pk-explore-mapping/",
-        "week": "W39",
+        "week": "W38",
         "problem": "Exit ticket 1",
         "helper": "M"
        },
@@ -1363,7 +1363,7 @@
         "id": "PK_Explore_mapping",
         "title": "Explore mapping",
         "url": "/lessons/pk-explore-mapping/",
-        "week": "W39",
+        "week": "W38",
         "problem": "You Do 1",
         "helper": "M"
        },
@@ -1377,7 +1377,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W39",
+   "test_week": "W38",
    "lessons": [
     {
      "id": "PK_Identify_units_of_repeating_patterns",

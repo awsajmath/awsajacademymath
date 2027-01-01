@@ -274,7 +274,7 @@ finish(L, _NOTES)
 
 # Warm-up teacher wording, tools and support for each of the 4 boxes (26 Nov).
 L["warm4_guides"] = [
-    gd(intro="In this box we add.", steps=["Add the tens: 60 + 20 = 80.", "Add the ones: 2 + 9 = 11.", "80 + 11 = 91."], point="Add tens and ones; 11 ones is 1 ten and 1 one.",
+    gd(intro="In this box we add.", steps=["Add the ones: 2 + 9 = 11.", "Add the tens: 60 + 20 = 80.", "80 + 11 = 91."], point="Add tens and ones; 11 ones is 1 ten and 1 one.",
        ell="Frame: “62 + 29 = ___.”", tier2="Give base 10 blocks.", watch="Writing 81 (forgets the ten). Response: “2 + 9 = 11: 1 more ten.”",
        tools=[{"k": "column", "op": "+", "a": 62, "b": 29}, {"k": "numberline", "from": 60, "to": 95, "step": 5, "jumps": [[62, 82, "+20"], [82, 91, "+9"]]}],
        support=S(["Make 62 and 29 with base 10.", "Put the ones together: 11. Exchange 10 ones for 1 ten.", "Count: 91."], ["Draw a number line.", "Jump 20 from 62, then 9."],

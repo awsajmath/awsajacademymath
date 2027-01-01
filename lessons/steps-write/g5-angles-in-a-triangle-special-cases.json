@@ -318,7 +318,7 @@
   "seePics": [-1, [{"k": "shape", "shapes": [{"p": [[0, 0], [1, 0], [0.5, 0.5]], "ang": ["a", "a", "90°"], "ticks": [0, 1, 1], "right": [2]}]}, {"k": "eq", "rows": ["left a = right a"], "size": 36}], [{"k": "shape", "shapes": [{"p": [[0, 0], [1, 0], [0.5, 0.5]], "ang": ["a", "a", "90°"], "ticks": [0, 1, 1], "right": [2]}]}, {"k": "eq", "rows": ["180° − 90° = ?"], "size": 36}], [{"k": "angle", "parts": [[45, "a", "y"], [90, "90°", "b"], [45, "a", "y"]]}, {"k": "eq", "rows": ["180° − 90° = 90°", "90° ÷ 2 = ?"], "size": 32}], [{"k": "shape", "shapes": [{"p": [[0, 0], [1, 0], [0.5, 0.5]], "ang": ["a", "a", "90°"], "ticks": [0, 1, 1], "right": [2]}]}, {"k": "eq", "rows": ["a = ?"], "size": 36}]]
  },
  "warm-3": {
-  "goal": "We find: 4,306 − 1,580 = .",
+  "goal": "We find: 4,306 − 1,580 = ?",
   "steps": [
    "Write 4,306 over 1,580, ones under ones.",
    "Ones: 6 − 0 = 6.",
@@ -479,27 +479,7 @@
    "180 minus 100 is 80."
   ],
   "answer": "False. Both bottom angles are 50°. a = 180° − 100° = 80°.",
-  "pic": {
-   "fp": "12j5ern",
-   "make": [
-    ["Cut out the paper triangle. 2 sides are equal. Fold it down the middle.", {"k": "own", "marks": [["line", 351.4, 8, 351.4, 70, "r"], ["line", 351.4, 122, 351.4, 282, "r"]]}],
-    ["The right corner lands on the 50° corner. The 2 corners match.", {"k": "own", "marks": [["line", 351.4, 8, 351.4, 70, "r"], ["line", 351.4, 122, 351.4, 282, "r"], ["path", "M121.4,282.1 L167.4,282.1 A46,46 0 0 0 151.0,246.9 Z", "o"], ["path", "M581.4,282.1 L551.8,246.9 A46,46 0 0 0 535.4,282.1 Z", "o"], ["t", 492, 262, "50°", "r", 28]]}],
-    ["Tear off the corners. Put both 50° corners on a straight edge. Corner a fills the gap.", {"k": "angle", "parts": [[50, "50°", "o"], [50, "50°", "o"], [80, "a = ?", "p"]], "turn": 180}]
-   ],
-   "see": [
-    ["Look at the small marks. The 2 long sides are equal. This is an isosceles triangle.", {"k": "own", "marks": [["line", 121.4, 282.1, 351.4, 8.0, "b"], ["line", 581.4, 282.1, 351.4, 8.0, "b"]]}],
-    ["The 2 angles at the bottom are equal. Write 50° in the other bottom corner.", {"k": "own", "marks": [["path", "M121.4,282.1 L167.4,282.1 A46,46 0 0 0 151.0,246.9 Z", "o"], ["path", "M581.4,282.1 L551.8,246.9 A46,46 0 0 0 535.4,282.1 Z", "o"], ["t", 492, 262, "50°", "r", 28]]}],
-    ["Majid takes away only one 50°. Is the red part only angle a?", [{"k": "own", "marks": [["path", "M121.4,282.1 L167.4,282.1 A46,46 0 0 0 151.0,246.9 Z", "o"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[50, "50°", "o"], [130, "130°", "r"]], "top": "180° (Majid)"}]}]],
-    ["Draw the triangle bar again. Put both 50° angles in it.", [{"k": "own", "marks": [["path", "M121.4,282.1 L167.4,282.1 A46,46 0 0 0 151.0,246.9 Z", "o"], ["path", "M581.4,282.1 L551.8,246.9 A46,46 0 0 0 535.4,282.1 Z", "o"], ["t", 492, 262, "50°", "r", 28]], "h": 170}, {"k": "bar", "rows": [{"parts": [[50, "50°", "o"], [130, "130°", "r"]], "top": "180° (Majid)"}, {"parts": [[50, "50°", "o"], [50, "50°", "o"], [80, "a = ?", "p"]], "top": "180° (triangle)"}]}]],
-    ["So is Majid right? Circle True or False.", [{"k": "own", "marks": [["path", "M121.4,282.1 L167.4,282.1 A46,46 0 0 0 151.0,246.9 Z", "o"], ["path", "M581.4,282.1 L551.8,246.9 A46,46 0 0 0 535.4,282.1 Z", "o"], ["t", 492, 262, "50°", "r", 28]], "h": 170}, {"k": "cards", "items": ["True", "False"]}]]
-   ],
-   "write": [
-    {"k": "own", "marks": [["path", "M121.4,282.1 L167.4,282.1 A46,46 0 0 0 151.0,246.9 Z", "o"], ["path", "M581.4,282.1 L551.8,246.9 A46,46 0 0 0 535.4,282.1 Z", "o"], ["t", 492, 262, "50°", "r", 28]]},
-    [{"k": "own", "marks": [["path", "M121.4,282.1 L167.4,282.1 A46,46 0 0 0 151.0,246.9 Z", "o"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[50, "50°", "o"], [130, "130°", "r"]], "top": "180° (Majid)"}]}],
-    [{"k": "own", "marks": [["path", "M121.4,282.1 L167.4,282.1 A46,46 0 0 0 151.0,246.9 Z", "o"], ["path", "M581.4,282.1 L551.8,246.9 A46,46 0 0 0 535.4,282.1 Z", "o"], ["t", 492, 262, "50°", "r", 28]], "h": 170}, {"k": "bar", "rows": [{"parts": [[50, "50°", "o"], [50, "50°", "o"], [80, "a = ?", "p"]], "top": "180° (triangle)", "under": [[0, 1, "100°"]]}]}],
-    [{"k": "own", "marks": [["path", "M121.4,282.1 L167.4,282.1 A46,46 0 0 0 151.0,246.9 Z", "o"], ["path", "M581.4,282.1 L551.8,246.9 A46,46 0 0 0 535.4,282.1 Z", "o"], ["t", 492, 262, "50°", "r", 28], ["t", 351, 146, "80°", "b", 26]], "h": 170}, {"k": "bar", "rows": [{"parts": [[50, "50°", "o"], [50, "50°", "o"], [80, "a = 80°", "p"]], "top": "180° (triangle)", "under": [[0, 1, "100°"]]}]}, {"k": "cards", "items": ["True", "False"]}]
-   ]
-  }
+  "pic": {"fp": "12j5ern", "make": [["Cut out the paper triangle. 2 sides are equal. Fold it down the middle.", {"k": "own", "marks": [["line", 284, 106, 284, 332, "r"]]}], ["The right corner lands on the 50° corner. The 2 corners match.", {"k": "own", "marks": [["line", 284, 106, 284, 332, "r"], ["path", "M24 333.9L76 333.9A52 52 0 0 0 57.5 294.1Z", "o"], ["path", "M544 333.9L510.5 294.1A52 52 0 0 0 492 333.9Z", "o"], ["t", 446, 297, "50°", "r", 28]]}], ["Tear off the corners. Put both 50° corners on a straight edge. Corner a fills the gap.", {"k": "angle", "parts": [[50, "50°", "o"], [50, "50°", "o"], [80, "a = ?", "p"]], "turn": 180}]], "see": [["Look at the small marks. The 2 long sides are equal. This is an isosceles triangle.", {"k": "own", "marks": [["line", 24.0, 333.9, 284.0, 24.0, "b"], ["line", 544.0, 333.9, 284.0, 24.0, "b"]]}], ["The 2 angles at the bottom are equal. Write 50° in the other bottom corner.", {"k": "own", "marks": [["path", "M24 333.9L76 333.9A52 52 0 0 0 57.5 294.1Z", "o"], ["path", "M544 333.9L510.5 294.1A52 52 0 0 0 492 333.9Z", "o"], ["t", 446, 297, "50°", "r", 28]]}], ["Majid takes away only one 50°. Is the red part only angle a?", [{"k": "own", "marks": [["path", "M24 333.9L76 333.9A52 52 0 0 0 57.5 294.1Z", "o"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[50, "50°", "o"], [130, "130°", "r"]], "top": "180° (Majid)"}]}]], ["Draw the triangle bar again. Put both 50° angles in it.", [{"k": "own", "marks": [["path", "M24 333.9L76 333.9A52 52 0 0 0 57.5 294.1Z", "o"], ["path", "M544 333.9L510.5 294.1A52 52 0 0 0 492 333.9Z", "o"], ["t", 446, 297, "50°", "r", 28]], "h": 170}, {"k": "bar", "rows": [{"parts": [[50, "50°", "o"], [130, "130°", "r"]], "top": "180° (Majid)"}, {"parts": [[50, "50°", "o"], [50, "50°", "o"], [80, "a = ?", "p"]], "top": "180° (triangle)"}]}]], ["So is Majid right? Circle True or False.", [{"k": "own", "marks": [["path", "M24 333.9L76 333.9A52 52 0 0 0 57.5 294.1Z", "o"], ["path", "M544 333.9L510.5 294.1A52 52 0 0 0 492 333.9Z", "o"], ["t", 446, 297, "50°", "r", 28]], "h": 170}, {"k": "cards", "items": ["True", "False"]}]]], "write": [{"k": "own", "marks": [["path", "M24 333.9L76 333.9A52 52 0 0 0 57.5 294.1Z", "o"], ["path", "M544 333.9L510.5 294.1A52 52 0 0 0 492 333.9Z", "o"], ["t", 446, 297, "50°", "r", 28]]}, [{"k": "own", "marks": [["path", "M24 333.9L76 333.9A52 52 0 0 0 57.5 294.1Z", "o"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[50, "50°", "o"], [130, "130°", "r"]], "top": "180° (Majid)"}]}], [{"k": "own", "marks": [["path", "M24 333.9L76 333.9A52 52 0 0 0 57.5 294.1Z", "o"], ["path", "M544 333.9L510.5 294.1A52 52 0 0 0 492 333.9Z", "o"], ["t", 446, 297, "50°", "r", 28]], "h": 170}, {"k": "bar", "rows": [{"parts": [[50, "50°", "o"], [50, "50°", "o"], [80, "a = ?", "p"]], "top": "180° (triangle)", "under": [[0, 1, "100°"]]}]}], [{"k": "own", "marks": [["path", "M24 333.9L76 333.9A52 52 0 0 0 57.5 294.1Z", "o"], ["path", "M544 333.9L510.5 294.1A52 52 0 0 0 492 333.9Z", "o"], ["t", 446, 297, "50°", "r", 28], ["t", 284, 170, "80°", "b", 26]], "h": 170}, {"k": "bar", "rows": [{"parts": [[50, "50°", "o"], [50, "50°", "o"], [80, "a = 80°", "p"]], "top": "180° (triangle)", "under": [[0, 1, "100°"]]}]}, {"k": "cards", "items": ["True", "False"]}]]}
  },
  "youdo-0": {
   "goal": "We find: angle a in an equilateral triangle.",
@@ -567,5 +547,22 @@
     [{"k": "own", "marks": [["path", "M121.4,440.6 L167.4,440.6 A46,46 0 0 0 143.0,400.0 Z", "o"], ["path", "M581.4,440.6 L559.8,400.0 A46,46 0 0 0 535.4,440.6 Z", "g"], ["path", "M351.4,8.0 L329.8,48.6 A46,46 0 0 0 373.0,48.6 Z", "p"], ["t", 480, 350, "72°", "b", 36], ["t", 351, 146, "36°", "b", 36]]}, {"k": "bar", "rows": [{"parts": [[72, "72°", "o"], [72, "a = 72°", "g"], [36, "b = 36°", "p"]], "top": "180° (triangle)", "under": [[0, 1, "144"]]}]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick the big angle: 120°.",
+   "180 − 120 = 60.",
+   "The other 2 angles are equal: 60 ÷ 2 = 30.",
+   "So the angles are 120°, 30° and 30°. There are other ways too."
+  ],
+  "why": "An isosceles triangle has 2 equal angles.",
+  "say": [
+   "The big angle is the angle",
+   "that is not equal.",
+   "120°, 30°, 30°"
+  ],
+  "answer": "120°, 30°, 30° · 110°, 35°, 35° · 140°, 20°, 20°. Check: 2 angles are equal. All 3 add to 180°.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["120°, ?°, ?°"]}]], "write": [{"k": "eq", "rows": ["120°, ?°, ?°"]}, {"k": "eq", "rows": ["120°, ?°, ?°"]}, {"k": "eq", "rows": ["120°, 30°, 30°"]}, {"k": "eq", "rows": ["120°, 30°, 30°", "110°, 35°, 35°", "140°, 20°, 20°"]}]}
  }
 }

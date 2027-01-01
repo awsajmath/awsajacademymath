@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
@@ -165,23 +166,24 @@
   "answer": "36 × 3 = 108."
  },
  "youdo-6": {
-  "goal": "We find: the seats on 6 buses of 35 seats.",
+  "goal": "We find: 2 ways to break apart 35 and multiply by 6.",
   "steps": [
-   "The story is 35 × 6.",
-   "Break apart 35: 30 + 5.",
-   "30 × 6 = 180. 5 × 6 = 30.",
-   "180 + 30 = 210.",
-   "So 35 × 6 = 210 seats."
+   "Break apart 35 into 30 and 5.",
+   "30 × 6 = 180.",
+   "5 × 6 = 30.",
+   "So 35 × 6 = 180 + 30 = 210. There are other ways too."
   ],
-  "why": "Each part is multiplied by 6, so the parts add up to the whole answer.",
+  "why": "The parts can change, but the answer stays the same.",
   "say": [
-   "Break apart the number.",
-   "Multiply each part.",
-   "Add the parts."
+   "Choose parts that are easy to multiply.",
+   "35 × 6 = 30 × 6",
+   "+ 5 × 6 = 210"
   ],
-  "answer": "35 × 6 = 210 seats."
+  "answer": "35 × 6 = 30 × 6 + 5 × 6 = 210 · 35 × 6 = 20 × 6 + 15 × 6 = 210. Check: the 2 parts add to 35.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["35 × 6 = 30 × 6 + 5 × 6 = ?"]}]], "write": [{"k": "eq", "rows": ["35 × 6 = 30 × 6 + 5 × 6 = ?"]}, {"k": "eq", "rows": ["35 × 6 = 30 × 6 + 5 × 6 = ?"]}, {"k": "eq", "rows": ["35 × 6 = 30 × 6 + 5 × 6 = ?"]}, {"k": "eq", "rows": ["35 × 6 = 30 × 6 + 5 × 6 = 210", "35 × 6 = 20 × 6 + 15 × 6 = 210"]}]}
  },
  "warm-1": {
+  "asks": {"n": 5, "4": "The parts are the same size. Which bar has more shaded?"},
   "goal": "We decide: which is greater, 3/8 or 5/8.",
   "steps": [
    "Draw 2 bars the same length, each in 8 equal parts.",
@@ -200,8 +202,8 @@
  "warm-0": {
   "goal": "We find: 56 + 37 = ?",
   "steps": [
-   "Add the tens: 50 + 30 = 80.",
    "Add the ones: 6 + 7 = 13.",
+   "Add the tens: 50 + 30 = 80.",
    "Put them together: 80 + 13 = 93.",
    "So 56 + 37 = 93."
   ],
@@ -305,23 +307,23 @@
   "goal": "We find: 60 + 12.",
   "steps": [
    "12 is 10 and 2.",
-   "60 + 10 = 70.",
-   "Now add the 2 ones.",
-   "So 70 + 2 = 72. 60 + 12 = 72."
+   "60 + 2 = 62.",
+   "Now add the 1 ten.",
+   "So 62 + 10 = 72. 60 + 12 = 72."
   ],
-  "why": "We add the tens first. Then we add the ones.",
+  "why": "We add the ones first. Then we add the tens.",
   "say": [
-   "60 and 10 is 70.",
-   "70 and 2 is 72."
+   "60 and 2 is 62.",
+   "62 and 10 is 72."
   ],
   "answer": "60 + 12 = 72.",
   "pic": {
    "fp": "yjf4c3",
    "see": [
     ["Look at the number sentence. We add 12 to 60. 12 is 1 ten and 2 ones.", [{"k": "own", "h": 110}, {"k": "gk", "p": [["pw", "12", ["10", "2"]]]}]],
-    ["Draw a number line. Start at 60. Jump the ten first. 60 + 10 = ?", [{"k": "own", "h": 90}, {"k": "line", "lo": 60, "hi": 80, "step": 10, "lab": [60, 80], "jumps": [[60, 70, "+ 10"]], "ask": [70]}]],
-    ["60 + 10 = 70. We land on 70.", [{"k": "own", "h": 90}, {"k": "line", "lo": 60, "hi": 80, "step": 10, "lab": [60, 70, 80], "jumps": [[60, 70, "+ 10"]]}]],
-    ["So jump the 2 ones from 70. Write the number where you land.", [{"k": "own", "h": 90}, {"k": "line", "lo": 60, "hi": 80, "step": 10, "lab": [60, 70, 80], "jumps": [[60, 70, "+ 10"], [70, 72, "+ 2"]], "ask": [72]}]]
+    ["Draw a number line. Start at 60. Jump the ones first. 60 + 2 = ?", [{"k": "own", "h": 90}, {"k": "line", "lo": 60, "hi": 80, "step": 10, "lab": [60, 80], "jumps": [[60, 62, "+ 2"]], "ask": [62]}]],
+    ["60 + 2 = 62. We land on 62.", [{"k": "own", "h": 90}, {"k": "line", "lo": 60, "hi": 80, "step": 10, "lab": [60, 62, 80], "jumps": [[60, 62, "+ 2"]]}]],
+    ["So jump the 1 ten from 62. Write the number where you land.", [{"k": "own", "h": 90}, {"k": "line", "lo": 60, "hi": 80, "step": 10, "lab": [60, 62, 80], "jumps": [[60, 62, "+ 2"], [62, 72, "+ 10"]], "ask": [72]}]]
    ]
   },
   "box": ["72"]
@@ -577,5 +579,22 @@
    "32",
    "152"
   ]
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Put 4 and 3 in the first number: 43.",
+   "40 × 5 = 200.",
+   "3 × 5 = 15.",
+   "So 43 × 5 = 215, and 215 is greater than 165. There are other ways too."
+  ],
+  "why": "Breaking apart makes the numbers easier to multiply.",
+  "say": [
+   "Multiply the tens. Multiply the ones.",
+   "Then add.",
+   "43 × 5 = 215"
+  ],
+  "answer": "43 × 5 = 215 · 34 × 5 = 170. 53 × 4 = 212 works too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["43 × ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["43 × ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["43 × 5 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["43 × 5 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["43 × 5 = 215", "34 × 5 = 170"]}]]}
  }
 }

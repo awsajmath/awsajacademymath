@@ -7,7 +7,7 @@
   "f5f1b79302": "The hour hand / goes around *twice* / in 1 day. | 12 + 12 = [24]. / 1 day is [24] hours.",
   "c88a13818b": "The minute hand / goes around *once*. | 1 hour is / [60] minutes.",
   "58bbd17eaf": "*Half* an hour / is half way around. | 3:00 to 3:30 / is [30] minutes.",
-  "83298942fb": "I *count on* / from 35 to 60. | 35 and [25] / make 60.",
+  "83298942fb": "I *count on* / from 35 to 60. | 35 and [25] / make 60. / 60 − 35 = [25].",
   "567fbebefa": "*Duration* is start to end. / I count on / to the o'clock. | 3:35 to 4:00 / is [25] minutes.",
   "702edc93ea": "I *count on* in 5s / from the start time. | 6 jumps of 5. / 2:10 to 2:40 / is [30] minutes.",
   "c16911fb58": "I stop at / the *o'clock*. | 3:35 to 4:00 is 25. / 4:00 to 4:12 is 12. / 25 + 12 = [37] minutes.",
@@ -27,6 +27,10 @@
   "06eaae5733": "I jump the *hour* first. | [1] hour to 3:50. / [45] more to 4:35. / [1] hour and [45] minutes.",
   "5bf31a14ce": "I stop at / the *o'clock*. | 10 + 10 = [20] minutes, / [not 60]. / I circle [No].",
   "3370cb695a": "I find / each *duration* first. | A is [1] hour [35] minutes. / B is [1] hour [45] minutes. / Movie [B] is longer.",
-  "ffe27c6c0e": "I stop at / the *o'clock*. | 7:35 to 8:00 is [25]. / 8:00 to 8:21 is [21]. / [25] + [21] = [46] minutes."
+  "ffe27c6c0e": "I stop at / the *o'clock*. | 7:35 to 8:00 is [25]. / 8:00 to 8:21 is [21]. / [25] + [21] = [46] minutes.",
+  "da107a0285": "I *count on* / from the start time. | 5:25 to 5:50 / is [25] minutes.",
+  "51fdbcffbc": "I find *how long* / each one is. | A is [30] minutes. / B is [35] minutes. / [B] is longer.",
+  "4cc7242c05": "Jump 1 hour. / Then jump 20 minutes. | From [3]:[00] p.m. / to [4]:[20] p.m.",
+  "10177773a7": "From 2:10 / to 2:45 is 35 minutes. | From [2]:[10] to [2]:[45]"
  }
 }

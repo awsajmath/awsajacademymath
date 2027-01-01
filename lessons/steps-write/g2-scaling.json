@@ -1,5 +1,6 @@
 {
  "pre-2": {
+  "asks": {"n": 3, "1": "How many parts do you count in the bar?"},
   "goal": "We find: how many equal parts the bar has.",
   "steps": [
    "Touch each part of the bar.",
@@ -47,12 +48,12 @@
   "answer": "No. 3 × 4 = 12. 7 is 3 more, not 3 times."
  },
  "ido-0": {
-  "goal": "We find: how many snowballs Ahmed has. Talal has 3. Ahmed has twice as many.",
+  "goal": "We find: how many marbles Ahmed has. Talal has 3. Ahmed has twice as many.",
   "steps": [
    "Talal: 1 part of 3.",
    "Twice as many: Ahmed has 2 parts of 3.",
    "Count in 3s, 2 times: 3, 6.",
-   "So 2 × 3 = 6. Ahmed has 6 snowballs."
+   "So 2 × 3 = 6. Ahmed has 6 marbles."
   ],
   "why": "2 equal parts of 3 make 6.",
   "say": [
@@ -60,7 +61,7 @@
    "2 × 3 = 6.",
    "Ahmed has 6."
   ],
-  "answer": "2 × 3 = 6. Ahmed has 6 snowballs."
+  "answer": "2 × 3 = 6. Ahmed has 6 marbles."
  },
  "ido-1": {
   "goal": "We find: how many stickers Rashid has. Amna has 10. Rashid has 3 times as many.",
@@ -249,37 +250,38 @@
   "keep": [{"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "10"}], {"gap": 80}]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "20"}], ["b10", 0, 1, 0, {"lab": "30"}], {"gap": 80}]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "10"}], {"gap": 80}], ["eq", "10 + 10 + 10 = {b:30}", 38]]}]
  },
  "youdo-6": {
-  "goal": "We find: how many more stickers Rashid has than Amna.",
+  "asks": {"n": 4, "2": "How many groups of 4 are in 12?"},
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Rashid has 3 times 10: 3 × 10 = 30.",
-   "Amna has 10.",
-   "How many more? 30 − 10 = 20.",
-   "So Rashid has 20 more stickers than Amna."
+   "Pick 4 cards for Mona.",
+   "Count in 4s to 12: 4, 8, 12.",
+   "That is 3 groups of 4.",
+   "So Omar has 3 times as many as Mona. There are other ways too."
   ],
-  "why": "Rashid has 3 parts and Amna has 1 part, and the 2 extra parts are 20.",
+  "why": "Times as many means equal groups.",
   "say": [
-   "3 × 10 = 30.",
-   "30 − 10 = 20.",
-   "Rashid has 20 more."
+   "Think of equal groups that make 12.",
+   "Mona 4.",
+   "Omar has 3 times as many."
   ],
-  "answer": "Rashid has 20 more stickers than Amna."
+  "answer": "Mona 6. Omar has 2 times as many · Mona 4. Omar has 3 times as many · Mona 2. Omar has 6 times as many. 3 cards (4 times) and 1 card (12 times) work too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Mona ?. Omar has ? times as many."]}]], "write": [{"k": "eq", "rows": ["Mona ?. Omar has ? times as many."]}, {"k": "eq", "rows": ["Mona ?. Omar has ? times as many."]}, {"k": "eq", "rows": ["Mona ?. Omar has ? times as many."]}, {"k": "eq", "rows": ["Mona 6. Omar has 2 times as many.", "Mona 4. Omar has 3 times as many.", "Mona 2. Omar has 6 times as many."]}]}
  },
  "youdo-7": {
-  "goal": "We find: how many cards Amir has.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Rashid has 1 part. Amir has 2 parts. That is 3 equal parts.",
-   "3 parts make 24. 24 ÷ 3 = 8.",
-   "1 part is 8. Amir has 2 parts: 2 × 8 = 16.",
-   "Check: 8 + 16 = 24.",
-   "So Amir has 16 cards."
+   "Draw 2 red dots.",
+   "Draw 3 groups of 2 blue dots.",
+   "3 × 2 = 6.",
+   "So 2 red and 6 blue works. There are other ways too."
   ],
-  "why": "3 equal parts make 24, and Amir has 2 of them.",
+  "why": "3 times as many means 3 equal groups.",
   "say": [
-   "3 equal parts make 24.",
-   "1 part is 8.",
-   "Amir has 2 parts: 16."
+   "Draw the red dots first.",
+   "2 red 6 blue"
   ],
-  "answer": "Amir has 16 cards."
+  "answer": "2 red 6 blue · 4 red 12 blue. Check: make 1 blue group for the red dots, 3 times.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 red ? blue"]}]]], "write": [[{"k": "own", "marks": [["paint", "M116 37a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M164 37a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"]]}, {"k": "eq", "rows": ["2 red ? blue"]}], [{"k": "own", "marks": [["paint", "M116 37a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M164 37a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M116 97a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M164 97a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M116 145a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M164 145a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M116 193a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M164 193a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"]]}, {"k": "eq", "rows": ["2 red ? blue"]}], [{"k": "own", "marks": [["paint", "M116 37a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M164 37a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M116 97a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M164 97a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M116 145a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M164 145a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M116 193a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M164 193a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["t", 133, 97, "1", "k", 25.5], ["t", 181, 97, "2", "k", 25.5], ["t", 133, 145, "3", "k", 25.5], ["t", 181, 145, "4", "k", 25.5], ["t", 133, 193, "5", "k", 25.5], ["t", 181, 193, "6", "k", 25.5]]}, {"k": "eq", "rows": ["2 red ? blue"]}], [{"k": "own", "marks": [["paint", "M116 37a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M164 37a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M116 97a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M164 97a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M116 145a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M164 145a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M116 193a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M164 193a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M394 37a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M442 37a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M490 37a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M538 37a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M394 97a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M442 97a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M490 97a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M538 97a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M394 145a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M442 145a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M490 145a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M538 145a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M394 193a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M442 193a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M490 193a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M538 193a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"]]}, {"k": "eq", "rows": ["2 red 6 blue", "4 red 12 blue"]}]]}
  },
  "warm-2": {
   "goal": "We find: how much money the 3 coins make.",
@@ -308,6 +310,7 @@
   "fill": ["60"]
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "There are 3 yellow. How big is each red group?"},
   "goal": "We find: how many times as many red as yellow.",
   "steps": [
    "Count yellow: 3. Count red: 9.",
@@ -346,6 +349,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "How many spotty ribbons fit along the plain ribbon?"},
   "goal": "We find: how many times as long the plain ribbon is.",
   "steps": [
    "The spotty ribbon is 1 part.",
@@ -384,6 +388,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "How many parts do the boys have in B?"},
   "goal": "We decide: which bar model shows 3 times as many boys as girls?",
   "steps": [
    "Girls have 1 part in each model.",
@@ -415,6 +420,7 @@
   }
  },
  "wedo-3": {
+  "mid": {"2": ["12"], "3": ["2"]},
   "goal": "We decide: is twice as many as 6 the same as 8?",
   "steps": [
    "Twice means 2 groups.",
@@ -447,6 +453,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "How many groups of 2 are in 6?"},
   "goal": "We find: how many times as many dogs as cats.",
   "steps": [
    "Count the cats: 2. Count the dogs: 6.",
@@ -515,6 +522,7 @@
   }
  },
  "youdo-8": {
+  "mid": {"2": ["14"], "3": ["2"]},
   "goal": "We decide: is twice as many as 7 the same as 9?",
   "steps": [
    "Twice means 2 groups.",

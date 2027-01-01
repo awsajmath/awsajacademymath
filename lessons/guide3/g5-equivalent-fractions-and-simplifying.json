@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Divide by 2, then by 2 again.",
-   "ask": "What is 12/16 simplified?",
+   "say": "I list the factors of 3 and of 5. Only 1 is in both, so I stop.",
+   "ask": "Can 3/5 be simplified?",
    "look_for": {
-    "right": "÷ 2: 6/8 , ÷ 2 again: 3/4 (or ÷ 4 in one step)",
-    "mistake": "Writes 6/8: divides by 2 once and stops before the simplest form."
+    "right": "No. The only common factor of 3 and 5 is 1.",
+    "mistake": "Stops at 6/10: 6 and 10 can both be divided by 2."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Divide both by 4.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 4/8 simplified?",
    "look_for": {
-    "right": "4/8 = 1/2 (÷ 4)",
-    "mistake": "Writes 2/4: divides by 2 once and stops before the simplest form."
+    "right": "Dana: 4/8 = 1/2 (÷ 4)",
+    "mistake": "Talal: divides once and stops too soon."
    }
   },
   {
@@ -130,50 +130,59 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What number divides both 2 and 4?",
    "look_for": {
     "right": "2/4 = 1/2",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Divides only the top number."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What number divides both 3 and 9?",
    "look_for": {
     "right": "÷ 3: 3/9 = 1/3",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Divides only the top number."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What number divides both 10 and 15?",
    "look_for": {
     "right": "÷ 5: 10/15 = 2/3",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Subtracts 5 from both numbers."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which one can not be divided any more?",
    "look_for": {
     "right": "5/9",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks the fraction with the smallest numbers without a check."
    }
   },
   {
    "n": 19,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Which fraction is in its simplest form?",
+   "say": "The top and 12 have no common factor but 1.",
+   "ask": "Which numbers are factors of 12?",
    "look_for": {
-    "right": "1: 2/4 = 1/2 · 2: ÷ 3: 3/9 = 1/3 · 3: ÷ 5: 10/15 = 2/3 · 4: 5/9",
-    "mistake": "Item 5: circles 6/8: 6 and 8 can still be divided by 2."
+    "right": "1, 5, 7 and 11. You can simplify all the others.",
+    "mistake": "Writes 9, but 9 and 12 have the common factor 3."
    }
   },
   {
    "n": 20,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Which fraction is in its simplest form?",
+   "look_for": {
+    "right": "1: 2/4 = 1/2 · 2: ÷ 3: 3/9 = 1/3 · 3: ÷ 5: 10/15 = 2/3 · 4: 5/9 · 5: 1, 5, 7 and 11. You can simplify all the others.",
+    "mistake": "Item 5: circles 6/8: 6 and 8 can still be divided by 2."
+   }
+  },
+  {
+   "n": 21,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 9/12 simplified?",
    "look_for": {
@@ -182,16 +191,16 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What number divides both 4 and 10?",
    "look_for": {
     "right": "÷ 2: 4/10 = 2/5",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Divides only the top number."
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "6 is a factor of 18 and 24.",
    "ask": "What is 18/24 simplified?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Keep the whole number and simplify the fraction.",
    "ask": "What is 4 12/16 simplified?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Multiply 2/5 top and bottom by the same number.",
    "ask": "What fractions simplify to 2/5?",
    "look_for": {

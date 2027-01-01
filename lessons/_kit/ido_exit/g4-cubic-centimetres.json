@@ -1,0 +1,1060 @@
+{
+ "id": "G4_Cubic_centimetres",
+ "module": "g4_cubic_centimetres",
+ "gap": "The Exit asks students to draw a solid with a given number of cubes. No I Do draws a solid.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Draw a solid with a volume of 7 unit cubes.\", svg=iso_dots(12, 7, s=34), a=\"Any solid of 7 cubes, e.g. a 2 by 2 layer and 3 cubes on top.\", notes=\"Build it first: 4 cubes in a layer, 3 cubes on top. 4 + 3 = 7. Then draw it on the dots. Other solids of 7 cubes are right too.\")",
+   "g": {
+    "intro": "In this problem we draw a solid with 7 cubes.",
+    "teach": "Volume is the number of cubes. Any solid made of 7 cubes has a volume of 7 cubes.",
+    "how": [
+     "Build it: 4 cubes in a layer.",
+     "Put 3 cubes on top: 4 + 3 = 7.",
+     "Draw 1 cube on the dots: the top, then 2 sides.",
+     "Draw the other cubes. Count them all."
+    ],
+    "say": "I use *7 cubes*. / I build it, / then I draw it. | 4 cubes and 3 cubes / make [7] cubes.",
+    "tier": "Smaller: build and draw a solid of 2 cubes first. Then 7 cubes.",
+    "watch": "Counting only the cubes we see: 6. Response: “1 cube is hidden under the back cube. Count your real cubes.”",
+    "concrete": [
+     "Give 7 centimeter cubes.",
+     "Make a layer of 4 cubes: 2 rows of 2.",
+     "Put 3 cubes on top. Count: 7."
+    ],
+    "visual": [
+     "Join 4 dots for the top of a cube.",
+     "Draw 3 lines down and join the ends.",
+     "Draw the next cubes beside it and under it."
+    ],
+    "words": "Is your solid different from mine? If it has 7 cubes, the volume is the same.",
+    "best": [
+     {
+      "k": "volume",
+      "l": 2,
+      "w": 2,
+      "h": 2,
+      "stack": [
+       [
+        2,
+        2
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "unit": "cubes",
+      "layers": true
+     },
+     {
+      "k": "cube",
+      "towers": [
+       4,
+       3
+      ]
+     },
+     {
+      "k": "datatable",
+      "cols": [
+       "Cubes"
+      ],
+      "rows": [
+       "bottom",
+       "top",
+       "in all"
+      ],
+      "data": [
+       [
+        "cubes 4"
+       ],
+       [
+        "cubes 3"
+       ],
+       [
+        "?"
+       ]
+      ],
+      "corner": "Layer",
+      "work": {
+       "do": "table",
+       "head": [
+        "Layer",
+        "Cubes"
+       ],
+       "rows": [
+        [
+         "bottom",
+         "cubes 4"
+        ],
+        [
+         "top",
+         "cubes 3@1"
+        ],
+        [
+         "in all",
+         "7@2"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "The bottom layer has {4 cubes}.",
+        "The top layer has |3 cubes|.",
+        "4 + 3 = 7. The volume is [7 cubes]. // Count the cubes in each layer. // *7* cubes."
+       ],
+       "eq": [
+        "Volume:",
+        "7 cubes"
+       ]
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "First I build it with 7 cubes. Then I draw it on the dots.",
+    "ask": "How many cubes must the solid have?",
+    "right": "7 cubes. Any shape is right.",
+    "mistake": "Draws 7 faces, not 7 cubes."
+   },
+   "steps": {
+    "goal": "We find: a way to draw a solid with a volume of 7 cubes.",
+    "steps": [
+     "Take 7 cubes. Put 4 cubes in a layer: 2 rows of 2.",
+     "Put the other 3 cubes on top.",
+     "Draw 1 cube on the dots: the top, then 2 sides.",
+     "Draw the 2 cubes beside it.",
+     "So draw the bottom layer too. Count: 4 + 3 = 7 cubes."
+    ],
+    "why": "Any solid made of 7 cubes has a volume of 7 cubes. In this one, 1 cube is hidden.",
+    "say": [
+     "I use 7 cubes.",
+     "I build it. Then I draw it.",
+     "The volume is 7 cubes."
+    ],
+    "answer": "Any solid with 7 cubes is right. One answer is a 2 by 2 layer with 3 cubes on top.",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Take 7 centimeter cubes.",
+       {
+        "k": "arr",
+        "r": 1,
+        "c": 7,
+        "as": "cube"
+       }
+      ],
+      [
+       "Make a layer of 4 cubes: 2 rows of 2.",
+       [
+        {
+         "k": "box",
+         "l": 2,
+         "w": 2,
+         "h": 1,
+         "cubes": true
+        },
+        {
+         "k": "arr",
+         "r": 1,
+         "c": 3,
+         "as": "cube",
+         "top": "3 more cubes"
+        }
+       ]
+      ],
+      [
+       "Put the other 3 cubes on top. Use all 7 cubes.",
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            -1.733,
+            -1.0
+           ],
+           [
+            -0.865,
+            -1.5
+           ],
+           [
+            -0.001,
+            -2.0
+           ],
+           [
+            0.867,
+            -1.5
+           ],
+           [
+            1.732,
+            -1.0
+           ],
+           [
+            1.732,
+            0.0
+           ],
+           [
+            1.732,
+            1.0
+           ],
+           [
+            0.867,
+            1.5
+           ],
+           [
+            -0.001,
+            2.0
+           ],
+           [
+            -0.865,
+            1.5
+           ],
+           [
+            -1.733,
+            1.0
+           ],
+           [
+            -1.733,
+            0.0
+           ]
+          ],
+          "cut": [
+           [
+            -1.733,
+            1.0,
+            -0.865,
+            0.5
+           ],
+           [
+            -1.733,
+            0.0,
+            -0.865,
+            -0.5
+           ],
+           [
+            -0.865,
+            1.5,
+            -0.001,
+            1.0
+           ],
+           [
+            -0.865,
+            0.5,
+            -0.865,
+            -0.5
+           ],
+           [
+            -0.865,
+            0.5,
+            -0.001,
+            1.0
+           ],
+           [
+            -0.865,
+            -0.5,
+            -0.865,
+            -1.5
+           ],
+           [
+            -0.865,
+            -0.5,
+            -0.001,
+            0.0
+           ],
+           [
+            -0.865,
+            -0.5,
+            -0.001,
+            -1.0
+           ],
+           [
+            -0.001,
+            1.0,
+            -0.001,
+            0.0
+           ],
+           [
+            -0.001,
+            1.0,
+            0.867,
+            1.5
+           ],
+           [
+            -0.001,
+            1.0,
+            0.867,
+            0.5
+           ],
+           [
+            -0.001,
+            0.0,
+            0.867,
+            -0.5
+           ],
+           [
+            -0.001,
+            -1.0,
+            -0.001,
+            -2.0
+           ],
+           [
+            -0.001,
+            -1.0,
+            0.867,
+            -0.5
+           ],
+           [
+            0.867,
+            0.5,
+            0.867,
+            -0.5
+           ],
+           [
+            0.867,
+            0.5,
+            1.732,
+            1.0
+           ],
+           [
+            0.867,
+            -0.5,
+            0.867,
+            -1.5
+           ],
+           [
+            0.867,
+            -0.5,
+            1.732,
+            0.0
+           ]
+          ],
+          "c": "b"
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw 1 cube: join 6 dots for the outside. Then draw the 3 red lines.",
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            -0.001,
+            0.0
+           ],
+           [
+            0.867,
+            -0.5
+           ],
+           [
+            1.732,
+            0.0
+           ],
+           [
+            1.732,
+            1.0
+           ],
+           [
+            0.867,
+            1.5
+           ],
+           [
+            -0.001,
+            1.0
+           ]
+          ],
+          "cut": [
+           [
+            -0.001,
+            1.0,
+            0.867,
+            0.5
+           ],
+           [
+            0.867,
+            0.5,
+            0.867,
+            -0.5
+           ],
+           [
+            0.867,
+            0.5,
+            1.732,
+            1.0
+           ]
+          ],
+          "c": "b"
+         }
+        ]
+       }
+      ],
+      [
+       "Draw the 2 cubes beside it. The cubes touch.",
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            -1.733,
+            0.0
+           ],
+           [
+            -0.865,
+            -0.5
+           ],
+           [
+            -0.001,
+            0.0
+           ],
+           [
+            0.867,
+            -0.5
+           ],
+           [
+            1.732,
+            0.0
+           ],
+           [
+            1.732,
+            1.0
+           ],
+           [
+            0.867,
+            1.5
+           ],
+           [
+            -0.001,
+            2.0
+           ],
+           [
+            -0.865,
+            1.5
+           ],
+           [
+            -1.733,
+            1.0
+           ]
+          ],
+          "cut": [
+           [
+            -1.733,
+            1.0,
+            -0.865,
+            0.5
+           ],
+           [
+            -0.865,
+            1.5,
+            -0.001,
+            1.0
+           ],
+           [
+            -0.865,
+            0.5,
+            -0.865,
+            -0.5
+           ],
+           [
+            -0.865,
+            0.5,
+            -0.001,
+            1.0
+           ],
+           [
+            -0.001,
+            1.0,
+            -0.001,
+            0.0
+           ],
+           [
+            -0.001,
+            1.0,
+            0.867,
+            1.5
+           ],
+           [
+            -0.001,
+            1.0,
+            0.867,
+            0.5
+           ],
+           [
+            0.867,
+            0.5,
+            0.867,
+            -0.5
+           ],
+           [
+            0.867,
+            0.5,
+            1.732,
+            1.0
+           ]
+          ],
+          "c": "b"
+         }
+        ]
+       }
+      ],
+      [
+       "So draw the layer under them. How many cubes are there?",
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            -1.733,
+            -1.0
+           ],
+           [
+            -0.865,
+            -1.5
+           ],
+           [
+            -0.001,
+            -2.0
+           ],
+           [
+            0.867,
+            -1.5
+           ],
+           [
+            1.732,
+            -1.0
+           ],
+           [
+            1.732,
+            0.0
+           ],
+           [
+            1.732,
+            1.0
+           ],
+           [
+            0.867,
+            1.5
+           ],
+           [
+            -0.001,
+            2.0
+           ],
+           [
+            -0.865,
+            1.5
+           ],
+           [
+            -1.733,
+            1.0
+           ],
+           [
+            -1.733,
+            0.0
+           ]
+          ],
+          "cut": [
+           [
+            -1.733,
+            1.0,
+            -0.865,
+            0.5
+           ],
+           [
+            -1.733,
+            0.0,
+            -0.865,
+            -0.5
+           ],
+           [
+            -0.865,
+            1.5,
+            -0.001,
+            1.0
+           ],
+           [
+            -0.865,
+            0.5,
+            -0.865,
+            -0.5
+           ],
+           [
+            -0.865,
+            0.5,
+            -0.001,
+            1.0
+           ],
+           [
+            -0.865,
+            -0.5,
+            -0.865,
+            -1.5
+           ],
+           [
+            -0.865,
+            -0.5,
+            -0.001,
+            0.0
+           ],
+           [
+            -0.865,
+            -0.5,
+            -0.001,
+            -1.0
+           ],
+           [
+            -0.001,
+            1.0,
+            -0.001,
+            0.0
+           ],
+           [
+            -0.001,
+            1.0,
+            0.867,
+            1.5
+           ],
+           [
+            -0.001,
+            1.0,
+            0.867,
+            0.5
+           ],
+           [
+            -0.001,
+            0.0,
+            0.867,
+            -0.5
+           ],
+           [
+            -0.001,
+            -1.0,
+            -0.001,
+            -2.0
+           ],
+           [
+            -0.001,
+            -1.0,
+            0.867,
+            -0.5
+           ],
+           [
+            0.867,
+            0.5,
+            0.867,
+            -0.5
+           ],
+           [
+            0.867,
+            0.5,
+            1.732,
+            1.0
+           ],
+           [
+            0.867,
+            -0.5,
+            0.867,
+            -1.5
+           ],
+           [
+            0.867,
+            -0.5,
+            1.732,
+            0.0
+           ]
+          ],
+          "c": "b"
+         }
+        ]
+       }
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "box",
+        "l": 2,
+        "w": 2,
+        "h": 1,
+        "cubes": true
+       },
+       {
+        "k": "arr",
+        "r": 1,
+        "c": 3,
+        "as": "cube",
+        "top": "3 more cubes"
+       }
+      ],
+      [
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 2,
+        "as": "cube",
+        "top": "bottom: 4"
+       },
+       {
+        "k": "arr",
+        "r": 1,
+        "c": 3,
+        "as": "cube",
+        "top": "on top: 3"
+       }
+      ],
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "p": [
+          [
+           -0.001,
+           0.0
+          ],
+          [
+           0.867,
+           -0.5
+          ],
+          [
+           1.732,
+           0.0
+          ],
+          [
+           1.732,
+           1.0
+          ],
+          [
+           0.867,
+           1.5
+          ],
+          [
+           -0.001,
+           1.0
+          ]
+         ],
+         "cut": [
+          [
+           -0.001,
+           1.0,
+           0.867,
+           0.5
+          ],
+          [
+           0.867,
+           0.5,
+           0.867,
+           -0.5
+          ],
+          [
+           0.867,
+           0.5,
+           1.732,
+           1.0
+          ]
+         ],
+         "c": "b"
+        }
+       ]
+      },
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "p": [
+          [
+           -1.733,
+           0.0
+          ],
+          [
+           -0.865,
+           -0.5
+          ],
+          [
+           -0.001,
+           0.0
+          ],
+          [
+           0.867,
+           -0.5
+          ],
+          [
+           1.732,
+           0.0
+          ],
+          [
+           1.732,
+           1.0
+          ],
+          [
+           0.867,
+           1.5
+          ],
+          [
+           -0.001,
+           2.0
+          ],
+          [
+           -0.865,
+           1.5
+          ],
+          [
+           -1.733,
+           1.0
+          ]
+         ],
+         "cut": [
+          [
+           -1.733,
+           1.0,
+           -0.865,
+           0.5
+          ],
+          [
+           -0.865,
+           1.5,
+           -0.001,
+           1.0
+          ],
+          [
+           -0.865,
+           0.5,
+           -0.865,
+           -0.5
+          ],
+          [
+           -0.865,
+           0.5,
+           -0.001,
+           1.0
+          ],
+          [
+           -0.001,
+           1.0,
+           -0.001,
+           0.0
+          ],
+          [
+           -0.001,
+           1.0,
+           0.867,
+           1.5
+          ],
+          [
+           -0.001,
+           1.0,
+           0.867,
+           0.5
+          ],
+          [
+           0.867,
+           0.5,
+           0.867,
+           -0.5
+          ],
+          [
+           0.867,
+           0.5,
+           1.732,
+           1.0
+          ]
+         ],
+         "c": "b"
+        }
+       ]
+      },
+      [
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            -1.733,
+            -1.0
+           ],
+           [
+            -0.865,
+            -1.5
+           ],
+           [
+            -0.001,
+            -2.0
+           ],
+           [
+            0.867,
+            -1.5
+           ],
+           [
+            1.732,
+            -1.0
+           ],
+           [
+            1.732,
+            0.0
+           ],
+           [
+            1.732,
+            1.0
+           ],
+           [
+            0.867,
+            1.5
+           ],
+           [
+            -0.001,
+            2.0
+           ],
+           [
+            -0.865,
+            1.5
+           ],
+           [
+            -1.733,
+            1.0
+           ],
+           [
+            -1.733,
+            0.0
+           ]
+          ],
+          "cut": [
+           [
+            -1.733,
+            1.0,
+            -0.865,
+            0.5
+           ],
+           [
+            -1.733,
+            0.0,
+            -0.865,
+            -0.5
+           ],
+           [
+            -0.865,
+            1.5,
+            -0.001,
+            1.0
+           ],
+           [
+            -0.865,
+            0.5,
+            -0.865,
+            -0.5
+           ],
+           [
+            -0.865,
+            0.5,
+            -0.001,
+            1.0
+           ],
+           [
+            -0.865,
+            -0.5,
+            -0.865,
+            -1.5
+           ],
+           [
+            -0.865,
+            -0.5,
+            -0.001,
+            0.0
+           ],
+           [
+            -0.865,
+            -0.5,
+            -0.001,
+            -1.0
+           ],
+           [
+            -0.001,
+            1.0,
+            -0.001,
+            0.0
+           ],
+           [
+            -0.001,
+            1.0,
+            0.867,
+            1.5
+           ],
+           [
+            -0.001,
+            1.0,
+            0.867,
+            0.5
+           ],
+           [
+            -0.001,
+            0.0,
+            0.867,
+            -0.5
+           ],
+           [
+            -0.001,
+            -1.0,
+            -0.001,
+            -2.0
+           ],
+           [
+            -0.001,
+            -1.0,
+            0.867,
+            -0.5
+           ],
+           [
+            0.867,
+            0.5,
+            0.867,
+            -0.5
+           ],
+           [
+            0.867,
+            0.5,
+            1.732,
+            1.0
+           ],
+           [
+            0.867,
+            -0.5,
+            0.867,
+            -1.5
+           ],
+           [
+            0.867,
+            -0.5,
+            1.732,
+            0.0
+           ]
+          ],
+          "c": "b"
+         }
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "4 + 3 = {b:7} cubes",
+          34
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "7 centimeter cubes for each student, dot paper"
+  }
+ }
+}

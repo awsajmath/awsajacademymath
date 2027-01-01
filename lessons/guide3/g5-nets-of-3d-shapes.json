@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count the squares and the triangles in the net.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What shape does this net make?",
    "look_for": {
-    "right": "b) square-based pyramid",
-    "mistake": "Circles triangular prism: sees triangles and does not look at the square."
+    "right": "Noor: b) square-based pyramid",
+    "mistake": "Majid: sees triangles and forgets the square."
    }
   },
   {
@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many squares do you see?",
    "look_for": {
     "right": "6",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Counts only the faces in the long row."
    }
   },
   {
@@ -142,43 +142,43 @@
    "ask": "Which are nets of a cube?",
    "look_for": {
     "right": "B and C",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks D: it has only 5 faces."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many triangles does it need?",
    "look_for": {
     "right": "False. It has only 3 triangles. A square-based pyramid needs 4 triangles.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles True: does not count the triangles."
    }
   },
   {
    "n": 18,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Is Dhiyab right?",
+   "say": "A cube net has 6 squares. We have 5.",
+   "ask": "Which face of the cube is missing?",
    "look_for": {
-    "right": "1: 6 · 2: B and C · 3: False. It has only 3 triangles. A square-based pyramid needs 4 triangles.",
-    "mistake": "Saying true without counting the triangles."
+    "right": "Draw the new square under any square in the row. Put the square under any 1 of the 4 squares.",
+    "mistake": "Puts the new square on top, so 2 faces overlap."
    }
   },
   {
    "n": 19,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "How many squares are in the net of a cube?",
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Is Dhiyab right?",
    "look_for": {
-    "right": "1: 6 · 2: c) triangular prism",
-    "mistake": "Says 4: counts the squares around the sides and forgets the top and bottom."
+    "right": "1: 6 · 2: B and C · 3: False. It has only 3 triangles. A square-based pyramid needs 4 triangles. · 4: Draw the new square under any square in the row. Put the square under any 1 of the 4 squares.",
+    "mistake": "Saying true without counting the triangles."
    }
   },
   {
    "n": 20,
-   "say": "All 4 faces are triangles.",
-   "ask": "What shape does it make?",
+   "say": "Do the exit ticket on your own, then check how you feel.",
+   "ask": "Which 2 squares of net A fold to the same place? Which shapes do you see in net 2?",
    "look_for": {
-    "right": "d) triangular-based pyramid",
-    "mistake": "Chooses square-based pyramid: sees the 4 triangles and forgets it has a square too."
+    "right": "1: B and C · 2: b) rectangular prism",
+    "mistake": "Circles A too: counts 6 squares and does not fold."
    }
   },
   {
@@ -201,6 +201,15 @@
   },
   {
    "n": 23,
+   "say": "All 4 faces are triangles.",
+   "ask": "What shape does it make?",
+   "look_for": {
+    "right": "d) triangular-based pyramid",
+    "mistake": "Chooses square-based pyramid: sees the 4 triangles and forgets it has a square too."
+   }
+  },
+  {
+   "n": 24,
    "say": "Picture a triangular prism and count each kind of face.",
    "ask": "How many rectangles and triangles?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "There is 1 square and there are 4 triangles.",
    "ask": "Which shape is it?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Fold it in your head to check.",
    "ask": "Can you draw a different cube net?",
    "look_for": {

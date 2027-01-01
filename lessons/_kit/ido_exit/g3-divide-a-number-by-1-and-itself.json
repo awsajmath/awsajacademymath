@@ -1,0 +1,375 @@
+{
+ "id": "G3_Divide_a_number_by_1_and_itself",
+ "module": "g3_divide_a_number_by_1_and_itself",
+ "gap": "The Exit asks if 1 ÷ 5 is the same as 5 ÷ 1. No I Do shows that the order matters in division.",
+ "new": {
+  "ido-2": {
+   "item": "dict(wide=True, prompt=\"Is 1 ÷ 2 the same as 2 ÷ 1? Circle Yes or No.\",\n  svg=side(hoops(1, 2, COOKIE, cr=24), _svg(252, 142, \"\".join(f'<circle cx=\"{x}\" cy=\"71\" r=\"56\" fill=\"#f7f7fb\" stroke=\"#7b4fb3\" stroke-width=\"2.6\"/><path d=\"{d}\" fill=\"{COOKIE}\" stroke=\"{INK}\" stroke-width=\"1.6\"/>' for x, d in ((62, \"M74,43 A28,28 0 0 0 74,99 Z\"), (190, \"M178,43 A28,28 0 0 1 178,99 Z\")))), words=[\"2 ÷ 1\", \"1 ÷ 2\"], gap=60),\n  work=yes_no() + AN(fr(f\"2 ÷ 1 = {BOX}\"), \"2\"), a=\"No. 2 ÷ 1 = 2\")",
+   "g": {
+    "intro": "In this problem we see if we can change the order in division.",
+    "teach": "2 ÷ 1 shares 2 cookies onto 1 plate: 2. 1 ÷ 2 shares 1 cookie onto 2 plates: half each. The whole comes first, so order matters.",
+    "how": [
+     "2 ÷ 1: 1 plate gets 2 cookies.",
+     "1 ÷ 2: each plate gets half a cookie.",
+     "2 and a half are not the same. Circle No."
+    ],
+    "say": "The *whole* comes first. / Order matters / in division. | 2 ÷ 1 = [2]. / 1 ÷ 2 is [half]. / I circle [No].",
+    "tier": "Do 2 ÷ 1 only first: 2 cookies on 1 plate. How many on the plate?",
+    "watch": "Circling Yes. Response: “Look at 1 plate in each picture. Is it the same?”",
+    "concrete": [
+     "Put 2 paper cookies on 1 plate: 2 ÷ 1.",
+     "Cut 1 paper cookie in half. Share it onto 2 plates: 1 ÷ 2.",
+     "Compare 1 plate from each."
+    ],
+    "visual": [
+     "Draw 2 cookies in 1 circle.",
+     "Draw half a cookie in each of 2 circles."
+    ],
+    "words": "What do we share? How many plates? The whole comes first.",
+    "best": [
+     {
+      "k": "equalgroups",
+      "groups": 1,
+      "each": 2,
+      "total": 2
+     },
+     {
+      "k": "barmodel",
+      "mode": "group",
+      "total": 2,
+      "groups": 1,
+      "each": 2
+     },
+     {
+      "k": "fractionbar",
+      "den": 2,
+      "shaded": 1
+     }
+    ]
+   },
+   "g3": {
+    "say": "The whole comes first. First I share 2 cookies. Then I share 1 cookie.",
+    "ask": "What does 1 plate get each time?",
+    "right": "No: 2 cookies, then half a cookie.",
+    "mistake": "Circles Yes: thinks we can change the order, like in 2 × 1."
+   },
+   "steps": {
+    "goal": "We decide: is 1 ÷ 2 the same as 2 ÷ 1?",
+    "steps": [
+     "2 ÷ 1: share 2 cookies onto 1 plate. The plate gets 2.",
+     "1 ÷ 2: share 1 cookie onto 2 plates. Each plate gets 1/2.",
+     "Compare 2 and 1/2. They are not the same.",
+     "So circle No. In division, order matters."
+    ],
+    "why": "The first number is what we share. 2 cookies are more than 1 cookie.",
+    "say": [
+     "2 ÷ 1 = 2.",
+     "1 ÷ 2 is half.",
+     "I circle No."
+    ],
+    "answer": "No. 2 ÷ 1 = 2, but 1 ÷ 2 = 1/2. Order matters in division.",
+    "keep": [
+     [
+      {
+       "k": "grp",
+       "n": 1,
+       "each": 2,
+       "as": "dot",
+       "names": [
+        "1 plate"
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "2 ÷ 1 = 2",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         1,
+         2,
+         "plate 1",
+         "o"
+        ],
+        [
+         1,
+         2,
+         "plate 2",
+         "o"
+        ]
+       ],
+       "as": "circle"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1 ÷ 2 = 1/2"
+       ],
+       "size": 36
+      }
+     ],
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "2 ÷ 1 = 2",
+        "1 ÷ 2 = 1/2"
+       ],
+       "size": 36
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "2 and half are not the same",
+         "k",
+         28
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "2 ÷ 1 = 2",
+        "1 ÷ 2 = 1/2"
+       ],
+       "size": 36
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "Yes",
+          [
+           "No",
+           "now"
+          ]
+         ],
+         {
+          "per": 4
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Take 2 paper cookies and 1 plate. Share the 2 cookies onto the plate. This is 2 ÷ 1.",
+       {
+        "k": "grp",
+        "n": 1,
+        "each": 2,
+        "as": "dot",
+        "names": [
+         "1 plate"
+        ]
+       }
+      ],
+      [
+       "Now take 1 paper cookie and 2 plates. This is 1 ÷ 2. How can you share it?",
+       {
+        "k": "frac",
+        "items": [
+         [
+          1,
+          1,
+          "1 cookie",
+          "o"
+         ]
+        ],
+        "as": "circle"
+       }
+      ],
+      [
+       "Cut the cookie in half. Put 1 half on each plate.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          1,
+          2,
+          "plate 1",
+          "o"
+         ],
+         [
+          1,
+          2,
+          "plate 2",
+          "o"
+         ]
+        ],
+        "as": "circle"
+       }
+      ],
+      [
+       "Look at 1 plate each time. Do they get the same?",
+       [
+        {
+         "k": "grp",
+         "n": 1,
+         "each": 2,
+         "as": "dot",
+         "names": [
+          "1 plate"
+         ],
+         "h": 150
+        },
+        {
+         "k": "frac",
+         "items": [
+          [
+           1,
+           2,
+           "plate 1",
+           "o"
+          ],
+          [
+           1,
+           2,
+           "plate 2",
+           "o"
+          ]
+         ],
+         "as": "circle",
+         "h": 150
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at 2 ÷ 1. 2 cookies are on 1 plate. How many does the plate get?",
+       [
+        {
+         "k": "grp",
+         "n": 1,
+         "each": 2,
+         "as": "dot",
+         "names": [
+          "1 plate"
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "2 ÷ 1 = [?]",
+           36
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at 1 ÷ 2. 1 cookie is cut for 2 plates. How much does each plate get?",
+       [
+        {
+         "k": "frac",
+         "items": [
+          [
+           1,
+           2,
+           "plate 1",
+           "o"
+          ],
+          [
+           1,
+           2,
+           "plate 2",
+           "o"
+          ]
+         ],
+         "as": "circle"
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "1 ÷ 2 = [?]",
+           36
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So compare 1 plate from each. Are they the same? Circle Yes or No.",
+       [
+        {
+         "k": "grp",
+         "n": 1,
+         "each": 2,
+         "as": "dot",
+         "names": [
+          "1 plate"
+         ],
+         "h": 130
+        },
+        {
+         "k": "frac",
+         "items": [
+          [
+           1,
+           2,
+           "plate 1",
+           "o"
+          ],
+          [
+           1,
+           2,
+           "plate 2",
+           "o"
+          ]
+         ],
+         "as": "circle",
+         "h": 130
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "Yes",
+            "No"
+           ],
+           {
+            "per": 4
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "materials": "3 paper plates, 3 paper cookies, scissors",
+   "show": {
+    "v": [],
+    "pick": [
+     1
+    ]
+   }
+  }
+ }
+}

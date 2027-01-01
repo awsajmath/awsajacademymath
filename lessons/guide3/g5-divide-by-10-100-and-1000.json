@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "The digits move 1 place to the right.",
-   "ask": "What is 210 ÷ 10?",
+   "say": "÷ 100: every digit moves 2 places right. Write 0 in the empty places.",
+   "ask": "Which places are empty?",
    "look_for": {
-    "right": "21",
-    "mistake": "Writing 2.1 by moving 2 places."
+    "right": "0.032. Every digit moves 2 places to the right.",
+    "mistake": "Writes 0.32: moves the digits only 1 place."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The digits move 2 places to the right.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 43.4 ÷ 100?",
    "look_for": {
-    "right": "0.434",
-    "mistake": "Writes 4.34: moves the digits 1 place, not 2."
+    "right": "Saad: 0.434",
+    "mistake": "Noor: moves the digits only 1 place."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Divide by 2, then by 10.",
-   "ask": "What is 40.8 ÷ 20?",
+   "say": "Do not guess. Move the digits, then compare.",
+   "ask": "How many places do the digits move for ÷ 100?",
    "look_for": {
-    "right": "20.4, then 2.04",
-    "mistake": "Writes 20.4: divides by 2 and forgets to divide by 10."
+    "right": "No. 0.045: every digit moves 2 places right, not 1.",
+    "mistake": "Circles Yes: moves the digits only 1 place."
    }
   },
   {
@@ -130,41 +130,50 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "64 ÷ 10 = ?",
+   "ask": "How many places do the digits move?",
    "look_for": {
     "right": "6.4",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Moves the digits left: writes 640."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many places do the digits move each time?",
    "look_for": {
     "right": "2.9, 0.614, 0.075",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Moves every number 1 place."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many places do the digits move?",
    "look_for": {
     "right": "True. False (5,400 ÷ 100 = 54). True.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Counts the zeros wrong."
    }
   },
   {
    "n": 18,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is 5,400 ÷ 100?",
+   "say": "÷ 100 moves the digits 2 places right.",
+   "ask": "Which number is 100 times 0.47?",
    "look_for": {
-    "right": "1: 6.4 · 2: 2.9, 0.614, 0.075 · 3: True. False (5,400 ÷ 100 = 54). True.",
-    "mistake": "Circles True for 5,400 ÷ 100 = 540: moves the digits 1 place, not 2."
+    "right": "47 ÷ 100 = 0.47 · 4.7 ÷ 10 = 0.47 · 470 ÷ 1,000 = 0.47. The digits stay 4 and 7. Only their places change.",
+    "mistake": "Moves the digits the wrong way: 0.047 ÷ 10."
    }
   },
   {
    "n": 19,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 5,400 ÷ 100?",
+   "look_for": {
+    "right": "1: 6.4 · 2: 2.9, 0.614, 0.075 · 3: True. False (5,400 ÷ 100 = 54). True. · 4: 47 ÷ 100 = 0.47 · 4.7 ÷ 10 = 0.47 · 470 ÷ 1,000 = 0.47. The digits stay 4 and 7. Only their places change.",
+    "mistake": "Circles True for 5,400 ÷ 100 = 540: moves the digits 1 place, not 2."
+   }
+  },
+  {
+   "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 506 ÷ 100?",
    "look_for": {
@@ -173,25 +182,25 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Now try this one on your own.",
    "ask": "Which is equal to 48 ÷ 100?",
    "look_for": {
     "right": "b) 0.48",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Now try this one on your own.",
-   "ask": "35 ÷ 100 = ?",
-   "look_for": {
-    "right": "0.35",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks 4.8: divides by 10, not 100."
    }
   },
   {
    "n": 22,
+   "say": "Now try this one on your own.",
+   "ask": "How many places do the digits move?",
+   "look_for": {
+    "right": "0.35",
+    "mistake": "Writes 3.5: divides by 10, not 100."
+   }
+  },
+  {
+   "n": 23,
    "say": "Work out each missing number.",
    "ask": "What number ÷ 10 is 5.09?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "÷ 10 three times is ÷ 1,000.",
    "ask": "What is 586 ÷ 1,000?",
    "look_for": {
@@ -209,12 +218,21 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Let's check Dhiyab's answer, digit by digit.",
    "ask": "Is Dhiyab right?",
    "look_for": {
     "right": "No. Every digit moves 2 places right, the 0s too: 3 thousands → 3 tens, 6 ones → 6 hundredths. 30.06.",
     "mistake": "Agreeing with 3.6 and dropping the zeros."
+   }
+  },
+  {
+   "n": 26,
+   "say": "÷ 100 moves every digit 2 places right.",
+   "ask": "Where does the hundreds digit go?",
+   "look_for": {
+    "right": "608 ÷ 100 = 6.08 · 680 ÷ 100 = 6.8 · 806 ÷ 100 = 8.06. Also 860 ÷ 100 = 8.6. There are 4 ways.",
+    "mistake": "Forgets the 0 in the middle: 608 ÷ 100 = 6.8."
    }
   }
  ]

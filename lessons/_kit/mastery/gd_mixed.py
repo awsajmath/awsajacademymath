@@ -3,6 +3,7 @@ from decimal import Decimal as Dc
 from math import gcd
 from gd_base import *
 from gd_measure import st, rec
+from skill import again
 import gd_measure
 
 def G(*a, **k):
@@ -148,7 +149,7 @@ def asn(l):
 DP = [('0.25', '0.3'), ('0.6', '0.58'), ('0.4', '0.35'), ('0.07', '0.1'), ('0.9', '0.85'), ('1.5', '1.45'), ('2.08', '2.3'), ('0.125', '0.2')]
 def tf(l):
     def mk(i):
-        a, b = DP[i]; big = [0, 1, 0, 1, 0, 1, 1, 1][i]; x, y = Dc(a), Dc(b); W = ('less', 'greater')[big]; true = (x > y) == bool(big); A = 'True' if true else 'False'; k = max(len(a.split('.')[1]), len(b.split('.')[1])); P_ = lambda s: s + '0' * (k - len(s.split('.')[1])); sh = a if len(a) < len(b) else b; g_ = '>' if x > y else '<'; real = 'greater' if x > y else 'less'; u = {2: 'hundredths', 3: 'thousandths'}[k]; h = lambda s: str(int(Dc(P_(s)) * 10 ** k)); G_ = '&gt;' if x > y else '&lt;'
+        a, b = DP[i]; big = [0, 1, 0, 1, 0, 1, 1, 1][i % 8]; x, y = Dc(a), Dc(b); W = ('less', 'greater')[big]; true = (x > y) == bool(big); A = 'True' if true else 'False'; k = max(len(a.split('.')[1]), len(b.split('.')[1])); P_ = lambda s: s + '0' * (k - len(s.split('.')[1])); sh = a if len(a) < len(b) else b; g_ = '>' if x > y else '<'; real = 'greater' if x > y else 'less'; u = {2: 'hundredths', 3: 'thousandths'}[k]; h = lambda s: str(int(Dc(P_(s)) * 10 ** k)); G_ = '&gt;' if x > y else '&lt;'
         return S(name='True or false', T=f'{{b:{a}}} is {{y:{W}}} than {{o:{b}}}. True or false?', how=[f'Write 0s at the end: {sh} = [[{P_(sh)}]]', f'Compare: {P_(a)} is [[{real}]] than {P_(b)}', f'True or false: [[{A}]]'], a=A, sum=[f'{a} ___ {b}', g_, f'{a} {g_} {b}. The answer is {A}.'], tools=[dict(k='compare', a=a, b=b, answer=g_), dict(k='pvchart', mode='rows', rows=[a, b]), dict(k='numberline', **{'from': int(x)}, to=int(x) + 1, step=.1, decimals=k, marks=[float(x), float(y)])], say=('I write 0 at the end to get the same number of digits. / Then I compare.', f'{a} is [{real}] than {b}. / The answer is [{A}].'), cv=(['Make both decimals on a place value mat.', 'Start at the ones.', 'Find the first place that is different.'], ['Draw a place value chart with 2 rows.', 'Write both numbers.', 'Fill the empty place with 0.']), figs=[tall([(f'{a} is {W}', BL), (f'than {b}?', OR)], 28, 54, 48), tall([(f'{P_(a)} {G_} {P_(b)}', BL), (A, '#111', 1)], 30, 54, 50)],
                  cards=[('Write 0s at the end', f'{sh} = {{b:{P_(sh)}}}. A 0 at the end does not change it.', tall([(P_(a), BL), (P_(b), OR)], 32, 54, 48)), ('Compare', f'{h(a)} {u} is {real} than {h(b)} {u}.', tall([(f'{P_(a)} {G_} {P_(b)}', '#111')], 30, 76)), ('True or false', f'The sentence says {W}. It is {{y:{A}}}. {{g:✓}}', tall([(f'{a} {G_} {b}', BL), (A, '#111', 1)], 30, 54, 50))], bad='More digits does <b>not</b> mean a greater decimal. Look at the tenths.', sy=f'“{a} is {real} than {b}. The answer is {A.lower()}.”')
     return mk
@@ -208,3 +209,16 @@ D = {
     'g5-classify-two-dimensional-figures-in-a-hierarchy': lambda l: l.done(l.T3(fam(l), exit=True), l.T3(best(l), exit=True), l.T3(around(l))),
 }
 def lessons(): return run(D)
+
+
+# ------------------------------------------------------------------ the skill pages (skill.py): new problems for each type
+def more_(L, extra, f):
+    """the problems of f for a longer list; the list of the lesson stays as it is"""
+    k = len(L); L.extend(extra); T = [prob(f(None)(i)) for i in range(k, len(L))]; del L[k:]; return T
+def skill_more():
+    a = more_(ASN, [('A multiple of 4 is even.', 'a', ('4 × 3', 12, 'even'), ('4 × 5', 20, 'even'), 'It is groups of 2 pairs.'), ('The sum of an even number and an odd number is even.', 'n', ('4 + 3', 7, 'odd'), ('10 + 5', 15, 'odd'), '1 is always left over.'), ('A multiple of 3 is odd.', 's', ('3 × 3', 9, 'odd'), ('3 × 4', 12, 'even'), 'Some are odd. Some are even.'),
+                    ('A multiple of 10 is a multiple of 5.', 'a', ('10 × 3', 30, 'a multiple of 5'), ('10 × 7', 70, 'a multiple of 5'), '10 is 2 groups of 5.'), ('The sum of 3 even numbers is odd.', 'n', ('2 + 4 + 6', 12, 'even'), ('8 + 2 + 4', 14, 'even'), 'Pairs and pairs and pairs make pairs.'), ('The product of 2 even numbers is even.', 'a', ('2 × 6', 12, 'even'), ('4 × 8', 32, 'even'), 'It is groups of pairs.'),
+                    ('A multiple of 2 is a multiple of 4.', 's', ('2 × 4', 8, 'a multiple of 4'), ('2 × 5', 10, 'not a multiple of 4'), 'Only every second one is.'), ('The product of 2 odd numbers is odd.', 'a', ('5 × 3', 15, 'odd'), ('9 × 3', 27, 'odd'), '1 is always left over.')], asn)
+    return {'g5-reasoning-tasks': [a, TF_MORE(), []],
+            'g5-classify-two-dimensional-figures-in-a-hierarchy': [more_(TFQ, [('square', 'parallelogram'), ('parallelogram', 'rhombus'), ('parallelogram', 'square')], fam) + again([prob(fam(None)(i)) for i in (1, 6, 7, 4, 5)]), [], []]}
+def TF_MORE(): return more_(DP, [('0.7', '0.65'), ('0.3', '0.42'), ('0.08', '0.2'), ('1.6', '1.58'), ('3.05', '3.4'), ('0.375', '0.4'), ('2.7', '2.69'), ('0.5', '0.505')], tf)

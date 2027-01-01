@@ -15,6 +15,7 @@
   "answer": "4 + 1 = 5."
  },
  "warm-1": {
+  "asks": {"n": 3, "2": "What number did you say last?"},
   "goal": "We find: how many bears?",
   "steps": [
    "Touch each bear once.",
@@ -30,6 +31,7 @@
   "answer": "There are 6 bears."
  },
  "warm-2": {
+  "asks": {"n": 5, "3": "How many of the 9 have no partner?"},
   "goal": "We find: the bigger number, 7 or 9.",
   "steps": [
    "Line up 7 dots and 9 dots, one under the other.",
@@ -1361,6 +1363,7 @@
   ]
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "What kind of faces does a cube have?"},
   "goal": "We find: the cube.",
   "steps": [
    "A has long faces. It is a rectangular prism.",
@@ -1510,6 +1513,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "What does a sphere look like?"},
   "goal": "We find: the sphere.",
   "steps": [
    "A has flat faces. It is a cube.",
@@ -1665,6 +1669,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which shape has a side that goes around?"},
   "goal": "We find: the shape with a curved surface.",
   "steps": [
    "A is a cube. All its faces are flat.",
@@ -1797,6 +1802,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Which one is not red?"},
   "goal": "We find: the ball that is a different color.",
   "steps": [
    "A and B are red.",
@@ -1919,6 +1925,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "How is one shape different?"},
   "goal": "We find: the odd one out.",
   "steps": [
    "A, B and D are rectangular prisms.",
@@ -2245,6 +2252,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "How is one shape different?"},
   "goal": "We find: the odd one out.",
   "steps": [
    "A, B and D are cylinders.",
@@ -2512,6 +2520,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Which shape has flat faces?"},
   "goal": "We find: the odd one out.",
   "steps": [
    "A and C are spheres. They match.",
@@ -2800,6 +2809,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "Which shapes have only flat faces?"},
   "goal": "We find: the hoop for each shape.",
   "steps": [
    "B is a sphere. It has a curved surface. Write B.",
@@ -3208,6 +3218,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 5, "2": "Does the cylinder roll? How do you know?"},
   "goal": "We find: the shapes that roll.",
   "steps": [
    "A is a sphere. It has a curved surface. It rolls.",
@@ -4392,6 +4403,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 5, "3": "Does the cylinder roll? How do you know?"},
   "goal": "We find: the shapes that roll.",
   "steps": [
    "A is a rectangular prism. It has only flat faces. It does not roll.",
@@ -5497,6 +5509,7 @@
   ]
  },
  "wedo-1": {
+  "asks": {"n": 5, "1": "Does the sphere stack? Why?"},
   "goal": "We find: the shapes that stack.",
   "steps": [
    "A is a cube. It has a flat top. It stacks.",
@@ -6045,6 +6058,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Does color matter, or shape?"},
   "goal": "We find: the hoop for each shape.",
   "steps": [
    "A is a cylinder. B is a sphere. C is a cylinder.",
@@ -6062,6 +6076,7 @@
   "pic": {"fp": "oh7yul", "make": [["Put 6 real shapes and 2 hoops on the table.", {"k": "own"}], ["Pick up A. What is its name?", {"k": "own", "crop": [0, -56, 918, 346.0], "marks": [["ring", 25, 39, 62, 87], ["t", 56, -26, "?", "b", 30]]}], ["It is a cylinder. Put it in this hoop.", {"k": "own", "marks": [["ring", 25, 39, 62, 87], ["path", "M584.0,89 A125,85 0 1,1 434.0,89", "y"], ["t", 450, 150, "A", "b", 40]]}], ["Now pick up D. Which hoop does it go in?", {"k": "own", "marks": [["ring", 12, 194, 88, 88], ["t", 450, 150, "A", "b", 40], ["t", 545, 150, "?", "b", 30], ["t", 785, 150, "?", "b", 30]]}]], "see": [["Point to each shape. Say its name.", {"k": "own"}], ["Look at B. What is its name?", {"k": "own", "crop": [0, -56, 918, 346.0], "marks": [["ring", 124, 41, 88, 88], ["t", 168, -26, "?", "b", 30]]}], ["It is a sphere. Write B in this hoop.", {"k": "own", "marks": [["ring", 124, 41, 88, 88], ["path", "M860.0,89 A125,85 0 1,1 710.0,89", "y"], ["t", 735, 150, "B", "b", 40]]}], ["Look at C. What is its name?", {"k": "own", "crop": [0, -56, 918, 346.0], "marks": [["ring", 249, 39, 62, 87], ["t", 735, 150, "B", "b", 40], ["t", 280, -26, "?", "b", 30]]}], ["So write each letter in its hoop.", {"k": "own", "marks": [["t", 735, 150, "B", "b", 40]]}]], "write": [{"k": "own", "crop": [0, 0, 918, 290], "marks": [["ring", 20, 33, 72, 99], ["ring", 124, 41, 88, 88], ["ring", 244, 33, 72, 99], ["t", 454, 142, "A", "b", 42], ["t", 564, 142, "C", "b", 42], ["t", 730, 142, "B", "b", 42]]}, {"k": "own", "crop": [0, 0, 918, 290], "marks": [["ring", 12, 194, 88, 88], ["ring", 124, 194, 88, 88], ["ring", 244, 186, 72, 99], ["t", 454, 142, "A", "b", 42], ["t", 564, 142, "C", "b", 42], ["t", 730, 142, "B", "b", 42]]}, {"k": "own", "crop": [0, 0, 918, 290], "marks": [["t", 454, 142, "A", "b", 42], ["t", 564, 142, "C", "b", 42], ["t", 730, 142, "B", "b", 42]]}, {"k": "own", "crop": [0, 0, 918, 290], "marks": [["t", 454, 142, "A", "b", 42], ["t", 564, 142, "C", "b", 42], ["t", 509, 200, "F", "b", 42], ["t", 730, 142, "B", "b", 42], ["t", 840, 142, "D", "b", 42], ["t", 785, 200, "E", "b", 42]]}]}
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "What is the same in each hoop?"},
   "goal": "We find: how the shapes are sorted.",
   "steps": [
    "Look at the first hoop: sphere, sphere, sphere.",
@@ -6324,6 +6339,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "What faces are in the second hoop?"},
   "goal": "We find: how the shapes are sorted.",
   "steps": [
    "The second hoop has red, yellow and blue shapes. It is not one color.",
@@ -6605,6 +6621,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Is every shape here a cone?"},
   "goal": "We find: the shape in the wrong group.",
   "steps": [
    "The cubes hoop has only cubes. It is right.",
@@ -6857,6 +6874,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "Does the cone stack? Why?"},
   "goal": "We find: the shapes that stack.",
   "steps": [
    "A is a sphere. It has no flat face. It does not stack.",
@@ -6876,6 +6894,7 @@
   "box": [null, "✓", null, "✓"]
  },
  "youdo-7": {
+  "asks": {"n": 5, "1": "What kind of surface do C and E have?"},
   "goal": "We find: which shapes roll and which do not roll.",
   "steps": [
    "D is a pyramid. It has only flat faces. It does not roll. Write D.",
@@ -7382,6 +7401,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Does a cylinder have any flat faces?"},
   "goal": "We decide: can a cylinder stack?",
   "steps": [
    "A cylinder has a curved surface. It rolls.",
@@ -9477,6 +9497,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "Which shape is not a cube?"},
   "goal": "We find: the odd one out.",
   "steps": [
    "Name each shape: cube, cube, cube, cylinder.",
@@ -9898,6 +9919,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which shapes are like cans?"},
   "goal": "We find: which shapes are spheres and which are cylinders.",
   "steps": [
    "Look at each shape. Balls are spheres. Cans are cylinders.",
@@ -10341,6 +10363,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Is every shape here a cylinder?"},
   "goal": "We find: the shape in the wrong group.",
   "steps": [
    "The spheres hoop has only spheres. It is right.",
@@ -10685,5 +10708,23 @@
     }
    ]
   }
+ },
+ "youdo-9": {
+  "asks": {"n": 4, "2": "What kind of surface does B have?"},
+  "goal": "We decide: which 3 shapes go together and which is odd.",
+  "steps": [
+   "A, D and F have only flat faces.",
+   "Circle A, D and F.",
+   "B has a curved surface.",
+   "So B is the odd one out."
+  ],
+  "why": "The odd one out does not follow the rule.",
+  "say": [
+   "Look for flat faces",
+   "or a curved surface.",
+   "B is the odd one out."
+  ],
+  "answer": "B is the odd one out. Flat faces: A, D, F. Curved surface: B, C, E, G.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 8, 7.4, 78.1, 110.1], ["ring", 281.4, 7.4, 78.1, 110.1], ["ring", 466, 7.4, 78.1, 110.1]]}, {"k": "own", "marks": [["ring", 3.0, 3, 85.42857142857143, 118, "r"], ["ring", 277.2857142857143, 3, 85.42857142857143, 118, "r"], ["ring", 460.14285714285717, 3, 85.42857142857143, 118, "r"]]}, {"k": "own", "marks": [["ring", 3.0, 3, 85.42857142857143, 118, "r"], ["ring", 277.2857142857143, 3, 85.42857142857143, 118, "r"], ["ring", 460.14285714285717, 3, 85.42857142857143, 118, "r"], ["x", 107.14285714285714, 49.0, 60, 60]]}, {"k": "own", "marks": [["ring", 3.0, 3, 85.42857142857143, 118, "r"], ["ring", 277.2857142857143, 3, 85.42857142857143, 118, "r"], ["ring", 460.14285714285717, 3, 85.42857142857143, 118, "r"], ["x", 107.14285714285714, 49.0, 60, 60]]}]}
  }
 }

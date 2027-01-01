@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "Watch me solve this one.",
-   "ask": "What is the answer?",
+   "say": "I cut the solid at the step. Now I have 2 prisms: bottom and top.",
+   "ask": "How wide is the top prism?",
    "look_for": {
-    "right": "A: 3 × 4 × 5 = 60 cm³",
-    "mistake": "Guesses without looking at the picture."
+    "right": "2 m. A = 72, B = 24, total 96 m³.",
+    "mistake": "Uses width 4 m for the top: writes B = 48."
    }
   },
   {
    "n": 10,
-   "say": "Let's finish this one together.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many cubes are in A?",
    "look_for": {
-    "right": "A: 12 cubes",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Majid: A: 12 cubes",
+    "mistake": "Noor: counts only the cubes at the front."
    }
   },
   {
@@ -165,29 +165,29 @@
   },
   {
    "n": 19,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Find the volume of A. Then find what is left.",
+   "ask": "What is 4 × 3 × 2?",
    "look_for": {
-    "right": "Bottom prism: 4 × 3 × 2 = 24 cm³",
-    "mistake": "Guesses without looking at the picture."
+    "right": "B is 5 cm by 3 cm by 2 cm · B is 6 cm by 5 cm by 1 cm. The volume of B is 30 cm³.",
+    "mistake": "Makes the volume of B 54 cm³."
    }
   },
   {
    "n": 20,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How tall is the top prism in 6?",
+   "ask": "What is 4 × 3 × 2?",
    "look_for": {
-    "right": "1: 8 + 4 = 12 cubes · 2: 12 + 6 = 18 cm³ · 3: 8 + 8 = 16 cm³ · 4: 60 + 40 = 100 cm³ · 5: 40 + 30 = 70 m³ · 6: 24 + 18 = 42 cm³",
-    "mistake": "Writing 8 cm³ for 3: finds only one prism."
+    "right": "1: 8 + 4 = 12 cubes · 2: 12 + 6 = 18 cm³ · 3: 8 + 8 = 16 cm³ · 4: 60 + 40 = 100 cm³ · 5: 40 + 30 = 70 m³ · 6: B is 5 cm by 3 cm by 2 cm · B is 6 cm by 5 cm by 1 cm. The volume of B is 30 cm³.",
+    "mistake": "6: Makes the volume of B 54 cm³."
    }
   },
   {
    "n": 21,
    "say": "Work on your own now.",
-   "ask": "What is the answer?",
+   "ask": "Which 2 prisms make the solid?",
    "look_for": {
-    "right": "1: A: 3 × 2 × 4 = 24 cm³ · 2: A: 5 × 3 × 2 = 30 cm³",
-    "mistake": "Guesses without looking at the picture."
+    "right": "1: A 24 + B 8 = 32 cm³ · 2: A 30 + B 18 = 48 cm³",
+    "mistake": "Writes 24 for 1: finds only prism A."
    }
   },
   {
@@ -206,6 +206,15 @@
    "look_for": {
     "right": "78 cm³ (A: 4 × 3 × 5 = 60, B: 3 × 3 × 2 = 18)",
     "mistake": "Writes 60 cm³: finds only the tall prism A."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Find the volume of each prism first.",
+   "ask": "What is 3 × 3 × 2?",
+   "look_for": {
+    "right": "A and B: 48 cm³ · B and C: 46 cm³. Only these 2 ways work. The volumes are 18, 30, 16, 40.",
+    "mistake": "Adds the lengths, not the volumes."
    }
   }
  ]

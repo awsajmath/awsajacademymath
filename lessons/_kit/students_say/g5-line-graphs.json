@@ -7,14 +7,14 @@
   "2cc06a265f": "*Ones under ones*. / 10 in one place / make 1 of the next place. | 2,476 + 3,859 / = [6,335].",
   "fb89aa482a": "*Across first*, / then up. | Across [2], up [5]. / P = ([2], [5]).",
   "a3ff1edb18": "The *interval* is / what one square is worth. / 20 in 5 squares. | 20 ÷ 5 = [4]. / One square is worth [4].",
-  "5799eb6a74": "I count on / to the *next ten*. | 18 to 20 is [2]. / 20 to 32 is [12]. / [2] + [12] = [14].",
+  "5799eb6a74": "I count on / to the *next ten*. | 18 to 20 is [2]. / 20 to 32 is [12]. / [2] + [12] = [14]. / 32 − 18 = [14].",
   "8514770fe5": "Each point is / a *pair* of values. / The line shows the change. | One square / is worth [4] km.",
   "fbf068b657": "One square is *4 km*. / Up from 2 hours, / then *across*. | After 2 hours, / the distance is [8] km.",
   "ae300cc27b": "A *flat line* / means no change. / The distance stays 8 km. | From 2 to 3 hours / [the bike stops]. / I circle [b].",
   "f56e1c88a5": "One square is *1 cm*. / I go up from week 3. | After 3 weeks, / the plant is [9] cm.",
   "671d4f5e74": "Labels go up in 10s. / One line is *5*. | After 1 minute, / there are [40] liters.",
   "4afa11a369": "I go up from 3 minutes, / then *across*. | The line is at 30. / Saad is [right].",
-  "f6ba196b63": "Each row is / *one point*: day and km. / I join them in order. | (1, [8]), (2, [6]), (3, [7]), / (4, [9]), (5, [5]).",
+  "f6ba196b63": "Each row is / *one point*. / I join them in order. | Day 3 is [7] km. / Day 4 is [9], / day 5 is [5].",
   "01ccc0c842": "One square is *4 km*. / I go up from 1 hour. | After 1 hour, / the distance is [4] km.",
   "263fe7665d": "I go up / from *5 weeks*, / then across. | After 5 weeks, / the plant is [14] cm.",
   "0cbc960959": "*Growth* is / the difference. / Week 4 take away week 1. | 12 − 4 = [8]. / It grew [8] cm.",
@@ -24,6 +24,10 @@
   "7add8d71bd": "One square is *4 km*, / not 1 km. | After 4 hours / it is [12] km.",
   "d79cedd9de": "The *key* tells me / which line. / Red is Doha. | In April, / Doha is [30]°C.",
   "f16b5c0721": "I read *backward*. / Find 15, across to blue, / then down. | London is 15°C / in [April]. / I circle [b].",
-  "102599ee2f": "*How much colder* / means the difference. | Doha [25], London [10]. / [25] − [10] = [15]. / London is [15]°C colder."
+  "102599ee2f": "*How much colder* / means the difference. | Doha [25], London [10]. / [25] − [10] = [15]. / London is [15]°C colder.",
+  "34ef7c7bf2": "One square is *1 cm*. / I go up from week 3. | After 3 weeks, / the plant is [9] cm.",
+  "7427b34e64": "When the bike stops, / the line is flat. | The line is flat there. / Then go up / to 20 km at [5] hours.",
+  "a484539fdd": "Read 2 heights. / Subtract. | week [0] to week [2]: / [8] − [2] = 6 cm",
+  "e6e13a7228": "Each row / is *1 point*. | Week 2 is [3] cm. / Week 4: I go up to [7]. / Week 5: I go up to [9]."
  }
 }

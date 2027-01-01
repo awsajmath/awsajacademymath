@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 3, "1": "What number do you say last?"},
   "goal": "We find: how many apples?",
   "steps": [
    "Touch each apple once.",
@@ -15,6 +16,7 @@
   "answer": "There are 7 apples."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Which line stops first?"},
   "goal": "We find: which line is the shortest?",
   "steps": [
    "The lines start at the same place.",
@@ -47,6 +49,7 @@
   "answer": "The missing number is 30."
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "Which shape has 3 sides?"},
   "goal": "We find: which shape is the triangle?",
   "steps": [
    "Look at each shape.",
@@ -63,6 +66,7 @@
   "answer": "The triangle is the 3rd shape."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "How many numbers did we count on?"},
   "goal": "We find: 2 and ? make 4",
   "steps": [
    "The whole is 4. One part is 2.",
@@ -79,6 +83,7 @@
   "answer": "The other part is 2."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "What is 1 more than 5?"},
   "goal": "We find: 5 red and 1 yellow. How many in all?",
   "steps": [
    "Count the red: 5.",
@@ -93,6 +98,7 @@
   "answer": "There are 6 in all."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Start at 4. What is 4 more?"},
   "goal": "We find: the parts are 4 and 4. What is the whole?",
   "steps": [
    "The parts are 4 and 4.",
@@ -108,6 +114,7 @@
   "answer": "The whole is 8."
  },
  "ido-0": {
+  "asks": {"n": 5, "2": "How many more from 4 to 5?"},
   "goal": "We find: how many coins are under the cup?",
   "steps": [
    "The whole is 5 coins.",
@@ -125,6 +132,7 @@
   "answer": "There is 1 coin under the cup."
  },
  "ido-1": {
+  "asks": {"n": 5, "3": "We counted on. How many is that?"},
   "goal": "We find: the whole is 10. One part is 6. What is the other part?",
   "steps": [
    "The whole is 10.",
@@ -142,6 +150,7 @@
   "answer": "The other part is 4."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "3 and what number make 10?"},
   "goal": "We find: 10 counters, 3 are out. What is the hidden part?",
   "steps": [
    "The whole is 10.",
@@ -158,6 +167,7 @@
   "answer": "The hidden part is 7."
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "How many numbers did we count on?"},
   "goal": "We find: 7 children, 2 wear glasses. How many do not?",
   "steps": [
    "The whole is 7 children.",
@@ -175,6 +185,7 @@
   "answer": "5 children do not wear glasses."
  },
  "wedo-2": {
+  "asks": {"n": 5, "1": "Which number is the whole?"},
   "goal": "We find: Luay's number. 4 more than it is 6.",
   "steps": [
    "Luay says: 4 more than my number is 6.",
@@ -192,6 +203,7 @@
   "answer": "Luay's number is 2."
  },
  "youdo-0": {
+  "asks": {"n": 5, "3": "How many jumps from 5 to 8?"},
   "goal": "We find: 8 marbles, 5 are out. How many are in the cup?",
   "steps": [
    "The whole is 8 marbles.",
@@ -209,6 +221,7 @@
   "answer": "There are 3 marbles in the cup."
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "How many more from 6 to 8?"},
   "goal": "We find: 8 crayons, 6 are red. How many are blue?",
   "steps": [
    "The whole is 8 crayons.",
@@ -226,6 +239,7 @@
   "answer": "There are 2 blue crayons."
  },
  "youdo-2": {
+  "asks": {"n": 5, "3": "How many jumps from 1 to 5?"},
   "goal": "We find: 5 = ? + 1",
   "steps": [
    "The whole is 5. It goes first.",
@@ -243,22 +257,25 @@
   "answer": "The missing part is 4."
  },
  "youdo-3": {
-  "goal": "We find: Khadija's number. 2 more than it is 9.",
+  "asks": {"n": 4, "2": "How many more from 6 to 9?"},
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Khadija says: 2 more than my number is 9.",
-   "The whole is 9. One part is 2.",
-   "Take away 2 from 9. Count back: 8, 7.",
-   "So Khadija's number is 7. 7 + 2 = 9."
+   "The whole is 9.",
+   "Pick 6 coins out.",
+   "Count on to 9: 7, 8, 9. That is 3.",
+   "So 3 coins are under the cup. There are other ways too."
   ],
-  "why": "7 and 2 make 9, so 2 more than 7 is 9.",
+  "why": "The 2 parts make the whole.",
   "say": [
-   "9 is the whole.",
-   "2 is a part.",
-   "Khadija's number is 7."
+   "Pick how many are out.",
+   "Find the other part.",
+   "6 out + 3 under = 9"
   ],
-  "answer": "Khadija's number is 7."
+  "answer": "6 out + 3 under = 9 · 4 out + 5 under = 9. The 2 parts must make 9. 1 or more are under.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? out + ? under = 9"]}]], "write": [{"k": "eq", "rows": ["? out + ? under = 9"]}, {"k": "eq", "rows": ["6 out + ? under = 9"]}, {"k": "eq", "rows": ["6 out + 3 under = 9"]}, {"k": "eq", "rows": ["6 out + 3 under = 9", "4 out + 5 under = 9"]}]}
  },
  "youdo-4": {
+  "asks": {"n": 5, "1": "Do 3 and 5 make 9?"},
   "goal": "We decide: the whole is 9, one part is 3. Is the other part 5?",
   "steps": [
    "The whole is 9. One part is 3.",
@@ -277,6 +294,7 @@
   "answer": "It is false. The other part is 6."
  },
  "exit-0": {
+  "asks": {"n": 5, "4": "How many jumps from 2 to 5?"},
   "goal": "We find: the whole is 5. One part is 2. What is the other part?",
   "steps": [
    "The whole is 5.",
@@ -295,6 +313,7 @@
   "keep": [{"k": "own", "marks": [["ring", 54, 2, 84, 84]], "h": 300}, {"k": "own", "marks": [["ring", 2, 106, 84, 84]], "h": 300}, [{"k": "own", "marks": [["t", 148, 148, "?", "o", 34]], "h": 190}, {"k": "gk", "p": [["nl", 0, 6, 1, {"m": {"2": "r", "5": "b"}, "j": [[2, 3, "+1", 1], [3, 4, "+1", 1], [4, 5, "+1", 1]]}]]}], [{"k": "own", "marks": [["t", 148, 148, "?", "o", 34]], "h": 190}, {"k": "gk", "p": [["nl", 0, 6, 1, {"m": {"2": "r", "5": "b"}, "j": [[2, 3, "1", 1], [3, 4, "2", 1], [4, 5, "?", 1]]}]]}], {"k": "own", "marks": [["t", 148, 148, "3", "b", 70]], "h": 300}]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "How many jumps from 3 to 7?"},
   "goal": "We find: 3 + ? = 7",
   "steps": [
    "The whole is 7. One part is 3.",
@@ -309,5 +328,23 @@
    "3 and 4 make 7."
   ],
   "answer": "The missing number is 4."
+ },
+ "youdo-5": {
+  "asks": {"n": 4, "2": "How many more from 4 to 9?"},
+  "goal": "We find: the whole and the other part.",
+  "steps": [
+   "Pick 9 for the whole.",
+   "One part is 4.",
+   "Count on to 9: 5, 6, 7, 8, 9. That is 5.",
+   "So the other part is 5."
+  ],
+  "why": "The 2 parts make the whole.",
+  "say": [
+   "The whole is more than 4.",
+   "Pick one.",
+   "9 = 4 + 5"
+  ],
+  "answer": "9 = 4 + 5. Any whole from 4 to 10. Check: 4 and the part.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["9 = 4 + ?"]}]], "write": [{"k": "eq", "rows": ["9 = 4 + ?"]}, {"k": "eq", "rows": ["9 = 4 + ?"]}, {"k": "eq", "rows": ["9 = 4 + 5"]}, {"k": "eq", "rows": ["9 = 4 + 5"]}]}
  }
 }

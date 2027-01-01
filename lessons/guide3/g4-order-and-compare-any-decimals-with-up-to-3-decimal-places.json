@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "Compare the tenths first.",
-   "ask": "Which sign goes between 3.41 and 3.063?",
+   "say": "The red 0s do not change the value. Now compare from the left.",
+   "ask": "Which number is smallest?",
    "look_for": {
-    "right": "> (4 tenths are more than 0 tenths)",
-    "mistake": "Writes <: thinks more digits is greater."
+    "right": "0.56: 5 tenths is less than 6 tenths.",
+    "mistake": "Puts 0.6 first: thinks fewer digits is smaller."
    }
   },
   {
    "n": 10,
-   "say": "More digits does not mean greater.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is Rashid right?",
    "look_for": {
-    "right": "No. 0.2 > 0.13 (2 tenths are more than 1 tenth).",
-    "mistake": "Agrees with Rashid: thinks 13 is more than 2."
+    "right": "Hamad: No. 0.2 > 0.13 (2 tenths are more than 1 tenth).",
+    "mistake": "Fatima: reads 13 and 2 as whole numbers."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Which number is greater?",
    "look_for": {
     "right": "0.5 (5 tenths are more than 4 tenths)",
-    "mistake": "Circling 0.48 because 48 &gt; 5."
+    "mistake": "Circling 0.48 because 48 > 5."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is your answer?",
    "look_for": {
     "right": "=. <.",
-    "mistake": "289.68 &gt; 289.7 because 68 &gt; 7."
+    "mistake": "289.68 > 289.7 because 68 > 7."
    }
   },
   {
@@ -206,6 +206,15 @@
    "look_for": {
     "right": "No. 0.8 = 0.80. 8 tenths are more than 7 tenths, so 0.8 > 0.75.",
     "mistake": "Agrees with Noor: compares 8 and 75."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Compare the tenths. Then compare the hundredths.",
+   "ask": "Which digit do you compare first?",
+   "look_for": {
+    "right": "3 < 3.125 < 3.2 < 3.25 < 4 · 3 < 3.4 < 3.46 < 3.518 < 4. Do not end a decimal with 0. Check the tenths first.",
+    "mistake": "Thinks 3.125 is greater than 3.2, because it is longer."
    }
   }
  ]

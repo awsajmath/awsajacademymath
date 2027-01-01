@@ -7,6 +7,7 @@
 // - PK4 to G2 guide: the Concrete/visual section shows only its Concrete and Visual lines; the rest is in More help.
 //   node lessons/_kit/handoff/team/tests/slide_fit3_test.js PORT
 // Serve the repo root first: python3 -m http.server PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const { MEASURE } = require('./slide_fit3_audit.js');
@@ -26,7 +27,7 @@ const LESSONS = ['g3-represent-numbers-to-1000', 'g3-represent-numbers-to-10000'
 const RULE = [['g3-represent-numbers-to-1000', 7, 0.76], ['g1-four-operations-with-mass', 9, 0.655], ['pk-compare-length', 7, 0.85]];
 
 async function open(b, slug, w, h) {
-  const ctx = await b.newContext({ viewport: { width: w, height: h } }); const p = await ctx.newPage(); const errs = [];
+  const ctx = await b.newContext({ viewport: { width: w, height: h } }); const p = await ctx.newPage(); await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } }); const errs = [];
   p.on('pageerror', e => errs.push(e.message));
   await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?stems=auto`);
   await p.waitForFunction(() => window.AwsajPlayer && window.AwsajPlayer.nav && window.AwsajPlayer.slides, null, { timeout: 30000 });

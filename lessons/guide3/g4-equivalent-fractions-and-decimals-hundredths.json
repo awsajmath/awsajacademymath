@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Count the full columns first, then the single squares.",
-   "ask": "What fraction and decimal are shaded?",
+   "say": "0.08 is 8 hundredths, so I write 8 over 100.",
+   "ask": "What is 0.08 as a fraction?",
    "look_for": {
-    "right": "41/100 = 0.41 (4 tenths and 1 hundredth)",
-    "mistake": "Writes 4.1: reads 4 columns as 4 ones."
+    "right": "8/100",
+    "mistake": "Writes 8/10: reads the hundredths as tenths."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count the shaded squares.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What fraction and decimal are shaded?",
    "look_for": {
-    "right": "27/100 = 0.27",
-    "mistake": "Writes 2.7: puts the point in the wrong place."
+    "right": "Amna: 27/100 = 0.27",
+    "mistake": "Ali: puts the decimal point in the wrong place."
    }
   },
   {
@@ -165,29 +165,29 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The denominator is 100, so we read hundredths.",
+   "ask": "How many hundredths are in 0.07?",
    "look_for": {
-    "right": "1: 63/100 = 0.63 · 2: 5/100 = 0.05 · 3: 39/100 and 4/100 · 4: True. False (0.06 = 6/100 ).",
-    "mistake": "Mixes up tenths and hundredths: writes 0.5 for 5/100."
+    "right": "0.47 = 47/100 · 0.07 = 7/100 · 0.70 = 70/100. Also 0.74, 0.40 and 0.04. There are 6 ways.",
+    "mistake": "Writes 0.07 = 70 hundredths."
    }
   },
   {
    "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 63/100 = 0.63 · 2: 5/100 = 0.05 · 3: 39/100 and 4/100 · 4: True. False (0.06 = 6/100 ). · 5: 0.47 = 47/100 · 0.07 = 7/100 · 0.70 = 70/100. Also 0.74, 0.40 and 0.04. There are 6 ways.",
+    "mistake": "Mixes up tenths and hundredths: writes 0.5 for 5/100."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 3/100 as a decimal?",
    "look_for": {
     "right": "0.03 and 6/100",
     "mistake": "Writes 0.3: puts the 3 in the tenths."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Count the full columns, then compare the 3 numbers.",
-   "ask": "Is 70/100 equal to 0.7?",
-   "look_for": {
-    "right": "True. 70 hundredths fill 7 columns: 7 tenths.",
-    "mistake": "Says False: thinks 0.7 is smaller than 0.70."
    }
   },
   {
@@ -201,6 +201,24 @@
   },
   {
    "n": 23,
+   "say": "Write 2 wholes, then 55 hundredths.",
+   "ask": "What is 2 55/100 as a decimal?",
+   "look_for": {
+    "right": "2.55",
+    "mistake": "Writes 2.055: adds a 0, so 55 hundredths becomes thousandths."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Count the full columns, then compare the 3 numbers.",
+   "ask": "Is 70/100 equal to 0.7?",
+   "look_for": {
+    "right": "True. 70 hundredths fill 7 columns: 7 tenths.",
+    "mistake": "Says False: thinks 0.7 is smaller than 0.70."
+   }
+  },
+  {
+   "n": 25,
    "say": "Each full square is 1 whole.",
    "ask": "What is the decimal?",
    "look_for": {
@@ -209,7 +227,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 26,
    "say": "Hundredths need 2 places after the point.",
    "ask": "Which decimal is 7/100?",
    "look_for": {
@@ -218,21 +236,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Put one digit in each place.",
-   "ask": "How many ones, tenths and hundredths are in 4.27?",
+   "n": 27,
+   "say": "1 full column is 10 hundredths, or 1 tenth.",
+   "ask": "How many small squares are in 1 column?",
    "look_for": {
-    "right": "4 ones, 2 tenths and 7 hundredths",
-    "mistake": "Writes 4 ones, 7 tenths and 2 hundredths: swaps the tenths and hundredths."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Write 2 wholes, then 55 hundredths.",
-   "ask": "What is 2 55/100 as a decimal?",
-   "look_for": {
-    "right": "2.55",
-    "mistake": "Writes 2.055: adds a 0, so 55 hundredths becomes thousandths."
+    "right": "43/100 = 0.43. 13, 23, 33 and more, up to 93 hundredths.",
+    "mistake": "Counts 4 columns as 4 hundredths."
    }
   }
  ]

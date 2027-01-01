@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Try multiplying by 1 or by 0.5.",
-   "ask": "Is Bilal right?",
+   "say": "I write both decimals in hundredths.",
+   "ask": "How many hundredths is 0.3?",
    "look_for": {
-    "right": "False. 6 × 1 = 6 and 6 × 0.5 = 3. 1 example shows it is not always true.",
-    "mistake": "Agreeing that multiplying always makes it bigger."
+    "right": "False. 0.3 = 0.30 and 30 hundredths is more than 25 hundredths.",
+    "mistake": "Says True: compares 25 and 3, not hundredths."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Write the first few multiples of 6.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is a multiple of 6 always a multiple of 3?",
    "look_for": {
-    "right": "always (6 = 2 × 3, so every multiple of 6 is a multiple of 3)",
-    "mistake": "Says sometimes: does not see that 6 = 2 × 3, so 6s are always 3s."
+    "right": "Majid: always (6 = 2 × 3, so every multiple of 6 is a multiple of 3)",
+    "mistake": "Hessa: turns it around: checks 3s, not 6s."
    }
   },
   {
@@ -129,38 +129,38 @@
   },
   {
    "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Try 3 even numbers and look at the last digit.",
+   "ask": "Can an even number end in 5?",
    "look_for": {
     "right": "always",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles sometimes: tries only 2-digit numbers."
    }
   },
   {
    "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Write both fractions in twelfths.",
+   "ask": "How many twelfths is 3/4?",
    "look_for": {
     "right": "True. 3/4 = 9/12 and 2/3 = 8/12 .",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says False: thinks thirds are bigger, so 2/3 is greater."
    }
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Try 3 pairs of even numbers.",
+   "ask": "What factor is in every even number?",
    "look_for": {
     "right": "always (each even number has a factor 2, so 2 × 2 = 4 is a factor)",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles sometimes: tries 2 × 5, but 5 is odd."
    }
   },
   {
    "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Write all the factor pairs of 36 first.",
+   "ask": "What are the factor pairs of 36?",
    "look_for": {
-    "right": "8 and 12",
-    "mistake": "Guesses without looking at the picture."
+    "right": "1 and 36, 3 and 12, 4 and 9. There are 3.",
+    "mistake": "Uses 6 and 6, but the sum 12 is even."
    }
   },
   {
@@ -168,16 +168,16 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "Is 3/4 greater than 2/3?",
    "look_for": {
-    "right": "1: always · 2: True. 3/4 = 9/12 and 2/3 = 8/12 . · 3: always (each even number has a factor 2, so 2 × 2 = 4 is a factor) · 4: 8 and 12",
+    "right": "1: always · 2: True. 3/4 = 9/12 and 2/3 = 8/12 . · 3: always (each even number has a factor 2, so 2 × 2 = 4 is a factor) · 4: 1 and 36, 3 and 12, 4 and 9. There are 3.",
     "mistake": "Says false for 2: thinks 2/3 is greater because thirds are bigger than fourths."
    }
   },
   {
    "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "Is the sum of 3 odd numbers always odd?",
+   "ask": "Can you give an example? How many hundredths is 0.6?",
    "look_for": {
-    "right": "1: always · 2: True (0.60 > 0.58)",
+    "right": "1: always, like 1 + 3 + 5 = 9 · 2: True, 60 and 58 hundredths",
     "mistake": "Says never for 1: thinks every sum of odd numbers is even, as with 2."
    }
   },
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Try multiplying by 1 or by 0.5.",
+   "ask": "Is Bilal right?",
    "look_for": {
-    "right": "False. 0.3 = 0.30 and 30 hundredths is more than 25 hundredths.",
-    "mistake": "Guesses without looking at the picture."
+    "right": "False. 6 × 1 = 6 and 6 × 0.5 = 3. 1 example shows it is not always true.",
+    "mistake": "Agreeing that multiplying always makes it bigger."
    }
   },
   {
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "False. 1/2 becomes 2/3 , and 2/3 is not equal to 1/2 .",
     "mistake": "Circles True: thinks doing the same to the top and bottom keeps it equal."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Write 1 number in 3 different ways.",
+   "ask": "What is 3 fourths as a decimal?",
+   "look_for": {
+    "right": "3/4 0.75 6/8 0.34. Check: the first 3 numbers are equal. The last is different.",
+    "mistake": "Writes 0.34 as equal to 3 fourths."
    }
   }
  ]

@@ -1,10 +1,10 @@
 {
  "slug": "k-groups-of-tens-and-ones",
  "lines": {
+  "0269d2f0de": "Pattern first: 1 more than 9 is 10. Then 1 more than 19.",
   "b7ffb3984d": "Smaller: count 3 balls first, then 6. Say the last number again.",
   "2bf9b1c505": "Choice of 2: show only the circle and one shape with corners. Ask, which is round?",
   "344345633a": "Smaller: 2 or 3 first, which comes later? Then 4 or 7.",
-  "c1fa88fc12": "Smaller: 1 and 1 make 2 first. Then 3 and 2.",
   "64d52af1d3": "Prerequisite first: say 10, then count on 11, 12. Then count on to 14.",
   "cbd055a5ba": "Pattern first: 18, 19, 20, then 28, 29, 30. Then 38, 39, ?",
   "24fb4b9086": "Smaller: count 2 rods in 10s first: 10, 20. Then 5 rods.",
@@ -26,6 +26,9 @@
   "96e4342d78": "Prerequisite first: 2 tens is 20. Then 20 and 9 more.",
   "48e5bace52": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "dd944d0668": "Smaller: draw 12 first (1 rod, 2 squares). Then 34.",
-  "f6ca70598b": "Prerequisite first: count the rod as 10 cubes once, then say 1 ten. Then 1 ten and 7 ones."
+  "f6ca70598b": "Prerequisite first: count the rod as 10 cubes once, then say 1 ten. Then 1 ten and 7 ones.",
+  "638b321857": "Say it first: 10, 20, 30 is 3 tens. Student counts only the 7 single pencils.",
+  "e21c6093b3": "Do 1 way together. Then the student makes a different one.",
+  "88038225b8": "Do 1 way together. Then the student makes a different one."
  }
 }

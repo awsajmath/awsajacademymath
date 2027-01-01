@@ -1,10 +1,10 @@
 {
  "slug": "k-describe-position-left-and-right",
  "scripts": {
-  "49fde932fe": "*Add* makes it more. | 2 and 2 make [4].",
+  "f696236c41": "After 29, / *3 tens* make [30]. | After 29 / comes [30].",
+  "9a174e1d49": "The *last number* / tells how many. | There are [9] balls.",
   "50e64f54c4": "A *corner* is where / 2 sides meet. | A triangle has / [3] corners.",
   "a473eafa32": "A full ten frame / is *1 ten*. | 10 and 5 more / is [15].",
-  "013c57f45f": "*Take away* makes it less. | 8 take away 2 / is [6].",
   "c5a54bb792": "A square has *4 sides* / the same length. | I circle / [the square].",
   "a5da0b7762": "I count each square / *once*. | There are [5] squares.",
   "a93e7f5e62": "I count each car / *once*. | There are [4] cars.",
@@ -26,6 +26,10 @@
   "ffc69098bb": "I look to / the *right* side. | The [star] and [triangle] / are on the right.",
   "13f4954238": "I count the squares / I *move into*. | 1, 2. / It ends in / the [4th square].",
   "e5d02d88ca": "I count the squares / I *move into*. | 1, 2, [3]. / It moves [3] squares / to the right.",
-  "fd0f9dfd42": "I look at / the *page*. | The star is / to the left. / It is [true]."
+  "fd0f9dfd42": "I look at / the *page*. | The star is / to the left. / It is [true].",
+  "abc4edb396": "I look at / the *page*. | The heart is / to the [right] / of the square.",
+  "a1ff6d2d89": "Look right of the heart. / Stop before the star. | The circle can go / in the [4]th square.",
+  "fde45b3d73": "Draw the circle and the square first. | The circle is left of the [square].",
+  "f6cbcbfd24": "The heart is / to the [right] / of the circle. | I move [left]: / 1, 2, 3."
  }
 }

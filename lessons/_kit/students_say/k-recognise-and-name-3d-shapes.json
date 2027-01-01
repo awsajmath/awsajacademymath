@@ -1,10 +1,10 @@
 {
  "slug": "k-recognise-and-name-3d-shapes",
  "scripts": {
-  "1725cf4be3": "*Add* makes it more. | 3 and 2 / make [5]. / 3 + 2 = [5].",
+  "287b7ee87d": "Counting back, / each number is *1 less*. | 20, 19, [18].",
+  "9113e2a079": "A full row is 5. / I *count on* from 5. | 5, 6, 7, 8, [9]. / There are [9].",
   "ce253db70a": "*Above* means / higher up. | [The star] / is above the circle.",
   "72be09f1dd": "*Full* means / up to the top. | Glass [B] / is full.",
-  "2b8174e734": "*Take away* makes it less. | 5 take away 2 / is [3]. / 5 − 2 = [3].",
   "330e4b12a5": "A circle is / *flat* and round. | The circle / is [B].",
   "63f319fa3a": "A 3D shape is *solid*. / I can hold it. | I can hold / [the cube], B.",
   "af395ee59f": "A *curved surface* rolls. | [The sphere], B, / rolls.",
@@ -25,6 +25,11 @@
   "f6e65a6590": "A cube has / *only* square faces. | Some faces are [long]. / It is a [rectangular prism]. / Rania is [not right].",
   "f535ae4501": "A *curved surface* rolls. / A [cylinder] has / 2 flat faces. | [B] rolls / and has 2 flat faces. / It is [a cylinder].",
   "9d1281fcc7": "Not all faces / are squares: [rectangular prism]. | It is a [rectangular prism].",
-  "205ba0c52d": "Can I hold it? / Then it is *solid*. | [B] and [C] are flat: blue. / [A] and [D] are solid: red."
+  "205ba0c52d": "Can I hold it? / Then it is *solid*. | [B] and [C] are flat: blue. / [A] and [D] are solid: red.",
+  "adbf2b37da": "A *cylinder* has / 2 flat circle faces / and a curved surface. | [A] and [C] / are cylinders.",
+  "8beee9b9fb": "Think of things at home. / Name the shape. | The ball is a sphere. / The can is a [cylinder].",
+  "be9d3b36ce": "Look for a *flat face* / on each shape. | Circle A, C, D and [E].",
+  "73f402189e": "A can is a [cylinder]. / A box is a / [rectangular prism]. | A hat is a [cone]. / A tent is a [pyramid].",
+  "0eabf23583": "The *cone* is [B]. / It has a circle and a point. | The *pyramid* is [D]. / It has flat faces and a point."
  }
 }

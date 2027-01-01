@@ -15,6 +15,7 @@
   "answer": "6 + 3 is 9."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "How many of the 2 parts are shaded?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "Count the equal parts: 2.",
@@ -45,6 +46,7 @@
   "answer": "4 tens and 3 ones is 43."
  },
  "warm-3": {
+  "asks": {"n": 3, "2": "Count in 10s to the arrow. Where do you stop?"},
   "goal": "We find: the number the arrow is on.",
   "steps": [
    "Each mark is 10 more.",
@@ -69,6 +71,7 @@
   "fill": ["70"]
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How many do you count from 3 to 5?"},
   "goal": "We find: how many more make 5.",
   "steps": [
    "There are 3 counters. We want 5.",
@@ -93,6 +96,7 @@
   "fill": ["2"]
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Count on 2 from 4. Where do you stop?"},
   "goal": "We find: how many counters, 4 red and 2 yellow.",
   "steps": [
    "Count the red: 4.",
@@ -117,6 +121,7 @@
   "fill": ["6"]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Count on 2 from 10. Where do you stop?"},
   "goal": "We find: the number for 1 full ten frame and 2.",
   "steps": [
    "A full ten frame is 10.",
@@ -165,10 +170,10 @@
   "goal": "We find: the bonds to 10, starting at 10 + 0.",
   "steps": [
    "Start: 10 + 0 = 10.",
-   "Change 1 red to 1 yellow: 9 + 1.",
-   "Change 1 more: 8 + 2.",
-   "Change 1 more: 7 + 3.",
-   "So 9 + 1 = 10, 8 + 2 = 10, 7 + 3 = 10."
+   "Change 1 red to yellow: 9 + 1 = 10.",
+   "Change 1 more: 8 + 2 = 10.",
+   "Change 1 more: 7 red and 3 yellow. 10 is first here.",
+   "So the missing numbers are 1, 2 and 7."
   ],
   "why": "One part goes down 1. The other goes up 1. The whole stays 10.",
   "say": [
@@ -176,9 +181,12 @@
    "The other part goes up 1.",
    "The whole stays 10."
   ],
-  "answer": "The missing numbers are 1, 2 and 3."
+  "answer": "The missing numbers are 1, 2 and 7.",
+  "keep": [{"k": "gk", "p": [["tf", 10, 0], ["eq", "10 + 0 = 10", 36]]}, {"k": "gk", "p": [["tf", 9, 1, {"c2": "y"}], ["eq", "9 + {b:1} = 10", 36]]}, {"k": "gk", "p": [["tf", 8, 2, {"c2": "y"}], ["eq", "8 + {b:2} = 10", 36]]}, {"k": "gk", "p": [["tf", 7, 3, {"c2": "y"}], ["eq", "10 = [?] + 3", 36]]}, {"k": "gk", "p": [["tf", 7, 3, {"c2": "y"}], ["eq", "9 + {b:1} = 10", 32], ["eq", "8 + {b:2} = 10", 32], ["eq", "10 = {b:7} + 3", 32]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "9 counters are in. How many squares are empty?"},
   "goal": "We find: 8 + ? = 10, ? + 9 = 10, 10 = 5 + ?",
   "steps": [
    "8 counters leave 2 empty squares. Write 2.",
@@ -197,6 +205,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["eq", "8 + {b:2} = 10", 40], ["eq", "{b:1} + 9 = 10", 40], ["eq", "10 = 5 + {b:5}", 40]]}]
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "1 square is full. How many squares are empty?"},
   "goal": "We find: 1 + ? = 10",
   "steps": [
    "Dalal wrote 1 + 0 = 10. But 1 + 0 is 1.",
@@ -228,6 +237,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Is 8 the whole or a part?"},
   "goal": "We find: how many counters Khadija has.",
   "steps": [
    "The whole is 10. Khadija needs 8 more.",
@@ -246,43 +256,25 @@
   "keep": [{"k": "gk", "p": [["pw", "10", ["?", "8"]]]}, 0, {"k": "gk", "p": [["tf", 8, 0, {"e": 1}]]}, [{"k": "gk", "p": [["tf", 8, 2]]}, {"k": "eq", "rows": ["2 + 8 = 10"]}]]
  },
  "wedo-3": {
-  "goal": "We find: 6 + 4 = ? and 10 − 3 = ?",
+  "asks": {"n": 4, "1": "How many more does 4 need to make 10?"},
+  "goal": "We find: 2 cards that make 10.",
   "steps": [
-   "6 + 4: start at 6. Jump 4 more.",
-   "10 − 3: start at 10. Jump back 3.",
-   "So 6 + 4 = 10 and 10 − 3 = 7."
+   "Try 5. It needs 5 more. There is no other 5.",
+   "Try 4. It needs 6 more to fill the frame.",
+   "Look for 6. There is a 6.",
+   "So 4 + 6 = 10."
   ],
-  "why": "6 and 4 more is 10. 3 back from 10 is 7.",
+  "why": "4 and 6 fill the ten frame.",
   "say": [
-   "Start at 6. Jump 4 more.",
-   "6 + 4 = 10.",
-   "Start at 10. Jump back 3.",
-   "10 − 3 = 7."
+   "4 needs 6.",
+   "4 and 6 make 10."
   ],
-  "answer": "The answers are 10 and 7.",
-  "pic": {
-   "fp": "1m6l3y9",
-   "make": [
-    ["Put 6 counters on a ten frame.", {"k": "gk", "p": [["tf", 6, 0]]}],
-    ["Add 4 counters. Is the frame full?", {"k": "gk", "p": [["tf", 6, 4]]}],
-    ["Now put out 10 counters. Take 1 away. Keep going until you take 3.", {"k": "gk", "p": [["tf", 10, 0, {"x": 1}]]}]
-   ],
-   "see": [
-    ["Read down: 6 + 4.", {"k": "own", "marks": [["path", "M2 12H136V149H2Z", "b"]]}],
-    ["Start at 6. Jump 4 more. Where do you stop?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[6, 10, "+4"]], "ask": [10]}],
-    ["Read down: 10 − 3.", {"k": "own", "marks": [["path", "M230 12H360V149H230Z", "b"]]}],
-    ["Start at 10. Jump back 3. Where do you stop?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[10, 7, "−3"]], "ask": [7]}],
-    ["So write the 2 answers under the lines.", {"k": "own", "marks": [["ring", 64, 163, 64, 73], ["ring", 292, 163, 64, 73]]}]
-   ],
-   "w": [
-    1,
-    3,
-    4
-   ]
-  },
-  "box": ["10", "7"]
+  "answer": "4 + 6 = 10.",
+  "keep": [{"k": "gk", "p": [["tf", 5, 0], ["eq", "5 + ? = 10", 36]]}, {"k": "gk", "p": [["tf", 4, 0], ["eq", "4 + ? = 10", 36]]}, [{"k": "own", "marks": [["ring", 122, 2, 104, 96], ["ring", 358, 2, 104, 96]], "h": 110}, {"k": "gk", "p": [["tf", 4, 0], ["eq", "4 + ? = 10", 36]]}], {"k": "gk", "p": [["tf", 4, 6], ["eq", "{b:4} + {b:6} = 10", 36]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "How many more is it from 6 to 10?"},
   "goal": "We find: 6 + ? = 10",
   "steps": [
    "The whole is 10. One part is 6.",
@@ -298,6 +290,7 @@
   "answer": "The other part is 4."
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "How many squares are empty?"},
   "goal": "We find: how many more make 10, 9 + ? = 10.",
   "steps": [
    "9 squares are full.",
@@ -346,6 +339,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["tf", 2, 8], ["eq", "2 + [8] = 10"]]}]
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What is 3 + 6?"},
   "goal": "We decide: true or false, for each one.",
   "steps": [
    "Check 4 + 6. It is 10. True.",
@@ -396,41 +390,41 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: 6 + 2, 7 − 4 and 14 − 8.",
+  "goal": "We find: how many red and yellow counters make 10.",
   "steps": [
-   "6 + 2: count on 2 from 6: 7, 8.",
-   "7 − 4: count back 4 from 7: 6, 5, 4, 3.",
-   "14 − 8: 8 + 6 = 14. So 6.",
-   "So 6 + 2 = 8, 7 − 4 = 3, 14 − 8 = 6."
+   "Draw 7 red counters.",
+   "Fill the frame with yellow: 3 counters.",
+   "7 is more than 3.",
+   "So 7 + 3 = 10."
   ],
-  "why": "Check: 8 + 6 = 14, so 14 − 8 = 6.",
+  "why": "The 2 colors fill the ten frame.",
   "say": [
-   "The same fact, up and down.",
-   "6 + 2 = 8.",
-   "7 − 4 = 3.",
-   "14 − 8 = 6."
+   "Fill the ten frame.",
+   "Use 2 colors.",
+   "7 red + 3 yellow = 10"
   ],
-  "answer": "The answers are 8, 3 and 6.",
-  "keep": [0, 1, 2, {"k": "gk", "p": [["eq", "6 + 2 = {b:8}", 40], ["eq", "7 − 4 = {b:3}", 40], ["eq", "14 − 8 = {b:6}", 40]]}]
+  "answer": "7 red + 3 yellow = 10. 6 + 4, 8 + 2 and 9 + 1 also work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["7 red + ? yellow = 10"]}]]], "write": [[{"k": "own", "marks": [["paint", "M121.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M373.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M457.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M121.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"]]}, {"k": "eq", "rows": ["7 red + ? yellow = 10"]}], [{"k": "own", "marks": [["paint", "M121.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M373.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M457.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M121.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["paint", "M373.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["paint", "M457.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["t", 320, 130, "1", "k", 34], ["t", 404, 130, "2", "k", 34], ["t", 488, 130, "3", "k", 34]]}, {"k": "eq", "rows": ["7 red + ? yellow = 10"]}], [{"k": "own", "marks": [["paint", "M121.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M373.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M457.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M121.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["paint", "M373.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["paint", "M457.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["t", 152, 46, "1", "k", 34], ["t", 236, 46, "2", "k", 34], ["t", 320, 46, "3", "k", 34], ["t", 404, 46, "4", "k", 34], ["t", 488, 46, "5", "k", 34], ["t", 152, 130, "6", "k", 34], ["t", 236, 130, "7", "k", 34]]}, {"k": "eq", "rows": ["7 red + ? yellow = 10"]}], [{"k": "own", "marks": [["paint", "M121.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M373.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M457.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M121.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["paint", "M373.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["paint", "M457.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"]]}, {"k": "eq", "rows": ["7 red + 3 yellow = 10"]}]]}
  },
  "youdo-7": {
-  "goal": "We find: how many dates Ali ate.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Ali has 10 dates. That is the whole.",
-   "3 are left. That is one part.",
-   "Count on from 3 to 10: 4, 5, 6, 7, 8, 9, 10. That is 7.",
-   "So Ali ate 7 dates."
+   "Sara eats 4.",
+   "4 and 6 make 10.",
+   "So 6 dates are left. There are other ways too."
   ],
-  "why": "7 and 3 make 10.",
+  "why": "The dates Sara ate and the dates left make 10.",
   "say": [
-   "The whole is 10.",
-   "3 are left.",
-   "3 and 7 make 10.",
-   "Ali ate 7."
+   "Pick how many Sara eats.",
+   "Find how many are left.",
+   "Eats 4.",
+   "Left: 6."
   ],
-  "answer": "Ali ate 7 dates."
+  "answer": "Eats 4. Left: 6 · Eats 1. Left: 9 · Eats 8. Left: 2. The 2 numbers always make 10.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Eats 4. Left: ?."]}]], "write": [{"k": "eq", "rows": ["Eats 4. Left: ?."]}, {"k": "eq", "rows": ["Eats 4. Left: 6."]}, {"k": "eq", "rows": ["Eats 4. Left: 6.", "Eats 1. Left: 9.", "Eats 8. Left: 2."]}]}
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "What goes with 4 to make 10?"},
   "goal": "We find: 3 + ? = 10 and 10 = ? + 4",
   "steps": [
    "3 + ? = 10. 3 and 7 make 10. Write 7.",

@@ -66,15 +66,22 @@
     g += `<path d="${body}" fill="none" stroke="${st}" stroke-width="${sw}" stroke-linejoin="round"/>` + front;
     return g;
   }
-  // the scoop's picture in a box x, y, s (orange: the thing that goes in)
+  // the color of the slide's cups or stones: the same shape in one color, 2 times or more
+  let SCK = '', SCC = '';
+  function slideScoop(k) {
+    const S = window.AwsajSlide; let R = null; try { R = S && S.read && S.read(); } catch (e) { R = null; } if (!R) return ''; if (SCK === R.key + k && SCK) return SCC; SCK = R.key + k; SCC = '';
+    try { const N = {}, liq = isLiquid(k), add = (q, c) => { const z = N[q + c] = N[q + c] || { c, n: 0 }; z.n++; }; R.S.forEach(v => { if (liq) { const P = S.pieces(v), mx = Math.max(0, ...P.map(g => g.h)); P.forEach(g => { if (g.n && g.n !== 'gray' && g.h < mx * .7) add(g.sig, g.c); }); } else v.querySelectorAll('ellipse, path, rect').forEach(e => { const c = S.solid(e); if (c && S.light(c) > .3 && S.light(c) < .92) add(e.tagName, c); }); });
+      const L = Object.values(N).filter(z => z.n > 1); if (L.length === 1) SCC = L[0].c; } catch (e) { SCC = ''; } return SCC;
+  }
+  // the scoop's picture in a box x, y, s: in the slide's color, else orange (the thing that goes in)
   function scoopPic(kind, x, y, s, f) {
-    const k = lc(kind);
-    if (/stone|rock|pebble/.test(k)) return `<ellipse cx="${x + s / 2}" cy="${y + s * 0.6}" rx="${s * 0.42}" ry="${s * 0.3}" fill="${f || C_O}" stroke="${C_OB}" stroke-width="3"/>`;
-    if (/brick|block/.test(k)) return `<rect x="${x + s * 0.08}" y="${y + s * 0.32}" width="${s * 0.84}" height="${s * 0.46}" rx="4" fill="${f || C_O}" stroke="${C_OB}" stroke-width="3"/>`;
-    if (/cone|acorn/.test(k)) return `<path d="M${x + s / 2} ${y + s * 0.1} C${x + s * 0.95} ${y + s * 0.35} ${x + s * 0.8} ${y + s * 0.95} ${x + s / 2} ${y + s * 0.95} C${x + s * 0.2} ${y + s * 0.95} ${x + s * 0.05} ${y + s * 0.35} ${x + s / 2} ${y + s * 0.1}Z" fill="${f || C_O}" stroke="${C_OB}" stroke-width="3"/>` +
-      `<path d="M${x + s * 0.25} ${y + s * 0.45} L${x + s / 2} ${y + s * 0.6} L${x + s * 0.75} ${y + s * 0.45} M${x + s * 0.25} ${y + s * 0.68} L${x + s / 2} ${y + s * 0.82} L${x + s * 0.75} ${y + s * 0.68}" fill="none" stroke="${C_OB}" stroke-width="2.5"/>`;
+    const k = lc(kind), sc = slideScoop(k), ed = sc ? INK : C_OB; if (sc) f = sc;
+    if (/stone|rock|pebble/.test(k)) return `<ellipse cx="${x + s / 2}" cy="${y + s * 0.6}" rx="${s * 0.42}" ry="${s * 0.3}" fill="${f || C_O}" stroke="${ed}" stroke-width="3"/>`;
+    if (/brick|block/.test(k)) return `<rect x="${x + s * 0.08}" y="${y + s * 0.32}" width="${s * 0.84}" height="${s * 0.46}" rx="4" fill="${f || C_O}" stroke="${ed}" stroke-width="3"/>`;
+    if (/cone|acorn/.test(k)) return `<path d="M${x + s / 2} ${y + s * 0.1} C${x + s * 0.95} ${y + s * 0.35} ${x + s * 0.8} ${y + s * 0.95} ${x + s / 2} ${y + s * 0.95} C${x + s * 0.2} ${y + s * 0.95} ${x + s * 0.05} ${y + s * 0.35} ${x + s / 2} ${y + s * 0.1}Z" fill="${f || C_O}" stroke="${ed}" stroke-width="3"/>` +
+      `<path d="M${x + s * 0.25} ${y + s * 0.45} L${x + s / 2} ${y + s * 0.6} L${x + s * 0.75} ${y + s * 0.45} M${x + s * 0.25} ${y + s * 0.68} L${x + s / 2} ${y + s * 0.82} L${x + s * 0.75} ${y + s * 0.68}" fill="none" stroke="${ed}" stroke-width="2.5"/>`;
     const t = `M${x + s * 0.1} ${y + s * 0.12} L${x + s * 0.2} ${y + s} H${x + s * 0.8} L${x + s * 0.9} ${y + s * 0.12}Z`;
-    return `<path d="${t}" fill="${f || C_O}" stroke="${C_OB}" stroke-width="3" stroke-linejoin="round"/>`;
+    return `<path d="${t}" fill="${f || C_O}" stroke="${ed}" stroke-width="3" stroke-linejoin="round"/>`;
   }
   const isLiquid = k => !/stone|rock|pebble|brick|block|cone|acorn/.test(lc(k));
 
@@ -347,7 +354,7 @@
         const A = L.items[ar[0]], Bi = L.items[ar[1]], ya = A.base - A.h - 14, yb = Bi.base - Bi.h - 14, ym = Math.min(ya, yb) - 60, dir = Bi.cx > A.cx ? 1 : -1;
         const fade = !s.arrow ? `<animate attributeName="opacity" values="1;1;0" keyTimes="0;.6;1" dur="1.6s" fill="freeze"/>` : '';
         g += `<g pointer-events="none">${fade}<path data-pa="1" d="M${A.cx} ${ya} Q${(A.cx + Bi.cx) / 2} ${ym} ${Bi.cx - dir * 10} ${yb - 6}" fill="none" stroke="${C_OB}" stroke-width="7" stroke-linecap="round"/>` +
-          `<path d="M${Bi.cx} ${yb + 4} l${-dir * 6 - 12} -20 l${dir * 26} 2z" fill="${C_OB}"/></g>`;
+          `<path d="${TK.util.jumpHead(A.cx, ya, (A.cx + Bi.cx) / 2, ym, Bi.cx - dir * 10, yb - 6, 7, 12)}" fill="${C_OB}"/></g>`;
       }
       ctx._arrow = null;
       // the scoop (scoops mode): on the left, tap or drag it

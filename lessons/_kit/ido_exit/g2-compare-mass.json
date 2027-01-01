@@ -1,0 +1,11 @@
+{
+ "id": "G2_Compare_mass",
+ "module": "g2_compare_mass",
+ "gap": "The Exit compares masses with kg and g together (1 kg 300 g and 3 kg 300 g). Every I Do has only one unit in each mass.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-5"
+  ]
+ ]
+}

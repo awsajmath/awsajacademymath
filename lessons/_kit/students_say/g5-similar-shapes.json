@@ -1,7 +1,7 @@
 {
  "slug": "g5-similar-shapes",
  "scripts": {
-  "9ce99c74f8": "7 × 12 is / 7 tens and *7 twos*. | 7 × 10 = [70]. / 7 × 2 = [14]. / [70] + [14] = [84].",
+  "9ce99c74f8": "7 × 12 is / 7 tens and *7 twos*. | 7 × 10 = [70]. / 7 × 2 = [14]. / [70] + [14] = [84]. / 7 × 12 = [84].",
   "a26813570c": "4,650 is *halfway*. / A 5 rounds [up] / to the next hundred. | 4,650 rounds to / [4,700].",
   "98d82c2db4": "Angles in a quadrilateral / add to *360°*. | 90 + 90 + 100 = [280]. / 360 − [280] = [80]°.",
   "1d85ba3841": "Both are *fourths*. / I add the fourths. | 1 fourth + 2 fourths / = [3] fourths.",
@@ -26,6 +26,10 @@
   "070db6e60b": "*Similar* means every side / × the same number. | 8 × [2] = 16. / 10 × [2] = 20. / [Yes], every side × [2].",
   "86467471c5": "I find the *scale factor* / from a known pair. | 4 to 12 is × [3]. / 6 × [3] = [18] cm.",
   "d544e8bb31": "To the smaller shape, / I *divide* by the scale factor. | 6 to 3 is ÷ [2]. / y = 8 ÷ [2] = [4]. / z = 10 ÷ [2] = [5].",
-  "cba88df71c": "A square has / *all sides equal*. / Every side × the same number. | All squares are [similar]. / I circle [Yes]."
+  "cba88df71c": "A square has / *all sides equal*. / Every side × the same number. | All squares are [similar]. / I circle [Yes].",
+  "1477953d87": "*Similar* means every side / × the same number. | A is 2 by 1. / B is 4 by 2. / I circle [B].",
+  "3be003c0f3": "Multiply both sides / by the same *scale factor*. | B is [6] cm by [4] cm.",
+  "bea24076f5": "Start small, so the second one fits. | Draw 6 squares by [4] squares.",
+  "e391fc59be": "*Similar* means every side / × the same number. | 6 × [2] = 12. / 8 × [2] = 16. / 10 × [2] = 20. / [Yes], every side is × [2]."
  }
 }

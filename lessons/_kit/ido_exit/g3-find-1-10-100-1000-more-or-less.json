@@ -1,0 +1,257 @@
+{
+ "id": "G3_Find_1_10_100_1000_more_or_less",
+ "module": "g3_find_more_or_less",
+ "gap": "The Exit gives the number that is 1,000 more and asks for the start number. Both I Do problems give the start number.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Find the missing numbers.\", svg=write(PVB(4, 9, 0, 7)), work=AN(f'<p class=\"frame\">{BOX} is 100 more than 4,907</p><p class=\"frame\">4,907 is 1,000 more than {BOX}</p>', \"5,007\", \"3,907\"), a=\"5,007 and 3,907\", notes=\"9 hundreds and 1 hundred make 10 hundreds: exchange for 1 thousand, 5,007. 4,907 is 1,000 more, so go back: 1,000 less than 4,907 is 3,907.\")",
+   "g": {
+    "intro": "In this problem we find 100 more. Then we go back to find the start number.",
+    "teach": "10 hundreds make 1 thousand. When a number is 1,000 more, the start number is 1,000 less.",
+    "how": [
+     "Add 1 hundred: 9 hundreds + 1 hundred = 10 hundreds.",
+     "Exchange 10 hundreds for 1 thousand: 5,007.",
+     "4,907 is the bigger number. Go back: take 1 thousand away.",
+     "4 thousands − 1 thousand = 3 thousands: 3,907."
+    ],
+    "say": "10 hundreds make 1 thousand. / 100 more is [5,007]. | 1,000 more: I go *back* 1,000. / The number is [3,907].",
+    "tier": "Smaller: 7 is 1 more than ___. 30 is 10 more than ___. Then 4,907.",
+    "watch": "Writing 5,907 for the last line. Response: “4,907 is the bigger number. Is the missing number bigger or smaller?”",
+    "concrete": [
+     "Build 4,907 with place value counters.",
+     "Add one 100 counter. Exchange 10 hundreds for 1 thousand: 5,007.",
+     "Build 4,907 again. Take one 1,000 counter away: 3,907."
+    ],
+    "visual": [
+     "Point to the 9 hundreds. Draw 1 more and ring all 10.",
+     "Draw 4,907 again.",
+     "Cross out 1 thousand: 3,907."
+    ],
+    "words": "Which number is bigger? The bigger number is 1,000 more. Go back 1,000 to find the other number.",
+    "best": [
+     {
+      "k": "pvchart",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": 4907
+     },
+     {
+      "k": "base10",
+      "a": 4907,
+      "b": 1000,
+      "op": "-",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "base10",
+      "a": 4907,
+      "b": 100,
+      "op": "+",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "4,907 is 1,000 more than my number, so I go back 1,000.",
+    "ask": "Is the missing number bigger or smaller than 4,907?",
+    "right": "5,007; smaller: 3,907",
+    "mistake": "Writes 5,907: adds 1,000, does not go back."
+   },
+   "steps": {
+    "goal": "We find: ? is 100 more than 4,907, and 4,907 is 1,000 more than ?.",
+    "steps": [
+     "Add 1 hundred to 4,907: 9 + 1 = 10 hundreds.",
+     "Exchange 10 hundreds for 1 thousand. 100 more is 5,007.",
+     "4,907 is 1,000 more than the missing number. The missing number is smaller.",
+     "Go back: take 1 thousand away. 4 thousands become 3 thousands.",
+     "So 100 more than 4,907 is 5,007, and 4,907 is 1,000 more than 3,907."
+    ],
+    "why": "1,000 less undoes 1,000 more. Check: 3,907 + 1,000 = 4,907.",
+    "say": [
+     "10 hundreds make 1 thousand.",
+     "1,000 more: go back 1,000.",
+     "The number is 3,907."
+    ],
+    "answer": "100 more than 4,907 is 5,007. 4,907 is 1,000 more than 3,907.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "9 hundreds + 1 hundred = {b:10} hundreds",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "start",
+        "4,907"
+       ],
+       [
+        "+ 100",
+        "5,007"
+       ]
+      ],
+      "same": true,
+      "hl": [
+       "Th",
+       "H"
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "number",
+        "????"
+       ],
+       [
+        "+ 1,000",
+        "4,907"
+       ]
+      ],
+      "same": true
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "4,907",
+       "1,000"
+      ],
+      "ans": "3907",
+      "heads": true
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "4,907 + 100 = {b:5,007}",
+        36
+       ],
+       [
+        "eq",
+        "{b:3,907} + 1,000 = 4,907",
+        36
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Build 4,907. Add 1 hundred counter. Now there are 10 hundreds.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "rows": [
+         [
+          "start",
+          "4,907"
+         ],
+         [
+          "+ 100",
+          "????"
+         ]
+        ],
+        "same": true,
+        "hl": [
+         "H"
+        ]
+       }
+      ],
+      [
+       "Exchange 10 hundreds for 1 thousand.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "10 hundreds = 1 thousand",
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "Build 4,907 again. Take 1 thousand counter away.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "rows": [
+         [
+          "start",
+          "4,907"
+         ],
+         [
+          "− 1,000",
+          "?907"
+         ]
+        ],
+        "same": true,
+        "hl": [
+         "Th"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the hundreds: 9. Add 1 more. How many hundreds?",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "rows": [
+         [
+          "start",
+          "4,907"
+         ]
+        ],
+        "same": true,
+        "hl": [
+         "H"
+        ]
+       }
+      ],
+      [
+       "Look at the last line. 4,907 is 1,000 more. The missing number is smaller.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "? + 1,000 = 4,907",
+          36
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "place value counters, 1 place value chart (Th H T O)"
+  }
+ }
+}

@@ -174,4 +174,16 @@ def lessons():
     s = 'pk-explore-capacity'; O[s] = pk(s, [T_('Full and empty', chFull(), [full([.5, .95, 0], 'full', 1)], [full([0, .7, .95], 'empty'), pourin('pitcher')]), T_('What is inside?', chJar('star', 5), [injar('ball', 3, done=1)], [injar('apple', 6), drawjar('ball', 4)])], [full([.95, .3, .5], 'full', k='pitcher')])
     s = 'pk-compare-mass'; O[s] = pk(s, [T_('Heavier', chHeavy('melon', 'key', 'heavier'), [heavy('feather', 'apple', 'heavier', done=1)], [heavy('book', 'pencil', 'heavier'), heavy('spoon', 'brick', 'heavier', True)]), T_('Heavy or light?', chHL(), [heavy('can', 'feather', 'lighter', done=1)], [heavy('key', 'melon', 'lighter'), hlj(['brick', 'pencil'])])], [heavy('cup', 'book', 'heavier')])
     s = 'pk-compare-mass-spring'; O[s] = pk(s, [T_('Heavier or lighter?', chHeavy('spoon', 'can', 'heavier'), [heavy('brick', 'cup', 'heavier', done=1)], [heavy('melon', 'apple', 'lighter'), heavy('pencil', 'can', 'heavier', True)]), T_('Count the cubes', chCub(5, 2), [cubes_(3, 1, done=1)], [cubes_(4, 6), dcubes(3)])], [heavy('apple', 'feather', 'lighter')])
+    # the skill page (skill.py): new problems for each type
+    m = lambda s, *T: new(O, s, *T)
+    m('pk-compare-length', [cmp([('ribbon', 9), ('train', 6)], 'shorter'), drawl('line', 6, 'longer')], [sames([('pencil', 5), ('train', 9), ('ribbon', 5)]), draws('line', 6)])
+    m('pk-explore-length', [cmp([('crayon', 3), ('train', 8)], 'long'), drawl('line', 10, 'shorter', new=6)], [cmp([('pencil', 4), ('train', 6), ('ribbon', 10)], 'longest'), matchls([('ribbon', 9, 'long'), ('pencil', 3, 'short'), ('snake', 8, 'long')])])
+    m('pk-compare-height', [cmp([('house', 6), ('bottle', 3)], 'shorter', True), drawl('tower', 4, 'taller', True)], [cmp([('flower', 5), ('tower', 8), ('house', 6)], 'shortest', True), cmp([('bottle', 4), ('tree', 10), ('flower', 6)], 'tallest', True, True)])
+    m('pk-explore-height', [cmp([('tree', 9), ('flower', 3)], 'short', True), drawl('flower', 8, 'shorter', True)], [sames([('tree', 8), ('house', 5), ('tower', 8)], True), draws('tower', 7, True)])
+    m('pk-compare-size', [sized([('leaf', 36), ('leaf', 88)], 'Circle the small leaf.', 0, 'small'), draws2('ball', 40, 'bigger')], [sized([('apple', 70), ('apple', 46), ('apple', 26)], 'Circle the smallest apple.', 2, 'smallest'), fitj(['middle', 'small', 'big'], ['small', 'big', 'middle'], 'Match each bear to its ball.', 'bear', 'ball')])
+    m('pk-compare-capacity', [holds(['bucket', 'glass'], 'less'), drawc('bottle', 'less')], [fits(56, [('car', 66), ('ball', 30)], 1), boxj([('star', 'small'), ('cat', 'big')], ['small', 'big'])])
+    m('pk-compare-capacity-spring', [fillc('bowl', 3), colc('pitcher', 5, 9)], [mostc([('glass', 1), ('bucket', 6), ('bottle', 4)], 'most'), mostc([('pitcher', 4), ('glass', 1)], 'less', True)])
+    m('pk-explore-capacity', [full([.95, 0, .5], 'empty'), full([.3, .95, .7], 'full')], [injar('leaf', 4), drawjar('ball', 6)])
+    m('pk-compare-mass', [heavy('spoon', 'melon', 'heavier'), heavy('can', 'key', 'heavier', True)], [heavy('brick', 'cup', 'lighter'), hlj(['feather', 'melon'])])
+    m('pk-compare-mass-spring', [heavy('book', 'key', 'lighter'), heavy('brick', 'spoon', 'heavier', True)], [cubes_(5, 2), dcubes(4)])
     return O

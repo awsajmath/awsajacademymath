@@ -1,5 +1,6 @@
 {
  "pre-1": {
+  "asks": {"n": 3, "1": "Count the days, Sunday to Saturday. How many are there?"},
   "goal": "We find: how many days are in 1 week.",
   "steps": [
    "Say the days of the week, Sunday to Saturday.",
@@ -31,40 +32,42 @@
   "answer": "3 weeks = 21 days."
  },
  "ido-1": {
-  "goal": "We find: 2 years in months.",
+  "goal": "We find: 4 years in months, and 36 months in years.",
   "steps": [
    "1 year is 12 months.",
-   "Draw 2 bars of 12.",
-   "2 groups of 12: 2 × 12 = 24.",
-   "So 2 years = 24 months."
+   "4 years: 4 groups of 12. 4 × 12 = 48.",
+   "36 months: how many 12s make 36? 36 ÷ 12 = 3.",
+   "So 4 years = 48 months. 36 months = 3 years."
   ],
-  "why": "Each year is 12 months, so 2 years is 2 groups of 12.",
+  "why": "Each year is 12 months. Multiply to find months. Divide to find years.",
   "say": [
    "1 year is 12 months.",
-   "2 × 12 = 24.",
-   "It is 24 months."
+   "4 × 12 = 48.",
+   "36 ÷ 12 = 3."
   ],
-  "answer": "2 years = 24 months."
+  "answer": "4 years = 48 months. 36 months = 3 years.",
+  "keep": [{"k": "bar", "rows": [{"n": [12, 1, "", "b"], "top": "1 year = 12 months"}]}, [{"k": "line", "lo": 0, "hi": 48, "step": 12, "lab": [0, 12, 24, 36, 48], "jumps": [[0, 12, "+12"], [12, 24, "+12"], [24, 36, "+12"], [36, 48, "+12"], [0, 12, "1", "b"], [12, 24, "2", "b"], [24, 36, "3", "b"], [36, 48, "4", "b"]]}, {"k": "eq", "rows": ["4 × 12 = 48 months"]}], [{"k": "line", "lo": 0, "hi": 36, "step": 12, "lab": [0, 12, 24, 36], "jumps": [[0, 12, "+12"], [12, 24, "+12"], [24, 36, "+12"], [0, 12, "1", "b"], [12, 24, "2", "b"], [24, 36, "3", "b"]]}, {"k": "eq", "rows": ["36 ÷ 12 = 3 years"]}], {"k": "eq", "rows": ["4 years = 48 months", "36 months = 3 years"]}]
  },
  "ido-2": {
-  "goal": "We decide: is 2024 a leap year?",
+  "goal": "We decide: is 2028 a leap year?",
   "steps": [
-   "A leap year comes every 4 years.",
-   "Start at 2020. Count on 4 years: 2021, 2022, 2023, and 1 more.",
-   "Add 4 years: 2020 + 4.",
-   "So 2020 + 4 = 2024. Circle Yes."
+   "Leap years are 4 years apart.",
+   "Find the gap: 2028 − 2012 = 16 years.",
+   "How many 4s make 16? 16 ÷ 4 = 4. None left over.",
+   "So 2028 is a leap year. Circle Yes."
   ],
-  "why": "2024 is 4 years after the leap year 2020.",
+  "why": "16 years is 4 jumps of 4 years, so we land on a leap year.",
   "say": [
-   "A leap year comes every 4 years.",
-   "2020 + 4 = 2024.",
-   "2024 is a leap year."
+   "Find the gap: 16 years.",
+   "16 ÷ 4 = 4.",
+   "2028 is a leap year."
   ],
-  "answer": "2020 + 4 = 2024. Yes, 2024 is a leap year.",
-  "keep": [0, {"k": "gk", "p": [["trk", ["2020", "2021", "2022", "2023", "?"], {"j": "+1"}]]}, 1, [{"k": "gk", "p": [["trk", ["2020", "2021", "2022", "2023", "2024"], {"j": "+1"}]]}, {"k": "cards", "items": ["Yes", "No"], "now": [0]}]],
-  "seePics": [-1, -1, [{"k": "open", "stops": ["2020", "?"], "jumps": [[0, 1, "+4 years"]]}, {"k": "eq", "rows": ["Is ? = 2024"]}], [{"k": "eq", "rows": ["2020 + 4 = _"]}, {"k": "cards", "items": ["Yes", "No"]}]]
+  "answer": "2028 − 2012 = 16 and 16 ÷ 4 = 4. Yes, 2028 is a leap year.",
+  "keep": [{"k": "open", "stops": ["2012", "2016", "2020", "2024", "2028"], "jumps": [[0, 1, "+4"]]}, [{"k": "open", "stops": ["2012", "2016", "2020", "2024", "2028"], "jumps": [[0, 4, "16 years"]]}, {"k": "eq", "rows": ["2028 − 2012 = 16"]}], [{"k": "open", "stops": ["2012", "2016", "2020", "2024", "2028"], "jumps": [[0, 1, "+4"], [1, 2, "+4"], [2, 3, "+4"], [3, 4, "+4"], [0, 1, "1", "b"], [1, 2, "2", "b"], [2, 3, "3", "b"], [3, 4, "4", "b"]]}, {"k": "eq", "rows": ["16 ÷ 4 = 4"]}], [{"k": "open", "stops": ["2012", "2016", "2020", "2024", "2028"], "jumps": [[0, 4, "16 years"]]}, {"k": "gk", "p": [["opt", [["Yes", "now"], "No"], {"per": 2}]]}]],
+  "pic": {"make": [["Write 2012 on a card. Leap years are 4 years apart. Write the next card: 2016.", {"k": "cards", "items": ["2012", "2016"], "now": [1]}], ["Go on in 4s: 2020, 2024 and 1 more card.", {"k": "cards", "items": ["2012", "2016", "2020", "2024", "?"], "now": [4], "w": 5}], ["Step from card to card. Each step is 4 years. How many steps are there?", {"k": "cards", "items": ["2012", "2016", "2020", "2024", "2028"], "now": [0, 1, 2, 3, 4], "w": 5}]], "see": [["Draw a line from 2012 to 2028.", {"k": "open", "stops": ["2012", "2028"], "jumps": [[0, 1, "? years"]]}], ["Find the gap: take away 2012 from 2028.", [{"k": "open", "stops": ["2012", "2028"], "jumps": [[0, 1, "? years"]]}, {"k": "gk", "p": [["eq", "2028 − 2012 = [?]", 36]]}]], ["Draw jumps of 4 years. How many jumps are there?", {"k": "open", "stops": ["2012", "2016", "2020", "2024", "2028"], "jumps": [[0, 1, "+4"], [1, 2, "+4"], [2, 3, "+4"], [3, 4, "+4"]]}], ["So divide the gap by 4. Is anything left over? Circle Yes or No.", [{"k": "open", "stops": ["2012", "2016", "2020", "2024", "2028"], "jumps": [[0, 1, "+4"], [1, 2, "+4"], [2, 3, "+4"], [3, 4, "+4"]]}, {"k": "gk", "p": [["eq", "[?] ÷ 4 = [?]", 36]]}]]]}
  },
  "wedo-0": {
+  "asks": {"n": 3, "0": "Which is less: the days in 1 week or 8 days?"},
   "goal": "We decide: <, > or = for 2 pairs of times.",
   "steps": [
    "1 week is 7 days. 7 days and 8 days: 7 is less.",
@@ -81,45 +84,25 @@
   "keep": [{"k": "gk", "p": [["cmp", "7 days", "8 days"], ["col", ["cu", [[7, "r"]]], ["cu", [[8, "b"]]]]]}, {"k": "gk", "p": [["cmp", "12 months", "12 months"], ["col", ["cu", [[12, "r"]], {"per": 12}], ["cu", [[12, "b"]], {"per": 12}]]]}, {"k": "gk", "p": [["eq", "1 week {b:<} 8 days", 38], ["t", "7 days is less than 8 days", "n", 24], ["eq", "12 months {b:=} 1 year", 38], ["t", "1 year is 12 months", "n", 24]]}]
  },
  "wedo-1": {
-  "goal": "We find: the date of the third Friday in September.",
+  "goal": "We find: 49 days in weeks.",
   "steps": [
-   "Find Fri at the top of the calendar.",
-   "Go down the Friday column: 1st, 2nd, 3rd Friday.",
-   "Read the date in the 3rd box.",
-   "So Jassim’s birthday is September 19."
+   "1 week is 7 days.",
+   "How many 7s make 49? Jump in 7s to 49.",
+   "Count the jumps: 7. 49 ÷ 7 = 7.",
+   "So 49 days = 7 weeks."
   ],
-  "why": "The third Friday is the 3rd date in the Friday column: 19.",
+  "why": "7 weeks is 7 × 7 = 49 days.",
   "say": [
-   "Fridays are in one column.",
-   "1st, 2nd, 3rd.",
-   "It is September 19."
+   "1 week is 7 days.",
+   "49 ÷ 7 = 7.",
+   "It is 7 weeks."
   ],
-  "answer": "Jassim’s birthday is September 19.",
-  "note": "Card text has no calendar; the date 19 is from the key.",
-  "pic": {
-   "fp": "enm65l",
-   "make": [
-    ["Put a finger on Fri at the top of the calendar. Fri means Friday.", {"k": "own", "marks": [["path", "M394,54 h78 v42 h-78 Z", "r"]]}],
-    ["Slide your finger down 1 box. What is the date of the first Friday?", {"k": "own", "marks": [["path", "M394,54 h78 v42 h-78 Z", "r"], ["arrow", 406, 76, 406, 122, "r"]]}],
-    ["The first Friday is 5. Put a counter on it. Go down 1 box. What date is this?", {"k": "own", "marks": [["dot", 408, 110, "r"], ["arrow", 406, 122, 406, 168, "r"]]}],
-    ["The second Friday is 12. Put a counter on it. Go down 1 more box.", {"k": "own", "marks": [["dot", 408, 110, "r"], ["dot", 408, 158, "r"], ["arrow", 406, 168, 406, 216, "r"]]}]
-   ],
-   "see": [
-    ["Read the story two times. The birthday is the third Friday. Look at the calendar for September.", {"k": "own"}],
-    ["Find Fri at the top. Look at the first date in this column. What is it?", {"k": "own", "marks": [["path", "M394,54 h78 v42 h-78 Z", "r"], ["arrow", 406, 76, 406, 122, "r"]]}],
-    ["The 1st Friday is 5. Go down 1 box. What is the date of the 2nd Friday?", {"k": "own", "marks": [["path", "M394,96 h78 v48 h-78 Z", "r"], ["t", 458, 106, "1st", "b", 13], ["arrow", 406, 122, 406, 168, "r"]]}],
-    ["The 2nd Friday is 12.", {"k": "own", "marks": [["t", 458, 106, "1st", "b", 13], ["t", 459, 154, "2nd", "b", 13], ["path", "M394,144 h78 v48 h-78 Z", "r"]]}],
-    ["So go down 1 more box to the 3rd Friday. Write the date.", {"k": "own", "marks": [["t", 458, 106, "1st", "b", 13], ["t", 459, 154, "2nd", "b", 13], ["arrow", 406, 168, 406, 216, "r"]]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["path", "M394,54 h78 v42 h-78 Z", "r"], ["arrow", 406, 76, 406, 122, "r"]]},
-    {"k": "own", "marks": [["path", "M394,96 h78 v48 h-78 Z", "r"], ["t", 458, 106, "1st", "b", 13], ["arrow", 406, 122, 406, 168, "r"]]},
-    {"k": "own", "marks": [["t", 458, 106, "1st", "b", 13], ["t", 459, 154, "2nd", "b", 13], ["arrow", 406, 168, 406, 216, "r"]]},
-    {"k": "own", "marks": [["t", 588, 120, "1st", "b", 30], ["t", 588, 168, "2nd", "b", 30], ["t", 588, 216, "3rd", "b", 30], ["path", "M394,192 h78 v48 h-78 Z", "b"]], "crop": [0, 0, 628, 340]}
-   ]
-  }
+  "answer": "49 days = 7 weeks.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "bar", "rows": [{"n": [7, 1, "", "b"], "top": "1 week = 7 days"}]}, {"k": "line", "lo": 0, "hi": 49, "step": 7, "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"], [21, 28, "+7"], [28, 35, "+7"], [35, 42, "+7"], [42, 49, "+7"]]}, [{"k": "line", "lo": 0, "hi": 49, "step": 7, "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"], [21, 28, "+7"], [28, 35, "+7"], [35, 42, "+7"], [42, 49, "+7"], [0, 7, "1", "b"], [7, 14, "2", "b"], [14, 21, "3", "b"], [21, 28, "4", "b"], [28, 35, "5", "b"], [35, 42, "6", "b"], [42, 49, "7", "b"]]}, {"k": "eq", "rows": ["49 ÷ 7 = 7"]}], {"k": "eq", "rows": ["49 days = 7 weeks"]}]
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "How many days does July have?"},
   "goal": "We decide: which months have 31 days.",
   "steps": [
    "April has 30 days. No.",
@@ -171,6 +154,7 @@
   "answer": "5 weeks = 35 days."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Is November on a knuckle or in a gap?"},
   "goal": "We find: the days in March and in November.",
   "steps": [
    "Say the months on your fist. Knuckle months have 31 days. Gap months have 30 days, but not February.",
@@ -416,13 +400,13 @@
   "goal": "We find: 450 g + 300 g.",
   "steps": [
    "Draw a bar model. The parts are 450 g and 300 g.",
+   "Add the tens: 50 + 0 = 50.",
    "Add the hundreds: 400 + 300 = 700.",
-   "Add the 50: 700 + 50 = 750.",
-   "So 450 g + 300 g = 750 g."
+   "So 700 + 50 = 750. 450 g + 300 g = 750 g."
   ],
   "why": "We add masses like numbers, and the unit g stays the same.",
   "say": [
-   "300 is 3 hundreds.",
+   "The tens are 50.",
    "4 hundreds + 3 hundreds.",
    "The total is 750 g."
   ],
@@ -446,6 +430,7 @@
   "answer": "54 − 28 = 26."
  },
  "pre-0": {
+  "asks": {"n": 2, "1": "Which month comes between February and April?"},
   "goal": "We find: the month between February and April.",
   "steps": [
    "Say the months: January, February, March, April.",
@@ -457,5 +442,39 @@
    "March, April."
   ],
   "answer": "The missing month is March."
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "1 week is 7 days.",
+   "3 weeks is 3 × 7 = 21 days.",
+   "24 − 21 = 3 more days.",
+   "So 24 days = 3 weeks and 3 days. There are other ways too."
+  ],
+  "why": "Each week is 7 days.",
+  "say": [
+   "3 weeks is 21 days.",
+   "21 + 3 = 24.",
+   "3 weeks and 3 days"
+  ],
+  "answer": "3 weeks and 3 days · 2 weeks and 10 days · 0 weeks and 24 days. Also 1 week and 17 days.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? weeks and ? days"]}]], "write": [{"k": "eq", "rows": ["? weeks and ? days"]}, {"k": "eq", "rows": ["3 weeks and 3 days"]}, {"k": "eq", "rows": ["3 weeks and 3 days"]}, {"k": "eq", "rows": ["3 weeks and 3 days", "2 weeks and 10 days", "0 weeks and 24 days"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "A leap year comes every 4 years here.",
+   "2020 + 4 = 2024.",
+   "Count on in 4s: 2028, 2032, 2036. 2040 is too late.",
+   "So the leap years are 2024, 2028, 2032 and 2036."
+  ],
+  "why": "Leap years are 4 years apart.",
+  "say": [
+   "Count on in 4s from 2020.",
+   "The leap years are 2024,",
+   "2028, 2032 and 2036."
+  ],
+  "answer": "2024, 2028, 2032 and 2036.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["2024", "2028", "2032", "2036"]}]}
  }
 }

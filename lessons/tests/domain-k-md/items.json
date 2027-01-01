@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",
@@ -119,7 +119,7 @@
     {
      "id": "K_Full_and_empty",
      "title": "Full and empty",
-     "week": "W15",
+     "week": "W16",
      "codes": [
       "K.MD.A.1"
      ],
@@ -158,7 +158,7 @@
     {
      "id": "K_Compare_capacity",
      "title": "Compare capacity",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "K.MD.A.2"
      ],
@@ -172,7 +172,7 @@
     {
      "id": "K_Describe_turns",
      "title": "Describe turns",
-     "week": "W17",
+     "week": "W19",
      "codes": [
       "K.G.A.1"
      ],
@@ -487,38 +487,40 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Count the cubes.",
-       "form_prompt": "Count the cubes. ___ cubes",
+       "prompt": "Circle the longer pencil.",
+       "form_prompt": "Circle the longer pencil.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5",
-       "accept": [
-        "5"
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
        ],
-       "paper_answer": "5",
-       "answer_full": "5",
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
        "points": 1,
-       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the longer pencil.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the longer pencil.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ cubes",
+       "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-k-md/img/DOMAIN_K_MD-domain-pre-5.png",
        "source_lesson": {
-        "id": "K_Compare_mass",
-        "title": "Compare mass",
-        "url": "/lessons/k-compare-mass/",
-        "week": "W15",
-        "problem": "You Do 3",
-        "helper": "cube_scale",
-        "slug": "k-compare-mass"
+        "id": "K_Compare_lengths_and_heights",
+        "title": "Compare lengths and heights",
+        "url": "/lessons/k-compare-lengths-and-heights/",
+        "week": "W14",
+        "problem": "New question",
+        "helper": "",
+        "slug": "k-compare-lengths-and-heights"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "5"
-       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -566,7 +568,7 @@
         "id": "K_Full_and_empty",
         "title": "Full and empty",
         "url": "/lessons/k-full-and-empty/",
-        "week": "W15",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": "glasses_ab",
         "slug": "k-full-and-empty"
@@ -685,7 +687,7 @@
        ]
       }
      ],
-     "week": "W17"
+     "week": "W18"
     },
     "post": {
      "name": "Version B",
@@ -910,38 +912,40 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Count the cubes.",
-       "form_prompt": "Count the cubes. ___ cubes",
+       "prompt": "Circle the longer ribbon.",
+       "form_prompt": "Circle the longer ribbon.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
        ],
-       "paper_answer": "6",
-       "answer_full": "6",
+       "answer": "A",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "paper_answer": "A",
+       "answer_full": "A",
        "points": 1,
-       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the longer ribbon.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the longer ribbon.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ cubes",
+       "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-k-md/img/DOMAIN_K_MD-domain-post-5.png",
        "source_lesson": {
-        "id": "K_Compare_mass",
-        "title": "Compare mass",
-        "url": "/lessons/k-compare-mass/",
-        "week": "W15",
-        "problem": "You Do 3",
-        "helper": "cube_scale",
-        "slug": "k-compare-mass"
+        "id": "K_Compare_lengths_and_heights",
+        "title": "Compare lengths and heights",
+        "url": "/lessons/k-compare-lengths-and-heights/",
+        "week": "W14",
+        "problem": "New question",
+        "helper": "",
+        "slug": "k-compare-lengths-and-heights"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "6"
-       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -990,7 +994,7 @@
         "id": "K_Full_and_empty",
         "title": "Full and empty",
         "url": "/lessons/k-full-and-empty/",
-        "week": "W15",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": "glasses_ab",
         "slug": "k-full-and-empty"
@@ -1112,7 +1116,7 @@
        ]
       }
      ],
-     "week": "W17"
+     "week": "W18"
     }
    }
   }
@@ -1123,11 +1127,11 @@
  "blocks": [
   {
    "id": "4",
-   "weeks": "W13-W17"
+   "weeks": "W13-W18"
   }
  ],
  "pre_week": "W13",
- "post_week": "W17",
+ "post_week": "W18",
  "standards_taught": [
   "K.MD.A.1",
   "K.MD.A.2",

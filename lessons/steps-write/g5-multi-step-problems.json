@@ -60,7 +60,7 @@
   "answer": "3 fifths"
  },
  "warm-2": {
-  "goal": "We find: 1,236 × 4 = .",
+  "goal": "We find: 1,236 × 4 = ?",
   "steps": [
    "Write 1,236 with 4 under the ones.",
    "Ones: 6 × 4 = 24. Write 4, exchange 2 tens.",
@@ -84,7 +84,7 @@
    "Same-size parts: 1/2 = 2/4.",
    "1 fourth is not enough to take away 2 fourths.",
    "Exchange 1 whole: 3 1/4 is 2 wholes and 5 fourths.",
-   "Wholes: 2 − 1 = 1. Parts: 5 − 2 = 3 fourths.",
+   "Parts: 5 − 2 = 3 fourths. Wholes: 2 − 1 = 1.",
    "So 3 1/4 − 1 1/2 = 1 3/4."
   ],
   "why": "We take away parts of the same size, and 1 whole is 4 fourths.",
@@ -234,8 +234,8 @@
   "steps": [
    "Make eighths: 2 1/2 = 2 4/8.",
    "1/8 is smaller than 4/8. Exchange 1 whole for 8 eighths: 4 1/8 = 3 9/8.",
-   "Take away the wholes: 3 − 2 = 1.",
-   "So 9/8 − 4/8 = 5/8. Plant A is 1 5/8 inches taller."
+   "Take away the eighths: 9/8 − 4/8 = 5/8.",
+   "So take away the wholes: 3 − 2 = 1. Plant A is 1 5/8 inches taller."
   ],
   "why": "To compare 2 heights, subtract. We exchange 1 whole when the fraction is too small.",
   "say": [
@@ -244,29 +244,7 @@
    "Subtract to compare."
   ],
   "answer": "The first plant is 1 5/8 inches taller.",
-  "pic": {
-   "fp": "1bifh46",
-   "make": [
-    ["Put a strip of 4 1/8 and a strip of 2 1/2 side by side. Start them at the same place.", {"k": "bar", "rows": [{"parts": [[33, "4 1/8 in", "g"]], "lab": "plant A"}, {"parts": [[20, "2 1/2 in", "o"], [13, "?", "w", "d"]], "lab": "plant B"}]}],
-    ["Cut the 1/2 into eighths. How many eighths is it?", {"k": "frac", "items": [[1, 2, "1/2 = ?/8", "o", 4]]}],
-    ["1/2 = 4/8. But the 1/8 on the long strip is smaller than 4/8.", {"k": "frac", "items": [[1, 2, "1/2 = 4/8", "o", 4], [1, 8, "1/8", "g"]]}],
-    ["Cut 1 whole of 4 1/8 into 8 eighths. Now you can take 4/8 away.", {"k": "bar", "rows": [{"parts": [[8, "1", "g"], [8, "1", "g"], [8, "1", "g"], [8, "1", "y"], [1, "", "y"]], "lab": "plant A", "under": [[3, 4, "?/8"]], "top": "4 1/8"}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 4 1/8 and 2 1/2.", {"k": "own", "marks": [["ring", 194, 8, 82, 76], ["ring", 194, 98, 82, 76]]}],
-    ["Draw a bar for each one. ? is the difference. Make eighths: 1/2 = ?/8", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[33, "4 1/8 in", "g"]], "lab": "plant A"}, {"parts": [[8, "1", "o"], [8, "1", "o"], [4, "?/8", "o"], [13, "?", "w", "d"]], "lab": "plant B", "under": [[0, 2, "2 1/2 in"]]}]}]],
-    ["1/2 = 4/8. Plant B is 2 4/8 inches tall.", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[33, "4 1/8 in", "g"]], "lab": "plant A"}, {"parts": [[8, "1", "o"], [8, "1", "o"], [4, "4/8", "o"], [13, "?", "w", "d"]], "lab": "plant B", "under": [[0, 2, "2 4/8 in"]]}]}]],
-    ["1/8 is smaller than 4/8. Exchange 1 whole for 8 eighths. 4 1/8 = 3 ?/8", [{"k": "own", "marks": [["ring", 194, 8, 82, 76]], "h": 120}, {"k": "bar", "rows": [{"parts": [[8, "1", "g"], [8, "1", "g"], [8, "1", "g"], [8, "1", "y"], [1, "", "y"]], "lab": "plant A", "under": [[3, 4, "?/8"]], "top": "4 1/8"}]}]],
-    ["8 eighths and 1 more: 4 1/8 = 3 9/8.", [{"k": "own", "marks": [["ring", 194, 8, 82, 76]], "h": 120}, {"k": "bar", "rows": [{"parts": [[8, "1", "g"], [8, "1", "g"], [8, "1", "g"], [8, "8/8", "y"], [1, "", "y"]], "lab": "plant A", "under": [[3, 4, "9/8"]], "top": "4 1/8"}]}]],
-    ["So take away the wholes, then the eighths. Write how much taller.", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[8, "1", "g"], [8, "1", "g"], [8, "1", "g"], [9, "9/8", "y"]], "lab": "plant A"}, {"parts": [[8, "1", "o"], [8, "1", "o"], [4, "4/8", "o"], [13, "?", "w", "d"]], "lab": "plant B"}]}]]
-   ],
-   "write": [
-    [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[33, "4 1/8 in", "g"]], "lab": "plant A"}, {"parts": [[8, "1", "o"], [8, "1", "o"], [4, "4/8", "o"], [13, "?", "w", "d"]], "lab": "plant B", "under": [[0, 2, "2 4/8 in"]]}]}],
-    [{"k": "own", "marks": [["ring", 194, 8, 82, 76]], "h": 120}, {"k": "bar", "rows": [{"parts": [[8, "1", "g"], [8, "1", "g"], [8, "1", "g"], [8, "1", "y"], [1, "", "y"]], "lab": "plant A", "under": [[3, 4, "?/8"]], "top": "4 1/8"}]}],
-    [{"k": "own", "marks": [["ring", 194, 8, 82, 76]], "h": 120}, {"k": "bar", "rows": [{"parts": [[8, "1", "g"], [8, "1", "g"], [8, "1", "g"], [8, "8/8", "y"], [1, "", "y"]], "lab": "plant A", "under": [[3, 4, "9/8"]], "top": "4 1/8"}]}],
-    [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[8, "1", "g"], [8, "1", "g"], [8, "1", "g"], [9, "9/8", "y"]], "lab": "plant A"}, {"parts": [[8, "1", "o"], [8, "1", "o"], [4, "4/8", "o"], [13, "1 5/8", "b"]], "lab": "plant B"}]}]
-   ]
-  }
+  "pic": {"fp": "1bifh46", "make": [["Put a strip of 4 1/8 and a strip of 2 1/2 side by side. Start them at the same place.", {"k": "bar", "rows": [{"parts": [[33, "4 1/8 in", "g"]], "lab": "plant A"}, {"parts": [[20, "2 1/2 in", "o"], [13, "?", "w", "d"]], "lab": "plant B"}]}], ["Cut the 1/2 into eighths. How many eighths is it?", {"k": "frac", "items": [[1, 2, "1/2 = ?/8", "o", 4]]}], ["1/2 = 4/8. But the 1/8 on the long strip is smaller than 4/8.", {"k": "frac", "items": [[1, 2, "1/2 = 4/8", "o", 4], [1, 8, "1/8", "g"]]}], ["Cut 1 whole of 4 1/8 into 8 eighths. Now you can take 4/8 away.", {"k": "bar", "rows": [{"parts": [[8, "1", "g"], [8, "1", "g"], [8, "1", "g"], [8, "1", "y"], [1, "", "y"]], "lab": "plant A", "under": [[3, 4, "?/8"]], "top": "4 1/8"}]}]], "see": [["Read the story two times. Circle 4 1/8 and 2 1/2.", {"k": "own", "marks": [["ring", 194, 8, 82, 76], ["ring", 194, 98, 82, 76]]}], ["Draw a bar for each one. ? is the difference. Make eighths: 1/2 = ?/8", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[33, "4 1/8 in", "g"]], "lab": "plant A"}, {"parts": [[8, "1", "o"], [8, "1", "o"], [4, "?/8", "o"], [13, "?", "w", "d"]], "lab": "plant B", "under": [[0, 2, "2 1/2 in"]]}]}]], ["1/2 = 4/8. Plant B is 2 4/8 inches tall.", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[33, "4 1/8 in", "g"]], "lab": "plant A"}, {"parts": [[8, "1", "o"], [8, "1", "o"], [4, "4/8", "o"], [13, "?", "w", "d"]], "lab": "plant B", "under": [[0, 2, "2 4/8 in"]]}]}]], ["1/8 is smaller than 4/8. Exchange 1 whole for 8 eighths. 4 1/8 = 3 ?/8", [{"k": "own", "marks": [["ring", 194, 8, 82, 76]], "h": 120}, {"k": "bar", "rows": [{"parts": [[8, "1", "g"], [8, "1", "g"], [8, "1", "g"], [8, "1", "y"], [1, "", "y"]], "lab": "plant A", "under": [[3, 4, "?/8"]], "top": "4 1/8"}]}]], ["8 eighths and 1 more: 4 1/8 = 3 9/8.", [{"k": "own", "marks": [["ring", 194, 8, 82, 76]], "h": 120}, {"k": "bar", "rows": [{"parts": [[8, "1", "g"], [8, "1", "g"], [8, "1", "g"], [8, "8/8", "y"], [1, "", "y"]], "lab": "plant A", "under": [[3, 4, "9/8"]], "top": "4 1/8"}]}]], ["So take away the eighths, then the wholes. Write how much taller.", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[8, "1", "g"], [8, "1", "g"], [8, "1", "g"], [9, "9/8", "y"]], "lab": "plant A"}, {"parts": [[8, "1", "o"], [8, "1", "o"], [4, "4/8", "o"], [13, "?", "w", "d"]], "lab": "plant B"}]}]]], "write": [[{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[33, "4 1/8 in", "g"]], "lab": "plant A"}, {"parts": [[8, "1", "o"], [8, "1", "o"], [4, "4/8", "o"], [13, "?", "w", "d"]], "lab": "plant B", "under": [[0, 2, "2 4/8 in"]]}]}], [{"k": "own", "marks": [["ring", 194, 8, 82, 76]], "h": 120}, {"k": "bar", "rows": [{"parts": [[8, "1", "g"], [8, "1", "g"], [8, "1", "g"], [8, "1", "y"], [1, "", "y"]], "lab": "plant A", "under": [[3, 4, "?/8"]], "top": "4 1/8"}]}], [{"k": "own", "marks": [["ring", 194, 8, 82, 76]], "h": 120}, {"k": "bar", "rows": [{"parts": [[8, "1", "g"], [8, "1", "g"], [8, "1", "g"], [8, "8/8", "y"], [1, "", "y"]], "lab": "plant A", "under": [[3, 4, "9/8"]], "top": "4 1/8"}]}], [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[8, "1", "g"], [8, "1", "g"], [8, "1", "g"], [9, "9/8", "y"]], "lab": "plant A"}, {"parts": [[8, "1", "o"], [8, "1", "o"], [4, "4/8", "o"], [13, "1 5/8", "b"]], "lab": "plant B"}]}]]}
  },
  "wedo-2": {
   "goal": "We find: the missing number.",
@@ -390,33 +368,17 @@
   "goal": "We find: 3 1/2 − 1 1/4.",
   "steps": [
    "Make fourths: 1/2 = 2/4.",
-   "Take away the wholes: 3 − 1 = 2.",
-   "So 2/4 − 1/4 = 1/4. The answer is 2 1/4."
+   "Take away the fourths: 2/4 − 1/4 = 1/4.",
+   "So take away the wholes: 3 − 1 = 2. The answer is 2 1/4."
   ],
-  "why": "First make the parts the same size. Then subtract the wholes and the parts.",
+  "why": "First make the parts the same size. Then subtract the parts and the wholes.",
   "say": [
    "Make fourths.",
-   "Subtract the wholes.",
-   "Subtract the fourths."
+   "Subtract the fourths.",
+   "Subtract the wholes."
   ],
   "answer": "3 1/2 − 1 1/4 = 2 1/4.",
-  "pic": {
-   "fp": "jmponk",
-   "make": [
-    ["Take 3 whole circles and 1/2 of a circle.", {"k": "frac", "items": [[7, 2, "3 1/2"]], "as": "circle"}],
-    ["Cut the half into fourths. How many fourths is it?", {"k": "frac", "items": [[1, 2, "1/2 = ?/4", "o", 2]], "as": "circle"}],
-    ["1/2 is 2 fourths. Now you have 3 wholes and 2 fourths.", {"k": "frac", "items": [[7, 2, "3 2/4", "o", 2]], "as": "circle"}],
-    ["Take away 1 whole circle and 1 fourth. How much is left?", [{"k": "frac", "items": [[7, 2, "3 2/4", "o", 2]], "as": "circle"}, {"k": "cards", "items": [["1 whole", "take away"], ["1/4", "take away"]]}]]
-   ],
-   "see": [
-    ["Look at the problem. Halves and fourths are not the same size.", {"k": "own", "marks": []}],
-    ["Draw a bar for 3 1/2. Make fourths: 1/2 = ?/4", [{"k": "own", "marks": [["path", "M1,3 H88 V100 H1 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [4, "1", "o"], [4, "1", "o"], [2, "?/4", "o"]], "top": "3 1/2"}]}]],
-    ["1/2 = 2/4. The bar is 3 2/4.", [{"k": "own", "marks": [["path", "M1,3 H88 V100 H1 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [4, "1", "o"], [4, "1", "o"], [2, "2/4", "o"]], "top": "3 2/4"}]}]],
-    ["Take away 1 whole first. 3 − 1 = ? wholes", [{"k": "own", "marks": [["path", "M134,3 H219 V100 H134 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [4, "1", "o"], [4, "1", "o", "x"], [2, "2/4", "o"]], "top": "3 2/4", "under": [[0, 1, "?"]]}]}]],
-    ["3 − 1 = 2. There are 2 wholes and 2/4.", [{"k": "own", "marks": [["path", "M134,3 H219 V100 H134 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [4, "1", "o"], [4, "1", "o", "x"], [2, "2/4", "o"]], "top": "3 2/4", "under": [[0, 1, "2 wholes"]]}]}]],
-    ["So take 1/4 away from the 2/4. Write the wholes and the fourths.", [{"k": "own", "marks": [["path", "M134,3 H219 V100 H134 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [4, "1", "o"], [2, "2/4 − 1/4", "o"]]}]}]]
-   ]
-  },
+  "pic": {"fp": "jmponk", "make": [["Take 3 whole circles and 1/2 of a circle.", {"k": "frac", "items": [[7, 2, "3 1/2"]], "as": "circle"}], ["Cut the half into fourths. How many fourths is it?", {"k": "frac", "items": [[1, 2, "1/2 = ?/4", "o", 2]], "as": "circle"}], ["1/2 is 2 fourths. Now you have 3 wholes and 2 fourths.", {"k": "frac", "items": [[7, 2, "3 2/4", "o", 2]], "as": "circle"}], ["Take away 1 fourth and 1 whole circle. How much is left?", [{"k": "frac", "items": [[7, 2, "3 2/4", "o", 2]], "as": "circle"}, {"k": "cards", "items": [["1/4", "take away"], ["1 whole", "take away"]]}]]], "see": [["Look at the problem. Halves and fourths are not the same size.", {"k": "own", "marks": []}], ["Draw a bar for 3 1/2. Make fourths: 1/2 = ?/4", [{"k": "own", "marks": [["path", "M1,3 H88 V100 H1 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [4, "1", "o"], [4, "1", "o"], [2, "?/4", "o"]], "top": "3 1/2"}]}]], ["1/2 = 2/4. The bar is 3 2/4.", [{"k": "own", "marks": [["path", "M1,3 H88 V100 H1 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [4, "1", "o"], [4, "1", "o"], [2, "2/4", "o"]], "top": "3 2/4"}]}]], ["Take away the fourths first. 2/4 − 1/4 = ?/4", [{"k": "own", "marks": [["path", "M134,3 H219 V100 H134 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [4, "1", "o"], [4, "1", "o"], [2, "2/4 − 1/4", "o"]]}]}]], ["2/4 − 1/4 = 1/4. There are 3 wholes and 1/4.", [{"k": "own", "marks": [["path", "M134,3 H219 V100 H134 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [4, "1", "o"], [4, "1", "o"], [1, "1/4", "o"]]}]}]], ["So take 1 whole away. Write the wholes and the fourths.", [{"k": "own", "marks": [["path", "M134,3 H219 V100 H134 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [4, "1", "o"], [4, "1", "o", "x"], [1, "1/4", "o"]]}]}]]]},
   "box": ["2", "1", "4"]
  },
  "youdo-2": {
@@ -532,8 +494,8 @@
   "steps": [
    "Make fourths: 2 1/2 = 2 2/4.",
    "1/4 is smaller than 2/4. Exchange 1 whole for 4 fourths: 5 1/4 = 4 5/4.",
-   "Take away the wholes: 4 − 2 = 2.",
-   "So 5/4 − 2/4 = 3/4. The sunflower is 2 3/4 feet taller."
+   "Take away the fourths: 5/4 − 2/4 = 3/4.",
+   "So take away the wholes: 4 − 2 = 2. The sunflower is 2 3/4 feet taller."
   ],
   "why": "To compare 2 heights, subtract. We exchange 1 whole when the fraction is too small.",
   "say": [
@@ -542,29 +504,7 @@
    "Subtract to compare."
   ],
   "answer": "The sunflower is 2 3/4 feet taller.",
-  "pic": {
-   "fp": "1q6lvcd",
-   "make": [
-    ["Put a strip of 5 1/4 and a strip of 2 1/2 side by side. Start them at the same place.", {"k": "bar", "rows": [{"parts": [[21, "5 1/4 ft", "g"]], "lab": "sunflower"}, {"parts": [[10, "2 1/2 ft", "o"], [11, "?", "w", "d"]], "lab": "rose"}]}],
-    ["Cut the 1/2 into fourths. How many fourths is it?", {"k": "frac", "items": [[1, 2, "1/2 = ?/4", "o", 2]]}],
-    ["1/2 = 2/4. But the 1/4 on the long strip is smaller than 2/4.", {"k": "frac", "items": [[1, 2, "1/2 = 2/4", "o", 2], [1, 4, "1/4", "g"]]}],
-    ["Cut 1 whole of 5 1/4 into 4 fourths. Now you can take 2/4 away.", {"k": "bar", "rows": [{"parts": [[4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "y"], [1, "", "y"]], "lab": "sunflower", "under": [[4, 5, "?/4"]], "top": "5 1/4"}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 5 1/4 and 2 1/2.", {"k": "own", "marks": [["ring", 264, 8, 82, 76], ["ring", 176, 98, 82, 76]]}],
-    ["Draw a bar for each one. ? is the difference. Make fourths: 1/2 = ?/4", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[21, "5 1/4 ft", "g"]], "lab": "sunflower"}, {"parts": [[4, "1", "o"], [4, "1", "o"], [2, "?/4", "o"], [11, "?", "w", "d"]], "lab": "rose", "under": [[0, 2, "2 1/2 ft"]]}]}]],
-    ["1/2 = 2/4. The rose is 2 2/4 feet tall.", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[21, "5 1/4 ft", "g"]], "lab": "sunflower"}, {"parts": [[4, "1", "o"], [4, "1", "o"], [2, "2/4", "o"], [11, "?", "w", "d"]], "lab": "rose", "under": [[0, 2, "2 2/4 ft"]]}]}]],
-    ["1/4 is smaller than 2/4. Exchange 1 whole for 4 fourths. 5 1/4 = 4 ?/4", [{"k": "own", "marks": [["ring", 264, 8, 82, 76]], "h": 120}, {"k": "bar", "rows": [{"parts": [[4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "y"], [1, "", "y"]], "lab": "sunflower", "under": [[4, 5, "?/4"]], "top": "5 1/4"}]}]],
-    ["4 fourths and 1 more: 5 1/4 = 4 5/4.", [{"k": "own", "marks": [["ring", 264, 8, 82, 76]], "h": 120}, {"k": "bar", "rows": [{"parts": [[4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "4/4", "y"], [1, "", "y"]], "lab": "sunflower", "under": [[4, 5, "5/4"]], "top": "5 1/4"}]}]],
-    ["So take away the wholes, then the fourths. Write how much taller.", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [5, "5/4", "y"]], "lab": "sunflower"}, {"parts": [[4, "1", "o"], [4, "1", "o"], [2, "2/4", "o"], [11, "?", "w", "d"]], "lab": "rose"}]}]]
-   ],
-   "write": [
-    [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[21, "5 1/4 ft", "g"]], "lab": "sunflower"}, {"parts": [[4, "1", "o"], [4, "1", "o"], [2, "2/4", "o"], [11, "?", "w", "d"]], "lab": "rose", "under": [[0, 2, "2 2/4 ft"]]}]}],
-    [{"k": "own", "marks": [["ring", 264, 8, 82, 76]], "h": 120}, {"k": "bar", "rows": [{"parts": [[4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "4/4", "y"], [1, "", "y"]], "lab": "sunflower", "under": [[4, 5, "5/4"]], "top": "5 1/4"}]}],
-    [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [5, "5/4", "y"]], "lab": "sunflower"}, {"parts": [[4, "1", "o"], [4, "1", "o"], [2, "2/4", "o"], [11, "?", "w", "d"]], "lab": "rose"}]}],
-    [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [5, "5/4", "y"]], "lab": "sunflower"}, {"parts": [[4, "1", "o"], [4, "1", "o"], [2, "2/4", "o"], [11, "2 3/4", "y"]], "lab": "rose"}]}, {"k": "gk", "p": [["eq", "5 1/4 − 2 1/2 = {b:2 3/4}", 38]]}]
-   ]
-  }
+  "pic": {"fp": "1q6lvcd", "make": [["Put a strip of 5 1/4 and a strip of 2 1/2 side by side. Start them at the same place.", {"k": "bar", "rows": [{"parts": [[21, "5 1/4 ft", "g"]], "lab": "sunflower"}, {"parts": [[10, "2 1/2 ft", "o"], [11, "?", "w", "d"]], "lab": "rose"}]}], ["Cut the 1/2 into fourths. How many fourths is it?", {"k": "frac", "items": [[1, 2, "1/2 = ?/4", "o", 2]]}], ["1/2 = 2/4. But the 1/4 on the long strip is smaller than 2/4.", {"k": "frac", "items": [[1, 2, "1/2 = 2/4", "o", 2], [1, 4, "1/4", "g"]]}], ["Cut 1 whole of 5 1/4 into 4 fourths. Now you can take 2/4 away.", {"k": "bar", "rows": [{"parts": [[4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "y"], [1, "", "y"]], "lab": "sunflower", "under": [[4, 5, "?/4"]], "top": "5 1/4"}]}]], "see": [["Read the story two times. Circle 5 1/4 and 2 1/2.", {"k": "own", "marks": [["ring", 264, 8, 82, 76], ["ring", 176, 98, 82, 76]]}], ["Draw a bar for each one. ? is the difference. Make fourths: 1/2 = ?/4", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[21, "5 1/4 ft", "g"]], "lab": "sunflower"}, {"parts": [[4, "1", "o"], [4, "1", "o"], [2, "?/4", "o"], [11, "?", "w", "d"]], "lab": "rose", "under": [[0, 2, "2 1/2 ft"]]}]}]], ["1/2 = 2/4. The rose is 2 2/4 feet tall.", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[21, "5 1/4 ft", "g"]], "lab": "sunflower"}, {"parts": [[4, "1", "o"], [4, "1", "o"], [2, "2/4", "o"], [11, "?", "w", "d"]], "lab": "rose", "under": [[0, 2, "2 2/4 ft"]]}]}]], ["1/4 is smaller than 2/4. Exchange 1 whole for 4 fourths. 5 1/4 = 4 ?/4", [{"k": "own", "marks": [["ring", 264, 8, 82, 76]], "h": 120}, {"k": "bar", "rows": [{"parts": [[4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "y"], [1, "", "y"]], "lab": "sunflower", "under": [[4, 5, "?/4"]], "top": "5 1/4"}]}]], ["4 fourths and 1 more: 5 1/4 = 4 5/4.", [{"k": "own", "marks": [["ring", 264, 8, 82, 76]], "h": 120}, {"k": "bar", "rows": [{"parts": [[4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "4/4", "y"], [1, "", "y"]], "lab": "sunflower", "under": [[4, 5, "5/4"]], "top": "5 1/4"}]}]], ["So take away the fourths, then the wholes. Write how much taller.", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [5, "5/4", "y"]], "lab": "sunflower"}, {"parts": [[4, "1", "o"], [4, "1", "o"], [2, "2/4", "o"], [11, "?", "w", "d"]], "lab": "rose"}]}]]], "write": [[{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[21, "5 1/4 ft", "g"]], "lab": "sunflower"}, {"parts": [[4, "1", "o"], [4, "1", "o"], [2, "2/4", "o"], [11, "?", "w", "d"]], "lab": "rose", "under": [[0, 2, "2 2/4 ft"]]}]}], [{"k": "own", "marks": [["ring", 264, 8, 82, 76]], "h": 120}, {"k": "bar", "rows": [{"parts": [[4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "4/4", "y"], [1, "", "y"]], "lab": "sunflower", "under": [[4, 5, "5/4"]], "top": "5 1/4"}]}], [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [5, "5/4", "y"]], "lab": "sunflower"}, {"parts": [[4, "1", "o"], [4, "1", "o"], [2, "2/4", "o"], [11, "?", "w", "d"]], "lab": "rose"}]}], [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [5, "5/4", "y"]], "lab": "sunflower"}, {"parts": [[4, "1", "o"], [4, "1", "o"], [2, "2/4", "o"], [11, "2 3/4", "y"]], "lab": "rose"}]}, {"k": "gk", "p": [["eq", "5 1/4 − 2 1/2 = {b:2 3/4}", 38]]}]]}
  },
  "youdo-6": {
   "goal": "We find: 1/2 + 1/3 + 1/6.",
@@ -606,81 +546,40 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: how far Saad walks in all.",
+  "goal": "We find: how much water there is now.",
   "steps": [
-   "Make fourths: 1 1/2 = 1 2/4.",
-   "Add the fourths: 2/4 + 3/4 = 5/4.",
-   "4 fourths make 1 whole: 5/4 = 1 1/4.",
-   "So 1 + 1 1/4 = 2 1/4. Saad walks 2 1/4 km in all."
+   "Mo has 2 1/4 L. Mo pours out 5/8 L, then adds 1/2 L.",
+   "Make eighths: 2 1/4 = 18/8 and 1/2 = 4/8.",
+   "Step 1: 18/8 − 5/8 = 13/8.",
+   "Step 2: 13/8 + 4/8 = 17/8.",
+   "So 17/8 = 2 1/8. There are 2 1/8 L now."
   ],
-  "why": "We make the parts the same size. Then 4 fourths make a new whole.",
-  "say": [
-   "Make fourths.",
-   "Add the fourths.",
-   "4 fourths make 1 whole."
-  ],
-  "answer": "Saad walks 2 1/4 km in all.",
-  "pic": {
-   "fp": "8js3lu",
-   "make": [
-    ["Make a floor line from 0 to 3 km. Walk 1 1/2 from 0. Stop there.", {"k": "line", "lo": 0, "hi": 3, "step": 0.25, "lab": 1, "jumps": [[0, 1.5, "1 1/2"]]}],
-    ["Now walk 3/4 more. Each small space is 1/4. Go to 2 first. How many fourths is it?", {"k": "line", "lo": 0, "hi": 3, "step": 0.25, "lab": 1, "pts": [[1.5, "1 1/2", "o"]], "jumps": [[1.5, 2, "?/4"]]}],
-    ["It is 2 fourths. You need 3 fourths. Walk the last part. Where do you stop?", {"k": "line", "lo": 0, "hi": 3, "step": 0.25, "lab": 1, "pts": [[1.5, "1 1/2", "o"]], "jumps": [[1.5, 2, "2/4"]]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 1 1/2 and 3/4.", {"k": "own", "marks": [["ring", 180, 8, 70, 76], ["ring", 272, 98, 38, 76]]}],
-    ["Saad walks 1 1/2 km, then 3/4 km more. Put the 2 parts in one bar.", [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[6, "1 1/2 km", "o"], [3, "3/4 km", "g"]], "top": "? km"}]}]],
-    ["Make fourths, so we can add. 1/2 = ?/4", [{"k": "own", "marks": [["ring", 180, 8, 70, 76]], "h": 125}, {"k": "frac", "items": [[1, 2, "1/2 = ?/4", "o", 2], [3, 4, "3/4", "g"]]}]],
-    ["1/2 = 2/4. Now add the fourths: 2 + 3 = ?", [{"k": "own", "marks": [["ring", 180, 8, 70, 76]], "h": 125}, {"k": "frac", "items": [[1, 2, "1/2 = 2/4", "o", 2], [3, 4, "3/4", "g"]]}]],
-    ["2 + 3 = 5. We have 1 whole and 5 fourths.", [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [2, "2/4", "o"], [3, "3/4", "g"]], "top": "? km", "under": [[1, 2, "5/4"]]}]}]],
-    ["So make 1 whole from 4 of the fourths. Write how far in all.", [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [2, "2/4", "o"], [3, "3/4", "g"]], "top": "? km", "under": [[1, 2, "5/4"]]}]}]]
-   ],
-   "write": [
-    [{"k": "own", "marks": [["ring", 180, 8, 70, 76]], "h": 125}, {"k": "frac", "items": [[1, 2, "1/2 = 2/4", "o", 2], [3, 4, "3/4", "g"]]}],
-    [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [2, "2/4", "o"], [3, "3/4", "g"]], "top": "? km", "under": [[1, 2, "5/4"]]}]}],
-    [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [2, "2/4", "o"], [2, "2/4", "g"], [1, "1/4", "g"]], "top": "? km", "under": [[1, 2, "1"]]}]}],
-    [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [2, "2/4", "o"], [2, "2/4", "g"], [1, "1/4", "g"]], "top": "2 1/4 km", "under": [[1, 2, "1"]]}]}, {"k": "gk", "p": [["eq", "1 1/2 + 3/4 = {b:2 1/4}", 38]]}]
-   ]
-  }
- },
- "youdo-8": {
-  "goal": "We find: how much rope is left.",
-  "steps": [
-   "Make eighths: 3 1/2 = 28/8, 3/4 = 6/8, 1 1/8 = 9/8.",
-   "Take away the first part: 28 − 6 = 22.",
-   "Take away the second part: 22 − 9 = 13. 13/8 m is left.",
-   "So 13/8 = 1 5/8. There is 1 5/8 m of rope left."
-  ],
-  "why": "Both parts come off the same rope, so we subtract two times.",
+  "why": "Pour out means less water. Add means more water. We do the steps in order.",
   "say": [
    "Make eighths.",
-   "Subtract two times.",
-   "13 eighths is 1 and 5 eighths."
+   "Pour out: subtract.",
+   "Then add."
   ],
-  "answer": "There is 1 5/8 m of rope left.",
-  "pic": {
-   "fp": "3to919",
-   "make": [
-    ["Cut a paper strip for 3 1/2 m of rope. Mark the eighths.", {"k": "frac", "items": [[7, 2, "3 1/2 m", "o", 4]]}],
-    ["Cut off 3/4 m. How many eighths is it?", {"k": "bar", "rows": [{"parts": [[22, "", "o"], [6, "?/8", "g", "x"]], "top": "3 1/2 m", "under": [[1, 1, "3/4 m"]]}]}],
-    ["3/4 m is 6 eighths. Now cut off 1 1/8 m. How many eighths is it?", {"k": "bar", "rows": [{"parts": [[13, "", "o"], [9, "?/8", "p", "x"], [6, "6/8", "g", "x"]], "top": "3 1/2 m", "under": [[1, 1, "1 1/8 m"]]}]}],
-    ["1 1/8 m is 9 eighths. How much rope is left?", {"k": "bar", "rows": [{"parts": [[13, "?", "w", "d"], [9, "9/8", "p", "x"], [6, "6/8", "g", "x"]], "top": "3 1/2 m"}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 3 1/2, 3/4 and 1 1/8.", {"k": "own", "marks": [["ring", 142, 8, 74, 76], ["ring", 166, 98, 38, 76], ["ring", 319, 98, 68, 76]]}],
-    ["Draw the rope. Ali cuts 2 parts off. ? is the rope that is left.", [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[13, "?", "w", "d"], [9, "1 1/8 m", "p", "x"], [6, "3/4 m", "g", "x"]], "top": "3 1/2 m"}]}]],
-    ["Cut each strip into eighths. How many colored parts are in each?", [{"k": "own", "marks": [], "h": 110}, {"k": "frac", "items": [[7, 2, "3 1/2 = ?/8", "o", 4], [3, 4, "3/4 = ?/8", "g", 2], [9, 8, "1 1/8 = ?/8", "p"]]}]],
-    ["28, 6 and 9 parts. Now take the first part away: 28 − 6 = ?", [{"k": "own", "marks": [], "h": 110}, {"k": "frac", "items": [[7, 2, "3 1/2 = 28/8", "o", 4], [3, 4, "3/4 = 6/8", "g", 2], [9, 8, "1 1/8 = 9/8", "p"]]}]],
-    ["28 − 6 = 22. 22 eighths are left. Ali cuts one more time.", [{"k": "own", "marks": [["ring", 319, 98, 68, 76]], "h": 125}, {"k": "bar", "rows": [{"parts": [[22, "22", "o"], [6, "6", "g", "x"]], "top": "28 eighths"}]}]],
-    ["So take 9 eighths away from 22. Write the rope left as a mixed number.", [{"k": "own", "marks": [["ring", 319, 98, 68, 76]], "h": 125}, {"k": "bar", "rows": [{"parts": [[13, "?", "w", "d"], [9, "9", "p", "x"], [6, "6", "g", "x"]], "top": "28 eighths", "under": [[0, 1, "22 eighths"]]}]}]]
-   ],
-   "write": [
-    [{"k": "own", "marks": [], "h": 110}, {"k": "frac", "items": [[7, 2, "3 1/2 = 28/8", "o", 4], [3, 4, "3/4 = 6/8", "g", 2], [9, 8, "1 1/8 = 9/8", "p"]]}],
-    [{"k": "own", "marks": [["ring", 319, 98, 68, 76]], "h": 125}, {"k": "bar", "rows": [{"parts": [[22, "22", "o"], [6, "6", "g", "x"]], "top": "28 eighths"}]}],
-    [{"k": "own", "marks": [["ring", 319, 98, 68, 76]], "h": 125}, {"k": "bar", "rows": [{"parts": [[13, "13", "o"], [9, "9", "p", "x"], [6, "6", "g", "x"]], "top": "28 eighths", "under": [[0, 1, "22 eighths"]]}]}],
-    [{"k": "own", "marks": [], "h": 125}, {"k": "frac", "items": [[13, 8, "13/8", "o"]]}, {"k": "gk", "p": [["eq", "13/8 = {b:1 5/8}", 38]]}]
-   ]
-  }
+  "answer": "There are 2 1/8 L now",
+  "keep": [{"k": "bar", "rows": [{"parts": [[180, "2 1/4", "b"]], "top": "Mo has"}]}, [{"k": "bar", "rows": [{"parts": [[180, "18/8", "b"]], "top": "Mo has"}]}, {"k": "eq", "rows": ["2 1/4 = 9/4 = 18/8"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[130, "13/8", "b"], [50, "5/8", "y", "x"]], "top": "18/8 L"}]}, {"k": "eq", "rows": ["18/8 − 5/8 = 13/8"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[130, "13/8", "b"], [40, "4/8", "g"]], "top": "17/8 L"}]}, {"k": "eq", "rows": ["13/8 + 4/8 = 17/8"], "size": 36}], [{"k": "frac", "items": [[17, 8, "17/8", "b"]]}, {"k": "gk", "p": [["eq", "17/8 = {b:2 1/8} L", 36]]}]],
+  "pic": {"first": true, "see": []}
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "2 m is 8 fourths. 3 fourths are left.",
+   "8 fourths − 3 fourths = 5 fourths. This is cut.",
+   "Break 5 fourths into 2 fourths and 3 fourths. 2 fourths is 1 half.",
+   "So the pieces could be 1 half m and 3 fourths m. There are other ways too."
+  ],
+  "why": "The pieces and the rope that is left make 2 m.",
+  "say": [
+   "First find how much rope Ali cuts",
+   "in all.",
+   "2 − 1/2 − 3/4 = 3/4"
+  ],
+  "answer": "2 − 1/2 − 3/4 = 3/4 · 2 − 5/8 − 5/8 = 3/4. The 2 pieces add to 5 fourths.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 − ?/2 − 3/? = 3/4"]}]], "write": [[{"k": "pad", "h": 196, "marks": [["path", "M23 56v-12h594v12", "k"], ["t", 320, 20, "2 m", "k", 30], ["paint", "M20 66h75v76h-75z", "w"], ["paint", "M95 66h75v76h-75z", "w"], ["paint", "M170 66h75v76h-75z", "w"], ["paint", "M245 66h75v76h-75z", "w"], ["paint", "M320 66h75v76h-75z", "w"], ["paint", "M395 66h75v76h-75z", "g"], ["paint", "M470 66h75v76h-75z", "g"], ["paint", "M545 66h75v76h-75z", "g"], ["t", 507.5, 172, "left", "k", 28]]}, {"k": "eq", "rows": ["2 = 8/4"]}], [{"k": "pad", "h": 196, "marks": [["path", "M23 56v-12h594v12", "k"], ["t", 320, 20, "2 m", "k", 30], ["paint", "M20 66h75v76h-75z", "o"], ["paint", "M95 66h75v76h-75z", "o"], ["paint", "M170 66h75v76h-75z", "o"], ["paint", "M245 66h75v76h-75z", "o"], ["paint", "M320 66h75v76h-75z", "o"], ["paint", "M395 66h75v76h-75z", "g"], ["paint", "M470 66h75v76h-75z", "g"], ["paint", "M545 66h75v76h-75z", "g"], ["t", 207.5, 172, "cut", "k", 28], ["t", 507.5, 172, "left", "k", 28]]}, {"k": "eq", "rows": ["8/4 − 3/4 = 5/4"]}], [{"k": "pad", "h": 196, "marks": [["path", "M23 56v-12h594v12", "k"], ["t", 320, 20, "2 m", "k", 30], ["paint", "M20 66h75v76h-75z", "r"], ["paint", "M95 66h75v76h-75z", "r"], ["paint", "M170 66h75v76h-75z", "b"], ["paint", "M245 66h75v76h-75z", "b"], ["paint", "M320 66h75v76h-75z", "b"], ["paint", "M395 66h75v76h-75z", "g"], ["paint", "M470 66h75v76h-75z", "g"], ["paint", "M545 66h75v76h-75z", "g"], ["t", 95, 172, "2 fourths", "k", 28], ["t", 282.5, 172, "3 fourths", "k", 28], ["t", 507.5, 172, "left", "k", 28]]}, {"k": "eq", "rows": ["5/4 = 2/4 + 3/4", "2/4 = 1/2"]}], [{"k": "pad", "h": 196, "marks": [["path", "M23 56v-12h594v12", "k"], ["t", 320, 20, "2 m", "k", 30], ["paint", "M20 66h75v76h-75z", "r"], ["paint", "M95 66h75v76h-75z", "r"], ["paint", "M170 66h75v76h-75z", "b"], ["paint", "M245 66h75v76h-75z", "b"], ["paint", "M320 66h75v76h-75z", "b"], ["paint", "M395 66h75v76h-75z", "g"], ["paint", "M470 66h75v76h-75z", "g"], ["paint", "M545 66h75v76h-75z", "g"], ["t", 95, 172, "1 half m", "k", 28], ["t", 282.5, 172, "3 fourths m", "k", 28], ["t", 507.5, 172, "left", "k", 28]]}, {"k": "eq", "rows": ["2 − 1/2 − 3/4 = 3/4", "2 − 5/8 − 5/8 = 3/4"]}]]}
  },
  "youdo-9": {
   "goal": "We find: how much water is in the pitcher now.",
@@ -722,48 +621,20 @@
   }
  },
  "youdo-10": {
-  "goal": "We find: how much ribbon is left.",
+  "goal": "We find: both ways to make an answer less than 1.",
   "steps": [
-   "Make fourths: 1 1/2 = 1 2/4.",
-   "Add the 2 parts: 1 2/4 + 2 1/4 = 3 3/4. Lina uses 3 3/4 m.",
-   "Now take 3 3/4 away from 5. Think of 5 as 4 4/4.",
-   "So 4 4/4 − 3 3/4 = 1 1/4. There is 1 1/4 m of ribbon left."
+   "Change to eighths: 7, 4 and 2 eighths.",
+   "7 + 4 = 11 eighths. This is too much, so use − first.",
+   "7 − 4 + 2 = 5 eighths.",
+   "So − then + works. − then − works too."
   ],
-  "why": "First find how much Lina uses in all. Then take it away from 5 m.",
+  "why": "8 eighths make 1 whole, so we need fewer than 8.",
   "say": [
-   "Add the 2 parts.",
-   "Subtract from 5.",
-   "1 and 1 fourth is left."
+   "Change all the fractions to eighths first.",
+   "7/8 − 1/2 + 1/4"
   ],
-  "answer": "There is 1 1/4 m of ribbon left.",
-  "pic": {
-   "fp": "1tuvjrh",
-   "make": [
-    ["Cut a paper strip for 5 m of ribbon. Fold it into 5 wholes.", {"k": "bar", "rows": [{"n": [5, 4, "1 m", "o"], "top": "5 m"}]}],
-    ["Cut off 1 1/2 m. Then cut off 2 1/4 m.", {"k": "bar", "rows": [{"parts": [[5, "?", "w", "d"], [9, "2 1/4 m", "p", "x"], [6, "1 1/2 m", "g", "x"]], "top": "5 m"}]}],
-    ["Put the 2 cut parts together. How many meters did Lina use?", {"k": "bar", "rows": [{"parts": [[6, "1 1/2 m", "g"], [9, "2 1/4 m", "p"]], "top": "? m"}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 5, 1 1/2 and 2 1/4.", {"k": "own", "marks": [["ring", 171, 30, 24, 44], ["ring", 178, 98, 74, 76], ["ring", 366, 98, 68, 76]]}],
-    ["Draw the ribbon. Lina uses 2 parts. ? is the ribbon that is left.", [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[6, "1 1/2 m", "g"], [9, "2 1/4 m", "p"], [5, "?", "w", "d"]], "top": "5 m"}]}]],
-    ["Find how much Lina uses. Make fourths first: 1 1/2 = 1 ?/4", [{"k": "own", "marks": [["ring", 178, 98, 74, 76]], "h": 125}, {"k": "frac", "items": [[3, 2, "1 1/2 = 1 ?/4", "g", 2], [9, 4, "2 1/4", "p"]]}]],
-    ["1 1/2 = 1 2/4. Now add: 1 2/4 + 2 1/4 = ?", [{"k": "own", "marks": [["ring", 178, 98, 74, 76], ["ring", 366, 98, 68, 76]], "h": 125}, {"k": "frac", "items": [[3, 2, "1 1/2 = 1 2/4", "g", 2], [9, 4, "2 1/4", "p"]]}]],
-    ["1 2/4 + 2 1/4 = 3 3/4. Lina uses 3 3/4 m.", [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[6, "1 2/4 m", "g"], [9, "2 1/4 m", "p"], [5, "?", "w", "d"]], "top": "5 m", "under": [[0, 1, "3 3/4 m"]]}]}]],
-    ["So take 3 3/4 away from 5. Write how much ribbon is left.", [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[15, "3 3/4 m", "y"], [5, "?", "w", "d"]], "top": "5 m"}]}]]
-   ],
-   "w": [
-    3,
-    4,
-    5,
-    5
-   ],
-   "write": [
-    [{"k": "own", "marks": [["ring", 178, 98, 74, 76], ["ring", 366, 98, 68, 76]], "h": 125}, {"k": "frac", "items": [[3, 2, "1 1/2 = 1 2/4", "g", 2], [9, 4, "2 1/4", "p"]]}],
-    [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[6, "1 2/4 m", "g"], [9, "2 1/4 m", "p"], [5, "?", "w", "d"]], "top": "5 m", "under": [[0, 1, "3 3/4 m"]]}]}],
-    [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[15, "3 3/4 m", "y"], [5, "?", "w", "d"]], "top": "5 m"}]}],
-    [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[15, "3 3/4 m", "y"], [5, "1 1/4 m", "b"]], "top": "5 m"}]}]
-   ]
-  }
+  "answer": "7/8 − 1/2 + 1/4 · 7/8 − 1/2 − 1/4. The first sign is −. The answers are 5 eighths and 1 eighth.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["7/8 ? 1/2 ? 1/4"]}]], "write": [{"k": "eq", "rows": ["7/8 ? 1/2 ? 1/4"]}, {"k": "eq", "rows": ["7/8 − 1/2 + 1/4"]}, {"k": "eq", "rows": ["7/8 − 1/2 + 1/4"]}, {"k": "eq", "rows": ["7/8 − 1/2 + 1/4", "7/8 − 1/2 − 1/4"]}]}
  },
  "exit-0": {
   "goal": "We find: 3/4 + 1 1/3 − 1/2.",
@@ -794,20 +665,22 @@
     ["So jump back 6/12. Write where you land.", [{"k": "own", "marks": [["t", 348.5, 48, "?", "r", 30], ["t", 403.7, 25, "?", "r", 26], ["t", 403.7, 71, "?", "r", 26]], "h": 120}, {"k": "line", "lo": 0, "hi": 2.5, "step": 0.08333333333333333, "lab": [0, 1, 2], "jumps": [[2.0833333333333335, 1.5833333333333333, "− 6/12"]], "pts": [[2.0833333333333335, "2 1/12"], [1.5833333333333333, "?"]]}, {"k": "eq", "rows": ["2 1/12 − 6/12 = ?"]}]]]}
  },
  "exit-1": {
-  "goal": "We find: how much more water than milk Noor drinks.",
+  "goal": "We find: how much ribbon is left.",
   "steps": [
-   "Water is 3/4 cup. Milk is 1/5 cup. How much more: subtract 3/4 − 1/5.",
-   "Use twentieths: 20 is a multiple of 4 and 5.",
-   "Change each: 3/4 = 15/20 and 1/5 = 4/20.",
-   "So 15/20 − 4/20 = 11/20. Noor drinks 11/20 cup more water than milk."
+   "Noor has 1 3/4 m. Noor uses 1/2 m and 1/3 m. Take both away.",
+   "Make twelfths: 1 3/4 = 21/12, 1/2 = 6/12, 1/3 = 4/12.",
+   "Step 1: 21/12 − 6/12 = 15/12.",
+   "Step 2: 15/12 − 4/12 = 11/12.",
+   "So 11/12 m of ribbon is left."
   ],
-  "why": "We can only subtract parts of the same size, so we change both to twentieths.",
+  "why": "We can only subtract parts of the same size, so we change all to twelfths.",
   "say": [
-   "Subtract to find how much more.",
-   "Use twentieths.",
-   "11/20 cup more."
+   "2 steps: subtract, subtract.",
+   "Use twelfths.",
+   "11/12 m is left."
   ],
-  "answer": "11/20 cup more water",
-  "keep": [[{"k": "bar", "rows": [{"lab": "water", "parts": [[15, "3/4 cup", "b"]]}, {"lab": "milk", "parts": [[4, "1/5 cup", "y"], [11, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["3/4 − 1/5 = ?"]}], [{"k": "bar", "rows": [{"lab": "water", "parts": [[15, "3/4 cup", "b"]]}, {"lab": "milk", "parts": [[4, "1/5 cup", "y"], [11, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["4 × 5 = 20: twentieths"]}], [{"k": "bar", "rows": [{"lab": "water", "parts": [[15, "15/20", "b"]]}, {"lab": "milk", "parts": [[4, "4/20", "y"], [11, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["3/4 = 15/20", "1/5 = 4/20"]}], [{"k": "bar", "rows": [{"lab": "water", "parts": [[15, "15/20", "b"]]}, {"lab": "milk", "parts": [[4, "4/20", "y"], [11, "11/20", "w", "d"]]}]}, {"k": "gk", "p": [["eq", "15/20 − 4/20 = {b:11/20}", 36], ["eq", "{b:11/20} cup more water", 36]]}]]
+  "answer": "11/12 m of ribbon is left",
+  "keep": [{"k": "bar", "rows": [{"parts": [[60, "1/2", "y"], [40, "1/3", "g"], [110, "?", "b"]], "top": "1 3/4 m"}]}, [{"k": "bar", "rows": [{"parts": [[60, "6/12", "y"], [40, "4/12", "g"], [110, "?", "b"]], "top": "21/12 m"}]}, {"k": "eq", "rows": ["1 3/4 = 7/4 = 21/12"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[60, "6/12", "y", "x"], [150, "15/12", "b"]], "top": "21/12 m"}]}, {"k": "eq", "rows": ["21/12 − 6/12 = 15/12"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[60, "6/12", "y", "x"], [40, "4/12", "g", "x"], [110, "11/12", "b"]], "top": "21/12 m"}]}, {"k": "eq", "rows": ["15/12 − 4/12 = 11/12"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[60, "6/12", "y", "x"], [40, "4/12", "g", "x"], [110, "11/12", "b"]], "top": "21/12 m"}]}, {"k": "gk", "p": [["eq", "{b:11/12} m is left", 36]]}]],
+  "pic": {"first": true, "see": []}
  }
 }

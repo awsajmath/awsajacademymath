@@ -1,0 +1,507 @@
+{
+ "id": "G1_The_5_and_10_times_tables",
+ "module": "g1_the_5_and_10_times_tables",
+ "gap": "The Exit asks for the missing number in 4 × 10 = □ × 5. No I Do finds a missing number.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Complete the tracks. Then find the missing number.\", svg=svg.stack(tens_bar([5, 10, 15, 20, 25, 30, 35, 40, None, None, None, None], cell=60, h=52), tens_bar([10, 20, 30, 40, None, None], cell=120, h=52), gap=14), work=AN(eq(\"6 × 10 = {S} × 5\"), \"12\"), a=\"45, 50, 55, 60 · 50, 60 · 6 × 10 = 12 × 5\", notes=\"Fill both tracks together. Each 10 is as long as 2 fives. 6 tens end at 60. Count the 5s that end at 60: 12. Point to the numbers in both tracks: 10, 20, 30, 40, 50, 60.\")",
+   "g": {
+    "intro": "In this problem we fill 2 tracks and find a missing number.",
+    "teach": "Each 10 is 2 fives. So 6 tens are 12 fives.",
+    "how": [
+     "5s: 45, 50, 55, 60.",
+     "10s: 50, 60. So 6 × 10 = 60.",
+     "Count the 5s boxes up to 60: 12.",
+     "Write 12. 6 × 10 = 12 × 5."
+    ],
+    "say": "Each *10* / is 2 *fives*. | 6 tens make 60. / [12] fives make 60. / 6 × 10 = [12] × 5.",
+    "tier": "Smaller: 1 × 10 = 2 × 5, then 2 × 10 = 4 × 5. Count the boxes.",
+    "watch": "Writing 6. Response: “6 tens. How many fives fit?”",
+    "concrete": [
+     "Make 6 rods of 10 cubes in a line.",
+     "Break each rod into 2 fives.",
+     "Count the fives: 12."
+    ],
+    "visual": [
+     "Point to a 10s box. 2 boxes of 5 are above it.",
+     "Count the 5s boxes up to 60: 1 to 12."
+    ],
+    "words": "How many fives make each ten? So how many fives make 6 tens?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 60,
+      "step": 5,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        5,
+        "+5"
+       ],
+       [
+        5,
+        10,
+        "+5"
+       ],
+       [
+        10,
+        15,
+        "+5"
+       ],
+       [
+        15,
+        20,
+        "+5"
+       ],
+       [
+        20,
+        25,
+        "+5"
+       ],
+       [
+        25,
+        30,
+        "+5"
+       ],
+       [
+        30,
+        35,
+        "+5"
+       ],
+       [
+        35,
+        40,
+        "+5"
+       ],
+       [
+        40,
+        45,
+        "+5"
+       ],
+       [
+        45,
+        50,
+        "+5"
+       ],
+       [
+        50,
+        55,
+        "+5"
+       ],
+       [
+        55,
+        60,
+        "+5"
+       ]
+      ]
+     },
+     {
+      "k": "array",
+      "rows": 6,
+      "cols": 10,
+      "split": 5
+     },
+     {
+      "k": "equalgroups",
+      "groups": 12,
+      "each": 5,
+      "total": "?",
+      "answer": 60
+     }
+    ]
+   },
+   "g3": {
+    "say": "Each 10 box is as long as 2 fives. Count the fives.",
+    "ask": "How many fives make 60?",
+    "right": "45, 50, 55, 60 · 50, 60 · 12",
+    "mistake": "Writes 6: 6 fives are only 30."
+   },
+   "steps": {
+    "goal": "We find: the missing numbers. 6 × 10 = ? × 5",
+    "steps": [
+     "Count on in 5s: 45, 50, 55, 60.",
+     "Count on in 10s: 50, 60. 6 tens make 60.",
+     "Each 10 is 2 fives. Count the 5s boxes up to 60.",
+     "So 6 × 10 = 12 × 5. The missing number is 12."
+    ],
+    "why": "12 × 5 = 60 and 6 × 10 = 60.",
+    "say": [
+     "Each ten is 2 fives.",
+     "12 fives make 60.",
+     "6 × 10 = 12 × 5."
+    ],
+    "answer": "45, 50, 55, 60. 50, 60. 6 × 10 = 12 × 5."
+   },
+   "materials": "6 rods of 10 cubes",
+   "show": {
+    "v": [],
+    "at": {
+     "8": "45",
+     "9": "50",
+     "10": "55",
+     "11": "60",
+     "16": "50",
+     "17": "60"
+    }
+   },
+   "keep": [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       514,
+       30,
+       "45",
+       "b",
+       24
+      ],
+      [
+       "t",
+       574,
+       30,
+       "50",
+       "b",
+       24
+      ],
+      [
+       "t",
+       634,
+       30,
+       "55",
+       "b",
+       24
+      ],
+      [
+       "t",
+       694,
+       30,
+       "60",
+       "b",
+       24
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       514,
+       30,
+       "45",
+       "b",
+       24
+      ],
+      [
+       "t",
+       574,
+       30,
+       "50",
+       "b",
+       24
+      ],
+      [
+       "t",
+       634,
+       30,
+       "55",
+       "b",
+       24
+      ],
+      [
+       "t",
+       694,
+       30,
+       "60",
+       "b",
+       24
+      ],
+      [
+       "t",
+       544,
+       104,
+       "50",
+       "b",
+       24
+      ],
+      [
+       "t",
+       664,
+       104,
+       "60",
+       "b",
+       24
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       514,
+       30,
+       "45",
+       "b",
+       24
+      ],
+      [
+       "t",
+       574,
+       30,
+       "50",
+       "b",
+       24
+      ],
+      [
+       "t",
+       634,
+       30,
+       "55",
+       "b",
+       24
+      ],
+      [
+       "t",
+       694,
+       30,
+       "60",
+       "b",
+       24
+      ],
+      [
+       "t",
+       544,
+       104,
+       "50",
+       "b",
+       24
+      ],
+      [
+       "t",
+       664,
+       104,
+       "60",
+       "b",
+       24
+      ],
+      [
+       "path",
+       "M6 62Q64 80 122 62",
+       "r"
+      ],
+      [
+       "path",
+       "M126 62Q184 80 242 62",
+       "r"
+      ],
+      [
+       "t",
+       34,
+       -16,
+       "1",
+       "o",
+       22
+      ],
+      [
+       "t",
+       94,
+       -16,
+       "2",
+       "o",
+       22
+      ],
+      [
+       "t",
+       154,
+       -16,
+       "3",
+       "o",
+       22
+      ],
+      [
+       "t",
+       694,
+       -16,
+       "?",
+       "o",
+       22
+      ]
+     ],
+     "crop": [
+      0,
+      -34,
+      728,
+      170
+     ]
+    },
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        514,
+        30,
+        "45",
+        "b",
+        24
+       ],
+       [
+        "t",
+        574,
+        30,
+        "50",
+        "b",
+        24
+       ],
+       [
+        "t",
+        634,
+        30,
+        "55",
+        "b",
+        24
+       ],
+       [
+        "t",
+        694,
+        30,
+        "60",
+        "b",
+        24
+       ],
+       [
+        "t",
+        544,
+        104,
+        "50",
+        "b",
+        24
+       ],
+       [
+        "t",
+        664,
+        104,
+        "60",
+        "b",
+        24
+       ],
+       [
+        "t",
+        34,
+        -16,
+        "1",
+        "o",
+        22
+       ],
+       [
+        "t",
+        94,
+        -16,
+        "2",
+        "o",
+        22
+       ],
+       [
+        "t",
+        154,
+        -16,
+        "3",
+        "o",
+        22
+       ],
+       [
+        "t",
+        214,
+        -16,
+        "4",
+        "o",
+        22
+       ],
+       [
+        "t",
+        274,
+        -16,
+        "5",
+        "o",
+        22
+       ],
+       [
+        "t",
+        334,
+        -16,
+        "6",
+        "o",
+        22
+       ],
+       [
+        "t",
+        394,
+        -16,
+        "7",
+        "o",
+        22
+       ],
+       [
+        "t",
+        454,
+        -16,
+        "8",
+        "o",
+        22
+       ],
+       [
+        "t",
+        514,
+        -16,
+        "9",
+        "o",
+        22
+       ],
+       [
+        "t",
+        574,
+        -16,
+        "10",
+        "o",
+        22
+       ],
+       [
+        "t",
+        634,
+        -16,
+        "11",
+        "o",
+        22
+       ],
+       [
+        "t",
+        694,
+        -16,
+        "12",
+        "o",
+        22
+       ]
+      ],
+      "crop": [
+       0,
+       -34,
+       728,
+       170
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "6 × 10 = 12 × 5"
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

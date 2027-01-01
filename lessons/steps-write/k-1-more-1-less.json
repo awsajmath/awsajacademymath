@@ -46,20 +46,19 @@
   "answer": "1 more than 35 is 36."
  },
  "ido-1": {
-  "goal": "We find: 1 less than 35.",
+  "asks": {"n": 3, "1": "1 less: do we step left or right?"},
+  "goal": "We find: 1 less than 39 on the track.",
   "steps": [
-   "Start at 35.",
-   "Cross out 1 counter.",
-   "Count what is left.",
-   "So 1 less than 35 is 34."
+   "Find 39.",
+   "1 less is 1 step left.",
+   "So 38 is 1 less than 39."
   ],
-  "why": "1 less changes the ones: 5 ones become 4. The 3 tens stay.",
+  "why": "38 comes just before 39.",
   "say": [
-   "I take 1 counter.",
-   "It is 1 less.",
-   "1 less than 35 is 34."
+   "1 less is 1 step left.",
+   "38 is 1 less than 39."
   ],
-  "answer": "1 less than 35 is 34."
+  "answer": "38 is 1 less than 39."
  },
  "wedo-0": {
   "goal": "We find: 26 counters and 1 more.",
@@ -78,6 +77,7 @@
   "answer": "1 more than 26 is 27."
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "1 more: do we step left or right?"},
   "goal": "We find: 1 more than 46 on the track.",
   "steps": [
    "Find 46.",
@@ -92,18 +92,20 @@
   "answer": "47 is 1 more than 46."
  },
  "wedo-2": {
-  "goal": "We find: 1 less than 39 on the track.",
+  "goal": "We find: 1 less than 35.",
   "steps": [
-   "Find 39.",
-   "1 less is 1 step left.",
-   "So 38 is 1 less than 39."
+   "Start at 35.",
+   "Cross out 1 counter.",
+   "Count what is left.",
+   "So 1 less than 35 is 34."
   ],
-  "why": "38 comes just before 39.",
+  "why": "1 less changes the ones: 5 ones become 4. The 3 tens stay.",
   "say": [
-   "1 less is 1 step left.",
-   "38 is 1 less than 39."
+   "I take 1 counter.",
+   "It is 1 less.",
+   "1 less than 35 is 34."
   ],
-  "answer": "38 is 1 less than 39."
+  "answer": "1 less than 35 is 34."
  },
  "wedo-3": {
   "goal": "We find: 1 more than 49.",
@@ -181,20 +183,21 @@
   "answer": "1 less than 30 is 29."
  },
  "exit-0": {
-  "goal": "We find: 1 less than 40 on the track.",
+  "goal": "We find: 1 more and 1 less than 40.",
   "steps": [
    "Find 40 on the track.",
-   "1 less is 1 step left.",
-   "We go back past a ten.",
-   "So 1 less than 40 is 39."
+   "1 more is 1 step right: 41.",
+   "Go back to 40. 1 less is 1 step left: 39.",
+   "So 1 more is 41 and 1 less is 39."
   ],
-  "why": "39 comes just before 40.",
+  "why": "1 more is the next number. 1 less is the number before.",
   "say": [
-   "1 less is 1 step left.",
+   "1 more than 40 is 41.",
    "1 less than 40 is 39."
   ],
-  "answer": "1 less than 40 is 39.",
-  "note": "Exit answer key is empty; 39 is from the guide."
+  "answer": "1 more than 40 is 41. 1 less than 40 is 39.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "gk", "p": [["trk", ["37", "38", "39", "40", "41", "42", "43"], {"now": 3, "per": 7}]]}, {"k": "gk", "p": [["trk", ["37", "38", "39", "40", "41", "42", "43"], {"now": 4, "per": 7}], ["eq", "1 more: {b:41}", 38]]}, {"k": "gk", "p": [["trk", ["37", "38", "39", "40", "41", "42", "43"], {"now": 2, "per": 7}], ["eq", "1 less: {b:39}", 38]]}, {"k": "gk", "p": [["trk", ["37", "38", "39", "40", "41", "42", "43"], {"now": 3, "per": 7}], ["eq", "1 more: {b:41}", 38], ["eq", "1 less: {b:39}", 38]]}]
  },
  "youdo-3": {
   "goal": "We find: 13 counters and 1 more.",
@@ -290,35 +293,21 @@
   "box": ["37", "39"]
  },
  "youdo-8": {
-  "goal": "We find: the missing numbers.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "1 more than a number is 24.",
-   "Step back 1 from 24.",
-   "1 less than a number is 27.",
-   "Step forward 1 from 27.",
-   "So 1 more than 23 is 24. 1 less than 28 is 27."
+   "Pick a number with 9 ones: 29.",
+   "1 more than 29 is 30.",
+   "2 tens change to 3 tens.",
+   "So 1 more than 29 is 30. There are other ways too."
   ],
-  "why": "23 is just before 24, and 28 is just after 27.",
+  "why": "9 ones and 1 more make a new ten.",
   "say": [
-   "Go back 1 from 24: 23.",
-   "Count on 1 from 27: 28."
+   "Find a number where 1",
+   "more makes a new ten.",
+   "1 more than 29 is 30."
   ],
-  "answer": "The missing numbers are 23 and 28.",
-  "pic": {
-   "fp": "1f7c34p",
-   "make": [
-    ["Lay a row of cards from 22. Turn 2 over.", {"k": "gk", "p": [["trk", ["22", "?", "24", "25", "26", "27", "?"], {"per": 7}]]}],
-    ["Find 24. Which card is just before it?", {"k": "gk", "p": [["trk", ["22", "?", "24", "25", "26", "27", "?"], {"per": 7, "now": 2}]]}],
-    ["Find 27. Which card is just after it?", {"k": "gk", "p": [["trk", ["22", "?", "24", "25", "26", "27", "?"], {"per": 7, "now": 5}]]}]
-   ],
-   "see": [
-    ["Find 24 and 27 on the track.", {"k": "own", "marks": [["fill", 57, 7, 44, 40, "w"], ["t", 79.0, 27.0, "?", "b", 26], ["fill", 307, 7, 44, 40, "w"], ["t", 329.0, 27.0, "?", "b", 26], ["ring", 106, 6, 46, 42], ["ring", 256, 6, 46, 42]]}],
-    ["24 is 1 more than the first number. Go back 1.", {"k": "own", "crop": [0, -50, 358, 106], "marks": [["fill", 57, 7, 44, 40, "w"], ["t", 79.0, 27.0, "?", "b", 26], ["fill", 307, 7, 44, 40, "w"], ["t", 329.0, 27.0, "?", "b", 26], ["ring", 107, 6, 44, 42], ["path", "M125.0 0 Q104.0 -40 83.0 0 M94.0 -5 L83.0 0 L84.0 -12", "r"], ["t", 104.0, -34, "back 1", "r", 18]]}],
-    ["27 is 1 less than the next number. Go on 1.", {"k": "own", "crop": [0, -50, 358, 106], "marks": [["fill", 57, 7, 44, 40, "w"], ["t", 79.0, 27.0, "?", "b", 26], ["fill", 307, 7, 44, 40, "w"], ["t", 329.0, 27.0, "?", "b", 26], ["ring", 257, 6, 44, 42], ["path", "M283.0 0 Q304.0 -40 325.0 0 M314.0 -5 L325.0 0 L324.0 -12", "r"], ["t", 304.0, -34, "on 1", "r", 18]]}],
-    ["So write the 2 missing numbers.", {"k": "gk", "p": [["eq", "1 more than [?] is 24", 38], ["eq", "1 less than [?] is 27", 38]]}]
-   ]
-  },
-  "fill": ["23", "28"]
+  "answer": "1 more than 29 is 30 · 1 more than 39 is 40. 19 and 20, and 49 and 50, also work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 more than 29 is ?."]}]], "write": [{"k": "eq", "rows": ["1 more than 29 is ?."]}, {"k": "eq", "rows": ["1 more than 29 is 30."]}, {"k": "eq", "rows": ["1 more than 29 is 30."]}, {"k": "eq", "rows": ["1 more than 29 is 30.", "1 more than 39 is 40."]}]}
  },
  "exit-1": {
   "goal": "We find: 1 more than 34, and which digit changed.",
@@ -337,34 +326,21 @@
   "answer": "1 more than 34 is 35, and the ones digit changed."
  },
  "youdo-9": {
-  "goal": "We find: Mariam's number.",
+  "asks": {"n": 4, "1": "What number comes after 35?"},
+  "goal": "We find: two numbers where one is 1 more.",
   "steps": [
-   "Clue 1: 3 tens. 29 has only 2 tens.",
-   "Clue 2: 1 more than it has 1 one.",
-   "Count on 1 from each number. Look for 1 one.",
-   "So 1 more than 30 is 31. Mariam's number is 30. Circle 30."
+   "Look at 35.",
+   "Say the next number: 36.",
+   "Find 36 on a card.",
+   "So 36 is 1 more than 35."
   ],
-  "why": "30 has 3 tens, and 1 more than 30 is 31, which has 1 one.",
+  "why": "The next number is always 1 more.",
   "say": [
-   "My number has 3 tens.",
-   "1 more than 30 is 31.",
-   "Mariam's number is 30."
+   "1 more is the next number.",
+   "36 is 1 more than 35."
   ],
-  "answer": "Mariam's number is 30.",
-  "pic": {
-   "fp": "ivaqyg",
-   "make": [
-    ["Build 29, 30 and 31.", {"k": "gk", "p": [["row", ["b10", 0, 2, 9, {"lab": "29"}], ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 3, 1, {"lab": "31"}], {"gap": 40}]]}],
-    ["Keep the numbers with 3 tens.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 3, 1, {"lab": "31"}], {"gap": 60}]]}],
-    ["Add 1 cube to each. Count the ones now.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"a": [0, 0, 1], "lab": "1 more than 30"}], ["b10", 0, 3, 1, {"a": [0, 0, 1], "lab": "1 more than 31"}], {"gap": 60}]]}]
-   ],
-   "see": [
-    ["Read it two times. Teacher reads, class says it back. Point to 29, 30, 31.", {"k": "own", "marks": [["ring", 68, 6, 58, 52], ["ring", 130, 6, 58, 52], ["ring", 192, 6, 58, 52]]}],
-    ["Clue 1: 3 tens. Look at the tens.", {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "9"], ["3", "0"], ["3", "1"]], {"hl": 0, "names": ["29", "30", "31"]}]]}],
-    ["Clue 2: look at 1 more than each number.", {"k": "gk", "p": [["tbl", [["Number", "1 more"], ["29", "30"], ["30", "31"], ["31", "32"]], {"hl": [[1, 1], [2, 1], [3, 1]]}]]}],
-    ["So circle the number that fits both clues.", {"k": "gk", "p": [["opt", ["29", "30", "31"]], ["t", "3 tens"], ["t", "1 more has 1 one"]]}]
-   ]
-  }
+  "answer": "36 is 1 more than 35. 35 and 36, or 38 and 39.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 205.0, 1, 70, 86, "r"]]}, {"k": "own", "marks": [["ring", 205.0, 1, 70, 86, "r"]]}, {"k": "own", "marks": [["ring", 205.0, 1, 70, 86, "r"], ["ring", 285.0, 1, 70, 86, "r"]]}, {"k": "own", "marks": [["ring", 205.0, 1, 70, 86, "r"], ["ring", 285.0, 1, 70, 86, "r"]]}]}
  },
  "youdo-7": {
   "goal": "We find: 1 more than 36 and 1 less than 41.",
@@ -382,6 +358,7 @@
   "answer": "1 more than 36 is 37, and 1 less than 41 is 40."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "Count the cars. What numbers do you say?"},
   "goal": "We find: how many cars?",
   "steps": [
    "Touch each car once.",
@@ -431,6 +408,7 @@
   "keep": [-1, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "6"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "9"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"], [599, -263, 30, "b"], [739, -263, 30, "b"], [839, -263, 30, "b"], [939, -263, 30, "b"], [1039, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[599, -88], [599, -234]], "c": "k"}, {"p": [[739, -88], [739, -234]], "c": "k"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "6"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "9"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"], [599, -263, 30, "b"], [739, -263, 30, "b"], [839, -263, 30, "b"], [939, -263, 30, "b"], [1039, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[1065, -222], [1082, -229], [1089, -246], [1089, -281], [1082, -298], [1065, -304], [812, -304], [796, -298], [789, -281], [789, -246], [796, -229], [812, -222]], "c": "y"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[599, -88], [599, -234]], "c": "k"}, {"p": [[739, -88], [739, -234]], "c": "k"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "6"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "9"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"], [599, -263, 30, "b"], [739, -263, 30, "b"], [839, -263, 30, "b"], [939, -263, 30, "b"], [1039, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[1065, -222], [1082, -229], [1089, -246], [1089, -281], [1082, -298], [1065, -304], [812, -304], [796, -298], [789, -281], [789, -246], [796, -229], [812, -222]], "c": "y"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[599, -88], [599, -234]], "c": "k"}, {"p": [[739, -88], [739, -234]], "c": "k"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "6"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "9"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"], [599, -263, 30, "b"], [739, -263, 30, "b"], [839, -263, 30, "b"], [939, -263, 30, "b"], [1039, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[1065, -222], [1082, -229], [1089, -246], [1089, -281], [1082, -298], [1065, -304], [812, -304], [796, -298], [789, -281], [789, -246], [796, -229], [812, -222]], "c": "y"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[599, -88], [599, -234]], "c": "k"}, {"p": [[739, -88], [739, -234]], "c": "k"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "6"}, {"p": [[106, -212], [122, -219], [129, -236], [129, -291], [122, -307], [106, -314], [23, -314], [6, -307], [-1, -291], [-1, -236], [6, -219], [23, -212]], "c": "y"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "9"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"], [599, -263, 30, "b"], [739, -263, 30, "b"], [839, -263, 30, "b"], [939, -263, 30, "b"], [1039, -263, 30, "b"]]}]
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "Which part repeats?"},
   "goal": "We find: what comes next in the pattern.",
   "steps": [
    "Touch each shape and say its name.",
@@ -448,6 +426,7 @@
   "note": "The shapes are only in the card's picture; they are taken from the key and guide."
  },
  "warm-3": {
+  "asks": {"n": 3, "2": "Count on from 10. Where is the arrow?"},
   "goal": "We find: the number the arrow is on.",
   "steps": [
    "Start at 10.",
@@ -484,5 +463,25 @@
    "1 more than 28 is 29."
   ],
   "answer": "1 more than 28 is 29."
+ },
+ "youdo-11": {
+  "asks": {"n": 4, "1": "What number is just before 34?"},
+  "goal": "We find: the numbers that are 1 less and 1 more.",
+  "steps": [
+   "Use cards 3 and 4. Make 34.",
+   "Just before 34 is 33.",
+   "Just after 34 is 35.",
+   "So 1 less is 33 and 1 more is 35."
+  ],
+  "why": "1 less is just before. 1 more is just after.",
+  "say": [
+   "Put 2 cards together",
+   "to make your number.",
+   "1 less: 33",
+   "My number: 34",
+   "1 more: 35"
+  ],
+  "answer": "1 less: 33 · My number: 34 · 1 more: 35. There are 6 numbers: 23, 24, 32, 34, 42, 43.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1 less: ? · My number: 34 · 1 more: ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1 less: ? · My number: 34 · 1 more: ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["1 less: 33 · My number: 34 · 1 more: ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["1 less: 33 · My number: 34 · 1 more: 35"]}]]}
  }
 }

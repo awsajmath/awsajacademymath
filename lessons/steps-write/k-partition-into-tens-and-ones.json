@@ -1,20 +1,33 @@
 {
  "warm-3": {
-  "goal": "We find: 4 + 3 = ?",
+  "goal": "We find: 1 less than 16.",
   "steps": [
-   "Count the red counters: 4.",
-   "Keep counting the blue: 5, 6, 7.",
-   "So 4 + 3 = 7."
+   "Find 16.",
+   "1 less is the number just before.",
+   "Go back 1 from 16.",
+   "So 1 less than 16 is 15. Write 15."
   ],
-  "why": "4 and 3 more make 7.",
+  "why": "When we count back, each number is 1 less.",
   "say": [
-   "4 and 3 more.",
-   "I count them all.",
-   "4 + 3 = 7."
+   "Start at 16.",
+   "Go back 1.",
+   "1 less than 16 is 15."
   ],
-  "answer": "4 + 3 = 7."
+  "answer": "1 less than 16 is 15.",
+  "pic": {
+   "fp": "1ki8hpt",
+   "see": [
+    ["Point to 16. Say it.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M74,4 h70 v62 h-70 Z", "b"]]}],
+    ["1 less is 1 jump back.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M106,2 Q74,-40 42,0 M42,0 l12,-2 M42,0 l0,-13", "g"], ["t", 74, -34, "1 less", "g", 18], ["t", 39, 35, "?", "b", 34]]}],
+    ["Look at 16: 1 ten and 6 ones.", [{"k": "own", "h": 110}, {"k": "gk", "p": [["b10", 0, 1, 6]]}]],
+    ["Take 1 one away. How many now?", [{"k": "own", "h": 110, "marks": [["t", 39, 35, "?", "b", 34]]}, {"k": "gk", "p": [["b10", 0, 1, 6, {"x": [0, 0, 1]}]]}]],
+    ["So write the number just before 16.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M106,2 Q74,-40 42,0 M42,0 l12,-2 M42,0 l0,-13", "g"], ["t", 74, -34, "1 less", "g", 18], ["t", 39, 35, "?", "b", 34]]}]
+   ]
+  },
+  "fill": ["15"]
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "What numbers do we say?"},
   "goal": "We find: how many apples?",
   "steps": [
    "Touch each apple once.",
@@ -30,6 +43,7 @@
   "answer": "There are 6 apples."
  },
  "pre-0": {
+  "asks": {"n": 7, "1": "How many are 2 tens?"},
   "goal": "We find: 2 tens and 4 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20.",
@@ -60,6 +74,7 @@
   "answer": "1 ten = 10 ones."
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "How many are in each part?"},
   "goal": "We find: the tens part and the ones part of 47.",
   "steps": [
    "47 is the whole.",
@@ -76,6 +91,7 @@
   "answer": "40 is a part and 7 is a part."
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "How many cubes are in the part?"},
   "goal": "We find: the parts of 26. 20 is a part.",
   "steps": [
    "26 is the whole.",
@@ -92,6 +108,7 @@
   "answer": "20 is a part and 6 is a part."
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "What number do the blocks make?"},
   "goal": "We find: how many tens? How many ones?",
   "steps": [
    "Each rod is 1 ten. Count the rods.",
@@ -125,6 +142,7 @@
   "answer": "The parts are 30 and 5."
  },
  "wedo-4": {
+  "asks": {"n": 4, "2": "How many ones are in 50?"},
   "goal": "We find: the parts of 50.",
   "steps": [
    "50 is the whole.",
@@ -157,22 +175,23 @@
   "answer": "The parts are 20 and 8."
  },
  "exit-0": {
-  "goal": "We find: the parts of 35, in tens and ones.",
+  "asks": {"n": 4, "3": "What number is in each part?"},
+  "goal": "We find: the parts of 37, in tens and ones.",
   "steps": [
-   "35 is the whole.",
+   "37 is the whole.",
    "Put the rods in one part. Count the rods in 10s.",
    "Put the cubes in the other part. Count the cubes.",
-   "So the parts are 30 and 5: 3 tens and 5 ones."
+   "So the parts are 30 and 7: 3 tens and 7 ones."
   ],
-  "why": "35 is 3 tens and 5 ones. 3 tens is 30.",
+  "why": "37 is 3 tens and 7 ones. 3 tens is 30.",
   "say": [
-   "The whole is 35.",
+   "The whole is 37.",
    "The tens part is 30.",
-   "The ones part is 5."
+   "The ones part is 7."
   ],
-  "answer": "The parts are 30 and 5: 3 tens and 5 ones.",
+  "answer": "The parts are 30 and 7: 3 tens and 7 ones.",
   "note": "Exit answer key is empty; the answer is worked out from the guide.",
-  "keep": [{"k": "gk", "p": [["b10", 0, 3, 5, {"lab": "35"}], ["pw", "35", ["?", "?"]]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30"}], ["pw", "35", ["30", "?"]]]}, {"k": "gk", "p": [["b10", 0, 3, 5, {}], ["pw", "35", ["30", "?"]], ["t", "Count the cubes.", "k", 22]]}, {"k": "gk", "p": [["b10", 0, 3, 5, {}], ["pw", "35", ["30", "5"]], ["eq", "{b:3} tens and {b:5} ones", 32]]}]
+  "keep": [{"k": "gk", "p": [["b10", 0, 3, 7, {"lab": "37"}], ["pw", "37", ["?", "?"]]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30"}], ["pw", "37", ["30", "?"]]]}, {"k": "gk", "p": [["b10", 0, 3, 7, {}], ["pw", "37", ["30", "?"]], ["t", "Count the cubes.", "k", 22]]}, {"k": "gk", "p": [["b10", 0, 3, 7, {}], ["pw", "37", ["30", "7"]], ["eq", "{b:3} tens and {b:7} ones", 32]]}]
  },
  "youdo-1": {
   "goal": "We find: the parts of 41.",
@@ -207,6 +226,7 @@
   "answer": "The parts are 30 and 4."
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "What number do the blocks make?"},
   "goal": "We find: how many tens? How many ones?",
   "steps": [
    "Each rod is 1 ten. Count the rods.",
@@ -240,43 +260,22 @@
   "answer": "Draw 2 rods and 6 cubes. The parts are 20 and 6."
  },
  "ido-1": {
-  "goal": "We find: the whole when the parts are 1 and 30.",
+  "asks": {"n": 4, "1": "How many tens are in 43?"},
+  "goal": "We find: the parts of 43, in tens and ones.",
   "steps": [
-   "3 rods are 30.",
-   "The other part is 1 cube.",
-   "Start at 30. Jump on 1.",
-   "So 30 and 1 make 31. 31 is the whole."
+   "43 is the whole.",
+   "Count the rods: 4 tens. 4 tens is 40.",
+   "Count the cubes: 3 ones.",
+   "So the parts are 40 and 3: 4 tens and 3 ones."
   ],
-  "why": "3 tens and 1 one is 31.",
+  "why": "4 tens is 40. 40 and 3 make 43.",
   "say": [
-   "30 is 3 tens.",
-   "1 is 1 one.",
-   "30 and 1 make 31."
+   "The whole is 43.",
+   "4 tens is 40.",
+   "3 ones is 3."
   ],
-  "answer": "31 is the whole.",
-  "pic": {
-   "fp": "okixzi",
-   "make": [
-    ["Take 3 ten rods. Count them in 10s.", {"k": "gk", "p": [["b10", 0, 3, 0]]}],
-    ["3 rods are 30. Now take 1 cube.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0], ["b10", 0, 0, 1], {"gap": 90}]]}],
-    ["Push them together. Start at 30 and count on.", {"k": "gk", "p": [["b10", 0, 3, 1]]}]
-   ],
-   "see": [
-    ["Point to the parts: 1 and 30. The whole is empty.", {"k": "own"}],
-    ["Count the rods in 10s. What number is it?", {"k": "own", "crop": [-8, -6, 480, 266], "marks": [["ring", -3, -2, 88, 192], ["t", 41, 212, "?", "r", 34]]}],
-    ["3 rods are 30. Point to 30 in the model.", {"k": "own", "crop": [-8, -6, 480, 266], "marks": [["ring", -3, -2, 88, 192], ["t", 41, 212, "30", "b", 34], ["ring", 338.0, 124.7, 124, 124]]}],
-    ["The other part is 1 cube.", {"k": "own", "crop": [-8, -6, 480, 266], "marks": [["ring", 93, 159, 32, 32], ["t", 109, 212, "1", "b", 34], ["ring", 176.0, 124.7, 124, 124]]}],
-    ["Start at 30. Jump on 1. Where do you land?", [{"k": "own", "crop": [-8, -6, 480, 266], "h": 160, "marks": [["t", 319.2, 62, "?", "r", 34]]}, {"k": "line", "lo": 28, "hi": 36, "step": 1, "lab": [30], "pts": [[30, "", "o"]], "jumps": [[30, 31, "1"]], "ask": [31]}]],
-    ["So write the whole in the top circle.", {"k": "own", "crop": [-8, -6, 480, 266], "marks": [["t", 319.2, 62, "?", "r", 34]]}]
-   ],
-   "w": [
-    2,
-    3,
-    4,
-    5
-   ]
-  },
-  "fill": ["31"]
+  "answer": "The parts are 40 and 3: 4 tens and 3 ones.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 4, 3, {"lab": "43"}], ["pw", "43", ["?", "?"]]]}, {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "4 tens"}], ["pw", "43", ["40", "?"]]]}, {"k": "gk", "p": [["b10", 0, 0, 3, {"lab": "3 ones"}], ["pw", "43", ["40", "3"]]]}, {"k": "gk", "p": [["b10", 0, 4, 3, {}], ["pw", "43", ["40", "3"]], ["eq", "{b:4} tens and {b:3} ones", 32]]}]
  },
  "wedo-3": {
   "goal": "We decide: is Talal right about the parts of 32?",
@@ -360,20 +359,21 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 3, 6, {"a": [0, 0, 0], "lab": "36: 3 tens and 6 ones"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"a": [0, 0, 0], "lab": "30"}], ["b10", 0, 0, 6, {"a": [0, 0, 0], "lab": "6"}], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["b10", 0, 0, 9, {"lab": "3 and 6: 9"}], ["b10", 0, 6, 3, {"a": [0, 0, 0], "lab": "60 and 3: 63"}], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"a": [0, 0, 0], "lab": "30"}], ["b10", 0, 0, 6, {"a": [0, 0, 0], "lab": "6"}], {"gap": 60}], ["eq", "36 = {b:30} + {b:6}", 38], ["opt", ["a) 3 and 6", "b) 30 and 6", "c) 60 and 3"], {"z": 24}]]}]
  },
  "youdo-6": {
-  "goal": "We decide: who is right about 28?",
+  "goal": "We find: 3 wholes with 20 as a part.",
   "steps": [
-   "Build 28: 2 rods and 8 cubes.",
-   "2 rods are 2 tens: 20.",
-   "2 and 8 make only 10.",
-   "So circle b) Rami. 28 is 20 and 8."
+   "One part is 20. That is 2 tens.",
+   "Pick 6 ones.",
+   "2 tens and 6 ones is 26.",
+   "So 20 and 6 make 26. There are other ways too."
   ],
-  "why": "The 2 in 28 is 2 tens, so it is worth 20.",
+  "why": "The tens stay the same. Only the ones change.",
   "say": [
-   "28 is 2 tens, 8 ones.",
-   "2 tens is 20.",
-   "Rami is right."
+   "Pick the ones.",
+   "Put them with 2 tens.",
+   "20 and 6 make 26."
   ],
-  "answer": "Circle b) Rami."
+  "answer": "20 and 6 make 26 · 20 and 1 make 21 · 20 and 9 make 29. Any ones from 0 to 9 work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["20 and ? make ?."]}]], "write": [{"k": "eq", "rows": ["20 and ? make ?."]}, {"k": "eq", "rows": ["20 and 6 make ?."]}, {"k": "eq", "rows": ["20 and 6 make 26."]}, {"k": "eq", "rows": ["20 and 6 make 26.", "20 and 1 make 21.", "20 and 9 make 29."]}]}
  },
  "exit-1": {
   "goal": "We find: the whole.",
@@ -415,22 +415,33 @@
   "fill": ["34"]
  },
  "warm-2": {
-  "goal": "We decide: is it a quarter turn or a half turn.",
+  "asks": {"n": 4, "3": "What number comes after 15?"},
+  "goal": "We find: the number the arrow is on.",
   "steps": [
-   "Start at the gray arrow.",
-   "Follow the blue arrow to the red arrow.",
-   "Count the quarters it goes around: 1.",
-   "So it is a quarter turn."
+   "Start at 10.",
+   "Each jump is 1 more.",
+   "Count on: 11, 12, 13, 14, 15 ...",
+   "So the arrow is on 16. Write 16."
   ],
-  "why": "A quarter turn goes 1 fourth of the way around; a half turn goes 2 quarters.",
+  "why": "Each mark on the line is 1 more.",
   "say": [
-   "Count the quarters.",
-   "It goes around 1 quarter.",
-   "It is a quarter turn."
+   "Start at 10.",
+   "Each jump is 1 more.",
+   "The arrow is on 16."
   ],
-  "answer": "Quarter turn."
+  "answer": "The arrow is on 16.",
+  "pic": {
+   "fp": "146x681",
+   "see": [
+    ["Point to 10. This is the start.", {"k": "own", "marks": [["ring", 4, 74, 36, 30]]}],
+    ["Jump to the arrow. Each jump is 1 more.", {"k": "own", "marks": [["ring", 4, 74, 36, 30], ["path", "M24,46 Q43,14 62,46", "b"], ["path", "M66,46 Q85,14 104,46", "b"], ["path", "M108,46 Q127,14 146,46", "b"], ["path", "M150,46 Q169,14 188,46", "b"], ["path", "M192,46 Q211,14 230,46", "b"], ["path", "M234,46 Q253,14 272,46", "b"], ["fill", 258, 74, 32, 30, "w"], ["t", 274, 88, "?", "b", 30]]}],
+    ["So count on from 10. Write the number.", {"k": "own", "marks": [["path", "M24,46 Q43,14 62,46", "b"], ["path", "M66,46 Q85,14 104,46", "b"], ["path", "M108,46 Q127,14 146,46", "b"], ["path", "M150,46 Q169,14 188,46", "b"], ["path", "M192,46 Q211,14 230,46", "b"], ["path", "M234,46 Q253,14 272,46", "b"], ["fill", 258, 74, 32, 30, "w"], ["t", 274, 88, "?", "b", 30]]}]
+   ]
+  },
+  "fill": ["16"]
  },
  "warm-1": {
+  "asks": {"n": 3, "2": "What is 1 more than 19?"},
   "goal": "We find: the number that comes after 19.",
   "steps": [
    "Read 17, 18, 19. Each number is 1 more.",
@@ -456,6 +467,7 @@
   "fill": ["20"]
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "6 and how many more make 10?"},
   "goal": "We find: the other part of 10.",
   "steps": [
    "The whole is 10. One part is 6.",
@@ -481,6 +493,7 @@
   "fill": ["4"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "How many ones are in 40?"},
   "goal": "We find: the parts of 40.",
   "steps": [
    "40 is the whole.",
@@ -495,5 +508,23 @@
    "The ones part is 0."
   ],
   "answer": "The parts are 40 and 0."
+ },
+ "youdo-9": {
+  "asks": {"n": 4, "1": "How many tens are in 34?"},
+  "goal": "We find: the tens and the ones in the number.",
+  "steps": [
+   "Use cards 3 and 4. Make 34.",
+   "34 has 3 tens. That is 30.",
+   "34 has 4 ones.",
+   "So 34 is 30 and 4."
+  ],
+  "why": "A number is made of tens and ones.",
+  "say": [
+   "Put 2 cards together. Say the tens.",
+   "Say the ones.",
+   "34 is 30 and 4."
+  ],
+  "answer": "34 is 30 and 4. Other numbers: 23, 24, 32, 42, 43.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["34 is ? and 4."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["34 is ? and 4."]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["34 is 30 and 4."]}]]}
  }
 }

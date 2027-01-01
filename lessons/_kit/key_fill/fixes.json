@@ -1,0 +1,4368 @@
+{
+"6823pn": {
+"pt": "259 people. Each table seats 8 people. How many tables are needed? How many empty seats are on the last table?",
+"ans": "259 ÷ 8 = 32 r 3, so 33 tables. 8 − 3 = 5 empty seats.",
+"b": [
+[
+0,
+"32 r 3"
+],
+[
+1,
+"33"
+],
+[
+2,
+"5"
+]
+]
+},
+"1hvus5m": {
+"pt": "Complete. Find 86 ÷ 2.",
+"ans": "40 + 3 = 43",
+"c": [
+[
+2,
+"40"
+],
+[
+4,
+"3"
+],
+[
+5,
+"40"
+],
+[
+6,
+"3"
+],
+[
+7,
+"43"
+]
+]
+},
+"fy7e9z": {
+"pt": "Write the sorting rule.",
+"ans": "squares and circles",
+"c": [
+[
+0,
+"squares"
+],
+[
+1,
+"circles"
+]
+]
+},
+"12if7v7": {
+"pt": "8 and ___ make 10. Write the part.",
+"ans": "2. 8 and 2 make 10.",
+"c": [
+[
+27,
+"2"
+]
+]
+},
+"12g0vik": {
+"pt": "Make a tally chart for the shapes.",
+"ans": "circle 7, star 6",
+"c": [
+[
+12,
+"tally:7"
+],
+[
+14,
+"7"
+],
+[
+17,
+"tally:6"
+],
+[
+19,
+"6"
+]
+]
+},
+"mta5gn": {
+"pt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?",
+"ans": "35 · 25",
+"b": [
+[
+0,
+"35"
+],
+[
+1,
+"35"
+],
+[
+2,
+"25"
+]
+],
+"c": [
+[
+0,
+"35"
+],
+[
+3,
+"35"
+],
+[
+5,
+"25"
+]
+]
+},
+"1xkt6mh": {
+"pt": "23 boys and 15 girls are in the gym. Then 12 children leave. How many are left?",
+"ans": "38 · 26",
+"b": [
+[
+0,
+"38"
+],
+[
+1,
+"38"
+],
+[
+2,
+"26"
+]
+],
+"c": [
+[
+0,
+"38"
+],
+[
+3,
+"38"
+],
+[
+5,
+"26"
+]
+]
+},
+"10ue43u": {
+"pt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now?",
+"ans": "−, + · 46 − 18 = 28 · 28 + 25 = 53",
+"b": [
+[
+0,
+"46"
+],
+[
+1,
+"−"
+],
+[
+2,
+"18"
+],
+[
+3,
+"28"
+],
+[
+4,
+"28"
+],
+[
+5,
+"+"
+],
+[
+6,
+"25"
+],
+[
+7,
+"53"
+],
+[
+8,
+"53"
+]
+]
+},
+"10ugbzf": {
+"pt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now?",
+"ans": "−, + · 46 − 18 = 28 · 28 + 25 = 53",
+"b": [
+[
+0,
+"46"
+],
+[
+1,
+"−"
+],
+[
+2,
+"18"
+],
+[
+3,
+"28"
+],
+[
+4,
+"28"
+],
+[
+5,
+"+"
+],
+[
+6,
+"25"
+],
+[
+7,
+"53"
+]
+]
+},
+"19dmi9w": {
+"pt": "Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether?",
+"ans": "+, + · 34 + 15 = 49 · 34 + 49 = 83",
+"b": [
+[
+0,
+"34"
+],
+[
+1,
+"+"
+],
+[
+2,
+"15"
+],
+[
+3,
+"49"
+],
+[
+4,
+"34"
+],
+[
+5,
+"+"
+],
+[
+6,
+"49"
+],
+[
+7,
+"83"
+]
+]
+},
+"8xwu16": {
+"pt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?",
+"ans": "+, + · 18 + 9 = 27 · 18 + 27 = 45",
+"b": [
+[
+0,
+"18"
+],
+[
+1,
+"+"
+],
+[
+2,
+"9"
+],
+[
+3,
+"27"
+],
+[
+4,
+"18"
+],
+[
+5,
+"+"
+],
+[
+6,
+"27"
+],
+[
+7,
+"45"
+]
+]
+},
+"1jy2bx8": {
+"pt": "Complete the equivalent fractions.",
+"ans": "1/3 = 2/6 and 2/3 = 4/6",
+"c": [
+[
+0,
+"2/6"
+],
+[
+1,
+"4/6"
+]
+]
+},
+"r03rgh": {
+"pt": "Write one fraction equal to 46.",
+"ans": "2/3 or 8/12 (any equal fraction, e.g. 6/9, 12/18)",
+"c": [
+[
+0,
+"2"
+],
+[
+1,
+"3"
+]
+]
+},
+"1kveqiy": {
+"pt": "Name the shape. How do you know?",
+"ans": "hexagon, 6",
+"b": [
+[
+0,
+"hexagon"
+],
+[
+1,
+"6"
+]
+]
+},
+"187cwx0": {
+"pt": "Find the rule. Write the missing output.",
+"ans": "add 2. 6",
+"c": [
+[
+9,
+"6"
+]
+]
+},
+"1kjwbq6": {
+"pt": "Find the rule. Write the missing output.",
+"ans": "add 7. 14",
+"c": [
+[
+9,
+"14"
+]
+]
+},
+"8gio8x": {
+"pt": "Find the rule. Write the missing output.",
+"ans": "multiply by 10. 40",
+"c": [
+[
+9,
+"40"
+]
+]
+},
+"1bmfnyi": {
+"pt": "Find the rule. Write the missing output.",
+"ans": "subtract 2. 5",
+"c": [
+[
+9,
+"5"
+]
+]
+},
+"11s9zp1": {
+"pt": "Find the rule. Write the missing output.",
+"ans": "multiply by 5. 25",
+"c": [
+[
+9,
+"25"
+]
+]
+},
+"1o38nk5": {
+"pt": "Find the rule. Write the missing output.",
+"ans": "divide by 2. 6",
+"c": [
+[
+9,
+"6"
+]
+]
+},
+"du7fh4": {
+"pt": "Complete the bonds to 2.",
+"ans": "2 + 0, 1 + 1, 0 + 2",
+"c": [
+[
+4,
+"1"
+],
+[
+5,
+"1"
+],
+[
+6,
+"2"
+],
+[
+9,
+"0"
+],
+[
+10,
+"2"
+],
+[
+11,
+"2"
+]
+]
+},
+"5xz0ca": {
+"pt": "The parts are 3 and 6. Write the whole in the top circle.",
+"ans": "9 in the top circle. 3 + 6 = 9",
+"c": [
+[
+0,
+"9"
+]
+]
+},
+"1w2u0bb": {
+"pt": "Write 2 numbers between 15 and 20.",
+"ans": "any 2 of 16, 17, 18, 19",
+"b": [
+[
+0,
+"16"
+],
+[
+1,
+"17"
+]
+]
+},
+"6ovab0": {
+"pt": "Split the solid into 2 prisms. Find the volume.",
+"ans": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
+"c": [
+[
+0,
+"30"
+],
+[
+1,
+"18"
+],
+[
+2,
+"48"
+]
+]
+},
+"t326bf": {
+"pt": "Find the difference between the longest and the shortest.",
+"ans": "6/8 − 2/8 = 4/8 inch",
+"c": [
+[
+0,
+"6"
+],
+[
+1,
+"2"
+],
+[
+2,
+"4"
+]
+]
+},
+"qiab8t": {
+"pt": "Find the volume of the solid.",
+"ans": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
+"c": [
+[
+2,
+"24"
+],
+[
+3,
+"8"
+],
+[
+4,
+"32"
+]
+]
+},
+"1alj89i": {
+"pt": "This line goes from 0 to 50 with 5 intervals. What is each interval worth?",
+"ans": "10. The line counts up in 10s: 10, 20, 30, 40",
+"b": [
+[
+0,
+"10"
+],
+[
+1,
+"10"
+]
+]
+},
+"1rm9fau": {
+"pt": "Fill the factor bug for 26.",
+"ans": "1 × 26, 2 × 13. Factors: 1, 2, 13, 26",
+"c": [
+[
+2,
+"1"
+],
+[
+3,
+"26"
+],
+[
+5,
+"2"
+],
+[
+6,
+"13"
+]
+]
+},
+"1ewsktw": {
+"pt": "6 packs of 24 stickers are shared between 3 people. How many stickers does each person get?",
+"ans": "6 × 24 = 144, 144 ÷ 3 = 48 stickers each",
+"b": [
+[
+0,
+"144"
+],
+[
+1,
+"48"
+]
+]
+},
+"1s0kgvi": {
+"pt": "Start at 1. Add 4. Odd or even?",
+"ans": "13, 17, 21. All odd.",
+"c": [
+[
+3,
+"13"
+],
+[
+4,
+"17"
+],
+[
+5,
+"21"
+],
+[
+6,
+"O"
+],
+[
+7,
+"O"
+],
+[
+8,
+"O"
+],
+[
+9,
+"O"
+],
+[
+10,
+"O"
+],
+[
+11,
+"O"
+]
+]
+},
+"1lgbbgb": {
+"pt": "17 children. A tent sleeps 3. How many tents are needed?",
+"ans": "17 ÷ 3 = 5 r 2. Round up: 6 tents.",
+"b": [
+[
+0,
+"5 r 2"
+],
+[
+1,
+"6"
+]
+],
+"r": [
+0
+]
+},
+"37qlu0": {
+"pt": "22 eggs. A box holds 6. How many full boxes?",
+"ans": "22 ÷ 6 = 3 r 4. Drop it: 3 full boxes.",
+"b": [
+[
+0,
+"3 r 4"
+],
+[
+1,
+"3"
+]
+],
+"r": [
+1
+]
+},
+"5otyeq": {
+"pt": "Start at 2. Add 2. Odd or even?",
+"ans": "6, 8, 10. All even.",
+"c": [
+[
+2,
+"6"
+],
+[
+3,
+"8"
+],
+[
+4,
+"10"
+],
+[
+5,
+"E"
+],
+[
+6,
+"E"
+],
+[
+7,
+"E"
+],
+[
+8,
+"E"
+],
+[
+9,
+"E"
+]
+]
+},
+"1uwjd3g": {
+"pt": "Choose how the cubes are sorted.",
+"ans": "by color",
+"o": [
+33
+]
+},
+"o5impx": {
+"pt": "Find each rule. Then compare the columns.",
+"ans": "Pattern A: Add 6. Pattern B: Add 12. Each B term is 2 times the A term.",
+"c": [
+[
+2,
+"Add 6"
+],
+[
+10,
+"Add 12"
+],
+[
+16,
+"2"
+]
+]
+},
+"ca3hz5": {
+"pt": "Fill in the table. Then write the pairs.",
+"ans": "x: 0, 1, 2; y: 0, 4, 8; (0, 0), (1, 4), (2, 8)",
+"c": [
+[
+4,
+"2"
+],
+[
+8,
+"4"
+],
+[
+9,
+"8"
+],
+[
+10,
+"0"
+],
+[
+11,
+"0"
+],
+[
+12,
+"1"
+],
+[
+13,
+"4"
+],
+[
+14,
+"2"
+],
+[
+15,
+"8"
+]
+]
+},
+"1ahfqf1": {
+"pt": "A bus seats 24 people. 768 people travel. How many buses are needed?",
+"ans": "32 buses",
+"b": [
+[
+0,
+"32"
+],
+[
+1,
+"32"
+]
+]
+},
+"78b9rv": {
+"pt": "Start at 3. Add 3. Odd or even?",
+"ans": "12, 15, 18. Odd, even, odd, even, odd, even: they alternate.",
+"c": [
+[
+3,
+"12"
+],
+[
+4,
+"15"
+],
+[
+5,
+"18"
+],
+[
+6,
+"O"
+],
+[
+7,
+"E"
+],
+[
+8,
+"O"
+],
+[
+9,
+"E"
+],
+[
+10,
+"O"
+],
+[
+11,
+"E"
+]
+]
+},
+"1cx4u6e": {
+"pt": "The whole is 910. One part is 25. Find the other part.",
+"ans": "9/10 − 4/10 = 5/10 = 1/2",
+"c": [
+[
+17,
+"4"
+],
+[
+18,
+"5"
+],
+[
+19,
+"1"
+],
+[
+20,
+"2"
+]
+]
+},
+"1oujd2": {
+"pt": "The whole is 810. One part is 15. Find the other part.",
+"ans": "8/10 − 2/10 = 6/10 = 3/5",
+"c": [
+[
+17,
+"2"
+],
+[
+18,
+"6"
+],
+[
+19,
+"3"
+],
+[
+20,
+"5"
+]
+]
+},
+"9trtet": {
+"pt": "The whole is 610. One part is 15. Find the other part.",
+"ans": "6/10 − 2/10 = 4/10 = 2/5",
+"c": [
+[
+17,
+"2"
+],
+[
+18,
+"4"
+],
+[
+19,
+"2"
+],
+[
+20,
+"5"
+]
+]
+},
+"akn18b": {
+"pt": "Break apart the mixed number. Multiply each part.",
+"ans": "2 × 3 = 6; 2/5 × 3 = 6/5 = 1 1/5; 7 1/5",
+"c": [
+[
+0,
+"6"
+],
+[
+1,
+"6"
+],
+[
+2,
+"5"
+],
+[
+3,
+"7"
+],
+[
+4,
+"1"
+],
+[
+5,
+"5"
+]
+]
+},
+"1iz0agl": {
+"pt": "Find the missing mixed number.",
+"ans": "3 1/10 (2/5 = 4/10, 1/2 = 5/10; 1 + 3 = 4; 4/10 + 1/10 = 5/10)",
+"c": [
+[
+0,
+"3"
+],
+[
+1,
+"1"
+]
+]
+},
+"bnu8d0": {
+"pt": "Find the answer.",
+"ans": "9/12 + 16/12 − 6/12 = 19/12 = 1 7/12",
+"c": [
+[
+0,
+"1"
+],
+[
+1,
+"7"
+],
+[
+2,
+"12"
+]
+]
+},
+"1logshi": {
+"pt": "Find the missing mixed number.",
+"ans": "3 2/5 (1 + 3 = 4; 2/5 + 2/5 = 4/5)",
+"c": [
+[
+0,
+"3"
+],
+[
+1,
+"2"
+]
+]
+},
+"9va6py": {
+"pt": "Find the answer.",
+"ans": "8/12 + 2/12 + 1/12 = 11/12",
+"c": [
+[
+0,
+"11"
+],
+[
+1,
+"12"
+]
+]
+},
+"v7jmdn": {
+"pt": "Ali has 8 marbles. Omar has 4 times as many. How many marbles does Omar have?",
+"ans": "4 × 8 = ? · ? = 32 marbles",
+"b": [
+[
+0,
+"4"
+],
+[
+1,
+"8"
+],
+[
+2,
+"?"
+],
+[
+3,
+"32"
+]
+]
+},
+"cmn7dt": {
+"pt": "A rope is 6 m long. A hose is 3 times as long. How long is the hose?",
+"ans": "3 × 6 = ? · ? = 18 m",
+"b": [
+[
+0,
+"3"
+],
+[
+1,
+"6"
+],
+[
+2,
+"?"
+],
+[
+3,
+"18"
+]
+]
+},
+"1r7jwkw": {
+"pt": "Complete. Find 54 ÷ 3.",
+"ans": "10 + 8 = 18",
+"c": [
+[
+2,
+"10"
+],
+[
+4,
+"8"
+],
+[
+5,
+"10"
+],
+[
+6,
+"8"
+],
+[
+7,
+"18"
+]
+]
+},
+"hhswyt": {
+"pt": "Work out 18 × 4. Break apart 18 into 10 and 8.",
+"ans": "40 + 32 = 72",
+"b": [
+[
+0,
+"40"
+],
+[
+1,
+"32"
+],
+[
+2,
+"40"
+],
+[
+3,
+"32"
+],
+[
+4,
+"72"
+]
+]
+},
+"1pb7bag": {
+"pt": "Break apart 63. Then divide by 3.",
+"ans": "60 and 3. 20 + 1 = 21",
+"c": [
+[
+1,
+"60"
+],
+[
+3,
+"3"
+],
+[
+2,
+"20"
+],
+[
+4,
+"1"
+],
+[
+5,
+"20"
+],
+[
+6,
+"1"
+],
+[
+7,
+"21"
+]
+]
+},
+"okucme": {
+"pt": "78 ÷ 3. Use the counters to help.",
+"ans": "7 ÷ 3 = 2 r 1, 18 ÷ 3 = 6. 78 ÷ 3 = 26",
+"c": [
+[
+21,
+"2"
+],
+[
+23,
+"6"
+]
+]
+},
+"3x9pnq": {
+"pt": "Find 86 × 5. Multiply by 10, then halve.",
+"ans": "860; 430",
+"b": [
+[
+0,
+"860"
+],
+[
+1,
+"860"
+],
+[
+2,
+"430"
+]
+]
+},
+"sutq6u": {
+"pt": "Compare 34 and 58. Write <, > or =.",
+"ans": "3/4 = 6/8, so 3/4 > 5/8",
+"c": [
+[
+0,
+"6"
+],
+[
+1,
+">"
+]
+]
+},
+"1uya5xa": {
+"pt": "Write 46 as a sum in two different ways.",
+"ans": "For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6",
+"c": [
+[
+0,
+"1"
+],
+[
+1,
+"6"
+],
+[
+2,
+"3"
+],
+[
+3,
+"6"
+],
+[
+4,
+"1"
+],
+[
+5,
+"6"
+],
+[
+6,
+"1"
+],
+[
+7,
+"6"
+],
+[
+8,
+"2"
+],
+[
+9,
+"6"
+]
+]
+},
+"17by0x8": {
+"pt": "Compare the two 8s in 880.",
+"ans": "10 times 80",
+"r": [
+1
+]
+},
+"1vnr44u": {
+"pt": "1 pound = 16 ounces. Convert 5 pounds to ounces.",
+"ans": "80",
+"b": [
+[
+0,
+"80"
+],
+[
+1,
+"80"
+]
+]
+},
+"1yxkc3b": {
+"pt": "Circle all the regular polygons.",
+"ans": "A and C",
+"b": [
+[
+0,
+"A"
+],
+[
+1,
+"C"
+]
+]
+},
+"1vywmds": {
+"pt": "Complete the table.",
+"ans": "2 gallons = 8 quarts; 3 gallons = 12 quarts",
+"c": [
+[
+5,
+"8"
+],
+[
+7,
+"12"
+]
+]
+},
+"gz4a48": {
+"pt": "Find the difference between the longest and the shortest.",
+"ans": "2 3/4 − 1 1/4 = 1 2/4 inches",
+"c": [
+[
+0,
+"2"
+],
+[
+1,
+"3"
+],
+[
+2,
+"1"
+],
+[
+3,
+"1"
+],
+[
+4,
+"1"
+],
+[
+5,
+"2"
+]
+]
+},
+"2geibu": {
+"pt": "Find the answers. Write them as mixed numbers.",
+"ans": "17/9 = 1 8/9 and 16/5 = 3 1/5",
+"c": [
+[
+0,
+"17"
+],
+[
+1,
+"1"
+],
+[
+2,
+"8"
+],
+[
+3,
+"9"
+],
+[
+4,
+"16"
+],
+[
+5,
+"3"
+],
+[
+6,
+"1"
+],
+[
+7,
+"5"
+]
+]
+},
+"s18cg7": {
+"pt": "Complete the lists. Ring the common multiples.",
+"ans": "3s: 3 to 30. 9s: 9 to 90. In both lists: 9, 18 and 27. (The other 9s, 36 to 90, are common multiples too.)",
+"c": [
+[
+1,
+"6"
+],
+[
+2,
+"9"
+],
+[
+3,
+"12"
+],
+[
+4,
+"15"
+],
+[
+5,
+"18"
+],
+[
+6,
+"21"
+],
+[
+7,
+"24"
+],
+[
+8,
+"27"
+],
+[
+9,
+"30"
+],
+[
+11,
+"18"
+],
+[
+12,
+"27"
+],
+[
+13,
+"36"
+],
+[
+14,
+"45"
+],
+[
+15,
+"54"
+],
+[
+16,
+"63"
+],
+[
+17,
+"72"
+],
+[
+18,
+"81"
+],
+[
+19,
+"90"
+]
+],
+"o": [
+2,
+5,
+8,
+10,
+11,
+12
+]
+},
+"1xypmg9": {
+"pt": "List the factors. Ring the common factors of 6 and 15.",
+"ans": "6: 1, 2, 3, 6. 15: 1, 3, 5, 15. Common factors: 1 and 3",
+"c": [
+[
+0,
+"1"
+],
+[
+1,
+"2"
+],
+[
+2,
+"3"
+],
+[
+3,
+"6"
+],
+[
+4,
+"1"
+],
+[
+5,
+"3"
+],
+[
+6,
+"5"
+],
+[
+7,
+"15"
+]
+],
+"o": [
+0,
+2,
+4,
+5
+]
+},
+"7lgt70": {
+"pt": "Use 2 jumps: 452 − 6.",
+"ans": "−2 to 450, −4 to 446. 446.",
+"c": [
+[
+1,
+"− 4"
+],
+[
+0,
+"− 2"
+]
+]
+},
+"r22s5m": {
+"pt": "Split the solid into 2 prisms. Find the volume.",
+"ans": "A: 5 × 4 × 2 = 40 m³; B: 5 × 2 × 3 = 30 m³; Total: 70 m³",
+"c": [
+[
+0,
+"40"
+],
+[
+1,
+"30"
+],
+[
+2,
+"70"
+]
+]
+},
+"gzwref": {
+"pt": "Simplify 912.",
+"ans": "÷ 3: 9/12 = 3/4",
+"c": [
+[
+0,
+"3"
+],
+[
+1,
+"4"
+]
+]
+},
+"192bila": {
+"pt": "Order from smallest to greatest.",
+"ans": "2/3 = 6/9. Order: 5/9, 2/3, 7/9",
+"c": [
+[
+0,
+"6"
+],
+[
+1,
+"5"
+],
+[
+2,
+"9"
+],
+[
+3,
+"2"
+],
+[
+4,
+"3"
+],
+[
+5,
+"7"
+],
+[
+6,
+"9"
+]
+]
+},
+"u95z30": {
+"pt": "Write 1 less and 1 more.",
+"ans": "17 and 19",
+"c": [
+[
+3,
+"17"
+],
+[
+19,
+"19"
+]
+]
+},
+"1opxjzy": {
+"pt": "Write 1 less and 1 more.",
+"ans": "27 and 29",
+"c": [
+[
+3,
+"27"
+],
+[
+20,
+"29"
+]
+]
+},
+"1x72niv": {
+"pt": "Use the bars. Complete. Then compare 23 and 56.",
+"ans": "2/3 = 4/6, so 2/3 < 5/6",
+"c": [
+[
+11,
+"4"
+],
+[
+12,
+"<"
+]
+]
+},
+"jrsuzx": {
+"pt": "Find the pattern. Complete.",
+"ans": "17/7 and 18/7 (1 more seventh each time)",
+"c": [
+[
+0,
+"17"
+],
+[
+1,
+"18"
+]
+]
+},
+"j4ruxt": {
+"pt": "Count on in fourths. Complete the number line.",
+"ans": "1 1/4, 1 2/4, 1 3/4 (or 5/4, 6/4, 7/4)",
+"c": [
+[
+0,
+"1 1/4"
+],
+[
+1,
+"1 2/4"
+],
+[
+2,
+"1 3/4"
+]
+]
+},
+"piph33": {
+"pt": "Count on in eighths. Write the next 2 numbers.",
+"ans": "1 1/8, 1 2/8 (or 9/8, 10/8)",
+"c": [
+[
+3,
+"1 1/8"
+],
+[
+4,
+"1 2/8"
+]
+]
+},
+"10ta087": {
+"pt": "Write the fraction at the arrow.",
+"ans": "3/5",
+"c": [
+[
+1,
+"3"
+],
+[
+2,
+"5"
+]
+]
+},
+"1vx7gm7": {
+"pt": "Find the difference between the longest and the shortest.",
+"ans": "7/8 − 3/8 = 4/8 inch",
+"c": [
+[
+0,
+"7"
+],
+[
+1,
+"3"
+],
+[
+2,
+"4"
+]
+]
+},
+"d6yiw7": {
+"pt": "3 children share 7 dates equally. How many dates does each child get?",
+"ans": "7 ÷ 3 = 2 1/3 dates",
+"b": [
+[
+0,
+"2"
+],
+[
+1,
+"1"
+],
+[
+2,
+"3"
+]
+]
+},
+"36d8pb": {
+"pt": "Complete the number line.",
+"ans": "3/3, 4/3, 6/3, 9/3",
+"c": [
+[
+0,
+"3/3"
+],
+[
+1,
+"4/3"
+],
+[
+2,
+"6/3"
+],
+[
+3,
+"9/3"
+]
+]
+},
+"62gukm": {
+"pt": "Circle the words that fit.",
+"ans": "1 ten and 3 ones (13) is less than 14.",
+"r": [
+1
+]
+},
+"15u3tfl": {
+"pt": "Make the denominator 100. Then write the decimal.",
+"ans": "60/100 = 0.6. 44/100 = 0.44.",
+"b": [
+[
+0,
+"60"
+],
+[
+1,
+"0.6"
+],
+[
+2,
+"44"
+],
+[
+3,
+"0.44"
+]
+]
+},
+"r47qe8": {
+"pt": "Complete the number line.",
+"ans": "2/4; 0.5 and 0.75",
+"c": [
+[
+0,
+"2/4"
+],
+[
+1,
+"0.5"
+],
+[
+2,
+"0.75"
+]
+]
+},
+"5oln0h": {
+"pt": "Write 137500 as a decimal.",
+"ans": "274/1000 = 0.274",
+"b": [
+[
+0,
+"274"
+],
+[
+1,
+"0.274"
+]
+]
+},
+"1tbcn6c": {
+"pt": "Find the rule. Then extend the pattern.",
+"ans": "Rule: add 3. 15, 18",
+"c": [
+[
+6,
+"+ 3"
+],
+[
+7,
+"+ 3"
+],
+[
+8,
+"+ 3"
+],
+[
+4,
+"15"
+],
+[
+5,
+"18"
+]
+]
+},
+"1iga4jy": {
+"pt": "Which is greater: 52 or 94? Write <, > or =.",
+"ans": "5/2 = 10/4, so 5/2 > 9/4",
+"c": [
+[
+0,
+"10"
+],
+[
+1,
+">"
+]
+]
+},
+"r0j8eh": {
+"pt": "Estimate 195 + 308.",
+"ans": "200 + 300 = 500",
+"b": [
+[
+0,
+"200"
+],
+[
+1,
+"300"
+],
+[
+2,
+"200"
+],
+[
+3,
+"300"
+],
+[
+4,
+"500"
+]
+]
+},
+"1wz6jc": {
+"pt": "A box has a volume of 48 cubic inches. Write one set of lengths for the box.",
+"ans": "Any 3 numbers that multiply to 48, e.g. 4 × 3 × 4, 6 × 4 × 2, 8 × 3 × 2, 12 × 2 × 2.",
+"b": [
+[
+0,
+"4"
+],
+[
+1,
+"3"
+],
+[
+2,
+"4"
+]
+]
+},
+"1v4nq0l": {
+"pt": "Find the volume of the solid.",
+"ans": "A: 4 × 2 × 1 = 8 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 16 cm³",
+"c": [
+[
+2,
+"8"
+],
+[
+3,
+"8"
+],
+[
+4,
+"16"
+]
+]
+},
+"1q3ghsp": {
+"pt": "Split the solid into 2 prisms. Find the volume.",
+"ans": "A: 3 × 5 × 4 = 60 cm³; B: 4 × 5 × 2 = 40 cm³; Total: 100 cm³",
+"c": [
+[
+0,
+"60"
+],
+[
+1,
+"40"
+],
+[
+2,
+"100"
+]
+]
+},
+"oqm9": {
+"pt": "Explain why 1,505,000 says “five hundred five thousand”, not “five hundred, five thousand”.",
+"ans": "thousands. The three digits between the commas make one number: five hundred five thousand.",
+"b": [
+[
+0,
+"thousands"
+]
+]
+},
+"jkmei": {
+"pt": "2 pints = 1 quart. Convert 8 pints to quarts.",
+"ans": "4",
+"b": [
+[
+0,
+"4"
+],
+[
+1,
+"4"
+]
+]
+},
+"hxl17y": {
+"pt": "Find the volume of the solid.",
+"ans": "A: 2 × 2 × 3 = 12 cm³; B: 3 × 2 × 1 = 6 cm³; Total: 18 cm³",
+"c": [
+[
+2,
+"12"
+],
+[
+3,
+"6"
+],
+[
+4,
+"18"
+]
+]
+},
+"tbc09l": {
+"pt": "Use the number line. Work out 715 − 30.",
+"ans": "−10 to 705 · −20 to 685 · 685",
+"c": [
+[
+2,
+"− 10"
+],
+[
+1,
+"705"
+],
+[
+3,
+"− 20"
+],
+[
+0,
+"685"
+]
+]
+},
+"14sl6zj": {
+"pt": "Use the number line. Work out 715 − 40.",
+"ans": "−10 to 705 · −30 to 675 · 675",
+"c": [
+[
+2,
+"− 10"
+],
+[
+1,
+"705"
+],
+[
+3,
+"− 30"
+],
+[
+0,
+"675"
+]
+]
+},
+"elmgv8": {
+"pt": "Complete the part-whole model.",
+"ans": "4/7",
+"c": [
+[
+0,
+"4/7"
+]
+]
+},
+"1w5vx6s": {
+"pt": "Add. Keep the whole.",
+"ans": "2 9/10",
+"c": [
+[
+0,
+"2"
+],
+[
+1,
+"9"
+]
+]
+},
+"1ycjifp": {
+"pt": "Add. Make a whole first.",
+"ans": "2 2/5",
+"c": [
+[
+0,
+"2"
+],
+[
+1,
+"2"
+]
+]
+},
+"seynj0": {
+"pt": "Find the duration from 13:50 to 15:05.",
+"ans": "10 min + 1 h + 5 min = 1 h 15 min",
+"b": [
+[
+0,
+"1"
+],
+[
+1,
+"15"
+]
+],
+"t": [
+"10 min",
+"1 h",
+"5 min"
+]
+},
+"1krwg64": {
+"pt": "What could the missing numerators be? Find two ways.",
+"ans": "Any two numbers that add to 9: e.g. 4/4 + 5/4, 2/4 + 7/4, 1/4 + 8/4",
+"c": [
+[
+0,
+"4"
+],
+[
+1,
+"5"
+],
+[
+2,
+"2"
+],
+[
+3,
+"7"
+]
+]
+},
+"ljh6gd": {
+"pt": "Find the input. Undo the last box first.",
+"ans": "50 ÷ 5 = 10, 10 + 2 = 12. The input is 12.",
+"c": [
+[
+4,
+"÷ 5"
+],
+[
+6,
+"10"
+],
+[
+5,
+"+ 2"
+],
+[
+0,
+"12"
+]
+]
+},
+"jdri7h": {
+"pt": "Find the input. Undo the last box first.",
+"ans": "30 ÷ 3 = 10, 10 + 2 = 12. The input is 12.",
+"c": [
+[
+4,
+"÷ 3"
+],
+[
+6,
+"10"
+],
+[
+5,
+"+ 2"
+],
+[
+0,
+"12"
+]
+]
+},
+"hma31p": {
+"pt": "Find the input. Undo the last box first.",
+"ans": "50 ÷ 5 = 10, 10 + 4 = 14. The input is 14.",
+"c": [
+[
+4,
+"÷ 5"
+],
+[
+6,
+"10"
+],
+[
+5,
+"+ 4"
+],
+[
+0,
+"14"
+]
+]
+},
+"19qti25": {
+"pt": "Find the input. Undo the last box first.",
+"ans": "60 ÷ 6 = 10, 10 + 2 = 12. The input is 12.",
+"c": [
+[
+4,
+"÷ 6"
+],
+[
+6,
+"10"
+],
+[
+5,
+"+ 2"
+],
+[
+0,
+"12"
+]
+]
+},
+"vyf8b": {
+"pt": "Find 34 + 12 + 21 + 23.",
+"ans": "Ones 4 + 2 + 1 + 3 = 10. Tens 30 + 10 + 20 + 20 = 80. 90",
+"b": [
+[
+0,
+"10"
+],
+[
+1,
+"80"
+],
+[
+2,
+"80"
+],
+[
+3,
+"10"
+],
+[
+4,
+"90"
+]
+]
+},
+"idysl7": {
+"pt": "Complete the column subtraction.",
+"ans": "7 tens 12 ones · 346",
+"c": [
+[
+12,
+"3"
+],
+[
+13,
+"4"
+],
+[
+14,
+"6"
+]
+]
+},
+"an8763": {
+"pt": "Link 5 and 15 by adding. Fill the boxes.",
+"ans": "+ 10 and − 10",
+"c": [
+[
+2,
+"+ 10"
+],
+[
+3,
+"− 10"
+]
+]
+},
+"pxf4zj": {
+"pt": "Link 5 and 15 by multiplying. Fill the boxes.",
+"ans": "× 3 and ÷ 3",
+"c": [
+[
+2,
+"× 3"
+],
+[
+3,
+"÷ 3"
+]
+]
+},
+"1m72njy": {
+"pt": "Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.",
+"ans": "0, 4, 8, 12; 0, 8, 16, 24",
+"c": [
+[
+3,
+"4"
+],
+[
+4,
+"8"
+],
+[
+5,
+"12"
+],
+[
+9,
+"8"
+],
+[
+10,
+"16"
+],
+[
+11,
+"24"
+]
+]
+},
+"12ug0jh": {
+"pt": "Find the input. × 5, then − 4, output 51.",
+"ans": "51 + 4 = 55, 55 ÷ 5 = 11",
+"c": [
+[
+4,
+"+ 4"
+],
+[
+5,
+"÷ 5"
+],
+[
+6,
+"55"
+],
+[
+0,
+"11"
+]
+]
+},
+"11vulw5": {
+"pt": "A car travels 13 miles in 15 minutes. How far does it go in 3 hours at the same speed?",
+"ans": "13 × 4 = 52 miles in 1 hour; 52 × 3 = 156 miles",
+"c": [
+[
+1,
+"13 × 4 = 52"
+],
+[
+3,
+"52 × 3 = 156"
+],
+[
+4,
+"156"
+]
+]
+},
+"kzp717": {
+"pt": "Pens cost QR 3. Pencils cost QR 1. Jassim buys 7 pens and 6 pencils. Jassim has QR 20. Is that enough money?",
+"ans": "7 × 3 = 21; 6 × 1 = 6; 21 + 6 = QR 27. No, QR 27 is more than QR 20.",
+"c": [
+[
+1,
+"7 × 3 = 21"
+],
+[
+3,
+"6 × 1 = 6"
+],
+[
+5,
+"21 + 6 = 27"
+],
+[
+6,
+"27"
+]
+]
+},
+"unyinf": {
+"pt": "Rashid saves QR 3 every week. Mo saves QR 4 every week. How much do they save altogether in 13 weeks?",
+"ans": "3 + 4 = QR 7 a week; 7 × 13 = QR 91",
+"c": [
+[
+1,
+"3 + 4 = 7"
+],
+[
+3,
+"7 × 13 = 91"
+],
+[
+4,
+"91"
+]
+]
+},
+"5sll9l": {
+"pt": "This polygon has 8 straight sides. Write the name.",
+"ans": "octagon; equal",
+"b": [
+[
+0,
+"octagon"
+]
+],
+"r": [
+0
+]
+},
+"1k0s91n": {
+"pt": "Find the rule. Find the next term.",
+"ans": "add 0.13; 2.95",
+"c": [
+[
+3,
+"2.95"
+]
+],
+"b": [
+[
+0,
+"0.13"
+]
+]
+},
+"1ytor4j": {
+"pt": "Order from smallest to greatest. Write the letters.",
+"ans": "B, D, A, C (651,300, 690,210, 6,503,102, 6,550,021)",
+"c": [
+[
+4,
+"B"
+],
+[
+5,
+"D"
+],
+[
+6,
+"A"
+],
+[
+7,
+"C"
+]
+]
+},
+"1nej6ue": {
+"pt": "Complete the chain.",
+"ans": "300, 3,000",
+"c": [
+[
+1,
+"300"
+],
+[
+2,
+"3,000"
+]
+]
+},
+"1vvqvkn": {
+"pt": "Complete the tally chart.",
+"ans": "apple 11, banana: draw 8 marks, pear 6",
+"c": [
+[
+6,
+"11"
+],
+[
+9,
+"tally:8"
+],
+[
+14,
+"6"
+]
+]
+},
+"1qom3uq": {
+"pt": "Label the marks.",
+"ans": "2,200,000 and 2,600,000",
+"c": [
+[
+0,
+"2,200,000"
+],
+[
+1,
+"2,600,000"
+]
+]
+},
+"110hwq4": {
+"pt": "Circle all the ways to show 14.",
+"ans": "1 ten and 4 ones, fourteen, 10 + 4",
+"r": [
+1,
+2,
+3
+]
+},
+"1rsyqu5": {
+"pt": "Circle all the expressions with a value of 24.",
+"ans": "(2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = 18)",
+"r": [
+1,
+2,
+3
+]
+},
+"6toi21": {
+"pt": "Circle all the ways to show 45,060.",
+"ans": "40,000 + 5,000 + 60; forty-five thousand, sixty; 45 thousands, 6 tens",
+"r": [
+0,
+1,
+3
+]
+},
+"1mt0or": {
+"pt": "Who made the greater number? Circle the name.",
+"ans": "Ali 11, Noor 18. Noor made the greater number.",
+"r": [
+1
+]
+},
+"fkhuuv": {
+"pt": "Cross out the wrong facts.",
+"ans": "Cross out 6 − 4 = 10 and 4 − 10 = 6.",
+"r": []
+},
+"10d2kf3": {
+"pt": "4 children share 25 pencils. How many are left over?",
+"ans": "25 ÷ 4 = 6 r 1. The remainder is the answer: 1 pencil.",
+"b": [
+[
+0,
+"6 r 1"
+],
+[
+1,
+"1"
+]
+],
+"r": [
+2
+]
+},
+"vn0uri": {
+"pt": "Add. Write the answer under the line.",
+"ans": "73. 8 + 5 = 13 ones: 1 ten and 3 ones. 4 + 2 + 1 = 7 tens.",
+"skip": 1
+},
+"1s9n6zc": {
+"pt": "Make the tally chart. The total is 12. Red has more than blue.",
+"ans": "Red 7 + blue 5 = 12. Red can be any number from 7 to 12.",
+"skip": 1
+},
+"yu5be1": {
+"pt": "Find the height of the door.",
+"ans": "2 m",
+"skip": 1
+},
+"rvn6x3": {
+"pt": "Make your own rule. Write the labels. Sort.",
+"ans": "e.g. 3 sides: A, C, E · 4 sides: B, D, F",
+"skip": 1
+},
+"vtk1kp": {
+"pt": "Write the digits in the chart.",
+"ans": "4 in Tens, 0 in Ones. 40.",
+"skip": 1
+},
+"1j0feii": {
+"pt": "Draw base 10 in the chart. Use more ones than tens. Write the number.",
+"ans": "2 tens and 5 ones. The number is 25. Check: more cubes than rods, and 9 cubes or fewer.",
+"skip": 1
+},
+"9k5r8m": {
+"pt": "Draw 6 lines and dots altogether. Write the number. Find 2 ways.",
+"ans": "4 lines and 2 dots: 42 · 2 lines and 4 dots: 24. 6, 15, 24, 33, 42, 51 or 60.",
+"skip": 1
+},
+"1we6ack": {
+"pt": "Use the place value chart. Find 745 − 372.",
+"ans": "6 hundreds 14 tens · 373",
+"skip": 1
+},
+"18bl59d": {
+"pt": "Add in columns. Use dirhams. QR 3 and 45 dh + QR 2 and 38 dh",
+"ans": "583 dh = QR 5 and 83 dh",
+"skip": 1
+},
+"n8nk0b": {
+"pt": "Count on in tenths. Write the next 2 numbers.",
+"ans": "1 1/10, 1 2/10",
+"skip": 1
+},
+"5y2ahp": {
+"pt": "Reem says, “You cannot divide 13 by 10. 13 is not a multiple of 10.” Do you agree?",
+"ans": "Disagree. 13 ÷ 10 = 1.3",
+"skip": 1
+},
+"1n0e6gc": {
+"pt": "How many more to fill the ten frame?",
+"ans": "A: 7 + 3 = 10. B: 0.7 + 0.3 = 1.",
+"skip": 1
+},
+"w83l1m": {
+"pt": "Complete.",
+"ans": "0.2",
+"skip": 1
+},
+"1srxdnd": {
+"pt": "Order the numbers from smallest to greatest.",
+"ans": "2,400 < 3,105 < 3,150",
+"skip": 1
+},
+"1q8fj5m": {
+"pt": "This is 1,602. Look at the hundreds. Round to the nearest 1,000.",
+"ans": "2,000 (6 hundreds: the next thousand)",
+"skip": 1
+},
+"3y1kkx": {
+"pt": "Saad says 364 − 82 = 382. True or false?",
+"ans": "False. 364 − 82 = 282",
+"skip": 1
+},
+"w7k8p2": {
+"pt": "Complete the double number line.",
+"ans": "36, 48 (× 12). · Fatima is right",
+"skip": 1
+},
+"3g1lkr": {
+"pt": "Mo says 4,628 ÷ 5 = 924 r 8. Is Mo right?",
+"ans": "No. A remainder of 8 is more than 5, so there is another group of 5. 4,628 ÷ 5 = 925 r 3",
+"skip": 1
+},
+"jqwd1n": {
+"pt": "13 of a number is 8. Complete the bar model. Find the whole.",
+"ans": "8, 8. The whole is 24. · Hamad is right",
+"skip": 1
+},
+"7dmygd": {
+"pt": "Write the numeral for four hundred twenty thousand, thirty-six. Then find the value of the 2.",
+"ans": "420,036. The 2 is worth 20,000.",
+"skip": 1
+},
+"58g4f3": {"pt": "Eman says 618 ÷ 3 = 26. Find the mistake.", "ans": "Eman missed the 0 in the tens: 1 ÷ 3 = 0 r 1. 618 ÷ 3 = 206", "b": [[0, "a missing 0"], [1, "206"]]},
+"18mx3h7": {
+"pt": "Link 4 and 20. Left: add. Right: multiply. Fill the boxes.",
+"ans": "add: + 16 and − 16. multiply: × 5 and ÷ 5.",
+"skip": 1
+},
+"1e7wpyr": {
+"pt": "Order from greatest to smallest. Write the letters.",
+"ans": "C, D, A, B (1,345,000, 1,287,943, 1,287,394, 987,654)",
+"skip": 1
+},
+"y8do5r": {
+"pt": "Order the mountains from tallest to shortest. Write the letters.",
+"ans": "A, C, B, D (8,849 m, 8,611 m, 6,190 m, 5,895 m)",
+"skip": 1
+},
+"10rxd9v": {
+"pt": "Order from smallest to greatest. Write the letters.",
+"ans": "B, D, A, C (342,110, 432,110, 3,402,110, 3,420,011)",
+"skip": 1
+},
+"1qkohra": {
+"pt": "Draw 2 bar models. The whole is 25. Use 2 or more x parts and 1 number part. Write each equation.",
+"ans": "2x + 5 = 25 · 3x + 4 = 25. Check: count the x parts in the bar.",
+"skip": 1
+},
+"1osnj6d": {
+"pt": "Write the numeral: six million, three hundred five thousand, seventy-two. Then find the value of the 3.",
+"ans": "6,305,072; 300,000",
+"skip": 1
+},
+"1kfuh1s": {
+"pt": "Write the prime factors of 30. Use a factor tree.",
+"ans": "30 = 2 × 3 × 5",
+"skip": 1
+},
+"gvwisc": {
+"pt": "Write in digits: three million, fifty-two thousand, eighteen.",
+"ans": "3,052,018; 1,500,000",
+"skip": 1
+},
+"1r53ptw": {
+"pt": "Share 4 cookies into 2 groups.",
+"ans": "Half of 4 is 2.",
+"skip": 1
+},
+"1up810d": {
+"pt": "Count the shapes. Complete the tally chart.",
+"ans": "square 9 (1 gate and 4 marks), circle 6 (1 gate and 1 mark)",
+"skip": 1
+},
+"1bimmam": {
+"pt": "Sort the shapes. Write the letters.",
+"ans": "2D: B, D, F · 3D: A, C, E",
+"skip": 1
+},
+"1lf0swv": {
+"pt": "Sort into 2 groups. Write the letters. Write the rule.",
+"ans": "Group 1: A, D (4 sides) · Group 2: B, C (6 sides)",
+"skip": 1
+},
+"1e3e213": {
+"pt": "Work out 458 + 376. How many exchanges?",
+"ans": "2 exchanges: 14 ones, 13 tens · 458 + 376 = 834",
+"skip": 1
+},
+"qykj4q": {
+"pt": "Add 25 + 13 + 32 + 18 in the chart.",
+"ans": "Ones 18 (8 + 2 = 10, + 5 + 3). Tens 7. 70 + 18 = 88",
+"skip": 1
+},
+"e4ogg4": {
+"pt": "Which one needs an exchange? Look at the ones.",
+"ans": "234 − 125 (4 ones, take 5: not enough) · 14 − 5 = 9 · 2 − 2 = 0 · 2 − 1 = 1 · 109 (234 − 123 = 111, no exchange)",
+"skip": 1
+},
+"bmhdw5": {
+"pt": "What is 10 less than 1,302?",
+"ans": "1,292 (exchange 1 hundred for 10 tens)",
+"skip": 1
+},
+"12xqp4q": {
+"pt": "A rectangle is 47 cm long and 28 cm wide. 1. Add in columns. 2. Double it.",
+"ans": "47 + 28 = 75; 75 + 75 = 150 cm",
+"skip": 1
+},
+"1sh3m38": {
+"pt": "Write the money in the chart. Then write the amount.",
+"ans": "Riyals: 1 ten, 3 ones. Dirhams: 0 tens, 5 ones. QR 13 and 5 dh · Hamad is right",
+"skip": 1
+},
+"1jfo0x": {
+"pt": "Find 8,000 ÷ 10, 8,000 ÷ 100 and 8,000 ÷ 1,000. How does the 8 move?",
+"ans": "800, 80 and 8: the 8 moves 1, 2 and 3 places right",
+"skip": 1
+},
+"w8jj07": {
+"pt": "Find 9 × 10, 9 × 100 and 9 × 1,000. How does the 9 move?",
+"ans": "90, 900 and 9,000: the 9 moves 1, 2 and 3 places left",
+"skip": 1
+},
+"156pfra": {
+"pt": "Complete the table.",
+"ans": "72,320, 72,300, 72,000, 70,000 · 15,560, 15,600, 16,000, 20,000",
+"skip": 1
+},
+"17pcuu4": {
+"pt": "Write the number on the chart.",
+"ans": "0.434 (4 tenths, 3 hundredths, 4 thousandths)",
+"skip": 1
+},
+"16oh7g7": {
+"pt": "Write 3 + 210 + 81000 as a decimal.",
+"ans": "3.208 (0 hundredths)",
+"skip": 1
+},
+"vczan0": {
+"pt": "Write each number as a power of 10.",
+"ans": "10², 10³, 10¹ · Talal is right",
+"skip": 1
+},
+"eglb9q": {
+"pt": "Write each letter in the right box on the number line.",
+"ans": "0.1 = D, 0.55 = A, 0.75 = C, 0.9 = B · Fatima is right",
+"skip": 1
+},
+"ek60l3": {
+"pt": "Find 2 ways to make 7.",
+"ans": "Any 2 ways, e.g. 5 + 2 = 7, 6 + 1 = 7",
+"skip": 1
+},
+"5fqmyo": {
+"pt": "Count the cubes in 2s. Keep counting.",
+"ans": "12, 14",
+"skip": 1
+},
+"rgu4x6": {
+"pt": "Is it 2D or 3D? Write 2D or 3D.",
+"ans": "square: 2D · cube: 3D",
+"skip": 1
+},
+"pfos9w": {
+"pt": "Sort the shapes. Write the letters.",
+"ans": "2D: A, E, F · 3D: B, C, D · Saad is right",
+"skip": 1
+},
+"1lfxaqm": {
+"pt": "Sort the shapes. Write the letters.",
+"ans": "2D: A, C · 3D: B, D",
+"skip": 1
+},
+"1cgkwol": {
+"pt": "Work out 252 + 23. Line up the digits.",
+"ans": "Ones: 2 + 3 = 5 · Tens: 5 + 2 = 7 · Hundreds: 2 · 275",
+"skip": 1
+},
+"12y787m": {
+"pt": "Work out 206 + 503.",
+"ans": "Ones 9 · Tens 0 + 0 = 0 · Hundreds 7 · 709",
+"skip": 1
+},
+"ap4cbe": {
+"pt": "The scale goes up in 2s. Write the missing numbers.",
+"ans": "2, 4, 6, 8, 10",
+"skip": 1
+},
+"1m8smry": {
+"pt": "Subtract in columns. 845 dh − 378 dh",
+"ans": "467 dh = QR 4 and 67 dh",
+"skip": 1
+},
+"1w19ffg": {
+"pt": "Compare 2,500 and 3,400. Which is greater?",
+"ans": "3,400: 3 thousands is greater than 2 thousands",
+"skip": 1
+},
+"k46g6y": {
+"pt": "Draw 6 counters on the chart. The tenths must be empty. Write 3 numbers you can make.",
+"ans": "4.02 · 3.03 · 1.05. Also 5.01, 2.04, 6 and 0.06.",
+"skip": 1
+},
+"1xxr81r": {
+"pt": "Complete the function machines.",
+"ans": "LXXI (71) · LXXIV (74)",
+"skip": 1
+},
+"1d7ia6p": {
+"pt": "Write the missing numbers.",
+"ans": "−1 and −4",
+"skip": 1
+},
+"dcc7yu": {
+"pt": "Find the next 2 terms.",
+"ans": "subtract 0.3; 7.0, 6.7",
+"skip": 1
+},
+"cw4hhq": {
+"pt": "Draw 2 angles. One is 30° bigger than the other. Write the sizes.",
+"ans": "Angle A = 50° Angle B = 80°. Check both angles with a protractor.",
+"skip": 1
+},
+"1dw5pyx": {
+"pt": "Use the bar. Complete.",
+"ans": "6/8 · Rashid is right",
+"skip": 1
+},
+"1xo7i2y": {
+"pt": "Count the thousandths. Complete.",
+"ans": "1. 0.01 (or 0.010). · Ali is right",
+"skip": 1
+},
+"18wnjvc": {
+"pt": "Subtract in columns. Then use the quick way.",
+"ans": "32,319. Quick way: 52,318 − 20,000 = 32,318, then + 1 = 32,319.",
+"skip": 1
+},
+"1geqwdn": {
+"pt": "Make the divisor a whole number: 3.6 ÷ 0.4. Then 0.36 ÷ 0.04.",
+"ans": "9; 9",
+"skip": 1
+},
+"qq0ex5": {
+"pt": "Find 56 of 240 m. Use the bar.",
+"ans": "200 m (240 ÷ 6 = 40, 40 × 5)",
+"skip": 1
+},
+"zlg58i": {
+"pt": "Start at 0. The rule is Add 3. Write the next terms.",
+"ans": "0, 3, 6, 9, 12",
+"skip": 1
+},
+"1mjofur": {
+"pt": "3 bags have a mass of 0.9 kg, 0.85 kg and 0.805 kg. Write them in order. Start with the smallest.",
+"ans": "0.805, 0.85, 0.9",
+"skip": 1
+},
+"vf4aih": {
+"pt": "859 guests come to a wedding. 6 guests sit at each table. How many tables do we need?",
+"ans": "143 r 1; 144 tables (1 more for the guest left)",
+"skip": 1
+},
+"au7sbt": {
+"pt": "A box of apples is 25 kg. A box of oranges is 24 kg. A shop orders 300 kg of apples and 600 kg of oranges. How many boxes altogether?",
+"ans": "300 ÷ 25 = 12; 600 ÷ 24 = 25; 12 + 25 = 37 boxes",
+"skip": 1
+},
+"dthdd9": {
+"pt": "There are 18 pencils in a pack. A school has 25 packs. 75 pencils are given out. The rest go in boxes of 24. How many FULL boxes?",
+"ans": "18 × 25 = 450; 450 − 75 = 375; 375 ÷ 24 = 15 r 15; 15 full boxes",
+"skip": 1
+},
+"12m7a9a": {
+"pt": "Count back from 20. Complete the number line.",
+"ans": "19, 18, 17, 16",
+"skip": 1
+},
+"15cj1h0": {
+"pt": "The green ribbon is 42 cm. The white ribbon is 19 cm longer. How long is the white ribbon?",
+"ans": "61 cm",
+"skip": 1
+},
+"14ka2dp": {
+"pt": "Find all the factor pairs of 15.",
+"ans": "1 and 15, 3 and 5",
+"skip": 1
+},
+"wful00": {
+"pt": "Find the perimeter.",
+"ans": "16 cm",
+"skip": 1
+},
+"rmeph": {
+"pt": "Ali has 386 marbles. Khalid has 147 more than Ali. Find how many Khalid has.",
+"ans": "533 marbles",
+"skip": 1
+},
+"ayh1it": {
+"pt": "Order from smallest to greatest. Write each as hundredths first.",
+"ans": "97, 95, 75 hundredths. Order: 3/4, 95%, 0.97.",
+"skip": 1
+},
+"1yo6hkh": {
+"pt": "Count the corners.",
+"ans": "4",
+"skip": 1
+},
+"qk78hq": {
+"pt": "The line has 5 intervals. Each interval is worth 20,000. Find the end point.",
+"ans": "100,000",
+"skip": 1
+},
+"1y09dkd": {
+"pt": "Find the missing function.",
+"ans": "+ 15",
+"skip": 1
+},
+"14kjwiq": {
+"pt": "Check with the inverse. Circle the correct one.",
+"ans": "A. 82 − 39 = 43: correct · B. 65 + 26 = 91, not 81",
+"r": [
+0
+]
+},
+"1ae84x9": {
+"pt": "Check with the inverse. Circle the correct one.",
+"ans": "A. 52 − 28 = 24, not 34 · B. 36 + 24 = 60: correct",
+"r": [
+1
+]
+},
+"ygnbs8": {
+"pt": "Which is the same as 23 × 9? Circle all that apply.",
+"ans": "2/3 of 9. 9 × 2/3. 18/3. (All are 6.)",
+"r": [
+0,
+1,
+2
+]
+},
+"1p3j460": {
+"pt": "Which is larger, 15 or 25%? Explain.",
+"ans": "1/5 = 20%. 25% is larger, because 25% is more than 20%.",
+"r": [
+1
+]
+},
+"1hl3vtj": {
+"pt": "Reflect the triangle in the vertical line. Circle the coordinate that stays the same.",
+"ans": "A′ (9, 6). The y-coordinate stays the same.",
+"r": []
+},
+"18k5o6d": {
+"pt": "Khadija asks: “Why are the cube and the rectangular prism always in the same group?” Complete.",
+"ans": "They both have 6 faces and 8 vertices (and 12 edges).",
+"b": [
+[
+0,
+"6"
+],
+[
+1,
+"8"
+]
+]
+},
+"f6g6km": {
+"pt": "Write 2 facts with a 9. Make 10 to add.",
+"ans": "More than one answer. One way: 9 + 2 = 11 and 9 + 8 = 17.",
+"b": [
+[
+0,
+"2"
+],
+[
+1,
+"11"
+],
+[
+2,
+"8"
+],
+[
+3,
+"17"
+]
+]
+},
+"xxgard": {
+"pt": "Draw 2 polygons. Together they have 9 sides. Write the names. Find 2 ways.",
+"ans": "Triangle and hexagon · quadrilateral and pentagon. These are the only 2 ways: 3 + 6 and 4 + 5.",
+"b": [
+[
+0,
+"triangle"
+],
+[
+1,
+"hexagon"
+],
+[
+2,
+"quadrilateral"
+],
+[
+3,
+"pentagon"
+]
+]
+},
+"4scotm": {
+"pt": "Choose 2 arms. One arm must be A or D. Find all the obtuse angles.",
+"ans": "A and C: 110° · B and D: 140°. Only 2 ways. The other angles are 40° and 70°.",
+"b": [
+[
+0,
+"A"
+],
+[
+1,
+"C"
+],
+[
+2,
+"110"
+],
+[
+3,
+"B"
+],
+[
+4,
+"D"
+],
+[
+5,
+"140"
+]
+]
+},
+"1mjsxuo": {
+"b": [
+[
+0,
+"4",
+0
+],
+[
+1,
+"8",
+0
+],
+[
+2,
+"4",
+0
+],
+[
+3,
+"0",
+0
+],
+[
+4,
+"−4",
+0
+],
+[
+5,
+"6",
+0
+],
+[
+6,
+"6",
+0
+],
+[
+7,
+"0",
+0
+],
+[
+8,
+"−6",
+0
+],
+[
+9,
+"−12",
+0
+]
+]
+},
+"11adv2s": {
+"b": [
+[
+0,
+"3",
+0
+],
+[
+1,
+"−9",
+0
+]
+]
+},
+"10nuemo": {
+"b": [
+[
+0,
+"3",
+0
+],
+[
+1,
+"−2",
+0
+],
+[
+2,
+"1",
+0
+],
+[
+3,
+"−4",
+0
+],
+[
+4,
+"4",
+0
+],
+[
+5,
+"−1",
+0
+]
+]
+},
+"1hdx6f7": {
+"pt": "Maha says: “To find 2 + 47, count on from 2.” Explain a better way.",
+"ans": "Start at 47. Count on 2: 48, 49. 2 + 47 = 49.",
+"b": [
+[
+0,
+"47"
+],
+[
+1,
+"2"
+]
+]
+},
+"1ie83wn": {
+"pt": "Ali says: “I have more beads. 7 is more than 4.” Circle True or False.",
+"ans": "False. Dana has 44, Ali has 37. Dana has more.",
+"b": [
+[
+0,
+"Dana"
+]
+]
+},
+"p00cmf": {
+"pt": "Sara and Yousef have shells. Who has fewer shells? Circle the name.",
+"ans": "Yousef. Sara has 50, Yousef has 47. 47 is less than 50.",
+"b": [
+[
+0,
+"Yousef"
+]
+]
+},
+"15cjr9u": {
+"pt": "Find all the numbers that make it true.",
+"ans": "0, 1 and 2. 3 tens 8 ones is 38.",
+"b": [
+[
+0,
+"0, 1 and 2"
+]
+]
+},
+"2l4hx8": {
+"pt": "My shape has more than 8 edges. Circle all the shapes it could be.",
+"ans": "It could be A, C or D. A has 12, C has 9, D has 12 edges.",
+"b": [
+[
+0,
+"A, C or D"
+]
+]
+},
+"1yzdhnv": {
+"pt": "50 dh, 10 dh and 10 dh make 70 dh. Show 70 dh a different way. Write the coins.",
+"ans": "e.g. 25 dh, 25 dh, 10 dh, 10 dh (or 7 coins of 10 dh)",
+"b": [
+[
+0,
+"25, 25, 10, 10 dh"
+]
+]
+},
+"piilkl": {
+"pt": "Name 2 different shapes with the same number of vertices. Find 2 ways.",
+"ans": "Cube and rectangular prism: 8 vertices · sphere and cylinder: 0 vertices. 8 and 8, or 0 and 0. Check: both numbers match.",
+"b": [
+[
+0,
+"cube"
+],
+[
+1,
+"rectangular prism"
+],
+[
+2,
+"8"
+],
+[
+3,
+"sphere"
+],
+[
+4,
+"cylinder"
+],
+[
+5,
+"0"
+]
+]
+},
+"1ujzbmh": {
+"pt": "Amir shades 1 part. Write the fraction that is shaded.",
+"ans": "4 equal parts. 1 part shaded. 1/4 is shaded.",
+"b": [
+[
+0,
+"4"
+],
+[
+1,
+"1"
+],
+[
+2,
+"4"
+]
+]
+},
+"trgjam": {
+"pt": "Write the fraction that is shaded.",
+"ans": "2 equal parts. 1 part shaded. 1/2 is shaded.",
+"b": [
+[
+0,
+"2"
+],
+[
+1,
+"1"
+],
+[
+2,
+"2"
+]
+]
+},
+"2eyajh": {
+"pt": "Write the fraction that is circled.",
+"ans": "4 equal parts. 1/4 is circled.",
+"b": [
+[
+0,
+"4"
+],
+[
+1,
+"4"
+]
+]
+},
+"1qwt5s7": {
+"pt": "1 group is circled. Write the fraction that is circled.",
+"ans": "3 equal groups. 1/3 is circled (the first group).",
+"b": [
+[
+0,
+"3"
+],
+[
+1,
+"3"
+]
+]
+},
+"i65g8d": {
+"pt": "Which is longer: 120 cm or 2 m?",
+"ans": "200 cm · 120 cm < 2 m",
+"b": [
+[
+0,
+"200"
+],
+[
+1,
+"<"
+]
+]
+},
+"12bm0wf": {
+"pt": "Write g or kg in each box. Make it true. Find all 3 ways.",
+"ans": "500 g > 3 g · 500 kg > 3 kg · 500 kg > 3 g. Not 500 g > 3 kg. 3 kg is 3,000 g.",
+"b": [
+[
+0,
+"g"
+],
+[
+1,
+"g"
+],
+[
+2,
+"kg"
+],
+[
+3,
+"kg"
+],
+[
+4,
+"kg"
+],
+[
+5,
+"g"
+]
+]
+},
+"i04dlf": {
+"pt": "Use 1, 10 or 100. Write more or less. The answer must be 297. Find 3 ways.",
+"ans": "10 more than 287 is 297 · 100 less than 397 is 297 · 1 less than 298 is 297. Also 296 (1 more), 197 (100 more) and 307 (10 less).",
+"b": [
+[
+0,
+"10"
+],
+[
+1,
+"more"
+],
+[
+2,
+"287"
+],
+[
+3,
+"100"
+],
+[
+4,
+"less"
+],
+[
+5,
+"397"
+],
+[
+6,
+"1"
+],
+[
+7,
+"less"
+],
+[
+8,
+"298"
+]
+]
+},
+"142b3q5": {
+"pt": "Circle the multiples of 10.",
+"ans": "50, 700, 120, 510",
+"b": [
+[
+0,
+"50"
+]
+]
+},
+"te0kbk": {
+"pt": "Circle the multiples of 10. How do you know?",
+"ans": "70 and 300. They end in 0 (they are made of only tens)",
+"b": [
+[
+0,
+"70"
+]
+]
+},
+"1hxwpzz": {
+"pt": "Find the missing digit. Explain how you know.",
+"ans": "3. 20 × 3 = 60, so the ones give 9: 3 × 3 = 9.",
+"b": [
+[
+0,
+"3"
+]
+]
+},
+"18nm1kp": {
+"pt": "Name the shape. Count.",
+"ans": "rectangular prism; 6 faces, 12 edges, 8 vertices",
+"b": [
+[
+0,
+"rectangular prism"
+],
+[
+1,
+"6"
+],
+[
+2,
+"12"
+],
+[
+3,
+"8"
+]
+]
+},
+"q7g56n": {
+"pt": "Complete the sentences.",
+"ans": "Denominator 6. 1 sixth",
+"b": [
+[
+0,
+"6"
+],
+[
+1,
+"sixth"
+]
+]
+},
+"egrokx": {
+"pt": "Complete the sentences.",
+"ans": "3 equal parts. Denominator 3. 1 third",
+"b": [
+[
+0,
+"3"
+],
+[
+1,
+"third"
+]
+]
+},
+"dgzxse": {
+"pt": "Write + or − in the first 2 boxes. Then work it out. Find 3 different answers.",
+"ans": "50 + 20 − 15 = 55 · 50 − 20 + 15 = 45 · 50 + 20 + 15 = 85. Also 50 − 20 − 15 = 15.",
+"b": [
+[
+0,
+"+"
+],
+[
+1,
+"−"
+],
+[
+2,
+"55"
+],
+[
+3,
+"−"
+],
+[
+4,
+"+"
+],
+[
+5,
+"45"
+],
+[
+6,
+"+"
+],
+[
+7,
+"+"
+],
+[
+8,
+"85"
+]
+]
+},
+"18u0kan": {
+"pt": "Maha has 92 dirhams. Maha spends 39 dirhams. Find how much is left.",
+"ans": "Subtract: 53 dirhams (92 − 40 = 52, + 1 = 53)",
+"b": [
+[
+0,
+"−"
+],
+[
+1,
+"53"
+]
+]
+},
+"8q391j": {
+"pt": "Measure each crayon to the nearest half inch.",
+"ans": "A: 2 1/2 in · B: 3 in · C: 2 1/2 in",
+"b": [
+[
+0,
+"2 1/2"
+],
+[
+1,
+"3"
+],
+[
+2,
+"2 1/2"
+]
+]
+},
+"7kx4uy": {
+"pt": "Add. QR 3 and 19 dh + QR 1 and 54 dh",
+"ans": "QR 4 and 73 dh",
+"b": [
+[
+0,
+"4"
+],
+[
+1,
+"73"
+],
+[
+2,
+"4"
+],
+[
+3,
+"73"
+]
+]
+},
+"rkykcz": {
+"pt": "Subtract. QR 4 and 80 dh − QR 1 and 30 dh",
+"ans": "QR 3 and 50 dh · Majid is right",
+"b": [
+[
+0,
+"3"
+],
+[
+1,
+"50"
+],
+[
+2,
+"3"
+],
+[
+3,
+"50"
+]
+]
+},
+"zcm9aj": {
+"pt": "Noor has only 50 dh coins. Find all 3 amounts Noor could have.",
+"ans": "QR 3, QR 3 and 50 dh, and QR 4.",
+"b": [
+[
+0,
+"3"
+],
+[
+1,
+"50"
+]
+]
+},
+"1fwptt": {
+"pt": "Compare 4,751 and 4,758.",
+"ans": "<: the thousands, hundreds and tens are the same; 1 one < 8 ones",
+"b": [
+[
+0,
+"<"
+]
+]
+},
+"ui512t": {
+"pt": "A trip takes 25 minutes. It starts before 3:00 p.m. and ends after 3:00 p.m. Find 3 ways.",
+"ans": "2:50 p.m. to 3:15 p.m · 2:40 p.m. to 3:05 p.m · 2:45 p.m. to 3:10 p.m. Any start from 2:36 to 2:59 works.",
+"b": [
+[
+0,
+"2:50"
+],
+[
+1,
+"3:15"
+],
+[
+2,
+"2:40"
+],
+[
+3,
+"3:05"
+],
+[
+4,
+"2:45"
+],
+[
+5,
+"3:10"
+]
+]
+},
+"132pxsk": {
+"pt": "Plan your day. Choose the times. Write each time in both ways.",
+"ans": "Breakfast: 7:15 a.m. = 07:15 · Homework: 4:30 p.m. = 16:30 · Bedtime: 8:45 p.m. = 20:45. Check: a.m. hours stay the same. p.m. hours add 12.",
+"b": []
+},
+"ra2zdw": {
+"pt": "A meal has 1 bread, 1 filling and 1 drink. Omar wants egg. Find all his meals.",
+"ans": "Omar has 2 × 2 = 4 meals. white, egg, milk; white, egg, juice; brown, egg, milk; brown, egg, juice.",
+"b": []
+},
+"qkj6z0": {
+"pt": "A number rounds to 2,600 to the nearest 100. It rounds to 3,000 to the nearest 1,000. What could the number be?",
+"ans": "Any number from 2,550 to 2,649, e.g. 2,600",
+"b": [
+[
+0,
+"2,600"
+]
+]
+},
+"uzj830": {
+"pt": "Round 703 to the nearest 10.",
+"ans": "703 is between 700 and 710. It is closer to 700. 703 rounds to 700.",
+"b": [
+[
+0,
+"700"
+],
+[
+1,
+"710"
+],
+[
+2,
+"700"
+]
+]
+},
+"1kkif02": {
+"pt": "Round 78 to the nearest 10.",
+"ans": "78 is between 70 and 80. It is closer to 80. 78 rounds to 80.",
+"b": [
+[
+0,
+"70"
+],
+[
+1,
+"80"
+],
+[
+2,
+"80"
+]
+]
+},
+"1yw5s7y": {
+"pt": "Round 384 to the nearest 100.",
+"ans": "384 is between 300 and 400. It is closer to 400. 384 rounds to 400.",
+"b": [
+[
+0,
+"300"
+],
+[
+1,
+"400"
+],
+[
+2,
+"400"
+]
+]
+},
+"3qzwc1": {
+"pt": "Make a bus schedule. The trip from School to the Library takes 1 h 15 min.",
+"ans": "School 08:10 Park 08:40 Library 09:25. Check: School to Library is 1 h 15 min.",
+"b": [
+[
+0,
+"08:10"
+],
+[
+1,
+"08:40"
+],
+[
+2,
+"09:25"
+]
+]
+},
+"1puau2x": {
+"pt": "Write the value of the 4 in each number.",
+"ans": "4 ones (4). 4 hundredths (0.04). 4 tens (40).",
+"b": [
+[
+0,
+"4"
+],
+[
+1,
+"0.04"
+],
+[
+2,
+"40"
+]
+]
+},
+"1ob19e3": {
+"pt": "Choose bags that make 2 kg exactly. In each way, use a card only once. Find 3 ways.",
+"ans": "750 g + 1,250 g = 2 kg · 1 kg + 750 g + 250 g = 2 kg · 250 g + 500 g + 1,250 g = 2 kg. These are the only 3 ways. Order does not matter.",
+"b": [
+[
+0,
+"750"
+],
+[
+1,
+"1,250"
+],
+[
+2,
+"1 kg"
+],
+[
+3,
+"750"
+],
+[
+4,
+"250"
+],
+[
+5,
+"250"
+],
+[
+6,
+"500"
+],
+[
+7,
+"1,250"
+]
+]
+},
+"y4493t": {
+"pt": "Jassim and Badr work out 3,500 ÷ 70. Circle who is right.",
+"ans": "Badr: 50. Jassim multiplied by 7 instead of dividing.",
+"b": []
+},
+"1d7bsrt": {
+"pt": "Label the marks.",
+"ans": "250; 4,250, 4,500, 4,750",
+"b": [
+[
+0,
+"250"
+]
+]
+},
+"1x4himl": {
+"pt": "Khadija says: “The number is 43,210.” Circle True or False.",
+"ans": "False: 403,210. The ten thousands place is empty, so write 0.",
+"b": [
+[
+0,
+"403,210"
+]
+]
+},
+"13p1suw": {
+"pt": "True or False? In 578,620 the 8 has a greater value than the 7.",
+"ans": "False. The 8 is worth 8,000. The 7 is worth 70,000.",
+"b": [
+[
+0,
+"8,000"
+],
+[
+1,
+"70,000"
+]
+]
+},
+"1c5qicj": {
+"pt": "Order from smallest to greatest. Change each to a percent first.",
+"ans": "0.03 (3%), 13%, 30%, 0.33 (33%).",
+"b": [
+[
+0,
+"0.03"
+],
+[
+1,
+"13%"
+],
+[
+2,
+"30%"
+],
+[
+3,
+"0.33"
+]
+]
+},
+"13ebojt": {
+"pt": "Fatima says: “3 tenths is 3%.” Is Fatima right?",
+"ans": "No. 3/10 = 30/100 = 30%.",
+"b": [
+[
+0,
+"30"
+]
+]
+},
+"1c20ug": {
+"pt": "Draw 3 points: A, B and C. Join them with 1 line, 1 ray and 1 line segment. Name each one.",
+"ans": "Line AB · ray BC · line segment AC. Arrows: line 2, ray 1, line segment 0.",
+"b": [
+[
+0,
+"AB"
+],
+[
+1,
+"BC"
+],
+[
+2,
+"AC"
+]
+]
+},
+"mel48x": {
+"pt": "Estimate each shop's total. Round to the nearest 1,000. Which shop made the most money?",
+"ans": "A: 7,000 + 9,000 = 16,000. B: 3,000 + 15,000 = 18,000. C: 5,000 + 12,000 = 17,000. Shop B.",
+"b": [
+[
+0,
+"B"
+]
+]
+},
+"1t0ysck": {
+"pt": "Rashid puts 4 candies in each party bag. Rashid has 615 candies. How many bags can Rashid fill?",
+"ans": "615 ÷ 4 = 153 r 3, so 153 bags (3 candies left over)",
+"b": [
+[
+0,
+"153 r 3"
+],
+[
+1,
+"153"
+]
+]
+},
+"1k6n910": {
+"pt": "A moves 2 times. The whole translation is 3 squares right and 2 squares down. What could the 2 moves be? Find 2 ways.",
+"ans": "1 right, 1 down. Then 2 right, 1 down · 5 right, 3 down. Then 2 left, 1 up. Many ways. Check: the moves end 3 right and 2 down.",
+"b": []
+},
+"18cuimn": {
+"pt": "Saad says: “−10 is greater than −1, because 10 is greater than 1.” Circle True or False. Explain.",
+"ans": "False. −1 is greater. −10 is further below 0.",
+"b": [
+[
+0,
+"−1"
+]
+]
+},
+"1y1e6oh": {
+"pt": "Which is colder, −1 °C or −6 °C? Circle it. Explain.",
+"ans": "−6 °C. −6 is further below 0.",
+"b": [
+[
+0,
+"−6"
+]
+]
+},
+"ee7rmk": {
+"pt": "Laith counts down: “2, 1, 0, −10.” Circle True or False. Explain.",
+"ans": "False. After 0 comes −1. −10 is 10 below 0.",
+"b": [
+[
+0,
+"−1"
+]
+]
+},
+"5zi52y": {
+"pt": "",
+"ans": "2 and 1 quarter",
+"b": [
+[
+0,
+"2"
+],
+[
+1,
+"1"
+],
+[
+2,
+"4"
+]
+]
+},
+"1twzv89": {
+"pt": "Sami says: “The 7 in the tenths place is 10 times the 7 in the ones place.” Circle right or wrong. Complete the sentence.",
+"ans": "Sami is wrong. 7 is 10 times 0.7 (0.7 is 1/10 of 7).",
+"b": [
+[
+0,
+"10"
+]
+]
+},
+"ug5mv6": {
+"pt": "Write 2 units to make it true. Find 3 ways.",
+"ans": "3 km = 3,000 m · 3 kg = 3,000 g · 3 L = 3,000 mL. Also 3 m = 3,000 mm and 3 t = 3,000 kg.",
+"b": [
+[
+0,
+"km"
+],
+[
+1,
+"m"
+],
+[
+2,
+"kg"
+],
+[
+3,
+"g"
+],
+[
+4,
+"L"
+],
+[
+5,
+"mL"
+]
+]
+},
+"7pbodv": {
+"pt": "In which months is the difference between adults and children 200? Find all 3.",
+"ans": "Jan: 500 − 300 = 200 · Mar: 600 − 400 = 200 · May: 1,000 − 800 = 200. In March there are more children than adults.",
+"b": [
+[
+0,
+"Jan"
+],
+[
+1,
+"500"
+],
+[
+2,
+"300"
+],
+[
+3,
+"Mar"
+],
+[
+4,
+"600"
+],
+[
+5,
+"400"
+],
+[
+6,
+"May"
+],
+[
+7,
+"1,000"
+],
+[
+8,
+"800"
+]
+]
+},
+"bl2ywb": {
+"pt": "Dana says: “x + 3 is 3 groups of x.” True or False? Explain.",
+"ans": "False. x + 3 is x add 3. 3 groups of x is 3x.",
+"b": [
+[
+0,
+"3x"
+]
+]
+},
+"127kjct": {
+"pt": "1 cube is x. 1 counter is 1. Write the expression.",
+"ans": "2x + 3",
+"b": [
+[
+0,
+"2x + 3"
+]
+]
+},
+"476f1c": {
+"pt": "Write the expression for the cubes.",
+"ans": "3 cubes and 3 ones. 3x + 3",
+"b": [
+[
+0,
+"3"
+],
+[
+1,
+"3"
+],
+[
+2,
+"3x + 3"
+]
+]
+},
+"19mllcw": {
+"pt": "Simplify. Put cubes with cubes and ones with ones.",
+"ans": "5y + 4",
+"b": [
+[
+0,
+"5y + 4"
+]
+]
+},
+"fv75we": {
+"pt": "Simplify. Use the cubes to help.",
+"ans": "6b + 1",
+"b": [
+[
+0,
+"6b + 1"
+]
+]
+},
+"1fhp9ju": {
+"pt": "Simplify.",
+"ans": "5a + 2",
+"b": [
+[
+0,
+"5a + 2"
+]
+]
+},
+"1hm4xg8": {
+"pt": "The perimeter of the rectangle is 8a. What could the length and the width be? Find 2 ways.",
+"ans": "Length 3a and width a · length 2a and width 2a. 1 length and 1 width always make 4a.",
+"b": [
+[
+0,
+"a"
+],
+[
+1,
+"2a"
+],
+[
+2,
+"2a"
+]
+]
+},
+"1b5tlkp": {
+"pt": "A gym costs QR 10 to join. Then it costs QR 3 for each visit (v). Write a formula for the cost (c). Then find c when v = 8.",
+"ans": "3v + 10; QR 34",
+"b": [
+[
+0,
+"3v + 10"
+],
+[
+1,
+"34"
+]
+]
+},
+"1ez67f6": {
+"pt": "A phone card costs QR 5. Then it costs QR 2 for each day (d). Write a formula for the cost (c).",
+"ans": "2d + 5",
+"b": [
+[
+0,
+"2d + 5"
+]
+]
+},
+"oaphdw": {
+"pt": "A taxi costs QR 3. Then it costs QR 2 for each km (k). Write a formula for the cost (c).",
+"ans": "2k + 3",
+"b": [
+[
+0,
+"2k + 3"
+]
+]
+},
+"1733xbr": {
+"pt": "Do not multiply. Circle the greater product. Explain.",
+"ans": "B; greater (1/2 is greater than 1/4, so 4/5 × 1/2 is greater)",
+"b": [
+[
+0,
+"greater"
+]
+]
+},
+"due148": {
+"pt": "Write 10¹, 10² or 10³ in each box. Find both ways.",
+"ans": "2.5 × 10² ÷ 10¹ = 25 · 2.5 × 10³ ÷ 10² = 25. The first exponent is 1 more than the second.",
+"b": [
+[
+0,
+"10²"
+],
+[
+1,
+"10¹"
+],
+[
+2,
+"10³"
+],
+[
+3,
+"10²"
+]
+]
+},
+"jo640i": {
+"pt": "The temperature is 9 °C. At night it is −4 °C. Find the difference. Explain.",
+"ans": "13 degrees. 9 to 0 is 9, 0 to −4 is 4.",
+"b": [
+[
+0,
+"13"
+]
+]
+},
+"txji31": {
+"pt": "It is 7 °C in the day. It is −3 °C at night. Find the difference. Explain.",
+"ans": "10 degrees. 7 to 0 is 7, 0 to −3 is 3.",
+"b": [
+[
+0,
+"10"
+]
+]
+},
+"1w8sky4": {
+"pt": "Label the marks.",
+"ans": "1,250,000; 6,250,000, 7,500,000, 8,750,000",
+"b": [
+[
+0,
+"1,250,000"
+]
+]
+},
+"1yfkyy1": {
+"pt": "Draw an arrow at 6,000,000.",
+"ans": "2,000,000; the arrow is at the 3rd mark after 0",
+"b": [
+[
+0,
+"2,000,000"
+]
+]
+},
+"wc0dex": {
+"pt": "Majid says: “The number is 38,105.” Circle True or False.",
+"ans": "False: 308,105. The ten thousands place is empty, so write 0.",
+"b": [
+[
+0,
+"308,105"
+]
+]
+},
+"w503fw": {
+"pt": "Use each card once. Make numbers between 0.4 and 0.9 with 3 decimal places. Find all.",
+"ans": "0.538, 0.583, 0.835 and 0.853. There are 4.",
+"b": [
+[
+0,
+"0.538, 0.583, 0.835, 0.853"
+]
+]
+},
+"1dbmqjs": {
+"pt": "Use 2 different cards for each point. All the points are in the 4th quadrant. Find all of them.",
+"ans": "(1, −1), (1, −2), (2, −1) and (2, −2). There are 4.",
+"b": [
+[
+0,
+"(1, −1), (1, −2), (2, −1), (2, −2)"
+]
+]
+},
+"1s3t7n4": {
+"pt": "Ali writes one million, seventy thousand, twelve as 1,700,012. Circle True or False. Write the correct number.",
+"ans": "False: 1,070,012. Seventy thousand is 070 in the thousands part.",
+"b": [
+[
+0,
+"1,070,012"
+]
+]
+},
+"tq2c0j": {
+"pt": "2 whole numbers have a product of 36. Their sum is odd. Count 3 × 4 and 4 × 3 as 1 pair. Find all.",
+"ans": "1 and 36, 3 and 12, 4 and 9. There are 3.",
+"b": [
+[
+0,
+"1 and 36, 3 and 12, 4 and 9"
+]
+]
+},
+"18abvck": {
+"pt": "Round 6,420,000 to the nearest 1,000,000. Explain how you know.",
+"ans": "6,000,000. It is before the midpoint, 6,500,000.",
+"b": [
+[
+0,
+"6,000,000"
+]
+]
+},
+"1jvzpe9": {
+"pt": "Round 4,712,300 to the nearest 1,000,000. Explain how you know.",
+"ans": "5,000,000: the hundred thousands digit is 7, past the midpoint.",
+"b": [
+[
+0,
+"5,000,000"
+]
+]
+},
+"xcafqw": {
+"pt": "Ebtisam solves 2x + 6 = 20: “20 ÷ 2 = 10. 10 − 6 = 4. So x = 4.” Circle True or False. Explain.",
+"ans": "False. Subtract 6 first: 2x = 14, x = 7. Check: 2 × 4 + 6 = 14, not 20.",
+"b": [
+[
+0,
+"14"
+],
+[
+1,
+"7"
+]
+]
+},
+"1v0y4ee": {
+"pt": "532 people go on a trip. 1 bus holds 24 people. Amir says: “532 ÷ 24 = 22 r 4, so 22 buses.” Explain why Amir is wrong.",
+"ans": "528; 4 people are left. They need a bus too: 23 buses.",
+"b": [
+[
+0,
+"528"
+],
+[
+1,
+"528"
+],
+[
+2,
+"4"
+],
+[
+3,
+"23"
+]
+]
+},
+"mv5ou1": {
+"pt": "A bus holds 40 people. 130 people go on a trip. How many buses are needed?",
+"ans": "3 r 10. 4 buses: the 10 people need a bus too.",
+"b": [
+[
+0,
+"3"
+],
+[
+1,
+"10"
+],
+[
+2,
+"4"
+]
+]
+},
+"zztt1x": {
+"pt": "The 2 numbers in each point add to 5. Find all the points. Plot them. Use whole numbers.",
+"ans": "There are 6 points: (0, 5), (1, 4), (2, 3), (3, 2), (4, 1), (5, 0). (0, 5), (1, 4), (2, 3), (3, 2), (4, 1), (5, 0).",
+"b": [
+[
+0,
+"(0, 5), (1, 4), (2, 3), (3, 2), (4, 1), (5, 0)"
+]
+]
+},
+"gtqen5": {
+"pt": "One more frog jumps in. How many on the log now?",
+"ans": "3 on the log, 2 in the pool. “3 is a part and 2 is a part. The whole is 5.”",
+"b": [
+[
+0,
+"3"
+]
+]
+},
+"1msx38c": {
+"pt": "Count each picture. Write the smallest number and the greatest number.",
+"ans": "23, 45, 55, 18. Smallest: 18 (D). Greatest: 55 (C).",
+"b": [
+[
+0,
+"18"
+],
+[
+1,
+"55"
+]
+]
+},
+"1hfyvoa": {
+"pt": "There were 38 cars. More cars came. Now there are 60 cars. How many came? Circle all the number sentences that match.",
+"ans": "38 + ? = 60 and 60 − 38 = ? · ? = 22",
+"b": [
+[
+0,
+"22"
+]
+]
+},
+"1v99umh": {
+"pt": "A show starts between 6:00 p.m. and 9:00 p.m. The minutes are 45. Find all the 24-hour times.",
+"ans": "18:45, 19:45 and 20:45.",
+"b": [
+[
+0,
+"18:45, 19:45 and 20:45"
+]
+]
+},
+"1az2x90": {
+"pt": "Find all the bonds to 4. Write how many.",
+"ans": "5 bonds: 4 + 0, 3 + 1, 2 + 2, 1 + 3, 0 + 4",
+"b": [
+[
+0,
+"5"
+]
+]
+},
+"1rrqukw": {"pt": "The letters show 36, 63 and 84. Match them.", "ans": "36 is C · 63 is A · 84 is B", "b": [[0, "C"], [1, "A"], [2, "B"]]},
+"osx7a1": {"pt": "Find 3 ÷ 10 on the place value chart.", "ans": "3 tenths", "c": [[5, "0"], [7, "3"]]},
+"1ws9gb7": {"pt": "Find 7 ÷ 10 on the place value chart.", "ans": "0.7", "c": [[5, "0"], [7, "7"]]},
+"30male": {"pt": "Find 6 ÷ 10 on the chart.", "ans": "0.6", "c": [[5, "0"], [7, "6"]]},
+"dpeywh": {"pt": "A bus holds 40 people. 130 people go on a trip. How many buses are needed?", "ans": "130 ÷ 40 = 3 r 10. Round up: 4 buses.", "b": [[0, "3 r 10"], [1, "4"]]},
+"h82w09": {"pt": "150 people come to a party. Each table seats 8 people. How many tables are needed?", "ans": "150 ÷ 8 = 18 r 6, so 19 tables", "b": [[0, "18 r 6"], [1, "19"]]},
+"1314gqt": {"pt": "Round both numbers to the nearest 1,000. The estimate is 8,000. Find all the missing digits.", "ans": "5, 6, 7, 8 and 9. With 4, the estimate is 7,000.", "b": [[0, "6"], [1, "5, 6, 7, 8, 9"]]},
+"1no0w3s": {"pt": "Match. Write the letter.", "ans": "1 circle face: C (cone) · 2 circle faces: A (cylinder) · no faces: B (sphere)", "b": [[0, "C"], [1, "A"], [2, "B"]]},
+"fz83fs": {"pt": "Shade more squares to make a square. Then find its area.", "ans": "4 more squares. The 3 by 3 square has an area of 9 square units.", "b": [[0, "4"], [1, "9"]]},
+"3swh1e": {"pt": "Each jar holds 1,000 candies. How many candies are there?", "ans": "7,000 candies · seven thousand", "b": [[0, "7,000"], [1, "seven"]]},
+"rkfxis": {"pt": "Rania says: “I measure a can of juice in liters.” Circle True or False.", "ans": "small · False", "b": [[0, "small"]], "r": [1]},
+"1m0q6f7": {"pt": "Write the fraction and the decimal.", "ans": "36/100 = 0.36", "b": [[0, "36"], [1, "0.36"]]},
+"t90m19": {"pt": "Write the shaded part 3 ways.", "ans": "56% = 56/100 = 0.56", "b": [[0, "56"], [1, "56"], [2, "0.56"]]},
+"7nbtd8": {"pt": "Write the shaded part 3 ways.", "ans": "31% = 31/100 = 0.31", "b": [[0, "31"], [1, "31"], [2, "0.31"]]},
+"1pn1i06": {"pt": "What fraction of the flowers are blue?", "ans": "3/10. There are 10 flowers. 3 are blue.", "b": [[0, "10"], [1, "3"], [2, "3/10"]]},
+"1ei7zpi": {"pt": "Work in order to find all the factors of 24. Stop when the pairs meet.", "ans": "2 × 12, 3 × 8, 4 × 6. Factors: 1, 2, 3, 4, 6, 8, 12, 24.", "b": [[0, "12"], [1, "8"], [2, "6"]]},
+"160wnfu": {"pt": "1 bottle holds 710 of a liter. How many liters do 3 bottles hold?", "ans": "21/10 = 2 1/10 liters", "b": [[0, "21"], [1, "10"], [2, "2"], [3, "1"], [4, "10"]]},
+"1bf4r1m": {"pt": "Mariam scored 23 goals. Omar scored 14 more than Mariam. How many goals did Omar score?", "ans": "23 + 14 = 37", "b": [[0, "+"], [1, "37"]]},
+"12d8cm8": {"pt": "Complete the bar model. Write + or −.", "ans": "56 − 23 = 33", "b": [[0, "−"], [1, "33"]]},
+"e5oq76": {"pt": "Complete the bar model. Write + or −.", "ans": "82 − 36 = 46", "b": [[0, "−"], [1, "46"]]},
+"113ozft": {"pt": "Ali has 34 counters. 17 are blue. The rest are green. How many are green?", "ans": "34 − 17 = 17 green", "b": [[0, "−"], [1, "17"]]},
+"1gwn4p1": {"pt": "Fatima says: “11 more than my number is 68.” What is Fatima's number?", "ans": "68 − 11 = 57", "b": [[0, "−"], [1, "57"]]},
+"l1ur7t": {"pt": "Rashid scores 67 points, then 28 points. Find Rashid's total score.", "ans": "Add: 67 + 28 = 95", "b": [[0, "+"], [1, "95"]], "r": [0]},
+"s2pz7m": {"pt": "Car A goes 45 miles. Car B goes 26 miles further than Car A. Find how far Car B goes.", "ans": "Add: 45 + 26 = 71 miles", "b": [[0, "+"], [1, "71"]], "r": [0]},
+"phtohm": {"pt": "Write the number at A. Then draw an arrow at 1,200,000.", "ans": "A = 2,800,000; the arrow is at the 3rd mark after 0", "b": [[0, "2,800,000"]]},
+"1bfnbbk": {"pt": "26 = 10 + 16. Look at the base 10. Complete.", "ans": "1 ten and 16 ones make 26: 16 ones is 1 ten and 6 ones, so 10 + 16 = 2 tens 6 ones = 26.", "b": [[0, "16"], [1, "26"]]},
+"1lnzry5": {"pt": "Reem says 46 + 2_ = 7_ will not work. Circle Yes if you agree, No if not.", "ans": "No. Use an exchange: e.g. 46 + 27 = 73 (any ones digit 4 to 9)", "b": [[0, "7"], [1, "3"]]},
+"1g6dv77": {"pt": "The numbers are in order from smallest to greatest. Write a digit in each box.", "ans": "Many answers, for example 3,525 < 3,760 < 3,858", "b": [[0, "5"], [1, "0"], [2, "8"]]},
+"3ms0ca": {"pt": "Circle add or subtract. “How many altogether?”", "ans": "add", "r": [0]},
+"3sc4y1": {"pt": "Circle + (add) or − (subtract).", "ans": "add · subtract · subtract", "r": [0, 3, 5]},
+"1t4l81c": {"pt": "Mo scores 45 points, then 32 points. Find Mo's total.", "ans": "Add: 77", "b": [[0, "+"], [1, "77"]], "r": [0]},
+"25gd9": {"pt": "Factory A packs 45 boxes. B packs 17. C packs 29. Find how many altogether.", "ans": "Add: 91", "b": [[0, "+"], [1, "+"], [2, "91"]], "r": [0]}
+}

@@ -1,7 +1,7 @@
 {
  "slug": "g1-measure-in-kilograms",
  "scripts": {
-  "7d1e691271": "6 is 4 and 2. / Take 4 / to *get to 10*. | 14 − 4 = 10. / 10 − 2 = [8].",
+  "7d1e691271": "6 is 4 and 2. / Take 4 / to *get to 10*. | 14 − 4 = 10. / 10 − 2 = [8]. / 14 − 6 = [8].",
   "58822ce691": "I read / the *pointer*. / Then I say the unit. | The mass is [30] g.",
   "ac56fc6c64": "I count in *10s*. / 1 more ten each time. | 20, 30, 40, / [50].",
   "1bbd945c5d": "I subtract the *ones*, / then the *tens*. | Ones: 7 − 5 = [2]. / Tens: 4 − 2 = [2]. / 47 − 25 = [22].",
@@ -25,6 +25,9 @@
   "03a1a86a39": "I count in *2s*. / Each jump is 2. | 10, 12, [14], / 16, [18].",
   "a199560d61": "The scale counts / in *10s*. | 10, 20, 30, [40]. / The mass is [40] kg. / I circle [b].",
   "e4e32d9092": "A *kilogram* is / a big unit. | A dog is very [heavy]. / We need too many / [gram] weights.",
-  "2ed6eee55c": "*Add* the weights. | 2 + 1 = [3]. / The mass is [3] kg."
+  "2ed6eee55c": "*Add* the weights. | 2 + 1 = [3]. / The mass is [3] kg.",
+  "e3a90cde12": "*Level* means / the same mass. / I add the weights. | 5 + 2 = 7. / 7 + 1 = [8]. / The mass is [8] kg.",
+  "f67ffc0a4b": "Heavier means more *kilograms*. | dog [8] kg + cat [4] kg / = 12 kg",
+  "0c0dea8940": "Each mark is *1 kg*. / I start at 12. | 1 mark more is [13]. / The mass is [13] kg."
  }
 }

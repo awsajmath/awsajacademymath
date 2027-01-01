@@ -28,10 +28,15 @@
   "1633c7595d": "Prerequisite first: 1 thousand = 10 hundreds. Then 4 hundreds + 10 hundreds.",
   "5d8cb67b4b": "Smaller: 8,056 = 8,000 + 50 + 6 first. Then 408,056.",
   "d8bb4f2584": "Choice of 2: a) or b) only. Ask, what is the 3 worth?",
-  "7fa412b4c1": "Say it first: read 26 thousand. Then 045 is forty-five.",
   "f5237fe6e5": "Smaller: 718 = 700 + 10 + 8 first. Then 256,718.",
   "fd9dea57c3": "Prerequisite first: the 8 in 83,592 is worth 80,000. Ask, did Lulwa write 80,000?",
   "0dfb74d581": "Smaller: 700 + 30 + 6 = 736 first. Then 94,736.",
-  "3a7d8638d8": "Say it first: read 412 thousand. Then read 375."
+  "3a7d8638d8": "Say it first: read 412 thousand. Then read 375.",
+  "aefec89512": "Point: student points to the 5 and the 4 in the chart and says each value.",
+  "200ae80fad": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "e71eec57e0": "Give the first number. The student finds the rest, then tries a different first number.",
+  "b5967173fd": "Say it first: read 26 thousand. Then 045 is forty-five.",
+  "14e3674de1": "Smaller: 2,350 = 1,000 + ___ + 50 first (1,300).",
+  "3f1a7a8bf7": "Smaller: 8,274 = 7,000 + ___ + 70 + 4. Exchange with counters."
  }
 }

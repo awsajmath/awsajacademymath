@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "Check each number with a 7 times fact.",
-   "ask": "Which numbers are in the 7 times table?",
+   "say": "Count in 4s near 47 and check.",
+   "ask": "Is 47 a multiple of 4?",
    "look_for": {
-    "right": "35, 70, 84",
-    "mistake": "Circles 79 or 43: does not check the facts."
+    "right": "No. Multiples of 4 are even. 47 is odd.",
+    "mistake": "Says yes: 4 is in 47."
    }
   },
   {
    "n": 10,
-   "say": "Count the rows in 5s.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What numbers are shown?",
    "look_for": {
-    "right": "5, 10, 15, 20. Multiples of 5",
-    "mistake": "Counts in 1s, not 5s."
+    "right": "Mariam: 5, 10, 15, 20. Multiples of 5",
+    "mistake": "Majid: counts the rows, not the 5s."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Count in 4s near 47 and check.",
-   "ask": "Is 47 a multiple of 4?",
+   "say": "Check each number with a 7 times fact.",
+   "ask": "Which numbers are in the 7 times table?",
    "look_for": {
-    "right": "No. Multiples of 4 are even. 47 is odd.",
-    "mistake": "Says yes: 4 is in 47."
+    "right": "35, 70, 84",
+    "mistake": "Circles 79 or 43: does not check the facts."
    }
   },
   {

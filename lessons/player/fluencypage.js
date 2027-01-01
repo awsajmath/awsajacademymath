@@ -74,7 +74,7 @@
     return ladder(gid, root).then(function (F) {
       var h = doc(F, gid, slug, title);
       if (!h || !w) { if (w) w.close(); return; }
-      w.document.write(h); w.document.close();
+      w.document.write(h); w.document.close(); window.AwsajDocFb && window.AwsajDocFb(w);
     });
   }
   window.AwsajFluencyPage = { BOX: BOX, COUNT: COUNT, ladder: ladder, build: build, doc: doc, open: open };

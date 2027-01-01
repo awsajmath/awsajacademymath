@@ -24,7 +24,7 @@ html.ly44[data-look=dark] #coachRow #partbar .pb-name{color:color-mix(in srgb,va
 html.aplus.ly44[data-look=dark] #aphdr,html.aplus.ly44[data-look=lavender] #aphdr,
 html.aplus.ly44[data-look=dark] #apPen.ap-rail,html.aplus.ly44[data-look=lavender] #apPen.ap-rail,
 html.aplus.ly44[data-look=dark] #apTabbar,html.aplus.ly44[data-look=lavender] #apTabbar{background:var(--lk-bar)}
-html.aplus.ly44[data-look=dark] #aphdr .ly-seg,html.aplus.ly44[data-look=lavender] #aphdr .ly-seg{background:var(--lk-bar)}
+html.aplus.ly44[data-look=dark] :is(#aphdr,#lyBot) .ly-seg,html.aplus.ly44[data-look=lavender] :is(#aphdr,#lyBot) .ly-seg{background:var(--lk-bar)}
 html.aplus.ly44[data-look=dark] #aphdr #apBack{background:var(--lk-panel);color:var(--lk-text);border-color:var(--ly-gold);box-shadow:none}
 html.aplus.ly44[data-look=lavender] #aphdr #apBack{box-shadow:3px 3px 0 #15123D;border-color:#fff}
 html.aplus.ly44[data-look=lavender] #aphdr .ly-tb .ap-btn{border-color:rgba(255,255,255,.7)}
@@ -55,26 +55,27 @@ html.aplus[data-look=dark][data-slides=match] #stage :is(img,video,.coin,.note,s
 html.aplus[data-look] .spage{filter:none!important}
 
 /* ---------- the Guide (all boxes) and the Support tab */
-html.ly44[data-look=dark] #guide :is(.g3moretools,.g3matw),html.ly44[data-look=dark] #guide :is(.g3teach,.g3lesson),html.ly44[data-look=dark] #guide .gbest-top{background:var(--lk-box)!important;border-color:var(--lk-edge)!important;color:var(--lk-text)}
-html.ly44[data-look=lavender] #guide :is(.g3moretools,.g3matw),html.ly44[data-look=lavender] #guide :is(.g3teach,.g3lesson),html.ly44[data-look=lavender] #guide .gbest-top{background:#fff!important;border-color:var(--lk-edge)!important;color:var(--lk-text)}
+html.ly44[data-look=dark] #guide .g3moretools,html.ly44[data-look=dark] #guide :is(.g3teach,.g3lesson),html.ly44[data-look=dark] #guide .gbest-top{background:var(--lk-box)!important;border-color:var(--lk-edge)!important;color:var(--lk-text)}
+html.ly44[data-look=lavender] #guide .g3moretools,html.ly44[data-look=lavender] #guide :is(.g3teach,.g3lesson),html.ly44[data-look=lavender] #guide .gbest-top{background:#fff!important;border-color:var(--lk-edge)!important;color:var(--lk-text)}
 html.ly44[data-look=dark] #guide :is(.g3moretools .g3mth,.g3teach>.g3gh2,.g3lesson>.g3gh2,.g3besth),html.ly44[data-look=lavender] #guide :is(.g3moretools .g3mth,.g3teach>.g3gh2,.g3lesson>.g3gh2,.g3besth){background:var(--lk-bar)!important;border-color:var(--lk-bar)!important}
 html.ly44[data-look=dark] #guide .g3besth,html.ly44[data-look=dark] #guide .gbest-top{border-color:var(--lk-edge)!important}
 html.ly44[data-look=dark] #guide .g3teach :is(.g3l,.g3idea,.g3stepsec){background:var(--lk-box)}
 html.ly44[data-look=lavender] #guide .g3teach :is(.g3l,.g3idea,.g3stepsec){background:#fff}
-html.ly44[data-look=dark] #guide .g3matw .g3mat,html.ly44[data-look=dark] #guide .g3matw .g3mat b{color:var(--lk-text)}
+html.ly44[data-look=dark] #apSupport .g3mat{background:var(--lk-box)}html.ly44[data-look=dark] #apSupport .g3mat,html.ly44[data-look=dark] #apSupport .g3mat b{color:var(--lk-text)}
 html.ly44[data-look=dark] #guide .g3moretools{color:var(--lk-text)}
 
 /* ---------- bottom bar */
 html.ly44[data-look=dark] #lyBot,html.ly44[data-look=lavender] #lyBot{background:var(--lk-bar);border-top-color:var(--lk-bar)}
-html.ly44[data-look=dark] #lyBot .sb-b:not([data-sb="next"]):not(.on),html.ly44[data-look=dark] #lyBot .ly-unit:not(.on),html.ly44[data-look=dark] #lyBot #coachBarF{background:var(--lk-panel)!important;color:var(--lk-text)!important;border-color:var(--lk-edge)!important}
-html.ly44[data-look=lavender] #lyBot .sb-b:not([data-sb="next"]):not(.on),html.ly44[data-look=lavender] #lyBot .ly-unit:not(.on),html.ly44[data-look=lavender] #lyBot #coachBarF{background:#fff!important;color:var(--lk-text)!important;border-color:#fff!important}
+html.ly44[data-look=dark] #lyBot .sb-b:not([data-sb="next"]):not(.on),html.ly44[data-look=dark] :is(#lyUb,#lyBot) .ly-unit:not(.on),html.ly44[data-look=dark] #lyBot #coachBarF{background:var(--lk-panel)!important;color:var(--lk-text)!important;border-color:var(--lk-edge)!important}
+html.ly44[data-look=lavender] #lyBot .sb-b:not([data-sb="next"]):not(.on),html.ly44[data-look=lavender] :is(#lyUb,#lyBot) .ly-unit:not(.on),html.ly44[data-look=lavender] #lyBot #coachBarF{background:#fff!important;color:var(--lk-text)!important;border-color:#fff!important}
+html.ly44[data-look=lavender] #lyUb .ly-unit:not(.on){border-color:var(--lk-edge)!important}
 html.ly44[data-look=dark] #lyBot :is([data-sb="back"],[data-sb="next"]),html.ly44[data-look=lavender] #lyBot :is([data-sb="back"],[data-sb="next"]){box-shadow:none!important}
 html.ly44[data-look=dark] #lyBot [data-sb="next"],html.ly44[data-look=lavender] #lyBot [data-sb="next"]{border-color:var(--ly-gold)!important}
 html.ly44[data-look=dark] #lyBot #sbCount,html.ly44[data-look=lavender] #lyBot #sbCount{color:var(--lk-bartext)}
-html.ly44[data-look=dark] #lyBot #sbCount small,html.ly44[data-look=dark] #lyBot .ly-this,html.ly44[data-look=dark] #lyBot .ly-ut small{color:#D2C7B4}
+html.ly44[data-look=dark] #lyBot #sbCount small,html.ly44[data-look=dark] #lyBot .ly-this,html.ly44[data-look=dark] :is(#lyUb,#lyBot) .ly-ut small{color:#D2C7B4}
 html.ly44[data-look=lavender] #lyBot #sbCount small,html.ly44[data-look=lavender] #lyBot .ly-this{color:#E4E0FF}
-html.ly44[data-look=lavender] #lyBot .ly-ut small{color:var(--lk-mute)}
-html.ly44[data-look=dark] #lyBot .ly-ut small{color:var(--lk-mute)}
+html.ly44[data-look=lavender] :is(#lyUb,#lyBot) .ly-ut small{color:var(--lk-mute)}
+html.ly44[data-look=dark] :is(#lyUb,#lyBot) .ly-ut small{color:var(--lk-mute)}
 
 /* ---------- pop-ups: More, Unit, How this works, the pacing pop-up */
 html[data-look=dark] #sbMore{background:var(--lk-panel);color:var(--lk-text);box-shadow:0 12px 40px rgba(0,0,0,.6);border:2px solid var(--lk-edge)}
@@ -142,7 +143,7 @@ html[data-look=dark] .lk-note{color:var(--lk-mute)}html[data-look=lavender] .lk-
 html.aplus.ly44[data-look=dark] #aphdr #apRes:not(.on){border-color:rgba(246,238,220,.75);color:#fff}
 html.ly44[data-look=dark] #guide .g3t-stu .tws-stu{background:transparent;color:var(--lk-text)}
 html.ly44[data-look=dark] #guide .g3t-point .tws-pt{background:transparent;color:var(--lk-text)}
-html.ly44[data-look=dark] #lyBot .ly-unit.on .ly-ut small{color:#4a423b}
+html.ly44[data-look=dark] :is(#lyUb,#lyBot) .ly-unit.on .ly-ut small{color:#4a423b}
 html.ly44[data-look=dark] #guide .g3it{color:var(--lk-text)}
 html[data-look=dark] :is(#guide,#apSupport) .g3tsh{color:#8FB8F0}
 html[data-look=dark] :is(#guide,#apSupport) .g3t-watch .g3tsh{color:#FFB060}
@@ -199,6 +200,16 @@ html[data-look=lavender][data-nf=home] .op .oi{background:#F6F4FF}
 :host([data-look=dark]) .nf .tabs .tb.on{background:#36302B;color:#F6EEDC;box-shadow:inset 0 3px 0 #8FB8F0}
 :host([data-look=dark]) .nf .tabs .tb small{color:#D2C7B4}
 :host([data-look=dark]) .nf .tabpanel{background:#36302B}
+:host([data-look=dark]) .nf .fold{background:#27221F}
+:host([data-look=dark]) .nf .fold>.fh{background:#36302B;color:#F6EEDC}
+:host([data-look=dark]) .nf .fold>.fh:focus-visible{outline:3px solid #8FB8F0}
+:host([data-look=dark]) .nf .one .tabpanel .row{background:#36302B;border:2px solid #A39887;color:#F6EEDC}
+:host([data-look=dark]) .nf .one .tabpanel .row .cb{border:2.5px solid #A39887;background:#36302B}
+:host([data-look=dark]) .nf .one .tabpanel .row.on{box-shadow:3px 3px 0 #000;color:#1A1614}
+:host([data-look=dark]) .nf .one .tabpanel .row.on small{color:#F6EEDC}
+:host([data-look=dark]) .nf .fold .lad .n.todo{color:#F6EEDC;box-shadow:inset 0 0 0 2.5px #000}
+:host([data-look=dark]) .nf .fold .xgrp{background:#27221F;border:2px dashed #A39887}
+:host([data-look=dark]) .nf .fold .xgrp .h2{color:#F6EEDC}
 :host([data-look=dark]) .nf .row{background:#242A35;border:2px solid #5A5048;color:#F6EEDC}
 :host([data-look=dark]) .nf .row.on{background:#18301E}
 :host([data-look=dark]) .nf .row small{color:#D2C7B4}
@@ -254,8 +265,6 @@ html[data-look=lavender][data-nf=home] .op .oi{background:#F6F4FF}
 :host([data-look=dark]) .nf .gr.g1{background:#18301E}
 :host([data-look=dark]) .nf .gr.g1 b{color:#86D9A0}
 :host([data-look=dark]) .nf .gr.g2{background:#3A2F14}
-:host([data-look=dark]) .nf .prh{color:#F6EEDC}
-:host([data-look=dark]) .nf .prt{border:2px solid #A39887;background:#3A2F14}
 :host([data-look=dark]) .nf .shover{background:#18301E}
 :host([data-look=dark]) .nf .tstrip button:is(.left,:host([data-look=dark]) .meta):hover{border-color:#8FB8F0}
 :host([data-look=dark]) .nf .adj{background:#36302B;color:#F6EEDC;border:3px solid #8FB8F0}
@@ -268,12 +277,6 @@ html[data-look=lavender][data-nf=home] .op .oi{background:#F6F4FF}
 :host([data-look=dark]) .nf .rec.on{border-color:#8FB8F0;background:#242A35}
 :host([data-look=dark]) .nf .pq .b small{color:#D2C7B4}
 :host([data-look=dark]) .nf .lnk{color:#8FB8F0}
-:host([data-look=dark]) .nf .ptile{border:2px solid #5A5048;background:#242A35}
-:host([data-look=dark]) .nf .ptile small{color:#D2C7B4}
-:host([data-look=dark]) .nf .ptile.on{border-color:#8FB8F0;background:#242A35;box-shadow:0 0 0 2px #8FB8F0 inset}
-:host([data-look=dark]) .nf .ptile.off{background:#27221F}
-:host([data-look=dark]) .nf .ptile .sk{background:#36302B;border:1.5px solid #5A5048}
-:host([data-look=dark]) .nf .ptile .sk.nod u{border:3px dotted #8FB8F0;color:#F6EEDC}
 :host([data-look=dark]) .nf .mcode{border:3px solid #8FB8F0;background:#242A35;color:#F6EEDC}
 :host([data-look=dark]) .nf .mfound{border:2px solid #5A5048;background:#36302B}
 :host([data-look=dark]) .nf .mfound span{color:#F6EEDC}
@@ -309,6 +312,10 @@ html[data-look=lavender][data-nf=home] .op .oi{background:#F6F4FF}
 :host([data-look=dark]) .nf .srow{color:#F6EEDC}
 :host([data-look=dark]) .nf .srow b{color:#8FB8F0}
 :host([data-look=dark]) .nf .sln{color:#F6EEDC}
+:host([data-look=dark]) .nf .tqa h2{color:#F6EEDC}
+:host([data-look=dark]) .nf .tqa p{color:#F6EEDC}
+:host([data-look=dark]) .nf .tqb{background:#36302B;border:3px solid #8FB8F0;color:#8FB8F0}
+:host([data-look=dark]) .nf .tqb small{color:#F6EEDC}
 :host([data-look=dark]) .nf .skh{color:#F6EEDC}
 :host([data-look=dark]) .nf .skc{background:#36302B;border:3px solid #8FB8F0}
 :host([data-look=dark]) .nf .skw{color:#F6EEDC}
@@ -323,12 +330,27 @@ html[data-look=lavender][data-nf=home] .op .oi{background:#F6F4FF}
 :host([data-look=dark]) .nf .el{color:#F6EEDC}
 :host([data-look=dark]) .nf .el b{color:#8FB8F0}
 :host([data-look=dark]) .nf .el.on{background:#3A2F14}
+:host([data-look=dark]) .nf .onh small{color:#D2C7B4}
+:host([data-look=dark]) .nf .fndq{border:2px solid #5A5048;color:#F6EEDC;background:#36302B}
+:host([data-look=dark]) .nf .sgs button{border:2.5px solid #A39887;background:#36302B;color:#F6EEDC}
+:host([data-look=dark]) .nf .onk .pick{background:#242A35;color:#F6EEDC}
+:host([data-look=dark]) .nf .onv.none{color:#F6EEDC}
+:host([data-look=dark]) .nf .pgv{background:#36302B;color:#F6EEDC}
+:host([data-look=dark]) .nf .onth{border:3px solid #5A5048;background:#36302B;color:#F6EEDC}
+:host([data-look=dark]) .nf .onth.on{border-color:#8FB8F0;background:#242A35}
+:host([data-look=dark]) .nf .onth small{color:#F6EEDC}
+:host([data-look=dark]) .nf .lnk{color:#8FB8F0}
+:host([data-look=dark]) .nf .onpr{border-color:#8FB8F0}
+:host([data-look=dark]) .nf .onln small{color:#D2C7B4}
+:host([data-look=dark]) .nf .ondr .go{border:2px solid #A39887}
+:host([data-look=dark]) .nf .ondk button{background:#36302B;color:#F6EEDC}
+:host([data-look=dark]) .nf .ondk button.on{border-color:#A39887}
+:host([data-look=dark]) .nf .onwhy div{border:2px solid #5A5048}
+:host([data-look=dark]) .nf .onwhy span{color:#D2C7B4}
+:host([data-look=dark]) .nf .oncd .chip{background:#3A2F14;color:#F6EEDC;border:1.5px solid #5A5048}
+:host([data-look=dark]) .nf .oncd input{border:2px solid #5A5048;color:#F6EEDC;background:#36302B}
 :host([data-look=dark]) .step{border:1.5px solid #5A5048;background:#36302B}
 :host([data-look=dark]) .step button{background:#242A35;color:#8FB8F0}
-:host([data-look=dark]) .kstrip{background:#242A35;border:1.5px solid #5A5048}
-:host([data-look=dark]) .kstrip small{color:#D2C7B4}
-:host([data-look=dark]) .kp{background:#36302B;border:1.5px solid #5A5048}
-:host([data-look=dark]) .kmore{color:#D2C7B4}
 :host([data-look=dark]) .b.psave{border:2px solid #8FB8F0;color:#8FB8F0}
 :host([data-look=dark]) .b.pri{border-color:#8FB8F0}
 :host([data-look=dark]) .msf{color:#F6EEDC}
@@ -357,10 +379,10 @@ html[data-look=lavender][data-nf=home] .op .oi{background:#F6F4FF}
 :host([data-look=dark]) .qmf{background:#36302B}
 :host([data-look=dark]) .qmb .big.on{border-color:#8FB8F0;box-shadow:0 0 0 3px #8FB8F0 inset}
 :host([data-look=dark]) .cgbar{background:#3A2F14;border:1.5px solid #5A5048}
-:host([data-look=dark]) .cgbar .cgbest{color:#D2C7B4}
+:host([data-look=dark]) .gth.no{background:#36302B;color:#FFC870}
 :host([data-look=dark]) .cgmsg{background:#36302B}
 :host([data-look=dark]) .cgmsg b{color:#8FB8F0}
-:host([data-look=dark]) .cgmsg span{color:#F6EEDC}
+:host([data-look=dark]) .cgmsg>span{color:#F6EEDC}
 :host([data-look=dark]) .nf .rd{background:#27221F;border:3px solid #A39887;box-shadow:6px 6px 0 #000}
 :host([data-look=dark]) .nf .rdh{border-bottom:3px solid #A39887;color:#1A1614}
 :host([data-look=dark]) .nf .rddot small{color:#D2C7B4}
@@ -431,11 +453,30 @@ html[data-look=lavender][data-nf=home] .op .oi{background:#F6F4FF}
 :host([data-look=dark]) .nf .rdgo small{color:#F6EEDC}
 :host([data-look=dark]) .nf .rdstep{border:3px solid #A39887;background:#36302B;color:#F6EEDC}
 :host([data-look=dark]) .nf .rdstep small{color:#D2C7B4}
+:host([data-look=dark]) .nf .wm{color:#F6EEDC}
+:host([data-look=dark]) .nf .wmr:not(.hd) .wmc:not(.sg){border:1px solid #5A5048;background:#36302B}
+:host([data-look=dark]) .nf .wmh{color:#D2C7B4}
+:host([data-look=dark]) .nf .wmp{color:#8FB8F0}
+:host([data-look=dark]) .nf .wmd.wmw{color:#8FB8F0}
+:host([data-look=dark]) .nf .wmcard{background:#36302B;border:2px solid #8FB8F0;color:#F6EEDC}
+:host([data-look=dark]) .nf .wmcard:hover{background:#242A35}
+:host([data-look=dark]) .nf .wml{border-bottom:1px solid #5A5048}
+:host([data-look=dark]) .nf .wml small{color:#D2C7B4}
+:host([data-look=dark]) .nf .wml.no .dot{background:#36302B;color:#D2C7B4}
+:host([data-look=dark]) .nf .wmcap{background:#36302B;border:2px solid #5A5048}
+:host([data-look=dark]) .nf .wmcap p{color:#F6EEDC}
+:host([data-look=dark]) .nf .wmbd .wmr:not(.hd) .wmc.hc{background:#3A2F14}
+:host([data-look=dark]) .nf .wmbd .wmr.hd .wmc.hc{color:#1A1614}
+:host([data-look=dark]) .nf .wmbd .wmc.hc .wmh{color:#F6EEDC}
+:host([data-look=dark]) .nf .wmbd .wmr.hr:not(.hd) .wmc:not(.sg){background:#18301E}
+:host([data-look=dark]) .nf .wmbar .b.nx{border-color:#A39887}
 /* hand-made, after the generated rules */
 :host([data-look=dark]) .nf .fnav,:host([data-look=dark]) .nf .top{background:#0E0C0B;border-bottom-color:#0E0C0B;color:#F6EEDC}
 :host([data-look=dark]) .nf .top .ttl small{color:#D2C7B4}
 :host([data-look=dark]) .nf .pc,:host([data-look=dark]) .nf .echo,:host([data-look=dark]) .nf .bigc{background:#211D1A}
 :host([data-look=dark]) .nf .pc{border-color:#8FB8F0}
+:host([data-look=dark]) .nf .wmbar .b.nx{background:#F6C96A;color:#1A1614}
+:host([data-look=dark]) .nf .wmbd .wmc.hc .wmh{color:#1A1614}
 :host([data-look=dark]) .nf .pc .bigf,:host([data-look=dark]) .nf .fb .bf,:host([data-look=dark]) .nf .snm,:host([data-look=dark]) .nf .srow,:host([data-look=dark]) .nf .el,:host([data-look=dark]) .nf .sst{color:#F6EEDC}
 :host([data-look=dark]) .nf .n:not(.todo):not(.off):not(.miss):not(.done):not(.back){background:#8FB8F0;color:#0E0C0B}
 :host([data-look=dark]) .nf .tbar{background:#3A332E}
@@ -447,6 +488,29 @@ html[data-look=lavender][data-nf=home] .op .oi{background:#F6F4FF}
 :host([data-look=dark]) .nf .printbox{background:#18301E;border-left-color:#5FB86B}
 :host([data-look=dark]) .nf .printbox .gh{color:#86D9A0}
 :host([data-look=dark]) .nf .rdgo,:host([data-look=dark]) .nf .rdgo small{color:#1A1614}
+:host([data-look=dark]) .nf .fold{--k:#A39887;background:#2E2925;box-shadow:4px 4px 0 #0E0C0B}
+:host([data-look=dark]) .nf .fold>.fh{background:#36302B;color:#F6EEDC}
+:host([data-look=dark]) .nf .fold>.fh:hover{background:#453D36}
+:host([data-look=dark]) .nf .fold .tl{color:#1A1614;background:var(--fc)}
+:host([data-look=dark]) .nf .fold>.fh .chk{background:#0E0C0B;color:#F6C96A}
+:host([data-look=dark]) .nf .fold.open>.fh{background:#0E0C0B;color:#fff}
+:host([data-look=dark]) .nf .fold.open>.fh small,:host([data-look=dark]) .nf .fold.open>.fh .ic{color:#F6C96A}
+:host([data-look=dark]) .nf .fold.open>.fh .chk{background:#F6C96A;color:#1A1614}
+:host([data-look=dark]) .nf .fold>.fh:focus-visible{outline-color:#F6C96A}
+:host([data-look=dark]) .nf .one .tabpanel .row{background:#36302B;border-color:#A39887;color:#F6EEDC}
+:host([data-look=dark]) .nf .one .tabpanel .row small{color:#D2C7B4}
+:host([data-look=dark]) .nf .one .tabpanel .row .cb{background:#27221F;border-color:#A39887}
+:host([data-look=dark]) .nf .one .tabpanel .row.on{background:#F6C96A;border-color:#F6C96A;color:#1A1614}
+:host([data-look=dark]) .nf .one .tabpanel .row.on b,:host([data-look=dark]) .nf .one .tabpanel .row.on small{color:#1A1614}
+:host([data-look=dark]) .nf .one .tabpanel .row.on .cb{background:#1A1614;border-color:#1A1614;color:#fff}
+:host([data-look=dark]) .nf .fold .xgrp{background:#27221F;border-color:#A39887}
+:host([data-look=dark]) .nf .fold .lad .n.todo{background:#36302B;color:#F6EEDC;box-shadow:inset 0 0 0 2.5px #A39887}
+:host([data-look=dark]) .nf .sgs button{background:#36302B;border-color:#A39887;color:#F6EEDC}
+:host([data-look=dark]) .nf .sgs button.on{background:#F6C96A;border-color:#F6C96A;color:#1A1614}
+:host([data-look=dark]) .nf .pgv{background:#fff;color:#1C2733}
+:host([data-look=dark]) .nf .onk .pick small{color:#D2C7B4}
+:host([data-look=dark]) .nf .ondr .go{background:#F6C96A;color:#1A1614}
+:host([data-look=dark]) .nf .ondk button.on{background:#F6C96A;border-color:#F6C96A;color:#1A1614}
 :host([data-look=dark]) .nf .rdh .rdt,:host([data-look=dark]) .nf .rdh{color:#1A1614}
 :host([data-look=dark]) .nf .rd{box-shadow:6px 6px 0 #000;border-color:#A39887}
 :host([data-look=dark]) .nf .paused{background:rgba(33,29,26,.92)}
@@ -477,7 +541,6 @@ html[data-look=dark][data-nf=home] .tb.on::after{box-shadow:0 0 0 1.5px #000;col
 html[data-look=dark][data-nf=home] .tb:focus-visible,html[data-look=dark][data-nf=home] .logo:focus-visible{outline:3px solid #8FB8F0}
 html[data-look=dark][data-nf=home] .poster{border:3px solid #A39887;box-shadow:6px 6px 0 #000}
 html[data-look=dark][data-nf=home] .pg{color:#1A1614}
-html[data-look=dark][data-nf=home] .how{border:2px solid #A39887;background:#36302B;color:#F6EEDC;box-shadow:3px 3px 0 #000}
 html[data-look=dark][data-nf=home] .gp.on{border-color:#A39887}
 html[data-look=dark][data-nf=home] .lvsel{background:#36302B;color:#F6EEDC}
 html[data-look=dark][data-nf=home] .door{background:#27221F;border:3px solid #A39887;box-shadow:6px 6px 0 #000}
@@ -491,6 +554,7 @@ html[data-look=dark][data-nf=home] .pb2{border:3px solid #A39887;box-shadow:4px 
 html[data-look=dark][data-nf=home] .pb2.gold svg{fill:#F6EEDC}
 html[data-look=dark][data-nf=home] .links button{color:#F6EEDC}
 html[data-look=dark][data-nf=home] .row{background:#36302B;border:2px solid #A39887;color:#F6EEDC}
+html[data-look=dark][data-nf=home] .row.wmrow{background:#3A2F14}
 html[data-look=dark][data-nf=home] .row small{color:#D2C7B4}
 html[data-look=dark][data-nf=home] .mark{background:#36302B;border:2px solid #A39887}
 html[data-look=dark][data-nf=home] .mark input{border:2px solid #A39887}
@@ -545,14 +609,14 @@ html.aplus.ly44[data-look=light] #aphdr #apBack{background:#fff;color:var(--wl-i
 html.aplus.ly44[data-look=light] #aphdr .ly-tb .ap-btn,html.aplus.ly44[data-look=light] #aphdr #apRes{background:#fff;color:var(--wl-ink);border-color:var(--wl-ink)}
 html.aplus.ly44[data-look=light] #aphdr .ly-tb .ap-btn:hover{background:var(--wl-soft)}
 html.aplus.ly44[data-look=light] #aphdr .ly-tb .ap-btn.on,html.aplus.ly44[data-look=light] #aphdr .ly-tb .ap-btn[aria-expanded=true],html.aplus.ly44[data-look=light] #aphdr #apRes.on{background:var(--ly-gold);border-color:var(--wl-ink);color:var(--wl-ink)}
-html.ly44[data-look=light] #aphdr .ly-seg{background:#fff;border-color:var(--wl-ink)}
-html.ly44[data-look=light] #aphdr .ly-seg button{color:var(--wl-ink);border-left-color:var(--wl-ink)}
-html.ly44[data-look=light] #aphdr .ly-seg button:hover:not(.on):not(:disabled){background:var(--wl-soft)}
-html.ly44[data-look=light] #aphdr .ly-seg button.on{background:var(--ly-gold);color:var(--wl-ink)}
-html.ly44[data-look=light] #aphdr .ly-seg button.pdf svg,html.ly44[data-look=light] #aphdr .ly-seg button.on.pdf svg{color:var(--ly-green)}
+html.ly44[data-look=light] :is(#aphdr,#lyBot) .ly-seg{background:#fff;border-color:var(--wl-ink)}
+html.ly44[data-look=light] :is(#aphdr,#lyBot) .ly-seg button{color:var(--wl-ink);border-left-color:var(--wl-ink)}
+html.ly44[data-look=light] :is(#aphdr,#lyBot) .ly-seg button:hover:not(.on):not(:disabled){background:var(--wl-soft)}
+html.ly44[data-look=light] :is(#aphdr,#lyBot) .ly-seg button.on{background:var(--ly-gold);color:var(--wl-ink)}
+html.ly44[data-look=light] :is(#aphdr,#lyBot) .ly-seg button.pdf svg,html.ly44[data-look=light] :is(#aphdr,#lyBot) .ly-seg button.on.pdf svg{color:var(--ly-green)}
 html.ly44[data-look=light] #aphdr .fl-seg button.fl-nf svg{color:#B7791F}
 html.ly44[data-look=light] #aphdr .fl-seg button.fl-nf.on svg{color:var(--wl-ink)}
-html.ly44[data-look=light] #aphdr .ly-seg button:focus-visible{outline-color:#1F4E8C}
+html.ly44[data-look=light] :is(#aphdr,#lyBot) .ly-seg button:focus-visible{outline-color:#1F4E8C}
 
 /* parts row */
 html.coach.ly44[data-look=light] #coachRow{background:#fff;border-bottom:2px solid var(--wl-line)}
@@ -579,11 +643,11 @@ html.aplus.ly44[data-look=light] #apTabbar #apTsz:hover,html.aplus.ly44[data-loo
 html.ly44[data-look=light] #guide .g3moretools .g3mth,html.ly44[data-look=light] #guide .g3teach>.g3gh2,html.ly44[data-look=light] #guide .g3lesson>.g3gh2{background:var(--wl-soft);color:var(--wl-ink)!important;border-bottom:2px solid var(--wl-ink)}
 html.ly44[data-look=light] #guide .g3besth{background:var(--wl-soft)!important}
 html.ly44[data-look=light] #guide .g3besth .g3secn{color:var(--wl-ink)!important}
-html.ly44[data-look=light] #guide :is(.g3moretools,.g3matw,.g3teach,.g3lesson,.gbest-top){background:#fff!important}
+html.ly44[data-look=light] #guide :is(.g3moretools,.g3teach,.g3lesson,.gbest-top){background:#fff!important}
 
 /* bottom bar */
 html.ly44[data-look=light] #lyBot{background:#fff;border-top:2px solid var(--wl-line)}
-html.ly44[data-look=light] #lyBot .ly-this,html.ly44[data-look=light] #lyBot #sbCount small,html.ly44[data-look=light] #lyBot .ly-ut small{color:var(--wl-mute)}
+html.ly44[data-look=light] #lyBot .ly-this,html.ly44[data-look=light] #lyBot #sbCount small,html.ly44[data-look=light] :is(#lyUb,#lyBot) .ly-ut small{color:var(--wl-mute)}
 html.ly44[data-look=light] #lyBot #sbCount{color:var(--wl-ink)}
 
 /* More menu over the light bars */

@@ -2,9 +2,9 @@
    Home, My Teaching, the grade page, the strand pages, the lesson player, the End of lesson card and the Assessments pages
    all ask this file the same questions, so they cannot disagree:
    - the school days (PACING.weekDates in the home app, else home/calendar.js AWSAJ_CAL.weekDates; a short week has only its
-     first "days" days; extra weeks are not school days), the school week of a day, and
+     first "days" days, not counting its "off" days: closed days inside the week, as Tue 9 Feb 2027; extra weeks are not school days), the school week of a day, and
      daysBefore(from, day): the school days from `from` (counted when it is a school day) up to the day, NOT counting the day
-     (Sun 20 Dec or Sun 3 Jan -> Wed 6 Jan = 3: Sun 3, Mon 4, Tue 5);
+     (Sun 20 Dec or Mon 4 Jan -> Thu 7 Jan = 3: Mon 4, Tue 5, Wed 6);
    - a lesson's place: "Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 4". The domain count is the
      domain's LESSONS: a lesson the calendar lists twice (G3 OA repeats 4 lessons in W13) counts once, no assessment days;
      lessonAt(slug, grade, pace) finds it in home/calendar.js (made from My Teaching's own calendar by build_calendar.js);
@@ -48,7 +48,7 @@
   function daysOf(wk) {
     var m = fresh(); if (m.days[wk]) return m.days[wk];
     var d = WD()[wk], out = []; if (!d || !d.start) return out;
-    for (var x = toD(d.start), z = toD(d.end || d.start), i = 0; x <= z && i < 7; x.setDate(x.getDate() + 1), i++) out.push(ymd(x));
+    for (var x = toD(d.start), z = toD(d.end || d.start), i = 0; x <= z && i < 7; x.setDate(x.getDate() + 1), i++) if ((d.off || []).indexOf(ymd(x)) < 0) out.push(ymd(x));
     if (typeof d.days === 'number' && d.days >= 0 && d.days < out.length) out = out.slice(0, d.days);
     return (m.days[wk] = out);
   }
@@ -88,19 +88,20 @@
   }
   // from home/calendar.js (pages without the home app: the lesson player): the lesson `slug` on the grade's calendar at this pace
   // -> { grade, pace, wk, date, i, n, unit, ui, un, dom, block } or null (not on the calendar)
-  function lessonAt(slug, grade, pace) {
+  // wk: the week it is wanted in (a lesson can come again on a review day): its day nearest to that week; else its first day
+  function lessonAt(slug, grade, pace, wk) {
     var C = CAL(); if (!C || !C.lk || !slug || !grade) return null;
     var ps = [PACES.indexOf(pace) >= 0 ? pace : 'Standard'].concat(PACES.filter(function (p) { return p !== pace; }));
     var keys = C.lk[grade] || [], ki = keys.indexOf(slug), S = schoolDays(); if (ki < 0) return null;
     for (var p = 0; p < ps.length; p++) {
-      var B = C.grades[grade + '|' + ps[p]] || [];
-      for (var b = 0; b < B.length; b++) {
-        var L = B[b].l || [], at = -1;
-        for (var j = 0; j < L.length; j++) if (L[j][0] === ki) { at = j; break; }
-        if (at < 0) continue;
+      var B = C.grades[grade + '|' + ps[p]] || [], best = null;
+      B.forEach(function (X, x) { (X.l || []).forEach(function (r, j) { if (r[0] !== ki) return;
+        var off = wk ? Math.abs(wn(weekOf(S[r[1]] || '')) - wn(wk)) : 0; if (!best || off < best.off) best = { b: x, at: j, off: off }; }); });
+      if (best) {
+        var b = best.b, L = B[b].l, at = best.at;
         var un = (C.un[grade] || [])[L[at][2]] || null, list = L.map(function (r) { return { key: r[0], unit: r[2] }; }), pl = placeIn(list, ki, L[at][2] >= 0 ? L[at][2] : null);
         var date = S[L[at][1]] || '';
-        return { grade: grade, pace: ps[p], wk: date ? weekOf(date) : '', date: date, i: pl.i, n: pl.n, unit: un ? un[1] : '', unitId: un ? un[0] : '', ui: un ? pl.ui : 0, un: un ? pl.un : 0, dom: B[b].name, block: B[b], other: p > 0 };
+        return { grade: grade, pace: ps[p], wk: date ? weekOf(date) : '', date: date, i: pl.i, n: pl.n, unit: un ? un[1] : '', unitId: un ? un[0] : '', ui: un ? pl.ui : 0, un: un ? pl.un : 0, dom: B[b].name, block: B[b], other: p > 0, off: best.off };
       }
     }
     return null;
@@ -142,6 +143,24 @@
       again.forEach(function (x) { var n = nextSchoolDay(d), guard = 0; while (busy[n] && n !== d && guard++ < S.length) { d = n; n = nextSchoolDay(d); } x.cal = n; busy[n] = 1; d = n; });
     }
     return items;
+  }
+  // the Intervention pathway's own calendar: a strand's fixed block in the year (Tim, 21 Dec): strands in the pathway's order,
+  // each gets its share of the school days S by its key lessons (Short path steps). a: first day (strand assessment), z: last day
+  // (retest), next: the next strand and its first day. Used by the strand page (pathway.js), My Teaching and Home (teaching.js).
+  function keyLessons(x) { return x.rungs.reduce(function (a, r) { return a + r.steps.filter(function (q) { return q.short; }).length; }, 0); }
+  function slotOf(s, strands, S) {
+    var sum = function (l) { return l.reduce(function (a, x) { return a + keyLessons(x); }, 0); }, all = sum(strands) || 1, i = Math.max(0, strands.findIndex(function (x) { return x.id === s.id; }));
+    var pre = sum(strands.slice(0, i)), n = S.length, ia = Math.min(n - 1, Math.round(pre / all * n)), iz = Math.max(ia, Math.min(n - 1, Math.round((pre + keyLessons(s)) / all * n) - 1));
+    return { a: S[ia], z: S[iz], next: strands[i + 1] || null, nextDay: S[Math.min(n - 1, iz + 1)] };
+  }
+  // a group's own days for its strand on the pathway itself: the strand's weeks, moved when the group began it later
+  // (My Teaching, Home and the strand page all read this one)
+  function ownSlot(g, s, strands, S) {
+    var o = slotOf(s, strands, S), a = o.a, z = o.z; if (!g || g.strand !== s.id) return { a: a, z: z };
+    var w = (g.was || []).slice(), from = g.since || "", k = w.length - 1; if (k >= 0) { while (k > 0 && w[k].path === "iv" && w[k].strand === g.strand) k--; if (w[k].strand !== g.strand || w[k].path !== "iv") from = w[k].u; }
+    var i = from ? S.findIndex(function (d) { return d >= from; }) : -1, n = S.indexOf(z) - S.indexOf(a);
+    if (i >= 0 && z < from) { a = S[i]; z = S[Math.min(S.length - 1, i + n)]; } else if (i >= 0 && a > from) a = S[i];
+    return { a: a, z: z };
   }
   // a weekly quiz in a school week with a unit or domain assessment, or a required strand retest (not skipped) is skipped there: x.wkSkip
   function quizWeeks(all) {
@@ -226,6 +245,6 @@
   window.AwsajWhen = { RULE: RULE, WHEN_STRAND: WHEN_STRAND, strandDay: strandDay, today: today, nice: nice, wn: wn, okDay: okDay, schoolDays: schoolDays, isSchool: isSchool, daysOf: daysOf, weekOf: weekOf, weekWord: weekWord,
     daysBefore: daysBefore, nextSchoolDay: nextSchoolDay, prevSchoolDay: prevSchoolDay, whenTxt: whenTxt, countdownTxt: countdownTxt,
     distinct: distinct, placeIn: placeIn, lessonLine: lessonLine, lessonAt: lessonAt, paceFor: paceFor, groupFor: groupFor,
-    isReq: isReq, arrange: arrange, calTests: calTests, quizWeeks: quizWeeks, upcoming: upcoming, whereLine: whereLine,
+    slotOf: slotOf, ownSlot: ownSlot, keyLessons: keyLessons, isReq: isReq, arrange: arrange, calTests: calTests, quizWeeks: quizWeeks, upcoming: upcoming, whereLine: whereLine,
     tagHtml: tagHtml, ruleHtml: ruleHtml, whereHtml: whereHtml, Tag: Tag, Rule: Rule, Where: Where, GN: GN };
 })();

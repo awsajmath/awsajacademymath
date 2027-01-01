@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "The tenths and hundredths match, so look at the thousandths.",
-   "ask": "Which sign goes between 0.814 and 0.816?",
+   "say": "I start at the left. The first different column decides.",
+   "ask": "Which column do I look at first?",
    "look_for": {
-    "right": "< (tenths and hundredths are the same; 4 thousandths are less than 6 thousandths)",
-    "mistake": "Writes >: thinks 4 is more than 6."
+    "right": "0.518 > 0.516. 0.481, 0.516, 0.518, 0.520",
+    "mistake": "Puts 0.520 before 0.518: looks at the thousandths first."
    }
   },
   {
    "n": 10,
-   "say": "The tenths match, so the hundredths decide.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which bag has a smaller mass?",
    "look_for": {
-    "right": "sugar (0 hundredths are less than 4 hundredths)",
-    "mistake": "Picks flour: looks at the thousandths."
+    "right": "Fatima: sugar (0 hundredths are less than 4 hundredths)",
+    "mistake": "Yousef: looks at the thousandths first."
    }
   },
   {
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is the order from smallest?",
+   "ask": "Which column decides? What is the order from smallest?",
    "look_for": {
-    "right": "1: >. =. · 2: 0.172, 0.209, 0.379, 0.693",
-    "mistake": "1: Writes < for 0.4 and 0.40: thinks more digits make a bigger number."
+    "right": "1: >. <. · 2: 0.172, 0.209, 0.379, 0.693",
+    "mistake": "1: Writes 2.416 > 2.461: looks at the thousandths first."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "What is your answer?",
    "look_for": {
     "right": "<. =. >.",
-    "mistake": "0.63 &gt; 0.7 because 63 &gt; 7."
+    "mistake": "0.63 > 0.7 because 63 > 7."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "What is your answer?",
    "look_for": {
     "right": "<. >. <.",
-    "mistake": "208 &lt; 1.198 because 9 &gt; 0."
+    "mistake": "208 < 1.198 because 9 > 0."
    }
   },
   {
@@ -206,6 +206,15 @@
    "look_for": {
     "right": "0.565. The tenths are the same. 6 hundredths are more than 5 hundredths.",
     "mistake": "Picks 0.556 for its 6 thousandths."
+   }
+  },
+  {
+   "n": 24,
+   "say": "The tenths are the same. Look at the hundredths.",
+   "ask": "Is 0.543 greater than 0.546?",
+   "look_for": {
+    "right": "5, 6 and 7. With 8, the last 2 numbers are equal.",
+    "mistake": "Writes 4, but 0.543 is less than 0.546."
    }
   }
  ]

@@ -12,7 +12,7 @@
    The switch: ⚙ "New tools (beta)" (on by default; remembered on this device) picks the kit tool or the old one. */
 (function () {
   'use strict';
-  if (window.AwsajTK) return;
+  if (window.AwsajTK && !window.AwsajTK.later) return;      // later: tk/later.js's stand-in, which this file replaces
   const ME = (document.currentScript && document.currentScript.src) || '';
   const DIR = ME.replace(/tk\.js(\?.*)?$/, '');
   if (DIR && !document.querySelector('link[href*="tk/tk.css"]')) {
@@ -22,6 +22,12 @@
   const RM = () => !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  // the arrowhead of a jump drawn M x1 y1 Q cx cy x2 y2, sw wide: its tip on the end of the curve (or `over` past it), pointing
+  // the way the curve comes in (the same head as lessons/_kit/jump_heads.py). open: two lines in place of a triangle
+  const jumpHead = (x1, y1, cx, cy, x2, y2, sw, over, open) => { const L = Math.min(Math.max(Math.min(4.2 * sw, 9 + 2.2 * sw), 9), Math.max(Math.abs(x2 - x1) * .45, 5)); let t = 1, dx = 0, dy = 0, d = 0;
+    while (t > .02 && d < L) { t -= .02; const u = 1 - t; dx = x2 - (u * u * x1 + 2 * t * u * cx + t * t * x2); dy = y2 - (u * u * y1 + 2 * t * u * cy + t * t * y2); d = Math.hypot(dx, dy); }
+    dx /= d || 1; dy /= d || 1; const x = x2 + dx * (over || 0), y = y2 + dy * (over || 0), p = k => `${(x - dx * L + dy * L * k).toFixed(1)},${(y - dy * L - dx * L * k).toFixed(1)}`, tip = `${x.toFixed(1)},${y.toFixed(1)}`;
+    return open ? `M${p(.5)} L${tip} L${p(-.5)}` : `M${tip} L${p(.5)} L${p(-.5)} Z`; };
   const fmt = (n, dp) => { if (typeof n !== 'number' || !isFinite(n)) return String(n == null ? '' : n); if (Math.abs(n) < 1e-9) n = 0;
     return n.toLocaleString('en-US', dp != null ? { minimumFractionDigits: dp, maximumFractionDigits: dp } : { maximumFractionDigits: 6 }).replace('-', '−'); };
   const fracHTML = (n, d) => `<span class="fr"><span>${esc(n)}</span><span>${esc(d)}</span></span>`;
@@ -227,7 +233,7 @@
     ctx.act = fn => { if (ctx.tr && !ctx.tr.move) return false; if (ctx.tr) { ctx.tr.msg = ''; ctx.tr.bad = false; } leaveSteps(ctx); ctx.save(); let r; try { r = fn(); } catch (e) { ctx.hist.pop(); throw e; } if (r === false) ctx.hist.pop(); ctx.draw(); return r; };
     ctx.undo = () => { if (ctx.stp && !ctx.tr) { leaveSteps(ctx, true); return ctx.draw(); } const j = ctx.hist.pop(); if (!j) return; const ink = ctx.s.ink; restore(ctx, JSON.parse(j)); ctx.s.ink = ink; ctx.sel = null; ctx.draw(); };
     ctx.reset = () => { leaveSteps(ctx); ctx.save(); restore(ctx, JSON.parse(ctx.start)); ctx.s.ink = []; ctx.sel = null; ctx._sideNo = null; /* the layout is chosen again for the start */ if (def.onReset) def.onReset(ctx); ctx.draw(); };
-    ctx.draw = () => { ctx._rw = v.host.clientWidth; ctx._rh = v.host.clientHeight - HH(ctx); ctx.minFs = 0; ctx._hid = 0; inPart(ctx.part, () => ownPic(ctx) || def.draw(ctx)); stepHi(ctx); paintInk(ctx); focusables(ctx); header(ctx); paintBar(ctx); paintDemo(ctx); persist(ctx); fit(ctx); if (ctx._anim) { const f = ctx._anim; ctx._anim = null; try { f(); } catch (e) { /* an animation that does not fit */ } } };
+    ctx.draw = () => { ctx._rw = v.host.clientWidth; ctx._rh = v.host.clientHeight - HH(ctx); ctx.minFs = 0; learnSlide(ctx); ctx._hid = 0; inPart(ctx.part, () => ownPic(ctx) || def.draw(ctx)); if (ctx.sl) window.AwsajSlide.paint(ctx); stepHi(ctx); paintInk(ctx); focusables(ctx); header(ctx); paintBar(ctx); paintDemo(ctx); persist(ctx); fit(ctx); if (ctx._anim) { const f = ctx._anim; ctx._anim = null; try { f(); } catch (e) { /* an animation that does not fit */ } } };
     // readable drawings (tool_read): the room the picture has (px), the size the smallest number students read should show
     // at (px, grows with A− / A+), and a tool's text scale. A tool sets ctx.minFs (drawing units) in draw: the kit then
     // never draws the picture so small that this text is under txtPx (the panel scrolls instead; a band asks for the height)
@@ -343,7 +349,7 @@
   function txtPx(ctx) { const W0 = window.innerWidth || 1366; return (W0 >= 1300 ? 18 : W0 >= 1100 ? 16 : 14) * (ctx.z || 1); }
   function fit(ctx) {
     const { v, def } = ctx, headH = HH(ctx);
-    const aw = v.host.clientWidth, ah = v.host.clientHeight - headH;
+    let aw = v.host.clientWidth, ah = v.host.clientHeight - headH;
     // narrow / compact / slim in A+ units: a room that grew with A+ keeps the header's layout (it does not wrap to more rows)
     // (its fixed margins grow the room a little more than z: 20 px of slack)
     const zr = Math.max(1, ctx.z || 1), rw = ctx.root.clientWidth / zr; ctx.root.classList.toggle('narrow', rw > 0 && rw < (zr > 1 ? 620 : 600)); ctx.root.classList.toggle('dmstack', rw > 0 && rw < 860); ctx.root.classList.toggle('compact', rw > 0 && rw < 1700);
@@ -351,9 +357,11 @@
     // a tall picture (long division, times a 2-digit number): in a side panel its step card stands beside it, so it keeps the room's height
     // a short window (a tablet, a small laptop: the panel is under 500 px high): smaller words and buttons, or the step card beside the
     // picture when the panel is wide, so the picture keeps its room and never lies over the words (23 Dec)
-    const rh = ctx.root.clientHeight / zr, low = (ctx.mode === 'show' || !!ctx.tr) && !!ctx.dplan && !ctx.allOn && rw > 0 && rw < 860 && rh > 0 && rh < 500; ctx.root.classList.toggle('wy-low', low);
-    ctx.root.classList.toggle('wy-dmside', !!(def.dmBeside && (ctx.mode === 'show' || ctx.tr) && ctx.dplan && rw >= 600 && rw < 860 && def.dmBeside(ctx)) || low && !ctx.tr && rw >= 540 && rh < 440);
-    eqFit(ctx); wordsFit(ctx);
+    const all = !!ctx.allOn && ctx.mode === 'show' && !ctx.tr && !!ctx.dplan; ctx.root.classList.toggle('wy-all', all);
+    const rh = ctx.root.clientHeight / zr, low = (ctx.mode === 'show' || !!ctx.tr) && !!ctx.dplan && !all && rw > 0 && rw < 860 && rh > 0 && rh < 500; ctx.root.classList.toggle('wy-low', low);
+    ctx.root.classList.toggle('wy-dmside', !all && !!(def.dmBeside && (ctx.mode === 'show' || ctx.tr) && ctx.dplan && rw >= 600 && rw < 860 && def.dmBeside(ctx)) || low && !ctx.tr && rw >= 540 && rh < 440);
+    eqFit(ctx); wordsFit(ctx); allFit(ctx, all);
+    if (v.mrow.classList.contains('wy-eqrow')) { aw = v.host.clientWidth; ah = v.host.clientHeight - headH; }      // the equation took a row of its own
     if (!v.say.hidden || ctx.root.classList.contains('wy-sayon')) sayPlace(ctx);
     if (aw <= 0) return;
     if (ctx.v.bar.clientWidth !== ctx._bw) { ctx._bw = ctx.v.bar.clientWidth; barRow(ctx); }
@@ -369,11 +377,16 @@
     const wMin = ctx.minFs > 0 ? Math.min(aw, ctx.W * txtPx(ctx) / ctx.minFs) : 0;
     // a little under (up to 15%) still fits the room: text a touch smaller beats a scrolling picture. With A+ on, the
     // picture always keeps to its room (no scroll at A+ x2, tool audit item 18): its room grew instead
-    if (w < wMin * (def.fitAt || 0.85) && (ctx.z || 1) <= 1 && !low) w = wMin;
+    if (w < wMin * (def.fitAt || 0.85) && (ctx.z || 1) <= 1 && !low && !all) w = wMin;
     const want = Math.ceil((wMin ? Math.min(aw, wMin * 1.2) : Math.min(aw, w)) * ctx.H / ctx.W + headH);
     v.pic.style.width = Math.floor(w) + 'px'; v.pic.style.height = Math.floor(w * ctx.H / ctx.W + headH) + 'px';
     ctx.root.classList.toggle('wy-tall', w * ctx.H / ctx.W > ah + 2);
     ctx.wantPic = want;
+    // All steps under the picture: the lowest labels of some pictures hang under it (0 and 1 on the fraction lines), so the list starts lower
+    if (all && !ctx.root.classList.contains('wy-allside')) {
+      const end = v.pic.getBoundingClientRect().bottom, low2 = [...v.pic.querySelectorAll('svg text')].reduce((a, t) => Math.max(a, t.getBoundingClientRect().bottom), 0), hang = Math.round(clamp(low2 - end - 12, 0, 40));
+      if (Math.abs(hang - (ctx._hang || 0)) > 3) { ctx._hang = hang; v.host.style.marginBottom = hang ? hang + 'px' : ''; ctx._all = ''; allFit(ctx, true); }
+    } else if (ctx._hang && !all) { ctx._hang = 0; v.host.style.marginBottom = ''; }
     // the A+ band hears it: it takes the height its tool needs to be read without scrolling
     const p = ctx.win || ctx.root, wh = wantH(ctx);
     if (p && p.isConnected && (ctx._wh == null || Math.abs(wh - ctx._wh) > 4)) { ctx._wh = wh; p.dispatchEvent(new CustomEvent('wy-want', { bubbles: true })); }
@@ -385,24 +398,32 @@
   function side(ctx, aw, ah) {
     // Tim, 4 Dec (base-ten layout C): in a Guide-panel tab the column is used at normal size too, whenever it draws the
     // picture bigger; elsewhere (a window, a band) only with A+
-    const r = ctx.root, on = r.classList.contains('wy-side'), z = ctx.z || 1, tab = !!(r.closest && r.closest('.appane-tool'));
+    const r = ctx.root, on = r.classList.contains('wy-side'), z = ctx.z || 1, tab = !!(r.closest && r.closest('.appane-tool')) || !!(ctx.def.blocksMode && ctx.def.blocksMode.on(ctx));      // Move blocks: beside the mat in the larger window too
     // def.ctrlAt (Tim, 4 Dec: best fit by model type): 'side' = a tall model (rods, an upright line): in a tab the controls
     // always go beside it; 'under' = a wide model (a number line, bar model, strips): the controls always go under it;
     // none = a grid or array (square fit): beside whenever that draws it bigger
     const L = typeof ctx.def.ctrlAt === 'function' ? ctx.def.ctrlAt(ctx) : ctx.def.ctrlAt,   // or by problem type: a function of ctx
     tall = L === 'side' && tab;
     if ((z <= 1 && !tab) || (ctx.def.fluid && !tall) || ctx.def.noSide || r.classList.contains('wy-dmon') || L === 'under' || (!tall && !(ctx.W > 0 && ctx.H > 0))) { if (on) { r.classList.remove('wy-side'); return true; } return false; }
-    const sw = Math.round((tab ? 260 : 220) * z);      // the column beside the picture (its bar: two or three rows of big buttons)
+    const wide = !!(ctx.def.blocksMode && ctx.def.blocksMode.on(ctx)) && r.clientWidth > 1000, sw = wide ? Math.round(360 * Math.max(1, z)) : Math.round((tab ? 260 : 220) * z);      // the column beside the picture (its bar: two or three rows of big buttons)
     // a slim tab: a column would leave the picture less room than the controls, and the picture ran over the buttons (22 Dec)
     if (tab && r.clientWidth && r.clientWidth < 520) { if (on) { r.classList.remove('wy-side'); return true; } return false; }
     // the controls must fit their column without scrolling (a short band): else they stay under the picture at this size
+    if (on && wide) r.style.setProperty('--wy-sw', sw + 'px');
     if (on) barRow(ctx);                 // the bar in the column takes its short words first, then the column is measured
     // (the switch row is in the column too when it shows: Try it of a tool with Show me, or the sister tool's button)
     const row = v0(ctx.v.mrow) ? ctx.v.mrow.offsetHeight : 0;
-    if (on && (ctrlH(ctx) + row > r.clientHeight + 1 || cutBtn(ctx) || (r.parentElement && r.parentElement.scrollHeight > r.parentElement.clientHeight + 2))) {
-      ctx._sideNo = z + ':' + nCtl(ctx); r.classList.remove('wy-side'); return true;
+    // A+: words a little smaller in the column before the column is given up (under the picture they took its height)
+    const bad = () => ctrlH(ctx) + row > r.clientHeight + 1 || cutBtn(ctx);
+    const lay = () => { barRow(ctx); stackRow(ctx); };
+    const smaller = () => { if (!(z > 1 && bad())) return; let q = z - 0.05; for (; q > 0.95; q -= 0.05) { ctx._colZ = [z, q.toFixed(2)]; lay(); if (!bad()) break; } if (q <= 0.95) { ctx._colZ = null; lay(); } };
+    if (on) smaller();
+    // still too full: a tall picture gives the column some of its own width, before the controls go under it
+    if (on && tall && !wide && bad()) { const most = Math.min(sw + 100, r.clientWidth * 0.5), set = w => { r.style.setProperty('--wy-sw', w + 'px'); lay(); }; for (let w = sw + 20; w <= most && bad(); w += 20) { set(w); smaller(); } if (bad()) set(sw); }
+    if (on && (bad() || (!wide /* the old picture is still there while the window grows */ && r.parentElement && r.parentElement.scrollHeight > r.parentElement.clientHeight + 2))) {
+      ctx._sideNo = z + ':' + nCtl(ctx) + (wide ? 'w' + Math.round(r.clientHeight / 20) : ''); r.classList.remove('wy-side'); return true;
     }
-    if (!on && ctx._sideNo === z + ':' + nCtl(ctx)) return false;   // tried at this size with these controls: they did not fit
+    if (!on && ctx._sideNo === z + ':' + nCtl(ctx) + (wide ? 'w' + Math.round(r.clientHeight / 20) : '')) return false;   // tried at this size with these controls: they did not fit
     // (the switch row goes in the column with the controls: left out of this height, the Scale and the Calendar went back
     // and forth between the two layouts at every frame, 23 Dec)
     if (!on) ctx._topH = ctrlH(ctx) + row;
@@ -464,11 +485,19 @@
   }
   // the readings and the tool's buttons in as few rows as they can take: when they wrap, each stepper's label goes over
   // it (narrower), kept only when that saves a row
+  // the size of the words of the bar and the readings: the tool's own (A+), or a smaller one kept for the column beside the picture
+  function colZ(ctx, el) {
+    const c = ctx._colZ; if (c && c[0] === ctx.z && ctx.root.classList.contains('wy-side')) el.style.setProperty('--z', c[1]); else el.style.removeProperty('--z');
+  }
   function stackRow(ctx) {
     const V = ctx.v.vals; if (!V.isConnected || !V.clientWidth) return;
     const rows = () => new Set([...V.querySelectorAll('.wy-fields > *, .wy-right > *')].filter(e => e.offsetParent).map(e => Math.round(e.offsetTop / 12))).size;
-    V.classList.remove('wy-stack'); const r1 = rows(); if (r1 < 2) return;
-    V.classList.add('wy-stack'); if (rows() >= r1) V.classList.remove('wy-stack');
+    colZ(ctx, V); V.classList.remove('wy-stack'); const r1 = rows(); if (r1 < 2) return;
+    V.classList.add('wy-stack'); if (rows() >= r1) V.classList.remove('wy-stack'); else return;
+    // A+: as the bar below, these words stop growing where they would take one more row off the picture
+    if (ctx.root.classList.contains('wy-side')) return;
+    for (let z = Math.min(ctx.z, 1.45) - 0.05; z > 0.95; z -= 0.05) { V.style.setProperty('--z', z.toFixed(2)); if (rows() < r1) return; }
+    colZ(ctx, V);
   }
   const ctlList = ctx => { try { return (ctx.def.controls(ctx) || []).filter(Boolean); } catch (e) { return []; } };
   // the tool's own Clear (Tim, 4 Dec: "every tool needs a clear button", on the bottom bar, never behind the gear): a
@@ -583,12 +612,15 @@
     const bar = ctx.v.bar; if (!bar.isConnected || !bar.clientWidth) return;
     const one = () => { const bs = [...bar.querySelectorAll('.wy-b, .wy-eye')].filter(b => b.offsetParent); if (!bs.length) return true;
       const t = Math.min(...bs.map(b => b.offsetTop)); return bs.every(b => b.offsetTop - t < 8); };
-    bar.classList.remove('wy-short', 'wy-short2', 'wy-short3', 'wy-short3b', 'wy-short3c', 'wy-short4'); if (one()) return;
+    colZ(ctx, bar); bar.classList.remove('wy-short', 'wy-short2', 'wy-short3', 'wy-short3b', 'wy-short3c', 'wy-short4'); if (one()) return;
     bar.classList.add('wy-short'); if (one()) return;
     bar.classList.add('wy-short2'); if (one()) return;
     bar.classList.add('wy-short3b'); if (one()) return;      // the left buttons' icons give their room back first (the word Feedback stays)
     bar.classList.add('wy-short3'); if (one()) return;
-    bar.classList.add('wy-short3c'); if (one()) return; bar.classList.remove('wy-short3c');      // a few px short: smaller gaps before a second row
+    bar.classList.add('wy-short3c'); if (one()) return;
+    // A+: the bar's own words stop growing where they would take a second row, for that row comes off the picture (it got smaller with A+)
+    for (let z = Math.min(ctx.z, 1.2) - 0.05; z > 0.95; z -= 0.05) { bar.style.setProperty('--z', z.toFixed(2)); if (one()) return; }
+    colZ(ctx, bar); bar.classList.remove('wy-short3c');      // a few px short: smaller gaps before a second row
     bar.classList.add('wy-short4');
   }
   const BB = (t, ic, w, o = {}) => `<button type="button" class="wy-b${o.cls ? ' ' + o.cls : ''}" data-t="${t}" title="${esc(o.title || w)}" aria-label="${esc(o.title || w)}"` +
@@ -604,6 +636,7 @@
       `<button type="button" class="wy-b wyzo" data-t="zo" title="Smaller writing" aria-label="Smaller writing"><span class="wl">A−</span><span class="wy-gs">Smaller</span></button>` +
       `<button type="button" class="wy-b wyzi" data-t="zi" title="Bigger writing" aria-label="Bigger writing"><span class="wl">A+</span><span class="wy-gs">Bigger</span></button>` +
       BB('help', 'help', 'Help', { cls: 'wyhelp', title: 'How to use this tool' }) +
+      (ctx.dplan && !RM() ? BB('playwait', 'play', `Play steps: ${playWait()} s to think`, { title: 'How long Play steps waits after a question: 3, 6 or 10 seconds' }) : '') +
       (ctx.dplan && !ctx.dplan.sheetOwn && !ownTry(ctx.def, ctx.dplan) ? BB('free', ctx.free ? 'list-ordered' : 'hand', ctx.free ? 'Try it step by step' : 'Use the tool freely', { pr: !!ctx.free, title: 'Move and change the picture with no steps' }) : '') +
       `</div></div>` + (opts ? `<div class="wy-gg"><div class="wy-gt">This tool</div><div class="wy-gr">${opts}</div></div>` : '') + `</div>`;
   }
@@ -619,6 +652,7 @@
     const { s, def } = ctx;
     if (t === 'gear') return gear(ctx);
     if (['ink', 'help', 'fb'].includes(t) && ctx.gearOn) gear(ctx, false);
+    if (t === 'playwait') { LS.set(K_PREF + 'playwait', WAITS[(WAITS.indexOf(playWait()) + 1) % WAITS.length]); return paintGear(ctx); }
     if (t === 'free') { ctx.free = !ctx.free; gear(ctx, false); return setMode(ctx, 'try'); }
     if (t === 'undo') return ctx.undo();
     if (t === 'reset') { stopLoop(ctx); ctx.stp = null; ctx.reset(); return ctx.toast(ctx.loaded ? 'Back to the problem as loaded' : 'Back to the start'); }
@@ -678,16 +712,18 @@
   }
   function probRec() { if (PART) return null; const L = window.LESSON || {}, pk = probKey(); return (L.best && pk && L.best[pk] && typeof L.best[pk] === 'object') ? L.best[pk] : null; }
   // the problem on screen in the lesson (a picked cell, the You Do pop-up, the sheet's problem, else the slide's one problem)
+  const slideEl = () => { const was = PART; PART = null; try { return probEl(); } finally { PART = was; } };      // the whole problem on the slide, with its pictures
   function probEl() {
     if (PART) return PART.el;      // one part of a problem with several parts (partsOf)
     if (window.AwsajSheetProblem) return window.AwsajSheetProblem;   // an MW4K sheet (lessons/sheet/steps.js): the picked problem's words and answer
     // an assessment question with help on (lessons/paper/paper.js): the problem as its lesson shows it, words, picture and answer, as the Steps read it
     if (window.AwsajAsk && ((window.LESSON || {}).paper || {}).asks) { const on = document.querySelector('#stage section.on[data-q]'), a = on && window.AwsajAsk(on.dataset.q); if (a && a.el) return a.el; }
-    const pick = document.querySelector('#ydpop:not([hidden]) .ypi') || document.querySelector('#sheet .sfocus') || document.querySelector('#stage section.on .picked');
-    // the sheet's focus frame is an empty overlay: the problem is the sheet page's own box with that data-q (in the page's
-    // frame). Without this every tool opened in the PDF view had no problem words (Tim, 22 Dec: Grid paper 11 by 6 for a
-    // 9 cm by 4 cm rectangle, no Show me)
-    if (pick && pick.classList.contains('sfocus')) { const el = sheetProb(pick); if (el) return el; }
+    const pick = document.querySelector('#ydpop:not([hidden]) .ypi') || sheetFocus() || document.querySelector('#stage section.on .picked');
+    // the sheet's focus frame is an empty overlay: the problem is read from its own slide, as in the slides view. The page's box has
+    // no answer and its number runs into the words ("1" + "1. Sara has 4 bags" is 11), so the steps written for the problem were not
+    // found and a tool opened on its own example (28 Dec: Equal groups showed 3 groups of 4 for 4 bags of 5). A problem that is only
+    // on the page is read from the page's box (in the page's frame): without it a tool had no problem words (Tim, 22 Dec: Grid paper)
+    if (pick && pick.classList.contains('sfocus')) { const el = slideProb(pick.dataset.q) || sheetProb(pick); if (el) return el; }
     // a line of the You Do answers page has the words only: its own slide also has the picture ("75°"), so it is read from there
     if (pick && pick.closest('.ylist.ans')) {
       try { const q = window.AwsajPlayer.currentProblem(), m = q && document.querySelector('#stage section .pm[data-q="' + q.key + '"]'); if (m && m.parentElement && !m.closest('.ylist')) return m.parentElement; } catch (e) { /* the line itself */ }
@@ -696,6 +732,25 @@
     const sec = document.querySelector('#stage section.on'); if (!sec) return null;
     const cells = sec.querySelectorAll('.wcell, .acell, .ccell, .ylist > li, .ecell');
     return cells.length === 1 ? cells[0] : sec;
+  }
+  // the sheet's focus frame, only while the sheet is the view: it stays on its page after the teacher goes back to the slides, and every
+  // tool there then opened on the last problem of the sheet
+  function sheetFocus() {
+    try { if (window.AwsajPlayer.nav.mode() !== 'sheet') return null; } catch (e) { /* no player: a page with only a sheet */ }
+    return document.querySelector('#sheet .sfocus');
+  }
+  // problem q of the sheet, as its slide has it: its box, the slide when it is alone there, or its own You Do slide (see the answers page below)
+  function slideProb(q) {
+    try {
+      const nv = window.AwsajNav, toc = q && nv && (typeof nv.toc === 'function' ? nv.toc() : nv.toc) || [];
+      for (const t of toc) for (const it of t.items) if (it.key === q && it.slide != null) {
+        const sec = document.querySelectorAll('#stage > section')[it.slide]; if (!sec) return null;
+        const cells = sec.querySelectorAll('.wcell, .acell, .ccell, .ylist > li, .ecell'), el = it.pick != null && it.pick >= 0 ? cells[it.pick] : cells.length === 1 ? cells[0] : sec;
+        if (el && el.closest('.ylist.ans')) { const m = document.querySelector('#stage section .pm[data-q="' + q + '"]'); if (m && m.parentElement && !m.closest('.ylist')) return m.parentElement; }
+        return el || null;
+      }
+    } catch (e) { /* no player */ }
+    return null;
   }
   function sheetProb(f) {
     try {
@@ -722,7 +777,7 @@
     c.querySelectorAll('.st, .yw, .sch, svg').forEach(x => { x.before(document.createTextNode(' ')); x.after(document.createTextNode(' ')); });
     // blocks are separate lines ("Find 7 + 3." then "7 + 3 =" is not 3.7 + 3)
     c.querySelectorAll('div, p, li, td, th, h1, h2, h3, h4, br, button').forEach(x => x.after(document.createTextNode(' ')));
-    c.querySelectorAll('.sfrac, .fr, .frac').forEach(f => { const p = [...f.children].map(x => x.textContent.trim()).filter(Boolean); if (p.length >= 2) f.textContent = ' ' + p[0] + '/' + p[p.length - 1] + ' '; });
+    c.querySelectorAll('.sfrac, .fr, .frac, .g3fr').forEach(f => { const p = [...f.children].map(x => x.textContent.trim()).filter(Boolean); if (p.length >= 2) f.textContent = ' ' + p[0] + '/' + p[p.length - 1] + ' '; });
     return c.textContent.replace(/\s+/g, ' ').trim();
   }
   // every number in a text: "3/4", "2 1/3", "6,175", "0.25"
@@ -877,6 +932,8 @@
     st.t = setTimeout(tick, now ? 60 : TKX.loopPause);
     paintBar(ctx);
   }
+  // Play steps waits this long after a question, so students can think (audit 06-06): More > Play steps, kept on this device
+  const WAITS = [3, 6, 10], playWait = () => { const w = +LS.get(K_PREF + 'playwait', 6); return WAITS.includes(w) ? w : 6; };
   const TKX = { stepMs: 1500, loopPause: 2600, demoMs: 2600, demoHopMs: 3400 };
 
   /* ---------------- Show me | Try it (M18, Tim 11 Dec; mockup /mnt/project-files/m18-tools/mockups/numberline-*.png).
@@ -948,13 +1005,15 @@
     if (P.length > 1 && P.length <= 8 && P.every(Boolean) && P.every(p => W.replace(/\s/g, '').includes((p[1] + p[3]).replace(/\s/g, '')))) return P.map(p => ({ x: p[1] + ' ' + p[3], t: p[1] + ' ' + p[3], n: [parseNum(p[1]), parseNum(p[3])], v: [], sg: p[2], a: p[1] + ' ' + p[2] + ' ' + p[3], lead: 'Write <, > or =.' }));
     return null;
   }
-  const planText = p => { const d = document.createElement('div'); let e = ''; try { e = p.eq ? p.eq(true) || '' : ''; } catch (x) { /* */ } d.innerHTML = p.steps.map(x => '<p>' + x.say + ' </p>').join('') + '<p>' + e + '</p>'; d.querySelectorAll('.fr, .frac, .sfrac').forEach(f => { const c = [...f.children].map(x => x.textContent.trim()).filter(Boolean); if (c.length >= 2) f.textContent = ' ' + c[0] + '/' + c[c.length - 1] + ' '; }); d.querySelectorAll('span, b').forEach(x => x.after(' ')); return d.textContent.replace(/\s+/g, ' '); };
+  const planText = p => { const d = document.createElement('div'); let e = ''; try { e = p.eq ? p.eq(true) || '' : ''; } catch (x) { /* */ } d.innerHTML = p.steps.map(x => '<p>' + x.say + ' </p>').join('') + '<p>' + e + '</p>'; d.querySelectorAll('br').forEach(x => x.replaceWith(' ')); d.querySelectorAll('.fr, .frac, .sfrac').forEach(f => { const c = [...f.children].map(x => x.textContent.trim()).filter(Boolean); if (c.length >= 2) f.textContent = ' ' + c[0] + '/' + c[c.length - 1] + ' '; }); d.querySelectorAll('span, b').forEach(x => x.after(' ')); return d.textContent.replace(/\s+/g, ' '); };
   // the plan shows the part's own sum ("8 + 5", or the same numbers the other way round), not another sum with the same answer
   const planShows = (p, o) => {
     if (/[/?]/.test(o.x) || !new RegExp('^' + PX + '$').test(o.x)) return true;
     const t = planText(p).replace(/ (?:shared by|shared between) /g, ' ÷ ').replace(/ groups? of /g, ' × '), key = x => (x.match(/[+−×÷]/g) || []).sort().join('') + numsIn(x).sort((a, b) => a - b).join('|'), tight = x => x.replace(/[\s,]/g, '');
     return tight(t).includes(tight(o.x)) || (t.match(new RegExp(PX, 'g')) || []).some(m => key(m) === key(o.x));
   };
+  // the tool's own plan already ends on the last sum of the parts: they are only steps on its way
+  const planEnds = (p, o) => { const t = planText({ steps: p.steps.slice(-1) }).replace(/[\s,]/g, ''); return o.v.length === 1 && t.includes('=' + String(o.v[0])) && !t.includes(o.x.replace(/[\s,]/g, '')); };
   // a part in fractions ends in a fraction (or a whole number), not in "2.916667"
   const planForm = (p, o) => { if (/Then ÷ 1:|\b1 tens in\b/.test(planText(p))) return false; if (!/\//.test(o.x + o.a) || /\.\d/.test(o.x + o.a) || /÷/.test(o.x)) return true; let e = ''; try { e = p.eq ? p.eq(true) || '' : ''; } catch (x) { return true; } return !/\d\.\d/.test(planText({ steps: [], eq: () => e })); };
   // is the answer the tool's own plan ends with ("13 − 9 = 4": the 4) in one of the parts?
@@ -981,13 +1040,56 @@
   function storyEnd(ctx, p) {
     if (ctx.opts.problem != null || ctx.opts.store || ctx.opts.as || !ctx.loaded || !probEl()) return '';
     const ms = window.AwsajMastery && window.AwsajMastery.sum && window.AwsajMastery.sum(probKey());
-    return ms && ms.fin && !planSays(p, ms.fin.replace(/^The answer is |\.$/g, '')) ? ms.fin : '';
+    return ms && ms.fin && !planSays(p, ms.fin.replace(/^The answer is |\.$/g, '')) ? ms.fin : verdictEnd(ctx, p);
+  }
+  // "Is Ali right?", "True or False?": the tool shows the sum, and the slide wants the word. The word comes from the answer key, never
+  // from the tool's own sum, and only when the tool has shown every sum of the key ("So the answer is No, because 21 + 46 = 67, not 58.")
+  function verdictEnd(ctx, p) {
+    if (ctx.parts && ctx.partI < ctx.parts.length - 1) return '';
+    const work = probWork(), K = work.replace(/\([^()]*\)/g, ' '), m = K.match(/^\W*(Yes|No|True|False)\b/); if (!m || (K.match(/\b(?:Yes|No|True|False)\b/g) || []).length !== 1) return '';
+    const want = /^(Yes|True)$/.test(m[1]), said = planText({ steps: p.steps.slice(-1) }).replace(/\bWhy\?.*$/, '');
+    if ((want ? /\b(?:yes|true|right|correct)\b(?<!\bnot \w+)/i : /\b(?:no|not|false|wrong|incorrect)\b/i).test(said)) return '';
+    if (want && /\b(?:not|isn.t) (?:right|true|correct)\b|\bis (?:false|wrong)\b/i.test(said)) return '';      // the tool's own words say the opposite: a person looks at it (the tool check lists it)
+    const N = numsIn((ctx.parts || []).map(o => o.p ? planText(o.p) : '').join(' ') + ' ' + planText(p)), rest = K.slice(m.index + m[0].length), sums = [...rest.matchAll(new RegExp('=\\s*(?:QR\\s*)?(' + PN + ')', 'g'))].map(x => parseNum(x[1])), need = sums.length ? sums : numsIn(rest);
+    const has = v => N.some(k => near(k, v)); if (!(need.length && (need.every(has) || sums.length && has(sums[sums.length - 1])))) return '';
+    const why = verdictWhy(m[1], rest, textOf(probEl(), false, true), said); return `So the answer is ${m[1]}${why ? ', because ' + why.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;') : ''}.`;
+  }
+  // why the word is right, in the answer key's own words: "No. It is QR 20. Khalid counted the notes." -> "it is QR 20". Of the key's
+  // sentences it takes the one with the number the tool ends on. What only tells the student what to do ("Compare the tens") is no reason.
+  const WHY_LOW = /^(?:It|The|Both|Same|They|There|That|This|These|Those|All|Each|Only|Every|Some|One|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten|When|If|Not|Adding|Counting|We|You|Its|He|She|His|Her|Their|Equal|Fair|Hal(?:f|ves)|Thirds|Fourths|Fifths|Sixths|Eighths|Tens|Ones|Hundreds|Thousands|Tenths|Hundredths|Different|More|Less|Most|After|Before|For|With|Double|Factors|Angles|Points|Bottom|Top|Still|Now|Children|At|In|On|From|To|An|Multiples|Numbers|Digits|Halfway)\b/;
+  const WHY_DO = /^(?:Use|Compare|Count|Look|Add|Subtract|Take|Start|Check|Line|Write|Draw|Try|Think|Multiply|Divide|Find|Work|Read|Put|Move|Make|Change|Keep|Remember|Go|Do|Don.t|Split|Swap|Exchange|Regroup|Round|Trade|Say|See|Turn|Always|Jump|Circle|Break|Estimate|Double \d+ again|Then|So|But|And|Any|Answers?|Accept|Example|Sample|One way|First|Next|Also|Yes|No|True|False|I)\b/;
+  function verdictWhy(word, rest, words, last) {
+    const no = /No|False/.test(word), end = numsIn(last), slide = words.replace(/\s+/g, ' '), LABEL = /^[A-Z]\w*(?: \w+)?: [\d,]+$/;
+    let S = rest.replace(/\b(?:e\.g\.|for example),?\s*/gi, '').replace(/\s+([.,;])/g, '$1').replace(/^[\s.,:;·−–—-]+/, '').split(/(?<=[.!?])\s+(?=[A-Z0-9“])|\s+·\s+/)
+      .map(t => t.trim().replace(/\. (?=[a-z]\b).*$/, '').replace(/[.!\s]+$/, '').replace(/^Because\s+/i, ''));
+    S = S.map((t, i) => LABEL.test(t) && LABEL.test(S[i + 1] || '') ? t + ', ' + S[i + 1] : t).map(t => WHY_DO.test(t) && /^[^:=]*: ./.test(t) ? t.replace(/^[^:]*: /, '') : t);
+    S = S.filter(t => t && t.length <= 90 && !/[?“”]/.test(t) && !WHY_DO.test(t)).map(t => {
+      if (/^(?:−?[\d.,]*\d|\d+ \d+\/\d+|\d+\/\d+)$/.test(t)) return no ? 'the right number is ' + t : '';
+      if (/^(?:[−\d.,;\s]+$|(?:All|Children): )/.test(t)) return '';
+      const m = t.match(/^Missing (.+)$/); if (m) return m[1] + (/ and /.test(m[1]) ? ' are' : ' is') + ' missing';
+      if (/^\d+ (?:groups|rows) of \d+$/.test(t)) return 'there are ' + t;
+      if (/^1 part of /.test(t) || /^\d+ \d+\/\d+ [a-z]+$/.test(t)) return 'it is ' + t;
+      // an amount with no verb: "60 minutes", "3 left and 1 up"
+      if (/^(?:QR )?\d[\d.,/ ]*\b(?![^:]*[=<>:≠+×÷−])(?!.*\b(?:is|are|has|have|makes?|was|were|can|needs?|goes|means|equals?|rounds?|comes|does|leaves?|gives?|costs?|adds?|left over|of)\b)/.test(t))
+        return (/^QR|^\d[\d.,/ ]*(?:dh|cm|m|km|mm|kg|g|L|mL|left|right|up|down|and|tens?|ones?|hundreds?|°|%|o.clock|a\.m|p\.m)\b/.test(t) ? 'it is ' : 'there are ') + t;
+      return t.replace(/^Both (\d+)$/, 'Both are $1');
+    }).filter(t => /[a-z]{2,}|[=<>≠]/.test(t));
+    const has = v => t => numsIn(t).some(x => near(x, v));
+    let t = S.find(t => /^[A-Z]\w* has (?:the )?(?:greater|more|less|smaller)\b(?: area)?$/.test(t)) || (end.length && S.find(has(end[end.length - 1]))) || S.find(t => end.some(v => has(v)(t))) || S[0]; if (!t) return '';
+    if (WHY_LOW.test(t) || (/^A [a-z]+/.test(t) && !/^A (?:is|has|and|was|shows|goes|costs|does|can|covers)\b/.test(t))) t = t[0].toLowerCase() + t.slice(1);
+    // the slide's own wrong number: "21 + 46 = 67, not 58"
+    const e = no && t.match(/^([^=]*[+−×÷][^=]*) = ([\d.,/ ]*\d)$/), i = e ? slide.indexOf(e[1] + ' = ') : -1;
+    const c = i < 0 ? null : slide.slice(i + e[1].length + 3).match(/^\d[\d,]*(?:\.\d+)?(?:\/\d+)?(?! ?[+−×÷/\d]| \d)/);
+    return t + (c && c[0] !== e[2] ? ', not ' + c[0] : '');
   }
   function partsOf(ctx, own) {
-    if (ctx.opts.problem != null || ctx.opts.store || ctx.opts.as) return null;
+    if (ctx.opts.problem != null || ctx.opts.store || ctx.opts.as || own && own.all) return null;
     const el = probEl(); if (!el) return null;
     const words = textOf(el, false, true), work = probWork(el), L = partList(words, work);
-    if (L) { const r = fitParts(ctx, own, L); if (r) return r; }
+    // the parts written by hand for this problem (ownparts.js)
+    const mine = window.AwsajOwnParts && window.AwsajOwnParts.of(probKey(), ctx.key, work, words, ctx.def.key); if (mine) { const r = fitParts(ctx, null, mine); if (r) return r; }
+    // (the counting tools read the whole slide, so they are asked once more with each part's own words only)
+    if (L) { const r = fitParts(ctx, own, L) || fitParts(ctx, own, L.map(o => Object.assign({}, o, { pw: 1 }))); if (r) return r; }
     // a Mastery Practice story this tool cannot read ("Hamad walks 2/5 km each day for 3 days"): it works through the problem's
     // own sum (2/5 × 3 =) and ends with the story's answer and unit (mastery.js sum)
     // (also when its own plan never says the answer: "39/10 = 9 3/10 is false", but not what 39/10 is)
@@ -999,8 +1101,21 @@
     const Q = { g: String(grade() || '').toLowerCase(), k: ctx.def.key, c: ctx.loaded, W: tidy(words), X: tidy(picWords(el)), K: tidy(work) };
     // first the words; then the words with the picture's own writing, when that has a fraction or a decimal
     for (const q of [Q].concat(Q.X !== Q.W && /\d\/|\/\d|\d\.\d/.test(Q.X) ? [Object.assign({}, Q, { W: Q.X })] : [])) for (const R of window.AwsajProbParts.rules(q)) { if (own && R.length < 2 && !(R[0].claim && (q.W.match(/\b(?:True|Yes)\b/g) || []).length === 1 && !planHas(own, R[0]))) continue; const r = fitParts(ctx, own, R, q.W); if (r) return r; }
+    // the parts read from the answer key too (keyparts.js), when the tool's own plan leaves out a number of the answer
+    if (window.AwsajKeyParts && !(own && Q.K && planHas(own, { n: numsIn(Q.K.replace(/\([^()]*\)/g, ' ')), v: [] }))) for (const R of window.AwsajKeyParts(Q)) { if (own && (R[0].one ? planHas(own, { n: [], v: R[0].v }) : !R[0].line && !R[0].must && planEnds(own, R[R.length - 1]))) continue; const r = fitParts(ctx, R[0].line || R[0].one || R[0].must ? null : own, R, Q.W); if (r) return r; }
     return null;
   }
+  // still no steps for this problem in this tool: the steps of showmore.js. It hands back a set-up with its steps inside (_p), or
+  // parts, each with such a set-up; true when the tool now has one of them
+  function moreOf(ctx) {
+    if (!window.AwsajShowMore || ctx.opts.problem != null || ctx.opts.store || ctx.opts.as || ctx.loaded._p) return false;
+    const el = probEl(); if (!el) return false;
+    let r = null; try { r = window.AwsajShowMore(moreQ(ctx, el)); } catch (e) { r = null; } if (!r) return false;
+    if (Array.isArray(r)) { const L = fitParts(ctx, null, r); if (!L) return false; ctx.parts = L; ctx.part = null; setPart(ctx, 0, true); return false; }
+    const s = fresh(ctx, ctx.def.init(r, ctx) || {}); ctx.loaded = ctx._pl = r; restore(ctx, JSON.parse(snap(s))); ctx.s.ink = []; ctx.start = snap(ctx.s); if (ctx.def.onReset) ctx.def.onReset(ctx); return true;
+  }
+  // the problem as showmore.js reads it: W its words, X its words and the picture's writing, K its answer key, c the set-up
+  const moreQ = (ctx, el) => { const t = x => String(x || '').replace(/★+/g, ' ').replace(/[–-](?=\s*\d)/g, '−').replace(/[□_]+/g, ' □ ').replace(/\s+/g, ' ').trim(); return { g: String(grade() || '').toLowerCase(), k: ctx.def.key, c: ctx.loaded, W: t(textOf(el, false, true)), X: t(picWords(el)), K: t(probWork(el)) }; };
   // the words with each piece of a picture's writing apart; a fraction drawn in the picture (a line with a number over and under it) is
   // read as a/b, with nothing for an empty box ("1/2 = /4")
   function picWords(el) {
@@ -1024,7 +1139,7 @@
     const last = L[L.length - 1].v; if (own && last.length === 1 && !/\bsteps?\b|\bways?\b|method|(?:partition|break (?:it |them )?apart)|then by|halve|split/i.test(W || '') && (String(W || '').match(new RegExp(PX, 'g')) || []).some(x => near(partVal(x), last[0]) && !L.some(o => o.x === x) && planHas(own, { n: numsIn(x), v: last }))) return null;
     // the last sum of the lesson's own working ("12 + 5 = QR 17") has its answer in one of the parts: no problem ends half way
     const E = [...String(probWork(probEl())).replace(/QR\s*/g, '').replace(/\s+/g, ' ').matchAll(new RegExp('(?:' + PX + ')\\s*=\\s*(' + PN + ')(?![\\d/%]| \\d|\\s*[+−×÷=])', 'g'))].map(m => parseNum(m[1])).pop();
-    if (E != null && Number.isFinite(E) && !L[0].whole && !L.some(o => o.n.concat(o.v).some(k => near(k, E)))) return null;
+    if (E != null && Number.isFinite(E) && !L[0].whole && !L[0].own && !L.some(o => o.n.concat(o.v).some(k => near(k, E)))) return null;
     if (own && !endsIn(own, L)) return null;                 // the parts miss the answer the tool's own plan ends with: keep that plan
     // the set-up without _p, the number line's saved plan for the whole problem
     const raw = JSON.parse(JSON.stringify(ctx.loaded, (k, v) => k === '_p' ? undefined : v)), nums = []; JSON.stringify(raw, (k, v) => { if (typeof v === 'number') nums.push(v); return v; });
@@ -1032,10 +1147,12 @@
     const f = L.map(o => o.n.filter(v => nums.some(k => near(k, v))).length), j = f.indexOf(Math.max(...f)), A = L[j].n.concat(L[j].v);
     // (the number line's stops are made for one part: 65, 70, 100. Another part starts without them)
     for (const o of L) {
-      const e = document.createElement('div'); e.innerHTML = `<div class="prompt">${esc(o.lead)}</div><div class="frame">${markFr(o.t)}</div><div class="answer">Answer: ${markFr(o.a)}</div>`; if (o.pw) e.dataset.pw = '1'; o.el = e;
+      const e = document.createElement('div'); e.innerHTML = `<div class="prompt">${esc(o.lead)}</div><div class="frame">${markFr(o.t)}</div><div class="answer">Answer: ${markFr(o.a)}</div>`; if (o.pw) e.dataset.pw = '1'; o.el = o.slide ? probEl() : e;
       const B = o.n.concat(o.v), swap = v => { const i = A.findIndex(a => near(a, v)); return i >= 0 && B[i] != null ? B[i] : v; };
       const as = o.n.length === L[j].n.length ? JSON.parse(JSON.stringify(raw, (k, v) => typeof v === 'number' ? swap(v) : v)) : raw;
-      const r = [...(o.set || []).map(c => Object.assign({ k: ctx.key }, c))].concat(o.only ? [] : ctx.def.key === 'numberline' && o !== L[j] ? [{ k: ctx.key }, as, raw] : [as, raw, { k: ctx.key }]).map(c => () => planIn(ctx, o, c)).reduce((a, g) => { if (a) return a; const x = g(); return x && planHas(x.p, o) && planTrue(x.p) && planForm(x.p, o) && planShows(x.p, o) ? x : null; }, null);
+      let r = [...(o.set || []).map(c => Object.assign({ k: ctx.key }, c))].concat(o.only ? [] : ctx.def.key === 'numberline' && o !== L[j] ? [{ k: ctx.key }, as, raw] : [as, raw, { k: ctx.key }]).map(c => () => planIn(ctx, o, c)).reduce((a, g) => { if (a) return a; const x = g(); return x && planHas(x.p, o) && (o.own || planTrue(x.p)) && planForm(x.p, o) && planShows(x.p, o) ? x : null; }, null);
+      // no set-up of the slide fits this part: one made from its own sum (keyparts.js)
+      if (!r && !o.slide && window.AwsajPartSets) for (const c of window.AwsajPartSets(ctx.def.key, o)) { const x = planIn(ctx, o, Object.assign({ k: ctx.key }, c)); if (x && planHas(x.p, o) && planTrue(x.p) && planForm(x.p, o)) { r = x; break; } }
       if (!r) return null;
       o.c = r.c;
     }
@@ -1076,10 +1193,10 @@
       if (ex.eq) p.eq = d => `${window.AwsajTK.EQ.op(ex.eq[0])}${window.AwsajTK.EQ.a(ex.eq[1], d)}`;
     }
     // "1 equal groups", "1 groups of 4": one is one (the words may be made when they are read, so they are changed there)
-    if (ctx.dplan) p.steps = Object.assign(p.steps.map(z => Object.create(z, { say: { get: () => one1(z.say), enumerable: true } })), p.steps.D0 ? { D0: p.steps.D0 } : null);
+    if (ctx.dplan) p.steps = Object.assign(p.steps.map(z => Object.create(z, { say: { get: () => slideWords(ctx, one1(z.say)), enumerable: true } })), p.steps.D0 ? { D0: p.steps.D0 } : null);
     // the part's closing line ("Yes. It makes 13.") goes after the answer, before Why; so does a Mastery story's ("The answer is
     // Hamad.", "0.6 = 6/10.") when the tool's own plan does not say the answer, or not who or what
-    const fin = ctx.dplan && (ctx.part ? ctx.part.fin : storyEnd(ctx, ctx.dplan));
+    const fin = ctx.dplan && (ctx.part ? ctx.part.fin || verdictEnd(ctx, ctx.dplan) : storyEnd(ctx, ctx.dplan));
     if (fin) {
       const k = p.steps.length - 1, z = p.steps[k], f = ` <span class="dm-fin">${fin.replace(/(\d+)\/(\d+)/g, (m, n, d) => fracHTML(n, d))}</span>`, put = t => { const i = t.indexOf('<span class="dm-whyl">'); return i < 0 ? t + f : t.slice(0, i) + f + t.slice(i); };
       p.steps[k] = Object.create(z, { say: { get: () => put(z.say), enumerable: true } });      // the fraction tools' words are made when they are read
@@ -1087,11 +1204,22 @@
     if (ctx.def.demo && ctx.loaded && ctx._pl !== ctx.loaded) {
       ctx._pl = ctx.loaded; let L = null; try { L = partsOf(ctx, ctx.dplan); } catch (e) { L = null; }
       if (L) { ctx.parts = L; return setPart(ctx, 0, keep); }
+      if (!ctx.dplan && moreOf(ctx)) return replan(ctx, keep);
     }
     if (!ctx.dplan) { if (ctx.mode === 'show') { ctx.stp = null; } ctx.mode = 'try'; return; }
     // a press on Load in Try it stays in Try it (the class works on the problem); opening the tool starts on Show me
     ctx.mode = keep && ctx.mode === 'try' ? 'try' : LS.get(K_PREF + 'mode', 'show') === 'try' ? 'try' : 'show';
     if (ctx.mode === 'show') startDemo(ctx, 1, true); else if (guided(ctx)) startTry(ctx, 0, true);
+  }
+  /* the slide's colors in the tool (tk/slidecolors.js): the first draw of a problem looks at each step's picture without showing it */
+  const slideWords = (ctx, h) => ctx.sl ? window.AwsajSlide.words(ctx, h) : h;
+  function learnSlide(ctx) {
+    const S = window.AwsajSlide, key = ctx.dplan || ctx.loaded; if (!S || !key || ctx._slk === key || !ctx.v.host.clientWidth) return; ctx._slk = key;
+    const was = snap(ctx.s), st = ctx.stp, i = st && st.i, show = ctx.mode === 'show' && st && st.demo && st.list && !ctx.dplan.sheetOwn, an = ctx._anim, rev = ctx._hid;
+    try { S.learn(ctx, look => {
+      const n = show ? st.list.length : 0; for (let k = 0; k <= n; k += Math.max(1, Math.ceil(n / 8))) { if (show) goStepQuiet(ctx, k); inPart(ctx.part, () => ctx.def.draw(ctx)); look(); }
+    }); } catch (e) { ctx.sl = null; }
+    if (show) goStepQuiet(ctx, i); restore(ctx, JSON.parse(was)); ctx._anim = an; ctx._hid = rev; ctx.minFs = 0;
   }
   function startDemo(ctx, i, quiet) {
     const p = ctx.dplan; if (!p) return;
@@ -1197,7 +1325,7 @@
       if (!LIVE.has(ctx) || !ctx.root.isConnected || ctx.stp !== st || !st.play || ctx.mode !== 'show') return;
       advance(ctx); const end = st.i >= st.list.length;
       if (end && (st.why || !endOf(st.list[st.i - 1].say)[1])) { st.play = false; return paintDemo(ctx); }
-      const nx = st.list[st.i], ms = nx && nx.anim && !RM() ? TKX.demoHopMs : TKX.demoMs;
+      const nx = st.list[st.i], ms = st.ask ? playWait() * 1000 : nx && nx.anim && !RM() ? TKX.demoHopMs : TKX.demoMs;
       st.t = setTimeout(tick, Math.max(ms, ctx.hop && ctx.hop.ms ? ctx.hop.ms + 1500 : 0));   // a long motion ends, then time to read
     };
     if (st.i === 0) tick(); else { paintDemo(ctx); st.t = setTimeout(tick, 400); }
@@ -1208,12 +1336,18 @@
     if (h.stop) { try { h.stop(); } catch (e) { /* */ } } ctx.hop = null; ctx._anim = f;
   }
   function stopAnim(ctx) { ctx._anim = null; if (ctx.hop && ctx.hop.stop) { try { ctx.hop.stop(); } catch (e) { /* */ } } ctx.hop = null; }
+  // def.blocksMode (Move blocks in base10_move.js): one more way to use the tool, with its own button beside the switch. It is not kept as
+  // the tool's usual mode, and Undo stays inside it
   function setMode(ctx, m) {
-    if (!ctx.dplan) m = 'try';
-    LS.set(K_PREF + 'mode', m);
+    const mv = m === 'move' && ctx.def.blocksMode, off = ctx.def.blocksMode && ctx.def.blocksMode.on(ctx);
+    if (!ctx.dplan || mv) m = 'try';
+    if (!mv) LS.set(K_PREF + 'mode', m);
     stopAnim(ctx);
     if (ctx.stp) stopLoop(ctx);
     if (ctx.tr) { const st = ctx.stp; ctx.tr = null; ctx.stp = null; restore(ctx, JSON.parse(st.base)); }
+    if (mv || off) ctx.hist = [];
+    if (off) ctx.def.blocksMode.stop(ctx);
+    if (mv) { if (ctx.dplan) restore(ctx, JSON.parse(ctx.start)); ctx.stp = null; ctx.allOn = false; ctx.mode = 'try'; ctx.s.all = false; mv.start(ctx); return ctx.draw(); }
     if (m === 'show') { ctx.mode = 'show'; ctx.stp = null; ctx.allOn = false; restore(ctx, JSON.parse(ctx.start)); startDemo(ctx, 1); return; }
     if (guided(ctx)) { ctx.stp = null; restore(ctx, JSON.parse(ctx.start)); return startTry(ctx, 0); }
     ctx.mode = 'try'; leaveSteps(ctx, true); ctx.s.all = false; ctx.draw();
@@ -1225,17 +1359,17 @@
     const show = !!p && (ctx.mode === 'show' || !!ctx.tr), st = ctx.stp, n = show ? st.list.length : 0, i = show ? st.i : 0;
     ctx.root.classList.toggle('wy-dmon', show);
     ctx.root.classList.toggle('wy-hasdm', !!p);
-    const sw = swapHTML(swapOf(ctx));
+    const sw = swapHTML(swapOf(ctx)) + moveHTML(ctx);      // (with Show me: the third button of its switch)
     v.mrow.hidden = !p && !sw; v.dm.hidden = !show;
     v.mrow.classList.toggle('wy-mrow-sw', !p && !!sw);
     v.bar.hidden = show; ctx.v.vals.parentNode.hidden = show;
     if (!p) { v.mrow.innerHTML = sw; v.dm.innerHTML = ''; return; }
     const askH = show && !ctx.tr && (st.ask || st.wait) ? askStep(ctx, st.ask ? i : i - 1) : '';
-    let eq = p.eq ? p.eq(show ? i >= n && !(st.wait && !ctx.tr) : !!ctx.s.all) : '';
+    let eq = p.eq ? slideWords(ctx, p.eq(show ? i >= n && !(st.wait && !ctx.tr) : !!(ctx.s.all || ctx.s.right))) : '';
     if (askH && (st.ask ? i + 1 : i) >= n) eq = String(eq).replace(/(<span class="eq-box"[^>]*>)(<\/span>)/, '$1<b class="dm-q">?</b>$2');
     v.mrow.innerHTML = partsHTML(ctx) + `<div class="wy-eqn">${eq || ''}</div>` +
       `<div class="wy-mode" role="group" aria-label="Show me or try it"><button type="button" data-mode="show" aria-pressed="${show && !ctx.tr}">${icon('play')}<span>Show me</span></button>` +
-      `<button type="button" data-mode="try" aria-pressed="${!show || !!ctx.tr}"><span>Try it</span></button></div>` + sw +
+      `<button type="button" data-mode="try" aria-pressed="${(!show || !!ctx.tr) && !(ctx.def.blocksMode && ctx.def.blocksMode.on(ctx))}"><span>Try it</span></button>${moveHTML(ctx, true)}</div>` + swapHTML(swapOf(ctx)) +
       (show ? `<button type="button" class="wy-mi" data-dm="fb" title="Feedback on this tool" aria-label="Feedback on this tool">${icon('chat')}</button>` +
         `<button type="button" class="wy-mi" data-dm="gear" title="More: pen, bigger writing, help" aria-label="More">${icon('settings')}</button>` : '') +
       // plan.hint: one short line on what to try (Try it only), e.g. "Drag counters into the two parts."
@@ -1251,7 +1385,8 @@
     }
     if (ctx.allOn) {
       v.dm.innerHTML = `<ol class="dm-all">${st.list.map((x, k) => `<li><button type="button" data-dm="go" data-i="${k + 1}" class="${k + 1 === i ? 'on' : ''}${k + 1 === n ? ' ans' : ''}"><span class="dm-n">${k + 1}</span><span class="dm-t">${x.say}</span></button></li>`).join('')}</ol>` +
-        `<div class="dm-nav"><button type="button" class="dm-back" data-dm="allx" aria-label="Back to the step">${icon('back')}</button><span></span><button type="button" class="dm-next" data-dm="replay" aria-label="Show me again">${icon('reset')}</button></div>`;
+        `<div class="dm-nav"><button type="button" class="dm-back" data-dm="allx" aria-label="Back to one step at a time">${icon('back')}<span>One step</span></button><button type="button" class="dm-next" data-dm="replay" aria-label="Show me again">${icon('reset')}<span>Again</span></button></div>`;
+      fit(ctx);
       return;
     }
     const step = st.list[i - 1] || { say: '' }, [say, end] = endOf(step.say), asks = !!askH, last = i >= n && !st.wait && (st.why || !end), num = st.ask ? i + 1 : i;
@@ -1271,23 +1406,70 @@
   const WORDS = 30;
   function wordsFit(ctx) {
     const { dm, host } = ctx.v, c = dm.querySelector(':scope > .dm-card'), t = c && c.querySelector(':scope > .dm-t'); if (!t) return;
-    t.style.fontSize = ''; if (dm.hidden || !c.offsetHeight) return;
+    t.style.fontSize = c.style.maxHeight = c.style.overflowY = ''; if (dm.hidden || !c.offsetHeight) return;
     const over = e => Math.max(0, e.scrollHeight - e.clientHeight), wide = e => Math.max(0, e.scrollWidth - e.clientWidth);
     const at = () => [dm.offsetHeight, host.clientHeight], was = at(), base = Math.round(parseFloat(getComputedStyle(t).fontSize)), top = Math.round(WORDS * Math.max(1, ctx.z || 1));
+    // a long step in a short window: it scrolls inside its card, so the buttons stay in sight (26 Dec)
+    if (over(dm) > 1 && !ctx.tr) { c.style.maxHeight = Math.max(72, c.offsetHeight - over(dm)) + 'px'; c.style.overflowY = 'auto'; }
     if (over(dm) > 1 || over(c) > 1 || wide(c) > 1) return;
     const fits = px => { t.style.fontSize = px + 'px'; const now = at(); return Math.abs(now[0] - was[0]) < 1 && Math.abs(now[1] - was[1]) < 1 && over(dm) <= 1 && over(c) <= 1 && wide(c) <= 1 && wide(t) <= 1; };
     let lo = base, hi = top;
     while (lo < hi) { const m = Math.ceil((lo + hi) / 2); if (fits(m)) lo = m; else hi = m - 1; }
     t.style.fontSize = lo > base ? lo + 'px' : '';
   }
+  /* All steps (Tim, 26 Dec: the picture lay over the steps and the buttons fell off the bottom): the picture, the list and the two
+     buttons share the room. The words start big and get smaller until every step shows; the list goes under the picture or beside it,
+     whichever leaves the bigger picture. When even small words do not fit, only the list scrolls. */
+  const ALL_PX = [22, 20, 18, 16, 15.9];      // the last one: the same words with less room around them (wy-alltight)
+  function allFit(ctx, all) {
+    const { dm, host } = ctx.v, r = ctx.root, main = host.parentNode, z = ctx.z || 1;
+    const set = (beside, px, pic) => { r.classList.toggle('wy-allside', beside); r.classList.toggle('wy-alltight', px < 16); r.style.setProperty('--allpx', Math.round(px * Math.max(1, z)) + 'px'); r.style.setProperty('--allpic', Math.round(pic) + 'px'); };
+    if (!all) { ctx._all = ''; r.classList.remove('wy-allside', 'wy-alltight'); return; }
+    const ol = dm.querySelector('.dm-all'), nav = dm.querySelector('.dm-nav'), cs = getComputedStyle(main);
+    const W = main.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight), H = main.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+    if (!ol || !nav || W <= 0 || H <= 0) return;
+    // chosen once for each room: a picture drawn to fit its room would change the choice again and again
+    const key = [Math.round(W), Math.round(H), z, ol.textContent.length].join('|'); if (ctx._all === key) return;
+    ctx._all = key;
+    const head = HH(ctx), ar = ctx.W > 0 && ctx.H > 0 ? ctx.W / ctx.H : 1.6, wOf = (w, h) => Math.max(0, Math.min(w, (h - head) * ar));
+    const stack = r.classList.contains('dmstack'), sides = !stack ? [true] : r.classList.contains('narrow') ? [false] : [false, true], best = wOf(W, H);
+    let pick = null;
+    for (const px of ALL_PX) {
+      for (const beside of sides) {
+        set(beside, px, 0);
+        const need = [...ol.children].reduce((a, li) => a + li.offsetHeight + 6, 0) + nav.offsetHeight + 16;
+        const pic = beside ? wOf(W - dm.offsetWidth - 14, H) : wOf(W, H - need - 16 - (ctx._hang || 0));
+        if (need <= H && pic >= best * 0.45 && (!pick || pic > pick.pic)) pick = { beside, px, pic };
+      }
+      if (pick) break;
+    }
+    if (!pick) {
+      const px = ALL_PX[ALL_PX.length - 1], under = wOf(W, H * 0.42);
+      set(true, px, 0); const by = sides.includes(true) ? wOf(W - dm.offsetWidth - 14, H) : 0;
+      pick = { beside: !sides.includes(false) || by >= under, px, pic: under };
+    }
+    set(pick.beside, pick.px, pick.beside ? 0 : H * 0.42 < pick.pic / ar + head ? H * 0.42 : pick.pic / ar + head);
+  }
   // side panel, Show me: a long equation is written smaller so it stays on one line beside the switch
   function eqFit(ctx) {
     const e = ctx.v.mrow.querySelector('.wy-eqn'); if (!e) return;
+    const m = ctx.v.mrow.classList; m.remove('wy-eqrow', 'wy-eqwrap');
     e.style.removeProperty('--eqs'); const r = ctx.root.classList;
     if (!e.firstChild || !r.contains('wy-dmon') || !r.contains('dmstack') || r.contains('narrow') || !e.clientWidth) return;
     e.style.justifyContent = 'flex-start';
     // the boxes' own edges do not get smaller, so it may take a second and third try
-    for (let i = 0, z = 1; i < 4 && e.scrollWidth > e.clientWidth && z > 0.55; i++) { z = Math.max(0.55, z * e.clientWidth / e.scrollWidth * 0.94); e.style.setProperty('--eqs', z.toFixed(3)); }
+    const small = lo => { for (let i = 0, z = 1; i < 4 && e.scrollWidth > e.clientWidth && z > lo; i++) { z = Math.max(lo, z * e.clientWidth / e.scrollWidth * 0.94); e.style.setProperty('--eqs', z.toFixed(3)); } return e.scrollWidth <= e.clientWidth; };
+    // still too long at the smallest size: its ends were cut off (27 Dec). It gets the first row to itself, the buttons the second, in letters a
+    // class can read (smd.js made them small to fit on one line); the longest ones go on to a second line there, at a ";" when they have one
+    const sm = e.querySelector('.sm-eq'), was = sm && (sm.dataset.fs || (sm.dataset.fs = sm.style.fontSize)); if (sm) sm.style.fontSize = was;
+    if (!small(0.55)) {
+      m.add('wy-eqrow'); e.style.removeProperty('--eqs'); if (sm) sm.style.fontSize = Math.max(0.8, parseFloat(was)) + 'em';
+      if (!small(sm ? 0.8 : 0.62)) {
+        m.add('wy-eqwrap'); e.style.setProperty('--eqs', '0.85'); if (sm) sm.style.fontSize = '1em';
+        if (sm && !sm.querySelector('.eq-brk')) sm.querySelectorAll('.eq-w').forEach(w => { const x = w.textContent, at = x.indexOf(';'); if (at < 0 || w.children.length) return;
+          const b = document.createElement('i'); b.className = 'eq-brk'; w.after(b); w.textContent = x.slice(0, at + 1).trim(); const r = x.slice(at + 1).trim(); if (r) { const s = document.createElement('span'); s.className = 'eq-w'; s.textContent = r; b.after(s); } });
+      }
+    }
     e.style.justifyContent = '';
   }
   /* the same number in a sister tool (Tim, 21 Dec: Base-ten blocks <-> Place value chart counters, "maybe it should be its
@@ -1298,6 +1480,7 @@
     counters: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" aria-hidden="true"><circle cx="7" cy="7.5" r="4"/><circle cx="17" cy="7.5" r="4"/><circle cx="12" cy="17" r="4"/></svg>',
     blocks: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="5" height="18"/><path d="M3 9h5M3 15h5"/><rect x="12" y="11" width="9" height="10"/></svg>' };
   const swapHTML = w => w ? `<button type="button" class="wy-swap" data-swap="${esc(w.k)}" title="${esc(w.title || w.label)}" aria-label="${esc(w.title || w.label)}">${SWAP_IC[w.ic] || icon(w.ic || 'grid-3x3')}<span>${esc(w.label)}</span></button>` : '';
+  const moveHTML = (ctx, seg) => { const d = ctx.def.blocksMode; return d ? `<button type="button" class="${seg ? '' : 'wy-swap '}wy-mv" data-mv="1" aria-pressed="${!!d.on(ctx)}" title="${esc(d.title)}" aria-label="${esc(d.title)}">${icon('hand')}<span>${esc(d.label.split(' ')[0])}<span class="mv-w"> ${esc(d.label.split(' ').slice(1).join(' '))}</span></span></button>` : ''; };
   function doSwap(ctx) {
     const w = swapOf(ctx); if (!w) return;
     const cfg = Object.assign({ k: w.k }, w.cfg || {}, { _as: 1 }), A = window.AwsajAplus;
@@ -1308,6 +1491,7 @@
   function demoClick(ctx, e) {
     const b = e.target.closest && e.target.closest('button'); if (!b) return;
     if (b.dataset.swap) return doSwap(ctx);
+    if (b.dataset.mv) return setMode(ctx, ctx.def.blocksMode.on(ctx) ? 'try' : 'move');
     if (b.dataset.mode) return setMode(ctx, b.dataset.mode);
     if (b.dataset.dm === 'part' && ctx.parts) { setPart(ctx, +b.dataset.i, true); return ctx.draw(); }
     const t = b.dataset.dm, st = ctx.stp; if (!t) return;
@@ -1321,7 +1505,7 @@
     if (t === 'back') { if (st.why || st.ask) { clearPh(st); stopAnim(ctx); return ctx.draw(); } return goDemo(ctx, st.i - 1); }
     if (t === 'replay') { ctx.allOn = false; restore(ctx, JSON.parse(st.base)); st.i = 0; return goDemo(ctx, 1); }
     if (t === 'all') { ctx.allOn = true; return paintDemo(ctx); }
-    if (t === 'allx') { ctx.allOn = false; return paintDemo(ctx); }
+    if (t === 'allx') { ctx.allOn = false; paintDemo(ctx); return fit(ctx); }
     if (t === 'go') { ctx.allOn = false; return goDemo(ctx, +b.dataset.i); }
     if (t === 'opt' && ctx.dplan.opt) { const p = ctx.dplan; p.opt.set(!p.opt.on); const k = st.i; ctx.stp = null; replan(ctx); if (ctx.stp) goDemo(ctx, Math.min(k, ctx.stp.list.length)); else ctx.draw(); }
   }
@@ -1356,7 +1540,7 @@
     let t = plain0 ? null : st.try; if (typeof t === 'function') { try { t = t(ctx); } catch (e) { t = null; } }
     const box = (a, o) => { const same = !(o && o.own) && slots.findIndex(s => s.a === a && !s.own); const i = same !== false && same >= 0 ? same : slots.push(Object.assign({ a, v: '' }, o)) - 1; return `<span data-slot="${i}"></span>`; };
     if (t && (t.ask || t.move)) {
-      const html = String(t.ask || '').replace(/\[\[([^\]]+)\]\]/g, (m, x) => { const c = x.match(/^(.*\|.*):(.*)$/); return c ? box(c[2], { opts: c[1].split('|') }) : box(x); });
+      const html = slideWords(ctx, String(t.ask || '')).replace(/\[\[([^\]]+)\]\]/g, (m, x) => { const c = x.match(/^(.*\|.*):(.*)$/); return c ? box(c[2], { opts: c[1].split('|') }) : box(x); });
       return { k, html, slots, move: !!t.move, start: t.start, check: t.check, hint: t.hint };
     }
     const el = document.createElement('div'); el.innerHTML = st.say; el.querySelectorAll('.dm-whyl, .dm-echo, .dm-rhyme' + (plain0 ? ', .dm-fin' : '')).forEach(x => x.remove()); let eqR = false;
@@ -1402,7 +1586,7 @@
   function tryDone(ctx, shown) { const t = ctx.tr; t.ok = !shown; t.done = true; t.msg = ''; ctx.mode = 'show'; ctx.stp.i = t.k; goStepQuiet(ctx, t.k); goDemo(ctx, t.k + 1); }
   function tryCheck(ctx) {
     const t = ctx.tr; if (!t || t.done) return;
-    const no = (m, i) => { t.msg = m; t.bad = true; if (i != null) t.at = i; paintDemo(ctx); };
+    const no = (m, i) => { t.msg = slideWords(ctx, m); t.bad = true; if (i != null) t.at = i; paintDemo(ctx); };
     const e = t.slots.findIndex(s => !s.say && s.v === ''); if (e >= 0) { t.bad = false; t.msg = t.slots[e].opts ? 'Pick one.' : t.slots.length > 1 ? 'Fill every box.' : 'Write a number in the box.'; t.at = e; return paintDemo(ctx); }
     if (t.move) { let r = true; if (t.check) { try { r = t.check(ctx.s, ctx); } catch (x) { r = true; } } if (r !== true) { t.tries++; return no(r || t.hint || 'Look at the picture.'); } }
     t.slots.forEach(s => { s.bad = !s.say && nval(s.v) !== nval(s.a); });
@@ -1979,7 +2163,9 @@
     LIVE.forEach(ctx => { ctx.ink.player = on; ctx.v.pen.hidden = !(ctx.ink.on || on); });
   }
   new MutationObserver(syncPlayerPen).observe(document.documentElement.contains(document.body) ? document.body : document.documentElement, { attributes: true, attributeFilter: ['class'] });
-  document.addEventListener('DOMContentLoaded', () => { new MutationObserver(syncPlayerPen).observe(document.body, { attributes: true, attributeFilter: ['class'] }); });
+  const watchPen = () => { new MutationObserver(syncPlayerPen).observe(document.body, { attributes: true, attributeFilter: ['class'] }); };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', watchPen);
+  else if (window.AwsajToolsReady) window.AwsajToolsReady.then(syncPlayerPen);      // a lesson, after it is ready: the pen may be on already
 
   /* ---------------- help: ? popover with steps, tiny demos, Show me, teacher tips */
   function helpAnchor(ctx) { return (ctx.win && ctx.win.querySelector('.wyhelp')) || ctx.root.querySelector('.wyhelp') || ctx.root; }
@@ -2093,7 +2279,7 @@
   const area = () => (window.AwsajAplus && window.AwsajAplus.area ? window.AwsajAplus.area() : { l: 4, t: navTop() + 4, r: window.innerWidth - 4, b: window.innerHeight - 64 - 4 });   // A+: between its header and bar
   // the problem in view (the picked one, the You Do pop-up, the sheet's problem): the window tries not to cover it
   function problemRect() {
-    const pick = document.querySelector('#ydpop:not([hidden]) .ypi') || document.querySelector('#sheet .sfocus') || document.querySelector('#stage section.on .picked');
+    const pick = document.querySelector('#ydpop:not([hidden]) .ypi') || sheetFocus() || document.querySelector('#stage section.on .picked');
     const el = pick || document.querySelector('#stage section.on .wcell, #stage section.on .acell, #stage section.on .ccell, #stage section.on .ylist > li, #stage section.on .ecell');
     if (!el) return null;
     const r = el.getBoundingClientRect(); return r.width ? r : null;
@@ -2205,6 +2391,7 @@
   function setupFor(key) {
     const def = DEFS[key]; if (!def) return null;
     const keys = [key].concat(key === def.key ? (def.aliases || []).filter(a => !PIECES.includes(a)) : []);
+    try { if (window.AwsajPlayer.offNow().some(o => keys.includes(o.k) || keys.includes(o.was))) return null; } catch (e) { /* no player */ }      // taken off by the tool check: not with that set-up
     const list = [], add = (el, a) => { let l = []; try { l = JSON.parse(el.dataset[a] || '[]'); } catch (e) { l = []; } if (Array.isArray(l)) list.push(...l.filter(c => c && typeof c === 'object')); };
     try {
       document.querySelectorAll('#guide > .gbest-top, #guideBody > .gbest-top').forEach(el => add(el, 'best'));
@@ -2219,6 +2406,7 @@
     const real = c => Object.keys(c).some(x => x !== 'k' && x !== 'label');
     const hit = list.find(c => keys.includes(c.k) && real(c));
     if (hit) { const c = Object.assign({}, hit); if (c.k !== key) c.k = key; return c; }
+    { const c = window.AwsajAlways && window.AwsajAlways.setup(def.key); if (c) return Object.assign({}, c, { k: key }); }      // Column method, Area model: the problem's own sum
     if (def.key === 'hundred') {
       const L = window.LESSON || {}, txt = (L.notes || []).join(' ').replace(/&quot;/g, '"');
       const m = txt.match(/"k":\s*"hundred"[^}]*?"multiples":\s*(\d+)/) || String(L.title || '').match(/\bmultiples of (\d+)\b/i);
@@ -2234,7 +2422,7 @@
     // Counters for a ÷ problem -> Share and group). def.redirect(cfg, problem) -> { k, ...cfg } or null
     if (def.redirect && !(cfgRaw && (cfgRaw._noRedirect || cfgRaw._as))) {
       let to = null; try { to = def.redirect(norm(cfgRaw), probInfo()); } catch (e) { to = null; }
-      if (to && to.k && to.k !== key && DEFS[to.k]) { const o = closeOther(key); void o; return openWin(to.k, Object.assign({}, to, { _noRedirect: true })); }
+      if (to && to.k && to.k !== key && DEFS[to.k]) { const o = closeOther(key); void o; return openWin(to.k, Object.assign({}, to, { _noRedirect: true, _from: key })); }
     }
     let cfg = norm(cfgRaw), steps = null;
     // _as: a sister tool's button (doSwap): the number it showed, as it is (not the problem's set-up, not an offer)
@@ -2315,13 +2503,24 @@
   const toastP = t => { try { window.AwsajPlayer.nav.toast(t); } catch (e) { /* no player */ } };
   (function waitMenu() { let n = 0; const iv = setInterval(() => { if (addSettings() || ++n > 120) clearInterval(iv); }, 250); })();
 
+  /* Adding and subtracting start with the smallest place (Ana, 28 Dec 2026): the ones, then the tens; the dirhams, then the
+     riyals. These lessons teach a different way (jump the tens first, add the wholes first), so their tools keep that way. */
+  const BIG_FIRST = /^g2-add-and-subtract-within-100-on-a-number-line/;
+  const bigFirst = () => BIG_FIRST.test((location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1] || '');
+  // the place of a number with one digit that is not 0: 300 -> 2, 40 -> 1, 7 -> 0, 0.2 -> -1; null for 25
+  function onePlace(v) { const [i, d] = String(Math.round(Math.abs(v) * 1e6) / 1e6).split('.'), s = i.replace(/^0+/, '') + (d || ''), t = s.replace(/^0+|0+$/g, ''); if (t.length !== 1) return null; return d ? -(d.length) : i.length - 1; }
+  // jump sizes, or the parts of a number, with the smallest place first: [30, 5, 3] -> [5, 3, 30]. Other lists stay as they are
+  function onesFirst(l) {
+    const p = l.map(onePlace); if (l.length < 2 || bigFirst() || p.includes(null) || p.some((x, i) => i && x > p[i - 1])) return l;
+    return l.map((v, i) => ({ v, i })).sort((a, b) => p[a.i] - p[b.i] || a.i - b.i).map(x => x.v);
+  }
   window.AwsajTK = {
     define: AwsajTool.define, defs: DEFS, open: openWin, mount, embed, wants, beta, setBeta: on => LS.set(K_BETA, on ? 1 : 0),
     live: () => [...LIVE], closePops, fbTags: TOOL_FB_TAGS, fbAsk: TOOL_FB_ASK, fbFlush, popup, resetCoach, theme, place: k => (DEFS[k] || {}).place || null,
     // for tool defs
     setupFor, loadProblem, setLoadProblem, problemChanged,
     // the shared frame (TOOLS_PLAN, 4 Dec): load config resolution, models, touch, steps timing (tests shorten it)
-    resolve, prepare, models, touch, guideSteps, probEl, partEl, textOf, numsIn, timing: TKX, probExpr, EQ, FJ, FS,
-    util: { esc, clamp, fmt, num, int, parseNum, norm, grade, fracHTML, fracText, T, icon, NS, COLORS, P2S, R2S, elC, elR, ellipse, HELPBTN, svgPt, hitAt, pt, rectAt, size: ctxSize, LS },
+    resolve, prepare, models, touch, guideSteps, probEl, slideEl, partEl, textOf, numsIn, timing: TKX, probExpr, EQ, FJ, FS,
+    util: { bigFirst, onesFirst, esc, clamp, fmt, num, int, parseNum, norm, grade, fracHTML, fracText, T, icon, NS, COLORS, P2S, R2S, elC, elR, ellipse, HELPBTN, svgPt, hitAt, pt, rectAt, size: ctxSize, LS, jumpHead },
   };
 })();

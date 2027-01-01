@@ -1,21 +1,22 @@
 {
  "warm-0": {
-  "goal": "We find: 3 × 5 = ?",
+  "goal": "We find: 9 + 4 = ?",
   "steps": [
-   "3 × 5 means 3 groups of 5.",
-   "Count in 5s, 3 times: 5, 10, 15.",
-   "That is 3 jumps.",
-   "So 3 × 5 = 15."
+   "Start at 9.",
+   "9 and 1 make 10. 4 is 1 and 3.",
+   "10 and 3 more is 13.",
+   "So 9 + 4 = 13."
   ],
-  "why": "3 jumps of 5 land on 15.",
+  "why": "We made 10 first. 10 and 3 make 13.",
   "say": [
-   "3 groups of 5.",
-   "5, 10, 15.",
-   "3 × 5 = 15."
+   "9 and 1 make 10.",
+   "4 is 1 and 3.",
+   "10 and 3 is 13."
   ],
-  "answer": "3 × 5 is 15."
+  "answer": "9 + 4 = 13."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "We have 20. What is 5 more?"},
   "goal": "We find: how much money, 10 dh, 10 dh, 5 dh, 1 dh.",
   "steps": [
    "Start with the 10 dh coins: 10, 20.",
@@ -32,6 +33,7 @@
   "answer": "There are 26 dirhams."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "What do we call 4 equal parts?"},
   "goal": "We decide: halves, thirds or fourths.",
   "steps": [
    "Count the equal parts: 4.",
@@ -46,6 +48,7 @@
   "answer": "The bar is split into fourths."
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "We made 3 pairs. Is any dot left over?"},
   "goal": "We decide: is 7 odd or even?",
   "steps": [
    "Put 7 dots in pairs: 2 in each column.",
@@ -77,6 +80,7 @@
   "answer": "10 − 7 is 3."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Count on from 5 to 8. How many is that?"},
   "goal": "We find: the other part when the whole is 8 and one part is 5.",
   "steps": [
    "The whole is 8. One part is 5.",
@@ -92,6 +96,7 @@
   "answer": "The other part is 3."
  },
  "pre-2": {
+  "asks": {"n": 5, "3": "We have 30. What is one more ten?"},
   "goal": "We find: 4 tens = ?",
   "steps": [
    "Each counter is 10.",
@@ -452,36 +457,21 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["eq", "{r:10} + {b:60} = 70", 40], ["eq", "{r:20} + {b:50} = 70", 40], ["eq", "{r:30} + {b:40} = 70", 40]]}]
  },
  "youdo-7": {
-  "goal": "We find: how many children altogether.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "There are 400 girls.",
-   "There are 100 more boys: 400 + 100 = 500.",
-   "Add the girls and the boys. Use 4 + 5 = 9.",
-   "So 400 + 500 = 900. There are 900 children altogether."
+   "Think of the hundreds: 2, 3, 4, 5 and 7.",
+   "I know 7 − 3 = 4.",
+   "Now think of hundreds.",
+   "So 700 − 300 = 400. There are other ways too."
   ],
-  "why": "100 more boys than girls is 500 boys. Then we put the girls and the boys together.",
+  "why": "Hundreds work the same way as ones.",
   "say": [
-   "Two steps.",
-   "Find the boys, then add.",
-   "Boys: 400 + 100 = 500.",
-   "400 + 500 = 900."
+   "7 − 3 = 4,",
+   "so 700 − 300 = 400.",
+   "700 − 300 = 400"
   ],
-  "answer": "There are 900 children altogether.",
-  "pic": {
-   "fp": "196palz",
-   "make": [
-    ["Put out 4 hundreds for the girls.", {"k": "gk", "p": [["t", "Girls: 400", "b", 24], ["grp", 4, 0, {"k": "ring", "t": "100", "c": ["b"]}]]}],
-    ["The boys have the same, 4 hundreds, and 1 more hundred. Count the boys.", {"k": "gk", "p": [["t", "Girls: 400", "b", 24], ["grp", 4, 0, {"k": "ring", "t": "100", "c": ["b"]}], ["t", "Boys: 400 and 100 more", "g", 24], ["row", ["grp", 4, 0, {"k": "ring", "t": "100", "c": ["g"]}], ["t", "+", "n", 30], ["grp", 1, 0, {"k": "ring", "t": "100", "c": ["g"]}]]]}],
-    ["Now count all the hundreds, the girls and the boys. How many hundreds?", "="]
-   ],
-   "see": [
-    ["Read the story two times. Point to 400 girls and 100 more boys in the picture.", {"k": "own", "marks": [["ring", 88, 0, 308, 58], ["ring", 398, 6, 72, 46]], "crop": [-4, -6, 488, 138]}],
-    ["Look at the girls' bar. It is 400.", {"k": "own", "marks": [["ring", 88, 0, 312, 58]], "crop": [-4, -6, 488, 138]}],
-    ["The boys' bar is longer. It is 400 and 100 more. Find the boys first.", [{"k": "own", "marks": [["ring", 88, 66, 388, 58]], "crop": [-4, -6, 488, 138]}, {"k": "eq", "rows": ["400 + 100 = ?"]}]],
-    ["So put the two bars together. Add the girls and the boys. Write the total.", [{"k": "own", "crop": [-4, -6, 488, 138], "h": 130}, {"k": "bar", "rows": [{"top": "? children altogether", "parts": [[400, "Girls 400", "b"], [500, "Boys 500", "g"]]}]}]]
-   ]
-  },
-  "fill": ["500", "900"]
+  "answer": "700 − 300 = 400 · 700 − 200 = 500 · 500 − 200 = 300. You can turn around the last 2 cards.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? − ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? − ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? − ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? − ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["700 − 300 = 400", "700 − 200 = 500", "500 − 200 = 300"]}]]}
  },
  "exit-0": {
   "goal": "We find: 700 + 200 = ?, using 7 + 2 = 9.",

@@ -1,0 +1,353 @@
+{
+ "id": "G5_Percentages_missing_values",
+ "module": "g5_percentages_missing_values",
+ "gap": "The Exit finds 1% first (15% is 90). The I Do problems never use 1%.",
+ "new": {
+  "ido-2": {
+   "item": "dict(wide=True, prompt=\"30% of a number is 240. Find the number in 2 ways.\", svg=pb(10, top=\"?\", shade=3, brace=(0, 2, \"30% = 240\")),\n work=AN(frs(\"10% = {B} &nbsp;&nbsp; 100% = {B}\", \"1% = {B} &nbsp;&nbsp; 100% = {B}\"), \"80\", \"800\", \"8\", \"800\"), a=\"Way 1: 80; 800. Way 2: 8; 800\",\n notes=\"Way 1: 30% is 3 groups of 10%, so 10% = 240 ÷ 3 = 80 and 100% = 80 × 10 = 800. Way 2: 30% is 30 groups of 1%, so 1% = 240 ÷ 30 = 8 and 100% = 8 × 100 = 800.\")",
+   "g": {
+    "intro": "In this problem we find the whole in 2 ways: with 10%, then with 1%.",
+    "teach": "30% is 3 groups of 10%. It is also 30 groups of 1%. 1% works for every percent, even 15% or 12%.",
+    "how": [
+     "Way 1: 240 ÷ 3 = 80. 10% = 80. 80 × 10 = 800.",
+     "Way 2: 240 ÷ 30 = 8. 1% = 8.",
+     "100% is 100 groups of 1%: 8 × 100 = 800.",
+     "Both ways: 800."
+    ],
+    "say": "30% is 30 groups of 1%. / I find *1% first*. | 240 ÷ 30 = [8]. 1% is [8]. / 8 × 100 = [800]. / The number is [800].",
+    "tier": "Give the first step: 1% = 8 is written. Student multiplies by 100.",
+    "watch": "Writing 80 for 1%. Response: “Is that 10% or 1%? 30% has 30 groups of 1%.”",
+    "concrete": [
+     "Use a hundred square. Each small square is 1%.",
+     "Cover 30 squares: together they are 240. Each square is 240 ÷ 30 = 8.",
+     "100 squares of 8 make 800."
+    ],
+    "visual": [
+     "Draw a bar of 10 parts. Shade 3: 30% = 240. Each part is 80.",
+     "Split 1 part into 10 small parts. Each is 1%: 8."
+    ],
+    "words": "How many groups of 1% are in 30%? Divide by 30. Then make 100%.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": "?",
+      "groups": 10,
+      "each": 80,
+      "answer": 800
+     },
+     {
+      "k": "percentgrid",
+      "shaded": 30
+     },
+     {
+      "k": "decimalgrid",
+      "grid": 100,
+      "shaded": 30
+     }
+    ]
+   },
+   "g3": {
+    "say": "30% is 30 groups of 1%. I divide by 30 to find 1%, then multiply by 100.",
+    "ask": "If 30% is 240, what is 1%?",
+    "right": "240 ÷ 30 = 8, so 100% is 800.",
+    "mistake": "Writes 72: finds 30% of 240."
+   },
+   "steps": {
+    "goal": "We find: the number when 30% of it is 240.",
+    "steps": [
+     "Draw a bar in 10 equal parts. Each part is 10%. 3 parts are 240.",
+     "Way 1: 240 ÷ 3 = 80, so 10% = 80. 10 × 80 = 800.",
+     "Way 2: 30% is 30 parts of 1%. 240 ÷ 30 = 8, so 1% = 8.",
+     "100% is 100 parts of 1%: 100 × 8 = 800.",
+     "So the number is 800, both ways."
+    ],
+    "why": "Check: 30% of 800 is 30 × 8 = 240.",
+    "say": [
+     "30% is 240.",
+     "1% is 8.",
+     "100% is 800."
+    ],
+    "answer": "10% = 80. 1% = 8. 100% = 800. The number is 800.",
+    "pic": {
+     "make": [
+      [
+       "Take a hundred square. Each square is 1%. Cover 30 squares: 30%.",
+       {
+        "k": "sq100",
+        "n": 30,
+        "names": [
+         "30% = 240"
+        ]
+       }
+      ],
+      [
+       "The 30 squares make 240. Share 240 into 30 squares. How much is 1 square?",
+       [
+        {
+         "k": "sq100",
+         "n": 1,
+         "names": [
+          "1% = ?"
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "240 ÷ 30 = ?"
+         ],
+         "size": 36
+        }
+       ]
+      ],
+      [
+       "1 square is 8. All 100 squares are 8 each. How much is 100%?",
+       {
+        "k": "sq100",
+        "n": 100,
+        "names": [
+         "100 squares of 8"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a bar in 10 equal parts. Each part is 10%. Shade 3 parts: 30% = 240.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "?",
+          "n": [
+           10,
+           80,
+           "",
+           "o"
+          ],
+          "shade": 3,
+          "under": [
+           [
+            0,
+            2,
+            "30% = 240"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Way 1: share 240 into 3 parts. How much is 10%?",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "?",
+           "n": [
+            10,
+            80,
+            "",
+            "o"
+           ],
+           "shade": 3,
+           "under": [
+            [
+             0,
+             2,
+             "30% = 240"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "10% = 240 ÷ 3 = ?"
+         ],
+         "size": 36
+        }
+       ]
+      ],
+      [
+       "10% is 80. How much are 10 parts?",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "?",
+           "n": [
+            10,
+            80,
+            "80",
+            "o"
+           ],
+           "shade": 3,
+           "under": [
+            [
+             0,
+             2,
+             "30% = 240"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "10 × 80 = ?"
+         ],
+         "size": 36
+        }
+       ]
+      ],
+      [
+       "Way 2: 30% is 30 parts of 1%. Share 240 into 30 parts. How much is 1%?",
+       [
+        {
+         "k": "sq100",
+         "n": 30,
+         "names": [
+          "30% = 240"
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "1% = 240 ÷ 30 = ?"
+         ],
+         "size": 36
+        }
+       ]
+      ],
+      [
+       "1% is 8. How much is 100%? Is it the same as Way 1?",
+       {
+        "k": "eq",
+        "rows": [
+         "Way 1: 10 × 80 = ?",
+         "Way 2: 100 × 8 = ?"
+        ],
+        "size": 36
+       }
+      ]
+     ]
+    },
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "n": [
+         10,
+         80,
+         "",
+         "o"
+        ],
+        "shade": 3,
+        "under": [
+         [
+          0,
+          2,
+          "30% = 240"
+         ]
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "?",
+         "n": [
+          10,
+          80,
+          "80",
+          "o"
+         ],
+         "shade": 3,
+         "under": [
+          [
+           0,
+           2,
+           "30% = 240"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "240 ÷ 3 = 80"
+       ],
+       "size": 36
+      }
+     ],
+     [
+      {
+       "k": "sq100",
+       "n": 30,
+       "names": [
+        "30% = 240"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1% = 240 ÷ 30 = 8"
+       ],
+       "size": 36
+      }
+     ],
+     [
+      {
+       "k": "sq100",
+       "n": 100,
+       "names": [
+        "100 squares of 8"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "100 × 8 = 800"
+       ],
+       "size": 36
+      }
+     ],
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "800",
+        "n": [
+         10,
+         80,
+         "80",
+         "o"
+        ],
+        "shade": 3,
+        "under": [
+         [
+          0,
+          2,
+          "30% = 240"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "materials": "1 hundred square"
+  }
+ }
+}

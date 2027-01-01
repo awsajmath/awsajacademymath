@@ -1,7 +1,7 @@
 {
  "slug": "g2-turns-and-angles",
  "lines": {
-  "a57dcc045d": "Smaller: 2 groups of 5 first (10), then 4 groups.",
+  "005bd7f4d6": "Smaller: 70 + 3 first (73). Then 400 + 70 + 3.",
   "03e37468bb": "Point: student points to the long hand, then the short hand, and says the number each is on.",
   "a177f0e876": "Give the first step: 70 − 30 = 40 is written. Student takes away 5.",
   "ed1948e3bb": "Give the first step: 28 + 40 = 68 is written. Student adds 2, then 4.",
@@ -23,6 +23,10 @@
   "cdd060ca3d": "Smaller: 12 to 3 first (quarter), then 12 to 6 (half).",
   "dd6f2d7db3": "Partly done: the first quarter turn to E is drawn. Student counts 2 more quarters.",
   "853581c224": "Smaller: 12 to 3 first (1 quarter), then 12 to 6, then 12 to 9.",
-  "8353b103c6": "Fewer: do the first sentence only. Turn 4 quarters with your body."
+  "8353b103c6": "Fewer: do the first sentence only. Turn 4 quarters with your body.",
+  "442cee8c02": "Give the first step: the first quarter turn to E is shown. Student turns 1 more quarter.",
+  "f042952cd9": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "83b92a0790": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "996aebf2bc": "Ask for the size only first: a quarter turn or a half turn?"
  }
 }

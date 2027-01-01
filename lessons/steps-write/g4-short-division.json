@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 3, "2": "How much are 6 hundreds worth?"},
   "goal": "We find: the value of the 6 in 4,682.",
   "steps": [
    "Find the 6 in 4,682.",
@@ -59,21 +60,21 @@
   "answer": "69 ÷ 3 = 23."
  },
  "ido-1": {
-  "goal": "We find: 742 ÷ 2 = ?",
+  "goal": "We find: 296 ÷ 4 = ?",
   "steps": [
-   "Write 742 under the division bar and 2 in front.",
-   "Hundreds: 7 ÷ 2 = 3 r 1. Write 3 above. Exchange: 1 small before the next digit.",
-   "Tens: 14 ÷ 2 = 7. Write 7 above.",
-   "Ones: 2 ÷ 2 = 1. Write 1 above.",
-   "So 742 ÷ 2 = 371."
+   "Write 296 under the bar and 4 in front.",
+   "Hundreds: 2 is less than 4. Leave its box empty. Start with 29.",
+   "Tens: 29 ÷ 4 = 7 r 1. Write 7 above. Exchange: 1 small before the next digit.",
+   "Ones: 16 ÷ 4 = 4. Write 4 above.",
+   "So 296 ÷ 4 = 74."
   ],
   "why": "We divide each place from the left. What is left is exchanged into the next place.",
   "say": [
    "Divide each place from the left.",
    "Write what is left small.",
-   "742 ÷ 2 = 371."
+   "296 ÷ 4 = 74."
   ],
-  "answer": "742 ÷ 2 = 371."
+  "answer": "296 ÷ 4 = 74."
  },
  "ido-2": {
   "goal": "We find: 624 ÷ 6 = ?",
@@ -127,21 +128,21 @@
   "answer": "756 ÷ 6 = 126."
  },
  "wedo-2": {
-  "goal": "We find: 296 ÷ 4 = ?",
+  "goal": "We find: 742 ÷ 2 = ?",
   "steps": [
-   "Write 296 under the bar and 4 in front.",
-   "Hundreds: 2 is less than 4. Leave its box empty. Start with 29.",
-   "Tens: 29 ÷ 4 = 7 r 1. Write 7 above. Exchange: 1 small before the next digit.",
-   "Ones: 16 ÷ 4 = 4. Write 4 above.",
-   "So 296 ÷ 4 = 74."
+   "Write 742 under the division bar and 2 in front.",
+   "Hundreds: 7 ÷ 2 = 3 r 1. Write 3 above. Exchange: 1 small before the next digit.",
+   "Tens: 14 ÷ 2 = 7. Write 7 above.",
+   "Ones: 2 ÷ 2 = 1. Write 1 above.",
+   "So 742 ÷ 2 = 371."
   ],
   "why": "We divide each place from the left. What is left is exchanged into the next place.",
   "say": [
    "Divide each place from the left.",
    "Write what is left small.",
-   "296 ÷ 4 = 74."
+   "742 ÷ 2 = 371."
   ],
-  "answer": "296 ÷ 4 = 74."
+  "answer": "742 ÷ 2 = 371."
  },
  "youdo-1": {
   "goal": "We find: 78 ÷ 3 = ?",
@@ -229,22 +230,20 @@
   "answer": "927 ÷ 9 = 103."
  },
  "youdo-7": {
-  "goal": "We find: how many stickers each person gets.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Noor and 4 friends is 5 people.",
-   "Write 145 under the division bar and 5 in front.",
-   "Hundreds: 1 is less than 5. Leave its box empty. Start with 14.",
-   "Tens: 14 ÷ 5 = 2 r 4. Write 2 above. Exchange: 4 small before the next digit.",
-   "Ones: 45 ÷ 5 = 9. Write 9 above.",
-   "So 145 ÷ 5 = 29. Each person gets 29 stickers."
+   "Try 3 children.",
+   "1 ÷ 3 = 0 r 1. Exchange: 14 tens ÷ 3 = 4 r 2.",
+   "Exchange: 24 ones ÷ 3 = 8.",
+   "So each child gets 48 stickers. There are other ways too."
   ],
-  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "why": "No remainder means the groups are equal.",
   "say": [
-   "Divide each place from the left.",
-   "Write what is left small.",
-   "Each person gets 29 stickers."
+   "Divide one place at a time.",
+   "144 ÷ 3 = 48"
   ],
-  "answer": "145 ÷ 5 = 29. Each person gets 29 stickers."
+  "answer": "144 ÷ 3 = 48 · 144 ÷ 4 = 36 · 144 ÷ 6 = 24. Also 2, 8 or 9 children.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["144 ÷ 3 = ?"]}]], "write": [{"k": "eq", "rows": ["144 ÷ 3 = ?"]}, {"k": "eq", "rows": ["144 ÷ 3 = ?"]}, {"k": "eq", "rows": ["144 ÷ 3 = ?"]}, {"k": "eq", "rows": ["144 ÷ 3 = 48", "144 ÷ 4 = 36", "144 ÷ 6 = 24"]}]}
  },
  "warm-0": {
   "goal": "We find: 7 × 8 = ?",
@@ -506,5 +505,22 @@
    ]
   },
   "fill": ["0", "6"]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick 4 hundreds: 4 ÷ 4 = 1.",
+   "Pick 1 ten: 1 ÷ 4 = 0 r 1. Exchange it for 10 ones.",
+   "Pick 2 ones. Now there are 12 ones: 12 ÷ 4 = 3.",
+   "So 412 ÷ 4 = 103. There are other ways too."
+  ],
+  "why": "The 0 shows there are no tens.",
+  "say": [
+   "The tens digit is less than 4,",
+   "so write 0.",
+   "412 ÷ 4 = 103"
+  ],
+  "answer": "412 ÷ 4 = 103 · 824 ÷ 4 = 206. Also 400 to 436 and 800 to 836, in steps of 4.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 4 = ?"]}]], "write": [{"k": "eq", "rows": ["? ÷ 4 = ?"]}, {"k": "eq", "rows": ["? ÷ 4 = ?"]}, {"k": "eq", "rows": ["? ÷ 4 = ?"]}, {"k": "eq", "rows": ["412 ÷ 4 = 103", "824 ÷ 4 = 206"]}]}
  }
 }

@@ -28,6 +28,11 @@
   "8e4efb1dc9": "10: check ones. / 100: check tens. / 1,000: check *hundreds*. | 2,463 rounds to / [2,460], [2,500] / and [2,000].",
   "86ebe6261e": "2,500 to 3,499 / round to *3,000*. | I circle [2,500], / [2,950] and [3,499].",
   "7df52d98fc": "100 dh make *QR 1*. / QR 2 is 2 groups of 100. | QR 2 is / [200] dirhams.",
-  "835d1115c1": "3 thousands and / *1 more thousand* / is [4 thousands]. | 3,000 + 1,000 = [4,000]."
+  "835d1115c1": "3 thousands and / *1 more thousand* / is [4 thousands]. | 3,000 + 1,000 = [4,000].",
+  "30818770a5": "7,800 is between / 7,000 and 8,000. / It is *closer* to 8,000. | 7,800 rounds to [8,000].",
+  "08a32175f7": "10: check ones. / 100: check tens. / 1,000: check *hundreds*. | 5,768 rounds to / [5,770], [5,800] / and [6,000].",
+  "f5dc48291a": "Look at the hundreds digit: / 5 or more rounds up. | [4,628] rounds to 5,000.",
+  "8df4921675": "6,500 is *exactly halfway*. / Halfway goes / to the next thousand. | 6,500 rounds to [7,000].",
+  "c0b7dadab3": "I check the *hundreds digit*. / 5 or more goes up. | 8,500 rounds to [9,000]. / 2,904 rounds to [3,000]."
  }
 }

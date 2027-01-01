@@ -1,0 +1,332 @@
+{
+ "id": "G5_Rules_of_divisibility",
+ "module": "g5_rules_of_divisibility",
+ "gap": "The Exit asks True or False: every number ending in 4 is divisible by 4. No I Do checks ÷ 4 or uses 1 example to show a rule is false.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"1. Is 522 divisible by 3 and by 9?<br>2. Every number ending in 2 is divisible by 4.\", work=AN(S(\"5 + 2 + 2 = □\"), \"9\") + yes_no() + AN(S(\"22 in 4s: □ left over\"), \"2\") + choices([\"True\", \"False\"]), a=\"1. Yes: 5 + 2 + 2 = 9. 2. False: 22 ends in 2, but 22 ÷ 4 = 5 r 2.\",\n notes=\"Digit sum: 5 + 2 + 2 = 9. 9 is divisible by 3 and by 9, so 522 is too. Then test 1 number that ends in 2: 22 ÷ 4 = 5 r 2. One number that does not work shows that the rule is false.\")",
+   "g": {
+    "intro": "In this problem we use the digit sum. Then we test a rule with 1 number.",
+    "teach": "Digit sum 9 means ÷ 3 and ÷ 9 work. A rule with the word “every” is false if 1 number does not work: 22 ÷ 4 = 5 r 2.",
+    "how": [
+     "5 + 2 + 2 = 9. 9 is divisible by 3 and by 9. Circle Yes.",
+     "Test a number that ends in 2: 22.",
+     "22 ÷ 4 = 5 r 2. 2 are left over.",
+     "1 number does not work. Circle False."
+    ],
+    "say": "For 3 and 9, / I use the *digit sum*. | 5 + 2 + 2 = [9]. / 22 ÷ 4 = [5] r [2]. / 1 number does not work. / The rule is [false].",
+    "tier": "Give the number to test: 22. Student makes groups of 4 with counters.",
+    "watch": "Circling True because 12 ÷ 4 = 3. Response: “The rule says every. Try 22.”",
+    "concrete": [
+     "Show 522 with place value counters. Take the 99s and 9s out: 5 + 2 + 2 = 9 stay.",
+     "Put 22 counters in groups of 4.",
+     "5 groups, 2 left over. 22 is not divisible by 4."
+    ],
+    "visual": [
+     "Write 5 + 2 + 2 = 9. Find 9 in the 3s and in the 9s.",
+     "Draw jumps of 4: 20, then 24. 22 is not there."
+    ],
+    "words": "“Every” means all of them. Can we find 1 number that does not work?",
+    "best": [
+     {
+      "k": "multchart",
+      "col": 9
+     },
+     {
+      "k": "hundred",
+      "start": 1,
+      "end": 100,
+      "multiples": 4
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": 522
+     }
+    ]
+   },
+   "g3": {
+    "say": "The rule says every number. I look for 1 number that does not work.",
+    "ask": "Does 22 divide by 4 with no remainder?",
+    "right": "No. 22 ÷ 4 = 5 r 2, so the rule is false.",
+    "mistake": "Tests only 12, which works, and says True."
+   },
+   "steps": {
+    "goal": "We decide: is 522 divisible by 3 and by 9? Is the rule true?",
+    "steps": [
+     "Add the digits: 5 + 2 + 2 = 9.",
+     "9 is divisible by 3 and by 9. So 522 is too.",
+     "Now test the rule. 22 ends in 2.",
+     "Make groups of 4: 22 ÷ 4 = 5 r 2. 2 are left over.",
+     "So the rule is False. 22 ends in 2, but it is not divisible by 4."
+    ],
+    "why": "“Every” means all numbers. 1 number that does not work is enough to show False.",
+    "say": [
+     "The digit sum is 9.",
+     "Test 22 for the rule.",
+     "22 ÷ 4 = 5 r 2: False."
+    ],
+    "answer": "522 is divisible by 3 and by 9. The rule is False: 22 ÷ 4 = 5 r 2.",
+    "keep": [
+     {
+      "k": "eq",
+      "rows": [
+       "5 + 2 + 2 = 9"
+      ],
+      "size": 36
+     },
+     {
+      "k": "tab",
+      "head": [
+       "rule",
+       "digit sum",
+       "works?"
+      ],
+      "rows": [
+       [
+        "÷ 3",
+        "9",
+        "Yes"
+       ],
+       [
+        "÷ 9",
+        "9",
+        "Yes"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "cu",
+         [
+          [
+           22,
+           "r"
+          ]
+         ],
+         {
+          "per": 11
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "22 ends in 2",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "grp",
+       "n": 5,
+       "each": 4,
+       "left": 2,
+       "as": "dot"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "22 ÷ 4 = 5 r 2"
+       ],
+       "size": 36
+      }
+     ],
+     [
+      {
+       "k": "grp",
+       "n": 5,
+       "each": 4,
+       "left": 2,
+       "as": "dot"
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "True",
+          [
+           "False",
+           "now"
+          ]
+         ],
+         {
+          "per": 4
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "make": [
+      [
+       "Make 522 with counters. How many counters are there? 5 + 2 + 2 = ?",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "cnt": [
+         {
+          "H": 5,
+          "T": 2,
+          "O": 2
+         }
+        ]
+       }
+      ],
+      [
+       "The digit sum is 9. Put 9 counters in groups of 3. Are any left over?",
+       {
+        "k": "grp",
+        "n": 3,
+        "each": 3,
+        "as": "dot"
+       }
+      ],
+      [
+       "Now test the rule. Put 22 counters in groups of 4. How many groups? How many are left over?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            22,
+            "r"
+           ]
+          ],
+          {
+           "per": 11
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Is 9 divisible by 3 and by 9? Look at the 3s and the 9s.",
+       [
+        {
+         "k": "eq",
+         "rows": [
+          "5 + 2 + 2 = 9"
+         ],
+         "size": 36
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 18,
+         "step": 1,
+         "lab": 3,
+         "ring": [
+          9
+         ]
+        }
+       ]
+      ],
+      [
+       "Read the rule again. It says every number. Look for 1 number that does not work.",
+       {
+        "k": "cards",
+        "items": [
+         "2",
+         "12",
+         "22",
+         "32",
+         "42"
+        ]
+       }
+      ],
+      [
+       "12 works: 12 ÷ 4 = 3. Now test 22.",
+       {
+        "k": "cards",
+        "items": [
+         "2",
+         "12",
+         "22",
+         "32",
+         "42"
+        ],
+        "now": [
+         2
+        ]
+       }
+      ],
+      [
+       "Jump in 4s. Do the jumps land on 22?",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 24,
+        "step": 1,
+        "lab": 4,
+        "jumps": [
+         [
+          0,
+          4,
+          "4"
+         ],
+         [
+          4,
+          8,
+          "4"
+         ],
+         [
+          8,
+          12,
+          "4"
+         ],
+         [
+          12,
+          16,
+          "4"
+         ],
+         [
+          16,
+          20,
+          "4"
+         ],
+         [
+          20,
+          24,
+          "4"
+         ]
+        ],
+        "ring": [
+         22
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "22 counters, 1 multiplication chart",
+   "show": {
+    "v": [],
+    "pick": [
+     0,
+     3
+    ]
+   }
+  }
+ }
+}

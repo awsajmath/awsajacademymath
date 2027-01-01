@@ -49,6 +49,7 @@
   "answer": "14 − 7 = 7."
  },
  "warm-3": {
+  "asks": {"n": 5, "4": "What do 1 ten and 6 ones make?"},
   "goal": "We find: 1 ten and 6 ones = ?",
   "steps": [
    "1 ten is 10.",
@@ -64,6 +65,7 @@
   "answer": "1 ten and 6 ones is 16."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which is greater: 5 tens or 3 tens?"},
   "goal": "We find: the smaller number, 53 or 35.",
   "steps": [
    "Compare the tens: 5 and 3.",
@@ -79,6 +81,7 @@
   "answer": "35 is the smaller number."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "How many more is 25 than 20?"},
   "goal": "We find: the missing number in 20 + 9 = 25 + ?.",
   "steps": [
    "Both sides must be the same. The scale is level.",
@@ -115,6 +118,7 @@
   "keep": [{"k": "gk", "p": [["bal", "53 − 9", "50 − ?", 0]]}, {"k": "gk", "p": [["nl", 43, 54, 1, {"j": [[53, 50, "−3"]], "m": {"53": "r", "50": "y"}, "l": 1}]]}, {"k": "gk", "p": [["nl", 43, 54, 1, {"j": [[53, 50, "−3", 0], [50, 44, "−?"]], "m": {"53": "r", "50": "y"}, "l": 1}], ["pw", "9", ["3", "?"]]]}, {"k": "gk", "p": [["nl", 43, 54, 1, {"j": [[53, 50, "−3", 0], [50, 44, "−6", 0]], "m": {"53": "r", "50": "y", "44": "b"}, "l": 1}], ["pw", "9", ["3", "6"]], ["eq", "53 − 9 = 50 − {b:6}", 38]]}]
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How many more is 12 than 10?"},
   "goal": "We find: the missing number in 10 + 6 = 12 + ?.",
   "steps": [
    "Both sides must be the same. The scale is level.",
@@ -131,22 +135,25 @@
   "answer": "10 + 6 = 12 + 4. The missing number is 4."
  },
  "ido-1": {
-  "goal": "We find: the missing number in 10 + 7 = 13 + ?.",
+  "goal": "We find: the missing part of 8 and the missing number.",
   "steps": [
-   "Both sides must be the same. The scale is level.",
-   "13 is 3 more than 10.",
-   "Split 7 into 3 and the rest.",
-   "So 10 + 7 = 13 + 4. Check: both sides make 17."
+   "Both sides must be the same: 43 − 8 and 40 − ?.",
+   "40 is 3 less than 43. So 3 of the 8 is gone.",
+   "Take 3 from 8. 5 is left. Write 5 in the model.",
+   "So 43 − 8 = 40 − 5. Both sides make 35."
   ],
-  "why": "One number goes up and the other goes down by the same. The total stays the same.",
+  "why": "Both numbers change by the same. The difference stays the same.",
   "say": [
-   "13 is 3 more than 10.",
-   "Split 7 into 3 and the rest.",
-   "The missing number is 4."
+   "40 is 3 less than 43.",
+   "Split 8 into 3 and the rest.",
+   "The missing number is 5."
   ],
-  "answer": "10 + 7 = 13 + 4. The missing number is 4."
+  "answer": "8 = 3 + 5. 43 − 8 = 40 − 5. The missing number is 5.",
+  "ask": "Complete the part-whole model. Then find the missing number. // 43 − 8 = 40 − [5]",
+  "pic": {"fp": "1hmwp3n", "first": true, "make": [["Put 8 counters down.", {"k": "gk", "p": [["cu", [[8, "r"]]]]}], ["Make a part of 3. Turn the other counters blue.", {"k": "gk", "p": [["cu", [[3, "r"], [5, "b"]]]]}], ["Count the blue counters. Write the number in the model.", [{"k": "gk", "p": [["cu", [[3, "r"], [5, "b"]]]]}, {"k": "own", "marks": [["t", 134, 119.2, "?", "o", 26]], "crop": [-2, -2, 174, 160], "h": 190}]]], "see": [["Look at the model. The whole is 8. One part is 3.", {"k": "own", "crop": [-2, -2, 174, 160]}], ["Start at 43. Take away 3. Where do you land?", {"k": "gk", "p": [["nl", 33, 45, 1, {"j": [[43, 40, "−3"]], "l": [35, 43], "m": {"40": "?"}}]]}], ["8 is 3 and some more. Take away the rest from 40.", {"k": "gk", "p": [["nl", 33, 45, 1, {"j": [[43, 40, "−3"], [40, 35, "−?"]], "l": [35, 40, 43]}]]}], ["So write the missing part. Write it in the number sentence too.", [{"k": "own", "marks": [["t", 134, 119.2, "?", "o", 26]], "crop": [-2, -2, 174, 160], "h": 220}, {"k": "gk", "p": [["eq", "43 − 8 = 40 − [?]", 36]]}]]], "write": [[{"k": "own", "crop": [-2, -2, 174, 160], "h": 220}, {"k": "gk", "p": [["eq", "43 − 8 = 40 − [?]", 36]]}], {"k": "gk", "p": [["nl", 33, 45, 1, {"j": [[43, 40, "−3"]], "l": [35, 40, 43]}]]}, [{"k": "own", "marks": [["t", 134, 119.2, "5", "b", 34]], "crop": [-2, -2, 174, 160], "h": 190}, {"k": "gk", "p": [["cu", [[3, "r"], [5, "b"]], {"x": 0}]]}], [{"k": "own", "marks": [["t", 134, 119.2, "5", "b", 34]], "crop": [-2, -2, 174, 160], "h": 230}, {"k": "gk", "p": [["eq", "43 − 8 = 40 − {b:5}", 36]]}]]}
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "How many more is 14 than 10?"},
   "goal": "We find: the part-whole model for 8 and the missing number in 10 + 8 = 14 + ?.",
   "steps": [
    "Both sides must be the same. The scale is level.",
@@ -163,6 +170,7 @@
   "answer": "8 = 4 + 4. 10 + 8 = 14 + 4. The missing number is 4."
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "6 is 3 and what other part?"},
   "goal": "We find: the part-whole model for 6 and the missing number in 20 + 6 = 23 + ?.",
   "steps": [
    "Both sides must be the same. The scale is level.",
@@ -195,6 +203,7 @@
   "answer": "7 = 4 + 3. 34 − 7 = 30 − 3. The missing number is 3."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "42 is 1 less. Is the missing number more or less than 5?"},
   "goal": "We find: the missing number in 43 + 5 = 42 + ?.",
   "steps": [
    "Both sides must be the same. The scale is level.",
@@ -211,6 +220,7 @@
   "answer": "43 + 5 = 42 + 6. The missing number is 6."
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "4 is 2 and what other part?"},
   "goal": "We find: the missing number in 10 + 4 = 12 + ?.",
   "steps": [
    "Both sides must be the same. The scale is level.",
@@ -262,23 +272,22 @@
   "answer": "9 = 6 + 3. 56 − 9 = 50 − 3. The missing number is 3."
  },
  "youdo-4": {
-  "boxes": ["30", "30"],
-  "goal": "We find: the cost of the banana. 28 + 43 = 41 + ?.",
+  "asks": {"n": 4, "2": "Which card is 5 more than 3?"},
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 28, 43 and 41.",
-   "Both sides must be the same: 28 + 43 and 41 + ?.",
-   "41 is 2 less than 43.",
-   "The missing number is 2 more than 28.",
-   "So the banana costs 30 riyals. Check: both sides make 71."
+   "45 is 5 more than 40.",
+   "So take away 5 more from 45.",
+   "8 is 5 more than 3. 9 is 5 more than 4.",
+   "So 45 − 8 = 40 − 3 and 45 − 9 = 40 − 4. There are other ways too."
   ],
-  "why": "One number goes up and the other goes down by the same. The total stays the same.",
+  "why": "When we start with 5 more and take away 5 more, the answer is the same.",
   "say": [
-   "41 is 2 less than 43.",
-   "The other number changes the same.",
-   "The banana costs 30 riyals."
+   "45 is 5 more than 40.",
+   "Take away 5 more.",
+   "45 − 8 = 40 − 3"
   ],
-  "answer": "28 + 43 = 41 + 30. The banana costs 30 riyals."
+  "answer": "45 − 8 = 40 − 3 · 45 − 9 = 40 − 4. Card 6 does not fit. There are only 2 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["45 − ? = 40 − ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["45 − ? = 40 − ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["45 − ? = 40 − ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["45 − 8 = 40 − 3", "45 − 9 = 40 − 4"]}]]}
  },
  "pre-2": {
   "goal": "We decide: is 10 + 6 equal to 12 + 4?",
@@ -297,6 +306,7 @@
   "answer": "Yes. 10 + 6 and 12 + 4 are both 16."
  },
  "pre-0": {
+  "asks": {"n": 4, "3": "How many did we count on from 3 to 7?"},
   "goal": "We find: the other part of 7.",
   "steps": [
    "7 is the whole.",
@@ -356,24 +366,24 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: the missing part of 8 and the missing number.",
+  "asks": {"n": 4, "3": "7 is 3 and what other part?"},
+  "goal": "We find: the missing number in 10 + 7 = 13 + ?.",
   "steps": [
-   "Both sides must be the same: 43 − 8 and 40 − ?.",
-   "40 is 3 less than 43. So 3 of the 8 is gone.",
-   "Take 3 from 8. 5 is left. Write 5 in the model.",
-   "So 43 − 8 = 40 − 5. Both sides make 35."
+   "Both sides must be the same. The scale is level.",
+   "13 is 3 more than 10.",
+   "Split 7 into 3 and the rest.",
+   "So 10 + 7 = 13 + 4. Check: both sides make 17."
   ],
-  "why": "Both numbers change by the same. The difference stays the same.",
+  "why": "One number goes up and the other goes down by the same. The total stays the same.",
   "say": [
-   "40 is 3 less than 43.",
-   "Split 8 into 3 and the rest.",
-   "The missing number is 5."
+   "13 is 3 more than 10.",
+   "Split 7 into 3 and the rest.",
+   "The missing number is 4."
   ],
-  "answer": "8 = 3 + 5. 43 − 8 = 40 − 5. The missing number is 5.",
-  "ask": "Complete the part-whole model. Then find the missing number. // 43 − 8 = 40 − [5]",
-  "pic": {"fp": "1hmwp3n", "first": true, "make": [["Put 8 counters down.", {"k": "gk", "p": [["cu", [[8, "r"]]]]}], ["Make a part of 3. Turn the other counters blue.", {"k": "gk", "p": [["cu", [[3, "r"], [5, "b"]]]]}], ["Count the blue counters. Write the number in the model.", [{"k": "gk", "p": [["cu", [[3, "r"], [5, "b"]]]]}, {"k": "own", "marks": [["t", 134, 119.2, "?", "o", 26]], "crop": [-2, -2, 174, 160], "h": 190}]]], "see": [["Look at the model. The whole is 8. One part is 3.", {"k": "own", "crop": [-2, -2, 174, 160]}], ["Start at 43. Take away 3. Where do you land?", {"k": "gk", "p": [["nl", 33, 45, 1, {"j": [[43, 40, "−3"]], "l": [35, 43], "m": {"40": "?"}}]]}], ["8 is 3 and some more. Take away the rest from 40.", {"k": "gk", "p": [["nl", 33, 45, 1, {"j": [[43, 40, "−3"], [40, 35, "−?"]], "l": [35, 40, 43]}]]}], ["So write the missing part. Write it in the number sentence too.", [{"k": "own", "marks": [["t", 134, 119.2, "?", "o", 26]], "crop": [-2, -2, 174, 160], "h": 220}, {"k": "gk", "p": [["eq", "43 − 8 = 40 − [?]", 36]]}]]], "write": [[{"k": "own", "crop": [-2, -2, 174, 160], "h": 220}, {"k": "gk", "p": [["eq", "43 − 8 = 40 − [?]", 36]]}], {"k": "gk", "p": [["nl", 33, 45, 1, {"j": [[43, 40, "−3"]], "l": [35, 40, 43]}]]}, [{"k": "own", "marks": [["t", 134, 119.2, "5", "b", 34]], "crop": [-2, -2, 174, 160], "h": 190}, {"k": "gk", "p": [["cu", [[3, "r"], [5, "b"]], {"x": 0}]]}], [{"k": "own", "marks": [["t", 134, 119.2, "5", "b", 34]], "crop": [-2, -2, 174, 160], "h": 230}, {"k": "gk", "p": [["eq", "43 − 8 = 40 − {b:5}", 36]]}]]}
+  "answer": "10 + 7 = 13 + 4. The missing number is 4."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "62 is 2 less. Is the missing number more or less than 3?"},
   "goal": "We find: the missing number.",
   "steps": [
    "Both sides must be the same. The scale is level.",
@@ -390,5 +400,22 @@
   "answer": "64 + 3 = 62 + 5. The missing number is 5.",
   "ask": "Find the missing number. Use Khadija's way. // 64 + 3 = 62 + [5]",
   "pic": {"fp": "rrloii", "first": true, "make": [["Build 64 and 3.", {"k": "gk", "p": [["row", ["b10", 0, 6, 4, {"lab": "64"}], ["b10", 0, 0, 3, {"lab": "3"}], {"gap": 60}]]}], ["Move 2 ones from the 64 to the 3. Now it is 62.", {"k": "gk", "p": [["row", ["b10", 0, 6, 2, {"lab": "62"}], ["b10", 0, 0, 3, {"a": [0, 0, 2], "lab": "?"}], {"gap": 60}]]}], ["None were taken away. Count the ones that go with 62.", {"k": "gk", "p": [["row", ["b10", 0, 6, 2, {"lab": "62"}], ["b10", 0, 0, 3, {"a": [0, 0, 2], "lab": "?"}], {"gap": 60}], ["eq", "64 + 3 = 62 + [?]", 34]]}]], "see": [["Read it two times. Teacher reads, class says it back.", {"k": "own", "h": 330}], ["Look at the scale. Both sides must be the same.", {"k": "gk", "p": [["bal", "64 + 3", "62 + ?", 0]]}], ["Look at 64 and 62. How much less is 62?", {"k": "gk", "p": [["nl", 60, 70, 1, {"j": [[64, 62, "−?"]], "l": [60, 62, 64, 70]}]]}], ["The other number must go up the same. Start at 3.", {"k": "gk", "p": [["nl", 0, 10, 1, {"j": [[3, 5, "+2"]], "l": [0, 3, 10], "m": {"5": "?"}}]]}], ["So write the missing number.", [{"k": "own", "h": 200}, {"k": "gk", "p": [["eq", "64 + 3 = 62 + [?]", 38]]}]]], "write": [{"k": "gk", "p": [["bal", "64 + 3", "62 + ?", 0]]}, {"k": "gk", "p": [["nl", 60, 70, 1, {"j": [[64, 62, "−2"]], "l": [60, 62, 64, 70]}]]}, {"k": "gk", "p": [["nl", 0, 10, 1, {"j": [[3, 5, "+2"]], "l": [0, 3, 10], "m": {"5": "?"}}]]}, [{"k": "own", "h": 200}, {"k": "gk", "p": [["eq", "64 + 3 = 62 + {b:5}", 38]]}]]}
+ },
+ "youdo-7": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "20 + 8 = 28.",
+   "Start with 25. It is 5 more than 20.",
+   "The other number must be 5 less than 8: 3.",
+   "So 20 + 8 = 25 + 3. There are other ways too."
+  ],
+  "why": "The equal sign means both sides have the same total.",
+  "say": [
+   "Find 20 + 8 first.",
+   "The other side is the same.",
+   "20 + 8 = 25 + 3"
+  ],
+  "answer": "20 + 8 = 25 + 3 · 20 + 8 = 22 + 6 · 20 + 8 = 21 + 7. Check: the 2 numbers make 28.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["20 + 8 = ? + ?"]}]], "write": [{"k": "eq", "rows": ["20 + 8 = ? + ?"]}, {"k": "eq", "rows": ["20 + 8 = 25 + ?"]}, {"k": "eq", "rows": ["20 + 8 = 25 + 3"]}, {"k": "eq", "rows": ["20 + 8 = 25 + 3", "20 + 8 = 22 + 6", "20 + 8 = 21 + 7"]}]}
  }
 }

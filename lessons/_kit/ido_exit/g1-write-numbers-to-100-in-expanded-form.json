@@ -1,0 +1,11 @@
+{
+ "id": "G1_Write_numbers_to_100_in_expanded_form",
+ "module": "g1_write_numbers_to_100_in_expanded_form",
+ "gap": "The Exit puts the ones first (7 + 60) and asks if the number is right. The I Dos only break a number into tens and ones.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-10"
+  ]
+ ]
+}

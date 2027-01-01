@@ -1,36 +1,57 @@
 {
  "warm-1": {
-  "goal": "We find: 6 + 4 = ?",
+  "goal": "We find: the next number.",
   "steps": [
-   "Count the red counters: 6.",
-   "Keep counting the blue: 7, 8, 9, 10.",
-   "So 6 + 4 = 10."
+   "Read 36, 37, 38.",
+   "Each number is 1 more.",
+   "Jump 1 more from 38.",
+   "So 38 + 1 = 39. Write 39."
   ],
-  "why": "6 and 4 more make 10.",
+  "why": "When we count on, each number is 1 more.",
   "say": [
-   "6 and 4 more.",
-   "I count them all.",
-   "6 + 4 = 10."
+   "1 more each time.",
+   "36, 37, 38, 39."
   ],
-  "answer": "6 + 4 = 10."
+  "answer": "The next number is 39.",
+  "pic": {
+   "fp": "jlee8x",
+   "see": [
+    ["Point to 36, 37, 38. Say them.", {"k": "own", "crop": [-4, -54, 216, 120], "marks": [["path", "M35.0,0 Q54.0,-36 73.0,0 M73.0,0 l-11,-4 M73.0,0 l-2,-12", "b"], ["t", 54.0, -32.4, "+1", "b", 22], ["path", "M85.0,0 Q104.0,-36 123.0,0 M123.0,0 l-11,-4 M123.0,0 l-2,-12", "b"], ["t", 104.0, -32.4, "+1", "b", 22]]}],
+    ["Each jump is 1 more. Jump from 38.", {"k": "own", "crop": [-4, -54, 216, 120], "marks": [["path", "M35.0,0 Q54.0,-36 73.0,0 M73.0,0 l-11,-4 M73.0,0 l-2,-12", "b"], ["t", 54.0, -32.4, "+1", "b", 22], ["path", "M85.0,0 Q104.0,-36 123.0,0 M123.0,0 l-11,-4 M123.0,0 l-2,-12", "b"], ["t", 104.0, -32.4, "+1", "b", 22], ["path", "M135.0,0 Q154.0,-36 173.0,0 M173.0,0 l-11,-4 M173.0,0 l-2,-12", "b"], ["t", 154.0, -32.4, "+1", "b", 22], ["t", 179.0, 28.0, "?", "b", 32]]}],
+    ["So write the next number.", {"k": "own", "crop": [-4, -54, 216, 120], "marks": [["t", 179.0, 28.0, "?", "b", 32]]}]
+   ]
+  },
+  "fill": ["39"]
  },
  "warm-3": {
-  "goal": "We find: 10 − 3 = ?",
+  "goal": "We find: 1 less than 16.",
   "steps": [
-   "Count the counters: 10.",
-   "Take away 3.",
-   "Count the counters left: 1, 2, 3, 4, 5, 6, 7.",
-   "So 10 − 3 = 7."
+   "Find 16.",
+   "1 less is the number just before.",
+   "Go back 1 from 16.",
+   "So 1 less than 16 is 15. Write 15."
   ],
-  "why": "10 take away 3 leaves 7.",
+  "why": "When we count back, each number is 1 less.",
   "say": [
-   "10 take away 3.",
-   "Count the counters left.",
-   "10 − 3 = 7."
+   "Start at 16.",
+   "Go back 1.",
+   "1 less than 16 is 15."
   ],
-  "answer": "10 − 3 = 7."
+  "answer": "1 less than 16 is 15.",
+  "pic": {
+   "fp": "1ki8hpt",
+   "see": [
+    ["Point to 16. Say it.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M74,4 h70 v62 h-70 Z", "b"]]}],
+    ["1 less is 1 jump back.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M106,2 Q74,-40 42,0 M42,0 l12,-2 M42,0 l0,-13", "g"], ["t", 74, -34, "1 less", "g", 18], ["t", 39, 35, "?", "b", 34]]}],
+    ["Look at 16: 1 ten and 6 ones.", [{"k": "own", "h": 110}, {"k": "gk", "p": [["b10", 0, 1, 6]]}]],
+    ["Take 1 one away. How many now?", [{"k": "own", "h": 110, "marks": [["t", 39, 35, "?", "b", 34]]}, {"k": "gk", "p": [["b10", 0, 1, 6, {"x": [0, 0, 1]}]]}]],
+    ["So write the number just before 16.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M106,2 Q74,-40 42,0 M42,0 l12,-2 M42,0 l0,-13", "g"], ["t", 74, -34, "1 less", "g", 18], ["t", 39, 35, "?", "b", 34]]}]
+   ]
+  },
+  "fill": ["15"]
  },
  "warm-0": {
+  "asks": {"n": 4, "2": "Count on from 6. Where do we stop?"},
   "goal": "We find: how many dots?",
   "steps": [
    "Touch each dot once.",
@@ -62,6 +83,7 @@
   "answer": "10 and 2 more is 12."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Which is higher: heart or star?"},
   "boxes": ["above"],
   "goal": "We decide: is the heart above or below the star.",
   "steps": [
@@ -81,6 +103,7 @@
   "keep": [{"k": "own", "marks": [["ring", 18, 104, 102, 94]], "crop": [-120, 0, 378, 206]}, {"k": "own", "marks": [["ring", 17, 8, 104, 86], ["arrow", -45, 95, -45, 50, "b"], ["t", -45, 30, "above", "b", 30], ["arrow", -45, 111, -45, 156, "r"], ["t", -45, 176, "below", "r", 30]], "crop": [-120, 0, 378, 206]}, {"k": "own", "marks": [["ring", 17, 8, 104, 86], ["arrow", 136, 150, 136, 52, "b"], ["t", 190, 100, "higher", "b", 28]], "crop": [-120, 0, 378, 206]}, [{"k": "own", "marks": [["ring", 17, 8, 104, 86]], "h": 270, "crop": [-120, 0, 378, 206]}, {"k": "gk", "p": [["opt", [["above", "now"], "below"], {"per": 2}]]}]]
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Which is higher: star or square?"},
   "goal": "We decide: is the star above or below the square.",
   "steps": [
    "Put your finger on the square.",
@@ -97,6 +120,7 @@
   "answer": "Above."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Which is lower: circle or heart?"},
   "goal": "We decide: is the circle above or below the heart.",
   "steps": [
    "Put your finger on the heart.",
@@ -113,6 +137,7 @@
   "answer": "Below."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Which cube is lower: blue or red?"},
   "goal": "We decide: is the blue cube above or below the red cube.",
   "steps": [
    "Put your finger on the red cube.",
@@ -129,6 +154,7 @@
   "answer": "Below."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Which is lower: cup or book?"},
   "goal": "We decide: is the cup above or below the book.",
   "steps": [
    "Put your finger on the book.",
@@ -145,6 +171,7 @@
   "answer": "Below."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which is higher: triangle or star?"},
   "goal": "We decide: is the triangle above or below the star.",
   "steps": [
    "Put your finger on the star.",
@@ -161,6 +188,7 @@
   "answer": "Above."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Which is lower: apple or cup?"},
   "goal": "We decide: is the apple above or below the cup.",
   "steps": [
    "Put your finger on the cup.",
@@ -177,6 +205,7 @@
   "answer": "Below."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Which cube is higher: yellow or green?"},
   "goal": "We decide: is the yellow cube above or below the green cube.",
   "steps": [
    "Put your finger on the green cube.",
@@ -193,6 +222,7 @@
   "answer": "Above."
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "Below: do we go up or down?"},
   "goal": "We find: where to draw the square.",
   "steps": [
    "Put your finger on the triangle.",
@@ -208,6 +238,7 @@
   "answer": "A square under (below) the triangle."
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "Below: do we go up or down?"},
   "goal": "We find: where to draw the circle.",
   "steps": [
    "Put your finger on the square.",
@@ -223,6 +254,7 @@
   "answer": "A circle under (below) the square."
  },
  "youdo-4": {
+  "asks": {"n": 3, "1": "Above: do we go up or down?"},
   "goal": "We find: where to draw the star.",
   "steps": [
    "Put your finger on the circle.",
@@ -238,6 +270,7 @@
   "answer": "A star above the circle."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "Which is lower: cat or table top?"},
   "goal": "We decide: is the cat on or under the table.",
   "steps": [
    "Find the table. Then look at the cat.",
@@ -253,6 +286,7 @@
   "answer": "Under."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "Which side is the circle on?"},
   "goal": "We decide: is the circle to the left or right of the square.",
   "steps": [
    "Find the square. Then look at the circle.",
@@ -268,6 +302,7 @@
   "answer": "Left."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Is the cat lower or partly hidden?"},
   "goal": "We decide: is the cat below or behind the table.",
   "steps": [
    "Put your finger on the table.",
@@ -284,6 +319,7 @@
   "answer": "Below."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Is the heart higher or partly hidden?"},
   "goal": "We decide: is the heart above or behind the square.",
   "steps": [
    "Put your finger on the square.",
@@ -300,6 +336,7 @@
   "answer": "Above."
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Which square is below the star?"},
   "goal": "We find: where to draw the circle and the heart.",
   "steps": [
    "Put your finger on the star.",
@@ -348,6 +385,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "Which cube is the lowest?"},
   "goal": "We find: the top cube and the bottom cube.",
   "steps": [
    "The top cube is the highest.",
@@ -381,36 +419,25 @@
   }
  },
  "youdo-6": {
-  "goal": "We decide: is the green cube above the red cube?",
+  "asks": {"n": 4, "3": "Is red above or below blue?"},
+  "goal": "We find: where each color goes on the tower.",
   "steps": [
-   "The red cube is at the top.",
-   "The green cube is lower than the red cube.",
-   "Lower means below, not above.",
-   "So the green cube is below the red cube. Circle False."
+   "Color the top cube red.",
+   "Color the middle cube blue.",
+   "Color the bottom cube green.",
+   "So red is above blue."
   ],
-  "why": "Above means higher up. Below means lower down.",
+  "why": "Above means higher up in the tower.",
   "say": [
-   "Above means higher up.",
-   "Green is lower than red.",
-   "Green is below red."
+   "Pick a place for red.",
+   "Blue is below red.",
+   "Red is above blue."
   ],
-  "answer": "False. The green cube is below the red cube. It is above the yellow cube.",
-  "pic": {
-   "fp": "1hxfnz7",
-   "make": [
-    ["Put down the yellow cube. Put green on it.", {"k": "own", "crop": [-70, -4, 264, 208], "marks": [["fill", 28, 0, 70, 66.7, "w"]]}],
-    ["Put the red cube on the green cube.", {"k": "own", "crop": [-70, -4, 264, 208]}],
-    ["Touch the red cube. Now touch the green cube.", {"k": "own", "crop": [-70, -4, 264, 208], "marks": [["dot", 62, 36, "k"], ["dot", 62, 100, "k"]]}]
-   ],
-   "see": [
-    ["Read what Talal says. Look at the tower.", {"k": "own", "crop": [-70, -4, 264, 208]}],
-    ["Find the green cube. Find the red cube.", {"k": "own", "crop": [-70, -4, 264, 208], "marks": [["t", 134, 36, "red", "r", 30], ["t", 144, 100, "green", "g", 30], ["arrow", 112, 36, 97, 36, "k"], ["arrow", 114, 100, 97, 100, "k"]]}],
-    ["Above means higher up. Go from red to green. Is it up or down?", {"k": "own", "crop": [-70, -4, 264, 208], "marks": [["arrow", 14, 36, 14, 100, "k"], ["t", 134, 36, "red", "r", 30], ["t", 144, 100, "green", "g", 30]]}],
-    ["So circle True or False.", [{"k": "own", "crop": [-70, -4, 264, 208], "h": 190}, {"k": "cards", "items": ["True", "False"]}]]
-   ]
-  }
+  "answer": "Red is above blue. There are 3 ways. Green can be in any place.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M281 6h78v78h-78z", "r"]]}, {"k": "own", "marks": [["paint", "M281 6h78v78h-78z", "r"], ["paint", "M281 85h78v78h-78z", "b"]]}, {"k": "own", "marks": [["paint", "M281 6h78v78h-78z", "r"], ["paint", "M281 85h78v78h-78z", "b"], ["paint", "M281 164h78v78h-78z", "g"]]}, {"k": "own", "marks": [["paint", "M281 6h78v78h-78z", "r"], ["paint", "M281 85h78v78h-78z", "b"], ["paint", "M281 164h78v78h-78z", "g"]]}]}
  },
  "youdo-8": {
+  "asks": {"n": 3, "1": "Below: do we go up or down?"},
   "goal": "We find: where to draw the triangle.",
   "steps": [
    "Put your finger on the circle.",
@@ -424,5 +451,23 @@
    "below the circle."
   ],
   "answer": "A triangle under (below) the circle."
+ },
+ "youdo-9": {
+  "asks": {"n": 4, "3": "Is the star above or below the circle?"},
+  "goal": "We find: where to draw the star and the circle.",
+  "steps": [
+   "Draw a circle.",
+   "Draw a star over the circle.",
+   "The star is on top.",
+   "So the star is above the circle."
+  ],
+  "why": "Above means higher up.",
+  "say": [
+   "Draw one shape.",
+   "Then draw one above it.",
+   "The star is above the circle."
+  ],
+  "answer": "The star is above the circle. The circle can be above the star. The words match the picture.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The ? is above the circle."]}]]], "write": [[{"k": "own", "marks": [["paint", "M274 184a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "b"]]}, {"k": "eq", "rows": ["The ? is above the circle."]}], [{"k": "own", "marks": [["paint", "M320 14L334.81 49.61L373.26 52.7L343.97 77.79L352.92 115.3L320 95.2L287.08 115.3L296.03 77.79L266.74 52.7L305.19 49.61z", "y"], ["paint", "M274 184a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "b"]]}, {"k": "eq", "rows": ["The ? is above the circle."]}], [{"k": "own", "marks": [["paint", "M320 14L334.81 49.61L373.26 52.7L343.97 77.79L352.92 115.3L320 95.2L287.08 115.3L296.03 77.79L266.74 52.7L305.19 49.61z", "y"], ["paint", "M274 184a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "b"]]}, {"k": "eq", "rows": ["The ? is above the circle."]}], [{"k": "own", "marks": [["paint", "M320 14L334.81 49.61L373.26 52.7L343.97 77.79L352.92 115.3L320 95.2L287.08 115.3L296.03 77.79L266.74 52.7L305.19 49.61z", "y"], ["paint", "M274 184a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "b"]]}, {"k": "eq", "rows": ["The star is above the circle."]}]]}
  }
 }

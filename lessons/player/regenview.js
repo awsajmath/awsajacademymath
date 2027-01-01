@@ -116,6 +116,8 @@
         }).join('');
     }).join('');
     return (p.story ? '<div class="rg-story">' + esc(p.story) + '</div>' : '') + '<div class="rg-prompt">' + esc(p.prompt) + '</div>' +
+      // the question names a picture ("Look at the counters"): it is drawn above the sentences. Any other picture is only of one line, so it stays out
+      (p.picture && /\b(look at|use) the\b/i.test(p.prompt) ? '<div class="rg-pic rg-tfpic">' + p.picture + '</div>' : '') +
       '<div class="rg-pic rg-focus" style="--fs:1.6"><div class="rg-frame rg-tf' + (tap ? ' rg-tftap' : '') + '" role="group" aria-label="Circle one on each line">' + cells + '</div></div>' +
       (key && p.key.mistake ? '<div class="rg-keynote">Key: ' + esc(p.key.mistake) + '</div>' : '');
   }
@@ -183,13 +185,14 @@
     return top + rest.replace('<div class="rg-prompt"></div>', '');
   }
   // which problems draw the strand way: the strand types, and any other type whose answer boxes sit in its sentence
-  // ("[] ten and [] ones"), or that has a drawing to check, a key picture, boxes in the picture or an open answer.
+  // ("[] ten and [] ones"), or that has a drawing to check, a key picture, boxes in the picture, an open answer or a writing line
+  // (Write 37,206 in words: the plain way left out the line and, on the key, the answer).
   // The demo.html way knows none of these: it printed "[]" as it is and left the drawing out of the key.
   function boxedWay(p) {
     if (STRAND[p.type]) return true;
     var m = p.meta || {};
     if (m.wp || inFrame(p)) return false;
-    return String(p.frame || '').indexOf('[]') >= 0 || !!(m.check || m.keyPicture || m.slots || m.keyNote) || !!(p.choices && p.choices.style === 'picture');
+    return !!p.line || String(p.frame || '').indexOf('[]') >= 0 || !!(m.check || m.keyPicture || m.slots || m.keyNote) || !!(p.choices && p.choices.style === 'picture');
   }
   function problemHTML(p, opts) {
     if (p.meta && p.meta.wp) return wpHTML(p, opts || {});
@@ -289,9 +292,10 @@
     // a writing line (the Harder rung of the answer-style ladder: p.line.accept = every right way to write it); the key
     // writes the usual way on the line and lists the other right ways under it
     function lineHTML(p, key, cm) {
-      var a = p.line.accept, fs = (p.boxSize * cm * 22).toFixed(1);
-      return '<div class="rg-ans rg-wline" style="display:block;width:100%;max-width:14em;margin:.5em auto 0;font-size:' + fs + 'px">' +
-        '<div style="border-bottom:2px solid #1f2d3d;min-height:1.5em;text-align:center;line-height:1.5em' + (key ? ';color:#c62828;font-weight:700' : '') + '">' + (key ? esc(a[0]) : '&nbsp;') + '</div>' +
+      var a = p.line.accept, fs = (p.boxSize * cm * 22).toFixed(1), long = a[0].length > 26, rule = '<div style="border-bottom:2px solid #1f2d3d;min-height:1.5em;text-align:center;line-height:1.5em;white-space:normal';
+      // (a long answer, a 5-digit number in words, gets a longer line, and the student a second one)
+      return '<div class="rg-ans rg-wline" style="display:block;width:100%;max-width:' + (long ? 24 : 14) + 'em;margin:.5em auto 0;font-size:' + fs + 'px">' +
+        rule + (key ? ';color:#c62828;font-weight:700' : '') + '">' + (key ? esc(a[0]) : '&nbsp;') + '</div>' + (long && !key ? rule + '">&nbsp;</div>' : '') +
         (key && a.length > 1 ? '<div class="rg-keynote" style="font-size:.6em;text-align:center;white-space:normal">Also right: ' + a.slice(1).map(esc).join(' · ') + '</div>' : '') + '</div>';
     }
     function inFrameS(p) { var h = p.frame ? p.frame.split('[]').length - 1 : 0; return h === 1 || (h > 1 && (h === p.boxes.length || (fmtOf(p) === 'fractions' && 2 * h === p.boxes.length))); }

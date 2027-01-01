@@ -66,6 +66,7 @@ section.on{display:block}
 .lead{font:700 40px Andika;margin:30px 0 16px}
 .ylist{list-style:none;padding:0;margin:0}.ylist li{display:flex;align-items:center;gap:22px;font-size:32px;height:86px}
 .ylist .st{color:#C0392B;width:90px;font-size:30px}.ylist .badge{background:#C0392B}
+.ylist .yw:has(>.ywr){white-space:normal}.ylist .ywr{display:inline-block;white-space:nowrap;margin:.05em 1.1em .05em 0}
 .ylist.ans li{height:96px;font-size:26px;margin-top:4px}.ylist.ans .q{flex:1}.ylist.ans .a{font:700 32px Andika;color:#1E7B34;width:560px}
 .egrid{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:30px}
 .ecell{border:3px solid #444;border-radius:8px;height:560px;padding:22px;position:relative}
@@ -152,11 +153,11 @@ body.sheetmode #sheet{display:block}body.sheetmode #wrap{display:none}
 #guide .gsrc{font:12px Lexend,sans-serif;color:#5a6b80;padding:6px 14px 10px;border-top:1px solid #cfdcf0}
 #fbm{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:80;display:none;align-items:center;justify-content:center}
 #fbm.open{display:flex}
-#fbm .box{background:#fff;border-radius:14px;width:min(560px,94vw);padding:18px 20px;font-family:Andika,sans-serif;box-shadow:0 12px 40px rgba(0,0,0,.4)}
+#fbm .box{background:#fff;border-radius:14px;width:min(560px,94vw);max-height:calc(100vh - 12px);overflow:auto;box-sizing:border-box;padding:18px 20px;font-family:Andika,sans-serif;box-shadow:0 12px 40px rgba(0,0,0,.4)}
 #fbm h3{margin:0 0 4px;font:700 20px Lexend,sans-serif}#fbm .where{color:#555;font-size:15px;margin-bottom:10px}
 #fbm select,#fbm input,#fbm textarea{width:100%;font:16px Andika,sans-serif;padding:8px 10px;border:1.5px solid #bbb;border-radius:8px;margin:4px 0 10px;box-sizing:border-box}
-#fbm textarea{height:120px;resize:vertical}
-#fbm .row{display:flex;gap:8px;justify-content:flex-end}
+#fbm textarea{height:clamp(60px,10vh,120px);resize:vertical}
+#fbm .row{display:flex;gap:8px;justify-content:flex-end;position:sticky;bottom:-18px;background:inherit;padding:8px 0;margin-bottom:-8px}   /* Send stays in sight on a low screen */
 #fbm button{font:15px Lexend,sans-serif;padding:8px 16px;border-radius:8px;border:1px solid #888;background:#f3f3f3;cursor:pointer}
 #fbm button.go{background:#1F5FA8;color:#fff;border-color:#1F5FA8}
 #fbm .msg{font-size:14px;color:#2E7D32;min-height:18px;margin-top:6px}#fbm .msg.err{color:#B3261E}
@@ -186,6 +187,7 @@ body.guideopen.sheetmode:not(.gpos-top):not(.gpos-bottom) #sheet{right:calc(min(
 /* answer slides (Tim 23 Dec): the red digits in a problem's answer box wait with its green answer line */
 :is(.acell,.ccell,.ylist.ans li):has(.stephide) .kd{visibility:hidden}
 :is(.acell,.ccell,.ylist.ans li):has(.stephide) .jbox>.jp.ans::after{background:#fff;border-color:#333}
+:is(.acell,.ccell):has(.aval):not(:has(.stephide)) .mg-key{border-color:#c62828;box-shadow:0 0 0 4px #c62828}
 .acell,.ccell,.ylist.ans li{cursor:pointer}
 
 /* resize handles for tools */
@@ -443,7 +445,7 @@ body.gpos-top #guide .gthis,body.gpos-bottom #guide .gthis{border:0;padding:0;ba
 #fbm .fbscope button[hidden]{display:none}
 #fbOn .fbon{cursor:default}
 #fbOnText,#fbOnTool{margin-left:0}
-#fbm .fbwait{font-size:13px;color:#8a4b00;margin:-4px 0 8px}#fbm .fbwait:empty{display:none}
+#fbm .fbnm{margin:0 0 10px;font-size:15px;font-weight:700}#fbm .fbwait{font-size:13px;color:#8a4b00;margin:-4px 0 8px}#fbm .fbwait:empty{display:none}
 #guide .gqfb{margin-left:6px;font-size:13px;line-height:1;padding:2px 5px;border:1px solid #9aaabd;border-radius:6px;background:#fff;cursor:pointer;vertical-align:middle;opacity:.8;text-transform:none;letter-spacing:0}
 #guide .gqfb:hover{opacity:1;border-color:#1F5FA8}
 .spage .sqfb{position:absolute;z-index:6;transform:translate(-100%,-100%);margin:-4px 0 0 -4px;font-size:12px;line-height:1;padding:2px 3px;border:1px solid #9aaabd;border-radius:6px;background:rgba(255,255,255,.92);cursor:pointer;opacity:.55}
@@ -567,5 +569,25 @@ html body section b.gdp{display:inline!important;transform:none!important;font-s
 .eqkeep{display:inline-block;max-width:100%}
 /* a You Do list that would shrink below two thirds (player.js fillList): rows with a drawing get their share, answers run wider */
 body.fill .filllist .fillin.filltight .ylist li.ypic,body.fill .filllist .fillin.filltight .ylist li.ypicw{flex-basis:3.4em}
+body.fill .filllist .fillin.filltight .ylist li.ypicw > .q > .yq + .ymini{flex:0 0 44%}   /* the drawing keeps its width beside long words */
 body.fill .filllist .fillin.filltight .ylist.ans .a{font-size:42px;width:600px;line-height:1.08}
 body.fill .filllist .fillin.filltight .ylist .jbox{--js:86px!important}
+/* a You Do list whose drawings got too small to see (player.js fillList): the words beside the drawing, one share of the height for each drawing */
+body.fill .filllist .fillin.fillrow .ylist li{flex:0 0 auto;padding:12px 0}
+body.fill .filllist .fillin.fillrow .ylist li:is(.ypic,.ypicw){flex:1 1 0;padding:0}
+body.fill .filllist .fillin.fillrow .ylist li:is(.ypic,.ypicw) > .q{display:flex;flex-direction:row;align-items:center;gap:24px}
+body.fill .filllist .fillin.fillrow .ylist li:is(.ypic,.ypicw) > .q > .yq{flex:1 1 0;min-width:0;text-align:left}
+body.fill .filllist .fillin.fillrow .ylist li:is(.ypic,.ypicw) > .q > .ymini{flex:0 0 56%;margin:0;text-align:center}
+body.fill .filllist .fillin.fillrow .ylist li:is(.ypic,.ypicw) .ymini :is(svg,img){height:calc(100cqh - .15em)}
+body.fill .filllist .fillin.fillrow .ylist.ans .a{font-size:42px;width:560px;line-height:1.1}
+/* Talk first (Tim, 25 Dec): We Do 1 asks which of two students is right (lessons/_kit/talk_first.py); its inside is a shadow root (player.js TALK_CSS) */
+section:has(.talkf) .bar span::after{content:"\00a0\00b7\00a0 Talk first"}
+.talkf{position:absolute;left:60px;right:60px;bottom:22px;font-family:inherit}
+section:has(.answer:not([hidden])) .talkf{--tfok:9px solid #c62828}
+/* the line with the boxes or choices is hidden there, but only when a picture shows the problem: with no picture, or when the line is the problem (.tfinfo), it stays (audit #16, 27 Dec); .tfhide: a tall line that says no more than the directions */
+section.tfone .frame.tfhide,section.tfone:has(.pvis svg,.pvis img,.pvis table,.gside,.vis) .frame:not(.tfinfo){display:none!important}
+/* directions about that hidden line (player.js TALK_GO); when they are the only words, "Look at the picture." stands there */
+section.tfone:has(.pvis svg,.pvis img,.pvis table,.gside,.vis):not(:has(.frame.tfinfo)) .tfgo > span{display:none}
+section.tfone:has(.pvis svg,.pvis img,.pvis table,.gside,.vis):not(:has(.frame.tfinfo)) .tfgo.alone::after{content:"Look at the picture."}
+/* words beside a grid: choices that do not fit on one line go under each other, never over the grid (audit 26 Dec) */
+#stage .gside .frame:has(.sch, .spick){white-space:normal}

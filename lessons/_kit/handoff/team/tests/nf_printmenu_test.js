@@ -1,5 +1,6 @@
 // Print over Number Fluency starts with its own sheets, and odd / even give nothing away (Tim 24 Dec)
 //   node lessons/_kit/handoff/team/tests/nf_printmenu_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), B = `http://localhost:${+(process.argv[2] || 8977)}`;
 let fails = 0, passes = 0; const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
@@ -11,17 +12,17 @@ const turns = a => a.slice(1).every((x, i) => x !== a[i]);   // odd, even, odd, 
     sessionStorage.setItem('awsajNF:picks:g2-multiplication-equal-groups', JSON.stringify([{ g: 'G2', k: 'S', id: 'G2-x-oddeven' }, { g: 'G2', k: 'S', id: 'G2-c-dbl' }])); });
   await p.goto(`${B}/lessons/g2-multiplication-equal-groups/index.html?layout=aplus&bar=simple`);
   await p.waitForFunction(() => window.AwsajNF && document.querySelector('#apHdrPrint')); await p.waitForTimeout(1500);
-  const first = () => p.evaluate(() => { const e = document.querySelector('#navPrintBox .npb').firstElementChild; return e.className; });
+  const first = async () => { await p.waitForSelector('#navPrintBox .pz-list > *'); return p.evaluate(() => { const e = document.querySelector('#navPrintBox .pz-list').firstElementChild; return e.className; }); };
   await p.click('#apHdrPrint'); ok(!/pm-nf/.test(await first()), 'in the lesson, Print has the lesson papers only'); await p.keyboard.press('Escape');
   await p.evaluate(() => window.AwsajNF.open('pick')); await p.waitForTimeout(500);
-  await p.evaluate(() => window.AwsajNF.act({ act: 'play', who: 'class' })); await p.waitForTimeout(4500);
+  await p.evaluate(() => window.AwsajNF.act({ act: 'play', who: 'class' })); await p.locator('#nfRoot [data-act=asksec][data-v="20"]').click(); await p.waitForTimeout(4500);
   await p.click('#apHdrPrint'); await p.waitForSelector('[data-nfp]');
   ok(/pm-nf/.test(await first()), 'in Number Fluency, its sheets come first');
-  ok(await p.locator('#navPrintBox input[data-k=lesson]').count() === 1, 'the lesson papers are still under them');
+  ok(await p.locator('#navPrintBox .t-sheet').count() === 1, 'the lesson papers are still under them');
   await p.click('[data-nfd="3"]'); ok(await p.evaluate(() => AwsajNF.prints().days === 3), 'days'); await p.click('[data-nfd="1"]');
   await p.click('[data-nfk]'); ok(await p.evaluate(() => !AwsajNF.prints().key), 'answer key off'); await p.click('[data-nfk]');
   const kinds = await p.evaluate(() => { const n = AwsajNF.prints(); return [...n.main, ...n.more].map(x => x[0]); }); ok(kinds.length > 4, 'more kinds of sheet');
-  await p.click('[data-dd=nf]');
+  await p.click('[data-act=nfmore]');
   for (const k of kinds) { if (!await p.locator('#navPrintBox.open').count()) await p.click('#apHdrPrint');
     const [q] = await Promise.all([c.waitForEvent('page'), p.click(`[data-nfp=${k}]`)]); await q.waitForSelector('.sheet, .paper', { timeout: 8000, state: 'attached' }).catch(() => ok(false, k + ': no page')); passes++; await q.close(); }
   ok(await p.locator('#nfRoot .fb').count() === 4, 'the round keeps its place');

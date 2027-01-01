@@ -1,8 +1,8 @@
 {
  "slug": "g3-factor-pairs",
  "scripts": {
+  "bde6d803b1": "× 4 is / *double, then double* again. | Double 7 is [14]. / Double 14 is [28]. / 7 × 4 = [28].",
   "c4745141fd": "No ones in 90. / I *exchange* 1 ten / for 10 ones. | 10 − 6 = [4]. / 90 − 36 = [54].",
-  "53a90be94a": "The bottom number / counts the *equal parts*. / The top counts the shaded. | [5] parts, [2] shaded. / It is [2 fifths].",
   "a5cdc10158": "The long hand on 3 / is [15 minutes] past. | 3 fives is [15]. / It is [9:15].",
   "7019229b28": "A *0* holds / the tens place. | 3 hundreds, 0 tens, / 6 ones is [306].",
   "124659e31b": "*Multiply* is equal groups. / 3 groups of 6. | 6, 12, [18]. / 3 × 6 = [18].",
@@ -27,6 +27,9 @@
   "c82bd00203": "I try 1, 2, 3 / *in order*. | 1 × 20 = 20. / 2 × [10] = 20. / [4] × [5] = 20.",
   "5a31c7aa91": "A greater number / does *not always* / have more pairs. | 6 has [2] pairs. / 7 has [1] pair. / Ali is [not right].",
   "97cdc5b086": "A *factor* / leaves none over. | [1] × [14] = 14. / [2] × [7] = 14. / Factors: [1, 2, 7 and 14].",
-  "470695888a": "I try 1, 2, 3 / *in order*. | [1 and 21]. / [3 and 7]."
+  "470695888a": "I try 1, 2, 3 / *in order*. | [1 and 21]. / [3 and 7].",
+  "5658466fec": "Each array / is a *factor pair*. | 1 × [10] = 10. / 2 × [5] = 10.",
+  "b1643e3091": "2 and 9 are a *factor pair*. / 2 × [9] = 18. | I multiply to go back. / 3 × 6 = [18]. / [18] ÷ 6 = 3.",
+  "2cac1bffd9": "Every number has / the pair 1 × itself. / Find 1 more pair. | [10]: [1] × [10] / and [2] × [5]"
  }
 }

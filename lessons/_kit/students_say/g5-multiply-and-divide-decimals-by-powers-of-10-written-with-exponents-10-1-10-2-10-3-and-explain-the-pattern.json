@@ -29,6 +29,8 @@
   "d4c9926fcb": "10 × 10 = [100]. / Then *× 10 again*. | [100] × 10 = [1,000].",
   "720c82552a": "10³ = 1,000. / Digits move [3 places right]. | 45 ÷ 1,000 = [0.045]. / [3] places to the [right].",
   "ab6daf3d6e": "10² = 100. / Digits move *2 places right*. | 920 ÷ 100 = [9.2].",
-  "660fdf4675": "Each time the exponent / goes up by 1, / digits move *1 more place right*. | [62], [6.2], / [0.62]."
+  "660fdf4675": "Each time the exponent / goes up by 1, / digits move *1 more place right*. | [62], [6.2], / [0.62].",
+  "2d679d6ae7": "The *exponent* tells how / many places the digits move. | [3.6] × [10¹] = 36",
+  "97b2390433": "The digits move left, then right. | 2.5 × [10²] ÷ [10¹] = 25"
  }
 }

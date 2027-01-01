@@ -1,8 +1,8 @@
 {
  "slug": "g1-compare-volume-and-capacity",
  "scripts": {
-  "79de49c767": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
-  "7cd6b346cb": "Add *tens* like ones. / 3 + 2 = [5]. | 3 tens + 2 tens / = [5] tens / = [50].",
+  "79de49c767": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15]. / 9 + 6 = [15].",
+  "7cd6b346cb": "Add *tens* like ones. / 3 + 2 = [5]. | 3 tens + 2 tens / = [5] tens / = [50]. / 30 + 20 = [50].",
   "37d57fa588": "A *vertex* is a corner / where 2 sides meet. | A triangle has / [3] vertices.",
   "d8fa3891e2": "*Equal parts* / are the same size. | [A] shows / 4 equal parts.",
   "47c62c0dbf": "*Full* means / no more can go in. | [A] is full.",
@@ -14,7 +14,7 @@
   "bdaaea5f09": "*Capacity* is / the most it can hold. | A bucket holds more / than a cup. / [B] has the greater capacity.",
   "26611c938a": "*Nearly empty* / means a little water. | [B] is nearly empty.",
   "fc3b7f314a": "Same glasses: / *higher* water / is more volume. | A has [less]. / A [<] B.",
-  "b9adee07e4": "Different shapes: / looking is not enough. / I [pour] to check. | I circle / [pour one into the other].",
+  "b9adee07e4": "Different shapes: / looking is not enough. / I [pour] to check. | I circle / [pour each into the same glass].",
   "44d11b5872": "I find / the *least* first. | [B], [A], [C].",
   "0ed2b9b210": "*Empty* means / nothing in it. | [B] is empty.",
   "f41e4be3e8": "Same tanks, / [same] height. / *Equal* means the same amount. | A [=] B.",
@@ -25,7 +25,11 @@
   "e041e6db94": "Same glasses: / *higher* water / is more volume. | The volume in A / is [less than] / the volume in B.",
   "ad9e3a6cc7": "Same glasses: / *higher* water / is more volume. | A is half full. / [B] and [D] / have more.",
   "79c4c0df44": "Same glasses: / *higher* water / is more volume. | A < B is [True]. / A = C is [True].",
-  "b13bdd16c1": "Different shapes: / looking is not enough. / I [pour] to check. | I circle / [pour one into the other].",
-  "e4548f950d": "I find / the *least* first. | [C], [A], [B]."
+  "b13bdd16c1": "Different shapes: / looking is not enough. / I [pour] to check. | I circle / [pour each into the same glass].",
+  "e4548f950d": "I find / the *least* first. | [C], [A], [B].",
+  "316ea6de46": "*Nearly empty* / means a little water. | [B] is nearly empty.",
+  "787a765f07": "A is half *full*. / Look at the line. | B > A and C < [A].",
+  "8de5ae8f9e": "Think of things that hold water. | The [bottle] holds more than the cup / and less than the bucket.",
+  "06cd3a3e27": "A has *more* water. / A [>] B. | *Capacity* is / the most it can hold. / The [pot] can hold more."
  }
 }

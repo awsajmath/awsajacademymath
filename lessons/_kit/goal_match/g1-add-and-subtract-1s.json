@@ -1,0 +1,222 @@
+{
+ "id": "G1_Add_and_subtract_1s",
+ "module": "g1_add_and_subtract_1s",
+ "gap": "I Do 2 counted back 13 and changed the tens. The goal is that the tens stay the same.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, prompt=\"Start at 19. Count back 4. Where do you end?\", work=AN(fr(\"I end at {B}.\"), \"15\"), a=\"15\")",
+   "g": {
+    "intro": "In this problem we count back on a number line.",
+    "teach": "Start at 19. Make 4 jumps back: 18, 17, 16, 15. The ten stays. Only the ones change.",
+    "how": [
+     "Start at 19.",
+     "Jump back 1 each time, 4 times.",
+     "You end at 15, so 19 − 4 = 15."
+    ],
+    "say": "I *count back* / 1 for each jump. | Start at 19, / count back 4. / I end at [15].",
+    "tier": "Start at 19. Count back 2 first. Then count back 4.",
+    "watch": "Counting 19 as jump 1 (ends at 16). Response: “Count the jumps, not the numbers.”",
+    "concrete": [
+     "Put a counter on 19 on a 0 to 20 number track.",
+     "Move it back 4 times. Count each move.",
+     "Read where it stops: 15."
+    ],
+    "visual": [
+     "Draw 4 jumps back from 19.",
+     "Make a tally mark for each jump.",
+     "Write where you end: 15."
+    ],
+    "words": "Count the jumps, not the numbers. The start is not a jump.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 20,
+      "step": 1,
+      "marks": [
+       19
+      ]
+     },
+     {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 20,
+      "marker": 19
+     },
+     {
+      "k": "rekenrek",
+      "beads": 20,
+      "show": 19
+     }
+    ]
+   },
+   "g3": {
+    "say": "I start at 19. I jump back 1 each time.",
+    "ask": "How many jumps do I make?",
+    "right": "15",
+    "mistake": "Ends at 16: counts 19 as the first jump."
+   },
+   "steps": {
+    "goal": "We find: where we end if we start at 19 and count back 4.",
+    "steps": [
+     "Start at 19.",
+     "Jump back 1 each time, 4 times.",
+     "Say 18, 17, 16, 15.",
+     "So I end at 15. 19 − 4 = 15."
+    ],
+    "why": "We take away 4 ones. 9 ones go to 5 ones. The ten stays.",
+    "say": [
+     "Start at 19.",
+     "Count back 4.",
+     "I end at 15."
+    ],
+    "answer": "I end at 15.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        10,
+        20,
+        1,
+        {
+         "j": [],
+         "m": {
+          "19": "r"
+         },
+         "l": 1
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        10,
+        20,
+        1,
+        {
+         "j": [
+          [
+           19,
+           18,
+           "1"
+          ]
+         ],
+         "m": {
+          "19": "r"
+         },
+         "l": 1
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        10,
+        20,
+        1,
+        {
+         "j": [
+          [
+           19,
+           18,
+           "1"
+          ],
+          [
+           18,
+           17,
+           "2"
+          ],
+          [
+           17,
+           16,
+           "3"
+          ],
+          [
+           16,
+           15,
+           "4"
+          ]
+         ],
+         "m": {
+          "19": "r",
+          "15": "?"
+         },
+         "l": 1
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         10,
+         20,
+         1,
+         {
+          "j": [
+           [
+            19,
+            18,
+            "1",
+            0
+           ],
+           [
+            18,
+            17,
+            "2",
+            0
+           ],
+           [
+            17,
+            16,
+            "3",
+            0
+           ],
+           [
+            16,
+            15,
+            "4",
+            0
+           ]
+          ],
+          "m": {
+           "19": "r",
+           "15": "b"
+          },
+          "l": 1
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "19 − 4 = {b:15}",
+         38
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 number track 0 to 20, 1 counter"
+  }
+ }
+}

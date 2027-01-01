@@ -77,21 +77,25 @@
   "answer": "9 × 8 = 72."
  },
  "ido-2": {
-  "goal": "We find: the area of the square, then the area of the triangle.",
+  "goal": "We find: about how many square cm are in the triangle.",
   "steps": [
-   "The square is 4 by 4: 4 × 4 = 16.",
-   "The diagonal cuts the square into 2 equal triangles.",
-   "The triangle is half: 16 ÷ 2 = 8.",
-   "So the square is 16 square cm. The triangle is 8 square cm."
+   "Count the full squares: 3 + 2 = 5.",
+   "5 squares are more than half inside. Count each one as 1.",
+   "5 squares are less than half inside. Leave them out.",
+   "So 5 + 5 = 10. The area is about 10 square cm."
   ],
-  "why": "The triangle is half of the square.",
+  "why": "The big parts are a little less than 1 square. The small parts we leave out balance them.",
   "say": [
-   "4 × 4 = 16.",
-   "16 ÷ 2 = 8 square cm."
+   "5 full squares.",
+   "5 are more than half inside.",
+   "5 plus 5 is 10."
   ],
-  "answer": "16 square cm. 8 square cm."
+  "answer": "The area is about 10 square cm.",
+  "pic": {"fp": "a3cpnt", "make": [["Cut 1 cm paper squares. Cover the 3 full squares in the bottom row. Then cover the other full squares.", {"k": "grid", "x": [0, 7.2], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [2, 4]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[6.0, 0], [7.0, 0], [7.0, 1], [6.0, 1]], "c": "g"}]}], ["Look at each cut square. Is more than half inside? Cover it. The yellow one is an example.", {"k": "grid", "x": [0, 7.2], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [2, 4]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[1, 2], [2, 2], [2, 3], [1, 3]], "c": "y"}, {"p": [[6.0, 0], [7.0, 0], [7.0, 1], [6.0, 1]], "c": "y"}]}], ["Is less than half inside? Leave it. The red square is an example. Then count your paper squares.", {"k": "grid", "x": [0, 7.2], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [2, 4]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[1, 2], [2, 2], [2, 3], [1, 3]], "c": "y"}, {"p": [[0, 1], [1, 1], [1, 2], [0, 2]], "c": "r", "dash": true}]}]], "see": [["Put a dot in each full square. The bottom row has 3. Do the other rows.", {"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"]]}], ["Find a cut square with more than half inside, like the green one. Count it as 1.", {"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M42,108 L78,108 L78,72 L42,72 Z", "g"]]}], ["Find a cut square with less than half inside. Cross it out. Do not count it.", {"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M42,108 L78,108 L78,72 L42,72 Z", "g"], ["x", 13, 115, 22, 22]]}], ["Look at all the other cut squares. Put a dot or a cross in each one.", {"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M42,108 L78,108 L78,72 L42,72 Z", "g"], ["x", 13, 115, 22, 22]]}], ["So count the full squares and the squares more than half inside. Write the total.", [{"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M42,108 L78,108 L78,72 L42,72 Z", "g"], ["x", 13, 115, 22, 22]]}, {"k": "eq", "rows": ["full + more than half = about ? square cm"]}]]], "write": [{"k": "own", "marks": [["dot", 60, 126.0, "b"], ["dot", 60, 162.0, "b"], ["dot", 96, 126.0, "b"], ["dot", 96, 162.0, "b"], ["dot", 132, 162.0, "b"]]}, {"k": "own", "marks": [["dot", 60, 126.0, "b"], ["dot", 60, 162.0, "b"], ["dot", 96, 126.0, "b"], ["dot", 96, 162.0, "b"], ["dot", 132, 162.0, "b"], ["path", "M8,146 h32 v32 h-32 Z", "g"], ["path", "M44,74 h32 v32 h-32 Z", "g"], ["path", "M80,74 h32 v32 h-32 Z", "g"], ["path", "M116,110 h32 v32 h-32 Z", "g"], ["path", "M152,146 h32 v32 h-32 Z", "g"]]}, {"k": "own", "marks": [["dot", 60, 126.0, "b"], ["dot", 60, 162.0, "b"], ["dot", 96, 126.0, "b"], ["dot", 96, 162.0, "b"], ["dot", 132, 162.0, "b"], ["path", "M8,146 h32 v32 h-32 Z", "g"], ["path", "M44,74 h32 v32 h-32 Z", "g"], ["path", "M80,74 h32 v32 h-32 Z", "g"], ["path", "M116,110 h32 v32 h-32 Z", "g"], ["path", "M152,146 h32 v32 h-32 Z", "g"], ["x", 15, 117.0, 18, 18], ["x", 51, 45.0, 18, 18], ["x", 87, 45.0, 18, 18], ["x", 123, 81.0, 18, 18], ["x", 159, 117.0, 18, 18]]}, [{"k": "own", "marks": [["dot", 60, 126.0, "b"], ["dot", 60, 162.0, "b"], ["dot", 96, 126.0, "b"], ["dot", 96, 162.0, "b"], ["dot", 132, 162.0, "b"], ["path", "M8,146 h32 v32 h-32 Z", "g"], ["path", "M44,74 h32 v32 h-32 Z", "g"], ["path", "M80,74 h32 v32 h-32 Z", "g"], ["path", "M116,110 h32 v32 h-32 Z", "g"], ["path", "M152,146 h32 v32 h-32 Z", "g"], ["x", 15, 117.0, 18, 18], ["x", 51, 45.0, 18, 18], ["x", 87, 45.0, 18, 18], ["x", 123, 81.0, 18, 18], ["x", 159, 117.0, 18, 18]]}, {"k": "gk", "p": [["eq", "5 + 5 = {b:10}", 30], ["eq", "about {b:10} square cm", 30]]}]]},
+  "note": "Accept 9 to 11 square cm."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 3,650 rounded to the nearest thousand.",
   "steps": [
    "Circle the thousands digit: 3.",
@@ -110,6 +114,7 @@
   "answer": "3,650 rounds to 4,000."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "How much of the square do the 2 halves fill?"},
   "goal": "We find: how many whole squares 2 half squares make.",
   "steps": [
    "A half square is one half of a whole square.",
@@ -502,42 +507,19 @@
   }
  },
  "wedo-2": {
-  "goal": "We find: about how many square cm are in the triangle.",
+  "goal": "We find: the area of the square, then the area of the triangle.",
   "steps": [
-   "Count the full squares: 3 + 2 = 5.",
-   "5 squares are more than half inside. Count each one as 1.",
-   "5 squares are less than half inside. Leave them out.",
-   "So 5 + 5 = 10. The area is about 10 square cm."
+   "The square is 4 by 4: 4 × 4 = 16.",
+   "The diagonal cuts the square into 2 equal triangles.",
+   "The triangle is half: 16 ÷ 2 = 8.",
+   "So the square is 16 square cm. The triangle is 8 square cm."
   ],
-  "why": "The big parts are a little less than 1 square. The small parts we leave out balance them.",
+  "why": "The triangle is half of the square.",
   "say": [
-   "5 full squares.",
-   "5 are more than half inside.",
-   "5 plus 5 is 10."
+   "4 × 4 = 16.",
+   "16 ÷ 2 = 8 square cm."
   ],
-  "answer": "The area is about 10 square cm.",
-  "pic": {
-   "fp": "a3cpnt",
-   "make": [
-    ["Cut 1 cm paper squares. Cover the 3 full squares in the bottom row. Then cover the other full squares.", {"k": "grid", "x": [0, 7.2], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [2, 4]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[6.0, 0], [7.0, 0], [7.0, 1], [6.0, 1]], "c": "g"}]}],
-    ["Look at each cut square. Is more than half inside? Cover it. The yellow one is an example.", {"k": "grid", "x": [0, 7.2], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [2, 4]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[1, 2], [2, 2], [2, 3], [1, 3]], "c": "y"}, {"p": [[6.0, 0], [7.0, 0], [7.0, 1], [6.0, 1]], "c": "y"}]}],
-    ["Is less than half inside? Leave it. The red square is an example. Then count your paper squares.", {"k": "grid", "x": [0, 7.2], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [2, 4]], "c": "b"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "g"}, {"p": [[2, 0], [3, 0], [3, 1], [2, 1]], "c": "g"}, {"p": [[3, 0], [4, 0], [4, 1], [3, 1]], "c": "g"}, {"p": [[1, 2], [2, 2], [2, 3], [1, 3]], "c": "y"}, {"p": [[0, 1], [1, 1], [1, 2], [0, 2]], "c": "r", "dash": true}]}]
-   ],
-   "see": [
-    ["Put a dot in each full square. The bottom row has 3. Do the other rows.", {"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"]]}],
-    ["Find a cut square with more than half inside, like the green one. Count it as 1.", {"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M42,108 L78,108 L78,72 L42,72 Z", "g"]]}],
-    ["Find a cut square with less than half inside. Cross it out. Do not count it.", {"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M42,108 L78,108 L78,72 L42,72 Z", "g"], ["x", 13, 115, 22, 22]]}],
-    ["Look at all the other cut squares. Put a dot or a cross in each one.", {"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M42,108 L78,108 L78,72 L42,72 Z", "g"], ["x", 13, 115, 22, 22]]}],
-    ["So count the full squares and the squares more than half inside. Write the total.", [{"k": "own", "marks": [["dot", 60.0, 162.0, "b"], ["dot", 96.0, 162.0, "b"], ["dot", 132.0, 162.0, "b"], ["path", "M42,108 L78,108 L78,72 L42,72 Z", "g"], ["x", 13, 115, 22, 22]]}, {"k": "eq", "rows": ["full + more than half = about ? square cm"]}]]
-   ],
-   "write": [
-    {"k": "own", "marks": [["dot", 60, 126.0, "b"], ["dot", 60, 162.0, "b"], ["dot", 96, 126.0, "b"], ["dot", 96, 162.0, "b"], ["dot", 132, 162.0, "b"]]},
-    {"k": "own", "marks": [["dot", 60, 126.0, "b"], ["dot", 60, 162.0, "b"], ["dot", 96, 126.0, "b"], ["dot", 96, 162.0, "b"], ["dot", 132, 162.0, "b"], ["path", "M8,146 h32 v32 h-32 Z", "g"], ["path", "M44,74 h32 v32 h-32 Z", "g"], ["path", "M80,74 h32 v32 h-32 Z", "g"], ["path", "M116,110 h32 v32 h-32 Z", "g"], ["path", "M152,146 h32 v32 h-32 Z", "g"]]},
-    {"k": "own", "marks": [["dot", 60, 126.0, "b"], ["dot", 60, 162.0, "b"], ["dot", 96, 126.0, "b"], ["dot", 96, 162.0, "b"], ["dot", 132, 162.0, "b"], ["path", "M8,146 h32 v32 h-32 Z", "g"], ["path", "M44,74 h32 v32 h-32 Z", "g"], ["path", "M80,74 h32 v32 h-32 Z", "g"], ["path", "M116,110 h32 v32 h-32 Z", "g"], ["path", "M152,146 h32 v32 h-32 Z", "g"], ["x", 15, 117.0, 18, 18], ["x", 51, 45.0, 18, 18], ["x", 87, 45.0, 18, 18], ["x", 123, 81.0, 18, 18], ["x", 159, 117.0, 18, 18]]},
-    [{"k": "own", "marks": [["dot", 60, 126.0, "b"], ["dot", 60, 162.0, "b"], ["dot", 96, 126.0, "b"], ["dot", 96, 162.0, "b"], ["dot", 132, 162.0, "b"], ["path", "M8,146 h32 v32 h-32 Z", "g"], ["path", "M44,74 h32 v32 h-32 Z", "g"], ["path", "M80,74 h32 v32 h-32 Z", "g"], ["path", "M116,110 h32 v32 h-32 Z", "g"], ["path", "M152,146 h32 v32 h-32 Z", "g"], ["x", 15, 117.0, 18, 18], ["x", 51, 45.0, 18, 18], ["x", 87, 45.0, 18, 18], ["x", 123, 81.0, 18, 18], ["x", 159, 117.0, 18, 18]]}, {"k": "gk", "p": [["eq", "5 + 5 = {b:10}", 30], ["eq", "about {b:10} square cm", 30]]}]
-   ]
-  },
-  "note": "Accept 9 to 11 square cm."
+  "answer": "16 square cm. 8 square cm."
  },
  "youdo-7": {
   "goal": "We find: about how many square cm are in the triangle.",
@@ -721,5 +703,22 @@
   ],
   "answer": "Yes. The triangle is half of a 7 by 4 rectangle, and half of 28 is 14 square cm.",
   "pic": {"fp": "1bl4miy", "make": [["Cut a paper rectangle, 7 cm by 4 cm. Draw the triangle in it.", {"k": "grid", "x": [0, 7], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [7, 0], [7, 4], [0, 4]], "c": "w"}, {"p": [[0, 0], [7, 0], [4, 4]], "c": "b"}], "arrows": [[0, 0, 7, 0, "7 cm"], [0, 0, 0, 4, "4 cm"]]}], ["Cut on the 2 slanted lines. Now you have the triangle and 2 side pieces.", {"k": "grid", "x": [0, 16], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [7, 0], [4, 4]], "c": "b"}, {"p": [[8, 0], [8, 4], [12, 4]], "c": "o"}, {"p": [[15.5, 0], [15.5, 4], [12.5, 4]], "c": "g"}]}], ["Turn the side pieces around. Put them on the triangle. Do they cover all of it?", {"k": "grid", "x": [0, 16], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [7, 0], [4, 4]], "c": "b"}, {"p": [[9, 0], [13, 0], [13, 4]], "c": "o"}, {"p": [[13, 0], [16, 0], [13, 4]], "c": "g"}]}]], "see": [["Draw a rectangle around the triangle. It is 7 squares long and 4 squares high.", {"k": "own", "marks": [["path", "M42,180 L294,180 L294,36 L42,36 Z", "r"], ["t", 168, 198.0, "7", "r"], ["t", 24.0, 108.0, "4", "r"]]}], ["Find the area of the rectangle: 7 × 4 = ?", [{"k": "own", "marks": [["path", "M42,180 L294,180 L294,36 L42,36 Z", "r"], ["t", 168, 198.0, "7", "r"], ["t", 24.0, 108.0, "4", "r"]]}, {"k": "eq", "rows": ["7 × 4 = ?"]}]], ["7 × 4 = 28. The rectangle is 28 square cm.", [{"k": "own", "marks": [["path", "M42,180 L294,180 L294,36 L42,36 Z", "r"], ["t", 168, 198.0, "7", "r"], ["t", 24.0, 108.0, "4", "r"]]}, {"k": "eq", "rows": ["7 × 4 = 28"]}]], ["Draw a line down from the top vertex. Each slanted side cuts a small rectangle in half.", {"k": "own", "marks": [["path", "M42,180 L294,180 L294,36 L42,36 Z", "r"], ["line", 186, 180, 186, 36, "b"]]}], ["The triangle is half of the big rectangle. Think: what is half of 28?", [{"k": "own", "marks": [["path", "M42,180 L294,180 L294,36 L42,36 Z", "r"], ["line", 186, 180, 186, 36, "b"]], "h": 170}, {"k": "bar", "rows": [{"top": "rectangle: 28 square cm", "n": [2, 14, "?", "b"], "shade": 1, "under": [[0, 0, "triangle"]]}]}]], ["So compare half of 28 with 14, Noor's number. Circle Yes or No. Write why.", [{"k": "own", "marks": [["path", "M42,180 L294,180 L294,36 L42,36 Z", "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]]}
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick a side for the square: 4 cm.",
+   "Find the area of the square: 4 × 4 = 16.",
+   "Halve it: 16 ÷ 2 = 8.",
+   "So the triangle is 8 square cm. That is less than 20. There are other ways too."
+  ],
+  "why": "A line from corner to corner cuts a square into 2 equal triangles.",
+  "say": [
+   "The triangle is half of the square.",
+   "Square: 4 × 4 = 16.",
+   "Triangle: 8"
+  ],
+  "answer": "Square: 2 × 2 = 4. Triangle: 2 · Square: 4 × 4 = 16. Triangle: 8 · Square: 6 × 6 = 36. Triangle: 18. Sides of 1, 3 and 5 cm work too, with a half square.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Square: ? × ? = 4. Triangle: ?"]}]], "write": [{"k": "eq", "rows": ["Square: ? × ? = 4. Triangle: ?"]}, {"k": "eq", "rows": ["Square: ? × ? = 4. Triangle: ?"]}, {"k": "eq", "rows": ["Square: 2 × 2 = 4. Triangle: 2"]}, {"k": "eq", "rows": ["Square: 2 × 2 = 4. Triangle: 2", "Square: 4 × 4 = 16. Triangle: 8", "Square: 6 × 6 = 36. Triangle: 18"]}]}
  }
 }

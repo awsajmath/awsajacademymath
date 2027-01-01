@@ -1,19 +1,22 @@
 /* pl1 player checks (PLAYER.md 2-5, 13-14; the classic Slides | Sheet switch): node pl1_player_test.js [port]  (serve the repo root: python3 -m http.server PORT)
    Screenshots go to lessons/_kit/handoff/team/qa/pl1/. Exit code 1 on any failure. */
+require('./teacher_view.js');
+require('./tools_ready.js');
 const { chromium } = require('playwright');
 const path = require('path');
 const PORT = process.argv[2] || 8770, OUT = path.join(__dirname, '..', 'qa', 'pl1') + '/';
 const LESSONS = ['pk-1-more', 'k-count-from-50-to-100', 'g2-the-3-times-table', 'g3-understand-improper-fractions', 'g4-multiples', 'g5-solve-multi-step-problems'];
 let fails = 0;
-// APLUS=1: the A+ layout on (APLUS.md): a tool window may sit in a tab of the side deck or on the stage, not only in <body>
-const PAN = process.env.APLUS === '1' ? '.panel' : 'body > .panel'; const ok = (c, m) => { if (!c) { fails++; console.log('FAIL', m); } };
+// This suite is about the classic layout's floating tool windows and Slides | Sheet switch, so its addresses ask for it (in A+ a tool sits in a tab:
+// tool_window_test.js, panel_switch_test.js).
+const PAN = 'body > .panel'; const ok = (c, m) => { if (!c) { fails++; console.log('FAIL', m); } };
 (async () => {
   const b = await chromium.launch();
   for (const [W, H] of [[1366, 768], [1920, 1080]]) {
     for (const s of LESSONS) {
-      const p = await b.newPage({ viewport: { width: W, height: H } }); if (process.env.APLUS === '1') await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:layout', 'aplus'); } catch (e) { } });   // the A+ layout on (APLUS.md)
+      const p = await b.newPage({ viewport: { width: W, height: H } });
       const errs = []; p.on('pageerror', e => errs.push(e.message));
-      await p.goto(`http://localhost:${PORT}/lessons/${s}/index.html#slide=1`); await p.waitForTimeout(800);
+      await p.goto(`http://localhost:${PORT}/lessons/${s}/index.html?layout=classic&bar=full#slide=1`); await p.waitForTimeout(800);
       const tag = `${s}_${W}`;
       // 5. every slide fits its frame (nothing past 1600 x 900, no problem box overflowing)
       const over = await p.evaluate(() => { const out = []; const secs = [...document.querySelectorAll('#stage section')];
@@ -48,7 +51,7 @@ const PAN = process.env.APLUS === '1' ? '.panel' : 'body > .panel'; const ok = (
         const v2 = await vis(); ok(Math.abs(v2.w - v1.w) < 2 && Math.abs(v2.h - v1.h) < 2, `${tag}: drag resized the window ${v1.w}x${v1.h} -> ${v2.w}x${v2.h}`);
         // 13/14. the tool's 💬 opens feedback naming the problem and the tool
         // the tool's feedback button: in the tool's bottom bar (tools-frame, Tim 4 Dec: one set of buttons), else in its header
-        const fbSel = (await p.$(PAN + ' [data-t="fb"]')) ? PAN + ' [data-t="fb"]' : PAN + ' .ph .pfb';
+        const fbSel = `${PAN} [data-t="fb"], ${PAN} [data-dm="fb"], ${PAN} .ph .pfb >> visible=true >> nth=0`;      // on the Show me row while it plays
         await p.click(fbSel); await p.waitForTimeout(200);
         const fb = await p.evaluate(() => ({ open: document.getElementById('fbm').classList.contains('open'), label: document.getElementById('fbOnLabel').textContent, tool: document.getElementById('fbOnTool').textContent, label: document.getElementById('fbOnLabel').textContent, tag: [...document.querySelectorAll('#fbTags .on')].map(x => x.dataset.t), scope: document.getElementById('fbm').dataset.scope }));
         ok(fb.open && fb.label && (/Tool:/.test(fb.tool) || (fb.label || '').trim().length > 0) && fb.scope === 'tool', `${tag}: tool feedback (the form opens on this tool) ${JSON.stringify(fb)}`);
@@ -68,8 +71,8 @@ const PAN = process.env.APLUS === '1' ? '.panel' : 'body > .panel'; const ok = (
     }
   }
   // 2. docked column at 1920 (Side by side): every window's close button below the top bar and on screen
-  const p = await b.newPage({ viewport: { width: 1920, height: 1080 } }); if (process.env.APLUS === '1') await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:layout', 'aplus'); } catch (e) { } });   // the A+ layout on (APLUS.md)
-  await p.goto(`http://localhost:${PORT}/lessons/g4-multiples/index.html#slide=7`); await p.waitForTimeout(800);
+  const p = await b.newPage({ viewport: { width: 1920, height: 1080 } });
+  await p.goto(`http://localhost:${PORT}/lessons/g4-multiples/index.html?layout=classic&bar=full#slide=7`); await p.waitForTimeout(800);
   await p.evaluate(() => { window.AwsajDock.dock(); const T = window.AwsajPlayer.TOOLS; T.multchart[1]({ k: 'multchart', col: 3 }); T.numberline[1]({ k: 'numberline', from: 0, to: 30, step: 3 }); T.hundred[1]({ k: 'hundred', multiples: 3 }); });
   await p.waitForTimeout(600);
   const d = await p.evaluate(() => [...document.querySelectorAll((document.documentElement.classList.contains('aplus') ? '.panel' : 'body > .panel'))].map(P => { const x = P.querySelector('.ph .x').getBoundingClientRect(), t = document.elementFromPoint(x.left + x.width / 2, x.top + x.height / 2); return { id: P.id, hit: !!t && !!t.closest('.x'), top: x.top }; }));
@@ -79,9 +82,9 @@ const PAN = process.env.APLUS === '1' ? '.panel' : 'body > .panel'; const ok = (
   // interactive sheet (sheet.html); ↗ Open the PDF opens sheet.pdf in a new tab; 🖨 Print prints as before; the print
   // checklist's "Open the PDF" link; an old saved "pdf" view and #view=pdf open the Sheet; a lesson with no sheet.html
   // shows its PDF on the Sheet (pens write, magic pens off, a note). Screenshot -> qa/one_sheet/.
-  if (process.env.APLUS !== '1') {
+  {
     const SH = path.join(__dirname, '..', 'qa', 'one_sheet') + '/'; require('fs').mkdirSync(SH, { recursive: true });
-    const U = `http://localhost:${PORT}/lessons/g2-hundreds/index.html`;
+    const U = `http://localhost:${PORT}/lessons/g2-hundreds/index.html?layout=classic&bar=full`;
     let ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }), q = await ctx.newPage(); const errs = []; q.on('pageerror', e => errs.push(e.message));
     await q.route(/workers\.dev/, r => r.abort());
     await q.goto(U + '#slide=1'); await q.waitForTimeout(900);
@@ -98,9 +101,8 @@ const PAN = process.env.APLUS === '1' ? '.panel' : 'body > .panel'; const ok = (
     await q.click('#pdfLink'); const tab = await tabP; ok(!!tab, 'classic: Open the PDF opens a new tab'); if (tab) await tab.close();
     await q.evaluate(() => { window.__printed = 0; window.print = () => { window.__printed++; }; });
     await q.keyboard.press('Shift+P'); await q.waitForTimeout(400);
-    const pp = await q.evaluate(() => { const m = document.querySelector('#navPrintBox .pp-more'); const a = m && [...m.querySelectorAll('a')].find(x => /sheet\.pdf$/.test(x.href)); return { txt: m && m.textContent, ok: !!a && a.target === '_blank' }; });
-    ok(/^Open the PDF/.test(pp.txt || '') && pp.ok, `classic: 🖨 print checklist → Open the PDF ${JSON.stringify(pp)}`);
-    await q.click('#navPrintBox [data-a=marked]'); await q.waitForTimeout(200);
+    ok(await q.locator('#navPrintBox [data-act=pdf]').count() === 1, 'classic: 🖨 the Print screen has Save as PDF');
+    await q.click('#navPrintBox .pz-more'); await q.click('#navPrintBox [data-act=marked]'); await q.waitForTimeout(200);
     ok(await q.evaluate(() => window.__printed === 1), 'classic: 🖨 the sheet with my writing prints as before');
     // an old saved "pdf" view
     const lid = await q.evaluate(() => LESSON.id || location.pathname);

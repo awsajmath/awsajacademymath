@@ -2,6 +2,7 @@
 // days, the answer key, and the daily fluency part of a lesson (every lesson's level makes its facts).
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/assign_nf_test.js PORT [--shots DIR]
 'use strict';
+require('./teacher_view.js');
 const { chromium } = require('playwright'), fs = require('fs');
 const PORT = process.argv[2] || '8741', BASE = `http://127.0.0.1:${PORT}/`, si = process.argv.indexOf('--shots'), DIR = si > 0 ? process.argv[si + 1] : '';
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL ' + m); } };
@@ -51,7 +52,8 @@ const PRACTICE = ['paper', 'four', 'chain', 'across', 'stacked', 'runs', 'sectio
   async function lessons() {
     const p = await page('lessons/student/?l=g5-multiply-fractions-by-integers&p=fluency,exit'); await p.waitForFunction(() => window.__ready); ok(/Daily fluency/.test(await p.innerText('#part')) && /Problem 1 of 12/.test(await p.innerText('#count')), 'a lesson: ' + await p.innerText('#count')); await shot(p, 'st-daily');
     const [d] = await Promise.all([p.waitForEvent('download'), p.click('#save')]); if (DIR) await d.saveAs(DIR + '/daily.pdf');
-    const bad = await p.evaluate(async () => { const out = []; let n = 0; for (const g of ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']) for (const s of Object.keys((await AwsajNF.loadV(g)).lessons)) { const d = await AwsajPartsNF.daily(s); n++; if (!d || d.n !== (/^P?K$/.test(AwsajClassGrade(s)) ? 6 : 10)) out.push(s + ' ' + (d && d.n)); } return { n, out }; });
+    const bad = await p.evaluate(async () => { const LIST = new Set((await (await fetch('/lessons/index.json')).json()).lessons.map(l => l.path.split('/')[1]));      // the lessons of the site (some old folders are not on its list)
+      const out = []; let n = 0; for (const g of ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']) for (const s of Object.keys((await AwsajNF.loadV(g)).lessons)) { if (!LIST.has(s)) continue; const d = await AwsajPartsNF.daily(s); n++; if (!d || d.n !== (/^P?K$/.test(AwsajClassGrade(s)) ? 6 : 10)) out.push(s + ' ' + (d && d.n)); } return { n, out }; });
     ok(!bad.out.length && bad.n > 900, `daily fluency, 10 facts (6 in PK4 and K) in ${bad.n} lessons; not: ` + bad.out.slice(0, 8) + ' (' + bad.out.length + ')'); await p.close();
   }
   await Promise.all([panel(), students(PRACTICE.slice(0, 10)), students(PRACTICE.slice(10)), packet(), lessons()].map(x => x.catch(e => { fail++; console.log('  FAIL ' + e.message.split('\n').slice(0, 3).join(' ')); })));

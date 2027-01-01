@@ -137,7 +137,7 @@ attach(L, {
         N("In this problem we halve a right angle.", "Half of 90 is 45: 2 × 45 = 90.", ["Half of 90.", "Write 45."], "Frame: “Half of 90 is 45.”",
           "Fold a paper corner in half.", "Writing 40. Response: “Check: 40 + 40 = 80.”", tools=[AN(45)]),
         N("In this problem we add half a right angle.", "90 + 45 = 135.", ["90 + 40 = 130.", "130 + 5 = 135."], "Frame: “90 + 45 = 135.”",
-          "Use a number line.", "Writing 125. Response: “Add 40, then 5.”", tools=[AN(135)]),
+          "Use a number line.", "Writing 125. Response: “Add 5, then 40.”", tools=[AN(135)]),
     ],
     "ido": [
         N("In this problem we pick the best estimate.", "The angle is a bit smaller than a right angle, so it is about 70°, not 110° (obtuse) or 20° (too small).", ["Name it: acute.", "A bit less than 90.", "Circle 70°."],

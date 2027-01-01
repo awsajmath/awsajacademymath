@@ -6,6 +6,7 @@
 //  2. one lesson per grade in the player: same data after loading, same picture on 3 slides and with the Guide, no new errors
 //  3. the readers of other lessons' pages: Stations, the Short lesson, the print pack's sheet map
 //  4. load time, on a slow line with a slow computer (medians)
+require('./teacher_view.js');
 const fs = require('fs'), path = require('path'), http = require('http'), zlib = require('zlib'), vm = require('vm');
 const { chromium } = require('playwright');
 const [PLAIN, PACKED, SHOTS] = process.argv.slice(2);
@@ -29,14 +30,14 @@ function everyLesson() {
   const win = { fetch: () => { } }, box = vm.createContext({ window: win, atob, TextDecoder, Uint8Array, Uint16Array, URL, Promise, JSON, Object, String, Response: function () { }, location: { href: 'http://x/' } });
   vm.runInContext(fs.readFileSync(path.join(PACKED, 'lessons/player/databundles.js'), 'utf8'), box);
   const run = h => { const w = { __awz: win.__awz }; for (const m of h.matchAll(/<script>((?:window\.LESSON = |Object\.assign\(window\.LESSON).*)<\/script>/g)) vm.runInNewContext(m[1], { window: w, __awz: win.__awz }); return JSON.stringify(w.LESSON); };
-  let bad = [], packed = 0;
+  let bad = [], packed = 0, slides = 0;
   for (const s of LESSONS) {
     const a = read(PLAIN, s), b = read(PACKED, s), want = run(a);
-    if (/__awz\("/.test(b)) packed++;
-    const rest = h => h.replace(/<script src="\.\.\/player\/databundles\.js"><\/script>\n/, '').replace(/<script>(window\.LESSON = |Object\.assign\(window\.LESSON).*<\/script>/g, '');
-    if (run(b) !== want || JSON.stringify(win.awsajLessonOf(b)) !== want || JSON.stringify(win.awsajLessonOf(a)) !== want || rest(a) !== rest(b)) bad.push(s);
+    if (/__awz\("/.test(b)) packed++; if (/__awzw\("/.test(b)) slides++;
+    const rest = h => h.replace(/<script src="\.\.\/player\/databundles\.js\?v=2"><\/script>(?:\n(?=<script>window))?/, '').replace(/<script>(window\.LESSON = |Object\.assign\(window\.LESSON).*<\/script>/g, '');
+    if (run(b) !== want || JSON.stringify(win.awsajLessonOf(b)) !== want || JSON.stringify(win.awsajLessonOf(a)) !== want || rest(a) !== rest(win.awsajPageOf(b)) || win.awsajPageOf(a) !== a) bad.push(s);
   }
-  ok(!bad.length, `${bad.length} lessons differ, e.g. ${bad.slice(0, 3)}`); ok(packed === LESSONS.length, `${packed} of ${LESSONS.length} lessons are packed`);
+  ok(!bad.length, `${bad.length} lessons differ, e.g. ${bad.slice(0, 3)}`); ok(packed === LESSONS.length, `${packed} of ${LESSONS.length} lessons are packed`); ok(slides === LESSONS.length, `${slides} of ${LESSONS.length} lessons have packed slides`);
   console.log(`1. ${LESSONS.length} lessons read, ${packed} packed, ${bad.length} different`);
 }
 
@@ -66,7 +67,8 @@ async function pixels(p, x, y) {
 
 async function player(b, A, B) {
   const cmp = await b.newPage(), noPort = s => String(s).replace(/localhost:\d+/g, 'site');
-  const pick = ['pk', 'k', 'g1', 'g2', 'g3', 'g4', 'g5'].map(g => { const l = LESSONS.filter(s => s.startsWith(g + '-')); return l[Math.floor(l.length / 2)]; });
+  const pick = ['pk', 'k', 'g1', 'g2', 'g3', 'g4', 'g5'].map(g => { const l = LESSONS.filter(s => s.startsWith(g + '-')); return l[Math.floor(l.length / 2)]; });      // ONLY=slug,slug: these lessons only
+  if (process.env.ONLY) pick.splice(0, 9, ...process.env.ONLY.split(','));
   const Q = '/index.html?layout=aplus&bar=simple';
   // two loads of the SAME page can differ (Focus settles a little differently; the lesson parts bar is sometimes wider), so
   // a lesson whose pictures differ is loaded again, up to 8 times: a real difference is there every time
@@ -76,8 +78,10 @@ async function player(b, A, B) {
     const data = await Promise.all(two.map(t => t.p.evaluate(() => JSON.stringify(window.LESSON))));
     ok(data[0] && noPort(data[0]) === noPort(data[1]), s + ': window.LESSON after loading');
     ok(two[0].errs.join() === two[1].errs.join(), `${s}: errors ${two[1].errs}`);
-    const shot = async (tag) => { const im = []; for (const t of two) im.push(await t.p.screenshot({ animations: 'disabled' }));
-      const n = im[0].equals(im[1]) ? 0 : await pixels(cmp, im[0], im[1]), same = !n; ok(same, `${s}: ${tag} looks different (${n})`);
+    const shot = async (tag) => { const im = [];
+      for (const t of two) { let x = null; for (let j = 0; j < 12; j++) { const y = await t.p.screenshot({ animations: 'disabled' }); if (x && x.equals(y)) break; x = y; await t.p.waitForTimeout(250); } im.push(x); }      // still: two pictures in a row are the same
+      const n = im[0].equals(im[1]) ? 0 : await pixels(cmp, im[0], im[1]), same = n <= 20;      // (Focus can stop part of a pixel away: a few points on the edge of one line)
+      ok(same, `${s}: ${tag} looks different (${n})`);
       if (SHOTS && (tag === 'guide' || !same)) { fs.mkdirSync(SHOTS, { recursive: true }); im.forEach((x, i) => fs.writeFileSync(path.join(SHOTS, `${s}-${tag}-${i ? 'packed' : 'plain'}.png`), x)); } };
     await shot('first');
     for (const n of [5, 10]) { for (const t of two) { for (let i = 0; i < 5; i++) { await t.p.keyboard.press('ArrowRight'); await t.p.waitForTimeout(120); } } await two[0].p.waitForTimeout(900); await shot('slide' + n); }
@@ -109,7 +113,9 @@ async function readers(b, A, B) {
   console.log('3. readers: ' + out[1].sh + `; Stations ${out[1].st.length} letters, Short lesson ${out[1].short.length} letters`);
   ok(/small group/i.test(out[1].st), 'Stations opened'); ok(out[0].st === out[1].st, 'Stations: same words');
   ok(out[0].sh === out[1].sh, 'lesson read from its page'); ok(/"map":[1-9]/.test(out[1].sh), 'sheet map found');
-  ok(out[0].short === out[1].short, 'Short lesson: same words'); ok(out[0].errs === out[1].errs, 'errors: ' + out[1].errs);
+  out.forEach(o => { o.short = o.short.split('\n').map(x => x.trim()).filter(Boolean).sort().join('\n'); });      // the ? and Feedback buttons come in either order, whichever file loads first
+  let q = 0; while (q < out[0].short.length && out[0].short[q] === out[1].short[q]) q++;
+  ok(out[0].short === out[1].short, `Short lesson: same words: "${out[0].short.slice(q - 60, q + 80)}" / "${out[1].short.slice(q - 60, q + 80)}"`); ok(out[0].errs === out[1].errs, 'errors: ' + out[1].errs);
 }
 
 async function speed(b, A, B) {

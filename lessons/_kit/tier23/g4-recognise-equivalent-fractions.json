@@ -27,6 +27,8 @@
   "289acdba90": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "242576c770": "Choice of 2: show only 10/14 and 6/8. Ask, which is both × 2?",
   "fab95062e9": "Give the first step: × 3 is written on the top arrow. Student checks the bottom.",
-  "25c633a741": "Give the first step: ÷ 3 is written on the top arrow. Student checks the bottom."
+  "25c633a741": "Give the first step: ÷ 3 is written on the top arrow. Student checks the bottom.",
+  "a120be83be": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "75a6d28778": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

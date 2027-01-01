@@ -1,7 +1,7 @@
 {
  "slug": "g1-describe-movement-and-turns",
  "scripts": {
-  "edf76a1679": "5 is 2 and 3. / I *take away* to 10 first. | 12 − 2 = 10. / 10 − 3 = [7].",
+  "edf76a1679": "5 is 2 and 3. / I *take away* to 10 first. | 12 − 2 = 10. / 10 − 3 = [7]. / 12 − 5 = [7].",
   "9306bc52f7": "*Left* is the side / of my left hand. | The star is / [left of] the tree.",
   "b65070d05e": "Each step is / *1 more ten*. | 10, 20, 30, / [40], [50].",
   "e780d1be7a": "Up to down / is [halfway] round. | It is a [half] turn.",
@@ -26,6 +26,9 @@
   "f1a27b1a9d": "A *turn* changes / which way is forward. | Up 2, then right 2 / [reaches] the house: [Yes].",
   "fced2ffb0c": "*Forward* is / the way it faces. / A turn changes it. | [1] square forward, / turn [right], / [3] squares forward.",
   "b5923402ee": "A *half turn* / faces the opposite way. | Right, then left / goes back to the start: / [never].",
-  "5066051857": "*Forward* is / the way it faces. / A turn changes it. | [3] squares forward, / turn [left], / [2] squares forward."
+  "5066051857": "*Forward* is / the way it faces. / A turn changes it. | [3] squares forward, / turn [left], / [2] squares forward.",
+  "ef38c8d024": "Go up first. / Then try to turn first. | Move [2] squares. / Turn [right]. / Move [2] squares.",
+  "fdb12dbdb2": "Write your *route* first. / Then draw it. | Move [2] squares. / Turn [right]. / Move [3] squares.",
+  "8dddcf675a": "Move [3] squares forward. | *Turn* [right]. / Move [1] square forward."
  }
 }

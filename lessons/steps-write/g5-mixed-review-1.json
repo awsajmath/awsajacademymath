@@ -1,0 +1,471 @@
+{
+ "wedo-0": {
+  "goal": "We find: 14.6 + 3.75.",
+  "steps": [
+   "Line up the points. Write 14.6 as 14.60.",
+   "Hundredths: 0 + 5 = 5. Tenths: 6 + 7 = 13, exchange 10.",
+   "Ones: 4 + 3 + 1 = 8. Tens: 1 + 0 = 1. The answer is 18.35."
+  ],
+  "why": "Tenths go under tenths, and hundredths go under hundredths.",
+  "say": [
+   "Line up the points.",
+   "Start with the smallest place.",
+   "The answer is 18.35."
+  ],
+  "answer": "The answer is 18.35.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "14.60",
+     "3.75"
+    ],
+    "heads": true,
+    "ans": "?"
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "14.60",
+     "3.75"
+    ],
+    "heads": true,
+    "hi": [
+     -1
+    ],
+    "ans": "__.35",
+    "carry": {
+     "0": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "14.60",
+     "3.75"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "18.35",
+    "carry": {
+     "0": "1"
+    }
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 213 × 34.",
+  "steps": [
+   "Multiply by the ones: 213 × 4 = 852.",
+   "Multiply by the tens: 213 × 30 = 6,390.",
+   "Add the 2 rows: 852 + 6,390 = 7,242. The answer is 7,242."
+  ],
+  "why": "34 is 30 + 4, so we multiply 2 times and add.",
+  "say": [
+   "Multiply by the ones.",
+   "Then multiply by the tens.",
+   "The answer is 7,242."
+  ],
+  "answer": "The answer is 7,242.",
+  "keep": [
+   {
+    "k": "col",
+    "op": "×",
+    "rows": [
+     "213",
+     "34"
+    ],
+    "heads": true,
+    "more": [
+     "852"
+    ],
+    "ans": ""
+   },
+   {
+    "k": "col",
+    "op": "×",
+    "rows": [
+     "213",
+     "34"
+    ],
+    "heads": true,
+    "more": [
+     "852",
+     "6,390"
+    ],
+    "ans": ""
+   },
+   {
+    "k": "col",
+    "op": "×",
+    "rows": [
+     "213",
+     "34"
+    ],
+    "heads": true,
+    "more": [
+     "852",
+     "6,390"
+    ],
+    "ans": "7,242"
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: 1/4 + 3/5.",
+  "steps": [
+   "The parts are not the same size. 4 and 5 both go into 20.",
+   "1/4 = 5/20 and 3/5 = 12/20.",
+   "5/20 + 12/20 = 17/20."
+  ],
+  "why": "We add only when the parts are the same size.",
+  "say": [
+   "Use 20 equal parts.",
+   "5 + 12 = 17.",
+   "The answer is 17/20."
+  ],
+  "answer": "The answer is 17/20.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 × 5 = 20, 5 × 4 = 20"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1/4 = [5/20], 3/5 = [12/20]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5/20 + 12/20 = [17/20]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the volume of the box.",
+  "steps": [
+   "1 layer: 6 × 4 = 24 cubes.",
+   "There are 5 layers.",
+   "24 × 5 = 120. The volume is 120 cubic cm."
+  ],
+  "why": "Volume is the number of 1 cm cubes inside.",
+  "say": [
+   "1 layer is 24 cubes.",
+   "5 layers of 24.",
+   "The volume is 120 cubic cm."
+  ],
+  "answer": "The volume is 120 cubic cm.",
+  "keep": [
+   {
+    "k": "box",
+    "l": 6,
+    "w": 4,
+    "h": 5,
+    "labs": [
+     "6 cm",
+     "4 cm",
+     "5 cm"
+    ],
+    "cubes": true,
+    "fill": 1
+   },
+   {
+    "k": "box",
+    "l": 6,
+    "w": 4,
+    "h": 5,
+    "labs": [
+     "6 cm",
+     "4 cm",
+     "5 cm"
+    ],
+    "cubes": true,
+    "fill": 5
+   },
+   [
+    {
+     "k": "box",
+     "l": 6,
+     "w": 4,
+     "h": 5,
+     "labs": [
+      "6 cm",
+      "4 cm",
+      "5 cm"
+     ],
+     "cubes": true,
+     "fill": 5
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "24 × 5 = [120]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how much juice is left.",
+  "steps": [
+   "The parts are not the same size. 5 and 2 both go into 10.",
+   "4/5 = 8/10 and 1/2 = 5/10.",
+   "8/10 − 5/10 = 3/10 liter."
+  ],
+  "why": "We subtract only when the parts are the same size.",
+  "say": [
+   "Use 10 equal parts.",
+   "8 − 5 = 3.",
+   "The answer is 3/10 liter."
+  ],
+  "answer": "The answer is 3/10 liter.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 × 2 = 10, 2 × 5 = 10"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4/5 = [8/10], 1/2 = [5/10]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8/10 − 5/10 = [3/10]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many cubes fill the box.",
+  "steps": [
+   "1 layer: 9 × 4 = 36 cubes.",
+   "There are 3 layers.",
+   "36 × 3 = 108. 108 cubes fill the box."
+  ],
+  "why": "Volume is the number of 1 cm cubes inside.",
+  "say": [
+   "1 layer is 36 cubes.",
+   "3 layers of 36.",
+   "108 cubes fill the box."
+  ],
+  "answer": "108 cubes fill the box.",
+  "keep": [
+   {
+    "k": "box",
+    "l": 9,
+    "w": 4,
+    "h": 3,
+    "labs": [
+     "9 cm",
+     "4 cm",
+     "3 cm"
+    ],
+    "cubes": true,
+    "fill": 1
+   },
+   {
+    "k": "box",
+    "l": 9,
+    "w": 4,
+    "h": 3,
+    "labs": [
+     "9 cm",
+     "4 cm",
+     "3 cm"
+    ],
+    "cubes": true,
+    "fill": 3
+   },
+   [
+    {
+     "k": "box",
+     "l": 9,
+     "w": 4,
+     "h": 3,
+     "labs": [
+      "9 cm",
+      "4 cm",
+      "3 cm"
+     ],
+     "cubes": true,
+     "fill": 3
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "36 × 3 = [108]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how much rope is left.",
+  "steps": [
+   "Some is taken away, so subtract: 8.2 − 3.45. Line up the points. Write 8.2 as 8.20.",
+   "Hundredths: exchange, 10 − 5 = 5. Tenths: exchange, 11 − 4 = 7.",
+   "Ones: 7 − 3 = 4. 4.75 m is left."
+  ],
+  "why": "Tenths go under tenths, and hundredths go under hundredths.",
+  "say": [
+   "Line up the points.",
+   "Start with the smallest place.",
+   "4.75 m is left."
+  ],
+  "answer": "4.75 m is left.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "8.20",
+     "3.45"
+    ],
+    "heads": true,
+    "hi": [
+     -1
+    ],
+    "ans": "_.75",
+    "ex": {
+     "0": "7",
+     "-1": "11",
+     "-2": "10"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "8.20",
+     "3.45"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "4.75",
+    "ex": {
+     "0": "7",
+     "-1": "11",
+     "-2": "10"
+    }
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many pencils there are.",
+  "steps": [
+   "There are equal groups, so multiply: 126 × 45.",
+   "Multiply by the ones: 126 × 5 = 630.",
+   "Multiply by the tens: 126 × 40 = 5,040.",
+   "Add the 2 rows: 630 + 5,040 = 5,670. There are 5,670 pencils."
+  ],
+  "why": "45 is 40 + 5, so we multiply 2 times and add.",
+  "say": [
+   "Multiply by the ones.",
+   "Then multiply by the tens.",
+   "There are 5,670 pencils."
+  ],
+  "answer": "There are 5,670 pencils.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "col",
+    "op": "×",
+    "rows": [
+     "126",
+     "45"
+    ],
+    "heads": true,
+    "more": [
+     "630"
+    ],
+    "ans": ""
+   },
+   {
+    "k": "col",
+    "op": "×",
+    "rows": [
+     "126",
+     "45"
+    ],
+    "heads": true,
+    "more": [
+     "630",
+     "5,040"
+    ],
+    "ans": ""
+   },
+   {
+    "k": "col",
+    "op": "×",
+    "rows": [
+     "126",
+     "45"
+    ],
+    "heads": true,
+    "more": [
+     "630",
+     "5,040"
+    ],
+    "ans": "5,670"
+   }
+  ]
+ }
+}

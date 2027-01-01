@@ -1,41 +1,46 @@
 # Awsaj Math Curriculum
 
-The White Rose Maths curriculum site for Awsaj Academy: pacing grids, lesson popups, EE standards, tools, PD, IXL, Twinkl, This Week, and catch-me-up.
+The Elementary Math site of Awsaj Academy, PK4 to Grade 5: the year's calendar at three paces (Standard, Priority, Essential), the lessons, the Intervention pathway, assessments, Number Fluency, Help and the teacher PD.
 
-The whole site is one self-contained file, `index.html`. All data, fonts and code are inline, so you can host it anywhere static.
+- **Live site:** https://awsajmath.cultivatingthedigital.org
+- **The same site on GitHub Pages:** https://awsajmath.github.io/awsajacademymath/
+- **Carrying on the work?** Start with [handoff/WHERE_WE_ARE.md](handoff/WHERE_WE_ARE.md). The job list is [handoff/PLAN.md](handoff/PLAN.md).
 
-## Hosting on GitHub Pages
+## What is where
 
-**Hosting (28 Nov 2026): the live site is the Cloudflare Worker `awsaj-math`** at https://awsaj-math.tjm-my-worker.workers.dev (static assets only), deployed from Tim's local clone with `deploy-cloudflare.bat` (wrangler deploy --name awsaj-math). Never deploy to `awsaj-math-tracker-api`: that Worker is sign-in, My Teaching and feedback. GitHub Pages (below) is paused while the GitHub account is flagged.
+| Path | What it is |
+|---|---|
+| `index.html` | Home, the grade pages, the calendar and the assessment lists, in one page. It loads its other parts from `home/`. |
+| `home/` | Home, My Teaching, pacing, search, Help, printing and groups. |
+| `lessons/<grade>-<title>/` | One folder for each lesson: slides, student papers, keys, Extra Practice and cards. |
+| `lessons/player/` | The shared lesson player, the tools, Steps and Show me. |
+| `lessons/intervention/` | The Intervention pathway, by strand and grade step. |
+| `lessons/tests/` | Unit, strand and domain assessments and weekly quizzes, with keys. |
+| `number-fluency.html` | Number Fluency: practice sheets and drills. |
+| `pd/session/`, `pd-mode.html` | The January 3, 2027 PD: slides, the PD book and the switch between them and the site. |
+| `lessons/_kit/` | The build tools and checks. Not published. |
+| `handoff/` | Notes for whoever carries on. Not published. |
+| `tracker/` | The parts of the sign-in and feedback Worker that are kept here. |
+| `old/` | The curriculum before the change to CCSS order. Kept here, not published. |
 
-Settings → Pages → Source: **Deploy from a branch**, branch `main`, folder `/ (root)`.
-The site is then served at `https://awsaj-math.tjm-my-worker.workers.dev/`.
+## How a change goes live
 
-## MY TEACHING (sign-in and tracking)
+1. Work on a branch and open a pull request to `main`.
+2. Run `python3 lessons/_kit/before_publish.py --no-player` before the merge. Run it without `--no-player` for the browser parts too (they need Playwright; the PDF part needs PyMuPDF).
+3. A merge to `main` starts two runs, "Publish GitHub Pages" and "Deploy Cloudflare site". Both run the same checks first, and publish nothing when a check finds a fault. A change shows on the site about 20 minutes later. A new merge stops a run that is still going and starts it again.
 
-The tracker is a separate Cloudflare Worker (`awsaj-math-tracker-api`) with a D1 database. It stays on Cloudflare, because GitHub Pages can't run a server.
-After moving the site, set the Worker's `ALLOW_ORIGIN` setting (and the feedback handler's allowed origin) to the site's address: now https://awsaj-math.tjm-my-worker.workers.dev (it was https://timjmills.github.io). Otherwise sign-in fails with "Failed to fetch".
+Nothing is deployed by hand. What the site leaves out is one list, `EXCLUDE` in `lessons/_kit/publish.py`; `publish.py --write` makes `_config.yml`, `.assetsignore` and the packed lesson files in `lessons/bundles/` from it.
 
-**No student data in the tracker.** The tracker holds teacher feedback and "taught" marks only. Student records (names,
-school IDs, scores, levels, groups) live only in the school Drive (Google Forms and the record Sheet). The Worker refuses
-any request body with a field named `student`, `name`, `id` or `score` (any letter case, at any depth) with HTTP 400:
-`tracker/student_guard.js`, wired into the feedback route in `tracker/feedback.js`, tested by
-`node tracker/test/student_guard_test.mjs`. The site sends a typed teacher name as `teacher` and tool values as JSON
-text, so its own notes pass. The Worker's full source is kept in the Cloudflare dashboard: `tracker/DEPLOY.md` says how
-to paste the guard in.
+The Cloudflare Worker of the site is `awsaj-math`. Never deploy to `awsaj-math-tracker-api`: that Worker is sign-in, My Teaching and feedback.
 
-## Site versions
+## Sign-in and feedback
 
-The default `index.html` is the updated K–5 curriculum resequenced by Common Core State Standards (CCSS) domain. Its purple banner links to `old/`, which preserves the previous curriculum and is clearly labeled OLD SITE. The former `preview/` address redirects to the updated default site; its downloadable documents remain in `preview/docs/`.
+The tracker is a separate Cloudflare Worker (`awsaj-math-tracker-api`) with a D1 database. The addresses it accepts are listed in `tracker/feedback.js`; a new site address has to be added there and in the Worker's `ALLOW_ORIGIN` setting, or sign-in fails with "Failed to fetch".
 
-The default site uses the existing production local storage and tracker API; the preview-only tracking restriction has been removed.
+**No student data in this repository, on the site or in the tracker.** The tracker holds teacher feedback and "taught" marks only. Student records (names, school IDs, scores, levels, groups) stay with the school. The Worker refuses any request body with a field named `student`, `name`, `id` or `score` (any letter case, at any depth) with HTTP 400: `tracker/student_guard.js`, tested by `node tracker/test/student_guard_test.mjs`. The site sends a typed teacher name as `teacher` and tool values as JSON text, so its own notes pass. `tracker/DEPLOY.md` says how to paste the guard into the Worker.
 
-Domain cards on each grade overview expand to show the scheduled lessons and domain data, including a separate enrichment section after MAP. Weekly pacing can be expanded or collapsed by domain. These preferences are saved per grade and signed-in teacher in that browser; signed-out visitors use a separate browser-local preference. Preferences do not sync across devices.
+For scores, teachers download a blank Excel class tracker from the Assessments page and keep it themselves.
 
-## How the page is built
+## The calendar
 
-`index.html` is generated, not hand-edited: the builder in the `domain-sequence` branch (`tools/domain-sequence/make_preview.sh`) takes the previous site (kept at `old/`), applies the CCSS domain sequence, and writes `index.html` plus the PDFs and workbook in `preview/docs/`. Edit the builder and rerun it rather than changing `index.html` directly, or the next rebuild will undo the change.
-
-CCSS build list: after a rebuild, run `tools/domain-sequence/ccss_build/ccss_build_list.py index.html preview/docs` and `render_pdfs.js preview/docs` (the six `*-CCSS-Build-Lessons-2026-27.pdf` reports, by unit and build-by date), then `patch_site.py index.html component.js`. The patch puts the dated build list on each grade's Standards tab and the Standards page, and a CCSS BUILD LIST button in each grade header. It is safe to run twice.
-
-Lesson tracking: a lesson that is not its grade's own White Rose step (copied in from another grade, or matched to files by its title) is recorded under its title (`grade|-|title`), so it never shares a record with another lesson.
+The calendar is in `index.html` and follows the school calendar. It is changed by scripts, not by hand: for example `lessons/_kit/pacing_jan_week.py` (week 15 is January 4 to 7, 2027) and `lessons/_kit/pacing_school_days.py`, whose `--check` looks for lessons on closed days. After a change, `publish.py --write` makes `home/calendar.js`, the search and the packed files again. It does not make `home/sequence.json`, `home/sequence-intervention.json` or the PD book's `first-steps.json` again.

@@ -1,0 +1,111 @@
+{
+ "id": "G1_Write_numbers_to_100_in_words",
+ "module": "g1_write_numbers_to_100_in_words",
+ "gap": "The goal is to write the words, but the Exit and I Do 2 had no place on the slide for the words.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, svg=OLD[\"svg\"].replace('viewBox=\"0 0 166 208\" width=\"166\" height=\"208\"', 'viewBox=\"-80 0 326 270\" width=\"326\" height=\"270\"').replace(\"</svg>\", '<text x=\"-76\" y=\"251\" font-family=\"Andika, sans-serif\" font-size=\"28\" fill=\"#222\">word</text><rect x=\"-4\" y=\"216\" width=\"244\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"3\"/></svg>'), work=AN(frs(\"numeral {B}\"), \"45\"))",
+   "draw": [
+    [
+     "t",
+     118,
+     241,
+     "forty-five",
+     "r",
+     32
+    ]
+   ],
+   "num": {},
+   "steps": {
+    "goal": "We find: how many, in numerals and in words.",
+    "steps": [
+     "Count the tens. 10, 20, 30, 40.",
+     "Count on the ones. 41, 42, 43, 44, 45.",
+     "Write 45. 4 tens is forty. 5 ones is five.",
+     "So 45 in words is forty-five."
+    ],
+    "why": "4 tens and 5 ones is 45. 4 tens is forty. 5 is five.",
+    "say": [
+     "4 tens is forty.",
+     "5 ones is five.",
+     "45 is forty-five."
+    ],
+    "answer": "45; forty-five",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        0,
+        2,
+        118,
+        206,
+        "o"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        132,
+        80,
+        40,
+        130,
+        "o"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own"
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "40 + 5 = {b:45}",
+         38
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        118,
+        241,
+        "forty-five",
+        "b",
+        32
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   }
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Write how many in numerals and in words.\", svg=OLD[\"svg\"].replace('viewBox=\"0 0 356 236\" width=\"356\" height=\"236\"', 'viewBox=\"0 0 356 304\" width=\"356\" height=\"304\"').replace(\"</svg>\", '<text x=\"4\" y=\"285\" font-family=\"Andika, sans-serif\" font-size=\"28\" fill=\"#222\">word</text><rect x=\"76\" y=\"250\" width=\"276\" height=\"50\" rx=\"5\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"3\"/></svg>'), work=AN(frs(\"numeral {B}\"), \"53\"))",
+   "draw": [
+    [
+     "t",
+     214,
+     275,
+     "fifty-three",
+     "r",
+     32
+    ]
+   ],
+   "num": {}
+  }
+ }
+}

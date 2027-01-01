@@ -1,0 +1,11 @@
+{
+ "id": "PK_Explore_capacity",
+ "module": "pk_explore_capacity",
+ "gap": "The Exit asks which one holds more. Both I Do problems only count what fills one pitcher.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ]
+}

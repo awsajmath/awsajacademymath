@@ -2,7 +2,7 @@
  "slug": "g3-thousands",
  "scripts": {
   "d2392048d4": "*Multiply* is equal groups. / 6 groups of 8. | 6 × 8 = [48].",
-  "5ca3368137": "I add the *hundreds*, / then the rest. | 400 + 200 = [600]. / 25 + 50 = [75]. / The total is [675 dh].",
+  "5ca3368137": "I add the *ones*, / then the tens, / then the hundreds. | 5 + 0 = [5]. / 20 + 50 = [70]. / 400 + 200 = [600]. / The total is [675 dh].",
   "5ed6a0cac4": "[5] *equal parts*. / [3] are shaded. | It is [3 fifths].",
   "49c8ab0e86": "I count the *minutes* in 5s. / 5, 10, up to [40]. | It is [7:40].",
   "04d4e4a903": "[10 tens] / make 1 hundred. | [10] tens make 100.",
@@ -27,6 +27,9 @@
   "866f16a3ee": "Each sticker is *1,000* points. / 4 fewer: 9 − 4 = [5]. | Dhiyab has [9,000] points. / Amir has [5,000] points.",
   "5af53b07e3": "1 thousand is *10 hundreds*. | 6,000 = [60] hundreds. / 8,000 = [80] hundreds. / 50 hundreds = [5,000].",
   "c0306b5f31": "*Same value*, / different pictures. / 3 hundreds is only 300. | [B] and [C] show 3,000.",
-  "1f3dcf46b5": "1 frame is *10 hundreds*. / 10 hundreds make 1 thousand. | 10, 20, 30, 40, 50, [60]. / [60] hundreds / = [6] thousands."
+  "1f3dcf46b5": "1 frame is *10 hundreds*. / 10 hundreds make 1 thousand. | 10, 20, 30, 40, 50, [60]. / [60] hundreds / = [6] thousands.",
+  "a6ecaebf39": "Each number / is 1,000 more or 1,000 less. | [4,000], [5,000], [6,000], [7,000]",
+  "5d0e908c26": "10 hundreds make 1 *thousand*. | [3] thousands and [10] hundreds = 4,000",
+  "8b57e17927": "1 thousand is *10 hundreds*. | 3 thousands / = [30] hundreds."
  }
 }

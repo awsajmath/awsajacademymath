@@ -1,0 +1,561 @@
+{
+ "id": "G1_Describe_movement",
+ "module": "g1_describe_movement",
+ "gap": "The Exit gives 2 moves (2 squares left and 1 square up) and asks for a dot at the end. Each I Do has only 1 move.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"The counter faces up. It moves 3 squares forward, then 2 squares to the right. Draw a dot where it stops.\", svg=G({(1, 3): \"arrow-up\"}, write=True), a=\"a dot 3 squares up and 2 squares to the right of the start\", notes=\"Forward is the way it faces: up. Count 1, 2, 3 up. Then count 1, 2 to the right. Draw the dot at the end of move 2.\")",
+   "g": {
+    "intro": "In this problem the counter makes 2 moves.",
+    "teach": "Forward is the way it faces: up. We do move 1, then we start move 2 from the new square.",
+    "how": [
+     "It faces up, so forward is up. Move up: 1, 2, 3.",
+     "Stay on that square.",
+     "Then move right: 1, 2.",
+     "Draw a dot."
+    ],
+    "say": "I do *1 move* / at a time. | Up: 1, 2, 3. Right: 1, 2. / The dot is / [3 up and 2 right].",
+    "tier": "Fewer: do the 3 squares forward only and mark the square. Then do the 2 squares right.",
+    "watch": "Doing only the first move. Response: “Now do the second move from here.”",
+    "concrete": [
+     "Put a counter on the start square of your printed grid. Point it up.",
+     "Slide it up 3 squares: 1, 2, 3.",
+     "Then slide it right 2 squares: 1, 2."
+    ],
+    "visual": [
+     "Draw 3 arrows going up.",
+     "Draw 2 arrows going right.",
+     "Put a dot at the end."
+    ],
+    "words": "First 3 up. Then 2 right. Do not count the start square.",
+    "best": [
+     {
+      "k": "gridmap",
+      "cols": 6,
+      "rows": 4,
+      "start": [
+       1,
+       0
+      ],
+      "mode": "arrows"
+     },
+     {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 6,
+      "marker": 0,
+      "hide": [
+       3
+      ]
+     },
+     {
+      "k": "datatable",
+      "cols": [
+       "Way",
+       "Squares"
+      ],
+      "rows": [
+       "Move 1",
+       "Move 2"
+      ],
+      "data": [
+       [
+        "up",
+        "3"
+       ],
+       [
+        "right",
+        "2"
+       ]
+      ],
+      "work": {
+       "do": "table",
+       "head": [
+        "Move",
+        "Way",
+        "Squares"
+       ],
+       "rows": [
+        [
+         "Move 1",
+         "up@1",
+         "3@1"
+        ],
+        [
+         "Move 2",
+         "right@2",
+         "2@2"
+        ]
+       ],
+       "hl": [
+        -1,
+        0,
+        1,
+        1
+       ],
+       "say": [
+        "Read the 2 moves. Write 1 move in each row.",
+        "Move 1: forward is |up|. Count the squares: |3|.",
+        "Move 2: the way is ~right~. Count the squares: ~2~.",
+        "Draw the dot [3 squares up and 2 squares right] of the start. // Do 1 move, then the next one. // *3 up*, then *2 right*."
+       ],
+       "eq": [
+        "The dot:",
+        "3 up, 2 right"
+       ]
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do 1 move, then the next move from the new square.",
+    "ask": "Which way is forward?",
+    "right": "a dot 3 squares up and 2 squares right of the start",
+    "mistake": "Goes back to the start for the second move."
+   },
+   "steps": {
+    "goal": "We find: where the counter stops after 2 moves.",
+    "steps": [
+     "The counter faces up. Forward is up.",
+     "Move 3 squares up: 1, 2, 3.",
+     "Then move 2 squares right: 1, 2.",
+     "So draw a dot 3 squares up and 2 squares right of the start."
+    ],
+    "why": "We do 1 move at a time and count only the squares we move into.",
+    "say": [
+     "I do 1 move at a time.",
+     "Up: 1, 2, 3. Right: 1, 2.",
+     "The dot is 3 up, 2 right."
+    ],
+    "answer": "A dot 3 squares up and 2 squares to the right of the start.",
+    "pic": {
+     "make": [
+      [
+       "Put a counter on the start square of your printed grid. Point it up.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          6,
+          4,
+          {
+           "d": [
+            [
+             1.5,
+             3.5,
+             "r"
+            ]
+           ],
+           "a": []
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Slide it up 3 squares: 1, 2, 3.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          6,
+          4,
+          {
+           "d": [
+            [
+             1.5,
+             3.5,
+             "r"
+            ]
+           ],
+           "a": [
+            [
+             1.5,
+             3.5,
+             1.5,
+             2.5
+            ],
+            [
+             1.5,
+             2.5,
+             1.5,
+             1.5
+            ],
+            [
+             1.5,
+             1.5,
+             1.5,
+             0.5
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Then slide it right 2 squares: 1, 2.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          6,
+          4,
+          {
+           "d": [
+            [
+             1.5,
+             3.5,
+             "r"
+            ]
+           ],
+           "a": [
+            [
+             1.5,
+             3.5,
+             1.5,
+             2.5
+            ],
+            [
+             1.5,
+             2.5,
+             1.5,
+             1.5
+            ],
+            [
+             1.5,
+             1.5,
+             1.5,
+             0.5
+            ],
+            [
+             1.5,
+             0.5,
+             2.5,
+             0.5
+            ],
+            [
+             2.5,
+             0.5,
+             3.5,
+             0.5
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "The arrow points up. Which way is forward?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          6,
+          4,
+          {
+           "d": [
+            [
+             1.5,
+             3.5,
+             "r"
+            ]
+           ],
+           "a": [
+            [
+             1.5,
+             3.5,
+             1.5,
+             2.5
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw 3 arrows going up.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          6,
+          4,
+          {
+           "d": [
+            [
+             1.5,
+             3.5,
+             "r"
+            ]
+           ],
+           "a": [
+            [
+             1.5,
+             3.5,
+             1.5,
+             2.5
+            ],
+            [
+             1.5,
+             2.5,
+             1.5,
+             1.5
+            ],
+            [
+             1.5,
+             1.5,
+             1.5,
+             0.5
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw 2 arrows going right. Where does it stop?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          6,
+          4,
+          {
+           "d": [
+            [
+             1.5,
+             3.5,
+             "r"
+            ]
+           ],
+           "a": [
+            [
+             1.5,
+             3.5,
+             1.5,
+             2.5
+            ],
+            [
+             1.5,
+             2.5,
+             1.5,
+             1.5
+            ],
+            [
+             1.5,
+             1.5,
+             1.5,
+             0.5
+            ],
+            [
+             1.5,
+             0.5,
+             2.5,
+             0.5
+            ],
+            [
+             2.5,
+             0.5,
+             3.5,
+             0.5
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "grid",
+         6,
+         4,
+         {
+          "d": [
+           [
+            1.5,
+            3.5,
+            "r"
+           ]
+          ],
+          "a": [
+           [
+            1.5,
+            3.5,
+            1.5,
+            2.5
+           ]
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "grid",
+         6,
+         4,
+         {
+          "d": [
+           [
+            1.5,
+            3.5,
+            "r"
+           ]
+          ],
+          "a": [
+           [
+            1.5,
+            3.5,
+            1.5,
+            2.5
+           ],
+           [
+            1.5,
+            2.5,
+            1.5,
+            1.5
+           ],
+           [
+            1.5,
+            1.5,
+            1.5,
+            0.5
+           ]
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "grid",
+         6,
+         4,
+         {
+          "d": [
+           [
+            1.5,
+            3.5,
+            "r"
+           ]
+          ],
+          "a": [
+           [
+            1.5,
+            3.5,
+            1.5,
+            2.5
+           ],
+           [
+            1.5,
+            2.5,
+            1.5,
+            1.5
+           ],
+           [
+            1.5,
+            1.5,
+            1.5,
+            0.5
+           ],
+           [
+            1.5,
+            0.5,
+            2.5,
+            0.5
+           ],
+           [
+            2.5,
+            0.5,
+            3.5,
+            0.5
+           ]
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "grid",
+         6,
+         4,
+         {
+          "d": [
+           [
+            1.5,
+            3.5,
+            "r"
+           ],
+           [
+            3.5,
+            0.5,
+            "b"
+           ]
+          ],
+          "a": [
+           [
+            1.5,
+            3.5,
+            1.5,
+            2.5
+           ],
+           [
+            1.5,
+            2.5,
+            1.5,
+            1.5
+           ],
+           [
+            1.5,
+            1.5,
+            1.5,
+            0.5
+           ],
+           [
+            1.5,
+            0.5,
+            2.5,
+            0.5
+           ],
+           [
+            2.5,
+            0.5,
+            3.5,
+            0.5
+           ]
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "materials": "1 counter with an arrow, 1 printed grid (6 by 4 squares)"
+  }
+ }
+}

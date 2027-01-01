@@ -33,22 +33,24 @@
   "answer": "40 + 30 = 70."
  },
  "youdo-6": {
-  "goal": "We decide: which beaker has more water?",
+  "goal": "We find: 2 amounts of water between 40 mL and 60 mL.",
   "steps": [
-   "Read the water line in A: 55 mL.",
-   "Read the water line in B: 75 mL.",
-   "Compare the tens: 5 and 7. 75 is greater.",
-   "So circle B. It has more water."
+   "Find 40 and 60 on the beaker.",
+   "The mark in the middle is 50.",
+   "Halfway between 40 and 50 is 45.",
+   "So 45 mL and 50 mL are both right."
   ],
-  "why": "More mL means more water.",
+  "why": "There are many amounts between 2 marks.",
   "say": [
-   "More mL means more water.",
-   "B has more water: 75 mL."
+   "Find 40 and 60 first.",
+   "Stay between them.",
+   "A 45 mL · B 50 mL"
   ],
-  "answer": "B has more water: 75 mL.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "answer": "A 45 mL · B 50 mL. 55 mL also works. The water is between 40 and 60.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A ? mL · B ? mL"]}]]], "write": [[{"k": "own", "marks": [["ring", 32.8, 186.4, 46.2, 35.5], ["ring", 32.8, 140.3, 46.2, 35.5]]}, {"k": "eq", "rows": ["A ? mL · B ? mL"]}], [{"k": "own", "marks": [["line", 84.3, 181.1, 123.4, 181.1, "o"]]}, {"k": "eq", "rows": ["A ? mL · B 50 mL"]}], [{"k": "own", "marks": [["fill", 84, 191.4, 190, 102.6, "b"], ["line", 86, 191.4, 272, 191.4, "b"]]}, {"k": "eq", "rows": ["A ? mL · B 50 mL"]}], [{"k": "own", "marks": [["fill", 84, 191.4, 190, 102.6, "b"], ["line", 86, 191.4, 272, 191.4, "b"], ["fill", 410, 180.0, 190, 114.0, "b"], ["line", 412, 180.0, 598, 180.0, "b"]]}, {"k": "eq", "rows": ["A 45 mL · B 50 mL"]}]]}
  },
  "warm-1": {
+  "asks": {"n": 8, "7": "What do 5 tens and 2 ones make?"},
   "goal": "We find: 5 tens and 2 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40, 50.",
@@ -64,21 +66,24 @@
   "answer": "5 tens and 2 ones is 52."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "How much is each small step?"},
   "goal": "We find: the volume of water.",
   "steps": [
-   "Find the top of the water.",
-   "The top of the water is right on a labeled mark.",
-   "So read the label. The volume is 20 mL."
+   "The water is between 60 mL and 80 mL.",
+   "4 small steps make 20 mL. Each step is 5 mL.",
+   "Start at 60 mL. Count on 3 steps of 5 mL.",
+   "So 65, 70, 75. The volume is 75 mL."
   ],
-  "why": "When the top of the water is on a label, the label is the reading.",
+  "why": "The 4 equal steps share 20 mL.",
   "say": [
-   "The water is on a label.",
-   "I read the label.",
-   "The volume is 20 mL."
+   "Each step is 5 mL.",
+   "I start at 60.",
+   "65, 70, 75.",
+   "The volume is 75 mL."
   ],
-  "answer": "20 mL",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale.",
-  "keep": [{"k": "own", "marks": [["line", 80, 204.8, 310, 204.8, "r"]]}, {"k": "own", "marks": [["line", 80, 204.8, 310, 204.8, "r"], ["ring", 26, 185, 50, 40]]}, [{"k": "own", "marks": [["line", 80, 204.8, 310, 204.8, "r"], ["ring", 26, 185, 50, 40]], "h": 280}, {"k": "gk", "p": [["eq", "{b:20} mL", 38]]}]]
+  "answer": "75 mL",
+  "keep": [{"k": "own", "marks": [["line", 80, 91.5, 310, 91.5, "r"], ["ring", 20, 102.4, 54, 40], ["ring", 20, 61.2, 54, 40]]}, [{"k": "own", "marks": [["ring", 20, 102.4, 54, 40], ["ring", 20, 61.2, 54, 40]], "h": 200}, {"k": "gk", "p": [["nl", 60, 80, 5, {"j": [[60, 65, "+5"], [65, 70, "+5"], [70, 75, "+5"], [75, 80, "+5"]], "m": {}, "l": [60, 80]}]]}], [{"k": "own", "marks": [["line", 80, 91.5, 310, 91.5, "r"], ["ring", 20, 102.4, 54, 40]], "h": 200}, {"k": "gk", "p": [["nl", 60, 80, 5, {"j": [[60, 65, "+5"], [65, 70, "+5"], [70, 75, "+5"]], "m": {"60": "r", "75": "?"}, "l": [60, 80]}]]}], [{"k": "own", "marks": [["line", 80, 91.5, 310, 91.5, "r"], ["ring", 20, 102.4, 54, 40]], "h": 200}, {"k": "gk", "p": [["nl", 60, 80, 5, {"j": [[60, 65, "+5", 0], [65, 70, "+5", 0], [70, 75, "+5", 0]], "m": {"60": "r", "65": "y", "70": "y", "75": "b"}, "l": [60, 80]}]]}]],
+  "pic": {"first": true, "see": []}
  },
  "ido-0": {
   "goal": "We find: the volume of water.",
@@ -145,6 +150,7 @@
   "answer": "45 mL"
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "4 equal steps make 20 mL. How much is each step?"},
   "goal": "We find: the volume of water.",
   "steps": [
    "Find 2 labeled marks: 20 mL and 40 mL. There are 4 small steps between them.",
@@ -229,6 +235,7 @@
   "answer": "65 mL"
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How many steps is it from 0 to the water?"},
   "goal": "We find: the volume of water.",
   "steps": [
    "Find 2 labeled marks: 0 and 20 mL. There are 4 small steps between them.",
@@ -261,6 +268,7 @@
   "keep": [{"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"a": [0, 0, 0], "lab": "40"}], ["b10", 0, 0, 0, {"a": [0, 0, 5], "lab": "5"}], {"gap": 80}]]}, {"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 0, 5]}], ["eq", "40 + 5 = [?]", 38]]}, {"k": "gk", "p": [["nl", 38, 47, 1, {"j": [[40, 45, "+5", 0]], "m": {"40": "r", "45": "b"}, "l": 1}], ["eq", "40 + 5 = {b:45}", 38]]}]
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "How much do 3 spoons hold in all?"},
   "goal": "We find: how much 3 spoons hold.",
   "steps": [
    "1 spoon is 5 mL.",
@@ -329,6 +337,7 @@
   "fill": ["40"]
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "Where does the water in A stop?"},
   "goal": "We decide: which glass is full, A or B?",
   "steps": [
    "Full means no more water can go in.",
@@ -354,6 +363,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 3, "2": "We are at 60. How many more lines to 70?"},
   "goal": "We decide: where to draw the line for 70 mL.",
   "steps": [
    "Each line on the scale is 10 mL more.",
@@ -389,6 +399,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 3, "2": "We are at 30. How many more lines to 40?"},
   "goal": "We decide: where to draw the line for 40 mL.",
   "steps": [
    "Each line on the scale is 10 mL more.",
@@ -424,6 +435,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "What number is 1 line above 40?"},
   "goal": "We find: the volume of the water.",
   "steps": [
    "Each line on the scale is 10 mL more.",
@@ -491,5 +503,24 @@
     [{"k": "own", "marks": [["line", 80, 194.5, 310, 194.5, "r"], ["path", "M106 173.89999999999998Q128 168.75 106 163.6", "r"], ["path", "M106 184.2Q128 179.05 106 173.89999999999998", "r"], ["path", "M106 194.5Q128 189.35 106 184.2", "r"], ["path", "M106 204.8Q128 199.65 106 194.5", "r"], ["t", 144, 199.65, "5", "b", 18], ["t", 270, 184, "25 mL", "b", 24]], "h": 170, "crop": [0, 143, 322, 123]}, {"k": "gk", "p": [["eq", "5 + 5 + 5 + 5 = 20", 34], ["eq", "20 + 5 = {b:25} mL", 34]]}]
    ]
   }
+ },
+ "youdo-8": {
+  "asks": {"n": 4, "2": "A is 20 mL. C is 80 mL. What can B be?"},
+  "goal": "We find: the amount of water in A, B and C.",
+  "steps": [
+   "A has the least. Pick 20 mL.",
+   "C has the most. Pick 80 mL.",
+   "B is between them. Pick 45 mL.",
+   "So A is 20 mL, B is 45 mL and C is 80 mL."
+  ],
+  "why": "Higher water in the same beaker is more mL.",
+  "say": [
+   "Least is the lowest water.",
+   "Most is the highest.",
+   "A 20 mL · B",
+   "45 mL · C 80 mL"
+  ],
+  "answer": "A 20 mL · B 45 mL · C 80 mL. Check: the numbers get bigger from A to C.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A 20 mL · B ? mL · C ? mL"]}]]], "write": [[{"k": "own", "marks": [["fill", 58, 248.4, 140, 45.599999999999994, "b"], ["line", 60, 248.4, 196, 248.4, "b"]]}, {"k": "eq", "rows": ["A 20 mL · B ? mL · C ? mL"]}], [{"k": "own", "marks": [["fill", 58, 248.4, 140, 45.599999999999994, "b"], ["line", 60, 248.4, 196, 248.4, "b"], ["fill", 494, 111.6, 140, 182.4, "b"], ["line", 496, 111.6, 632, 111.6, "b"]]}, {"k": "eq", "rows": ["A 20 mL · B ? mL · C 80 mL"]}], [{"k": "own", "marks": [["fill", 58, 248.4, 140, 45.599999999999994, "b"], ["line", 60, 248.4, 196, 248.4, "b"], ["fill", 276, 191.4, 140, 102.6, "b"], ["line", 278, 191.4, 414, 191.4, "b"], ["fill", 494, 111.6, 140, 182.4, "b"], ["line", 496, 111.6, 632, 111.6, "b"]]}, {"k": "eq", "rows": ["A 20 mL · B ? mL · C 80 mL"]}], [{"k": "own", "marks": [["fill", 58, 248.4, 140, 45.599999999999994, "b"], ["line", 60, 248.4, 196, 248.4, "b"], ["fill", 276, 191.4, 140, 102.6, "b"], ["line", 278, 191.4, 414, 191.4, "b"], ["fill", 494, 111.6, 140, 182.4, "b"], ["line", 496, 111.6, 632, 111.6, "b"]]}, {"k": "eq", "rows": ["A 20 mL · B 45 mL · C 80 mL"]}]]}
  }
 }

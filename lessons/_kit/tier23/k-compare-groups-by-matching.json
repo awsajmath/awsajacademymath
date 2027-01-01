@@ -1,8 +1,8 @@
 {
  "slug": "k-compare-groups-by-matching",
  "lines": {
+  "24a4eef22d": "Smaller: 1 more than 2 first, then 1 more than 4.",
   "d74c48621d": "Smaller: count the top row of 5 first. Then count on 6, 7, 8, 9.",
-  "8a572f5c7a": "Prerequisite first: 1 more than 4, then 5, then 6. Then 4 and 3.",
   "3a336f9ae6": "Prerequisite first: count 4 real cups as you pour each one. Then the picture.",
   "9bbdf71ccc": "Prerequisite first: 10 and 1 is 11, 10 and 2 is 12. Then 10 and 4.",
   "88c847a05b": "Smaller: count 3 birds first, then all 5. Say the last number again.",
@@ -26,6 +26,9 @@
   "8385256162": "Prerequisite first: push 3 cubes apart. Ask, are there more now? Then match.",
   "c062884f77": "Partly done: 1 ball is drawn. Student draws 1 under each other cat.",
   "f92e5122dd": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "a94dac10ef": "Act it out: 2 children and 3 chairs first. Ask, can each child sit?"
+  "a94dac10ef": "Act it out: 2 children and 3 chairs first. Ask, can each child sit?",
+  "9e05633269": "Partly done: 3 lines are drawn. Student draws the last line from cat to ball.",
+  "cbade2366d": "Do 1 way together. Then the student makes a different one.",
+  "ac7c00f0c0": "Do 1 way together. Then the student makes a different one."
  }
 }

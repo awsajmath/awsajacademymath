@@ -1,10 +1,10 @@
 {
  "slug": "g2-metres-centimetres-and-millimetres",
  "lines": {
+  "c17cb3a5a0": "Give the split: 21 is 20 and 1 is written. Student does 65 − 20, then − 1.",
   "fb8752abc6": "Give the split: 9 is 6 and 3 is written. Student does 16 − 6, then 10 − 3.",
   "904293608a": "Smaller: the two 25s first, 25 and 25 make 50. Then add the 10.",
   "dda6a42909": "Prerequisite first: make 7 in pairs, 1 is left over. Then 17 ends in 7, so it is odd.",
-  "98cb90b5ef": "Give the first step: 5 × 5 = 25 is written. Student counts on 2 more 5s.",
   "98d1cbc222": "Point: finger on each small interval in 1 cm on a ruler as the class counts to 10.",
   "248231adf2": "Pattern first: count in 10s to 100 along a meter stick. Then say 1 m = 100 cm.",
   "76c69fb7f1": "Choice of 2: hold a meter stick and point to 1 mm. Ask, which is longer?",
@@ -25,6 +25,11 @@
   "1b7be3c507": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "4ae31cdd63": "Fewer: order 2 cm and 98 cm first. Then place 3 m, the longest unit.",
   "93146712a1": "Give the first step: 6 cm = 60 mm is written. Student compares 60 and 50.",
-  "70120dceb5": "Choice of 2: mm or m for a door? Ask, which gives a small number?"
+  "70120dceb5": "Choice of 2: mm or m for a door? Ask, which gives a small number?",
+  "463ceccf9f": "Choice of 2: cm or m? Ask, is a field longer than a meter stick?",
+  "dc5469af1d": "Give the fact: 1 m = 100 cm is written. Student compares 100 and 80.",
+  "76a9bdc9a9": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "a2ce99788d": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "a12038ae9d": "Show 1 cm with 2 fingers and 1 m with 2 arms. Which fits a bus?"
  }
 }

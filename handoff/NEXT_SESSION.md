@@ -1,5 +1,7 @@
 # Next session: coordinator handoff (written 7 Dec 2026)
 
+> **31 Dec: read `handoff/WHERE_WE_ARE.md` first.**
+
 **Job order: follow handoff/PLAN.md (smallest to largest, all jobs in one list). This file keeps the details, rules, tests and merge steps.**
 
 Read this first. It replaces the "what's next" parts of `handoff/NEXT_JOBS.md`. All teaching decisions are in `handoff/SPED_ELL_DECISIONS.md`. The repo guide is `lessons/HANDOFF.md`. The pedagogy source is `handoff/pedagogy/Atomisation_Lesson_Planner_V20.md`: follow its pedagogy, not its lesson make-up.
@@ -31,6 +33,7 @@ Also run:
 - `python3 lessons/guide3/check_guide3.py`
 - `escape_scan_test.py`
 - `publish.py --check` (find them with `git ls-files | grep`)
+- `node lessons/_kit/tool_check.js` when a lesson's problems, answers or tools changed (Tim, 25 Dec). It plays the Best tools of every problem that changed and takes off the ones that do not end on the answer. Commit `lessons/_kit/tool_check.json`, `lessons/player/toolsoff.js` and `handoff/tool-check/to-fix.csv`. Read what it took off: fix the tool, or use `--fine` when the tool is right. The publish workflows run the same check for lessons nobody checked. After a change in a tool's own code, name the lessons to check, because their problems did not change.
 
 Known failures already on main: simplify_bar and nopencil.
 

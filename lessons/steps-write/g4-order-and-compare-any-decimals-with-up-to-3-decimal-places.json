@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 3, "1": "Which is less, 6 or 8?"},
   "goal": "We find: < or > for 965 and 987.",
   "steps": [
    "The hundreds are the same. Compare the tens: 6 and 8.",
@@ -15,6 +16,7 @@
   "answer": "965 < 987."
  },
  "ido-0": {
+  "asks": {"n": 5, "2": "The tenths are the same. Which column do we compare next?"},
   "goal": "We find: < or > for 0.441 and 0.463.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -32,24 +34,28 @@
   "answer": "0.441 < 0.463."
  },
  "ido-1": {
-  "goal": "We find: < or > for 3.41 and 3.063.",
+   "boxes": ["=", "0.56", "0.6", "0.605", "0.65"],
+  "asks": {"n": 6, "4": "Which is less: 0.600 or 0.605?"},
+  "goal": "We find: 0.6, 0.56, 0.605 and 0.65 in order, smallest first.",
   "steps": [
-   "Line up the digits. Start at the left.",
-   "Write 0 in the empty places: 3.410. Now both have 3 decimal places.",
-   "The ones are the same.",
-   "Compare the tenths: 4 and 0.",
-   "4 is greater than 0.",
-   "So write >: 3.41 > 3.063."
+   "Line up the digits.",
+   "Write 0 in the empty places. 0.6 = 0.600: the value is the same.",
+   "The ones are the same. Compare the tenths: 0.56 has 5, so it is the smallest.",
+   "The other 3 have 6 tenths. Compare the hundredths: 0, 0 and 5. 0.65 is the greatest.",
+   "Compare the thousandths of 0.600 and 0.605: 0 is less than 5.",
+   "So the order is 0.56, 0.6, 0.605, 0.65."
   ],
-  "why": "A 0 at the end does not change a decimal. The first different column decides: 4 tenths is more than 0 tenths.",
+  "why": "Start at the left. When the digits are the same, go to the next column.",
   "say": [
+   "Write the 0s.",
    "Start at the left.",
-   "First different column: the tenths.",
-   "3.41 is greater than 3.063."
+   "Same digits? Go to the next column."
   ],
-  "answer": "3.41 > 3.063."
+  "answer": "0.6 = 0.600. The order is 0.56, 0.6, 0.605, 0.65.",
+  "pic": {"first": 1, "make": [["Make 0.6 and 0.605 with counters. Which one is greater?", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 6}, {"t": 6, "th": 5}]}], ["Make 0.56 and 0.65 under them. Compare the tenths first.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 6}, {"t": 6, "th": 5}, {"t": 5, "h": 6}, {"t": 6, "h": 5}], "hl": ["t"]}]], "see": [["Write 0 in the empty places. The value stays the same.", {"k": "pv", "cols": "O . t h th", "rows": ["0.600", "0.560", "0.605", "0.650"], "ring": [[0, "h"], [0, "th"], [1, "th"], [3, "th"]]}], ["Compare the tenths. One number has only 5 tenths.", {"k": "pv", "cols": "O . t h th", "rows": ["0.600", "0.560", "0.605", "0.650"], "hl": ["t"]}], ["Compare the hundredths, then the thousandths, of the other 3.", {"k": "pv", "cols": "O . t h th", "rows": ["0.600", "0.605", "0.650"], "hl": ["h", "th"]}], ["So write the 4 numbers in order, smallest first.", {"k": "eq", "rows": ["? < ? < ? < ?"]}]], "write": [{"k": "pv", "cols": "O . t h th", "rows": ["0.6", "0.56", "0.605", "0.65"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.600", "0.560", "0.605", "0.650"], "ring": [[0, "h"], [0, "th"], [1, "th"], [3, "th"]]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.600", "0.560", "0.605", "0.650"], "hl": ["t"], "ring": [[1, "t"]]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.600", "0.605", "0.650"], "hl": ["h"], "ring": [[2, "h"]]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.600", "0.605"], "hl": ["th"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["0.560", "0.600", "0.605", "0.650"]}, {"k": "eq", "rows": ["0.56 < 0.6 < 0.605 < 0.65"], "size": 30}]]}
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Are 0.6 and 0.600 equal or different?"},
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -66,6 +72,7 @@
   "answer": "4.8 > 4.75 and 0.6 = 0.600."
  },
  "youdo-1": {
+  "asks": {"n": 6, "4": "Which is greater: 5 tenths or 4 tenths?"},
   "goal": "We find: the greater number, 0.5 or 0.48.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -84,6 +91,7 @@
   "answer": "0.5 is the greater number."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Which has fewer tenths: 289.68 or 289.7?"},
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -100,6 +108,7 @@
   "answer": "135.40 = 135.4 and 289.68 < 289.7."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Which has more tenths: 2.7 or 2.55?"},
   "boxes": [">", "="],
   "goal": "We find: <, > or = for each pair.",
   "steps": [
@@ -119,6 +128,7 @@
   "keep": [[{"k": "pv", "cols": "T O . t h", "rows": ["2.7", "2.55"]}, {"k": "pv", "cols": "T O . t h", "rows": ["46.30", "46.3"]}], {"k": "pv", "cols": "T O . t h", "rows": ["2.70", "2.55"], "hl": ["t"]}, {"k": "pv", "cols": "T O . t h", "rows": ["46.30", "46.30"]}, {"k": "eq", "rows": ["2.7 > 2.55", "46.30 = 46.3"], "size": 48}]
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "Which numbers have the same tenths?"},
   "goal": "We find: 0.45, 0.654, 0.546 and 0.405 in order, smallest first.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -138,6 +148,7 @@
   "keep": [{"k": "pv", "cols": "O . t h th", "rows": ["0.45", "0.654", "0.546", "0.405"], "hl": ["O"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.450", "0.654", "0.546", "0.405"], "ring": [[0, "th"]]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.450", "0.654", "0.546", "0.405"], "hl": ["t"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.450", "0.654", "0.546", "0.405"], "hl": ["h"], "ring": [[0, "h"], [3, "h"]]}, [{"k": "pv", "cols": "O . t h th", "rows": ["0.405", "0.450", "0.546", "0.654"]}, {"k": "eq", "rows": ["0.405 < 0.45 < 0.546 < 0.654"], "size": 30}]]
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "Does 0.698 have more or fewer tenths than 0.700?"},
   "goal": "We find: the number less than 0.7.",
   "steps": [
    "Line up each number under 0.7. Start at the left.",
@@ -155,6 +166,7 @@
   "answer": "0.698."
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "Which has more hundredths: 0.25 or 0.205?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -172,6 +184,7 @@
   "answer": "False; True; False."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "Which column is the 5 in?"},
   "goal": "We find: the value of the 5 in 2.035.",
   "steps": [
    "Find the 5 in 2.035.",
@@ -203,6 +216,7 @@
   "answer": "0.3 = 30 hundredths."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "In its value, what do we write for the tenths?"},
   "goal": "We find: the value of the 6 in 0.463.",
   "steps": [
    "Find the 6 in 0.463.",
@@ -233,6 +247,7 @@
   "answer": "8 × 9 = 72."
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Which has more tenths: 0.13 or 0.20?"},
   "goal": "We decide: is Rashid right that 0.13 is greater than 0.2?",
   "steps": [
    "Write 0.2 as 0.20. A 0 at the end keeps the value.",
@@ -265,6 +280,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "Which has more hundredths: 0.320 or 0.302?"},
   "goal": "We find: 0.32 with 3 decimal places, then < or > for 0.32 and 0.302.",
   "steps": [
    "Write a 0 at the end of 0.32. The value stays the same.",
@@ -301,6 +317,7 @@
   "fill": ["0"]
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "1.450 and 1.405 have the same tenths. Which place decides?"},
   "goal": "We find: the heights in order, smallest first.",
   "steps": [
    "Give every number 3 places: 1.500, 1.450, 1.405, 1.540.",
@@ -385,6 +402,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "Which place is different in 3.020 and 3.022?"},
   "goal": "We find: the masses in order, smallest first.",
   "steps": [
    "Give every number 3 places: 3.200, 3.020, 3.202, 3.022.",
@@ -428,6 +446,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "Which numbers are between 0.400 and 0.410?"},
   "goal": "We find: a number greater than 0.4 and less than 0.41.",
   "steps": [
    "Write both with 3 places: 0.400 and 0.410.",
@@ -460,6 +479,7 @@
   "fill": ["0.405"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Which is more: 8 tenths or 7 tenths?"},
   "goal": "We decide: is Noor right that 0.8 is less than 0.75?",
   "steps": [
    "Write 0.8 as 0.80.",
@@ -491,7 +511,7 @@
   }
  },
  "warm-3": {
-  "goal": "We find: 503 − 276 = .",
+  "goal": "We find: 503 − 276 = ?",
   "steps": [
    "Write 503 over 276, ones under ones.",
    "Ones: 3 is less than 6, and there are no tens.",
@@ -530,5 +550,24 @@
    ]
   },
   "fill": ["6", "6"]
+ },
+ "youdo-8": {
+  "asks": {"n": 4, "1": "Which has fewer tenths: 3.125 or 3.2?"},
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick 3 decimals: 3.2, 3.25 and 3.125.",
+   "Compare the tenths: 1 tenth is less than 2 tenths.",
+   "3.2 is 3.20, so it is less than 3.25.",
+   "So 3.125 < 3.2 < 3.25. There are other ways too."
+  ],
+  "why": "The tenths are worth more than the hundredths.",
+  "say": [
+   "Compare the tenths.",
+   "Then compare the hundredths.",
+   "3 < 3.125 < 3.2",
+   "< 3.25 < 4"
+  ],
+  "answer": "3 < 3.125 < 3.2 < 3.25 < 4 · 3 < 3.4 < 3.46 < 3.518 < 4. Do not end a decimal with 0. Check the tenths first.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 < 3.125 < 3.2 < 3.25 < 4"]}]], "write": [{"k": "eq", "rows": ["3 < 3.125 < 3.2 < 3.25 < 4"]}, {"k": "eq", "rows": ["3 < 3.125 < 3.2 < 3.25 < 4"]}, {"k": "eq", "rows": ["3 < 3.125 < 3.2 < 3.25 < 4"]}, {"k": "eq", "rows": ["3 < 3.125 < 3.2 < 3.25 < 4", "3 < 3.4 < 3.46 < 3.518 < 4"]}]}
  }
 }

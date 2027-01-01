@@ -46,6 +46,7 @@
   "answer": "9 × 6 = 54."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,862 rounded to the nearest hundred.",
   "steps": [
    "Circle the hundreds digit: 8.",
@@ -82,6 +83,7 @@
   "answer": "567 + 285 = 852."
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "Is the second number x or y?"},
   "goal": "We find: the y-coordinate of (6, 8).",
   "steps": [
    "A point is (x, y).",
@@ -106,6 +108,7 @@
   "box": ["8"]
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Is the first number x or y?"},
   "goal": "We find: the coordinate that is the same for (2, 5) and (2, 9).",
   "steps": [
    "Look at the first numbers: 2 and 2. They are the same.",
@@ -131,6 +134,7 @@
   "box": ["x"]
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "D is below (6, 8). Which coordinate stays the same?"},
   "goal": "We find: the coordinates of D.",
   "steps": [
    "D is level with (2, 5). y stays the same.",
@@ -162,6 +166,7 @@
   "box": ["6", "5"]
  },
  "ido-1": {
+  "asks": {"n": 3, "1": "Which 2 points are in line with B?"},
   "goal": "We find: the coordinates of A and B.",
   "steps": [
    "A is level with (4, 6): the same y. It is below (12, 10): the same x.",
@@ -195,6 +200,7 @@
   "box": ["12", "6", "4", "10"]
  },
  "wedo-0": {
+  "asks": {"n": 3, "1": "Where does B get its x and its y?"},
   "goal": "We find: the coordinates of A and B.",
   "steps": [
    "A is level with (4, 10): the same y. It is above (12, 2): the same x.",
@@ -228,6 +234,7 @@
   "box": ["12", "10", "4", "2"]
  },
  "youdo-2": {
+  "asks": {"n": 3, "2": "Which x and which y does P have?"},
   "goal": "We find: the coordinates of P and Q.",
   "steps": [
    "P is level with (5, 3): the same y. It is below (12, 5): the same x.",
@@ -261,6 +268,7 @@
   "box": ["12", "3", "5", "5"]
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "What does the bottom left vertex share with (2, 7)?"},
   "goal": "We find: the other 2 vertices of the square.",
   "steps": [
    "Top right: level with (2, 7), the same y. Above (6, 3), the same x.",
@@ -326,6 +334,7 @@
   "fill": ["7", "3"]
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "What must the x-coordinate of B be?"},
   "goal": "We find: the card that could be B.",
   "steps": [
    "B is below (2, 8). x stays the same on a vertical side.",
@@ -359,39 +368,25 @@
   "box": ["2", "1"]
  },
  "youdo-7": {
-  "goal": "We find: the card that could be C.",
+  "asks": {"n": 4, "1": "Where is 4 squares right of (2, 5)?"},
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "C is level with (2, 8). y stays the same on a horizontal side.",
-   "C must have y = 8.",
-   "The y numbers on 3 cards are 2, 7 and 10. They do not fit.",
-   "So write the card with y = 8. C is (8, 8)."
+   "Start at (2, 1). Go 4 squares right: (6, 1).",
+   "Start at (2, 5). Go 4 squares right: (6, 5).",
+   "Join the 4 vertices.",
+   "So the other vertices are (6, 1) and (6, 5). There are other ways too."
   ],
-  "why": "All points on a horizontal line have the same y.",
+  "why": "Sides across from each other in a rectangle are equal.",
   "say": [
-   "C is level with (2, 8).",
-   "The y stays the same.",
-   "I look at the second number."
+   "Go across.",
+   "The y-coordinate stays the same.",
+   "(6, 1) and (6, 5)"
   ],
-  "answer": "C is (8, 8). C is level with (2, 8), so its y-coordinate is 8.",
-  "pic": {
-   "fp": "31g80v",
-   "make": [
-    ["Put a counter on (2, 8).", {"k": "grid", "x": [0, 11], "y": [0, 11], "pts": [[2, 8, "(2, 8)"]]}],
-    ["C is level with (2, 8). Lay a paper arrow straight across from (2, 8). What stays the same: x or y?", {"k": "grid", "x": [0, 11], "y": [0, 11], "pts": [[2, 8, "(2, 8)"]], "arrows": [[2, 8, 10.6, 8]]}],
-    ["Test the card (7, 2). Go 7 across and 2 up. Is it on the arrow?", {"k": "grid", "x": [0, 11], "y": [0, 11], "pts": [[2, 8, "(2, 8)"], [7, 2, "(7, 2)", "g"]], "arrows": [[2, 8, 10.6, 8]]}],
-    ["Test each card that is left. Which point is on the arrow?", [{"k": "grid", "x": [0, 11], "y": [0, 11], "pts": [[2, 8, "(2, 8)"], [7, 2, "(7, 2)", "g"]], "arrows": [[2, 8, 10.6, 8]]}, {"k": "cards", "items": ["(7, 2)", "(9, 7)", "(8, 8)", "(2, 10)"], "dim": [0]}]]
-   ],
-   "see": [
-    ["Look at the rectangle. Find C. Then look at the 4 cards.", {"k": "own", "marks": [["ring", 394.5, 82.4, 26, 26]]}],
-    ["C is level with (2, 8). Trace that side. What stays the same: x or y?", {"k": "own", "marks": [["line", 293.9, 95.4, 407.5, 95.4, "r"]], "crop": [0, -2, 680, 342]}],
-    ["y stays the same on a horizontal side. y = 8 for C.", {"k": "own", "marks": [["line", 293.9, 95.4, 407.5, 95.4, "r"], ["t", 350.7, 73.4, "y = 8", "r", 25]], "crop": [0, -2, 680, 342]}],
-    ["Look at the card (7, 2). The second number is y. Is it 8?", [{"k": "own", "marks": [["line", 293.9, 95.4, 407.5, 95.4, "r"], ["t", 350.7, 73.4, "y = 8", "r", 25]], "crop": [90, -2, 480, 262], "h": 190}, {"k": "cards", "items": ["(7, 2)", "(9, 7)", "(8, 8)", "(2, 10)"], "now": [0]}]],
-    ["So test the second number on each card. Write the card that fits.", [{"k": "own", "marks": [["line", 293.9, 95.4, 407.5, 95.4, "r"], ["t", 350.7, 73.4, "y = 8", "r", 25]], "crop": [90, -2, 480, 262], "h": 190}, {"k": "cards", "items": ["(7, 2)", "(9, 7)", "(8, 8)", "(2, 10)"], "dim": [0]}]]
-   ]
-  },
-  "box": ["8", "8"]
+  "answer": "(6, 1) and (6, 5) · (9, 1) and (9, 5). Both x-coordinates are the same. The y-coordinates stay 1 and 5.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["(6, 1) and (6, ?)"]}]]], "write": [[{"k": "own", "marks": [["dot", 381.4285714285714, 340.57142857142856, "r"], ["t", 381.4285714285714, 364.57142857142856, "(6, 1)", "r", 23], ["arrow", 174.9, 339.5, 374, 339.5, "o"]]}, {"k": "eq", "rows": ["(6, 1) and (6, ?)"]}], [{"k": "own", "marks": [["dot", 381.4285714285714, 340.57142857142856, "r"], ["t", 381.4285714285714, 364.57142857142856, "(6, 1)", "r", 23], ["dot", 381.4285714285714, 134.85714285714286, "r"], ["t", 381.4285714285714, 110.85714285714286, "(6, 5)", "r", 23], ["arrow", 174.9, 134.7, 374, 134.7, "o"]]}, {"k": "eq", "rows": ["(6, 1) and (6, ?)"]}], [{"k": "own", "marks": [["path", "M175.71 340.57L381.43 340.57L381.43 134.86L175.71 134.86z", "r"], ["dot", 381.4285714285714, 340.57142857142856, "r"], ["t", 381.4285714285714, 364.57142857142856, "(6, 1)", "r", 23], ["dot", 381.4285714285714, 134.85714285714286, "r"], ["t", 381.4285714285714, 110.85714285714286, "(6, 5)", "r", 23]]}, {"k": "eq", "rows": ["(6, 1) and (6, ?)"]}], [{"k": "own", "marks": [["path", "M175.71 340.57L535.71 340.57L535.71 134.86L175.71 134.86z", "g"], ["path", "M175.71 340.57L381.43 340.57L381.43 134.86L175.71 134.86z", "r"], ["dot", 381.4285714285714, 340.57142857142856, "r"], ["t", 381.4285714285714, 364.57142857142856, "(6, 1)", "r", 23], ["dot", 381.4285714285714, 134.85714285714286, "r"], ["t", 381.4285714285714, 110.85714285714286, "(6, 5)", "r", 23], ["dot", 535.7142857142858, 340.57142857142856, "g"], ["t", 535.7142857142858, 364.57142857142856, "(9, 1)", "g", 23], ["dot", 535.7142857142858, 134.85714285714286, "g"], ["t", 535.7142857142858, 110.85714285714286, "(9, 5)", "g", 23]]}, {"k": "eq", "rows": ["(6, 1) and (6, 5)", "(9, 1) and (9, 5)"]}]]}
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "M is level with (6, 1). What stays the same?"},
   "goal": "We find: the coordinates of M.",
   "steps": [
    "M is below (2, 4). x stays the same.",
@@ -423,6 +418,7 @@
   "box": ["2", "1"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "When x goes up by 1, what happens to y?"},
   "goal": "We decide: who is right, Sara or Omar?",
   "steps": [
    "Find points where x + y = 6: (0, 6), (1, 5), (2, 4) and (6, 0).",
@@ -464,6 +460,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "At which points do these sides meet?"},
   "goal": "We find: the other 3 vertices of the rectangle.",
   "steps": [
    "The 2 vertical sides are at x = 2 and x = 9.",
@@ -497,6 +494,7 @@
   "box": ["2", "4", "2", "2", "9", "2", null, null, null]
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Which point has the same x-coordinate as C?"},
   "goal": "We find: the coordinates of A, B and C.",
   "steps": [
    "A is above (2, 2): the same x. It is level with (7, 14): the same y.",
@@ -646,6 +644,7 @@
   "box": ["12", "3", "12", "1"]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "We go 4 up. What happens to y?"},
   "goal": "We find: the top right vertex of the square.",
   "steps": [
    "Start at (2, 2). Each side is 4.",
@@ -682,6 +681,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Which point is right below the 4th vertex?"},
   "goal": "We find: the 4th vertex of the rectangle.",
   "steps": [
    "(1, 2) and (6, 2) are the bottom side. They have the same y.",

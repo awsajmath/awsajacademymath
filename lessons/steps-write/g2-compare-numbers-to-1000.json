@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 3, "1": "Which is less: 4 tens or 6 tens?"},
   "goal": "We find: the greater number, 46 or 64.",
   "steps": [
    "Compare the tens: 4 and 6.",
@@ -16,6 +17,7 @@
   "note": "Some numbers are only in the card picture or choice chips."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which is less: 3 tens or 8 tens?"},
   "goal": "We find: < or > for 38 and 83.",
   "steps": [
    "Compare the tens: 3 and 8.",
@@ -31,24 +33,30 @@
   "answer": "38 < 83."
  },
  "ido-1": {
-  "goal": "We find: <, > or = for 401 and 426.",
+  "asks": {"n": 5, "3": "The hundreds and tens are the same. What do we compare next?"},
+  "goal": "We find: <, > or = for each pair.",
   "steps": [
-   "Line up the digits. Start at the left.",
-   "The hundreds are the same.",
-   "Compare the tens: 0 and 2.",
-   "0 is less than 2.",
-   "So write <: 401 < 426."
+   "401 and 426: the hundreds are the same.",
+   "Compare the tens: 0 is less than 2. Write <.",
+   "426 and 423: the hundreds and the tens are the same.",
+   "Compare the ones: 6 is more than 3. Write >.",
+   "So 401 < 426 and 426 > 423."
   ],
-  "why": "The first different column decides: 2 tens is more than 0 tens.",
+  "why": "The first different column decides.",
   "say": [
    "Start at the left.",
-   "First different column: the tens.",
-   "426 is greater than 401."
+   "Same? Go to the next column."
   ],
-  "answer": "401 < 426.",
-  "note": "Some numbers are only in the card picture or choice chips."
+  "answer": "401 < 426. 426 > 423.",
+  "boxes": [
+   "<",
+   ">"
+  ],
+  "keep": [{"k": "pv", "cols": "H T O", "rows": ["401", "426"], "hl": ["H"]}, [{"k": "pv", "cols": "H T O", "rows": ["401", "426"], "hl": ["T"]}, {"k": "eq", "rows": ["401 < 426"]}], {"k": "pv", "cols": "H T O", "rows": ["426", "423"], "hl": ["H", "T"]}, [{"k": "pv", "cols": "H T O", "rows": ["426", "423"], "hl": ["O"]}, {"k": "eq", "rows": ["426 > 423"]}], {"k": "eq", "rows": ["401 < 426", "426 > 423"]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
+  "asks": {"n": 5, "4": "3 tens is greater than 1 ten. Which sign do we write?"},
   "goal": "We find: <, > or = for 531 and 517.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -67,6 +75,7 @@
   "note": "Some numbers are only in the card picture or choice chips."
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "Which is greater: 7 tens or 6 tens?"},
   "goal": "We find: <, > or = for 476 and 467.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -85,6 +94,7 @@
   "note": "Some numbers are only in the card picture or choice chips."
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "Look at the tens. Is 342 greater or less than 350?"},
   "goal": "We find: all the numbers greater than 350.",
   "steps": [
    "Line up each number under 350. Start at the left.",
@@ -103,6 +113,7 @@
   "note": "Some numbers are only in the card picture or choice chips."
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "Which is less: 2 tens or 4 tens?"},
   "goal": "We decide: is 328 less than or greater than 344?",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -120,6 +131,7 @@
   "answer": "328 is less than 344."
  },
  "wedo-4": {
+  "asks": {"n": 5, "1": "Look at 153 and 160. Which digits are the same?"},
   "goal": "We find: <, > or = for 153 and 160.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -137,6 +149,7 @@
   "answer": "153 < 160."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which is less: 2 hundreds or 3 hundreds?"},
   "goal": "We find: <, > or = for 295 and 372.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -154,6 +167,7 @@
   "note": "Some numbers are only in the card picture or choice chips."
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "Which is greater: 5 tens or 4 tens?"},
   "goal": "We find: <, > or = for 757 and 747.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -171,6 +185,7 @@
   "answer": "757 > 747."
  },
  "youdo-2": {
+  "asks": {"n": 5, "2": "Is 715 less than 718? Which digits tell you?"},
   "goal": "We find: all the numbers less than 718.",
   "steps": [
    "Line up each number under 718. Start at the left.",
@@ -189,6 +204,7 @@
   "note": "Some numbers are only in the card picture or choice chips."
  },
  "exit-0": {
+  "asks": {"n": 5, "2": "The hundreds are the same. Which place do we look at next?"},
   "goal": "We find: <, > or = for 538 and 583.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -207,6 +223,7 @@
   "note": "Answer key is empty; the answer is worked out from the card numbers."
  },
  "exit-1": {
+  "asks": {"n": 6, "3": "454 and 450: which digits are different?"},
   "goal": "We find: all the numbers greater than 450.",
   "steps": [
    "Line up each number under 450. Start at the left.",
@@ -227,6 +244,7 @@
   "keep": [{"k": "pv", "cols": "H T O", "rows": ["450", "405", "540", "454", "445"]}, [{"k": "pv", "cols": "H T O", "rows": ["450", "405"], "hl": ["T"]}, {"k": "eq", "rows": ["405 < 450"]}], [{"k": "pv", "cols": "H T O", "rows": ["450", "540"], "hl": ["H"]}, {"k": "eq", "rows": ["540 > 450"]}], [{"k": "pv", "cols": "H T O", "rows": ["450", "454"], "hl": ["O"]}, {"k": "eq", "rows": ["454 > 450"]}], [{"k": "pv", "cols": "H T O", "rows": ["450", "445"], "hl": ["T"]}, {"k": "eq", "rows": ["445 < 450"]}], [{"k": "own", "marks": [["ring", 138, 8, 78, 54], ["ring", 265, 8, 78, 54]]}, {"k": "eq", "rows": ["540 > 450", "454 > 450"]}]]
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "Which is less: 1 ten or 4 tens?"},
   "goal": "We find: <, > or = for 614 and 641.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -244,6 +262,7 @@
   "answer": "614 < 641."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "849 and 839 both have 8 hundreds. What do we compare next?"},
   "goal": "We find: the greatest number, 489, 498, 849 or 839.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -260,6 +279,7 @@
   "answer": "849 is the greatest number."
  },
  "pre-1": {
+  "asks": {"n": 10, "3": "There are no tens. What do we write in the tens?"},
   "goal": "We find: the number for 3 hundreds, 0 tens, 5 ones.",
   "steps": [
    "Hundreds: 3. Tens: 0. Ones: 5.",
@@ -276,21 +296,23 @@
   "answer": "The number is 305."
  },
  "warm-1": {
-  "goal": "We find: 3 × 5 = ?",
+  "goal": "We find: 8 + 7 = ?",
   "steps": [
-   "Count in 5s, 3 times: 5, 10, 15.",
-   "That is 3 jumps.",
-   "So 3 × 5 = 15."
+   "Start at 8.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 8 + 7 = 15."
   ],
-  "why": "3 jumps of 5 land on 15.",
+  "why": "We made 10 first. 10 and 5 make 15.",
   "say": [
-   "Count in 5s, 3 times.",
-   "5, 10, 15.",
-   "3 × 5 = 15."
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
   ],
-  "answer": "3 × 5 = 15."
+  "answer": "8 + 7 = 15."
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "Look at the hundreds. Which number has more?"},
   "goal": "We find: the greater number, A or B.",
   "steps": [
    "Read A: 324. Read B: 267.",
@@ -321,6 +343,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "Which is more: 2 hundreds or 1 hundred?"},
   "goal": "We find: the greater number, A or B.",
   "steps": [
    "Count A: 203. Count B: 198.",
@@ -351,6 +374,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "The parts make 392. Is any place different from 392?"},
   "goal": "We find: <, > or = for 392 and 300 + 90 + 2.",
   "steps": [
    "Add the parts: 300 + 90 + 2 = 392.",
@@ -367,6 +391,7 @@
   "keep": [0, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "9", "2"], ["3", "9", "2"]], {"names": ["392", "parts"]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "9", "2"], ["3", "9", "2"]], {"names": ["392", "parts"]}], ["eq", "{r:392} = {b:300 + 90 + 2}", 40]]}]
  },
  "youdo-7": {
+  "asks": {"n": 3, "1": "Which number has more hundreds: 200 or 185?"},
   "goal": "We find: which movie is longer.",
   "steps": [
    "Movie A: 200 minutes. Movie B: 185 minutes.",
@@ -383,6 +408,7 @@
   "keep": [1, 3, {"k": "gk", "p": [["bar", [["Movie A", [[200, "200 minutes", "r"]]], ["Movie B", [[185, "185 minutes", "b"]]]], {}], ["eq", "200 {b:>} 185", 38], ["eq", "Movie {b:A} is longer.", 30]]}]
  },
  "youdo-8": {
+  "asks": {"n": 5, "2": "Must the missing tens digit be more or less than 2?"},
   "goal": "We find: a digit that makes 621 > 6?4 true.",
   "steps": [
    "Hundreds: 6 and 6. The same.",
@@ -443,5 +469,24 @@
    "50 more than 150 is 200."
   ],
   "answer": "50 more than 150 is 200."
+ },
+ "youdo-9": {
+  "asks": {"n": 4, "0": "Which numbers with 7 hundreds can the 3 cards make?"},
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "7 hundreds is more than 6 hundreds: 726 and 762.",
+   "With 6 hundreds, look at the tens.",
+   "7 tens is more than 2 tens: 672.",
+   "So the numbers are 672, 726 and 762."
+  ],
+  "why": "If the hundreds are the same, the tens tell us.",
+  "say": [
+   "Look at the hundreds first.",
+   "Then look at the tens.",
+   "The numbers are 672,",
+   "726 and 762."
+  ],
+  "answer": "672 > 627 · 726 > 627 · 762 > 627. The cards also make 267, 276 and 627.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? > 627"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? > 627"]}], [{"k": "own"}, {"k": "eq", "rows": ["? > 627"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["672 > 627", "726 > 627", "762 > 627"]}]]}
  }
 }

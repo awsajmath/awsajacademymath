@@ -1,8 +1,8 @@
 {
  "slug": "g2-order-numbers-to-1000",
  "lines": {
+  "7b7cf43508": "Prerequisite first: 5 − 3 = 2. Then say it as tens: 5 tens − 3 tens.",
   "05e710b3d8": "Give the split: 8 is 3 and 5 is written. Student makes 10, then adds 5.",
-  "dbca5e4d3b": "Smaller: 2 × 5 first (10). Then 4 × 5.",
   "1cf9ec08f2": "Smaller: count the sides of a triangle first (3). Then the hexagon.",
   "1cee2c46dd": "Prerequisite first: 4 tens + 3 tens = 7 tens. Then 45 + 30.",
   "cb5d18d16c": "Prerequisite first: compare 7 and 6. Then cover the hundreds and compare 76 and 67.",
@@ -27,6 +27,10 @@
   "74c4babeb9": "Prerequisite first: count 25, 35, 45. Then 325, ?, 345.",
   "64f96877ec": "Fewer: order 99 and 900 first. Then 909 and 990 by the tens.",
   "3159a3a6a6": "Fewer: order 279 and 199 first. Then place 195 and 179.",
-  "739d317144": "Fewer: order 520 and 250 first. Then place 205."
+  "739d317144": "Fewer: order 520 and 250 first. Then place 205.",
+  "061519bfbf": "Give the first step: 341 is written first. Student compares 431 and 413 by the tens.",
+  "9a67a30b60": "Give the first number. The student finds the rest, then tries a different first number.",
+  "1be1a24c81": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "e35e4fc69d": "Order 2 numbers first: 412 and 718."
  }
 }

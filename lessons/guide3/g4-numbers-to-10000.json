@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "The tens place is empty, so write a 0.",
-   "ask": "What are 3,741 + 100 and 3,711 − 10?",
+   "say": "The 6 is in the hundreds place, so it is 6 hundreds.",
+   "ask": "What is the value of the 6?",
    "look_for": {
-    "right": "3,841; 3,701",
-    "mistake": "Writes 371: leaves out the 0."
+    "right": "600; then 3,782 and 3,672",
+    "mistake": "Writes 6: gives the digit, not its value."
    }
   },
   {
    "n": 10,
-   "say": "Count each place, then write the number.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What number is shown?",
    "look_for": {
-    "right": "3,215",
-    "mistake": "Writes 32,15: puts the comma in the wrong place."
+    "right": "Dana: 3,215",
+    "mistake": "Talal: mixes up the tens and the ones."
    }
   },
   {
@@ -156,24 +156,33 @@
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "5 hundreds are 500.",
+   "ask": "Where does the 5 go?",
    "look_for": {
-    "right": "1: 2,416 · 2: 3,508 · 3: d) 6,000",
-    "mistake": "2: writes 358: leaves out the 0 for the empty tens."
+    "right": "3,507 · 3,570 · 7,503 · 7,530. 0 cannot go first, because then it has only 3 digits.",
+    "mistake": "Puts the 5 in the tens place. That is 50."
    }
   },
   {
    "n": 19,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is the value of the 7 in 7,004?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "7,000",
-    "mistake": "Writes 7: gives the digit, not its value."
+    "right": "1: 2,416 · 2: 3,508 · 3: d) 6,000 · 4: 3,507 · 3,570 · 7,503 · 7,530. 0 cannot go first, because then it has only 3 digits.",
+    "mistake": "2: writes 358: leaves out the 0 for the empty tens."
    }
   },
   {
    "n": 20,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What number is shown? What is the 2 worth?",
+   "look_for": {
+    "right": "4,263; 200",
+    "mistake": "Writes 2 for the value: gives the digit, not what it is worth."
+   }
+  },
+  {
+   "n": 21,
    "say": "Only 1 place changes.",
    "ask": "What are 4,382 + 1,000 and 4,382 + 10?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Count each column: thousands, hundreds, tens, then ones.",
    "ask": "How many hundreds, tens and ones are there?",
    "look_for": {
@@ -191,7 +200,16 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
+   "say": "Take away 1 hundred, then look at each place.",
+   "ask": "What is 1,256 − 100?",
+   "look_for": {
+    "right": "1,156; the hundreds",
+    "mistake": "Changes the tens: writes 1,246."
+   }
+  },
+  {
+   "n": 24,
    "say": "There can be more than 1 answer.",
    "ask": "Which numbers have a 2 in the hundreds?",
    "look_for": {
@@ -200,7 +218,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 25,
    "say": "Each part is one place.",
    "ask": "What is the missing number?",
    "look_for": {
@@ -209,7 +227,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 26,
    "say": "10 hundreds make 1 thousand.",
    "ask": "What is 6,904 + 100?",
    "look_for": {
@@ -218,30 +236,21 @@
    }
   },
   {
-   "n": 25,
-   "say": "Add first, then take away.",
-   "ask": "How many books are left?",
+   "n": 27,
+   "say": "A counter is worth more in a bigger place.",
+   "ask": "What number do 6 counters in the thousands make?",
    "look_for": {
-    "right": "4,350; 3,350 books",
-    "mistake": "Stops at 4,350."
+    "right": "3,210 · 2,022 · 1,401. Check: the 4 digits add to 6. The thousands cannot be 0.",
+    "mistake": "Draws no counter in the thousands column."
    }
   },
   {
-   "n": 26,
+   "n": 28,
    "say": "Look at each place in 3,050.",
    "ask": "Why does 3,050 have a 0?",
    "look_for": {
     "right": "There are no hundreds. The 0 holds the place, so the 3 stays in the thousands (3,000).",
     "mistake": "Says the 0 means nothing."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Take away 1 hundred, then look at each place.",
-   "ask": "What is 1,256 − 100?",
-   "look_for": {
-    "right": "1,156; the hundreds",
-    "mistake": "Changes the tens: writes 1,246."
    }
   }
  ]

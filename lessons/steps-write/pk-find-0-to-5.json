@@ -169,28 +169,22 @@
   }
  },
  "ido-1": {
-  "goal": "We find: how many strawberries there are.",
+  "asks": {"n": 4, "2": "What number does the fist show?"},
+  "goal": "We find: which cards show 0.",
   "steps": [
-   "Count the top row. How many?",
-   "2 on top. Keep counting. How many?",
-   "So I can see 4 strawberries."
+   "0 means none. Look at each card.",
+   "This card is empty. Draw a line to 0.",
+   "No fingers are up. Draw a line to 0.",
+   "So 2 and 3 go to not 0."
   ],
-  "why": "The last number we say tells how many.",
+  "why": "Zero means none. An empty card and a closed hand both show none.",
   "say": [
-   "1, 2. 3, 4.",
-   "I can see 4."
+   "Empty card: 0.",
+   "Closed hand: 0.",
+   "2 and 3 are not 0."
   ],
-  "answer": "There are 4 strawberries.",
-  "pic": {
-   "fp": "xdck5g",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [0, 0, 278, 270], "marks": [["t", 74, 129, "1", "k", 30], ["t", 202, 129, "?", "k", 26]]},
-    {"k": "own", "crop": [0, 0, 278, 270], "marks": [["t", 74, 129, "1", "k", 30], ["t", 202, 129, "2", "k", 30], ["t", 74, 250, "3", "k", 30], ["t", 202, 250, "?", "k", 26]]},
-    {"k": "own", "crop": [0, 0, 278, 270], "marks": [["t", 74, 129, "1", "k", 30], ["t", 202, 129, "2", "k", 30], ["t", 74, 250, "3", "k", 30], ["t", 202, 250, "4", "b", 38]]}
-   ]
-  }
+  "answer": "The empty card and the closed hand show 0. The 2 card and the 3 fingers do not show 0.",
+  "pic": {"fp": "1hb4d0m", "first": true, "see": [], "write": [{"k": "own", "crop": [-2, -2, 592, 354]}, {"k": "own", "crop": [-2, -2, 592, 354], "marks": [["path", "M127 6h32a20 20 0 0 1 20 20v42a20 20 0 0 1 -20 20h-32a20 20 0 0 1 -20 -20v-42a20 20 0 0 1 20 -20Z", "y"], ["line", 111, 60, 58, 226, "b"]]}, {"k": "own", "crop": [-2, -2, 592, 354], "marks": [["line", 111, 60, 58, 226, "b"], ["path", "M326 28h28a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-28a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"], ["line", 336, 92, 222, 230, "b"]]}, {"k": "own", "crop": [-2, -2, 592, 354], "marks": [["line", 111, 60, 58, 226, "b"], ["line", 336, 92, 222, 230, "b"], ["line", 242, 84, 350, 228, "b"], ["path", "M470 62Q580 100 536 232", "b"]]}]}
  },
  "wedo-0": {
   "goal": "We find: how many balls there are.",
@@ -217,31 +211,19 @@
   }
  },
  "wedo-1": {
-  "goal": "We find: which cards show 0.",
+  "goal": "We find: how many strawberries there are.",
   "steps": [
-   "0 means none. Look at each card.",
-   "This card is empty. Draw a line to 0.",
-   "No fingers are up. Draw a line to 0.",
-   "So 2 and 3 go to not 0."
+   "Count the top row. How many?",
+   "2 on top. Keep counting. How many?",
+   "So I can see 4 strawberries."
   ],
-  "why": "Zero means none. An empty card and a closed hand both show none.",
+  "why": "The last number we say tells how many.",
   "say": [
-   "Empty card: 0.",
-   "Closed hand: 0.",
-   "2 and 3 are not 0."
+   "1, 2. 3, 4.",
+   "I can see 4."
   ],
-  "answer": "The empty card and the closed hand show 0. The 2 card and the 3 fingers do not show 0.",
-  "pic": {
-   "fp": "1hb4d0m",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-2, -2, 592, 354]},
-    {"k": "own", "crop": [-2, -2, 592, 354], "marks": [["path", "M127 6h32a20 20 0 0 1 20 20v42a20 20 0 0 1 -20 20h-32a20 20 0 0 1 -20 -20v-42a20 20 0 0 1 20 -20Z", "y"], ["line", 111, 60, 58, 226, "b"]]},
-    {"k": "own", "crop": [-2, -2, 592, 354], "marks": [["line", 111, 60, 58, 226, "b"], ["path", "M326 28h28a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-28a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"], ["line", 336, 92, 222, 230, "b"]]},
-    {"k": "own", "crop": [-2, -2, 592, 354], "marks": [["line", 111, 60, 58, 226, "b"], ["line", 336, 92, 222, 230, "b"], ["line", 242, 84, 350, 228, "b"], ["path", "M470 62Q580 100 536 232", "b"]]}
-   ]
-  }
+  "answer": "There are 4 strawberries.",
+  "pic": {"fp": "xdck5g", "first": true, "see": [], "write": [{"k": "own", "crop": [0, 0, 278, 270], "marks": [["t", 74, 129, "1", "k", 30], ["t", 202, 129, "?", "k", 26]]}, {"k": "own", "crop": [0, 0, 278, 270], "marks": [["t", 74, 129, "1", "k", 30], ["t", 202, 129, "2", "k", 30], ["t", 74, 250, "3", "k", 30], ["t", 202, 250, "?", "k", 26]]}, {"k": "own", "crop": [0, 0, 278, 270], "marks": [["t", 74, 129, "1", "k", 30], ["t", 202, 129, "2", "k", 30], ["t", 74, 250, "3", "k", 30], ["t", 202, 250, "4", "b", 38]]}]}
  },
  "wedo-2": {
   "goal": "We find: how many bean bags are in each bucket.",
@@ -334,28 +316,22 @@
   "pic": {"fp": "j93her", "first": true, "see": [], "write": [{"k": "own", "crop": [-10, -2, 240, 396]}, {"k": "own", "crop": [-10, -2, 240, 396], "marks": [["oval", 0, 0, 220, 120], ["t", 66, 93, "1", "k", 24], ["t", 110, 97, "2", "k", 24], ["t", 154, 93, "3", "k", 24]]}, {"k": "own", "crop": [-10, -2, 240, 396], "marks": [["oval", 0, 136, 220, 120, "b"]]}]}
  },
  "exit-0": {
-  "goal": "We find: the card that shows zero.",
+  "goal": "We find: how many on each card.",
   "steps": [
-   "Zero means none. Look at each card.",
-   "Count here: 4 dots. Is that zero?",
-   "So this card has 0 dots. Circle it."
+   "Count the dots. How many?",
+   "3 dots. Look at this card. How many?",
+   "No dots is 0. Count the fingers.",
+   "So there are 4 fingers. Draw a line to 4."
   ],
-  "why": "Zero means none. An empty card has no dots.",
+  "why": "We count, then we find the number. None is 0.",
   "say": [
-   "4 dots. 2 fingers.",
-   "No dots: zero."
+   "3 dots.",
+   "No dots: 0.",
+   "4 fingers."
   ],
-  "answer": "The empty card in the middle shows zero.",
-  "pic": {
-   "fp": "13svq7f",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -4, 500, 152]},
-    {"k": "own", "crop": [-8, -4, 500, 152], "marks": [["path", "M18 6h92a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-92a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "y"]]},
-    {"k": "own", "crop": [-8, -4, 500, 152], "marks": [["path", "M206 6h92a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-92a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "b"]]}
-   ]
-  }
+  "answer": "The card with 3 dots goes to 3. The empty card goes to 0. The 4 fingers go to 4.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["ring", -3, -1, 118, 118]], "crop": [-8, -8, 488, 312]}, {"k": "own", "marks": [["line", 56, 132, 428, 198, "b"], ["ring", 189, -1, 118, 118]], "crop": [-8, -8, 488, 312]}, {"k": "own", "marks": [["line", 56, 132, 428, 198, "b"], ["line", 248, 132, 44, 198, "b"], ["ring", 381, -3, 94, 122]], "crop": [-8, -8, 488, 312]}, {"k": "own", "marks": [["line", 56, 132, 428, 198, "b"], ["line", 248, 132, 44, 198, "b"], ["line", 428, 134, 236, 198, "b"]], "crop": [-8, -8, 488, 312]}]
  },
  "youdo-2": {
   "goal": "We find: how many dots there are.",
@@ -423,27 +399,40 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: how many fish there are.",
+  "asks": {"n": 4, "1": "Which cards show 4?"},
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Look in the bowl. Do you see fish?",
-   "No fish. What number means none?",
-   "So there are 0 fish. Circle 0."
+   "Count each card.",
+   "4 dots in a line. 4 dots in a square. 4 ducks.",
+   "The other cards have 5, 3 and 0.",
+   "So 3 cards show 4."
   ],
-  "why": "Zero means none. The bowl has no fish.",
+  "why": "4 can look different and still be 4.",
   "say": [
-   "No fish.",
-   "Zero means none."
+   "Count each card.",
+   "Look for 4.",
+   "3 cards show 4."
   ],
-  "answer": "There are 0 fish in the bowl.",
-  "pic": {
-   "fp": "199stys",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, 8, 280, 252]},
-    {"k": "own", "crop": [-6, 8, 280, 252], "marks": [["path", "M92 16h84a30 30 0 0 1 30 30v72a30 30 0 0 1 -30 30h-84a30 30 0 0 1 -30 -30v-72a30 30 0 0 1 30 -30Z", "y"], ["t", 134, 84, "?", "k", 34]]},
-    {"k": "own", "crop": [-6, 8, 280, 252], "marks": [["path", "M18 166h36a20 20 0 0 1 20 20v48a20 20 0 0 1 -20 20h-36a20 20 0 0 1 -20 -20v-48a20 20 0 0 1 20 -20Z", "b"]]}
-   ]
-  }
+  "answer": "3 cards show 4. There are 3 cards: 2 dot cards and the ducks.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["t", 22.2, 24.4, "4", "k", 30], ["t", 238.8, 24.4, "4", "k", 30], ["t", 457.1, 74.1, "4", "k", 30], ["t", 22.2, 173.6, "5", "k", 30], ["t", 238.8, 184.2, "3", "k", 30], ["t", 537, 216.2, "0", "k", 30]]}, {"k": "own", "marks": [["ring", 3, 3, 200, 132, "r"], ["ring", 220, 3, 200, 132, "r"], ["ring", 437, 3, 200, 132, "r"]]}, {"k": "own", "marks": [["ring", 3, 3, 200, 132, "r"], ["ring", 220, 3, 200, 132, "r"], ["ring", 437, 3, 200, 132, "r"], ["ring", 2.7, 150.5, 200.6, 131.4], ["ring", 219.2, 150.5, 200.6, 131.4], ["ring", 437.6, 150.5, 200.6, 131.4]]}, {"k": "own", "marks": [["ring", 3, 3, 200, 132, "r"], ["ring", 220, 3, 200, 132, "r"], ["ring", 437, 3, 200, 132, "r"]]}]}
+ },
+ "youdo-6": {
+  "asks": {"n": 4, "2": "When do we stop drawing dots?"},
+  "goal": "We find: how many dots to draw for our number.",
+  "steps": [
+   "Circle 4.",
+   "Draw dots and count: 1, 2, 3, 4.",
+   "Stop at 4.",
+   "So 4 dots match the number 4."
+  ],
+  "why": "The last number we count tells how many.",
+  "say": [
+   "Pick a number.",
+   "Count as you draw.",
+   "4 dots match the number 4."
+  ],
+  "answer": "4 dots match the number 4. If you circle 0, draw no dots.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own", "marks": [["paint", "M242 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M242 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["t", 268, 73, "1", "k", 34], ["t", 372, 73, "2", "k", 34], ["t", 268, 177, "3", "k", 34], ["t", 372, 177, "4", "k", 34]]}, {"k": "own", "marks": [["paint", "M242 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M242 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"]]}, {"k": "own", "marks": [["paint", "M242 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M242 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"]]}]},
+  "ask": "Circle a number. {0|1|2|3|*4|5} // Draw that many dots."
  }
 }

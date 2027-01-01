@@ -36,6 +36,11 @@ Chosen from the problem's words, its answer and its steps' equations:
   (flats, rods, cubes) under one number below 1,000;
 - **equal groups** circled one by one with the count under each (times and divide facts up to 60);
 - **x 10 / 100 / 1,000**: the digits move left, the new 0 in red;
+- **fraction bars** (`fracModel`, `drawFrac`): a problem shown with a fraction whose picture would be number boxes, counters or groups of its
+  loose numbers (1/5 × 6 read as "1 5 × 6" drew 5 groups of 6). It is read again as shown, with its fraction lines: a fraction × a whole
+  number puts its pieces on bars one at a time until they pass 1 whole; + and − on bars of one size; ÷ as shares or pieces counted; a
+  fraction × a fraction on a square; two bars to compare; a fraction of an amount; else the numbers in boxes, each fraction whole.
+  Test: `lessons/_kit/handoff/team/tests/frac_bars_test.js`;
 - **bar model** (fractions, a fraction of an amount); **rounding** (M14, mockup D, full screen: the number big with its place circled and the decider underlined, the rule card "5 or more: Up. 4 or less: Rest." (no rhyme, Tim 18 Dec), the Rounding mountain, You decide: Rest or Up, the place value chart where it rolls up or rests and every digit after it turns to 0, and the number line as the second check; 5 steps a number, 3 for each next number);
 - **counters** in rows of 10; **clock** (hour hand, then minute hand); **coins** lit one by one with the running total
   hopping along a number line (mockup C);
@@ -47,6 +52,17 @@ others are spread between them; a step with no change of its own keeps the last 
 **Multi-part** (a op b op c, or steps where the second equation starts from the first one's result): one picture per
 part (double number line), the result carried down ("carry 277 down"), part tabs across the top (done ✓ light, the
 current part filled in its color, "Check" when the parts are compared), "Part 2 of 2 · Step 3 of 3".
+
+## The problem at the top (28 Dec 2026)
+The top of the window shows the whole problem at every step: its words, and beside them its own number sentence, story, table or
+picture, copied from the slide (`headPics`, `headCopy` and `headSync` in probsteps.js). `textOf` reads words only, and many slides draw
+the number sentence as a picture, so the words alone are often not the whole problem.
+- A drawn **number sentence or story** always shows, unless the words say it already.
+- A **picture or a table** shows as soon as a step does not have the same one large, and then it stays.
+- Never at the top: the finished picture (`.ms-kp`), the marks of Show answer (`[data-mg]`), the first step that "finish it" problems
+  give (`.ms-aid`).
+- The check: `node lessons/_kit/steps_head_check.js <lesson> ...` (`--open` presses through every step and looks at the fit too). Run it
+  after a new lesson, a new kind of slide picture, or a change to the problem line.
 
 ## Color key (one color per role, everywhere: problem line, picture, notes)
 | Role | Color | Never color alone: also |

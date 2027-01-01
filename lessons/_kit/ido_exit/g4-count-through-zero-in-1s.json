@@ -1,0 +1,11 @@
+{
+ "id": "G4_Count_through_zero_in_1s",
+ "module": "g4_count_through_zero_in_1s",
+ "gap": "The Exit asks students to count on from a negative number. Both I Do problems only count back.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ]
+}

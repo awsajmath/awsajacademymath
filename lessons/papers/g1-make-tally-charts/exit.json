@@ -21,24 +21,24 @@
   {
    "id": "G1_Make_tally_charts-exit-1",
    "n": 1,
-   "prompt": "Draw tally marks for 14.",
+   "prompt": "Count the shapes. Complete the tally chart.",
    "kind": "text",
    "answer_line": "",
-   "read_aloud": "Say: \"Draw tally marks for 14.\" Point to the picture.",
+   "read_aloud": "Say: \"Count the shapes. Complete the tally chart.\" Point to the picture.",
    "ccss": "1.MD.C.4",
    "source_lesson": {
     "title": "Make tally charts",
     "url": "lessons/g1-make-tally-charts/",
     "problem": "Exit 1"
    },
-   "answer": "2 gates and 4 marks",
-   "answer_full": "2 gates and 4 marks",
-   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 428 118\" width=\"428\" height=\"118\"><rect x=\"4\" y=\"4\" width=\"420\" height=\"110\" rx=\"8\" fill=\"white\" stroke=\"#999\" stroke-width=\"2\" stroke-dasharray=\"7 6\" data-cell=\"1\"/></svg>",
+   "answer": "square 9 (1 gate and 4 marks), circle 6 (1 gate and 1 mark)",
+   "answer_full": "square 9 (1 gate and 4 marks), circle 6 (1 gate and 1 mark)",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 466.0 302.0\" width=\"466.0\" height=\"302.0\"><svg x=\"0\" y=\"0\" width=\"466.0\" height=\"118.0\" viewBox=\"0 0 466 118\"><circle cx=\"30.0\" cy=\"30.0\" r=\"19.4\" fill=\"#ffd84d\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><circle cx=\"88.0\" cy=\"30.0\" r=\"19.4\" fill=\"#ffd84d\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><rect x=\"127.3\" y=\"11.3\" width=\"37.4\" height=\"37.4\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><circle cx=\"204.0\" cy=\"30.0\" r=\"19.4\" fill=\"#ffd84d\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><circle cx=\"262.0\" cy=\"30.0\" r=\"19.4\" fill=\"#ffd84d\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><rect x=\"301.3\" y=\"11.3\" width=\"37.4\" height=\"37.4\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><rect x=\"359.3\" y=\"11.3\" width=\"37.4\" height=\"37.4\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><rect x=\"417.3\" y=\"11.3\" width=\"37.4\" height=\"37.4\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><rect x=\"11.3\" y=\"69.3\" width=\"37.4\" height=\"37.4\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><circle cx=\"88.0\" cy=\"88.0\" r=\"19.4\" fill=\"#ffd84d\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><rect x=\"127.3\" y=\"69.3\" width=\"37.4\" height=\"37.4\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><rect x=\"185.3\" y=\"69.3\" width=\"37.4\" height=\"37.4\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><rect x=\"243.3\" y=\"69.3\" width=\"37.4\" height=\"37.4\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><circle cx=\"320.0\" cy=\"88.0\" r=\"19.4\" fill=\"#ffd84d\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><rect x=\"359.3\" y=\"69.3\" width=\"37.4\" height=\"37.4\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/></svg><svg x=\"0\" y=\"142.0\" width=\"464.0\" height=\"160.0\" viewBox=\"0 0 464 160\"><rect x=\"2\" y=\"2\" width=\"150\" height=\"52\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"77.0\" y=\"37.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Shape</text><rect x=\"152\" y=\"2\" width=\"200\" height=\"52\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"252.0\" y=\"37.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Tally</text><rect x=\"352\" y=\"2\" width=\"110\" height=\"52\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"407.0\" y=\"37.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">Total</text><rect x=\"2\" y=\"54\" width=\"150\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"77.0\" y=\"89.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">square</text><rect x=\"152\" y=\"54\" width=\"200\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"158\" y=\"60\" width=\"188\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" data-cell=\"1\"/><rect x=\"352\" y=\"54\" width=\"110\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"358\" y=\"60\" width=\"98\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" data-cell=\"1\"/><rect x=\"2\" y=\"106\" width=\"150\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"77.0\" y=\"141.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">circle</text><rect x=\"152\" y=\"106\" width=\"200\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"158\" y=\"112\" width=\"188\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" data-cell=\"1\"/><rect x=\"352\" y=\"106\" width=\"110\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"358\" y=\"112\" width=\"98\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" data-cell=\"1\"/></svg></svg>",
    "inline_answer": true,
    "teacher": {
-    "introduce": "In this problem we draw tally marks for 14.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we count shapes and make a tally chart.",
+    "ell": "Students say: “*1 mark* for each shape. / The 5th mark / goes across. | Square: [9]. / Circle: [6].”",
+    "tier2": "Do the squares only first. Then do the circles."
    }
   },
   {

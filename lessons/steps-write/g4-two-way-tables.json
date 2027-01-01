@@ -30,7 +30,7 @@
   "answer": "8 × 9 = 72."
  },
  "warm-3": {
-  "goal": "We find: 450 + 375 = .",
+  "goal": "We find: 450 + 375 = ?",
   "steps": [
    "Write 450 over 375, ones under ones.",
    "Ones: 0 + 5 = 5.",
@@ -48,7 +48,7 @@
   "answer": "450 + 375 = 825."
  },
  "pre-1": {
-  "goal": "We find: 100 − 66 = .",
+  "goal": "We find: 100 − 66 = ?",
   "steps": [
    "Write 100 over 66, ones under ones.",
    "Ones: 0 − 6? There are no tens to exchange.",
@@ -67,6 +67,7 @@
   "answer": "100 − 66 = 34."
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "Which number is where the row and the column meet?"},
   "goal": "We find: how many boys go by bus.",
   "steps": [
    "Find the Boys row.",
@@ -106,6 +107,7 @@
   "keep": [{"k": "own", "marks": [["ring", 264, 132, 160, 64], ["ring", 264, 196, 160, 64]]}, [{"k": "own", "h": 230, "marks": [["ring", 114, 132, 410, 64]]}, {"k": "eq", "rows": ["22 − 9 = 13"]}], [{"k": "own", "h": 230, "marks": [["fill", 268, 136, 152, 56, "w"], ["t", 344, 164, "13", "b", 40], ["ring", 264, 68, 160, 192]]}, {"k": "eq", "rows": ["7 + 13 = 20"]}], [{"k": "own", "h": 230, "marks": [["fill", 268, 136, 152, 56, "w"], ["t", 344, 164, "13", "b", 40], ["fill", 268, 200, 152, 56, "w"], ["t", 344, 228, "20", "b", 40], ["ring", 114, 196, 410, 64]]}, {"k": "eq", "rows": ["22 + 20 = 42"]}], [{"k": "own", "h": 230, "marks": [["fill", 268, 136, 152, 56, "w"], ["t", 344, 164, "13", "b", 40], ["fill", 268, 200, 152, 56, "w"], ["t", 344, 228, "20", "b", 40]]}, {"k": "eq", "rows": ["a = 13", "b = 20"]}]]
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Where do we look for the girls in Art club?"},
   "goal": "We find: how many girls go to Art club.",
   "steps": [
    "Find the Art row.",
@@ -177,6 +179,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "Which number is in the Girls row and the Car column?"},
   "goal": "We find: how many girls go by car.",
   "steps": [
    "Find the Girls row.",
@@ -236,6 +239,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "Which column do we need?"},
   "goal": "We find: how many children in Grade 4 like bananas.",
   "steps": [
    "Find the Grade 4 row.",
@@ -256,6 +260,7 @@
   "seePics": [{"k": "own", "h": 320, "marks": [["fill", 243.0, 136.0, 137.0, 56.0, "w"], ["t", 311.5, 164.0, "?", "r", 26], ["path", "M6.0 135.0L482.0 135.0L482.0 193.0L6.0 193.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 243.0, 136.0, 137.0, 56.0, "w"], ["t", 311.5, 164.0, "?", "r", 26], ["path", "M6.0 135.0L482.0 135.0L482.0 193.0L6.0 193.0z", "o"], ["path", "M242.0 6.0L381.0 6.0L381.0 258.0L242.0 258.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 243.0, 136.0, 137.0, 56.0, "w"], ["t", 311.5, 164.0, "?", "r", 26], ["path", "M244.0 137.0L379.0 137.0L379.0 191.0L244.0 191.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 243.0, 136.0, 137.0, 56.0, "w"], ["t", 311.5, 164.0, "?", "r", 26], ["path", "M244.0 137.0L379.0 137.0L379.0 191.0L244.0 191.0z", "o"]]}]
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "Which box shows all the children in the Apple column?"},
   "goal": "We find: how many children like apples altogether.",
   "steps": [
    "Find the Apple column.",
@@ -328,6 +333,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Add 10 minutes, then 10 more. What time is it?"},
   "goal": "We find: the time 25 minutes after 9:15.",
   "steps": [
    "Split 25 minutes: 10 + 10 + 5.",
@@ -440,38 +446,22 @@
   "fill": ["13"]
  },
  "youdo-6": {
-  "goal": "We find: the 5 missing numbers in the table.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Girls total: 40 − 20 = 20.",
-   "Girls chess: 20 − 8 = 12.",
-   "Boys chess: 19 − 12 = 7.",
-   "Boys puzzles: 20 − 7 = 13.",
-   "So puzzles total: 13 + 8 = 21. All the boxes are full."
+   "Pick 8 boys for cat.",
+   "Boys: 18 − 8 = 10 for dog.",
+   "Cat: 14 − 8 = 6 girls.",
+   "Girls: 12 − 6 = 6 for dog.",
+   "So the numbers are 8, 10, 6 and 6. There are other ways too."
   ],
-  "why": "Each row and each column adds to its total. Fill a line that has only 1 empty box.",
+  "why": "Every row and column must add to its total.",
   "say": [
-   "Find a line with 1 gap.",
-   "Fill it.",
-   "Look for the next gap."
+   "Check across and down.",
+   "Boys: 8 cat, 10 dog",
+   "Girls: 6 cat, 6 dog"
   ],
-  "answer": "Girls total 20, girls chess 12, boys chess 7, boys puzzles 13, puzzles total 21.",
-  "pic": {
-   "fp": "zm816g",
-   "make": [
-    ["Cut a paper strip for the 40 children. Color 20 for the boys. How many are girls?", {"k": "bar", "rows": [{"top": "40", "parts": [[20, "20 boys", "y"], [20, "?", "w", "d"]]}]}],
-    ["20 are girls. Cut a strip for the girls. Color 8 for puzzles. How many play chess?", {"k": "bar", "rows": [{"top": "20 girls", "parts": [[8, "8 puzzles", "y"], [12, "?", "w", "d"]]}]}],
-    ["12 girls play chess. Now cut a strip for the 19 chess players. How many are boys?", {"k": "bar", "rows": [{"top": "19 play chess", "parts": [[12, "12 girls", "y"], [7, "?", "w", "d"]]}]}]
-   ],
-   "see": [
-    ["Look at the table. Find 40, 19, 20 and 8. The empty boxes are yellow.", {"k": "own", "marks": [["ring", 350, 81, 63, 39], ["ring", 246, 145, 56, 39], ["ring", 130, 209, 63, 39], ["ring", 350, 209, 63, 39]]}],
-    ["Look for a line with only 1 empty box. The Total column has one: 20 + ? = 40", {"k": "own", "marks": [["path", "M336,70 h91 v188 h-91 Z", "r"], ["t", 381.5, 164, "?", "r", 30]]}],
-    ["20 + 20 = 40. Write 20. Now the Girls row has 1 empty box: ? + 8 = 20", {"k": "own", "marks": [["path", "M6,134 h421 v60 h-421 Z", "r"], ["t", 381.5, 164, "20", "b", 30], ["t", 161.5, 164, "?", "r", 30]]}],
-    ["12 + 8 = 20. Write 12. Look for the next line with 1 empty box.", {"k": "own", "marks": [["t", 381.5, 164, "20", "b", 30], ["t", 161.5, 164, "12", "b", 30]]}],
-    ["The Chess column has 1 empty box: ? + 12 = 19", {"k": "own", "marks": [["path", "M111,70 h101 v188 h-101 Z", "r"], ["t", 381.5, 164, "20", "b", 30], ["t", 161.5, 164, "12", "b", 30], ["t", 161.5, 100, "?", "r", 30]]}],
-    ["So finish the Chess column. Then finish the Boys row and the Puzzles column the same way.", {"k": "own", "marks": [["t", 381.5, 164, "20", "b", 30], ["t", 161.5, 164, "12", "b", 30], ["t", 161.5, 100, "?", "r", 30], ["t", 274, 100, "?", "r", 30], ["t", 274, 228, "?", "r", 30]]}]
-   ]
-  },
-  "fill": ["7", "13", "21"]
+  "answer": "Boys: 8 cat, 10 dog Girls: 6 cat, 6 dog · Boys: 5 cat, 13 dog Girls: 9 cat, 3 dog. Pick 1 number. The totals give the other 3.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Boys: 8 cat, ? dog Girls: ? cat, ? dog"]}]]], "write": [[{"k": "own", "marks": [["t", 255.0, 87, 8, "r", 32]]}, {"k": "eq", "rows": ["Boys: 8 cat, ? dog Girls: ? cat, ? dog"]}], [{"k": "own", "marks": [["t", 255.0, 87, 8, "r", 32], ["t", 395.0, 87, 10, "r", 32], ["ring", 239, 64, 31.9, 46], ["ring", 512.2, 69.3, 46.2, 35.5]]}, {"k": "eq", "rows": ["Boys: 8 cat, 10 dog Girls: ? cat, ? dog"]}], [{"k": "own", "marks": [["t", 255.0, 87, 8, "r", 32], ["t", 395.0, 87, 10, "r", 32], ["t", 255.0, 143, 6, "r", 32], ["ring", 239, 64, 31.9, 46], ["ring", 231.7, 181.2, 46.2, 35.5]]}, {"k": "eq", "rows": ["Boys: 8 cat, 10 dog Girls: ? cat, ? dog"]}], [{"k": "own", "marks": [["t", 255.0, 87, 8, "r", 32], ["t", 395.0, 87, 10, "r", 32], ["t", 255.0, 143, 6, "r", 32], ["t", 395.0, 143, 6, "r", 32], ["ring", 239, 120, 31.9, 46], ["ring", 512.2, 126.1, 46.2, 35.5]]}, {"k": "eq", "rows": ["Boys: 8 cat, 10 dog Girls: ? cat, ? dog"]}], [{"k": "own", "marks": [["t", 255.0, 87, 8, "r", 32], ["t", 395.0, 87, 10, "r", 32], ["t", 255.0, 143, 6, "r", 32], ["t", 395.0, 143, 6, "r", 32]]}, {"k": "eq", "rows": ["Boys: 8 cat, 10 dog Girls: 6 cat, 6 dog", "Boys: 5 cat, 13 dog Girls: 9 cat, 3 dog"]}]]}
  },
  "youdo-7": {
   "goal": "We find: the grand total, and what Mo did wrong.",
@@ -541,5 +531,24 @@
   ],
   "answer": "a = 8 and b = 28.",
   "pic": {"first": true, "make": [["Take 23 counters for the boys. 15 drink water. The rest drink juice.", {"k": "grp", "n": 2, "each": [15, 8], "names": ["water", "juice: a"]}], ["Take counters for the girls: 19 for water and 9 for juice.", {"k": "grp", "n": 2, "each": [19, 9], "names": ["water", "juice"], "c": "g"}], ["Count the boys who drink juice. Count all the girls.", {"k": "eq", "rows": ["a = ?", "b = ?"]}]], "see": [["Look at the Boys row. a is a part. 23 is the total.", [{"k": "tab", "head": ["", "Water", "Juice", "Total"], "rows": [["Boys", "15", "a", "23"], ["Girls", "19", "9", "b"], ["Total", "34", "17", "51"]], "first": true, "hr": [0]}, {"k": "bar", "rows": [{"parts": [[15, "15", "o"], [8, "a", "w"]], "top": "23"}]}]], ["Look at the Girls row. 19 and 9 are the parts. b is the total.", [{"k": "tab", "head": ["", "Water", "Juice", "Total"], "rows": [["Boys", "15", "a", "23"], ["Girls", "19", "9", "b"], ["Total", "34", "17", "51"]], "first": true, "hr": [1]}, {"k": "bar", "rows": [{"parts": [[19, "19", "g"], [9, "9", "y"]], "top": "b"}]}]], ["So take away to find a. Add to find b.", {"k": "eq", "rows": ["a = 23 − 15 = ?", "b = 19 + 9 = ?"]}]], "write": [[{"k": "tab", "head": ["", "Water", "Juice", "Total"], "rows": [["Boys", "15", "a", "23"], ["Girls", "19", "9", "b"], ["Total", "34", "17", "51"]], "first": true, "hr": [0]}], [{"k": "bar", "rows": [{"parts": [[15, "15", "o"], [8, "a", "w"]], "top": "23"}]}, {"k": "eq", "rows": ["23 − 15 = ?"]}], [{"k": "bar", "rows": [{"parts": [[19, "19", "g"], [9, "9", "y"]], "top": "b"}]}, {"k": "eq", "rows": ["19 + 9 = ?"]}], {"k": "tab", "head": ["", "Water", "Juice", "Total"], "rows": [["Boys", "15", "a", "23"], ["Girls", "19", "9", "b"], ["Total", "34", "17", "51"]], "first": true}]}
+ },
+ "youdo-10": {
+  "goal": "We find: numbers for a two-way table of 50 children.",
+  "steps": [
+   "Break 50 into 28 boys and 22 girls.",
+   "Boys: 18 walk and 10 go by car.",
+   "Girls: 14 walk and 8 go by car.",
+   "18 + 14 = 32 walk. 10 + 8 = 18 go by car.",
+   "So the total is 32 + 18 = 50."
+  ],
+  "why": "The row totals and the column totals make the same number.",
+  "say": [
+   "Choose the totals first.",
+   "Then fill in the table.",
+   "Boys: 18 walk + 10 car",
+   "= 28"
+  ],
+  "answer": "Boys: 18 walk + 10 car = 28 · Girls: 14 walk + 8 car = 22 · Total: 32 walk + 18 car = 50. Check: all rows and columns add up. The last total is 50.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Boys: ? walk + ? car = 28"]}]], "write": [{"k": "eq", "rows": ["Boys: ? walk + ? car = 28"]}, {"k": "eq", "rows": ["Boys: 18 walk + 10 car = 28"]}, {"k": "eq", "rows": ["Boys: 18 walk + 10 car = 28"]}, {"k": "eq", "rows": ["Boys: 18 walk + 10 car = 28"]}, {"k": "eq", "rows": ["Boys: 18 walk + 10 car = 28", "Girls: 14 walk + 8 car = 22", "Total: 32 walk + 18 car = 50"]}]}
  }
 }

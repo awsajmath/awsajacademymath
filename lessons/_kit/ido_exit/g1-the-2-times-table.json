@@ -1,0 +1,11 @@
+{
+ "id": "G1_The_2_times_table",
+ "module": "g1_the_2_times_table",
+ "gap": "The Exit asks for the missing number in □ × 2 = 16. The I Dos only find facts from a picture.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-3"
+  ]
+ ]
+}

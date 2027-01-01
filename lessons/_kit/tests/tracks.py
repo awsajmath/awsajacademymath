@@ -24,6 +24,7 @@ TRACKS = ('essential', 'priority', 'standard')   # Essential pacing (HANDOFF_STR
 TRACK_NAME = {'essential': 'Essential', 'priority': 'Priority', 'standard': 'Normal'}
 TRACK_FILE = {'essential': 'intervention',   # file names kept so published links still work
               'priority': 'priority', 'standard': 'normal'}
+JANUARY = 15                                                      # the first week of the January plans (pacing_january.py)
 TRACK_PACE = {'essential': 2, 'priority': 3, 'standard': 4}       # lessons per week (Tim, 28 Nov)
 
 Lesson = namedtuple('Lesson', 'title week L published codes')
@@ -62,8 +63,19 @@ def defs():
         for L in LS.LESSONS:
             g = gid.get(L['grade'], L['grade'].replace('Grade ', 'G'))
             _DEFS.setdefault((g, norm(L['title'])), L)
+        for (g, old), (new, folder) in RENAMED.items():
+            L = _DEFS.get((g, norm(old)))
+            if L: _DEFS.setdefault((g, norm(new)), {**L, 'title': new, 'slug': folder})
     return _DEFS
 
+
+# lessons the calendar calls by a US name that the lesson's own definition does not have: without this row the unit test
+# says "no lesson built" and leaves the lesson out
+RENAMED = {
+    ('G1', 'Draw pictograms (1-1)'): ('Draw picture graphs (1-1)', 'g1-draw-pictograms-1-1'),
+    ('G1', 'Interpret pictograms (1-1)'): ('Interpret picture graphs (1-1)', 'g1-interpret-pictograms-1-1'),
+    ('G5', 'Volume of a cuboid'): ('Volume of a rectangular prism', 'g5-volume-of-a-cuboid'),
+}
 
 # lessons whose name got US words after their folder was made: the folder (and every link to it) kept the old name.
 # Without this row a quiz or test builder says "not published" and leaves the lesson out.
@@ -156,10 +168,15 @@ def lessons_by_track(uid):
         late = [wk for wk, st in ents if t < wk <= ex and _unit_entry(st, g, steps) and norm(st['n']) not in before
                 and norm(st['n']) in stdn]
         if late and tr != 'standard': t = max(late)
+        # "If the unit did not teach it, it should not be tested": from January a lesson after the unit's own post-assessment on
+        # this pacing is not on its test (Grade 1 and 5, weeks 15 to 38). The tests of weeks 1 to 14 were given and stay.
+        post = next((i for i, (wk, st) in enumerate(ents) if wk >= JANUARY and st.get('k') == 'upost' and st.get('u') == uid), None)
+        if post is not None: t = min(t, ents[post][0])
+        given = next((i for i, (wk, st) in enumerate(ents) if st.get('k') == 'upost' and st.get('u') == uid), len(ents))
         tw[tr] = t
         seen, ls, sk = set(), [], []
-        for wk, st in ents:
-            if wk > t or not _unit_entry(st, g, steps): continue
+        for i, (wk, st) in enumerate(ents):
+            if wk > t or not _unit_entry(st, g, steps) or (wk >= JANUARY and i > given): continue
             n = norm(st['n'])
             if n in seen: continue
             seen.add(n)
@@ -175,6 +192,67 @@ def lessons_by_track(uid):
         out[tr], skipped[tr] = ls, sk
     out = {k: out[k] for k in TRACKS}; tw = {k: tw[k] for k in TRACKS}; skipped = {k: skipped[k] for k in TRACKS}
     return out, tw, skipped
+
+
+# ------------------------------------------------------------------ lessons borrowed from another grade (Tim, 25 Dec)
+# A grade's calendar also teaches lessons that sit in another grade's folder (the g field). They are taught in a unit like
+# its own lessons, so the unit test can ask about them ("up to 6 more questions"), but only when that pacing taught them IN
+# that unit, before its test ("if the unit did not teach it, it should not be tested").
+BORROWED_GRADES = ('G3', 'G4', 'G5')
+
+
+def _cluster(c):
+    """3.MD.A.2 -> 3.MD.A"""
+    return '.'.join(c.split('.')[:3])
+
+
+def _borrowed_map(g, tr):
+    """{unit: [(week, entry)]}: each borrowed entry of one track goes to one unit, or to none. The unit is running that week
+    on that track (from its first week to its test, before its post-assessment), is tested on the calendar, and has the
+    lesson's standard, or one of the same CCSS cluster, or is a unit of the same CCSS domain (the closest match wins)."""
+    base = lambda c: re.sub(r'\.?[a-dA-D]$', '', c) if c.count('.') > 2 else c
+    units = json.load(open(os.path.join(KIT, 'strands', 'units.json'), encoding='utf-8'))
+    uc = {x['unit']: x.get('ccss') or [] for x in (units if isinstance(units, list) else units['units'])}
+    ents = _week_entries(g, tr)
+    runs = []
+    for uid, u in unit_map().items():
+        if u['grade'] != g or not u.get('weeks') or u.get('test_with'): continue
+        mark = {st['k']: i for i, (_w, st) in enumerate(ents) if st.get('f') == 'test' and st.get('u') == uid and st.get('k') != 'strand'}
+        by, tw, _ = lessons_by_track(uid)
+        if not by[tr] or not mark: continue
+        first = min([l.week for l in by[tr]] + [ents[i][0] for i in mark.values()])
+        codes = {base(c) for c in uc.get(uid) or []} | {base(c) for l in by[tr] for c in l.codes if c.startswith(g[1] + '.')}
+        runs.append((uid, codes, {_cluster(c) for c in codes}, first, tw[tr], mark.get('upost', 1e9)))
+    out, seen = {}, set()
+    for i, (wk, st) in enumerate(ents):
+        if st.get('f') in ('exam', 'map', 'test') or not st.get('g') or st['g'] == g: continue
+        key = (st['g'], norm(st['n']))
+        if key in seen: continue
+        cs = [base(c) for c in st.get('c') or [] if c.startswith(g[1] + '.')]
+        best = None
+        for uid, codes, clusters, first, last, post in runs:
+            if not (first <= wk <= last and i < post): continue
+            hit = (3 if any(c in codes for c in cs) else 2 if any(_cluster(c) in clusters for c in cs) else
+                   1 if any(c.split('.')[1] == uid.split('.')[1] for c in cs) else 0)
+            if hit and (best is None or (hit, first) > best[0]): best = ((hit, first), uid)
+        if best: seen.add(key); out.setdefault(best[1], []).append((wk, st))
+    return out
+
+
+def borrowed_by_track(uid):
+    """{track: [Lesson]}: the other grades' lessons that each pacing teaches in this unit, before the unit's test."""
+    g = unit_map()[uid]['grade']
+    out = {tr: [] for tr in TRACKS}
+    # ("enrichment" on such a lesson means beyond its own folder's grade. For the grade that borrows it, it is on level.)
+    if g not in BORROWED_GRADES: return out
+    for tr in TRACKS:
+        for wk, st in _borrowed_map(g, tr).get(uid, []):
+            L = defs().get((st['g'], norm(st['n'])))
+            if not L or not os.path.isfile(os.path.join(SITE, lesson_slug(L), 'index.html')): continue
+            codes = list(st.get('c') or [])              # the calendar's codes: the standard this grade teaches with it
+            codes += [c.strip() for c in (L.get('ccss') or '').split(',') if c.strip() and c.strip() not in codes]
+            out[tr].append(Lesson(L['title'], wk, L, True, codes))
+    return out
 
 
 def oddities(uid):

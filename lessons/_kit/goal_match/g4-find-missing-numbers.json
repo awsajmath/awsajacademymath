@@ -1,0 +1,11 @@
+{
+ "id": "G4_Find_missing_numbers",
+ "module": "g4_find_missing_numbers",
+ "gap": "The second Exit problem keeps a difference the same, but You Do had no missing number in a subtraction.",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-4"
+  ]
+ ]
+}

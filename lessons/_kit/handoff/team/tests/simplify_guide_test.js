@@ -13,6 +13,7 @@
 //   - a hand-made lessons/guide3/<slug>.json (served by the test, nothing is written there) wins for its slide
 //   node lessons/_kit/handoff/team/tests/simplify_guide_test.js [PORT]
 // Serves the repo root itself when no PORT is given.
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 // a lesson's one data file (lessons/bundles/<slug>.z: "AWZ1", length, deflated JSON; databundles.js), changed by fn
@@ -42,7 +43,7 @@ async function serve() {
 }
 async function load(pg, base, slug, slide, ap) {
   pg.errs = pg.errs || [];
-  await pg.goto(`${base}/lessons/${slug}/index.html?layout=${ap ? 'aplus' : 'classic'}#slide=${slide}`); await pg.waitForTimeout(1200);
+  await pg.goto(`${base}/lessons/${slug}/index.html?layout=${ap ? 'aplus&bar=simple' : 'classic&bar=full'}#slide=${slide}`); await pg.waitForTimeout(1200);
   if (ap) await pg.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready, null, { timeout: 8000 }).catch(() => { });
   await pg.waitForFunction(() => window.AwsajGuide3, null, { timeout: 8000 }).catch(() => { });
   await pg.evaluate(() => { if (!document.getElementById('guide').classList.contains('open')) window.AwsajPlayer.guide(true); });
@@ -78,7 +79,7 @@ async function run(b, base, ap) {
   // goes on to the per-lesson path and the mock below
   await ctx.route(/\/lessons\/bundles\/pk-compare-mass\.z/, r => editBundle(r, j => { delete j.guide3; }));
   await ctx.route(/\/lessons\/guide3\/pk-compare-mass\.json/, r => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(HAND) }));
-  const pg = await ctx.newPage(); pg.errs = [];
+  const pg = await ctx.newPage(); await pg.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } }); pg.errs = [];
   pg.on('pageerror', e => pg.errs.push(String(e))); pg.on('console', m => { if (m.type() === 'error' && !/favicon|Failed to load resource/.test(m.text())) pg.errs.push(m.text()); });
   try {
     await pg.goto(`${base}/lessons/pk-compare-mass/index.html`);
@@ -91,7 +92,7 @@ async function run(b, base, ap) {
       ok(s.ask && s.askVis && /\?/.test(s.ask), `${tag}: ASK shows a question (${s.ask})`);
       ok(s.ok && s.no && s.lookVis, `${tag}: LOOK FOR shows the right answer and the mistake (${s.ok} | ${s.no})`);
       ok(!WORDS.test(s.say + s.ask + s.ok + s.no), `${tag}: wording (no em dash, "test", "TA")`);
-      if (/^g3-/.test(slug)) ok(/add tens to 6,058/.test(s.say) && /5 tens \+ 5 tens/.test(s.ask), `${tag}: the lines come from lessons/guide3/${slug}.json (${s.say} | ${s.ask})`);
+      if (/^g3-/.test(slug)) { const J = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons', 'guide3', slug + '.json'), 'utf8')).slides.find(x => x.n === slide), T1 = t => String(t).replace(/[“”"\s]+/g, ' ').trim(); ok(J && T1(s.say).includes(T1(J.say)) && T1(s.ask).includes(T1(J.ask)), `${tag}: the lines come from lessons/guide3/${slug}.json (${s.say} | ${s.ask})`); }
       if (ap) {                                     // A+ (Tim, 15 Dec): Best tools, (More tools), Materials, one Teach it box
         const A = await pg.evaluate(() => { const gb = document.getElementById('guideBody'), top = gb.querySelector(':scope > .gbest-top'), c = gb.querySelector(':scope > .g3');
           return { best: !!top && !!top.querySelector('.gbb') && !!c && !!(top.compareDocumentPosition(c) & 4), pt: [...c.querySelectorAll('.tws-pt, .g3t-point')].some(e => e.getBoundingClientRect().height > 0),
@@ -173,7 +174,7 @@ async function run(b, base, ap) {
     else { await pg.click('#dockCfg'); await pg.waitForTimeout(300); }
     const set = ap ? '#apSet [data-g3np]' : '#dockMenu [data-g3np]';
     ok(await pg.evaluate(shown(set)), `${L}: Settings has an "Always show" row for No writing access`);
-    ok(await pg.evaluate(ap => document.querySelectorAll(ap ? '#apSet [data-g3sec]' : '#dockMenu [data-g3sec]').length, ap) === 13, `${L}: Settings has one "Always show" row per section (13)`);
+    ok(await pg.evaluate(ap => document.querySelectorAll(ap ? '#apSet [data-g3sec]' : '#dockMenu [data-g3sec]').length, ap) === (ap ? 13 : 12), `${L}: Settings has one "Always show" row per section (A+ 13; classic 12, its Best tools always show)`);
     await pg.click(set); await pg.waitForTimeout(250);
     if (ap) await pg.click('#apSet [data-x]').catch(() => { }); else await pg.mouse.click(400, 400);
     await pg.waitForTimeout(200);
@@ -210,7 +211,7 @@ async function run(b, base, ap) {
 // first slide where it appears (the lesson box on the title slide), not again in This problem on that slide or on the Learn slide
 async function introOnce(b, base) {
   for (const slug of ['g3-find-the-rule-in-an-input-output-table', 'k-count-in-5s']) {
-    const ctx = await b.newContext({ viewport: { width: 1440, height: 900 } }); const pg = await ctx.newPage(); await pg.route(/workers\.dev/, r => r.abort());
+    const ctx = await b.newContext({ viewport: { width: 1440, height: 900 } }); const pg = await ctx.newPage(); await pg.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } }); await pg.route(/workers\.dev/, r => r.abort());
     try {
       await pg.goto(`${base}/lessons/${slug}/index.html?layout=aplus&bar=simple#slides`); await pg.waitForTimeout(4000);
       const count = () => pg.evaluate(() => { const si = (window.LESSON.studentIntro || '').trim().slice(0, 40), g = document.querySelector('#guide');

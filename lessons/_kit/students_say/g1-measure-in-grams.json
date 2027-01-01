@@ -1,12 +1,12 @@
 {
  "slug": "g1-measure-in-grams",
  "scripts": {
-  "b83beaff59": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13].",
+  "b83beaff59": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13]. / 8 + 5 = [13].",
   "a8c98b6013": "The *heavier* side / goes down. | The [melon] side is down. / The [melon] is heavier.",
   "b003a8e1d0": "I compare / the *tens* first. | 4 tens is [less] / than 5 tens. / 45 [<] 54.",
   "71f1f11326": "I add the *ones*, / then the *tens*. | Ones: 6 + 2 = [8]. / Tens: 3 + 2 = [5]. / 36 + 22 = [58].",
   "7c47408a7f": "The *lighter* side / goes up. | The [apple] side is up. / The [apple] is lighter.",
-  "ccee0b4f36": "Add *tens* like ones. / 5 + 2 = [7]. | 5 tens + 2 tens / = [7] tens / = [70].",
+  "ccee0b4f36": "Add *tens* like ones. / 5 + 2 = [7]. | 5 tens + 2 tens / = [7] tens / = [70]. / 50 + 20 = [70].",
   "d20ea9ee34": "I count in *2s*. / Each jump is 2. | 10, 12, 14, / [16].",
   "702e4f2e38": "A *gram* is / the same for everyone. / g means gram. | The mass is / [12] g.",
   "598afeda27": "*Level* means / the same mass. / I add the weights. | 10 + 2 + 1 = [13]. / The pencil is [13] g.",
@@ -26,6 +26,9 @@
   "8a3121e823": "*Halfway* between / 60 and 70 / is [65]. | The mass is [65] g. / I circle [b].",
   "e447b55cb4": "A gram is / always [the same]. | Cubes can be [different] sizes. / A gram is always / the [same].",
   "d5bf013dcd": "I add / the *tens* first. | 50 + 20 = [70]. / [70] + 2 = [72]. / The mass is [72] g.",
-  "b5345cde7c": "A *gram* is / very light. | A paper clip is / about [1] g. / I circle [a]."
+  "b5345cde7c": "A *gram* is / very light. | A paper clip is / about [1] g. / I circle [a].",
+  "19f072aa2c": "*Level* means / the same mass. / I add the weights. | 50 + 20 = 70. / 70 + 5 = [75]. / The apple is [75] g.",
+  "f06ead594f": "Use 10 with 20, / then 10 with 50. | [10] g + [20] g / = [30] g",
+  "85e342dd23": "Lighter means fewer *grams*. | A is [60] g. / B is [80] g."
  }
 }

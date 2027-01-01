@@ -1,10 +1,10 @@
 {
  "slug": "k-describe-turns",
  "lines": {
+  "abb69e8b8f": "Smaller: count back 5, 4, 3 first, then say 2. Then 18, 17, 16, ?",
   "514e5c6c61": "Smaller: count the top row of 5 first. Then go on: 6, 7, 8, 9.",
   "72aa0546ac": "Choice of 2: point to the 2 far ends only. Ask, which one stops first?",
   "9bbdf71ccc": "Prerequisite first: say 10 for the full frame. Then 10 and 1 more: 11. Then 14.",
-  "3030c1638e": "Smaller: 3 take away 1 first, then 6 take away 4.",
   "b7f47a673e": "Prerequisite first: count the parts of each shape. Ask, which has 2 equal parts?",
   "28b3735c55": "Prerequisite first: count the parts of each shape. Ask, which has 4 equal parts?",
   "a509b17474": "Point: touch the point of the arrow first. Then say which way.",
@@ -26,6 +26,11 @@
   "fe418cf92c": "Fewer: look only at the 2 end arrows. Ask, do both point right?",
   "8de6c7a80d": "Choice of 2: quarter turn or half turn? Ask, does it face the other way?",
   "2a5645c6ed": "Give the first step: the clockwise way is shown with a finger. Student turns a quarter and draws.",
-  "12490d3fad": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "12490d3fad": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ac3866411d": "Smaller: count 1 quarter turn first. Then follow the blue arrow: 1, 2, 3.",
+  "7b8fda5e74": "Do 1 way together. Then the student makes a different one.",
+  "a414c6089e": "Do 1 way together. Then the student makes a different one.",
+  "9e449c9907": "Do 1 quarter turn first. Then 2.",
+  "fdec464f74": "Do 1 quarter turn first. Say: a quarter turn."
  }
 }

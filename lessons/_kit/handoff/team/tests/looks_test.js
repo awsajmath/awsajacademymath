@@ -1,6 +1,7 @@
 // Looks (UX wave 3, looks.js + looks.css): Light / Dark / Soft lavender, one choice in the player's More menu and on
 // number-fluency.html, saved on the device (awsajPlayer:aplus:theme), shared by the lesson player and Number Fluency.
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/looks_test.js PORT
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const { execFileSync } = require('child_process');
 const path = require('path');
@@ -28,7 +29,7 @@ const contrast = () => {
 
   const b = await chromium.launch();
   const ctx = await b.newContext({ viewport: { width: 1440, height: 900 } });
-  const p = await ctx.newPage(); const errs = []; p.on('pageerror', e => errs.push(e.message));
+  const p = await ctx.newPage(); await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } }); const errs = []; p.on('pageerror', e => errs.push(e.message));
   await p.goto(BASE + LESSON + '#slide=2'); await p.waitForTimeout(4500);
   let s = await p.evaluate(() => ({ look: document.documentElement.dataset.look, slides: document.documentElement.dataset.slides, api: !!window.AwsajLooks }));
   ok(s.api && s.look === 'light' && s.slides === 'white', `starts on Light, slides white ${JSON.stringify(s)}`);
@@ -85,7 +86,7 @@ const contrast = () => {
   // an old "auto" still works (the screen's own light or dark)
   const c2 = await b.newContext({ viewport: { width: 1440, height: 900 }, colorScheme: 'dark' });
   await c2.addInitScript(() => localStorage.setItem('awsajPlayer:aplus:theme', '"auto"'));
-  const p2 = await c2.newPage(); await p2.goto(BASE + LESSON + '#slide=2'); await p2.waitForTimeout(4000);
+  const p2 = await c2.newPage(); await p2.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } }); await p2.goto(BASE + LESSON + '#slide=2'); await p2.waitForTimeout(4000);
   ok(await p2.evaluate(() => document.documentElement.dataset.look) === 'dark', 'an old "auto" with a dark screen opens Dark');
   ok(!errs.length, 'no page errors ' + errs.join(' | '));
   await b.close();

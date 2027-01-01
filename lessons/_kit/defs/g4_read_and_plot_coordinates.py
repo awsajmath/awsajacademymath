@@ -296,7 +296,7 @@ _warm(L, [
         watch="Writing 1. Response: “How many eighths fill the bar?”", tools=[{"k": "fractionbar", "den": 8, "shaded": 8}],
         support=dict(concrete=["Lay eighth strips on a 1 whole strip.", "Count them: 8."], visual=["Draw a bar. Split it into 8 equal parts.", "Shade all 8."],
                      say="“8 eighths fill 1 whole.”", tools=[{"k": "fractionbar", "den": 8, "shaded": 8}])),
-    _gd(intro="In this box we add QR 25 and QR 50.", point="25 + 50: add the tens, 2 tens + 5 tens = 7 tens, then 5 ones: QR 75.",
+    _gd(intro="In this box we add QR 25 and QR 50.", point="25 + 50: the ones are 5. Then add the tens, 2 tens + 5 tens = 7 tens: QR 75.",
         steps=["Add the tens: 20 + 50 = 70.", "Add the ones: 5.", "QR 75."], ell="Frame: “The total is QR ___.”", tier2="Play riyal notes.",
         watch="Writing QR 70. Response: “Did you add the 5?”", tools=[{"k": "coins", "bills": [10, 10, 5, 50], "total": False, "grade": 4}],
         support=dict(concrete=["Put out QR 10, QR 10, QR 5 and QR 50 notes.", "Count on from 50: 60, 70, 75."], visual=["Draw a bar: 25 and 50. The whole is 75."],

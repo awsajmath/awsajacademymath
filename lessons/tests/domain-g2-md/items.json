@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",
@@ -304,7 +304,7 @@
     {
      "id": "G2_Pounds_and_pence",
      "title": "Riyals and dirhams",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "2.MD.C.8"
      ],
@@ -332,7 +332,7 @@
     {
      "id": "G2_Add_money",
      "title": "Add money (riyals and dirhams)",
-     "week": "W17",
+     "week": "W18",
      "codes": [
       "2.MD.C.8"
      ],
@@ -346,7 +346,7 @@
     {
      "id": "G2_Subtract_money",
      "title": "Subtract money (riyals and dirhams)",
-     "week": "W17",
+     "week": "W18",
      "codes": [
       "2.MD.C.8"
      ],
@@ -388,7 +388,7 @@
     {
      "id": "G2_Read_time_on_a_digital_clock",
      "title": "Read time on a digital clock",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "2.MD.C.7"
      ],
@@ -402,7 +402,7 @@
     {
      "id": "G2_Use_am_and_pm",
      "title": "Use am and pm",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "2.MD.C.7"
      ],
@@ -416,7 +416,7 @@
     {
      "id": "G2_Years_months_and_days",
      "title": "Years, months and days",
-     "week": "W19",
+     "week": "W21",
      "codes": [
       "2.MD.C.7"
      ],
@@ -430,7 +430,7 @@
     {
      "id": "G2_Days_and_hours",
      "title": "Days and hours",
-     "week": "W20",
+     "week": "W21",
      "codes": [
       "2.MD.C.7"
      ],
@@ -442,7 +442,7 @@
     {
      "id": "G2_Minutes_and_seconds",
      "title": "Minutes and seconds",
-     "week": "W20",
+     "week": "W21",
      "codes": [
       "2.MD.C.7"
      ],
@@ -456,7 +456,7 @@
     {
      "id": "G2_Units_of_time",
      "title": "Units of time",
-     "week": "W20",
+     "week": "W22",
      "codes": [
       "2.MD.C.7"
      ],
@@ -468,7 +468,7 @@
     {
      "id": "G2_Measure_and_draw_accurately",
      "title": "Measure and draw accurately",
-     "week": "W21",
+     "week": "W23",
      "codes": [
       "2.MD.A.1",
       "3.MD.B.4"
@@ -481,7 +481,7 @@
     {
      "id": "G1_Interpret_pictograms_1_1",
      "title": "Interpret picture graphs (1-1)",
-     "week": "W21",
+     "week": "W22",
      "codes": [
       "2.MD.D.10"
      ],
@@ -495,7 +495,7 @@
     {
      "id": "G1_Draw_pictograms_1_1",
      "title": "Draw picture graphs (1-1)",
-     "week": "W22",
+     "week": "W23",
      "codes": [
       "2.MD.D.10"
      ],
@@ -508,7 +508,7 @@
     {
      "id": "G2_Interpret_bar_charts",
      "title": "Interpret bar charts",
-     "week": "W22",
+     "week": "W25",
      "codes": [
       "2.MD.D.10"
      ],
@@ -522,7 +522,7 @@
     {
      "id": "G2_Draw_bar_charts",
      "title": "Draw bar charts",
-     "week": "W22",
+     "week": "W25",
      "codes": [
       "2.MD.D.10"
      ],
@@ -535,7 +535,7 @@
     {
      "id": "G2_Collect_and_represent_data",
      "title": "Collect and represent data",
-     "week": "W23",
+     "week": "W26",
      "codes": [
       "2.MD.D.10"
      ],
@@ -547,7 +547,7 @@
     {
      "id": "G2_Two_way_tables",
      "title": "Two-way tables",
-     "week": "W23",
+     "week": "W26",
      "codes": [
       "2.MD.D.10"
      ],
@@ -802,8 +802,8 @@
      "name": "Version A",
      "paper": "domain-g2-md/domain-pre.pdf",
      "key": "domain-g2-md/domain-pre-key.pdf",
-     "pages": 5,
-     "minutes": 25,
+     "pages": 6,
+     "minutes": 29,
      "items": [
       {
        "id": "DOMAIN_G2_MD-domain-pre-1",
@@ -1026,22 +1026,26 @@
        ],
        "review": false,
        "ccss_label": "2.MD.A.3",
-       "prompt": "Find the length of the crayon.",
-       "form_prompt": "Find the length of the crayon. ___ inches",
+       "prompt": "Do not use a ruler. About how long is the crayon? Circle one.",
+       "form_prompt": "Do not use a ruler. About how long is the crayon? Circle one.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5",
+       "kind": "choice",
+       "choices": [
+        "2 inches",
+        "5 inches",
+        "12 inches"
+       ],
+       "answer": "5 inches",
        "accept": [
-        "5"
+        "5 inches"
        ],
        "paper_answer": "5 inches",
        "answer_full": "5 inches",
        "points": 1,
-       "help": "Say: \"Find the length of the crayon.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the length of the crayon.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Do not use a ruler. About how long is the crayon? Circle one.\" Point to the picture. Read the choices: \"2 inches\", \"5 inches\", \"12 inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Do not use a ruler. About how long is the crayon? Circle one.\" Point to the picture. Read the choices: \"2 inches\", \"5 inches\", \"12 inches\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ inches",
+       "answer_line": "2 inches 5 inches 12 inches",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-pre-5.png",
@@ -1050,14 +1054,12 @@
         "title": "Measure and estimate in inches and feet",
         "url": "/lessons/g2-measure-and-estimate-in-inches-and-feet/",
         "week": "W13",
-        "problem": "Exit ticket 2",
+        "problem": "New question",
         "helper": "ruler",
         "slug": "g2-measure-and-estimate-in-inches-and-feet"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "5"
-       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -1464,7 +1466,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 6",
         "helper": "clock",
         "slug": "g2-use-am-and-pm"
@@ -1518,7 +1520,7 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W22",
+        "week": "W25",
         "problem": "You Do 3",
         "helper": "C4",
         "slug": "g2-interpret-bar-charts"
@@ -1536,16 +1538,117 @@
          "weeks": "W10-W23"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-pre-15",
+       "n": 15,
+       "ccss": [
+        "2.MD.B.6"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6",
+       "prompt": "Use the number line. Find 30 + 45.",
+       "form_prompt": "Use the number line. Find 30 + 45. 30 + 45 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "75",
+       "accept": [
+        "75"
+       ],
+       "paper_answer": "75",
+       "answer_full": "75",
+       "points": 1,
+       "help": "Say: \"Use the number line. Find 30 + 45.\" Point to the picture. Read the answer line: \"30 + 45 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the number line. Find 30 + 45.\" Point to the picture. Read the answer line: \"30 + 45 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "30 + 45 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-pre-15.png",
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_on_a_number_line",
+        "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+        "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
+        "week": "W10",
+        "problem": "New question",
+        "helper": "ones_line",
+        "slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W23"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-pre-16",
+       "n": 16,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
+       "prompt": "Draw the bars for Banana and Grape.",
+       "form_prompt": "Draw the bars for Banana and Grape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "Banana to 3",
+       "answer_full": "Banana to 3. Grape to 5.",
+       "points": 1,
+       "help": "Say: \"Draw the bars for Banana and Grape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the bars for Banana and Grape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-pre-16.png",
+       "source_lesson": {
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "week": "W25",
+        "problem": "New question",
+        "helper": "bar_graph",
+        "slug": "g2-draw-bar-charts"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W23"
+        }
+       ]
       }
      ],
-     "week": "W23"
+     "week": "W26"
     },
     "post": {
      "name": "Version B",
      "paper": "domain-g2-md/domain-post.pdf",
      "key": "domain-g2-md/domain-post-key.pdf",
-     "pages": 5,
-     "minutes": 25,
+     "pages": 6,
+     "minutes": 29,
      "items": [
       {
        "id": "DOMAIN_G2_MD-domain-post-1",
@@ -1718,35 +1821,36 @@
        ],
        "review": false,
        "ccss_label": "2.MD.A.4",
-       "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
-       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length ___ cm. Width ___ cm. Difference ___ cm. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Measure the length and the width of a book in cm. Find the difference.",
+       "form_prompt": "Measure the length and the width of a book in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "Answers vary: length − width",
        "accept": [
-        "1"
+        "Answers vary: length − width",
+        "answers vary: length − width"
        ],
        "paper_answer": "Answers vary: length − width",
        "answer_full": "Answers vary: length − width",
        "points": 1,
-       "help": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Measure the length and the width of a book in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the length and the width of a book in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Length ___ cm Width ___ cm Difference ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
         "url": "/lessons/g2-compare-lengths/",
         "week": "W12",
-        "problem": "You Do 6",
+        "problem": "You Do 1",
         "helper": "",
         "slug": "g2-compare-lengths"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "pacings": [
         "S",
@@ -1768,22 +1872,26 @@
        ],
        "review": false,
        "ccss_label": "2.MD.A.3",
-       "prompt": "Find the length of the crayon.",
-       "form_prompt": "Find the length of the crayon. ___ inches",
+       "prompt": "Do not use a ruler. About how long is the ribbon? Circle one.",
+       "form_prompt": "Do not use a ruler. About how long is the ribbon? Circle one.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
+       "kind": "choice",
+       "choices": [
+        "4 inches",
+        "1 inch",
+        "10 inches"
        ],
-       "paper_answer": "2 inches",
-       "answer_full": "2 inches",
+       "answer": "4 inches",
+       "accept": [
+        "4 inches"
+       ],
+       "paper_answer": "4 inches",
+       "answer_full": "4 inches",
        "points": 1,
-       "help": "Say: \"Find the length of the crayon.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the length of the crayon.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Do not use a ruler. About how long is the ribbon? Circle one.\" Point to the picture. Read the choices: \"4 inches\", \"1 inch\", \"10 inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Do not use a ruler. About how long is the ribbon? Circle one.\" Point to the picture. Read the choices: \"4 inches\", \"1 inch\", \"10 inches\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ inches",
+       "answer_line": "4 inches 1 inch 10 inches",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-5.png",
@@ -1792,14 +1900,12 @@
         "title": "Measure and estimate in inches and feet",
         "url": "/lessons/g2-measure-and-estimate-in-inches-and-feet/",
         "week": "W13",
-        "problem": "Exit ticket 2",
+        "problem": "New question",
         "helper": "ruler",
         "slug": "g2-measure-and-estimate-in-inches-and-feet"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2"
-       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -2208,7 +2314,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 6",
         "helper": "clock",
         "slug": "g2-use-am-and-pm"
@@ -2267,7 +2373,7 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W22",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "C4",
         "slug": "g2-interpret-bar-charts"
@@ -2285,9 +2391,110 @@
          "weeks": "W10-W23"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-post-15",
+       "n": 15,
+       "ccss": [
+        "2.MD.B.6"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6",
+       "prompt": "Use the number line. Find 20 + 45.",
+       "form_prompt": "Use the number line. Find 20 + 45. 20 + 45 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "65",
+       "accept": [
+        "65"
+       ],
+       "paper_answer": "65",
+       "answer_full": "65",
+       "points": 1,
+       "help": "Say: \"Use the number line. Find 20 + 45.\" Point to the picture. Read the answer line: \"20 + 45 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the number line. Find 20 + 45.\" Point to the picture. Read the answer line: \"20 + 45 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "20 + 45 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-15.png",
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_on_a_number_line",
+        "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+        "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
+        "week": "W10",
+        "problem": "New question",
+        "helper": "ones_line",
+        "slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W23"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-post-16",
+       "n": 16,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
+       "prompt": "Draw the bars for Dog and Bird.",
+       "form_prompt": "Draw the bars for Dog and Bird. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "Dog to 2",
+       "answer_full": "Dog to 2. Bird to 6.",
+       "points": 1,
+       "help": "Say: \"Draw the bars for Dog and Bird.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the bars for Dog and Bird.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-16.png",
+       "source_lesson": {
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "week": "W25",
+        "problem": "New question",
+        "helper": "bar_graph",
+        "slug": "g2-draw-bar-charts"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W23"
+        }
+       ]
       }
      ],
-     "week": "W23"
+     "week": "W26"
     }
    }
   }
@@ -2298,11 +2505,11 @@
  "blocks": [
   {
    "id": "3",
-   "weeks": "W10-W23"
+   "weeks": "W10-W26"
   }
  ],
  "pre_week": "W10",
- "post_week": "W23",
+ "post_week": "W26",
  "standards_taught": [
   "2.MD.A.1",
   "2.MD.A.2",

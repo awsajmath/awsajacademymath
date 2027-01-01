@@ -3,7 +3,7 @@
  "scripts": {
   "dee78055d6": "7 × 8 is / 7 × 7 and *1 more 7*. | 7 × 7 = [49]. / [49] + 7 = [56]. / So 7 × 8 = [56].",
   "072f9511c7": "1 minute is / *60 seconds*. | 60 + 60 + 60 = [180]. / 3 minutes is [180] seconds.",
-  "1c5d446782": "*Same unit*, / add like numbers. | 300 + 400 = [700]. / [700] + 50 = [750]. / The total is [750] g.",
+  "1c5d446782": "*Same unit*, / add like numbers. | 300 + 50 = [350]. / [350] + 400 = [750]. / The total is [750] g.",
   "d967974cf0": "13 ones is / 1 ten and 3 ones. / I *exchange*. | Ones [3], tens [6], hundreds [5]. / So 425 + 138 = [563].",
   "decde91287": "*p.m.* means / after noon. | School ends [after] noon, / so [p.m.]",
   "2f1b2b1cbe": "For p.m., / I *add 12*. | 12 + 8 = [20].",
@@ -31,6 +31,11 @@
   "056d2412e8": "a.m.: the *hour stays*. / I write 4 digits. | The clock shows [10:25]. / [10:25] a.m. is [10:25].",
   "82edd646c2": "p.m.: I *add 12* / to the hour. | 9 + 12 = [21]. / 9:10 p.m. is [21:10]. / I circle [c].",
   "b4a1604344": "p.m.: I *add 12* / to the hour. | 3 + 12 = [15]. / 3:45 p.m. is [15:45]. / It is [false].",
-  "2d585c5765": "*Add the hours*, / then the minutes. | 10 + 4 = [14]. / 30 + 15 = [45]. / It ends at [14:45]."
+  "2d585c5765": "*Add the hours*, / then the minutes. | 10 + 4 = [14]. / 30 + 15 = [45]. / It ends at [14:45].",
+  "91de713478": "p.m.: I *add 12* / to the hour. / The minutes stay. | 3 + 12 = [15]. / 3:15 p.m. is [15:15].",
+  "f192b4d5df": "p.m. / means add 12 to the hour here. | The times are 18:45, / 19:45 and 20:[45].",
+  "1f205ed89e": "A 24-hour time / always has 4 digits. | Breakfast: [7:15] a.m. / = [07:15]",
+  "03fd0ef0bd": "12 a.m. is *midnight*: / [00:41]. | 12 p.m. is *noon*: / the hour stays 12. / [12:41].",
+  "9157dd109c": "12 a.m. is *midnight*: / [00:20]. | 12 p.m. is *noon*: / the hour stays 12. / [12:20]."
  }
 }

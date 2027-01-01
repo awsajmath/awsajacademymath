@@ -1,10 +1,10 @@
 {
  "slug": "g2-convert-pounds-and-pence-us-dollars-cents",
  "lines": {
+  "96e11e0913": "Give the split: 5 is 3 and 2 is written. Student does 13 − 3 = 10, then 10 − 2.",
   "851e488bf7": "Prerequisite first: 7 + 3 = 10. Then say it as tens: 7 tens + 3 tens = 10 tens.",
   "b3586d41f7": "Pattern first: count 1, 2, 3, 4, 5. Then say hundred after each: 100, 200, 300.",
   "7ee257dcc3": "Smaller: 4 tens and 5 ones first (45). Then add 3 hundreds: 345.",
-  "dbca5e4d3b": "Smaller: 2 groups of 5 first (10). Then 4 groups of 5.",
   "7ab74f3cd6": "Prerequisite first: 5 + 5 = 10. Then say it as tens: 5 tens + 5 tens.",
   "cecbe292c6": "Fewer: count only 50 dh and 25 dh first (75). Then add 10 dh.",
   "22376f0dff": "Smaller: 40 and ? make 100 first (60). Then 45 and ?.",
@@ -25,6 +25,10 @@
   "6f7ea5b9f4": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "5b499bde18": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "40bc002cc9": "Smaller: how many 50 dh coins make QR 1? Then QR 2, then QR 3.",
-  "183c287121": "Prerequisite first: QR 6 is how many dirhams? Then ask, true or false, 62 dh?"
+  "183c287121": "Prerequisite first: QR 6 is how many dirhams? Then ask, true or false, 62 dh?",
+  "61d6ce5d87": "Fewer: do the notes only (QR 2 = 200 dh). Then count the coins.",
+  "a56a10548a": "Smaller: 200 dh is QR 2 first. Then 273 dh.",
+  "c7061bfe0c": "Give the first number. The student finds the rest, then tries a different first number.",
+  "227ff9751f": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count the cubes in each shape.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which sign goes between A and B?",
    "look_for": {
-    "right": "=",
-    "mistake": "Writes >: thinks the full box looks bigger, and does not count."
+    "right": "Amna: =",
+    "mistake": "Saad: looks and does not count."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Find a volume between 12 cm³ and 18 cm³.",
-   "ask": "What volume could Tariq's shape be?",
+   "say": "Cubes in 1 layer times layers is the volume.",
+   "ask": "How many cubes are in 2 layers?",
    "look_for": {
-    "right": "13, 14, 15, 16 or 17 cm³",
-    "mistake": "Writes 12 or 18: thinks between includes the end numbers."
+    "right": "7 cubes in a layer × 2 layers = 14 cm³ · 5 cubes in a layer × 3 layers = 15 cm³ · 4 cubes in a layer × 4 layers = 16 cm³. 8 cubes and 2 layers work too, or 1 layer of 13 cubes.",
+    "mistake": "Uses 12 or 18. The volume must be between them."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 6 cm³ · 2: < · 3: B (9 cm³; A is 7 cm³) · 4: 8; 16 cm³ · 5: 13, 14, 15, 16 or 17 cm³",
+    "right": "1: 6 cm³ · 2: < · 3: B (9 cm³; A is 7 cm³) · 4: 8; 16 cm³ · 5: 7 cubes in a layer × 2 layers = 14 cm³ · 5 cubes in a layer × 3 layers = 15 cm³ · 4 cubes in a layer × 4 layers = 16 cm³. 8 cubes and 2 layers work too, or 1 layer of 13 cubes.",
     "mistake": "Counts only the cubes it can see."
    }
   },

@@ -63,8 +63,8 @@
  "warm-3": {
   "goal": "We find: 47 + 35 = ?",
   "steps": [
-   "Add the tens: 40 + 30 = 70.",
    "Add the ones: 7 + 5 = 12.",
+   "Add the tens: 40 + 30 = 70.",
    "Add them: 70 + 12 = 82.",
    "So 47 + 35 = 82."
   ],
@@ -125,6 +125,7 @@
   "answer": "5 × 2 = 10."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How can we write 4 bags of 8 apples with ×?"},
   "goal": "We find: 4 bags, 8 apples in each bag. How many apples?",
   "steps": [
    "4 bags. 8 apples in each bag.",
@@ -141,6 +142,7 @@
   "answer": "There are 32 apples."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "There are 5 parts of 8. How do we find the whole?"},
   "goal": "We find: the whole of the bar model.",
   "steps": [
    "Count the parts: 5.",
@@ -189,6 +191,7 @@
   "answer": "2 × 8 = 16."
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Count in 8s, 6 times. What numbers do you say?"},
   "goal": "We find: how many counters?",
   "steps": [
    "There are 6 groups of 8.",
@@ -223,23 +226,25 @@
   "answer": "Yes, Jassim is right, because 6 × 8 = 48."
  },
  "wedo-3": {
-  "goal": "We find: how many seeds does Rashid have?",
+  "goal": "We find: 8 packets, 8 seeds in each. How many seeds?",
   "steps": [
-   "Ali has 10 packets. Each packet has 8 seeds.",
-   "Rashid has 4 fewer packets: 10 − 4 = 6 packets.",
-   "6 packets of 8 is 6 × 8.",
-   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
-   "So Rashid has 48 seeds."
+   "8 packets. 8 seeds in each packet. That is 8 × 8.",
+   "8 × 4 = 32.",
+   "8 × 8 is double 8 × 4: 32 + 32.",
+   "So 8 × 8 = 64. There are 64 seeds."
   ],
-  "why": "Rashid has 6 packets, and 6 × 8 = 48 seeds.",
+  "why": "A group of 8 is 2 groups of 4, so × 8 is double × 4.",
   "say": [
-   "First find Rashid's packets.",
-   "10 − 4 = 6.",
-   "6 × 8 = 48."
+   "8 groups of 8.",
+   "8 × 4 = 32.",
+   "Double 32 is 64."
   ],
-  "answer": "Rashid has 48 seeds."
+  "answer": "There are 64 seeds. 8 × 8 = 64.",
+  "keep": [[{"k": "arr", "r": 8, "c": 8, "h": 210}, {"k": "eq", "rows": ["8 × 8 = ?"]}], [{"k": "arr", "r": 8, "c": 4, "h": 210}, {"k": "eq", "rows": ["8 × 4 = 32"]}], [{"k": "arr", "r": 8, "c": 8, "cuts": [4], "h": 210}, {"k": "eq", "rows": ["32 + 32 = ?"]}], [{"k": "arr", "r": 8, "c": 8, "cuts": [4], "h": 210}, {"k": "eq", "rows": ["32 + 32 = 64", "8 × 8 = 64"], "size": 30}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Count in 8s, 2 times. What numbers do you say?"},
   "goal": "We find: how many counters?",
   "steps": [
    "There are 2 groups of 8.",
@@ -255,6 +260,7 @@
   "answer": "There are 16 counters."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "There are 3 parts of 8. How do we find the whole?"},
   "goal": "We find: the whole of the bar model.",
   "steps": [
    "Count the parts: 3.",
@@ -303,6 +309,7 @@
   "answer": "4 × 4 = 16 and 4 × 8 = 32."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "How can we write the legs of 3 spiders with ×?"},
   "goal": "We find: a spider has 8 legs. How many legs do 3 spiders have?",
   "steps": [
    "1 spider has 8 legs. There are 3 spiders.",
@@ -319,6 +326,7 @@
   "answer": "3 spiders have 24 legs."
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "What happens when we turn the array around?"},
   "goal": "We decide: which is the same as 7 × 8? Circle a, b or c.",
   "steps": [
    "a) 7 + 8? No. That is adding: 15.",
@@ -335,6 +343,7 @@
   "answer": "8 × 7 is the same as 7 × 8, so the answer is b) 8 × 7."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Count in 8s, 6 times. Do you get 42?"},
   "goal": "We decide: true or false: 2 × 8 = 16, 8 × 3 = 3 × 8, 6 × 8 = 42.",
   "steps": [
    "Check 2 × 8. Count in 8s: 8, 16. True.",
@@ -351,23 +360,22 @@
   "answer": "2 × 8 = 16 is true, 8 × 3 = 3 × 8 is true, and 6 × 8 = 42 is false."
  },
  "youdo-7": {
-  "goal": "We find: how many pens are left?",
+  "asks": {"n": 4, "2": "Do 24 dates fit the rule: fewer than 40?"},
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Sara buys 3 boxes. Each box has 8 pens.",
-   "First find all the pens: 3 × 8.",
-   "Count in 8s, 3 times: 8, 16, 24.",
-   "Sara gives away 5. Take 5 from 24.",
-   "So 24 − 5 = 19. 19 pens are left."
+   "Pick 3 bags.",
+   "Count in 8s: 8, 16, 24.",
+   "24 is less than 40.",
+   "So 3 bags have 24 dates. There are other ways too."
   ],
-  "why": "3 × 8 = 24 pens, and 24 − 5 = 19.",
+  "why": "Each new bag adds 8 dates.",
   "say": [
-   "First multiply.",
-   "3 × 8 = 24.",
-   "Then take away.",
-   "24 − 5 = 19."
+   "Count in 8s.",
+   "Stop before 40.",
+   "3 bags have 24 dates."
   ],
-  "answer": "19 pens are left.",
-  "keep": [{"k": "gk", "p": [["bar", [["", [[8, "8", "r"], [8, "8", "r"], [8, "8", "r"]]]], {"top": "? pens"}]]}, {"k": "gk", "p": [["bar", [["", [[8, "8", "r"], [8, "8", "r"], [8, "8", "r"]]]], {"top": "? pens"}], ["eq", "3 × 8 = [?]", 38]]}, {"k": "gk", "p": [["nl", 0, 24, 8, {"j": [[0, 8, "+8"], [8, 16, "+8"], [16, 24, "+8"]], "m": {"24": "b"}, "l": 8}], ["eq", "3 × 8 = {b:24}", 38]]}, {"k": "gk", "p": [["bar", [["", [[19, "?", "e"], [5, "gives 5", "o"]]]], {"top": "24 pens"}], ["eq", "24 − 5 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["", [[19, "19", "b"], [5, "gives 5", "o"]]]], {"top": "24 pens"}], ["eq", "24 − 5 = {b:19}", 38]]}]
+  "answer": "2 bags have 16 dates · 3 bags have 24 dates · 4 bags have 32 dates. 1 bag of 8 dates is right too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? bags have ? dates."]}]], "write": [{"k": "eq", "rows": ["? bags have ? dates."]}, {"k": "eq", "rows": ["? bags have 16 dates."]}, {"k": "eq", "rows": ["? bags have 16 dates."]}, {"k": "eq", "rows": ["2 bags have 16 dates.", "3 bags have 24 dates.", "4 bags have 32 dates."]}]}
  },
  "exit-0": {
   "goal": "We find: 7 bags, 8 dates in each bag. How many dates?",
@@ -402,5 +410,22 @@
    "9 × 8 = 72."
   ],
   "answer": "9 × 8 = 72."
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a 4s fact: 6 × 4 = 24.",
+   "Double 24 is 48.",
+   "So 6 × 8 = 48. There are other ways too."
+  ],
+  "why": "8 is double 4, so the answer doubles.",
+  "say": [
+   "Start with a 4s",
+   "fact you know.",
+   "6 × 4",
+   "= 24", "6 × 8 = 48"
+  ],
+  "answer": "6 × 4 = 24 6 × 8 = 48 · 2 × 4 = 8 2 × 8 = 16. The last answer is double the first answer.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6 × 4 = 24", "6 × 8 = ?"]}]], "write": [{"k": "eq", "rows": ["6 × 4 = 24", "6 × 8 = ?"]}, {"k": "eq", "rows": ["6 × 4 = 24", "6 × 8 = 48"]}, {"k": "eq", "rows": ["6 × 4 = 24", "6 × 8 = 48", "2 × 4 = 8", "2 × 8 = 16"]}]}
  }
 }

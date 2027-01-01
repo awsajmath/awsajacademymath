@@ -243,7 +243,7 @@ L["warm4_guides"] = [
     _gd(intro="Box 4: we add 65 and 27.", steps=["Ones: 5 + 7 = 12.", "Tens: 60 + 20 = 80.", "80 + 12 = 92."], point="Tens with tens, ones with ones; 12 ones make 1 ten and 2 ones.",
         ell="Frame: “65 + 27 = ___.”", tier2="Use base 10.", watch="Writing 812. Response: “12 ones: make a ten.”",
         tools=[{"k": "column", "op": "+", "a": 65, "b": 27}],
-        support=_S(["Make 65 and 27 with base 10.", "12 ones: swap 10 for a rod.", "9 tens, 2 ones: 92."], ["Number line: 65, jump 20 to 85, jump 7 to 92."], "“10 ones make 1 ten.”",
+        support=_S(["Make 65 and 27 with base 10.", "12 ones: swap 10 for a rod.", "9 tens, 2 ones: 92."], ["Number line: 65, jump 7 to 72, jump 20 to 92."], "“10 ones make 1 ten.”",
                    [{"k": "column", "op": "+", "a": 65, "b": 27}, {"k": "numberline", "from": 60, "to": 100, "step": 5, "labels": "all", "jumps": [[65, 85, "+20"], [85, 92, "+7"]]}])),
 ]
 

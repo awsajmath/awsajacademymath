@@ -13,65 +13,111 @@
   .seg { display: inline-flex; background: var(--soft); border-radius: 12px; padding: 3px; }
   .seg button, #pdbar .x { font-family: inherit; font-size: 16px; font-weight: 700; border: 0; border-radius: 10px; min-height: 44px; padding: 0 18px; cursor: pointer; background: transparent; color: var(--ink); display: inline-flex; align-items: center; gap: 8px; }
   .seg button[aria-pressed="true"] { background: var(--on); color: var(--on-ink); }
+  .pens { margin: 0 auto; align-items: center; } .pens button { padding: 0 11px !important; } .pens[data-off]:not([data-off='']) > * { display: none; } .pens[data-off]:not([data-off='']) { min-height: 44px; } .pens[data-off]::after { content: attr(data-off); font-size: 14px; font-weight: 600; padding: 0 10px; white-space: nowrap; order: -1; }
+  .pens .c { width: 34px; min-height: 34px !important; height: 34px; padding: 0 !important; border-radius: 50% !important; margin: 0 5px; border: 3px solid var(--soft) !important; } .pens .c[aria-pressed="true"] { border-color: #fff !important; }
+  .pens #pAll { background: #B3261E; }
+  /* Help and Feedback sit in the bar, so they never cover the slides' Next button (the site in its frame has its own) */
+  #pdbar { padding-right: 116px; } #pdbar [hidden] { display: none !important; }
+  body > #sfbBtn, body > #awHelpBtn { position: fixed !important; top: 4px !important; bottom: auto !important; left: auto !important; width: 44px !important; height: 44px !important; min-width: 0 !important; padding: 0 !important; justify-content: center !important; border-radius: 12px !important; font-size: 0 !important; gap: 0 !important; box-shadow: none !important; margin: 0 !important; }
+  body > #sfbBtn { right: 8px !important; opacity: 1 !important; } body > #awHelpBtn { right: 60px !important; } #sfbBtn > span:not(:has(svg)), #awHelpBtn > span:not(:first-child) { display: none; }
+  /* on the site, its own Help and Feedback show (those of the page on the board) */
+  body.vsite > #sfbBtn, body.vsite > #awHelpBtn { display: none !important; } body.vsite #pdbar { padding-right: 10px; }
   .seg svg, .x svg { width: 20px; height: 20px; }
   #pdbar .x2 { margin-left: 0 !important; }
   #pdbar .xi { min-width: 44px; padding: 0 12px; justify-content: center; }
-  #pdbar .x { margin-left: auto; background: var(--soft); font-weight: 600; font-size: 15px; }
+  #pdbar .x { margin-left: 0; background: var(--soft); font-weight: 600; font-size: 15px; }
   #pdbar small { color: #bbb; font-size: 13px; white-space: nowrap; }
   #frames { position: absolute; top: 52px; left: 0; right: 0; bottom: 0; }
   #frames iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #fff; }
   #frames iframe[hidden] { display: block; visibility: hidden; pointer-events: none; }
-  @media (max-width: 700px) { #pdbar b, #pdbar small { display: none; } .seg button { padding: 0 12px; } }
+  /* Go live (the PD slides): what to show on the site now */
+  #show { position: absolute; top: 52px; left: 0; right: 0; height: 56px; display: none; align-items: center; gap: 14px; padding: 0 12px; background: #B3261E; color: #fff; font-weight: 700; }
+  body.vsite.golive #show { display: flex; } body.vsite.golive #frames { top: 108px; }
+  #show i { flex: none; font-style: normal; background: #fff; color: #B3261E; border-radius: 20px; padding: 4px 14px; font-weight: 800; } #show span { flex: 1; min-width: 0; font-size: 20px; line-height: 1.15; } #show small { flex: none; font-size: 14px; }
+  #show button { flex: none; font: inherit; font-size: 17px; min-height: 42px; border: 2px solid #fff; border-radius: 11px; padding: 0 16px; background: none; color: #fff; cursor: pointer; } #show button[disabled] { opacity: .4; } #show #shNext { background: #fff; color: #1d1d1d; } #show #shTurn.go { background: #ffd23f; color: #1d1d1d; border-color: #ffd23f; }
+  @media (max-width: 1500px) { .pens button span { display: none; } }
+  @media (max-width: 1100px) { .pens .c, #bExit { padding: 0 8px; } .seg button { padding: 0 12px; } #pUndo { display: none; } }
+  @media (max-width: 700px) { .pens { display: none; } #pdbar b, #pdbar small { display: none; } .seg button { padding: 0 12px; } }
 </style>
 </head>
 <body>
 <!-- PD mode (Tim, 29 Nov): the site and the PD deck in two live frames; the switch only shows or hides one, so each keeps its place
      (the deck stays on its slide, the site on its lesson, page and tools). Links that would open a new tab stay inside the site frame. -->
 <div id="pdbar" role="toolbar" aria-label="PD mode">
-  <b>PD mode</b>
   <div class="seg" role="group" aria-label="Show">
-    <button type="button" id="bSite" aria-pressed="false" title="Show the site (Alt+S switches)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Site</button>
-    <button type="button" id="bTest" aria-pressed="false" title="A sample test as students take it online (Google Form)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="m9 15 2 2 4-4"/></svg>Sample Form</button>
     <button type="button" id="bDeck" aria-pressed="true" title="Show the PD slides (Alt+S switches)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></svg>Slides</button>
+    <button type="button" id="bBook" aria-pressed="false" hidden title="Show the PD book (Alt+B)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>PD book</button>
+    <button type="button" id="bSite" aria-pressed="false" title="Show the site (Alt+S switches)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Site</button>
+    <button type="button" id="bLive" aria-pressed="false" title="Who is done, and their answers, live (Alt+L)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M8 17v-4M13 17V8M18 17v-7"/></svg>Live</button>
+    <button type="button" id="bTest" hidden aria-pressed="false" title="A sample test as students take it online (Google Form)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="m9 15 2 2 4-4"/></svg>Sample Form</button>
   </div>
-  <small>Each keeps its place · Alt+S switches</small>
-  <button type="button" class="x xi" id="bFull" data-fulllink title="Open full screen in a new tab" aria-label="Open full screen in a new tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg></button>
-  <button type="button" class="x x2" id="bFs" title="Full screen (F11 also works)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg><span>Full screen</span></button>
+  <div class="seg pens" id="pens" role="group" aria-label="Pens">
+    <button type="button" id="pPoint" title="Point: tap buttons and links as usual (Esc)" data-t="point" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l7 17 2.500-7.500L21 11z"/></svg><span>Point</span></button>
+    <button type="button" id="pPen" title="Write on the slide, the PD book or the site" data-t="pen" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.200 6.800a2.800 2.800 0 0 0-4-4L3.800 16.200a2 2 0 0 0-.5.8L2 21.400a.5.5 0 0 0 .6.6l4.400-1.300a2 2 0 0 0 .8-.5z"/></svg><span>Pen</span></button>
+    <button type="button" id="pHigh" title="Highlight in yellow" data-t="high" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 11-6 6v3h9l3-3"/><path d="m22 12-4.600 4.600a2 2 0 0 1-2.800 0l-5.200-5.200a2 2 0 0 1 0-2.800L14 4"/></svg><span>Highlight</span></button>
+    <button type="button" class="c" data-c="#D92D20" aria-pressed="true" title="Red pen" aria-label="Red pen" style="background:#D92D20"></button>
+    <button type="button" class="c" data-c="#1D5FD1" aria-pressed="false" title="Blue pen" aria-label="Blue pen" style="background:#1D5FD1"></button>
+    <button type="button" class="c" data-c="#1B7F3B" aria-pressed="false" title="Green pen" aria-label="Green pen" style="background:#1B7F3B"></button>
+    <button type="button" class="c" data-c="#111111" aria-pressed="false" title="Black pen" aria-label="Black pen" style="background:#111111"></button>
+    <button type="button" id="pUndo" title="Take away the last mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg><span>Undo</span></button>
+    <button type="button" id="pClear" title="Take the marks off this slide or page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg><span>Clear</span></button>
+    <button type="button" id="pAll" hidden title="Take every mark off all the slides, the PD book and the site">Clear all</button>
+  </div>
+  <button type="button" class="x xi" id="bFull" data-fulllink title="Open full screen in a new tab" aria-label="Open full screen in a new tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></button>
+  <button type="button" class="x x2" id="bFs" title="Full screen (F11 also works)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg><span hidden>Full screen</span></button>
   <button type="button" class="x x2" id="bExit" title="Leave PD mode: the site page you are on, on its own"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>Exit</button>
 </div>
+<div id="show" role="status"><i></i><span></span><small></small><button type="button" id="shBack">Back</button><button type="button" id="shNext">Next thing</button><button type="button" id="shTurn"></button></div>
 <div id="frames">
-  <iframe id="fSite" title="Elementary Math site" allow="fullscreen; clipboard-write" allowfullscreen hidden></iframe>
-  <iframe id="fDeck" title="PD presentation" allow="fullscreen" allowfullscreen></iframe>
-  <iframe id="fTest" title="Sample test" hidden></iframe>
+  <iframe id="fSite" aria-label="Elementary Math site" allow="fullscreen; clipboard-write" allowfullscreen hidden></iframe>
+  <iframe id="fDeck" aria-label="PD presentation" allow="fullscreen" allowfullscreen></iframe>
+  <iframe id="fBook" aria-label="PD book" hidden></iframe>
+  <iframe id="fLive" aria-label="Live: who is done" allow="clipboard-write" hidden></iframe>
+  <iframe id="fTest" aria-label="Sample test" hidden></iframe>
 </div>
 <script src="lessons/player/fullscreen-link.js"></script>
+<script src="pd/session/pen.js"></script>
 <script>
 (function () {
-  // the slides: the Google Slides deck (the default, or ?deck=google), or a deck built on this site (?deck=jan3: the
-  // January 3 PD deck, pd/jan3/deck/; ?ds=N opens it on slide N)
+  // the slides: the interactive PD, Session 1 and Session 2 (the default: pd/session/deck/; ?ds=N opens slide N), or an older deck (?deck=jan3: pd/jan3/deck/,
+  // ?deck=google: the Google Slides deck); ?ds=N opens a deck built on this site on slide N
   var DECKS = {
+    session: 'pd/session/deck/index.html',
     google: 'https://docs.google.com/presentation/d/1KNrQHrpsrtYsvOHvAJVmHT2bA39vOnT1h4XAU8kZozg/embed?start=false&loop=false&delayms=60000',
     jan3: 'pd/jan3/deck/index.html'
   };
   var q = new URLSearchParams(location.search);
-  var deckId = DECKS.hasOwnProperty(q.get('deck')) ? q.get('deck') : 'google', deckAt = parseInt(q.get('ds'), 10) || 0;
+  var deckId = DECKS.hasOwnProperty(q.get('deck')) ? q.get('deck') : 'session', deckAt = parseInt(q.get('ds'), 10) || 0;
   var DECK = DECKS[deckId] + (deckId !== 'google' && deckAt > 1 ? '#' + deckAt : '');
   // the site page to start on: only a path on this site (never another site)
   var start = q.get('u') || 'index.html';
   try { var u = new URL(start, location.href); start = u.origin === location.origin ? u.pathname + u.search + u.hash : 'index.html'; } catch (e) { start = 'index.html'; }
   var fSite = document.getElementById('fSite'), fDeck = document.getElementById('fDeck');
-  var bSite = document.getElementById('bSite'), bDeck = document.getElementById('bDeck'), bTest = document.getElementById('bTest'), fTest = document.getElementById('fTest');
+  var bSite = document.getElementById('bSite'), bDeck = document.getElementById('bDeck'), bTest = document.getElementById('bTest'), fTest = document.getElementById('fTest'), bBook = document.getElementById('bBook'), fBook = document.getElementById('fBook'), bLive = document.getElementById('bLive'), fLive = document.getElementById('fLive');
+  // a reload opens the same slide and site page again (a new tab starts at the link's own place)
+  var again = null; try { var nt = performance.getEntriesByType('navigation')[0]; if (nt && nt.type === 'reload') again = JSON.parse(sessionStorage.getItem('awsaj_pd_place')); } catch (e) { }
+  if (again && again.deck === deckId) { if (deckId !== 'google' && again.n) { deckAt = again.n; DECK = DECKS[deckId] + '#' + deckAt; } if (again.u) start = again.u; }
+  else again = null;
   // a sample test as students take it online: the SAMPLE Google Form (Multiplication, Division, Operations strand test, pre).
   // Its own frame, so the site and the slides keep their place. It opens for anyone signed in to the school's Google account.
   var TEST = 'https://docs.google.com/forms/d/1W-kb4aY2_W-m82PJtme9i6wHqMEPW2oauokEsJ3cQz8/viewform?embedded=true';
-  fSite.src = start; fDeck.src = DECK;
-  var view = q.get('show') === 'site' || q.get('show') === 'test' ? q.get('show') : 'deck';
+  fDeck.src = DECK;
+  // a page of the site in the frame looks for an outer page with Help and Feedback, and then hides its own. So the bar's two buttons are made
+  // first, their names are taken away, and only then the site opens (after 2.5 seconds at most)
+  var hf0 = Date.now(), hf = setInterval(function () { var ok = document.getElementById('sfbBtn') && document.getElementById('awHelpBtn'); if (!ok && Date.now() - hf0 < 2500) return; clearInterval(hf); delete window.AwsajHelp; delete window.AwsajSiteFb; if (!fSite.getAttribute('src')) fSite.src = start; }, 60);
+  var view = again && again.view || (/^(site|test|book|live)$/.test(q.get('show')) ? q.get('show') : 'deck');
+  bTest.hidden = deckId === 'session' && view !== 'test';   // the sample form goes with the older decks
+  function place() { try { sessionStorage.setItem('awsaj_pd_place', JSON.stringify({ deck: deckId, n: deckAt, view: view, u: (function () { try { var l = fSite.contentWindow.location; return l.origin === location.origin ? l.pathname + l.search + l.hash : ''; } catch (e) { return ''; } })() })); } catch (e) { } }
+  addEventListener('pagehide', place);
   function show(v) {
     view = v;
     if (v === 'test' && !fTest.src) fTest.src = TEST;
-    fSite.hidden = v !== 'site'; fDeck.hidden = v !== 'deck'; fTest.hidden = v !== 'test';
-    bSite.setAttribute('aria-pressed', v === 'site'); bDeck.setAttribute('aria-pressed', v === 'deck'); bTest.setAttribute('aria-pressed', v === 'test');
-    try { (v === 'site' ? fSite : v === 'test' ? fTest : fDeck).focus(); } catch (e) { }
+    if (v === 'live' && !fLive.src) fLive.src = 'pd/session/live.html';
+    if (v === 'book' && !fBook.src) fBook.src = 'pd/session/book-view.html';
+    fSite.hidden = v !== 'site'; fDeck.hidden = v !== 'deck'; fTest.hidden = v !== 'test'; fBook.hidden = v !== 'book'; fLive.hidden = v !== 'live';
+    bSite.setAttribute('aria-pressed', v === 'site'); bDeck.setAttribute('aria-pressed', v === 'deck'); bTest.setAttribute('aria-pressed', v === 'test'); bBook.setAttribute('aria-pressed', v === 'book'); bLive.setAttribute('aria-pressed', v === 'live');
+    try { (v === 'site' ? fSite : v === 'test' ? fTest : v === 'book' ? fBook : v === 'live' ? fLive : fDeck).focus(); } catch (e) { }
+    document.body.className = 'v' + v + (G ? ' golive' : ''); look();
   }
   function fullscreen() {
     try { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(function () { }); } catch (e) { }
@@ -79,34 +125,72 @@
   // AwsajPD is how the frames talk to PD mode (same site): show / toggle a view; fullscreen(): this page full screen, so
   // the bar stays (a lesson's own Full screen button calls it inside PD mode: lessons/player/fullscreen-link.js and
   // player.js); site(path): open a site page in the site frame (the deck's links); deckAt(n): the deck's slide, for the link
-  window.AwsajPD = { show: show, toggle: function () { show(view === 'deck' ? 'site' : 'deck'); }, fullscreen: fullscreen,
+  // the pen (pd/session/pen.js): marks belong to a slide, a page of the book or a page of the site
+  var pens = document.getElementById('pens'), pen = AwsajPen({ where: function () {
+    var f = view === 'site' ? fSite : view === 'book' ? fBook : view === 'test' ? fTest : view === 'live' ? fLive : fDeck;
+    return { view: view, win: f.contentWindow, id: deckId, n: deckAt || 1 }; } });
+  function look() {
+    var ok = pen.can(), own = false; try { own = view === 'site' && !!fSite.contentWindow.AwsajPlayer; } catch (e) { }
+    if (view !== 'live' && (ok || view === 'book')) pens.removeAttribute('data-off'); else pens.setAttribute('data-off', own ? 'Use the lesson\u2019s own pens, on the left' : view === 'site' || view === 'deck' && deckId !== 'google' ? '' : 'No pen here');
+    pen.refresh();
+  }
+  setInterval(look, 400);                            // the site changes its page without a new address
+  function tool(t) { pen.tool(t); [].forEach.call(pens.querySelectorAll('[data-t]'), function (b) { b.setAttribute('aria-pressed', b.dataset.t === t); }); }
+  var pAll = document.getElementById('pAll'), pT;
+  pens.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.t) tool(b.dataset.t);
+    else if (b.dataset.c) { pen.color(b.dataset.c); [].forEach.call(pens.querySelectorAll('.c'), function (x) { x.setAttribute('aria-pressed', x === b); }); tool('pen'); }
+    else if (b.id === 'pUndo') pen.undo();
+    else if (b.id === 'pClear') { pen.clear(); pAll.hidden = false; clearTimeout(pT); pT = setTimeout(function () { pAll.hidden = true; }, 5000); }
+    else if (b.id === 'pAll') { pen.clear(true); pAll.hidden = true; }
+  });
+  // Go live, from a slide: its page of the site, and the things to show, one by one. Your turn goes back to the slide and starts the activity
+  var sh = document.getElementById('show'), G = null, g = function (i) { return document.getElementById(i); };
+  function showing() { sh.querySelector('span').textContent = (G.i + 1) + ' of ' + G.pts.length + ': ' + G.pts[G.i]; g('shBack').disabled = !G.i; g('shNext').hidden = G.i === G.pts.length - 1; g('shTurn').className = G.i === G.pts.length - 1 ? 'go' : ''; }
+  function live(o) {
+    G = o; G.i = 0; sh.querySelector('i').textContent = 'LIVE' + (o.no ? ' ' + o.no : ''); sh.querySelector('small').textContent = ''; g('shTurn').textContent = o.turn; showing(); document.body.classList.add('golive'); var again = ''; try { again = fSite.contentWindow.location.pathname === new URL(o.u, location.href).pathname && /#/.test(o.u); } catch (e) { } fSite.src = o.u; if (again) setTimeout(function () { fSite.contentWindow.location.reload(); }, 60); show('site');   // the same lesson again: open it on its slide
+    if (o.tap) fSite.addEventListener('load', function () { var k = 0, w = setInterval(function () { var b; try { b = fSite.contentDocument.querySelector(o.tap); } catch (e) { } if (b) b.click(); if (b || ++k > 40) clearInterval(w); }, 150); }, { once: true });
+  }
+  g('shBack').onclick = function () { G.i--; showing(); }; g('shNext').onclick = function () { G.i++; showing(); };
+  g('shTurn').onclick = function () { G = null; show('deck'); try { fDeck.contentWindow.AwsajDeck.turn(); } catch (e) { } };
+  window.AwsajPD = { live: live, told: function (ok) { sh.querySelector('small').textContent = ok ? 'Books: look at the board' : 'Books not connected'; }, pen: pen, show: show, toggle: function () { show(view === 'deck' ? 'site' : 'deck'); }, fullscreen: fullscreen,
     site: function (p) {
       try { var u = new URL(p, location.href); if (u.origin !== location.origin) return; fSite.src = u.pathname + u.search + u.hash; } catch (e) { return; }
       show('site');
     },
-    deckAt: function (n) { deckAt = +n || 0; } };
+    deckAt: function (n) { deckAt = +n || 0; pen.refresh(); } };
   bSite.onclick = function () { show('site'); };
   bDeck.onclick = function () { show('deck'); };
+  bBook.onclick = function () { show('book'); };
+  // the PD book shows once its pages are on the site (pd/session/deck/book_pages.py makes them)
+  fetch('pd/session/book/pages/pages.json').then(function (r) { if (r.ok) bBook.hidden = false; else if (view === 'book') show('deck'); }).catch(function () { if (view === 'book') show('deck'); });
+  if (deckId === 'session') document.title = 'Jan 3 PD Live: Presenter';
+  bLive.hidden = deckId !== 'session'; setTimeout(function () { try { if (!bLive.hidden && localStorage.getItem('awsaj_pd_live') && !fLive.src) fLive.src = 'pd/session/live.html'; } catch (e) { } }, 4000);   // a live code from before: the slides light the teams that are done
+  bLive.onclick = function () { show('live'); };
   bTest.onclick = function () { show('test'); };
   var bFs = document.getElementById('bFs');
   bFs.onclick = fullscreen;
-  document.addEventListener('fullscreenchange', function () { bFs.querySelector('span').textContent = document.fullscreenElement ? 'Exit full screen' : 'Full screen'; });
+  document.addEventListener('fullscreenchange', function () { bFs.title = document.fullscreenElement ? 'Exit full screen' : 'Full screen (F11 also works)'; });
   document.getElementById('bExit').onclick = function () {
     var href = 'index.html'; try { href = fSite.contentWindow.location.href; } catch (e) { }
     location.href = href;
   };
-  function key(e) { if (e.altKey && (e.key === 's' || e.key === 'S')) { e.preventDefault(); window.AwsajPD.toggle(); } }
+  function key(e) { if (e.altKey && (e.key === 's' || e.key === 'S')) { e.preventDefault(); window.AwsajPD.toggle(); }
+    else if (e.altKey && (e.key === 'b' || e.key === 'B') && !bBook.hidden) { e.preventDefault(); show('book'); } else if (e.altKey && (e.key === 'l' || e.key === 'L') && !bLive.hidden) { e.preventDefault(); show('live'); } else if (e.key === 'Escape' && pen.tool() !== 'point') tool('point'); }
   document.addEventListener('keydown', key);
   // the full-screen link (lessons/player/fullscreen-link.js; the bar's icon): PD mode again in a new tab, on the same view, with
   // the site frame on the same page and view (its own link state; the deck restarts at its first slide, Google Slides keeps no place)
   if (window.AwsajFullLink) AwsajFullLink.addState(function () {
     var u = 'index.html';
     try { var w = fSite.contentWindow, s = w.AwsajFullLink ? w.AwsajFullLink.url() : w.location.href, x = new URL(s); x.searchParams.delete('fs'); u = x.pathname + x.search + x.hash; } catch (e) { }
-    var qq = { u: u, show: view, deck: deckId === 'google' ? null : deckId, ds: deckId !== 'google' && deckAt > 1 ? deckAt : null };
+    var qq = { u: u, show: view, deck: deckId === 'session' ? null : deckId, ds: deckId !== 'google' && deckAt > 1 ? deckAt : null };
     return { query: qq, hash: '' };
   });
   // inside a deck built on this site: Alt+S switches too
   fDeck.addEventListener('load', function () { try { fDeck.contentDocument.addEventListener('keydown', key); } catch (e) { } });
+  fBook.addEventListener('load', function () { try { fBook.contentDocument.addEventListener('keydown', key); } catch (e) { } });
+  fLive.addEventListener('load', function () { try { fLive.contentDocument.addEventListener('keydown', key); } catch (e) { } });
   // inside the site frame: Alt+S switches too, and a link that would open a new tab opens in the frame (so PD mode keeps it)
   fSite.addEventListener('load', function () {
     var d; try { d = fSite.contentDocument; } catch (e) { return; }

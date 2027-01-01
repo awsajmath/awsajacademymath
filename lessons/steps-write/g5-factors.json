@@ -15,6 +15,7 @@
   "answer": "3 × 4 = 12."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How many rows of 3 make 6?"},
   "goal": "We find: the factors of 6, using the arrays of 6 counters.",
   "steps": [
    "The first array: 1 row of 6. 1 × 6 = 6.",
@@ -31,21 +32,22 @@
   "answer": "The factors of 6 are 1, 2, 3 and 6."
  },
  "ido-1": {
-  "goal": "We find: all the factor pairs and factors of 18.",
+  "asks": {"n": 4, "1": "Is 3.5 a whole number?"},
+  "goal": "We decide: is Noor right that 3.5 is a factor of 21?",
   "steps": [
-   "Go in order. Start at 1: 1 × 18 = 18.",
-   "Try 2: 2 × 9 = 18.",
-   "Try 3: 3 × 6 = 18.",
-   "4 and 5 do not work. 6 is in a pair already. Stop.",
-   "So the factors of 18 are 1, 2, 3, 6, 9 and 18."
+   "Factors are whole numbers.",
+   "3.5 is not a whole number.",
+   "The factors of 21: 1 × 21 and 3 × 7.",
+   "So circle No. The factors of 21 are 1, 3, 7 and 21."
   ],
-  "why": "1 × 18, 2 × 9 and 3 × 6 each make 18. Every other number leaves a remainder.",
+  "why": "3.5 × 6 = 21 is true, but factors must be whole numbers.",
   "say": [
-   "Go in order from 1.",
-   "Stop when the pairs repeat.",
-   "18 has 6 factors."
+   "Factors are whole numbers.",
+   "3.5 is not a factor.",
+   "The factors are 1, 3, 7, 21."
   ],
-  "answer": "The factors of 18 are 1, 2, 3, 6, 9 and 18."
+  "answer": "No. Factors are whole numbers. The factors of 21 are 1, 3, 7 and 21.",
+  "pic": {"fp": "1wu0bv3", "make": [["Take 21 counters. Make 3 equal rows of 7. 3 and 7 are factors of 21.", {"k": "arr", "r": 3, "c": 7}], ["Make 1 row of 21. 1 and 21 are factors of 21.", {"k": "arr", "r": 1, "c": 21}], ["Try 3.5 rows of 6. The last row is only half a row. Is it a whole row?", {"k": "arr", "r": 4, "c": 6, "on": 21, "hr": [3]}]], "see": [["6 jumps of 3.5 land on 21. The multiplication 3.5 × 6 = 21 is true.", {"k": "line", "lo": 0, "hi": 21, "step": 0.5, "lab": 7, "jumps": [[0.0, 3.5, "3.5"], [3.5, 7.0, "3.5"], [7.0, 10.5, "3.5"], [10.5, 14.0, "3.5"], [14.0, 17.5, "3.5"], [17.5, 21.0, "3.5"]]}], ["Now look at 3.5. It is between 3 and 4. Is it a whole number?", {"k": "line", "lo": 0, "hi": 5, "step": 0.5, "lab": 1, "pts": [[3.5, "3.5", "r"]]}], ["Factors are whole numbers. Draw all the full rows of 21 squares. Look at the side numbers.", {"k": "shape", "shapes": [{"p": [[0, 0], [21, 0], [21, 1], [0, 1]], "grid": true, "t": "1 × 21"}, {"p": [[0, 0], [7, 0], [7, 3], [0, 3]], "grid": true, "t": "3 × 7"}]}], ["So circle Yes or No for Noor. Write why. List the factors of 21.", [{"k": "eq", "rows": ["3.5 is a factor of 21."]}, {"k": "cards", "items": ["Yes", "No"]}]]]}
  },
  "ido-2": {
   "goal": "We find: all the factors of 24, working in order.",
@@ -66,6 +68,7 @@
   "answer": "The pairs are 2 × 12, 3 × 8 and 4 × 6. The factors are 1, 2, 3, 4, 6, 8, 12, 24."
  },
  "wedo-0": {
+  "asks": {"n": 5, "2": "Does 3 work for 20? Does 4 work?"},
   "boxes": ["1", "2", "4", "5", "10", "20"],
   "goal": "We find: the factor pairs and factors of 20.",
   "steps": [
@@ -84,6 +87,7 @@
   "answer": "The factors of 20 are 1, 2, 4, 5, 10 and 20."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Do we write 5 one time or two times?"},
   "goal": "We find: all the factors of 25.",
   "steps": [
    "Go in order. Start at 1: 1 × 25 = 25.",
@@ -100,6 +104,7 @@
   "answer": "The factors of 25 are 1, 5 and 25."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "How many jumps of 4 land on 12?"},
   "goal": "We decide: is 4 a factor of 12?",
   "steps": [
    "A factor divides with no remainder.",
@@ -131,6 +136,7 @@
   "fill": ["4", "12", "4", "3", "12"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Is 2.5 a whole number?"},
   "goal": "We decide: is Majid right that 2.5 is a factor of 15?",
   "steps": [
    "Factors are whole numbers.",
@@ -161,6 +167,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "What do 2 rows of 8 make?"},
   "goal": "We find: two factors of 16 from the array.",
   "steps": [
    "Count the rows: 2.",
@@ -179,6 +186,7 @@
   "seePics": [{"k": "arr", "r": 2, "c": 8, "c1": "b", "side": "?"}, {"k": "arr", "r": 2, "c": 8, "c1": "b", "top": "?", "hr": [0]}, [{"k": "arr", "r": 2, "c": 8, "c1": "b", "side": "?", "top": "?"}, {"k": "eq", "rows": ["? × ? = 16"]}]]
  },
  "youdo-3": {
+  "asks": {"n": 6, "3": "5 times what number is 40?"},
   "goal": "We find: the factor pairs of 40, and list all the factors.",
   "steps": [
    "Go in order. Start at 1: 1 × 40 = 40.",
@@ -197,6 +205,7 @@
   "answer": "The factors of 40 are 1, 2, 4, 5, 8, 10, 20 and 40."
  },
  "youdo-6": {
+  "asks": {"n": 5, "2": "Are 20, 30 and 40 in the 10 times table?"},
   "goal": "We find: Maha's mistake about the factors of 10.",
   "steps": [
    "A factor divides 10 exactly. It is not bigger than 10.",
@@ -235,6 +244,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 5, "2": "Which number works after 2?"},
   "goal": "We find: all the factors of 32.",
   "steps": [
    "Go in order. Start at 1: 1 × 32 = 32.",
@@ -254,6 +264,7 @@
   "keep": [[{"k": "arr", "r": 1, "c": 32, "as": "sq"}, {"k": "gk", "p": [["t", "1 × 32", "b", 30]]}], [{"k": "arr", "r": 2, "c": 16, "as": "sq"}, {"k": "gk", "p": [["t", "1 × 32,   2 × 16", "b", 30]]}], [{"k": "arr", "r": 4, "c": 8, "as": "sq"}, {"k": "gk", "p": [["t", "1 × 32,   2 × 16,   4 × 8", "b", 30]]}], [{"k": "cards", "items": ["1 × 32", "2 × 16", "4 × 8"]}, {"k": "gk", "p": [["eq", "5, 6, 7 ✗", 30], ["eq", "8 × 4 = 32: in a pair already", 30]]}], [{"k": "cards", "items": ["1 × 32", "2 × 16", "4 × 8"], "h": 200}, {"k": "gk", "p": [["eq", "{b:1, 2, 4, 8, 16, 32}", 36]]}]]
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "Which whole numbers multiply to make 11?"},
   "goal": "We decide: is 0.5 a factor of 11?",
   "steps": [
    "Factors are whole numbers.",
@@ -272,6 +283,7 @@
   "keep": [{"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 4, "z": 34}]]}, [{"k": "cards", "items": ["1", "2", "3", "4", "5"]}, {"k": "gk", "p": [["t", "whole numbers", "k", 28]]}], {"k": "line", "lo": 0, "hi": 3, "step": 0.5, "jumps": [], "lab": [0, 1, 2, 3], "pts": [[0.5, "0.5", "r"]]}, [{"k": "arr", "r": 1, "c": 11, "as": "sq"}, {"k": "gk", "p": [["eq", "1 × 11 = 11", 38]]}], [{"k": "arr", "r": 1, "c": 11, "as": "sq"}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4, "z": 34}]]}]]
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "Is 4 already in a factor pair?"},
   "boxes": ["1", "2", "3", "4", "6", "12"],
   "goal": "We find: the factor pairs of 12, and list the factors.",
   "steps": [
@@ -324,6 +336,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "How many jumps of 1 land on 11?"},
   "goal": "We decide: is Amir right that 11 has no factors?",
   "steps": [
    "Make 1 jump of 11: 1 × 11 = 11.",
@@ -361,6 +374,7 @@
   "fill": ["1", "11"]
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "How many factors does 48 have?"},
   "boxes": ["7", "10"],
   "goal": "We decide: which has more factors, 64 or 48?",
   "steps": [
@@ -397,45 +411,23 @@
   "fill": ["7", "10"]
  },
  "youdo-7": {
-  "goal": "We find: Eman's number between 20 and 25 with only two factors.",
+  "asks": {"n": 4, "2": "Which of these multiples of 5 are even?"},
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Only 2 factors means 1 and itself.",
-   "21 = 3 × 7. More factors.",
-   "22 = 2 × 11. More factors.",
-   "24 = 2 × 12. More factors.",
-   "One number from 21 to 24 is left. It makes only 1 row.",
-   "So Eman's number is 23. Only 1 × 23 makes 23."
+   "5 is a factor of 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+   "2 is a factor of the even numbers only.",
+   "The even numbers here are 10, 20, 30, 40.",
+   "So my number is 10, 20, 30 or 40."
   ],
-  "why": "23 has only 2 factors: 1 and 23.",
+  "why": "A factor divides the number with none left.",
   "say": [
-   "Only 2 factors: 1 and itself.",
-   "21, 22 and 24 have more.",
-   "Eman's number is 23."
+   "2 and 5",
+   "must both divide the number.",
+   "My number could be 10,",
+   "20, 30 or 40."
   ],
-  "answer": "Eman's number is 23.",
-  "pic": {
-   "fp": "184pril",
-   "make": [
-    ["Take 21 counters. Make 3 equal rows of 7. 21 has more than two factors.", {"k": "arr", "r": 3, "c": 7}],
-    ["Take 22 counters. Make 2 equal rows of 11. 22 has more than two factors.", {"k": "arr", "r": 2, "c": 11}],
-    ["Take 24 counters. Make 4 equal rows of 6. 24 has more than two factors.", {"k": "arr", "r": 4, "c": 6}],
-    ["One number is left to try. Take the counters. Can you make more than 1 equal row?", {"k": "cards", "items": ["21", "22", "?", "24"], "dim": [0, 1, 3]}]
-   ],
-   "see": [
-    ["Ring the numbers between 20 and 25.", {"k": "sq100", "nums": true, "upto": 30, "ring": ["21-24"]}],
-    ["Shade the numbers in the 2s: 22 and 24. They have 2 as a factor.", {"+": 1, "shade": [22, 24]}],
-    ["Shade the number in the 3s that is left: 21 = 3 × 7. It has more factors.", {"+": 1, "shade": [21, 22, 24]}],
-    ["So write the ringed number that is not shaded.", "="]
-   ],
-   "write": [
-    {"k": "sq100", "nums": true, "upto": 30, "ring": ["21-24"]},
-    {"k": "sq100", "nums": true, "upto": 30, "ring": ["21-24"], "shade": [21]},
-    {"k": "sq100", "nums": true, "upto": 30, "ring": ["21-24"], "shade": [21, 22]},
-    {"k": "sq100", "nums": true, "upto": 30, "ring": ["21-24"], "shade": [21, 22, 24]},
-    {"k": "sq100", "nums": true, "upto": 30, "ring": ["21-24"], "shade": [21, 22, 24]},
-    {"k": "sq100", "nums": true, "upto": 30, "ring": [23], "shade": [21, 22, 24]}
-   ]
-  }
+  "answer": "My number could be 10, 20, 30 or 40. All of them end in 0.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["My number could be 10, 20, 30 or 40."]}]], "write": [{"k": "eq", "rows": ["My number could be 10, 20, 30 or 40."]}, {"k": "eq", "rows": ["My number could be 10, 20, 30 or 40."]}, {"k": "eq", "rows": ["My number could be 10, 20, 30 or 40."]}, {"k": "eq", "rows": ["My number could be 10, 20, 30 or 40."]}]}
  },
  "warm-0": {
   "goal": "We find: 4,000 + 300 + 6 = ?",
@@ -469,7 +461,7 @@
   "answer": "3 × 8 = 24."
  },
  "warm-1": {
-  "goal": "We find: 5,316 + 2,450 = .",
+  "goal": "We find: 5,316 + 2,450 = ?",
   "steps": [
    "Write 5,316 and 2,450 in columns, ones under ones.",
    "Ones: 6 + 0 = 6.",
@@ -545,6 +537,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "How many jumps of 7 land on 28?"},
   "goal": "We decide: is 7 a factor of 28?",
   "steps": [
    "A factor divides with no remainder.",
@@ -562,20 +555,37 @@
   "ask": "Circle Yes or No: 7 is a factor of 28. {*Yes|No} // [7] is a factor of [28] because [7] × [4] = [28]."
  },
  "youdo-9": {
-  "goal": "We decide: is Noor right that 3.5 is a factor of 21?",
+  "asks": {"n": 5, "2": "3 times what number is 18?"},
+  "goal": "We find: all the factor pairs and factors of 18.",
   "steps": [
-   "Factors are whole numbers.",
-   "3.5 is not a whole number.",
-   "The factors of 21: 1 × 21 and 3 × 7.",
-   "So circle No. The factors of 21 are 1, 3, 7 and 21."
+   "Go in order. Start at 1: 1 × 18 = 18.",
+   "Try 2: 2 × 9 = 18.",
+   "Try 3: 3 × 6 = 18.",
+   "4 and 5 do not work. 6 is in a pair already. Stop.",
+   "So the factors of 18 are 1, 2, 3, 6, 9 and 18."
   ],
-  "why": "3.5 × 6 = 21 is true, but factors must be whole numbers.",
+  "why": "1 × 18, 2 × 9 and 3 × 6 each make 18. Every other number leaves a remainder.",
   "say": [
-   "Factors are whole numbers.",
-   "3.5 is not a factor.",
-   "The factors are 1, 3, 7, 21."
+   "Go in order from 1.",
+   "Stop when the pairs repeat.",
+   "18 has 6 factors."
   ],
-  "answer": "No. Factors are whole numbers. The factors of 21 are 1, 3, 7 and 21.",
-  "pic": {"fp": "1wu0bv3", "make": [["Take 21 counters. Make 3 equal rows of 7. 3 and 7 are factors of 21.", {"k": "arr", "r": 3, "c": 7}], ["Make 1 row of 21. 1 and 21 are factors of 21.", {"k": "arr", "r": 1, "c": 21}], ["Try 3.5 rows of 6. The last row is only half a row. Is it a whole row?", {"k": "arr", "r": 4, "c": 6, "on": 21, "hr": [3]}]], "see": [["6 jumps of 3.5 land on 21. The multiplication 3.5 × 6 = 21 is true.", {"k": "line", "lo": 0, "hi": 21, "step": 0.5, "lab": 7, "jumps": [[0.0, 3.5, "3.5"], [3.5, 7.0, "3.5"], [7.0, 10.5, "3.5"], [10.5, 14.0, "3.5"], [14.0, 17.5, "3.5"], [17.5, 21.0, "3.5"]]}], ["Now look at 3.5. It is between 3 and 4. Is it a whole number?", {"k": "line", "lo": 0, "hi": 5, "step": 0.5, "lab": 1, "pts": [[3.5, "3.5", "r"]]}], ["Factors are whole numbers. Draw all the full rows of 21 squares. Look at the side numbers.", {"k": "shape", "shapes": [{"p": [[0, 0], [21, 0], [21, 1], [0, 1]], "grid": true, "t": "1 × 21"}, {"p": [[0, 0], [7, 0], [7, 3], [0, 3]], "grid": true, "t": "3 × 7"}]}], ["So circle Yes or No for Noor. Write why. List the factors of 21.", [{"k": "eq", "rows": ["3.5 is a factor of 21."]}, {"k": "cards", "items": ["Yes", "No"]}]]]}
+  "answer": "The factors of 18 are 1, 2, 3, 6, 9 and 18."
+ },
+ "youdo-10": {
+  "goal": "We find: 3 numbers less than 20 with exactly 4 factors.",
+  "steps": [
+   "Try 6.",
+   "1 × 6 = 6 and 2 × 3 = 6.",
+   "The factors are 1, 2, 3 and 6.",
+   "So 6 has exactly 4 factors. There are other ways too."
+  ],
+  "why": "Factors come in pairs.",
+  "say": [
+   "4 factors make 2 factor pairs.",
+   "6: factors 1, 2, 3 and 6"
+  ],
+  "answer": "6: factors 1, 2, 3 and 6 · 8: factors 1, 2, 4 and 8 · 15: factors 1, 3, 5 and 15. 10 and 14 also work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6: factors ?, ?, ? and 6"]}]], "write": [{"k": "eq", "rows": ["6: factors ?, ?, ? and 6"]}, {"k": "eq", "rows": ["6: factors 1, 2, 3 and 6"]}, {"k": "eq", "rows": ["6: factors 1, 2, 3 and 6"]}, {"k": "eq", "rows": ["6: factors 1, 2, 3 and 6", "8: factors 1, 2, 4 and 8", "15: factors 1, 3, 5 and 15"]}]}
  }
 }

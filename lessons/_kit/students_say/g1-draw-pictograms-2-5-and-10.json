@@ -1,7 +1,7 @@
 {
  "slug": "g1-draw-pictograms-2-5-and-10",
  "scripts": {
-  "3713bcd991": "7 needs 3 / to *make 10*. / 6 is 3 and 3. | 7 + 3 = 10. / 10 + 3 = [13].",
+  "3713bcd991": "7 needs 3 / to *make 10*. / 6 is 3 and 3. | 7 + 3 = 10. / 10 + 3 = [13]. / 6 + 7 = [13].",
   "8833beb7ca": "The *lighter* side / goes up. | The [cup] / is lighter.",
   "d618247431": "1 hour later, / the *short hand* / moves to the next number. | 1 hour after 2 o'clock / is [3] o'clock.",
   "4aee41709c": "The digit's *place* / gives its value. | 4 tens and 3 ones / is [43].",
@@ -27,6 +27,10 @@
   "b9dbef92b8": "1 circle is 10. / 5 is *half a circle*. | 10, 20, 30, and 5 more. / [3 and a half] circles.",
   "af8fe51103": "1 hour later, / the *short hand* / moves to the next number. | 1 hour after 2 o'clock / is [3] o'clock.",
   "b749c12ca0": "1 circle is 2. / 1 is *half a circle*. | Apple [3], / banana [1 and a half], / pear [2].",
-  "b1d4a62909": "1 circle is 2. / 1 is *half a circle*. | Dog [2], / cat [3 and a half], / fish [1]."
+  "b1d4a62909": "1 circle is 2. / 1 is *half a circle*. | Dog [2], / cat [3 and a half], / fish [1].",
+  "fa7a560f1c": "1 circle is 2. / I count in *2s*. | 2, 4, 6, 8, 10. / [5] circles.",
+  "729a1055ff": "Pick the *key*. / Count in that number to 20. | 1 circle = [5] votes. / Draw [4] circles.",
+  "95c0280d07": "Point to each circle. / Count in 2s, / then 5s, then 10s. | Red could have 8, / 20 or [40] votes.",
+  "1eff58af58": "1 circle is 2 days. / 2, 4, 6, 8: [4] circles. | *1 more* day / is [half] a circle."
  }
 }

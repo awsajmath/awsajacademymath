@@ -31,6 +31,7 @@
   "answer": "7 × 9 = 63."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 9. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 6,749 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 4.",
@@ -49,7 +50,7 @@
   "answer": "6,749 rounds to 6,750."
  },
  "pre-2": {
-  "goal": "We find: 84 + 560 = .",
+  "goal": "We find: 84 + 560 = ?",
   "steps": [
    "Write 84 over 560, ones under ones.",
    "Ones: 4 + 0 = 4.",
@@ -67,7 +68,7 @@
   "answer": "84 + 560 = 644."
  },
  "pre-1": {
-  "goal": "We find: 47 × 3 = .",
+  "goal": "We find: 47 × 3 = ?",
   "steps": [
    "Write 47 with 3 under the ones.",
    "Ones: 7 × 3 = 21. Write 1, exchange 2 tens.",
@@ -192,41 +193,43 @@
   "answer": "45 × 32 = 1,440."
  },
  "youdo-4": {
-  "goal": "We find: 67 × 24.",
+  "goal": "We decide: is Saad right that 28 × 41 = 140?",
   "steps": [
-   "Write 67 with 24 under it. Line up the ones.",
-   "Ones row: 67 × 4 = 268. Exchange when you get 10 or more.",
-   "Tens row: write 0 first. 67 × 20 = 1,340. Exchange when you get 10 or more.",
-   "Add the 2 rows: 268 + 1,340.",
-   "So 268 + 1,340 = 1,608. 67 × 24 = 1,608."
+   "Estimate: 30 × 40 = 1,200. 140 is much too small.",
+   "The ones row is right: 28 × 1 = 28.",
+   "The tens row must be 28 × 40 = 1,120, not 112.",
+   "Saad forgot the 0 in the ones place.",
+   "So 28 + 1,120 = 1,148. Saad is not right. Circle No."
   ],
-  "why": "24 is 20 and 4. 67 × 24 is 67 × 4 plus 67 × 20.",
+  "why": "The 4 in 41 is 4 tens. The tens row needs a 0 in the ones place.",
   "say": [
-   "Ones row first.",
-   "Then a 0 and the tens.",
-   "Add the 2 rows."
+   "I estimate: about 1,200.",
+   "The 4 is 4 tens.",
+   "I write the 0 first."
   ],
-  "answer": "67 × 24 = 1,608."
+  "answer": "No. Saad forgot the 0 in the tens row. 28 × 40 = 1,120 and 28 + 1,120 = 1,148.",
+  "pic": {"fp": "tm2ra4", "make": [["Is 28 × 41 about 140? Round first. What tens number is each one near?", {"k": "cards", "items": [["28", "about ?"], ["41", "about ?"]]}], ["28 is about 30. 41 is about 40.", {"k": "cards", "items": [["28", "about 30"], ["41", "about 40"]]}], ["30 × 40 is 3 tens × 4 tens. Make 3 rows of 4 hundreds. How many hundreds?", [{"k": "pv", "cols": "H", "cnt": [{"H": 4}, {"H": 4}, {"H": 4}]}, {"k": "eq", "rows": ["3 tens × 4 tens = ? hundreds"]}]], ["12 hundreds is 1,200. 28 × 41 is about 1,200.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 2}]}, {"k": "eq", "rows": ["30 × 40 = 1,200"]}]], ["Make Saad's number, 140, under 1,200. Is it close?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 2}, {"H": 1, "T": 4}]}]], "see": [["Look at Saad's work. Read each row.", {"k": "own", "marks": []}], ["The first row is 28 × 1 = 28. This row is right.", {"k": "own", "marks": [["ring", 152, 136, 104, 46]]}], ["The second row is 28 × 40. Saad wrote 112. But 112 is 28 × 4.", {"k": "own", "marks": [["ring", 102, 211, 154, 46]]}], ["40 is 10 times 4. The second row must be 10 times bigger. 112 × 10 = ?", [{"k": "own", "marks": [["ring", 102, 211, 154, 46]], "h": 190}, {"k": "pv", "cols": "Th H T O", "rows": ["112", ""]}]], ["112 × 10 = 1,120. The 0 holds the ones place. Saad forgot this 0.", [{"k": "own", "marks": [["ring", 102, 211, 154, 46]], "h": 190}, {"k": "pv", "cols": "Th H T O", "rows": ["112", "1,120"], "move": [0, 1]}]], ["So add the 2 right rows. Is Saad right? Circle Yes or No. Write the answer.", [{"k": "col", "op": "×", "rows": ["28", "41"], "more": ["28", "1,120"], "ans": "?"}, {"k": "cards", "items": ["Yes", "No"]}]]]},
+  "fill": [
+   "1,148"
+  ]
  },
  "youdo-6": {
-  "goal": "We find: how many students can go.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 28 and 52. Draw the bar: 28 equal parts of 52.",
-   "Write 52 with 28 under it. Ones row: 52 × 8 = 416. Exchange when you get 10 or more.",
-   "Tens row: write 0 first. 52 × 20 = 1,040.",
-   "Add the 2 rows: 416 + 1,040.",
-   "So 416 + 1,040 = 1,456. 1,456 students can go."
+   "24 × 25 = 600. I need more rows. Try 26.",
+   "24 × 6 = 144.",
+   "24 × 20 = 480.",
+   "144 + 480 = 624.",
+   "So 26 rows have 624 chairs. There are other ways too."
   ],
-  "why": "28 is 20 and 8. 52 × 28 is 52 × 8 plus 52 × 20.",
+  "why": "We add the ones part and the tens part.",
   "say": [
-   "Ones row first.",
-   "Then a 0 and the tens.",
-   "Add the 2 rows."
+   "Estimate first.",
+   "Then multiply.",
+   "24 × 26 = 624"
   ],
-  "answer": "52 × 28 = 1,456. 1,456 students can go.",
-  "keep": [{"k": "story", "nums": ["28 buses", "52 students"], "q": "How many students can go?"}, 2, {"k": "col", "op": "×", "rows": ["52", "28"], "heads": true, "more": ["416"]}, {"k": "col", "op": "×", "rows": ["52", "28"], "heads": true, "more": ["416", "1,040"]}, {"k": "col", "op": "×", "rows": ["52", "28"], "heads": true, "more": ["416", "1,040"], "ans": "?"}, {"k": "col", "op": "×", "rows": ["52", "28"], "heads": true, "more": ["416", "1,040"], "ans": "1,456"}],
-  "makePics": [-1, -1, {"k": "area", "w": [50, 2], "h": [20, 8], "cells": [["10 flats", "4 rods"], ["40 rods", "16 cubes"]]}, {"k": "tab", "head": ["", "flats", "rods", "cubes"], "rows": [["count", "10", "44", "16"], ["exchange cubes", "10", "45", "6"], ["exchange rods", "14", "?", "6"]], "first": true}]
+  "answer": "24 × 26 = 624 · 24 × 28 = 672. Also 27 rows (648) or 29 rows (696).",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["24 × 26 = ?"]}]], "write": [{"k": "eq", "rows": ["24 × 26 = ?"]}, {"k": "eq", "rows": ["24 × 26 = ?"]}, {"k": "eq", "rows": ["24 × 26 = ?"]}, {"k": "eq", "rows": ["24 × 26 = 624"]}, {"k": "eq", "rows": ["24 × 26 = 624", "24 × 28 = 672"]}]}
  },
  "exit-1": {
   "goal": "We find: why is 47 × 63 = 423 wrong?",
@@ -262,6 +265,7 @@
   "fill": ["3,000", "2,961"]
  },
  "pre-0": {
+  "mid": {"2": ["1", "2"]},
   "goal": "We find: 7 × 30.",
   "steps": [
    "30 is 3 tens.",
@@ -317,21 +321,22 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: 56 × 47.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Write 56 with 47 under it. Line up the ones.",
-   "Ones row: 56 × 7 = 392. Exchange when you get 10 or more.",
-   "Tens row: write 0 first. 56 × 40 = 2,240. Exchange when you get 10 or more.",
-   "Add the 2 rows: 392 + 2,240.",
-   "So 392 + 2,240 = 2,632. 56 × 47 = 2,632."
+   "Pick ones digits: 5 × 6 = 30 ends in 0.",
+   "Make 2 numbers: 35 and 16.",
+   "35 × 6 = 210. 35 × 10 = 350.",
+   "210 + 350 = 560.",
+   "So 35 × 16 = 560. There are other ways too."
   ],
-  "why": "47 is 40 and 7. 56 × 47 is 56 × 7 plus 56 × 40.",
+  "why": "The ones digits decide the last digit of the product.",
   "say": [
-   "Ones row first.",
-   "Then a 0 and the tens.",
-   "Add the 2 rows."
+   "Look at the ones digits:",
+   "5 × 6 = 30.",
+   "35 × 16 = 560"
   ],
-  "answer": "56 × 47 = 2,632."
+  "answer": "35 × 16 = 560 · 25 × 14 = 350. One number ends in 5. The other number is even.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × ? = ?"]}]], "write": [{"k": "eq", "rows": ["? × ? = ?"]}, {"k": "eq", "rows": ["35 × 16 = ?"]}, {"k": "eq", "rows": ["35 × 16 = ?"]}, {"k": "eq", "rows": ["35 × 16 = 560"]}, {"k": "eq", "rows": ["35 × 16 = 560", "25 × 14 = 350"]}]}
  },
  "warm-3": {
   "goal": "We find: the total of the 4 coins.",
@@ -360,40 +365,21 @@
   "fill": ["1.60"]
  },
  "ido-1": {
-  "goal": "We decide: is Saad right that 28 × 41 = 140?",
+  "goal": "We find: 67 × 24.",
   "steps": [
-   "Estimate: 30 × 40 = 1,200. 140 is much too small.",
-   "The ones row is right: 28 × 1 = 28.",
-   "The tens row must be 28 × 40 = 1,120, not 112.",
-   "Saad forgot the 0 in the ones place.",
-   "So 28 + 1,120 = 1,148. Saad is not right. Circle No."
+   "Write 67 with 24 under it. Line up the ones.",
+   "Ones row: 67 × 4 = 268. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 67 × 20 = 1,340. Exchange when you get 10 or more.",
+   "Add the 2 rows: 268 + 1,340.",
+   "So 268 + 1,340 = 1,608. 67 × 24 = 1,608."
   ],
-  "why": "The 4 in 41 is 4 tens. The tens row needs a 0 in the ones place.",
+  "why": "24 is 20 and 4. 67 × 24 is 67 × 4 plus 67 × 20.",
   "say": [
-   "I estimate: about 1,200.",
-   "The 4 is 4 tens.",
-   "I write the 0 first."
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
   ],
-  "answer": "No. Saad forgot the 0 in the tens row. 28 × 40 = 1,120 and 28 + 1,120 = 1,148.",
-  "pic": {
-   "fp": "tm2ra4",
-   "make": [
-    ["Is 28 × 41 about 140? Round first. What tens number is each one near?", {"k": "cards", "items": [["28", "about ?"], ["41", "about ?"]]}],
-    ["28 is about 30. 41 is about 40.", {"k": "cards", "items": [["28", "about 30"], ["41", "about 40"]]}],
-    ["30 × 40 is 3 tens × 4 tens. Make 3 rows of 4 hundreds. How many hundreds?", [{"k": "pv", "cols": "H", "cnt": [{"H": 4}, {"H": 4}, {"H": 4}]}, {"k": "eq", "rows": ["3 tens × 4 tens = ? hundreds"]}]],
-    ["12 hundreds is 1,200. 28 × 41 is about 1,200.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 2}]}, {"k": "eq", "rows": ["30 × 40 = 1,200"]}]],
-    ["Make Saad's number, 140, under 1,200. Is it close?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 2}, {"H": 1, "T": 4}]}]
-   ],
-   "see": [
-    ["Look at Saad's work. Read each row.", {"k": "own", "marks": []}],
-    ["The first row is 28 × 1 = 28. This row is right.", {"k": "own", "marks": [["ring", 152, 136, 104, 46]]}],
-    ["The second row is 28 × 40. Saad wrote 112. But 112 is 28 × 4.", {"k": "own", "marks": [["ring", 102, 211, 154, 46]]}],
-    ["40 is 10 times 4. The second row must be 10 times bigger. 112 × 10 = ?", [{"k": "own", "marks": [["ring", 102, 211, 154, 46]], "h": 190}, {"k": "pv", "cols": "Th H T O", "rows": ["112", ""]}]],
-    ["112 × 10 = 1,120. The 0 holds the ones place. Saad forgot this 0.", [{"k": "own", "marks": [["ring", 102, 211, 154, 46]], "h": 190}, {"k": "pv", "cols": "Th H T O", "rows": ["112", "1,120"], "move": [0, 1]}]],
-    ["So add the 2 right rows. Is Saad right? Circle Yes or No. Write the answer.", [{"k": "col", "op": "×", "rows": ["28", "41"], "more": ["28", "1,120"], "ans": "?"}, {"k": "cards", "items": ["Yes", "No"]}]]
-   ]
-  },
-  "fill": ["1,148"]
+  "answer": "67 × 24 = 1,608."
  },
  "wedo-1": {
   "goal": "We find: the 3 missing digits.",

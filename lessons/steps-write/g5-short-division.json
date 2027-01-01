@@ -46,22 +46,22 @@
   "answer": "4,884 ÷ 4 = 1,221."
  },
  "ido-1": {
-  "goal": "We find: 5,291 ÷ 4 = ? r ?",
+  "goal": "We find: how many tables 859 guests need.",
   "steps": [
-   "Write 5,291 under the division bar and 4 in front.",
-   "Thousands: 5 ÷ 4 = 1 r 1. Write 1 above. Exchange: 1 small before the next digit.",
-   "Hundreds: 12 ÷ 4 = 3. Write 3 above.",
-   "Tens: 9 ÷ 4 = 2 r 1. Write 2 above. Exchange: 1 small before the next digit.",
-   "Ones: 11 ÷ 4 = 2 r 3. Write 2 above. 3 is left: write r 3.",
-   "So 5,291 ÷ 4 = 1,322 r 3."
+   "Divide the guests into groups of 6: 859 ÷ 6.",
+   "Hundreds: 8 ÷ 6 = 1 r 2. Write 1 above. Exchange: 2 small before the next digit.",
+   "Tens: 25 ÷ 6 = 4 r 1. Write 4 above. Exchange: 1 small before the next digit.",
+   "Ones: 19 ÷ 6 = 3 r 1. Write 3 above. 1 is left: write r 1.",
+   "143 tables are full. 1 guest is left. This guest needs a table too.",
+   "So we need 143 + 1 = 144 tables."
   ],
-  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "why": "143 tables seat 143 × 6 = 858 guests. The last guest needs 1 more table.",
   "say": [
-   "Divide each place from the left.",
-   "Write what is left small.",
-   "5,291 ÷ 4 = 1,322 r 3."
+   "859 ÷ 6 = 143 r 1.",
+   "1 guest is left.",
+   "1 more table: 144."
   ],
-  "answer": "5,291 ÷ 4 = 1,322 r 3."
+  "answer": "859 ÷ 6 = 143 r 1. We need 144 tables."
  },
  "ido-2": {
   "goal": "We find: 24,642 ÷ 6 = ?",
@@ -345,6 +345,7 @@
   "mid": {"4": ["9"]}
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,562,318 rounded to the nearest million.",
   "steps": [
    "Circle the millions digit: 4.",
@@ -363,7 +364,7 @@
   "answer": "4,562,318 rounds to 5,000,000."
  },
  "warm-2": {
-  "goal": "We find: 45,210 − 18,635 = .",
+  "goal": "We find: 45,210 − 18,635 = ?",
   "steps": [
    "Write 45,210 over 18,635. Ones: exchange 1 ten. 10 − 5 = 5.",
    "Tens: 0 is less than 3. Exchange 1 hundred: 10 − 3 = 7.",
@@ -482,5 +483,215 @@
    "394 remainder 5."
   ],
   "answer": "3,157 ÷ 8 = 394 r 5."
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Choose an answer: 26.",
+   "Multiply: 26 × 6 = 156.",
+   "Add the remainder: 156 + 4 = 160.",
+   "So 160 ÷ 6 = 26 r 4. There are other ways too."
+  ],
+  "why": "The remainder is what is left after full groups of 6.",
+  "say": [
+   "Find a multiple of 6.",
+   "Then add 4.",
+   "160 ÷ 6 = 26 r 4"
+  ],
+  "answer": "160 ÷ 6 = 26 r 4 · 724 ÷ 6 = 120 r 4. Check: 6 × the answer, then add 4.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 6 = 26 r 4"]}]], "write": [{"k": "eq", "rows": ["? ÷ 6 = 26 r 4"]}, {"k": "eq", "rows": ["? ÷ 6 = 26 r 4"]}, {"k": "eq", "rows": ["160 ÷ 6 = 26 r 4"]}, {"k": "eq", "rows": ["160 ÷ 6 = 26 r 4", "724 ÷ 6 = 120 r 4"]}]}
+ },
+ "youdo-11": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Divide by 4. The cards left are 2, 3 and 5.",
+   "The number must be even, so 2 goes last: 352.",
+   "Find 352 ÷ 4 with short division.",
+   "So 352 ÷ 4 = 88. There are other ways too."
+  ],
+  "why": "An odd number never divides by 2 or 4 with no remainder.",
+  "say": [
+   "Even numbers divide",
+   "by 2 with no remainder.",
+   "352 ÷ 4 = 88"
+  ],
+  "answer": "352 ÷ 4 = 88 · 534 ÷ 2 = 267. Also 532 ÷ 4 = 133 and 354 ÷ 2 = 177. Only 4 ways work: 352 ÷ 4, 532 ÷ 4, 354 ÷ 2, 534 ÷ 2.",
+  "pic": {
+   "first": true,
+   "see": [
+    [
+     "Look at the picture. What can we choose?",
+     [
+      {
+       "k": "own"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "352 ÷ 4 = ?"
+       ]
+      }
+     ]
+    ]
+   ],
+   "write": [
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        324.9,
+        0,
+        72.8,
+        88.8
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "??? ÷ 4 = ?"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        246.8,
+        0,
+        72.8,
+        88.8
+       ],
+       [
+        "ring",
+        403,
+        0,
+        72.8,
+        88.8
+       ],
+       [
+        "ring",
+        168.6,
+        0,
+        72.8,
+        88.8
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "352 ÷ 4 = ?"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own"
+     },
+     {
+      "k": "pad",
+      "h": 130,
+      "marks": [
+       [
+        "line",
+        250,
+        60,
+        250,
+        125,
+        "k"
+       ],
+       [
+        "line",
+        250,
+        60,
+        430,
+        60,
+        "k"
+       ],
+       [
+        "t",
+        215,
+        94,
+        "4",
+        "k",
+        42
+       ],
+       [
+        "t",
+        285,
+        94,
+        "3",
+        "k",
+        42
+       ],
+       [
+        "t",
+        341,
+        94,
+        "5",
+        "k",
+        42
+       ],
+       [
+        "t",
+        397,
+        94,
+        "2",
+        "k",
+        42
+       ],
+       [
+        "t",
+        341,
+        30,
+        "8",
+        "r",
+        42
+       ],
+       [
+        "t",
+        397,
+        30,
+        "8",
+        "r",
+        42
+       ],
+       [
+        "t",
+        375,
+        78,
+        "3",
+        "b",
+        24
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "352 ÷ 4 = 88"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "352 ÷ 4 = 88",
+       "534 ÷ 2 = 267"
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

@@ -103,6 +103,7 @@
   "answer": "8 + 7 = 15."
  },
  "warm-1": {
+  "asks": {"n": 5, "2": "Is 45 in the 10s count? How do you know?"},
   "goal": "We decide: which of 30, 45, 70 are multiples of 10?",
   "steps": [
    "Count in 10s: 10, 20, 30, 40, 50, 60, 70.",
@@ -121,19 +122,20 @@
   "keep": [{"k": "gk", "p": [["nl", 0, 70, 10, {"j": [[0, 10, ""], [10, 20, ""], [20, 30, ""], [30, 40, ""], [40, 50, ""], [50, 60, ""], [60, 70, ""]], "m": {}, "l": [0, 10, 20, 30, 40, 50, 60, 70]}]]}, {"k": "gk", "p": [["nl", 0, 70, 10, {"j": [[0, 10, ""], [10, 20, ""], [20, 30, ""], [30, 40, ""], [40, 50, ""], [50, 60, ""], [60, 70, ""]], "m": {"30": "b"}, "l": [0, 10, 20, 40, 50, 60, 70]}], ["eq", "30: yes", 30]]}, {"k": "gk", "p": [["nl", 30, 60, 10, {"j": [[30, 40, ""], [40, 50, ""], [50, 60, ""]], "m": {"45": "r"}, "l": 10}], ["eq", "45: no", 30]]}, {"k": "gk", "p": [["nl", 0, 70, 10, {"j": [[0, 10, ""], [10, 20, ""], [20, 30, ""], [30, 40, ""], [40, 50, ""], [50, 60, ""], [60, 70, ""]], "m": {"70": "b"}, "l": [0, 10, 20, 30, 40, 50, 60]}], ["eq", "70: yes", 30]]}, {"k": "gk", "p": [["nl", 0, 70, 10, {"j": [[0, 10, ""], [10, 20, ""], [20, 30, ""], [30, 40, ""], [40, 50, ""], [50, 60, ""], [60, 70, ""]], "m": {"30": "b", "45": "r", "70": "b"}, "l": [0, 10, 20, 40, 50, 60]}], ["opt", [["30", "now"], "45", ["70", "now"]], {}]]}]
  },
  "ido-1": {
-  "goal": "We find: how many groups of 2 in 16 counters.",
+  "goal": "We find: the multiples of 2 next to 298.",
   "steps": [
-   "Make groups of 2: 2, 4, 6, 8, 10, 12, 14, 16.",
-   "Count the groups: 8. None are left over.",
-   "8 × 2 = 16.",
-   "So there are 8 groups of 2. 16 is a multiple of 2."
+   "298 ends in 8. It is a multiple of 2.",
+   "The next one is 2 more. The one before is 2 less.",
+   "Next: 8 ones and 2 ones make a new ten.",
+   "So 298 + 2 = 300 and 298 − 2 = 296."
   ],
-  "why": "16 makes groups of 2 with none left over.",
+  "why": "When we count in 2s, each number is 2 more than the one before.",
   "say": [
-   "8 × 2 = 16.",
-   "16 is a multiple of 2."
+   "2 more than 298 is 300.",
+   "2 less than 298 is 296."
   ],
-  "answer": "8 groups of 2. 8 × 2 = 16. 16 is a multiple of 2."
+  "answer": "Next: 300. Before: 296.",
+  "pic": {"fp": "9rnjeu", "make": [["Build 298: 2 flats, 9 rods and 8 cubes.", {"k": "gk", "p": [["b10", 2, 9, 8, {"lab": "298"}]]}], ["Add 2 cubes to find the next multiple. 8 ones + 2 ones = ? ones", {"k": "gk", "p": [["row", ["b10", 2, 9, 8, {"lab": "298"}], ["b10", 0, 0, 2, {"lab": "+2"}]]]}], ["10 ones. Exchange them for 1 rod. Now there are 10 rods. What is the number?", {"k": "gk", "p": [["b10", 2, 9, 0, {"a": [0, 1, 0], "lab": "?"}]]}], ["Start again with 298. Take 2 cubes away to find the one before. How many are left?", {"k": "gk", "p": [["b10", 2, 9, 8, {"x": [0, 0, 2], "lab": "298 − 2 = ?"}]]}]], "see": [["Read the number: 298. It ends in 8. It is a multiple of 2.", {"k": "own", "marks": [["ring", 116, 12, 46, 62]]}], ["Find 298 on the number line. Multiples of 2 are 2 apart.", [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]]}]], ["Next: jump 2 on. 298 + 2 = ?", [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 300, "+2"]], "ask": [300]}]], ["Before: jump 2 back. 298 − 2 = ?", [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 296, "−2"]], "ask": [296]}]], ["So write the next multiple of 2 and the one before.", [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 300, "+2"], [298, 296, "−2"]], "ask": [296, 300]}]]], "write": [{"k": "own", "marks": [["ring", 116, 12, 46, 62]]}, [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 300, "+2"], [298, 296, "−2"]], "ask": [296, 300]}], [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 300, "+2"]], "ask": [300]}], [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 296, 298, 300, 302, 304], "pts": [[298, "298", "n"], [296, "", "b"], [300, "", "b"]], "jumps": [[298, 300, "+2"], [298, 296, "−2"]], "ring": [296, 300]}, {"k": "gk", "p": [["row", ["eq", "298 + 2 = {b:300}", 30], ["eq", "298 − 2 = {b:296}", 30], {"gap": 50}]]}]]}
  },
  "youdo-5": {
   "goal": "We find: 2 × 6 and 2 × 15 from facts we know.",
@@ -151,6 +153,7 @@
   "answer": "2 × 6 = 10 + 2 = 12. 2 × 15 = 20 + 10 = 30."
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Count in 2s, 9 times. Do you get 19?"},
   "goal": "We decide: true or false. Then we finish the sentence about 19.",
   "steps": [
    "2 × 8: count in 2s, 8 times: 2, 4, 6, 8, 10, 12, 14, 16. True.",
@@ -224,6 +227,7 @@
   "answer": "Example: 82, 84 and 86. Any three even numbers from 82 to 98 are right."
  },
  "youdo-6": {
+  "asks": {"n": 5, "1": "What happens when we put the 2 left over dots together?"},
   "goal": "We decide: do two odd numbers add to a multiple of 2?",
   "steps": [
    "3 and 5 are odd. Each one has 1 dot left over.",
@@ -242,6 +246,7 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["eq", "3 + 5 = [8]", 34], ["eq", "7 + 9 = [16]", 34], ["opt", [["Yes", "now"], "No"]]]}]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "To find the number of groups, what do we count?"},
   "goal": "We find: how many groups of 2.",
   "steps": [
    "1 plate has 2 dots. It is 1 group of 2.",
@@ -270,38 +275,29 @@
   }
  },
  "ido-2": {
-  "goal": "We decide: is 194 a multiple of 2?",
+  "asks": {"n": 4, "2": "Make pairs with 4 ones. How many are left over?"},
+  "goal": "We decide: is 194 even?",
   "steps": [
-   "194 = 100 + 90 + 4.",
-   "Hundreds and tens always make pairs. Look at the ones.",
-   "The ones digit is 4. 4 ones make 2 pairs. 0 are left over.",
-   "So yes, 194 is a multiple of 2."
+   "194: look at the ones digit. It is 4.",
+   "Hundreds and tens always make pairs. So only the ones matter.",
+   "Make pairs with 4 ones. 0 are left over.",
+   "So yes, 194 is even. It is a multiple of 2."
   ],
   "why": "Hundreds and tens always split into 2s. Only the ones digit can leave 1 over.",
   "say": [
    "Look at the ones digit: 4.",
    "4 is even.",
-   "194 is a multiple of 2."
+   "194 is even."
   ],
-  "answer": "The ones digit is 4. Yes, 194 is a multiple of 2.",
-  "pic": {
-   "fp": "6vg9qf",
-   "make": [
-    ["Build 194: 1 flat, 9 rods and 4 cubes.", {"k": "gk", "p": [["b10", 1, 9, 4, {"lab": "194"}]]}],
-    ["1 rod is 10. Take 10 counters. Make pairs. Is 1 left over?", {"k": "gk", "p": [["b10", 0, 1, 0, {"lab": "1 rod"}], ["cu", [[10, "r"]], {"per": 11}], ["t", "left over: ?", "n", 24]]}],
-    ["0 are left over. A rod always makes pairs. A flat is 10 rods. It makes pairs too.", {"k": "gk", "p": [["b10", 0, 1, 0, {"lab": "1 rod"}], ["grp", 5, 2, {"k": "ring"}], ["t", "left over: 0", "n", 24]]}],
-    ["We only need to check the 4 ones. Put the 4 cubes in pairs. Is 1 left over?", {"k": "gk", "p": [["b10", 1, 9, 4, {"lab": "194"}], ["t", "4 ones: pairs?", "n", 24]]}]
-   ],
-   "see": [
-    ["Read the number: 194. Point to the ones digit.", {"k": "own", "marks": [["ring", 116, 12, 46, 62]]}],
-    ["Hundreds and tens always make pairs. Cover them. Look only at the ones.", {"k": "own", "marks": [["fill", 12, 12, 102, 60, "w"]]}],
-    ["Draw 1 dot for each one. Make pairs. How many dots are left over?", [{"k": "own", "marks": [["fill", 12, 12, 102, 60, "w"]], "h": 150}, {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}], ["t", "left over: ?", "n", 24]]}]],
-    ["2 pairs. 0 dots are left over.", [{"k": "own", "marks": [["fill", 12, 12, 102, 60, "w"]], "h": 150}, {"k": "gk", "p": [["grp", 2, 2, {"k": "ring"}], ["t", "left over: 0", "n", 24]]}]],
-    ["So write the ones digit. Then circle Yes or No.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["Yes", "No"]}]]
-   ]
-  }
+  "answer": "The ones digit is 4. Yes, 194 is even.",
+  "keep": [{"k": "own", "marks": [["ring", 116, 12, 46, 62]]}, {"k": "own", "marks": [["fill", 12, 12, 102, 60, "w"]]}, {"k": "gk", "p": [["grp", 2, 2, {"k": "ring"}], ["t", "left over: 0", "n", 24]]}, [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", [["Yes", "now"], "No"]]]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "4"
+  ]
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "Look down a shaded column. What stays the same?"},
   "boxes": ["0", "2", "4", "6", "8"],
   "goal": "We find: the multiples of 2 to 30 and their ones digits.",
   "steps": [
@@ -381,6 +377,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "Which numbers here end in 1, 3, 5, 7 or 9?"},
   "goal": "We decide: which numbers are even and which are odd?",
   "steps": [
    "Even numbers end in 0, 2, 4, 6 or 8.",
@@ -423,6 +420,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Which numbers here end in 0, 2, 4, 6 or 8?"},
   "goal": "We decide: which numbers are multiples of 2?",
   "steps": [
    "Multiples of 2 end in 0, 2, 4, 6 or 8.",
@@ -457,7 +455,7 @@
     {"k": "own"},
     {"k": "own", "marks": [["line", 36, 42.6, 47.7, 42.6, "r"], ["line", 197.9, 42.6, 209.6, 42.6, "r"], ["line", 119.9, 102.6, 131.6, 102.6, "r"]]},
     {"k": "own", "marks": [["line", 114, 42.6, 125.7, 42.6, "r"], ["line", 41.9, 102.6, 53.599999999999994, 102.6, "r"], ["line", 192, 102.6, 203.7, 102.6, "r"]]},
-    {"k": "own", "marks": [["path", "M167,2 H217 Q226,2 226,11 V43 Q226,52 217,52 H167 Q158,52 158,43 V11 Q158,2 167,2 Z", "b"], ["path", "M89,62 H139 Q148,62 148,71 V103 Q148,112 139,112 H89 Q80,112 80,103 V71 Q80,62 89,62 Z", "b"]], "crop": [-4, -4, 236, 122]}
+    {"k": "own", "marks": [["path", "M11,2 H61 Q70,2 70,11 V43 Q70,52 61,52 H11 Q2,52 2,43 V11 Q2,2 11,2 Z", "b"], ["path", "M167,2 H217 Q226,2 226,11 V43 Q226,52 217,52 H167 Q158,52 158,43 V11 Q158,2 167,2 Z", "b"], ["path", "M89,62 H139 Q148,62 148,71 V103 Q148,112 139,112 H89 Q80,112 80,103 V71 Q80,62 89,62 Z", "b"]], "crop": [-4, -4, 236, 122]}
    ]
   }
  },
@@ -495,6 +493,7 @@
   "fill": ["12", "6", "12"]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Put 4 ones in pairs. Are any left over?"},
   "goal": "We decide: is 354 a multiple of 2?",
   "steps": [
    "Hundreds and tens always make pairs. Look at the ones.",
@@ -526,38 +525,45 @@
   }
  },
  "exit-0": {
-  "goal": "We find: the next multiple of 2 after 30, and the one before 30.",
+  "goal": "We find: the next multiple of 2 after 138. We tell if 257 is even.",
   "steps": [
-   "Start at 30. Multiples of 2 go up in 2s.",
-   "Next: count on 2 from 30.",
-   "Before: count back 2 from 30.",
-   "So the next multiple is 32. The one before is 28."
+   "138: count on 2. 138 + 2 = 140.",
+   "257: look at the ones digit. It is 7.",
+   "Make pairs with 7 ones. 1 is left over. 7 is odd.",
+   "So the next multiple is 140, and 257 is not even. Circle No."
   ],
-  "why": "Multiples of 2 are 2 apart. 30 + 2 = 32 and 30 − 2 = 28.",
+  "why": "Even numbers end in 0, 2, 4, 6 or 8.",
   "say": [
-   "Count on 2: 32.",
-   "Count back 2: 28."
+   "2 more than 138 is 140.",
+   "257 ends in 7.",
+   "257 is not even."
   ],
-  "answer": "Next: 32. Before: 28.",
-  "keep": [{"k": "line", "lo": 26, "hi": 34, "step": 2, "lab": [30], "pts": [[30, "start", "r"]]}, {"k": "line", "lo": 26, "hi": 34, "step": 2, "lab": [30], "ask": [32], "jumps": [[30, 32, "+2"]], "pts": [[30, "start", "r"]]}, {"k": "line", "lo": 26, "hi": 34, "step": 2, "lab": [30, 32], "ask": [28], "jumps": [[30, 32, "+2"], [30, 28, "−2"]], "pts": [[30, "start", "r"]]}, [{"k": "line", "lo": 26, "hi": 34, "step": 2, "lab": 2, "jumps": [[30, 32, "+2"], [30, 28, "−2"]], "ring": [28, 32]}, {"k": "gk", "p": [["eq", "Next: {b:32}   Before: {b:28}", 34]]}]]
+  "answer": "The next multiple of 2 is 140. 257 is not even. It ends in 7.",
+  "keep": [{"k": "gk", "p": [["nl", 134, 142, 2, {"m": {"138": "r", "140": "b"}, "l": 2, "j": [[138, 140, "+2", 1]]}], ["eq", "138, {b:140}", 36]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["2", "5", "7"]], {"hl": 2}]]}, {"k": "gk", "p": [["grp", 3, 2, {"k": "ring"}], ["cu", [[1, "r"]], {"per": 11, "lab": "1 left over"}]]}, {"k": "gk", "p": [["eq", "138, {b:140}", 36], ["eq", "257 ends in {b:7}", 36], ["opt", ["Yes", ["No", "now"]]]]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "140",
+   "7"
+  ]
  },
  "youdo-8": {
-  "goal": "We find: the multiples of 2 next to 298.",
+  "asks": {"n": 4, "1": "How many groups of 2 are there?"},
+  "goal": "We find: how many groups of 2 in 16 counters.",
   "steps": [
-   "298 ends in 8. It is a multiple of 2.",
-   "The next one is 2 more. The one before is 2 less.",
-   "Next: 8 ones and 2 ones make a new ten.",
-   "So 298 + 2 = 300 and 298 − 2 = 296."
+   "Make groups of 2: 2, 4, 6, 8, 10, 12, 14, 16.",
+   "Count the groups: 8. None are left over.",
+   "8 × 2 = 16.",
+   "So there are 8 groups of 2. 16 is a multiple of 2."
   ],
-  "why": "When we count in 2s, each number is 2 more than the one before.",
+  "why": "16 makes groups of 2 with none left over.",
   "say": [
-   "2 more than 298 is 300.",
-   "2 less than 298 is 296."
+   "8 × 2 = 16.",
+   "16 is a multiple of 2."
   ],
-  "answer": "Next: 300. Before: 296.",
-  "pic": {"fp": "9rnjeu", "make": [["Build 298: 2 flats, 9 rods and 8 cubes.", {"k": "gk", "p": [["b10", 2, 9, 8, {"lab": "298"}]]}], ["Add 2 cubes to find the next multiple. 8 ones + 2 ones = ? ones", {"k": "gk", "p": [["row", ["b10", 2, 9, 8, {"lab": "298"}], ["b10", 0, 0, 2, {"lab": "+2"}]]]}], ["10 ones. Exchange them for 1 rod. Now there are 10 rods. What is the number?", {"k": "gk", "p": [["b10", 2, 9, 0, {"a": [0, 1, 0], "lab": "?"}]]}], ["Start again with 298. Take 2 cubes away to find the one before. How many are left?", {"k": "gk", "p": [["b10", 2, 9, 8, {"x": [0, 0, 2], "lab": "298 − 2 = ?"}]]}]], "see": [["Read the number: 298. It ends in 8. It is a multiple of 2.", {"k": "own", "marks": [["ring", 116, 12, 46, 62]]}], ["Find 298 on the number line. Multiples of 2 are 2 apart.", [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]]}]], ["Next: jump 2 on. 298 + 2 = ?", [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 300, "+2"]], "ask": [300]}]], ["Before: jump 2 back. 298 − 2 = ?", [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 296, "−2"]], "ask": [296]}]], ["So write the next multiple of 2 and the one before.", [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 300, "+2"], [298, 296, "−2"]], "ask": [296, 300]}]]], "write": [{"k": "own", "marks": [["ring", 116, 12, 46, 62]]}, [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 300, "+2"], [298, 296, "−2"]], "ask": [296, 300]}], [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 300, "+2"]], "ask": [300]}], [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 296, 298, 300, 302, 304], "pts": [[298, "298", "n"], [296, "", "b"], [300, "", "b"]], "jumps": [[298, 300, "+2"], [298, 296, "−2"]], "ring": [296, 300]}, {"k": "gk", "p": [["row", ["eq", "298 + 2 = {b:300}", 30], ["eq", "298 − 2 = {b:296}", 30], {"gap": 50}]]}]]}
+  "answer": "8 groups of 2. 8 × 2 = 16. 16 is a multiple of 2."
  },
  "youdo-9": {
+  "asks": {"n": 5, "1": "Which numbers here end in 0, 2, 4, 6 or 8?"},
   "goal": "We decide: which numbers are even and which are odd?",
   "steps": [
    "Even numbers end in 0, 2, 4, 6 or 8.",
@@ -574,5 +580,39 @@
   ],
   "answer": "Even: 518, 34, 400. Odd: 63, 7, 285.",
   "pic": {"fp": "1lf6n4j", "make": [["Write each number on a card. Point to the ones digit of each card.", {"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6}], ["Take 34. The ones digit is 4. Take 4 counters. Then take 7 counters for 7.", {"k": "gk", "p": [["col", ["row", ["t", "34:", "n", 28], ["cu", [[4, "r"]], {"per": 11}]], ["row", ["t", "  7:", "n", 28], ["cu", [[7, "r"]], {"per": 11}]]]]}], ["Put the counters in pairs. Which number has 1 left over?", {"k": "gk", "p": [["col", ["row", ["t", "34:", "n", 28], ["cu", [[4, "r"]], {"per": 11}]], ["row", ["t", "  7:", "n", 28], ["cu", [[7, "r"]], {"per": 11}]]], ["t", "1 left over: ?", "n", 24]]}], ["7 has 1 left over. It is odd. 34 has 0 left over. It is even.", {"k": "gk", "p": [["col", ["row", ["t", "34:", "n", 28], ["grp", 2, 2, {"k": "ring"}]], ["row", ["t", "  7:", "n", 28], ["grp", 3, 2, {"k": "ring"}], ["cu", [[1, "r"]], {}]]]]}], ["Do the same for the ones digits of 63, 518, 400 and 285.", {"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6, "dim": [2, 3]}]], "see": [["Look at the table. It has a row for even and a row for odd.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6}]], ["Learn the ones digits. Even numbers make pairs. Odd numbers have 1 left over.", {"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]]}], ["Write the numbers in a chart. Look at the ones column.", {"k": "pv", "cols": "H T O", "rows": ["63", "518", "34", "7", "400", "285"], "hl": ["O"]}], ["Look at 63. The 6 is in the tens. Which digit do we check?", [{"k": "pv", "cols": "H T O", "rows": ["63"], "hl": ["O"]}, {"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]]}]], ["We check the ones digit, 3. Find 3 in the list.", [{"k": "pv", "cols": "H T O", "rows": ["63"], "hl": ["O"], "ring": [[0, "O"]]}, {"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]]}]], ["So check each number. Write it in the even row or the odd row.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6}]]], "write": [{"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]]}, [{"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6, "now": [1, 2, 4]}, {"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]], "hr": [0]}], [{"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6, "now": []}, {"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]], "hr": [1]}], [{"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6, "now": [0, 3, 5]}, {"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]], "hr": [1]}], [{"k": "own", "marks": [["t", 213, 34, "518, 34, 400", "b", 30], ["t", 213, 96, "63, 7, 285", "b", 30]], "h": 190}, {"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6, "now": []}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick an odd number: 3.",
+   "Count on from 3 to 20. That is 17.",
+   "17 is odd too.",
+   "So 3 + 17 = 20. There are other ways too."
+  ],
+  "why": "2 odd numbers always make a multiple of 2.",
+  "say": [
+   "Check that both numbers are odd.",
+   "3 + 17 = 20"
+  ],
+  "answer": "3 + 17 = 20 · 9 + 11 = 20 · 5 + 15 = 20. 1 + 19 and 7 + 13 also work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 + ? = 20"]}]], "write": [{"k": "eq", "rows": ["3 + ? = 20"]}, {"k": "eq", "rows": ["3 + 17 = 20"]}, {"k": "eq", "rows": ["3 + 17 = 20"]}, {"k": "eq", "rows": ["3 + 17 = 20", "9 + 11 = 20", "5 + 15 = 20"]}]}
+ },
+ "youdo-11": {
+  "asks": {"n": 4, "2": "Which digits are even?"},
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Look at the ones digit.",
+   "A multiple of 2 has an even ones digit.",
+   "The even digits are 0, 2, 4, 6 and 8.",
+   "So the missing digit can be 0, 2, 4, 6 or 8."
+  ],
+  "why": "Even numbers are multiples of 2.",
+  "say": [
+   "Only the ones digit matters.",
+   "The missing digit can be 0,",
+   "2, 4, 6 or 8."
+  ],
+  "answer": "0, 2, 4, 6 and 8.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["35?"]}]], "write": [{"k": "eq", "rows": ["35?"]}, {"k": "eq", "rows": ["35?"]}, {"k": "eq", "rows": ["35?"]}, {"k": "eq", "rows": ["350", "352", "354", "356", "358"]}]}
  }
 }

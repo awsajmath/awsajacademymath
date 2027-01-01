@@ -1,0 +1,11 @@
+{
+ "id": "G5_Fractions_as_division",
+ "module": "g5_fractions_as_division",
+ "gap": "The Exit shares 7 dates between 3 children, so the answer is a mixed number. The I Do problems only have answers less than 1.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ]
+}

@@ -58,6 +58,7 @@
   "answer": "3 × 7 + 2 = 23."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,862 rounded to the nearest hundred.",
   "steps": [
    "Circle the hundreds digit: 8.",
@@ -76,6 +77,7 @@
   "answer": "4,862 rounds to 4,900."
  },
  "ido-2": {
+  "asks": {"n": 4, "3": "How do we write all the steps as one equation?"},
   "goal": "We find: an equation for the words.",
   "steps": [
    "Multiply n by 2. We write 2n.",
@@ -132,7 +134,7 @@
   "fill": ["3"]
  },
  "wedo-2": {
-  "goal": "We decide: does x + 3 mean 3 groups of x?",
+  "boxes": ["3x"], "goal": "We decide: does x + 3 mean 3 groups of x?",
   "steps": [
    "x + 3 is one x and 3 more.",
    "3 groups of x is x + x + x.",
@@ -162,6 +164,7 @@
   "fill": ["3x"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "What does an = sign say about 2 sides?"},
   "goal": "We decide: which one is an equation?",
   "steps": [
    "a) 2b + 9 has no = sign. It is an expression.",
@@ -192,6 +195,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "Is 20 = b − 4 an equation?"},
   "goal": "We decide: which ones are equations?",
   "steps": [
    "a) 3a = 15 has an = sign. Yes.",
@@ -224,6 +228,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What do we do to 3n next?"},
   "goal": "We find: an equation for the words.",
   "steps": [
    "Multiply n by 3. We write 3n.",
@@ -256,6 +261,7 @@
   "fill": ["3n − 4"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "What do we add for the ruler?"},
   "goal": "We find: an equation for the cost.",
   "steps": [
    "5 pens at QR p each: 5 × p. We write 5p.",
@@ -288,6 +294,7 @@
   "fill": ["5p + 3"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Does the total change when we add in a new order?"},
   "goal": "We decide: is 3 + 2n = 17 right for the words?",
   "steps": [
    "The words: n times 2 is 2n. Then add 3: 2n + 3.",
@@ -317,6 +324,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How do we join 2x and 3?"},
   "goal": "We find: an expression for 2 cubes and 3 counters.",
   "steps": [
    "1 cube is x. 2 cubes are x + x. We write 2x.",
@@ -347,6 +355,7 @@
   "fill": ["2x+3"]
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How do we show the 3 counters after 2x?"},
   "goal": "We find: an equation for the cubes and counters.",
   "steps": [
    "2 cubes are x + x. We write 2x.",
@@ -387,6 +396,7 @@
   "fill": ["2x + 3"]
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "What is a short way to write a + a + a?"},
   "goal": "We find: an equation for the bar model.",
   "steps": [
    "The bottom bar has 3 equal parts. Each part is a.",
@@ -401,24 +411,13 @@
    "3a equals 21."
   ],
   "answer": "3a = 21.",
-  "pic": {
-   "fp": "exjh09",
-   "make": [
-    ["Take a paper strip. Write 21 on it. This is the whole.", {"k": "bar", "rows": [{"parts": [[21, "21", "w"]]}]}],
-    ["Take another strip, the same length. Fold it into 3 equal parts. Write a on each part.", {"k": "bar", "rows": [{"parts": [[21, "21", "w"]]}, {"parts": [[7, "a"], [7, "a"], [7, "a"]]}]}],
-    ["Put it under the 21 strip. Point to each part and say: a, a, a. Then point to the whole.", {"k": "bar", "rows": [{"parts": [[21, "21", "w"]]}, {"parts": [[7, "a"], [7, "a"], [7, "a"]], "under": [[0, 2, "the same length as 21"]]}]}]
-   ],
-   "see": [
-    ["Look at the 2 bars. They are the same length. The top bar is 21.", {"k": "own", "marks": [["ring", 2, 1, 488, 98]]}],
-    ["Look at the bottom bar. Each part is a. How many parts?", {"k": "own", "marks": [["ring", 2, 97, 488, 98]]}],
-    ["There are 3 equal parts.", {"k": "own", "marks": [["t", 86, 118, "1", "r", 22], ["t", 246, 118, "2", "r", 22], ["t", 406, 118, "3", "r", 22]]}],
-    ["Add the parts: a + a + a. The top bar tells us they make 21.", [{"k": "own", "marks": [["t", 86, 118, "1", "r", 22], ["t", 246, 118, "2", "r", 22], ["t", 406, 118, "3", "r", 22]], "h": 170}, {"k": "eq", "rows": ["a + a + a = 21"]}]],
-    ["So write a + a + a the short way. Then write = 21.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["a + a + a = 21", "? = 21"]}]]
-   ]
-  },
-  "fill": ["3a"]
+  "pic": {"make": [["Take a paper strip. Write 21 on it. This is the whole.", {"k": "bar", "rows": [{"parts": [[21, "21", "w"]]}]}], ["Take another strip, the same length. Fold it into 3 equal parts. Write a on each part.", {"k": "bar", "rows": [{"parts": [[21, "21", "w"]]}, {"parts": [[7, "a"], [7, "a"], [7, "a"]]}]}], ["Put it under the 21 strip. Point to each part and say: a, a, a. Then point to the whole.", {"k": "bar", "rows": [{"parts": [[21, "21", "w"]]}, {"parts": [[7, "a"], [7, "a"], [7, "a"]], "under": [[0, 2, "the same length as 21"]]}]}]], "see": [["Look at the 2 bars. They are the same length. The top bar is 21.", {"k": "own", "marks": [["ring", 2, 1, 488, 98]]}], ["Look at the bottom bar. Each part is a. How many parts?", {"k": "own", "marks": [["ring", 2, 97, 488, 98]]}], ["There are 3 equal parts.", {"k": "own", "marks": [["t", 86, 118, "1", "r", 22], ["t", 246, 118, "2", "r", 22], ["t", 406, 118, "3", "r", 22]]}], ["Add the parts: a + a + a. The top bar tells us they make 21.", [{"k": "own", "marks": [["t", 86, 118, "1", "r", 22], ["t", 246, 118, "2", "r", 22], ["t", 406, 118, "3", "r", 22]], "h": 200}, {"k": "eq", "rows": ["a + a + a = 21"]}]], ["So write a + a + a the short way. Then write = 21.", [{"k": "own", "marks": [], "h": 200}, {"k": "eq", "rows": ["a + a + a = 21", "3a = 21"]}]]]},
+  "boxes": [
+   "3a = 21"
+  ]
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "How do we write 3 groups of x?"},
   "goal": "We find: an equation for the cubes.",
   "steps": [
    "Count the cubes: x, x, x. There are 3.",
@@ -451,6 +450,7 @@
   "fill": ["3x"]
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Do we add or multiply the part that is 4?"},
   "goal": "We find: an equation for the bar model.",
   "steps": [
    "2 parts are y. We write 2y.",
@@ -483,6 +483,7 @@
   "fill": ["2y + 4"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "How do we write 4 groups of c?"},
   "goal": "We find: an equation for the cubes.",
   "steps": [
    "Count the cubes: c, c, c, c. There are 4.",
@@ -515,6 +516,7 @@
   "fill": ["4c"]
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "How do we show the 5 counters after x?"},
   "goal": "We find: an equation for the cube and counters.",
   "steps": [
    "1 cube is x. We write only x.",
@@ -547,6 +549,7 @@
   "fill": ["x", "5"]
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "What is a short way to write 4 × p?"},
   "goal": "We find: an equation for the bar model.",
   "steps": [
    "The bottom bar has 4 equal parts. Each part is p.",
@@ -579,6 +582,7 @@
   "fill": ["4p"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Take the part of 6 from the whole. What is left?"},
   "boxes": ["2x + 6 = 30", "30 − 6 = 2x"],
   "goal": "We find: 2 different equations for the same bar model.",
   "steps": [
@@ -615,6 +619,7 @@
   "fill": ["2x + 6", "2x"]
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "What number do the 5 parts make together?"},
   "goal": "We find: the equation for the bar model.",
   "steps": [
    "Count the b parts: b + b + b + b + b. That is 5 × b.",
@@ -628,9 +633,13 @@
    "5b = 35."
   ],
   "answer": "5b = 35",
-  "keep": [{"k": "own", "marks": [["ring", 2, 97, 488, 97]]}, [{"k": "own", "marks": [["ring", 2, 1, 488, 97]]}, {"k": "gk", "p": [["eq", "[?] = 35", 38]]}], [{"k": "own"}, {"k": "gk", "p": [["eq", "{b:5b} = 35", 38]]}]]
+  "keep": [{"k": "own", "marks": [["ring", 2, 97, 488, 97]]}, [{"k": "own", "marks": [["ring", 2, 1, 488, 97]]}, {"k": "gk", "p": [["eq", "[?] = 35", 38]]}], [{"k": "own"}, {"k": "gk", "p": [["eq", "{b:5b} = 35", 38]]}]],
+  "boxes": [
+   "5b = 35"
+  ]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "What is a short way to write m × 4?"},
   "goal": "We find: the equation for the number story.",
   "steps": [
    "Start with m. Multiply by 4, then add 3.",
@@ -645,9 +654,13 @@
    "4m + 3 = 23."
   ],
   "answer": "4m + 3 = 23",
-  "keep": [{"k": "mach", "in": "m", "ops": ["× 4", "+ 3"], "out": "?", "mid": ["?"]}, {"k": "mach", "in": "m", "ops": ["× 4", "+ 3"], "out": "?", "mid": ["4m"]}, [{"k": "mach", "in": "m", "ops": ["× 4", "+ 3"], "out": "23", "mid": ["4m"]}, {"k": "gk", "p": [["eq", "4m + 3 = [?]", 38]]}], [{"k": "mach", "in": "m", "ops": ["× 4", "+ 3"], "out": "23", "mid": ["4m"]}, {"k": "gk", "p": [["eq", "{b:4m + 3 = 23}", 38]]}]]
+  "keep": [{"k": "mach", "in": "m", "ops": ["× 4", "+ 3"], "out": "?", "mid": ["?"]}, {"k": "mach", "in": "m", "ops": ["× 4", "+ 3"], "out": "?", "mid": ["4m"]}, [{"k": "mach", "in": "m", "ops": ["× 4", "+ 3"], "out": "23", "mid": ["4m"]}, {"k": "gk", "p": [["eq", "4m + 3 = [?]", 38]]}], [{"k": "mach", "in": "m", "ops": ["× 4", "+ 3"], "out": "23", "mid": ["4m"]}, {"k": "gk", "p": [["eq", "{b:4m + 3 = 23}", 38]]}]],
+  "boxes": [
+   "4m + 3 = 23"
+  ]
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Do the 2 counters mean + 2 or × 2?"},
   "goal": "We find: the equation for the picture.",
   "steps": [
    "3 cubes of x: 3 × x. We write 3x.",
@@ -662,13 +675,14 @@
    "Together they are 17."
   ],
   "answer": "3x + 2 = 17.",
-  "pic": {"first": true, "make": [["Take 3 cards with x and 2 cards with 1.", {"k": "cards", "items": ["x", "x", "x", "1", "1"], "w": 5}], ["Put them on a balance. Put 17 on the other side. It is level.", {"k": "bal", "l": ["x", "x", "x", "1", "1"], "r": ["17"]}], ["Say what is on each side. Use “is equal to” for the balance.", {"k": "bal", "l": ["x", "x", "x", "1", "1"], "r": ["17"]}]], "see": [["Count the cubes and the counters in the picture.", {"k": "own", "marks": []}], ["Draw a bar with a part for each cube and a part for the 2 counters. The whole is 17.", {"k": "bar", "rows": [{"parts": [[5, "x", "o"], [5, "x", "o"], [5, "x", "o"], [2, "2", "g"]], "top": "17"}]}], ["So write 3 of x in a short way. Add 2. Write = 17.", [{"k": "bar", "rows": [{"parts": [[5, "x", "o"], [5, "x", "o"], [5, "x", "o"], [2, "2", "g"]], "top": "17"}]}, {"k": "eq", "rows": ["? + 2 = 17"]}]]], "write": [{"k": "own", "marks": []}, {"k": "own", "marks": []}, {"k": "bar", "rows": [{"parts": [[5, "x", "o"], [5, "x", "o"], [5, "x", "o"], [2, "2", "g"]], "top": "17"}]}, [{"k": "bar", "rows": [{"parts": [[5, "x", "o"], [5, "x", "o"], [5, "x", "o"], [2, "2", "g"]], "top": "17"}]}, {"k": "eq", "rows": ["? + 2 = 17"]}]]},
+  "pic": {"first": true, "make": [["Take 3 cards with x and 2 cards with 1.", {"k": "cards", "items": ["x", "x", "x", "1", "1"], "w": 5}], ["Put them on a balance. Put 17 on the other side. It is level.", {"k": "bal", "l": ["x", "x", "x", "1", "1"], "r": ["17"]}], ["Say what is on each side. Use “is equal to” for the balance.", {"k": "bal", "l": ["x", "x", "x", "1", "1"], "r": ["17"]}]], "see": [["Count the cubes and the counters in the picture.", {"k": "own", "marks": []}], ["Draw a bar with a part for each cube and a part for the 2 counters. The whole is 17.", {"k": "bar", "rows": [{"parts": [[5, "x", "o"], [5, "x", "o"], [5, "x", "o"], [2, "2", "g"]], "top": "17"}]}], ["So write 3 of x in a short way. Add 2. Write = 17.", [{"k": "bar", "rows": [{"parts": [[5, "x", "o"], [5, "x", "o"], [5, "x", "o"], [2, "2", "g"]], "top": "17"}]}, {"k": "eq", "rows": ["? + 2 = 17"]}]]], "write": [{"k": "own", "marks": []}, {"k": "own", "marks": []}, {"k": "bar", "rows": [{"parts": [[5, "x", "o"], [5, "x", "o"], [5, "x", "o"], [2, "2", "g"]], "top": "17"}]}, [{"k": "bar", "rows": [{"parts": [[5, "x", "o"], [5, "x", "o"], [5, "x", "o"], [2, "2", "g"]], "top": "17"}]}, {"k": "eq", "rows": ["3x + 2 = 17"]}]]},
   "ask": "1 cube is x. 1 counter is 1. Write the equation. // [3x + 2] = 17",
   "fill": [
    "3x"
   ]
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "What happens to m when Mona gives away 8?"},
   "goal": "We find: the equation for the story.",
   "steps": [
    "Mona has m stickers at the start.",
@@ -683,11 +697,28 @@
    "It is equal to 15."
   ],
   "answer": "m − 8 = 15.",
-  "pic": {"first": true, "make": [["Take a bag. Write m on it. This is all the stickers.", {"k": "cards", "items": ["m"], "w": 1}], ["Take out 8 counters. Mona gives them away.", {"k": "grp", "n": 2, "each": [8, 15], "names": ["gives away 8", "15 left"]}], ["Say the story in order. What is first? What happens? What is left?", {"k": "cards", "items": [["m", "start"], ["8", "gives away"], ["15", "left"]], "w": 3}]], "see": [["Read the story two times. Circle m, 8 and 15.", {"k": "story", "nums": ["m stickers", "gives away 8", "15 are left"], "q": "Write the equation."}], ["Draw a bar for m. Cross out 8. 15 are left.", {"k": "bar", "rows": [{"parts": [[15, "15 left", "g"], [8, "8", "w", "x"]], "top": "m"}]}], ["So write it in order. Start with m.", [{"k": "bar", "rows": [{"parts": [[15, "15 left", "g"], [8, "8", "w", "x"]], "top": "m"}]}, {"k": "eq", "rows": ["? − ? = 15"]}]]], "write": [{"k": "story", "nums": ["m stickers", "gives away 8", "15 are left"], "q": "Write the equation."}, {"k": "bar", "rows": [{"parts": [[15, "?", "g"], [8, "8", "w", "x"]], "top": "m"}]}, {"k": "bar", "rows": [{"parts": [[15, "15 left", "g"], [8, "8", "w", "x"]], "top": "m"}]}, [{"k": "bar", "rows": [{"parts": [[15, "15 left", "g"], [8, "8", "w", "x"]], "top": "m"}]}, {"k": "eq", "rows": ["? − ? = 15"]}]]},
+  "pic": {"first": true, "make": [["Take a bag. Write m on it. This is all the stickers.", {"k": "cards", "items": ["m"], "w": 1}], ["Take out 8 counters. Mona gives them away.", {"k": "grp", "n": 2, "each": [8, 15], "names": ["gives away 8", "15 left"]}], ["Say the story in order. What is first? What happens? What is left?", {"k": "cards", "items": [["m", "start"], ["8", "gives away"], ["15", "left"]], "w": 3}]], "see": [["Read the story two times. Circle m, 8 and 15.", {"k": "story", "nums": ["m stickers", "gives away 8", "15 are left"], "q": "Write the equation."}], ["Draw a bar for m. Cross out 8. 15 are left.", {"k": "bar", "rows": [{"parts": [[15, "15 left", "g"], [8, "8", "w", "x"]], "top": "m"}]}], ["So write it in order. Start with m.", [{"k": "bar", "rows": [{"parts": [[15, "15 left", "g"], [8, "8", "w", "x"]], "top": "m"}]}, {"k": "eq", "rows": ["? − ? = 15"]}]]], "write": [{"k": "story", "nums": ["m stickers", "gives away 8", "15 are left"], "q": "Write the equation."}, {"k": "bar", "rows": [{"parts": [[15, "?", "g"], [8, "8", "w", "x"]], "top": "m"}]}, {"k": "bar", "rows": [{"parts": [[15, "15 left", "g"], [8, "8", "w", "x"]], "top": "m"}]}, [{"k": "bar", "rows": [{"parts": [[15, "15 left", "g"], [8, "8", "w", "x"]], "top": "m"}]}, {"k": "eq", "rows": ["m − 8 = 15"]}]]},
   "ask": "Mona has m stickers. She gives away 8 stickers. 15 stickers are left. Write the equation. // [m − 8] = 15",
   "fill": [
    "m",
    "8"
   ]
+ },
+ "youdo-10": {
+  "asks": {"n": 4, "2": "How do we write 2 x parts in a short way?"},
+  "goal": "We find: an equation with a whole of 25.",
+  "steps": [
+   "Draw a long bar. Write 25 for the whole.",
+   "Cut it into x, x and 5.",
+   "2 x parts are 2x.",
+   "So the equation is 2x + 5 = 25. There are other ways too."
+  ],
+  "why": "The parts of the bar are equal to the whole.",
+  "say": [
+   "All the parts together make 25.",
+   "2x + 5 = 25"
+  ],
+  "answer": "2x + 5 = 25 · 3x + 4 = 25. Check: count the x parts in the bar.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?x + ? = 25"]}]]], "write": [[{"k": "own", "marks": [["path", "M22 89v-12h270v12", "k"], ["t", 157.0, 55, 25, "k", 30], ["path", "M22 103h270v60h-270z", "k"]]}, {"k": "eq", "rows": ["?x + ? = 25"]}], [{"k": "own", "marks": [["path", "M22 89v-12h270v12", "k"], ["t", 157.0, 55, 25, "k", 30], ["fill", 22.0, 103, 108.0, 60, "y"], ["path", "M22 103h108v60h-108z", "k"], ["t", 76.0, 133, "x", "k", 28], ["fill", 130.0, 103, 108.0, 60, "y"], ["path", "M130 103h108v60h-108z", "k"], ["t", 184.0, 133, "x", "k", 28], ["fill", 238.0, 103, 54.0, 60, "b"], ["path", "M238 103h54v60h-54z", "k"], ["t", 265.0, 133, 5, "k", 28]]}, {"k": "eq", "rows": ["?x + 5 = 25"]}], [{"k": "own", "marks": [["path", "M22 89v-12h270v12", "k"], ["t", 157.0, 55, 25, "k", 30], ["fill", 22.0, 103, 108.0, 60, "y"], ["path", "M22 103h108v60h-108z", "k"], ["t", 76.0, 133, "x", "k", 28], ["fill", 130.0, 103, 108.0, 60, "y"], ["path", "M130 103h108v60h-108z", "k"], ["t", 184.0, 133, "x", "k", 28], ["fill", 238.0, 103, 54.0, 60, "b"], ["path", "M238 103h54v60h-54z", "k"], ["t", 265.0, 133, 5, "k", 28], ["ring", 18, 99, 224, 68], ["t", 130, 195, "2x", "k", 30]]}, {"k": "eq", "rows": ["?x + 5 = 25"]}], [{"k": "own", "marks": [["path", "M22 89v-12h270v12", "k"], ["t", 157.0, 55, 25, "k", 30], ["fill", 22.0, 103, 108.0, 60, "y"], ["path", "M22 103h108v60h-108z", "k"], ["t", 76.0, 133, "x", "k", 28], ["fill", 130.0, 103, 108.0, 60, "y"], ["path", "M130 103h108v60h-108z", "k"], ["t", 184.0, 133, "x", "k", 28], ["fill", 238.0, 103, 54.0, 60, "b"], ["path", "M238 103h54v60h-54z", "k"], ["t", 265.0, 133, 5, "k", 28], ["t", 157.0, 195, "2x + 5 = 25", "r", 28], ["path", "M348 89v-12h270v12", "k"], ["t", 483.0, 55, 25, "k", 30], ["fill", 348.0, 103, 75.60000000000001, 60, "y"], ["path", "M348 103h75.6v60h-75.6z", "k"], ["t", 385.8, 133, "x", "k", 28], ["fill", 423.6, 103, 75.60000000000001, 60, "y"], ["path", "M423.6 103h75.6v60h-75.6z", "k"], ["t", 461.40000000000003, 133, "x", "k", 28], ["fill", 499.20000000000005, 103, 75.60000000000001, 60, "y"], ["path", "M499.2 103h75.6v60h-75.6z", "k"], ["t", 537.0, 133, "x", "k", 28], ["fill", 574.8000000000001, 103, 43.2, 60, "b"], ["path", "M574.8 103h43.2v60h-43.2z", "k"], ["t", 596.4000000000001, 133, 4, "k", 28], ["t", 483.0, 195, "3x + 4 = 25", "r", 28]]}, {"k": "eq", "rows": ["2x + 5 = 25", "3x + 4 = 25"]}]]}
  }
 }

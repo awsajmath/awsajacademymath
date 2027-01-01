@@ -30,6 +30,7 @@
   "answer": "6 × 4 = 24."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 47 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 4.",
@@ -48,7 +49,7 @@
   "answer": "47 rounds to 50."
  },
  "warm-3": {
-  "goal": "We find: 342 + 157 = .",
+  "goal": "We find: 342 + 157 = ?",
   "steps": [
    "Write 342 and 157 in columns, ones under ones.",
    "Ones: 2 + 7 = 9.",
@@ -83,6 +84,7 @@
   "keep": [{"k": "own", "marks": [["ring", 161, 306, 34, 34], ["arrow", 177.8, 296, 177.8, 100], ["dot", 177.8, 92.1, "r"]]}, {"k": "own", "marks": [["arrow", 177.8, 296, 177.8, 100], ["arrow", 172, 92.1, 118, 92.1], ["dot", 177.8, 92.1, "r"]]}, {"k": "own", "marks": [["arrow", 177.8, 296, 177.8, 100], ["arrow", 172, 92.1, 118, 92.1], ["ring", 66, 56, 44, 72]]}, [{"k": "own", "marks": [["arrow", 177.8, 296, 177.8, 100], ["arrow", 172, 92.1, 118, 92.1]], "h": 290}, {"k": "gk", "p": [["eq", "10,  {b:11},  12", 36], ["eq", "year 2: {b:11 m}", 36]]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "We are on the line. How do we find the year?"},
   "goal": "We find: the year when the tree was 7 m.",
   "steps": [
    "Find 7 m on the side. It is halfway between 6 and 8.",
@@ -119,6 +121,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
+  "asks": {"n": 5, "3": "We are on the line. Where do we read the time?"},
   "goal": "We find: the time when it was 35 °C.",
   "steps": [
    "Find 35 °C on the side. It is between 30 and 40.",
@@ -158,6 +161,7 @@
   "seePics": [{"k": "own", "h": 330, "marks": [["ring", 338.3, 302.1, 54.2, 41.3], ["line", 365.4, 298.2, 365.4, 68.9, "o"], ["arrow", 365.4, 68.9, 116.2, 68.9], ["dot", 365.4, 68.9, "r"]]}, {"k": "own", "h": 330, "marks": [["ring", 338.3, 302.1, 54.2, 41.3], ["line", 365.4, 298.2, 365.4, 68.9, "o"], ["arrow", 365.4, 68.9, 116.2, 68.9], ["dot", 365.4, 68.9, "r"], ["ring", 66.8, 86.8, 42.4, 29.7], ["dot", 116.2, 68.9, "r"], ["t", 147.7, 68.9, "35", "r", 22]]}, {"k": "own", "h": 330, "marks": [["dot", 365.4, 68.9, "r"], ["t", 370.2, 41.1, "35", "k", 25], ["ring", 96.2, 302.1, 38.0, 41.3], ["line", 115.2, 298.2, 115.2, 167.2, "o"], ["arrow", 115.2, 167.2, 116.2, 167.2], ["dot", 115.2, 167.2, "r"], ["t", 146.7, 191.4, "20", "k", 25]]}, [{"k": "own", "h": 330, "marks": [["ring", 338.3, 302.1, 54.2, 41.3], ["line", 365.4, 298.2, 365.4, 68.9, "o"], ["arrow", 365.4, 68.9, 116.2, 68.9], ["dot", 365.4, 68.9, "r"], ["t", 370.2, 41.1, "35", "k", 25], ["ring", 96.2, 302.1, 38.0, 41.3], ["line", 115.2, 298.2, 115.2, 167.2, "o"], ["arrow", 115.2, 167.2, 116.2, 167.2], ["dot", 115.2, 167.2, "r"], ["t", 146.7, 191.4, "20", "k", 25]]}, {"k": "eq", "rows": ["35 − 20"]}], [{"k": "own", "h": 330, "marks": [["dot", 365.4, 68.9, "r"], ["t", 370.2, 41.1, "35", "k", 25], ["dot", 115.2, 167.2, "r"], ["t", 146.7, 191.4, "20", "k", 25], ["line", 115.2, 167.2, 365.4, 167.2, "b"], ["line", 365.4, 167.2, 365.4, 68.9, "r"], ["dot", 115.2, 167.2, "r"], ["dot", 365.4, 68.9, "r"], ["t", 406.6, 118.1, "?", "r", 30]]}, {"k": "eq", "rows": ["35 − 20 = ?"]}], [{"k": "own", "h": 330, "marks": [["dot", 365.4, 68.9, "r"], ["t", 370.2, 41.1, "35", "k", 25], ["dot", 115.2, 167.2, "r"], ["t", 146.7, 191.4, "20", "k", 25], ["line", 115.2, 167.2, 365.4, 167.2, "b"], ["line", 365.4, 167.2, 365.4, 68.9, "r"], ["dot", 115.2, 167.2, "r"], ["dot", 365.4, 68.9, "r"], ["t", 406.6, 118.1, "?", "r", 30]]}, {"k": "eq", "rows": ["35 − 20 = ?"]}]]
  },
  "wedo-1": {
+  "asks": {"n": 5, "4": "What height is halfway between 8 cm and 12 cm?"},
   "goal": "We find: about how tall the plant is on day 5.",
   "steps": [
    "Find day 5 at the bottom. There is no point there.",
@@ -277,25 +281,25 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 3, 5, {"x": [0, 2, 0]}], ["eq", "3 tens − 2 tens = {b:1} ten", 30]]}, {"k": "gk", "p": [["b10", 0, 3, 5, {"x": [0, 2, 0]}], ["eq", "1 ten and {r:5} ones", 30]]}, {"k": "gk", "p": [["nl", 5, 45, 10, {"j": [[35, 25, "−10", 0], [25, 15, "−10", 0]], "m": {"35": "r", "15": "b"}, "l": []}], ["eq", "35 − 20 = {b:15}", 36]]}]
  },
  "youdo-7": {
-  "boxes": ["15", "30"],
-  "goal": "We find: how much warmer, and the temperature now.",
+  "asks": {"n": 4, "1": "What temperature is 10 °C more than 20 °C?"},
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Compare 35 °C and 20 °C: 35 − 20 = ?",
-   "It is 15 °C warmer at 12 o'clock.",
-   "Then it gets 5 °C cooler: 35 − 5.",
-   "So it is 15 °C warmer, and now it is 30 °C."
+   "At 8 o'clock it is 20 °C.",
+   "Add 10: look for 30 °C.",
+   "It is 30 °C at 10 o'clock.",
+   "So 8 o'clock and 10 o'clock have a difference of 10 °C. There are other ways too."
   ],
-  "why": "The gap from 20 to 35 is 15. 5 less than 35 is 30.",
+  "why": "Go up to the line, then across to read the temperature.",
   "say": [
-   "35 − 20 = 15.",
-   "It is 15 °C warmer.",
-   "35 − 5 = 30.",
-   "Now it is 30 °C."
+   "Read each temperature first.",
+   "Then subtract.",
+   "8 o'clock and 10 o'clock"
   ],
-  "answer": "It is 15 °C warmer at 12 o'clock. Now it is 30 °C.",
-  "keep": [{"k": "gk", "p": [["bar", [["12 o'clock", [[35, "35 °C", "r"]]], ["8 o'clock", [[20, "20 °C", "b"], [15, "?", "e"]]]], {}], ["eq", "35 − 20 = [?]", 36]]}, {"k": "gk", "p": [["bar", [["12 o'clock", [[35, "35 °C", "r"]]], ["8 o'clock", [[20, "20 °C", "b"], [15, "15 °C", "g"]]]], {}], ["eq", "35 − 20 = {b:15}", 36]]}, {"k": "gk", "p": [["nl", 20, 40, 1, {"j": [[35, 30, "−5", 1]], "m": {"35": "r", "30": "?"}, "l": [20, 40]}], ["eq", "35 − 5 = [?]", 36]]}, {"k": "gk", "p": [["bar", [["12 o'clock", [[35, "35 °C", "r"]]], ["8 o'clock", [[20, "20 °C", "b"], [15, "15 °C", "g"]]]], {}], ["eq", "{b:15} °C warmer", 32], ["nl", 20, 40, 1, {"j": [[35, 30, "−5", 0]], "m": {"35": "r", "30": "b"}, "l": [20, 40]}], ["eq", "Now: {b:30} °C", 32]]}]
+  "answer": "8 o'clock and 10 o'clock · 8 o'clock and 11 o'clock · 9 o'clock and 12 o'clock. Also 12 o'clock and 1 o'clock. The order can change.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["8 o'clock and ? o'clock"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["8 o'clock and ? o'clock"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["8 o'clock and 10 o'clock", "8 o'clock and 11 o'clock", "9 o'clock and 12 o'clock"]}]]}
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Is the point on a scale number or between 2 numbers?"},
   "goal": "We decide: is the plant 3 cm on day 2?",
   "steps": [
    "The scale goes up in 2s: 0, 2, 4, 6.",
@@ -327,6 +331,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "We touch the line at 12 cm. Where do we go now?"},
   "goal": "We find: the day when the plant was 12 cm.",
   "steps": [
    "Find 12 cm at the side.",
@@ -392,6 +397,7 @@
   "fill": ["6 m"]
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Which point on the graph shows the hottest time?"},
   "goal": "We find: the hottest time.",
   "steps": [
    "A higher point means a higher temperature.",
@@ -422,6 +428,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Does the line go up or down after year 3?"},
   "goal": "We decide: is each sentence about the tree true or false?",
   "steps": [
    "Year 3: go up to the line, then across. It is 13 m. This is true.",
@@ -454,6 +461,7 @@
   "fill": [": True", ": False", ": True"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Go across at 25. How many points does the line touch?"},
   "goal": "We find: all the times when it was 25 °C.",
   "steps": [
    "25 is halfway from 20 to 30.",

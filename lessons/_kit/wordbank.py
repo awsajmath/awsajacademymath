@@ -23,7 +23,9 @@ Arabic: Modern Standard Arabic school math words as used in Gulf (Qatar) classro
 where the word stands alone, no diacritics unless needed. conf="check" marks a word the teacher should confirm is the
 usual Qatari classroom word (these go on the teacher's decisions page). WORDBANK.md is the readable table.
 """
+import json
 import re
+from pathlib import Path
 
 GRADES = ["PK", "K", "G1", "G2", "G3", "G4", "G5"]
 GRADE_NAME = {"PK4": "PK", "Kindergarten": "K", "Grade 1": "G1", "Grade 2": "G2", "Grade 3": "G3", "Grade 4": "G4", "Grade 5": "G5"}
@@ -308,12 +310,12 @@ BANK = [
       sense="time", default=True, pl=[("seconds", "ثوانٍ", "thawanin")]),
     E("hour hand", "Time", "G1", "The short hand on a clock.", ["The hour hand points to ___."], "عقرب الساعات", "'aqrab as-sa'at", avoid=["little hand"]),
     E("minute hand", "Time", "G1", "The long hand on a clock.", ["The minute hand points to ___."], "عقرب الدقائق", "'aqrab ad-daqa'iq", avoid=["big hand"]),
-    E("o'clock", "Time", "G1", "The minute hand points to 12.", ["It is ___ o'clock."], "تمامًا", "tamaman", "check"),
+    E("o'clock", "Time", "G1", "The minute hand points to 12.", ["It is ___ o'clock."], "تماما", "tamam", "check"),
     E("half past", "Time", "G1", "30 minutes after the hour.", ["It is half past ___."], "والنصف", "wan-nisf"),
     E("quarter past", "Time", "G2", "15 minutes after the hour.", ["It is quarter past ___."], "والربع", "war-rub'"),
-    E("quarter to", "Time", "G2", "15 minutes before the hour.", ["It is quarter to ___."], "إلا ربعًا", "illa rub'an"),
-    E("a.m.", "Time", "G2", "Before 12 noon.", ["___ a.m. is in the morning."], "صباحًا", "sabahan", avoid=["morning time"]),
-    E("p.m.", "Time", "G2", "After 12 noon.", ["___ p.m. is after noon."], "مساءً", "masa'an"),
+    E("quarter to", "Time", "G2", "15 minutes before the hour.", ["It is quarter to ___."], "إلا ربعا", "illa rub'"),
+    E("a.m.", "Time", "G2", "Before 12 noon.", ["___ a.m. is in the morning."], "في الصباح", "fi as-sabah", avoid=["morning time"]),
+    E("p.m.", "Time", "G2", "After 12 noon.", ["___ p.m. is after noon."], "في المساء", "fi al-masa'"),
     E("elapsed time", "Time", "G3", "How long from the start to the end.", ["From ___ to ___ is ___ minutes."], "الزمن المنقضي", "az-zaman al-munqadi", "check",
       syn=["how long"], avoid=["time taken"]),
     E("clock", "Time", "G1", "It shows the time.", ["The clock shows ___."], "ساعة", "sa'a"),
@@ -341,7 +343,7 @@ BANK = [
     E("vertex", "Geometry", "G1", "A corner point where sides or edges meet.", ["It has ___ vertices."], "رأس", "ra's", syn=["vertices"], avoid=["point"], pl=[("vertices", "رؤوس", "ru'us")]),
     E("face", "Geometry", "G1", "A flat surface of a 3D shape.", ["It has ___ faces."], "وجه", "wajh", pl=[("faces", "أوجه", "awjuh")]),
     E("edge", "Geometry", "G1", "Where 2 faces meet.", ["It has ___ edges."], "حرف", "harf", pl=[("edges", "أحرف", "ahruf")]),
-    E("curved surface", "Geometry", "G1", "A round surface, not flat.", ["A ___ has a curved surface."], "سطح منحن", "sath munhani", syn=["curved"]),
+    E("curved surface", "Geometry", "G1", "A round surface, not flat.", ["A ___ has a curved surface."], "سطح منحني", "sath munhani", syn=["curved"]),
     E("straight", "Geometry", "G1", "No bends, not curved.", ["The side is straight."], "مستقيم", "mustaqim"),
     E("flat", "Geometry", "G1", "Not curved.", ["The face is flat."], "مسطح", "musattah"),
     E("circle", "Geometry", "PK", "A round 2D shape with no corners.", ["It is a circle."], "دائرة", "da'ira"),
@@ -474,7 +476,7 @@ BANK = [
     # position sense is picked by the chip "third (position)", L["senses"], or a meaning about a line, place or order.
     E("first", "Counting", "K", "Number 1 in the line: at the front.", ["___ is first."], "الأول", "al-awwal", syn=["1st"],
       sense="position", default=True),
-    E("first (sequence)", "Time", "PK", "What happens at the start.", ["First, ___."], "أولًا", "awwalan", "check",
+    E("first (sequence)", "Time", "PK", "What happens at the start.", ["First, ___."], "في البداية", "fi al-bidaya", "check",
       word="first", sense="sequence", cue=r"happen|we do|the order we|before the rest|at the start"),
     E("second (position)", "Counting", "K", "Number 2 in the line.", ["___ is second."], "الثاني", "ath-thani", syn=["2nd"],
       word="second", sense="position", cue=r"position|line|place|after the first|2nd|order|ordinal"),
@@ -512,14 +514,14 @@ BANK = [
     # Add and subtract
     E("added", "Add and subtract", "PK", "Put in, so there are more.", ["___ were added."], "أُضيف", "udifa", "check"),
     E("taken away", "Add and subtract", "PK", "Moved out: gone.", ["___ were taken away."], "أُخذ", "ukhidha", "check"),
-    E("not a double", "Add and subtract", "PK", "The two sides are different.", ["It is not a double."], "ليس ضعفًا", "laysa di'fan", "check"),
-    E("not enough", "Add and subtract", "G1", "Too few to take away.", ["There are not enough ___."], "غير كافٍ", "ghayr kafin", "check", syn=["not enough tens"]),
+    E("not a double", "Add and subtract", "PK", "The two sides are different.", ["It is not a double."], "ليس ضعفا", "laysa di'f", "check"),
+    E("not enough", "Add and subtract", "G1", "Too few to take away.", ["There are not enough ___."], "غير كافي", "ghayr kafi", "check", syn=["not enough tens"]),
     # Multiply and divide
     E("share", "Multiply and divide", "PK", "Give one to you, one to me.", ["I share ___ between ___."], "توزيع", "tawzi'", "check"),
     E("fair", "Multiply and divide", "PK", "Each one has the same.", ["It is fair."], "عادل", "'adil", "check"),
     E("not fair", "Multiply and divide", "PK", "One has more.", ["It is not fair."], "غير عادل", "ghayr 'adil", "check"),
     E("both", "Multiply and divide", "G2", "In the two groups.", ["___ is in both."], "كلاهما", "kilahuma", "check"),
-    E("not equal", "Multiply and divide", "G2", "The groups are not the same.", ["The groups are not equal."], "غير متساوٍ", "ghayr mutasawin", "check"),
+    E("not equal", "Multiply and divide", "G2", "The groups are not the same.", ["The groups are not equal."], "غير متساوي", "ghayr mutasawi", "check"),
     E("identity", "Multiply and divide", "G3", "A number × 1 is the same number.", ["___ × 1 = ___."], "خاصية العنصر المحايد", "khassiyyat al-'unsur al-muhayid", "check"),
     E("distributive", "Multiply and divide", "G3", "Split a factor, multiply each part, add.", ["___ × ___ = ___ × ___ + ___ × ___."], "خاصية التوزيع", "khassiyyat at-tawzi'", "check"),
     E("basic fact", "Multiply and divide", "G4", "A times or divide fact we know: 9 × 5 = 45.", ["I use the basic fact ___."], "حقيقة أساسية", "haqiqa asasiyya", "check"),
@@ -544,7 +546,7 @@ BANK = [
     E("light", "Measurement", "PK", "Easy to lift.", ["The ___ is light."], "خفيف", "khafif", "check"),
     E("balance scale", "Measurement", "PK", "A scale with 2 sides. The heavier side goes down.", ["The ___ side goes down."], "الميزان", "al-mizan", "check", syn=["balance"]),
     E("balanced", "Measurement", "PK", "Both sides are level.", ["The scale is balanced."], "متوازن", "mutawazin", "check"),
-    E("level", "Measurement", "PK", "Flat and straight, not tipped.", ["The sides are level."], "مستوٍ", "mustawin", "check"),
+    E("level", "Measurement", "PK", "Flat and straight, not tipped.", ["The sides are level."], "مستوي", "mustawi", "check"),
     E("full", "Measurement", "PK", "No more can go in.", ["The ___ is full."], "ممتلئ", "mumtali'", "check"),
     E("empty", "Measurement", "PK", "Nothing inside.", ["The ___ is empty."], "فارغ", "farigh", "check"),
     E("holds more", "Measurement", "PK", "More can go inside.", ["___ holds more than ___."], "يتسع أكثر", "yatasi' akthar", "check"),
@@ -565,14 +567,14 @@ BANK = [
       word="day", sense="24 hours", cue=r"24 hours"),
     E("night", "Time", "PK", "It is dark; the moon is up.", ["At night I ___."], "الليل", "al-layl", "check"),
     E("yesterday", "Time", "PK", "The day before today.", ["Yesterday I ___."], "أمس", "ams", "check"),
-    E("tomorrow", "Time", "PK", "The day after today.", ["Tomorrow I will ___."], "غدًا", "ghadan", "check"),
-    E("finally", "Time", "PK", "The last part.", ["Finally, ___."], "أخيرًا", "akhiran", "check"),
+    E("tomorrow", "Time", "PK", "The day after today.", ["Tomorrow I will ___."], "الغد", "al-ghad", "check"),
+    E("finally", "Time", "PK", "The last part.", ["Finally, ___."], "في النهاية", "fi an-nihaya", "check"),
     E("timer", "Time", "PK", "It shows how long.", ["The timer shows ___."], "مؤقت", "mu'aqqit", "check"),
     # Geometry
     E("object", "Geometry", "PK", "A thing we can hold.", ["The ___ is like a ___."], "جسم", "jism", "check"),
     E("picture", "Geometry", "PK", "A drawing or photo of a thing.", ["The picture shows ___."], "صورة", "sura", "check"),
     E("flat face", "Geometry", "PK", "A flat side of a 3D shape.", ["It has a flat face."], "وجه مسطح", "wajh musattah", "check"),
-    E("almost", "Geometry", "PK", "Nearly, but not quite.", ["It is almost a ___."], "تقريبًا", "taqriban", "check"),
+    E("almost", "Geometry", "PK", "Nearly, but not quite.", ["It is almost a ___."], "قريب من", "qarib min", "check"),
     E("make", "Geometry", "PK", "Build a new one.", ["I make a ___ with ___."], "تكوين", "takwin", "check"),
     E("build", "Geometry", "K", "Make a shape with pieces.", ["I build a ___."], "بناء", "bina'", "check"),
     E("copy", "Geometry", "PK", "Make it the same.", ["I copy the ___."], "نسخ", "naskh", "check"),
@@ -681,9 +683,31 @@ BANK = [
     E("reason", "Problem solving", "G5", "Explain why with math.", ["My reason is ___."], "يبرر", "yubarrir", "check", sense="explain", cue=r"explain"),
     E("reason (why)", "Problem solving", "G5", "Why it is true.", ["My reason is ___."], "سبب", "sabab", "check", word="reason", sense="why", default=True),
     E("example", "Problem solving", "G5", "One case that shows an idea.", ["An example is ___."], "مثال", "mithal", "check"),
-    E("always / sometimes / never", "Problem solving", "G5", "True every time / some times / no times.", ["It is ___ true."], "دائمًا / أحيانًا / أبدًا", "da'iman / ahyanan / abadan", "check"),
+    E("always / sometimes / never", "Problem solving", "G5", "True every time / some times / no times.", ["It is ___ true."], "كل مرة / بعض المرات / ولا مرة", "kull marra / ba'd al-marrat / wala marra", "check"),
     A("equilateral", "equilateral triangle", "متساوي الأضلاع", "mutasawi al-adla'"),
     A("isosceles", "isosceles triangle", "متساوي الساقين", "mutasawi as-saqayn"),
+    A("bond to 10", "number bond", "رابطة عددية للعشرة", "rabita 'adadiyya lil-'ashara"),
+    A("number bond to 10", "number bond", "رابطة عددية للعشرة", "rabita 'adadiyya lil-'ashara"),
+    A("bond to 100", "number bond", "رابطة عددية للمئة", "rabita 'adadiyya lil-mi'a"),
+    A("groups of 2", "equal groups", "مجموعات من اثنين", "majmu'at min ithnayn"),
+    A("groups of 3", "equal groups", "مجموعات من ثلاثة", "majmu'at min thalatha"),
+    A("groups of 5", "equal groups", "مجموعات من خمسة", "majmu'at min khamsa"),
+    A("multiple of 2", "multiple", "مضاعف الاثنين", "muda'af al-ithnayn"),
+    A("multiple of 3", "multiple", "مضاعف الثلاثة", "muda'af ath-thalatha"),
+    A("multiple of 50", "multiple", "مضاعف الخمسين", "muda'af al-khamsin"),
+    A("count in 2s", "skip count", "العدّ القفزي بمقدار اثنين", "al-'add al-qafzi bi-miqdar ithnayn"),
+    A("count in 3s", "skip count", "العدّ القفزي بمقدار ثلاثة", "al-'add al-qafzi bi-miqdar thalatha"),
+    A("count in 5s", "skip count", "العدّ القفزي بمقدار خمسة", "al-'add al-qafzi bi-miqdar khamsa"),
+    A("count in 50s", "skip count", "العدّ القفزي بمقدار خمسين", "al-'add al-qafzi bi-miqdar khamsin"),
+    A("count in 2s, 5s, 10s", "skip count", "العدّ القفزي بمقدار اثنين أو خمسة أو عشرة", "al-'add al-qafzi bi-miqdar ithnayn aw khamsa aw 'ashara"),
+    A("50 more / 50 less", "1 more", "أكثر بخمسين · أقل بخمسين", "akthar bi-khamsin · aqall bi-khamsin"),
+    A("add 20", "add", "جمع عشرين", "jam' 'ishrin"),
+    A("subtract 30", "subtract", "طرح ثلاثين", "tarh thalathin"),
+    A("multiply by 10", "multiply", "الضرب في عشرة", "ad-darb fi 'ashara"),
+    A("divide by 10", "divide", "القسمة على عشرة", "al-qisma 'ala 'ashara"),
+    A("divide by 100", "divide", "القسمة على مئة", "al-qisma 'ala mi'a"),
+    A("10 times the size", "times as many", "عشرة أمثال", "'asharat amthal"),
+    A("scale drawing", "scale (drawing)", "رسم بمقياس", "rasm bi-miqyas"),
     A("scalene", "scalene triangle", "مختلف الأضلاع", "mukhtalif al-adla'"),
     A("degrees (°)", "degree", "درجات", "darajat"),
     A("ounce (oz)", "ounce", "أونصة", "unsa"),
@@ -713,7 +737,7 @@ BANK += [
     A("common", "common multiple", "مشترك", "mushtarak", "sure"),
     A("share equally", "divide", "التوزيع بالتساوي", "at-tawzi' bit-tasawi"), A("split equally", "divide", "التوزيع بالتساوي", "at-tawzi' bit-tasawi"),
     A("how many groups", "divide", "كم مجموعة", "kam majmu'a"),
-    A("how many times as many", "times as many", "كم مثلًا", "kam mithlan"),
+    A("how many times as many", "times as many", "كم مرة", "kam marra"),
     A("equal area", "equal parts", "مساحات متساوية", "masahat mutasawiya"),
     A("equal intervals", "interval", "فترات متساوية", "fatarat mutasawiya"), A("equal divisions", "interval", "فترات متساوية", "fatarat mutasawiya"),
     A("whole number part", "mixed number", "الجزء الصحيح", "al-juz' as-sahih"),
@@ -723,7 +747,7 @@ BANK += [
     A("heavy", "mass", "ثقيل", "thaqil", "sure"), A("heavier", "mass", "أثقل", "athqal", "sure"), A("lighter", "mass", "أخف", "akhaff", "sure"),
     A("price", "cost", "السعر", "as-si'r", "sure"),
     A("solid", "3D shape", "مجسم", "mujassam"),
-    A("curved", "curved surface", "منحنٍ", "munhanin"),
+    A("curved", "curved surface", "منحني", "munhani"),
     A("in", "inside", "في", "fi", "sure"),
     A("left side", "to the left", "الجهة اليسرى", "al-jiha al-yusra", "sure"),
     A("right side", "to the right", "الجهة اليمنى", "al-jiha al-yumna", "sure"),
@@ -735,9 +759,9 @@ BANK += [
     A("braces", "parentheses", "الحاصرتان", "al-hasiratan"),
     A("priority", "order of operations", "الأولوية", "al-awlawiyya"),
     A("not enough tens", "not enough", "عشرات غير كافية", "'asharat ghayr kafiya"),
-    A("about", "estimate", "تقريبًا", "taqriban", "sure"),
+    A("about", "estimate", "حوالي", "hawali", "sure"),
     A("nearest", "round", "الأقرب", "al-aqrab", "sure"),
-    A("equal", "equal to", "متساوٍ", "mutasawin", "sure"),
+    A("equal", "equal to", "متساوي", "mutasawi", "sure"),
     A("group of 10", "ten", "مجموعة من عشرة", "majmu'a min 'ashara"), A("groups of 10", "ten", "مجموعات من عشرة", "majmu'at min 'ashara"),
     A("without counting", "subitize", "بدون عدّ", "bidun 'add"),
     A("in order", "order", "بالترتيب", "bit-tartib", "sure"),
@@ -797,6 +821,7 @@ AR_SAME = {
     "5th": "fifth (position)", "6th": "sixth (position)", "7th": "seventh (position)", "8th": "eighth (position)",
     "9th": "ninth (position)", "10th": "tenth (position)",
 }
+for _w in ["bond to 10", "number bond to 10", "bond to 100", "groups of 2", "groups of 3", "groups of 5", "multiple of 2", "multiple of 3", "multiple of 50", "count in 2s", "count in 3s", "count in 5s", "count in 50s", "count in 2s, 5s, 10s", "50 more / 50 less", "add 20", "subtract 30", "multiply by 10", "divide by 10", "divide by 100", "10 times the size", "scale drawing"]: AR_SAME.pop(_w, None)      # own Arabic (D30)
 
 # PK4 and K say a simpler word for some terms (README "Fixed math words"); entry(term)["early"] gives it.
 EARLY = {"count on": "count forward", "count back": "count backward", "subtract": "take away", "vertex": "corner",
@@ -988,6 +1013,7 @@ def resolve(term, meaning="", senses=None):
     if not k: return None
     t = _lookup(k, meaning, senses)
     if t: return t["ar"], t["tr"]
+    if _more(k, meaning): return _more(k, meaning)
     parts = [p for p in re.split(r"\s*[·/]\s*|\s*,\s*", k) if p]
     if len(parts) > 1:
         mparts = [p for p in re.split(r"\s*[·/]\s*", _norm(meaning))] if meaning else []
@@ -1000,6 +1026,16 @@ def resolve(term, meaning="", senses=None):
         got = [t for i, t in enumerate(got) if i == 0 or t["ar"] != got[i - 1]["ar"]]   # "left / spare": one الباقي
         return " · ".join(t["ar"] for t in got), " · ".join(t["tr"] for t in got)
     return None
+
+
+# Key words with their Arabic but no bank entry of their own (wordbank_more.json, 25 Dec 2026): the whole chip, exactly.
+# A word with a cue gets its Arabic only when the chip's meaning has the cue ("net" the folded shape, "past" the hour).
+_MORE = {_norm(r["word"]): r for r in json.loads((Path(__file__).parent / "wordbank_more.json").read_text(encoding="utf-8"))}
+
+
+def _more(k, meaning=""):
+    r = _MORE.get(k)
+    return (r["ar"], r["tr"]) if r and (not r.get("cue") or re.search(r["cue"], str(meaning or ""), re.I)) else None
 
 
 def ar(term, meaning="", senses=None):

@@ -79,6 +79,7 @@
   }
  },
  "warm-3": {
+  "asks": {"n": 4, "3": "2 and how many more make 3?"},
   "goal": "We find: 3 dates on each plate.",
   "steps": [
    "Look at the 2 plates.",
@@ -251,56 +252,37 @@
   }
  },
  "wedo-2": {
-  "goal": "We find: the shape of each thing from the top.",
+  "goal": "We find: who can see the duck.",
   "steps": [
-   "Look at the cup and the box.",
-   "Look down at the cup. What shape?",
-   "A circle. Now look down at the box.",
-   "So cup to circle, box to square."
+   "Look at the house.",
+   "What Ali sees: is there a duck?",
+   "No duck. What does Sara see?",
+   "So Sara can see the duck. Ali can't."
   ],
-  "why": "From the top we see only the top of a thing.",
+  "why": "For Ali, the house is in the way. Sara sees the other side.",
   "say": [
-   "The cup top is a circle.",
-   "The box top is a square."
+   "Ali can't see the duck.",
+   "Sara can see the duck."
   ],
-  "answer": "The cup goes to the circle. The box goes to the square.",
-  "pic": {
-   "fp": "18i2fmp",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own"},
-    {"k": "own", "marks": [["ring", 20, 30, 90, 100]]},
-    {"k": "own", "marks": [["line", 138, 64, 302, 206, "b"], ["ring", 8, 166, 120, 102]]},
-    {"k": "own", "marks": [["line", 138, 64, 302, 206, "b"], ["line", 138, 206, 302, 64, "b"]]}
-   ]
-  }
+  "answer": "Sara can see the duck. It is in front of the house. Ali can't see it.",
+  "keep": [{"k": "own", "crop": [0, 0, 604, 304]}, {"k": "own", "crop": [0, 0, 604, 304], "marks": [["t", 141, 290, "?", "k", 30]]}, {"k": "own", "crop": [0, 0, 604, 304], "marks": [["t", 141, 290, "no duck", "k", 28], ["t", 463, 290, "?", "k", 30]]}, {"k": "own", "crop": [0, 0, 604, 304], "marks": [["t", 141, 290, "no duck", "k", 28], ["ring", 402, 112, 106, 92, "b"], ["t", 463, 290, "I see it", "b", 28]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-2": {
-  "goal": "We find: the shape of each thing from the top.",
+  "goal": "We find: the picture where we can see the ball.",
   "steps": [
-   "Look at the box and the ball.",
-   "Look down at the box. What shape?",
-   "A square. Now look down at the ball.",
-   "So box to square, ball to circle."
+   "Look at the 2 pictures.",
+   "Look at the first picture. Is there a ball?",
+   "Now look at the second picture.",
+   "So the second picture has the ball."
   ],
-  "why": "From the top we see only the top of a thing.",
+  "why": "From one side the box is in the way, so the ball is hidden.",
   "say": [
-   "The box top is a square.",
-   "The ball top is a circle."
+   "No ball here.",
+   "I see the ball here."
   ],
-  "answer": "The box goes to the square. The ball goes to the circle.",
-  "pic": {
-   "fp": "18i2fmp",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own"},
-    {"k": "own", "marks": [["ring", 8, 30, 120, 96]]},
-    {"k": "own", "marks": [["line", 138, 64, 302, 206, "b"], ["oval", 14, 166, 92, 92]]},
-    {"k": "own", "marks": [["line", 138, 64, 302, 206, "b"], ["line", 138, 206, 302, 64, "b"]]}
-   ]
-  }
+  "answer": "We can see the ball in the second picture, on the right.",
+  "pic": {"fp": "180re6m", "first": true, "see": [], "write": [{"k": "own", "crop": [-10, -10, 568, 284]}, {"k": "own", "crop": [-10, -10, 568, 284], "marks": [["ring", -4, -4, 270, 240], ["t", 131, 260, "?", "k", 30]]}, {"k": "own", "crop": [-10, -10, 568, 284], "marks": [["t", 131, 260, "no ball", "k", 28], ["ring", 282, -4, 270, 240]]}, {"k": "own", "crop": [-10, -10, 568, 284], "marks": [["t", 131, 260, "no ball", "k", 28], ["path", "M295 -5h244a14 14 0 0 1 14 14v214a14 14 0 0 1 -14 14h-244a14 14 0 0 1 -14 -14v-214a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "youdo-0": {
   "goal": "We find: the teddy in front of the log.",
@@ -355,55 +337,54 @@
   "note": "Then use toys: children sit on each side of a toy log and camel and say where the camel is."
  },
  "youdo-1": {
-  "goal": "We find: the picture where we can see the ball.",
+  "goal": "We find: the shape of each thing from the top.",
   "steps": [
-   "Look at the 2 pictures.",
-   "Look at the first picture. Is there a ball?",
-   "Now look at the second picture.",
-   "So the second picture has the ball."
+   "Look at the box and the ball.",
+   "Look down at the box. What shape?",
+   "A square. Now look down at the ball.",
+   "So box to square, ball to circle."
   ],
-  "why": "From one side the box is in the way, so the ball is hidden.",
+  "why": "From the top we see only the top of a thing.",
   "say": [
-   "No ball here.",
-   "I see the ball here."
+   "The box top is a square.",
+   "The ball top is a circle."
   ],
-  "answer": "We can see the ball in the second picture, on the right.",
-  "pic": {
-   "fp": "180re6m",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-10, -10, 568, 284]},
-    {"k": "own", "crop": [-10, -10, 568, 284], "marks": [["ring", -4, -4, 270, 240], ["t", 131, 260, "?", "k", 30]]},
-    {"k": "own", "crop": [-10, -10, 568, 284], "marks": [["t", 131, 260, "no ball", "k", 28], ["ring", 282, -4, 270, 240]]},
-    {"k": "own", "crop": [-10, -10, 568, 284], "marks": [["t", 131, 260, "no ball", "k", 28], ["path", "M295 -5h244a14 14 0 0 1 14 14v214a14 14 0 0 1 -14 14h-244a14 14 0 0 1 -14 -14v-214a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The box goes to the square. The ball goes to the circle.",
+  "pic": {"fp": "18i2fmp", "first": true, "see": [], "write": [{"k": "own"}, {"k": "own", "marks": [["ring", 8, 30, 120, 96]]}, {"k": "own", "marks": [["line", 138, 64, 302, 206, "b"], ["oval", 14, 166, 92, 92]]}, {"k": "own", "marks": [["line", 138, 64, 302, 206, "b"], ["line", 138, 206, 302, 64, "b"]]}]}
  },
  "youdo-3": {
-  "goal": "We find: what Sara sees from the other side.",
+  "asks": {"n": 4, "2": "What shape is the top?"},
+  "goal": "We find: the top view of my thing.",
   "steps": [
-   "Look at Ali's picture.",
-   "Ali sees the duck in front of the log.",
-   "From Sara's side, where is the duck?",
-   "So Sara sees the duck behind the log. Circle it."
+   "Draw a box from the front.",
+   "Now look down from the top.",
+   "The top is a square. Draw a square.",
+   "So the top view of my box is a square."
   ],
-  "why": "From the other side, in front and behind change places.",
+  "why": "Things can look different from the top.",
   "say": [
-   "Ali: the duck is in front.",
-   "Sara: the duck is behind."
+   "Think: you are a bird looking down.",
+   "The top view",
+   "of my box is a square."
   ],
-  "answer": "Sara sees the picture on the right. The duck is behind the log.",
-  "pic": {
-   "fp": "q83hyk",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-10, -10, 524, 422]},
-    {"k": "own", "crop": [-10, -10, 524, 422], "marks": [["ring", 116, -5, 272, 202]]},
-    {"k": "own", "crop": [-10, -10, 524, 422], "marks": [["oval", 98, 312, 102, 80], ["oval", 336, 284, 114, 74]]},
-    {"k": "own", "crop": [-10, -10, 524, 422], "marks": [["path", "M271 205h224a14 14 0 0 1 14 14v174a14 14 0 0 1 -14 14h-224a14 14 0 0 1 -14 -14v-174a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The top view of my box is a square. A cup or a ball looks like a circle.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M92 50h130v130h-130z", "y"], ["line", 92.0, 84, 222.0, 84, "k"]]}, {"k": "own", "marks": [["paint", "M92 50h130v130h-130z", "y"], ["line", 92.0, 84, 222.0, 84, "k"]]}, {"k": "own", "marks": [["paint", "M92 50h130v130h-130z", "y"], ["line", 92.0, 84, 222.0, 84, "k"], ["path", "M418 50h130v130h-130z", "k"]]}, {"k": "own", "marks": [["paint", "M92 50h130v130h-130z", "y"], ["line", 92.0, 84, 222.0, 84, "k"], ["path", "M418 50h130v130h-130z", "k"]]}]}
+ },
+ "youdo-4": {
+  "asks": {"n": 4, "2": "Where can only Ali see the ball?"},
+  "goal": "We find: a place where Ali sees the ball and Sara cannot.",
+  "steps": [
+   "Ali is on this side of the box.",
+   "The box is in front of Sara.",
+   "Draw the ball between Ali and the box.",
+   "So Ali sees the ball and Sara cannot."
+  ],
+  "why": "A big thing can hide what is behind it.",
+  "say": [
+   "The box hides things from Sara.",
+   "Ali sees the ball and Sara cannot."
+  ],
+  "answer": "Ali sees the ball and Sara cannot. Any place on Ali's side, near the box, works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["ring", 30.2, 69.4, 67.5, 184.6]]}, {"k": "own", "marks": [["ring", 259.2, 10.8, 152.7, 241.5]]}, {"k": "own", "marks": [["paint", "M167 226a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "r"], ["path", "M168.15 219.1Q190 207.6 211.85 219.1", "k"]]}, {"k": "own", "marks": [["paint", "M167 226a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "r"], ["path", "M168.15 219.1Q190 207.6 211.85 219.1", "k"]]}]}
  }
 }

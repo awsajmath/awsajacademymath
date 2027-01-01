@@ -1,7 +1,9 @@
 """Drawing helpers for the Mastery Practice anchor charts (Tim, 23 Dec: "use color/highlighting to show HOW to do it").
 Words: {b:...} blue (first amount), {o:...} orange (second amount), {y:...} yellow (look here), {r:...} red (what changes),
 {g:...} green (a check). 3/4 is written as a stacked fraction. [[...]] is a blank with its answer (build.py)."""
-import re, math
+import math, os, re, sys
+sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+import jump_heads
 BL, OR, RE, YE, GR = '#1565C0', '#C2560A', '#C0392B', '#FFE45C', '#2E7D32'
 LB, LO, TT, OO, HH = '#CFE3FA', '#FFDDBD', '#FBE9A9', '#F8CFCA', '#D6ECD0'
 B5, O5 = '#5AA2E8', '#F2A45C'
@@ -69,10 +71,15 @@ def wholes(y, h, d, colors, n=None, x=10, W=200, cross=()):
     return o
 
 
+def jump_d(x1, y1, cx, cy, x2, y2, sw=2.4):
+    """the arrowhead (a path's d) for the jump M x1 y1 Q cx cy x2 y2: its tip on the end, pointing the way the curve comes in"""
+    return 'M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in jump_heads.head((x1, y1, cx, cy, x2, y2), sw)) + 'z'
+
+
 def arc(x1, x2, y, up, lab, c=RE):
     d = -1 if up else 1
     return (f'<path d="M{x1} {y} Q{(x1 + x2) / 2:g} {y + d * 30} {x2} {y}" fill="none" stroke="{c}" stroke-width="2.4"/>'
-            f'<path d="M{x2 + 1} {y} l-9 {d * 2} l6 {d * 8} z" fill="{c}"/>' + tx((x1 + x2) / 2, y + d * 17 + (-5 if up else 18), lab, 16, c))
+            f'<path d="{jump_d(x1, y, (x1 + x2) / 2, y + d * 30, x2, y)}" fill="{c}"/>' + tx((x1 + x2) / 2, y + d * 17 + (-5 if up else 18), lab, 16, c))
 
 
 def arr(x1, y1, x2, y2, c=RE):

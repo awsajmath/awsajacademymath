@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "Find 1 part, then 2 parts.",
-   "ask": "What are 2/3 of 6 and 2/3 × 6?",
+   "say": "Both ways give the same answer. I choose the easier way.",
+   "ask": "Is 3 a factor of 6? Which way is easier?",
    "look_for": {
-    "right": "4. 4.",
+    "right": "4. 4. 2/3 of 6 is easier.",
     "mistake": "Writes 2: finds only 1 part."
    }
   },
   {
    "n": 10,
-   "say": "A fourth of 12 is less than 12.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are 1/4 × 12 and 1/4 of 12?",
    "look_for": {
-    "right": "3. 3.",
-    "mistake": "Writes 48: multiplies 4 × 12."
+    "right": "Amna: 3. 3.",
+    "mistake": "Hamad: multiplies by 4, not by 1/4."
    }
   },
   {
@@ -130,28 +130,28 @@
   {
    "n": 15,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What is 1/4 of 20?",
+   "ask": "What is 5/6 of 12?",
    "look_for": {
     "right": "10. 10.",
-    "mistake": "Writes 80: multiplies 4 × 20."
+    "mistake": "Writes 2: finds 1/6 of 12 and stops."
    }
   },
   {
    "n": 16,
-   "say": "Work out each one before you circle.",
-   "ask": "Which ones are true?",
+   "say": "Find 1 fourth first. Then find 3 fourths.",
+   "ask": "What is 24 ÷ 4?",
    "look_for": {
     "right": "18 (24 ÷ 4 = 6, 6 × 3 = 18)",
-    "mistake": "Circles False for 4 × 3/10 = 12/10: thinks the denominator is multiplied too."
+    "mistake": "Writes 6: finds 1 fourth, not 3 fourths."
    }
   },
   {
    "n": 17,
    "say": "Work out each one before you circle.",
-   "ask": "Which ones are true?",
+   "ask": "Which ones make 6?",
    "look_for": {
     "right": "2/3 of 9. 9 × 2/3 . 18/3 . (All are 6.)",
-    "mistake": "Circles False for 4 × 3/10 = 12/10: thinks the denominator is multiplied too."
+    "mistake": "Circles 9 ÷ 2 × 3: divides by 2, not by 3."
    }
   },
   {
@@ -165,24 +165,42 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 1/4 of 20?",
+   "say": "2 thirds × 18 is the same as 2 thirds of 18.",
+   "ask": "If 2 thirds is 12, what is 1 third?",
    "look_for": {
-    "right": "1: 5. 5. · 2: 10. 10. · 3: 18 (24 ÷ 4 = 6, 6 × 3 = 18) · 4: 2/3 of 9. 9 × 2/3 . 18/3 . (All are 6.) · 5: Both: 126 ÷ 7 = 18 and 6 × 3 = 18. Amna's way uses smaller numbers.",
-    "mistake": "Writes 80: multiplies 4 × 20."
+    "right": "2/3 × 18 = 12 · 3/4 × 16 = 12 · 1/2 × 24 = 12. Check: divide by the denominator. Then multiply by the numerator.",
+    "mistake": "Divides by the denominator, but forgets to multiply."
    }
   },
   {
    "n": 20,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "Are 3/5 of 10 and 10 × 3/5 the same?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 1/4 of 20?",
    "look_for": {
-    "right": "6. 6. Same.",
-    "mistake": "Says different: thinks × and of are not the same."
+    "right": "1: 5. 5. · 2: 10. 10. · 3: 18 (24 ÷ 4 = 6, 6 × 3 = 18) · 4: 2/3 of 9. 9 × 2/3 . 18/3 . (All are 6.) · 5: Both: 126 ÷ 7 = 18 and 6 × 3 = 18. Amna's way uses smaller numbers. · 6: 2/3 × 18 = 12 · 3/4 × 16 = 12 · 1/2 × 24 = 12. Check: divide by the denominator. Then multiply by the numerator.",
+    "mistake": "Writes 80: multiplies 4 × 20."
    }
   },
   {
    "n": 21,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "Which way is easier? Why?",
+   "look_for": {
+    "right": "6. 6. 3/5 of 10 is easier: 5 is a factor of 10.",
+    "mistake": "Writes 2 for 3/5 of 10: finds only 1 part."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Find 1 fifth of 25, then 4 fifths.",
+   "ask": "What is 4/5 of 25?",
+   "look_for": {
+    "right": "20",
+    "mistake": "Writes 5: finds only 1 part."
+   }
+  },
+  {
+   "n": 23,
    "say": "Work out each one before you circle.",
    "ask": "Which ones are true?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "Work out 3/10 × 5, then look at every choice.",
    "ask": "What is 3/10 of 5?",
    "look_for": {
@@ -200,21 +218,12 @@
    }
   },
   {
-   "n": 23,
-   "say": "Find each day's boxes first, then subtract.",
-   "ask": "How many boxes are left?",
+   "n": 25,
+   "say": "The boxes sold must be fewer than 15.",
+   "ask": "What is 1 half of 40?",
    "look_for": {
-    "right": "45 boxes",
-    "mistake": "Writes 75: finds the boxes sold, not the boxes left."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Find 1 fifth of 25, then 4 fifths.",
-   "ask": "What is 4/5 of 25?",
-   "look_for": {
-    "right": "20",
-    "mistake": "Writes 5: finds only 1 part."
+    "right": "1/4 of 40 = 10 sold 30 left · 1/5 of 40 = 8 sold 32 left · 1/8 of 40 = 5 sold 35 left. Also 1 tenth: 4 sold and 36 left.",
+    "mistake": "Finds the boxes sold, but not the boxes left."
    }
   }
  ]

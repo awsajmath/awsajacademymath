@@ -1,0 +1,11 @@
+{
+ "id": "G2_Multiples_of_2",
+ "module": "g2_multiples_of_2",
+ "gap": "The Exit asks for the next multiple of 2 and the one before. The I Do only counts on in 2s; it never goes back to find the one before.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-8"
+  ]
+ ]
+}

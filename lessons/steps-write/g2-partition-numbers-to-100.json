@@ -72,6 +72,7 @@
   "fill": ["60"]
  },
  "pre-0": {
+  "asks": {"n": 3, "0": "How many rods are there? What is each rod worth?"},
   "goal": "We find: how many tens in 47.",
   "steps": [
    "Count the rods: 4. Each rod is 1 ten.",
@@ -86,6 +87,7 @@
   "answer": "47 has 4 tens."
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "We know the whole and one part. What do we do next?"},
   "goal": "We find: the other part when the whole is 20 and one part is 5.",
   "steps": [
    "The whole is 20. One part is 5.",
@@ -102,6 +104,7 @@
   "answer": "The other part is 15."
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "Count in 10s for 6 rods. What number do you get?"},
   "goal": "We find: what 6 tens are worth.",
   "steps": [
    "1 ten is worth 10.",
@@ -133,6 +136,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "0": "Count the rods in tens. How much are they worth?"},
   "goal": "We find: 32 = ? + ?, in tens and ones.",
   "steps": [
    "Count the rods: 10, 20, 30. That is 30.",
@@ -149,6 +153,7 @@
   "answer": "The parts are 30 and 2."
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "We break 1 ten. How many tens and ones are there now?"},
   "goal": "We find: 53 = 40 + ?, after breaking 1 ten.",
   "steps": [
    "53 is 5 tens and 3 ones.",
@@ -166,6 +171,7 @@
   "answer": "The missing part is 13."
  },
  "wedo-0": {
+  "asks": {"n": 3, "0": "How many tens are there? How much are they worth?"},
   "goal": "We find: 57 = 50 + ?",
   "steps": [
    "Count the rods: 5 tens is 50.",
@@ -181,6 +187,7 @@
   "answer": "The missing part is 7."
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "What are 6 tens worth? How many ones are there?"},
   "goal": "We find: the parts of 65.",
   "steps": [
    "Count the rods. There are 6 tens.",
@@ -231,6 +238,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 7, 8, {}], ["eq", "7 tens = {b:70}", 38]]}, {"k": "gk", "p": [["b10", 0, 7, 8, {}], ["eq", "8 ones = {b:8}", 38]]}, 3, {"k": "gk", "p": [["b10", 0, 7, 8, {}], ["eq", "{b:70} + {b:8} = 78", 38], ["eq", "78 = {b:70} + {b:8}", 38]]}]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "We break 1 ten. How many tens and ones are there now?"},
   "goal": "We find: 34 = 20 + ?",
   "steps": [
    "34 is 3 tens and 4 ones.",
@@ -279,6 +287,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "What are 4 tens worth? How many ones are there?"},
   "goal": "We find: the parts of 46.",
   "steps": [
    "Count the rods. There are 4 tens.",
@@ -312,6 +321,7 @@
   "fill": ["6", "40", "6"]
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "What are 7 tens worth? How many ones are there?"},
   "goal": "We find: the parts of 72.",
   "steps": [
    "Count the rods. There are 7 tens.",
@@ -345,6 +355,7 @@
   "fill": ["2", "70", "2"]
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "We break 1 ten. How many tens and ones are there now?"},
   "goal": "We find: 52 = 40 + ?",
   "steps": [
    "52 is 5 tens and 2 ones.",
@@ -361,6 +372,7 @@
   "answer": "The missing part is 12."
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "How far is it from 90 to 91?"},
   "goal": "We find: 91 = 90 + ?",
   "steps": [
    "The whole is 91. One part is 90.",
@@ -426,6 +438,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 5, 8, {"lab": "58"}], ["opt", ["a) 5 + 8", "b) 50 + 8", "c) 80 + 5", "d) 58 + 10"], {}]]}, 0, 1, 2, 3, {"k": "gk", "p": [["row", ["b10", 0, 5, 8, {"lab": "58"}], ["b10", 0, 5, 0, {"a": [0, 0, 8], "lab": "50 + 8"}], {"gap": 60}], ["opt", ["a) 5 + 8", "b) 50 + 8", "c) 80 + 5", "d) 58 + 10"], {}]]}]
  },
  "youdo-6": {
+  "asks": {"n": 5, "3": "What jumps take us from 32 to 62?"},
   "goal": "We find: 62 = 50 + ? and 62 = ? + 32",
   "steps": [
    "62 is the whole. 50 is one part. Find the other part.",
@@ -460,21 +473,20 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["tbl", [["45 = 30 + 15", "True"], ["45 = 20 + 15", "False"], ["45 = 35 + 10", "True"]]]]}]
  },
  "youdo-8": {
-  "goal": "We find: 45 = 40 + ?, 45 = 30 + ?, 45 = 20 + ?",
+  "goal": "We find: 3 wholes made from some tens and 15.",
   "steps": [
-   "45 = 40 + 5.",
-   "1 less ten means 10 more ones: 45 = 30 + 15.",
-   "1 less ten again: 45 = 20 + 25.",
-   "So the missing parts are 5, 15 and 25."
+   "Pick some tens: 30.",
+   "15 is 10 and 5.",
+   "30 + 10 = 40, and 40 + 5 = 45.",
+   "So 45 = 30 + 15. There are other ways too."
   ],
-  "why": "Each time the tens go down 10, the ones go up 10. The whole stays 45.",
+  "why": "15 has 1 ten hiding in it.",
   "say": [
-   "1 less ten means 10 more ones.",
-   "45 = 40 + 5.",
-   "45 = 30 + 15.",
-   "45 = 20 + 25."
+   "15 is 1 ten and 5 ones.",
+   "45 = 30 + 15"
   ],
-  "answer": "The missing parts are 5, 15 and 25."
+  "answer": "45 = 30 + 15 · 65 = 50 + 15 · 25 = 10 + 15. All the wholes have 5 ones: 25, 35, 45 and more.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = 30 + 15"]}]], "write": [{"k": "eq", "rows": ["? = 30 + 15"]}, {"k": "eq", "rows": ["? = 30 + 15"]}, {"k": "eq", "rows": ["45 = 30 + 15"]}, {"k": "eq", "rows": ["45 = 30 + 15", "65 = 50 + 15", "25 = 10 + 15"]}]}
  },
  "youdo-9": {
   "goal": "We find: what 1 ten and the ones make.",
@@ -510,6 +522,7 @@
   "fill": ["16", "26"]
  },
  "exit-0": {
+  "asks": {"n": 3, "0": "Look at the 6 in 67. How much is it worth?"},
   "goal": "We find: the tens and ones in 67.",
   "steps": [
    "The tens digit is 6: 6 tens. That is 60.",
@@ -525,6 +538,7 @@
   "answer": "67 has 6 tens and 7 ones."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "We break 1 ten. How many tens and ones are there now?"},
   "goal": "We find: 67 = 50 + ?",
   "steps": [
    "67 is 6 tens and 7 ones.",
@@ -559,6 +573,7 @@
   "pic": {"fp": "wkwopv", "make": [["Build 64. Take 6 rods and 4 cubes.", {"k": "gk", "p": [["b10", 0, 6, 4, {"lab": "64"}]]}], ["Now do what Sara says. Take 6 counters and 4 counters. 6 + 4 = ?", {"k": "gk", "p": [["row", ["b10", 0, 6, 4, {"lab": "64"}], ["cu", [[6, "r"], [4, "b"]], {"lab": "6 + 4 = ?", "per": 11}], {"gap": 60}]]}], ["6 + 4 = 10. Look at 64 and 10. Do they show the same number?", {"k": "gk", "p": [["row", ["b10", 0, 6, 4, {"lab": "64"}], ["cu", [[6, "r"], [4, "b"]], {"lab": "6 + 4 = 10", "per": 11}], {"gap": 60}]]}]], "see": [["Look at the card. This is 64. Sara says it is 6 + 4.", {"k": "own", "crop": [-50, -6, 292, 196]}], ["The 6 in 64 is the 6 rods. What are 6 tens worth?", {"k": "own", "marks": [["path", "M0,0 h133 v158 h-133 Z", "r"], ["t", 66, 175, "6 tens = ?", "r", 20]], "crop": [-50, -6, 292, 196]}], ["6 tens are worth 60. The 4 in 64 is the 4 cubes.", {"k": "own", "marks": [["path", "M0,0 h133 v158 h-133 Z", "r"], ["path", "M142,114 h44 v44 h-44 Z", "r"], ["t", 66, 175, "60", "b", 24], ["t", 164, 175, "4", "b", 24]], "crop": [-50, -6, 292, 196]}], ["Sara adds only 6 and 4. 6 + 4 = ?", [{"k": "own", "marks": [["t", 66, 175, "60", "b", 24], ["t", 164, 175, "4", "b", 24]], "crop": [-50, -6, 292, 196], "h": 170}, {"k": "gk", "p": [["cu", [[6, "r"], [4, "b"]], {"lab": "6 + 4 = ?", "per": 11}]]}]], ["6 + 4 = 10.", [{"k": "own", "marks": [["t", 66, 175, "60", "b", 24], ["t", 164, 175, "4", "b", 24]], "crop": [-50, -6, 292, 196], "h": 170}, {"k": "gk", "p": [["cu", [[6, "r"], [4, "b"]], {"lab": "6 + 4 = 10", "per": 11}]]}]], ["So compare 64 on the card with 10. Circle Yes or No.", [{"k": "own", "marks": [["t", 66, 175, "60", "b", 24], ["t", 164, 175, "4", "b", 24]], "crop": [-50, -6, 292, 196], "h": 170}, {"k": "gk", "p": [["cu", [[6, "r"], [4, "b"]], {"lab": "10", "per": 11}], ["opt", ["Yes", "No"], {"per": 2}]]}]]]}
  },
  "youdo-11": {
+  "asks": {"n": 4, "3": "What are 3 tens worth? How many ones are there?"},
   "goal": "We find: the parts of 39.",
   "steps": [
    "Count the rods. There are 3 tens.",
@@ -579,5 +594,21 @@
    "30",
    "9"
   ]
+ },
+ "youdo-12": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "43 is 4 tens and 3 ones.",
+   "Break 1 ten into 10 ones.",
+   "Now there are 3 tens. 10 + 3 = 13 ones.",
+   "So 43 is 3 tens and 13 ones. There are other ways too."
+  ],
+  "why": "1 ten is the same as 10 ones.",
+  "say": [
+   "Break 1 ten into 10 ones.",
+   "3 tens and 13 ones"
+  ],
+  "answer": "4 tens and 3 ones · 3 tens and 13 ones · 2 tens and 23 ones. 1 ten and 33 ones works too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4 tens and 3 ones"]}]], "write": [{"k": "eq", "rows": ["4 tens and 3 ones"]}, {"k": "eq", "rows": ["4 tens and 3 ones"]}, {"k": "eq", "rows": ["4 tens and 3 ones"]}, {"k": "eq", "rows": ["4 tens and 3 ones", "3 tens and 13 ones", "2 tens and 23 ones"]}]}
  }
 }

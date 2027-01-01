@@ -1,0 +1,738 @@
+{
+ "id": "G5_Fraction_line_plots",
+ "module": "g5_fraction_line_plots",
+ "gap": "The goal is to make a line plot and use it to solve problems. The Exit only counted X's. No I Do shows a difference, but We Do 3 and You Do 2 ask for one.",
+ "new": {
+  "ido-2": {
+   "item": "dict(OLD, prompt=\"1. Find the total water in the ½-liter cups. 2. Find the difference between the most water and the least water.\", svg=hstack(fplot(0, 1, 4, D_i3, what=\"Water in cups\", unit=\"liters\"), vstack(eq_row([\"1.\", None, \"liters\"], bw=80, bh=54, fs=28), eq_row([\"2.\", None, \"liter\"], bw=80, bh=54, fs=28), gap=22), gap=30), work=\"\", a=\"1. 3 × ½ = 1½ liters. 2. 1 − ¼ = ¾ liter.\", notes=\"1. Point to ½. Count 3 X marks: 3 × ½ = 1½ liters. 2. The X furthest right is 1 liter. The X furthest left is ¼ liter. 1 − ¼ = ¾ liter.\")",
+   "g": {
+    "intro": "In this problem we use a line plot 2 times. We find a total, then a difference.",
+    "teach": "Total: multiply, because the cups are the same. Difference: take the least away from the most.",
+    "how": [
+     "3 X's are above 1/2: 3 × 1/2 = 1 1/2 liters.",
+     "The most is the X furthest right: 1 liter.",
+     "The least is the X furthest left: 1/4 liter.",
+     "Difference: 1 − 1/4 = 3/4 liter."
+    ],
+    "say": "3 X's above 1 half: / 3 × 1 half = [1 and 1 half]. | *Difference* means take away. / 1 − 1 fourth = [3 fourths].",
+    "tier": "Fewer: do part 1 only. Put 3 strips of 1/2 on the table.",
+    "watch": "Taking the first X's they see. Response: “Which X is furthest right? Which is furthest left?”",
+    "concrete": [
+     "Pour 1/2 liter into each of 3 cups. Pour them together: 1 1/2 liters.",
+     "Take 4 strips of 1/4 (1 liter). Take 1 strip away: 3/4."
+    ],
+    "visual": [
+     "Ring the 3 X's above 1/2.",
+     "Ring the first X and the last X. Draw a jump between them."
+    ],
+    "words": "The same cups: multiply. The difference: take away.",
+    "best": [
+     {
+      "k": "fractionbar",
+      "den": 4,
+      "shaded": 3,
+      "bars": 1
+     },
+     {
+      "k": "lineplot",
+      "from": 0,
+      "to": 1,
+      "den": 4,
+      "data": [
+       "1/4",
+       "1/4",
+       "1/2",
+       "1/2",
+       "1/2",
+       "3/4",
+       1
+      ],
+      "title": "Water in cups (liters)"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 2,
+      "den": 4,
+      "labels": "all",
+      "marks": [
+       0.25,
+       1,
+       1.5
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Each X is 1 cup. We use the X's to answer 2 questions.",
+    "ask": "Which cup has the most? Which has the least?",
+    "right": "1: 1 1/2 liters · 2: 3/4 liter",
+    "mistake": "Writes 3 for 1: counts the X's and stops."
+   },
+   "steps": {
+    "goal": "We find: the total in the 1/2-liter cups, then the difference.",
+    "steps": [
+     "There are 3 X's above 1/2. That is 3 cups of 1/2 liter.",
+     "3 × 1/2 = 3/2 = 1 1/2 liters.",
+     "The most is the X furthest right: 1 liter. The least is the X furthest left: 1/4 liter.",
+     "So the difference is 1 − 1/4 = 3/4 liter."
+    ],
+    "why": "The cups are the same, so we multiply. A difference is how much more, so we take away.",
+    "say": [
+     "3 × 1 half is 1 and 1 half.",
+     "Difference: most take away least.",
+     "1 − 1 fourth = 3 fourths."
+    ],
+    "answer": "1. 1 1/2 liters. 2. 3/4 liter.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        176,
+        34,
+        40,
+        81
+       ],
+       [
+        "ring",
+        178,
+        134,
+        36,
+        40
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       392,
+       200
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         176,
+         34,
+         40,
+         81
+        ]
+       ],
+       "h": 170,
+       "crop": [
+        0,
+        0,
+        392,
+        200
+       ]
+      },
+      {
+       "k": "frac",
+       "items": [
+        [
+         3,
+         2
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        341,
+        84,
+        30,
+        30
+       ],
+       [
+        "ring",
+        101,
+        84,
+        30,
+        30
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       392,
+       200
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         341,
+         84,
+         30,
+         30
+        ],
+        [
+         "ring",
+         101,
+         84,
+         30,
+         30
+        ]
+       ],
+       "h": 170,
+       "crop": [
+        0,
+        0,
+        392,
+        200
+       ]
+      },
+      {
+       "k": "frac",
+       "items": [
+        [
+         4,
+         4,
+         "",
+         "o"
+        ]
+       ],
+       "x": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "1 − 1/4 = {b:3/4} liter",
+         32
+        ]
+       ]
+      }
+     ]
+    ],
+    "boxes": [
+     "1 1/2",
+     "3/4"
+    ]
+   },
+   "materials": "3 cups, 1 liter of water, fraction strips (fourths)",
+   "show": [
+    "1 1/2",
+    "3/4"
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"1. Draw an X for each bottle of milk. 2. Find the total milk in the ¾-liter bottles.\", svg=make([TQ, Q, H, TQ, Q, TQ], 0, 1, 4, \"Milk in bottles\", \"liters\", side=True), work=AN(frame(f'Total: {SBOX} liters'), \"2 1/4\"), a=\"1. ¼: 2 X; ½: 1 X; ¾: 3 X. 2. 3 × ¾ = 2¼ liters\")",
+   "g": {
+    "intro": "In this problem we make a line plot. Then we use it to find a total.",
+    "teach": "One card, one X. 3 X's above 3/4 is 3 × 3/4 = 9/4 = 2 1/4.",
+    "how": [
+     "1/4: 2 X's. 1/2: 1 X. 3/4: 3 X's.",
+     "Count the X's above 3/4: 3 bottles.",
+     "3 × 3/4 = 9/4.",
+     "9/4 = 2 1/4 liters."
+    ],
+    "say": "*One card, one X*. / 3 fourths: [3] X's. | 3 × 3 fourths / = [9 fourths] / = [2 and 1 fourth].",
+    "tier": "Fewer: put out the 3 cards of 3/4 first. Then the other cards.",
+    "watch": "Writing 3 liters (counts the X's). Response: “1 X is 1 bottle. How much milk is in it?”",
+    "concrete": [
+     "Give each card to a student. Put a sticky note X above its fraction.",
+     "Build 3/4 three times with strips of 1/4: 9 strips.",
+     "4 strips make 1: 2 wholes and 1 fourth."
+    ],
+    "visual": [
+     "Draw 1 X for each card. Cross off the card.",
+     "Ring the X's above 3/4. Write 3 × 3/4."
+    ],
+    "words": "One bottle, one X. The same bottles: multiply.",
+    "best": [
+     {
+      "k": "lineplot",
+      "from": 0,
+      "to": 1,
+      "den": 4,
+      "data": [],
+      "title": "Milk in bottles (liters)"
+     },
+     {
+      "k": "fractionbar",
+      "den": 4,
+      "shaded": 9,
+      "bars": 3
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 3,
+      "den": 4,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        0.75,
+        "+ 3/4"
+       ],
+       [
+        0.75,
+        1.5,
+        "+ 3/4"
+       ],
+       [
+        1.5,
+        2.25,
+        "+ 3/4"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "ask": "How many X's go above 3/4?",
+    "right": "2 X's at 1/4, 1 at 1/2, 3 at 3/4 · 2 1/4 liters",
+    "mistake": "Writes 3 liters: counts the X's above 3/4, not the milk."
+   },
+   "steps": {
+    "goal": "We draw the line plot. Then we find the total in the 3/4-liter bottles.",
+    "steps": [
+     "2 cards say 1/4: draw 2 X's.",
+     "1 card says 1/2: draw 1 X.",
+     "3 cards say 3/4: draw 3 X's.",
+     "3 X's above 3/4 is 3 bottles of 3/4 liter: 3 × 3/4.",
+     "So 3 × 3/4 = 9/4 = 2 1/4 liters."
+    ],
+    "why": "Each X is 1 bottle. The 3 bottles have the same amount, so we multiply.",
+    "say": [
+     "One card, one X.",
+     "3 bottles of 3 fourths.",
+     "9 fourths is 2 and 1 fourth."
+    ],
+    "answer": "1/4: 2 X's. 1/2: 1 X. 3/4: 3 X's. The total is 2 1/4 liters.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "x",
+        80,
+        44,
+        54,
+        46
+       ],
+       [
+        "x",
+        8,
+        106,
+        54,
+        46
+       ],
+       [
+        "t",
+        440,
+        100,
+        "X",
+        "b",
+        26
+       ],
+       [
+        "t",
+        440,
+        75,
+        "X",
+        "b",
+        26
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "x",
+        80,
+        44,
+        54,
+        46
+       ],
+       [
+        "x",
+        8,
+        106,
+        54,
+        46
+       ],
+       [
+        "x",
+        152,
+        44,
+        54,
+        46
+       ],
+       [
+        "t",
+        440,
+        100,
+        "X",
+        "b",
+        26
+       ],
+       [
+        "t",
+        440,
+        75,
+        "X",
+        "b",
+        26
+       ],
+       [
+        "t",
+        520,
+        100,
+        "X",
+        "b",
+        26
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "x",
+        8,
+        44,
+        54,
+        46
+       ],
+       [
+        "x",
+        80,
+        44,
+        54,
+        46
+       ],
+       [
+        "x",
+        152,
+        44,
+        54,
+        46
+       ],
+       [
+        "x",
+        224,
+        44,
+        54,
+        46
+       ],
+       [
+        "x",
+        8,
+        106,
+        54,
+        46
+       ],
+       [
+        "x",
+        80,
+        106,
+        54,
+        46
+       ],
+       [
+        "t",
+        440,
+        100,
+        "X",
+        "b",
+        26
+       ],
+       [
+        "t",
+        440,
+        75,
+        "X",
+        "b",
+        26
+       ],
+       [
+        "t",
+        520,
+        100,
+        "X",
+        "b",
+        26
+       ],
+       [
+        "t",
+        600,
+        100,
+        "X",
+        "b",
+        26
+       ],
+       [
+        "t",
+        600,
+        75,
+        "X",
+        "b",
+        26
+       ],
+       [
+        "t",
+        600,
+        50,
+        "X",
+        "b",
+        26
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         440,
+         100,
+         "X",
+         "b",
+         26
+        ],
+        [
+         "t",
+         440,
+         75,
+         "X",
+         "b",
+         26
+        ],
+        [
+         "t",
+         520,
+         100,
+         "X",
+         "b",
+         26
+        ],
+        [
+         "t",
+         600,
+         100,
+         "X",
+         "b",
+         26
+        ],
+        [
+         "t",
+         600,
+         75,
+         "X",
+         "b",
+         26
+        ],
+        [
+         "t",
+         600,
+         50,
+         "X",
+         "b",
+         26
+        ],
+        [
+         "ring",
+         582,
+         28,
+         36,
+         84
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "frac",
+       "items": [
+        [
+         3,
+         4,
+         "",
+         "o"
+        ],
+        [
+         3,
+         4,
+         "",
+         "o"
+        ],
+        [
+         3,
+         4,
+         "",
+         "o"
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         440,
+         100,
+         "X",
+         "b",
+         26
+        ],
+        [
+         "t",
+         440,
+         75,
+         "X",
+         "b",
+         26
+        ],
+        [
+         "t",
+         520,
+         100,
+         "X",
+         "b",
+         26
+        ],
+        [
+         "t",
+         600,
+         100,
+         "X",
+         "b",
+         26
+        ],
+        [
+         "t",
+         600,
+         75,
+         "X",
+         "b",
+         26
+        ],
+        [
+         "t",
+         600,
+         50,
+         "X",
+         "b",
+         26
+        ],
+        [
+         "ring",
+         582,
+         28,
+         36,
+         84
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "frac",
+       "items": [
+        [
+         9,
+         4
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "3 × 3/4 = 9/4 = {b:2 1/4}",
+         32
+        ]
+       ]
+      }
+     ]
+    ],
+    "boxes": [
+     "2 1/4"
+    ]
+   },
+   "line": "3 X's at 3/4 and 2 1/4 liters: makes the plot and uses it.",
+   "materials": "6 sticky notes, fraction strips (fourths)",
+   "show": [
+    "2 1/4"
+   ],
+   "draw": [
+    [
+     "t",
+     440,
+     100,
+     "X",
+     "r",
+     26
+    ],
+    [
+     "t",
+     440,
+     75,
+     "X",
+     "r",
+     26
+    ],
+    [
+     "t",
+     520,
+     100,
+     "X",
+     "r",
+     26
+    ],
+    [
+     "t",
+     600,
+     100,
+     "X",
+     "r",
+     26
+    ],
+    [
+     "t",
+     600,
+     75,
+     "X",
+     "r",
+     26
+    ],
+    [
+     "t",
+     600,
+     50,
+     "X",
+     "r",
+     26
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "G4_Partition_numbers_to_1000000",
+ "module": "g4_partition_numbers_to_1000000",
+ "gap": "The second Exit problem puts parts together to make a number in standard form (70,000 + 500 + 9). The I Do problems only break numbers apart.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-3"
+  ]
+ ]
+}

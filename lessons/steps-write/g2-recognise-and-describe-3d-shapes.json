@@ -1,18 +1,20 @@
 {
  "warm-0": {
-  "goal": "We find: 4 × 5 = ?",
+  "goal": "We find: 83 − 35.",
   "steps": [
-   "Count in 5s, 4 times: 5, 10, 15, 20.",
-   "That is 4 jumps.",
-   "So 4 × 5 = 20."
+   "Write 83 over 35, ones under ones.",
+   "Ones: 3 is less than 5. Exchange 1 ten: 13 − 5 = 8.",
+   "Tens: 8 is now 7. 7 − 3 = 4.",
+   "So 83 − 35 = 48."
   ],
-  "why": "4 jumps of 5 land on 20.",
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
   "say": [
-   "Count in 5s, 4 times.",
-   "5, 10, 15, 20.",
-   "4 × 5 = 20."
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "13 − 5 = 8.",
+   "83 − 35 = 48."
   ],
-  "answer": "4 × 5 = 20."
+  "answer": "83 − 35 = 48."
  },
  "ido-0": {
   "goal": "We find: how many faces, edges and vertices the cube has.",
@@ -34,21 +36,28 @@
   "makePics": [-1, {"k": "own", "marks": [["path", "M14.0,49.2 L14.0,152.0", "o"], ["path", "M14.0,49.2 L108.0,71.2", "o"], ["path", "M108.0,71.2 L108.0,174.0", "o"], ["path", "M108.0,71.2 L166.7,36.0", "o"], ["path", "M166.7,36.0 L166.7,138.8", "o"], ["path", "M166.7,36.0 L72.7,14.0", "o"], ["path", "M72.7,14.0 L14.0,49.2", "o"], ["path", "M14.0,152.0 L108.0,174.0", "o"], ["path", "M108.0,174.0 L166.7,138.8", "o"], ["path", "M166.7,138.8 L72.7,116.8", "o"], ["path", "M72.7,116.8 L14.0,152.0", "o"], ["path", "M72.7,14.0 L72.7,116.8", "o"], ["dot", 14, 49.2, "r"], ["dot", 108, 71.2, "r"], ["dot", 166.7, 36, "r"], ["dot", 72.7, 14, "r"], ["dot", 14, 152, "r"], ["dot", 108, 174, "r"], ["dot", 166.7, 138.8, "r"], ["dot", 72.7, 116.8, "r"], ["t", -18.0, 100.6, "edge", "o", 24], ["t", 196.7, 26, "vertex", "r", 24]], "crop": [-55.0, -14.0, 291.0, 210.0]}, {"k": "own", "marks": [["path", "M14.0,49.2 L14.0,152.0", "o"], ["path", "M14.0,49.2 L108.0,71.2", "o"], ["path", "M108.0,71.2 L108.0,174.0", "o"], ["path", "M108.0,71.2 L166.7,36.0", "o"], ["path", "M166.7,36.0 L166.7,138.8", "o"], ["path", "M166.7,36.0 L72.7,14.0", "o"], ["path", "M72.7,14.0 L14.0,49.2", "o"], ["path", "M14.0,152.0 L108.0,174.0", "o"], ["path", "M108.0,174.0 L166.7,138.8", "o"], ["path", "M166.7,138.8 L72.7,116.8", "o"], ["path", "M72.7,116.8 L14.0,152.0", "o"], ["path", "M72.7,14.0 L72.7,116.8", "o"], ["dot", 14, 49.2, "r"], ["dot", 108, 71.2, "r"], ["dot", 166.7, 36, "r"], ["dot", 72.7, 14, "r"], ["dot", 14, 152, "r"], ["dot", 108, 174, "r"], ["dot", 166.7, 138.8, "r"], ["dot", 72.7, 116.8, "r"], ["t", 14.0, 100.6, "1", "k", 24], ["t", 61.0, 60.2, "2", "k", 24], ["t", 108.0, 122.6, "3", "k", 24], ["t", 137.3, 53.6, "4", "k", 24], ["t", 90.5, 209.3, "1, 2, 3, 4 ... count them all", "k", 26]], "crop": [-55.0, -14.0, 291.0, 236.5]}, {"k": "own", "marks": [["dot", 90, 43, "r"], ["dot", 61, 111, "r"], ["dot", 137, 105, "r"], ["t", 90.5, 209.3, "Turn it: more faces at the back", "k", 26]], "crop": [-60.4, -14.0, 301.8, 236.5]}]
  },
  "ido-1": {
-  "goal": "We find: how many faces the rectangular prism has.",
+  "asks": {"n": 4, "1": "Triangles meet at 1 point. What shape is B?"},
+  "goal": "We find: the name of each 3D shape.",
   "steps": [
-   "A face is a flat surface. Count the faces at the back too.",
-   "Count the top and the bottom: 2.",
-   "Count the faces around the sides: 4.",
-   "Add the 2 numbers.",
-   "So 2 + 4 = 6. A rectangular prism has 6 faces."
+   "A: all 6 faces are rectangles. It is a rectangular prism.",
+   "B: triangles meet at 1 point. It is a pyramid.",
+   "C: 1 circle, and a curved side to a point. It is a cone.",
+   "So A is a rectangular prism, B is a pyramid and C is a cone."
   ],
-  "why": "Counting in parts, hidden faces too, counts each face once.",
+  "why": "The faces tell us the name of the solid shape.",
   "say": [
-   "Top and bottom, then around.",
-   "2 + 4 = 6.",
-   "A rectangular prism has 6 faces."
+   "Rectangles: rectangular prism.",
+   "Triangles to a point: pyramid.",
+   "A circle and a point: cone."
   ],
-  "answer": "The rectangular prism has 6 faces."
+  "answer": "A rectangular prism, B pyramid, C cone.",
+  "boxes": [
+   "rectangular prism",
+   "pyramid",
+   "cone"
+  ],
+  "keep": [{"k": "own", "marks": [["ring", 12, 38, 150, 134, "r"], ["t", 87, 204, "rectangular prism", "b", 21]], "crop": [0, 0, 522, 214]}, {"k": "own", "marks": [["t", 87, 204, "rectangular prism", "b", 21], ["ring", 186, 38, 150, 134, "r"], ["t", 261, 204, "pyramid", "b", 21]], "crop": [0, 0, 522, 214]}, {"k": "own", "marks": [["t", 87, 204, "rectangular prism", "b", 21], ["t", 261, 204, "pyramid", "b", 21], ["ring", 369, 30, 132, 142, "r"], ["t", 435, 204, "cone", "b", 21]], "crop": [0, 0, 522, 214]}, {"k": "own", "marks": [["t", 87, 204, "rectangular prism", "b", 21], ["t", 261, 204, "pyramid", "b", 21], ["t", 435, 204, "cone", "b", 21]], "crop": [0, 0, 522, 214]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "goal": "We find: how many flat faces the cylinder has.",
@@ -68,7 +77,7 @@
   "answer": "The cylinder has 2 flat faces."
  },
  "warm-3": {
-  "goal": "We find: 45 + 38 = .",
+  "goal": "We find: 45 + 38 = ?",
   "steps": [
    "Write 45 over 38, ones under ones.",
    "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
@@ -125,66 +134,61 @@
   "makePics": [-1, {"k": "own", "marks": [["path", "M14.0,119.3 L53.0,62.8", "o"], ["path", "M14.0,119.3 L92.1,152.0", "o"], ["path", "M53.0,62.8 L92.1,152.0", "o"], ["path", "M53.0,62.8 L135.0,14.0", "o"], ["path", "M92.1,152.0 L174.0,103.2", "o"], ["path", "M135.0,14.0 L174.0,103.2", "o"], ["path", "M14.0,119.3 L95.9,70.5", "o"], ["path", "M95.9,70.5 L174.0,103.2", "o"], ["path", "M95.9,70.5 L135.0,14.0", "o"], ["dot", 14, 119.3, "r"], ["dot", 92.1, 152, "r"], ["dot", 53, 62.8, "r"], ["dot", 95.9, 70.5, "r"], ["dot", 174, 103.2, "r"], ["dot", 135, 14, "r"], ["t", 1.5, 91.0, "edge", "o", 24], ["t", 169, 14, "vertex", "r", 24]], "crop": [-55.0, -14.0, 298.0, 188.0]}, {"k": "own", "marks": [["path", "M14.0,119.3 L53.0,62.8", "o"], ["path", "M14.0,119.3 L92.1,152.0", "o"], ["path", "M53.0,62.8 L92.1,152.0", "o"], ["path", "M53.0,62.8 L135.0,14.0", "o"], ["path", "M92.1,152.0 L174.0,103.2", "o"], ["path", "M135.0,14.0 L174.0,103.2", "o"], ["path", "M14.0,119.3 L95.9,70.5", "o"], ["path", "M95.9,70.5 L174.0,103.2", "o"], ["path", "M95.9,70.5 L135.0,14.0", "o"], ["dot", 14, 119.3, "r"], ["dot", 92.1, 152, "r"], ["dot", 53, 62.8, "r"], ["dot", 95.9, 70.5, "r"], ["dot", 174, 103.2, "r"], ["dot", 135, 14, "r"], ["t", 33.5, 91.0, "1", "k", 24], ["t", 53.0, 135.7, "2", "k", 24], ["t", 72.5, 107.4, "3", "k", 24], ["t", 94.0, 38.4, "4", "k", 24], ["t", 94.0, 185.9, "1, 2, 3, 4 ... count them all", "k", 26]], "crop": [-55.0, -14.0, 298.0, 211.7]}, {"k": "own", "marks": [["dot", 53, 116, "r"], ["dot", 113, 83, "r"], ["t", 94.0, 185.9, "Turn it: more faces at the back", "k", 26]], "crop": [-55.0, -14.0, 298.0, 211.7]}]
  },
  "exit-0": {
-  "goal": "We find: how many faces, edges and vertices the rectangular prism has.",
+  "goal": "We find: the name, and how many faces, edges and vertices.",
   "steps": [
-   "Look at the rectangular prism. Count the hidden ones too.",
-   "Faces: top and bottom 2, around the sides 4.",
-   "Edges: top 4, bottom 4, sides 4.",
-   "Vertices: top 4, bottom 4.",
-   "Add the numbers for each one.",
-   "So 2 + 4 = 6 faces, 4 + 4 + 4 = 12 edges and 4 + 4 = 8 vertices."
+   "All the faces are rectangles. It is a rectangular prism.",
+   "Faces: top and bottom 2, around the sides 4. 2 + 4 = 6.",
+   "Edges: top 4, bottom 4, sides 4. 4 + 4 + 4 = 12.",
+   "Vertices: top 4, bottom 4. 4 + 4 = 8.",
+   "So it is a rectangular prism: 6 faces, 12 edges, 8 vertices."
   ],
-  "why": "Counting each part in groups, hidden ones too, counts each one once.",
+  "why": "Rectangle faces give the name. Counting in groups counts each part once.",
   "say": [
+   "Rectangle faces: rectangular prism.",
    "I count the hidden ones too.",
    "6 faces, 12 edges, 8 vertices."
   ],
-  "answer": "6 faces, 12 edges, 8 vertices.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own"}, [{"k": "own", "marks": [["path", "M62.1,14 L224,46.2 L175.9,80.1 L14,47.9 Z", "o"], ["path", "M62.1,94 L224,126.2 L175.9,160.1 L14,127.9 Z", "o"], ["t", 119, 47, "top", "k", 23], ["t", 119, 127, "bottom", "k", 23]], "crop": [4, 4, 230, 170], "h": 300}, {"k": "eq", "rows": [["2 + 4", "faces"]]}], [{"k": "own", "marks": [["path", "M62.1,14 L224,46.2 L175.9,80.1 L14,47.9 Z", "r"], ["path", "M62.1,94 L224,126.2 L175.9,160.1 L14,127.9 Z", "g"], ["line", 62.1, 14, 62.1, 94, "o"], ["line", 224, 46.2, 224, 126.2, "o"], ["line", 175.9, 80.1, 175.9, 160.1, "o"], ["line", 14, 47.9, 14, 127.9, "o"]], "crop": [4, 4, 230, 170], "h": 300}, {"k": "eq", "rows": [["4 + 4 + 4", "edges"]]}], [{"k": "own", "marks": [["dot", 62.1, 14, "r"], ["dot", 224, 46.2, "r"], ["dot", 175.9, 80.1, "r"], ["dot", 14, 47.9, "r"], ["dot", 62.1, 94, "g"], ["dot", 224, 126.2, "g"], ["dot", 175.9, 160.1, "g"], ["dot", 14, 127.9, "g"]], "crop": [4, 4, 230, 170], "h": 300}, {"k": "eq", "rows": [["4 + 4", "vertices"]]}], [{"k": "own", "h": 200}, {"k": "tab", "head": ["", "add", "total"], "rows": [["faces", "2 + 4", "?"], ["edges", "4 + 4 + 4", "?"], ["vertices", "4 + 4", "?"]], "first": true}], [{"k": "own", "h": 200}, {"k": "tab", "head": ["", "add", "total"], "rows": [["faces", "2 + 4", "6"], ["edges", "4 + 4 + 4", "12"], ["vertices", "4 + 4", "8"]], "first": true}]]
+  "answer": "Rectangular prism: 6 faces, 12 edges, 8 vertices.",
+  "boxes": [
+   "rectangular prism",
+   "6",
+   "12",
+   "8"
+  ],
+  "keep": [{"k": "own", "marks": [["path", "M62.1,14 L224,46.2 L175.9,80.1 L14,47.9 Z", "r"]], "crop": [0, 0, 238, 176]}, [{"k": "own", "marks": [["path", "M62.1,14 L224,46.2 L175.9,80.1 L14,47.9 Z", "o"], ["path", "M62.1,94 L224,126.2 L175.9,160.1 L14,127.9 Z", "o"]], "h": 260, "crop": [0, 0, 238, 176]}, {"k": "eq", "rows": ["2 + 4 = 6 faces"]}], [{"k": "own", "marks": [["path", "M62.1,14 L224,46.2 L175.9,80.1 L14,47.9 Z", "r"], ["path", "M62.1,94 L224,126.2 L175.9,160.1 L14,127.9 Z", "g"], ["line", 62.1, 14, 62.1, 94, "o"], ["line", 224, 46.2, 224, 126.2, "o"], ["line", 175.9, 80.1, 175.9, 160.1, "o"], ["line", 14, 47.9, 14, 127.9, "o"]], "h": 260, "crop": [0, 0, 238, 176]}, {"k": "eq", "rows": ["4 + 4 + 4 = 12 edges"]}], [{"k": "own", "marks": [["dot", 62.1, 14, "r"], ["dot", 224, 46.2, "r"], ["dot", 175.9, 80.1, "r"], ["dot", 14, 47.9, "r"], ["dot", 62.1, 94, "r"], ["dot", 224, 126.2, "r"], ["dot", 175.9, 160.1, "r"], ["dot", 14, 127.9, "r"]], "h": 260, "crop": [0, 0, 238, 176]}, {"k": "eq", "rows": ["4 + 4 = 8 vertices"]}], [{"k": "own", "marks": [], "h": 230, "crop": [0, 0, 238, 176]}, {"k": "gk", "p": [["t", "rectangular prism", "b", 28], ["t", "6 faces, 12 edges, 8 vertices", "k", 24]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-7": {
-  "goal": "We find: the shape that fits every clue.",
+  "asks": {"n": 4, "2": "A can is curved. What 3D shape is it?"},
+  "goal": "We find: 3 shapes that have a curved part.",
   "steps": [
-   "A cylinder has 2 circle faces. It does not fit.",
-   "A pyramid has triangle faces. It does not fit.",
-   "Check the last shape. Look at its square faces, its edges and its vertices.",
-   "So circle a) cube. It has 6 square faces, 12 edges and 8 vertices."
+   "A cube has only flat faces. It does not fit.",
+   "A ball is curved. It is a sphere.",
+   "A can is curved. It is a cylinder. A cone is curved too.",
+   "So I could be a sphere, a cylinder or a cone."
   ],
-  "why": "Only the cube has all square faces.",
+  "why": "3D shapes can have flat parts and curved parts.",
   "say": [
-   "6 square faces.",
-   "12 edges, 8 vertices.",
-   "It is a cube."
+   "Think of shapes that can roll.",
+   "I could be a sphere."
   ],
-  "answer": "The shape is a) cube.",
-  "keep": [-1, {"k": "gk", "p": [["row", ["sol", "cylinder", "c) cylinder"], ["sh", "circle", {"z": 80}], ["sh", "circle", {"z": 80}]]]}, {"k": "gk", "p": [["row", ["sol", "pyramid", "b) pyramid"], ["sh", "triangle", {"z": 80}]]]}, {"k": "gk", "p": [["row", ["sol", "cube", "a) cube"], ["sh", "square", {"z": 80}]], ["opt", ["6 faces", "12 edges", "8 vertices"]]]}, {"k": "gk", "p": [["sol", "cube", "a) cube"], ["opt", [["a) cube", "now"], "b) pyramid", "c) cylinder"]]]}],
-  "seePics": [{"k": "gk", "p": [["opt", [["all faces are squares", "now"]]], ["row", ["sol", "cube", "a) cube"], ["sol", "pyramid", "b) pyramid"], ["sol", "cylinder", "c) cylinder"]]]}, {"k": "gk", "p": [["opt", [["6 faces", "now"]]], ["row", ["sol", "cube", "a) cube"], ["sol", "pyramid", "b) pyramid"], ["sol", "cylinder", "c) cylinder"]]]}, {"k": "gk", "p": [["opt", [["12 edges and 8 vertices", "now"]]], ["row", ["sol", "cube", "a) cube"], ["sol", "pyramid", "b) pyramid"], ["sol", "cylinder", "c) cylinder"]]]}, {"k": "gk", "p": [["opt", ["all faces are squares", "6 faces", "12 edges, 8 vertices"], {"per": 2}], ["row", ["sol", "cube", "a) cube"], ["sol", "pyramid", "b) pyramid"], ["sol", "cylinder", "c) cylinder"]]]}, -1]
+  "answer": "I could be a sphere · I could be a cylinder · I could be a cone. Not a cube or a pyramid. They have only flat faces.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["I could be a ?."]}]], "write": [{"k": "eq", "rows": ["I could be a ?."]}, {"k": "eq", "rows": ["I could be a sphere."]}, {"k": "eq", "rows": ["I could be a sphere."]}, {"k": "eq", "rows": ["I could be a sphere.", "I could be a cylinder.", "I could be a cone."]}]}
  },
  "warm-1": {
-  "goal": "We find: the next number after 12.",
+  "goal": "We find: 10 more than 56.",
   "steps": [
-   "8 is 4 more than 4. 12 is 4 more than 8.",
-   "We count in 4s. Add 4 more to 12.",
-   "So 12 + 4 = 16. The next number is 16."
+   "10 more changes the tens digit.",
+   "5 tens and 1 more is 6 tens.",
+   "The other digits stay the same.",
+   "So 10 more than 56 is 66."
   ],
-  "why": "Each number is 4 more than the one before.",
+  "why": "10 is 1 ten.",
   "say": [
-   "We count in 4s.",
-   "4, 8, 12, 16.",
-   "The next number is 16."
+   "10 more: 56 + 10.",
+   "10 more than 56 is 66."
   ],
-  "answer": "The next number is 16.",
-  "pic": {
-   "fp": "1mvwqvq",
-   "see": [
-    ["Look at 4, 8, 12. How much more is it each time?", {"k": "own", "marks": [["path", "M39,0 Q74.0,-52 109,0", "g"], ["path", "M98.0,-9 L109,0 L111.0,-13", "g"], ["t", 74, -44, "?", "g", 30], ["path", "M109,0 Q144.0,-52 179,0", "g"], ["path", "M168.0,-9 L179,0 L181.0,-13", "g"], ["t", 144, -44, "?", "g", 30]], "crop": [0, -62, 288, 136]}],
-    ["It is 4 more each time.", {"k": "own", "marks": [["path", "M39,0 Q74.0,-52 109,0", "g"], ["path", "M98.0,-9 L109,0 L111.0,-13", "g"], ["t", 74, -44, "+4", "g", 30], ["path", "M109,0 Q144.0,-52 179,0", "g"], ["path", "M168.0,-9 L179,0 L181.0,-13", "g"], ["t", 144, -44, "+4", "g", 30]], "crop": [0, -62, 288, 136]}],
-    ["Do one more jump of 4 from 12. 12 + 4 = ?", {"k": "own", "marks": [["path", "M39,0 Q74.0,-52 109,0", "g"], ["path", "M98.0,-9 L109,0 L111.0,-13", "g"], ["t", 74, -44, "+4", "g", 30], ["path", "M109,0 Q144.0,-52 179,0", "g"], ["path", "M168.0,-9 L179,0 L181.0,-13", "g"], ["t", 144, -44, "+4", "g", 30], ["path", "M179,0 Q214.0,-52 249,0", "r"], ["path", "M238.0,-9 L249,0 L251.0,-13", "r"], ["t", 214, -44, "+4", "r", 30], ["t", 249, 35, "?", "n", 36]], "crop": [0, -62, 288, 136]}],
-    ["So write the next number in the empty box.", "="]
-   ]
-  },
-  "fill": ["16"]
+  "answer": "10 more than 56 is 66."
  },
  "warm-2": {
   "goal": "We find: how many sides a hexagon has.",
@@ -212,6 +216,7 @@
   "fill": ["6"]
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "Is B flat, or can we hold it?"},
   "goal": "We decide: which shape is 3D?",
   "steps": [
    "A is a square. It is flat: 2D.",
@@ -244,6 +249,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Are the 4 sides equal? What kind of angles are there?"},
   "goal": "We find: what shape the face is.",
   "steps": [
    "Count the sides. There are 4 straight sides.",
@@ -294,6 +300,7 @@
   "fill": ["4"]
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "What do we call a shape with 2 circle faces?"},
   "goal": "We find: the name of each shape.",
   "steps": [
    "A has 6 square faces. A is a cube.",
@@ -328,6 +335,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 6, "3": "Does the pyramid have a curved surface or only flat faces?"},
   "goal": "We decide: which shapes have a curved surface?",
   "steps": [
    "A, the cube, has only flat faces: no.",
@@ -363,6 +371,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "4 on top, 4 standing up, 4 at the bottom. How many edges?"},
   "goal": "We decide: is Eman right about the cube?",
   "steps": [
    "Faces: 2 + 2 + 2 = 6. This is right.",
@@ -397,6 +406,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Does this shape have any flat faces?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "It is a solid shape, not a flat circle.",
@@ -427,6 +437,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "A square is flat. Is a cube flat or solid?"},
   "goal": "We decide: is a cube a square?",
   "steps": [
    "A square is flat. It is a 2D shape.",
@@ -458,6 +469,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Look at B. What faces does it have? Is its side curved?"},
   "goal": "We decide: which shape is the cylinder?",
   "steps": [
    "A has 1 circle face and a point. It is a cone.",
@@ -532,6 +544,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 6, "3": "Does the sphere have any flat faces?"},
   "goal": "We decide: which shapes have only flat faces?",
   "steps": [
    "A, the cube, has only flat faces: yes.",
@@ -567,6 +580,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "1 circle face, a curved side and 1 point: what shape is it?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "It has 1 circle face at the bottom.",
@@ -598,6 +612,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "4 vertices on top and 4 at the bottom. Is that 7?"},
   "goal": "We decide: is Khalid right about the rectangular prism?",
   "steps": [
    "Faces: 2 + 2 + 2 = 6. This is right.",
@@ -614,5 +629,23 @@
   "answer": "False. It has 8 vertices.",
   "pic": {"fp": "1mio5j5", "make": [["Build a rectangular prism. Take 2 long straws, 2 short straws and 4 clay balls. Make a rectangle for the bottom.", {"k": "own", "marks": [["fill", -60, -60, 400, 400, "w"], ["line", 50.7, 75, 174, 99.5, "g"], ["line", 174, 99.5, 137.3, 125.3, "g"], ["line", 137.3, 125.3, 14, 100.8, "g"], ["line", 14, 100.8, 50.7, 75, "g"], ["dot", 50.7, 75, "o"], ["dot", 174, 99.5, "o"], ["dot", 137.3, 125.3, "o"], ["dot", 14, 100.8, "o"]], "crop": [-30, -4, 262, 146]}], ["Stand 4 straws up, one on each ball.", {"k": "own", "marks": [["fill", -60, -60, 400, 400, "w"], ["line", 50.7, 75, 174, 99.5, "g"], ["line", 174, 99.5, 137.3, 125.3, "g"], ["line", 137.3, 125.3, 14, 100.8, "g"], ["line", 14, 100.8, 50.7, 75, "g"], ["line", 50.7, 14, 50.7, 75, "b"], ["line", 174, 38.6, 174, 99.5, "b"], ["line", 137.3, 64.4, 137.3, 125.3, "b"], ["line", 14, 39.8, 14, 100.8, "b"], ["dot", 50.7, 75, "o"], ["dot", 174, 99.5, "o"], ["dot", 137.3, 125.3, "o"], ["dot", 14, 100.8, "o"]], "crop": [-30, -4, 262, 146]}], ["Join the top with 4 more straws and 4 balls. Each ball is a vertex.", {"k": "own", "marks": [["fill", -60, -60, 400, 400, "w"], ["line", 50.7, 75, 174, 99.5, "g"], ["line", 174, 99.5, 137.3, 125.3, "g"], ["line", 137.3, 125.3, 14, 100.8, "g"], ["line", 14, 100.8, 50.7, 75, "g"], ["line", 50.7, 14, 50.7, 75, "b"], ["line", 174, 38.6, 174, 99.5, "b"], ["line", 137.3, 64.4, 137.3, 125.3, "b"], ["line", 14, 39.8, 14, 100.8, "b"], ["line", 50.7, 14, 174, 38.6, "r"], ["line", 174, 38.6, 137.3, 64.4, "r"], ["line", 137.3, 64.4, 14, 39.8, "r"], ["line", 14, 39.8, 50.7, 14, "r"], ["dot", 50.7, 75, "o"], ["dot", 174, 99.5, "o"], ["dot", 137.3, 125.3, "o"], ["dot", 14, 100.8, "o"], ["dot", 50.7, 14, "o"], ["dot", 174, 38.6, "o"], ["dot", 137.3, 64.4, "o"], ["dot", 14, 39.8, "o"]], "crop": [-30, -4, 262, 146]}], ["Count the balls: 4 and 4. Does Khalid's number of vertices match?", [{"k": "own", "marks": [["fill", -60, -60, 400, 400, "w"], ["line", 50.7, 75, 174, 99.5, "g"], ["line", 174, 99.5, 137.3, 125.3, "g"], ["line", 137.3, 125.3, 14, 100.8, "g"], ["line", 14, 100.8, 50.7, 75, "g"], ["line", 50.7, 14, 50.7, 75, "b"], ["line", 174, 38.6, 174, 99.5, "b"], ["line", 137.3, 64.4, 137.3, 125.3, "b"], ["line", 14, 39.8, 14, 100.8, "b"], ["line", 50.7, 14, 174, 38.6, "r"], ["line", 174, 38.6, 137.3, 64.4, "r"], ["line", 137.3, 64.4, 14, 39.8, "r"], ["line", 14, 39.8, 50.7, 14, "r"], ["dot", 50.7, 14, "r"], ["dot", 174, 38.6, "r"], ["dot", 137.3, 64.4, "r"], ["dot", 14, 39.8, "r"], ["dot", 50.7, 75, "g"], ["dot", 174, 99.5, "g"], ["dot", 137.3, 125.3, "g"], ["dot", 14, 100.8, "g"], ["t", 208, 32, "4", "r", 28], ["t", 208, 106, "4", "g", 28]], "crop": [-30, -4, 262, 146], "h": 250}, {"k": "cards", "items": [["7 vertices", "Khalid says"]]}]]], "see": [["Look at the rectangular prism. Check the faces: top and bottom, front and back, 2 sides. 2 + 2 + 2 = ?", [{"k": "own", "marks": [["t", 94, 39, "top", "k", 22], ["t", 75, 83, "front", "k", 22], ["t", 156, 82, "side", "k", 17]], "h": 230}, {"k": "cards", "items": ["6 faces", "12 edges", "7 vertices"], "now": [0]}]], ["2 + 2 + 2 = 6. The number of faces is right.", [{"k": "own", "marks": [["t", 94, 39, "top", "k", 22], ["t", 75, 83, "front", "k", 22], ["t", 156, 82, "side", "k", 17]], "h": 230}, {"k": "cards", "items": [["6 faces", "right"], "12 edges", "7 vertices"], "now": [0]}]], ["Check the edges: 4 on top, 4 standing up, 4 at the bottom. 4 + 4 + 4 = ?", [{"k": "own", "marks": [["line", 50.7, 14, 174, 38.6, "r"], ["line", 174, 38.6, 137.3, 64.4, "r"], ["line", 137.3, 64.4, 14, 39.8, "r"], ["line", 14, 39.8, 50.7, 14, "r"], ["line", 50.7, 14, 50.7, 75, "b"], ["line", 174, 38.6, 174, 99.5, "b"], ["line", 137.3, 64.4, 137.3, 125.3, "b"], ["line", 14, 39.8, 14, 100.8, "b"], ["line", 50.7, 75, 174, 99.5, "g"], ["line", 174, 99.5, 137.3, 125.3, "g"], ["line", 137.3, 125.3, 14, 100.8, "g"], ["line", 14, 100.8, 50.7, 75, "g"], ["t", 208, 26, "4", "r", 28], ["t", 208, 70, "4", "b", 28], ["t", 208, 114, "4", "g", 28]], "h": 230, "crop": [-30, -4, 262, 146]}, {"k": "cards", "items": [["6 faces", "right"], "12 edges", "7 vertices"], "now": [1]}]], ["4 + 4 + 4 = 12. The number of edges is right.", [{"k": "own", "marks": [["line", 50.7, 14, 174, 38.6, "r"], ["line", 174, 38.6, 137.3, 64.4, "r"], ["line", 137.3, 64.4, 14, 39.8, "r"], ["line", 14, 39.8, 50.7, 14, "r"], ["line", 50.7, 14, 50.7, 75, "b"], ["line", 174, 38.6, 174, 99.5, "b"], ["line", 137.3, 64.4, 137.3, 125.3, "b"], ["line", 14, 39.8, 14, 100.8, "b"], ["line", 50.7, 75, 174, 99.5, "g"], ["line", 174, 99.5, 137.3, 125.3, "g"], ["line", 137.3, 125.3, 14, 100.8, "g"], ["line", 14, 100.8, 50.7, 75, "g"], ["t", 208, 26, "4", "r", 28], ["t", 208, 70, "4", "b", 28], ["t", 208, 114, "4", "g", 28]], "h": 230, "crop": [-30, -4, 262, 146]}, {"k": "cards", "items": [["6 faces", "right"], ["12 edges", "right"], "7 vertices"], "now": [1]}]], ["Check the vertices: 4 on top and 4 at the bottom. 4 + 4 = ?", [{"k": "own", "marks": [["dot", 50.7, 14, "r"], ["dot", 174, 38.6, "r"], ["dot", 137.3, 64.4, "r"], ["dot", 14, 39.8, "r"], ["dot", 50.7, 75, "g"], ["dot", 174, 99.5, "g"], ["dot", 137.3, 125.3, "g"], ["dot", 14, 100.8, "g"], ["t", 208, 32, "4", "r", 28], ["t", 208, 106, "4", "g", 28]], "h": 230, "crop": [-30, -4, 262, 146]}, {"k": "cards", "items": [["6 faces", "right"], ["12 edges", "right"], "7 vertices"], "now": [2]}]], ["So add the vertices. Is it 7? Circle True or False.", [{"k": "own", "marks": [["dot", 50.7, 14, "r"], ["dot", 174, 38.6, "r"], ["dot", 137.3, 64.4, "r"], ["dot", 14, 39.8, "r"], ["dot", 50.7, 75, "g"], ["dot", 174, 99.5, "g"], ["dot", 137.3, 125.3, "g"], ["dot", 14, 100.8, "g"], ["t", 208, 32, "4", "r", 28], ["t", 208, 106, "4", "g", 28]], "h": 230, "crop": [-30, -4, 262, 146]}, {"k": "cards", "items": ["True", "False"]}]]], "first": true},
   "ask": "Khalid says: “A rectangular prism has 6 faces, 12 edges and 7 vertices.” // Circle True or False. {True|*False}"
+ },
+ "youdo-9": {
+  "asks": {"n": 4, "2": "Which other shape has the same numbers as a cube?"},
+  "goal": "We find: 2 shapes that I could be.",
+  "steps": [
+   "Think of a cube.",
+   "Count: 6 faces, 12 edges, 8 vertices.",
+   "Think of a rectangular prism. It has the same numbers.",
+   "So I could be a cube or a rectangular prism."
+  ],
+  "why": "2 different shapes can have the same numbers.",
+  "say": [
+   "Count the faces",
+   "of each shape you know.",
+   "I could be a cube."
+  ],
+  "answer": "I could be a cube · I could be a rectangular prism. Both shapes have 6 flat faces.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["I could be a cube."]}]], "write": [{"k": "eq", "rows": ["I could be a cube."]}, {"k": "eq", "rows": ["I could be a cube."]}, {"k": "eq", "rows": ["I could be a cube."]}, {"k": "eq", "rows": ["I could be a cube.", "I could be a rectangular prism."]}]}
  }
 }

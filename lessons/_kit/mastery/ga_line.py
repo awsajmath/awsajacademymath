@@ -3,6 +3,7 @@ from ga_kit import *
 from fracadd import PN, S
 from fracmul import NM
 from decimals import dec
+from skill import again
 import place
 D_ = lambda k, **w: dict(k=k, **w)
 nline = lambda a, b, **w: dict(k='numberline', **{'from': a}, to=b, **w)
@@ -302,7 +303,7 @@ class Fo(G):
     def said(s): return f'{s.e} = [{s.r}]. / There are [{s.a}].'
     def say(s): return f'1 whole has {s.d} {s.u}. / I multiply by {s.w} wholes.'
     def cv(s): return ([f'Make {s.w} whole circles with pieces of 1/{s.d}.', 'Count the pieces in 1 circle.', 'Count all the pieces.'], [f'Draw {s.w} bars.', f'Cut each bar into {s.d} equal parts.', 'Count all the parts.'])
-    def tools(s): return [D_('equalgroups', groups=s.w, each=s.d, total='?'), D_('barmodel', mode='equal', groups=s.w, each=s.d, total='?', answer=s.r), nline(0, s.w, den=s.d, marks=[s.F_])][:3 if s.d > 2 else 2]
+    def tools(s): return [D_('equalgroups', groups=s.w, each=s.d, total='?'), D_('barmodel', mode='equal', groups=s.w, each=s.d, total='?', answer=s.r), nline(0, s.w, den=s.d, marks=[s.F_])][:3 if s.d > 2 and s.w < 5 else 2]
     def nums(s, y, all_=False): w = (200 - 8 * (s.w - 1)) / s.w; return ''.join(tx(round(10 + i * (w + 8) + w / 2, 1), y, s.d * (i + 1) if all_ else s.d, 18, OR) for i in range(s.w))
     def pic0(s): return bars(0, s.d, 34, 34, W=s.w)
     def figs(s): return bars(0, s.d, W=s.w), bars(s.r, s.d) + s.nums(112, True)
@@ -441,3 +442,11 @@ def lesson(slug, info):
 
 L3 = ['g3-count-beyond-1', 'g3-flexibly-partition-decimals', 'g3-fractions-on-a-number-line', 'g3-halves-and-quarters-as-decimals', 'g3-number-lines-with-mixed-numbers', 'g3-partition-a-mixed-number', 'g3-partition-decimals', 'g3-tenths-on-a-number-line', 'g3-understand-improper-fractions', 'g3-understand-the-numerators-of-non-unit-fractions']
 def lessons(): I = index(); return {s: lesson(s, I[s]) for s in L3}
+
+
+# ------------------------------------------------------------------ the skill pages (skill.py): new problems for each type
+def skill_more():
+    more = [('Saad has QR 1. Saad spends 3/4 of it.', 'How much money is left?', '3/4', 1, 'QR', 1), ('A rope is 1 m long. Ali cuts off 1/4 of it.', 'How much rope is left?', '1/4', 1, 'm', 1), ('A jug holds 1 L of milk. Huda pours out 3/4 of it.', 'How much milk does Huda pour out?', '3/4', 0, 'L', 1),
+            ('A bag has 1 kg of rice. Noor uses 1/4 of it.', 'How much rice does Noor use?', '1/4', 0, 'kg', 1), ('A road is 1 km long. Sara runs 1/2 of it.', 'How far does Sara run?', '1/2', 0, 'km', 1), ('Reem has QR 2. Reem spends QR 1/2.', 'How much money is left?', '1/2', 1, 'QR', 2)]
+    return {'g3-fractions-on-a-number-line': [again([prob(Fi(d)) for d in (2, 9, 6, 7, 3, 8)]), again([prob(Mk(d)) for d in (2, 7, 9, 5, 8, 6)]), []],
+            'g3-halves-and-quarters-as-decimals': [[], [], [prob(Hw(t)) for t in more]]}

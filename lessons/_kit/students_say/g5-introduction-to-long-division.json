@@ -6,10 +6,10 @@
   "1cd5dfb9e6": "356,812 is between / 356,000 and 357,000. / *Halfway* is 356,500. | 356,812 is [past] halfway. / 356,812 rounds to [357,000].",
   "4778ea993e": "*Area* is the squares inside. / 6 rows of 9. | 9 × 6 = [54]. / The area is [54] cm².",
   "6bd609d5dd": "A *multiple* of 13 / is in the 13 times table. / I add 13 each time. | 39 + 13 = [52]. / Then [65], [78], / [91], [104].",
-  "f8aa60f6f0": "40 is 4 × 10. / I multiply by 4, / then by *10*. | 13 × 4 = [52]. / [52] × 10 = [520].",
+  "f8aa60f6f0": "40 is 4 × 10. / I multiply by 4, / then by *10*. | 13 × 4 = [52]. / [52] × 10 = [520]. / 13 × 40 = [520].",
   "f7fe32338d": "I share each place. / I *exchange* the hundreds left / for tens. | 8 ÷ 3 = [2], [2] left. / [24] tens ÷ 3 = [8]. / 846 ÷ 3 = [282].",
   "ceb09964ac": "I *exchange* / the tens left / for ones. | 58 ÷ 19 = [3], [1] left. / 19 × [3] = [57]. / 589 ÷ 19 = [31].",
-  "0f9788f2b0": "I take away / *big multiples* of 13. | 598 − [520] = [78]. / [78] is [6] thirteens. / 40 + [6] = [46].",
+  "0f9788f2b0": "I take away / *big multiples* of 13. | 598 − [520] = [78]. / [78] is [6] thirteens. / 40 + [6] = [46]. / 598 ÷ 13 = [46].",
   "80751702be": "*Divide, multiply,* / *subtract, bring down*. | 58 ÷ 19 = [3], [1] left. / [19] ÷ 19 = [1]. / 589 ÷ 19 = [31].",
   "9daaaad0bd": "*Divide, multiply,* / *subtract, bring down*. | 43 ÷ 32 = [1], [11] left. / [112] ÷ 32 = [3], [16] left. / 4,320 ÷ 32 = [135].",
   "53f77339f3": "*Divide, multiply,* / *subtract, bring down*. | 74 − 65 = [9]. / [91] ÷ 13 = [7]. / 741 ÷ 13 = [57].",
@@ -30,6 +30,11 @@
   "74003c188b": "*Divide, multiply,* / *subtract, bring down*. | 50 ÷ 12 = [4], [2] left. / [24] ÷ 12 = [2]. / 504 ÷ 12 = [42].",
   "6f780f7092": "*Divide, multiply,* / *subtract, bring down*. | 86 ÷ 24 = [3], [14] left. / [144] ÷ 24 = [6]. / 864 ÷ 24 = [36].",
   "24129ce2ca": "*Share equally* / means divide. | 67 ÷ 28 = [2], [11] left. / [112] ÷ 28 = [4]. / 1 shirt costs QR [24].",
-  "89ae7f45c3": "*Share equally* / means divide. | 39 ÷ 17 = [2], [5] left. / [57] ÷ 17 = [3], [6] left. / Each trip carries [234] people."
+  "89ae7f45c3": "*Share equally* / means divide. | 39 ÷ 17 = [2], [5] left. / [57] ÷ 17 = [3], [6] left. / Each trip carries [234] people.",
+  "f1d904230a": "*Divide, multiply,* / *subtract, bring down*. | 74 − 65 = [9]. / [91] ÷ 13 = [7]. / 741 ÷ 13 = [57].",
+  "a10460ffa6": "To find the *missing number*, / I divide 594 by 22. | 59 ÷ 22 = [2], [15] left. / 154 ÷ 22 = [7]. / The missing number is [27].",
+  "d0d8718159": "Write the *multiples* of your number first. | 720 ÷ [24] = [30]",
+  "7c1fde2620": "With no remainder, / the number is a *multiple* of 12. | 4[0]8 ÷ 12 = [34]",
+  "50a91b0a55": "To find the *missing number*, / I divide 812 by 29. | 81 ÷ 29 = [2], [23] left. / 232 ÷ 29 = [8]. / The missing number is [28]."
  }
 }

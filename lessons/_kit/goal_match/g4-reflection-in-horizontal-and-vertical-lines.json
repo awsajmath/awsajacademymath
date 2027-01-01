@@ -1,0 +1,353 @@
+{
+ "id": "G4_Reflection_in_horizontal_and_vertical_lines",
+ "module": "g4_reflection_in_horizontal_and_vertical_lines",
+ "gap": "The goal is to reflect a shape in both kinds of line. The Exit had no shape and only vertical lines, and all 4 You Do problems used a vertical line.",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-2"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(prompt=\"Reflect the triangle in the horizontal line.\", svg=mgrid(8, 8, cell=30, shape=[(2, 6), (6, 6), (6, 5)], mirror=(\"y\", 4), write=True), work=\"\", a=\"Image vertices (2, 2), (6, 2), (6, 3).\")",
+   "g": {
+    "intro": "In this problem we reflect a triangle in a horizontal line.",
+    "teach": "The line is flat, so count down. Each vertex goes the same distance to the other side.",
+    "how": [
+     "(2, 6) and (6, 6) are 2 above the line. Mark 2 below: (2, 2) and (6, 2).",
+     "(6, 5) is 1 above. Mark 1 below: (6, 3).",
+     "Join the 3 marks."
+    ],
+    "say": "The line is *horizontal*. / I count up and down. | 2 above, so [2] below. / 1 above, so [1] below.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Drawing the same triangle lower down (a slide). Response: “Which vertex is near the line? Is its image near the line?”",
+    "concrete": [
+     "Draw the triangle on grid paper. Fold on the line.",
+     "Push a pin through each vertex. Unfold.",
+     "Join the 3 holes."
+    ],
+    "visual": [
+     "From each vertex, draw a line down to the dashed line. Count the squares.",
+     "Go the same number of squares below. Mark a cross. Join them."
+    ],
+    "words": "How far is this vertex above the line? Go the same distance below.",
+    "best": [
+     {
+      "k": "coordgrid",
+      "job": "reflect",
+      "pts": [
+       [
+        2,
+        6
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        6,
+        5
+       ]
+      ],
+      "y": 4,
+      "x1": 8,
+      "y1": 8
+     },
+     {
+      "k": "datatable",
+      "corner": "Vertex",
+      "cols": [
+       "To the line",
+       "Other side",
+       "Image"
+      ],
+      "rows": [
+       "(2, 6)",
+       "(6, 6)",
+       "(6, 5)"
+      ],
+      "data": [
+       [
+        "2 above",
+        "?",
+        "?"
+       ],
+       [
+        "2 above",
+        "?",
+        "?"
+       ],
+       [
+        "1 above",
+        "?",
+        "?"
+       ]
+      ],
+      "work": {
+       "do": "table",
+       "head": [
+        "Vertex",
+        "To the line",
+        "Other side",
+        "Image"
+       ],
+       "rows": [
+        [
+         "(2, 6)",
+         "2 above",
+         "2 below@1",
+         "(2, 2)@1"
+        ],
+        [
+         "(6, 6)",
+         "2 above",
+         "2 below@2",
+         "(6, 2)@2"
+        ],
+        [
+         "(6, 5)",
+         "1 above",
+         "1 below@2",
+         "(6, 3)@2"
+        ]
+       ],
+       "say": [
+        "{(2, 6)} is {2 above} the line y = 4.",
+        "The image is |2 below| the line: (2, 2). x stays 2.",
+        "Do the same for each vertex.",
+        "The image vertices are [(2, 2)] [(6, 2)] [(6, 3)]. // Same distance, other side of the line. // 2 above. *2 below*."
+       ],
+       "eq": [
+        "Image vertices",
+        "(2, 2), (6, 2), (6, 3)"
+       ],
+       "hl": [
+        0,
+        0,
+        [
+         1,
+         2
+        ],
+        -1
+       ]
+      }
+     },
+     {
+      "k": "coordgrid",
+      "xmax": 8,
+      "ymax": 8,
+      "points": [
+       [
+        2,
+        2
+       ],
+       [
+        6,
+        2
+       ],
+       [
+        6,
+        3
+       ]
+      ],
+      "plot": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "How far is each vertex from the line? Which coordinate stays the same?",
+    "right": "1: image vertices (2, 2), (6, 2), (6, 3) · 2: the y-coordinate",
+    "mistake": "Slides the triangle down: it is not flipped."
+   },
+   "steps": {
+    "goal": "We find: the image of the triangle.",
+    "steps": [
+     "The line is horizontal. Count down from each vertex to the line.",
+     "(2, 6) and (6, 6) are 2 squares above. Mark 2 squares below.",
+     "(6, 5) is 1 square above. Mark 1 square below.",
+     "So join the 3 marks. That is the image."
+    ],
+    "why": "A reflection is a flip. Each vertex and its image are the same distance from the line.",
+    "say": [
+     "The line is horizontal.",
+     "2 above, so 2 below.",
+     "1 above, so 1 below."
+    ],
+    "answer": "The image vertices are (2, 2), (6, 2) and (6, 3).",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        106.2,
+        93.6,
+        "r"
+       ],
+       [
+        "dot",
+        226.2,
+        93.6,
+        "r"
+       ],
+       [
+        "dot",
+        226.2,
+        123.6,
+        "r"
+       ],
+       [
+        "arrow",
+        106.2,
+        93.6,
+        106.2,
+        153.6,
+        "r"
+       ],
+       [
+        "t",
+        90.2,
+        131.6,
+        "2",
+        "r",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        106.2,
+        93.6,
+        106.2,
+        153.6,
+        "r"
+       ],
+       [
+        "arrow",
+        106.2,
+        153.6,
+        106.2,
+        213.6,
+        "r"
+       ],
+       [
+        "dot",
+        106.2,
+        213.6,
+        "b"
+       ],
+       [
+        "dot",
+        226.2,
+        213.6,
+        "b"
+       ],
+       [
+        "t",
+        90.2,
+        131.6,
+        "2",
+        "r",
+        28
+       ],
+       [
+        "t",
+        90.2,
+        191.6,
+        "2",
+        "r",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        106.2,
+        213.6,
+        "b"
+       ],
+       [
+        "dot",
+        226.2,
+        213.6,
+        "b"
+       ],
+       [
+        "arrow",
+        226.2,
+        123.6,
+        226.2,
+        153.6,
+        "r"
+       ],
+       [
+        "arrow",
+        226.2,
+        153.6,
+        226.2,
+        183.6,
+        "r"
+       ],
+       [
+        "dot",
+        226.2,
+        183.6,
+        "b"
+       ],
+       [
+        "t",
+        242.2,
+        146.6,
+        "1",
+        "r",
+        28
+       ],
+       [
+        "t",
+        242.2,
+        176.6,
+        "1",
+        "r",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M106.2,213.6 L226.2,213.6 L226.2,183.6 Z",
+        "r"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Flips the triangle: each vertex the same distance below the line.",
+   "materials": "grid paper, a small mirror, a pin",
+   "draw": [
+    [
+     "path",
+     "M106.2,213.6 L226.2,213.6 L226.2,183.6 Z",
+     "r"
+    ]
+   ],
+   "pick": [
+    1
+   ]
+  }
+ }
+}

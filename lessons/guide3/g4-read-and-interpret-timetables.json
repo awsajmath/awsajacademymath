@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "A dash means the train does not stop.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which train does not stop at Souq Road?",
    "look_for": {
-    "right": "b) 08:30",
-    "mistake": "Circles a) 08:10: does not look for the dash."
+    "right": "Hessa: b) 08:30",
+    "mistake": "Khalid: does not look for the dash."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "When does the 07:00 bus arrive at School?",
+   "say": "Read down the 07:00 column.",
+   "ask": "What time is the bus at each stop?",
    "look_for": {
-    "right": "1 hour 21 minutes (09:10 to 10:10 is 1 hour, 10:10 to 10:31 is 21 minutes)",
-    "mistake": "Reads another column: writes 07:15."
+    "right": "Palm Street to Market: 25 minutes · Palm Street to School: 35 minutes · Sports Club to School: 23 minutes. These are the only 3 ways.",
+    "mistake": "Reads a time from the 06:40 bus."
    }
   },
   {
@@ -177,21 +177,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "When does the 07:00 bus arrive at School?",
    "look_for": {
-    "right": "1: 07:35 · 2: b) 07:05 · 3: 35 (07:20 to 07:55) · 4: 07:12 (it arrives at 07:35) · 5: 1 hour 21 minutes (09:10 to 10:10 is 1 hour, 10:10 to 10:31 is 21 minutes)",
+    "right": "1: 07:35 · 2: b) 07:05 · 3: 35 (07:20 to 07:55) · 4: 07:12 (it arrives at 07:35) · 5: Palm Street to Market: 25 minutes · Palm Street to School: 35 minutes · Sports Club to School: 23 minutes. These are the only 3 ways.",
     "mistake": "Reads another column: writes 07:15."
    }
   },
   {
    "n": 21,
    "say": "Work alone and show me what you learned today.",
-   "ask": "When does the 13:30 bus arrive at the Health center?",
+   "ask": "When does the 14:30 bus get to the Health center? How long is the trip?",
    "look_for": {
-    "right": "14:20",
-    "mistake": "Writes 13:20: reads the 12:30 column, not the 13:30 column."
+    "right": "15:20 · 50 minutes",
+    "mistake": "Writes 90 minutes: subtracts 1430 from 1520 like whole numbers."
    }
   },
   {
    "n": 22,
+   "say": "Count on 2 hours to 14:15, then the minutes.",
+   "ask": "How long does the trip take?",
+   "look_for": {
+    "right": "2 hours 16 minutes",
+    "mistake": "Subtracts like numbers and writes 216 minutes."
+   }
+  },
+  {
+   "n": 23,
    "say": "Find how long each trip takes.",
    "ask": "Is Noor right?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Count on from 10:22 to 10:53.",
    "ask": "How long is the trip from the Park?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "A dash means the train does not stop there.",
    "ask": "Which sentence is true?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Look for the dashes in the 08:30 column.",
    "ask": "Why is the 08:30 train faster?",
    "look_for": {
@@ -227,12 +236,12 @@
    }
   },
   {
-   "n": 26,
-   "say": "Count on 2 hours to 14:15, then the minutes.",
-   "ask": "How long does the trip take?",
+   "n": 27,
+   "say": "Count on 35 minutes.",
+   "ask": "How many minutes to the next hour?",
    "look_for": {
-    "right": "2 hours 16 minutes",
-    "mistake": "Subtracts like numbers and writes 216 minutes."
+    "right": "School 14:00 Library 14:35 · School 15:10 Library 15:45 · School 16:40 Library 17:15. Check: every Library time is 35 minutes later.",
+    "mistake": "Writes 16:75, but 1 hour has only 60 minutes."
    }
   }
  ]

@@ -3,13 +3,14 @@
 // The panel is scrolled to the Steps box; every tap on next, back and a dot leaves the arrows at the same height on screen.
 // A new problem still starts at the top.
 'use strict';
-const { chromium } = require(['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } }));
+require('./teacher_view.js');
+const { chromium } = require('./long_steps');
 const PORT = process.argv[2] || 8841, SHOT = process.argv[3];
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL ' + m); } };
 async function run(b, slug, view, W, H, open) {
-  const p = await b.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: SHOT ? 2 : 1 }), L = `${slug} ${view} ${W}x${H}${open ? ' steps open' : ''}`; p.setDefaultTimeout(15000);
+  const p = await b.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: SHOT ? 2 : 1 }), L = `${slug} ${view} ${W}x${H}${open ? ' steps open' : ''}`; p.setDefaultTimeout(15000); await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } });
   p.on('pageerror', e => ok(false, `${L}: page error ${e.message}`)); await p.route(/workers\.dev/, r => r.abort());
-  await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=aplus&bar=simple${view}`);
+  await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=aplus&bar=simple${view}`, { timeout: 60000 });
   await p.waitForFunction(() => window.AwsajAplus && AwsajAplus.ready); await p.waitForTimeout(2500);
   for (let i = 0; i < 14 && !await p.locator('#guide .g3snext:not([disabled])').count(); i++) { await p.keyboard.press('ArrowRight'); await p.waitForTimeout(700); }
   if (!await p.locator('#guide .g3snext').count()) { ok(false, `${L}: no steps found`); return p.close(); }

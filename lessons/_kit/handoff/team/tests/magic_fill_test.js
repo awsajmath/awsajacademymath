@@ -10,6 +10,7 @@
      stays off there
      python3 -m http.server PORT (repo root)   then   node lessons/_kit/handoff/team/tests/magic_fill_test.js PORT */
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8773);
@@ -159,9 +160,9 @@ const ring = (cx, cy, rx, ry, gapDeg = 0, jit = 0) => { const o = []; for (let a
   /* ---------- 2. specific pictures ---------- */
   {
     const p = await open(b, 'g3-partition-shapes-into-equal-areas');
-    await p.keyboard.press('m'); await p.evaluate(() => AwsajPlayer.show(14)); await wait(400);
+    await p.keyboard.press('m'); await p.evaluate(() => AwsajPlayer.show(15)); await wait(400);
     // the fraction circle (eight slices: spokes drawn as lines over a circle with no fill): one slice only
-    const c = await p.evaluate(() => { const s = AwsajPlayer.slides[14].querySelector('svg circle'); const r = s.getBoundingClientRect(); return [r.left + r.width * 0.8, r.top + r.height * 0.4, r.left + r.width * 0.2, r.top + r.height * 0.6]; });
+    const c = await p.evaluate(() => { const s = AwsajPlayer.slides[15].querySelector('svg circle'); const r = s.getBoundingClientRect(); return [r.left + r.width * 0.8, r.top + r.height * 0.4, r.left + r.width * 0.2, r.top + r.height * 0.6]; });
     await tapWait(p, c[0], c[1]);
     const one = await p.evaluate(([x, y, x2, y2]) => { const g = document.querySelector('#stage section.on g[data-mgk="part"]'); return !!g && g._hit(x, y) && !g._hit(x2, y2); }, c);
     ok(one, 'fraction circle: the tapped eighth fills, the opposite eighth does not');
@@ -184,7 +185,7 @@ const ring = (cx, cy, rx, ry, gapDeg = 0, jit = 0) => { const o = []; for (let a
     await p.keyboard.press('m'); await p.evaluate(() => AwsajPlayer.show(25)); await wait(400);
     const c = await p.evaluate(() => { const s = [...AwsajPlayer.slides[25].querySelectorAll('svg rect')].find(r => { const q = r.getBoundingClientRect(); return q.height > 4 * q.width && q.width > 10; }); const r = s.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height * 0.33]; });
     await tapWait(p, c[0], c[1]);
-    ok(await p.evaluate(() => { const f = document.querySelector('#stage section.on [data-mg-fill]'); if (!f) return false; const r = f.getBoundingClientRect(); return r.height > 4 * r.width; }), 'ten rod: the whole rod fills');
+    ok(await p.evaluate(() => { const f = document.querySelector('#stage section.on [data-mg-fill], #stage section.on g[data-mgk="part"]'); if (!f) return false; const r = f.getBoundingClientRect(); return r.height > 4 * r.width; }), 'a pencil, long like a ten rod: the whole of it fills');
     await p.context().close();
   }
 

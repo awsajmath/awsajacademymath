@@ -137,3 +137,18 @@ def g5circ(slug, r):
     return [t1, t2, t3], [rd(9, 'cm', 'd', 30), rd(12, 'm', 'r', 0, draw=True)]
 def lessons(): I = index(); return {s: build(s, *f(s, random.Random(s)), I) for s, f in MAKE.items()}
 MAKE = {'g4-lengths-and-angles-in-shapes': g4len, 'g4-regular-and-irregular-polygons': g4reg, 'g4-sort-shapes-by-lines-and-angles': g4sort, 'g5-circles': g5circ}
+
+
+# ------------------------------------------------------------------ the skill pages (skill.py): new problems for each type
+def skill_more():
+    PA, TR, RT, IT, KI, TZ = [(0, 0), (4, 0), (5, 3), (1, 3)], [(0, 0), (5, 0), (3, 3), (0, 3)], [(0, 0), (3, 0), (0, 3)], [(0, 0), (4, 0), (2, 3)], [(2, 0), (4, 3), (2, 4), (0, 3)], [(0, 0), (5, 0), (4, 3), (1, 3)]
+    R4, OB, R5 = [(0, 0), (4, 0), (4, 3)], [(0, 0), (3, 0), (5, 3)], [(0, 0), (4, 0), (0, 2)]
+    return {
+        'g4-lengths-and-angles-in-shapes': [[], [side2(10, 4), side2(13, 8), side2(6, 6), side2(20, 9), side2(12, 12), side2(18, 7), side2(25, 14), side2(15, 15), drawr(5, 2), drawr(7, 4), drawr(3, 3), drawr(5, 5)],
+                                            [joined('2 squares', 9), joined('3 squares', 6), joined('2 triangles', 8), joined('1 square and 1 triangle', 10), joined('3 triangles', 4), joined('6 triangles', 5), joined('3 squares', 7), joined('2 triangles', 12), joined('2 squares', 2, draw=True), joined('3 squares', 3, draw=True)]],
+        'g4-sort-shapes-by-lines-and-angles': [[count2(Rc(4, 4)), count2(TZ), count2(TR), count2(KI), count2([(0, 0), (5, 0), (2, 3), (0, 3)]), count2([(0, 0), (3, 1), (4, 4), (1, 3)]), drawc([(0, 0), (5, 0), (3, 3), (0, 3)], '1 pair of parallel sides and 2 right angles'), drawc(Rc(5, 2), '2 pairs of parallel sides and 4 right angles')],
+                                               [sorts([PA, IT, TR], 'par'), sorts([Rc(4, 3), PA, RT], 'ra'), sorts([KI, Rc(3, 3), IT], 'nopar'), sorts([PA, Rc(4, 2), TZ, IT], 'parnora'), sorts([TR, Rc(4, 3), TZ], '1p2r'), sorts([RT, TZ, TR, KI], 'par'), drawc([(0, 0), (5, 1), (4, 4), (1, 3)], 'no parallel sides'), drawc([(0, 0), (4, 0), (6, 2), (2, 2)], '2 pairs of parallel sides and no right angles')],
+                                               [sorts([RT, IT, OB], 'rt'), sorts([OB, R4, R5], 'rt'), sorts([IT, RT, R5], 'norat'), sorts([R5, OB, R4], 'norat'), sorts([[(0, 0), (5, 0), (2, 3)], R4, [(0, 0), (2, 0), (0, 3)]], 'rt'), rtri(4, 4), rtri(6, 2), rtri(3, 4), rtri(5, 2)]],
+        'g5-circles': [[rd(7, 'cm', 'd', 0), rd(12, 'm', 'd', 30), rd(20, 'mm', 'd', 0), rd(3.5, 'cm', 'd', 45), rd(25, 'km', 'd', 0), rd(6.4, 'm', 'd', 0), rd(9, 'm', 'd', 0, draw=True), rd(5.5, 'cm', 'd', 0, draw=True), rd(30, 'mm', 'd', 0, draw=True)],
+                       [rd(16, 'cm', 'r', 0), rd(40, 'mm', 'r', 30), rd(22, 'm', 'r', 0), rd(5, 'cm', 'r', 45), rd(50, 'km', 'r', 0), rd(8.4, 'cm', 'r', 0), rd(24, 'm', 'r', 0, draw=True), rd(11, 'cm', 'r', 0, draw=True), rd(60, 'mm', 'r', 0, draw=True)],
+                       [part('radius', 30), part('diameter', 0), part('neither', 60), part('diameter', 130), part('radius', 200), part('neither', 150), part('diameter', 90), drawk('neither', 0)]]}

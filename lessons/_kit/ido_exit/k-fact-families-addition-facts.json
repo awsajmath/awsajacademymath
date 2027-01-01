@@ -1,0 +1,294 @@
+{
+ "id": "K_Fact_families_addition_facts",
+ "module": "k_fact_families_addition_facts",
+ "gap": "The Exit asks for 2 full facts from empty boxes. The I Do problems write only 1 number in 1 fact.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"The parts are 6 and 2. The whole is 8. Put the whole first. Write 2 facts.\", svg=pw(8, [6, 2]), work=AN(whole_sent() + whole_sent(), \"8\", \"6\", \"2\", \"8\", \"2\", \"6\"), a=\"8 = 6 + 2 and 8 = 2 + 6\", notes=\"Write the whole first: 8. Then the parts: 6 and 2. Swap the parts for the second fact.\")",
+   "g": {
+    "intro": "In this problem we write 2 facts. The whole goes first.",
+    "teach": "The whole can go first. Swap the parts and the whole stays the same: 8 = 6 + 2 and 8 = 2 + 6.",
+    "how": [
+     "Point to the whole: 8. Write 8 first.",
+     "Write the parts: 8 = 6 + 2.",
+     "Swap the parts: 8 = 2 + 6.",
+     "Say all 4 facts: 6 + 2 = 8, 2 + 6 = 8, 8 = 6 + 2, 8 = 2 + 6."
+    ],
+    "say": "The *whole* goes first. | [8] = [6] + [2]. | Swap the parts. / [8] = [2] + [6].",
+    "tier": "Give the first fact: 8 = 6 + 2. The student swaps the parts: 8 = 2 + 6.",
+    "watch": "Writing 6 = 8 + 2. Response: “Touch the whole. The whole goes first.”",
+    "concrete": [
+     "Put 6 red and 2 yellow counters on a part-whole mat.",
+     "Push them all into the whole. Count 8.",
+     "Swap the 2 parts. Count again: still 8."
+    ],
+    "visual": [
+     "Point to 8 in the model. Write 8 first.",
+     "Point to 6, then 2. Write 8 = 6 + 2.",
+     "Point to 2, then 6. Write 8 = 2 + 6."
+    ],
+    "words": "Which number is the whole? I write it first. Then I write the 2 parts.",
+    "best": [
+     {
+      "k": "partwhole",
+      "whole": 8,
+      "parts": [
+       6,
+       2
+      ]
+     },
+     {
+      "k": "factfamily",
+      "whole": 8,
+      "parts": [
+       6,
+       2
+      ]
+     },
+     {
+      "k": "tenframe",
+      "count": 6,
+      "count2": 2
+     }
+    ]
+   },
+   "g3": {
+    "say": "I write the whole first. Then I swap the parts.",
+    "ask": "What are the 2 facts?",
+    "right": "8 = 6 + 2 and 8 = 2 + 6",
+    "mistake": "Writes 6 = 8 + 2: puts a part first."
+   },
+   "steps": {
+    "goal": "We find: 2 facts with the whole first.",
+    "steps": [
+     "The whole is 8. The parts are 6 and 2.",
+     "Write the whole first: 8 = 6 + 2.",
+     "Swap the parts: 8 = 2 + 6.",
+     "So 8 = 6 + 2 and 8 = 2 + 6."
+    ],
+    "why": "6 and 2 make 8, in any order.",
+    "say": [
+     "The whole goes first.",
+     "8 = 6 + 2.",
+     "8 = 2 + 6."
+    ],
+    "answer": "8 = 6 + 2 and 8 = 2 + 6.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pw",
+        "8",
+        [
+         "6",
+         "2"
+        ]
+       ],
+       [
+        "eq",
+        "[?] = [?] + [?]",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pw",
+        "8",
+        [
+         "6",
+         "2"
+        ]
+       ],
+       [
+        "eq",
+        "8 = {r:6} + {b:2}",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pw",
+        "8",
+        [
+         "2",
+         "6"
+        ]
+       ],
+       [
+        "eq",
+        "8 = {b:2} + {r:6}",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pw",
+        "8",
+        [
+         "6",
+         "2"
+        ]
+       ],
+       [
+        "eq",
+        "8 = {r:6} + {b:2}",
+        38
+       ],
+       [
+        "eq",
+        "8 = {b:2} + {r:6}",
+        38
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Put 6 red and 2 yellow counters in a line.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            6,
+            "r"
+           ],
+           [
+            2,
+            "y"
+           ]
+          ],
+          {
+           "per": 11
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Count them all. The whole is 8.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            6,
+            "r"
+           ],
+           [
+            2,
+            "y"
+           ]
+          ],
+          {
+           "per": 11,
+           "lab": "8"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Turn the line around. Is the whole still 8?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            6,
+            "r"
+           ],
+           [
+            2,
+            "y"
+           ]
+          ],
+          {
+           "per": 11,
+           "lab": "8"
+          }
+         ],
+         [
+          "cu",
+          [
+           [
+            2,
+            "y"
+           ],
+           [
+            6,
+            "r"
+           ]
+          ],
+          {
+           "per": 11,
+           "lab": "?"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Point to the whole: 8. Point to the parts: 6 and 2.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pw",
+          "8",
+          [
+           "6",
+           "2"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "The whole goes first. Then the 2 parts.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pw",
+          "8",
+          [
+           "6",
+           "2"
+          ]
+         ],
+         [
+          "eq",
+          "whole = part + part",
+          34
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "6 red and 2 yellow counters, 1 part-whole mat"
+  }
+ }
+}

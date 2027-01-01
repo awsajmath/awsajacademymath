@@ -19,12 +19,15 @@
   "4c796aac2b": "Give the first step: both dots are marked. Student lays the ruler and draws the line.",
   "0c5f8fe0f5": "Choice of 2: square or rectangle? Compare a long side and a short side first.",
   "320f19685b": "Partly done: 2 sides are drawn. Student draws the other 2, each 2 squares long.",
-  "ab5d7b0855": "Give the first step: a long side of 4 is drawn. Student adds short sides of 2.",
   "9e097bb0cd": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "fecb81c148": "Give the first step: 3 dots are marked. Student joins them with a ruler.",
   "9a928b2fda": "Give the first step: 6 dots are marked in a ring. Student joins them in order.",
   "b3a6fddcc9": "Fewer: check 2 shapes only, A and B. Ask, closed? straight sides?",
   "25f847c0d0": "Choice of 2: point to a straight side and the curved side. Ask, which one is not allowed?",
-  "027dc485e3": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "027dc485e3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "85144cd27f": "Fewer: draw the bottom side only, 4 squares like the top. Then the left side.",
+  "c271f14bbb": "Partly done: the top side is drawn. Student draws the other 3 sides.",
+  "b1f35bce4e": "Do 1 way together. Then the student makes a different one.",
+  "7d127580c6": "Do 1 way together. Then the student makes a different one."
  }
 }

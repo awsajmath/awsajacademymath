@@ -84,20 +84,20 @@
   },
   {
    "n": 10,
-   "say": "The parentheses change the order.",
-   "ask": "What is 8 − 2 × 3?",
+   "say": "Use the pyramid to check Lulwa's order.",
+   "ask": "Is Lulwa correct?",
    "look_for": {
-    "right": "8 − 2 × 3 = 8 − 6 = 2 · (8 − 2) × 3 = 6 × 3 = 18",
-    "mistake": "Writes 18 for both: does 8 − 2 first even with no parentheses."
+    "right": "No. 10 + 6 × 2 = 22. (10 + 6) × 2 = 32.",
+    "mistake": "Circles Yes: works left to right, so 16 × 2 = 32."
    }
   },
   {
    "n": 11,
-   "say": "Do the parentheses first.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 3 × (2 + 1)?",
    "look_for": {
-    "right": "Step 1: 2 + 1 = 3. Step 2: 3 × 3 = 9.",
-    "mistake": "Writing 7 by multiplying first."
+    "right": "Noor: Step 1: 2 + 1 = 3. Step 2: 3 × 3 = 9.",
+    "mistake": "Talal: multiplies 3 × 2 first."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Use the pyramid to check Lulwa's order.",
-   "ask": "Is Lulwa correct?",
+   "say": "The parentheses change the order.",
+   "ask": "What is 8 − 2 × 3?",
    "look_for": {
-    "right": "No. 10 + 6 × 2 = 22. (10 + 6) × 2 = 32.",
-    "mistake": "Circles Yes: works left to right, so 16 × 2 = 32."
+    "right": "8 − 2 × 3 = 8 − 6 = 2 · (8 − 2) × 3 = 6 × 3 = 18",
+    "mistake": "Writes 18 for both: does 8 − 2 first even with no parentheses."
    }
   },
   {
@@ -147,20 +147,20 @@
   },
   {
    "n": 17,
-   "say": "Find the start number and the groups.",
-   "ask": "How many stickers are left?",
+   "say": "Do × first. Then do +.",
+   "ask": "Which part do you work out first?",
    "look_for": {
-    "right": "35 − 3 × 7 = 35 − 21 = 14",
-    "mistake": "Writing 35 − 3 × 7 but working it left to right (224)."
+    "right": "2 + 3 × 5 = 17 · 3 + 2 × 5 = 13 · 5 + 2 × 3 = 11. The answers are 11, 13 and 17.",
+    "mistake": "Adds first, then multiplies."
    }
   },
   {
    "n": 18,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How many stickers are left?",
+   "ask": "Problem 1: What is 4 + 3 × 5?",
    "look_for": {
-    "right": "1: 3 × 5 = 15, 4 + 15 = 19 · 2: (35 − 27) ÷ 2 = 4 · (3 + 2) × 4 = 20 · 3: 35 − 3 × 7 = 35 − 21 = 14",
-    "mistake": "Writing 224 by subtracting first."
+    "right": "1: 3 × 5 = 15, 4 + 15 = 19 · 2: (35 − 27) ÷ 2 = 4 · (3 + 2) × 4 = 20 · 3: 2 + 3 × 5 = 17 · 3 + 2 × 5 = 13 · 5 + 2 × 3 = 11. The answers are 11, 13 and 17.",
+    "mistake": "Problem 1: Writing 35 by adding first."
    }
   },
   {
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Find the money Dana has, then the cost of the books.",
-   "ask": "How much money is left?",
+   "say": "First choose 2 numbers that multiply to 18.",
+   "ask": "What times 3 is 18?",
    "look_for": {
-    "right": "100 + 25 − 7 × 5 = 125 − 35 = QR 90",
-    "mistake": "Writing QR 590 by working left to right."
+    "right": "(8 − 2) × 3 = 18 · (11 − 2) × 2 = 18. Check: the parentheses × the last number is 18.",
+    "mistake": "Does × first: 2 × 3 = 6, then 8 − 6 = 2."
    }
   }
  ]

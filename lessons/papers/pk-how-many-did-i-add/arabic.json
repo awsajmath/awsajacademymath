@@ -1,0 +1,32 @@
+{
+ "First there was 1 marble. Now there are 4. How many were added?": [
+  "في البداية كانت هناك كرة زجاجية واحدة. الآن هناك 4 كرات. كم كرة أضفنا؟",
+  0,
+  17871,
+  "2700a0c465"
+ ],
+ "First there were 2 marbles. Add yellow counters to make 6. How many were added?": [
+  "في البداية هناك كرتان زجاجيتان. أضف أقراصا صفراء حتى يصبح العدد كله 6. كم قرصا أضفت؟",
+  17871,
+  22275,
+  "b9a9dd4913"
+ ],
+ "First there were 6. Now there are 9. How many were added?": [
+  "في البداية كان العدد 6. الآن أصبح العدد 9. كم أضفنا؟",
+  40146,
+  12630,
+  "eaedee8599"
+ ],
+ "First there were 9. Now there are 10. How many were added?": [
+  "في البداية كان العدد 9. الآن أصبح العدد 10. كم أضفنا؟",
+  52776,
+  12430,
+  "2b927bef27"
+ ],
+ "Mr Gumpy's boat: first 3. Now 5. How many got in?": [
+  "قارب السيد غامبي: في البداية فيه 3 ركاب. الآن فيه 5 ركاب. كم راكبا ركب القارب؟",
+  65206,
+  21894,
+  "b975ea3b44"
+ ]
+}

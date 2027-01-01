@@ -1,16 +1,16 @@
 {
  "slug": "g2-make-decisions",
  "scripts": {
+  "a52a59146f": "Subtract *tens* like ones. / 7 − 3 = [4]. | 7 tens − 3 tens / = [4] tens / = [40]. / 70 − 30 = [40].",
   "e5e64a48ac": "7 needs 3 / to *make 10*. / 8 is 3 and 5. | 7 + 3 = 10. / 10 + 5 = [15]. / 7 + 8 = [15].",
   "7f3bed330b": "*Half* means / 2 equal parts. | [9] + [9] = 18. / Half of 18 is [9].",
   "8358910c3b": "The hundreds are the same. / The *tens* decide. | 9 tens is [greater] / than 0 tens. / [490] is greater.",
-  "64d90d2181": "5 *groups* of 4. / Multiply is equal groups. | 5, 10, 15, [20]. / 5 × 4 = [20].",
   "0abc5fec22": "Altogether means / *put together*. / The ? is the whole. | I [add].",
   "7b51cf4291": "The *difference* / is the gap. / The ? is a part. | I [subtract].",
   "a965f9e47f": "52 needs [8] / to *make 60*. | 52 + [8] = 60.",
   "34b4d89580": "? on the *whole*: add. / ? on a *part*: subtract. | 45 is a part / and 32 is a part, / so I [add].",
   "785acc324b": "67 is a part / and 28 is a part, / so I *add*. | 67 + 30 = 97. / 97 − 2 = [95]. / 67 + 28 = [95].",
-  "c546b066f0": "64 is the *whole*. / 26 is a part, / so I *subtract*. | 64 − 20 = 44. / 44 − 6 = [38]. / 64 − 26 = [38].",
+  "c546b066f0": "64 is the *whole*. / 26 is a part, / so I *subtract*. | 64 − 6 = 58. / 58 − 20 = [38]. / 64 − 26 = [38].",
   "a7fbd5c6c7": "56 is the *whole*. / 18 is a part, / so I *subtract*. | 56 − 18 = [38]. / Nouf has [38] riyals.",
   "d579c997ea": "? on the *whole*: add. / ? on a *part*: subtract. | A is [add]. / B is [subtract]. / C is [subtract].",
   "cba3e00fc0": "37, 28 and 16 / are parts, / so I *add*. | 7 + 8 + 6 = [21]. / 30 + 20 + 10 = [60]. / [60] + [21] = [81].",
@@ -26,6 +26,11 @@
   "d276596878": "19 is nearly 20. / Take 20, / then *add 1 back*. | 65 − 20 = [45]. / [45] + 1 = [46]. / 65 − 19 = [46].",
   "1e79c1fd9a": "19 is nearly 20. / Add 20, / then *take 1 back*. | 58 + 20 = [78]. / [78] − 1 = [77]. / 58 + 19 = [77].",
   "001f042a6f": "39 is nearly 40. / Add 40, / then *take 1 back*. | 54 + 40 = [94]. / [94] − 1 = [93]. / 54 + 39 = [93].",
-  "4c8e1f3244": "45, 17 and 29 / are parts, / so I *add*. | 5 + 7 + 9 = [21]. / 40 + 10 + 20 = [70]. / [70] + [21] = [91]."
+  "4c8e1f3244": "45, 17 and 29 / are parts, / so I *add*. | 5 + 7 + 9 = [21]. / 40 + 10 + 20 = [70]. / [70] + [21] = [91].",
+  "3a1ef063b2": "56 is the *whole*. / 18 is a part, / so I *subtract*. | 56 − 18 = [38]. / Nouf has [38] riyals.",
+  "520ebba5e3": "50 + 20 = 70. / Then 70 − 15 = 55. | 50 [+] 20 [−] 15 = [55]",
+  "ce3aee9b59": "60 − 25 / = 35 marbles are not green. | 25 + [20] blue + [15] red / = 60",
+  "5b2a509d36": "64 is the *whole*. / I [subtract]. | 29 is close to 30. / 64 − 30 = [34]. / Put 1 back: [35].",
+  "4c3e030374": "73 is the *whole*. / I [subtract]. | 49 is close to 50. / 73 − 50 = [23]. / Put 1 back: [24]."
  }
 }

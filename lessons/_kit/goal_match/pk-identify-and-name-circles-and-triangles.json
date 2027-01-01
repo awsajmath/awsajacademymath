@@ -1,0 +1,245 @@
+{
+ "id": "PK_Identify_and_name_circles_and_triangles",
+ "module": "pk_identify_and_name_circles_and_triangles",
+ "gap": "The goal is to name circles and triangles. The Exit asked only for the triangle and said its name.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Name each shape. Say how you know.\", svg=stack(OLD['svg'], __import__('svg')._svg(20, 44, ''), gap=6), a=\"circle, triangle, circle. “A circle is round. A triangle has 3 straight sides and 3 corners.”\")",
+   "g": {
+    "intro": "In this problem we name 3 shapes.",
+    "teach": "Round: a circle. 3 straight sides and 3 corners: a triangle.",
+    "how": [
+     "Point to a shape.",
+     "Is it round, or does it have corners?",
+     "Say its name.",
+     "Say how you know."
+    ],
+    "say": "It is *round*. / It is a [circle]. | It has 3 corners. / It is a [triangle].",
+    "tier": "Hold 1 paper circle. Trace it. Say its name.",
+    "watch": "Saying “the green one”. Response: “That is the color. What shape is it?”",
+    "concrete": [
+     "Put a circle and a triangle in a bag.",
+     "Feel 1. Is it round? Any corners?",
+     "Say its name."
+    ],
+    "visual": [
+     "Trace each shape with a finger.",
+     "Count the corners: 0 or 3."
+    ],
+    "words": "What shape is it? How do you know?",
+    "best": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "circle",
+       {
+        "name": "triangle",
+        "rotate": 180
+       },
+       "circle"
+      ],
+      "show": [
+       "sides",
+       "vertices"
+      ]
+     },
+     {
+      "k": "geoboard",
+      "size": 5,
+      "shapes": [
+       [
+        [
+         0,
+         3
+        ],
+        [
+         4,
+         3
+        ],
+        [
+         2,
+         0
+        ]
+       ]
+      ],
+      "show": [
+       "sides"
+      ]
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "blue shape",
+       "green shape",
+       "yellow shape"
+      ],
+      "groups": [
+       "circle",
+       "triangle"
+      ],
+      "answers": [
+       0,
+       1,
+       0
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Tell me the name of each shape.",
+    "ask": "What shape is it? How do you know?",
+    "right": "Circle, triangle, circle. Round, or 3 sides and 3 corners.",
+    "mistake": "Says the color, not the shape."
+   },
+   "steps": {
+    "goal": "We find: the name of each shape.",
+    "steps": [
+     "Look at the first shape. Is it round?",
+     "Yes. It is a circle. Now count these corners.",
+     "3 corners. It is a triangle. Look at the last one.",
+     "So we see a circle, a triangle and a circle."
+    ],
+    "why": "A circle is round. A triangle has 3 straight sides and 3 corners.",
+    "say": [
+     "Round: a circle.",
+     "3 sides, 3 corners: a triangle."
+    ],
+    "answer": "The shapes are a circle, a triangle and a circle.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "oval",
+        6,
+        8,
+        160,
+        160
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        86,
+        212,
+        "circle",
+        "b",
+        36
+       ],
+       [
+        "dot",
+        228,
+        20,
+        "r"
+       ],
+       [
+        "dot",
+        398,
+        20,
+        "r"
+       ],
+       [
+        "dot",
+        313,
+        176,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        86,
+        212,
+        "circle",
+        "b",
+        36
+       ],
+       [
+        "t",
+        313,
+        212,
+        "triangle",
+        "b",
+        36
+       ],
+       [
+        "oval",
+        460,
+        31,
+        120,
+        120
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        86,
+        212,
+        "circle",
+        "b",
+        36
+       ],
+       [
+        "t",
+        313,
+        212,
+        "triangle",
+        "b",
+        36
+       ],
+       [
+        "t",
+        520,
+        212,
+        "circle",
+        "b",
+        36
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Names both shapes and says why.",
+   "materials": "2 paper circles, 1 paper triangle",
+   "draw": [
+    [
+     "t",
+     86,
+     212,
+     "circle",
+     "r",
+     36
+    ],
+    [
+     "t",
+     313,
+     212,
+     "triangle",
+     "r",
+     36
+    ],
+    [
+     "t",
+     520,
+     212,
+     "circle",
+     "r",
+     36
+    ]
+   ]
+  }
+ }
+}

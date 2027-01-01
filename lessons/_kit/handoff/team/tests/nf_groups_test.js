@@ -7,6 +7,7 @@
 //     "Last used ... · Suggested now ..." and keeps the teacher's pick
 //   - Print for a K group hides the timed and crowded pages ("Not for PK4/K"), shows them for Grade 3; NOD Level 5 is within 1,000
 //   node lessons/_kit/handoff/team/tests/nf_groups_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv[2] || 8977), B = `http://localhost:${PORT}`;
@@ -54,16 +55,19 @@ const MT = grade => JSON.stringify({ v: 1, name: 'Test', grades: ['G3'], groups:
   const S = (fn, a) => p.evaluate(([f, a]) => new Function('r', 'a', f)(document.querySelector('#nfRoot').shadowRoot, a), [fn, a]);
   await p.click('[data-grp=gF]'); await p.waitForTimeout(500);
   await p.click('.door [data-do=sheets]'); await p.waitForTimeout(2500);
-  let ids = await S('return [...r.querySelectorAll(".ptile[data-v]")].map(x => x.dataset.v)');
-  ok(ids.length > 3 && !['sprint', 'stacked', 'runs', 'ladder20', 'fourwork', 'chains'].some(x => ids.includes(x)) && ids.includes('across') && ids.includes('pics'), 'K print tiles: ' + ids.join(','));
+  let ids = await S('return [...r.querySelectorAll(".onth[data-v]")].map(x => x.dataset.v)');
+  ok(ids.length > 1 && !['sprint', 'stacked', 'runs', 'ladder20', 'fourwork', 'chains'].some(x => ids.includes(x)) && ids.includes('across') && ids.includes('pics'), 'K pages: ' + ids.join(','));
   let t = await S('return r.querySelector(".nf").innerText');
-  ok(/Not for PK4\/K: /.test(t) && /up to 12 facts/.test(t), 'K print says Not for PK4/K and short sheets');
+  ok(/Why not the others\?/.test(t) && !(await S('return !!r.querySelector(".onth:disabled, .onth.off")')), 'K: no page is gray, and one tap says why the others are not here');
+  await S('r.querySelector("[data-act=why]").click()'); t = await S('return r.querySelector(".onwhy").innerText'); ok(/Stacked/.test(t) && !/undefined|null/.test(t), 'K: the reasons ' + t.slice(0, 120)); await S('r.querySelector("[data-act=whyx]").click()');
+  await S('r.querySelector("[data-act=more]").click()');
   ok(!(await S('return !!r.querySelector("[data-set=ptimer]")')), 'K print has no timer');
   await S('const c = r.querySelector("[data-act=close]") || r.querySelector(".x"); if (c) c.click();');
   await p.keyboard.press('Escape'); await p.waitForTimeout(400);
-  await p.evaluate(() => window.AwsajNF.home('G3', 5)); await p.evaluate(() => window.AwsajNF.open('print')); await p.waitForTimeout(1500);
-  ids = await S('return [...r.querySelectorAll(".ptile[data-v]")].map(x => x.dataset.v)');
-  ok(['sprint', 'stacked', 'chains', 'fourwork'].every(x => ids.includes(x)), 'Grade 3 print tiles include sprint, stacked, chains, four-box work: ' + ids.join(','));
+  await p.evaluate(() => window.AwsajNF.home('G3', 5)); await p.evaluate(() => window.AwsajNF.open('pick')); await p.waitForTimeout(1500);
+  ids = await S('return [...r.querySelectorAll(".onth[data-v]")].map(x => x.dataset.v)');
+  ok(['stacked', 'chains', 'eight'].every(x => ids.includes(x)), 'Grade 3 pages include stacked, chains, room to work: ' + ids.join(','));
+  await S('r.querySelector("[data-act=more]").click()'); ok(await S('return !!r.querySelector("[data-set=ptimer]")'), 'Grade 3 has a timer in More choices'); await S('r.querySelector("[data-act=poptsx]").click()');
   // NOD Level 5 within 1,000, pills
   const nod = await p.evaluate(() => new Promise(res => { const go = () => { const D = window.AwsajNFDay.make(5, { code: 1234, key: true }); res([D.number, /NOD Level 5/.test(D.html)]); };
     if (window.AwsajNFDay) return go(); const s = document.createElement('script'); s.src = 'lessons/player/nfday.js'; s.onload = go; document.body.appendChild(s); }));

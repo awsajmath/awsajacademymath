@@ -1,7 +1,7 @@
 {
  "slug": "g3-estimate-with-money-us-dollars-cents",
  "lines": {
-  "6481d5093f": "Give the fact: 5 × 8 = 40 is written. Student adds 2 more 8s.",
+  "1d182906d9": "Give the first step: 60 + 20 = 80 is written. Student adds the ones, then 80 + 12.",
   "3fd9135120": "Smaller: QR 1 and 45 dh first (145 dh). Then QR 2 and 45 dh.",
   "c76978a88f": "Choice of 2: 300 or 400. Point to 352 on a line from 300 to 400: halfway is 350.",
   "21d08822e7": "Smaller: 100 − 35 first, then 1,000 − 350.",
@@ -26,6 +26,9 @@
   "cb199299d1": "Pattern first: round 15 and 25 to the nearest 10. Ask, what does halfway do?",
   "a0256c7c90": "Fewer: check QR 3 and 60 dh and QR 4 and 50 dh only. Find halfway first.",
   "dc3d9b4e94": "Give the first step: QR 8 and 95 dh is about QR 9, written. Student does 20 − 9.",
-  "7b836029fa": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "7b836029fa": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4a2f3bb117": "Choice of 2: QR 8 or QR 9. Point to QR 8 and 49 dh on the line: which end is closer?",
+  "bf9a3e92b9": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "f9fc2d756c": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

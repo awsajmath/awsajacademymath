@@ -1,0 +1,32 @@
+{
+ "How many more children chose banana than apple?": [
+  "بكم يزيد عدد الأطفال الذين اختاروا الموز على عدد الأطفال الذين اختاروا التفاح؟",
+  0,
+  23504,
+  "958dce2857"
+ ],
+ "Which 2 days have a difference of 1 hour? Find 2 ways.": [
+  "أي يومين الفرق بينهما ساعة واحدة؟ أوجد طريقتين.",
+  23504,
+  12531,
+  "41d072046a"
+ ],
+ "How many fewer children chose grape than orange?": [
+  "بكم يقل عدد الأطفال الذين اختاروا العنب عن عدد الأطفال الذين اختاروا البرتقال؟",
+  36035,
+  23584,
+  "eef5c95147"
+ ],
+ "Which 2 fruits make 20 together? Circle.": [
+  "أي نوعين من الفاكهة مجموعهما 20؟ ضع دائرة حولهما.",
+  59619,
+  14141,
+  "44926528fd"
+ ],
+ "Choose 2 or more fruits. They must make 26 children in all. Find 2 ways.": [
+  "اختر نوعين من الفاكهة أو أكثر. يجب أن يكون مجموع الأطفال 26 طفلا. أوجد طريقتين.",
+  73760,
+  23910,
+  "2086a4d63c"
+ ]
+}

@@ -98,21 +98,22 @@
   "keep": [{"k": "bar", "rows": [{"parts": [[4, "4", "r"], [8, "8", "b"], [9, "9", "g"], [3, "3", "y"]], "top": "24"}]}, [{"k": "cards", "items": ["4", "8", "9", "3"], "w": 4}, {"k": "gk", "p": [["t", "4 numbers", "k", 30]]}], [{"k": "bar", "rows": [{"parts": [[4, "4", "r"], [8, "8", "b"], [9, "9", "g"], [3, "3", "y"]], "top": "24"}]}, {"k": "bar", "rows": [{"n": [4, 6, "?", "o"], "top": "24"}]}, {"k": "eq", "rows": ["24 ÷ 4 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[4, "4", "r"], [8, "8", "b"], [9, "9", "g"], [3, "3", "y"]], "top": "24"}]}, {"k": "bar", "rows": [{"n": [4, 6, "6", "o"], "top": "24"}]}, {"k": "gk", "p": [["eq", "24 ÷ 4 = {b:6}", 36]]}]]
  },
  "ido-1": {
-  "goal": "We find: the mean of 3, 9, 6 and 10.",
+  "goal": "We find: the total of 5 numbers with a mean of 6.",
   "steps": [
-   "Add all the numbers: 3 + 9 + 6 + 10 = 28.",
-   "There are 4 numbers.",
-   "Share the total equally into 4 parts: 28 ÷ 4.",
-   "So 28 ÷ 4 = 7. The mean is 7."
+   "The mean is 6. Make the 5 numbers level: each one is 6.",
+   "The total is the same as 5 groups of 6.",
+   "Multiply: 5 × 6.",
+   "So 5 × 6 = 30. The total is 30."
   ],
-  "why": "The mean shares the total equally, like level towers.",
+  "why": "The mean is the equal share. 5 equal shares of 6 make the total.",
   "say": [
-   "The mean shares the total.",
-   "The total is 28.",
-   "28 ÷ 4 = 7.",
-   "The mean is 7."
+   "Each number is level at 6.",
+   "5 × 6 = 30.",
+   "The total is 30."
   ],
-  "answer": "3 + 9 + 6 + 10 = 28. 28 ÷ 4 = 7. The mean is 7."
+  "answer": "Total = 30.",
+  "keep": [{"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "5 numbers"}]}, {"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "total: ?"}]}, [{"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "total: ?"}]}, {"k": "eq", "rows": ["5 × 6 = ?"]}], [{"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "30"}]}, {"k": "eq", "rows": ["5 × 6 = 30"]}]],
+  "seePics": [-1, [{"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "total: ?"}]}, {"k": "eq", "rows": ["5 × 6 = ?"]}], {"k": "eq", "rows": ["total: ?"]}]
  },
  "wedo-0": {
   "goal": "We find: the mean of 2, 6 and 4.",
@@ -132,6 +133,7 @@
   "answer": "The mean is 4."
  },
  "wedo-1": {
+   "boxes": ["36", "36", "3", "12"],
   "goal": "We find: the mean of 12, 15 and 9.",
   "steps": [
    "Add all the numbers: 12 + 15 + 9 = 36.",
@@ -166,6 +168,7 @@
   "answer": "The mean is 4."
  },
  "youdo-1": {
+   "boxes": ["60", "60", "3", "20"],
   "goal": "We find: the mean of 10, 20 and 30.",
   "steps": [
    "Add all the numbers: 10 + 20 + 30 = 60.",
@@ -183,6 +186,7 @@
   "answer": "10 + 20 + 30 = 60. 60 ÷ 3 = 20. The mean is 20."
  },
  "youdo-2": {
+   "boxes": ["24", "24", "4", "6"],
   "goal": "We find: the mean of 5, 7, 9 and 3.",
   "steps": [
    "Add all the numbers: 5 + 7 + 9 + 3 = 24.",
@@ -200,6 +204,7 @@
   "answer": "5 + 7 + 9 + 3 = 24. 24 ÷ 4 = 6. The mean is 6."
  },
  "youdo-3": {
+   "boxes": ["800", "800", "4", "200"],
   "goal": "We find: the mean of the 4 glasses of juice.",
   "steps": [
    "Read the story two times.",
@@ -218,6 +223,7 @@
   "keep": [{"k": "jug", "jugs": [{"max": 300, "step": 50, "lev": 200, "unit": "mL", "lab": 100}, {"max": 300, "step": 50, "lev": 150, "unit": "mL", "lab": 100}, {"max": 300, "step": 50, "lev": 250, "unit": "mL", "lab": 100}, {"max": 300, "step": 50, "lev": 200, "unit": "mL", "lab": 100}]}, {"k": "story", "nums": ["200 mL", "150 mL", "250 mL", "200 mL"], "q": "What is the mean?"}, [{"k": "bar", "rows": [{"lab": "glasses", "parts": [[200, "200", "b"], [150, "150", "b"], [250, "250", "b"], [200, "200", "b"]], "top": "800"}]}, {"k": "eq", "rows": ["200 + 150 + 250 + 200 = 800"], "size": 34}], [{"k": "bar", "rows": [{"lab": "glasses", "parts": [[200, "200", "b"], [150, "150", "b"], [250, "250", "b"], [200, "200", "b"]], "top": "800"}, {"lab": "level", "n": [4, 200, "?", "g"]}]}, {"k": "eq", "rows": ["800 ÷ 4 = ?"]}], [{"k": "bar", "rows": [{"lab": "glasses", "parts": [[200, "200", "b"], [150, "150", "b"], [250, "250", "b"], [200, "200", "b"]], "top": "800"}, {"lab": "level", "n": [4, 200, "200", "g"]}]}, {"k": "eq", "rows": ["800 ÷ 4 = 200"]}]]
  },
  "youdo-4": {
+   "boxes": ["12", "12", "3", "4"],
   "goal": "We find: the mean Ali saves each week.",
   "steps": [
    "Read the story two times.",
@@ -269,43 +275,41 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "wedo-2": {
-  "goal": "We find: the total of 5 numbers with a mean of 6.",
+   "boxes": ["28", "28", "4", "7"],
+  "goal": "We find: the mean of 3, 9, 6 and 10.",
   "steps": [
-   "The mean is 6. Make the 5 numbers level: each one is 6.",
-   "The total is the same as 5 groups of 6.",
-   "Multiply: 5 × 6.",
-   "So 5 × 6 = 30. The total is 30."
+   "Add all the numbers: 3 + 9 + 6 + 10 = 28.",
+   "There are 4 numbers.",
+   "Share the total equally into 4 parts: 28 ÷ 4.",
+   "So 28 ÷ 4 = 7. The mean is 7."
   ],
-  "why": "The mean is the equal share. 5 equal shares of 6 make the total.",
+  "why": "The mean shares the total equally, like level towers.",
   "say": [
-   "Each number is level at 6.",
-   "5 × 6 = 30.",
-   "The total is 30."
+   "The mean shares the total.",
+   "The total is 28.",
+   "28 ÷ 4 = 7.",
+   "The mean is 7."
   ],
-  "answer": "Total = 30.",
-  "keep": [{"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "5 numbers"}]}, {"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "total: ?"}]}, [{"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "total: ?"}]}, {"k": "eq", "rows": ["5 × 6 = ?"]}], [{"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "30"}]}, {"k": "eq", "rows": ["5 × 6 = 30"]}]],
-  "seePics": [-1, [{"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "total: ?"}]}, {"k": "eq", "rows": ["5 × 6 = ?"]}], {"k": "eq", "rows": ["total: ?"]}]
+  "answer": "3 + 9 + 6 + 10 = 28. 28 ÷ 4 = 7. The mean is 7."
  },
  "youdo-6": {
-  "goal": "We find: the third number.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The mean is 8 for 3 numbers.",
-   "All 3 numbers make a total of 3 × 8 = 24.",
-   "Add the numbers we know: 6 + 10 = 16.",
-   "Take that away from the total: 24 − 16.",
-   "So 24 − 16 = 8. The third number is 8."
+   "The mean is 8, so the total is 3 × 8 = 24.",
+   "24 − 10 = 14 is left.",
+   "Break 14 into 2 numbers: 6 and 8.",
+   "So the numbers could be 10, 6 and 8. There are other ways too."
   ],
-  "why": "The mean times how many numbers gives the total.",
+  "why": "The total is the mean × how many numbers.",
   "say": [
-   "Total first: 3 × 8 = 24.",
-   "6 + 10 = 16.",
-   "24 − 16 = 8."
+   "Find the total first: 3 × 8.",
+   "10, 6, 8"
   ],
-  "answer": "Total 3 × 8 = 24. 6 + 10 = 16. 24 − 16 = 8. The third number is 8.",
-  "keep": [{"k": "bar", "rows": [{"lab": "level", "n": [3, 8, "8", "b"], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "level", "n": [3, 8, "8", "b"], "top": "24"}]}, {"k": "eq", "rows": ["3 × 8 = 24"]}], [{"k": "bar", "rows": [{"lab": "level", "n": [3, 8, "8", "b"], "top": "24"}, {"lab": "numbers", "parts": [[6, "6", "o"], [10, "10", "o"], [8, "?", "g"]], "under": [[0, 1, "16"]]}]}, {"k": "eq", "rows": ["6 + 10 = 16"]}], [{"k": "bar", "rows": [{"lab": "level", "n": [3, 8, "8", "b"], "top": "24"}, {"lab": "numbers", "parts": [[6, "6", "o"], [10, "10", "o"], [8, "?", "g"]], "under": [[0, 1, "16"]]}]}, {"k": "eq", "rows": ["24 − 16 = ?"]}], [{"k": "bar", "rows": [{"lab": "level", "n": [3, 8, "8", "b"], "top": "24"}, {"lab": "numbers", "parts": [[6, "6", "o"], [10, "10", "o"], [8, "8", "g"]], "under": [[0, 1, "16"]]}]}, {"k": "eq", "rows": ["24 − 16 = 8"]}]],
-  "seePics": [-1, -1, -1, {"k": "eq", "rows": ["third number: ?"]}]
+  "answer": "10, 6, 8 · 10, 4, 10 · 10, 11, 3. The other 2 numbers add to 14.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["10, ?, 8"]}]], "write": [{"k": "eq", "rows": ["10, ?, 8"]}, {"k": "eq", "rows": ["10, ?, 8"]}, {"k": "eq", "rows": ["10, 6, 8"]}, {"k": "eq", "rows": ["10, 6, 8", "10, 4, 10", "10, 11, 3"]}]}
  },
  "youdo-7": {
+   "boxes": ["15", "10", "15", "10", "5"],
   "goal": "We find: how many goals in game 5.",
   "steps": [
    "Read the story two times.",
@@ -326,6 +330,7 @@
   "seePics": [-1, {"k": "story", "nums": ["mean 3", "5 games", "2", "4", "3", "1"], "q": "How many goals in game 5?"}, [{"k": "bar", "rows": [{"lab": "level", "n": [5, 3, "3", "b"], "top": "?"}]}, {"k": "eq", "rows": ["5 × 3 = ?"]}], -1, -1, {"k": "eq", "rows": ["game 5: ? goals"]}]
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Is 130° less than or more than a right angle?"},
   "goal": "We decide: is 130° acute or obtuse?",
   "steps": [
    "A right angle is 90°.",
@@ -395,6 +400,7 @@
   "fill": ["4", "4", "4", "4", "4"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Do we divide by the biggest number or by how many numbers?"},
   "goal": "We decide: is 18 ÷ 10 the way to find the mean?",
   "steps": [
    "Add the numbers: 3 + 5 + 10 = 18.",
@@ -427,5 +433,22 @@
    ]
   },
   "fill": ["=18 ÷ 3 = 6"]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "2 + 5 + 8 = 15.",
+   "The new total must be a multiple of 4. Choose 16.",
+   "15 + 1 = 16, so add the number 1.",
+   "So the mean is 16 ÷ 4 = 4. There are other ways too."
+  ],
+  "why": "The mean is the total ÷ how many numbers.",
+  "say": [
+   "Now there are 4 numbers.",
+   "Divide the total by 4.",
+   "2, 5, 8, 1: mean = 4"
+  ],
+  "answer": "2, 5, 8, 1: mean = 4 · 2, 5, 8, 5: mean = 5 · 2, 5, 8, 9: mean = 6. Also 13, 17, 21 and more. Go up by 4.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2, 5, 8, ?: mean = ?"]}]], "write": [{"k": "eq", "rows": ["2, 5, 8, ?: mean = ?"]}, {"k": "eq", "rows": ["2, 5, 8, ?: mean = 4"]}, {"k": "eq", "rows": ["2, 5, 8, 1: mean = 4"]}, {"k": "eq", "rows": ["2, 5, 8, 1: mean = 4", "2, 5, 8, 5: mean = 5", "2, 5, 8, 9: mean = 6"]}]}
  }
 }

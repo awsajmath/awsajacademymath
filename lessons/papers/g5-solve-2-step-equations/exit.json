@@ -21,23 +21,23 @@
   {
    "id": "G5_Solve_2_step_equations-exit-1",
    "n": 1,
-   "prompt": "Solve 3b + 4 = 19. Show both steps.",
+   "prompt": "Solve 3b + 4 = 19. Then solve 5c − 3 = 32. Show both steps.",
    "kind": "text",
-   "answer_line": "3b = ___\nb = ___",
-   "read_aloud": "Say: \"Solve 3b + 4 = 19. Show both steps.\"",
+   "answer_line": "3b = ⟦15⟧    b = ⟦5⟧\n5c = ⟦35⟧    c = ⟦7⟧",
+   "read_aloud": "Say: \"Solve 3b + 4 = 19. Then solve 5c − 3 = 32. Show both steps.\"",
    "ccss": "3.OA.D.8, 6.EE.B.7",
    "source_lesson": {
     "title": "Solve 2-step equations",
     "url": "lessons/g5-solve-2-step-equations/",
     "problem": "Exit 1"
    },
-   "answer": "15; 5",
-   "answer_full": "15; 5",
-   "work": "<p class=\"frame\">3b = <span class=\"box\"></span></p><p class=\"frame\">b = <span class=\"box\"></span></p>",
+   "answer": "15; 5 | 35; 7",
+   "answer_full": "15; 5 | 35; 7",
+   "work": "<p class=\"frame\">3b = <span class=\"box\" data-an=\"15\"></span> &nbsp;&nbsp; b = <span class=\"box\" data-an=\"5\"></span></p><p class=\"frame\">5c = <span class=\"box\" data-an=\"35\"></span> &nbsp;&nbsp; c = <span class=\"box\" data-an=\"7\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we solve 3b + 4 = 19.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we solve a + equation and a − equation.",
+    "ell": "Students say: “I *undo* the + or − first, / then the ×. | 19 − 4 = [15]. b = [5]. / 32 + 3 = [35]. c = [7].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

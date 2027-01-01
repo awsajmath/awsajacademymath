@@ -22,6 +22,7 @@
 //   node lessons/_kit/handoff/team/tests/xpsheet_test.js PORT [--quick] [--all OUT.json]   (SHOT=<folder> saves screenshots)
 // Serve the repo root first: python3 -m http.server PORT
 'use strict';
+require('./teacher_view.js');
 const fs = require('fs'), path = require('path');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -51,7 +52,7 @@ function skillFit() {
   const K = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/player/xpsheet_skills.json'), 'utf8'));
   let lessons = 0, shown = 0, none = 0, probs = 0, off = 0;
   for (const [id, ms] of Object.entries(d.lessons)) {
-    if (!XP.taught(ms, 3).length) continue;
+    if (/_Mixed_review_\d+$/.test(id) || !XP.taught(ms, 3).length) continue;      // a mixed review day has many skills and no Extra Practice
     lessons++;
     const rec = K.lessons[id];
     if (!rec) { ok(false, `${id}: no skill record in xpsheet_skills.json (run lessons/regen/build_xpskills.js)`); continue; }
@@ -120,7 +121,7 @@ function drawAndCheck(B, title) {
     // True or False on each line: the circled one on each line, in order
     if (k.querySelector('.rg-tf')) { const got = [...k.querySelectorAll('.rg-tf .rg-ci.key')].map((e, j) => (j + 1) + ' ' + e.textContent.trim()).join(', ');
       if (got !== String(p.answer)) bad(`key ${i + 1} (${p.type}): circled ${got}, the answer is ${p.answer}`); return; }
-    const drawn = /Teacher check: the drawing matches/.test(k.textContent) && !!k.querySelector('svg');   // a Draw problem: the key is the drawing
+    const drawn = /Teacher check: /.test(k.textContent) && !!k.querySelector('svg');   // a Draw problem: the key is the drawing
     if (!drawn && want && have.indexOf(want.slice(0, 12)) < 0 && filled(k).replace(/[^0-9A-Za-z<>=]/g, '') === '') bad(`key ${i + 1} (${p.type}): the answer ${p.answer} is not shown`);
     if (k.querySelectorAll('.rg-dc').length && !filled(k)) bad(`key ${i + 1} (${p.type}): the answer boxes are empty`);
   });

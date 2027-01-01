@@ -1,0 +1,313 @@
+{
+ "id": "G2_Tell_the_time_to_5_minutes",
+ "module": "g2_tell_the_time_to_5_minutes",
+ "gap": "The Exit gives a digital time and asks students to draw the hands. Both I Dos only read a clock.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"1. Draw the hands to show 2:35. 2. Write the time.\", svg=W(clocks(digital(2, 35, w=150, hgt=70, fs=42), blank(r=100, minutes=True), gap=24)), work=AN(TOO, \"25\", \"3\"), a=\"Long hand on 7. Short hand between 2 and 3. 25 minutes to 3\", notes=\"DO: Count in 5s from the 12: 5, 10 ... 35. Draw the long hand to 7. ASK: Where is the hour hand? Past 2, a little nearer to 3. Then count from 7 to 12: 5 fives, 25 minutes to 3.\")",
+   "g": {
+    "intro": "In this problem we draw the hands for a digital time.",
+    "teach": "35 minutes is 7 fives, so the long hand points to 7. The short hand is past 2, on its way to 3.",
+    "how": [
+     "Count in 5s to 35. Long hand on 7.",
+     "Short hand between 2 and 3.",
+     "7 to 12 is 5 fives: 25 minutes to 3."
+    ],
+    "say": "35 is [7] fives. / The *long hand* / points to [7]. | The short hand is / between [2] and [3]. / It is [25] minutes to [3].",
+    "tier": "Give the first step: the long hand on 7 is drawn. Student draws the short hand.",
+    "watch": "The long hand on 3, or the short hand right on 2. Response: “Count in 5s to 35. Has the hour hand moved past 2?”",
+    "concrete": [
+     "Set a geared clock to 2:00.",
+     "Turn the minute hand in 5s to 35.",
+     "Look at the hour hand. It is between 2 and 3."
+    ],
+    "visual": [
+     "Point to the small numbers. Count in 5s to 35.",
+     "Draw the long hand to 7.",
+     "Draw the short hand between 2 and 3."
+    ],
+    "words": "35 minutes is 7 fives. The hour hand moves too.",
+    "best": [
+     {
+      "k": "clock",
+      "time": "2:35",
+      "digital": true,
+      "hands": true
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 60,
+      "step": 5,
+      "labels": "all",
+      "marks": [
+       35
+      ],
+      "jumps": [
+       [
+        0,
+        5,
+        "+5"
+       ],
+       [
+        5,
+        10,
+        "+5"
+       ],
+       [
+        10,
+        15,
+        "+5"
+       ],
+       [
+        15,
+        20,
+        "+5"
+       ],
+       [
+        20,
+        25,
+        "+5"
+       ],
+       [
+        25,
+        30,
+        "+5"
+       ],
+       [
+        30,
+        35,
+        "+5"
+       ]
+      ]
+     },
+     {
+      "k": "equalgroups",
+      "groups": 7,
+      "each": 5,
+      "total": "?",
+      "answer": 35
+     }
+    ]
+   },
+   "g3": {
+    "say": "I count in 5s to 35: the long hand points to 7.",
+    "ask": "Where does the short hand go?",
+    "right": "Long hand on 7, short hand between 2 and 3; 25 minutes to 3",
+    "mistake": "Puts the short hand right on 2: forgets that it moves."
+   },
+   "steps": {
+    "goal": "We find: where the hands go for 2:35, and how we say it.",
+    "steps": [
+     "2:35 is 35 minutes past 2.",
+     "Count in 5s from 12: 5, 10, 15, 20, 25, 30, 35. The long hand points to 7.",
+     "The short hand is past 2. Draw it between 2 and 3.",
+     "Count from 7 to 12: 5, 10, 15, 20, 25.",
+     "So the time is 25 minutes to 3."
+    ],
+    "why": "35 minutes past and 25 minutes to are the same place: 35 + 25 = 60.",
+    "say": [
+     "The long hand points to 7.",
+     "The short hand is past 2.",
+     "It is 25 minutes to 3."
+    ],
+    "answer": "The long hand points to 7. The short hand is between 2 and 3. It is 25 minutes to 3.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "dig",
+        "2:35"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        null,
+        null,
+        {
+         "r": 120,
+         "a": [
+          0,
+          35
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        2,
+        35,
+        {
+         "r": 120
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        2,
+        35,
+        {
+         "r": 120,
+         "a": [
+          35,
+          60
+         ]
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "clk",
+         2,
+         35,
+         {
+          "r": 120,
+          "a": [
+           35,
+           60
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "25 minutes to 3"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Set a clock to 2:00.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          2,
+          0,
+          {
+           "r": 120
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Move the long hand on to 35 minutes: 5, 10, 15, 20, 25, 30, 35.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          2,
+          35,
+          {
+           "r": 120
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the short hand. It moved past 2. Which number is next?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          2,
+          35,
+          {
+           "r": 120
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Go around the clock in 5s to 35. Which number do you stop at?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          null,
+          null,
+          {
+           "r": 120,
+           "a": [
+            0,
+            35
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw the long hand to that number. Draw the short hand between 2 and 3.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          2,
+          35,
+          {
+           "r": 120
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "So count on from 7 to 12 in 5s. How many minutes to 3?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          2,
+          35,
+          {
+           "r": 120,
+           "a": [
+            35,
+            60
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "1 geared clock, 1 blank clock face"
+  }
+ }
+}

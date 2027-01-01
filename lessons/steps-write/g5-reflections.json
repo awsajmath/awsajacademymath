@@ -30,6 +30,7 @@
   "answer": "12 × 6 = 72."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 5,280 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 2.",
@@ -48,24 +49,31 @@
   "answer": "5,280 rounds to 5,300."
  },
  "exit-0": {
-  "goal": "We find: the new vertices after reflecting in the x-axis.",
+  "asks": {"n": 5, "1": "Where does (1, 4) go?"},
+  "goal": "We draw: the triangle after it flips. We find: where P goes.",
   "steps": [
-   "(1, 1) and (3, 1) are 1 square above the x-axis. Count 1 below it.",
-   "(1, 4) is 4 squares above the x-axis. Count 4 below it.",
-   "Each new vertex stays in the same column.",
-   "So the new vertices are (1, −1), (3, −1), (1, −4)."
+   "The mirror is the x-axis. (1, 1) and (3, 1) are 1 above. Mark them 1 below.",
+   "(1, 4) is 4 above. Mark it 4 below.",
+   "Join the 3 new vertices.",
+   "For P the mirror is the y-axis. P is 4 left of it. Count 4 right of it.",
+   "So P goes to (4, −2)."
   ],
-  "why": "A reflection is a flip: each vertex is the same distance from the x-axis on the other side.",
+  "why": "A reflection keeps the same distance from the mirror, on the other side.",
   "say": [
-   "In the x-axis, y changes sign.",
-   "x stays.",
-   "(1, −1), (3, −1), (1, −4)."
+   "x-axis: flip down.",
+   "y-axis: flip across.",
+   "P goes to (4, −2)."
   ],
-  "answer": "(1, −1) (3, −1) (1, −4)",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own", "marks": [["arrow", 250, 162, 250, 246, "r"], ["arrow", 338, 162, 338, 246, "r"], ["dot", 250, 250, "b"], ["dot", 338, 250, "b"]]}, {"k": "own", "marks": [["arrow", 250, 30, 250, 378, "r"], ["arrow", 338, 162, 338, 246, "r"], ["dot", 250, 250, "b"], ["dot", 338, 250, "b"], ["dot", 250, 382, "b"]]}, {"k": "own", "marks": [["dot", 250, 250, "b"], ["dot", 338, 250, "b"], ["dot", 250, 382, "b"], ["path", "M250,250 L338,250 L250,382 Z", "b"]]}, [{"k": "own", "marks": [["dot", 250, 250, "b"], ["dot", 338, 250, "b"], ["dot", 250, 382, "b"], ["path", "M250,250 L338,250 L250,382 Z", "b"]], "h": 300}, {"k": "gk", "p": [["eq", "{b:(1, −1)}   {b:(3, −1)}   {b:(1, −4)}", 34]]}]]
+  "answer": "Triangle (1, −1), (3, −1), (1, −4). P goes to (4, −2).",
+  "keep": [{"k": "own", "marks": [["arrow", 250, 162, 250, 246, "r"], ["arrow", 338, 162, 338, 246, "r"], ["dot", 250, 250, "b"], ["dot", 338, 250, "b"]]}, {"k": "own", "marks": [["arrow", 250, 30, 250, 378, "r"], ["dot", 250, 250, "b"], ["dot", 338, 250, "b"], ["dot", 250, 382, "b"]]}, {"k": "own", "marks": [["path", "M250,250 L338,250 L250,382 Z", "b"]]}, {"k": "own", "marks": [["path", "M250,250 L338,250 L250,382 Z", "b"], ["arrow", 30, 294, 378, 294, "o"], ["dot", 382, 294, "r"]]}, [{"k": "own", "marks": [["path", "M250,250 L338,250 L250,382 Z", "b"], ["dot", 382, 294, "r"]], "h": 300}, {"k": "gk", "p": [["eq", "P goes to {b:(4, −2)}", 34]]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "4",
+   "−2"
+  ]
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Which number changes sign: x or y?"},
   "goal": "We find: the coordinates of B.",
   "steps": [
    "Count the squares from A (3, 2) straight across to the y-axis: 3.",
@@ -83,6 +91,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
+  "asks": {"n": 5, "1": "How far is (4, 1) from the y-axis?"},
   "goal": "We find: the new vertices after reflecting in the y-axis.",
   "steps": [
    "(1, 1) is 1 square right of the y-axis. Count 1 left of it.",
@@ -101,6 +110,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "How far below the x-axis do the top vertices go?"},
   "goal": "We find: the vertices of the reflected rectangle.",
   "steps": [
    "(−4, 1) and (−1, 1) are 1 square above the x-axis. Count 1 below it.",
@@ -118,6 +128,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "C is 4 squares above the mirror. Where is its image?"},
   "goal": "We find: the new coordinates of C.",
   "steps": [
    "Count the squares from C (−2, 4) straight down to the x-axis: 4.",
@@ -135,6 +146,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Do the new vertices stay in the same row or column?"},
   "goal": "We find: the vertices of the reflected shape.",
   "steps": [
    "(−3, 2) and (1, 2) are 2 squares above the x-axis. Count 2 below it.",
@@ -152,6 +164,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "D is 4 squares from the y-axis. Where is its image?"},
   "goal": "We find: the new coordinates of D.",
   "steps": [
    "Count the squares from D (4, 3) straight across to the y-axis: 4.",
@@ -169,6 +182,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "E goes straight down. Which number changes sign: x or y?"},
   "goal": "We find: the new coordinates of E.",
   "steps": [
    "Count the squares from E (2, 5) straight down to the x-axis: 5.",
@@ -186,6 +200,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "How far is (4, 2) from the y-axis?"},
   "goal": "We find: the vertices of the reflected triangle.",
   "steps": [
    "(1, 2) and (1, 5) are 1 square right of the y-axis. Count 1 left of it.",
@@ -203,6 +218,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "How far below the x-axis do the top vertices go?"},
   "goal": "We find: the vertices of the reflected shape.",
   "steps": [
    "(1, 1) and (2, 1) are 1 square above the x-axis. Count 1 below it.",
@@ -220,7 +236,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-3": {
-  "goal": "We find: 6,005 − 2,348 = .",
+  "goal": "We find: 6,005 − 2,348 = ?",
   "steps": [
    "Write 6,005 over 2,348, ones under ones.",
    "Ones: 5 is less than 8. No tens or hundreds, so exchange 1 thousand.",
@@ -238,6 +254,7 @@
   "answer": "6,005 − 2,348 = 3,657."
  },
  "wedo-3": {
+  "asks": {"n": 6, "2": "How many squares do we count on the other side?"},
   "goal": "We find: the square's vertices after a reflection in the y-axis.",
   "steps": [
    "Plot the square on a grid. The y-axis is the mirror line.",
@@ -257,25 +274,26 @@
   "keep": [1, 2, 3, 4, 5, [{"k": "grid", "x": [-6, 6], "y": [-1, 6], "mirror": "x=0", "polys": [{"p": [[2, 1], [5, 1], [5, 4], [2, 4]], "c": "b"}, {"p": [[-2, 1], [-5, 1], [-5, 4], [-2, 4]], "c": "g"}], "pts": [[-2, 1, "", "g"], [-5, 1, "", "g"], [-5, 4, "", "g"], [-2, 4, "", "g"]]}, {"k": "gk", "p": [["eq", "{g:(−2, 1)  (−5, 1)  (−5, 4)  (−2, 4)}", 30]]}]]
  },
  "youdo-7": {
-  "goal": "We find: the rectangle's last vertices after 2 reflections.",
+  "asks": {"n": 4, "1": "Where must the y-axis go in the rectangle?"},
+  "goal": "We find: the vertices of a rectangle that reflects onto itself.",
   "steps": [
-   "Plot the rectangle on a grid. First, the y-axis is the mirror line.",
-   "Count from each vertex across to the y-axis. Count the same number on the other side.",
-   "Join the new vertices: (−1, 2), (−4, 2), (−4, 5), (−1, 5).",
-   "Now the x-axis is the mirror line. Count from each new vertex to the x-axis. Count the same number on the other side.",
-   "Join the last vertices. Read each one: x first, then y.",
-   "So the last vertices are (−1, −2), (−4, −2), (−4, −5) and (−1, −5)."
+   "The left half must land on the right half.",
+   "So the y-axis goes through the middle.",
+   "Go 3 squares left and 3 squares right.",
+   "So (−3, 1), (3, 1), (3, 4) and (−3, 4) work."
   ],
-  "why": "Each vertex and its reflection are the same distance from the mirror line, on opposite sides.",
+  "why": "The left and right sides are the same distance from the y-axis.",
   "say": [
-   "First the y-axis.",
-   "Then the x-axis.",
-   "I read x first, then y."
+   "The y-axis",
+   "must go through the middle.",
+   "(−3, 1), (3, 1),",
+   "(3, 4), (−3, 4)"
   ],
-  "answer": "After the y-axis: (−1, 2), (−4, 2), (−4, 5), (−1, 5). After the x-axis: (−1, −2), (−4, −2), (−4, −5), (−1, −5).",
-  "keep": [1, 4, [{"k": "grid", "x": [-7, 7], "y": [-6, 6], "mirror": "x=0", "polys": [{"p": [[1, 2], [4, 2], [4, 5], [1, 5]], "c": "b"}, {"p": [[-1, 2], [-4, 2], [-4, 5], [-1, 5]], "c": "r"}], "pts": [[-1, 2, "", "r"], [-4, 2, "", "r"], [-4, 5, "", "r"], [-1, 5, "", "r"]]}, {"k": "gk", "p": [["t", "(−1, 2), (−4, 2), (−4, 5), (−1, 5)", "r", 26]]}], {"k": "grid", "x": [-7, 7], "y": [-6, 6], "mirror": "y=0", "polys": [{"p": [[1, 2], [4, 2], [4, 5], [1, 5]], "c": "b"}, {"p": [[-1, 2], [-4, 2], [-4, 5], [-1, 5]], "c": "r"}], "pts": []}, {"k": "grid", "x": [-7, 7], "y": [-6, 6], "mirror": "y=0", "polys": [{"p": [[1, 2], [4, 2], [4, 5], [1, 5]], "c": "b"}, {"p": [[-1, 2], [-4, 2], [-4, 5], [-1, 5]], "c": "r"}, {"p": [[-1, -2], [-4, -2], [-4, -5], [-1, -5]], "c": "g"}], "pts": [[-1, -2, "", "g"], [-4, -2, "", "g"], [-4, -5, "", "g"], [-1, -5, "", "g"]]}, [{"k": "grid", "x": [-7, 7], "y": [-6, 6], "mirror": "y=0", "polys": [{"p": [[1, 2], [4, 2], [4, 5], [1, 5]], "c": "b"}, {"p": [[-1, 2], [-4, 2], [-4, 5], [-1, 5]], "c": "r"}, {"p": [[-1, -2], [-4, -2], [-4, -5], [-1, -5]], "c": "g"}], "pts": [[-1, -2, "", "g"], [-4, -2, "", "g"], [-4, -5, "", "g"], [-1, -5, "", "g"]]}, {"k": "gk", "p": [["t", "(−1, −2), (−4, −2), (−4, −5), (−1, −5)", "g", 26]]}]]
+  "answer": "(−3, 1), (3, 1), (3, 4), (−3, 4). Check: x is the same number, with − on the left side.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["(?, ?), (?, ?), (?, ?), (?, ?)"]}]]], "write": [[{"k": "own", "marks": [["arrow", 212, 120, 428, 120, "o"]]}, {"k": "eq", "rows": ["(?, ?), (?, ?), (?, ?), (?, ?)"]}], [{"k": "own", "marks": [["line", 320, 30, 320, 392, "o"]]}, {"k": "eq", "rows": ["(?, ?), (?, ?), (?, ?), (?, ?)"]}], [{"k": "own", "marks": [["line", 320, 30, 320, 392, "o"], ["arrow", 320, 174, 214, 174, "o"], ["arrow", 320, 174, 426, 174, "o"], ["t", 266, 150, "3", "k", 28], ["t", 374, 150, "3", "k", 28]]}, {"k": "eq", "rows": ["(−3, ?), (3, ?), (3, ?), (−3, ?)"]}], [{"k": "own", "marks": [["path", "M212 174L428 174L428 66L212 66z", "r"], ["t", 307.0, 174, "1", "k", 21], ["t", 307.0, 66, "4", "k", 21], ["dot", 212.0, 174, "r"], ["dot", 428.0, 174, "r"], ["dot", 428.0, 66, "r"], ["dot", 212.0, 66, "r"]]}, {"k": "eq", "rows": ["(−3, 1), (3, 1), (3, 4), (−3, 4)"]}]]}
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "x was 3 left. Where is it after the mirror?"},
   "goal": "We find: the point after the reflection.",
   "steps": [
    "The mirror is the y-axis. The point goes straight across.",
@@ -313,6 +331,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which side of 0 is 2 on? How many jumps?"},
   "goal": "We decide: which number is further left.",
   "steps": [
    "−3 is 3 jumps to the left of 0.",
@@ -340,6 +359,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Where does the 4th jump land?"},
   "goal": "We find: 0 − 4.",
   "steps": [
    "Start at 0.",
@@ -364,6 +384,7 @@
   "fill": ["−4"]
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "The point goes straight across. Does y change?"},
   "goal": "We decide: is Rania right?",
   "steps": [
    "The mirror is the y-axis. The point goes straight across.",
@@ -402,6 +423,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "The point was 5 up. What is y now?"},
   "goal": "We find: where (−3, 5) goes.",
   "steps": [
    "The mirror is the x-axis. The point goes straight down.",
@@ -433,6 +455,7 @@
   "fill": ["(−3, −5)"]
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "Can one mirror change both signs?"},
   "goal": "We find: the points (2, 3) can move to.",
   "steps": [
    "In the y-axis x changes sign: (−2, 3). Yes.",
@@ -473,6 +496,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "(−6, 1) goes across the y-axis. Which number changes sign?"},
   "goal": "We decide: is each reflection right?",
   "steps": [
    "(5, 2) in the y-axis: x changes sign. It is (−5, 2). True.",
@@ -503,6 +527,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "Now go 1 up. Is it positive or negative?"},
   "goal": "We find: the coordinates of B.",
   "steps": [
    "Go across first: 2 left. Left of 0 is negative.",
@@ -527,5 +552,23 @@
    ]
   },
   "fill": ["−2", "1"]
+ },
+ "youdo-8": {
+  "asks": {"n": 4, "1": "The y-axis is the mirror. How far is each point from it?"},
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "The 2 points are 8 squares apart.",
+   "The y-axis is in the middle. Each point is 4 squares from it.",
+   "Pick (4, 2). Only x changes sign.",
+   "So (4, 2) goes to (−4, 2). There are other ways too."
+  ],
+  "why": "The 2 points are the same distance from the y-axis.",
+  "say": [
+   "Both points are the same distance",
+   "from the y-axis.",
+   "(4, 2) → (−4, 2)"
+  ],
+  "answer": "(4, 2) → (−4, 2) · (−4, 5) → (4, 5) · (4, −3) → (−4, −3). x must be 4 or −4. y can be any number.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["(?, 2) → (?, 2)"]}]], "write": [{"k": "eq", "rows": ["(?, 2) → (?, 2)"]}, {"k": "eq", "rows": ["(4, 2) → (?, 2)"]}, {"k": "eq", "rows": ["(4, 2) → (?, 2)"]}, {"k": "eq", "rows": ["(4, 2) → (−4, 2)", "(−4, 5) → (4, 5)", "(4, −3) → (−4, −3)"]}]}
  }
 }

@@ -1,0 +1,11 @@
+{
+ "id": "G1_Mixed_addition_and_subtraction",
+ "module": "g1_mixed_addition_and_subtraction",
+ "gap": "The Exit adds and subtracts 2-digit numbers with base 10. The I Dos show jumps on a number line and one subtraction with an exchange.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-1"
+  ]
+ ]
+}

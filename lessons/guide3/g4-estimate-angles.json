@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Compare the angle with a right angle and a straight line.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "About how big is the angle?",
    "look_for": {
-    "right": "165 (accept 150 to 175)",
-    "mistake": "Writes 90: does not compare with 180°."
+    "right": "Khalid: 165 (accept 150 to 175)",
+    "mistake": "Noor: does not compare the angle with 180°."
    }
   },
   {
@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "A reflex angle is more than 180°.",
-   "ask": "What is the best estimate?",
+   "say": "All 3 choices are more than 90°. Which one is the closest?",
+   "ask": "Is it close to 90°, 135° or 180°?",
    "look_for": {
-    "right": "c) 260°",
-    "mistake": "Picks b) 190°: does not see how big the turn is."
+    "right": "b) 140°",
+    "mistake": "Picks c) 175°: does not compare with a straight line."
    }
   },
   {
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Draw almost a straight line, just 10° less than 180°.",
-   "ask": "How much less than a straight line is 170°?",
+   "say": "Think of a right angle first.",
+   "ask": "Is your angle more or less than a right angle?",
    "look_for": {
-    "right": "An obtuse angle, a bit less than a straight line.",
-    "mistake": "Draws an acute angle near 10°: opens the wrong way."
+    "right": "About 80° about 105°. Check: compare each angle with the corner of a page.",
+    "mistake": "Writes more than 90° for the smaller angle."
    }
   },
   {
@@ -186,21 +186,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: a) 40° · 2: b) 120° · 3: a) 10° · 4: 80 (accept 70 to 85) · 5: 150 (accept 140 to 160) · 6: An obtuse angle, a bit less than a straight line.",
+    "right": "1: a) 40° · 2: b) 120° · 3: a) 10° · 4: 80 (accept 70 to 85) · 5: 150 (accept 140 to 160) · 6: About 80° about 105°. Check: compare each angle with the corner of a page.",
     "mistake": "Does not name the type first, so picks an estimate that is too big or too small."
    }
   },
   {
    "n": 22,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is the best estimate for the angle?",
+   "ask": "Is it more or less than 45°? More or less than 90°?",
    "look_for": {
-    "right": "c) 140°",
-    "mistake": "Picks a) 40°: does not see the angle is obtuse."
+    "right": "About 60° (accept 50 to 70).",
+    "mistake": "Writes 120: does not see that the angle is less than 90°."
    }
   },
   {
    "n": 23,
+   "say": "Name the type first, then find the closest benchmark.",
+   "ask": "About how big is the angle?",
+   "look_for": {
+    "right": "30 (accept 20 to 40)",
+    "mistake": "Writes 150: reads the angle outside."
+   }
+  },
+  {
+   "n": 24,
    "say": "Check all 4 angles against a square corner.",
    "ask": "Which angles are about 90°?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Compare the angle with a square corner first.",
    "ask": "Why is Mo wrong?",
    "look_for": {
@@ -218,12 +227,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Name the type first, then find the closest benchmark.",
-   "ask": "About how big is the angle?",
+   "n": 26,
+   "say": "Half a right angle is 45°.",
+   "ask": "What is half of 90°?",
    "look_for": {
-    "right": "30 (accept 20 to 40)",
-    "mistake": "Writes 150: reads the angle outside."
+    "right": "About 60° · about 70° · about 80°. Any size between 45° and 90°.",
+    "mistake": "Thinks half a right angle is 50°."
    }
   }
  ]

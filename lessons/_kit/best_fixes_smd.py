@@ -37,7 +37,22 @@ BACK = 'best_back_smd.json'
 NEW = 'best_new_rows.json'
 
 
-def slugs(): return sorted(set(fixes()) | set(fixes(BACK)) | set(fixes(NEW)))
+# fourth list, the same form as the first: set-ups that named another thing, color or number than the slide's picture (27 Dec).
+# It comes last: it changes what the other lists left
+COL = 'best_fixes_colors.json'
+
+
+# fifth list, the same form: number line, place value chart, base-ten blocks, array and counting stick where they do not suit the
+# problem (Tim, 27 Dec: such a tool comes off); mostly another tool that works the problem stands in its place
+SHOW = 'best_fixes_showme.json'
+
+
+# sixth list: the other tools of the first three that had no Show me, and rows with only 2 tools (27 Dec, before the third audit).
+# A record has "items" (as in the first list), "add" (as in the second) or both
+GAPS = 'best_fixes_gaps.json'
+
+
+def slugs(): return sorted(set(fixes()) | set(fixes(BACK)) | set(fixes(NEW)) | set(fixes(COL)) | set(fixes(SHOW)) | set(fixes(GAPS)))
 
 
 def _forms(s, esc):
@@ -45,6 +60,10 @@ def _forms(s, esc):
     if not esc: return {s}
     a = {json.dumps(s, ensure_ascii=False)[1:-1], json.dumps(s)[1:-1]}
     return a | {x.replace('</', '<\\/') for x in a}
+
+
+# a row at the very end of a text, plain or inside a JSON string
+THERE = re.compile(r'<div class=\\?"gbest\\?"(?:(?!<\\?/div>).)*<\\{0,2}/div>$', re.S)
 
 
 def _new(text, F, esc):
@@ -55,7 +74,7 @@ def _new(text, F, esc):
         for a in _forms(f['pre'] + f['post'], esc):
             k = next(len(x) for x in _forms(f['pre'], esc) if a.startswith(x)); parts = text.split(a); out = parts[0]
             for x in parts[1:]:                                                    # the slide note and the problem's own note
-                there = not k and 'gbest' in out[max(0, out.rfind('<div')):]       # it stands there already
+                there = not k and THERE.search(out[-3000:])                       # it stands there already (right before, not in the slide before)
                 out += a[:k] + ('' if there else json.dumps(d, ensure_ascii=False)[1:-1] if esc else d) + a[k:] + x; n += not there
             text = out
         if n == k0: miss.append(f['q'])
@@ -67,7 +86,10 @@ def _sub(text, slug, esc):
     text, a, miss = _pass(text, fixes().get(slug) or [], esc)
     text, b, miss2 = _pass(text, fixes(BACK).get(slug) or [], esc)
     text, c, miss3 = _new(text, fixes(NEW).get(slug) or [], esc)
-    return text, a + b + c, miss + miss2 + miss3
+    text, d, miss4 = _pass(text, fixes(COL).get(slug) or [], esc)
+    text, e, miss5 = _pass(text, fixes(SHOW).get(slug) or [], esc)
+    text, g, miss6 = _pass(text, fixes(GAPS).get(slug) or [], esc)
+    return text, a + b + c + d + e + g, miss + miss2 + miss3 + miss4 + miss5 + miss6
 
 
 def _pass(text, F, esc):
@@ -104,7 +126,7 @@ def apply_text(text, slug):
 
 def apply_lesson(L, slug):
     """Every string in the lesson dict, before it is rendered."""
-    if slug not in fixes() and slug not in fixes(BACK) and slug not in fixes(NEW): return 0
+    if slug not in slugs(): return 0
     n, seen = [0], set()
     def walk(o, fn):
         if isinstance(o, str):
@@ -118,12 +140,12 @@ def apply_lesson(L, slug):
         return o
     def full(o):
         t, k, miss = _sub(o, slug, False); n[0] += k; m = set(miss)
-        seen.update(f['q'] for F in (fixes(), fixes(BACK), fixes(NEW)) for f in F.get(slug) or [] if f['q'] not in m)
+        seen.update(f['q'] for F in (fixes(), fixes(BACK), fixes(NEW), fixes(COL), fixes(SHOW), fixes(GAPS)) for f in F.get(slug) or [] if f['q'] not in m)
         return t
     walk(L, full)
     # the guide text of a built page is sometimes edited after the render, so its longer context is not in the lesson
     # source: such a row is found by the 60 characters on each side, when only 1 row of the lesson has them
-    for name in ('best_fixes_smd.json', BACK):
+    for name in ('best_fixes_smd.json', BACK, COL, SHOW, GAPS):
         for f in fixes(name).get(slug) or []:
             if f['q'] in seen: continue
             near = dict(f, pre=f['pre'][-60:], post=f['post'][:60]); hits = [0]

@@ -16,6 +16,7 @@
   "answer": "The missing number is 50."
  },
  "warm-1": {
+  "asks": {"n": 4, "3": "Which shape has no corners?"},
   "goal": "We find: the circle.",
   "steps": [
    "Look at each shape.",
@@ -33,6 +34,7 @@
   "answer": "The circle is the 3rd shape."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "How do we count on from 5?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -98,20 +100,22 @@
   "answer": "4 + 8 = 12. The whole is 12."
  },
  "youdo-0": {
-  "goal": "We find: 14 + 3. Then we circle it.",
+  "goal": "We find: 2 facts for 10, 9 and 19.",
   "steps": [
-   "You know 4 + 3 = 7. 14 is 1 ten and 4 ones.",
-   "Add the ones: 4 + 3 = 7.",
-   "The ten stays. Put 10 and 7 together.",
-   "So 14 + 3 = 17. Circle 17."
+   "The whole is 19. The parts are 10 and 9.",
+   "9 + 10 = 19. Add the parts.",
+   "Subtract: the whole comes first.",
+   "So 19 − 10 = 9."
   ],
-  "why": "4 + 3 = 7. The ten stays the same. Only the ones change.",
+  "why": "When we take away one part, the other part is left.",
   "say": [
-   "4 + 3 = 7.",
-   "The ten stays.",
-   "I circle 17."
+   "The whole is 19.",
+   "Add the parts: 19.",
+   "Take away 10: 9."
   ],
-  "answer": "14 + 3 = 17. Circle 17."
+  "answer": "9 + 10 = 19. 19 − 10 = 9.",
+  "pic": {"fp": "9c6pk0", "make": [["Put out 9 red counters and 10 yellow counters.", {"k": "gk", "p": [["col", ["cu", [[9, "r"]], {"per": 11}], ["cu", [[10, "y"]], {"per": 11}]]]}], ["Count them all. How many in all?", {"k": "gk", "p": [["col", ["cu", [[9, "r"]], {"per": 11}], ["cu", [[10, "y"]], {"per": 11}]], ["eq", "9 + 10 = [?]", 38]]}], ["The whole is 19. Cover the 10 yellow counters. How many are left?", {"k": "gk", "p": [["col", ["cu", [[9, "r"]], {"per": 11}], ["opt", ["paper over the 10 yellow"]]], ["eq", "19 − 10 = [?]", 38]]}]], "see": [["Point to the whole: 19. Point to the parts: 10 and 9.", {"k": "own", "marks": [["path", "M43.0,34.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "b"], ["path", "M4.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "r"], ["path", "M82.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "o"]]}], ["Add the 2 parts. What is the whole?", [{"k": "own", "h": 190, "marks": [["path", "M4.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "r"], ["path", "M82.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "o"]]}, {"k": "gk", "p": [["eq", "9 + 10 = [?]", 44]]}]], ["Subtract. Which number comes first?", [{"k": "own", "h": 190}, {"k": "gk", "p": [["eq", "[?] − 10 = [?]", 44]]}]], ["The whole comes first. Take away the part 10.", [{"k": "own", "h": 190, "marks": [["path", "M43.0,34.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "b"], ["x", 17, 95, 34, 34]]}, {"k": "gk", "p": [["eq", "19 − 10 = [?]", 44]]}]], ["So write the answer to both facts.", [{"k": "own", "h": 190}, {"k": "gk", "p": [["eq", "9 + 10 = [?]", 44], ["eq", "19 − 10 = [?]", 44]]}]]], "first": true, "write": [{"k": "own", "marks": [["path", "M43.0,34.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "b"], ["path", "M4.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "r"], ["path", "M82.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "o"]]}, [{"k": "own", "h": 190, "marks": [["path", "M4.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "r"], ["path", "M82.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "o"]]}, {"k": "gk", "p": [["eq", "9 + 10 = {b:19}", 44]]}], [{"k": "own", "h": 190, "marks": [["path", "M43.0,34.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "b"], ["x", 17, 95, 34, 34]]}, {"k": "gk", "p": [["eq", "19 − 10 = [?]", 44]]}], [{"k": "own", "h": 190}, {"k": "gk", "p": [["eq", "9 + 10 = {b:19}", 44], ["eq", "19 − 10 = {b:9}", 44]]}]]},
+  "ask": "Write 2 facts. // 9 + 10 = [19]  19 − 10 = [9]"
  },
  "pre-0": {
   "goal": "We find: 5 + 4 = ?",
@@ -172,10 +176,10 @@
  "ido-0": {
   "goal": "We find: the 4 facts for 10, 4 and 14.",
   "steps": [
-   "10 + 4 = 14.",
-   "4 + 10 = 14. The parts can turn around.",
-   "14 − 10 = 4. The whole comes first.",
-   "So 14 − 4 = 10. Now we have all 4 facts."
+   "Add the parts: 10 + 4 = 14.",
+   "Turn the parts around: 4 + 10 = 14.",
+   "Start with the whole: 14 − 10 = 4.",
+   "So the last fact is 14 − 4 = 10."
   ],
   "why": "The same 3 numbers make 2 add facts and 2 subtract facts.",
   "say": [
@@ -184,25 +188,8 @@
    "Subtract: the whole comes first."
   ],
   "answer": "10 + 4 = 14, 4 + 10 = 14, 14 − 10 = 4, 14 − 4 = 10.",
-  "pic": {
-   "fp": "10u4bjn",
-   "make": [
-    ["Put out 10 red counters and 4 yellow counters.", {"k": "gk", "p": [["col", ["cu", [[10, "r"]], {"per": 11}], ["cu", [[4, "y"]], {"per": 11}]]]}],
-    ["Count them all. 10 + 4 = ?", {"k": "gk", "p": [["col", ["cu", [[10, "r"]], {"per": 11}], ["cu", [[4, "y"]], {"per": 11}]], ["eq", "10 + 4 = [?]", 38]]}],
-    ["10 + 4 = 14. The whole is 14.", {"k": "gk", "p": [["col", ["cu", [[10, "r"]], {"per": 11}], ["cu", [[4, "y"]], {"per": 11}]], ["eq", "10 + 4 = 14", 38]]}],
-    ["Cover the yellow counters. 14 − 4 = ?", {"k": "gk", "p": [["col", ["cu", [[10, "r"]], {"per": 11}], ["opt", ["paper over the 4 yellow"]]], ["eq", "14 − 4 = [?]", 38]]}]
-   ],
-   "see": [
-    ["Point to the whole: 14. Point to the parts: 10 and 4.", {"k": "own", "marks": [["path", "M235.0,38.0 a34.0,34.0 0 1,0 68.0,0 a34.0,34.0 0 1,0 -68.0,0", "b"], ["path", "M192.0,126.4 a34.0,34.0 0 1,0 68.0,0 a34.0,34.0 0 1,0 -68.0,0", "r"], ["path", "M278.0,126.4 a34.0,34.0 0 1,0 68.0,0 a34.0,34.0 0 1,0 -68.0,0", "o"]]}],
-    ["Add the parts. 10 + 4 = ?", [{"k": "own", "h": 170, "marks": [["path", "M192.0,126.4 a34.0,34.0 0 1,0 68.0,0 a34.0,34.0 0 1,0 -68.0,0", "r"], ["path", "M278.0,126.4 a34.0,34.0 0 1,0 68.0,0 a34.0,34.0 0 1,0 -68.0,0", "o"]]}, {"k": "gk", "p": [["eq", "10 + 4 = [?]", 36]]}]],
-    ["10 + 4 = 14. This is the whole.", [{"k": "own", "h": 170, "marks": [["path", "M235.0,38.0 a34.0,34.0 0 1,0 68.0,0 a34.0,34.0 0 1,0 -68.0,0", "b"]]}, {"k": "gk", "p": [["eq", "10 + 4 = 14", 36]]}]],
-    ["Turn the parts around. 4 + 10 = ?", [{"k": "own", "h": 170, "marks": [["path", "M278.0,126.4 a34.0,34.0 0 1,0 68.0,0 a34.0,34.0 0 1,0 -68.0,0", "o"], ["path", "M192.0,126.4 a34.0,34.0 0 1,0 68.0,0 a34.0,34.0 0 1,0 -68.0,0", "r"]]}, {"k": "gk", "p": [["eq", "10 + 4 = 14", 36], ["eq", "4 + 10 = [?]", 36]]}]],
-    ["Now start with the whole. Take away 10.", [{"k": "own", "h": 170, "marks": [["path", "M235.0,38.0 a34.0,34.0 0 1,0 68.0,0 a34.0,34.0 0 1,0 -68.0,0", "b"], ["x", 206, 106, 40, 40], ["x", 9, 9, 140, 50]]}, {"k": "gk", "p": [["eq", "14 − 10 = [?]", 36]]}]],
-    ["Start with the whole again. Take away 4.", [{"k": "own", "h": 170, "marks": [["path", "M235.0,38.0 a34.0,34.0 0 1,0 68.0,0 a34.0,34.0 0 1,0 -68.0,0", "b"], ["x", 292, 106, 40, 40], ["x", 9, 83, 110, 20]]}, {"k": "gk", "p": [["eq", "14 − 4 = [?]", 36]]}]],
-    ["So write the answer to all 4 facts.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["eq", "10 + 4 = [?]     14 − 10 = [?]", 36], ["eq", "4 + 10 = [?]     14 − 4 = [?]", 36]]}]]
-   ]
-  },
-  "fill": ["14", "4", "14", "10"]
+  "keep": [{"k": "gk", "p": [["pw", "14", ["10", "4"]], ["eq", "10 + 4 = {b:14}", 38]]}, {"k": "gk", "p": [["pw", "14", ["10", "4"]], ["eq", "10 + 4 = 14", 38], ["eq", "4 + 10 = {b:14}", 38]]}, {"k": "gk", "p": [["pw", "14", ["10", "4"]], ["eq", "14 − 10 = {b:4}", 38]]}, {"k": "gk", "p": [["eq", "10 + 4 = 14", 38], ["eq", "4 + 10 = 14", 38], ["eq", "14 − 10 = 4", 38], ["eq", "14 − 4 = {b:10}", 38]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: the 4 facts for 11, 6 and 17.",
@@ -334,6 +321,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Can we start with 7 and subtract 17?"},
   "goal": "We find: all the facts that match.",
   "steps": [
    "10 + 7 = 17 matches. It adds the parts.",
@@ -398,39 +386,71 @@
   }
  },
  "exit-0": {
-  "goal": "We decide: which facts are true.",
+  "goal": "We find: the 4 facts for 7, 2 and 9.",
   "steps": [
-   "6 + 2 = 8. The parts are 6 and 2. The whole is 8.",
-   "Are the same 2 parts in 2 + 6 = 8?",
-   "Is the whole first in 8 − 6 = 2?",
-   "Is the whole first in 6 − 8 = 2?",
-   "So 2 + 6 = 8 and 8 − 6 = 2 are True. 6 − 8 = 2 is False."
+   "Add the parts: 7 + 2 = 9.",
+   "Turn the parts around: 2 + 7 = 9.",
+   "Start with the whole: 9 − 7 = 2.",
+   "So the last fact is 9 − 2 = 7."
   ],
-  "why": "A subtract fact starts with the whole.",
+  "why": "The same 3 numbers make 2 add facts and 2 subtract facts.",
   "say": [
-   "The whole is 8.",
-   "Take away starts with the whole.",
-   "6 − 8 = 2 is false."
+   "The whole is 9.",
+   "The parts are 7 and 2.",
+   "Subtract: the whole comes first."
   ],
-  "answer": "2 + 6 = 8 True, 8 − 6 = 2 True, 6 − 8 = 2 False",
-  "keep": [{"k": "gk", "p": [["pw", "8", ["6", "2"]]]}, {"k": "gk", "p": [["pw", "8", ["6", "2"]], ["eq", "[2] + [6] = 8", 38]]}, {"k": "gk", "p": [["pw", "8", ["6", "2"]], ["eq", "[8] − 6 = 2", 38]]}, {"k": "gk", "p": [["pw", "8", ["6", "2"]], ["eq", "[6] − 8 = 2", 38]]}, {"k": "gk", "p": [["tbl", [["2 + 6 = 8", "True"], ["8 − 6 = 2", "True"], ["6 − 8 = 2", "False"]]]]}]
+  "answer": "7 + 2 = 9, 2 + 7 = 9, 9 − 7 = 2, 9 − 2 = 7.",
+  "keep": [{"k": "gk", "p": [["pw", "9", ["7", "2"]], ["eq", "7 + 2 = {b:9}", 38]]}, {"k": "gk", "p": [["pw", "9", ["7", "2"]], ["eq", "7 + 2 = 9", 38], ["eq", "2 + 7 = {b:9}", 38]]}, {"k": "gk", "p": [["pw", "9", ["7", "2"]], ["eq", "9 − 7 = {b:2}", 38]]}, {"k": "gk", "p": [["eq", "7 + 2 = 9", 38], ["eq", "2 + 7 = 9", 38], ["eq", "9 − 7 = 2", 38], ["eq", "9 − 2 = {b:7}", 38]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-5": {
-  "goal": "We find: 2 facts for 10, 9 and 19.",
+  "goal": "We find: 14 + 3. Then we circle it.",
   "steps": [
-   "The whole is 19. The parts are 10 and 9.",
-   "9 + 10 = 19. Add the parts.",
-   "Subtract: the whole comes first.",
-   "So 19 − 10 = 9."
+   "You know 4 + 3 = 7. 14 is 1 ten and 4 ones.",
+   "Add the ones: 4 + 3 = 7.",
+   "The ten stays. Put 10 and 7 together.",
+   "So 14 + 3 = 17. Circle 17."
   ],
-  "why": "When we take away one part, the other part is left.",
+  "why": "4 + 3 = 7. The ten stays the same. Only the ones change.",
   "say": [
-   "The whole is 19.",
-   "Add the parts: 19.",
-   "Take away 10: 9."
+   "4 + 3 = 7.",
+   "The ten stays.",
+   "I circle 17."
   ],
-  "answer": "9 + 10 = 19. 19 − 10 = 9.",
-  "pic": {"fp": "9c6pk0", "make": [["Put out 9 red counters and 10 yellow counters.", {"k": "gk", "p": [["col", ["cu", [[9, "r"]], {"per": 11}], ["cu", [[10, "y"]], {"per": 11}]]]}], ["Count them all. How many in all?", {"k": "gk", "p": [["col", ["cu", [[9, "r"]], {"per": 11}], ["cu", [[10, "y"]], {"per": 11}]], ["eq", "9 + 10 = [?]", 38]]}], ["The whole is 19. Cover the 10 yellow counters. How many are left?", {"k": "gk", "p": [["col", ["cu", [[9, "r"]], {"per": 11}], ["opt", ["paper over the 10 yellow"]]], ["eq", "19 − 10 = [?]", 38]]}]], "see": [["Point to the whole: 19. Point to the parts: 10 and 9.", {"k": "own", "marks": [["path", "M43.0,34.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "b"], ["path", "M4.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "r"], ["path", "M82.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "o"]]}], ["Add the 2 parts. What is the whole?", [{"k": "own", "h": 190, "marks": [["path", "M4.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "r"], ["path", "M82.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "o"]]}, {"k": "gk", "p": [["eq", "9 + 10 = [?]", 44]]}]], ["Subtract. Which number comes first?", [{"k": "own", "h": 190}, {"k": "gk", "p": [["eq", "[?] − 10 = [?]", 44]]}]], ["The whole comes first. Take away the part 10.", [{"k": "own", "h": 190, "marks": [["path", "M43.0,34.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "b"], ["x", 17, 95, 34, 34]]}, {"k": "gk", "p": [["eq", "19 − 10 = [?]", 44]]}]], ["So write the answer to both facts.", [{"k": "own", "h": 190}, {"k": "gk", "p": [["eq", "9 + 10 = [?]", 44], ["eq", "19 − 10 = [?]", 44]]}]]], "first": true, "write": [{"k": "own", "marks": [["path", "M43.0,34.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "b"], ["path", "M4.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "r"], ["path", "M82.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "o"]]}, [{"k": "own", "h": 190, "marks": [["path", "M4.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "r"], ["path", "M82.0,112.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "o"]]}, {"k": "gk", "p": [["eq", "9 + 10 = {b:19}", 44]]}], [{"k": "own", "h": 190, "marks": [["path", "M43.0,34.0 a30.0,30.0 0 1,0 60.0,0 a30.0,30.0 0 1,0 -60.0,0", "b"], ["x", 17, 95, 34, 34]]}, {"k": "gk", "p": [["eq", "19 − 10 = [?]", 44]]}], [{"k": "own", "h": 190}, {"k": "gk", "p": [["eq", "9 + 10 = {b:19}", 44], ["eq", "19 − 10 = {b:9}", 44]]}]]},
-  "ask": "Write 2 facts. // 9 + 10 = [19]  19 − 10 = [9]"
+  "answer": "14 + 3 = 17. Circle 17."
+ },
+ "youdo-6": {
+  "goal": "We find: an addition and a subtraction with our number.",
+  "steps": [
+   "Pick 6.",
+   "10 + 6 = 16. The whole is 16.",
+   "Start with the whole. Take away 10.",
+   "So 16 − 10 = 6."
+  ],
+  "why": "The same 3 numbers make both facts.",
+  "say": [
+   "Put the whole first when you subtract.",
+   "10 + 6",
+   "= 16 · 16 − 10 = 6"
+  ],
+  "answer": "10 + 6 = 16 · 16 − 10 = 6. Any number from 1 to 9 works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["10 + 6 = ? · ? − 10 = 6"]}]], "write": [{"k": "eq", "rows": ["10 + 6 = ? · ? − 10 = 6"]}, {"k": "eq", "rows": ["10 + 6 = 16 · 16 − 10 = 6"]}, {"k": "eq", "rows": ["10 + 6 = 16 · 16 − 10 = 6"]}, {"k": "eq", "rows": ["10 + 6 = 16 · 16 − 10 = 6"]}]}
+ },
+ "youdo-7": {
+  "asks": {"n": 4, "1": "What is 8 take away 5?"},
+  "goal": "We find: the 3 other facts for 5 + 3 = 8.",
+  "steps": [
+   "Turn the parts around: 3 + 5 = 8.",
+   "Start with the whole. Take away 5: 8 − 5 = 3.",
+   "Start with the whole. Take away 3: 8 − 3 = 5.",
+   "So the 3 other facts are 3 + 5, 8 − 5 and 8 − 3."
+  ],
+  "why": "The same parts and whole make 4 facts.",
+  "say": [
+   "Use the same 3 numbers.",
+   "3 + 5 = 8"
+  ],
+  "answer": "3 + 5 = 8 · 8 − 5 = 3 · 8 − 3 = 5. Each fact uses 3, 5 and 8.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 + 5 = 8"]}]], "write": [{"k": "eq", "rows": ["3 + 5 = 8"]}, {"k": "eq", "rows": ["3 + 5 = 8"]}, {"k": "eq", "rows": ["3 + 5 = 8"]}, {"k": "eq", "rows": ["3 + 5 = 8", "8 − 5 = 3", "8 − 3 = 5"]}]}
  }
 }

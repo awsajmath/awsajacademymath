@@ -1,0 +1,14 @@
+{
+ "Sara has 1 L of water. She pours out water 2 times. 400 mL is left. Find 2 ways.": [
+  "لدى سارة لتر واحد من الماء. تصب بعض الماء مرتين. يبقى 400 مليلتر. أوجد طريقتين.",
+  0,
+  19927,
+  "1fa18906bd"
+ ],
+ "Cups of the same size fill 1 L. How many cups? What size? Find 3 ways.": [
+  "أكواب من الحجم نفسه تملأ لترا واحدا. كم عدد الأكواب؟ ما سعة كل كوب؟ أوجد 3 طرق.",
+  19927,
+  22906,
+  "f4d17fb0d7"
+ ]
+}

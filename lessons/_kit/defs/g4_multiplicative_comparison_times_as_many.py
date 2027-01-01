@@ -376,7 +376,7 @@ L["warm4_guides"] = [
        point="When a place has 10 or more, we exchange 10 for 1 in the next place.", ell="Frame: “458 + 375 = 833.”", tier2="Base 10 on a place value chart.",
        watch="Writing 723 (no exchange). Response: “13 ones: exchange 10 ones for 1 ten.”", tools=[COL("+", 458, 375)],
        support=_sup(["Build 458 and 375 with base 10.", "Ones: 13, swap 10 for 1 ten. Tens: 13, swap 10 for 1 hundred.", "Read 833."],
-                    ["Number line: 458, jump 300 to 758, jump 75 to 833."], "“10 ones make 1 ten. 10 tens make 1 hundred.”",
+                    ["Number line: 458, jump 75 to 533, jump 300 to 833."], "“10 ones make 1 ten. 10 tens make 1 hundred.”",
                     [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "458"}, {"k": "numberline", "from": 450, "to": 840, "open": True, "jumps": [[458, 758, "+300"], [758, 833, "+75"]]}])),
     _gd0(intro="In this box we find the value of the 3 in 6,305.", steps=["Write 6,305 in a place value chart.", "The 3 is in the hundreds.", "Write 300."],
        point="A digit's value depends on its place: 3 hundreds is 300.", ell="Frame: “The 3 is worth 300.”", tier2="Name the places from the right.",

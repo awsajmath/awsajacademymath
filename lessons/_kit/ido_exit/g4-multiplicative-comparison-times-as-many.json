@@ -1,0 +1,11 @@
+{
+ "id": "G4_Multiplicative_comparison_times_as_many",
+ "module": "g4_multiplicative_comparison_times_as_many",
+ "gap": "The second Exit problem is a story: use “4 times as much” to find an unknown amount. No I Do finds an unknown amount.",
+ "swap": [
+  [
+   "ido-2",
+   "youdo-4"
+  ]
+ ]
+}

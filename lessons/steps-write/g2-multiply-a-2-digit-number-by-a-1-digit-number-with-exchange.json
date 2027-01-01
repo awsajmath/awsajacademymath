@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 3, "1": "Start at 50. How do we count on with the other coins?"},
   "goal": "We find: the total of 50 dh, 25 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 50 dh.",
@@ -15,6 +16,7 @@
   "answer": "The total is 80 dirhams."
  },
  "warm-1": {
+  "asks": {"n": 9, "4": "There are no tens. What do we write in the tens place?"},
   "goal": "We find: the number for 4 hundreds, 0 tens, 6 ones.",
   "steps": [
    "Hundreds: 4. Tens: 0. Ones: 6.",
@@ -63,6 +65,7 @@
   "answer": "4 × 5 = 20, 4 × 10 = 40, 40 + 20 = 60."
  },
  "warm-3": {
+  "asks": {"n": 5, "3": "Can it be 2 o’clock? Where is the long hand?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",
@@ -99,7 +102,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 2, 7, {"lab": "27"}], ["eq", "27 = {b:20} + {r:7}", 34]]}, [{"k": "gk", "p": [["col", ["b10", 0, 2, 7], ["b10", 0, 2, 7], ["b10", 0, 2, 7]]]}, {"k": "gk", "p": [["eq", "{r:7} × 3 = 21", 32]]}], [{"k": "gk", "p": [["col", ["b10", 0, 2, 7], ["b10", 0, 2, 7], ["b10", 0, 2, 7]]]}, {"k": "gk", "p": [["eq", "{r:7} × 3 = 21", 30], ["eq", "{b:20} × 3 = 60", 30]]}], [{"k": "gk", "p": [["col", ["b10", 0, 2, 7], ["b10", 0, 2, 7], ["b10", 0, 2, 7]]]}, {"k": "gk", "p": [["eq", "60 + 21 = ?", 32]]}], [{"k": "gk", "p": [["col", ["b10", 0, 2, 7], ["b10", 0, 2, 7], ["b10", 0, 2, 7]]]}, {"k": "gk", "p": [["eq", "60 + 21 = {b:81}", 32], ["eq", "27 × 3 = {b:81}", 32]]}]]
  },
  "exit-1": {
-  "goal": "We find: 45 × 3 = .",
+  "goal": "We find: 45 × 3 = ?",
   "steps": [
    "Break apart 45: 40 + 5.",
    "5 × 3 = 15.",
@@ -136,7 +139,7 @@
   "answer": "4 × 4 = 16, 20 × 4 = 80, 80 + 16 = 96. There are 96 rolls."
  },
  "ido-1": {
-  "goal": "We find: 26 × 3 = .",
+  "goal": "We find: 26 × 3 = ?",
   "steps": [
    "Break apart 26: 20 + 6.",
    "6 × 3 = 18.",
@@ -153,7 +156,7 @@
   "answer": "6 × 3 = 18, 20 × 3 = 60, 60 + 18 = 78. So 26 × 3 = 78."
  },
  "pre-2": {
-  "goal": "We find: 23 × 2 = .",
+  "goal": "We find: 23 × 2 = ?",
   "steps": [
    "Break apart 23: 20 + 3.",
    "3 × 2 = 6.",
@@ -239,7 +242,7 @@
   "answer": "4 × 5 = 20, 4 × 30 = 120, 35 × 4 = 140."
  },
  "youdo-3": {
-  "goal": "We find: 3 × 17 = .",
+  "goal": "We find: 3 × 17 = ?",
   "steps": [
    "Break apart 17: 10 + 7.",
    "7 × 3 = 21.",
@@ -256,7 +259,7 @@
   "answer": "3 × 17 = 51."
  },
  "youdo-4": {
-  "goal": "We find: 34 × 4 = .",
+  "goal": "We find: 34 × 4 = ?",
   "steps": [
    "Break apart 34: 30 + 4.",
    "4 × 4 = 16.",
@@ -273,7 +276,7 @@
   "answer": "34 × 4 = 136."
  },
  "youdo-5": {
-  "goal": "We find: 25 × 5 = .",
+  "goal": "We find: 25 × 5 = ?",
   "steps": [
    "Break apart 25: 20 + 5.",
    "5 × 5 = 25.",
@@ -322,18 +325,20 @@
   "answer": "4 × 30 = 120."
  },
  "youdo-6": {
-  "goal": "We find: 22 × ? = 88",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "22 is in every group. How many groups make 88?",
-   "Count in 22s: 22, 44, 66, 88. That is 4 groups.",
-   "So 22 × 4 = 88."
+   "The ones must make 10 or more.",
+   "Try 5: 5 × 3 = 15. Exchange 10 ones for 1 ten.",
+   "20 × 3 = 60, and 60 + 15 = 75.",
+   "So 25 × 3 = 75. There are other ways too."
   ],
-  "why": "4 groups of 22 make 88.",
+  "why": "10 ones or more make a new ten.",
   "say": [
-   "The missing number is 4.",
-   "22 × 4 = 88."
+   "The ones must make 10 or more.",
+   "25 × 3 = 75"
   ],
-  "answer": "22 × 4 = 88."
+  "answer": "25 × 3 = 75 · 24 × 3 = 72 · 29 × 3 = 87. The digit can be 4, 5, 6, 7, 8 or 9.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2? × 3 = ?"]}]], "write": [{"k": "eq", "rows": ["2? × 3 = ?"]}, {"k": "eq", "rows": ["25 × 3 = ?"]}, {"k": "eq", "rows": ["25 × 3 = 75"]}, {"k": "eq", "rows": ["25 × 3 = 75", "24 × 3 = 72", "29 × 3 = 87"]}]}
  },
  "wedo-1": {
   "goal": "We find: the multiplication that the chart shows.",

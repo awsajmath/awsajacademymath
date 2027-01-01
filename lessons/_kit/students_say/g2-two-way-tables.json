@@ -1,7 +1,7 @@
 {
  "slug": "g2-two-way-tables",
  "scripts": {
-  "13ae265f67": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "13ae265f67": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15]. / 7 + 8 = [15].",
   "d152548289": "A *hexagon* has / [6] straight sides. | A hexagon has [6] sides.",
   "5057bf574e": "4 and 6 make 10, / so 40 and [60] *make 100*. | 100 − 40 = [60]. / There is [60] dh left.",
   "17ace240f4": "I take away *tens*. / The 5 ones stay. | 55, 45, [35]. / 65 − 30 = [35].",
@@ -25,6 +25,12 @@
   "61ca45b6f3": "The *total* is / the whole row added. | 7 + 5 = [12].",
   "d8742af038": "The *total* is the whole. / Whole take away part. | 7 − 3 = [4].",
   "08aa11af0f": "I add each row. / Then I find / the *difference*. | 8 + 7 = [15]. / 3 + 6 = [9]. / [15] − [9] = [6].",
-  "343fd524fe": "A *column* goes down. / I add down the column. | 3 + 6 = [9]. / It is [true]."
+  "343fd524fe": "A *column* goes down. / I add down the column. | 3 + 6 = [9]. / It is [true].",
+  "b84fa081ef": "Find the *row*. / Find the *column*. / Read where they meet. | Football and Boys / is [12].",
+  "cb5715cc32": "Pick the first number. / Then use the *totals*. | Cats: boys [5], girls [4]. / Dogs: boys [2], girls [5].",
+  "9f6f6cae90": "Pick the 2 *totals* first. | Apple: [5] + [4] = [9] Banana: / [2] + [4] = [6]",
+  "3b9ac56869": "The *total* is the whole. / Across: 10 − 5 = [5]. | *Down* the column: / 5 + 4 = [9].",
+  "ca7e26a8f4": "I add *across* the row. | 25 + 14 = [39]. / 39 − 18 = [21] more.",
+  "a23d307ba1": "I go *down* the column. | 25 + 12 = [37]."
  }
 }

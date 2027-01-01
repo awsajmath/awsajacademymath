@@ -1,0 +1,255 @@
+{
+ "id": "G2_Multiply_by_4",
+ "module": "g2_multiply_by_4",
+ "gap": "The Exit asks for two multiplication facts from one array. No I Do shows an array or the turned-around fact.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Double 7 for 2 rows. Double again for 4 rows. Then write 2 facts.\", svg=svg._svg(640, 128, \"\".join(f'<circle cx=\"{18 + j * 30}\" cy=\"{19 + i * 30}\" r=\"12\" fill=\"{BLUE}\" stroke=\"#222\" stroke-width=\"1.4\"/>' for i in range(4) for j in range(7)) + '<path d=\"M222,6 h8 v56 h-8 M424,6 h8 v116 h-8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.6\"/><g font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\"><text x=\"240\" y=\"43\">2 rows =</text><text x=\"442\" y=\"73\">4 rows =</text></g><rect x=\"346\" y=\"12\" width=\"66\" height=\"44\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><rect x=\"548\" y=\"42\" width=\"74\" height=\"44\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/>'), work=AN(mult() + mult(), \"4\", \"7\", \"28\", \"7\", \"4\", \"28\"), a=\"2 rows = 14, 4 rows = 28. 4 × 7 = 28, 7 × 4 = 28\", notes=\"DO: Point to 1 row: 7. SAY: Double 7 is 14: that is 2 rows. Double again: 28. That is 4 rows. Point along the rows: 4 rows of 7, 4 × 7 = 28. Point down the columns: 7 columns of 4, 7 × 4 = 28.\")",
+   "g": {
+    "intro": "In this problem we use an array to double twice and write 2 facts.",
+    "teach": "1 row is 7. Double it for 2 rows. Double again for 4 rows. The rows and the columns show the same counters.",
+    "how": [
+     "Double 7: 2 rows is 14.",
+     "Double 14: 4 rows is 28.",
+     "Rows: 4 × 7 = 28.",
+     "Columns: 7 × 4 = 28."
+    ],
+    "say": "*Double*, then / double again. | 7, [14], [28]. / 4 rows of 7: [28]. / 7 columns of 4: [28].",
+    "tier": "Give the first step: 2 rows is 14 is written. Student doubles 14.",
+    "watch": "Stopping at 14. Response: “That is 2 rows. We need 4 rows. Double again.”",
+    "concrete": [
+     "Make 2 rows of 7 counters: 14.",
+     "Make the same again under them: 28.",
+     "Turn the array. Now it is 7 rows of 4: still 28."
+    ],
+    "visual": [
+     "Point to the top 2 rows: 14.",
+     "Point to all 4 rows: 28.",
+     "Trace a row of 7, then a column of 4."
+    ],
+    "words": "2 rows is 14. The same again is 28.",
+    "best": [
+     {
+      "k": "array",
+      "rows": 4,
+      "cols": 7,
+      "showTotal": true
+     },
+     {
+      "k": "equalgroups",
+      "groups": 4,
+      "each": 7,
+      "total": "?",
+      "answer": 28
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 28,
+      "step": 7,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        7,
+        "+7"
+       ],
+       [
+        7,
+        14,
+        "+7"
+       ],
+       [
+        14,
+        21,
+        "+7"
+       ],
+       [
+        21,
+        28,
+        "+7"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "2 rows is 14. I double again for 4 rows: 28.",
+    "ask": "Which 2 facts match the array?",
+    "right": "7 → 14 → 28; 4 × 7 = 28, 7 × 4 = 28",
+    "mistake": "Writes 14: doubles once only."
+   },
+   "steps": {
+    "goal": "We find: 4 rows of 7, and 2 multiplication facts.",
+    "steps": [
+     "1 row is 7. Double 7 for 2 rows: 14.",
+     "Double again for 4 rows: 14 + 14 = 28.",
+     "Look at the rows: 4 rows of 7. 4 × 7 = 28.",
+     "Look at the columns: 7 columns of 4. 7 × 4 = 28.",
+     "So 4 × 7 = 28 and 7 × 4 = 28."
+    ],
+    "why": "4 rows is 2 rows, two times. The rows and the columns are the same 28 counters.",
+    "say": [
+     "Double 7 is 14.",
+     "Double 14 is 28.",
+     "4 × 7 and 7 × 4 are 28."
+    ],
+    "answer": "7 → 14 → 28. 4 × 7 = 28 and 7 × 4 = 28.",
+    "keep": [
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 7,
+      "as": "dot",
+      "top": "2 rows = 14"
+     },
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 7,
+      "as": "dot",
+      "rcuts": [
+       2
+      ],
+      "top": "14 + 14 = 28"
+     },
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 7,
+      "as": "dot",
+      "rcuts": [
+       1,
+       2,
+       3
+      ],
+      "top": "4 × 7"
+     },
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 7,
+      "as": "dot",
+      "cuts": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "top": "7 × 4"
+     },
+     [
+      {
+       "k": "arr",
+       "r": 4,
+       "c": 7,
+       "as": "dot",
+       "h": 150
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 × 7 = 28",
+        "7 × 4 = 28"
+       ],
+       "h": 90
+      }
+     ]
+    ],
+    "ask": "Double 7 for 2 rows. Double again for 4 rows. // [4] × [7] = [28] // [7] × [4] = [28]",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Put 7 counters in 1 row.",
+       {
+        "k": "arr",
+        "r": 1,
+        "c": 7,
+        "as": "dot"
+       }
+      ],
+      [
+       "Make 1 more row. That is double 7. How many?",
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 7,
+        "as": "dot",
+        "top": "2 rows"
+       }
+      ],
+      [
+       "Make 2 more rows. That is double again. How many?",
+       {
+        "k": "arr",
+        "r": 4,
+        "c": 7,
+        "as": "dot",
+        "rcuts": [
+         2
+        ],
+        "top": "4 rows"
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the top 2 rows. Double 7.",
+       {
+        "k": "arr",
+        "r": 4,
+        "c": 7,
+        "as": "dot",
+        "rcuts": [
+         2
+        ]
+       }
+      ],
+      [
+       "Look at the rows. How many rows? How many in each row?",
+       {
+        "k": "arr",
+        "r": 4,
+        "c": 7,
+        "as": "dot",
+        "rcuts": [
+         1,
+         2,
+         3
+        ]
+       }
+      ],
+      [
+       "So look at the columns. How many columns? How many in each?",
+       {
+        "k": "arr",
+        "r": 4,
+        "c": 7,
+        "as": "dot",
+        "cuts": [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "28 counters in 2 colors",
+   "show": {
+    "v": [],
+    "at": {
+     "28": "14",
+     "29": "28"
+    }
+   }
+  }
+ }
+}

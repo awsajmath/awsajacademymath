@@ -1,0 +1,11 @@
+{
+ "id": "G5_Common_factors",
+ "module": "g5_common_factors",
+ "gap": "In the Exit students list all the factors by themselves. In the I Dos all the factors are already printed.",
+ "swap": [
+  [
+   "ido-2",
+   "wedo-1"
+  ]
+ ]
+}

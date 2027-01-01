@@ -1,0 +1,376 @@
+{
+ "id": "G2_Divide_2digit_by_1digit_with_remainders",
+ "module": "g2_divide_2digit_by_1digit_with_remainders",
+ "gap": "Exit question 2 asks if a remainder can be as big as the number we divide by. No I Do asks this.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"1. Can 16 ÷ 3 have a remainder of 3? Circle Yes or No. 2. Count on in 3s. Find 16 ÷ 3.\", svg=nline(0, 16, 1, 1, jumps=(0, 3, 5), w=760, fs=26), work=AN(f'<p class=\"frame\">{pick(\"Yes\", \"No\")}</p>' + fr(\"16 ÷ 3 = {B} r {B}\"), \"5\", \"1\"), a=\"No. 3 makes 1 more group. 16 ÷ 3 = 5 r 1.\", notes=\"THINK ALOUD: If 3 are left, I can jump 3 again. So the remainder is less than 3. 5 jumps of 3 land on 15. 1 more to 16. 5 r 1.\")",
+   "g": {
+    "intro": "In this problem we ask: can 3 be left when we divide by 3?",
+    "teach": "If 3 are left, they make 1 more group of 3. So the remainder is always less than 3.",
+    "how": [
+     "3 left makes 1 more group. Circle No.",
+     "Jump in 3s to 15: 5 jumps.",
+     "15 to 16 is 1 left: 5 r 1."
+    ],
+    "say": "3 left makes / *1 more group*. | The remainder is / less than 3. / 16 ÷ 3 = [5] r [1].",
+    "tier": "Smaller: 7 counters in groups of 3. What is left? Then 16.",
+    "watch": "Circling Yes, or writing 4 r 4. Response: “Can you make 1 more group of 3?”",
+    "concrete": [
+     "Count out 16 counters.",
+     "Put 3 in each cup. Stop when you cannot fill a cup.",
+     "5 full cups, 1 counter left."
+    ],
+    "visual": [
+     "Point to the jumps of 3: they stop at 15.",
+     "Point to the gap from 15 to 16: 1 left.",
+     "A gap of 3 is 1 more jump."
+    ],
+    "words": "If 3 are left, I make 1 more group.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 16,
+      "step": 1,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        3,
+        "+3"
+       ],
+       [
+        3,
+        6,
+        "+3"
+       ],
+       [
+        6,
+        9,
+        "+3"
+       ],
+       [
+        9,
+        12,
+        "+3"
+       ],
+       [
+        12,
+        15,
+        "+3"
+       ]
+      ]
+     },
+     {
+      "k": "equalgroups",
+      "groups": 5,
+      "each": 3,
+      "total": 16,
+      "remainder": 1
+     },
+     {
+      "k": "multchart",
+      "col": 3,
+      "upTo": 10
+     }
+    ]
+   },
+   "g3": {
+    "say": "3 left would make 1 more group, so the remainder is less than 3.",
+    "ask": "Can we have 3 left when we divide by 3?",
+    "right": "No. 16 ÷ 3 = 5 r 1",
+    "mistake": "Circles Yes: does not see that 3 left makes a new group."
+   },
+   "steps": {
+    "goal": "We decide: can the remainder be 3? Then we find 16 ÷ 3.",
+    "steps": [
+     "We make groups of 3. If 3 are left, they make 1 more group.",
+     "So the remainder cannot be 3. Circle No.",
+     "Jump in 3s from 0: 3, 6, 9, 12, 15. That is 5 jumps.",
+     "From 15 to 16 is 1. 1 is left.",
+     "So 16 ÷ 3 = 5 r 1."
+    ],
+    "why": "The remainder is always less than the number we divide by. 1 is less than 3.",
+    "say": [
+     "3 left makes 1 more group.",
+     "The remainder is less than 3.",
+     "16 ÷ 3 = 5 r 1."
+    ],
+    "answer": "No. 16 ÷ 3 = 5 r 1.",
+    "keep": [
+     [
+      {
+       "k": "grp",
+       "n": 1,
+       "each": 3,
+       "as": "dot",
+       "names": [
+        "1 more group"
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         "Yes",
+         [
+          "No",
+          "now"
+         ]
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 16,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        0,
+        3,
+        "+3"
+       ],
+       [
+        3,
+        6,
+        "+3"
+       ],
+       [
+        6,
+        9,
+        "+3"
+       ],
+       [
+        9,
+        12,
+        "+3"
+       ],
+       [
+        12,
+        15,
+        "+3"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 16,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        0,
+        3,
+        "+3"
+       ],
+       [
+        3,
+        6,
+        "+3"
+       ],
+       [
+        6,
+        9,
+        "+3"
+       ],
+       [
+        9,
+        12,
+        "+3"
+       ],
+       [
+        12,
+        15,
+        "+3"
+       ],
+       [
+        15,
+        16,
+        "1"
+       ]
+      ],
+      "ring": [
+       16
+      ]
+     },
+     [
+      {
+       "k": "grp",
+       "n": 5,
+       "each": 3,
+       "as": "dot",
+       "left": 1
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "16 ÷ 3 = 5 r 1"
+       ]
+      }
+     ]
+    ],
+    "ask": "Can 16 ÷ 3 have a remainder of 3? {Yes|*No} // 16 ÷ 3 = [5] r [1]",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Take 16 counters. Make groups of 3.",
+       {
+        "k": "grp",
+        "n": 4,
+        "each": 3,
+        "as": "dot",
+        "left": 4
+       }
+      ],
+      [
+       "Are 3 or more left? Then make 1 more group.",
+       {
+        "k": "grp",
+        "n": 5,
+        "each": 3,
+        "as": "dot",
+        "left": 1
+       }
+      ],
+      [
+       "Count the groups. Count what is left.",
+       {
+        "k": "grp",
+        "n": 5,
+        "each": 3,
+        "as": "dot",
+        "left": 1,
+        "names": [
+         "1",
+         "2",
+         "3",
+         "4",
+         "?"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Start at 0. Jump on 3 each time.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 16,
+        "step": 1,
+        "lab": 1,
+        "jumps": [
+         [
+          0,
+          3,
+          "+3"
+         ],
+         [
+          3,
+          6,
+          "+3"
+         ]
+        ]
+       }
+      ],
+      [
+       "Keep going. Stop before you pass 16.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 16,
+        "step": 1,
+        "lab": 1,
+        "jumps": [
+         [
+          0,
+          3,
+          "+3"
+         ],
+         [
+          3,
+          6,
+          "+3"
+         ],
+         [
+          6,
+          9,
+          "+3"
+         ],
+         [
+          9,
+          12,
+          "+3"
+         ],
+         [
+          12,
+          15,
+          "+3"
+         ]
+        ]
+       }
+      ],
+      [
+       "So look at the gap. How many are left?",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 16,
+        "step": 1,
+        "lab": 1,
+        "jumps": [
+         [
+          0,
+          3,
+          "+3"
+         ],
+         [
+          3,
+          6,
+          "+3"
+         ],
+         [
+          6,
+          9,
+          "+3"
+         ],
+         [
+          9,
+          12,
+          "+3"
+         ],
+         [
+          12,
+          15,
+          "+3"
+         ],
+         [
+          15,
+          16,
+          "?"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "16 counters, 6 cups",
+   "show": {
+    "v": [],
+    "pick": [
+     1
+    ]
+   }
+  }
+ }
+}

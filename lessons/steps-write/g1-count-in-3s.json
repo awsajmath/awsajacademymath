@@ -17,23 +17,25 @@
   "answer": "The next numbers are 18 and 21."
  },
  "ido-1": {
-  "goal": "We find: the missing numbers. Count in 3s on the number line.",
+  "goal": "We find: the missing numbers. Count back in 3s: 51, 48, ?, ... 27",
   "steps": [
-   "Start at 0. Each jump is +3.",
-   "Jump to 3, then to 6.",
-   "6 + 3 = 9.",
-   "Jump +3 to 12, then to 15.",
-   "So the missing numbers are 9, 12 and 15."
+   "Start at 51, then 48. Each jump is −3.",
+   "48 − 3 = 45. 45 − 3 = 42.",
+   "Keep jumping −3: 39, 36, 33, 30.",
+   "Check: 30 − 3 = 27.",
+   "So the missing numbers are 45, 42, 39, 36, 33 and 30."
   ],
-  "why": "Each jump is 3, so each number is 3 more.",
+  "why": "Each number is 3 less. 30 − 3 = 27, the last number.",
   "say": [
-   "Each jump is 3.",
-   "Count in 3s: add 3 each time.",
-   "0, 3, 6, 9, 12, 15."
+   "Count back in 3s.",
+   "Take away 3 each time.",
+   "51, 48, 45, 42, 39,",
+   "36, 33, 30, 27."
   ],
-  "answer": "The missing numbers are 9, 12 and 15."
+  "answer": "The missing numbers are 45, 42, 39, 36, 33 and 30."
  },
  "ido-2": {
+  "asks": {"n": 5, "1": "What is 3 more than 36?"},
   "goal": "We find: the next 3 numbers. Count in 3s: 30, 33, 36, ?, ?, ?",
   "steps": [
    "Start at 36. Each jump is +3.",
@@ -50,6 +52,7 @@
   "answer": "The next numbers are 39, 42 and 45."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "What is 3 more than 15?"},
   "goal": "We find: the last number. Count the cubes in 3s.",
   "steps": [
    "Each tower has 3 more cubes.",
@@ -154,6 +157,7 @@
   }
  },
  "wedo-4": {
+  "asks": {"n": 5, "2": "What is 28 + 3?"},
   "goal": "We find: the wrong number in Rami's count in 3s.",
   "steps": [
    "Start at 22. Check each jump is +3.",
@@ -173,6 +177,7 @@
   "keep": [0, {"k": "gk", "p": [["nl", 21, 38, 1, {"j": [[22, 25, "+3"], [25, 28, "+3"]], "m": {"25": "b", "28": "b"}, "l": [22, 25, 28]}], ["trk", ["22", "25", "28", "30", "34", "37"], {"now": [1, 2]}]]}, {"k": "gk", "p": [["nl", 21, 38, 1, {"j": [[22, 25, "+3"], [25, 28, "+3"], [28, 31, "+3"]], "m": {"31": "b"}, "l": [22, 25, 28, 31]}], ["trk", ["22", "25", "28", "30", "34", "37"], {"now": 3}]]}, {"k": "gk", "p": [["nl", 21, 38, 1, {"j": [[22, 25, "+3"], [25, 28, "+3"], [28, 31, "+3"], [31, 34, "+3"], [34, 37, "+3"]], "m": {"31": "b"}, "l": [22, 25, 28, 31, 34, 37]}], ["trk", ["22", "25", "28", "30", "34", "37"], {"now": [4, 5]}]]}, {"k": "gk", "p": [["nl", 21, 38, 1, {"j": [[22, 25, "+3"], [25, 28, "+3"], [28, 31, "+3"], [31, 34, "+3"], [34, 37, "+3"]], "m": {"31": "b"}, "l": [22, 25, 28, 31, 34, 37]}], ["trk", ["22", "25", "28", "30", "34", "37"], {"x": 3}], ["eq", "{r:30} is wrong. It is {b:31}.", 30]]}]
  },
  "youdo-0": {
+  "asks": {"n": 5, "3": "We are at 9. What are the next two numbers?"},
   "goal": "We find: the missing numbers. Count the counters in 3s.",
   "steps": [
    "Each plate has 3 counters.",
@@ -190,6 +195,7 @@
   "answer": "The missing numbers are 6, 9, 12 and 15."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "We are at 3. What do we say for the next towers?"},
   "goal": "We find: the missing numbers. Count the cubes in 3s.",
   "steps": [
    "Each tower is 3 more.",
@@ -275,6 +281,7 @@
   "answer": "The missing numbers are 6, 9, 15 and 18."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "We are at 6. Where do the next 3 jumps land?"},
   "goal": "We find: the numbers we say when we count in 3s from 0.",
   "steps": [
    "Start at 0. Each jump is +3.",
@@ -291,6 +298,7 @@
   "answer": "We circle 3, 6, 9, 12 and 15. (0 is right too.)"
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "We are at 12. What are the next two numbers?"},
   "goal": "We find: the missing numbers. Count the counters in 3s.",
   "steps": [
    "Each plate has 3 counters.",
@@ -324,6 +332,7 @@
   "answer": "The missing numbers are 24, 27, 30 and 33."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Do we say 11 when we count in 3s?"},
   "goal": "We decide: count in 3s from 0. Do you say 9? Do you say 11?",
   "steps": [
    "Count in 3s: 3, 6, 9, 12.",
@@ -341,25 +350,24 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["nl", 0, 12, 1, {"j": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"]], "m": {"9": "b", "11": "r"}, "l": 1}], ["eq", "9: {b:Yes}       11: {b:No}", 38]]}]
  },
  "youdo-8": {
-  "goal": "We find: how many stickers Khalid has after 4 days.",
+  "asks": {"n": 3, "1": "How many jumps are there from 30 back to 24?"},
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Khalid starts with 12 stickers.",
-   "Each day is 3 more. 4 days is 4 jumps of 3.",
-   "Day 1: 12 + 3 = 15. Day 2: 15 + 3 = 18.",
-   "Day 3: 18 + 3 = 21. Day 4: 21 + 3 = 24.",
-   "So the count is 12, 15, 18, 21, 24. Khalid has 24 stickers."
+   "Count back in 3s from 30: 27, 24.",
+   "That is 2 jumps, so 2 days.",
+   "So Omar starts with 24 stickers. It takes 2 days. There are other ways too."
   ],
-  "why": "4 jumps of 3 from 12 land on 24.",
+  "why": "1 day is 1 jump of 3.",
   "say": [
-   "Each day is 3 more.",
-   "4 days is 4 jumps.",
-   "12, 15, 18, 21, 24.",
-   "Khalid has 24 stickers."
+   "Count back in 3s from 30.",
+   "Starts with 24 stickers.",
+   "Days: 2"
   ],
-  "answer": "15, 18, 21, 24. Khalid has 24 stickers.",
-  "keep": [0, 2, {"k": "gk", "p": [["nl", 10, 26, 1, {"j": [[12, 15, "+3", 1], [15, 18, "+3", 1], [18, 21, "+3", 0], [21, 24, "+3", 0]], "m": {"12": "r", "15": "b", "18": "b", "21": "?", "24": "?"}, "l": [10]}], ["trk", ["12", "15", "18", "?", "?"], {}]]}, {"k": "gk", "p": [["nl", 10, 26, 1, {"j": [[12, 15, "+3", 0], [15, 18, "+3", 1], [18, 21, "+3", 1], [21, 24, "+3", 0]], "m": {"12": "r", "15": "b", "18": "b", "21": "b", "24": "?"}, "l": [10]}], ["trk", ["12", "15", "18", "21", "?"], {}]]}, {"k": "gk", "p": [["nl", 10, 26, 1, {"j": [[12, 15, "+3", 0], [15, 18, "+3", 0], [18, 21, "+3", 0], [21, 24, "+3", 0]], "m": {"12": "r", "15": "b", "18": "b", "21": "b", "24": "b"}, "l": [10]}], ["trk", ["12", "15", "18", "21", "24"], {}], ["t", "24 stickers", "b", 28]]}]
+  "answer": "Starts with 24 stickers. Days: 2 · Starts with 18 stickers. Days: 4. Count in 3s from the start. You must land on 30.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Starts with 24 stickers. Days: ?"]}]], "write": [{"k": "eq", "rows": ["Starts with 24 stickers. Days: ?"]}, {"k": "eq", "rows": ["Starts with 24 stickers. Days: 2"]}, {"k": "eq", "rows": ["Starts with 24 stickers. Days: 2", "Starts with 18 stickers. Days: 4"]}]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Which numbers do you see in both lists?"},
   "goal": "We find: the numbers in both counts, 2s to 20 and 3s to 18.",
   "steps": [
    "Count in 2s: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20.",
@@ -375,6 +383,7 @@
   "answer": "6, 12 and 18 are in both counts."
  },
  "warm-2": {
+  "asks": {"n": 4, "3": "Which shape has only 3 sides?"},
   "goal": "We find: the shape with 3 sides.",
   "steps": [
    "Put a finger on one side. Count each side once.",
@@ -469,6 +478,7 @@
   "answer": "2 tens and 7 ones is 27."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "How many counters are on 1 plate?"},
   "goal": "We find: how many counters are on each plate.",
   "steps": [
    "There are 4 plates.",
@@ -547,21 +557,38 @@
   "pic": {"fp": "11y086s", "make": [["Look at Yousef's hundred square. Put a counter on 3.", {"k": "own", "marks": [["path", "M73 19A14 14 0 1 0 101 19A14 14 0 1 0 73 19Z", "r"]]}], ["Count 3 more squares each time. Put counters on 6 and 9.", {"k": "own", "marks": [["path", "M73 19A14 14 0 1 0 101 19A14 14 0 1 0 73 19Z", "r"], ["path", "M175 19A14 14 0 1 0 203 19A14 14 0 1 0 175 19Z", "r"], ["path", "M277 19A14 14 0 1 0 305 19A14 14 0 1 0 277 19Z", "r"]]}], ["Keep going to 39. Which counter has no color under it?", {"k": "own", "marks": [["path", "M73 19A14 14 0 1 0 101 19A14 14 0 1 0 73 19Z", "r"], ["path", "M175 19A14 14 0 1 0 203 19A14 14 0 1 0 175 19Z", "r"], ["path", "M277 19A14 14 0 1 0 305 19A14 14 0 1 0 277 19Z", "r"], ["path", "M39 53A14 14 0 1 0 67 53A14 14 0 1 0 39 53Z", "r"], ["path", "M141 53A14 14 0 1 0 169 53A14 14 0 1 0 141 53Z", "r"]]}]], "see": [["Look at the numbers Yousef colors.", {"k": "own"}], ["Count in 3s. Touch each number: 3, 6, 9.", {"k": "own", "marks": [["path", "M70 2H104V36H70Z", "r"], ["path", "M172 2H206V36H172Z", "r"], ["path", "M274 2H308V36H274Z", "r"]]}], ["Look at the next rows. Keep counting: 12, 15, 18, 21, 24.", {"k": "own", "marks": [["path", "M36 36H70V70H36Z", "r"], ["path", "M138 36H172V70H138Z", "r"], ["path", "M240 36H274V70H240Z", "r"], ["path", "M2 70H36V104H2Z", "r"], ["path", "M104 70H138V104H104Z", "r"]]}], ["Start at 24. Count 3 more squares. Is that square colored?", {"k": "own", "marks": [["path", "M104 70H138V104H104Z", "r"]]}], ["So write the number Yousef misses.", {"k": "own"}]]}
  },
  "youdo-13": {
-  "goal": "We find: the missing numbers. Count back in 3s: 51, 48, ?, ... 27",
+  "goal": "We find: the missing numbers. Count in 3s on the number line.",
   "steps": [
-   "Start at 51, then 48. Each jump is −3.",
-   "48 − 3 = 45. 45 − 3 = 42.",
-   "Keep jumping −3: 39, 36, 33, 30.",
-   "Check: 30 − 3 = 27.",
-   "So the missing numbers are 45, 42, 39, 36, 33 and 30."
+   "Start at 0. Each jump is +3.",
+   "Jump to 3, then to 6.",
+   "6 + 3 = 9.",
+   "Jump +3 to 12, then to 15.",
+   "So the missing numbers are 9, 12 and 15."
   ],
-  "why": "Each number is 3 less. 30 − 3 = 27, the last number.",
+  "why": "Each jump is 3, so each number is 3 more.",
   "say": [
-   "Count back in 3s.",
-   "Take away 3 each time.",
-   "51, 48, 45, 42, 39,",
-   "36, 33, 30, 27."
+   "Each jump is 3.",
+   "Count in 3s: add 3 each time.",
+   "0, 3, 6, 9, 12, 15."
   ],
-  "answer": "The missing numbers are 45, 42, 39, 36, 33 and 30."
+  "answer": "The missing numbers are 9, 12 and 15."
+ },
+ "youdo-14": {
+  "asks": {"n": 4, "1": "What is 3 more than 12?"},
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Start with 12.",
+   "3 more is 15.",
+   "3 more is 18.",
+   "So the cards are 12, 15, 18. There are other ways too."
+  ],
+  "why": "Each number is 3 more than the one before.",
+  "say": [
+   "Put the cards in order.",
+   "Look for +3.",
+   "12, 15, 18"
+  ],
+  "answer": "12, 15, 18 · 15, 18, 21. You can count back too: 21, 18, 15.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["12, ?, ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["12, ?, ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["12, 15, ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["12, 15, 18", "15, 18, 21"]}]]}
  }
 }

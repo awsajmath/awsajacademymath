@@ -15,20 +15,24 @@
   "answer": "200 more than 345 is 545."
  },
  "warm-1": {
-  "goal": "We find: 7 × 8 = ?",
+  "goal": "We find: 52 − 17.",
   "steps": [
-   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
-   "That is 7 jumps.",
-   "So 7 × 8 = 56."
+   "Write 52 over 17, ones under ones.",
+   "Ones: 2 is less than 7. Exchange 1 ten: 12 − 7 = 5.",
+   "Tens: 5 is now 4. 4 − 1 = 3.",
+   "So 52 − 17 = 35."
   ],
-  "why": "7 jumps of 8 land on 56.",
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
   "say": [
-   "Count in 8s, 7 times.",
-   "7 × 8 = 56."
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "12 − 7 = 5.",
+   "52 − 17 = 35."
   ],
-  "answer": "7 × 8 = 56."
+  "answer": "52 − 17 = 35."
  },
  "warm-0": {
+  "asks": {"n": 6, "2": "Look at 4. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 74 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 7.",
@@ -286,24 +290,21 @@
   "seePics": [{"k": "gk", "p": ["t", "Find how many marbles Khalid has.", "k", 26]}, {"k": "story", "nums": ["386", "147"], "q": "Find how many marbles Khalid has."}, {"k": "bar", "rows": [{"lab": "Ali", "parts": [[386, "386", "r"]]}, {"lab": "Khalid", "parts": [[386, "386", "r"], [147, "147", "b"]], "under": [[0, 1, "?"]]}]}, [{"k": "bar", "rows": [{"lab": "Ali", "parts": [[386, "386", "r"]]}, {"lab": "Khalid", "parts": [[386, "386", "r"], [147, "147", "b"]], "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["386 + 147 = ?"]}], {"k": "col", "op": "+", "rows": ["386", "147"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"lab": "Ali", "parts": [[386, "386", "r"]]}, {"lab": "Khalid", "parts": [[386, "386", "r"], [147, "147", "b"]], "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["386 + 147 = ?"]}]]
  },
  "youdo-6": {
-  "goal": "We find: how many pens are left.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 450, 128 and 135.",
-   "Draw a Take away bar. The whole is 450. 128 and 135 go away. The part that is left is the ? box.",
-   "Step 1: add the 2 parts that go away: 128 + 135 = 263.",
-   "Step 2: take 263 from 450.",
-   "So 450 − 263 = 187. 187 pens are left."
+   "Find how many are sold: 500 − 150 = 350.",
+   "Pick a number for Monday: 200.",
+   "350 − 200 = 150 for Tuesday.",
+   "So it sells 200 on Monday and 150 on Tuesday. There are other ways too."
   ],
-  "why": "The parts that go away make one part. We take it from the whole.",
+  "why": "The 3 parts of the bar make 500.",
   "say": [
-   "Step 1: 128 + 135 = 263.",
-   "Step 2: 450 − 263 = 187.",
-   "187 pens are left."
+   "The shop sells 350 pens",
+   "in 2 days.",
+   "Monday 200, Tuesday 150"
   ],
-  "answer": "128 + 135 = 263. 450 − 263 = 187 pens.",
-  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[263, "263", "y"], [187, "?", "o", "d"]], "top": "450"}]}, {"k": "eq", "rows": ["128 + 135 = 263"]}], [{"k": "bar", "rows": [{"parts": [[263, "263", "y"], [187, "?", "o", "d"]], "top": "450"}]}, {"k": "eq", "rows": ["450 − 263 = ?"]}], [{"k": "bar", "rows": [{"parts": [[263, "263", "y"], [187, "187", "g"]], "top": "450"}]}, {"k": "eq", "rows": ["450 − 263 = 187"]}]],
-  "seePics": [{"k": "gk", "p": ["t", "Find how many pens are left.", "k", 26]}, {"k": "story", "nums": ["450", "128", "135"], "q": "Find how many pens are left."}, {"k": "bar", "rows": [{"parts": [[128, "128", "r"], [135, "135", "b"], [187, "?", "o", "d"]], "top": "450"}]}, {"k": "col", "op": "+", "rows": ["128", "135"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[128, "128", "r"], [135, "135", "b"], [187, "?", "o", "d"]], "top": "450"}]}, {"k": "eq", "rows": ["128 + 135 = ?"]}], [{"k": "bar", "rows": [{"parts": [[263, "Step 1", "y"], [187, "?", "o", "d"]], "top": "450"}]}, {"k": "eq", "rows": ["450 − _ = ?"]}], [{"k": "bar", "rows": [{"parts": [[128, "128", "r"], [135, "135", "b"], [187, "?", "o", "d"]], "top": "450"}]}, {"k": "eq", "rows": ["128 + 135 = ?", "450 − _ = ?"]}]]
+  "answer": "Monday 200, Tuesday 150 · Monday 125, Tuesday 225. Check: the 2 days add to 350.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Monday ?, Tuesday 150"]}]]], "write": [[{"k": "own", "marks": [["ring", 15.1, 79.9, 429.7, 99.4], ["t", 260.1, 154.5, "350", "k", 30]]}, {"k": "eq", "rows": ["Monday ?, Tuesday ?"]}], [{"k": "own", "marks": [["t", 137.0, 152, 200, "r", 32]]}, {"k": "eq", "rows": ["Monday 200, Tuesday ?"]}], [{"k": "own", "marks": [["t", 137.0, 152, 200, "r", 32], ["t", 350.5, 152, 150, "r", 32]]}, {"k": "eq", "rows": ["Monday 200, Tuesday 150"]}], [{"k": "own", "marks": [["t", 137.0, 152, 200, "r", 32], ["t", 350.5, 152, 150, "r", 32]]}, {"k": "eq", "rows": ["Monday 200, Tuesday 150", "Monday 125, Tuesday 225"]}]]}
  },
  "wedo-2": {
   "goal": "We find: the difference between 625 cm and 390 cm.",
@@ -328,7 +329,7 @@
   "makePics": [{"k": "gk", "p": [["b10", 6, 2, 5, {"lab": "625"}], ["b10", 3, 9, 0, {"lab": "390"}]]}, {"k": "gk", "p": [["b10", 3, 9, 0, {"a": [2, 3, 5]}]]}, {"k": "gk", "p": [["b10", 2, 3, 5, {"lab": "?"}]]}]
  },
  "youdo-4": {
-  "goal": "We find: 837 − 659 = .",
+  "goal": "We find: 837 − 659 = ?",
   "steps": [
    "Write 837 over 659, ones under ones.",
    "Ones: 7 is less than 9. Exchange 1 ten: 17 − 9 = 8.",
@@ -346,20 +347,20 @@
   "answer": "837 − 659 = 178."
  },
  "warm-3": {
-  "goal": "We find: the rule and the output for 4.",
+  "asks": {"n": 3, "1": "Which column is the 4 in?"},
+  "goal": "We find: the value of the 4 in 347.",
   "steps": [
-   "2 goes in, 8 comes out. 3 goes in, 12 comes out.",
-   "Adding the same number does not fit both pairs. Try ×: 2 times what makes 8?",
-   "Use the rule on 4.",
-   "So the rule is multiply by 4: 2 × 4 = 8. 4 × 4 = 16."
+   "Find the 4 in 347.",
+   "The 4 is in the tens column.",
+   "So the 4 is worth 40."
   ],
-  "why": "A rule makes the same change for every pair.",
+  "why": "The 4 is in the tens column: 4 tens is 40.",
   "say": [
-   "Check both pairs.",
-   "Try ×.",
-   "The rule is multiply by 4."
+   "Find the digit.",
+   "Its column tells its value.",
+   "4 tens is 40."
   ],
-  "answer": "The rule is multiply by 4. The missing output is 16."
+  "answer": "The 4 is worth 40."
  },
  "exit-1": {
   "goal": "We find: how many children are at the show.",
@@ -385,16 +386,16 @@
   "goal": "We find: 600 − 250 = ?",
   "steps": [
    "250 is 200 and 50.",
-   "600 − 200 = 400.",
-   "So 400 − 50 = 350. 250 less than 600 is 350."
+   "600 − 50 = 550.",
+   "So 550 − 200 = 350. 250 less than 600 is 350."
   ],
   "why": "350 + 250 = 600.",
   "say": [
-   "600 − 200 = 400.",
-   "400 − 50 = 350."
+   "600 − 50 = 550.",
+   "550 − 200 = 350."
   ],
   "answer": "250 less than 600 is 350.",
-  "keep": [{"k": "gk", "p": [["pw", "250", ["200", "50"]]]}, 0, {"k": "gk", "p": [["nl", 300, 600, 50, {"j": [[600, 400, "−200", 0], [400, 350, "−50", 1]], "l": [300, 500], "m": {"600": "r", "400": "k", "350": "b"}}], ["eq", "400 − 50 = {b:350}"]]}]
+  "keep": [{"k": "gk", "p": [["pw", "250", ["200", "50"]]]}, 0, {"k": "gk", "p": [["nl", 300, 600, 50, {"j": [[600, 550, "−50", 0], [550, 350, "−200", 1]], "l": [300, 500], "m": {"600": "r", "550": "k", "350": "b"}}], ["eq", "550 − 200 = {b:350}"]]}]
  },
  "pre-2": {
   "goal": "We find: the whole.",
@@ -463,6 +464,7 @@
   "pic": {"fp": "1j1msz9", "make": [["Make 703 with blocks. Look at the 3 ones. Round to the nearest 10.", {"k": "gk", "p": [["b10", 7, 0, 3, {"lab": "703"}]]}], ["3 ones is less than half a rod. 703 is about 700.", {"k": "gk", "p": [["b10", 7, 0, 0, {"lab": "about 700"}]]}], ["Make 348 with blocks. Look at the 8 ones. Round to the nearest 10.", {"k": "gk", "p": [["b10", 3, 4, 8, {"lab": "348"}]]}], ["8 ones is nearly a rod. 348 is about 350.", {"k": "gk", "p": [["b10", 3, 5, 0, {"lab": "about 350"}]]}], ["Take 3 flats and 5 rods away from 7 flats. About how much is left? Is it near 455?", [{"k": "gk", "p": [["b10", 7, 0, 0, {"lab": "about 700"}]]}, {"k": "cards", "items": [["350", "take away"], ["455", "Huda says"]]}]]], "see": [["Look at the bar model. The whole is 703. One part is 348. Huda says the other part is 455.", {"k": "own"}], ["Round 703 to the nearest 10. Is it nearer to 700 or 710?", [{"k": "own", "marks": [["ring", 134, 6, 72, 28]], "h": 150}, {"k": "line", "lo": 700, "hi": 710, "step": 1, "lab": [700, 705, 710], "half": 705, "pts": [[703, "703", "r"]]}]], ["703 is nearer to 700. Now round 348. Is it nearer to 340 or 350?", [{"k": "own", "marks": [["path", "M10 54 h158 v62 h-158 Z", "r"]], "h": 150}, {"k": "line", "lo": 340, "hi": 350, "step": 1, "lab": [340, 345, 350], "half": 345, "pts": [[348, "348", "r"]]}]], ["348 is nearer to 350. Now subtract the round numbers. 700 − 350 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[350, "about 350", "b"], [350, "about ?", "w"]], "top": "about 700"}]}]], ["So write about how much it is. Is 455 near it? Circle your answer.", [{"k": "line", "lo": 300, "hi": 500, "step": 50, "pts": [[455, "Huda: 455", "r"]]}, {"k": "cards", "items": ["makes sense", "does not make sense"]}]]], "write": [{"k": "rnd", "rd": {"kind": "est", "it": [["703", 1], ["348", 1]], "op": "−"}, "at": 0}, {"k": "rnd", "rd": {"kind": "est", "it": [["703", 1], ["348", 1]], "op": "−"}, "at": 1}, {"k": "rnd", "rd": {"kind": "est", "it": [["703", 1], ["348", 1]], "op": "−"}, "at": 2}, {"k": "rnd", "rd": {"kind": "est", "it": [["703", 1], ["348", 1]], "op": "−"}, "at": 3}, {"k": "rnd", "rd": {"kind": "est", "it": [["703", 1], ["348", 1]], "op": "−"}, "at": 4}, {"k": "rnd", "rd": {"kind": "est", "it": [["703", 1], ["348", 1]], "op": "−"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["703", 1], ["348", 1]], "op": "−"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["703", 1], ["348", 1]], "op": "−"}, "at": "end"}]}
  },
  "youdo-8": {
+  "mid": {"3": [null, "900"]},
   "goal": "We decide: does Hamad's answer make sense?",
   "steps": [
    "523 is about 500.",
@@ -479,5 +481,22 @@
   ],
   "answer": "About 900. 807 does not make sense. 523 + 384 = 907.",
   "pic": {"fp": "7tvg3o", "make": [["Make 523 with blocks. Is it nearer to 5 flats or 6 flats?", {"k": "gk", "p": [["b10", 5, 2, 3, {"lab": "523"}]]}], ["It is nearer to 5 flats. 523 is about 500.", {"k": "gk", "p": [["b10", 5, 0, 0, {"lab": "about 500"}]]}], ["Make 384 with blocks. Is it nearer to 3 flats or 4 flats?", {"k": "gk", "p": [["b10", 3, 8, 4, {"lab": "384"}]]}], ["It is nearer to 4 flats. 384 is about 400.", {"k": "gk", "p": [["b10", 4, 0, 0, {"lab": "about 400"}]]}], ["Put the 5 flats and the 4 flats together. About how much is it? Is it near 807?", [{"k": "gk", "p": [["b10", 5, 0, 0, {"lab": "about 500"}]]}, {"k": "gk", "p": [["b10", 4, 0, 0, {"lab": "about 400"}]]}]]], "see": [["Look at the bar model. The parts are 523 and 384. Hamad says the whole is 807.", {"k": "own"}], ["Round 523 to the nearest 100. Is it nearer to 500 or 600?", [{"k": "own", "marks": [["path", "M10 54 h184.5 v62 h-184.5 Z", "r"]], "h": 150}, {"k": "line", "lo": 500, "hi": 600, "step": 10, "lab": [500, 550, 600], "half": 550, "pts": [[523, "523", "r"]]}]], ["523 is nearer to 500. Now round 384. Is it nearer to 300 or 400?", [{"k": "own", "marks": [["path", "M194.5 54 h135.5 v62 h-135.5 Z", "r"]], "h": 150}, {"k": "line", "lo": 300, "hi": 400, "step": 10, "lab": [300, 350, 400], "half": 350, "pts": [[384, "384", "r"]]}]], ["384 is nearer to 400. Now add the 2 round numbers. 500 + 400 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[500, "about 500", "b"], [400, "about 400", "o"]], "top": "about ?"}]}]], ["So write about how much it is. Is 807 near it? Circle your answer.", [{"k": "line", "lo": 600, "hi": 1000, "step": 100, "pts": [[807, "Hamad: 807", "r"]]}, {"k": "cards", "items": ["makes sense", "does not make sense"]}]]], "write": [[{"k": "own", "marks": [["path", "M10 54 h184.5 v62 h-184.5 Z", "r"]], "h": 150}, {"k": "line", "lo": 500, "hi": 600, "step": 10, "lab": [500, 550, 600], "half": 550, "pts": [[523, "523", "r"]]}], [{"k": "own", "marks": [["path", "M194.5 54 h135.5 v62 h-135.5 Z", "r"]], "h": 150}, {"k": "line", "lo": 300, "hi": 400, "step": 10, "lab": [300, 350, 400], "half": 350, "pts": [[384, "384", "r"]]}], [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[500, "about 500", "b"], [400, "about 400", "o"]], "top": "about ?"}]}], [{"k": "line", "lo": 600, "hi": 1000, "step": 100, "pts": [[807, "Hamad: 807", "r"]]}, {"k": "cards", "items": ["makes sense", "does not make sense"]}], [{"k": "line", "lo": 600, "hi": 1000, "step": 100, "pts": [[807, "Hamad: 807", "r"], [907, "real: 907", "b"]], "ring": [900]}, {"k": "cards", "items": ["makes sense", "does not make sense"], "now": [1]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Start with Noor: 200.",
+   "Huda has 125 more, so add.",
+   "200 + 125 = 325.",
+   "So Noor has 200 and Huda has 325. There are other ways too."
+  ],
+  "why": "The longer bar is the shorter bar and 125 more.",
+  "say": [
+   "Huda has the same as Noor",
+   "and 125 more.",
+   "Noor 200, Huda 325"
+  ],
+  "answer": "Noor 200, Huda 325 · Noor 350, Huda 475. Any number works for Noor. Add 125 for Huda.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Noor 200, Huda ?"]}]]], "write": [[{"k": "own", "marks": [["t", 255.0, 44, "200", "r", 34]]}, {"k": "eq", "rows": ["Noor 200, Huda ?"]}], [{"k": "own", "marks": [["t", 255.0, 44, "200", "r", 34], ["t", 255.0, 140, "200", "r", 34]]}, {"k": "eq", "rows": ["Noor 200, Huda ?"]}], [{"k": "own", "marks": [["t", 255.0, 44, "200", "r", 34], ["t", 255.0, 140, "200", "r", 34], ["t", 602, 140, "325", "r", 34]]}, {"k": "eq", "rows": ["Noor 200, Huda 325"]}], [{"k": "own", "marks": [["t", 255.0, 44, "200", "r", 34], ["t", 255.0, 140, "200", "r", 34], ["t", 602, 140, "325", "r", 34]]}, {"k": "eq", "rows": ["Noor 200, Huda 325", "Noor 350, Huda 475"]}]]}
  }
 }

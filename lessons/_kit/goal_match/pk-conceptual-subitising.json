@@ -1,0 +1,389 @@
+{
+ "id": "PK_Conceptual_subitising",
+ "module": "pk_conceptual_subitising",
+ "gap": "The Exit asked to show 7 a different way, but had no place to show it.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Say the parts and the whole. Draw 7 a different way.\", svg=side(parts(6, 1, step=50, r=19, gap=36), __import__(\"defs._pk_a\", fromlist=[\"drawbox\"]).drawbox(260, 160, write=False), gap=50), a=\"“6 is a part and 1 is a part. The whole is 7.” A different way: 5 and 2, or 4 and 3\")",
+   "g": {
+    "intro": "In this problem we see 7 as 2 parts. Then we draw 7 with new parts.",
+    "teach": "7 can have different parts. The whole is still 7.",
+    "how": [
+     "See 6 and 1. The whole is 7.",
+     "Draw 5 dots in the box.",
+     "Draw 2 more: 6, 7. Stop."
+    ],
+    "say": "I see the *parts*: / [6] and [1] make 7. | [5] and [2] / make 7 too.",
+    "tier": "Use 7 counters. Make 2 groups.",
+    "watch": "Drawing 6 and 1 again. Response: “That is the same way. Move 1 dot. What do you see now?”",
+    "concrete": [
+     "Make 6 counters and 1 counter.",
+     "Move counters to make new parts: 5 and 2.",
+     "Count all: still 7."
+    ],
+    "visual": [
+     "Draw a loop around 6 and around 1.",
+     "Draw 5 dots, then 2 more. Count: 7."
+    ],
+    "words": "What are the parts? What is the whole? Can you make 7 a new way?",
+    "best": [
+     {
+      "k": "flashdots",
+      "n": 7,
+      "style": "random",
+      "seconds": 2,
+      "parts": [
+       6,
+       1
+      ]
+     },
+     {
+      "k": "dotcards",
+      "n": 7,
+      "layout": "frame",
+      "parts": [
+       6,
+       1
+      ],
+      "flash": 2
+     },
+     {
+      "k": "partwhole",
+      "whole": 7,
+      "parts": [
+       5,
+       2
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Say the parts. Then draw 7 with new parts.",
+    "ask": "What is the whole? What is a different way?",
+    "right": "6 and 1: the whole is 7. Draws 5 and 2, or 4 and 3.",
+    "mistake": "Draws 6 and 1 again: the same parts."
+   },
+   "steps": {
+    "goal": "We find: 2 ways to make 7.",
+    "steps": [
+     "See 6 and 1. How many in all?",
+     "That is 7. Now draw 5 dots.",
+     "Count on to 7. How many more?",
+     "So 5 and 2 make 7 too."
+    ],
+    "why": "The parts change. The whole is still 7.",
+    "say": [
+     "6 and 1 make 7.",
+     "5 and 2 make 7 too."
+    ],
+    "answer": "6 and 1 make 7. 5 and 2 make 7.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        50,
+        180,
+        "6",
+        "k",
+        30
+       ],
+       [
+        "t",
+        161,
+        180,
+        "1",
+        "k",
+        30
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       520,
+       211.6
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        50,
+        180,
+        "6",
+        "k",
+        30
+       ],
+       [
+        "t",
+        161,
+        180,
+        "1",
+        "k",
+        30
+       ],
+       [
+        "paint",
+        "M269 46a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M325 46a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M297 84a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M269 122a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M325 122a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       520,
+       211.6
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        50,
+        180,
+        "6",
+        "k",
+        30
+       ],
+       [
+        "t",
+        161,
+        180,
+        "1",
+        "k",
+        30
+       ],
+       [
+        "paint",
+        "M269 46a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M325 46a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M297 84a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M269 122a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M325 122a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "t",
+        313,
+        182,
+        "5",
+        "k",
+        30
+       ],
+       [
+        "paint",
+        "M416 60a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "b",
+        1
+       ],
+       [
+        "paint",
+        "M416 108a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "b",
+        1
+       ],
+       [
+        "t",
+        432,
+        182,
+        "?",
+        "k",
+        30
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       520,
+       211.6
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        50,
+        180,
+        "6",
+        "k",
+        30
+       ],
+       [
+        "t",
+        161,
+        180,
+        "1",
+        "k",
+        30
+       ],
+       [
+        "paint",
+        "M269 46a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M325 46a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M297 84a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M269 122a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "paint",
+        "M325 122a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "r",
+        1
+       ],
+       [
+        "t",
+        313,
+        182,
+        "5",
+        "k",
+        30
+       ],
+       [
+        "paint",
+        "M416 60a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "b",
+        1
+       ],
+       [
+        "paint",
+        "M416 108a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+        "b",
+        1
+       ],
+       [
+        "t",
+        432,
+        182,
+        "2",
+        "b",
+        36
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       520,
+       211.6
+      ]
+     }
+    ]
+   },
+   "materials": "7 counters",
+   "draw": [
+    [
+     "paint",
+     "M269 46a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+     "r",
+     1
+    ],
+    [
+     "paint",
+     "M325 46a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+     "r",
+     1
+    ],
+    [
+     "paint",
+     "M297 84a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+     "r",
+     1
+    ],
+    [
+     "paint",
+     "M269 122a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+     "r",
+     1
+    ],
+    [
+     "paint",
+     "M325 122a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+     "r",
+     1
+    ],
+    [
+     "paint",
+     "M416 60a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+     "b",
+     1
+    ],
+    [
+     "paint",
+     "M416 108a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z",
+     "b",
+     1
+    ]
+   ],
+   "line": "Says 6, 1 and 7. Draws 7 dots with new parts."
+  }
+ }
+}

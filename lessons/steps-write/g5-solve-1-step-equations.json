@@ -31,7 +31,7 @@
   "answer": "56 ÷ 8 = 7."
  },
  "warm-3": {
-  "goal": "We find: 5,031 − 2,784 = .",
+  "goal": "We find: 5,031 − 2,784 = ?",
   "steps": [
    "Write 5,031 over 2,784. Ones: exchange 1 ten. 11 − 4 = 7.",
    "Tens: 2 is less than 8, and there are no hundreds.",
@@ -49,6 +49,7 @@
   "answer": "5,031 − 2,784 = 2,247."
  },
  "exit-0": {
+  "asks": {"n": 5, "1": "What can we do to both sides to leave only y?"},
   "goal": "We find: y in y + 5 = 11.",
   "steps": [
    "The scale is level: y + 5 on one side, 11 on the other.",
@@ -68,6 +69,7 @@
   "keep": [{"k": "bal", "l": ["y", "5"], "r": ["11"]}, {"k": "bal", "l": ["y"], "r": ["11", "− 5"]}, {"k": "bar", "rows": [{"parts": [[6, "y", "o"], [5, "5", "b"]], "top": "11"}]}, [{"k": "bar", "rows": [{"parts": [[6, "y", "o"], [5, "5", "b"]], "top": "11"}]}, {"k": "eq", "rows": ["11 − 5 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[6, "6", "o"], [5, "5", "b"]], "top": "11"}]}, {"k": "gk", "p": [["eq", "y = 11 − 5 = {b:6}", 36]]}]]
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "21 is 3 equal parts. How do we find 1 part?"},
   "goal": "We find: x in 3x = 21.",
   "steps": [
    "The scale is level: 3x on one side, 21 on the other.",
@@ -104,6 +106,7 @@
   "answer": "x = 5."
  },
  "ido-1": {
+  "asks": {"n": 5, "1": "What is the inverse of × 3?"},
   "goal": "We find: c in 3c = 9.",
   "steps": [
    "The scale is level: 3c on one side, 9 on the other.",
@@ -121,19 +124,23 @@
   "answer": "c = 3."
  },
  "ido-2": {
-  "goal": "We find: q in q ÷ 4 = 5.",
+  "goal": "We find: w in w − 5 = 7, and q in q ÷ 4 = 5.",
   "steps": [
-   "Draw a bar. q is the whole. It is split into 4 equal parts. Each part is 5.",
-   "The inverse of ÷ 4 is × 4: q is 4 groups of 5.",
-   "So q = 20."
+   "w is the whole. 5 is taken away and 7 is left.",
+   "The inverse of − 5 is + 5. 7 + 5 = 12, so w = 12.",
+   "q is the whole. It is shared into 4 parts of 5.",
+   "The inverse of ÷ 4 is × 4. Work out 5 × 4.",
+   "So w = 12 and q = 20. Check: 12 − 5 = 7 and 20 ÷ 4 = 5."
   ],
-  "why": "Multiplying undoes dividing.",
+  "why": "The inverse takes us back to the whole.",
   "say": [
-   "Make the equal groups.",
-   "Count them all.",
-   "q = 20."
+   "+ 5 undoes − 5.",
+   "× 4 undoes ÷ 4.",
+   "w = 12 and q = 20."
   ],
-  "answer": "q = 20."
+  "answer": "w = 12 and q = 20.",
+  "keep": [[{"k": "bar", "rows": [{"parts": [[7, "7", "y"], [5, "5", "y"]], "top": "w"}]}, {"k": "eq", "rows": ["w − 5 = 7"], "size": 34}], [{"k": "bar", "rows": [{"parts": [[7, "7", "y"], [5, "5", "y"]], "top": "12"}]}, {"k": "eq", "rows": ["7 + 5 = 12"], "size": 34}], [{"k": "bar", "rows": [{"parts": [[5, "5", "y"], [5, "5", "y"], [5, "5", "y"], [5, "5", "y"]], "top": "q"}]}, {"k": "eq", "rows": ["q ÷ 4 = 5"], "size": 34}], [{"k": "bar", "rows": [{"parts": [[5, "5", "y"], [5, "5", "y"], [5, "5", "y"], [5, "5", "y"]], "top": "?"}]}, {"k": "eq", "rows": ["5 × 4 = ?"], "size": 34}], [{"k": "bar", "rows": [{"parts": [[5, "5", "y"], [5, "5", "y"], [5, "5", "y"], [5, "5", "y"]], "top": "20"}]}, {"k": "gk", "p": [["eq", "w = {b:12}", 34], ["eq", "q = {b:20}", 34]]}]],
+  "pic": {"first": true, "see": []}
  },
  "pre-1": {
   "goal": "We find: the missing number in ? + 5 = 12.",
@@ -382,44 +389,39 @@
   "makePics": [-1, {"k": "gk", "p": [["grp", 6, 7, {"k": "ring", "lab": "n"}]]}, {"k": "gk", "p": [["grp", 6, 7, {"k": "ring", "lab": ["?", "", "", "", "", ""]}]]}]
  },
  "youdo-7": {
-  "goal": "We find: the equation for 3 bags and 12 kg, then b.",
+  "goal": "We find: 3 equations with the answer x = 6.",
   "steps": [
-   "Read the story two times.",
-   "Circle 3 and 12.",
-   "b is the mass of 1 bag in kg.",
-   "The inverse of × 3 is ÷ 3: share 12 into 3 equal groups, 1 for each bag.",
-   "b is 1 group: work out 12 ÷ 3.",
-   "So the equation is 3b = 12, and b = 4."
+   "Put 6 in place of x.",
+   "Choose + 5: 6 + 5 = 11.",
+   "Choose − 2: 6 − 2 = 4. Choose 3 ×: 3 × 6 = 18.",
+   "So x + 5 = 11, x − 2 = 4 and 3x = 18."
   ],
-  "why": "Sharing into equal groups undoes multiplying.",
+  "why": "x = 6 makes both sides equal.",
   "say": [
-   "Share into equal groups.",
-   "1 group is the unknown.",
-   "b = 4."
+   "Start with 6.",
+   "Do the same operation.",
+   "x + 5 = 11"
   ],
-  "answer": "3b = 12, b = 4 kg.",
-  "keep": [{"k": "story", "nums": ["3 bags", "12 kg"], "q": "How many kg is 1 bag?"}, 1, 2, 4, 6, [{"k": "bar", "rows": [{"parts": [[12, "12", "g"]]}, {"parts": [[4, "4", "y"], [4, "4", "y"], [4, "4", "y"]]}]}, {"k": "eq", "rows": ["3b = 12", "b = 4"], "size": 32}]],
-  "seePics": [-1, {"k": "story", "nums": ["3 bags", "12 kg"], "q": "How many kg is 1 bag?"}, -1, -1, -1, {"k": "bar", "rows": [{"parts": [[12, "12", "g"]]}, {"parts": [[4, "b", "w"], [4, "b", "w"], [4, "b", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[12, "12", "g"]]}, {"parts": [[4, "?", "y"], [4, "b", "w"], [4, "b", "w"]]}]}, {"k": "eq", "rows": ["b = 12 ÷ 3"]}], [{"k": "bar", "rows": [{"parts": [[12, "12", "g"]]}, {"parts": [[4, "?", "y"], [4, "b", "w"], [4, "b", "w"]]}]}, {"k": "eq", "rows": ["? × b = 12", "b = ?"], "size": 32}]]
+  "answer": "X + 5 = 11 · x − 2 = 4 · 3x = 18. Check: put 6 in place of x.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["x + ? = ?"]}]], "write": [{"k": "eq", "rows": ["x = 6", "6 + ? = ?"]}, {"k": "eq", "rows": ["6 + 5 = 11"]}, {"k": "eq", "rows": ["6 + 5 = 11", "6 − 2 = 4", "3 × 6 = 18"]}, {"k": "eq", "rows": ["x + 5 = 11", "x − 2 = 4", "3x = 18"]}]}
  },
  "youdo-12": {
-  "goal": "We find: the equation for the dates, then d.",
+   "boxes": ["24, 28, 32, 36"],
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 9 and 23.",
-   "d is the dates Noor had at the start.",
-   "The inverse of − 9 is + 9: put the 9 dates back.",
-   "Work out 23 + 9.",
-   "So the equation is d − 9 = 23, and d = 32."
+   "x can be 6, 7, 8 or 9.",
+   "4x means 4 × x.",
+   "4 × 6 = 24, 4 × 7 = 28, 4 × 8 = 32, 4 × 9 = 36.",
+   "So the numbers are 24, 28, 32 and 36."
   ],
-  "why": "Adding back undoes taking away.",
+  "why": "Each x gives a different number in the box.",
   "say": [
-   "Put back what was taken away.",
-   "Add it to what is left.",
-   "d = 32."
+   "4x means 4 × x.",
+   "The numbers are 24,",
+   "28, 32 and 36."
   ],
-  "answer": "d − 9 = 23, d = 32.",
-  "keep": [{"k": "story", "nums": ["9 eaten", "23 left"], "q": "How many dates were there at the start?"}, 1, 2, 4, 5, [{"k": "bar", "rows": [{"parts": [[32, "32", "b"]]}, {"parts": [[23, "23", "g"], [9, "9", "y"]]}]}, {"k": "eq", "rows": ["d − 9 = 23", "d = 32"], "size": 32}]],
-  "seePics": [-1, {"k": "story", "nums": ["9 eaten", "23 left"], "q": "How many dates were there at the start?"}, {"k": "bar", "rows": [{"parts": [[32, "d: dates at the start", "", "d"]]}]}, {"k": "bar", "rows": [{"parts": [[32, "d", "", "d"]]}, {"parts": [[23, "23", "g"], [9, "9", "", "x"]]}]}, {"k": "bar", "rows": [{"parts": [[32, "d", "", "d"]]}, {"parts": [[23, "23", "g"], [9, "+ 9", "y"]]}]}, [{"k": "bar", "rows": [{"parts": [[32, "d", "", "d"]]}, {"parts": [[23, "23", "g"], [9, "+ 9", "y"]]}]}, {"k": "eq", "rows": ["d = 23 + 9"]}], [{"k": "bar", "rows": [{"parts": [[32, "d", "", "d"]]}, {"parts": [[23, "23", "g"], [9, "9", "y"]]}]}, {"k": "eq", "rows": ["d − 9 = 23", "d = ?"], "size": 32}]]
+  "answer": "24, 28, 32 and 36. x is 6, 7, 8, 9.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4x = ?"]}]], "write": [{"k": "eq", "rows": ["4x = ?"]}, {"k": "eq", "rows": ["4x = ?"]}, {"k": "eq", "rows": ["4x = ?"]}, {"k": "eq", "rows": ["4x = 24", "4x = 28", "4x = 32", "4x = 36"]}]}
  },
  "pre-0": {
   "goal": "We find: what undoes × 3.",
@@ -534,6 +536,7 @@
   "fill": ["28", "28"]
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "How can we write a + a + a with ×?"},
   "goal": "We find: the equation for the bar.",
   "steps": [
    "Count the equal parts: 3.",

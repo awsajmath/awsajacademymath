@@ -74,6 +74,7 @@
   }
  },
  "warm-3": {
+  "asks": {"n": 3, "2": "Does the sun or moon show night?"},
   "goal": "We find: the night picture.",
   "steps": [
    "Look at the 2 pictures.",
@@ -124,6 +125,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Which card shows the same part?"},
   "goal": "We find: the card that shows the part that repeats.",
   "steps": [
    "Look at the row.",
@@ -148,6 +150,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "Which part comes again and again?"},
   "goal": "We find: the rule of the pattern in the sand.",
   "steps": [
    "Look at the pattern.",
@@ -226,6 +229,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "Which colors come next?"},
   "goal": "We find: the same rule with cubes.",
   "steps": [
    "Look at the shells and stones.",
@@ -410,6 +414,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "Which colors match shell, shell, stone?"},
   "goal": "We find: a way to color the cubes with the same rule.",
   "steps": [
    "Look at the shells and stones.",
@@ -436,5 +441,23 @@
    ]
   },
   "note": "Any 2 colors are right if they go same, same, different, 2 times."
+ },
+ "youdo-4": {
+  "asks": {"n": 4, "2": "What do we do after green?"},
+  "goal": "We find: our own problem that works.",
+  "steps": [
+   "Pick a rule: red, red, green.",
+   "Color red, red, green.",
+   "Do it again to the end.",
+   "So my rule is red, red, green."
+  ],
+  "why": "The rule is the part that comes again and again.",
+  "say": [
+   "Use 2 or 3 colors.",
+   "Do it again and again.",
+   "My rule is red, red, green."
+  ],
+  "answer": "My rule is red, red, green. Red, green or red, blue, green also works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own", "marks": [["paint", "M6 3h52.33v52.33h-52.33z", "r"], ["paint", "M58.33 3h52.33v52.33h-52.33z", "r"], ["paint", "M110.67 3h52.33v52.33h-52.33z", "g"]]}, {"k": "own", "marks": [["paint", "M6 3h52.33v52.33h-52.33z", "r"], ["paint", "M58.33 3h52.33v52.33h-52.33z", "r"], ["paint", "M110.67 3h52.33v52.33h-52.33z", "g"], ["paint", "M163 3h52.33v52.33h-52.33z", "r"], ["paint", "M215.33 3h52.33v52.33h-52.33z", "r"], ["paint", "M267.67 3h52.33v52.33h-52.33z", "g"], ["paint", "M320 3h52.33v52.33h-52.33z", "r"], ["paint", "M372.33 3h52.33v52.33h-52.33z", "r"], ["paint", "M424.67 3h52.33v52.33h-52.33z", "g"], ["paint", "M477 3h52.33v52.33h-52.33z", "r"], ["paint", "M529.33 3h52.33v52.33h-52.33z", "r"], ["paint", "M581.67 3h52.33v52.33h-52.33z", "g"]]}, {"k": "own", "marks": [["paint", "M6 3h52.33v52.33h-52.33z", "r"], ["paint", "M58.33 3h52.33v52.33h-52.33z", "r"], ["paint", "M110.67 3h52.33v52.33h-52.33z", "g"], ["paint", "M163 3h52.33v52.33h-52.33z", "r"], ["paint", "M215.33 3h52.33v52.33h-52.33z", "r"], ["paint", "M267.67 3h52.33v52.33h-52.33z", "g"], ["paint", "M320 3h52.33v52.33h-52.33z", "r"], ["paint", "M372.33 3h52.33v52.33h-52.33z", "r"], ["paint", "M424.67 3h52.33v52.33h-52.33z", "g"], ["paint", "M477 3h52.33v52.33h-52.33z", "r"], ["paint", "M529.33 3h52.33v52.33h-52.33z", "r"], ["paint", "M581.67 3h52.33v52.33h-52.33z", "g"]]}]}
  }
 }

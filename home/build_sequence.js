@@ -46,7 +46,10 @@ function serve() {
         const pg = PAC.grades[gid]; if (!pg) continue;
         const LU = (IU.lesson_unit || {})[gid] || {};
         const plan = maGradePlan(pg, pace.toLowerCase(), LU, UN);
-        const strandSeen = {};
+        const strandSeen = {}, strandGiven = {};
+        // the strand assessment comes before the strand's first lesson, an early start or an extra lesson too, as the calendar has it
+        const strandTest = (id, wk, p) => { if (strandGiven[id]) return; strandGiven[id] = 1; const sl = (UN[id] || {}).strand_slug, sf = sl ? A.pick(A.strandTest(T, sl)) : {}, form = sl ? ((strandSeen[sl] = (strandSeen[sl] || 0) + 1) % 2 ? 'A' : 'B') : 'A';
+          items.push({ k: 's', p, g: gid, u: id, w: wk, f: form, sn: sl ? ((UN[id] || {}).strand || sl) : '', h: sf[form] || sf.A || sf.B || '' }); };
         let pill = -1, pillKey = null;
         const open = [];                         // units started and not ended yet
         const startPill = (key, label, kind, unit) => { if (key === pillKey && pill >= 0) return; pillKey = key; pill = pills.length; pills.push({ t: label, k: kind, g: gid, u: unit || undefined }); };
@@ -66,19 +69,18 @@ function serve() {
             // a unit's first day: strand assessment (Form A, then B for the strand's next unit), unit pre-assessment
             if (inUnit && !r.other && I.first.b === bk && I.first.j === j) {
               open.push(r.id);
-              const sl = (UN[r.id] || {}).strand_slug, sf = sl ? A.pick(A.strandTest(T, sl)) : {};
-              const form = sl ? ((strandSeen[sl] = (strandSeen[sl] || 0) + 1) % 2 ? 'A' : 'B') : 'A';
               const ut = A.unitTests(T, r.id, pace)[0], f = ut ? A.pick(ut.links) : {};
-              items.push({ k: 's', p: pill, g: gid, u: r.id, w: r.wk, f: form, sn: sl ? ((UN[r.id] || {}).strand || sl) : '', h: sf[form] || sf.A || sf.B || '' });
+              strandTest(r.id, r.wk, pill);
               items.push({ k: 'pre', p: pill, g: gid, u: r.id, w: r.wk, h: f.pre || '' });
             }
+            if (!inUnit && r.id && u.kind !== 'enrich' && plan.unitInfo[r.id] && UN[r.id]) strandTest(r.id, r.wk, pill);
             const cl = customLesson(st.g || gid, st.n, st.b == null ? undefined : st.b, st.s, st.wk);
             const it = { k: 'l', p: pill, g: gid, w: r.wk, l: lessonIx(cl && cl.path, st.n, st.c) };
             if (r.id && u.kind !== 'enrich') it.u = r.id;
             if (r.other || u.kind === 'enrich') { it.o = 1; if (r.why) it.y = r.why; }
             if (inUnit) delete it.o;
             if (st.g && st.g !== gid) it.og = st.g;
-            items.push(it);
+            if (!st.d2) items.push(it);      // the second day of a lesson: the timeline has the lesson once
             // a unit's last day: the post-assessment (STOP)
             if (I && I.end.b === bk && I.end.j === j) {
               const ut = A.unitTests(T, r.id, pace)[0], f = ut ? A.pick(ut.links) : {};

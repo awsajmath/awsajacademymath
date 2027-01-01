@@ -1,5 +1,6 @@
 {
  "pre-1": {
+  "asks": {"n": 4, "1": "Is the number after 1 more or 1 less?"},
   "goal": "We find: what number comes after 14?",
   "steps": [
    "Find 14 on the track.",
@@ -15,6 +16,7 @@
   "answer": "15 comes after 14."
  },
  "youdo-3": {
+  "asks": {"n": 5, "1": "What number is 1 less than 10?"},
   "goal": "We find: the missing numbers on the number track.",
   "steps": [
    "Read 10, 11 and 14.",
@@ -47,6 +49,7 @@
   "answer": "4 + 3 = 7."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Start at 5. What do we count on to?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -62,6 +65,7 @@
   "answer": "There are 8 counters."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Start at 10. What do we count on to?"},
   "goal": "We find: what number is shown?",
   "steps": [
    "The first frame is full: 10.",
@@ -77,6 +81,7 @@
   "answer": "There are 13 counters."
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "One frame is 10. How many counters with the second frame?"},
   "goal": "We find: what number is shown?",
   "steps": [
    "The first frame is full: 10.",
@@ -92,6 +97,7 @@
   "answer": "There are 16 counters."
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Count on from 10. Which number do we reach?"},
   "goal": "We find: what number is shown?",
   "steps": [
    "The first frame is full: 10.",
@@ -124,22 +130,22 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "exit-0": {
-  "goal": "We find: 10 + ? = ? on the ten frames.",
+  "goal": "We find: 10 + ? = ? and the word.",
   "steps": [
-   "The full frame is 10. Write 10 first.",
-   "Count the counters in the next frame. Write that number.",
-   "Count on from 10 to find the total.",
-   "So 10 + 1 = 11."
+   "The full frame is 10.",
+   "There are 2 more counters.",
+   "Count on from 10: 11, 12.",
+   "So 10 + 2 = 12. The word is twelve."
   ],
-  "why": "1 full frame is 10. 1 more makes 11: 1 ten and 1 one.",
+  "why": "1 ten and 2 ones is 12. Twenty is 2 tens.",
   "say": [
    "The full frame is 10.",
-   "Count on 1 more.",
-   "10 + 1 = 11."
+   "2 more: 11, 12.",
+   "12 is twelve."
   ],
-  "answer": "10 + 1 = 11.",
-  "note": "The numbers are only in the card's picture and the Exit key is empty; they are taken from the guide.",
-  "keep": [[{"k": "own", "marks": [["ring", 2, 2, 404, 164]], "h": 270}, {"k": "gk", "p": [["eq", "10 + ? = ?", 38]]}], [{"k": "own", "marks": [["ring", 4, 178, 80, 80]], "h": 270}, {"k": "gk", "p": [["eq", "10 + 1 = ?", 38]]}], [{"k": "own", "h": 200}, {"k": "gk", "p": [["nl", 8, 13, 1, {"j": [[10, 11, "+1"]], "m": {"10": "r", "11": "?"}, "l": [8, 9, 10, 12, 13]}]]}], [{"k": "own", "h": 270}, {"k": "gk", "p": [["eq", "10 + 1 = {b:11}", 38]]}]]
+  "answer": "10 + 2 = 12. Circle twelve.",
+  "keep": [[{"k": "own", "marks": [["ring", 2, 2, 404, 164]], "h": 270}, {"k": "gk", "p": [["eq", "10 + ? = ?", 38]]}], [{"k": "own", "marks": [["ring", 4, 178, 160, 80]], "h": 270}, {"k": "gk", "p": [["eq", "10 + 2 = ?", 38]]}], [{"k": "own", "h": 200}, {"k": "gk", "p": [["nl", 8, 14, 1, {"j": [[10, 11, "+1"], [11, 12, "+1"]], "m": {"10": "r", "12": "?"}, "l": [8, 9, 10, 11, 13, 14]}]]}], [{"k": "own", "h": 230}, {"k": "gk", "p": [["eq", "10 + 2 = {b:12}", 38], ["opt", ["twenty", "two", ["twelve", "now"]], {"per": 3}]]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-1": {
   "goal": "We find: 10 + ? = ?",
@@ -176,6 +182,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-3": {
+  "asks": {"n": 5, "2": "Match the dots. How many dots have no partner?"},
   "goal": "We find: the greater number, 6 or 9.",
   "steps": [
    "Line up 6 dots and 9 dots, one under the other.",
@@ -243,6 +250,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-7": {
+  "asks": {"n": 6, "4": "Count on 2 from 10. Where do we land?"},
   "goal": "We find: Rami's number.",
   "steps": [
    "Read it two times. Teacher reads, class says it back.",
@@ -277,6 +285,7 @@
   "keep": [0, {"k": "gk", "p": [["b10", 0, 1, 5, {}], ["eq", "1 ten and 5 ones = {b:15}", 32]]}, {"k": "gk", "p": [["b10", 0, 1, 8, {}], ["eq", "1 ten and 8 ones = [?]", 32]]}, {"k": "gk", "p": [["row", ["col", ["b10", 0, 1, 5, {}], ["eq", "fifteen = {b:15}", 32]], ["col", ["b10", 0, 1, 8, {}], ["eq", "eighteen = {b:18}", 32]], {"gap": 60}]]}]
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Which number do we write for seven?"},
   "goal": "We find: seven in numerals.",
   "steps": [
    "Read the word: seven.",
@@ -292,6 +301,7 @@
   "keep": [{"k": "gk", "p": [["t", "seven", "k", 60]]}, {"k": "gk", "p": [["cu", [[7, "r"]], {"per": 11}], ["trk", ["1", "2", "3", "4", "5", "6", "7"]]]}, {"k": "gk", "p": [["cu", [[7, "r"]], {"per": 11}], ["eq", "seven = {b:7}", 48]]}]
  },
  "youdo-6": {
+  "asks": {"n": 5, "2": "How many tens and ones are in 41?"},
   "goal": "We find: all the ways to show 14.",
   "steps": [
    "1 ten and 4 ones is 14. Yes.",
@@ -411,35 +421,21 @@
   "fill": ["13", "15", "18"]
  },
  "ido-1": {
-  "goal": "We find: the number of dots, as a numeral and a word.",
+  "goal": "We find: the number and its word.",
   "steps": [
-   "Look at the left side: 3 dots.",
-   "Look at the right side: 3 dots.",
-   "So 3 + 3 = 6. Write 6 and six."
+   "Top row: 10 beads.",
+   "Bottom row: 8 beads.",
+   "So 10 + 8 = 18. Circle c) eighteen."
   ],
-  "why": "6 and six are the same number.",
+  "why": "1 ten and 8 ones is eighteen.",
   "say": [
-   "3 and 3 make 6.",
-   "The numeral is 6.",
-   "The word is six."
+   "10 and 8 more is 18.",
+   "18 is eighteen.",
+   "Eighty is 8 tens."
   ],
-  "answer": "The numeral is 6. The word is six.",
-  "pic": {
-   "fp": "lzj7be",
-   "make": [
-    ["Take 1 counter for each dot.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["cu", [[1, "r"]], {}]]}]],
-    ["Put all the counters on a ten frame. Touch each one and count.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["tf", 6, 0, {}]]}]],
-    ["Find the number card. Then find the word card.", {"k": "cards", "items": ["5", "6", "7", "five", "six", "seven"], "w": 3}]
-   ],
-   "see": [
-    ["Look at the dots. How many on the left side?", {"k": "own", "marks": [["path", "M12 12H66V206H12Z", "r"]]}],
-    ["3 dots on the left. How many on the right side?", {"k": "own", "marks": [["path", "M152 12H206V206H152Z", "b"], ["t", 84, 109, "3", "r", 30]]}],
-    ["3 dots on the right too. 3 + 3 = ?", [{"k": "own", "marks": [["t", 84, 109, "3", "r", 30], ["t", 134, 109, "3", "b", 30]], "h": 170}, {"k": "eq", "rows": ["3 + 3 = ?"]}]],
-    ["A numeral uses digits. A word uses letters. Look at 4.", [{"k": "own", "h": 170}, {"k": "cards", "items": [["4", "numeral"], ["four", "word"]]}]],
-    ["So write the number of dots as a numeral and as a word.", [{"k": "own", "h": 170}, {"k": "cards", "items": [["?", "numeral"], ["?", "word"]]}]]
-   ]
-  },
-  "fill": ["6", "six"]
+  "answer": "c) eighteen. The number is 18.",
+  "pic": {"fp": "1lwys1j", "make": [["The top row has 10 beads. Put 10 counters on a ten frame.", {"k": "gk", "p": [["tf", 10, 0, {}]]}], ["The bottom row has 8 beads. Put 8 counters on a new frame.", {"k": "gk", "p": [["tf", 10, 0, {}], ["tf", 8, 0, {}]]}], ["Start at 10. Count on: 11, 12... How many in all?", {"k": "gk", "p": [["tf", 10, 0, {}], ["tf", 8, 0, {}], ["eq", "10 + 8 = [?]", 34]]}]], "see": [["Look at the 2 rows of beads. How many on the top row?", {"k": "own", "marks": [["path", "M20 20H394V58H20Z", "b"]]}], ["10 beads on the top row. How many at the left on the bottom row?", {"k": "own", "marks": [["path", "M20 65H320V103H20Z", "b"], ["fill", 412, 25, 56, 28, "w"], ["t", 440, 39, "10", "r", 38]], "crop": [0, -4, 480, 122]}], ["8 beads. 10 + 8 = ?", [{"k": "own", "marks": [["fill", 412, 25, 56, 28, "w"], ["t", 440, 39, "10", "r", 38], ["fill", 412, 70, 56, 28, "w"], ["t", 440, 84, "8", "r", 38]], "h": 130, "crop": [0, -4, 480, 122]}, {"k": "eq", "rows": ["10 + 8 = ?"]}]], ["Look at eighty and eight. How many tens in each?", [{"k": "own", "marks": [["fill", 412, 25, 56, 28, "w"], ["t", 440, 39, "10", "r", 38], ["fill", 412, 70, 56, 28, "w"], ["t", 440, 84, "8", "r", 38]], "h": 130, "crop": [0, -4, 480, 122]}, {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"lab": "eighty"}], ["b10", 0, 0, 8, {"lab": "eight"}], {"gap": 70}]]}]], ["Eighty has 8 tens. Eight has no tens. How many tens do the beads show?", [{"k": "own", "marks": [["fill", 412, 25, 56, 28, "w"], ["t", 440, 39, "10", "r", 38], ["fill", 412, 70, 56, 28, "w"], ["t", 440, 84, "8", "r", 38]], "h": 130, "crop": [0, -4, 480, 122]}, {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"lab": "eighty: 8 tens"}], ["b10", 0, 0, 8, {"lab": "eight: 0 tens"}], {"gap": 70}]]}]], ["So circle the word for the beads.", [{"k": "own", "marks": [["fill", 412, 25, 56, 28, "w"], ["t", 440, 39, "10", "r", 38], ["fill", 412, 70, 56, 28, "w"], ["t", 440, 84, "8", "r", 38]], "h": 130, "crop": [0, -4, 480, 122]}, {"k": "gk", "p": [["opt", ["a) eight", "b) eighty", "c) eighteen"], {}]]}]]], "first": true, "write": [{"k": "own", "marks": [["path", "M20 20H394V58H20Z", "b"], ["fill", 412, 25, 56, 28, "w"], ["t", 440, 39, "10", "r", 38]], "crop": [0, -4, 480, 122]}, {"k": "own", "marks": [["path", "M20 65H320V103H20Z", "b"], ["fill", 412, 25, 56, 28, "w"], ["t", 440, 39, "10", "r", 38], ["fill", 412, 70, 56, 28, "w"], ["t", 440, 84, "8", "r", 38]], "crop": [0, -4, 480, 122]}, [{"k": "own", "marks": [["fill", 412, 25, 56, 28, "w"], ["t", 440, 39, "10", "r", 38], ["fill", 412, 70, 56, 28, "w"], ["t", 440, 84, "8", "r", 38]], "crop": [0, -4, 480, 122], "h": 130}, {"k": "gk", "p": [["eq", "10 + 8 = {b:18}", 38], ["opt", ["a) eight", "b) eighty", "c) eighteen"]]]}]]},
+  "ask": "What number do the beads show? Circle the word. {a) eight|b) eighty|*c) eighteen}"
  },
  "wedo-2": {
   "goal": "We find: the number and its word.",
@@ -473,6 +469,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "What is the real name for 10 and 7?"},
   "goal": "We decide: is it right to say ten seven?",
   "steps": [
    "The bundle is 10 straws.",
@@ -506,6 +503,7 @@
   "fill": ["17"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "What do 2 tens make?"},
   "goal": "We decide: is Jaber's number 2?",
   "steps": [
    "Each rod is 1 ten.",
@@ -558,6 +556,7 @@
   "pic": {"fp": "hbryd8", "first": true, "make": [["Fill a ten frame. This is 10.", {"k": "gk", "p": [["tf", 10, 0]]}], ["Put 6 more counters on a new frame.", {"k": "gk", "p": [["tf", 10, 6]]}], ["Count on from 10: 11, 12... How many in all?", {"k": "gk", "p": [["tf", 10, 6], ["eq", "10 + 6 = [?]", 38]]}]], "see": [["Look at the column. 10 is 1 ten and 0 ones. The 6 is 6 ones.", {"k": "own"}], ["Add the ones first. What is 0 + 6?", {"k": "own", "marks": [["t", 144, 201, "?", "o", 30], ["ring", 114, 40, 60, 124]]}], ["Now look at the tens. Is anything added to 1 ten?", {"k": "own", "marks": [["t", 80, 201, "?", "o", 30], ["ring", 50, 40, 60, 124]]}], ["So write the ones. Then write the tens.", {"k": "own", "marks": [["t", 80, 201, "?", "o", 30], ["t", 144, 201, "?", "o", 30]]}]], "write": [{"k": "own"}, {"k": "own", "marks": [["t", 144, 201, "6", "b", 44], ["ring", 114, 40, 60, 124]]}, {"k": "own", "marks": [["t", 80, 201, "1", "b", 44], ["t", 144, 201, "6", "b", 44], ["ring", 50, 40, 60, 124]]}, [{"k": "own", "marks": [["t", 80, 201, "1", "b", 44], ["t", 144, 201, "6", "b", 44]], "h": 290}, {"k": "gk", "p": [["eq", "10 + 6 = {b:16}", 38]]}]]}
  },
  "youdo-11": {
+  "asks": {"n": 4, "3": "What is the real name for 10 and 3?"},
   "goal": "We decide: is it right to say ten three?",
   "steps": [
    "The bundle is 10 straws.",
@@ -578,21 +577,24 @@
   ]
  },
  "youdo-12": {
-  "goal": "We find: the number and its word.",
+  "goal": "We find: the number of dots, as a numeral and a word.",
   "steps": [
-   "Top row: 10 beads.",
-   "Bottom row: 8 beads.",
-   "So 10 + 8 = 18. Circle c) eighteen."
+   "Look at the left side: 3 dots.",
+   "Look at the right side: 3 dots.",
+   "So 3 + 3 = 6. Write 6 and six."
   ],
-  "why": "1 ten and 8 ones is eighteen.",
+  "why": "6 and six are the same number.",
   "say": [
-   "10 and 8 more is 18.",
-   "18 is eighteen.",
-   "Eighty is 8 tens."
+   "3 and 3 make 6.",
+   "The numeral is 6.",
+   "The word is six."
   ],
-  "answer": "c) eighteen. The number is 18.",
-  "pic": {"fp": "1lwys1j", "make": [["The top row has 10 beads. Put 10 counters on a ten frame.", {"k": "gk", "p": [["tf", 10, 0, {}]]}], ["The bottom row has 8 beads. Put 8 counters on a new frame.", {"k": "gk", "p": [["tf", 10, 0, {}], ["tf", 8, 0, {}]]}], ["Start at 10. Count on: 11, 12... How many in all?", {"k": "gk", "p": [["tf", 10, 0, {}], ["tf", 8, 0, {}], ["eq", "10 + 8 = [?]", 34]]}]], "see": [["Look at the 2 rows of beads. How many on the top row?", {"k": "own", "marks": [["path", "M20 20H394V58H20Z", "b"]]}], ["10 beads on the top row. How many at the left on the bottom row?", {"k": "own", "marks": [["path", "M20 65H320V103H20Z", "b"], ["fill", 412, 25, 56, 28, "w"], ["t", 440, 39, "10", "r", 38]], "crop": [0, -4, 480, 122]}], ["8 beads. 10 + 8 = ?", [{"k": "own", "marks": [["fill", 412, 25, 56, 28, "w"], ["t", 440, 39, "10", "r", 38], ["fill", 412, 70, 56, 28, "w"], ["t", 440, 84, "8", "r", 38]], "h": 130, "crop": [0, -4, 480, 122]}, {"k": "eq", "rows": ["10 + 8 = ?"]}]], ["Look at eighty and eight. How many tens in each?", [{"k": "own", "marks": [["fill", 412, 25, 56, 28, "w"], ["t", 440, 39, "10", "r", 38], ["fill", 412, 70, 56, 28, "w"], ["t", 440, 84, "8", "r", 38]], "h": 130, "crop": [0, -4, 480, 122]}, {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"lab": "eighty"}], ["b10", 0, 0, 8, {"lab": "eight"}], {"gap": 70}]]}]], ["Eighty has 8 tens. Eight has no tens. How many tens do the beads show?", [{"k": "own", "marks": [["fill", 412, 25, 56, 28, "w"], ["t", 440, 39, "10", "r", 38], ["fill", 412, 70, 56, 28, "w"], ["t", 440, 84, "8", "r", 38]], "h": 130, "crop": [0, -4, 480, 122]}, {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"lab": "eighty: 8 tens"}], ["b10", 0, 0, 8, {"lab": "eight: 0 tens"}], {"gap": 70}]]}]], ["So circle the word for the beads.", [{"k": "own", "marks": [["fill", 412, 25, 56, 28, "w"], ["t", 440, 39, "10", "r", 38], ["fill", 412, 70, 56, 28, "w"], ["t", 440, 84, "8", "r", 38]], "h": 130, "crop": [0, -4, 480, 122]}, {"k": "gk", "p": [["opt", ["a) eight", "b) eighty", "c) eighteen"], {}]]}]]], "first": true, "write": [{"k": "own", "marks": [["path", "M20 20H394V58H20Z", "b"], ["fill", 412, 25, 56, 28, "w"], ["t", 440, 39, "10", "r", 38]], "crop": [0, -4, 480, 122]}, {"k": "own", "marks": [["path", "M20 65H320V103H20Z", "b"], ["fill", 412, 25, 56, 28, "w"], ["t", 440, 39, "10", "r", 38], ["fill", 412, 70, 56, 28, "w"], ["t", 440, 84, "8", "r", 38]], "crop": [0, -4, 480, 122]}, [{"k": "own", "marks": [["fill", 412, 25, 56, 28, "w"], ["t", 440, 39, "10", "r", 38], ["fill", 412, 70, 56, 28, "w"], ["t", 440, 84, "8", "r", 38]], "crop": [0, -4, 480, 122], "h": 130}, {"k": "gk", "p": [["eq", "10 + 8 = {b:18}", 38], ["opt", ["a) eight", "b) eighty", "c) eighteen"]]]}]]},
-  "ask": "What number do the beads show? Circle the word. {a) eight|b) eighty|*c) eighteen}"
+  "answer": "The numeral is 6. The word is six.",
+  "pic": {"fp": "lzj7be", "make": [["Take 1 counter for each dot.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["cu", [[1, "r"]], {}]]}]], ["Put all the counters on a ten frame. Touch each one and count.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["tf", 6, 0, {}]]}]], ["Find the number card. Then find the word card.", {"k": "cards", "items": ["5", "6", "7", "five", "six", "seven"], "w": 3}]], "see": [["Look at the dots. How many on the left side?", {"k": "own", "marks": [["path", "M12 12H66V206H12Z", "r"]]}], ["3 dots on the left. How many on the right side?", {"k": "own", "marks": [["path", "M152 12H206V206H152Z", "b"], ["t", 84, 109, "3", "r", 30]]}], ["3 dots on the right too. 3 + 3 = ?", [{"k": "own", "marks": [["t", 84, 109, "3", "r", 30], ["t", 134, 109, "3", "b", 30]], "h": 170}, {"k": "eq", "rows": ["3 + 3 = ?"]}]], ["A numeral uses digits. A word uses letters. Look at 4.", [{"k": "own", "h": 170}, {"k": "cards", "items": [["4", "numeral"], ["four", "word"]]}]], ["So write the number of dots as a numeral and as a word.", [{"k": "own", "h": 170}, {"k": "cards", "items": [["?", "numeral"], ["?", "word"]]}]]]},
+  "fill": [
+   "6",
+   "six"
+  ]
  },
  "youdo-13": {
   "goal": "We find: 10 + ? = ?",
@@ -610,5 +612,39 @@
   ],
   "answer": "10 + 9 = 19.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-14": {
+  "goal": "We find: the number we make with 10 and some more.",
+  "steps": [
+   "The first ten frame is full: 10.",
+   "Draw 4 counters in the second ten frame.",
+   "10 and 4 more is 14.",
+   "So the number is 14."
+  ],
+  "why": "The full ten frame is 1 ten. The other counters are ones.",
+  "say": [
+   "The first frame is full.",
+   "That is 10.",
+   "10 + 4 = 14"
+  ],
+  "answer": "10 + 4 = 14. You can draw 1 to 10 counters.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["10 + ? = ?"]}]]], "write": [[{"k": "own", "marks": [["ring", 7.1, 4, 301.8, 120.7]]}, {"k": "eq", "rows": ["10 + ? = ?"]}], [{"k": "own", "marks": [["paint", "M340.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M400.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M460.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M520.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"]]}, {"k": "eq", "rows": ["10 + 4 = ?"]}], [{"k": "own", "marks": [["paint", "M340.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M400.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M460.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M520.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["t", 362, 34, "11", "k", 32.4], ["t", 422, 34, "12", "k", 32.4], ["t", 482, 34, "13", "k", 32.4], ["t", 542, 34, "14", "k", 32.4]]}, {"k": "eq", "rows": ["10 + 4 = ?"]}], [{"k": "own", "marks": [["paint", "M340.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M400.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M460.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M520.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"]]}, {"k": "eq", "rows": ["10 + 4 = 14"]}]]}
+ },
+ "youdo-15": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "1 ten is 10.",
+   "More than 6 ones is 7, 8 or 9 ones.",
+   "10 + 7 = 17, 10 + 8 = 18, 10 + 9 = 19.",
+   "So the numbers are 17, 18 and 19."
+  ],
+  "why": "The numbers from 11 to 19 are 1 ten and some ones.",
+  "say": [
+   "More than 6 ones:",
+   "start with 7 ones.",
+   "17, 18, 19"
+  ],
+  "answer": "17, 18, 19. 3 numbers. 16 has only 6 ones.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, ?"]}]], "write": [{"k": "eq", "rows": ["?, ?, ?"]}, {"k": "eq", "rows": ["?, ?, ?"]}, {"k": "eq", "rows": ["17, 18, 19"]}, {"k": "eq", "rows": ["17, 18, 19"]}]}
  }
 }

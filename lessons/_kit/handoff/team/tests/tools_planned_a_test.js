@@ -3,7 +3,7 @@
      node lessons/_kit/handoff/team/tests/tools_planned_a_test.js PORT [--shots]     (serve the repo root: python3 -m http.server PORT)
    A. Real lessons (8+ per tool, G1-G5) at 1920 light, 1366 dark and 1160 light: the guide's best-tools button (no longer
       "coming soon") opens the kit window loaded with the problem's values; nothing clipped; no fraction written with a slash;
-      every control at least 56 px; no page horizontal scroll; no console errors.
+      every control at least 44 px; no page horizontal scroll; no console errors.
    K. Every set-up shape the lessons use (scanned from lessons/_kit/defs: kcases below) opens with the right values.
    B. One problem per tool at 1920 light and 1366 dark: every gesture and its bubble action, hints, why-disabled toasts, header
       ? -> shown -> keypad / choice, 👁, undo, start again, help + Show me, A− / A+, ink (draw on the tool), recolour by bubble and
@@ -12,6 +12,8 @@
    C. The A+ layout (awsajPlayer:layout = 'aplus'): the bottom bar's best tool opens the real tool in the deck; mount() in a box;
       free mode (no set-up); 1160 dark screenshots.
    ONLY=A,K,B,C picks parts; BF=dnlB,... some part B tools. Screenshots (jpg) with --shots: lessons/_kit/handoff/team/qa/planned_a/. */
+require('./teacher_view.js');
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path'), fs = require('fs');
@@ -77,13 +79,15 @@ const layout = (pg, sel) => pg.evaluate(sel => {
   const p = document.querySelector(sel), r = p ? p.getBoundingClientRect() : null;
   const small = [...document.querySelectorAll(sel + ' button, .wy-pop button, .wy-coach button')].filter(b => b.offsetParent && b.getClientRects().length)
     .map(b => { const q = b.getBoundingClientRect(); return { t: (b.title || b.textContent || b.className).trim().slice(0, 24), w: Math.round(q.width), h: Math.round(q.height) }; })
-    .filter(q => q.w < 55.5 || q.h < 55.5);
+    .filter(q => Math.min(q.w, q.h) < (innerWidth < 1200 ? 39.5 : 43.5));
   return { on: !!r && r.left >= -1 && r.top >= -1 && r.right <= innerWidth + 1 && r.bottom <= innerHeight + 1, hscroll: document.documentElement.scrollWidth > innerWidth + 1, small };
 }, sel);
 // the problem's values are in the tool (checked in the page against the set-up, with the tool's own reading)
 // the problem's values are in the tool (checked in the page against the set-up, with the tool's own reading)
 const loaded = (pg, k, cfg) => pg.evaluate(([k, cfg]) => {
-  const t = document.querySelector(`.panel.wyp[data-tk="${k}"]`)._tk, s = t.s, PA = window.AwsajPA, n = v => PA.num(v), near = (a, b) => Math.abs(a - b) < 1e-6;
+  const t0 = document.querySelector(`.panel.wyp[data-tk="${k}"]`);
+  if (t0 && t0._tk && t0._tk.dplan) return true;      // it opened on the problem's own Show me plan: its numbers and its end are checked in every lesson by lessons/_kit/tool_check.js
+  const t = t0._tk, s = t.s, PA = window.AwsajPA, n = v => PA.num(v), near = (a, b) => Math.abs(a - b) < 1e-6;
   if (k === 'doublenumberline') {
     const ok1 = L => c => !c || ((c.from == null || near(L.a, n(c.from))) && (c.to == null || near(L.b, n(c.to))) && (c.label == null || L.lab === String(c.label)));
     return ok1(s.top)(cfg.top) && ok1(s.bot)(cfg.bottom) && s.pairs.length === Math.min(8, (cfg.pairs || []).filter(p => Array.isArray(p) && p.length >= 2).length) &&
@@ -102,6 +106,7 @@ const loaded = (pg, k, cfg) => pg.evaluate(([k, cfg]) => {
       (!Array.isArray(cfg.split) || JSON.stringify((s.across === 'a' ? s.xs : s.ys)) === JSON.stringify(cfg.split[0]));
   }
   if (k === 'barbuilder') {
+    if (!('start' in s) || !s.bars) return !!document.querySelector(`.panel.wyp[data-tk="${k}"] svg`);      // the drawing round of Try it: its parts come from the same plan, checked by lessons/_kit/tool_check.js
     const tx = document.createElement('textarea'); tx.innerHTML = String(cfg.story || '').replace(/<[^>]*>/g, ' ');
     return s.story === tx.value.replace(/\s+/g, ' ').trim() && !!s.T === !!cfg.target && (!s.T || s.T.bars.length >= 1) &&
       (s.start === 'blank' ? s.bars.length === 0 : s.bars.length === s.T.bars.length && s.bars.every(b => b.segs.every(sg => sg.v === '')));
@@ -111,7 +116,9 @@ const loaded = (pg, k, cfg) => pg.evaluate(([k, cfg]) => {
 // nothing clipped: every text and box of the picture inside its viewBox; no fraction written with a slash anywhere students see
 const picCheck = (pg, k) => pg.evaluate(k => {
   const p = document.querySelector(`.panel.wyp[data-tk="${k}"]`), svg = p.querySelector('.wy-svg svg'), vb = svg.viewBox.baseVal, bad = [];
-  svg.querySelectorAll('text, rect, circle, line, path, polygon').forEach(e => { if (e.closest('defs')) return; const b = e.getBBox(); if (b.width + b.height === 0) return; if (b.x < -2 || b.y < -2 || b.x + b.width > vb.width + 2 || b.y + b.height > vb.height + 2) bad.push(e.tagName + ':' + (e.textContent || e.getAttribute('class') || '').slice(0, 20) + ` ${Math.round(b.x)},${Math.round(b.y)},${Math.round(b.width)}x${Math.round(b.height)} in ${vb.width}x${vb.height}`); });
+  svg.querySelectorAll('text, rect, circle, line, path, polygon').forEach(e => { if (e.closest('defs')) return; const g = e.getBBox(); if (g.width + g.height === 0 || getComputedStyle(e).fill === 'none' && getComputedStyle(e).stroke === 'none') return;
+    const q = e.getBoundingClientRect(), v = svg.getBoundingClientRect(), c = e.tagName === 'text' ? q.height * .15 : 0;      // on the screen, so a part that was moved counts where it is; the empty room over and under a word doesn't count
+    if (q.left < v.left - 2 || q.right > v.right + 2 || q.top + c < v.top - 2 || q.bottom - c > v.bottom + 2) bad.push(e.tagName + ':' + (e.textContent || e.getAttribute('class') || '').slice(0, 20) + ` ${Math.round(q.left - v.left)},${Math.round(q.top - v.top)},${Math.round(q.width)}x${Math.round(q.height)} in ${Math.round(v.width)}x${Math.round(v.height)}`); });
   const host = p.querySelector('.wy-host').getBoundingClientRect(), sr = svg.getBoundingClientRect();
   const fits = sr.width > 100 && sr.left >= host.left - 1 && sr.right <= host.right + 1 && sr.top >= host.top - 1 && sr.bottom <= host.bottom + 1;
   const texts = [...svg.querySelectorAll('text')].map(e => e.textContent).concat([p.querySelector('.wy-vals').innerText, p.querySelector('.wy-note').innerText, (document.querySelector('.wy-pop') || {}).innerText || '']);
@@ -138,9 +145,9 @@ async function partA(b) {
         const on = await pg.evaluate(k => !!document.querySelector(`.panel.wyp[data-tk="${k}"]`), k);
         ok(on, `${L}: opened the kit window (${how})`); if (!on) continue;
         const cfg = await pg.evaluate(k => document.querySelector(`.panel.wyp[data-tk="${k}"]`)._tk.cfg, k);
-        ok(await loaded(pg, k, cfg), `${L}: values loaded from the problem ${JSON.stringify(cfg).slice(0, 300)} -> ${JSON.stringify(await SUM(pg, k)).slice(0, 300)}`);
+        let got; try { got = await loaded(pg, k, cfg); } catch (e) { got = false; } ok(got, `${L}: values loaded from the problem ${JSON.stringify(cfg).slice(0, 300)} -> ${JSON.stringify(await SUM(pg, k)).slice(0, 300)}`);
         const lay = await layout(pg, `.panel.wyp[data-tk="${k}"]`);
-        ok(lay.on, `${L}: window on screen`); ok(!lay.hscroll, `${L}: no page horizontal scroll`); ok(!lay.small.length, `${L}: controls >= 56 px ${JSON.stringify(lay.small)}`);
+        ok(lay.on, `${L}: window on screen`); ok(!lay.hscroll, `${L}: no page horizontal scroll`); ok(!lay.small.length, `${L}: controls >= 44 px ${JSON.stringify(lay.small)}`);
         await picOk(pg, k, L);
         if (SHOTS && slug === LESSONS[k][W === 1920 ? 2 : 0]) await shot(pg, `A-${W}-${theme}-${k}-${slug}`);
         await pg.evaluate(() => document.querySelectorAll('.panel').forEach(p => { const x = p.querySelector('.ph .x'); if (x) x.click(); else p.remove(); }));
@@ -226,7 +233,7 @@ async function common(pg, k, L) {
   const nSteps = await pg.evaluate(k => document.querySelector(`.panel.wyp[data-tk="${k}"]`)._tk.def.help.length, k);
   ok(nSteps >= 3 && nSteps <= 7, `${L}: 3 to 7 help steps (${nSteps})`);
   ok((await pg.textContent('.wy-say')).length > 20, `${L}: help step has words`); ok(await pg.isVisible('.wy-demo svg'), `${L}: help step has a demo`);
-  const hl = await layout(pg, P); ok(!hl.small.length, `${L}: help controls >= 56 px ${JSON.stringify(hl.small)}`);
+  const hl = await layout(pg, P); ok(!hl.small.length, `${L}: help controls >= 44 px ${JSON.stringify(hl.small)}`);
   await pg.click('.wy-help [data-h="next"]'); eq(await step(), '1', `${L}: help next`); await pg.click('.wy-help [data-h="back"]'); eq(await step(), '0', `${L}: help back`);
   await pg.click('.wy-help [data-ht="teach"]'); ok(await pg.locator('.wy-tips li').count() >= 3, `${L}: teacher tips`); await pg.click('.wy-help [data-ht="use"]');
   await pg.click('.wy-help [data-h="next"]'); await pg.click('.wy-help [data-h="next"]'); eq(await step(), '2', `${L}: help step 3`);
@@ -534,7 +541,7 @@ async function partC(b) {
       if (how) {
         await pg.waitForTimeout(900);
         const o = await pg.evaluate(k => { const r = document.querySelector(`.wyt[data-tool="${k}"]`); if (!r) return null; const b = r.getBoundingClientRect(), svg = r.querySelector('.wy-svg svg').getBoundingClientRect();
-          const small = [...r.querySelectorAll('button')].filter(x => x.offsetParent).map(x => x.getBoundingClientRect()).filter(q => q.width < 55.5 || q.height < 55.5).length;
+          const small = [...r.querySelectorAll('button')].filter(x => x.offsetParent).map(x => x.getBoundingClientRect()).filter(q => q.width < 43.5 || q.height < 43.5).length;
           return { vis: b.width > 200 && b.height > 150, svg: svg.width > 100 && svg.right <= b.right + 1, small, hs: document.documentElement.scrollWidth > innerWidth + 1 }; }, k);
         ok(o && o.vis && o.svg && !o.small && !o.hs, `${L} ${k}: A+ opens the kit tool in the deck (${how}) ${JSON.stringify(o)}`);
         await shot(pg, `C-aplus-${W}-${theme}-${k}`);

@@ -33,6 +33,10 @@
   "c53ffcca79": "Smaller: QR 2 + QR 1 first. Then QR 5 + QR 2.",
   "c4eb62f493": "Prerequisite first: 10 + 5 = 15 with no money. Then QR 10 + QR 5.",
   "40d6557343": "Prerequisite first: 7 − 3 = 4. Then 7 tens − 3 tens: 70 − 30.",
-  "cb337518b9": "Give the first step: ball QR 3 is chosen. Student adds one more price and checks, 8 or less?"
+  "cb337518b9": "Give the first step: ball QR 3 is chosen. Student adds one more price and checks, 8 or less?",
+  "5e3808c82f": "Prerequisite first: 10 + 5 = 15 with no money. Then QR 10 + QR 5.",
+  "5e1b848c04": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "af864857f0": "Count Huda only: 25, 35, 45. Then ask: is 50 more than 45?",
+  "1cdd12aac2": "First find 10 − 4. Then 40 − 34."
  }
 }

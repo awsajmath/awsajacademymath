@@ -1,0 +1,20 @@
+{
+ "10 apples. 2 apples on each plate. How many plates?": [
+  "هناك 10 تفاحات. في كل طبق تفاحتان. كم عدد الأطباق؟",
+  0,
+  12157,
+  "4e0c59600c"
+ ],
+ "24 pencils. 2 pencils in each pot. How many pots?": [
+  "هناك 24 قلم رصاص. في كل وعاء قلمان. كم عدد الأوعية؟",
+  12157,
+  15077,
+  "29ec327441"
+ ],
+ "Noor makes towers of 5. No cubes are left. How many cubes? Find 3 ways.": [
+  "تصنع نور أبراجا. في كل برج 5 مكعبات. لا يبقى أي مكعب. كم مكعبا يمكن أن يكون لدى نور؟ أوجد 3 طرق.",
+  27234,
+  25045,
+  "b59ff1141a"
+ ]
+}

@@ -1,9 +1,9 @@
 {
  "slug": "g2-pounds-and-pence-us-dollars-cents",
  "scripts": {
-  "6fa400ba62": "× 2 is *double*. / 8 groups of 2. | 2, 4, 6, 8, / 10, 12, 14, [16]. / 8 × 2 = [16].",
+  "6eba852e67": "9 needs 1 / to *make 10*. / 9 is 1 and 8. | 9 + 1 = 10. / 10 + 8 = [18]. / So 9 + 9 = [18].",
   "2f222c5b00": "I add *1 ten*. / 5 tens and 1 ten / is [6] tens. | 50 + 10 = [60].",
-  "16dae79103": "I *make the next ten*. / 25 is 5 and 20. | 75 + 5 = [80]. / [80] + 20 = [100].",
+  "16dae79103": "I *make the next ten*. / 25 is 5 and 20. | 75 + 5 = [80]. / [80] + 20 = [100]. / 75 + 25 = [100].",
   "ff35c1ec7c": "100 is *10 tens*. / I take away 3 tens. | 10 tens − 3 tens / = [7] tens. / 100 − 30 = [70].",
   "e9880738d0": "The label shows / the *value*. | The coin is / [25] dirhams.",
   "411dd38df1": "I start with the *greatest* coin / and count on. | 10, 20, 30, [35]. / There are [35] dirhams.",
@@ -25,6 +25,9 @@
   "9d32d7f696": "I start with the *greatest* coin, 50. | 60 − 50 = [10]. / I circle [50 dh] and [10 dh].",
   "a07c1cee33": "I count *riyals*, / then *dirhams*. | [A] is 2 riyals / and 25 + 10 = [35]. / I circle [A].",
   "7db8c63b8d": "More coins is not / always *more money*. | 6 coins is [6] dirhams. / 3 coins is [75] dirhams. / Luay is [not right].",
-  "7080e84708": "100 dirhams is / *1 riyal*. | 25, 50, 75, [100]. / It is [true]."
+  "7080e84708": "100 dirhams is / *1 riyal*. | 25, 50, 75, [100]. / It is [true].",
+  "48e0091b9d": "I start with the *greatest* coin / and count on. | 25, 50, 60, 70, / [75]. / There are [75] dirhams.",
+  "d9b1a0f084": "Start with the greatest coin. | [50 dh, 25 dh]",
+  "e4454b7376": "Start with the greatest coin. | [50] dh + [25] / dh + [10] dh = [85] dh"
  }
 }

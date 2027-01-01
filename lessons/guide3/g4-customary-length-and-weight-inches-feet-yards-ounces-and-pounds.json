@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Picture the size of each unit.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the best estimate for the mass of an apple?",
    "look_for": {
-    "right": "5 ounces",
-    "mistake": "Picks 5 pounds: does not picture how heavy a pound is."
+    "right": "Talal: 5 ounces",
+    "mistake": "Amna: forgets how heavy 1 pound is."
    }
   },
   {
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Pounds to ounces: multiply by 16.",
-   "ask": "How many ounces are in 5 pounds?",
+   "say": "1 foot is 12 inches.",
+   "ask": "How many inches is 2 feet?",
    "look_for": {
-    "right": "80 ounces",
-    "mistake": "Writes 21 ounces: adds 5 + 16."
+    "right": "3 feet = 36 inches · 4 feet = 48 inches · 6 feet = 72 inches. Also 5 feet = 60 inches.",
+    "mistake": "Uses 10 inches in 1 foot."
    }
   },
   {
@@ -186,21 +186,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 24 · 2: 6 · 3: 64 · 4: 60, 72, 84 · 5: 96, 112 · 6: 80 ounces",
+    "right": "1: 24 · 2: 6 · 3: 64 · 4: 60, 72, 84 · 5: 96, 112 · 6: 3 feet = 36 inches · 4 feet = 48 inches · 6 feet = 72 inches. Also 5 feet = 60 inches.",
     "mistake": "Adds instead of multiplying: writes 14 for 2 feet."
    }
   },
   {
    "n": 22,
    "say": "Work alone and show me what you learned today.",
-   "ask": "How many inches are in 5 feet?",
+   "ask": "How many inches are in 9 feet?",
    "look_for": {
-    "right": "60 inches · 48 ounces",
-    "mistake": "Writes 17 for 5 feet: adds 5 + 12, not 5 × 12."
+    "right": "108 inches · 80 ounces",
+    "mistake": "Writes 21 for 9 feet: adds 9 + 12, not 9 × 12."
    }
   },
   {
    "n": 23,
+   "say": "All 4 choices use the number 4, so think about the unit.",
+   "ask": "Which is the best estimate for a laptop?",
+   "look_for": {
+    "right": "b) 4 pounds",
+    "mistake": "Circles a) 4 ounces: does not picture how heavy an ounce is."
+   }
+  },
+  {
+   "n": 24,
    "say": "Change to the same unit before you compare.",
    "ask": "Which sign goes between 3 pounds and 50 ounces?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Each foot is 12 inches, so multiply by 12.",
    "ask": "What are the missing numbers?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Two steps: change the feet, then add the inches.",
-   "ask": "How tall is Hamad in inches?",
-   "look_for": {
-    "right": "54 inches (4 × 12 = 48, 48 + 6 = 54)",
-    "mistake": "Writes 48: forgets the 6 inches."
-   }
-  },
-  {
    "n": 26,
-   "say": "All 4 choices use the number 4, so think about the unit.",
-   "ask": "Which is the best estimate for a laptop?",
+   "say": "1 yard is 3 feet.",
+   "ask": "How many feet is 4 yards?",
    "look_for": {
-    "right": "b) 4 pounds",
-    "mistake": "Circles a) 4 ounces: does not picture how heavy an ounce is."
+    "right": "4 yards = 5 feet + 7 feet · 4 yards = 3 feet + 9 feet · 4 yards = 6 feet + 6 feet. Check: the 2 pieces add to 12 feet.",
+    "mistake": "Makes the 2 pieces add to 4."
    }
   }
  ]

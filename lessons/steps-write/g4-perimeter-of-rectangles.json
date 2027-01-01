@@ -244,20 +244,21 @@
   "answer": "2 × 7 = 14."
  },
  "ido-1": {
-  "goal": "We find: the perimeter 2 ways.",
+  "goal": "We find: the length of 1 side.",
   "steps": [
-   "Add all 4 sides: 12 + 3 + 12 + 3 = 30.",
-   "Short cut: 2 long sides: 2 × 12 = 24.",
-   "2 short sides: 2 × 3 = 6. 24 + 6 = 30.",
-   "So the perimeter is 30 cm both ways."
+   "The square has 4 equal sides. They make 32 cm.",
+   "Share 32 into 4 equal parts: 32 ÷ 4.",
+   "Think: 4 × ? = 32. 4 × 8 = 32.",
+   "So 32 ÷ 4 = 8. 1 side is 8 cm."
   ],
-  "why": "2 × 12 + 2 × 3 adds the same 4 sides.",
+  "why": "The perimeter is all 4 sides. Sharing it into 4 equal parts gives 1 side.",
   "say": [
-   "2 × 12 = 24.",
-   "2 × 3 = 6.",
-   "24 + 6 = 30 cm."
+   "4 equal sides make 32.",
+   "32 ÷ 4 = 8.",
+   "1 side is 8 cm."
   ],
-  "answer": "30 cm both ways."
+  "answer": "1 side is 8 cm.",
+  "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 8], [0, 8]], "sides": ["?", "?", "?", "?"], "ticks": [1, 1, 1, 1], "right": [0, 1, 2, 3], "trace": [0, 1, 2, 3]}]}, {"k": "gk", "p": [["t", "perimeter 32 cm", "k", 26]]}], [{"k": "bar", "rows": [{"n": [4, 8, "?", "o"], "top": "32 cm"}]}, {"k": "eq", "rows": ["32 ÷ 4 = ?"]}], [{"k": "bar", "rows": [{"n": [4, 8, "8", "o"], "top": "32 cm"}]}, {"k": "eq", "rows": ["4 × 8 = 32"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 8], [0, 8]], "sides": ["8 cm", "8 cm", "8 cm", "8 cm"], "ticks": [1, 1, 1, 1], "right": [0, 1, 2, 3], "trace": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["32 ÷ 4 = 8"]}]]
  },
  "ido-2": {
   "goal": "We find: the perimeter of the square.",
@@ -288,6 +289,7 @@
   "answer": "The perimeter is 20 cm."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "How many right angles make a full turn?"},
   "goal": "We find: how many degrees in a right angle.",
   "steps": [
    "A full turn is 360°.",
@@ -305,7 +307,7 @@
   "answer": "A right angle is 90 degrees."
  },
  "warm-3": {
-  "goal": "We find: 530 − 147 = .",
+  "goal": "We find: 530 − 147 = ?",
   "steps": [
    "Write 530 over 147, ones under ones.",
    "Ones: 0 is less than 7. Exchange 1 ten for 10 ones.",
@@ -370,6 +372,7 @@
   "fill": ["750"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "4 cm by 2 cm: what do all 4 sides add to?"},
   "goal": "We decide: is each perimeter right?",
   "steps": [
    "5 + 3 + 5 + 3 = 16. The perimeter is 16 cm. True.",
@@ -433,5 +436,22 @@
   },
   "note": "Many answers. Whole numbers: 8 by 1, 7 by 2, 6 by 3, 5 by 4. The last See it picture is a sketch, not to scale.",
   "fill": ["6", "3", "5", "4"]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "The square: 4 × 6 = 24 cm.",
+   "The rectangle also needs 24 cm.",
+   "Half of 24 is 12, so length + width = 12.",
+   "8 + 4 = 12.",
+   "So the rectangle can be 8 cm by 4 cm. There are other ways too."
+  ],
+  "why": "Opposite sides of a rectangle are equal.",
+  "say": [
+   "Find the perimeter of the square first.",
+   "8 cm by 4 cm"
+  ],
+  "answer": "8 cm by 4 cm · 7 cm by 5 cm · 10 cm by 2 cm. Also 9 by 3 or 11 by 1.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? cm by 4 cm"]}]], "write": [{"k": "eq", "rows": ["? cm by 4 cm"]}, {"k": "eq", "rows": ["? cm by 4 cm"]}, {"k": "eq", "rows": ["? cm by 4 cm"]}, {"k": "eq", "rows": ["8 cm by 4 cm"]}, {"k": "eq", "rows": ["8 cm by 4 cm", "7 cm by 5 cm", "10 cm by 2 cm"]}]}
  }
 }

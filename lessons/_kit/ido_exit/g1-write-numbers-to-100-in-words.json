@@ -1,0 +1,11 @@
+{
+ "id": "G1_Write_numbers_to_100_in_words",
+ "module": "g1_write_numbers_to_100_in_words",
+ "gap": "The Exit shows cubes and asks for the numeral and the words. Every I Do gives the number first.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ]
+}

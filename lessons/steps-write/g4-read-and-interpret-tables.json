@@ -29,7 +29,7 @@
   "answer": "8 × 7 = 56."
  },
  "warm-3": {
-  "goal": "We find: 604 − 275 = .",
+  "goal": "We find: 604 − 275 = ?",
   "steps": [
    "Write 604 over 275, ones under ones.",
    "Ones: 4 is less than 5, and there are no tens.",
@@ -48,7 +48,7 @@
   "answer": "604 − 275 = 329."
  },
  "pre-2": {
-  "goal": "We find: 45 + 27 = .",
+  "goal": "We find: 45 + 27 = ?",
   "steps": [
    "Write 45 over 27, ones under ones.",
    "Ones: 5 + 7 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
@@ -102,6 +102,7 @@
   "keep": [{"k": "own", "marks": [["ring", 10, 64, 158, 48], ["ring", 10, 120, 158, 48]]}, {"k": "own", "marks": [["ring", 178, 64, 168, 48], ["ring", 178, 120, 168, 48]]}, {"k": "bar", "rows": [{"lab": "blue", "parts": [[17, "17", "b"]]}, {"lab": "red", "parts": [[3, "3", "r"], [14, "?", "n", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "blue", "parts": [[17, "17", "b"]]}, {"lab": "red", "parts": [[3, "3", "r"], [14, "?", "n", "d"]]}]}, {"k": "eq", "rows": ["17 − 3 = ?"]}], [{"k": "bar", "rows": [{"lab": "blue", "parts": [[17, "17", "b"]]}, {"lab": "red", "parts": [[3, "3", "r"], [14, "14 more", "n", "d"]]}]}, {"k": "eq", "rows": ["17 − 3 = 14"]}]]
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "Which number is in the Thursday row?"},
   "goal": "We find: how many people swim on Thursday.",
   "steps": [
    "Find Thu in the Day column.",
@@ -140,6 +141,7 @@
   "seePics": [-1, {"k": "story", "nums": ["103"], "q": "103 people swim on the weekend (Fri and Sat). Find how many swim on Friday."}, [{"k": "own", "h": 250, "marks": [["ring", 6.0, 306.0, 281.6, 96.0]]}, {"k": "eq", "rows": ["Fri + Sat = 103"]}], {"k": "bar", "rows": [{"top": "103", "parts": [[62, "Fri: ?", "w", "d"], [41, "Sat: 41", "b"]]}]}, [{"k": "bar", "rows": [{"top": "103", "parts": [[62, "Fri: ?", "w", "d"], [41, "Sat: 41", "b"]]}]}, {"k": "eq", "rows": ["103 − 41 = ?"]}], [{"k": "bar", "rows": [{"top": "103", "parts": [[62, "Fri: ?", "w", "d"], [41, "Sat: 41", "b"]]}]}, {"k": "eq", "rows": ["103 − 41 = ?"]}]]
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "Which number is in the same row as banana?"},
   "goal": "We find: how many children chose banana.",
   "steps": [
    "Find banana in the Fruit column.",
@@ -265,6 +267,7 @@
   "answer": "2 + 3 = 5. 5 children saw more than 3 birds."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Is 120° more or less than a right angle?"},
   "goal": "We decide: is 120° acute, right or obtuse?",
   "steps": [
    "A right angle is 90°.",
@@ -334,6 +337,7 @@
   "fill": ["46"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "Which runner has the smallest time?"},
   "goal": "We decide: did Omar win the race?",
   "steps": [
    "The numbers are seconds. Fewer seconds means faster.",
@@ -372,6 +376,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 3, "2": "Which time is the smallest?"},
   "goal": "We find: the winner of the 50 m run.",
   "steps": [
    "The numbers are seconds. Fewer seconds means faster.",
@@ -402,38 +407,24 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: Ali's change from QR 20.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "2 sandwiches and 1 juice: 6 + 6 + 3 = 15.",
-   "Take the cost away from QR 20.",
-   "So 20 − 15 = 5. The change is QR 5."
+   "1 sandwich is QR 6. 2 sandwiches are QR 12.",
+   "15 − 12 = 3.",
+   "1 juice is QR 3.",
+   "So Ali can buy 2 sandwiches and 1 juice. There are other ways too."
   ],
-  "why": "The cost and the change together make QR 20.",
+  "why": "The table shows the price of 1 of each food.",
   "say": [
-   "The food costs 15 riyals.",
-   "Take 15 from 20.",
-   "The change is 5 riyals."
+   "Read the price of each food first.",
+   "2 sandwiches + 1 juice + 0",
+   "fruit cups = QR 15"
   ],
-  "answer": "Ali's change is QR 5.",
-  "pic": {
-   "fp": "1osuaj0",
-   "make": [
-    ["Put out 20 counters. Each counter is QR 1. This is Ali's QR 20.", {"k": "gk", "p": [["cu", [[20, "y"]], {"per": 10}]]}],
-    ["Pay for 1 sandwich. Take away 6.", [{"k": "own", "marks": [["path", "M4.0,60.0 L333.6,60.0 L333.6,116.0 L4.0,116.0 Z", "r"]], "h": 165}, {"k": "gk", "p": [["cu", [[14, "y"], [6, "o"]], {"per": 10, "x": 6}]]}]],
-    ["Pay for the second sandwich. Take away 6 more.", [{"k": "own", "marks": [["path", "M4.0,60.0 L333.6,60.0 L333.6,116.0 L4.0,116.0 Z", "r"]], "h": 165}, {"k": "gk", "p": [["cu", [[8, "y"], [12, "o"]], {"per": 10, "x": 12}]]}]],
-    ["Your turn: pay for the juice, QR 3. Then count what is left.", [{"k": "own", "marks": [["path", "M4.0,116.0 L333.6,116.0 L333.6,172.0 L4.0,172.0 Z", "r"]], "h": 165}, {"k": "gk", "p": [["cu", [[8, "y"], [12, "o"]], {"per": 10, "x": 12}]]}]]
-   ],
-   "see": [
-    ["Read the story two times. Point to the price of a sandwich and a juice.", {"k": "own", "marks": [["path", "M4.0,60.0 L333.6,60.0 L333.6,116.0 L4.0,116.0 Z", "r"], ["path", "M4.0,116.0 L333.6,116.0 L333.6,172.0 L4.0,172.0 Z", "r"]]}],
-    ["Draw a bar for QR 20. Show 2 sandwiches, 1 juice and the change.", [{"k": "own", "marks": [["path", "M4.0,60.0 L333.6,60.0 L333.6,116.0 L4.0,116.0 Z", "r"], ["path", "M4.0,116.0 L333.6,116.0 L333.6,172.0 L4.0,172.0 Z", "r"]], "h": 165}, {"k": "bar", "rows": [{"lab": "", "top": "QR 20", "parts": [[6, "QR 6", "o"], [6, "QR 6", "o"], [3, "QR 3", "g"], [5, "?", "w"]]}]}]],
-    ["Add the food: 6 + 6 + 3 = ?", [{"k": "own", "marks": [["path", "M4.0,60.0 L333.6,60.0 L333.6,116.0 L4.0,116.0 Z", "r"], ["path", "M4.0,116.0 L333.6,116.0 L333.6,172.0 L4.0,172.0 Z", "r"]], "h": 165}, {"k": "bar", "rows": [{"lab": "", "top": "QR 20", "parts": [[6, "QR 6", "o"], [6, "QR 6", "o"], [3, "QR 3", "g"], [5, "?", "w"]], "under": [[0, 2, "?"]]}]}]],
-    ["6 + 6 + 3 = 15. The food costs QR 15.", [{"k": "own", "marks": [["path", "M4.0,60.0 L333.6,60.0 L333.6,116.0 L4.0,116.0 Z", "r"], ["path", "M4.0,116.0 L333.6,116.0 L333.6,172.0 L4.0,172.0 Z", "r"]], "h": 165}, {"k": "bar", "rows": [{"lab": "", "top": "QR 20", "parts": [[6, "QR 6", "o"], [6, "QR 6", "o"], [3, "QR 3", "g"], [5, "?", "w"]], "under": [[0, 2, "QR 15"]]}]}]],
-    ["So take the food away from QR 20. Write the change.", [{"k": "own", "marks": [["path", "M4.0,60.0 L333.6,60.0 L333.6,116.0 L4.0,116.0 Z", "r"], ["path", "M4.0,116.0 L333.6,116.0 L333.6,172.0 L4.0,172.0 Z", "r"]], "h": 165}, {"k": "bar", "rows": [{"lab": "", "top": "QR 20", "parts": [[6, "QR 6", "o"], [6, "QR 6", "o"], [3, "QR 3", "g"], [5, "?", "w"]], "under": [[0, 2, "QR 15"]]}]}]]
-   ]
-  },
-  "fill": ["QR 5"]
+  "answer": "2 sandwiches + 1 juice + 0 fruit cups = QR 15 · 1 sandwich + 3 juices + 0 fruit cups = QR 15 · 0 sandwiches + 1 juice + 3 fruit cups = QR 15. Also 5 juices. Ali can buy 0 of a food.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 sandwiches + 1 juice + ? fruit cups = QR 15"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 sandwiches + 1 juice + ? fruit cups = QR 15"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 sandwiches + 1 juice + ? fruit cups = QR 15"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 sandwiches + 1 juice + ? fruit cups = QR 15"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 sandwiches + 1 juice + 0 fruit cups = QR 15", "1 sandwich + 3 juices + 0 fruit cups = QR 15", "0 sandwiches + 1 juice + 3 fruit cups = QR 15"]}]]}
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "Which number has 3 tens?"},
   "goal": "We find: the day with the most books.",
   "steps": [
    "Compare the tens first. 14 and 17 have 1 ten.",
@@ -465,6 +456,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "In 4B, are there more girls or more boys?"},
   "goal": "We decide: which classes have more girls than boys?",
   "steps": [
    "4A: 13 girls > 12 boys. Yes.",
@@ -496,6 +488,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 3, "1": "Which numbers can “5 or more” mean?"},
   "goal": "We decide: why is Tamim wrong?",
   "steps": [
    "Tamim says exactly 5 birds. Exactly 5 means only 5.",
@@ -525,5 +518,24 @@
    ]
   },
   "fill": ["more"]
+ },
+ "youdo-8": {
+  "goal": "We find: how many boys and girls are in each class.",
+  "steps": [
+   "4A: pick 12 boys.",
+   "28 − 12 = 16 girls. 16 is more than 12.",
+   "4B: pick 15 boys.",
+   "28 − 15 = 13 girls. 13 is less than 15.",
+   "So both rows work."
+  ],
+  "why": "Each row shows 1 class.",
+  "say": [
+   "Read the row across.",
+   "Boys and girls make 28.",
+   "4A: 12 boys, 16 girls",
+   "4B: 15 boys, 13 girls"
+  ],
+  "answer": "4A: 12 boys, 16 girls 4B: 15 boys, 13 girls. Check: boys + girls = 28 in each class.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4A: 12 boys, ? girls 4B: ? boys, ? girls"]}]], "write": [{"k": "eq", "rows": ["4A: 12 boys, ? girls 4B: ? boys, ? girls"]}, {"k": "eq", "rows": ["4A: 12 boys, 16 girls 4B: ? boys, ? girls"]}, {"k": "eq", "rows": ["4A: 12 boys, 16 girls 4B: 15 boys, ? girls"]}, {"k": "eq", "rows": ["4A: 12 boys, 16 girls 4B: 15 boys, 13 girls"]}, {"k": "eq", "rows": ["4A: 12 boys, 16 girls 4B: 15 boys, 13 girls"]}]}
  }
 }

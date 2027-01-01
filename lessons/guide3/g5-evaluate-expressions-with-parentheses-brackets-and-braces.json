@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "Three layers: ( ), then [ ], then { }.",
-   "ask": "What is the final answer?",
+   "say": "Inside out again. Now each value goes in its color box.",
+   "ask": "Which layer is first?",
    "look_for": {
-    "right": "{20 − [2 × 4]} ÷ 4 · {20 − 8} ÷ 4 · 12 ÷ 4 · 3",
-    "mistake": "Working left to right: 20 − 2 first."
+    "right": "( ) = 4 · [ ] = 8 · { } = 12 · Answer 3",
+    "mistake": "Writes 12 for the answer: forgets the ÷ 4 outside."
    }
   },
   {
    "n": 10,
-   "say": "Let's finish this one together.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the answer?",
    "look_for": {
-    "right": "( ) = 10; [ ] = 30; Answer 25",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Talal: ( ) = 10; [ ] = 30; Answer 25",
+    "mistake": "Fatima: multiplies 4 × 3 first, not 6 + 4."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Now try this one on your own.",
-   "ask": "What is your answer?",
+   "say": "Work backward from 10.",
+   "ask": "What must the [ ] make?",
    "look_for": {
-    "right": "( ) = 8; [ ] = 16; { } = 10; Answer 50",
-    "mistake": "Guesses without looking at the picture."
+    "right": "( 3 + 4 ) × 2 − 4 = 10 · ( 5 + 2 ) × 2 − 4 = 10 · ( 6 + 1 ) × 2 − 4 = 10. The 2 numbers add to 7. 0 and 7 also work.",
+    "mistake": "Makes the 2 numbers add to 10."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is the value of each layer?",
    "look_for": {
-    "right": "1: ( ) = 8 · Answer 16 · 2: ( ) = 5 · [ ] = 5 · Answer 20 · 3: ( ) = 9 · [ ] = 3 · Answer 6 · 4: ( ) = 6 · [ ] = 30 · Answer 10 · 5: ( ) = 5 · [ ] = 20 · { } = 30 · Answer 10 · 6: ( ) = 8 · [ ] = 16 · { } = 10 · Answer 50",
+    "right": "1: ( ) = 8 · Answer 16 · 2: ( ) = 5 · [ ] = 5 · Answer 20 · 3: ( ) = 9 · [ ] = 3 · Answer 6 · 4: ( ) = 6 · [ ] = 30 · Answer 10 · 5: ( ) = 5 · [ ] = 20 · { } = 30 · Answer 10 · 6: ( 3 + 4 ) × 2 − 4 = 10 · ( 5 + 2 ) × 2 − 4 = 10 · ( 6 + 1 ) × 2 − 4 = 10. The 2 numbers add to 7. 0 and 7 also work.",
     "mistake": "Skipping a layer."
    }
   },
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "In this problem we draw ( ) and [ ] to make it true.",
-   "ask": "What is your answer?",
+   "say": "Work out the ( ) first.",
+   "ask": "What is 8 − 2?",
    "look_for": {
-    "right": "2 × [(3 + 4) − 1] = 2 × [7 − 1] = 2 × 6 = 12 (2 × (3 + 4 − 1) also works)",
-    "mistake": "Putting ( ) round 2 × 3 (gives 9)."
+    "right": "3 × (8 − 2) + 4 = 22 · 3 × (8 − 2 + 4) = 30 · 3 × 8 − (2 + 4) = 18. (3 × 8) − 2 + 4 = 26 also works.",
+    "mistake": "Works from left to right and does not do the ( ) first."
    }
   }
  ]

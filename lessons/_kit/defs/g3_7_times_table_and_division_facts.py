@@ -243,7 +243,7 @@ L["warm4_guides"] = [
        point="11 ones is 1 ten and 1 one, so we exchange.", ell="Frame: “63 + 28 = ___.”", tier2="Give base 10 blocks to make 63 and 28.",
        watch="Writing 811 (no regrouping). Response: “11 ones: make a ten.”", tools=[COL_T("+", 63, 28), NL_T(60, 95, 5, marks=[63], jumps=[[63, 83, "+20"], [83, 91, "+8"]])],
        support=S(["Make 63 and 28 with tens and ones.", "Put the ones together: 11. Swap 10 ones for 1 ten.", "Count: 9 tens and 1 one = 91."],
-                 ["Draw a number line.", "Jump 20 from 63 to 83.", "Jump 8 from 83 to 91."], "“10 ones make 1 ten.”", "Try 63 + 20 first, then add 8.",
+                 ["Draw a number line.", "Jump 8 from 63 to 71.", "Jump 20 from 71 to 91."], "“10 ones make 1 ten.”", "Try 63 + 20 first, then add 8.",
                  [COL_T("+", 63, 28)])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

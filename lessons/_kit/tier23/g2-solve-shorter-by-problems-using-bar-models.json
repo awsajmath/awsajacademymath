@@ -1,8 +1,8 @@
 {
  "slug": "g2-solve-shorter-by-problems-using-bar-models",
  "lines": {
+  "2972046f83": "Fewer: do the ones only (6 + 2 = 8). Then the tens (3 + 4).",
   "d804d82e07": "Give the first step: start at 50 is written. Student counts on 25.",
-  "b61e7de3f6": "Smaller: 3 groups of 10 first (30), then 6 groups.",
   "d5456c545e": "Say it first: count 100, 200, 300 aloud with a finger on each mark. Then keep going to the arrow.",
   "cafe60c5d6": "Prerequisite first: exchange 1 ten in 85 to show 7 tens and 15 ones. Then 15 − 7.",
   "5637a0b363": "Prerequisite first: 5 − 3 = 2. Then say it as tens: 5 tens − 3 tens.",
@@ -25,6 +25,9 @@
   "96d0adcf23": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "b5859ce605": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "125b4b27b8": "Partly done: 38 is in the card bar. Student writes 75 in the poster bar, then finds the gap.",
-  "3ec7401bc6": "Fewer: cover the marker sentence. Student compares only 19 and 9."
+  "3ec7401bc6": "Fewer: cover the marker sentence. Student compares only 19 and 9.",
+  "6b5dbae6d1": "Smaller: 13 and 7 first (gap 6). Then 43 and 27.",
+  "8947844aab": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "45b57903ee": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

@@ -164,6 +164,7 @@ def as_fraction(t):
 
 def match_one(r, a):
     """None when the LOOK FOR answer r agrees with the slide's answer a, said in words or as a fraction, else the reason."""
+    r = re.sub(r"^(?!Yes|No:|True|False|Both|Exit)[A-Z][a-z]+: ", "", r)                     # Talk first (We Do 1): "Noor: 5 cubes" starts with who is right
     why = match_exact(r, a)
     return why and match_exact(as_fraction(r), as_fraction(a)) and why
 

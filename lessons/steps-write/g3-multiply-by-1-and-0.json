@@ -181,6 +181,7 @@
   "answer": "5 × 1 = 5 and 5 × 3 = 15, so 5 × 1 × 3 = 15."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How do we write 6 groups of 1 with ×?"},
   "goal": "We find: a multiplication for the strawberries.",
   "steps": [
    "Count the plates. There are 6 groups.",
@@ -245,6 +246,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "What is in each group? How many in all?"},
   "goal": "We decide: is 9 × 0 = 9 true or false?",
   "steps": [
    "9 × 0 is 9 groups of 0.",
@@ -262,6 +264,7 @@
   "answer": "Faisal is wrong, so it is False, because 9 × 0 = 0."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Which product is greater: 0 or 7?"},
   "goal": "We decide: which is greater, 379 × 0 or 1 × 7?",
   "steps": [
    "a) 379 × 0: a factor is 0. 379 × 0 = 0.",
@@ -278,6 +281,7 @@
   "answer": "1 × 7 is greater, so we circle b)."
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "How many strawberries are in 5 groups of 1?"},
   "goal": "We find: a multiplication for the strawberries.",
   "steps": [
    "Count the plates. There are 5 groups.",
@@ -327,6 +331,7 @@
   "keep": [{"k": "gk", "p": [["grp", 3, 1, {}], ["eq", "3 × 1 = {b:3}", 36]]}, {"k": "gk", "p": [["grp", 1, 9, {}], ["eq", "1 × 9 = {b:9}", 36]]}, {"k": "gk", "p": [["grp", 7, 0, {"t": " "}], ["eq", "7 × 0 = {b:0}", 36]]}, {"k": "gk", "p": [["eq", "3 × 1 = {b:3}", 42], ["eq", "1 × 9 = {b:9}", 42], ["eq", "7 × 0 = {b:0}", 42]]}]
  },
  "youdo-2": {
+  "asks": {"n": 5, "2": "Which number times 12 makes 0?"},
   "goal": "We find: 1 × ? = 14 and 12 × ? = 0",
   "steps": [
    "1 × ? = 14. × 1 keeps the number.",
@@ -346,6 +351,7 @@
   "keep": [{"k": "gk", "p": [["grp", 1, 14, {"t": "14"}], ["eq", "1 × [?] = 14", 36]]}, {"k": "gk", "p": [["grp", 1, 14, {"t": "14", "c": ["b"]}], ["eq", "1 × {b:14} = 14", 36]]}, {"k": "gk", "p": [["grp", 12, 0, {"t": "?"}], ["eq", "12 × [?] = 0", 36]]}, {"k": "gk", "p": [["grp", 12, 0, {"t": "0", "c": ["b"]}], ["eq", "12 × {b:0} = 0", 36]]}, {"k": "gk", "p": [["grp", 1, 14, {"t": "14", "c": ["b"]}], ["eq", "1 × {b:14} = 14", 36], ["grp", 12, 0, {"t": "0", "c": ["b"]}], ["eq", "12 × {b:0} = 0", 36]]}]
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "What is 0 groups of 16?"},
   "goal": "We find: which calculations have a product of 0?",
   "steps": [
    "a) 39 × 1 = 39. Not 0.",
@@ -364,6 +370,7 @@
   "keep": [{"k": "gk", "p": [["row", ["grp", 3, 1, {"t": "1"}], ["t", "...", "k", 34], ["grp", 1, 1, {"t": "1"}], {"gap": 16}], ["eq", "39 × 1 = {b:39}", 36]]}, {"k": "gk", "p": [["row", ["grp", 3, 1, {"t": "0"}], ["t", "...", "k", 34], ["grp", 1, 1, {"t": "0"}], {"gap": 16}], ["eq", "95 × 0 = {b:0}", 36]]}, {"k": "gk", "p": [["t", "no groups of 16", "k", 30], ["eq", "0 × 16 = {b:0}", 36]]}, {"k": "gk", "p": [["row", ["grp", 3, 1, {"t": "1"}], ["t", "...", "k", 34], ["grp", 1, 1, {"t": "1"}], {"gap": 16}], ["eq", "42 × 1 = {b:42}", 36]]}, {"k": "gk", "p": [["tbl", [["39 × 1 = 39", "95 × 0 = 0"], ["0 × 16 = 0", "42 × 1 = 42"]], {"hl": [[0, 1], [1, 0]]}], ["opt", ["a) 39 × 1", "b) 95 × 0", "c) 0 × 16", "d) 42 × 1"], {"per": 2}]]}]
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "Which number times 25 keeps it 25?"},
   "goal": "We find: b in 37 × b = 0 and in 25 × b = 25.",
   "steps": [
    "37 × b = 0. The product is 0.",
@@ -383,6 +390,7 @@
   "keep": [0, {"k": "gk", "p": [["row", ["grp", 3, 1, {"t": "0"}], ["t", "...", "k", 34], ["grp", 1, 1, {"t": "0"}], {"gap": 16}], ["eq", "37 × {b:0} = 0", 36], ["eq", "b = {b:0}", 32]]}, 2, {"k": "gk", "p": [["row", ["grp", 3, 1, {"t": "1"}], ["t", "...", "k", 34], ["grp", 1, 1, {"t": "1"}], {"gap": 16}], ["eq", "25 × {b:1} = 25", 36], ["eq", "b = {b:1}", 32]]}, {"k": "gk", "p": [["row", ["eq", "37 × {b:0} = 0", 36], ["eq", "b = {b:0}", 36], {"gap": 60}], ["row", ["eq", "25 × {b:1} = 25", 36], ["eq", "b = {b:1}", 36], {"gap": 60}]]}]
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "Eman got 9. What did Eman do with 1 and 8?"},
   "goal": "We decide: is 1 × 8 = 9 true or false?",
   "steps": [
    "1 × 8 is 1 group of 8.",
@@ -400,20 +408,21 @@
   "answer": "Eman is wrong, so it is False, because 1 × 8 = 8."
  },
  "youdo-6": {
-  "goal": "We find: b in (3 × 6) × 8 = b × (6 × 8).",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Left side: the factors are 3, 6 and 8.",
-   "Right side: the factors are b, 6 and 8.",
-   "Only the grouping changes. The factors stay the same.",
-   "So b = 3."
+   "Try 7 and 1.",
+   "7 × 1 = 7. 7 + 1 = 8.",
+   "7 is less than 8.",
+   "So 7 × 1 < 7 + 1 is true. There are other ways too."
   ],
-  "why": "Both sides multiply 3, 6 and 8, so b must be 3.",
+  "why": "× 1 changes nothing. × 0 makes 0.",
   "say": [
-   "Same factors: 3, 6 and 8.",
-   "Only the grouping changes.",
-   "b = 3."
+   "Multiply by 1: it stays 7.",
+   "Add 1: it is 8.",
+   "7 × 1 < 7 + 1"
   ],
-  "answer": "B = 3."
+  "answer": "7 × 1 < 7 + 1 · 9 × 0 < 9 + 0 · 25 × 1 < 25 + 1. One number must be 1 or 0. Not 0 and 0.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["7 × 1 < 7 + 1"]}]], "write": [{"k": "eq", "rows": ["7 × 1 < 7 + 1"]}, {"k": "eq", "rows": ["7 × 1 < 7 + 1"]}, {"k": "eq", "rows": ["7 × 1 < 7 + 1"]}, {"k": "eq", "rows": ["7 × 1 < 7 + 1", "9 × 0 < 9 + 0", "25 × 1 < 25 + 1"]}]}
  },
  "youdo-7": {
   "goal": "We find: the product of all the cards.",
@@ -448,6 +457,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "How many are in 11 groups of 0?"},
   "goal": "We find: 11 × 1 = ? and 11 × 0 = ?",
   "steps": [
    "11 × 1: 11 groups of 1 is 11.",
@@ -465,6 +475,7 @@
   "keep": [[{"k": "grp", "n": 11, "each": 1}, {"k": "gk", "p": [["eq", "11 × 1 = 11", 36]]}], [{"k": "grp", "n": 11, "each": 0}, {"k": "gk", "p": [["eq", "11 × 0 = 0", 36]]}], [{"k": "tab", "head": ["Groups", "In each group", "In all"], "rows": [["11", "1", "11"], ["11", "0", "0"]], "hc": [2]}, {"k": "gk", "p": [["eq", "11 × 1 = {b:11}", 36], ["eq", "11 × 0 = {b:0}", 36]]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Is 15 × 0 = 15 true or false?"},
   "goal": "We decide: is 15 × 0 = 15 true or false?",
   "steps": [
    "15 × 0 is 15 groups of 0.",
@@ -516,6 +527,7 @@
   "keep": [{"k": "gk", "p": [["grp", 6, 1, {"lab": ["1", "2", "3", "4", "5", "6"]}], ["eq", "6 × 1 = {b:6}", 36]]}, {"k": "gk", "p": [["grp", 1, 4, {}], ["eq", "1 × 4 = {b:4}", 36]]}, {"k": "gk", "p": [["t", "no groups of 8", "k", 30], ["eq", "0 × 8 = {b:0}", 36]]}, {"k": "gk", "p": [["eq", "6 × 1 = {b:6}", 42], ["eq", "1 × 4 = {b:4}", 42], ["eq", "0 × 8 = {b:0}", 42]]}]
  },
  "youdo-11": {
+  "asks": {"n": 4, "1": "× 1 keeps the number. What does × 0 do?"},
   "goal": "We decide: which is greater, 250 × 1 or 250 × 0?",
   "steps": [
    "× 1 keeps the number: 250 × 1 = 250.",
@@ -601,5 +613,21 @@
     [{"k": "arr", "r": 5, "c": 6, "side": "5 rows", "top": "6"}, {"k": "gk", "p": [["eq", "5 × 6 = {b:30}", 34]]}]
    ]
   }
+ },
+ "youdo-13": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Write the 1 first.",
+   "Find 2 numbers that make 12: 3 and 4.",
+   "1 × 3 = 3. 3 × 4 = 12.",
+   "So 1 × 3 × 4 = 12. There are other ways too."
+  ],
+  "why": "Multiplying by 1 keeps the number the same.",
+  "say": [
+   "The 1 does not change the product.",
+   "1 × 3 × 4 = 12"
+  ],
+  "answer": "1 × 3 × 4 = 12 · 1 × 2 × 6 = 12. Also 1 × 1 × 12. A new order is the same way.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 × ? × ? = 12"]}]], "write": [{"k": "eq", "rows": ["1 × ? × ? = 12"]}, {"k": "eq", "rows": ["1 × 3 × 4 = 12"]}, {"k": "eq", "rows": ["1 × 3 × 4 = 12"]}, {"k": "eq", "rows": ["1 × 3 × 4 = 12", "1 × 2 × 6 = 12"]}]}
  }
 }

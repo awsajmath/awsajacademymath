@@ -1,0 +1,232 @@
+{
+ "id": "G1_Recognise_2D_and_3D_shapes",
+ "module": "g1_recognise_2d_and_3d_shapes",
+ "gap": "The goal is to name and sort. The Exit only sorted, and no I Do named 3D shapes.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, wide=True, prompt=\"Match the shape to its name. Write the letter.\", svg=(lambda C: C.W(svg.side_by_side(C.strip([(\"cube\", \"yellow\"), (\"cone\", \"orange\"), C.S(SQUARE, \"green\")], size=86, letters=True, gap=14), C.name_cards([\"cone\", \"square\", \"cube\"]), gap=36)))(__import__(\"defs._yb14_c\", fromlist=[\"S\"])), work=\"\", a=\"cone B · square C · cube A\")",
+   "g": {
+    "intro": "In this problem we match 3 shapes to their names.",
+    "teach": "A cube is solid. A square is flat. A cone has a point.",
+    "how": [
+     "A is solid with square faces: cube.",
+     "B has a point: cone.",
+     "C is flat with 4 equal sides: square."
+    ],
+    "say": "The *cone* has a point: [B]. / The *square* is flat: [C]. / The *cube* is solid: [A].",
+    "tier": "First task: point to the cone. Then name the other 2.",
+    "watch": "Writing A for the square. Response: “Can you hold it? Is it flat or solid?”",
+    "concrete": [
+     "Hold a cube, a cone and a card square.",
+     "Say each name.",
+     "Put each one on its name card."
+    ],
+    "visual": [
+     "Point to A, B and C.",
+     "Say flat or solid for each one.",
+     "Read each name. Write the letter."
+    ],
+    "words": "Which one has a point? Which one is flat?",
+    "best": [
+     {
+      "k": "shapes3d",
+      "shapes": [
+       "cube",
+       "cone"
+      ]
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "cube",
+       "cone",
+       "square"
+      ],
+      "groups": [
+       "cone",
+       "square",
+       "cube"
+      ],
+      "answers": [
+       2,
+       0,
+       1
+      ]
+     },
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "square"
+      ],
+      "show": [
+       "sides"
+      ],
+      "task": {
+       "t": "match",
+       "left": [
+        "cube yellow",
+        "cone orange",
+        "square green"
+       ],
+       "right": [
+        "cone",
+        "square",
+        "cube"
+       ],
+       "by": "solid",
+       "abc": 1,
+       "names": 1
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "Which shape is a cone? Which shapes are 2D?",
+    "right": "1: cone B, square C, cube A · 2: 2D: A, C · 3D: B, D",
+    "mistake": "Writes A for the square: names the cube by its face."
+   },
+   "steps": {
+    "goal": "We find: the letter for each name.",
+    "steps": [
+     "Look at A, B and C.",
+     "A cone has a point. It is B.",
+     "A square is flat. It is C.",
+     "So A is the cube. It is solid. Its faces are squares."
+    ],
+    "why": "A cube is solid. A square is flat.",
+    "say": [
+     "B is a cone.",
+     "C is a square.",
+     "A is a cube."
+    ],
+    "answer": "Cone B, square C, cube A.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        3,
+        46,
+        298,
+        84,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        104,
+        40,
+        92,
+        94,
+        "r"
+       ],
+       [
+        "t",
+        612,
+        45,
+        "B",
+        "r",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        204,
+        40,
+        92,
+        94,
+        "r"
+       ],
+       [
+        "t",
+        612,
+        45,
+        "B",
+        "b",
+        34
+       ],
+       [
+        "t",
+        612,
+        117,
+        "C",
+        "r",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        40,
+        92,
+        94,
+        "r"
+       ],
+       [
+        "t",
+        612,
+        45,
+        "B",
+        "b",
+        34
+       ],
+       [
+        "t",
+        612,
+        117,
+        "C",
+        "b",
+        34
+       ],
+       [
+        "t",
+        612,
+        189,
+        "A",
+        "r",
+        34
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "show": {
+    "v": [
+     "B",
+     "C",
+     "A"
+    ],
+    "at": {
+     "10": "A, C",
+     "12": "B, D"
+    }
+   },
+   "line": "Names a cone, a square and a cube.",
+   "materials": "1 cube, 1 cone, 1 paper square"
+  }
+ }
+}

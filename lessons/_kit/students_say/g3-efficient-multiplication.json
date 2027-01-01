@@ -24,9 +24,13 @@
   "e118093486": "× 5 is *half* / of × 10. | 26 × 10 = [260]. / Half of 260 / is [130].",
   "c220891088": "8 is 2 × 2 × 2. / I *double* 3 times. | [14], [28], [56]. / So 7 × 8 = [56].",
   "38ec38b81a": "21 × 3 is / 1 *more* group of 3. / So I add 3. | [60] + 3 = [63]. / 21 × 3 = [63], / not 57.",
-  "7db8a1455d": "× 5 is *half* / of × 10. | 18 × 10 = [180]. / Half of [180] / is [90].",
+  "7db8a1455d": "× 5 is *half* / of × 10. | 18 × 10 = [180]. / Half of [180] / is [90]. / 18 × 5 = [90].",
   "fc69035ee9": "Two ways, / the *same answer*. / I choose fewer steps. | [50] + [30] = [80]. / 8 × 10 = [80].",
-  "7887fa7d9e": "× 5 is *half* / of × 10. | 26 × 10 = [260]. / Half of [260] / is [130].",
-  "48c5f0bf2e": "I *halve* 22, / I *double* 5. / The total stays the same. | 11 × 10 = [110]. / So 22 × 5 = [110]."
+  "7887fa7d9e": "× 5 is *half* / of × 10. | 26 × 10 = [260]. / Half of [260] / is [130]. / 26 × 5 = [130].",
+  "48c5f0bf2e": "I *halve* 22, / I *double* 5. / The total stays the same. | 11 × 10 = [110]. / So 22 × 5 = [110].",
+  "73feda24e7": "Halve one and double the other. / The answer stays the same. | 12 × 6 / = [6] × [12] = [72]",
+  "ccfa8fe459": "Two ways, / the *same answer*. | Omar: 50 + 20 = [70]. / Ebtisam: half of 140 / is [70]. / 14 × 5 = [70].",
+  "1d4f349795": "Halve 18: [9]. / Double 5: [10]. | 9 × 10 = [90]. | I chose this way *because* / it is [1 easy fact].",
+  "504e13a7bb": "I chose [13 × 10]. / 13 × 10 = [130]. | I chose it *because* / it is [1 easy fact]."
  }
 }

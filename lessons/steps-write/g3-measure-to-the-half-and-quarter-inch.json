@@ -16,6 +16,7 @@
   "keep": [{"k": "open", "stops": ["7:30", "?"], "at": [0.0, 100.0]}, {"k": "open", "stops": ["7:30", "?"], "at": [0.0, 100.0], "jumps": [[0, 1, "+2 h"]]}, {"k": "gk", "p": [["nl", 450, 570, 120, {"j": [[450, 570, "+2 h", 1]], "m": {"450": "r", "570": "b"}, "n": {"450": "7:30", "570": "9:30"}}]]}]
  },
  "warm-1": {
+  "asks": {"n": 3, "2": "Put the notes and the coin together. What is the total?"},
   "goal": "We find: the total of QR 5, QR 1 and 50 dh.",
   "steps": [
    "Count on the notes: QR 5, QR 6.",
@@ -62,6 +63,7 @@
   "answer": "63 ÷ 7 = 9."
  },
  "exit-0": {
+  "asks": {"n": 5, "4": "How many small steps come after 5?"},
   "goal": "We find: the length of the pencil to the nearest half inch.",
   "steps": [
    "Each inch has 2 equal parts. Each small step is 1/2 inch.",
@@ -81,6 +83,7 @@
   "keep": [[{"k": "own", "marks": [["fill", 30.0, 66, 36.0, 44, "y"], ["fill", 66.0, 66, 36.0, 44, "b"]]}, {"k": "eq", "rows": ["1 small step = 1/2 inch"], "size": 32}], {"k": "own", "marks": [["ring", 15, 8, 30, 140]]}, {"k": "own", "marks": [["ring", 373, 112, 34, 36], ["line", 390, 4, 390, 66, "r"]]}, [{"k": "own", "marks": [["fill", 390.0, 66, 36.0, 44, "y"]]}, {"k": "eq", "rows": ["each small step = 1/2 inch"], "size": 32}], [{"k": "own", "marks": [["fill", 390.0, 66, 36.0, 44, "y"]]}, {"k": "gk", "p": [["eq", "5 + 1/2 = {b:5 1/2} inches", 36]]}]]
  },
  "exit-1": {
+  "asks": {"n": 5, "4": "How many small steps come after 1?"},
   "goal": "We find: the length of the crayon to the nearest quarter inch.",
   "steps": [
    "Each inch has 4 equal parts. Each small step is 1/4 inch.",
@@ -263,24 +266,22 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-6": {
-  "goal": "We find: how long the crayon is from its start to its end.",
+  "asks": {"n": 4, "2": "Which marks are between 2 and 3?"},
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Each inch has 4 equal parts. Each small step is 1/4 inch.",
-   "The crayon does not start at 0. It starts at 1.",
-   "Jump 1 inch at a time from 1 to 3. Count the jumps.",
-   "Count the small steps after 3, 1/4 inch each.",
-   "2 quarter steps are the same as 1 half inch.",
-   "So 2 inches and 2 small steps. That is 1/2 inch. The crayon is 2 1/2 inches long."
+   "Look between 2 and 3 on the ruler.",
+   "There are 4 equal parts, so each part is 1 fourth.",
+   "The marks are 1, 2 and 3 fourths after 2.",
+   "So there are 3 lengths."
   ],
-  "why": "We count the jumps from the start, not from 0. Then we count the small steps.",
+  "why": "4 fourths make 1 inch.",
   "say": [
-   "Start at 1, not 0.",
-   "Count the jumps, then the small steps.",
-   "It is 2 1/2 inches."
+   "Count the marks after 2:",
+   "1, 2, 3 fourths.",
+   "2 1/4 inches"
   ],
-  "answer": "It starts at 1 and ends at 3 1/2. The crayon is 2 1/2 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "keep": [0, 1, 2, 3, {"k": "frac", "items": [[2, 4, "2/4"], [1, 2, "1/2"]]}, [{"k": "rule", "hi": 5, "unit": "in", "obj": [1, 3.5, "crayon"], "mm": true}, {"k": "line", "lo": 0, "hi": 5, "step": 0.25, "lab": 1, "jumps": [[1, 2, "1"], [2, 3, "2"], [3, 3.5, "1/2"]]}, {"k": "eq", "rows": ["2 + 1/2 = 2 1/2"]}]]
+  "answer": "2 1/4 inches · 2 2/4 inches · 2 3/4 inches. 2 fourths is the same as 1 half.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 ?/4 inches"]}]]], "write": [[{"k": "own", "marks": [["ring", 300, 88.7, 182.9, 81.7]]}, {"k": "eq", "rows": ["2 ?/4 inches"]}], [{"k": "own", "marks": [["t", 337.3, 62.1, "1", "k", 30], ["t", 374.6, 62.1, "2", "k", 30], ["t", 410.1, 62.1, "3", "k", 30], ["t", 445.6, 62.1, "4", "k", 30]]}, {"k": "eq", "rows": ["2 ?/4 inches"]}], [{"k": "own", "marks": [["arrow", 356.0, 26, 356.0, 77, "r"], ["arrow", 392.0, 26, 392.0, 77, "r"], ["arrow", 428.0, 26, 428.0, 77, "r"]]}, {"k": "eq", "rows": ["2 ?/4 inches"]}], [{"k": "own", "marks": [["arrow", 356.0, 26, 356.0, 77, "r"], ["arrow", 392.0, 26, 392.0, 77, "r"], ["arrow", 428.0, 26, 428.0, 77, "r"]]}, {"k": "eq", "rows": ["2 1/4 inches", "2 2/4 inches", "2 3/4 inches"]}]]}
  },
  "pre-2": {
   "goal": "We find: how long the pencil is.",
@@ -300,6 +301,7 @@
   "keep": [[{"k": "rule", "hi": 4, "unit": "in", "obj": [0, 3, "pencil"]}, {"k": "line", "lo": 0, "hi": 4, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 4, "unit": "in", "obj": [0, 3, "pencil"]}, {"k": "line", "lo": 0, "hi": 4, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "?"]]}], [{"k": "rule", "hi": 4, "unit": "in", "obj": [0, 3, "pencil"]}, {"k": "line", "lo": 0, "hi": 4, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"]]}]]
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How many fourths fill 1 whole?"},
   "goal": "We find: how many fourths are in 1 whole.",
   "steps": [
    "Cut 1 whole into equal fourths.",
@@ -375,6 +377,7 @@
   "fill": ["3"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "How many parts after 2 is the arrow?"},
   "goal": "We find: the mark the arrow points to.",
   "steps": [
    "The last inch number is 2.",
@@ -410,6 +413,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "What part of an inch is halfway?"},
   "goal": "We find: the mark the arrow points to.",
   "steps": [
    "The last inch number is 1.",
@@ -445,6 +449,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "How many parts after 3 is the arrow?"},
   "goal": "We find: the mark the arrow points to.",
   "steps": [
    "The last inch number is 3.",
@@ -480,42 +485,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: how much longer the pencil is.",
+  "asks": {"n": 4, "2": "Line B is longer than line A. How much more?"},
+  "goal": "We find: how long to draw line B.",
   "steps": [
-   "The pencil is 4 1/2 inches long.",
-   "The crayon is 2 1/2 inches long.",
-   "Take the crayon's length away from the pencil's length.",
-   "So 4 1/2 − 2 1/2 = 2. The pencil is 2 inches longer."
+   "Start at 0. Draw line A to 2 inches.",
+   "Start at 0 again. Go to 2 inches.",
+   "Go half an inch more.",
+   "So line B is 2 and 1 half inches long."
   ],
-  "why": "Both start at 0, so the space between the ends is the difference.",
+  "why": "Half an inch is halfway between 2 inch marks.",
   "say": [
-   "Read both lengths.",
-   "Then find the difference."
+   "Line B ends halfway between 2 numbers.",
+   "A = 2 inches",
+   "B = 2 1/2 inches"
   ],
-  "answer": "The pencil is 4 1/2 inches and the crayon is 2 1/2 inches. The pencil is 2 inches longer.",
-  "pic": {
-   "fp": "11d81ol",
-   "make": [
-    ["Put a pencil on a ruler, with its end at 0. Do the same with a crayon.", {"k": "own"}],
-    ["Lay the crayon under the pencil. Both start at 0.", {"k": "own", "marks": [["fill", 0, 152, 510, 166, "w"], ["fill", 30, 160, 225, 34, "r"], ["path", "M30 160 h225 v34 h-225 Z", "n"]], "crop": [0, 0, 510, 205]}],
-    ["Put a 1-inch tile next to the crayon. Keep going to the pencil tip.", {"k": "own", "marks": [["fill", 0, 152, 510, 166, "w"], ["fill", 30, 160, 225, 34, "r"], ["path", "M30 160 h225 v34 h-225 Z", "n"], ["path", "M257 162 h88 v30 h-88 Z", "r"], ["t", 301, 177, "1 inch", "r", 17]], "crop": [0, 0, 510, 205]}],
-    ["Count the tiles that fill the space.", {"k": "own", "marks": [["fill", 0, 152, 510, 166, "w"], ["fill", 30, 160, 225, 34, "r"], ["path", "M30 160 h225 v34 h-225 Z", "n"], ["path", "M257 162 h88 v30 h-88 Z", "r"], ["t", 301, 177, "1 inch", "r", 17], ["t", 390, 177, "?", "n", 22]], "crop": [0, 0, 510, 205]}]
-   ],
-   "see": [
-    ["Look at the pencil and the crayon. Both start at 0.", {"k": "own"}],
-    ["Look at the tip of the pencil. Which mark is it at?", {"k": "own", "marks": [["path", "M422.0 58 h26 v50 h-26 Z", "r"]]}],
-    ["It is halfway from 4 to 5. The pencil is 4 1/2 inches long.", {"k": "own", "marks": [["path", "M422.0 58 h26 v50 h-26 Z", "r"], ["t", 462, 33, "4 1/2", "r", 20]], "crop": [0, 0, 510, 318]}],
-    ["Look at the end of the crayon. Which mark is it at?", {"k": "own", "marks": [["path", "M242.0 220 h26 v50 h-26 Z", "r"], ["t", 462, 33, "4 1/2", "r", 20]]}],
-    ["It is halfway from 2 to 3. The crayon is 2 1/2 inches long.", {"k": "own", "marks": [["path", "M242.0 220 h26 v50 h-26 Z", "r"], ["t", 462, 33, "4 1/2", "r", 20], ["t", 300, 195, "2 1/2", "r", 20]]}],
-    ["Start where the crayon ends. Jump 1 inch at a time to the pencil tip.", {"k": "own", "marks": [["line", 255, 16, 255, 212, "r"], ["line", 435, 16, 435, 212, "r"], ["path", "M255 172 Q300 208 345 172", "r"], ["t", 300, 207, "1 inch", "r", 15], ["t", 390, 184, "?", "n", 20]]}],
-    ["So write both lengths. Count the inches in the jumps.", "="]
-   ],
-   "write": [
-    {"k": "own", "marks": [["path", "M422.0 58 h26 v50 h-26 Z", "r"], ["t", 462, 33, "4 1/2", "r", 20]], "crop": [0, 0, 510, 318]},
-    {"k": "own", "marks": [["path", "M242.0 220 h26 v50 h-26 Z", "r"], ["t", 462, 33, "4 1/2", "r", 20], ["t", 300, 195, "2 1/2", "r", 20]]},
-    {"k": "own", "marks": [["line", 255, 16, 255, 212, "r"], ["line", 435, 16, 435, 212, "r"], ["path", "M255 172 Q300 208 345 172", "r"], ["t", 300, 207, "1 inch", "r", 15], ["t", 390, 184, "?", "n", 20]]},
-    [{"k": "own", "marks": [["line", 255, 16, 255, 212, "r"], ["line", 435, 16, 435, 212, "r"], ["path", "M255 172 Q300 208 345 172", "r"], ["t", 300, 207, "1 inch", "r", 15], ["path", "M345 172 Q390 208 435 172", "r"], ["t", 390, 207, "1 inch", "r", 15], ["t", 470, 182, "2", "b", 30]]}, {"k": "gk", "p": [["eq", "4 1/2 − 2 1/2 = {b:2}", 34]]}]
-   ]
-  }
+  "answer": "A = 2 inches B = 2 1/2 inches. Check both lines with a ruler.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A = 2 inches B = 2 ?/2 inches"]}]]], "write": [[{"k": "own", "marks": [["line", 150, 80, 422, 80, "r"], ["line", 150, 69, 150, 91, "k"], ["line", 422, 69, 422, 91, "k"], ["t", 122, 80, "A", "k", 30], ["t", 286.0, 54, "2 inches", "k", 25]]}, {"k": "eq", "rows": ["A = 2 inches B = 2 ?/2 inches"]}], [{"k": "own", "marks": [["line", 150, 80, 422, 80, "r"], ["line", 150, 69, 150, 91, "k"], ["line", 422, 69, 422, 91, "k"], ["t", 122, 80, "A", "k", 30], ["t", 286.0, 54, "2 inches", "k", 25], ["t", 122, 178, "B", "k", 30], ["t", 286, 152, "2 inches", "k", 30], ["path", "M150 178H422M150 167V189M422 167V189", "b"]]}, {"k": "eq", "rows": ["A = 2 inches B = 2 ?/2 inches"]}], [{"k": "own", "marks": [["line", 150, 80, 422, 80, "r"], ["line", 150, 69, 150, 91, "k"], ["line", 422, 69, 422, 91, "k"], ["t", 122, 80, "A", "k", 30], ["t", 286.0, 54, "2 inches", "k", 25], ["line", 150, 178, 490.0, 178, "b"], ["line", 150, 167, 150, 189, "k"], ["line", 490.0, 167, 490.0, 189, "k"], ["t", 122, 178, "B", "k", 30], ["t", 286, 152, "2 inches", "k", 30], ["t", 462, 146, "½ inch", "k", 30], ["line", 422, 178, 490, 178, "o"]]}, {"k": "eq", "rows": ["A = 2 inches B = 2 ?/2 inches"]}], [{"k": "own", "marks": [["line", 150, 80, 422, 80, "r"], ["line", 150, 69, 150, 91, "k"], ["line", 422, 69, 422, 91, "k"], ["t", 122, 80, "A", "k", 30], ["t", 286.0, 54, "2 inches", "k", 25], ["line", 150, 178, 490.0, 178, "b"], ["line", 150, 167, 150, 189, "k"], ["line", 490.0, 167, 490.0, 189, "k"], ["t", 122, 178, "B", "k", 30], ["t", 320.0, 152, "2½ inches", "k", 25]]}, {"k": "eq", "rows": ["A = 2 inches B = 2 1/2 inches"]}]]}
  }
 }

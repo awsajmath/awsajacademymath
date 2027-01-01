@@ -1,0 +1,302 @@
+{
+ "id": "G1_Recognise_equal_groups",
+ "module": "g1_recognise_equal_groups",
+ "gap": "The Exit never asked if groups are equal, the first half of the goal.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Which groups are equal? Circle A or B. Then complete.\", svg=sets([[4, 4, 3], [4, 4, 4]], r=12, gap=50), work=picks(\"A\", \"B\") + AN(STEM3, \"3\", \"4\", \"12\"), a=\"B · 3 equal groups of 4 · 12 altogether\")",
+   "g": {
+    "intro": "In this problem we find the equal groups. Then we tell about them.",
+    "teach": "Equal groups have the same number in each group. Count every group.",
+    "how": [
+     "A: 4, 4, 3. Not the same.",
+     "B: 4, 4, 4. The same. Circle B.",
+     "Write 3 groups of 4. 12 altogether."
+    ],
+    "say": "I count *each group*. | [B] is equal. / 3 equal groups of [4]. / [12] altogether.",
+    "tier": "Cover B. Count each group in A. Then cover A.",
+    "watch": "Circling A. Response: “Count every group. Is each one 4?”",
+    "concrete": [
+     "Put 4, 4 and 3 cubes on 3 plates.",
+     "Put 4, 4 and 4 cubes on 3 plates.",
+     "Count each plate. Which plates all match?"
+    ],
+    "visual": [
+     "Write the number on top of each group.",
+     "Circle the set with the same numbers."
+    ],
+    "words": "Is it the same number in every group?",
+    "best": [
+     {
+      "k": "equalgroups",
+      "groups": 3,
+      "each": 4,
+      "total": 12
+     },
+     {
+      "k": "array",
+      "rows": 3,
+      "cols": 4
+     },
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 3,
+      "each": 4,
+      "total": "?",
+      "answer": 12
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "How do you know the groups are equal?",
+    "right": "B · 3 · 4 · 12",
+    "mistake": "Circles A: does not count the last group."
+   },
+   "steps": {
+    "goal": "We find: which groups are equal, and how many.",
+    "steps": [
+     "Count each group in A: 4, 4, 3. Not the same number.",
+     "Count each group in B: 4, 4, 4. The same number. B is equal.",
+     "Look at B. There are 3 groups. Each group has 4.",
+     "So there are 3 equal groups of 4. 4 + 4 + 4 = 12 altogether."
+    ],
+    "why": "Equal groups have the same number in each group.",
+    "say": [
+     "A is not equal.",
+     "B is equal: 4, 4, 4.",
+     "3 equal groups of 4."
+    ],
+    "answer": "B. 3 equal groups of 4. 12 altogether.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        37.6,
+        138,
+        "4",
+        "r",
+        28
+       ],
+       [
+        "t",
+        112.8,
+        138,
+        "4",
+        "r",
+        28
+       ],
+       [
+        "t",
+        188,
+        138,
+        "3",
+        "r",
+        28
+       ]
+      ],
+      "crop": [
+       0,
+       -4,
+       500,
+       154
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        37.6,
+        138,
+        "4",
+        "r",
+        28
+       ],
+       [
+        "t",
+        112.8,
+        138,
+        "4",
+        "r",
+        28
+       ],
+       [
+        "t",
+        188,
+        138,
+        "3",
+        "r",
+        28
+       ],
+       [
+        "t",
+        305.2,
+        138,
+        "4",
+        "b",
+        28
+       ],
+       [
+        "t",
+        380.4,
+        138,
+        "4",
+        "b",
+        28
+       ],
+       [
+        "t",
+        455.6,
+        138,
+        "4",
+        "b",
+        28
+       ]
+      ],
+      "crop": [
+       0,
+       -4,
+       500,
+       154
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        37.6,
+        138,
+        "4",
+        "r",
+        28
+       ],
+       [
+        "t",
+        112.8,
+        138,
+        "4",
+        "r",
+        28
+       ],
+       [
+        "t",
+        188,
+        138,
+        "3",
+        "r",
+        28
+       ],
+       [
+        "ring",
+        268,
+        0,
+        226,
+        108,
+        "r"
+       ],
+       [
+        "t",
+        305.2,
+        138,
+        "1",
+        "b",
+        28
+       ],
+       [
+        "t",
+        380.4,
+        138,
+        "2",
+        "b",
+        28
+       ],
+       [
+        "t",
+        455.6,
+        138,
+        "3",
+        "b",
+        28
+       ]
+      ],
+      "crop": [
+       0,
+       -4,
+       500,
+       154
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         268,
+         0,
+         226,
+         108,
+         "r"
+        ],
+        [
+         "t",
+         305.2,
+         138,
+         "4",
+         "b",
+         28
+        ],
+        [
+         "t",
+         380.4,
+         138,
+         "4",
+         "b",
+         28
+        ],
+        [
+         "t",
+         455.6,
+         138,
+         "4",
+         "b",
+         28
+        ]
+       ],
+       "crop": [
+        0,
+        -4,
+        500,
+        154
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "4 + 4 + 4 = {b:12}",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "B: 3 equal groups of 4. Counts every group.",
+   "materials": "23 cubes, 6 paper plates",
+   "pick": [
+    1
+   ]
+  }
+ }
+}

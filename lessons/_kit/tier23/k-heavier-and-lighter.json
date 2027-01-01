@@ -1,10 +1,10 @@
 {
  "slug": "k-heavier-and-lighter",
  "lines": {
-  "d032b37fc7": "Smaller: 1 + 1 first, then 2 + 2.",
+  "0269d2f0de": "Pattern first: 1 more than 9 is 10. Then 1 more than 19.",
+  "c9cddc28e0": "Smaller: count back from 5 first: 5, 4, 3, 2. Then from 20.",
+  "729029ba96": "Smaller: count a tower of 3 first, then 6. Say the last number.",
   "f40456db34": "Pattern first: 18, 19, 20, then 28, 29, 30. Then 48, 49, ?",
-  "0662940148": "Smaller: 3 take away 1 first, then 6 take away 1. Say the number before.",
-  "cde692a5df": "Smaller: towers of 3 and 2 first, 1 extra. Then 7 and 4.",
   "b32581e42e": "Act it out: student pretends to lift a melon, then a paper clip. Ask, which was hard?",
   "bdbb656db6": "Smaller: 3 red and 2 blue first. Match, then ask, which has extra?",
   "c516736192": "Act it out: student pretends to lift a pencil, then a book. Ask, which was easy?",
@@ -26,6 +26,10 @@
   "fadb2ca86b": "Fewer: ask 1 word at a time. Is a paper clip light? Is it small?",
   "1591dbb479": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "1c81c76bcf": "Prerequisite first: book or pencil, which is heavier? Then find the scale with the book down.",
-  "b7c1099c27": "Fewer: ask 1 word at a time. Is a camel heavy? Is a camel large?"
+  "b7c1099c27": "Fewer: ask 1 word at a time. Is a camel heavy? Is a camel large?",
+  "c7f77f0818": "Point: student points to the low side, says down is heavier, then circles.",
+  "bfc6e91563": "Do 1 way together. Then the student makes a different one.",
+  "88f60a6b1a": "Do 1 way together. Then the student makes a different one.",
+  "5ac6741e0c": "First task: use scale A only. Point to the low side."
  }
 }

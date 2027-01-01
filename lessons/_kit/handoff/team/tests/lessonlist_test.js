@@ -8,6 +8,7 @@
 //  - wording: "assessment", never "test"; no em dash
 // At 390 px (every grade and domain): no sideways scroll, nothing past the right edge, buttons >= 44 px.
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path'), fs = require('fs');
@@ -82,7 +83,7 @@ async function desktop(b, g) {
       ok(!R.rows.some(r => /domain exam|^MAP\b/i.test(r.title)), `${L}: no domain exam or MAP rows`);
       const badL = R.rows.flatMap(r => r.hrefs).filter(h => !/^https:/.test(h) && !fileOk(h));
       ok(!badL.length, `${L}: every lesson button links to a real file (${badL.slice(0, 3).join(', ')})`);
-      ok(R.rows.every(r => r.none || (r.hrefs.some(h => /#slides$/.test(h)) && r.hrefs.some(h => /#print$/.test(h)) && r.hrefs.some(h => /#slides&group$/.test(h)) && r.hw)), `${L}: rows keep Slides / Print / HW / Group`);
+      ok(R.rows.every(r => r.none || (r.hrefs.some(h => /#slides$/.test(h)) && !r.hrefs.some(h => /#print$/.test(h)) && r.hrefs.some(h => /#slides&group$/.test(h)) && (r.hw || r.hrefs.some(h => /-mixed-review-\d+\//.test(h))))), `${L}: rows keep Slides / HW / Group, and no Print (each button asks Show or Print)`);
       ok(R.rows.every(r => r.h < 70), `${L}: one line for each lesson (tallest ${Math.max(...R.rows.map(r => r.h))})`);
       ok(R.rows.every(r => r.big === r.now), `${L}: this week's lessons are big, the rest one line`);
       ok(!/\btests?\b/i.test(R.text), `${L}: says "assessment", never "test" (${(R.text.match(/.{20}\btests?\b.{20}/i) || [''])[0]})`);
@@ -101,9 +102,9 @@ async function desktop(b, g) {
 async function oneLine(b) {
   for (const W of [1600, 1000]) { const { ctx, p } = await open(b, W, 900); await grade(p, 'G3');
     const vis = () => p.evaluate(() => { const r = [...document.querySelectorAll('#maLessonList [data-lesson-row]:not(.big)')].find(x => x.querySelector('.ll-lb a')); return { b: [...r.querySelectorAll('.ll-gb > *')].filter(e => e.offsetParent && e.getBoundingClientRect().width).map(e => e.textContent.trim()).join('|'), h: Math.round(r.getBoundingClientRect().height), more: !!r.querySelector('[data-pc-more]').offsetParent }; });
-    const v = await vis(); ok(W === 1600 ? /PDF\|Slides.*Print\|HW.*(Mastery|Extra).*Group\|More resources/.test(v.b) && !v.more : /^PDF\|Slides/.test(v.b) && !/Print/.test(v.b) && v.more, `${W}: the row's buttons ${JSON.stringify(v)}`);
-    ok(!/Answer key/.test(v.b), `${W}: Mastery Practice in place of Answer key`);
-    if (W === 1000) { await p.click('#maLessonList [data-lesson-row]:not(.big) [data-pc-more]'); await p.waitForTimeout(100); const o = await vis(); ok(/Print/.test(o.b) && /Group/.test(o.b), `${W}: More opens the other buttons ${o.b}`); }
+    const v = await vis(); ok(W === 1600 ? /^PDF\|Slides\|Group\|.*HW\|.*(Advanced|Extra).*\|More resources/.test(v.b) && !v.more : /^PDF\|Slides/.test(v.b) && !/Print/.test(v.b) && v.more, `${W}: the row's buttons ${JSON.stringify(v)}`);
+    ok(!/Answer key/.test(v.b), `${W}: Advanced Practice in place of Answer key`);
+    if (W === 1000) { await p.click('#maLessonList [data-lesson-row]:not(.big) [data-pc-more]'); await p.waitForTimeout(100); const o = await vis(); ok(/HW/.test(o.b) && /Group/.test(o.b), `${W}: More opens the other buttons ${o.b}`); }
     await ctx.close(); }
 }
 

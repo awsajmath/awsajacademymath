@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The right angle is between the 2 short sides.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How long are the 2 short sides?",
    "look_for": {
-    "right": "A right triangle with sides 5 and 3 squares at the right angle.",
-    "mistake": "Putting the right angle at the wrong corner."
+    "right": "Yousef: A right triangle with sides 5 and 3 squares at the right angle.",
+    "mistake": "Mariam: puts the right angle at the wrong corner."
    }
   },
   {
@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many squares long is each side?",
    "look_for": {
     "right": "A 5 by 5 square on the squares.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Draws sides that are not the same length."
    }
   },
   {
@@ -148,19 +148,19 @@
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Where does the center of the protractor go?",
    "look_for": {
     "right": "80",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Measures from the wrong end of the protractor."
    }
   },
   {
    "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Choose the base angles first. Then draw.",
+   "ask": "How much is left for the 2 base angles?",
    "look_for": {
-    "right": "50",
-    "mistake": "Guesses without looking at the picture."
+    "right": "40° + 60° + 80° = 180° · 50° + 50° + 80° = 180°. The 2 base angles add to 100°.",
+    "mistake": "Draws an 80° angle at the base."
    }
   },
   {
@@ -168,35 +168,35 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 180 − 40 − 60?",
    "look_for": {
-    "right": "1: A 5 by 5 square on the squares. · 2: A right triangle with sides 4 and 6 squares. · 3: 80 · 4: 50",
+    "right": "1: A 5 by 5 square on the squares. · 2: A right triangle with sides 4 and 6 squares. · 3: 80 · 4: 40° + 60° + 80° = 180° · 50° + 50° + 80° = 180°. The 2 base angles add to 100°.",
     "mistake": "Writes 100: adds 40 + 60 and forgets to take it from 180."
    }
   },
   {
    "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "Which tool draws a 45° angle?",
+   "ask": "Which tool draws the 45° angle? How many squares long is the rectangle?",
    "look_for": {
-    "right": "1: 65 · 2: b) a protractor",
-    "mistake": "Picks a) a ruler: a ruler draws lines but cannot measure angles."
+    "right": "1: 65; the triangle has a 5 cm base, 45° and 70° · 2: a 7 by 3 rectangle",
+    "mistake": "Draws 6 squares long for 2: counts the lines, not the squares."
    }
   },
   {
    "n": 21,
-   "say": "The angles in a triangle add to 180°.",
-   "ask": "Is Hamad right?",
-   "look_for": {
-    "right": "False. 110 + 85 = 195. The angles in a triangle sum to 180°.",
-    "mistake": "Agreeing that 110° and 85° can fit."
-   }
-  },
-  {
-   "n": 22,
    "say": "Use a ruler for the line and a protractor for the angle.",
    "ask": "Where do you line up the 0 on the protractor?",
    "look_for": {
     "right": "A 7 cm line with a 70° angle at one end.",
     "mistake": "Reading the wrong scale and drawing 110°."
+   }
+  },
+  {
+   "n": 22,
+   "say": "The angles in a triangle add to 180°.",
+   "ask": "Is Hamad right?",
+   "look_for": {
+    "right": "False. 110 + 85 = 195. The angles in a triangle sum to 180°.",
+    "mistake": "Agreeing that 110° and 85° can fit."
    }
   },
   {
@@ -224,6 +224,15 @@
    "look_for": {
     "right": "70; 70",
     "mistake": "Thinking 80° is fine because it looks close."
+   }
+  },
+  {
+   "n": 26,
+   "say": "The 4 sides add to 16.",
+   "ask": "What do 1 long side and 1 short side add to?",
+   "look_for": {
+    "right": "6 + 2 + 6 + 2 = 16 · 5 + 3 + 5 + 3 = 16. Also 7 by 1 and 4 by 4. A square works.",
+    "mistake": "Makes length + width = 16."
    }
   }
  ]

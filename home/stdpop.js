@@ -15,7 +15,7 @@
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const GO = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
   const GN = { PK: 'PK4', K: 'Kindergarten', G1: 'Grade 1', G2: 'Grade 2', G3: 'Grade 3', G4: 'Grade 4', G5: 'Grade 5' };
-  const GC = { PK: ['#F2C8A0', '#1A1614'], K: ['#F6C96A', '#1A1614'], G1: ['#E86A5C', '#FFF7F3'], G2: ['#9AB88B', '#0F1C10'], G3: ['#7A9AC2', '#F3F7FB'], G4: ['#C291B8', '#FBF5FA'], G5: ['#8B7FC0', '#F5F3FB'] };
+  const GC = { PK: ['#F2C8A0', '#1A1614'], K: ['#F6C96A', '#1A1614'], G1: ['#E86A5C', '#1A1614'], G2: ['#9AB88B', '#0F1C10'], G3: ['#7A9AC2', '#1A1614'], G4: ['#C291B8', '#1A1614'], G5: ['#8B7FC0', '#1A1614'] };
   const isEE = c => /^(M\.)?EE\./.test(c);
   const eeKey = c => (/^EE\./.test(c) ? 'M.' + c : c);
   const show = c => String(c).replace(/^M\./, '');

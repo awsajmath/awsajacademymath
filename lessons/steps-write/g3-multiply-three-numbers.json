@@ -231,22 +231,24 @@
   "answer": "True. 4 × 2 = 8."
  },
  "youdo-6": {
-  "goal": "We find: the books. 3 bookcases, 4 shelves each, 5 books on each shelf.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Books in 1 bookcase: 4 × 5 = 20.",
-   "Count the bookcases: 3.",
-   "3 bookcases of 20: 20 × 3 = 60.",
-   "So 3 × 4 × 5 = 60 books."
+   "Pick a pair that makes 10: 2 and 5.",
+   "Pick any other number: 7.",
+   "Multiply the pair first: 2 × 5 = 10.",
+   "So 2 × 7 × 5 = 10 × 7 = 70. There are other ways too."
   ],
-  "why": "4 × 5 = 20 books in a bookcase, and 3 bookcases make 60.",
+  "why": "We can multiply the easy pair first.",
   "say": [
-   "4 × 5 = 20.",
-   "20 × 3 = 60.",
-   "There are 60 books."
+   "2 × 5 = 10.",
+   "Then 10 × 7 is easy.",
+   "2 × 7 × 5 = 70"
   ],
-  "answer": "There are 60 books."
+  "answer": "2 × 7 × 5 = 70 · 5 × 2 × 4 = 40. The pair is 2 and 5, or 1 and 10.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 × ? × 5 = ?"]}]], "write": [{"k": "eq", "rows": ["2 × ? × 5 = ?"]}, {"k": "eq", "rows": ["2 × 7 × 5 = ?"]}, {"k": "eq", "rows": ["2 × 7 × 5 = ?"]}, {"k": "eq", "rows": ["2 × 7 × 5 = 70", "5 × 2 × 4 = 40"]}]}
  },
  "warm-3": {
+  "asks": {"n": 4, "3": "Put the hour and minutes together. What time is it?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35.",
@@ -263,25 +265,26 @@
   "answer": "The time is 4:35."
  },
  "warm-1": {
-  "goal": "We find: 2 sevenths + 3 sevenths.",
+  "goal": "We find: 4 × 3 = ?",
   "steps": [
-   "Shade 2 sevenths and then 3 sevenths more on a bar of 7 equal parts.",
-   "The parts are the same size. Add the numerators. The denominator stays 7.",
-   "So 2 + 3 = 5: 2 sevenths + 3 sevenths = 5 sevenths."
+   "4 × 3 is 4 groups of 3.",
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "That is 4 jumps.",
+   "So 4 × 3 = 12."
   ],
-  "why": "The parts are all sevenths. We count them, and the denominator stays 7.",
+  "why": "4 jumps of 3 land on 12.",
   "say": [
-   "Sevenths stay sevenths.",
-   "I add the numerators.",
-   "The denominator stays 7."
+   "4 groups of 3.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
   ],
-  "answer": "5 sevenths"
+  "answer": "4 × 3 = 12."
  },
  "warm-0": {
   "goal": "We find: 64 + 28 = ?",
   "steps": [
-   "Add the tens: 60 + 20 = 80.",
    "Add the ones: 4 + 8 = 12.",
+   "Add the tens: 60 + 20 = 80.",
    "Put them together: 80 + 12.",
    "So 64 + 28 = 92."
   ],
@@ -291,7 +294,7 @@
    "64 + 28 = 92."
   ],
   "answer": "64 + 28 = 92.",
-  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "4"], ["2", "8"]], {"names": [" ", "+"], "hl": 0}], ["eq", "60 + 20 = {b:80}", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "4"], ["2", "8"]], {"names": [" ", "+"], "hl": 1}], ["eq", "4 + 8 = {b:12}", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "4"], ["2", "8"]], {"names": [" ", "+"], "hl": [0, 1]}], ["eq", "80 + 12 = [?]", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "4"], ["2", "8"], ["9", "2"]], {"names": [" ", "+", "="]}], ["eq", "64 + 28 = {b:92}", 36]]}]
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "4"], ["2", "8"]], {"names": [" ", "+"], "hl": 1}], ["eq", "4 + 8 = {b:12}", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "4"], ["2", "8"]], {"names": [" ", "+"], "hl": 0}], ["eq", "60 + 20 = {b:80}", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "4"], ["2", "8"]], {"names": [" ", "+"], "hl": [0, 1]}], ["eq", "80 + 12 = [?]", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "4"], ["2", "8"], ["9", "2"]], {"names": [" ", "+", "="]}], ["eq", "64 + 28 = {b:92}", 36]]}]
  },
  "warm-2": {
   "goal": "We find: how much money there is in all.",
@@ -426,7 +429,7 @@
    "Split 6 into 2 factors: 2 × 3 = 6. This is one way.",
    "Another start: 3 × 10 = 30.",
    "× 1 does not change the product. Put 1 with 3 and 10.",
-   "So 5 × 2 × 3 = 30 and 1 × 3 × 10 = 30."
+   "So 5 × 2 × 3 = 30 and 1 × 3 × 10 = 30. There are other ways too."
   ],
   "why": "Split one factor into 2 smaller factors, or use × 1. The product does not change.",
   "say": [

@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "2": "How do we know when to stop counting?"},
   "goal": "We find: how many sides the shape has.",
   "steps": [
    "Put a dot on one side. It is the start.",
@@ -15,6 +16,7 @@
   "answer": "The shape has 5 sides."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Count on from 25 dh. What numbers do you say?"},
   "goal": "We find: the total of 25 dh, 10 dh, 10 dh, 1 dh and 1 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -46,6 +48,7 @@
   "answer": "200 + 50 = 250."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which column is the 8 in?"},
   "goal": "We find: the value of the 8 in 384.",
   "steps": [
    "Find the 8 in 384.",
@@ -125,6 +128,7 @@
   "answer": "The number is 249."
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "How many hundreds, tens and ones does 423 have?"},
   "goal": "We find: how to draw 423.",
   "steps": [
    "Write 423 in a place value chart.",
@@ -140,6 +144,7 @@
   "answer": "Draw 4 hundred counters, 2 ten counters and 3 one counters: 4 hundreds, 2 tens and 3 ones."
  },
  "wedo-2": {
+  "asks": {"n": 10, "3": "There are no tens. What digit goes in the tens?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count the counters in each column. Write each count in its box.",
@@ -159,6 +164,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "wedo-4": {
+  "asks": {"n": 11, "4": "What is one more ten than 400?"},
   "goal": "We find: Huda's number from 3 tens, 8 ones and 4 hundreds.",
   "steps": [
    "Start with the biggest place: 4 hundreds.",
@@ -175,6 +181,7 @@
   "answer": "Huda's number is 438."
  },
  "youdo-0": {
+  "asks": {"n": 9, "4": "How many tens are there in all?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count the counters in each column. Write each count in its box.",
@@ -192,6 +199,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-1": {
+  "asks": {"n": 11, "5": "How many tens are there in all?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count each kind of counter. Write each count in its box.",
@@ -209,6 +217,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-2": {
+  "asks": {"n": 10, "8": "How many ones are there in all?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count the counters in each column. Write each count in its box.",
@@ -226,6 +235,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "exit-0": {
+  "asks": {"n": 11, "4": "How many hundreds are there in all?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count the counters in each column. Write each count in its box.",
@@ -243,6 +253,7 @@
   "note": "The Exit key is empty; the number is read from the card's picture and the card's own steps."
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "How many hundreds, tens and ones does 476 have?"},
   "goal": "We find: how to draw 476.",
   "steps": [
    "Write 476 in a place value chart.",
@@ -258,6 +269,7 @@
   "answer": "Draw 4 hundred counters, 7 ten counters and 6 one counters: 4 hundreds, 7 tens and 6 ones."
  },
  "youdo-7": {
+  "asks": {"n": 10, "2": "Some tens make 2 more hundreds. How many hundreds now?"},
   "goal": "We find: Omar's number from 4 hundreds, 21 tens and 14 ones.",
   "steps": [
    "The parts are 400, 210 and 14.",
@@ -276,6 +288,7 @@
   "answer": "Omar's number is 624 (400 + 210 + 14)."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Do 263 and the counters have the same hundreds?"},
   "goal": "We decide: are 2 tens, 6 ones and 3 hundreds the number 263?",
   "steps": [
    "Nouf's number is 263. It has 2 hundreds.",
@@ -350,7 +363,7 @@
   "steps": [
    "Write 832 in a chart. Look at the tens digit.",
    "Write 457 in a chart. Look at the hundreds digit.",
-   "So 832 has 3 tens and 457 has 4 hundreds."
+   "So 832 has 3 in the tens place and 457 has 4 in the hundreds place."
   ],
   "why": "Tens is the 2nd place from the right; hundreds is the 3rd.",
   "say": [
@@ -358,15 +371,15 @@
    "Read its digit.",
    "3 tens, 4 hundreds."
   ],
-  "answer": "832 has 3 tens. 457 has 4 hundreds.",
-  "keep": [1, 3, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["8", "3", "2"], ["4", "5", "7"]], {"names": ["832", "457"]}], ["eq", "832 has [3] tens", 28], ["eq", "457 has [4] hundreds", 28]]}]
+  "answer": "832 has 3 in the tens place. 457 has 4 in the hundreds place.",
+  "keep": [1, 3, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["8", "3", "2"], ["4", "5", "7"]], {"names": ["832", "457"]}], ["eq", "832 has [3] in the tens place", 28], ["eq", "457 has [4] in the hundreds place", 28]]}]
  },
  "youdo-5": {
   "goal": "We find: the tens in 209 and the hundreds in 73.",
   "steps": [
    "Write 209 in a chart. Look at the tens digit.",
    "Write 73 in a chart. The hundreds column is empty.",
-   "So 209 has 0 tens and 73 has 0 hundreds."
+   "So 209 has 0 in the tens place and 73 has 0 in the hundreds place."
   ],
   "why": "An empty place has 0 of that place.",
   "say": [
@@ -374,10 +387,11 @@
    "No digit means 0.",
    "0 tens, 0 hundreds."
   ],
-  "answer": "209 has 0 tens. 73 has 0 hundreds.",
-  "keep": [1, 3, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["2", "0", "9"], ["", "7", "3"]], {"names": ["209", "73"]}], ["eq", "209 has [0] tens", 28], ["eq", "73 has [0] hundreds", 28]]}]
+  "answer": "209 has 0 in the tens place. 73 has 0 in the hundreds place.",
+  "keep": [1, 3, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["2", "0", "9"], ["", "7", "3"]], {"names": ["209", "73"]}], ["eq", "209 has [0] in the tens place", 28], ["eq", "73 has [0] in the hundreds place", 28]]}]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Are the 100 counters in the right column?"},
   "goal": "We decide: is Hamad’s number 51?",
   "steps": [
    "The counters say 100.",
@@ -415,6 +429,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "3 counters are hundreds. How many counters are left?"},
   "goal": "We find: 2 numbers Mo can make with 6 counters.",
   "steps": [
    "3 hundreds is 300.",
@@ -480,6 +495,7 @@
   "keep": [[{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "crayon"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "crayon"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "?"]]}], [{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "crayon"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"]]}]]
  },
  "youdo-9": {
+  "asks": {"n": 11, "5": "What is one more ten than 500?"},
   "goal": "We find: Dana's number from 7 tens, 2 ones and 5 hundreds.",
   "steps": [
    "Start with the biggest place: 5 hundreds.",
@@ -519,5 +535,23 @@
    "0",
    "3"
   ]
+ },
+ "youdo-11": {
+  "asks": {"n": 4, "1": "Which 2 digits add to 6?"},
+  "goal": "We find: 3 numbers that my number could be.",
+  "steps": [
+   "The number starts with 4.",
+   "Pick 2 digits that add to 6: 4 and 2.",
+   "4 tens and 2 ones.",
+   "So the number could be 442. There are other ways too."
+  ],
+  "why": "Each digit has its own place.",
+  "say": [
+   "442 has 4 hundreds,",
+   "4 tens and 2 ones.",
+   "442"
+  ],
+  "answer": "442 · 415 · 460. Also 406, 424, 433 and 451.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["442", "415", "460"]}]}
  }
 }

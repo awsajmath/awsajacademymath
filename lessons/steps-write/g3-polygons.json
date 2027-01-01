@@ -1,27 +1,25 @@
 {
  "exit-0": {
-  "goal": "We find: the name of the polygon with 8 straight sides, and if its sides are equal or different.",
+  "asks": {"n": 4, "2": "Are all the sides equal?"},
+  "boxes": [
+   "octagon"
+  ],
+  "goal": "We find: the name of the polygon, and if it is regular.",
   "steps": [
    "Put a finger on one side. Count each side once: 8.",
    "8 straight sides: an octagon.",
-   "Check the side lengths. They are all the same.",
-   "So it is an octagon. Its sides are equal."
+   "Check the sides. This side is long. This side is short. Not all equal.",
+   "So it is an octagon. It is irregular."
   ],
-  "why": "It has 8 straight sides, so it is an octagon, and every side is the same length.",
+  "why": "Regular needs all sides equal. These sides are not all equal.",
   "say": [
-   "The number of sides",
-   "gives the name.",
    "8 sides: octagon.",
-   "Its sides are equal."
+   "The sides are not all equal.",
+   "It is irregular."
   ],
-  "answer": "It is an octagon, and its sides are equal.",
-  "note": "The answer key is empty. The answer (octagon; equal) is taken from the guide.",
-  "pic": {
-   "fp": "a61m6c",
-   "first": true,
-   "see": []
-  },
-  "keep": [{"k": "own", "marks": [["t", 73.4, 33.400000000000006, "1", "b", 47], ["t", 101.68427124746191, 45.115728752538104, "2", "b", 47], ["t", 113.4, 73.4, "3", "b", 47], ["t", 101.68427124746191, 101.68427124746191, "4", "b", 47], ["t", 73.4, 113.4, "5", "b", 47], ["t", 45.115728752538104, 101.68427124746191, "6", "b", 47], ["t", 33.400000000000006, 73.4, "7", "b", 47], ["t", 45.1157287525381, 45.115728752538104, "8", "b", 47]]}, [{"k": "own", "marks": [["t", 73.4, 33.400000000000006, "1", "b", 32], ["t", 101.68427124746191, 45.115728752538104, "2", "b", 32], ["t", 113.4, 73.4, "3", "b", 32], ["t", 101.68427124746191, 101.68427124746191, "4", "b", 32], ["t", 73.4, 113.4, "5", "b", 32], ["t", 45.115728752538104, 101.68427124746191, "6", "b", 32], ["t", 33.400000000000006, 73.4, "7", "b", 32], ["t", 45.1157287525381, 45.115728752538104, "8", "b", 32]], "h": 260}, {"k": "gk", "p": [["eq", "8 sides: octagon", 32]]}], [{"k": "own", "marks": [["path", "M96.4,18 L128.9,50.5 V96.4 L96.4,128.9 H50.5 L18,96.4 V50.5 L50.5,18 Z", "g"]], "h": 260}, {"k": "gk", "p": [["eq", "all sides: same length", 30]]}], [{"k": "own", "marks": [["path", "M96.4,18 L128.9,50.5 V96.4 L96.4,128.9 H50.5 L18,96.4 V50.5 L50.5,18 Z", "g"]], "h": 230}, {"k": "gk", "p": [["eq", "{b:octagon}", 32]]}, {"k": "gk", "p": [["opt", [["equal", "now"], "different"], {"per": 4}]]}]]
+  "answer": "It is an octagon. It is irregular.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["t", 106.0, 35.0, "1", "b", 26], ["t", 159.3, 46.6, "2", "b", 26], ["t", 177.0, 78.0, "3", "b", 26], ["t", 159.3, 109.4, "4", "b", 26], ["t", 106.0, 121.0, "5", "b", 26], ["t", 52.7, 109.4, "6", "b", 26], ["t", 35.0, 78.0, "7", "b", 26], ["t", 52.7, 46.6, "8", "b", 26]]}, [{"k": "own", "marks": [["t", 106.0, 35.0, "1", "b", 26], ["t", 159.3, 46.6, "2", "b", 26], ["t", 177.0, 78.0, "3", "b", 26], ["t", 159.3, 109.4, "4", "b", 26], ["t", 106.0, 121.0, "5", "b", 26], ["t", 52.7, 109.4, "6", "b", 26], ["t", 35.0, 78.0, "7", "b", 26], ["t", 52.7, 46.6, "8", "b", 26]], "h": 230}, {"k": "eq", "rows": ["8 sides: octagon"], "size": 34}], [{"k": "own", "marks": [["line", 58.0, 18, 154.0, 18, "r"], ["line", 194.0, 58.0, 194.0, 98, "b"]], "h": 230}, {"k": "gk", "p": [["row", ["t", "long", "r", 34], ["t", "short", "b", 34], {"gap": 40}]]}], [{"k": "own", "h": 230}, {"k": "gk", "p": [["opt", ["regular", ["irregular", "now"]], {"per": 2}]]}]]
  },
  "exit-1": {
   "goal": "We find: the perimeter of the regular pentagon.",
@@ -42,6 +40,7 @@
   "keep": [{"k": "own", "marks": []}, {"k": "bar", "rows": [{"n": [5, 5, "5 cm", "b"]}]}, {"k": "line", "lo": 0, "hi": 25, "step": 5, "lab": [0, 5, 10, 15, 20, 25], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]], "ask": [25]}, [{"k": "line", "lo": 0, "hi": 25, "step": 5, "lab": [0, 5, 10, 15, 20, 25], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]], "h": 130}, {"k": "eq", "rows": ["5 × 5 = 25"], "h": 60}]]
  },
  "ido-0": {
+  "asks": {"n": 6, "2": "Look at shape C. Is it closed?"},
   "goal": "We find: all the polygons.",
   "steps": [
    "A: closed, all sides straight. Yes.",
@@ -78,23 +77,30 @@
   }
  },
  "ido-1": {
-  "goal": "We decide: is this shape regular?",
+  "boxes": [
+   "hexagon",
+   "6",
+   "18"
+  ],
+  "goal": "We find: the name, if it is regular, and the perimeter.",
   "steps": [
-   "Regular needs 2 tests: equal sides and equal angles.",
-   "Test 1: are all the sides equal? Yes.",
-   "Test 2: are all the angles equal? No: 2 sharp, 2 wide.",
-   "So circle irregular."
+   "Count the sides: 6. A shape with 6 sides is a hexagon.",
+   "Check the sides: all equal. Check the angles: all equal. It is regular.",
+   "Every side is 3 cm. 6 sides of 3 cm: 6 × 3 = 18.",
+   "So it is a regular hexagon. The perimeter is 18 cm."
   ],
-  "why": "Its sides are equal but its angles are not, so it fails the angle test.",
+  "why": "All the sides and all the angles are equal, so it is regular.",
   "say": [
-   "Regular needs 2 tests:",
-   "sides and angles.",
-   "Angles equal: no.",
-   "It is irregular."
+   "6 sides: a hexagon.",
+   "Equal sides and equal angles: regular.",
+   "6 × 3 = 18 cm."
   ],
-  "answer": "The shape is irregular."
+  "answer": "It is a hexagon. It is regular. 6 × 3 = 18 cm.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "shape", "shapes": [{"reg": 6, "nums": true}]}, [{"k": "shape", "shapes": [{"reg": 6, "ticks": [1, 1, 1, 1, 1, 1]}]}, {"k": "tab", "rows": [["sides equal?", "yes"], ["angles equal?", "yes"]]}], [{"k": "bar", "rows": [{"n": [6, 3, "3 cm", "b"]}]}, {"k": "eq", "rows": ["6 × 3 = 18"]}], [{"k": "shape", "shapes": [{"reg": 6, "ticks": [1, 1, 1, 1, 1, 1], "t": "regular hexagon"}]}, {"k": "eq", "rows": ["6 × 3 = 18 cm"]}]]
  },
  "pre-0": {
+  "asks": {"n": 8, "6": "Count the last side. What number do we say?"},
   "goal": "We find: how many sides a hexagon has.",
   "steps": [
    "Put a finger on one side. Mark it.",
@@ -110,6 +116,7 @@
   "answer": "A hexagon has 6 sides."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Look at shape B. Are all its sides the same length?"},
   "goal": "We find: the shape with all sides equal.",
   "steps": [
    "Shape A: 2 long sides and 2 short sides. Not all equal.",
@@ -125,6 +132,7 @@
   "answer": "Shape B has all sides equal."
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "How many sides are there? What is the shape's name?"},
   "goal": "We find: how many sides, and the name of the shape.",
   "steps": [
    "Start at the top. Number the sides: 1, 2.",
@@ -162,6 +170,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "The sides are equal. Are the angles equal too?"},
   "goal": "We decide: is Wafa right that the shape is regular?",
   "steps": [
    "Regular needs equal sides and equal angles.",
@@ -193,6 +202,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 5, "1": "Look at B. Are all its sides equal?"},
   "goal": "We find: all the regular polygons.",
   "steps": [
    "A: sides equal, angles equal. Yes.",
@@ -244,6 +254,7 @@
   "answer": "The perimeter is 24 cm."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "What tells us the name of a polygon?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "Each small line marks one side.",
@@ -280,6 +291,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "2 sides are straight. What about the left side?"},
   "goal": "We decide: is this shape a polygon?",
   "steps": [
    "A polygon is closed and has only straight sides.",
@@ -310,6 +322,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "What do we call a shape with this many sides?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "Start at the top. Number the sides: 1, 2.",
@@ -347,6 +360,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "How many sides does an octagon have?"},
   "goal": "We decide: the name of a polygon with 8 sides.",
   "steps": [
    "A hexagon has 6 sides. Not this one.",
@@ -364,6 +378,7 @@
   "answer": "A polygon with 8 sides is an octagon."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "The angles are equal. Are the sides equal too?"},
   "goal": "We decide: is this rectangle regular?",
   "steps": [
    "Regular needs equal sides and equal angles.",
@@ -381,6 +396,7 @@
   "answer": "The rectangle is irregular."
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "What other shape with 4 straight sides can we draw?"},
   "goal": "We find: a way to draw 2 different quadrilaterals.",
   "steps": [
    "Use a ruler. Join 4 dots with straight lines: a square.",
@@ -398,6 +414,7 @@
   "answer": "I drew 2 different quadrilaterals, for example a square and a kite."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Which shape can we make with 3 dots?"},
   "goal": "We find: 2 shapes that are not quadrilaterals.",
   "steps": [
    "A quadrilateral has 4 sides. Our shapes must not have 4 sides.",
@@ -435,20 +452,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the perimeter of the octagon.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "All 8 sides are equal. Each side is 4 inches.",
-   "8 sides of 4 inches: 8 × 4.",
-   "Count in 4s, 8 jumps: 4, 8, 12, 16, 20, 24, 28.",
-   "So 8 × 4 = 32. The perimeter is 32 inches."
+   "Draw a triangle. It has 3 sides.",
+   "9 − 3 = 6, so the other shape has 6 sides.",
+   "A shape with 6 sides is a hexagon.",
+   "So a triangle and a hexagon have 9 sides together. There are other ways too."
   ],
-  "why": "All 8 sides are the same length. 8 sides of 4 is 8 × 4.",
+  "why": "The number of sides gives the name.",
   "say": [
-   "All the sides are equal.",
-   "Count in 4s, 8 jumps.",
-   "The perimeter is 32 inches."
+   "3 sides",
+   "and 6 sides make 9 sides.",
+   "triangle and hexagon"
   ],
-  "answer": "The perimeter is 32 inches."
+  "answer": "Triangle and hexagon · quadrilateral and pentagon. These are the only 2 ways: 3 + 6 and 4 + 5.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["triangle and ?"]}]]], "write": [[{"k": "own", "marks": [["path", "M86.16 38L143.32 137L29 137z", "r"], ["t", 86.16000000000001, 190, "triangle", "k", 22]]}, {"k": "eq", "rows": ["triangle and ?"]}], [{"k": "own", "marks": [["path", "M86.16 38L143.32 137L29 137z", "r"], ["t", 86.16000000000001, 190, "triangle", "k", 22], ["t", 226, 95, "9 − 3 = 6", "k", 30]]}, {"k": "eq", "rows": ["triangle and ?"]}], [{"k": "own", "marks": [["path", "M86.16 38L143.32 137L29 137z", "r"], ["t", 86.16000000000001, 190, "triangle", "k", 22], ["path", "M237.08 35L289.04 65L289.04 125L237.08 155L185.12 125L185.12 65z", "b"], ["t", 237.08, 190, "hexagon", "k", 22]]}, {"k": "eq", "rows": ["triangle and ?"]}], [{"k": "own", "marks": [["path", "M86.16 38L143.32 137L29 137z", "r"], ["t", 86.16000000000001, 190, "triangle", "k", 22], ["path", "M237.08 35L289.04 65L289.04 125L237.08 155L185.12 125L185.12 65z", "b"], ["t", 237.08, 190, "hexagon", "k", 22], ["path", "M350.16 55h108l18 84h-126z", "r"], ["t", 412.16, 190, "quadrilateral", "k", 22], ["path", "M563.08 37L622.05 79.84L599.52 149.16L526.64 149.16L504.11 79.84z", "b"], ["t", 563.08, 190, "pentagon", "k", 22]]}, {"k": "eq", "rows": ["triangle and hexagon", "quadrilateral and pentagon"]}]]}
  },
  "pre-1": {
   "goal": "We find: the perimeter of the rectangle.",
@@ -480,7 +498,7 @@
   "answer": "8 × 7 = 56."
  },
  "warm-3": {
-  "goal": "We find: 63 + 29 = .",
+  "goal": "We find: 63 + 29 = ?",
   "steps": [
    "Write 63 over 29, ones under ones.",
    "Ones: 3 + 9 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
@@ -497,6 +515,7 @@
   "answer": "63 + 29 = 92."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Where does the minute hand start and stop?"},
   "goal": "We find: 20 minutes after 4:10.",
   "steps": [
    "Start at 4:10.",
@@ -527,6 +546,7 @@
   "answer": "The total of 12, 8 and 6 is 26."
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "What do we call a shape with 5 straight sides?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "Start at the top. Number the sides: 1, 2, 3.",

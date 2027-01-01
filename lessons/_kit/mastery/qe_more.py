@@ -202,3 +202,16 @@ def decompose(slug, info):
 def lessons():
     I = index(); F_ = {'k-equal-parts': equal, 'g1-equal-and-unequal-parts': equal, 'g2-understand-the-whole': whole, 'g3-understand-the-whole': whole, 'g3-tenths-as-fractions': tenths, 'g3-hundredths-as-fractions': hundredths, 'g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings': decompose}
     return {k: f(k, I[k]) for k, f in F_.items()}
+
+# ------------------------------------------------------------------ the skill pages (skill.py): new problems for each type
+def skill_more():
+    O = {}
+    for slug, X, M in (('k-equal-parts', ([3, 3], [5, 3], [4, 4], [2, 4], [2, 2, 2]), ((10, 2), (6, 2), (6, 3), (9, 3))), ('g1-equal-and-unequal-parts', ([4, 4], [5, 3, 4], [6, 6], [3, 3, 3], [2, 5, 2, 3]), ((10, 2), (9, 3), (8, 4), (15, 3)))):
+        g = G(slug + ' skill', 2, 1, [6, 8]); O[slug] = [[], [g.shows(C, 0, False, True) for C in X] + [g.make(*m) for m in M], []]
+    s = Tn('g3-tenths-as-fractions skill'); B, F_ = s.BAR, s.FRM; z = shaded
+    O['g3-tenths-as-fractions'] = [[s.name(z(B, 3)), s.name(z(F_, 4)), s.name(z(B, 9)), s.name(z(F_, 7)), s.name(z(B, 5)), s.draw(B, 6), s.draw(F_, 1)], [s.line(2), s.line(5), s.line(9), s.line(4), s.line(3, draw=True), s.line(8, draw=True), s.line(1, draw=True)], [s.right(B, 3, True), s.right(F_, 7, False), s.right(B, 6, False), s.right(F_, 2, True), s.fixt(B, 7, 8), s.fixt(F_, 4, 9)]]
+    s = H_('g3-hundredths-as-fractions skill')
+    O['g3-hundredths-as-fractions'] = [[s.name(25), s.name(60), s.name(9), s.name(83), s.name(41), s.draw(32), s.draw(70)], [s.split(37), s.split(85), s.split(16), s.split(74), s.split(49), s.split(28, draw=True)], [s.right(20, False), s.right(65, True), s.right(43, False), s.right(90, True), s.fix(8, 80), s.fix(13, 31)]]
+    s = D('g4-decompose skill')
+    O['g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings'] = [[s.read([2, 3], 6), s.read([5, 2], 8), s.read([3, 3], 10), s.read([1, 2, 3], 7), s.draw(2, 5, 6), s.draw(4, 7, 9)], [s.unit(3, 4), s.unit(5, 6), s.unit(2, 5), s.unit(4, 9), s.unit(6, 7)], [s.mixed(1, 2, 5), s.mixed(2, 3, 4), s.mixed(1, 7, 8), s.mixed(2, 1, 3), s.mixed(1, 4, 6), s.mixed(2, 1, 5, draw=True)]]
+    return O

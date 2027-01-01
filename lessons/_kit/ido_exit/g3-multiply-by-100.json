@@ -1,0 +1,11 @@
+{
+ "id": "G3_Multiply_by_100",
+ "module": "g3_multiply_by_100",
+ "gap": "The Exit compares 60 × 100 and 600 × 10 with a sign. No I Do compares 2 multiplications.",
+ "swap": [
+  [
+   "ido-2",
+   "youdo-4"
+  ]
+ ]
+}

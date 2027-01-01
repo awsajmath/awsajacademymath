@@ -1,0 +1,84 @@
+{
+ "id": "G3_Make_a_whole_with_tenths",
+ "module": "g3_make_a_whole_with_tenths",
+ "gap": "The Exit also writes the bond as fractions (□/10 + □/10 = 1). No I Do shows tenths as fractions.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"The square is 1 whole. Each column is 1 tenth. Complete.\", svg=dgrid(6, s=150, tenths=True), work=AN(frame(f'0.6 + {BOX} = 1 &nbsp; {FB10} + {FB10} = 1'), \"0.4\", \"6\", \"4\"), a=\"0.6 + 0.4 = 1 and 6/10 + 4/10 = 1\", notes=\"6 columns are shaded: 6 tenths, 0.6 or 6/10. 4 columns are white: 4 tenths, 0.4 or 4/10. 10 tenths make 1 whole.\")",
+   "g": {
+    "intro": "In this problem we make 1 whole with decimals. Then we write it with fractions.",
+    "teach": "0.6 and 6 tenths are the same amount. 6 tenths and 4 tenths make 10 tenths, 1 whole.",
+    "how": [
+     "Count the shaded columns: 6 tenths, 0.6.",
+     "Count the white columns: 4 tenths, 0.4.",
+     "Write the fractions: 6 on top of 10, and 4 on top of 10."
+    ],
+    "say": "Shaded is [6] *tenths*. / Not shaded is [4] tenths. | 0.6 + [0.4] = 1. / [6] tenths and [4] tenths / make 1 whole.",
+    "tier": "Give the first step: 6 tenths are shaded. Student counts the white columns.",
+    "watch": "Writing 0.6 in the fraction boxes. Response: “Count the columns. Write 6 on top of the 10.”",
+    "concrete": [
+     "Take a paper square cut into 10 equal strips. Color 6 strips.",
+     "Count the white strips: 4.",
+     "Say each part 2 ways: 0.4 and 4 tenths."
+    ],
+    "visual": [
+     "Point to the 6 yellow columns. Write 0.6 and 6 tenths.",
+     "Point to the 4 white columns. Write 0.4 and 4 tenths.",
+     "6 + 4 = 10, so the parts make 1 whole."
+    ],
+    "words": "How many tenths? Say it as a decimal. Now say it as a fraction.",
+    "best": [
+     {
+      "k": "decimalgrid",
+      "grid": 10,
+      "shaded": 6
+     },
+     {
+      "k": "fractionbar",
+      "den": 10,
+      "shaded": 6,
+      "labelParts": true
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 1,
+      "decimals": 1,
+      "labels": "ends",
+      "marks": [
+       {
+        "at": 0.6,
+        "show": "?",
+        "answer": "0.6"
+       }
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I count the tenths. I write them as a decimal and as a fraction.",
+    "ask": "How many tenths are not shaded?",
+    "right": "0.4, then 6 tenths + 4 tenths = 1",
+    "mistake": "Writes 0.6 in the fraction box, not 6."
+   },
+   "steps": {
+    "goal": "We find: 0.6 + ? = 1, as a decimal and as fractions.",
+    "steps": [
+     "The square is 1 whole: 10 tenths.",
+     "Count the shaded columns: 6 tenths. That is 0.6 or 6/10.",
+     "Count the white columns.",
+     "4 tenths is 0.4 or 4/10.",
+     "So 0.6 + 0.4 = 1 and 6/10 + 4/10 = 1."
+    ],
+    "why": "6 tenths and 4 tenths make 10 tenths, 1 whole.",
+    "say": [
+     "6 and 4 make 10.",
+     "0.6 and 0.4 make 1.",
+     "6 tenths and 4 tenths make 1."
+    ],
+    "answer": "0.6 + 0.4 = 1, and 6/10 + 4/10 = 1."
+   },
+   "materials": "1 square in 10 equal strips, 1 yellow crayon"
+  }
+ }
+}

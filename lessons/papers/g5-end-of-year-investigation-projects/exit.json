@@ -21,46 +21,45 @@
   {
    "id": "G5_Endofyear_investigation_projects-exit-1",
    "n": 1,
-   "prompt": "A box is 3 cm long, 2 cm wide and 5 cm tall. Find the volume.",
-   "kind": "number",
-   "answer_line": "___ cm³",
-   "read_aloud": "Say: \"A box is 3 cm long, 2 cm wide and 5 cm tall. Find the volume.\"",
+   "prompt": "Plan a picnic with QR 100. Buy 30 waters. 1 water costs QR 1.50. Find the cost and the money left.",
+   "kind": "text",
+   "answer_line": "Cost: QR ⟦45⟧\nLeft: QR ⟦55⟧",
+   "read_aloud": "Say: \"Plan a picnic with QR 100. Buy 30 waters. 1 water costs QR 1.50. Find the cost and the money left.\"",
    "ccss": "5.NBT.B.7, 5.MD.B.2, 5.MD.C.5",
    "source_lesson": {
     "title": "End-of-year investigation projects",
     "url": "lessons/g5-end-of-year-investigation-projects/",
     "problem": "Exit 1"
    },
-   "answer": "30 cm³",
-   "answer_full": "30 cm³",
-   "work": "<p class=\"frame\"><span class=\"box\"></span> cm³</p>",
-   "boxes": 2,
+   "answer": "Cost: QR 45. Left: QR 55.",
+   "answer_full": "Cost: QR 45. Left: QR 55.",
+   "work": "<p class=\"frame\">Cost: QR <span class=\"box\" data-an=\"45\"></span></p><p class=\"frame\">Left: QR <span class=\"box\" data-an=\"55\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we find a volume.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we plan a picnic. We find the cost and the money left.",
+    "ell": "Students say: “30 × 1.50 = [45]. / The *cost* is QR [45]. | 100 − 45 = [55]. / QR [55] is left.”",
+    "tier2": "Smaller: buy 2 waters first. 2 × QR 1.50 = QR 3."
    }
   },
   {
    "id": "G5_Endofyear_investigation_projects-exit-2",
    "n": 2,
-   "prompt": "20 students chose a color. 5 chose red. What fraction chose red?",
+   "prompt": "20 students chose a color. 4 chose red. What fraction chose red?",
    "kind": "text",
-   "answer_line": "___",
-   "read_aloud": "Say: \"20 students chose a color. 5 chose red. What fraction chose red?\"",
+   "answer_line": "Red: ___",
+   "read_aloud": "Say: \"20 students chose a color. 4 chose red. What fraction chose red?\"",
    "ccss": "5.NBT.B.7, 5.MD.B.2, 5.MD.C.5",
    "source_lesson": {
     "title": "End-of-year investigation projects",
     "url": "lessons/g5-end-of-year-investigation-projects/",
     "problem": "Exit 2"
    },
-   "answer": "1/4",
-   "answer_full": "1/4",
-   "work": "<p class=\"frame\"><span class=\"box\"></span></p>",
+   "answer": "1/5",
+   "answer_full": "1/5",
+   "work": "<p class=\"frame\">Red: <span class=\"box sm\" data-an=\"1/5\"></span></p>",
    "teacher": {
     "introduce": "In this problem we find a fraction of a total.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "ell": "Students say: “[5] fours make 20. / 4 is [1 fifth] of 20. | 4 out of 20 / is [1 fifth].”",
+    "tier2": "Smaller: 1 out of 5 first. Then ask: how many 4s make 20?"
    }
   }
  ]

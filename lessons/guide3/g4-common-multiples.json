@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count in 3s and count in 7s.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are the common multiples of 3 and 7?",
    "look_for": {
-    "right": "3s: 3 to 42. 7s: 7 to 42. Common multiples: 21 and 42",
-    "mistake": "Writes 10: adds 3 + 7."
+    "right": "Aisha: 3s: 3 to 42. 7s: 7 to 42. Common multiples: 21 and 42",
+    "mistake": "Yousef: adds 3 + 7."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Find the first common multiple of 3 and 10, then count on from March 1.",
-   "ask": "On what date do they next swim on the same day?",
+   "say": "24 must be in both lists of multiples.",
+   "ask": "Do you say 24 when you count in 3s?",
    "look_for": {
-    "right": "March 31 (30 is the first common multiple of 3 and 10)",
-    "mistake": "Writes March 30: lands 1 day early when counting on 30 days."
+    "right": "24 is a common multiple of 3 and 4 · 24 is a common multiple of 6 and 8 · 24 is a common multiple of 2 and 12. Use any 2 of 1, 2, 3, 4, 6, 8, 12, 24.",
+    "mistake": "Picks 5, but 24 is not in the 5s."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 10, 20 and 30 · 2: 14, 28, 42 · 3: March 31 (30 is the first common multiple of 3 and 10)",
+    "right": "1: 10, 20 and 30 · 2: 14, 28, 42 · 3: 24 is a common multiple of 3 and 4 · 24 is a common multiple of 6 and 8 · 24 is a common multiple of 2 and 12. Use any 2 of 1, 2, 3, 4, 6, 8, 12, 24.",
     "mistake": "Multiplies the two numbers and misses smaller common multiples."
    }
   },
@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Bus A goes every 15 minutes. Bus B goes every 20 minutes.",
-   "ask": "Which time is in both lists?",
-   "look_for": {
-    "right": "10:00 (60 is the first common multiple of 15 and 20)",
-    "mistake": "Writes 9:35: adds 15 and 20."
-   }
-  },
-  {
-   "n": 21,
    "say": "Keep the same step each time.",
    "ask": "What are the common multiples of 3 and 9?",
    "look_for": {
@@ -191,12 +182,21 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Check both times tables, because one is not enough.",
    "ask": "Is 20 a common multiple of 4 and 6?",
    "look_for": {
     "right": "True (4 × 9, 9 × 4), False (20 is not in the 6 times table), True (3 × 10, 5 × 6)",
     "mistake": "Says True: checks only the 4 times table."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Bus A goes every 15 minutes. Bus B goes every 20 minutes.",
+   "ask": "Which time is in both lists?",
+   "look_for": {
+    "right": "10:00 (60 is the first common multiple of 15 and 20)",
+    "mistake": "Writes 9:35: adds 15 and 20."
    }
   },
   {
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Find multiples of 9 that are also multiples of 5.",
-   "ask": "Which common multiple of 5 and 9 is between 60 and 100?",
+   "say": "The number must be in the 3s and the 4s.",
+   "ask": "What is the first common multiple of 3 and 4?",
    "look_for": {
-    "right": "90 (45 is too small, 135 is too big)",
-    "mistake": "Writes 45: stops at the first common multiple and does not check 60 to 100."
+    "right": "12 · 48 · 84. 12, 24, 48 or 84.",
+    "mistake": "Checks only the 4s, and writes 28."
    }
   }
  ]

@@ -49,23 +49,26 @@
   "answer": "6 faces, 12 edges, 8 vertices."
  },
  "ido-1": {
-  "goal": "We find: how many faces, edges and vertices the triangular prism has.",
+  "asks": {"n": 4, "1": "Does the sphere have any edges?"},
+  "goal": "We find: how many edges and vertices the sphere has.",
   "steps": [
-   "Look at the triangular prism. Count the hidden ones too.",
-   "Faces: 2 triangles at the ends, 3 rectangles around.",
-   "Edges: front 3, back 3, joining 3.",
-   "Vertices: front 3, back 3.",
-   "Add the numbers for each one.",
-   "So 2 + 3 = 5 faces, 3 + 3 + 3 = 9 edges and 3 + 3 = 6 vertices."
+   "The sphere has one curved surface and no flat faces.",
+   "Edges: look for a line where 2 faces meet.",
+   "Vertices: look for a corner or a point.",
+   "So there is none of each. A sphere has 0 edges and 0 vertices."
   ],
-  "why": "Counting each part in groups, hidden ones too, counts each one once.",
+  "why": "No faces meet on a sphere, and it has no corners.",
   "say": [
-   "I count the hidden ones too.",
-   "5 faces, 9 edges, 6 vertices."
+   "A sphere has 1 curved surface.",
+   "No faces meet.",
+   "0 edges and 0 vertices."
   ],
-  "answer": "5 faces, 9 edges, 6 vertices."
+  "answer": "Edges: 0. Vertices: 0.",
+  "seePics": [-1, {"k": "own", "marks": [["t", 69.0, 146.7, "edges: ?", "b", 30]], "crop": [0.0, 0.0, 138.0, 155.4]}, {"k": "own", "marks": [["t", 69.0, 146.7, "vertices: ?", "b", 30]], "crop": [0.0, 0.0, 138.0, 155.4]}, [{"k": "own", "marks": [], "crop": [0.0, 0.0, 138.0, 138.0], "h": 200}, {"k": "eq", "rows": ["edges: ?", "vertices: ?"]}]],
+  "keep": [0, {"k": "own", "marks": [["t", 69.0, 146.7, "edges: 0", "b", 30]], "crop": [0.0, 0.0, 138.0, 155.4]}, 2, [{"k": "own", "marks": [], "crop": [0.0, 0.0, 138.0, 138.0], "h": 200}, {"k": "eq", "rows": ["edges: 0", "vertices: 0"]}]]
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "Which shape has 4 equal sides and 4 right angles?"},
   "goal": "We find: what shape each face of a cube is.",
   "steps": [
    "Look at one face of the cube.",
@@ -116,22 +119,21 @@
   "answer": "6 faces, 12 edges, 8 vertices."
  },
  "wedo-2": {
-  "goal": "We find: how many edges and vertices the sphere has.",
+  "goal": "We find: how many faces, edges and vertices the triangular prism has.",
   "steps": [
-   "The sphere has one curved surface and no flat faces.",
-   "Edges: look for a line where 2 faces meet.",
-   "Vertices: look for a corner or a point.",
-   "So there is none of each. A sphere has 0 edges and 0 vertices."
+   "Look at the triangular prism. Count the hidden ones too.",
+   "Faces: 2 triangles at the ends, 3 rectangles around.",
+   "Edges: front 3, back 3, joining 3.",
+   "Vertices: front 3, back 3.",
+   "Add the numbers for each one.",
+   "So 2 + 3 = 5 faces, 3 + 3 + 3 = 9 edges and 3 + 3 = 6 vertices."
   ],
-  "why": "No faces meet on a sphere, and it has no corners.",
+  "why": "Counting each part in groups, hidden ones too, counts each one once.",
   "say": [
-   "A sphere has 1 curved surface.",
-   "No faces meet.",
-   "0 edges and 0 vertices."
+   "I count the hidden ones too.",
+   "5 faces, 9 edges, 6 vertices."
   ],
-  "answer": "Edges: 0. Vertices: 0.",
-  "seePics": [-1, {"k": "own", "marks": [["t", 69.0, 146.7, "edges: ?", "b", 30]], "crop": [0.0, 0.0, 138.0, 155.4]}, {"k": "own", "marks": [["t", 69.0, 146.7, "vertices: ?", "b", 30]], "crop": [0.0, 0.0, 138.0, 155.4]}, [{"k": "own", "marks": [], "crop": [0.0, 0.0, 138.0, 138.0], "h": 200}, {"k": "eq", "rows": ["edges: ?", "vertices: ?"]}]],
-  "keep": [0, {"k": "own", "marks": [["t", 69.0, 146.7, "edges: 0", "b", 30]], "crop": [0.0, 0.0, 138.0, 155.4]}, 2, [{"k": "own", "marks": [], "crop": [0.0, 0.0, 138.0, 138.0], "h": 200}, {"k": "eq", "rows": ["edges: 0", "vertices: 0"]}]]
+  "answer": "5 faces, 9 edges, 6 vertices."
  },
  "youdo-1": {
   "goal": "We find: how many faces, edges and vertices the triangular pyramid has.",
@@ -151,7 +153,7 @@
   "answer": "4 faces, 6 edges, 4 vertices."
  },
  "warm-3": {
-  "goal": "We find: 456 + 238 = .",
+  "goal": "We find: 456 + 238 = ?",
   "steps": [
    "Write 456 over 238, ones under ones.",
    "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten. 4 ones left.",
@@ -189,6 +191,7 @@
   "makePics": [{"k": "gk", "p": [["sol", "cube", "cube"]]}, {"k": "gk", "p": [["grid", 4, 3, {"p": [[[[1, 0], [2, 0], [2, 1], [4, 1], [4, 2], [2, 2], [2, 3], [1, 3], [1, 2], [0, 2], [0, 1], [1, 1]], "b"]], "d": [[1.5, 1.5, "g"], [1.5, 0.5, "g"], [2.5, 1.5, "g"]]}], ["t", "the cube, opened out flat", "k", 22]]}, {"k": "gk", "p": [["grid", 4, 3, {"p": [[[[1, 0], [2, 0], [2, 1], [4, 1], [4, 2], [2, 2], [2, 3], [1, 3], [1, 2], [0, 2], [0, 1], [1, 1]], "b"]], "d": [[1.5, 1.5, "g"], [1.5, 0.5, "g"], [2.5, 1.5, "g"], [1.5, 2.5, "g"], [0.5, 1.5, "g"]]}], ["t", "a green dot is a sticker", "k", 22]]}]
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Is 130° more or less than a right angle?"},
   "goal": "We decide: is 130° acute or obtuse?",
   "steps": [
    "A right angle is 90°.",
@@ -227,6 +230,7 @@
   "fill": ["5"]
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "Which parts are smaller: thirds or fifths?"},
   "goal": "We find: which is bigger, 1/3 or 1/5.",
   "steps": [
    "1/3 is 1 of 3 equal parts.",
@@ -250,6 +254,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Which shape has 2 circle faces and 1 curved surface?"},
   "goal": "We find: the shape with 2 circle faces and 1 curved surface.",
   "steps": [
    "a) A cone has 1 circle face. No.",
@@ -281,6 +286,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "Which 3D shape has no vertex?"},
   "goal": "We decide: do all 3D shapes have at least 1 vertex?",
   "steps": [
    "A cube has 8 vertices.",
@@ -312,43 +318,23 @@
   "fill": ["no"]
  },
  "youdo-6": {
-  "goal": "We find: the shape with 2 triangle faces and 3 rectangle faces.",
+  "goal": "We find: 3 shapes with fewer than 7 vertices.",
   "steps": [
-   "2 faces are triangles. They are the 2 matching ends.",
-   "3 faces are rectangles. They go around the sides.",
-   "2 matching ends and rectangle sides make a prism.",
-   "So it is a triangular prism."
+   "Think of a shape: a triangular prism.",
+   "Count the vertices: 3 at each end.",
+   "3 + 3 = 6, and 6 is less than 7.",
+   "So it could be a triangular prism."
   ],
-  "why": "The shape of the ends gives the prism its name.",
+  "why": "Different shapes can fit the same clue.",
   "say": [
-   "The ends are triangles.",
-   "The sides are rectangles.",
-   "It is a triangular prism."
+   "Count the vertices of each shape.",
+   "I could be a triangular prism."
   ],
-  "answer": "I am a triangular prism.",
-  "pic": {
-   "fp": "1g5abgs",
-   "make": [
-    ["Cut out 5 paper faces: 3 rectangles and 2 triangles that are the same.", {"k": "grid", "x": [0, 11], "y": [0, 5], "noax": true, "polys": [{"p": [[0.4, 0.8], [2.4, 0.8], [2.4, 4.2], [0.4, 4.2]], "c": "b"}, {"p": [[2.8, 0.8], [4.8, 0.8], [4.8, 4.2], [2.8, 4.2]], "c": "b"}, {"p": [[5.2, 0.8], [7.2, 0.8], [7.2, 4.2], [5.2, 4.2]], "c": "b"}, {"p": [[7.7, 0.8], [9.7, 0.8], [8.7, 2.532]], "c": "o"}, {"p": [[8.7, 4.2], [10.7, 4.2], [9.7, 2.468]], "c": "o"}]}],
-    ["Tape the 3 rectangles in a row. Tape a triangle at each end of the middle one.", {"k": "grid", "x": [0, 8], "y": [0, 7], "noax": true, "polys": [{"p": [[1, 1.8], [3, 1.8], [3, 4.6], [1, 4.6]], "c": "b"}, {"p": [[3, 1.8], [5, 1.8], [5, 4.6], [3, 4.6]], "c": "b"}, {"p": [[5, 1.8], [7, 1.8], [7, 4.6], [5, 4.6]], "c": "b"}, {"p": [[3, 4.6], [5, 4.6], [4.0, 6.332]], "c": "o"}, {"p": [[3, 1.8], [5, 1.8], [4.0, 0.06800000000000006]], "c": "o"}]}],
-    ["Fold up the rectangles. Close the 2 ends with the triangles. Look at your solid.", {"k": "grid", "x": [0, 9], "y": [0, 5], "noax": true, "polys": [{"p": [[4.1, 0.6], [7.699999999999999, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b"}, {"p": [[1.5, 0.6], [5.1, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b", "dash": true}, {"p": [[5.1, 1.5], [7.699999999999999, 1.5], [6.4, 3.7516000000000003]], "c": "o", "dash": true}, {"p": [[1.5, 0.6], [4.1, 0.6], [2.8, 2.8516000000000004]], "c": "o"}]}]
-   ],
-   "see": [
-    ["Read the clues: 2 faces are triangles and 3 faces are rectangles.", {"k": "cards", "items": [["2", "triangles"], ["3", "rectangles"]]}],
-    ["Draw the 5 faces joined flat. This is a net.", {"k": "grid", "x": [0, 8], "y": [0, 7], "noax": true, "polys": [{"p": [[1, 1.8], [3, 1.8], [3, 4.6], [1, 4.6]], "c": "b"}, {"p": [[3, 1.8], [5, 1.8], [5, 4.6], [3, 4.6]], "c": "b"}, {"p": [[5, 1.8], [7, 1.8], [7, 4.6], [5, 4.6]], "c": "b"}, {"p": [[3, 4.6], [5, 4.6], [4.0, 6.332]], "c": "o"}, {"p": [[3, 1.8], [5, 1.8], [4.0, 0.06800000000000006]], "c": "o"}]}],
-    ["Fold it. The 2 triangles match. They are the 2 ends.", {"k": "grid", "x": [0, 9], "y": [0, 5], "noax": true, "polys": [{"p": [[4.1, 0.6], [7.699999999999999, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b"}, {"p": [[1.5, 0.6], [5.1, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b", "dash": true}, {"p": [[5.1, 1.5], [7.699999999999999, 1.5], [6.4, 3.7516000000000003]], "c": "o", "dash": true}, {"p": [[1.5, 0.6], [4.1, 0.6], [2.8, 2.8516000000000004]], "c": "o"}]}],
-    ["A solid with 2 matching ends and rectangles around the sides is a prism. What shape is each end?", {"k": "grid", "x": [0, 9], "y": [0, 5], "noax": true, "polys": [{"p": [[4.1, 0.6], [7.699999999999999, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b"}, {"p": [[1.5, 0.6], [5.1, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b", "dash": true}, {"p": [[5.1, 1.5], [7.699999999999999, 1.5], [6.4, 3.7516000000000003]], "c": "o", "dash": true}, {"p": [[1.5, 0.6], [4.1, 0.6], [2.8, 2.8516000000000004]], "c": "o"}]}],
-    ["So write the name. Use the shape of the ends first, then prism.", {"k": "eq", "rows": ["? prism"]}]
-   ],
-   "write": [
-    {"k": "cards", "items": [["2", "triangles"], ["3", "rectangles"]]},
-    {"k": "cards", "items": [["2", "triangles"], ["3", "rectangles"]]},
-    {"k": "grid", "x": [0, 9], "y": [0, 5], "noax": true, "polys": [{"p": [[4.1, 0.6], [7.699999999999999, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b"}, {"p": [[1.5, 0.6], [5.1, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b", "dash": true}, {"p": [[5.1, 1.5], [7.699999999999999, 1.5], [6.4, 3.7516000000000003]], "c": "o", "dash": true}, {"p": [[1.5, 0.6], [4.1, 0.6], [2.8, 2.8516000000000004]], "c": "o"}]},
-    [{"k": "grid", "x": [0, 9], "y": [0, 5], "noax": true, "polys": [{"p": [[4.1, 0.6], [7.699999999999999, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b"}, {"p": [[1.5, 0.6], [5.1, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b", "dash": true}, {"p": [[5.1, 1.5], [7.699999999999999, 1.5], [6.4, 3.7516000000000003]], "c": "o", "dash": true}, {"p": [[1.5, 0.6], [4.1, 0.6], [2.8, 2.8516000000000004]], "c": "o"}]}, {"k": "gk", "p": [["t", "triangular prism", "b", 36]]}]
-   ]
-  }
+  "answer": "I could be a triangular prism · I could be a square-based pyramid · I could be a triangular pyramid. Also a sphere, a cylinder or a cone.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["I could be a triangular prism."]}]], "write": [{"k": "eq", "rows": ["I could be a triangular prism."]}, {"k": "eq", "rows": ["I could be a triangular prism."]}, {"k": "eq", "rows": ["I could be a triangular prism."]}, {"k": "eq", "rows": ["I could be a triangular prism.", "I could be a square-based pyramid.", "I could be a triangular pyramid."]}]}
  },
  "ido-2": {
+  "asks": {"n": 5, "3": "What kind of surface does D have?"},
   "goal": "We find: the name of each shape.",
   "steps": [
    "A has 1 circle face and a point.",
@@ -383,6 +369,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "What shape are the faces? Are they all the same size?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "The shape has 6 flat faces.",
@@ -447,6 +434,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "4": "Which shapes have an even number of vertices?"},
   "goal": "We find: the shapes with an even number of vertices.",
   "steps": [
    "A has 8 vertices. 8 is even.",
@@ -479,6 +467,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "Which shape has 6 equal square faces?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "Every face is a square.",
@@ -548,5 +537,22 @@
   ],
   "answer": "False. A sphere has no vertices.",
   "keep": [{"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}, {"k": "gk", "p": [["row", ["sol", "cube", "8 vertices"]]]}, {"k": "gk", "p": [["row", ["sol", "cube", "8"], ["sol", "cone", "1"], ["sol", "sphere", "?"]]]}, {"k": "gk", "p": [["row", ["sol", "sphere", "0 edges, 0 vertices"]]]}, [{"k": "gk", "p": [["row", ["sol", "sphere", "0 vertices"]]]}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]], {"per": 2}]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "A cube has 8 vertices.",
+   "8 + 4 = 12, so I need 4 more.",
+   "A triangular pyramid has 4 vertices.",
+   "So a cube and a triangular pyramid have 12. There are other ways too."
+  ],
+  "why": "The 2 numbers of vertices add to 12.",
+  "say": [
+   "Count the vertices.",
+   "Then add.",
+   "cube + triangular pyramid = 12 vertices"
+  ],
+  "answer": "Cube + triangular pyramid = 12 vertices · triangular prism + triangular prism = 12 vertices. Also a rectangular prism and a triangular pyramid.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["cube + ? = 12 vertices"]}]], "write": [{"k": "eq", "rows": ["cube + ? = 12 vertices"]}, {"k": "eq", "rows": ["cube + ? = 12 vertices"]}, {"k": "eq", "rows": ["cube + triangular pyramid = 12 vertices"]}, {"k": "eq", "rows": ["cube + triangular pyramid = 12 vertices", "triangular prism + triangular prism = 12 vertices"]}]}
  }
 }

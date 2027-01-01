@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",
@@ -527,7 +527,7 @@
     {
      "id": "G3_Properties_of_multiplication",
      "title": "Properties of multiplication: commutative, identity and distributive",
-     "week": "W15",
+     "week": "W11",
      "codes": [
       "3.OA.B.5"
      ],
@@ -540,7 +540,7 @@
     {
      "id": "G3_Two_step_word_problems_with_the_four_operations",
      "title": "Two-step word problems with the four operations",
-     "week": "W15",
+     "week": "W13",
      "codes": [
       "3.OA.D.8"
      ],
@@ -910,8 +910,8 @@
      "name": "Version A",
      "paper": "domain-g3-oa/domain-pre.pdf",
      "key": "domain-g3-oa/domain-pre-key.pdf",
-     "pages": 5,
-     "minutes": 30,
+     "pages": 6,
+     "minutes": 32,
      "items": [
       {
        "id": "DOMAIN_G3_OA-domain-pre-1",
@@ -1559,36 +1559,35 @@
        ],
        "review": false,
        "ccss_label": "3.OA.D.8",
-       "prompt": "Add. QR 2 and 36 dh + QR 1 and 42 dh",
-       "form_prompt": "Add. QR 2 and 36 dh + QR 1 and 42 dh QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Kim has 4 boxes of 6 pens and 5 more pens. How many pens in all? Find n.",
+       "form_prompt": "Kim has 4 boxes of 6 pens and 5 more pens. How many pens in all? Find n. 4 × 6 + 5 = n. n = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3; 78",
+       "answer": "29",
        "accept": [
-        "3; 78",
-        "3, 78"
+        "29"
        ],
-       "paper_answer": "QR 3 and 78 dh",
-       "answer_full": "QR 3 and 78 dh",
+       "paper_answer": "29",
+       "answer_full": "4 × 6 = 24. 24 + 5 = 29. n = 29",
        "points": 1,
-       "help": "Say: \"Add. QR 2 and 36 dh + QR 1 and 42 dh\" Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Add. QR 2 and 36 dh + QR 1 and 42 dh\" Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Kim has 4 boxes of 6 pens and 5 more pens. How many pens in all? Find n.\" Read the answer line: \"4 × 6 + 5 = n. n = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Kim has 4 boxes of 6 pens and 5 more pens. How many pens in all? Find n.\" Read the answer line: \"4 × 6 + 5 = n. n = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "QR ___ and ___ dh",
+       "answer_line": "4 × 6 + 5 = n. n = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g3-oa/img/DOMAIN_G3_OA-domain-pre-13.png",
+       "image": null,
        "source_lesson": {
-        "id": "G3_Calculate_with_money",
-        "title": "Calculate with money (riyals and dirhams)",
-        "url": "/lessons/g3-calculate-with-money-us-dollars-cents/",
+        "id": "G3_Two_step_word_problems_with_the_four_operations",
+        "title": "Two-step word problems with the four operations",
+        "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
         "week": "W13",
-        "problem": "Exit ticket 1",
+        "problem": "New question",
         "helper": "",
-        "slug": "g3-calculate-with-money-us-dollars-cents"
+        "slug": "g3-two-step-word-problems-with-the-four-operations"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "pacings": [
         "S",
@@ -1610,36 +1609,36 @@
        ],
        "review": false,
        "ccss_label": "3.OA.D.8",
-       "prompt": "Subtract. QR 6 − QR 3 and 45 dh",
-       "form_prompt": "Subtract. QR 6 − QR 3 and 45 dh QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
+       "prompt": "Omar has QR 20. Omar buys 3 pens. Each pen costs QR 4. How much money is left?",
+       "form_prompt": "Omar has QR 20. Omar buys 3 pens. Each pen costs QR 4. How much money is left? 3 × 4 = (a) ___ 20 − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 55",
+       "answer": "12; 12; 8",
        "accept": [
-        "2; 55",
-        "2, 55"
+        "12; 12; 8",
+        "12, 12, 8"
        ],
-       "paper_answer": "QR 2 and 55 dh",
-       "answer_full": "QR 2 and 55 dh",
+       "paper_answer": "12; 12; 8",
+       "answer_full": "3 × 4 = 12. 20 − 12 = 8. QR 8 is left.",
        "points": 1,
-       "help": "Say: \"Subtract. QR 6 − QR 3 and 45 dh\" Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Subtract. QR 6 − QR 3 and 45 dh\" Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Omar has QR 20. Omar buys 3 pens. Each pen costs QR 4. How much money is left?\" Read the answer line: \"3 × 4 = blank 20 − blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Omar has QR 20. Omar buys 3 pens. Each pen costs QR 4. How much money is left?\" Read the answer line: \"3 × 4 = blank 20 − blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "QR ___ and ___ dh",
+       "answer_line": "3 × 4 = ___ 20 − ___ = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g3-oa/img/DOMAIN_G3_OA-domain-pre-14.png",
+       "image": null,
        "source_lesson": {
-        "id": "G3_Calculate_with_money",
-        "title": "Calculate with money (riyals and dirhams)",
-        "url": "/lessons/g3-calculate-with-money-us-dollars-cents/",
+        "id": "G3_Two_step_word_problems_with_the_four_operations",
+        "title": "Two-step word problems with the four operations",
+        "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
         "week": "W13",
-        "problem": "Exit ticket 2",
-        "helper": "",
-        "slug": "g3-calculate-with-money-us-dollars-cents"
+        "problem": "New question",
+        "helper": "bar",
+        "slug": "g3-two-step-word-problems-with-the-four-operations"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "pacings": [
         "S",
@@ -1761,16 +1760,67 @@
          "weeks": "W05-W16"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G3_OA-domain-pre-17",
+       "n": 17,
+       "ccss": [
+        "3.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.A.3",
+       "prompt": "6 children share 24 dates equally. How many dates does each child get?",
+       "form_prompt": "6 children share 24 dates equally. How many dates does each child get? 24 ÷ 6 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"6 children share 24 dates equally. How many dates does each child get?\" Read the answer line: \"24 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"6 children share 24 dates equally. How many dates does each child get?\" Read the answer line: \"24 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "24 ÷ 6 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_One_step_multiplication_and_division_word_problems",
+        "title": "One-step multiplication and division word problems",
+        "url": "/lessons/g3-one-step-multiplication-and-division-word-problems/",
+        "week": "W11",
+        "problem": "New question",
+        "helper": "draw_box",
+        "slug": "g3-one-step-multiplication-and-division-word-problems"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W05-W16"
+        }
+       ]
       }
      ],
-     "week": "W16"
+     "week": "W15"
     },
     "post": {
      "name": "Version B",
      "paper": "domain-g3-oa/domain-post.pdf",
      "key": "domain-g3-oa/domain-post-key.pdf",
-     "pages": 5,
-     "minutes": 30,
+     "pages": 6,
+     "minutes": 32,
      "items": [
       {
        "id": "DOMAIN_G3_OA-domain-post-1",
@@ -2198,21 +2248,21 @@
        "review": false,
        "ccss_label": "3.OA.A.4",
        "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number. 3 × ___ = 18",
+       "form_prompt": "Find the missing number. 4 × ___ = 28",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "7",
        "accept": [
-        "6"
+        "7"
        ],
-       "paper_answer": "6",
-       "answer_full": "6",
+       "paper_answer": "7",
+       "answer_full": "7",
        "points": 1,
-       "help": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing number.\" Read the answer line: \"4 × blank = 28\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"4 × blank = 28\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 × ___ = 18",
+       "answer_line": "4 × ___ = 28",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -2221,11 +2271,11 @@
         "title": "Factor pairs",
         "url": "/lessons/g3-factor-pairs/",
         "week": "W11",
-        "problem": "You Do 3",
+        "problem": "You Do 1",
         "helper": "",
         "slug": "g3-factor-pairs"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "pacings": [
         "S",
@@ -2409,36 +2459,35 @@
        ],
        "review": false,
        "ccss_label": "3.OA.D.8",
-       "prompt": "Add. QR 2 and 30 dh + QR 4 and 50 dh",
-       "form_prompt": "Add. QR 2 and 30 dh + QR 4 and 50 dh QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Ali has 3 bags of 8 dates and 4 more dates. How many dates in all? Find n.",
+       "form_prompt": "Ali has 3 bags of 8 dates and 4 more dates. How many dates in all? Find n. 3 × 8 + 4 = n. n = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "6; 80",
+       "answer": "28",
        "accept": [
-        "6; 80",
-        "6, 80"
+        "28"
        ],
-       "paper_answer": "QR 6 and 80 dh",
-       "answer_full": "QR 6 and 80 dh",
+       "paper_answer": "28",
+       "answer_full": "3 × 8 = 24. 24 + 4 = 28. n = 28",
        "points": 1,
-       "help": "Say: \"Add. QR 2 and 30 dh + QR 4 and 50 dh\" Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Add. QR 2 and 30 dh + QR 4 and 50 dh\" Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Ali has 3 bags of 8 dates and 4 more dates. How many dates in all? Find n.\" Read the answer line: \"3 × 8 + 4 = n. n = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Ali has 3 bags of 8 dates and 4 more dates. How many dates in all? Find n.\" Read the answer line: \"3 × 8 + 4 = n. n = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "QR ___ and ___ dh",
+       "answer_line": "3 × 8 + 4 = n. n = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g3-oa/img/DOMAIN_G3_OA-domain-post-13.png",
+       "image": null,
        "source_lesson": {
-        "id": "G3_Calculate_with_money",
-        "title": "Calculate with money (riyals and dirhams)",
-        "url": "/lessons/g3-calculate-with-money-us-dollars-cents/",
+        "id": "G3_Two_step_word_problems_with_the_four_operations",
+        "title": "Two-step word problems with the four operations",
+        "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
         "week": "W13",
-        "problem": "You Do 1",
+        "problem": "New question",
         "helper": "",
-        "slug": "g3-calculate-with-money-us-dollars-cents"
+        "slug": "g3-two-step-word-problems-with-the-four-operations"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "pacings": [
         "S",
@@ -2460,36 +2509,36 @@
        ],
        "review": false,
        "ccss_label": "3.OA.D.8",
-       "prompt": "Subtract. QR 7 and 60 dh − QR 3 and 20 dh",
-       "form_prompt": "Subtract. QR 7 and 60 dh − QR 3 and 20 dh QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
+       "prompt": "Huda has QR 30. Huda buys 4 books. Each book costs QR 6. How much money is left?",
+       "form_prompt": "Huda has QR 30. Huda buys 4 books. Each book costs QR 6. How much money is left? 4 × 6 = (a) ___ 30 − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 40",
+       "answer": "24; 24; 6",
        "accept": [
-        "4; 40",
-        "4, 40"
+        "24; 24; 6",
+        "24, 24, 6"
        ],
-       "paper_answer": "QR 4 and 40 dh",
-       "answer_full": "QR 4 and 40 dh",
+       "paper_answer": "24; 24; 6",
+       "answer_full": "4 × 6 = 24. 30 − 24 = 6. QR 6 is left.",
        "points": 1,
-       "help": "Say: \"Subtract. QR 7 and 60 dh − QR 3 and 20 dh\" Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Subtract. QR 7 and 60 dh − QR 3 and 20 dh\" Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Huda has QR 30. Huda buys 4 books. Each book costs QR 6. How much money is left?\" Read the answer line: \"4 × 6 = blank 30 − blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Huda has QR 30. Huda buys 4 books. Each book costs QR 6. How much money is left?\" Read the answer line: \"4 × 6 = blank 30 − blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "QR ___ and ___ dh",
+       "answer_line": "4 × 6 = ___ 30 − ___ = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g3-oa/img/DOMAIN_G3_OA-domain-post-14.png",
+       "image": null,
        "source_lesson": {
-        "id": "G3_Calculate_with_money",
-        "title": "Calculate with money (riyals and dirhams)",
-        "url": "/lessons/g3-calculate-with-money-us-dollars-cents/",
+        "id": "G3_Two_step_word_problems_with_the_four_operations",
+        "title": "Two-step word problems with the four operations",
+        "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
         "week": "W13",
-        "problem": "You Do 2",
-        "helper": "",
-        "slug": "g3-calculate-with-money-us-dollars-cents"
+        "problem": "New question",
+        "helper": "bar",
+        "slug": "g3-two-step-word-problems-with-the-four-operations"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "pacings": [
         "S",
@@ -2621,9 +2670,60 @@
          "weeks": "W05-W16"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G3_OA-domain-post-17",
+       "n": 17,
+       "ccss": [
+        "3.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.A.3",
+       "prompt": "Omar puts 32 pencils equally into 4 boxes. How many pencils are in each box?",
+       "form_prompt": "Omar puts 32 pencils equally into 4 boxes. How many pencils are in each box? 32 ÷ 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"Omar puts 32 pencils equally into 4 boxes. How many pencils are in each box?\" Read the answer line: \"32 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Omar puts 32 pencils equally into 4 boxes. How many pencils are in each box?\" Read the answer line: \"32 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "32 ÷ 4 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_One_step_multiplication_and_division_word_problems",
+        "title": "One-step multiplication and division word problems",
+        "url": "/lessons/g3-one-step-multiplication-and-division-word-problems/",
+        "week": "W11",
+        "problem": "New question",
+        "helper": "draw_box",
+        "slug": "g3-one-step-multiplication-and-division-word-problems"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W05-W16"
+        }
+       ]
       }
      ],
-     "week": "W16"
+     "week": "W15"
     }
    }
   }
@@ -2634,11 +2734,11 @@
  "blocks": [
   {
    "id": "1",
-   "weeks": "W05-W16"
+   "weeks": "W05-W15"
   }
  ],
  "pre_week": "W05",
- "post_week": "W16",
+ "post_week": "W15",
  "standards_taught": [
   "3.OA.A.1",
   "3.OA.A.2",

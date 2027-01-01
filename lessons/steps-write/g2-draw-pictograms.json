@@ -1,5 +1,6 @@
 {
  "pre-2": {
+  "asks": {"n": 4, "2": "What is 10 more than 60?"},
   "goal": "We find: the next number in 10s: 50, 60, ?",
   "steps": [
    "Read 50, 60.",
@@ -61,22 +62,23 @@
   "answer": "75 dh"
  },
  "exit-1": {
-  "goal": "We find: the key for 1 square.",
+  "asks": {"n": 4, "2": "1 circle = 10. How many circles show 40?"},
+  "goal": "We decide: which key is best?",
   "steps": [
-   "5 squares show 50 children.",
-   "Each square shows the same number.",
-   "Share 50 into 5 equal groups: 50 ÷ 5.",
-   "So 50 ÷ 5 = 10. The key is 1 square = 10 children."
+   "Try 1 circle = 1. 90 needs 90 circles. Too many.",
+   "Try 1 circle = 100. 100 is more than 40, 70 and 90.",
+   "Try 1 circle = 10. Count in 10s to 40: 4 circles.",
+   "So the best key is 1 circle = 10. 40 is 4 circles."
   ],
-  "why": "Each square shows the same number, so we share 50 equally into 5.",
+  "why": "A good key gives a few whole circles, so the graph is easy to draw.",
   "say": [
-   "50 shared into 5 squares.",
-   "50 ÷ 5 = 10.",
-   "1 square = 10 children."
+   "1 is too small.",
+   "100 is too big.",
+   "10 is good: 40 is 4 circles."
   ],
-  "answer": "1 square = 10 children.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture.",
-  "keep": [{"k": "bar", "rows": [{"n": [5, 10, "", "y"], "top": "50 children"}]}, {"k": "bar", "rows": [{"n": [5, 10, "?", "y"], "top": "50 children"}]}, [{"k": "bar", "rows": [{"n": [5, 10, "?", "y"], "top": "50 children"}]}, {"k": "eq", "rows": ["50 ÷ 5 = ?"]}], [{"k": "bar", "rows": [{"n": [5, 10, "10", "y"], "top": "50 children"}]}, {"k": "eq", "rows": ["50 ÷ 5 = 10", "1 square = 10 children"]}]]
+  "answer": "1 circle = 10. 40 is 4 circles.",
+  "keep": [{"k": "gk", "p": [["opt", [["1 circle = 1", "now"], "1 circle = 10", "1 circle = 100"], {"per": 3}]]}, {"k": "gk", "p": [["opt", [["1 circle = 1", "dim"], "1 circle = 10", ["1 circle = 100", "now"]], {"per": 3}]]}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "lab": 1, "jumps": [[0, 10, "1"], [10, 20, "2"], [20, 30, "3"], [30, 40, "4"]]}, [{"k": "gk", "p": [["opt", [["1 circle = 1", "dim"], ["1 circle = 10", "now"], ["1 circle = 100", "dim"]], {"per": 3}]]}, {"k": "eq", "rows": ["4 × 10 = 40"]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: the key for Eman's picture graph.",
@@ -111,20 +113,21 @@
   "answer": "3 circles."
  },
  "youdo-1": {
-  "goal": "We find: how many circles show 15.",
+  "asks": {"n": 5, "3": "With key 5, how many circles show 45?"},
+  "goal": "We find: the best key for 10, 20 and 45.",
   "steps": [
-   "The key says 1 circle = 5.",
-   "Count in 5s up to 15.",
-   "Draw 1 circle for each 5 you say.",
-   "So 5, 10, 15. That is 3 counts. 3 circles show 15."
+   "Key 1 needs 45 circles for 45. Too many.",
+   "Key 20 needs parts of a circle for 10 and 45. Hard.",
+   "Key 5: 10 is 2 circles, 20 is 4 circles, 45 is 9 circles.",
+   "So circle 1 circle = 5."
   ],
-  "why": "Each circle shows 5, so we count in 5s and draw 1 circle for each count.",
+  "why": "Key 5 gives whole circles, and not too many.",
   "say": [
-   "1 circle is 5.",
-   "Count in 5s to 15.",
-   "3 circles show 15."
+   "Count in 5s.",
+   "2, 4 and 9 circles.",
+   "Key 5 is best."
   ],
-  "answer": "3 circles."
+  "answer": "1 circle = 5 is the best key."
  },
  "warm-0": {
   "goal": "We find: 2 × 7 = ?",
@@ -141,6 +144,7 @@
   "answer": "2 × 7 = 14."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Where does the minute hand go in 30 minutes?"},
   "goal": "We find: 30 minutes after 4:00.",
   "steps": [
    "Start at 4:00.",
@@ -172,22 +176,23 @@
   "keep": [0, 0, {"k": "gk", "p": [["nl", 33, 73, 10, {"j": [[63, 53, "−10", 0], [53, 43, "−10", 0]], "m": {"63": "r", "43": "b"}, "l": []}], ["eq", "63 − 20 = {b:43}", 38]]}]
  },
  "youdo-4": {
-  "goal": "We find: the best key for 10, 20 and 45.",
+  "goal": "We find: how many circles show 15.",
   "steps": [
-   "Key 1 needs 45 circles for 45. Too many.",
-   "Key 20 needs parts of a circle for 10 and 45. Hard.",
-   "Key 5: 10 is 2 circles, 20 is 4 circles, 45 is 9 circles.",
-   "So circle 1 circle = 5."
+   "The key says 1 circle = 5.",
+   "Count in 5s up to 15.",
+   "Draw 1 circle for each 5 you say.",
+   "So 5, 10, 15. That is 3 counts. 3 circles show 15."
   ],
-  "why": "Key 5 gives whole circles, and not too many.",
+  "why": "Each circle shows 5, so we count in 5s and draw 1 circle for each count.",
   "say": [
-   "Count in 5s.",
-   "2, 4 and 9 circles.",
-   "Key 5 is best."
+   "1 circle is 5.",
+   "Count in 5s to 15.",
+   "3 circles show 15."
   ],
-  "answer": "1 circle = 5 is the best key."
+  "answer": "3 circles."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How do you know how many circles to draw?"},
   "goal": "We find: how many circles to draw for each fruit.",
   "steps": [
    "Read the key: 1 circle = 1 piece of fruit.",
@@ -224,45 +229,26 @@
   }
  },
  "ido-1": {
-  "goal": "We find: how many circles to draw for each fruit.",
+  "goal": "We find: the best key. Then we draw the circles.",
   "steps": [
-   "Read the key: 1 circle = 2 pieces. Half a circle = 1 piece.",
-   "Apple 6 is 3 groups of 2. Orange 8 is 4 groups of 2.",
-   "Banana 3 is 1 group of 2 and 1 more.",
-   "Pear 5 is 2 groups of 2 and 1 more.",
-   "So draw apple 3, orange 4, banana 1 and a half, pear 2 and a half circles."
+   "Try 1 circle = 1. Banana needs 11 circles. Too many.",
+   "Try 1 circle = 50. 50 is much more than 6, 10 and 11.",
+   "Try 1 circle = 2. Apple is 5 circles: 5 × 2 = 10. This key is good.",
+   "Orange 6 is 3 circles.",
+   "So the key is 2. Banana 11 is 5 circles and a half circle."
   ],
-  "why": "Each circle is 2 pieces, and 1 piece is half of 2.",
+  "why": "A good key gives a few circles, so the graph is easy to draw and read.",
   "say": [
-   "Count in 2s.",
-   "1 circle is 2.",
+   "Key 1: too many circles.",
+   "Key 2: a few circles.",
    "Half a circle is 1."
   ],
-  "answer": "Apple 3, orange 4, banana 1 and a half, pear 2 and a half circles.",
-  "pic": {
-   "fp": "1c4fj0e",
-   "make": [
-    ["Read the first row. The apple row says 6. Put 6 cubes in groups of 2.", {"k": "grp", "n": 3, "each": 2, "as": "cube"}],
-    ["The key says 1 circle = 2 pieces of fruit. Put 1 paper circle on each group. Start with 2.", {"k": "own", "crop": [-2, -2, 525, 182], "marks": [["fill", -10, 63, 541, 329, "w"], ["path", "M183.5,146 h26 v26 h-26 Z", "r"], ["path", "M183.5,120 h26 v26 h-26 Z", "r"], ["path", "M178.5,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M247.5,146 h26 v26 h-26 Z", "r"], ["path", "M247.5,120 h26 v26 h-26 Z", "r"], ["path", "M242.5,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M311.5,146 h26 v26 h-26 Z", "r"], ["path", "M311.5,120 h26 v26 h-26 Z", "r"], ["path", "M249,2 h270 v56 h-270 Z", "r"]]}],
-    ["Now do the banana row: 3. Make groups of 2. 1 cube is left. What part of a circle is it?", {"k": "grp", "n": 1, "each": 2, "as": "cube", "left": 1}]
-   ],
-   "see": [
-    ["Look at the key. 1 circle is 2 pieces of fruit.", {"k": "own", "marks": [["path", "M249,2 h270 v56 h-270 Z", "r"]], "crop": [-2, -2, 525, 393]}],
-    ["The apple row says 6. Draw 1 circle for every 2. Count: 2, 4. Keep going to 6.", {"k": "own", "marks": [["path", "M3,129 h515 v58 h-515 Z", "r"], ["path", "M265.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 158, "2", "n", 18], ["path", "M313.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 158, "4", "n", 18], ["t", 386.6, 158, "?", "r", 24]], "crop": [-2, -2, 525, 393]}],
-    ["1 circle is 2. Then half a circle is 1.", {"k": "own", "marks": [["path", "M249,2 h270 v56 h-270 Z", "r"], ["path", "M51,12 A18,18 0 0 0 51,48 Z", "o"], ["t", 101, 30, "= 1", "o", 26]], "crop": [-2, -2, 525, 393]}],
-    ["The banana row says 3. Count in 2s: 2. 1 more is left. What do you draw for it?", {"k": "own", "marks": [["path", "M3,249 h515 v58 h-515 Z", "r"], ["path", "M51,12 A18,18 0 0 0 51,48 Z", "o"], ["t", 101, 30, "= 1", "o", 26], ["path", "M265.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 158, "2", "n", 18], ["path", "M313.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 158, "4", "n", 18], ["t", 386.6, 158, "?", "r", 24], ["path", "M265.0,278 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 278, "2", "n", 18], ["t", 337.8, 278, "?", "r", 24]], "crop": [-2, -2, 525, 393]}],
-    ["So finish every row. Check: count the circles in 2s.", {"k": "own", "marks": [["path", "M51,12 A18,18 0 0 0 51,48 Z", "o"], ["t", 101, 30, "= 1", "o", 26], ["path", "M265.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 158, "2", "n", 18], ["path", "M313.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 158, "4", "n", 18], ["t", 386.6, 158, "?", "r", 24], ["path", "M265.0,278 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 278, "2", "n", 18], ["t", 337.8, 278, "?", "r", 24], ["t", 283.0, 218, "?", "r", 24], ["t", 283.0, 338, "?", "r", 24]], "crop": [-2, -2, 525, 393]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["path", "M249,2 h270 v56 h-270 Z", "r"], ["path", "M51,12 A18,18 0 0 0 51,48 Z", "o"], ["t", 101, 30, "= 1", "o", 26]], "crop": [-2, -2, 525, 393]},
-    {"k": "own", "marks": [["path", "M3,129 h515 v58 h-515 Z", "r"], ["path", "M265.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 158, "2", "n", 18], ["path", "M313.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 158, "4", "n", 18], ["t", 386.6, 158, "?", "r", 24]], "crop": [-2, -2, 525, 393]},
-    {"k": "own", "marks": [["path", "M3,249 h515 v58 h-515 Z", "r"], ["path", "M51,12 A18,18 0 0 0 51,48 Z", "o"], ["t", 101, 30, "= 1", "o", 26], ["path", "M265.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 158, "2", "n", 18], ["path", "M313.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 158, "4", "n", 18], ["t", 386.6, 158, "?", "r", 24], ["path", "M265.0,278 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 278, "2", "n", 18], ["t", 337.8, 278, "?", "r", 24]], "crop": [-2, -2, 525, 393]},
-    {"k": "own", "marks": [["path", "M3,309 h515 v58 h-515 Z", "r"], ["path", "M51,12 A18,18 0 0 0 51,48 Z", "o"], ["t", 101, 30, "= 1", "o", 26], ["path", "M265,338 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283, 338, "2", "n", 18], ["path", "M313.8,338 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 338, "4", "n", 18], ["t", 386.6, 338, "?", "r", 24], ["path", "M265,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283, 158, "2", "n", 18], ["path", "M313.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 158, "4", "n", 18], ["t", 386.6, 158, "?", "r", 24], ["path", "M265,278 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283, 278, "2", "n", 18], ["t", 337.8, 278, "?", "r", 24]], "crop": [-2, -2, 525, 393]},
-    {"k": "own", "marks": [["path", "M51,12 A18,18 0 0 0 51,48 Z", "o"], ["t", 101, 30, "= 1", "o", 26], ["path", "M265,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283, 158, "2", "n", 18], ["path", "M313.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 158, "4", "n", 18], ["path", "M362.6,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 380.6, 158, "6", "n", 18], ["path", "M265,218 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283, 218, "2", "n", 18], ["path", "M313.8,218 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 218, "4", "n", 18], ["path", "M362.6,218 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 380.6, 218, "6", "n", 18], ["path", "M411.4,218 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 429.4, 218, "8", "n", 18], ["path", "M265,278 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283, 278, "2", "n", 18], ["path", "M331.8,260 A18,18 0 0 0 331.8,296 Z", "o"], ["path", "M265,338 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283, 338, "2", "n", 18], ["path", "M313.8,338 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 338, "4", "n", 18], ["path", "M380.6,320 A18,18 0 0 0 380.6,356 Z", "o"]], "crop": [-2, -2, 525, 393]}
-   ]
-  }
+  "answer": "1 circle = 2. Apple 5, orange 3, banana 5 and a half circles.",
+  "keep": [{"k": "own", "marks": [["ring", 134, 250, 113, 56, "r"]]}, {"k": "own", "marks": [["ring", 134, 130, 113, 176, "r"]]}, {"k": "own", "marks": [["t", 419, 31, "2", "r", 28], ["path", "M263,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M311,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M359,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M407,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M455,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"]]}, {"k": "own", "marks": [["t", 419, 31, "2", "r", 28], ["path", "M263,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M311,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M359,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M407,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M455,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M263,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M311,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M359,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"]]}, {"k": "own", "marks": [["t", 419, 31, "2", "r", 28], ["path", "M263,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M311,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M359,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M407,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M455,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M263,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M311,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M359,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M263,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M311,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M359,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M407,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M455,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M520,261 a17,17 0 0 0 0,34 Z", "b"]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "How many groups of 2 are in 9? Is any left?"},
   "goal": "We find: how many circles to draw in each row.",
   "steps": [
    "Read the key: 1 circle = 2 children. Half a circle = 1 child.",
@@ -302,6 +288,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "How many circles does each color need?"},
   "goal": "We find: how many circles to draw for each color.",
   "steps": [
    "Read the key: 1 circle = 1 vote.",
@@ -338,6 +325,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "How many squares does each fruit need?"},
   "goal": "We find: how many squares to draw for each fruit.",
   "steps": [
    "Read the key: 1 square = 1 vote.",
@@ -374,6 +362,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "How many tens does each day have?"},
   "goal": "We find: how many circles to draw for each day.",
   "steps": [
    "Read the key: 1 circle = 10 minutes.",
@@ -410,6 +399,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "How many groups of 2 are in 12?"},
   "goal": "We find: how many circles show 12 cars.",
   "steps": [
    "Read the key: 1 circle = 2 cars.",
@@ -480,83 +470,51 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: how many children voted, and how many more chose apple than melon.",
+  "asks": {"n": 4, "2": "How many circles show 20 children?"},
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Count each row: apple 8, banana 4, grapes 6, melon 3.",
-   "For question 1, add: 8 + 4 = 12. 12 + 6 = 18. Then add 3.",
-   "For question 2, take the melon votes away from the apple votes.",
-   "So 18 + 3 = 21 children voted. 8 − 3 = 5 more chose apple."
+   "Pick a key: 1 circle = 5 children.",
+   "Count in 5s to 20: 5, 10, 15, 20.",
+   "That is 4 circles.",
+   "So the key is 5 and I draw 4 circles. There are other ways too."
   ],
-  "why": "All the children means add every row. How many more means find the difference.",
+  "why": "The key tells how many each circle shows.",
   "say": [
-   "Add every row.",
-   "How many more means subtract.",
-   "21 children. 5 more for apple."
+   "If 1 circle is 5 children,",
+   "4 circles are 20.",
+   "1 circle = 5 children.",
+   "Draw 4 circles."
   ],
-  "answer": "21 children voted. 5 more children chose apple than melon.",
-  "pic": {
-   "fp": "xpoc1i",
-   "make": [
-    ["Make a tower of cubes for each row: 8, 4, 6 and 3.", {"k": "bar", "rows": [{"lab": "apple", "n": [8, 1, "", "b"]}, {"lab": "banana", "n": [4, 1, "", "y"]}, {"lab": "grapes", "n": [6, 1, "", "p"]}, {"lab": "melon", "n": [3, 1, "", "g"]}]}],
-    ["Join apple and banana: 8 + 4 = ?", {"k": "bar", "rows": [{"top": "?", "parts": [[8, "8", "b"], [4, "4", "y"]]}, {"parts": [[6, "6", "p"]]}, {"parts": [[3, "3", "g"]]}]}],
-    ["Join apple and banana: 8 + 4 = 12. Then join the other towers too. Count all the cubes.", {"k": "bar", "rows": [{"top": "12", "parts": [[8, "8", "b"], [4, "4", "y"]]}, {"parts": [[6, "6", "p"]]}, {"parts": [[3, "3", "g"]]}]}],
-    ["Put apple next to melon. Find the extra apple cubes.", {"k": "bar", "rows": [{"lab": "apple", "n": [8, 1, "", "b"]}, {"lab": "melon", "n": [3, 1, "", "g"]}]}]
-   ],
-   "see": [
-    ["Look at the key. 1 square is 1 vote. Each child has 1 vote.", {"k": "own", "marks": [["path", "M305,2 h243 v56 h-243 Z", "r"]], "crop": [-2, -2, 554, 376]}],
-    ["Count each row. How many votes?", {"k": "own", "marks": [["t", 576, 158, "?", "r", 26], ["t", 576, 218, "?", "r", 26], ["t", 576, 278, "?", "r", 26], ["t", 576, 338, "?", "r", 26]], "crop": [-2, -2, 608, 376]}],
-    ["Apple has 8 votes, banana 4, grapes 6 and melon 3.", {"k": "own", "marks": [["t", 576, 158, "8", "r", 26], ["t", 576, 218, "4", "r", 26], ["t", 576, 278, "6", "r", 26], ["t", 576, 338, "3", "r", 26]], "crop": [-2, -2, 608, 376]}],
-    ["Question 1 asks for all the children. Jump 8, then 4. 8 + 4 = ?", [{"k": "own", "marks": [["t", 576, 158, "8", "r", 26], ["t", 576, 218, "4", "r", 26], ["t", 576, 278, "6", "r", 26], ["t", 576, 338, "3", "r", 26]], "crop": [-2, -2, 608, 376], "h": 170}, {"k": "line", "lo": 0, "hi": 22, "step": 1, "lab": [0, 8], "ask": [12], "jumps": [[0, 8, "apple"], [8, 12, "banana"]]}]],
-    ["8 + 4 = 12. Jump 6 more, then 3 more. Where do you land?", [{"k": "own", "marks": [["t", 576, 158, "8", "r", 26], ["t", 576, 218, "4", "r", 26], ["t", 576, 278, "6", "r", 26], ["t", 576, 338, "3", "r", 26]], "crop": [-2, -2, 608, 376], "h": 170}, {"k": "line", "lo": 0, "hi": 22, "step": 1, "lab": [0, 8, 12], "ask": [21], "jumps": [[0, 8, "apple"], [8, 12, "banana"], [12, 18, "grapes"], [18, 21, "melon"]]}]],
-    ["Question 2 is about apple and melon. Match the 2 rows. The squares after the red line are extra.", {"k": "own", "marks": [["t", 576, 158, "8", "r", 26], ["t", 576, 338, "3", "r", 26], ["line", 288.0, 130, 288.0, 366, "r"], ["path", "M290.0,134 h244.0 v48 h-244.0 Z", "g"]], "crop": [-2, -2, 608, 376]}],
-    ["So write the 2 answers.", [{"k": "own", "marks": [["t", 576, 158, "8", "r", 26], ["t", 576, 218, "4", "r", 26], ["t", 576, 278, "6", "r", 26], ["t", 576, 338, "3", "r", 26]], "crop": [-2, -2, 608, 376], "h": 200}, {"k": "eq", "rows": ["8 + 4 + 6 + 3 = ?", "8 − 3 = ?"]}]]
-   ]
-  }
+  "answer": "1 circle = 5 children. Draw 4 circles · 1 circle = 10 children. Draw 2 circles. Also 1 circle = 1, 2, 4 or 20 children.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1 circle = 5 children. Draw ? circles."]}]]], "write": [[{"k": "own", "marks": [["t", 157.0, 47, "1 circle = 5 children", "k", 23]]}, {"k": "eq", "rows": ["1 circle = 5 children. Draw ? circles."]}], [{"k": "own", "marks": [["t", 157.0, 47, "1 circle = 5 children", "k", 23], ["t", 63.9, 140.3, "5", "k", 30], ["t", 126, 140.3, "10", "k", 30], ["t", 188.2, 140.3, "15", "k", 30], ["t", 250.3, 140.3, "20", "k", 30]]}, {"k": "eq", "rows": ["1 circle = 5 children. Draw ? circles."]}], [{"k": "own", "marks": [["t", 157.0, 47, "1 circle = 5 children", "k", 23], ["paint", "M38 141a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M100 141a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M162 141a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M224 141a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["t", 64, 141, "1", "k", 34], ["t", 126, 141, "2", "k", 34], ["t", 188, 141, "3", "k", 34], ["t", 250, 141, "4", "k", 34]]}, {"k": "eq", "rows": ["1 circle = 5 children. Draw ? circles."]}], [{"k": "own", "marks": [["t", 157.0, 47, "1 circle = 5 children", "k", 23], ["paint", "M38 141a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M100 141a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M162 141a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M224 141a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["t", 483.0, 47, "1 circle = 10 children", "k", 23], ["paint", "M426 141a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "b"], ["paint", "M488 141a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "b"]]}, {"k": "eq", "rows": ["1 circle = 5 children. Draw 4 circles.", "1 circle = 10 children. Draw 2 circles."]}]]}
  },
  "youdo-7": {
-  "goal": "We find: how many circles to draw for red, blue and green.",
+  "asks": {"n": 4, "1": "There are 4 cats. How many dogs is twice as many?"},
+  "goal": "We find: how many circles to draw in each row.",
   "steps": [
-   "Red is 10 people. 10 is 2 groups of 5.",
-   "Blue is twice as many: 10 + 10 = 20. 20 is 4 groups of 5.",
-   "Green is half as many: 10 ÷ 2 = 5. 5 is 1 group of 5.",
-   "So draw red 2 circles, blue 4 circles and green 1 circle."
+   "Pick 4 cats. Draw 2 circles.",
+   "Twice as many dogs: 8 dogs. Draw 4 circles.",
+   "7 fish: 3 circles are 6 fish. Half a circle is 1.",
+   "So draw 2 circles, 4 circles, and 3 and a half circles."
   ],
-  "why": "Twice as many means 2 times. Half as many means 1 of 2 equal parts.",
+  "why": "Each circle is 2 pets, so half a circle is 1 pet.",
   "say": [
-   "Twice as many: double 10.",
-   "Half as many: half of 10.",
-   "Count in 5s for the circles."
+   "Half a circle is 1 pet.",
+   "Draw 2 circles, 4 circles,",
+   "and 3 and a half circles."
   ],
-  "answer": "Red has 2 circles, blue has 4 circles and green has 1 circle.",
-  "pic": {
-   "fp": "nrj3tm",
-   "make": [
-    ["Make red with 10 cubes. Blue is twice as many: make 10 and 10 more.", {"k": "bar", "rows": [{"lab": "red", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]], "under": [[0, 9, "10"]]}, {"lab": "blue", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "under": [[0, 9, "10"], [10, 19, "10 more"]]}]}],
-    ["Green is half as many as red. Share 10 cubes into 2 equal parts. Take 1 part: 5.", {"k": "bar", "rows": [{"lab": "red", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]], "under": [[0, 9, "10"]]}, {"lab": "blue", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "under": [[0, 9, "10"], [10, 19, "10 more"]]}, {"lab": "green", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w", "d"], [1, "", "w", "d"], [1, "", "w", "d"], [1, "", "w", "d"], [1, "", "w", "d"]], "under": [[0, 4, "5"]]}]}],
-    ["1 circle = 5 people. Break red into towers of 5. Put 1 paper circle on each tower. Then do blue and green.", {"k": "own", "crop": [-2, -2, 408, 260], "marks": [["fill", -10, 63, 424, 269, "w"], ["path", "M157.0,224 h26 v26 h-26 Z", "r"], ["path", "M157.0,198 h26 v26 h-26 Z", "r"], ["path", "M157.0,172 h26 v26 h-26 Z", "r"], ["path", "M157.0,146 h26 v26 h-26 Z", "r"], ["path", "M157.0,120 h26 v26 h-26 Z", "r"], ["path", "M152.0,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M221.0,224 h26 v26 h-26 Z", "r"], ["path", "M221.0,198 h26 v26 h-26 Z", "r"], ["path", "M221.0,172 h26 v26 h-26 Z", "r"], ["path", "M221.0,146 h26 v26 h-26 Z", "r"], ["path", "M221.0,120 h26 v26 h-26 Z", "r"], ["path", "M132,2 h270 v56 h-270 Z", "r"]]}]
-   ],
-   "see": [
-    ["Look at the key. 1 circle is 5 people.", {"k": "own", "marks": [["path", "M132,2 h270 v56 h-270 Z", "r"]], "crop": [-2, -2, 408, 333]}],
-    ["Red is 10. Blue is twice as many, 10 and 10. Green is half of red, 5.", [{"k": "own", "h": 150, "crop": [-2, -2, 408, 333]}, {"k": "bar", "rows": [{"lab": "red", "parts": [[10, "10", "r"]]}, {"lab": "blue", "parts": [[10, "10", "b"], [10, "10", "b"]]}, {"lab": "green", "parts": [[5, "5", "g"], [5, "", "w", "d"]]}]}]],
-    ["Do the red row. Draw 1 circle for every 5. Count in 5s to 10.", {"k": "own", "marks": [["path", "M3,129 h398 v58 h-398 Z", "r"], ["path", "M148.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 166.0, 158, "5", "n", 18], ["t", 220.8, 158, "?", "r", 24]], "crop": [-2, -2, 408, 333]}],
-    ["So count in 5s for blue and for green. Finish every row.", {"k": "own", "marks": [["path", "M148.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 166.0, 158, "5", "n", 18], ["t", 220.8, 158, "?", "r", 24], ["t", 166.0, 218, "?", "r", 24], ["t", 166.0, 278, "?", "r", 24]], "crop": [-2, -2, 408, 333]}]
-   ],
-   "write": [
-    [{"k": "own", "h": 150, "crop": [-2, -2, 408, 333]}, {"k": "bar", "rows": [{"lab": "red", "parts": [[10, "10", "r"]]}, {"lab": "blue", "parts": [[10, "10", "b"], [10, "10", "b"]]}, {"lab": "green", "parts": [[5, "5", "g"], [5, "", "w", "d"]]}]}],
-    [{"k": "own", "h": 150, "crop": [-2, -2, 408, 333]}, {"k": "bar", "rows": [{"lab": "red", "parts": [[10, "10", "r"]]}, {"lab": "blue", "parts": [[10, "10", "b"], [10, "10", "b"]]}, {"lab": "green", "parts": [[5, "5", "g"], [5, "", "w", "d"]]}]}],
-    [{"k": "own", "h": 150, "crop": [-2, -2, 408, 333]}, {"k": "bar", "rows": [{"lab": "red", "parts": [[10, "10", "r"]]}, {"lab": "blue", "parts": [[10, "10", "b"], [10, "10", "b"]]}, {"lab": "green", "parts": [[5, "5", "g"], [5, "", "w", "d"]]}]}],
-    {"k": "own", "marks": [["path", "M148,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 166, 158, "5", "n", 18], ["path", "M196.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 214.8, 158, "10", "n", 18], ["path", "M148,218 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 166, 218, "5", "n", 18], ["path", "M196.8,218 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 214.8, 218, "10", "n", 18], ["path", "M245.60000000000002,218 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 263.6, 218, "15", "n", 18], ["path", "M294.4,218 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 312.4, 218, "20", "n", 18], ["path", "M148,278 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 166, 278, "5", "n", 18]], "crop": [-2, -2, 408, 333]}
-   ]
-  }
+  "answer": "Draw 2 circles, 4 circles, and 3 and a half circles. 7 fish is 3 circles and a half circle.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M135 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M199 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"]]}, {"k": "own", "marks": [["paint", "M135 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M199 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M135 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M199 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M263 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M327 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"]]}, {"k": "own", "marks": [["paint", "M135 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M199 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M135 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M199 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M263 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M327 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M135 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M199 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M263 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M356.4 127a21 21 0 0 0 0 42z", "g"]]}, {"k": "own", "marks": [["paint", "M135 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M199 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M135 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M199 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M263 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M327 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M135 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M199 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M263 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M356.4 127a21 21 0 0 0 0 42z", "g"]]}]}
  },
  "exit-0": {
+  "asks": {"n": 5, "3": "How many circles do we draw for 7 fish?"},
   "goal": "We find: the circles for each pet.",
   "steps": [
    "Read the key: 1 circle = 2 pets. Count in 2s.",
    "4 cats. Count 2, 4: draw 2 circles.",
-   "10 dogs. Count 2, 4, 6, 8, 10: draw 5 circles.",
+   "10 birds. Count 2, 4, 6, 8, 10: draw 5 circles.",
    "7 fish. Count 2, 4, 6, then 1 more: draw 3 circles and half a circle.",
-   "So draw 2 circles for cats, 5 for dogs, and 3 and a half for fish."
+   "So draw 2 circles for cats, 5 for birds, and 3 and a half for fish."
   ],
   "why": "1 circle is 2 pets, so half a circle is 1 pet.",
   "say": [
@@ -564,8 +522,7 @@
    "Count in 2s.",
    "Half a circle is 1 pet."
   ],
-  "answer": "Cats: 2 circles. Dogs: 5 circles. Fish: 3 and a half circles.",
-  "keep": [{"k": "own", "marks": [["ring", 276, 6, 240, 48]]}, {"k": "own", "marks": [["ring", 134, 131, 113, 54], ["path", "M255,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"]]}, {"k": "own", "marks": [["ring", 134, 191, 113, 54], ["path", "M255,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M255,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M343,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M387,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M431,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"]]}, {"k": "own", "marks": [["ring", 134, 251, 113, 54], ["path", "M255,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M255,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M343,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M387,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M431,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M255,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M343,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M404,261 a17,17 0 0 0 0,34 Z", "b"]]}, {"k": "own", "marks": [["path", "M255,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M255,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M343,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M387,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M431,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M255,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M343,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M404,261 a17,17 0 0 0 0,34 Z", "b"]]}]
+  "answer": "Cats: 2 circles. Birds: 5 circles. Fish: 3 and a half circles."
  },
  "youdo-8": {
   "goal": "We find: how many children voted, and how many more chose green than yellow.",

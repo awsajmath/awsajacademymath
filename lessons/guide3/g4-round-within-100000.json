@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Find 67,300 on the number line, then look at halfway.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What does 67,300 round to?",
    "look_for": {
-    "right": "70,000; 70,000",
-    "mistake": "Writes 67,000: rounds to the nearest 1,000."
+    "right": "Fatima: 70,000; 70,000",
+    "mistake": "Majid: rounds to the nearest 1,000."
    }
   },
   {
@@ -147,15 +147,24 @@
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What does 32,442 round to?",
+   "say": "Find halfway between 30,000 and 40,000.",
+   "ask": "What number is halfway?",
    "look_for": {
-    "right": "1: 30,000; 30,000 · 2: 10,000; 10,000 · 3: 60,000; 60,000",
-    "mistake": "Writes 40,000 for 32,442: always rounds up."
+    "right": "34,980 → 30,000 35,010 → 40,000 · 34,999 → 30,000 35,050 → 40,000. One is less than 35,000. One is 35,000 or more.",
+    "mistake": "Uses 30,000 and 40,000. They are too far apart."
    }
   },
   {
    "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What does 32,442 round to?",
+   "look_for": {
+    "right": "1: 30,000; 30,000 · 2: 10,000; 10,000 · 3: 60,000; 60,000 · 4: 34,980 → 30,000 35,010 → 40,000 · 34,999 → 30,000 35,050 → 40,000. One is less than 35,000. One is 35,000 or more.",
+    "mistake": "Writes 40,000 for 32,442: always rounds up."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "What does 46,830 round to?",
    "look_for": {
@@ -164,25 +173,7 @@
    }
   },
   {
-   "n": 19,
-   "say": "Look at the thousands digit, just right of the ten thousands digit.",
-   "ask": "Is it True or False?",
-   "look_for": {
-    "right": "False: 60,000",
-    "mistake": "Looks at the 7s: circles True."
-   }
-  },
-  {
    "n": 20,
-   "say": "Halfway rounds to the next multiple.",
-   "ask": "Which numbers round to 60,000?",
-   "look_for": {
-    "right": "62,300 and 55,000",
-    "mistake": "Circles 65,000: it rounds to 70,000."
-   }
-  },
-  {
-   "n": 21,
    "say": "Round to a multiple of 10,000.",
    "ask": "What does 78,675 round to?",
    "look_for": {
@@ -191,7 +182,34 @@
    }
   },
   {
+   "n": 21,
+   "say": "Look at a different digit for each place.",
+   "ask": "What is 38,472 to the nearest 100 and 1,000?",
+   "look_for": {
+    "right": "38,500; 38,000",
+    "mistake": "Writes 38,000 for both: rounds to the nearest 1,000 each time."
+   }
+  },
+  {
    "n": 22,
+   "say": "Look at the thousands digit, just right of the ten thousands digit.",
+   "ask": "Is it True or False?",
+   "look_for": {
+    "right": "False: 60,000",
+    "mistake": "Looks at the 7s: circles True."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Halfway rounds to the next multiple.",
+   "ask": "Which numbers round to 60,000?",
+   "look_for": {
+    "right": "62,300 and 55,000",
+    "mistake": "Circles 65,000: it rounds to 70,000."
+   }
+  },
+  {
+   "n": 24,
    "say": "Look at a different digit for each row.",
    "ask": "What does each number round to?",
    "look_for": {
@@ -200,7 +218,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 25,
    "say": "45,000 is halfway to 50,000.",
    "ask": "Which number rounds to 40,000?",
    "look_for": {
@@ -209,7 +227,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 26,
    "say": "Look at the thousands digit.",
    "ask": "What does 24,555 round to?",
    "look_for": {
@@ -218,7 +236,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 27,
    "say": "95,000 rounds to 100,000.",
    "ask": "What are the smallest and greatest numbers?",
    "look_for": {
@@ -227,12 +245,12 @@
    }
   },
   {
-   "n": 26,
-   "say": "Look at a different digit for each place.",
-   "ask": "What is 38,472 to the nearest 100 and 1,000?",
+   "n": 28,
+   "say": "Look at the thousands digit.",
+   "ask": "Can the number start with 2?",
    "look_for": {
-    "right": "38,500; 38,000",
-    "mistake": "Writes 38,000 for both: rounds to the nearest 1,000 each time."
+    "right": "26,347 · 32,476 · 27,634. It starts with 26, 27, 32 or 34.",
+    "mistake": "Uses only numbers that start with 3."
    }
   }
  ]

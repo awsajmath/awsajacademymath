@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "2": "What is 3 more than 9?"},
   "goal": "We find: 3, 6, 9, ?",
   "steps": [
    "Count in 3s. Each jump is +3.",
@@ -111,6 +112,7 @@
   "answer": "No. 10 more than 33 is 43, and 10 less than 33 is 23."
  },
  "wedo-2": {
+  "asks": {"n": 5, "1": "What happens to the tens when we find 10 less?"},
   "goal": "We find: the missing numbers in 4 sentences.",
   "steps": [
    "10 more than 23: the tens go up 1. That is 33.",
@@ -128,6 +130,7 @@
   "answer": "10 more than 23 is 33. 10 less than 23 is 13. 10 more than 33 is 43. 10 less than 83 is 73."
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "Take 1 ten from 22. What is left?"},
   "goal": "We find: the new prices, each 10 dh less.",
   "steps": [
    "10 dh less: take 1 ten away.",
@@ -160,6 +163,7 @@
   "fill": ["5", "12", "25", "76"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which digit is the same in each row?"},
   "goal": "We find: 10 less and 10 more for each number in the table.",
   "steps": [
    "Read the first number: 24. Take 1 ten: 14. Add 1 ten: 34.",
@@ -229,20 +233,23 @@
   "fill": ["2", "6"]
  },
  "youdo-6": {
-  "goal": "We find: how much Khadija and Joud have.",
+  "goal": "We find: the numbers that are 10 less and 10 more.",
   "steps": [
-   "Mo has QR 27.",
-   "Khadija has 10 more. Add 10 to 27.",
-   "Joud has 10 less. Take 10 from 27.",
-   "So Khadija has QR 37. Joud has QR 17."
+   "Use cards 5 and 7. Make 57.",
+   "10 less is 1 ten less: 47.",
+   "10 more is 1 ten more: 67.",
+   "So 10 less is 47 and 10 more is 67."
   ],
-  "why": "10 more and 10 less change only the tens digit of 27.",
+  "why": "Only the tens digit changes by 1.",
   "say": [
-   "10 more than 27 is 37.",
-   "10 less than 27 is 17."
+   "Put 2 cards together",
+   "to make your number.",
+   "10 less: 47",
+   "My number: 57",
+   "10 more: 67"
   ],
-  "answer": "Khadija has QR 37, and Joud has QR 17.",
-  "keep": [{"k": "gk", "p": [["bar", [["Mo", [[27, "QR 27", "r"]]]]]]}, 2, 3, {"k": "bar", "rows": [{"lab": "Mo", "parts": [[27, "QR 27", "r"]]}, {"lab": "Khadija", "parts": [[37, "QR 37", "b"]]}, {"lab": "Joud", "parts": [[17, "QR 17", "g"]]}]}]
+  "answer": "10 less: 47 · My number: 57 · 10 more: 67. 35, 37, 53, 73 and 75 also work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["10 less: ? · My number: 57 · 10 more: ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["10 less: ? · My number: 57 · 10 more: ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["10 less: 47 · My number: 57 · 10 more: ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["10 less: 47 · My number: 57 · 10 more: 67"]}]]}
  },
  "exit-0": {
   "goal": "We find: 10 more than 13 and 10 less than 81.",
@@ -294,6 +301,7 @@
   "answer": "10 less than 47 is 37, and 10 more than 47 is 57."
  },
  "youdo-4": {
+  "asks": {"n": 5, "4": "Which digit do you see in the ones every time?"},
   "goal": "We find: the missing numbers in the column.",
   "steps": [
    "The column goes down 10 each time.",
@@ -345,6 +353,7 @@
   "answer": "No. 10 more than 36 is 46."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which digit is the same in 66 and 46?"},
   "goal": "We decide: for 10 more or 10 less, does the ones digit stay the same?",
   "steps": [
    "Try 56. 10 more is 66: 1 more ten.",
@@ -428,6 +437,7 @@
   "answer": "8 + 7 = 15."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which pencil goes further?"},
   "goal": "We decide: which pencil is longer?",
   "steps": [
    "They start at the same line.",
@@ -458,6 +468,7 @@
   "answer": "56 = 5 tens and 6 ones."
  },
  "youdo-8": {
+  "asks": {"n": 5, "3": "What is 1 ten less than 41?"},
   "goal": "We find: the new prices, each 10 dh less.",
   "steps": [
    "10 dh less: take 1 ten away.",
@@ -481,6 +492,7 @@
   ]
  },
  "youdo-9": {
+  "asks": {"n": 5, "1": "What happens to the tens when we find 10 less?"},
   "goal": "We find: the missing numbers in 4 sentences.",
   "steps": [
    "10 more than 54: the tens go up 1. That is 64.",
@@ -496,5 +508,22 @@
    "The ones stay the same."
   ],
   "answer": "10 more than 54 is 64. 10 less than 54 is 44. 10 more than 18 is 28. 10 less than 71 is 61."
+ },
+ "youdo-10": {
+  "goal": "We find: 3 numbers where 10 more has 8 tens.",
+  "steps": [
+   "10 more has 8 tens.",
+   "1 ten less than 8 tens is 7 tens.",
+   "Pick 7 tens and 2 ones: 72.",
+   "So 10 more than 72 is 82. There are other ways too."
+  ],
+  "why": "10 more is 1 more ten. The ones stay the same.",
+  "say": [
+   "The new number has 8 tens.",
+   "Go back 1 ten.",
+   "10 more than 72 is 82."
+  ],
+  "answer": "10 more than 72 is 82 · 10 more than 75 is 85 · 10 more than 79 is 89. All the numbers from 70 to 79 work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["10 more than ? is ?."]}]], "write": [{"k": "eq", "rows": ["10 more than ? is ?."]}, {"k": "eq", "rows": ["10 more than ? is ?."]}, {"k": "eq", "rows": ["10 more than 72 is ?."]}, {"k": "eq", "rows": ["10 more than 72 is 82.", "10 more than 75 is 85.", "10 more than 79 is 89."]}]}
  }
 }

@@ -1,4 +1,4 @@
-> **Latest (4 Dec): read `handoff/LATEST-4DEC.md` first.**
+> **Latest (31 Dec): read `handoff/WHERE_WE_ARE.md` first.** This page is from 4 December. Its deploy steps are out of date: a merge to `main` publishes both sites by itself.
 
 # Handoff, 4 Dec 2026: Awsaj Math site
 

@@ -1,0 +1,363 @@
+{
+ "id": "G3_Properties_of_multiplication",
+ "module": "g3_properties_of_multiplication",
+ "gap": "The Exit gives 4 × (7 + 5) = 48 and asks for (4 × 7) + (4 × 5) without working it out. No I Do shows brackets or this step.",
+ "new": {
+  "ido-2": {
+   "item": "dict(prompt=\"Split 6 rows into 4 rows and 2 rows. Complete.\", svg=arr(6, 3, split=4, r=13, gap=34), work=AN(frame(f'4 × 3 = {SBOX} &nbsp; 2 × 3 = {SBOX}') + frame(f'(4 + 2) × 3 = {SBOX}') + frame(f'(4 × 3) + (2 × 3) = {SBOX}'), \"12\", \"6\", \"18\", \"18\"), a=\"12 · 6 · 18 · 18 (the same dots)\", notes=\"4 rows of 3 and 2 rows of 3 make 6 rows of 3: 12 + 6 = 18, so (4 + 2) × 3 = 18. (4 × 3) + (2 × 3) is the same dots, so it is 18 too. Do not work it out again.\")",
+   "g": {
+    "intro": "In this problem we split an array and read parentheses ( ).",
+    "teach": "Distributive: splitting the 6 rows into 4 rows and 2 rows does not change the dots, so the answer is still 18.",
+    "how": [
+     "Split at the red line: 4 rows and 2 rows.",
+     "4 × 3 = 12 and 2 × 3 = 6.",
+     "(4 + 2) × 3 is 6 rows of 3. Add 12 + 6 = 18.",
+     "(4 × 3) + (2 × 3) is the same dots. Write 18."
+    ],
+    "say": "I *split* 6 rows / into 4 rows and 2 rows. | (4 + 2) × 3 = 18. / Same dots, same answer: [18].",
+    "tier": "Give the first step: 4 × 3 = 12 is written. Student finds 2 × 3, then adds.",
+    "watch": "Writing a new answer on the last line. Response: “Did we add or take away any dots?”",
+    "concrete": [
+     "Lay 6 rows of 3 counters. Count: 18.",
+     "Lay a ruler under row 4: 4 rows and 2 rows.",
+     "Count again. No counters are lost: 18."
+    ],
+    "visual": [
+     "Point to the 4 rows: (4 × 3).",
+     "Point to the 2 rows: (2 × 3).",
+     "Trace around all the dots: (4 + 2) × 3 = 18."
+    ],
+    "words": "Parentheses mean: do this part together. 4 × (7 + 5) works the same way: split 7 + 5, same dots, same answer.",
+    "best": [
+     {
+      "k": "array",
+      "rows": 3,
+      "cols": 6,
+      "split": 4
+     },
+     {
+      "k": "areamodel",
+      "a": 3,
+      "b": 6,
+      "units": true,
+      "split": [
+       [
+        3
+       ],
+       [
+        4,
+        2
+       ]
+      ]
+     },
+     {
+      "k": "multchart",
+      "col": 3,
+      "hit": [
+       6,
+       3
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I split 6 rows into 4 and 2. No dots are lost, so the answer stays 18.",
+    "ask": "Did the number of dots change?",
+    "right": "No. 12 · 6 · 18 · 18",
+    "mistake": "Writes a new answer on the last line: does not see the same dots."
+   },
+   "steps": {
+    "goal": "We find: (4 + 2) × 3 and (4 × 3) + (2 × 3).",
+    "steps": [
+     "Split at the red line: 4 rows and 2 rows.",
+     "4 × 3 = 12 and 2 × 3 = 6.",
+     "(4 + 2) × 3 is all 6 rows. Add: 12 + 6 = 18.",
+     "Look at (4 × 3) + (2 × 3). Are the dots the same?",
+     "So (4 × 3) + (2 × 3) = 18. Same dots, same answer."
+    ],
+    "why": "We only split the rows. No dots are lost, so the answer does not change.",
+    "say": [
+     "Split into 4 rows and 2 rows.",
+     "No dots are lost.",
+     "The answer is still 18."
+    ],
+    "answer": "4 × 3 = 12, 2 × 3 = 6, (4 + 2) × 3 = 18 and (4 × 3) + (2 × 3) = 18.",
+    "keep": [
+     [
+      {
+       "k": "arr",
+       "r": 6,
+       "c": 3,
+       "rcuts": [
+        4
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "6 = 4 + 2",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 6,
+       "c": 3,
+       "rcuts": [
+        4
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "4 × 3 = {b:12}",
+         36
+        ],
+        [
+         "eq",
+         "2 × 3 = {b:6}",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 6,
+       "c": 3,
+       "rcuts": [
+        4
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "12 + 6 = 18",
+         36
+        ],
+        [
+         "eq",
+         "(4 + 2) × 3 = {b:18}",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 6,
+       "c": 3,
+       "rcuts": [
+        4
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "(4 + 2) × 3 = 18",
+         30
+        ],
+        [
+         "eq",
+         "(4 × 3) + (2 × 3) = [?]",
+         30
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 6,
+       "c": 3,
+       "rcuts": [
+        4
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "(4 + 2) × 3 = 18",
+         30
+        ],
+        [
+         "eq",
+         "(4 × 3) + (2 × 3) = {b:18}",
+         30
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Make 6 rows of 3 counters.",
+       {
+        "k": "arr",
+        "r": 6,
+        "c": 3,
+        "top": "3",
+        "side": "6"
+       }
+      ],
+      [
+       "Lay a ruler under row 4. Now there are 4 rows and 2 rows.",
+       [
+        {
+         "k": "arr",
+         "r": 6,
+         "c": 3,
+         "rcuts": [
+          4
+         ],
+         "h": 230
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "6 = 4 + 2",
+           36
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Count all the counters again. Is any counter lost?",
+       [
+        {
+         "k": "arr",
+         "r": 6,
+         "c": 3,
+         "rcuts": [
+          4
+         ],
+         "h": 230
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "(4 + 2) × 3 = ?",
+           36
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 4 rows. 4 rows of 3 is 4 × 3.",
+       [
+        {
+         "k": "arr",
+         "r": 6,
+         "c": 3,
+         "rcuts": [
+          4
+         ],
+         "h": 230,
+         "hr": [
+          0,
+          1,
+          2,
+          3
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "4 × 3 = ?",
+           36
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at the 2 rows. 2 rows of 3 is 2 × 3.",
+       [
+        {
+         "k": "arr",
+         "r": 6,
+         "c": 3,
+         "rcuts": [
+          4
+         ],
+         "h": 230,
+         "hr": [
+          4,
+          5
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "2 × 3 = ?",
+           36
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at all the rows. The 2 parts make (4 + 2) rows.",
+       [
+        {
+         "k": "arr",
+         "r": 6,
+         "c": 3,
+         "rcuts": [
+          4
+         ],
+         "h": 230
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "(4 + 2) × 3 = ?",
+           36
+          ]
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "materials": "18 counters, 1 ruler"
+  }
+ }
+}

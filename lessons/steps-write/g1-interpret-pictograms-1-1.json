@@ -32,6 +32,7 @@
   "answer": "9 − 6 = 3."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "What number do we say for the last circle?"},
   "goal": "We find: how many circles?",
   "steps": [
    "Touch each circle once.",
@@ -47,6 +48,7 @@
   "answer": "There are 7 circles."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which side of the scale is down?"},
   "goal": "We decide: which is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -61,6 +63,7 @@
   "answer": "The book is heavier."
  },
  "warm-2": {
+  "asks": {"n": 8, "3": "We have 30. What is one more ten?"},
   "goal": "We find: 4 tens and 3 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40.",
@@ -76,6 +79,7 @@
   "answer": "4 tens and 3 ones is 43."
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "Rice is 6 and fish is 3. What do we do next?"},
   "goal": "We find: how many more teachers had rice than fish.",
   "steps": [
    "Find the rice row and the fish row. The key: 1 triangle = 1 teacher.",
@@ -110,22 +114,23 @@
   "answer": "7 children chose cheese."
  },
  "ido-1": {
-  "goal": "We find: how many more children chose cheese than egg.",
+  "goal": "We find: how many more chose cheese, and how many children in all.",
   "steps": [
-   "Find the cheese row and the egg row. The key: 1 square = 1 child.",
-   "Count the squares in each row.",
-   "Cheese is 7 and egg is 5.",
-   "Subtract to find how many more.",
-   "So 7 − 5 = 2. 2 more children chose cheese than egg."
+   "Count each row: 7, 5, 3 and 0.",
+   "How many more? Find the extra squares in the cheese row.",
+   "Subtract: 7 − 5 = 2. 2 more chose cheese than egg.",
+   "In all? Add every row: 7 + 5 = 12. 12 + 3 = 15.",
+   "So 2 more chose cheese than egg. There are 15 children in all."
   ],
-  "why": "The difference between the two numbers tells how many more.",
+  "why": "More is the extra part. In all is every row together.",
   "say": [
-   "Cheese is 7.",
-   "Egg is 5.",
-   "7 − 5 = 2.",
-   "2 more children chose cheese than egg."
+   "7 − 5 = 2. 2 more.",
+   "7 + 5 + 3 + 0 = 15.",
+   "15 children in all."
   ],
-  "answer": "2 more children chose cheese than egg."
+  "answer": "2 more chose cheese than egg. 15 children in all.",
+  "keep": [{"k": "own", "marks": [["t", 536, 158, "7", "k", 30], ["t", 536, 218, "5", "k", 30], ["t", 536, 278, "3", "k", 30], ["t", 536, 338, "0", "k", 30]], "crop": [0, 0, 560, 372]}, {"k": "own", "marks": [["t", 536, 158, "7", "k", 30], ["t", 536, 218, "5", "k", 30], ["t", 536, 278, "3", "k", 30], ["t", 536, 338, "0", "k", 30], ["ring", 404, 134, 96, 50, "r"]], "crop": [0, 0, 560, 372]}, [{"k": "bar", "rows": [{"lab": "cheese", "parts": [[7, "7", "b"]]}, {"lab": "egg", "parts": [[5, "5", "y"], [2, "2 more", "g"]]}]}, {"k": "gk", "p": [["eq", "7 − 5 = {b:2}", 38]]}], [{"k": "bar", "rows": [{"parts": [[7, "7", "b"], [5, "5", "y"], [3, "3", "g"]], "top": "?"}]}, {"k": "gk", "p": [["eq", "12 + 3 = {b:15}", 38]]}], {"k": "own", "marks": [["t", 536, 158, "7", "k", 30], ["t", 536, 218, "5", "k", 30], ["t", 536, 278, "3", "k", 30], ["t", 536, 338, "0", "k", 30], ["ring", 404, 134, 96, 50, "r"]], "crop": [0, 0, 560, 372]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-1": {
   "goal": "We find: how many children chose tuna.",
@@ -176,6 +181,7 @@
   "answer": "5 + 2 + 0 = 7 insects."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which row shows the fewest children?"},
   "goal": "We find: the least popular color.",
   "steps": [
    "1 circle is 1 child.",
@@ -227,39 +233,41 @@
   "answer": "3 more chose purple than blue."
  },
  "youdo-6": {
-  "goal": "We find: how many children are in the class.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Look at every row. The key: 1 circle = 1 child.",
-   "Count the circles in each row.",
-   "Yellow is 6, green is 1, blue is 2 and purple is 5.",
-   "Add 2 numbers at a time.",
-   "So 6 + 1 = 7 and 2 + 5 = 7. 7 + 7 = 14. 6 + 1 + 2 + 5 = 14 children."
+   "Count each row: yellow 6, green 1, blue 2, purple 5.",
+   "Look for 2 numbers that make 7.",
+   "6 + 1 = 7 and 5 + 2 = 7.",
+   "So yellow and green, or purple and blue."
   ],
-  "why": "All the rows added together give the total.",
+  "why": "Each picture is 1 child, so we add the 2 rows.",
   "say": [
-   "Count each row.",
-   "Add 2 numbers at a time.",
-   "There are 14 children."
+   "Count both rows.",
+   "Look for 7.",
+   "yellow and green = 7 children"
   ],
-  "answer": "6 + 1 + 2 + 5 = 14 children."
+  "answer": "Yellow and green = 7 children · purple and blue = 7 children. These are the only 2 ways. The order can change.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 482, 27.7, "6", "k", 30], ["t", 219.2, 81, "1", "k", 30], ["t", 279.6, 132.5, "2", "k", 30], ["t", 425.2, 184, "5", "k", 30]]}, {"k": "own", "marks": [["t", 482, 27.7, "6", "k", 30], ["t", 219.2, 81, "1", "k", 30], ["t", 279.6, 132.5, "2", "k", 30], ["t", 425.2, 184, "5", "k", 30]]}, {"k": "own", "marks": [["ring", 118, 7, 325, 44, "r"], ["ring", 118, 59, 62, 44, "r"], ["ring", 118, 111, 125, 44, "b"], ["ring", 118, 163, 270, 44, "b"], ["t", 482, 27.7, "6", "k", 30], ["t", 219.2, 81, "1", "k", 30], ["t", 279.6, 132.5, "2", "k", 30], ["t", 425.2, 184, "5", "k", 30]]}, [{"k": "own", "marks": [["ring", 118, 7, 325, 44, "r"], ["ring", 118, 59, 62, 44, "r"], ["ring", 118, 111, 125, 44, "b"], ["ring", 118, 163, 270, 44, "b"]]}, {"k": "eq", "rows": ["yellow and green = 7 children", "purple and blue = 7 children"]}]]}
  },
  "youdo-7": {
-  "goal": "We find: how many children chose yellow or purple.",
+  "goal": "We find: how many children chose red and blue.",
   "steps": [
-   "Find the yellow and purple rows. The key: 1 circle = 1 child.",
-   "Count the circles in each row.",
-   "Yellow is 6 and purple is 5.",
-   "So 6 + 5 = 11 children."
+   "Draw 3 faces for blue.",
+   "Red is 2 more: 3 + 2 = 5.",
+   "Draw 5 faces for red.",
+   "So red has 5 children and blue has 3."
   ],
-  "why": "All the rows added together give the total.",
+  "why": "Each picture is 1 child, so 2 more children is 2 more pictures.",
   "say": [
-   "Count each row.",
-   "6 + 5 = 11.",
-   "There are 11 children."
+   "Draw blue first.",
+   "Then red is 2 more.",
+   "red 5 children · blue 3 children"
   ],
-  "answer": "6 + 5 = 11 children."
+  "answer": "Red 5 children · blue 3 children. Check: 2 red faces have no blue partner.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["red ? children · blue 3 children"]}]]], "write": [[{"k": "own", "marks": [["paint", "M130 93a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M143.65 87.75h.1M158.35 87.75h.1M140.5 97.62Q151 110.85 161.5 97.62", "k"], ["paint", "M180 93a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M193.65 87.75h.1M208.35 87.75h.1M190.5 97.62Q201 110.85 211.5 97.62", "k"], ["paint", "M230 93a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M243.65 87.75h.1M258.35 87.75h.1M240.5 97.62Q251 110.85 261.5 97.62", "k"]]}, {"k": "eq", "rows": ["red ? children · blue 3 children"]}], [{"k": "own", "marks": [["paint", "M130 93a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M143.65 87.75h.1M158.35 87.75h.1M140.5 97.62Q151 110.85 161.5 97.62", "k"], ["paint", "M180 93a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M193.65 87.75h.1M208.35 87.75h.1M190.5 97.62Q201 110.85 211.5 97.62", "k"], ["paint", "M230 93a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M243.65 87.75h.1M258.35 87.75h.1M240.5 97.62Q251 110.85 261.5 97.62", "k"]]}, {"k": "eq", "rows": ["red ? children · blue 3 children"]}], [{"k": "own", "marks": [["paint", "M130 33a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M143.65 27.75h.1M158.35 27.75h.1M140.5 37.62Q151 50.85 161.5 37.62", "k"], ["paint", "M180 33a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M193.65 27.75h.1M208.35 27.75h.1M190.5 37.62Q201 50.85 211.5 37.62", "k"], ["paint", "M230 33a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M243.65 27.75h.1M258.35 27.75h.1M240.5 37.62Q251 50.85 261.5 37.62", "k"], ["paint", "M280 33a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M293.65 27.75h.1M308.35 27.75h.1M290.5 37.62Q301 50.85 311.5 37.62", "k"], ["paint", "M330 33a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M343.65 27.75h.1M358.35 27.75h.1M340.5 37.62Q351 50.85 361.5 37.62", "k"], ["paint", "M130 93a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M143.65 87.75h.1M158.35 87.75h.1M140.5 97.62Q151 110.85 161.5 97.62", "k"], ["paint", "M180 93a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M193.65 87.75h.1M208.35 87.75h.1M190.5 97.62Q201 110.85 211.5 97.62", "k"], ["paint", "M230 93a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M243.65 87.75h.1M258.35 87.75h.1M240.5 97.62Q251 110.85 261.5 97.62", "k"]]}, {"k": "eq", "rows": ["red ? children · blue 3 children"]}], [{"k": "own", "marks": [["paint", "M130 33a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M143.65 27.75h.1M158.35 27.75h.1M140.5 37.62Q151 50.85 161.5 37.62", "k"], ["paint", "M180 33a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M193.65 27.75h.1M208.35 27.75h.1M190.5 37.62Q201 50.85 211.5 37.62", "k"], ["paint", "M230 33a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M243.65 27.75h.1M258.35 27.75h.1M240.5 37.62Q251 50.85 261.5 37.62", "k"], ["paint", "M280 33a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M293.65 27.75h.1M308.35 27.75h.1M290.5 37.62Q301 50.85 311.5 37.62", "k"], ["paint", "M330 33a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M343.65 27.75h.1M358.35 27.75h.1M340.5 37.62Q351 50.85 361.5 37.62", "k"], ["paint", "M130 93a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M143.65 87.75h.1M158.35 87.75h.1M140.5 97.62Q151 110.85 161.5 97.62", "k"], ["paint", "M180 93a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M193.65 87.75h.1M208.35 87.75h.1M190.5 97.62Q201 110.85 211.5 97.62", "k"], ["paint", "M230 93a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M243.65 87.75h.1M258.35 87.75h.1M240.5 97.62Q251 110.85 261.5 97.62", "k"]]}, {"k": "eq", "rows": ["red 5 children · blue 3 children"]}]]}
  },
  "pre-1": {
+  "asks": {"n": 6, "3": "How many dots have no partner?"},
   "goal": "We decide: which number is bigger, 9 or 6.",
   "steps": [
    "Line up 9 dots and 6 dots, one under the other.",
@@ -365,6 +373,7 @@
   "answer": "3 + 5 + 7 = 15."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "What does the longest row tell us?"},
   "goal": "We find: the most popular sandwich.",
   "steps": [
    "1 square is 1 child.",
@@ -618,6 +627,7 @@
   "answer": "6 children chose yellow."
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "Purple has 5 children. Is 5 more than 4?"},
   "goal": "We find: all the colors chosen by more than 4 children.",
   "steps": [
    "Yellow: 6 children. 6 is more than 4. Yes.",
@@ -908,6 +918,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "How do we find how many more?"},
   "goal": "We decide: did 4 more children choose yellow than green?",
   "steps": [
    "6 children chose yellow. 1 child chose green.",
@@ -1265,469 +1276,22 @@
   }
  },
  "exit-0": {
-  "goal": "We find: the lunch that the most teachers had.",
+  "goal": "We find: how many more had rice, and how many teachers in all.",
   "steps": [
-   "Look at the key: 1 triangle = 1 teacher.",
-   "Count the triangles in each row: 3, 6 and 2.",
-   "Find the greatest number. 6 is the greatest.",
-   "So rice has the most: 6 teachers. Circle rice."
+   "Count each row: 3, 6 and 2.",
+   "Rice is 6 and salad is 2. Subtract: 6 − 2 = 4.",
+   "In all: add every row. 3 + 6 = 9. 9 + 2 = 11.",
+   "So 4 more had rice than salad. There are 11 teachers in all."
   ],
-  "why": "1 triangle = 1 teacher. The longest row has the most.",
+  "why": "More is the extra part. In all is every row together.",
   "say": [
-   "Count each row.",
-   "The longest row is the most."
+   "6 − 2 = 4. 4 more.",
+   "3 + 6 + 2 = 11.",
+   "11 teachers in all."
   ],
-  "answer": "rice",
-  "keep": [
-   {
-    "k": "own",
-    "crop": [
-     0,
-     0,
-     530,
-     329
-    ],
-    "marks": [
-     [
-      "ring",
-      232,
-      4,
-      214,
-      50
-     ]
-    ]
-   },
-   {
-    "k": "own",
-    "crop": [
-     0,
-     0,
-     530,
-     329
-    ],
-    "marks": [
-     [
-      "t",
-      490,
-      158,
-      "3",
-      "k",
-      30
-     ],
-     [
-      "t",
-      490,
-      218,
-      "6",
-      "k",
-      30
-     ],
-     [
-      "t",
-      490,
-      278,
-      "2",
-      "k",
-      30
-     ]
-    ]
-   },
-   {
-    "k": "own",
-    "crop": [
-     0,
-     0,
-     530,
-     329
-    ],
-    "marks": [
-     [
-      "ring",
-      134,
-      190,
-      312,
-      56
-     ],
-     [
-      "t",
-      490,
-      158,
-      "3",
-      "k",
-      30
-     ],
-     [
-      "t",
-      490,
-      218,
-      "6",
-      "k",
-      30
-     ],
-     [
-      "t",
-      490,
-      278,
-      "2",
-      "k",
-      30
-     ]
-    ]
-   },
-   [
-    {
-     "k": "own",
-     "h": 290,
-     "crop": [
-      0,
-      0,
-      530,
-      329
-     ],
-     "marks": [
-      [
-       "ring",
-       4,
-       190,
-       126,
-       56
-      ],
-      [
-       "t",
-       490,
-       158,
-       "3",
-       "k",
-       30
-      ],
-      [
-       "t",
-       490,
-       218,
-       "6",
-       "k",
-       30
-      ],
-      [
-       "t",
-       490,
-       278,
-       "2",
-       "k",
-       30
-      ]
-     ]
-    },
-    {
-     "k": "gk",
-     "p": [
-      [
-       "opt",
-       [
-        "fish",
-        [
-         "rice",
-         "now"
-        ],
-        "salad"
-       ],
-       {
-        "per": 3
-       }
-      ]
-     ]
-    }
-   ]
-  ],
-  "pic": {
-   "fp": "1q5s48y",
-   "make": [
-    [
-     "Fish: put 1 counter for each triangle.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "col",
-        [
-         "cu",
-         [
-          [
-           3,
-           "b"
-          ]
-         ],
-         {
-          "lab": "fish",
-          "per": 11
-         }
-        ]
-       ]
-      ]
-     }
-    ],
-    [
-     "Rice: put 1 counter for each triangle, in a new row.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "col",
-        [
-         "cu",
-         [
-          [
-           3,
-           "b"
-          ]
-         ],
-         {
-          "lab": "fish",
-          "per": 11
-         }
-        ],
-        [
-         "cu",
-         [
-          [
-           6,
-           "r"
-          ]
-         ],
-         {
-          "lab": "rice",
-          "per": 11
-         }
-        ]
-       ]
-      ]
-     }
-    ],
-    [
-     "Salad: make 1 more row. Which row is the longest?",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "col",
-        [
-         "cu",
-         [
-          [
-           3,
-           "b"
-          ]
-         ],
-         {
-          "lab": "fish",
-          "per": 11
-         }
-        ],
-        [
-         "cu",
-         [
-          [
-           6,
-           "r"
-          ]
-         ],
-         {
-          "lab": "rice",
-          "per": 11
-         }
-        ],
-        [
-         "cu",
-         [
-          [
-           2,
-           "g"
-          ]
-         ],
-         {
-          "lab": "salad",
-          "per": 11
-         }
-        ]
-       ]
-      ]
-     }
-    ]
-   ],
-   "see": [
-    [
-     "Which lunch did the most teachers have?",
-     {
-      "k": "own",
-      "crop": [
-       0,
-       0,
-       530,
-       329
-      ]
-     }
-    ],
-    [
-     "Look at the key. 1 triangle is 1 teacher.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "ring",
-        168,
-        5,
-        282,
-        52
-       ]
-      ],
-      "crop": [
-       0,
-       0,
-       530,
-       329
-      ]
-     }
-    ],
-    [
-     "Count the triangles in the fish row. How many teachers?",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "ring",
-        134,
-        130,
-        312,
-        56
-       ],
-       [
-        "t",
-        490,
-        158,
-        "?",
-        "k",
-        28
-       ]
-      ],
-      "crop": [
-       0,
-       0,
-       530,
-       329
-      ]
-     }
-    ],
-    [
-     "Fish is 3. Count the rice row and the salad row.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "ring",
-        134,
-        190,
-        312,
-        56
-       ],
-       [
-        "ring",
-        134,
-        250,
-        312,
-        56
-       ],
-       [
-        "t",
-        490,
-        158,
-        "3",
-        "k",
-        28
-       ],
-       [
-        "t",
-        490,
-        218,
-        "?",
-        "k",
-        28
-       ],
-       [
-        "t",
-        490,
-        278,
-        "?",
-        "k",
-        28
-       ]
-      ],
-      "crop": [
-       0,
-       0,
-       530,
-       329
-      ]
-     }
-    ],
-    [
-     "So find the greatest number. Circle that lunch.",
-     [
-      {
-       "k": "own",
-       "marks": [
-        [
-         "t",
-         490,
-         158,
-         "3",
-         "k",
-         28
-        ],
-        [
-         "t",
-         490,
-         218,
-         "6",
-         "k",
-         28
-        ],
-        [
-         "t",
-         490,
-         278,
-         "2",
-         "k",
-         28
-        ]
-       ],
-       "crop": [
-        0,
-        0,
-        530,
-        329
-       ],
-       "h": 300
-      },
-      {
-       "k": "gk",
-       "p": [
-        [
-         "opt",
-         [
-          "fish",
-          "salad",
-          "rice"
-         ],
-         {
-          "per": 3
-         }
-        ]
-       ]
-      }
-     ]
-    ]
-   ]
-  }
+  "answer": "4 more had rice than salad. 11 teachers in all.",
+  "keep": [{"k": "own", "marks": [["t", 474, 158, "3", "k", 30], ["t", 474, 218, "6", "k", 30], ["t", 474, 278, "2", "k", 30]], "crop": [0, 0, 500, 312]}, [{"k": "bar", "rows": [{"lab": "rice", "parts": [[6, "6", "b"]]}, {"lab": "salad", "parts": [[2, "2", "y"], [4, "4 more", "g"]]}]}, {"k": "gk", "p": [["eq", "6 − 2 = {b:4}", 38]]}], [{"k": "bar", "rows": [{"parts": [[3, "3", "b"], [6, "6", "y"], [2, "2", "g"]], "top": "?"}]}, {"k": "gk", "p": [["eq", "9 + 2 = {b:11}", 38]]}], {"k": "own", "marks": [["t", 474, 158, "3", "k", 30], ["t", 474, 218, "6", "k", 30], ["t", 474, 278, "2", "k", 30], ["ring", 240, 194, 194, 50, "r"]], "crop": [0, 0, 500, 312]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
   "goal": "We find: how many insects the children saw altogether.",

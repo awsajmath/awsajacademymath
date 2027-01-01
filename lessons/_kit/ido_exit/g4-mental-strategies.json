@@ -1,0 +1,393 @@
+{
+ "id": "G4_Mental_strategies",
+ "module": "g4_mental_strategies",
+ "gap": "The Exit takes away 999, so students take away 1,000 and add 1 back. The I Do only adds 99 and takes 1 away.",
+ "new": {
+  "ido-2": {
+   "item": "dict(wide=True, prompt=\"Find 4,250 + 99 and 4,250 − 99. Round and adjust.\", svg=(lambda p: svg.side_by_side(p(100, -1), p(-100, 1), gap=50))(lambda b, d: __import__(\"re\").sub(r'<rect [^>]*stroke-width=\"2.4\"/>', \"\", jline(4250, b, d, show=(True, False, False), w=430, fs=30).replace('data-write=\"1\" ', \"\"))), work=AN(fr(f\"4,250 + 100 − 1 = {BOX}\") + fr(f\"4,250 − 100 + 1 = {BOX}\"), \"4,349\", \"4,151\"), a=\"4,349. 4,151.\", notes=\"SAY: “99 is close to 100. Add 100: 1 too many, so take 1 back. Take away 100: 1 too many gone, so add 1 back.” 4,349 and 4,151.\")",
+   "g": {
+    "intro": "In this problem we add 99, then we take away 99.",
+    "teach": "99 is 1 less than 100. To add 99: add 100, then take 1 away. To take away 99: take away 100, then add 1.",
+    "how": [
+     "4,250 + 100 = 4,350. Then − 1 = 4,349.",
+     "4,250 − 100 = 4,150. Then + 1 = 4,151."
+    ],
+    "say": "Add 100, then *take 1 away*. / Take away 100, then *add 1*. | 4,250 + 99 = [4,349]. / 4,250 − 99 = [4,151].",
+    "tier": "Smaller: 25 + 9 (35, then 34) and 25 − 9 (15, then 16) first.",
+    "watch": "Writing 4,149 for 4,250 − 99. Response: “You took away 1 too many. Give 1 back.”",
+    "concrete": [
+     "Put QR 250 in play money on the table. Pay QR 99.",
+     "Give a QR 100 note. Get QR 1 back.",
+     "You have QR 151. It works the same with 4,250."
+    ],
+    "visual": [
+     "Draw a big jump + 100, then a small jump − 1.",
+     "Draw a big jump − 100, then a small jump + 1."
+    ],
+    "words": "I took away 100, but I only need to take away 99. Do I give 1 back or take 1 more?",
+    "best": [
+     {
+      "k": "numberline",
+      "open": true,
+      "from": 4140,
+      "to": 4260,
+      "jumps": [
+       [
+        4250,
+        4150,
+        "− 100"
+       ],
+       [
+        4150,
+        4151,
+        "+ 1"
+       ]
+      ],
+      "labels": [
+       4250,
+       4150,
+       4151
+      ]
+     },
+     {
+      "k": "numberline",
+      "open": true,
+      "from": 4240,
+      "to": 4360,
+      "jumps": [
+       [
+        4250,
+        4350,
+        "+ 100"
+       ],
+       [
+        4350,
+        4349,
+        "− 1"
+       ]
+      ],
+      "labels": [
+       4250,
+       4350,
+       4349
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 4250,
+      "parts": [
+       99,
+       "?"
+      ],
+      "answer": 4151
+     }
+    ]
+   },
+   "g3": {
+    "say": "99 is close to 100. Jump 100, then fix it by 1.",
+    "ask": "What is 4,250 − 99?",
+    "right": "4,150 + 1 = 4,151",
+    "mistake": "Writes 4,149: takes 1 more away, not 1 back."
+   },
+   "steps": {
+    "goal": "We find: 4,250 + 99 and 4,250 − 99.",
+    "steps": [
+     "99 is 1 less than 100. Use 100: it is easy.",
+     "Add 100: 4,250 + 100 = 4,350. That is 1 too many.",
+     "Take 1 away: 4,350 − 1 = 4,349.",
+     "Take away 100: 4,250 − 100 = 4,150. That is 1 too many gone.",
+     "So add 1 back: 4,150 + 1 = 4,151. The answers are 4,349 and 4,151."
+    ],
+    "why": "We used 100, not 99, so we fix the answer by 1.",
+    "say": [
+     "Add 100, then take 1 away.",
+     "Take away 100, then add 1.",
+     "4,349 and 4,151."
+    ],
+    "answer": "4,250 + 99 = 4,349 and 4,250 − 99 = 4,151.",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Make 4,250 with counters.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 4,
+          "H": 2,
+          "T": 5
+         }
+        ]
+       }
+      ],
+      [
+       "Add 1 hundred. That is 1 more than 99.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 4,
+          "H": 3,
+          "T": 5
+         }
+        ],
+        "add": {
+         "H": 1
+        }
+       }
+      ],
+      [
+       "Exchange 1 ten for 10 ones. Take 1 one away. What is the number?",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 4,
+          "H": 3,
+          "T": 4,
+          "O": 10
+         }
+        ],
+        "gone": {
+         "O": 1
+        }
+       }
+      ],
+      [
+       "Make 4,250 again. Take away 1 hundred. That is 1 more than 99.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 4,
+          "H": 2,
+          "T": 5
+         }
+        ],
+        "gone": {
+         "H": 1
+        }
+       }
+      ],
+      [
+       "We took away 1 too many. Put 1 one back. What is the number?",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 4,
+          "H": 1,
+          "T": 5,
+          "O": 1
+         }
+        ],
+        "add": {
+         "O": 1
+        }
+       }
+      ]
+     ],
+     "see": [
+      [
+       "99 is close to 100. Make a big jump: 4,250 + 100.",
+       {
+        "k": "open",
+        "stops": [
+         "4,250",
+         "4,350"
+        ],
+        "jumps": [
+         [
+          0,
+          1,
+          "+ 100"
+         ]
+        ]
+       }
+      ],
+      [
+       "100 is 1 more than 99. Jump back 1.",
+       {
+        "k": "open",
+        "stops": [
+         "4,250",
+         "?",
+         "4,350"
+        ],
+        "jumps": [
+         [
+          0,
+          2,
+          "+ 100"
+         ],
+         [
+          2,
+          1,
+          "− 1",
+          "b"
+         ]
+        ],
+        "at": [
+         0,
+         75,
+         100
+        ]
+       }
+      ],
+      [
+       "Now take away: 4,250 − 100.",
+       {
+        "k": "open",
+        "stops": [
+         "4,150",
+         "4,250"
+        ],
+        "jumps": [
+         [
+          1,
+          0,
+          "− 100"
+         ]
+        ]
+       }
+      ],
+      [
+       "So we took away 1 too many. Jump forward 1.",
+       {
+        "k": "open",
+        "stops": [
+         "4,150",
+         "?",
+         "4,250"
+        ],
+        "jumps": [
+         [
+          2,
+          0,
+          "− 100"
+         ],
+         [
+          0,
+          1,
+          "+ 1",
+          "b"
+         ]
+        ],
+        "at": [
+         0,
+         25,
+         100
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "eq",
+       "rows": [
+        "99 = 100 − 1"
+       ]
+      },
+      {
+       "k": "open",
+       "stops": [
+        "4,250",
+        "4,350"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "+ 100"
+        ]
+       ]
+      },
+      {
+       "k": "open",
+       "stops": [
+        "4,250",
+        "4,349",
+        "4,350"
+       ],
+       "jumps": [
+        [
+         0,
+         2,
+         "+ 100"
+        ],
+        [
+         2,
+         1,
+         "− 1",
+         "b"
+        ]
+       ],
+       "at": [
+        0,
+        75,
+        100
+       ]
+      },
+      {
+       "k": "open",
+       "stops": [
+        "4,150",
+        "4,250"
+       ],
+       "jumps": [
+        [
+         1,
+         0,
+         "− 100"
+        ]
+       ]
+      },
+      [
+       {
+        "k": "open",
+        "stops": [
+         "4,150",
+         "4,151",
+         "4,250"
+        ],
+        "jumps": [
+         [
+          2,
+          0,
+          "− 100"
+         ],
+         [
+          0,
+          1,
+          "+ 1",
+          "b"
+         ]
+        ],
+        "at": [
+         0,
+         25,
+         100
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "4,250 + 99 = 4,349",
+         "4,250 − 99 = 4,151"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "1 open number line, play QR notes"
+  }
+ }
+}

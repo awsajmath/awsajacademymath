@@ -1,0 +1,95 @@
+{
+ "slug": "g4-mixed-review-1",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find 43,256 − 17,839.",
+   "ask": "Which column do we start with?",
+   "look_for": {
+    "right": "25,417",
+    "mistake": "Takes the small digit from the big digit: writes 34,623."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the fraction with 12 parts that is equal to 2/3.",
+   "ask": "Is the same amount shaded?",
+   "look_for": {
+    "right": "8/12",
+    "mistake": "Keeps the same top number: writes 2/12."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the perimeter.",
+   "ask": "Around the shape, or inside the shape?",
+   "look_for": {
+    "right": "34 m",
+    "mistake": "Finds the area: 12 × 5 = 60."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find 2,314 × 3.",
+   "ask": "Which place do we multiply first?",
+   "look_for": {
+    "right": "6,942",
+    "mistake": "Forgets the exchanged numbers: writes 6,932."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the perimeter.",
+   "ask": "Around the shape, or inside the shape?",
+   "look_for": {
+    "right": "40 m",
+    "mistake": "Finds the area: 14 × 6 = 84."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many seats there are.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "4,952 seats",
+    "mistake": "Forgets the exchanged numbers: writes 4,822."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many seats are empty.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "17,316 seats",
+    "mistake": "Takes the small digit from the big digit: writes 22,724."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the fraction with 10 parts that is equal to 3/5.",
+   "ask": "Is the same amount shaded?",
+   "look_for": {
+    "right": "6/10",
+    "mistake": "Keeps the same top number: writes 3/10."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 40 m · 6: 4,952 seats · 7: 17,316 seats · 8: 6/10",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

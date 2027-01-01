@@ -92,6 +92,7 @@
 .hm-alinks{display:flex;gap:4px}
 .hm-alinks a{display:inline-flex;align-items:center;min-height:48px;padding:0 12px;border-radius:10px;font-size:16px;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .hm-alinks small{font-size:14px;color:var(--ink-2)}
+.hm-alinks:has(.hm-amin){display:grid;grid-template-columns:repeat(4,max-content)}.hm-amin{display:flex;grid-column:1/-1;align-items:center;gap:4px}.hm-amin small{font-weight:700;margin-right:4px;white-space:nowrap}
 .hm-cal{position:fixed;inset:0;z-index:9995;background:var(--bg);color:var(--ink);display:flex;flex-direction:column}
 .hm-cal .hm-ph{background:var(--paper);flex-wrap:wrap}
 .hm-cal .hm-ph>b{flex:0 0 auto}
@@ -102,7 +103,7 @@
 .hm-calwk .hm-sub2{margin:8px 0}
 .hm-calrail b{display:block;font-size:20px}
 .hm-calrail small{font-size:14px;color:var(--ink-2)}
-@media (max-width:700px){.hm-calb{padding:10px 12px 30px}.hm-calwk{grid-template-columns:1fr}.hm-arow{grid-template-columns:44px 1fr}.hm-alinks{grid-column:2}}
+@media (max-width:700px){.hm-alinks:has(.hm-amin){display:flex;flex-wrap:wrap}.hm-amin{flex-wrap:wrap;width:0;min-width:100%}.hm-amin small{flex:1 0 100%}.hm-alinks:has(.hm-amin) a{padding:0 8px;font-size:15px}.hm-calb{padding:10px 12px 30px}.hm-calwk{grid-template-columns:1fr}.hm-arow{grid-template-columns:44px 1fr}.hm-alinks{grid-column:2}}
 @media print{html.hm-cal-open body>*:not(#maCalHost){display:none!important}html.hm-cal-open .hm-cal{position:static}html.hm-cal-open .hm-calb{overflow:visible}html.hm-cal-open .hm-cal .hm-btn,html.hm-cal-open .hm-x{display:none}}
 /* Print today's pack (Simplify 4, mockup handoff/simplify/04-print-pack.png) */
 .hm-acts{flex-wrap:nowrap}
@@ -542,6 +543,8 @@ html.hm2-lock{overflow:hidden}
 .hm2-rh>b,.hm2-row.start b{font-size:23px;font-weight:800}
 .hm2-rh>span{font-size:16px;font-weight:600}
 .hm2-rh .hm2-lk{margin-left:auto}
+.hm2-wkr{display:inline-flex;align-items:center;gap:8px;margin-left:auto;height:38px;padding:0 16px;font:inherit;font-size:17px;font-weight:800;background:#fff;color:#1A1614;border:2.5px solid #1A1614;border-radius:11px;cursor:pointer;white-space:nowrap}
+.hm2-wkr:hover{background:#FFF6DD}.hm2-wkr:disabled{opacity:.6}
 .hm2-row.start{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:10px 14px 10px 18px}
 .hm2-row.start>div{flex:1 1 320px;display:flex;align-items:baseline;gap:6px 14px;flex-wrap:wrap}
 .hm2-row.start span{font-size:16.5px;font-weight:600}
@@ -586,10 +589,14 @@ html.hm2-lock{overflow:hidden}
 .hm2-rl .hm2-rnx .hm2-rnxt>b{display:block;flex:0 1 auto;min-width:0;font-size:14px;font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;-webkit-line-clamp:unset}
 .hm2-rnx .hm2-rnxs,.hm2-rnx .hm2-rnxd{flex:none;white-space:nowrap}
 .hm2-rnxp{flex:none;display:inline-flex;align-items:center;gap:3px;min-height:32px;padding:0 8px;border:1.5px solid #1A1614;border-radius:7px;background:#fff;color:#1A1614;font-weight:700;font-size:13px;text-decoration:none}
+/* an overdue one has a long date: its name keeps a line of its own, not cut to one letter */
+.hm2-rnx.late .hm2-rnxw{display:none}.hm2-rnx.late .hm2-rnxt{flex-wrap:wrap}.hm2-rl .hm2-rnx.late .hm2-rnxt>b{flex:1 1 100%}.hm2-rnx.late .hm2-rnxs{display:none}
 .hm2-rnxp:hover{background:#FBF7EF}
 .hm2-rl{container-type:inline-size}
 @container (max-width:470px){.hm2-rnxw{display:none}}
-@container (max-width:330px){.hm2-rnxp,.hm2-rnx .hm2-rnxs{display:none}.hm2-rnx{flex-wrap:wrap;row-gap:1px}.hm2-rnx .hm2-rnxt{flex:1 1 100%;flex-wrap:wrap}.hm2-rl .hm2-rnx .hm2-rnxt>b{flex:1 1 100%}}
+.hm2-rl .hm2-rnx.one{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}.hm2-rl .hm2-rnx.one b{display:inline;font-size:14px;font-weight:800}
+/* three groups on a laptop: Paper sits beside the tag, the assessment's name on the line under them */
+@container (max-width:330px){.hm2-rnx .hm2-rnxs{display:none}.hm2-rnx{flex-wrap:wrap;row-gap:2px}.hm2-rnxp{margin-left:auto;min-height:28px}.hm2-rnx .hm2-rnxt{order:3;flex:1 1 100%;flex-wrap:wrap}.hm2-rl .hm2-rnx .hm2-rnxt>b{flex:1 1 100%}}
 /* S07 A: an Intervention group's strand on the strand colour: a black short-name chip + "from Grade 2" */
 .hm2-rn .hm2-rstr{display:flex;align-items:center;gap:5px;font-size:13px;font-weight:700;white-space:nowrap}
 .hm2-rstr i{font-style:normal;background:#1A1614;color:#fff;border-radius:4px;padding:1px 6px 2px;font-size:12.5px;font-weight:800;letter-spacing:.02em}
@@ -619,3 +626,17 @@ html.hm2-lock{overflow:hidden}
 .hm2-judge{margin:0;background:#FBF7EF;border-left:5px solid #E0A526;border-radius:6px;padding:7px 10px;font-size:14.5px;line-height:1.4;color:#3A332D}
 .hm2-guide>.hm2-judge{margin-bottom:10px}
 @media (max-width:900px){.hm2-read3{grid-template-columns:1fr}.hm2-read3 li+li::before{display:none}}
+/* audit #42: the row of a group with the one next step: the whole step can be read, and only a test that is due is red */
+.hm2-rc[data-ns-row] .hm2-rl>b{display:block;overflow:visible;overflow-wrap:anywhere}
+.hm2-rc[data-ns-row] .hm2-rl>small.calm{color:#3B322A;font-weight:500}
+@media (max-width:480px){.hm2-rc[data-ns-row]{flex-wrap:wrap}.hm2-rc[data-ns-row] .hm2-rn{flex:1 0 100%;max-width:none;width:100%}}
+@media (min-width:481px) and (max-height:700px){.hm2-rc[data-ns-row] .hm2-rl>b{display:-webkit-box;-webkit-line-clamp:2;overflow:hidden}}
+/* Tim, 27 Dec: a yellow group tile (Fractions, Kindergarten) must not be the colour of the box behind it. The box is pale yellow
+   with a gold frame, so every strand and domain colour keeps its own shade and stands out */
+.hm2-row:not(.start):not(.wait){background:#FFF6DC}
+/* Delete my groups (31 Dec 2026): the set-up, step 4, and My groups. Quiet until tapped; then it asks, with the groups' names */
+.hm2-delg{margin-top:14px;padding-top:12px;border-top:2px dashed #CFC4B4}
+.hm2-delg p{margin:0 0 10px;font-size:17px;line-height:1.4}
+.hm2-delb{font:inherit;font-size:16px;font-weight:700;min-height:44px;padding:0 16px;margin-right:10px;border-radius:10px;border:2px solid #A3261B;background:#fff;color:#A3261B;cursor:pointer}
+.hm2-delb.yes{background:#A3261B;color:#fff}
+.hm2-delb:focus-visible{outline:3px solid #1A1614;outline-offset:2px}

@@ -1,0 +1,160 @@
+{
+ "id": "PK_3_D_shapes_in_the_environment",
+ "module": "pk_3_d_shapes_in_the_environment",
+ "gap": "The Exit asked only for the can that I Do 1 showed. The goal has more than 1 shape, and I Do 2 shows a cube.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"1. Circle the cube. 2. Draw an X on the cylinder.\", svg=row_fit([obj(\"hat\"), obj(\"dice\"), obj(\"drum\"), obj(\"box\")], cw=130, ch=130, gap=40), work=\"\", a=\"circle: the white block (a cube); X: the drum (a cylinder)\")",
+   "g": {
+    "intro": "In this problem we find a cube and a cylinder.",
+    "teach": "All the faces of a cube are squares. A cylinder has a curved surface and 2 circle faces.",
+    "how": [
+     "Find all square faces: the white block. Circle it.",
+     "Find the curved side and circle faces: the drum. Draw an X."
+    ],
+    "say": "All *squares*: a cube. / 2 *circles*: a cylinder. | The block is a [cube]. / The drum is a [cylinder].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Circling the long box for the cube. Note it; do not correct during the exit ticket.",
+    "concrete": [
+     "Put a cube block, a can, a long box and a party hat on the table.",
+     "Touch the faces of each one.",
+     "Find all squares. Find 2 circles."
+    ],
+    "visual": [
+     "Trace a square face of the block.",
+     "Trace the circle on top of the drum."
+    ],
+    "words": "Which has only square faces? Which has 2 circles?",
+    "best": [
+     {
+      "k": "shapehunt",
+      "mode": "3d",
+      "shapes": [
+       "cube",
+       "cylinder"
+      ],
+      "objects": [
+       "party hat",
+       "dice",
+       "drum",
+       "cereal box"
+      ],
+      "overlay": true
+     },
+     {
+      "k": "shapes3d",
+      "shapes": [
+       "cylinder",
+       "cube"
+      ],
+      "show": [
+       "faces2d"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Find a cube. Then find a cylinder.",
+    "ask": "Which one is the cube? Which one is the cylinder?",
+    "right": "Cube: the white block. Cylinder: the drum.",
+    "mistake": "Circles the long box: its faces are not all squares."
+   },
+   "steps": {
+    "goal": "We find: the cube and the cylinder.",
+    "steps": [
+     "Look at the 4 things.",
+     "Which has all square faces?",
+     "The block is a cube. Which has 2 circles?",
+     "So the drum is a cylinder."
+    ],
+    "why": "A cube has square faces. A cylinder has 2 circle faces.",
+    "say": [
+     "The block is a cube.",
+     "The drum is a cylinder."
+    ],
+    "answer": "The white block is a cube. The drum is a cylinder.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        170,
+        -1,
+        140,
+        140
+       ],
+       [
+        "ring",
+        526,
+        -1,
+        106,
+        140
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        170,
+        -1,
+        140,
+        140,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        170,
+        -1,
+        140,
+        140,
+        "b"
+       ],
+       [
+        "x",
+        356,
+        18,
+        106,
+        104
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "ring",
+     170,
+     -1,
+     140,
+     140,
+     "r"
+    ],
+    [
+     "x",
+     356,
+     18,
+     106,
+     104
+    ]
+   ],
+   "line": "Finds a cube and a cylinder in real things. Note who circles the long box.",
+   "materials": "1 cube block, 1 can, 1 long box, 1 party hat"
+  }
+ }
+}

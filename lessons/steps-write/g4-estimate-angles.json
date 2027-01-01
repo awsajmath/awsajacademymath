@@ -14,6 +14,7 @@
   "answer": "9 × 7 = 63."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 682 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 6.",
@@ -63,6 +64,7 @@
   "fill": ["45", "45"]
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "How many degrees is half a right angle?"},
   "goal": "We find: about how big the angle is.",
   "steps": [
    "Put a paper corner (90°) on the angle, one side on a line.",
@@ -100,6 +102,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "Is the angle bigger or smaller than the corner?"},
   "goal": "We decide: is the angle acute, obtuse or reflex.",
   "steps": [
    "Put a paper corner on the angle, one side on a line.",
@@ -135,6 +138,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Is the angle nearer to 45° or to 90°?"},
   "goal": "We find: about how big the angle is.",
   "steps": [
    "Put a paper corner (90°) on the angle, one side on a line.",
@@ -170,7 +174,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-3": {
-  "goal": "We find: 800 − 375 = .",
+  "goal": "We find: 800 − 375 = ?",
   "steps": [
    "Write 800 over 375, ones under ones.",
    "Ones: 0 is less than 5, and there are no tens.",
@@ -189,7 +193,7 @@
   "answer": "800 − 375 = 425."
  },
  "pre-2": {
-  "goal": "We find: 90 + 45 = .",
+  "goal": "We find: 90 + 45 = ?",
   "steps": [
    "Write 90 over 45, ones under ones.",
    "Ones: 0 + 5 = 5.",
@@ -234,6 +238,7 @@
   "mid": {"2": ["3"]}
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "Is the angle more or less than 45°?"},
   "goal": "We find: the best estimate for the angle.",
   "steps": [
    "The angle is less than 90°. It is not 110°.",
@@ -262,6 +267,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "Is it a little or a lot more than 90°?"},
   "goal": "We find: the best estimate for the angle.",
   "steps": [
    "The angle is more than 90°. It is not 10°.",
@@ -317,6 +323,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Is the angle as big as a straight line?"},
   "goal": "We find: the best estimate for the angle.",
   "steps": [
    "The angle is more than 90°. It is not 60°.",
@@ -345,6 +352,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Is the angle near 45° or much less?"},
   "goal": "We find: the best estimate for the angle.",
   "steps": [
    "The angle is less than 90°. It is not 100°.",
@@ -402,6 +410,7 @@
   "fill": ["45°"]
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "Is 150° more or less than 90°?"},
   "goal": "We decide: is this angle about 150°?",
   "steps": [
    "The angle fits inside a right angle. It is less than 90°.",
@@ -429,69 +438,43 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "How far is it from a straight line?"},
   "goal": "We find: the best estimate for the angle.",
   "steps": [
-   "The arc goes past a straight line. The angle is more than 180°. It is not 100°.",
-   "3 right angles are 270°. The arc stops just before it.",
-   "190° is only a bit more than a straight line. It is too small.",
-   "So the best estimate is c) 260°."
+   "Compare it with a right angle, 90°. It is much bigger, so not 100°.",
+   "Compare it with a straight line, 180°. It is much smaller, so not 175°.",
+   "A right angle and half more is 90 + 45 = 135. The angle is a bit more.",
+   "So the best estimate is 140°. Circle b)."
   ],
-  "why": "The angle is a bit less than 3 right angles.",
+  "why": "We compare the angle with 90°, 135° and 180°, angles we know.",
   "say": [
-   "It is more than 180 degrees.",
-   "It is just under 270 degrees."
+   "Bigger than 90°.",
+   "A bit more than 135°.",
+   "About 140°."
   ],
-  "answer": "The best estimate is c) 260°.",
-  "pic": {
-   "fp": "drzykf",
-   "make": [
-    ["Look at the arc. Put 1 paper corner in the angle. It is 90°.", {"k": "own", "marks": [["fill", 60.5, 5.700000000000003, 54, 54, "y"], ["path", "M60.5,59.7 L114.5,59.7 L114.5,5.7 L60.5,5.7 Z", "y"]], "crop": [-50, -12, 242, 202]}],
-    ["Put a second corner beside it. 2 corners are 180°.", {"k": "own", "marks": [["fill", 60.5, 5.700000000000003, 54, 54, "y"], ["path", "M60.5,59.7 L114.5,59.7 L114.5,5.7 L60.5,5.7 Z", "y"], ["fill", 6.5, 5.700000000000003, 54, 54, "y"], ["path", "M60.5,59.7 L6.5,59.7 L6.5,5.7 L60.5,5.7 Z", "y"]], "crop": [-50, -12, 242, 202]}],
-    ["Put a third corner. 3 corners are 270°. Does the angle fill all 3 corners?", {"k": "own", "marks": [["fill", 60.5, 5.700000000000003, 54, 54, "y"], ["path", "M60.5,59.7 L114.5,59.7 L114.5,5.7 L60.5,5.7 Z", "y"], ["fill", 6.5, 5.700000000000003, 54, 54, "y"], ["path", "M60.5,59.7 L6.5,59.7 L6.5,5.7 L60.5,5.7 Z", "y"], ["fill", 6.5, 59.7, 54, 54, "y"], ["path", "M60.5,59.7 L6.5,59.7 L6.5,113.7 L60.5,113.7 Z", "y"]], "crop": [-50, -12, 242, 202]}]
-   ],
-   "see": [
-    ["Look at the arc. It goes the long way around. We estimate this big part.", {"k": "own", "marks": []}],
-    ["Draw a line straight across to the left. That is 180°. The arc goes past it.", {"k": "own", "marks": [["line", 60.5, 59.7, -6, 59.7, "b"], ["t", -26, 60, "180°", "b", 20]], "crop": [-50, -12, 242, 202]}],
-    ["Draw 1 more right angle. That is 270°. The arc stops just before it.", {"k": "own", "marks": [["line", 60.5, 59.7, -6, 59.7, "b"], ["t", -26, 60, "180°", "b", 20], ["line", 60.5, 59.7, 60.5, 172, "b"], ["t", 92, 164, "270°", "b", 20]], "crop": [-50, -12, 242, 202]}],
-    ["So find the choice that is just less than 270°. Circle it.", [{"k": "own", "marks": [["line", 60.5, 59.7, -6, 59.7, "b"], ["t", -40, 60, "180°", "b", 20], ["line", 60.5, 59.7, 60.5, 172, "b"], ["t", 106, 164, "270°", "b", 20]], "crop": [-70, -12, 272, 202], "h": 190}, {"k": "angle", "angles": [{"parts": [[100, "", "o"]], "t": "a) 100°"}, {"parts": [[190, "", "o"]], "t": "b) 190°"}, {"parts": [[260, "", "o"]], "t": "c) 260°"}]}]]
-   ]
-  }
+  "answer": "b) 140°",
+  "keep": [{"k": "own", "marks": [["line", 136.9, 118.4, 136.9, 14, "g"], ["t", 168, 36, "90°", "g", 28]]}, {"k": "own", "marks": [["line", 136.9, 118.4, 12, 118.4, "g"]]}, {"k": "own", "marks": [["line", 136.9, 118.4, 136.9, 14, "g"], ["line", 136.9, 118.4, 55.6, 37.1, "o"], ["t", 96, 30, "135°", "o", 24]]}, [{"k": "own", "marks": [], "h": 230}, {"k": "eq", "rows": ["about 140°"]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-6": {
-  "goal": "We find: how to draw an angle of about 170°.",
+  "asks": {"n": 4, "1": "What size could an angle a little smaller than 90° be?"},
+  "goal": "We find: 2 angles to draw near 90°, and about how big.",
   "steps": [
-   "A straight line is 180°.",
-   "170° is 10° less than a straight line.",
-   "So draw the second side just over the straight line. Draw the arc from side to side."
+   "Think of a right angle. It is 90°.",
+   "Close it a little: about 80°.",
+   "Open it a little: about 105°.",
+   "So the angles are about 80° and 105°."
   ],
-  "why": "170° is nearly a straight line, but not quite.",
+  "why": "We compare with 90° to estimate.",
   "say": [
-   "A straight line is 180 degrees.",
-   "170 is a bit less."
+   "Think of a right angle first.",
+   "about 80° about 105°"
   ],
-  "answer": "The angle is a bit less than a straight line: about 170°.",
-  "pic": {
-   "fp": "f1cc7a",
-   "make": [
-    ["Put 2 paper corners side by side. Together they make a straight line: 180°.", {"k": "angle", "parts": [[90, "90°", "y"], [90, "90°", "g"]]}],
-    ["Put 2 pencils on the straight line. The ends touch. This is 180°.", {"k": "angle", "parts": [[180, "180°", "o"]]}],
-    ["Lift the left pencil. This is 150°. It is too far. Put it down a little to make 170°.", {"k": "angle", "parts": [[150, "150°", "o"]], "turn": 180}]
-   ],
-   "see": [
-    ["Look at the empty box. We draw the angle here.", {"k": "own", "marks": []}],
-    ["Draw a dot. Draw the first side to the right.", {"k": "own", "marks": [["line", 280, 260, 460, 260, "k"], ["dot", 280, 260, "k"]], "crop": [70, 60, 420, 250]}],
-    ["Draw a blue line to the left. This makes a straight line: 180°.", {"k": "own", "marks": [["line", 100, 260, 280, 260, "b"], ["line", 280, 260, 460, 260, "k"], ["dot", 280, 260, "k"], ["t", 280, 214, "180°", "b"], ["path", "M340,260 A60,60 0 0 0 220,260", "b"]], "crop": [70, 60, 420, 250]}],
-    ["170° is 10° less than 180°. A 10° gap is very small. Look at it.", [{"k": "own", "marks": [["line", 100, 260, 280, 260, "b"], ["line", 280, 260, 460, 260, "k"], ["dot", 280, 260, "k"]], "crop": [70, 215, 410, 70], "h": 110}, {"k": "angle", "from": 170, "parts": [[10, "", "g"]], "t": "10° gap"}]],
-    ["So draw the second side just over the blue line. Draw the arc.", {"k": "own", "marks": [["line", 100, 260, 280, 260, "b"], ["line", 280, 260, 460, 260, "k"], ["dot", 280, 260, "k"], ["t", 130, 215, "?"]], "crop": [70, 60, 420, 250]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["line", 100, 260, 280, 260, "b"], ["line", 280, 260, 460, 260, "k"], ["dot", 280, 260, "k"], ["t", 280, 214, "180°", "b"], ["path", "M340,260 A60,60 0 0 0 220,260", "b"]], "crop": [70, 60, 420, 250]},
-    [{"k": "own", "marks": [["line", 100, 260, 280, 260, "b"], ["line", 280, 260, 460, 260, "k"], ["dot", 280, 260, "k"]], "crop": [70, 215, 410, 70], "h": 110}, {"k": "angle", "from": 170, "parts": [[10, "", "g"]], "t": "10° gap"}],
-    {"k": "own", "marks": [["line", 100, 260, 280, 260, "b"], ["line", 280, 260, 460, 260, "k"], ["line", 280, 260, 102.7, 228.7, "r"], ["dot", 280, 260, "k"], ["path", "M340,260 A60,60 0 0 0 220.9,249.6", "r"], ["t", 280, 180, "170°", "r", 30]], "crop": [70, 60, 420, 250]}
-   ]
-  }
+  "answer": "About 80° about 105°. Check: compare each angle with the corner of a page.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["about ?° about ?°"]}]]], "write": [[{"k": "own", "marks": [["path", "M76 40V183H226M76 159h24v24", "o"]]}, {"k": "eq", "rows": ["about ?° about ?°"]}], [{"k": "own", "marks": [["line", 76.92, 183, 226.92000000000002, 183.0, "b"], ["line", 76.92, 183, 102.96722665003956, 35.27883704816881, "b"], ["path", "M114.92 183A38 38 0 0 0 83.52 145.58", "r"], ["t", 171.90951094675327, 131.57699122507685, "about 80°", "r", 26]]}, {"k": "eq", "rows": ["about 80° about ?°"]}], [{"k": "own", "marks": [["line", 76.92, 183, 226.92000000000002, 183.0, "b"], ["line", 76.92, 183, 102.96722665003956, 35.27883704816881, "b"], ["path", "M114.92 183A38 38 0 0 0 83.52 145.58", "r"], ["t", 171.90951094675327, 131.57699122507685, "about 80°", "r", 26], ["line", 458.36, 183, 608.36, 183.0, "b"], ["line", 458.36, 183, 419.5371432346219, 38.11112605663976, "b"], ["path", "M496.36 183A38 38 0 0 0 448.52 146.29", "r"], ["t", 533.8464171970813, 119.53173277670119, "about 105°", "r", 26]]}, {"k": "eq", "rows": ["about 80° about ?°"]}], [{"k": "own", "marks": [["line", 76.92, 183, 226.92000000000002, 183.0, "b"], ["line", 76.92, 183, 102.96722665003956, 35.27883704816881, "b"], ["path", "M114.92 183A38 38 0 0 0 83.52 145.58", "r"], ["t", 171.90951094675327, 131.57699122507685, "about 80°", "r", 26], ["line", 458.36, 183, 608.36, 183.0, "b"], ["line", 458.36, 183, 419.5371432346219, 38.11112605663976, "b"], ["path", "M496.36 183A38 38 0 0 0 448.52 146.29", "r"], ["t", 533.8464171970813, 119.53173277670119, "about 105°", "r", 26]]}, {"k": "eq", "rows": ["about 80° about 105°"]}]]}
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "Is C close to a right angle?"},
   "goal": "We find: all the angles that are about 90°.",
   "steps": [
    "A is just less than a right angle: about 90°.",
@@ -522,6 +505,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Is this angle wider or narrower than a right angle?"},
   "boxes": ["more", "120"],
   "goal": "We find: why Mo is wrong, and a better estimate.",
   "steps": [
@@ -555,28 +539,41 @@
   "fill": ["120"]
  },
  "exit-0": {
-  "goal": "We find: the best estimate for the angle.",
+  "asks": {"n": 4, "1": "Is it bigger or smaller than half a right angle?"},
+  "goal": "We find: about how big the angle is.",
   "steps": [
-   "Look at the angle. Compare it with a right angle.",
-   "A right angle is 90°. This angle is bigger, so it is obtuse.",
-   "40° is smaller than 90°. 90° is a right angle. Only 1 choice is more than 90°.",
-   "So the best estimate is 140°."
+   "Compare it with a right angle, 90°. It is smaller.",
+   "Compare it with half a right angle, 45°. It is a bit bigger.",
+   "It is between 45° and 90°, closer to 45°.",
+   "So the angle is about 60°."
   ],
-  "why": "The angle opens more than a right angle, so it is more than 90°.",
+  "why": "We compare the angle with 45° and 90°, angles we know.",
   "say": [
-   "Compare with 90°.",
-   "It is obtuse.",
-   "About 140°."
+   "It is less than 90°.",
+   "It is more than 45°.",
+   "It is about 60°."
   ],
-  "answer": "140°",
-  "keep": [{"k": "own"}, [{"k": "own", "h": 140}, {"k": "angle", "parts": [[90, "90°", "g"]]}], [{"k": "own", "h": 140}, {"k": "angle", "parts": [[90, "90°", "g"], [50, "", "y"]]}], [{"k": "own", "h": 140}, {"k": "gk", "p": [["opt", ["40°", "90°", ["140°", "now"]], {"per": 3}]]}]],
-  "pic": {"fp": "oyr4rx", "make": [
-    ["Take a paper corner. It is a right angle: 90°.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 3], [0, 3]], "right": [0], "in": "paper corner: 90°", "c": "y"}]}],
-    ["Put the paper corner on the angle. Is the angle wider?", {"k": "own", "marks": [["fill", 136.9, 40.400000000000006, 78, 78, "y"], ["path", "M136.9 118.4h78v-78h-78Z", "y"]], "crop": [-10, -6, 330, 150]}],
-    ["Put half a corner next to it. 90° and 45° make 135°. Is it close?", {"k": "own", "marks": [["fill", 136.9, 40.400000000000006, 78, 78, "y"], ["path", "M136.9 118.4h78v-78h-78Z", "y"], ["path", "M136.9 118.4V40.400000000000006H58.900000000000006Z", "y"]], "crop": [-10, -6, 330, 150]}]], "see": [
-    ["Look at the angle. How far does it open?", {"k": "own"}],
-    ["Draw a 90° line. Does the angle open less or more than 90°?", {"k": "own", "marks": [["line", 136.9, 118.4, 136.9, 12, "b"], ["t", 162.9, 18, "90°", "b", 24]], "crop": [-10, -6, 330, 150]}],
-    ["The red line is at 40°. Does our angle stop there?", {"k": "own", "marks": [["line", 136.9, 118.4, 136.9, 12, "b"], ["t", 162.9, 18, "90°", "b", 24], ["line", 136.9, 118.4, 236.5, 34.8, "r"], ["t", 256, 28, "40°", "r", 24]], "crop": [-10, -6, 330, 150]}],
-    ["So circle the choice that fits. Our angle opens more than 90°.", [{"k": "own", "marks": [["line", 136.9, 118.4, 136.9, 12, "b"], ["t", 162.9, 18, "90°", "b", 24]], "crop": [-10, -6, 330, 150], "h": 230}, {"k": "cards", "items": ["a) 40°", "b) 90°", "c) 140°"]}]]]}
+  "answer": "About 60° (50° to 70° is fine).",
+  "keep": [{"k": "own", "marks": [["line", 22, 177.9, 22, 12, "g"], ["t", 56, 34, "90°", "g", 28]]}, {"k": "own", "marks": [["line", 22, 177.9, 149.3, 50.6, "o"], ["t", 178, 60, "45°", "o", 28]]}, {"k": "own", "marks": [["line", 22, 177.9, 22, 12, "g"], ["line", 22, 177.9, 149.3, 50.6, "o"]]}, [{"k": "own", "marks": [], "h": 230}, {"k": "eq", "rows": ["about 60°"]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "60"
+  ]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 good estimates for the angle.",
+  "steps": [
+   "A right angle is 90°.",
+   "Half of 90° is 45°.",
+   "The angle is between 45° and 90°.",
+   "So 60° is a good estimate. There are other ways too."
+  ],
+  "why": "We use angles we know to estimate.",
+  "say": [
+   "Half a right angle is 45°.",
+   "about 60°"
+  ],
+  "answer": "About 60° · about 70° · about 80°. Any size between 45° and 90°.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["about ?°"]}]], "write": [{"k": "eq", "rows": ["about ?°"]}, {"k": "eq", "rows": ["about ?°"]}, {"k": "eq", "rows": ["about ?°"]}, {"k": "eq", "rows": ["about 60°", "about 70°", "about 80°"]}]}
  }
 }

@@ -1,0 +1,172 @@
+{
+ "id": "G2_Turns_and_angles",
+ "module": "g2_turns_and_angles",
+ "gap": "The Exit asked where a child faces. The goal is to say the size and the direction of a turn.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"The arrow turns from E to N. Circle the turn.\", svg=BIG(compass(\"N\", ghost=\"E\", turn=1, cw=False)), work=mc([\"quarter turn clockwise\", \"quarter turn counterclockwise\", \"half turn clockwise\", \"half turn counterclockwise\"]), a=\"b) quarter turn counterclockwise\")",
+   "g": {
+    "intro": "In this problem we say the size and the direction of a turn.",
+    "teach": "E to N is 1 quarter. It goes the other way from a clock: counterclockwise.",
+    "how": [
+     "The gray arrow is the start: E.",
+     "Follow the orange arrow. Count the quarters: 1.",
+     "Is it the clock way? No.",
+     "Circle b."
+    ],
+    "say": "E to N is 1 [quarter] turn. | It goes *the other way* / from a clock. | It is [counterclockwise].",
+    "tier": "Ask for the size only first: a quarter turn or a half turn?",
+    "watch": "Circling a (clockwise). Response: “Which way do the clock hands go?”",
+    "concrete": [
+     "Stand up and face the E wall card.",
+     "Turn to the N wall card the short way.",
+     "Say it: 1 quarter turn, counterclockwise."
+    ],
+    "visual": [
+     "Put a finger on E.",
+     "Follow the orange arrow to N. Count 1 quarter.",
+     "Draw a clock arrow next to it. It goes the other way."
+    ],
+    "words": "How big is the turn? Which way does it go?",
+    "best": [
+     {
+      "k": "turns",
+      "start": "right",
+      "turn": 1,
+      "dir": "counterclockwise"
+     },
+     {
+      "k": "fractioncircles",
+      "den": 4,
+      "shaded": 1
+     },
+     {
+      "k": "angle",
+      "deg": 90
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "How big is the turn? Which way does it go?",
+    "right": "b) quarter turn counterclockwise",
+    "mistake": "Circles a) quarter turn clockwise: does not check the way clock hands go."
+   },
+   "steps": {
+    "goal": "We decide: the size and the direction of the turn.",
+    "steps": [
+     "The gray arrow points E: the start. The red arrow points N: the end.",
+     "Go around the short way: E to N. Count the quarters: 1.",
+     "It goes the other way from clock hands: counterclockwise.",
+     "So circle b) quarter turn counterclockwise."
+    ],
+    "why": "From E to N is 1 quarter, and it goes the other way from a clock.",
+    "say": [
+     "Size first, then direction.",
+     "E to N is 1 quarter.",
+     "A quarter turn counterclockwise."
+    ],
+    "answer": "b) quarter turn counterclockwise.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        244,
+        122,
+        40,
+        40,
+        "r"
+       ],
+       [
+        "ring",
+        122,
+        1,
+        40,
+        40,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        226,
+        68,
+        "1",
+        "r",
+        34
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         226,
+         68,
+         "1",
+         "r",
+         34
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "the other way from a clock",
+         "b",
+         26
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         226,
+         68,
+         "1",
+         "r",
+         34
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "quarter turn counterclockwise",
+         "b",
+         26
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Names the size (quarter) and the direction (counterclockwise).",
+   "materials": "N, E, S, W wall cards",
+   "pick": [
+    1
+   ]
+  }
+ }
+}

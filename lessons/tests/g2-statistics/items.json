@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",
@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W23",
+   "test_week": "W26",
    "lessons": [
     {
      "id": "G2_Interpret_bar_charts",
      "title": "Interpret bar charts",
-     "week": "W22",
+     "week": "W25",
      "codes": [
       "2.MD.D.10"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G2_Draw_bar_charts",
      "title": "Draw bar charts",
-     "week": "W22",
+     "week": "W25",
      "codes": [
       "2.MD.D.10"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G2_Collect_and_represent_data",
      "title": "Collect and represent data",
-     "week": "W23",
+     "week": "W26",
      "codes": [
       "2.MD.D.10"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G2_Two_way_tables",
      "title": "Two-way tables",
-     "week": "W23",
+     "week": "W26",
      "codes": [
       "2.MD.D.10"
      ],
@@ -150,7 +150,7 @@
      "paper": "g2-statistics/standard-pre.pdf",
      "key": "g2-statistics/standard-pre-key.pdf",
      "pages": 5,
-     "minutes": 7,
+     "minutes": 13,
      "items": [
       {
        "id": "G2_MD_5-standard-pre-1",
@@ -184,7 +184,7 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W22",
+        "week": "W25",
         "problem": "You Do 3",
         "helper": "C4"
        },
@@ -228,7 +228,7 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W22",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "C4"
        },
@@ -266,7 +266,7 @@
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
-        "week": "W22",
+        "week": "W25",
         "problem": "Exit ticket 2",
         "helper": "bar_graph"
        },
@@ -304,7 +304,7 @@
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
-        "week": "W22",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "bar_graph"
        },
@@ -343,7 +343,7 @@
         "id": "G2_Collect_and_represent_data",
         "title": "Collect and represent data",
         "url": "/lessons/g2-collect-and-represent-data/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "tchart"
        },
@@ -384,7 +384,7 @@
         "id": "G2_Collect_and_represent_data",
         "title": "Collect and represent data",
         "url": "/lessons/g2-collect-and-represent-data/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 3",
         "helper": "pic_graph"
        },
@@ -426,7 +426,7 @@
         "id": "G2_Two_way_tables",
         "title": "Two-way tables",
         "url": "/lessons/g2-two-way-tables/",
-        "week": "W23",
+        "week": "W26",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -475,7 +475,7 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W22",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "C4"
        },
@@ -499,14 +499,14 @@
         "b) fish",
         "c) bird"
        ],
-       "answer": "c) bird",
+       "answer": "b) fish",
        "accept": [
-        "c) bird",
-        "c",
-        "bird"
+        "b) fish",
+        "fish",
+        "b"
        ],
-       "paper_answer": "c) bird",
-       "answer_full": "c) bird (2)",
+       "paper_answer": "b) fish",
+       "answer_full": "b) fish (1)",
        "points": 1,
        "help": "Say: \"Circle the pet with the fewest children.\" Point to the picture. Read the choices: \"a) cat\", \"b) fish\", \"c) bird\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the pet with the fewest children.\" Point to the picture. Read the choices: \"a) cat\", \"b) fish\", \"c) bird\". Do not read out numbers that are only in the picture.",
@@ -519,11 +519,11 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W22",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "C4"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       },
       {
@@ -557,7 +557,7 @@
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
-        "week": "W22",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "bar_graph"
        },
@@ -595,7 +595,7 @@
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
-        "week": "W22",
+        "week": "W25",
         "problem": "You Do 3",
         "helper": "bar_graph"
        },
@@ -634,7 +634,7 @@
         "id": "G2_Collect_and_represent_data",
         "title": "Collect and represent data",
         "url": "/lessons/g2-collect-and-represent-data/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "tchart"
        },
@@ -675,7 +675,7 @@
         "id": "G2_Collect_and_represent_data",
         "title": "Collect and represent data",
         "url": "/lessons/g2-collect-and-represent-data/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 3",
         "helper": "pic_graph"
        },
@@ -694,34 +694,34 @@
        ],
        "review": true,
        "ccss_label": "Review · 1.OA.D.8",
-       "prompt": "A row total is 12. One part is 7. Find the missing part.",
-       "form_prompt": "A row total is 12. One part is 7. Find the missing part. 12 − 7 = ___",
+       "prompt": "A row total is 14. One part is 8. Find the missing part.",
+       "form_prompt": "A row total is 14. One part is 8. Find the missing part. 14 − 8 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "6",
        "accept": [
-        "5"
+        "6"
        ],
-       "paper_answer": "5",
-       "answer_full": "5",
+       "paper_answer": "6",
+       "answer_full": "6",
        "points": 1,
-       "help": "Say: \"A row total is 12. One part is 7. Find the missing part.\" Read the answer line: \"12 − 7 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A row total is 12. One part is 7. Find the missing part.\" Read the answer line: \"12 − 7 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"A row total is 14. One part is 8. Find the missing part.\" Read the answer line: \"14 − 8 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A row total is 14. One part is 8. Find the missing part.\" Read the answer line: \"14 − 8 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "12 − 7 = ___",
+       "answer_line": "14 − 8 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-post-7.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Two_way_tables",
         "title": "Two-way tables",
         "url": "/lessons/g2-two-way-tables/",
-        "week": "W23",
+        "week": "W26",
         "problem": "Exit ticket 2",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       }
      ]
@@ -731,12 +731,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W23",
+   "test_week": "W26",
    "lessons": [
     {
      "id": "G2_Interpret_bar_charts",
      "title": "Interpret bar charts",
-     "week": "W22",
+     "week": "W25",
      "codes": [
       "2.MD.D.10"
      ],
@@ -745,7 +745,7 @@
     {
      "id": "G2_Draw_bar_charts",
      "title": "Draw bar charts",
-     "week": "W23",
+     "week": "W25",
      "codes": [
       "2.MD.D.10"
      ],
@@ -812,7 +812,7 @@
      "paper": "g2-statistics/priority-pre.pdf",
      "key": "g2-statistics/priority-pre-key.pdf",
      "pages": 4,
-     "minutes": 4,
+     "minutes": 10,
      "items": [
       {
        "id": "G2_MD_5-priority-pre-1",
@@ -846,7 +846,7 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W22",
+        "week": "W25",
         "problem": "You Do 3",
         "helper": "C4"
        },
@@ -884,7 +884,7 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W22",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "C4"
        },
@@ -922,7 +922,7 @@
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
-        "week": "W23",
+        "week": "W25",
         "problem": "Exit ticket 2",
         "helper": "bar_graph"
        },
@@ -960,7 +960,7 @@
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
-        "week": "W23",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "bar_graph"
        },
@@ -986,20 +986,20 @@
        ],
        "review": false,
        "ccss_label": "2.MD.D.10",
-       "prompt": "Find how many children have a dog.",
-       "form_prompt": "Find how many children have a dog. ___ children",
+       "prompt": "Find how many children have a cat.",
+       "form_prompt": "Find how many children have a cat. ___ children",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "4",
        "accept": [
-        "7"
+        "4"
        ],
-       "paper_answer": "7",
-       "answer_full": "7",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Say: \"Find how many children have a dog.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many children have a dog.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find how many children have a cat.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many children have a cat.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "___ children",
        "scoring": "auto",
@@ -1009,11 +1009,11 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W22",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "C4"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       },
       {
@@ -1053,7 +1053,7 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W22",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "C4"
        },
@@ -1091,7 +1091,7 @@
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
-        "week": "W23",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "bar_graph"
        },
@@ -1129,7 +1129,7 @@
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
-        "week": "W23",
+        "week": "W25",
         "problem": "You Do 3",
         "helper": "bar_graph"
        },
@@ -1143,12 +1143,21 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W23",
+   "test_week": "W26",
    "lessons": [
     {
      "id": "G2_Interpret_bar_charts",
      "title": "Interpret bar charts",
-     "week": "W23",
+     "week": "W25",
+     "codes": [
+      "2.MD.D.10"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Draw_bar_charts",
+     "title": "Draw bar charts",
+     "week": "W25",
      "codes": [
       "2.MD.D.10"
      ],
@@ -1157,25 +1166,31 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 8,
     "findings": [
      {
       "level": "WARN",
       "where": "G2.MD.5 Essential pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Interpret_bar_charts as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G2_Interpret_bar_charts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.MD.5 Essential pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Interpret_bar_charts as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Interpret_bar_charts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.MD.5 Essential pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Interpret_bar_charts as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G2_Draw_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Draw_bar_charts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1193,7 +1208,13 @@
       "level": "WARN",
       "where": "G2.MD.5 Essential post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G2_Interpret_bar_charts as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Draw_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Draw_bar_charts as the lesson has it"
      }
     ]
    },
@@ -1203,7 +1224,7 @@
      "paper": "g2-statistics/essential-pre.pdf",
      "key": "g2-statistics/essential-pre-key.pdf",
      "pages": 4,
-     "minutes": 3,
+     "minutes": 10,
      "items": [
       {
        "id": "G2_MD_5-essential-pre-1",
@@ -1213,28 +1234,23 @@
        ],
        "review": false,
        "ccss_label": "2.MD.D.10",
-       "prompt": "Circle the pet with the fewest children.",
-       "form_prompt": "Circle the pet with the fewest children.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) cat",
-        "b) fish",
-        "c) bird"
-       ],
-       "answer": "c) bird",
+       "prompt": "Find how many more points Saad got than Talal.",
+       "form_prompt": "Find how many more points Saad got than Talal. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "70; 40; 30",
        "accept": [
-        "c) bird",
-        "c",
-        "bird"
+        "70; 40; 30",
+        "70, 40, 30"
        ],
-       "paper_answer": "c) bird",
-       "answer_full": "c) bird (2)",
+       "paper_answer": "70 − 40 = 30 more",
+       "answer_full": "70 − 40 = 30 more",
        "points": 1,
-       "help": "Say: \"Circle the pet with the fewest children.\" Point to the picture. Read the choices: \"a) cat\", \"b) fish\", \"c) bird\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the pet with the fewest children.\" Point to the picture. Read the choices: \"a) cat\", \"b) fish\", \"c) bird\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find how many more points Saad got than Talal.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more points Saad got than Talal.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) cat b) fish c) bird",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-1.png",
@@ -1242,9 +1258,9 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W23",
-        "problem": "You Do 2",
-        "helper": "C4"
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "C6"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1280,7 +1296,7 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W23",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "C4"
        },
@@ -1295,46 +1311,84 @@
        ],
        "review": false,
        "ccss_label": "2.MD.D.10",
-       "prompt": "Find how many children have a dog.",
-       "form_prompt": "Find how many children have a dog. ___ children",
+       "prompt": "How many more chose Red than Blue?",
+       "form_prompt": "How many more chose Red than Blue? ___ more",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "3",
        "accept": [
-        "7"
+        "3"
        ],
-       "paper_answer": "7",
-       "answer_full": "7",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Find how many children have a dog.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many children have a dog.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ children",
+       "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-3.png",
        "source_lesson": {
-        "id": "G2_Interpret_bar_charts",
-        "title": "Interpret bar charts",
-        "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W23",
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "bar_graph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
+       "prompt": "Draw the bar for Fish. 4 children chose fish.",
+       "form_prompt": "Draw the bar for Fish. 4 children chose fish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a bar up to 4",
+       "answer_full": "a bar up to 4",
+       "points": 1,
+       "help": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-4.png",
+       "source_lesson": {
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "week": "W25",
         "problem": "You Do 1",
-        "helper": "C4"
+        "helper": "bar_graph"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
      ],
      "part1_items": 6,
-     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 9"
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
      "name": "Version B",
      "paper": "g2-statistics/essential-post.pdf",
      "key": "g2-statistics/essential-post-key.pdf",
      "pages": 1,
-     "minutes": 3,
+     "minutes": 4,
      "items": [
       {
        "id": "G2_MD_5-essential-post-1",
@@ -1373,7 +1427,7 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W23",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "C4"
        },
@@ -1412,7 +1466,7 @@
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
         "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W23",
+        "week": "W25",
         "problem": "You Do 3",
         "helper": "C4"
        },
@@ -1427,33 +1481,70 @@
        ],
        "review": false,
        "ccss_label": "2.MD.D.10",
-       "prompt": "Find how many more children have a cat than a fish.",
-       "form_prompt": "Find how many more children have a cat than a fish. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Draw the bar for Blue. 2 children chose blue.",
+       "form_prompt": "Draw the bar for Blue. 2 children chose blue. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "5; 3; 2",
+       "answer": "1",
        "accept": [
-        "5; 3; 2",
-        "5, 3, 2"
+        "1"
        ],
-       "paper_answer": "5 − 3 = 2 more",
-       "answer_full": "5 − 3 = 2 more",
+       "paper_answer": "a bar up to 2",
+       "answer_full": "a bar up to 2",
        "points": 1,
-       "help": "Say: \"Find how many more children have a cat than a fish.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many more children have a cat than a fish.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw the bar for Blue. 2 children chose blue.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the bar for Blue. 2 children chose blue.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-post-3.png",
        "source_lesson": {
-        "id": "G2_Interpret_bar_charts",
-        "title": "Interpret bar charts",
-        "url": "/lessons/g2-interpret-bar-charts/",
-        "week": "W23",
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "week": "W25",
+        "problem": "You Do 2",
+        "helper": "bar_graph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
+       "prompt": "How many chose Dog?",
+       "form_prompt": "How many chose Dog? ___ children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Say: \"How many chose Dog?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many chose Dog?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-post-4.png",
+       "source_lesson": {
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "week": "W25",
         "problem": "You Do 3",
-        "helper": "C4"
+        "helper": "bar_graph"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}

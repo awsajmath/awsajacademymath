@@ -1,10 +1,10 @@
 {
  "slug": "g1-quarter-past-and-quarter-to",
  "scripts": {
-  "cceb14110b": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "cceb14110b": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15]. / 9 + 6 = [15].",
   "d213c80438": "Minute hand on 6 / is *half past*. / The hour hand passed 5. | It is half past [5].",
   "5d6ce3b41d": "[4] fourths / make 1 whole. | [4] fourths / make 1 whole.",
-  "a52a59146f": "Subtract *tens* like ones. / 7 − 3 = [4]. | 7 tens − 3 tens / = [4] tens / = [40].",
+  "a52a59146f": "Subtract *tens* like ones. / 7 − 3 = [4]. | 7 tens − 3 tens / = [4] tens / = [40]. / 70 − 30 = [40].",
   "e8c2cbdbb1": "Minute hand on 6 / is *half past*. / The hour hand passed 7. | It is half past [7].",
   "bbc4d14765": "A *fourth* is 1 / of 4 equal parts. | [1] of [4] equal parts / is shaded. / I circle [yes].",
   "1643b8575f": "3 is on the *right side*, / a quarter turn from 12. | The number is [3].",
@@ -24,6 +24,12 @@
   "86b211c61e": "Minute hand on 3 / is *quarter past*. | It is [quarter past 11]. / I circle [a].",
   "b345d25707": "*Quarter past* has / the minute hand on 3. | I circle [A] and [C].",
   "fb1db603b4": "The *long hand* / shows past or to. | It is [quarter to 4] / because the minute hand / points to [9].",
-  "a919b45ec0": "Minute hand on 9 / is *quarter to*. | It is [quarter to 2]."
+  "a919b45ec0": "Minute hand on 9 / is *quarter to*. | It is [quarter to 2].",
+  "ed3dfdc2f1": "*Quarter to*: / minute hand on 9. | I circle [A].",
+  "1cdfaec17c": "Minute hand on 9 / is *quarter to*. | Long hand to [9]. / Short hand nearly at [6].",
+  "825a3db841": "Start at 3 o'clock. / Move the minute hand to 3. | quarter past [3], quarter past [4]",
+  "8f4fe30f97": "Use each word with each number. | quarter [past] [2]",
+  "c8c5f22359": "Long hand on 9 / is *quarter to*. | The short hand / is nearly at [8]. / It is quarter to [8].",
+  "b7e2328631": "Long hand on 3 / is *quarter past*. / Quarter past [10]. | Long hand on 9 / is *quarter to*. / Short hand nearly at [3]."
  }
 }

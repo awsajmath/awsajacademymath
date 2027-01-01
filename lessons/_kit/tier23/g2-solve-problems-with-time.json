@@ -34,6 +34,12 @@
   "c267c2716a": "Smaller: 2:15 + 15 first (2:30). Then 15 more.",
   "5c42ce46b1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "1de6a6e41d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "bceb3cdcdc": "Fewer: count the hours from 10:30 to 1:30 first (3). Then find the cost."
+  "bceb3cdcdc": "Fewer: count the hours from 10:30 to 1:30 first (3). Then find the cost.",
+  "30641f32df": "Give the first step: 12:25 + 5 = 12:30 is written. Student adds 20 more.",
+  "75aaf73ce6": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "3be9815766": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "0c4e24c61f": "Go back only 10 minutes first: 2:00. Then go back 15 more.",
+  "bc5b2b02ef": "Go back 10 minutes first: 11:30. Then 10 more.",
+  "1938325fe8": "Do o’clock times first: starts 9:00, lasts 30 minutes."
  }
 }

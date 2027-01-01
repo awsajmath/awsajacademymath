@@ -409,7 +409,11 @@ def cnt(W, H, shape=0, u='squares', one=''):
     def f(r, i): return Cnt(R4(r.randint(*W), r.randint(*H)) if shape == 0 or shape == 2 and i % 2 else rl(r, i, (max(4, W[0]), W[1]), (max(4, H[0]), max(5, H[1])), True), u, one)
     return f
 def make(u): return lambda r, i: MakeA(r.randint(5, 14), u) if i in (5, 6) else (lambda v: MoreA(v, len(inside(v)) + r.randint(2, 7), u))(small_(r))
-def small_(r): return R4(r.randint(2, 5), r.randint(1, 3)) if r.random() < .4 else rl(r, 1, (4, 6), (4, 4)) if r.random() < .6 else outline(blob(r, r.randint(4, 9)))
+def small_(r): return R4(r.randint(2, 5), r.randint(1, 3)) if r.random() < .4 else rl(r, 1, (4, 6), (4, 4)) if r.random() < .6 else whole(r)
+def whole(r):
+    while True:
+        S = blob(r, r.randint(4, 9)); v = outline(S)
+        if inside(v) == S: return v
 def blob(r, n):
     """n joined squares with no hole"""
     S = {(0, 0)}

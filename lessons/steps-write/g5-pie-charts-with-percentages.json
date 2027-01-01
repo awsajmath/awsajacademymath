@@ -90,41 +90,41 @@
   "answer": "x = 8."
  },
  "exit-0": {
-  "goal": "We find: how many children chose football.",
+  "goal": "We find: how many children chose chess.",
   "steps": [
-   "The whole circle is 100%: all 200 children.",
-   "Football is 20%. Find 10% first: 200 ÷ 10 = 20.",
-   "20% is 2 times 10%. Multiply: 2 × 20.",
-   "So 2 × 20 = 40. 40 children chose football."
+   "The whole circle is 100%: all 250 children. Chess is 30%.",
+   "Find 10% first: 250 ÷ 10 = 25.",
+   "30% is 3 times 10%. Multiply: 3 × 25.",
+   "So 3 × 25 = 75. 75 children chose chess."
   ],
-  "why": "10% of 200 is 20, and 20% is 2 times 10%.",
+  "why": "10% of 250 is 25, and 30% is 3 times 10%.",
   "say": [
-   "10% of 200 is 20.",
-   "20% is 2 times 10%.",
-   "2 × 20 = 40."
+   "10% of 250 is 25.",
+   "30% is 3 times 10%.",
+   "3 × 25 = 75."
   ],
-  "answer": "40 children",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "pie", "pies": [{"parts": [[20, "football 20%", "b"], [80, "other activities", "m"]], "t": "200 children"}]}, [{"k": "pie", "pies": [{"parts": [[20, "football 20%", "b"], [80, "other activities", "m"]], "t": "200 children"}]}, {"k": "eq", "rows": ["10% of 200 = 200 ÷ 10 = 20"]}], [{"k": "pie", "pies": [{"parts": [[20, "football 20%", "b"], [80, "other activities", "m"]], "t": "200 children", "ring": [0]}]}, {"k": "eq", "rows": ["20% = 2 × 10%", "2 × 20 = ?"]}], [{"k": "pie", "pies": [{"parts": [[20, "football: 40", "b"], [80, "other activities", "m"]], "t": "200 children", "ring": [0]}]}, {"k": "gk", "p": [["eq", "2 × 20 = {b:40} children", 36]]}]]
+  "answer": "75 children",
+  "keep": [{"k": "pie", "pies": [{"parts": [[50, "art 50%", "b"], [30, "chess 30%", "y"], [20, "football 20%", "g"]], "t": "250 children", "ring": [1]}]}, [{"k": "pie", "pies": [{"parts": [[50, "art 50%", "b"], [30, "chess 30%", "y"], [20, "football 20%", "g"]], "t": "250 children", "ring": [1]}]}, {"k": "eq", "rows": ["10% of 250 = 25"]}], [{"k": "pie", "pies": [{"parts": [[50, "art 50%", "b"], [30, "chess 30%", "y"], [20, "football 20%", "g"]], "t": "250 children", "ring": [1]}]}, {"k": "eq", "rows": ["30% = 3 × 10%", "3 × 25 = ?"]}], [{"k": "pie", "pies": [{"parts": [[50, "art 50%", "b"], [30, "chess: 75", "y"], [20, "football 20%", "g"]], "t": "250 children", "ring": [1]}]}, {"k": "eq", "rows": ["3 × 25 = 75"]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
-  "goal": "We find: the total when 10% is 12.",
+  "goal": "We find: the total when 10% is 14.",
   "steps": [
    "A 10% part is 1 of 10 equal parts.",
    "10 × 10% = 100%, the whole.",
-   "Each part is worth the same: 12.",
-   "Multiply: 10 × 12.",
-   "So 10 × 12 = 120. The total is 120."
+   "Each part is worth the same: 14.",
+   "Multiply: 10 × 14.",
+   "So 10 × 14 = 140. The total is 140."
   ],
   "why": "10 equal parts of 10% make 100%, the whole.",
   "say": [
-   "10% is 12.",
+   "10% is 14.",
    "10 parts make the whole.",
-   "10 × 12 = 120."
+   "10 × 14 = 140."
   ],
-  "answer": "Total = 120",
+  "answer": "Total = 140",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "pie", "pies": [{"parts": [[10, "10% = 12", "b"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"]], "t": "total = ?"}]}, [{"k": "pie", "pies": [{"parts": [[10, "10%", "b"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"]], "t": "total = ?"}]}, {"k": "eq", "rows": ["10 × 10% = 100%"]}], {"k": "pie", "pies": [{"parts": [[10, "12", "b"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"]], "t": "total = ?"}]}, [{"k": "pie", "pies": [{"parts": [[10, "12", "b"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"]], "t": "total = ?"}]}, {"k": "eq", "rows": ["10 × 12 = ?"]}], [{"k": "pie", "pies": [{"parts": [[10, "12", "b"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"]], "t": "total = 120"}]}, {"k": "gk", "p": [["eq", "total = {b:120}", 36]]}]]
+  "keep": [{"k": "pie", "pies": [{"parts": [[10, "10% = 14", "b"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"]], "t": "total = ?"}]}, [{"k": "pie", "pies": [{"parts": [[10, "10%", "b"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"]], "t": "total = ?"}]}, {"k": "eq", "rows": ["10 × 10% = 100%"]}], {"k": "pie", "pies": [{"parts": [[10, "14", "b"], [10, "14", "m"], [10, "14", "m"], [10, "14", "m"], [10, "14", "m"], [10, "14", "m"], [10, "14", "m"], [10, "14", "m"], [10, "14", "m"], [10, "14", "m"]], "t": "total = ?"}]}, [{"k": "pie", "pies": [{"parts": [[10, "14", "b"], [10, "14", "m"], [10, "14", "m"], [10, "14", "m"], [10, "14", "m"], [10, "14", "m"], [10, "14", "m"], [10, "14", "m"], [10, "14", "m"], [10, "14", "m"]], "t": "total = ?"}]}, {"k": "eq", "rows": ["10 × 14 = ?"]}], [{"k": "pie", "pies": [{"parts": [[10, "14", "b"], [10, "14", "m"], [10, "14", "m"], [10, "14", "m"], [10, "14", "m"], [10, "14", "m"], [10, "14", "m"], [10, "14", "m"], [10, "14", "m"], [10, "14", "m"]], "t": "total = 140"}]}, {"k": "gk", "p": [["eq", "total = {b:140}", 36]]}]]
  },
  "ido-1": {
   "goal": "We find: how many more chose football than dancing.",
@@ -294,25 +294,25 @@
   "seePics": [[{"k": "pie", "pies": [{"parts": [[1, "20%", "b"], [1, "20%", "w"], [1, "20%", "w"], [1, "20%", "w"], [1, "20%", "w"]]}]}, {"k": "eq", "rows": ["5 × 20% = 100%"]}], -1, [{"k": "pie", "pies": [{"parts": [[1, "16", "b"], [1, "16", "w"], [1, "16", "w"], [1, "16", "w"], [1, "16", "w"]]}]}, {"k": "eq", "rows": ["5 × 16 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "16", "b"], [1, "16", "w"], [1, "16", "w"], [1, "16", "w"], [1, "16", "w"]]}]}, {"k": "eq", "rows": ["5 × 16 = ?"]}]]
  },
  "youdo-6": {
-  "goal": "We find: the number in the 40% part.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The 5% part is worth 4.",
-   "40% is 8 times 5%.",
-   "Each of those 8 parts is worth 4.",
-   "Multiply: 8 × 4.",
-   "So 8 × 4 = 32. The number in the 40% part is 32."
+   "Football is 50%, so 50% is left.",
+   "Break 50% into 25% and 25%.",
+   "25% of 80 is 20.",
+   "So tennis and swimming have 20 people each. There are other ways too."
   ],
-  "why": "40% is made of 8 parts of 5%, and each 5% part is 4.",
+  "why": "All the parts of a pie chart make 100%.",
   "say": [
-   "5% is worth 4.",
-   "40% is 8 times 5%.",
-   "8 × 4 = 32."
+   "The whole pie is 100%.",
+   "What percent is left?",
+   "tennis 25% = 20 people,",
+   "swimming 25% = 20 people"
   ],
-  "answer": "40% = 32 (8 × 4)",
-  "keep": [{"k": "pie", "pies": [{"parts": [[1, "4", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0], "t": "5% is worth 4"}]}, [{"k": "pie", "pies": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6, 7]}]}, {"k": "eq", "rows": ["8 × 5% = 40%"]}], {"k": "pie", "pies": [{"parts": [[1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6, 7]}]}, [{"k": "pie", "pies": [{"parts": [[1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6, 7]}]}, {"k": "eq", "rows": ["8 × 4 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6, 7]}]}, {"k": "eq", "rows": ["8 × 4 = 32"]}]],
-  "seePics": [-1, -1, [{"k": "pie", "pies": [{"parts": [[1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6, 7]}]}, {"k": "eq", "rows": ["8 × 4 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6, 7]}]}, {"k": "eq", "rows": ["8 × 4 = ?"]}]]
+  "answer": "Tennis 25% = 20 people, swimming 25% = 20 people · tennis 10% = 8 people, swimming 40% = 32 people. The 2 percents add to 50%. The people add to 40.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["tennis ?% = ? people, swimming ?% = ? people"]}]], "write": [{"k": "eq", "rows": ["tennis ?% = ? people, swimming ?% = ? people"]}, {"k": "eq", "rows": ["tennis 25% = ? people, swimming 25% = ? people"]}, {"k": "eq", "rows": ["tennis 25% = 20 people, swimming 25% = 20 people"]}, {"k": "eq", "rows": ["tennis 25% = 20 people, swimming 25% = 20 people", "tennis 10% = 8 people, swimming 40% = 32 people"]}]}
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Is 120° less than or more than a right angle?"},
   "goal": "We decide: the type of a 120° angle.",
   "steps": [
    "A right angle is 90°. A straight line is 180°.",
@@ -358,6 +358,7 @@
   "fill": ["60"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "25% is 1 of 4 equal parts. What do we divide by?"},
   "goal": "We decide: does 25% mean 25 people here?",
   "steps": [
    "25% is 1 of 4 equal parts of the total.",
@@ -414,6 +415,7 @@
   "fill": ["100%"]
  },
  "wedo-2": {
+  "mid": {"1": ["10", "10"], "2": ["20", "20"], "3": ["20", "20"]},
   "goal": "We decide: did the same number choose football?",
   "steps": [
    "Class A: 50% of 20 is 20 ÷ 2 = 10.",
@@ -486,5 +488,23 @@
     [{"k": "own", "marks": [], "h": 130}, {"k": "tab", "first": true, "rows": [["Snack", "A: 30%", "B: 20%", "C: 35%", "D: 15%"], ["Children", "60", "40", "70", "30"], ["More than 50?", "yes", "no", "yes", "no"]]}, {"k": "gk", "p": [["opt", ["A", "B", "C", "D"], {}]]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "The 25% part can be 11, 12, 13 or 14 children.",
+   "4 parts of 25% make 100%.",
+   "4 × 11 = 44, 4 × 12 = 48, 4 × 13 = 52, 4 × 14 = 56.",
+   "So the total can be 44, 48, 52 or 56."
+  ],
+  "why": "The whole is 4 times the 25% part.",
+  "say": [
+   "How many 25% parts",
+   "make the whole pie?",
+   "The total can be 44,",
+   "48, 52 or 56."
+  ],
+  "answer": "44, 48, 52 and 56. There are 4 totals.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Total = ? children"]}]], "write": [{"k": "eq", "rows": ["Total = ? children"]}, {"k": "eq", "rows": ["Total = ? children"]}, {"k": "eq", "rows": ["Total = ? children"]}, {"k": "eq", "rows": ["Total = 44 children", "Total = 48 children", "Total = 52 children", "Total = 56 children"]}]}
  }
 }

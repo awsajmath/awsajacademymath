@@ -1,8 +1,8 @@
 {
  "slug": "k-compare-capacity",
  "scripts": {
+  "c62a2d92e3": "In *10s*, / each number is 10 more. | 10, 20, 30, [40].",
   "346a46f29e": "The *last number* / tells how many. | There are [8] dots.",
-  "442cdb2d1b": "*Add* makes it more. / I count on from 5. | 5 and 2 more / is [7].",
   "5bb43a35ed": "The *heavier* side / goes down. | The [melon] / is heavier.",
   "22daeed7a9": "A full frame / is *10*. / I count on from 10. | 10 and 6 / is [16].",
   "10e4289eb1": "*Full* means / water to the top. | [A] is full.",
@@ -24,6 +24,9 @@
   "8c919719df": "The *most* cups / holds the most. | [B] has the / greatest capacity.",
   "8ea6492fd7": "The *same* capacity / means the same cups. | A holds [4] cups. / B holds [4] cups.",
   "7506d697f1": "*Tall* does [not] / always hold more. | B holds [5] cups. / It is [false].",
-  "d1f079d9fc": "The open side / faces the *greater* number. | 7 cups [>] 2 cups."
+  "d1f079d9fc": "The open side / faces the *greater* number. | 7 cups [>] 2 cups.",
+  "3b8361db6f": "More cups / means it *holds more*. | 6 is more than 3. / [B] has greater capacity.",
+  "b7fa4d4263": "Draw fewer than 5 cups for B. | B could hold [3] cups.",
+  "db729366d8": "The first one has the *greater capacity*. | [7] cups > [3] cups"
  }
 }

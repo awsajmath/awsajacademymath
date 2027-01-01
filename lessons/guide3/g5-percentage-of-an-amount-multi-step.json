@@ -16,7 +16,7 @@
    "ask": "What is 6 × 45?",
    "look_for": {
     "right": "1: 270 · 2: 0.3 · 3: 15 · 4: a) 3.6",
-    "mistake": "Writing 240 by forgetting to carry."
+    "mistake": "Writing 240 by forgetting to exchange."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "75% is 3 groups of 25%.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 75% of 340?",
    "look_for": {
-    "right": "85; 255",
-    "mistake": "Writes 85: finds 25% and stops, not 3 groups of 25%."
+    "right": "Hamad: 85; 255",
+    "mistake": "Fatima: finds 25% and stops."
    }
   },
   {
@@ -130,37 +130,37 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is 10% of 500?",
    "look_for": {
     "right": "100",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Uses 10% as 10."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How do you make 15% from 10% and 5%?",
    "look_for": {
     "right": "30",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 15: finds 5% and forgets to add the 10%."
    }
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "How much is left to pay?",
+   "say": "Find what percent is left first.",
+   "ask": "What percent of 800 is 200?",
    "look_for": {
-    "right": "QR 720",
-    "mistake": "Guesses without looking at the picture."
+    "right": "March 50%, April 25% · March 60%, April 15%. The 2 percents add to 75%.",
+    "mistake": "Makes the 2 percents add to 100%."
    }
   },
   {
    "n": 18,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How much is left to pay?",
+   "ask": "How do you make 15% from 10% and 5%?",
    "look_for": {
-    "right": "1: 100; 350 · 2: 30; 15; 45 · 3: QR 720; QR 180; QR 300",
-    "mistake": "Stopping at QR 900, the amount paid."
+    "right": "1: 100; 350 · 2: 30; 15; 45 · 3: March 50%, April 25% · March 60%, April 15%. The 2 percents add to 75%.",
+    "mistake": "2: Writes 15: finds 5% and forgets to add the 10%."
    }
   },
   {
@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Each way must make 80% of 300.",
-   "ask": "Which ways find 80% of 300?",
-   "look_for": {
-    "right": "100% − 20%, 8 × 10%, 50% + 30% (all give 240)",
-    "mistake": "Circles 80 × 300: thinks 80% means times 80."
-   }
-  },
-  {
-   "n": 21,
    "say": "5% is half of 10%.",
    "ask": "What is 5% of 400?",
    "look_for": {
@@ -191,12 +182,21 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Find 10%, then multiply by 3.",
    "ask": "What is 30% of 90?",
    "look_for": {
     "right": "9; 27",
     "mistake": "Writing 3 by dividing by 30."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Each way must make 80% of 300.",
+   "ask": "Which ways find 80% of 300?",
+   "look_for": {
+    "right": "100% − 20%, 8 × 10%, 50% + 30% (all give 240)",
+    "mistake": "Circles 80 × 300: thinks 80% means times 80."
    }
   },
   {
@@ -224,6 +224,15 @@
    "look_for": {
     "right": "True. Both are 2. 20% of 10 is 2 groups of 1; 10% of 20 is 2.",
     "mistake": "Saying false because the numbers are swapped."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Find 10%, then 5%. Add them.",
+   "ask": "What are 10% and 5% of 20?",
+   "look_for": {
+    "right": "15% of 20 = 3 · 15% of 40 = 6 · 15% of 60 = 9. 15% of 80 = 12 works too.",
+    "mistake": "Finds 10% only."
    }
   }
  ]

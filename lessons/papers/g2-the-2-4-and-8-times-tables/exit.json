@@ -43,23 +43,23 @@
   {
    "id": "G2_The_2_4_and_8_times_tables-exit-2",
    "n": 2,
-   "prompt": "Find 5 × 8. Double 3 times.",
+   "prompt": "Find 9 × 8. Double 3 times.",
    "kind": "text",
-   "answer_line": "5 × 2 = ___    5 × 4 = ___    5 × 8 = ___",
-   "read_aloud": "Say: \"Find 5 × 8. Double 3 times.\"",
+   "answer_line": "9 × 2 = ⟦18⟧    9 × 4 = ⟦36⟧    9 × 8 = ⟦72⟧",
+   "read_aloud": "Say: \"Find 9 × 8. Double 3 times.\"",
    "ccss": "3.OA.B.5, 3.OA.C.7",
    "source_lesson": {
     "title": "The 2, 4 and 8 times-tables",
     "url": "lessons/g2-the-2-4-and-8-times-tables/",
     "problem": "Exit 2"
    },
-   "answer": "10; 20; 40",
-   "answer_full": "10; 20; 40",
-   "work": "<p class=\"frame\">5 × 2 = <span class=\"box\"></span>&nbsp;&nbsp;&nbsp;5 × 4 = <span class=\"box\"></span>&nbsp;&nbsp;&nbsp;5 × 8 = <span class=\"box\"></span></p>",
+   "answer": "18; 36; 72",
+   "answer_full": "18; 36; 72",
+   "work": "<p class=\"frame\">9 × 2 = <span class=\"box\" data-an=\"18\"></span>&nbsp;&nbsp;&nbsp;9 × 4 = <span class=\"box\" data-an=\"36\"></span>&nbsp;&nbsp;&nbsp;9 × 8 = <span class=\"box\" data-an=\"72\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we find 5 × 8.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we find 9 × 8 by doubling.",
+    "ell": "Students say: “I *double* / 3 times. | 9 × 2 = [18]. / 9 × 4 = [36]. / 9 × 8 = [72].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   }
  ]

@@ -54,3 +54,6 @@ body:not(.fill) .pm-host-cell{padding-bottom:calc(var(--pmh, 0px) + 2px)}
 /* More > Problem buttons off; never printed */
 html.rg-off .pm{display:none!important}
 @media print{.pm{display:none!important}}
+/* Must say has the Show me button (guide3.js mustTop, Tim 26 Dec): while it is in sight, Show me is not also on the problem */
+html.g3-showme .pm>.pm-g>.pm-steps{display:none}
+html.g3-showme .pm:not(:has(>.pm-g>.pm-i:not(.pm-steps):not(.pm-feedback)))>.pm-b{display:none}

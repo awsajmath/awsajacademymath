@@ -1,0 +1,32 @@
+{
+ "30 children come by car. How many dots do we draw for Car?": [
+  "يأتي 30 طفلا بالسيارة. كم نقطة نرسم للسيارة؟",
+  0,
+  11890,
+  "165f406563"
+ ],
+ "70 students vote for dates. How many dots do we draw for Date?": [
+  "يختار 70 طالبا التمر. كم نقطة نرسم للتمر؟",
+  11890,
+  10690,
+  "a7ce05afea"
+ ],
+ "There are 160 dates. One bag holds 10 dates. How many bags are there?": [
+  "هناك 160 تمرة. في كل كيس 10 تمرات. كم عدد الأكياس؟",
+  22580,
+  13638,
+  "d4f03e902e"
+ ],
+ "An octopus has 8 arms. How many arms do 5 octopuses have?": [
+  "للأخطبوط الواحد 8 أذرع. كم ذراعا لـ 5 أخطبوطات؟",
+  36218,
+  13629,
+  "959f5d7d04"
+ ],
+ "A juice costs QR 3 and 90 dh. A sandwich costs QR 5 and 10 dh. Round to the nearest riyal. About how much do they cost together?": [
+  "ثمن العصير 3 ريالات و90 درهما. ثمن الشطيرة 5 ريالات و10 دراهم. قرّب كل ثمن إلى أقرب ريال. كم ريالا ثمنهما في المجموع تقريبا؟",
+  49847,
+  38211,
+  "f141b26923"
+ ]
+}

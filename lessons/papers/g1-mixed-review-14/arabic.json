@@ -1,0 +1,14 @@
+{
+ "There are 3 dogs and 5 cats. How many animals are there?": [
+  "هناك 3 كلاب و5 قطط. كم عدد الحيوانات؟",
+  0,
+  10572,
+  "8bbe974ea7"
+ ],
+ "A bike is 100 riyals. Dana has 10 riyals. How many more riyals does Dana need?": [
+  "ثمن الدراجة 100 ريال. لدى دانة 10 ريالات. كم ريالا آخر تحتاج دانة؟",
+  10572,
+  15914,
+  "9ba59711f8"
+ ]
+}

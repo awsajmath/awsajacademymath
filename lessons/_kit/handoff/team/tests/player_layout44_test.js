@@ -6,6 +6,7 @@
 // it), How this works (Esc closes), Both (slide | sheet | Guide, the problem ringed on the sheet), Open the full Guide, the fold.
 // Classic, ?ly=old and ?bar=full load without it.
 'use strict';
+require('./teacher_view.js');
 const { chromium } = require(['/opt/node22/lib/node_modules/playwright','/opt/node-tools/node_modules/playwright','playwright'].find(p=>{try{require.resolve(p);return true}catch(e){return false}}));
 (async()=>{
  const port=process.argv[2]||8841; const slug=process.argv[3]||'g3-round-to-the-nearest-100';
@@ -45,8 +46,8 @@ const { chromium } = require(['/opt/node22/lib/node_modules/playwright','/opt/no
     v=await p.evaluate(()=>{const m=document.getElementById('sbMore');const r=m.getBoundingClientRect();return [!m.hidden, Math.round(r.top), !!m.querySelector('[data-sb=settings]'), !!m.querySelector('[data-sb=fb]'), r.bottom<=innerHeight]});
     ok(v[0]&&v[1]>60&&v[2]&&v[3]&&v[4], 'More opens under the top bar with Settings and Feedback '+v);
     await p.click('#aphdr #sbMoreBtn'); await p.waitForTimeout(300); v=await p.evaluate(()=>document.getElementById('sbMore').hidden); ok(v, 'More closes on a second tap');
-    await p.click('#lyHow'); await p.waitForTimeout(500); v=await p.evaluate(()=>document.querySelectorAll('#lyMap .ly-ml').length); ok(v>=9, 'How this works map shows '+v+' labels');
-    await p.keyboard.press('Escape'); await p.waitForTimeout(300); v=await p.evaluate(()=>document.getElementById('lyMap').hidden); ok(v, 'Esc closes the map');
+    await p.click('#lyHow'); await p.waitForTimeout(500); v=await p.evaluate(()=>[...document.querySelectorAll('.ah-panel .ah-job')].length); ok(v>=4, 'Help opens with '+v+' jobs');
+    await p.keyboard.press('Escape'); await p.waitForTimeout(300); v=await p.evaluate(()=>!document.querySelector('.ah')); ok(v, 'Esc closes Help');
     // Both: ring follows the slide
     await p.click('[data-lv=both]'); await p.waitForTimeout(2000);
     v=await p.evaluate(()=>{const s=document.getElementById('sheet').getBoundingClientRect(), st=document.getElementById('stage').getBoundingClientRect(), d=document.getElementById('apdeck').getBoundingClientRect(); return [Math.round(st.right)<=Math.round(s.left)+1, Math.round(s.right)<=Math.round(d.left)+1, Math.round(st.width), Math.round(s.width), Math.round(d.width)]});

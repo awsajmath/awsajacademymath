@@ -1,0 +1,91 @@
+{
+ "id": "G3_Round_to_the_nearest_1000",
+ "module": "g3_round_to_the_nearest_1000",
+ "gap": "Exit question 2 rounds one number to the nearest 10, 100 and 1,000. The I Dos only round to the nearest 1,000.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Round 5,768 to the nearest 10, 100 and 1,000.\", svg=RL(5000, 5768), work=AN(fr(f\"10: {BOX} &nbsp; 100: {BOX}\") + fr(f\"1,000: {BOX}\"), \"5,770\", \"5,800\", \"6,000\"), a=\"5,770 · 5,800 · 6,000\", notes=\"Nearest 10: look at the ones, 8. 5,770. Nearest 100: look at the tens, 6. 5,800. Nearest 1,000: look at the hundreds, 7. 6,000.\")",
+   "g": {
+    "intro": "In this problem we round 5,768 three ways.",
+    "teach": "Look at the digit to the right of the place. 5 or more goes to the next one. 4 or less stays.",
+    "how": [
+     "Nearest 10: the ones digit is 8. 5,770.",
+     "Nearest 100: the tens digit is 6. 5,800.",
+     "Nearest 1,000: the hundreds digit is 7. 6,000."
+    ],
+    "say": "10: check ones. / 100: check tens. / 1,000: check *hundreds*. | 5,768 rounds to / [5,770], [5,800] / and [6,000].",
+    "tier": "Nearest 1,000 only: is 5,768 before or after 5,500? Then do 10 and 100.",
+    "watch": "Writing 5,800 for the nearest 1,000. Response: “Look at the hundreds. The answer ends in 000.”",
+    "concrete": [
+     "Build 5,768 with place value counters.",
+     "Look at the ones, then the tens, then the hundreds.",
+     "Put a counter on 5,768 on a line from 5,000 to 6,000. Slide it to the nearer end."
+    ],
+    "visual": [
+     "Circle the place. Underline the digit to its right.",
+     "Point to halfway, 5,500. 5,768 is after it."
+    ],
+    "words": "Which place? Look at the digit to its right.",
+    "best": [
+     {
+      "k": "zoomline",
+      "n": 5768,
+      "from": 5000,
+      "to": 6000,
+      "round": "1000",
+      "showHalf": true,
+      "answer": 6000
+     },
+     {
+      "k": "numberline",
+      "from": 5000,
+      "to": 6000,
+      "step": 100,
+      "labels": [
+       5000,
+       5500,
+       6000
+      ],
+      "marks": [
+       5768
+      ]
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": "5,768"
+     }
+    ]
+   },
+   "g3": {
+    "say": "I look at the digit to the right of the place each time.",
+    "ask": "For the nearest 100, which digit do I look at?",
+    "right": "5,770 · 5,800 · 6,000",
+    "mistake": "Writes 5,800 for the nearest 1,000: looks at the tens again."
+   },
+   "steps": {
+    "goal": "We find: 5,768 rounded to the nearest 10, 100 and 1,000.",
+    "steps": [
+     "Nearest 10: circle the tens digit, 6. Its neighbor is 8.",
+     "8 is 5 or more. Up the score. The digit to the right becomes 0: 5,770.",
+     "Nearest 100: circle the hundreds digit, 7. Its neighbor is 6.",
+     "6 is 5 or more. Up the score. The digits to the right become 0: 5,800.",
+     "Nearest 1,000: circle the thousands digit, 5. Its neighbor is 7. 7 is 5 or more: 6,000.",
+     "So 5,768 rounds to 5,770 (nearest 10), 5,800 (nearest 100) and 6,000 (nearest 1,000)."
+    ],
+    "why": "Each time, 5,768 is after halfway, so it is closer to the next one.",
+    "say": [
+     "Circle the place.",
+     "The neighbor decides."
+    ],
+    "answer": "5,768 rounds to 5,770 (nearest 10), 5,800 (nearest 100) and 6,000 (nearest 1,000)."
+   },
+   "materials": "1 number line from 5,000 to 6,000, place value counters"
+  }
+ }
+}

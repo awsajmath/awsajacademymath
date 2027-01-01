@@ -1,0 +1,11 @@
+{
+ "id": "G1_Add_by_making_10",
+ "module": "g1_add_by_making_10",
+ "gap": "The Exit and You Do 2 ask \"9 + 6 is the same as 10 + □\". No I Do shows a sentence with \"is the same as\".",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ]
+}

@@ -75,38 +75,38 @@
   },
   {
    "n": 9,
-   "say": "Find what is left, then divide by the pizza price.",
-   "ask": "How many pizzas can we buy?",
-   "look_for": {
-    "right": "4 (200 − 60 = 140; 140 ÷ 35 = 4)",
-    "mistake": "Dividing 200 by 35."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Volume is length × width × height.",
-   "ask": "Which 3 numbers multiply to 24?",
-   "look_for": {
-    "right": "for example 2 × 3 × 4 and 1 × 4 × 6",
-    "mistake": "Adding the 3 numbers to make 24."
-   }
-  },
-  {
-   "n": 11,
-   "say": "12 out of 24 chose football.",
-   "ask": "What fraction is that?",
-   "look_for": {
-    "right": "1/2 (12 out of 24 is a half)",
-    "mistake": "Writes 12/12: puts the part over the rest, not over the whole 24."
-   }
-  },
-  {
-   "n": 12,
    "say": "6 out of 24 chose basketball.",
    "ask": "What fraction is that?",
    "look_for": {
     "right": "1/4 (6 out of 24 is a quarter)",
     "mistake": "Writes 6/18: puts the part over the rest, not over the whole 24."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Add the costs, then subtract from QR 350.",
+   "ask": "How much is left?",
+   "look_for": {
+    "right": "Yes. QR 14 is left (300 + 36 = 336; 350 − 336 = 14)",
+    "mistake": "Subtracting only the fence: QR 50."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Talk to your partner about who is right and why.",
+   "ask": "What fraction is that?",
+   "look_for": {
+    "right": "Amna: 1/2 (12 out of 24 is a half)",
+    "mistake": "Saad: puts the part over the rest."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find what is left, then divide by the pizza price.",
+   "ask": "How many pizzas can we buy?",
+   "look_for": {
+    "right": "4 (200 − 60 = 140; 140 ÷ 35 = 4)",
+    "mistake": "Dividing 200 by 35."
    }
   },
   {
@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you do to find area?",
    "look_for": {
     "right": "24 m²",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds the sides: finds the perimeter."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "How many packets do we need for 24 m²?",
    "look_for": {
     "right": "8",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Multiplies: writes 72."
    }
   },
   {
@@ -156,42 +156,51 @@
   },
   {
    "n": 18,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What fraction is 4 out of 24?",
+   "say": "Pick the pizzas. Then see what is left for cakes.",
+   "ask": "If you buy 2 pizzas, how much is left?",
    "look_for": {
-    "right": "1: 24 m² · 2: 8 · 3: 1/6",
-    "mistake": "Writes 1/4: uses the 4 students as the denominator."
+    "right": "2 pizzas + 7 cakes = QR 200 · 4 pizzas + 4 cakes = QR 200 · 6 pizzas + 1 cake = QR 200. 3 pizzas do not work: QR 110 is left.",
+    "mistake": "Spends less than QR 200."
    }
   },
   {
    "n": 19,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What fraction is 5 out of 20?",
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What fraction is 4 out of 24?",
    "look_for": {
-    "right": "1: 30 cm³ · 2: 1/4",
-    "mistake": "Writes 5/15 for 2: puts the part over the rest, not over the whole 20."
+    "right": "1: 24 m² · 2: 8 · 3: 1/6 · 4: 2 pizzas + 7 cakes = QR 200 · 4 pizzas + 4 cakes = QR 200 · 6 pizzas + 1 cake = QR 200. 3 pizzas do not work: QR 110 is left.",
+    "mistake": "Writes 1/4: uses the 4 students as the denominator."
    }
   },
   {
    "n": 20,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Do the exit ticket on your own, then check how you feel.",
+   "ask": "What is the cost? What fraction is 4 out of 20?",
    "look_for": {
-    "right": "20 m",
-    "mistake": "Guesses without looking at the picture."
+    "right": "1: Cost QR 45 · Left QR 55 · 2: 1/5",
+    "mistake": "Writes 31.50 for the cost: adds 30 and 1.50."
    }
   },
   {
    "n": 21,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many sides do you add?",
    "look_for": {
-    "right": "QR 300",
-    "mistake": "Guesses without looking at the picture."
+    "right": "20 m",
+    "mistake": "Adds only 2 sides: writes 10."
    }
   },
   {
    "n": 22,
+   "say": "Now try this one on your own.",
+   "ask": "How many meters of fence do we buy?",
+   "look_for": {
+    "right": "QR 300",
+    "mistake": "Uses the area, not 20 m."
+   }
+  },
+  {
+   "n": 23,
    "say": "Multiply the price by 8.",
    "ask": "What is QR 4.50 × 8?",
    "look_for": {
@@ -200,21 +209,30 @@
    }
   },
   {
-   "n": 23,
-   "say": "Add the costs, then subtract from QR 350.",
-   "ask": "How much is left?",
+   "n": 24,
+   "say": "Volume is length × width × height.",
+   "ask": "Which 3 numbers multiply to 24?",
    "look_for": {
-    "right": "Yes. QR 14 is left (300 + 36 = 336; 350 − 336 = 14)",
-    "mistake": "Subtracting only the fence: QR 50."
+    "right": "for example 2 × 3 × 4 and 1 × 4 × 6",
+    "mistake": "Adding the 3 numbers to make 24."
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Find pairs that make 24 and check the fence.",
    "ask": "Which bed has the shortest fence?",
    "look_for": {
     "right": "4 m × 6 m (perimeter 20 m; 3 × 8 is 22 m, 2 × 12 is 28 m, 1 × 24 is 50 m)",
     "mistake": "Choosing 1 × 24 because it is long and thin."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Volume is height × length × width.",
+   "ask": "3 × what number is 36?",
+   "look_for": {
+    "right": "3 × 4 × 3 = 36 · 3 × 6 × 2 = 36 · 3 × 12 × 1 = 36. Turned-around pairs, like 3 and 4, are the same box.",
+    "mistake": "Makes length + width = 12."
    }
   }
  ]

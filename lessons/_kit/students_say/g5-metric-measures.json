@@ -4,7 +4,7 @@
   "5b9e46a64c": "9 groups of 8 / is *1 group less* / than 10 groups of 8. | 10 × 8 = 80. / 80 − 8 = [72]. / 8 × 9 = [72].",
   "76cf6e8bc1": "*1 half* of 8 / is 8 in 2 equal parts. | 8 ÷ 2 = [4]. / 1 half of 8 is [4].",
   "3694a6cfad": "I divide by 100. / Each digit moves / *2 places* right. | 4,500 ÷ 100 = [45].",
-  "c9202e80ee": "26 is 20 and 6. / I multiply *each part*. | 34 × 6 = [204]. / 34 × 20 = [680]. / [204] + [680] = [884].",
+  "c9202e80ee": "26 is 20 and 6. / I multiply *each part*. | 34 × 6 = [204]. / 34 × 20 = [680]. / [204] + [680] = [884]. / 34 × 26 = [884].",
   "6de6b40d5a": "*Mass* is how heavy. / g and kg measure mass. | [kg] is a unit of mass.",
   "4b56d82ed1": "1 *kilometer* is / 1,000 meters. | [1 km] is longer / than 1 m.",
   "03577382f5": "The bar starts at *0*. / I read the end. | The bar is [7] cm long.",
@@ -24,6 +24,11 @@
   "e9f9d2834b": "1 km is 1,000 m. / That is *too long*. | The best unit is [m], / [about 100 m].",
   "3dd0338494": "I *picture* each thing. | Spoon 5 mL: [True]. / Door 2 km: [False], [about 2 m]. / Car 1 t: [True].",
   "f93d73a017": "I say what I measure, / then *small or big*. | Road [km]. Child [kg]. / Bath [L]. / Classroom [m].",
-  "9c2d01321d": "A gram is *very light*. / A car is very heavy. | Hamad is [not right]. / I use [t] or [kg]."
+  "9c2d01321d": "A gram is *very light*. / A car is very heavy. | Hamad is [not right]. / I use [t] or [kg].",
+  "d7b09a1d37": "A glass holds / a *small amount*. | The best unit is [mL], / about 200 mL.",
+  "df1dfe0c90": "cm is for *length*. / g is for mass. | my thing: [water bottle]",
+  "57d69dd934": "The number is always 2, / but the units are different. | [a door] is about 2 m tall.",
+  "84e5e6758e": "What do I *measure*? / Is it small or big? | Length of a pool: [m]. / Mass of a car: [t]. / A can holds [mL].",
+  "c1275b430d": "What do I *measure*? / Is it small or big? | Length of a book: [cm]. / A fish tank holds [L]."
  }
 }

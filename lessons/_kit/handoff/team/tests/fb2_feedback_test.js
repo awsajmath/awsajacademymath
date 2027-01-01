@@ -6,6 +6,8 @@
      the offline queue (tracker route missing -> saved, badge count, one request per flush, sent on flush and on load);
      the home page's 💬 Feedback (general); lessons/feedback.html with mock data and with the route missing (404).
    Fails on any page error or console error (except the expected 404s of the "route missing" checks). Exit 1 on failure. */
+require('./teacher_view.js');
+require('./tools_ready.js');
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path'), os = require('os');
 const ROOT = path.resolve(__dirname, '../../../../..');
@@ -17,15 +19,15 @@ const LESSONS = ['g4-multiples', 'k-count-from-50-to-100', 'g2-the-3-times-table
 const TYPES = { html: 'text/html', js: 'text/javascript', mjs: 'text/javascript', css: 'text/css', json: 'application/json', pdf: 'application/pdf',
   png: 'image/png', jpg: 'image/jpeg', svg: 'image/svg+xml', woff2: 'font/woff2', woff: 'font/woff', ttf: 'font/ttf', md: 'text/plain' };
 let fails = 0, passes = 0;
-// APLUS=1: the A+ layout on (lessons/_kit/handoff/team/APLUS.md): the old bar's buttons are hidden, the new bar has the same ones
-const AP = process.env.APLUS === '1';
-const APMAP = { '#mgFb': '#apPen [data-fbm]', '#fbBtn': '#apFbB', '#modeSheet': '#apViews [data-v=sheet]' };
+// The A+ layout is on, as teachers have it (APLUS=0: the classic layout) (lessons/_kit/handoff/team/APLUS.md): the old bar's buttons are hidden, the new bar has the same ones
+const AP = process.env.APLUS !== '0', VIEW = AP ? '' : '?layout=classic&bar=full';
+const APMAP = { '#mgFb': '#apPen [data-fbm]', '#fbBtn': '#sbMore [data-mi=fb] .sb-mb', '#modeSheet': '[data-lv=pdf]' };
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('FAIL', m); } };
 
 // one browser page with the site served from the repo and a mock tracker. mock.fb: 'ok' | 'missing' (404 like today)
 async function open(b, mock, vp) {
-  const p = await b.newPage({ viewport: vp || { width: 1366, height: 768 } }); if (process.env.APLUS === '1') await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:layout', 'aplus'); } catch (e) { } });   // the A+ layout on (APLUS.md)
-  if (AP) { const c0 = p.click.bind(p); p.click = (sel, o) => c0(APMAP[sel] || sel, o); }   // A+: the same buttons in the new bar
+  const p = await b.newPage({ viewport: vp || { width: 1366, height: 768 } }); await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } }); if (process.env.APLUS !== '0') await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:layout', 'aplus'); } catch (e) { } });   // the A+ layout on (APLUS.md)
+  if (AP) { const c0 = p.click.bind(p); p.click = async (sel, o) => { if (sel === '#fbBtn') await c0('#sbMoreBtn'); return c0(APMAP[sel] || sel, o); }; }   // A+: the same buttons in the new bar (Feedback is in More)
   const rec = { posts: [], gets: [], errs: [] };
   p.on('pageerror', e => rec.errs.push('pageerror: ' + e.message));
   p.on('console', m => { if (m.type() !== 'error') return; const t = m.text();
@@ -81,7 +83,7 @@ function common(it, L, tag, msg) {
   const b = await chromium.launch();
   for (const slug of LESSONS) {
     const { p, rec } = await open(b, { fb: 'ok' });
-    await p.goto(`${SITE}/lessons/${slug}/index.html#slide=1`); await p.waitForTimeout(1200);
+    await p.goto(`${SITE}/lessons/${slug}/index.html${VIEW}#slide=1`); await p.waitForTimeout(1200);
     const L = await p.evaluate(() => ({ id: LESSON.id, grade: LESSON.grade, title: LESSON.title }));
     await p.evaluate(() => { window.AwsajPlayer.guide(true); if (window.AwsajGuide3 && window.AwsajGuide3.more) window.AwsajGuide3.more(true); });   // Guide 3 folds the old guide: More help shows its problem headings (and their 💬)
 
@@ -215,7 +217,7 @@ function common(it, L, tag, msg) {
   {
     const mock = { fb: 'missing' };
     const { p, rec } = await open(b, mock);
-    await p.goto(`${SITE}/lessons/g4-multiples/index.html#slide=3`); await p.waitForTimeout(1200);
+    await p.goto(`${SITE}/lessons/g4-multiples/index.html${VIEW}#slide=3`); await p.waitForTimeout(1200);
     await p.evaluate(() => localStorage.removeItem('awsaj_feedback_queue'));
     for (const t of ['Too hard', 'Too easy', 'Love it']) {
       await p.click('#fbBtn'); await p.waitForTimeout(100);
@@ -242,7 +244,7 @@ function common(it, L, tag, msg) {
     // waiting notes are sent when a lesson opens
     await p.evaluate(() => localStorage.setItem('awsaj_feedback_queue', JSON.stringify([{ lesson: 'G1_X', note: 'old note 1', kind: 'Other', at: '2026-11-01T00:00:00Z' }, { type: 'tool', lesson: 'G2_Y', note: 'old note 2', tool: 'numberline', at: '2026-11-02T00:00:00Z', cid: 'abc' }])));
     const n0 = rec.posts.length;
-    await p.goto(`${SITE}/lessons/k-count-from-50-to-100/index.html#slide=1`); await p.waitForTimeout(1500);
+    await p.goto(`${SITE}/lessons/k-count-from-50-to-100/index.html${VIEW}#slide=1`); await p.waitForTimeout(1500);
     ok(rec.posts.length - n0 === 2 && await p.evaluate(() => window.AwsajPlayer.feedbackQueue().length) === 0, `offline: sent on load (${rec.posts.length - n0})`);
     await p.close();
   }

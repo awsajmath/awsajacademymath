@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",
@@ -30,11 +30,41 @@
    "test_week": "W26",
    "lessons": [
     {
+     "id": "G4_Problem_solving_with_coordinates",
+     "title": "Problem solving with coordinates",
+     "week": "W23",
+     "codes": [
+      "5.G.A.2",
+      "4.G.A.1",
+      "5.G.A.1"
+     ],
+     "tested": true
+    },
+    {
      "id": "G5_Line_graphs",
      "title": "Line graphs",
+     "week": "W24",
+     "codes": [
+      "5.G.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Draw_line_graphs",
+     "title": "Draw line graphs",
      "week": "W25",
      "codes": [
       "5.G.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Regular_and_irregular_polygons",
+     "title": "Regular and irregular polygons",
+     "week": "W25",
+     "codes": [
+      "4.G.A.2",
+      "5.G.B.3"
      ],
      "tested": true
     },
@@ -51,19 +81,19 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 14,
     "findings": [
      {
       "level": "WARN",
       "where": "G5.G.1 Standard pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Line_graphs as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Line_graphs as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.G.1 Standard pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Line_graphs as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Line_graphs as the lesson has it"
      },
      {
       "level": "WARN",
@@ -79,15 +109,33 @@
      },
      {
       "level": "WARN",
+      "where": "G5.G.1 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Problem_solving_with_coordinates as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Draw_line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Regular_and_irregular_polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.G.1 Standard post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Line_graphs as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_Line_graphs as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.G.1 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Line_graphs as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Line_graphs as the lesson has it"
      },
      {
       "level": "WARN",
@@ -100,6 +148,24 @@
       "where": "G5.G.1 Standard post 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Problem_solving_with_coordinates as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Draw_line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Regular_and_irregular_polygons as the lesson has it"
      }
     ]
    },
@@ -109,49 +175,11 @@
      "paper": "g5-shape/standard-pre.pdf",
      "key": "g5-shape/standard-pre-key.pdf",
      "pages": 4,
-     "minutes": 4,
+     "minutes": 13,
      "items": [
       {
        "id": "G5_G_1-standard-pre-1",
        "n": 1,
-       "ccss": [
-        "5.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.2",
-       "prompt": "Find how far the bike has gone after 5 hours.",
-       "form_prompt": "Find how far the bike has gone after 5 hours. ___ km",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "16",
-       "accept": [
-        "16"
-       ],
-       "paper_answer": "16",
-       "answer_full": "16",
-       "points": 1,
-       "help": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ km",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-1.png",
-       "source_lesson": {
-        "id": "G5_Line_graphs",
-        "title": "Line graphs",
-        "url": "/lessons/g5-line-graphs/",
-        "week": "W25",
-        "problem": "Exit ticket 1",
-        "helper": "BIKE"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_G_1-standard-pre-2",
-       "n": 2,
        "ccss": [
         "5.G.A.2"
        ],
@@ -176,14 +204,52 @@
        "answer_line": "___ − ___ = ___ °C",
        "scoring": "auto",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-1.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W24",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_G_1-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "Find how far the bike has gone after 1 hour.",
+       "form_prompt": "Find how far the bike has gone after 1 hour. ___ km",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Find how far the bike has gone after 1 hour.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how far the bike has gone after 1 hour.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ km",
+       "scoring": "auto",
+       "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Line_graphs",
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
-        "week": "W25",
-        "problem": "Exit ticket 2",
-        "helper": "Name"
+        "week": "W24",
+        "problem": "You Do 1",
+        "helper": "BIKE"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -277,59 +343,136 @@
        "mistakes": {
         "False": "thinks a rhombus is not a parallelogram because its sides slant"
        }
-      }
-     ],
-     "part1_items": 6,
-     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
-    },
-    "post": {
-     "name": "Version B",
-     "paper": "g5-shape/standard-post.pdf",
-     "key": "g5-shape/standard-post-key.pdf",
-     "pages": 2,
-     "minutes": 4,
-     "items": [
+      },
       {
-       "id": "G5_G_1-standard-post-1",
-       "n": 1,
+       "id": "G5_G_1-standard-pre-5",
+       "n": 5,
        "ccss": [
-        "5.G.A.2"
+        "5.G.A.2",
+        "5.G.A.1"
        ],
        "review": false,
-       "ccss_label": "5.G.A.2",
-       "prompt": "Find how far the bike has gone after 1 hour.",
-       "form_prompt": "Find how far the bike has gone after 1 hour. ___ km",
+       "ccss_label": "5.G.A.2 · 5.G.A.1",
+       "prompt": "A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.",
+       "form_prompt": "A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "(1, 5)",
        "accept": [
-        "4"
+        "(1, 5)"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "paper_answer": "(1, 5)",
+       "answer_full": "(1, 5)",
        "points": 1,
-       "help": "Say: \"Find how far the bike has gone after 1 hour.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how far the bike has gone after 1 hour.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ km",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-1.png",
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-5.png",
        "source_lesson": {
-        "id": "G5_Line_graphs",
-        "title": "Line graphs",
-        "url": "/lessons/g5-line-graphs/",
-        "week": "W25",
-        "problem": "You Do 1",
-        "helper": "BIKE"
+        "id": "G4_Problem_solving_with_coordinates",
+        "title": "Problem solving with coordinates",
+        "url": "/lessons/g4-problem-solving-with-coordinates/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "hstack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "G5_G_1-standard-post-2",
-       "n": 2,
+       "id": "G5_G_1-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "Plot the points. Join them with a ruler.",
+       "form_prompt": "Plot the points. Join them with a ruler. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "(1, 3); (2, 5); (3, 4); (4, 8)",
+       "answer_full": "Points (1, 3), (2, 5), (3, 4), (4, 8) joined.",
+       "points": 1,
+       "help": "Say: \"Plot the points. Join them with a ruler.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Plot the points. Join them with a ruler.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-6.png",
+       "source_lesson": {
+        "id": "G4_Draw_line_graphs",
+        "title": "Draw line graphs",
+        "url": "/lessons/g4-draw-line-graphs/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "G"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_G_1-standard-pre-7",
+       "n": 7,
+       "ccss": [
+        "5.G.B.3"
+       ],
+       "review": false,
+       "ccss_label": "5.G.B.3",
+       "prompt": "Circle regular or irregular for this hexagon.",
+       "form_prompt": "Circle regular or irregular for this hexagon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "regular",
+       "answer_full": "regular",
+       "points": 1,
+       "help": "Say: \"Circle regular or irregular for this hexagon.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle regular or irregular for this hexagon.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "regular irregular",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Regular_and_irregular_polygons",
+        "title": "Regular and irregular polygons",
+        "url": "/lessons/g4-regular-and-irregular-polygons/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "regpoly"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 13"
+    },
+    "post": {
+     "name": "Version B",
+     "paper": "g5-shape/standard-post.pdf",
+     "key": "g5-shape/standard-post-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "G5_G_1-standard-post-1",
+       "n": 1,
        "ccss": [
         "5.G.A.2"
        ],
@@ -353,14 +496,52 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-1.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W24",
+        "problem": "You Do 2",
+        "helper": "PLANT"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_G_1-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "Find the temperature in Doha in April.",
+       "form_prompt": "Find the temperature in Doha in April. ___ °C",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
+       "accept": [
+        "30"
+       ],
+       "paper_answer": "30",
+       "answer_full": "30",
+       "points": 1,
+       "help": "Say: \"Find the temperature in Doha in April.\" Point to the picture. Read the answer line: \"blank °C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the temperature in Doha in April.\" Point to the picture. Read the answer line: \"blank °C\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ °C",
+       "scoring": "auto",
+       "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Line_graphs",
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
-        "week": "W25",
-        "problem": "You Do 2",
-        "helper": "PLANT"
+        "week": "W24",
+        "problem": "You Do 3",
+        "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -455,6 +636,127 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "multi": true
+      },
+      {
+       "id": "G5_G_1-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "5.G.A.2",
+        "5.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2 · 5.G.A.1",
+       "prompt": "A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.",
+       "form_prompt": "A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "(6, 6)",
+       "accept": [
+        "(6, 6)"
+       ],
+       "paper_answer": "(6, 6)",
+       "answer_full": "(6, 6)",
+       "points": 1,
+       "help": "Say: \"A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-5.png",
+       "source_lesson": {
+        "id": "G4_Problem_solving_with_coordinates",
+        "title": "Problem solving with coordinates",
+        "url": "/lessons/g4-problem-solving-with-coordinates/",
+        "week": "W23",
+        "problem": "Exit ticket 2",
+        "helper": "hstack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_G_1-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "The data is 4, 7, 9 and 12. Circle the best scale.",
+       "form_prompt": "The data is 4, 7, 9 and 12. Circle the best scale.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 1s",
+        "b) 10s",
+        "c) 100s"
+       ],
+       "answer": "a) 1s",
+       "accept": [
+        "a) 1s",
+        "a",
+        "1s"
+       ],
+       "paper_answer": "a) 1s",
+       "answer_full": "a) 1s",
+       "points": 1,
+       "help": "Say: \"The data is 4, 7, 9 and 12. Circle the best scale.\" Read the choices: \"a) 1s\", \"b) 10s\", \"c) 100s\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The data is 4, 7, 9 and 12. Circle the best scale.\" Read the choices: \"a) 1s\", \"b) 10s\", \"c) 100s\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 1s b) 10s c) 100s",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-6.png",
+       "source_lesson": {
+        "id": "G4_Draw_line_graphs",
+        "title": "Draw line graphs",
+        "url": "/lessons/g4-draw-line-graphs/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_G_1-standard-post-7",
+       "n": 7,
+       "ccss": [
+        "5.G.B.3"
+       ],
+       "review": false,
+       "ccss_label": "5.G.B.3",
+       "prompt": "Circle regular or irregular for this rectangle.",
+       "form_prompt": "Circle regular or irregular for this rectangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "irregular",
+       "answer_full": "irregular",
+       "points": 1,
+       "help": "Say: \"Circle regular or irregular for this rectangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle regular or irregular for this rectangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "regular irregular",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-7.png",
+       "source_lesson": {
+        "id": "G4_Regular_and_irregular_polygons",
+        "title": "Regular and irregular polygons",
+        "url": "/lessons/g4-regular-and-irregular-polygons/",
+        "week": "W25",
+        "problem": "You Do 2",
+        "helper": "tri"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -468,6 +770,15 @@
     {
      "id": "G5_Line_graphs",
      "title": "Line graphs",
+     "week": "W23",
+     "codes": [
+      "5.G.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Draw_line_graphs",
+     "title": "Draw line graphs",
      "week": "W24",
      "codes": [
       "5.G.A.2"
@@ -475,9 +786,19 @@
      "tested": true
     },
     {
+     "id": "G4_Regular_and_irregular_polygons",
+     "title": "Regular and irregular polygons",
+     "week": "W25",
+     "codes": [
+      "4.G.A.2",
+      "5.G.B.3"
+     ],
+     "tested": true
+    },
+    {
      "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
      "title": "Classify two-dimensional figures in a hierarchy",
-     "week": "W25",
+     "week": "W26",
      "codes": [
       "5.G.B.3",
       "5.G.B.4"
@@ -487,19 +808,19 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
       "where": "G5.G.1 Priority pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Line_graphs as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Line_graphs as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.G.1 Priority pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Line_graphs as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Line_graphs as the lesson has it"
      },
      {
       "level": "WARN",
@@ -515,15 +836,27 @@
      },
      {
       "level": "WARN",
+      "where": "G5.G.1 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Draw_line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Regular_and_irregular_polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.G.1 Priority post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Line_graphs as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_Line_graphs as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.G.1 Priority post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Line_graphs as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Line_graphs as the lesson has it"
      },
      {
       "level": "WARN",
@@ -536,6 +869,18 @@
       "where": "G5.G.1 Priority post 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Draw_line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Regular_and_irregular_polygons as the lesson has it"
      }
     ]
    },
@@ -545,49 +890,11 @@
      "paper": "g5-shape/priority-pre.pdf",
      "key": "g5-shape/priority-pre-key.pdf",
      "pages": 4,
-     "minutes": 4,
+     "minutes": 12,
      "items": [
       {
        "id": "G5_G_1-priority-pre-1",
        "n": 1,
-       "ccss": [
-        "5.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.2",
-       "prompt": "Find how far the bike has gone after 5 hours.",
-       "form_prompt": "Find how far the bike has gone after 5 hours. ___ km",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "16",
-       "accept": [
-        "16"
-       ],
-       "paper_answer": "16",
-       "answer_full": "16",
-       "points": 1,
-       "help": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ km",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-1.png",
-       "source_lesson": {
-        "id": "G5_Line_graphs",
-        "title": "Line graphs",
-        "url": "/lessons/g5-line-graphs/",
-        "week": "W24",
-        "problem": "Exit ticket 1",
-        "helper": "BIKE"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_G_1-priority-pre-2",
-       "n": 2,
        "ccss": [
         "5.G.A.2"
        ],
@@ -612,14 +919,52 @@
        "answer_line": "___ − ___ = ___ °C",
        "scoring": "auto",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-1.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W23",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_G_1-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "Find how far the bike has gone after 1 hour.",
+       "form_prompt": "Find how far the bike has gone after 1 hour. ___ km",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Find how far the bike has gone after 1 hour.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how far the bike has gone after 1 hour.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ km",
+       "scoring": "auto",
+       "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G5_Line_graphs",
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
-        "week": "W24",
-        "problem": "Exit ticket 2",
-        "helper": "Name"
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "BIKE"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -659,7 +1004,7 @@
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W25",
+        "week": "W26",
         "problem": "Exit ticket 2",
         "helper": "quads_row"
        },
@@ -704,7 +1049,7 @@
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "quads_row"
        },
@@ -713,59 +1058,97 @@
        "mistakes": {
         "False": "thinks a rhombus is not a parallelogram because its sides slant"
        }
+      },
+      {
+       "id": "G5_G_1-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "Plot the points. Join them with a ruler.",
+       "form_prompt": "Plot the points. Join them with a ruler. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "(1, 3); (2, 5); (3, 4); (4, 8)",
+       "answer_full": "Points (1, 3), (2, 5), (3, 4), (4, 8) joined.",
+       "points": 1,
+       "help": "Say: \"Plot the points. Join them with a ruler.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Plot the points. Join them with a ruler.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Draw_line_graphs",
+        "title": "Draw line graphs",
+        "url": "/lessons/g4-draw-line-graphs/",
+        "week": "W24",
+        "problem": "Exit ticket 2",
+        "helper": "G"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_G_1-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "5.G.B.3"
+       ],
+       "review": false,
+       "ccss_label": "5.G.B.3",
+       "prompt": "Circle regular or irregular for this hexagon.",
+       "form_prompt": "Circle regular or irregular for this hexagon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "regular",
+       "answer_full": "regular",
+       "points": 1,
+       "help": "Say: \"Circle regular or irregular for this hexagon.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle regular or irregular for this hexagon.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "regular irregular",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-6.png",
+       "source_lesson": {
+        "id": "G4_Regular_and_irregular_polygons",
+        "title": "Regular and irregular polygons",
+        "url": "/lessons/g4-regular-and-irregular-polygons/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "regpoly"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
      "part1_items": 6,
-     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 12"
     },
     "post": {
      "name": "Version B",
      "paper": "g5-shape/priority-post.pdf",
      "key": "g5-shape/priority-post-key.pdf",
      "pages": 2,
-     "minutes": 4,
+     "minutes": 6,
      "items": [
       {
        "id": "G5_G_1-priority-post-1",
        "n": 1,
-       "ccss": [
-        "5.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.2",
-       "prompt": "Find how far the bike has gone after 1 hour.",
-       "form_prompt": "Find how far the bike has gone after 1 hour. ___ km",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4",
-       "answer_full": "4",
-       "points": 1,
-       "help": "Say: \"Find how far the bike has gone after 1 hour.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how far the bike has gone after 1 hour.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ km",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-1.png",
-       "source_lesson": {
-        "id": "G5_Line_graphs",
-        "title": "Line graphs",
-        "url": "/lessons/g5-line-graphs/",
-        "week": "W24",
-        "problem": "You Do 1",
-        "helper": "BIKE"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_G_1-priority-post-2",
-       "n": 2,
        "ccss": [
         "5.G.A.2"
        ],
@@ -789,14 +1172,52 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-1.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W23",
+        "problem": "You Do 2",
+        "helper": "PLANT"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_G_1-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "Find the temperature in Doha in April.",
+       "form_prompt": "Find the temperature in Doha in April. ___ °C",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
+       "accept": [
+        "30"
+       ],
+       "paper_answer": "30",
+       "answer_full": "30",
+       "points": 1,
+       "help": "Say: \"Find the temperature in Doha in April.\" Point to the picture. Read the answer line: \"blank °C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the temperature in Doha in April.\" Point to the picture. Read the answer line: \"blank °C\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ °C",
+       "scoring": "auto",
+       "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-2.png",
        "source_lesson": {
         "id": "G5_Line_graphs",
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
-        "week": "W24",
-        "problem": "You Do 2",
-        "helper": "PLANT"
+        "week": "W23",
+        "problem": "You Do 3",
+        "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -837,7 +1258,7 @@
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 4",
         "helper": "quads_row"
        },
@@ -884,13 +1305,95 @@
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 5",
         "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "multi": true
+      },
+      {
+       "id": "G5_G_1-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "The data is 4, 7, 9 and 12. Circle the best scale.",
+       "form_prompt": "The data is 4, 7, 9 and 12. Circle the best scale.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 1s",
+        "b) 10s",
+        "c) 100s"
+       ],
+       "answer": "a) 1s",
+       "accept": [
+        "a) 1s",
+        "a",
+        "1s"
+       ],
+       "paper_answer": "a) 1s",
+       "answer_full": "a) 1s",
+       "points": 1,
+       "help": "Say: \"The data is 4, 7, 9 and 12. Circle the best scale.\" Read the choices: \"a) 1s\", \"b) 10s\", \"c) 100s\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The data is 4, 7, 9 and 12. Circle the best scale.\" Read the choices: \"a) 1s\", \"b) 10s\", \"c) 100s\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 1s b) 10s c) 100s",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-5.png",
+       "source_lesson": {
+        "id": "G4_Draw_line_graphs",
+        "title": "Draw line graphs",
+        "url": "/lessons/g4-draw-line-graphs/",
+        "week": "W24",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_G_1-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "5.G.B.3"
+       ],
+       "review": false,
+       "ccss_label": "5.G.B.3",
+       "prompt": "Circle regular or irregular for this rectangle.",
+       "form_prompt": "Circle regular or irregular for this rectangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "irregular",
+       "answer_full": "irregular",
+       "points": 1,
+       "help": "Say: \"Circle regular or irregular for this rectangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle regular or irregular for this rectangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "regular irregular",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-6.png",
+       "source_lesson": {
+        "id": "G4_Regular_and_irregular_polygons",
+        "title": "Regular and irregular polygons",
+        "url": "/lessons/g4-regular-and-irregular-polygons/",
+        "week": "W25",
+        "problem": "You Do 2",
+        "helper": "tri"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -902,9 +1405,18 @@
    "test_week": "W26",
    "lessons": [
     {
+     "id": "G5_Line_graphs",
+     "title": "Line graphs",
+     "week": "W24",
+     "codes": [
+      "5.G.A.2"
+     ],
+     "tested": true
+    },
+    {
      "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
      "title": "Classify two-dimensional figures in a hierarchy",
-     "week": "W24",
+     "week": "W25",
      "codes": [
       "5.G.B.3",
       "5.G.B.4"
@@ -914,49 +1426,55 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "findings": [
      {
       "level": "WARN",
       "where": "G5.G.1 Essential pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Line_graphs as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.G.1 Essential pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Line_graphs as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.G.1 Essential pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.G.1 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_Line_graphs as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.G.1 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.G.1 Essential post 3",
-      "rule": "ccss",
-      "msg": "4.G.A.2 is below G5 (the lesson has no G5 code)"
+      "msg": "no number to change: You Do 3 of G5_Line_graphs as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.G.1 Essential post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+      "msg": "no number to change: You Do 4 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
      }
     ]
    },
@@ -966,11 +1484,88 @@
      "paper": "g5-shape/essential-pre.pdf",
      "key": "g5-shape/essential-pre-key.pdf",
      "pages": 3,
-     "minutes": 3,
+     "minutes": 10,
      "items": [
       {
        "id": "G5_G_1-essential-pre-1",
        "n": 1,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "Find how much colder London is than Doha in March.",
+       "form_prompt": "Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "25; 10; 15",
+       "accept": [
+        "25; 10; 15",
+        "25, 10, 15"
+       ],
+       "paper_answer": "25 − 10 = 15",
+       "answer_full": "25 − 10 = 15",
+       "points": 1,
+       "help": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ − ___ = ___ °C",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W24",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_G_1-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "Find how far the bike has gone after 1 hour.",
+       "form_prompt": "Find how far the bike has gone after 1 hour. ___ km",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Find how far the bike has gone after 1 hour.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how far the bike has gone after 1 hour.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ km",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-2.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W24",
+        "problem": "You Do 1",
+        "helper": "BIKE"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_G_1-essential-pre-3",
+       "n": 3,
        "ccss": [
         "5.G.B.3",
         "5.G.B.4"
@@ -998,12 +1593,12 @@
        "answer_line": "A True B False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-1.png",
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W24",
+        "week": "W25",
         "problem": "Exit ticket 2",
         "helper": "quads_row"
        },
@@ -1014,8 +1609,8 @@
        }
       },
       {
-       "id": "G5_G_1-essential-pre-2",
-       "n": 2,
+       "id": "G5_G_1-essential-pre-4",
+       "n": 4,
        "ccss": [
         "5.G.B.3",
         "5.G.B.4"
@@ -1043,12 +1638,12 @@
        "answer_line": "A True B False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-2.png",
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W24",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "quads_row"
        },
@@ -1057,9 +1652,96 @@
        "mistakes": {
         "False": "thinks a rhombus is not a parallelogram because its sides slant"
        }
+      }
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
+    },
+    "post": {
+     "name": "Version B",
+     "paper": "g5-shape/essential-post.pdf",
+     "key": "g5-shape/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G5_G_1-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "Find the height of the plant after 5 weeks.",
+       "form_prompt": "Find the height of the plant after 5 weeks. ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "14",
+       "answer_full": "14",
+       "points": 1,
+       "help": "Say: \"Find the height of the plant after 5 weeks.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the height of the plant after 5 weeks.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-1.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W24",
+        "problem": "You Do 2",
+        "helper": "PLANT"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
-       "id": "G5_G_1-essential-pre-3",
+       "id": "G5_G_1-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "Find the temperature in Doha in April.",
+       "form_prompt": "Find the temperature in Doha in April. ___ °C",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
+       "accept": [
+        "30"
+       ],
+       "paper_answer": "30",
+       "answer_full": "30",
+       "points": 1,
+       "help": "Say: \"Find the temperature in Doha in April.\" Point to the picture. Read the answer line: \"blank °C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the temperature in Doha in April.\" Point to the picture. Read the answer line: \"blank °C\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ °C",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-2.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W24",
+        "problem": "You Do 3",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_G_1-essential-post-3",
        "n": 3,
        "ccss": [
         "5.G.B.3",
@@ -1089,32 +1771,21 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-3.png",
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-3.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W24",
+        "week": "W25",
         "problem": "You Do 4",
         "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      }
-     ],
-     "part1_items": 6,
-     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 9"
-    },
-    "post": {
-     "name": "Version B",
-     "paper": "g5-shape/essential-post.pdf",
-     "key": "g5-shape/essential-post-key.pdf",
-     "pages": 1,
-     "minutes": 3,
-     "items": [
+      },
       {
-       "id": "G5_G_1-essential-post-1",
-       "n": 1,
+       "id": "G5_G_1-essential-post-4",
+       "n": 4,
        "ccss": [
         "5.G.B.3",
         "5.G.B.4"
@@ -1147,98 +1818,18 @@
        "answer_line": "A B C D E",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-1.png",
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-4.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W24",
+        "week": "W25",
         "problem": "You Do 5",
         "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "multi": true
-      },
-      {
-       "id": "G5_G_1-essential-post-2",
-       "n": 2,
-       "ccss": [
-        "5.G.B.3",
-        "5.G.B.4"
-       ],
-       "review": false,
-       "ccss_label": "5.G.B.3 · 5.G.B.4",
-       "prompt": "Circle. A square is a rhombus because it has ___.",
-       "form_prompt": "Circle. A square is a rhombus because it has ___.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "4 right angles",
-        "4 equal sides"
-       ],
-       "answer": "4 equal sides",
-       "accept": [
-        "4 equal sides"
-       ],
-       "paper_answer": "4 equal sides",
-       "answer_full": "4 equal sides",
-       "points": 1,
-       "help": "Say: \"Circle. A square is a rhombus because it has ___.\" Point to the picture. Read the choices: \"4 right angles\", \"4 equal sides\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle. A square is a rhombus because it has ___.\" Point to the picture. Read the choices: \"4 right angles\", \"4 equal sides\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "4 right angles 4 equal sides",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-2.png",
-       "source_lesson": {
-        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
-        "title": "Classify two-dimensional figures in a hierarchy",
-        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W24",
-        "problem": "You Do 6",
-        "helper": "quad"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_G_1-essential-post-3",
-       "n": 3,
-       "ccss": [
-        "4.G.A.2"
-       ],
-       "review": true,
-       "ccss_label": "Review · 4.G.A.2",
-       "prompt": "Count the right angles in the rectangle.",
-       "form_prompt": "Count the right angles in the rectangle.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4 right angles",
-       "answer_full": "4 right angles",
-       "points": 1,
-       "help": "Say: \"Count the right angles in the rectangle.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the right angles in the rectangle.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-3.png",
-       "source_lesson": {
-        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
-        "title": "Classify two-dimensional figures in a hierarchy",
-        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W24",
-        "problem": "You Do 3",
-        "helper": "quad"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
       }
      ]
     }
@@ -1320,7 +1911,7 @@
      "level": "WARN",
      "where": "G5.G.1 Part 1 1",
      "rule": "numbers",
-     "msg": "no number to change: Exit ticket 1 of G2_Interpret_bar_charts as the lesson has it"
+     "msg": "no number to change: Exit ticket 2 of G2_Interpret_bar_charts as the lesson has it"
     },
     {
      "level": "WARN",
@@ -1363,22 +1954,23 @@
     ],
     "review": false,
     "ccss_label": "2.MD.D.10",
-    "prompt": "Find how many points Ali got.",
-    "form_prompt": "Find how many points Ali got. ___ points",
-    "form": "as on paper",
-    "kind": "number",
+    "prompt": "Find how many more points Saad got than Talal.",
+    "form_prompt": "Find how many more points Saad got than Talal. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
     "choices": [],
-    "answer": "45",
+    "answer": "70; 40; 30",
     "accept": [
-     "45"
+     "70; 40; 30",
+     "70, 40, 30"
     ],
-    "paper_answer": "45",
-    "answer_full": "45 (halfway between 40 and 50)",
+    "paper_answer": "70 − 40 = 30 more",
+    "answer_full": "70 − 40 = 30 more",
     "points": 1,
-    "help": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Find how many more points Saad got than Talal.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find how many more points Saad got than Talal.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "___ points",
+    "answer_line": null,
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g5-shape/img/G5_G_1-part1-G2-1.png",
@@ -1387,7 +1979,7 @@
      "title": "Interpret bar charts",
      "url": "/lessons/g2-interpret-bar-charts/",
      "week": "W00",
-     "problem": "Exit ticket 1",
+     "problem": "Exit ticket 2",
      "helper": "C6"
     },
     "how": "as in the lesson, no number to change",

@@ -1,0 +1,11 @@
+{
+ "id": "G3_Count_squares",
+ "module": "g3_count_squares",
+ "gap": "The Exit gives the rows in words (3 rows of 4 squares) with no picture. No I Do uses rows of squares to find the area.",
+ "swap": [
+  [
+   "ido-2",
+   "youdo-2"
+  ]
+ ]
+}

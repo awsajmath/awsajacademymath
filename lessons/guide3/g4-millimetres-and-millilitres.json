@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Small unit to big unit: divide by 1,000.",
-   "ask": "How many meters is 5,000 mm?",
+   "say": "Small unit to big unit: divide by 1,000. The digits move 3 places to the right.",
+   "ask": "How many meters is 24,500 mm?",
    "look_for": {
-    "right": "5 m",
-    "mistake": "Writes 50 m: divides by 100."
+    "right": "24.5 m",
+    "mistake": "Writes 245 m: moves the digits only 2 places."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Multiply or divide by 1,000.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are the missing numbers?",
    "look_for": {
-    "right": "2,000 mm; 6,000 mm; 9 m",
-    "mistake": "Writes 200 mm: multiplies by 100."
+    "right": "Dana: 2,000 mm; 6,000 mm; 9 m",
+    "mistake": "Ali: multiplies by 100, not 1,000."
    }
   },
   {
@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "1,000 mm make 1 m, so divide 3,000 by 1,000.",
-   "ask": "How many m is 3,000 mm?",
+   "say": "Small to big: divide by 1,000.",
+   "ask": "How many full meters are in 3,500 mm?",
    "look_for": {
-    "right": "3 m",
-    "mistake": "Writes 30 m: divides by 100, not 1,000."
+    "right": "3.5 m",
+    "mistake": "Writes 35: moves the digits 2 places, not 3."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Change 2 L to 2,000 mL, then take away the 3 glasses.",
-   "ask": "How much juice is left in the pitcher?",
+   "say": "Change liters to milliliters first.",
+   "ask": "How many mL are in 2 L?",
    "look_for": {
-    "right": "900 mL; 1,100 mL left",
-    "mistake": "Takes 900 from 2: does not change 2 L into 2,000 mL first."
+    "right": "2,000 mL + 1,250 mL = 3,250 mL · 2,000 mL + 750 mL = 2,750 mL. Only 2 ways. 2 L and 500 mL is exactly 2,500.",
+    "mistake": "Adds 2 and 750 without converting."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 8,000 mL · 2: 3 m · 3: False, True, True · 4: 900 mL; 1,100 mL",
+    "right": "1: 8,000 mL · 2: 3.5 m · 3: False, True, True · 4: 2,000 mL + 1,250 mL = 3,250 mL · 2,000 mL + 750 mL = 2,750 mL. Only 2 ways. 2 L and 500 mL is exactly 2,500.",
     "mistake": "Writes 800 mL for 8 L: multiplies by 100, not 1,000."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "4.5 m. 4,500 ÷ 1,000 = 4.5, not 45.",
     "mistake": "Agrees with Dalal: divides by 100."
+   }
+  },
+  {
+   "n": 25,
+   "say": "1 m is 1,000 mm.",
+   "ask": "How many mm are in 3 m?",
+   "look_for": {
+    "right": "3.5 m = 3,500 mm · 3.2 m = 3,200 mm · 3.9 m = 3,900 mm. Any length between 3,000 mm and 4,000 mm.",
+    "mistake": "Multiplies by 100, not by 1,000."
    }
   }
  ]

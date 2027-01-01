@@ -1,0 +1,68 @@
+{
+ "Eman reads 38 pages on Monday. On Tuesday Eman reads 6 pages more. Find the pages Eman reads altogether.": [
+  "تقرأ إيمان 38 صفحة يوم الاثنين. يوم الثلاثاء تقرأ إيمان أكثر من يوم الاثنين بـ 6 صفحات. كم صفحة تقرأ إيمان في اليومين في المجموع؟",
+  0,
+  45043,
+  "56fd08df72"
+ ],
+ "A school has 1,450 students. 638 are girls. Find how many more boys than girls.": [
+  "في المدرسة 1,450 طالبا. منهم 638 بنتا. بكم يزيد عدد الأولاد على عدد البنات؟",
+  45043,
+  30843,
+  "d2c3a4b4fc"
+ ],
+ "Mo has QR 1,000. Mo buys a TV for QR 349 and a game for QR 199. Can Mo buy a phone for QR 479?": [
+  "لدى محمد 1,000 ريال. يشتري محمد تلفازا بـ 349 ريالا ولعبة بـ 199 ريالا. هل يمكن أن يشتري محمد هاتفا بـ 479 ريالا؟",
+  75886,
+  46040,
+  "b394953a16"
+ ],
+ "There are 15,600 people at a soccer match. 9,050 are adults. The rest are children. Find how many more adults than children.": [
+  "في مباراة كرة القدم 15,600 شخص. منهم 9,050 شخصا من الكبار. الباقي أطفال. بكم يزيد عدد الكبار على عدد الأطفال؟",
+  121926,
+  38215,
+  "d11b42a53e"
+ ],
+ "A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left.": [
+  "في الكتاب 123 صفحة. تقرأ سارة 38 صفحة يوم الاثنين و44 صفحة يوم الثلاثاء. كم صفحة بقيت؟",
+  160141,
+  36269,
+  "a489ea923b"
+ ],
+ "Each family has QR 1,800. Find which family has more money left. Find how much more.": [
+  "لدى كل عائلة 1,800 ريال. أي عائلة بقي لديها مال أكثر؟ أوجد مقدار الزيادة.",
+  196410,
+  19776,
+  "bb24b22547"
+ ],
+ "Hamad and Mona have 600 stickers altogether. Mona has more. How many more? Find 3 ways.": [
+  "لدى حمد ومنى في المجموع 600 ملصق. لدى منى ملصقات أكثر. بكم ملصقا تزيد ملصقات منى على ملصقات حمد؟ أوجد 3 طرق.",
+  216186,
+  32875,
+  "957b287b45"
+ ],
+ "Ali has 250 stickers. Bilal has 75 more stickers than Ali. Find the stickers altogether.": [
+  "لدى علي 250 ملصقا. لدى بلال أكثر من علي بـ 75 ملصقا. كم ملصقا لديهما في المجموع؟",
+  249061,
+  27285,
+  "c322a9ef83"
+ ],
+ "There are 16,700 people at a book fair. 9,080 are adults. The rest are children. Find how many more adults than children.": [
+  "في معرض الكتاب 16,700 شخص. منهم 9,080 شخصا من الكبار. الباقي أطفال. بكم يزيد عدد الكبار على عدد الأطفال؟",
+  276346,
+  36603,
+  "908ca14b2e"
+ ],
+ "652 people visit the museum on Monday. On Tuesday 304 fewer people visit. Find the people on both days.": [
+  "يزور المتحف 652 شخصا يوم الاثنين. يوم الثلاثاء يقل عدد الزوار بـ 304 أشخاص. كم عدد الزوار في اليومين؟",
+  312949,
+  37643,
+  "f5990d4126"
+ ],
+ "A shop has 2,000 pens. It sells 100 more on Tuesday than on Monday. Find 2 ways.": [
+  "في المتجر 2,000 قلم. يبيع المتجر يوم الثلاثاء أكثر من يوم الاثنين بـ 100 قلم. أوجد طريقتين.",
+  350592,
+  26427,
+  "8352856f20"
+ ]
+}

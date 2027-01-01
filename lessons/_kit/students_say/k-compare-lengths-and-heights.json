@@ -1,8 +1,8 @@
 {
  "slug": "k-compare-lengths-and-heights",
  "scripts": {
+  "1d42199c6a": "1 *less* / is 1 step back. | 1 less than 9 / is [8].",
   "81ee32e26b": "The *last number* / tells how many. | There are [9] balls.",
-  "5a1e12ba59": "*Add* puts 2 parts / together. | 3 and 2 / make [5].",
   "b7b9be04be": "More cubes / make a *taller* tower. | [8] is greater / than 5.",
   "a11277007b": "A square has / 4 sides / the *same* length. | The square is / [on the right].",
   "f9363d9d50": "*Tall* means / it goes high up. | [B] is tall.",
@@ -25,6 +25,10 @@
   "d0918ad66e": "I *line up* / the starts first. | Lined up, / [A] is longer.",
   "0b5fda3425": "Same start. / Further is *longer*. | My ribbon / goes [further]. / It is [longer].",
   "03c3639667": "Same start. / The crayon stops [first]. | The crayon is [shorter].",
-  "d9ad769958": "If B is *longer*, / then A is *shorter*. | B is [longer] than A. / A is [shorter] than B."
+  "d9ad769958": "If B is *longer*, / then A is *shorter*. | B is [longer] than A. / A is [shorter] than B.",
+  "85e185169d": "Same start. / Further is *longer*. | [A] is longer.",
+  "f3b3e52767": "*More* than 1 word can fit. | The tree is [tall], / [heavy] and [large]. | The tree is taller / than the flower.",
+  "2a7bd3c865": "Start on the ground line. / Stop between A and B. | It is taller than A / and shorter than [B].",
+  "4317c17751": "A goes *further*. / A is [longer]. | D goes *higher*. / D is [taller]."
  }
 }

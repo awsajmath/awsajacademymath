@@ -81,8 +81,17 @@
     return url ? `<img src="${url}" alt="Page 1" style="${CIMG}">` : '';
   }
 
+  /* ---------- &print=1 (Print in the Show or Print pop-up, home/grouppop.js): the sheet and the print window, nothing else ---------- */
+  function printIt(buf) {
+    const url = URL.createObjectURL(new Blob([buf], { type: 'application/pdf' }));
+    if (/iPad|iPhone/.test(navigator.userAgent) || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1)) return location.replace(url);   // there a PDF in a frame can't print
+    document.body.innerHTML = '<iframe id="mwPrint" title="The sheet to print" style="position:fixed;inset:0;width:100%;height:100%;border:0"></iframe>';
+    const f = document.getElementById('mwPrint'); f.onload = () => setTimeout(() => { try { f.contentWindow.focus(); f.contentWindow.print(); } catch (e) { } }, 500); f.src = url;
+  }
+
   /* ---------- the sheet in the player ---------- */
   function show(buf, img) {
+    if (Q.has('print')) return printIt(buf);
     const L = {
       id: 'sheet_' + (id || title.replace(/\W+/g, '_')), mwSheet: 1, grade, gradeName: grade ? grade.replace(/^G(\d)$/, 'Grade $1') : '', title,
       tools: [], notes: [''], guide: {}, guideSlides: [], partsNav: [], sheet: URL.createObjectURL(new Blob([buf], { type: 'application/pdf' }))
@@ -152,7 +161,7 @@
     }, true);
     // steps for each problem (steps.js, home/mw4k_steps.json: a sample of sheets; the numbers of every page for every other sheet: types.js, home/mw4k_p1); a problem's tools then open with its numbers
     let best = [], stepsOn = false;
-    const add = f => { const s = document.createElement('script'); s.src = HERE + f; s.async = false; document.head.append(s); return s; }; add('types.js'); add('ownsteps.js');
+    const add = f => { const s = document.createElement('script'); s.src = HERE + f; s.async = false; document.head.append(s); return s; }; add('types.js'); add('ownsteps.js'); add('../player/tk/always.js');   // always.js: Column method and Area model on every problem they fit
     const st = add('steps.js');
     st.onload = async () => { while (!(A().activate && pages().length && document.getElementById('guide'))) await new Promise(r => setTimeout(r, 100));
       stepsOn = opened = true; stepsOn = await window.AwsajSheetSteps(id, new URL('../../home/mw4k_steps.json', HERE), { page: at, best: () => best });
@@ -217,6 +226,7 @@
     const go = DRIVE_KEY && id ? ready() : null; if (go) go.lib.catch(() => { });
     const most = (p, ms) => Promise.race([p.catch(() => ''), new Promise(ok => setTimeout(ok, ms, ''))]);
     for (const s of SOURCES) { try { const b = await s(id); if (b && isPdf(b)) {
+      if (Q.has('print')) return printIt(b);
       const img = await most(cover(b, go.lib), 6000); if (img) await most(go.css, 8000);
       return show(b, img);
     } } catch (e) { } }

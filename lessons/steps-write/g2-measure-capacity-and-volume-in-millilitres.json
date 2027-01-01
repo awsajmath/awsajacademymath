@@ -14,6 +14,7 @@
   "answer": "1 liter = 1,000 milliliters."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "615 and 651 both have 6 hundreds. What do we compare next?"},
   "goal": "We find: the greatest number, 615, 651 or 156.",
   "steps": [
    "Compare the hundreds: 6, 6 and 1.",
@@ -72,23 +73,22 @@
   "answer": "1,000 ÷ 10 = 100."
  },
  "exit-0": {
-  "goal": "We find: the volume of water.",
+  "goal": "We find: what 1 interval is worth, then the volume.",
   "steps": [
-   "Find 0 at the bottom of the pitcher and the first labeled mark, 1,000 mL. There are 10 small steps between them.",
-   "1,000 ÷ 10 = 100. Each step is 100 mL.",
-   "Start at 0, the bottom of the pitcher. Count on 4 steps of 100 mL.",
-   "So 100, 200, 300, 400. The volume is 400 mL."
+   "Find 0 at the bottom of the pitcher and the labeled mark 1,000 mL. There are 10 small steps between them.",
+   "Share 1,000 mL into 10 equal steps: 1,000 ÷ 10 = 100.",
+   "Start at 0, the bottom of the pitcher. Count on 4 steps.",
+   "So 1 interval is 100 mL. 100, 200, 300, 400. The volume is 400 mL."
   ],
-  "why": "The 10 equal steps share 1,000 mL. We count on from the last label.",
+  "why": "The 10 equal steps share 1,000 mL. We count on from the bottom.",
   "say": [
-   "Each step is 100 mL.",
-   "I start at 0.",
+   "1 interval is 100 mL.",
    "I count on 4 steps.",
    "The volume is 400 mL."
   ],
-  "answer": "400 mL",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale.",
-  "keep": [{"k": "own", "marks": [["ring", 20, 32, 142, 36], ["t", 154, 322, "0", "r", 34]], "crop": [17, 0, 366, 340]}, [{"k": "own", "marks": [["t", 154, 322, "0", "r", 26], ["path", "M208,322 Q228,310.3 208,298.6", "o"], ["t", 256, 310.3, "100", "k", 19]], "crop": [17, 0, 366, 340], "h": 300}, {"k": "eq", "rows": ["1,000 ÷ 10 = 100"]}], {"k": "own", "marks": [["t", 154, 322, "0", "r", 34], ["path", "M208,322 Q228,310.3 208,298.6", "o"], ["path", "M208,294.6 Q228,282.9 208,271.2", "o"], ["path", "M208,267.2 Q228,255.5 208,243.8", "o"], ["path", "M208,239.8 Q228,228.1 208,216.4", "o"], ["t", 240, 310.3, "1", "k", 25], ["t", 240, 282.9, "2", "k", 25], ["t", 240, 255.5, "3", "k", 25], ["t", 240, 228.10000000000002, "4", "k", 25]], "crop": [17, 0, 366, 340]}, [{"k": "own", "marks": [["t", 154, 322, "0", "r", 28], ["path", "M208,322 Q228,310.3 208,298.6", "o"], ["path", "M208,294.6 Q228,282.9 208,271.2", "o"], ["path", "M208,267.2 Q228,255.5 208,243.8", "o"], ["path", "M208,239.8 Q228,228.1 208,216.4", "o"], ["t", 140, 296.6, "100", "k", 23], ["t", 140, 269.2, "200", "k", 23], ["t", 140, 241.8, "300", "k", 23], ["t", 140, 214.4, "400", "b", 23]], "crop": [17, 0, 366, 340], "h": 320}, {"k": "gk", "p": [["t", "400 mL", "b", 34]]}]]
+  "answer": "1 interval = 100 mL. The volume is 400 mL.",
+  "keep": [{"k": "own", "marks": [["t", 154, 322, "0", "r", 30], ["ring", 20, 32, 142, 36], ["path", "M208,322.0 Q228,308.3 208,298.6", "o"], ["t", 238, 308.3, "1", "k", 20], ["path", "M208,294.6 Q228,280.9 208,271.2", "o"], ["t", 238, 280.9, "2", "k", 20], ["path", "M208,267.2 Q228,253.5 208,243.8", "o"], ["t", 238, 253.5, "3", "k", 20], ["path", "M208,239.8 Q228,226.1 208,216.4", "o"], ["t", 238, 226.1, "4", "k", 20], ["path", "M208,212.4 Q228,198.7 208,189.0", "o"], ["t", 238, 198.7, "5", "k", 20], ["path", "M208,185.0 Q228,171.3 208,161.6", "o"], ["t", 238, 171.3, "6", "k", 20], ["path", "M208,157.6 Q228,143.9 208,134.2", "o"], ["t", 238, 143.9, "7", "k", 20], ["path", "M208,130.2 Q228,116.5 208,106.8", "o"], ["t", 238, 116.5, "8", "k", 20], ["path", "M208,102.8 Q228,89.1 208,79.4", "o"], ["t", 238, 89.1, "9", "k", 20], ["path", "M208,75.4 Q228,61.7 208,52.0", "o"], ["t", 238, 61.7, "10", "k", 20]], "crop": [17, 0, 366, 340]}, [{"k": "own", "marks": [["t", 154, 322, "0", "r", 30], ["path", "M208,322.0 Q228,308.3 208,298.6", "o"], ["t", 248, 308.3, "100", "k", 20], ["path", "M208,294.6 Q228,280.9 208,271.2", "o"], ["t", 248, 280.9, "100", "k", 20], ["path", "M208,267.2 Q228,253.5 208,243.8", "o"], ["t", 248, 253.5, "100", "k", 20], ["path", "M208,239.8 Q228,226.1 208,216.4", "o"], ["t", 248, 226.1, "100", "k", 20], ["path", "M208,212.4 Q228,198.7 208,189.0", "o"], ["t", 248, 198.7, "100", "k", 20], ["path", "M208,185.0 Q228,171.3 208,161.6", "o"], ["t", 248, 171.3, "100", "k", 20], ["path", "M208,157.6 Q228,143.9 208,134.2", "o"], ["t", 248, 143.9, "100", "k", 20], ["path", "M208,130.2 Q228,116.5 208,106.8", "o"], ["t", 248, 116.5, "100", "k", 20], ["path", "M208,102.8 Q228,89.1 208,79.4", "o"], ["t", 248, 89.1, "100", "k", 20], ["path", "M208,75.4 Q228,61.7 208,52.0", "o"], ["t", 248, 61.7, "100", "k", 20]], "crop": [17, 0, 366, 340]}, {"k": "eq", "rows": ["1,000 ÷ 10 = 100"]}], {"k": "own", "marks": [["t", 154, 322, "0", "r", 30], ["path", "M208,322.0 Q228,308.3 208,298.6", "o"], ["t", 238, 308.3, "1", "k", 20], ["path", "M208,294.6 Q228,280.9 208,271.2", "o"], ["t", 238, 280.9, "2", "k", 20], ["path", "M208,267.2 Q228,253.5 208,243.8", "o"], ["t", 238, 253.5, "3", "k", 20], ["path", "M208,239.8 Q228,226.1 208,216.4", "o"], ["t", 238, 226.1, "4", "k", 20]], "crop": [17, 0, 366, 340]}, {"k": "own", "marks": [["t", 154, 322, "0", "r", 30], ["path", "M208,322.0 Q228,308.3 208,298.6", "o"], ["t", 248, 308.3, "100", "k", 20], ["path", "M208,294.6 Q228,280.9 208,271.2", "o"], ["t", 248, 280.9, "200", "k", 20], ["path", "M208,267.2 Q228,253.5 208,243.8", "o"], ["t", 248, 253.5, "300", "k", 20], ["path", "M208,239.8 Q228,226.1 208,216.4", "o"], ["t", 248, 226.1, "400", "k", 20]], "crop": [17, 0, 366, 340]}],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: the volume of water.",
@@ -108,6 +108,7 @@
   "answer": "70 mL"
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How can we find how much 1 interval is?"},
   "goal": "We find: what 1 interval is worth, then the volume.",
   "steps": [
    "Find 0 at the bottom of the pitcher and the labeled mark 1,000 mL. There are 10 small steps between them.",
@@ -261,44 +262,43 @@
   "answer": "140 mL"
  },
  "youdo-6": {
-  "goal": "We find: the volume of water.",
+  "asks": {"n": 4, "2": "How many milliliters is each interval?"},
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Find 0 at the bottom of the pitcher and the first labeled mark, 1,000 mL. There are 5 small steps between them.",
-   "5 steps make 1,000 mL. Count in 200s: 200, 400, 600, 800, 1,000. Each step is 200 mL.",
-   "Start at 0. Count on 2 steps of 200 mL to the last mark.",
-   "The top of the water is halfway to the next mark. Add half of 200 mL.",
-   "So 200, 400. Half of 200 is 100. 400 + 100 = 500. The volume is 500 mL."
+   "The top is 1,000 mL.",
+   "Make 5 equal intervals.",
+   "Count in 200s: 200, 400, 600, 800, 1,000.",
+   "So 5 intervals are 200 mL each. There are other ways too."
   ],
-  "why": "Halfway to the next mark is half of one step.",
+  "why": "All the intervals together make 1,000 mL.",
   "say": [
-   "Each step is 200 mL.",
-   "Then add half a step.",
-   "The volume is 500 mL."
+   "Equal intervals share 1,000 mL.",
+   "5 intervals of 200 mL"
   ],
-  "answer": "500 mL"
+  "answer": "10 intervals of 100 mL · 5 intervals of 200 mL. 4 intervals of 250 mL, or 2 of 500 mL, work too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["10 intervals of ? mL"]}]]], "write": [[{"k": "own", "marks": [["ring", 325.8, 19.5, 113.6, 32]]}, {"k": "eq", "rows": ["? intervals of ? mL"]}], [{"k": "own", "marks": [["line", 448, 255.2, 492, 255.2, "r"], ["line", 448, 200.4, 492, 200.4, "r"], ["line", 448, 145.6, 492, 145.6, "r"], ["line", 448, 90.80000000000001, 492, 90.80000000000001, "r"]]}, {"k": "eq", "rows": ["5 intervals of ? mL"]}], [{"k": "own", "marks": [["line", 448, 255.2, 492, 255.2, "r"], ["t", 530, 255.2, "200", "r", 24], ["line", 448, 200.4, 492, 200.4, "r"], ["t", 530, 200.4, "400", "r", 24], ["line", 448, 145.6, 492, 145.6, "r"], ["t", 530, 145.6, "600", "r", 24], ["line", 448, 90.80000000000001, 492, 90.80000000000001, "r"], ["t", 530, 90.80000000000001, "800", "r", 24]]}, {"k": "eq", "rows": ["5 intervals of 200 mL"]}], [{"k": "own", "marks": [["line", 448, 255.2, 492, 255.2, "r"], ["t", 530, 255.2, "200", "r", 24], ["line", 448, 200.4, 492, 200.4, "r"], ["t", 530, 200.4, "400", "r", 24], ["line", 448, 145.6, 492, 145.6, "r"], ["t", 530, 145.6, "600", "r", 24], ["line", 448, 90.80000000000001, 492, 90.80000000000001, "r"], ["t", 530, 90.80000000000001, "800", "r", 24]]}, {"k": "eq", "rows": ["10 intervals of 100 mL", "5 intervals of 200 mL"]}]]}
  },
  "youdo-7": {
-  "goal": "We find: how much water is left in the pitcher.",
+  "asks": {"n": 4, "2": "What mark comes after 180? Do we stop there?"},
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Draw a bar model. The whole is 1,000 mL.",
-   "The parts are 300 mL, 200 mL and what is left.",
-   "Take away 300 mL first: 1,000 − 300 = 700 mL.",
-   "Then take away 200 mL: 700 − 200.",
-   "So 500 mL is left."
+   "Start at 100 mL.",
+   "Count on in 20s: 120, 140, 160, 180.",
+   "The next mark is 200. Stop.",
+   "So it is 120, 140, 160 or 180 mL."
   ],
-  "why": "He pours water out 2 times, so we take away 2 times.",
+  "why": "Each mark is 20 mL more than the last.",
   "say": [
-   "Two steps.",
-   "1,000 − 300 = 700.",
-   "700 − 200 = 500.",
-   "500 mL is left."
+   "The first mark after 100",
+   "is 120 mL.",
+   "It is 120, 140,",
+   "160 or 180 mL."
   ],
-  "answer": "1,000 − 300 = 700; 700 − 200 = 500. 500 mL is left.",
-  "keep": [{"k": "bar", "rows": [{"parts": [[1000, "", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[300, "300 mL", "b"], [200, "200 mL", "g"], [500, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[300, "300 mL", "b", "x"], [700, "700 mL", "y"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[300, "300 mL", "b", "x"], [200, "200 mL", "g", "x"], [500, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[300, "300 mL", "b", "x"], [200, "200 mL", "g", "x"], [500, "500 mL", "y"]], "top": "1,000 mL"}]}],
-  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[300, "300 mL", "b", "x"], [200, "200 mL", "g", "x"], [500, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "eq", "rows": ["1,000 mL − 300 mL − 200 mL = ? mL"]}]
+  "answer": "120, 140, 160 and 180 mL.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? mL"]}]]], "write": [[{"k": "own", "marks": [["ring", 118, 272.3, 110.1, 37.3]]}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own", "marks": [["oval", 230, 223.0, 62, 34, "r"], ["t", 332, 240.0, 120, "r", 28], ["oval", 230, 173.0, 62, 34, "r"], ["t", 332, 190.0, 140, "r", 28], ["oval", 230, 123.0, 62, 34, "r"], ["t", 332, 140.0, 160, "r", 28], ["oval", 230, 73.0, 62, 34, "r"], ["t", 332, 90.0, 180, "r", 28]]}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own", "marks": [["oval", 230, 223.0, 62, 34, "r"], ["t", 332, 240.0, 120, "r", 28], ["oval", 230, 173.0, 62, 34, "r"], ["t", 332, 190.0, 140, "r", 28], ["oval", 230, 123.0, 62, 34, "r"], ["t", 332, 140.0, 160, "r", 28], ["oval", 230, 73.0, 62, 34, "r"], ["t", 332, 90.0, 180, "r", 28], ["ring", 118, 23.7, 110.1, 37.3]]}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own", "marks": [["oval", 230, 223.0, 62, 34, "r"], ["t", 332, 240.0, 120, "r", 28], ["oval", 230, 173.0, 62, 34, "r"], ["t", 332, 190.0, 140, "r", 28], ["oval", 230, 123.0, 62, 34, "r"], ["t", 332, 140.0, 160, "r", 28], ["oval", 230, 73.0, 62, 34, "r"], ["t", 332, 90.0, 180, "r", 28]]}, {"k": "eq", "rows": ["120, 140, 160 and 180 mL"]}]]}
  },
  "warm-3": {
-  "goal": "We find: 45 + 26 = .",
+  "goal": "We find: 45 + 26 = ?",
   "steps": [
    "Write 45 over 26, ones under ones.",
    "Ones: 5 + 6 = 11. Exchange 10 ones for 1 ten: 1 one left.",

@@ -1,0 +1,11 @@
+{
+ "id": "G1_Missing_number_problems",
+ "module": "g1_missing_number_problems",
+ "gap": "The Exit's second question is a subtraction (53 − 9 = 50 − □). Both I Dos are additions.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-5"
+  ]
+ ]
+}

@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 3, "1": "Count on from 25. Where do we stop?"},
   "goal": "We find: the total of 25 dh, 25 dh and 10 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -15,6 +16,7 @@
   "answer": "The total is 60 dh."
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "The thousands are the same. Which has more hundreds?"},
   "goal": "We find: <, > or = for 2,500 m and 2,060 m.",
   "steps": [
    "The thousands are the same. Compare the hundreds: 5 and 0.",
@@ -29,6 +31,7 @@
   "answer": "2,500 m > 2,060 m."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which is less: 3 hundreds or 5 hundreds?"},
   "goal": "We find: the greater number, 352 or 523.",
   "steps": [
    "Compare the hundreds: 3 and 5.",
@@ -44,6 +47,7 @@
   "answer": "523 is the greater number."
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Which is less: 2 thousands or 3 thousands?"},
   "goal": "We find: the greater number, 2,500 or 3,400.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -60,6 +64,7 @@
   "answer": "3,400 is the greater number."
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "Only one place is different. Which place?"},
   "goal": "We find: <, > or = for 4,751 and 4,758.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -77,6 +82,7 @@
   "answer": "4,751 < 4,758."
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "Which is greater: 7 hundreds or 5 hundreds?"},
   "goal": "We find: <, > or = for 5,718 and 5,518.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -94,6 +100,7 @@
   "answer": "5,718 > 5,518."
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "Is 4,499 greater or less than 4,500?"},
   "goal": "We find: all the numbers greater than 4,500.",
   "steps": [
    "Line up each number under 4,500. Start at the left.",
@@ -111,6 +118,7 @@
   "answer": "7,000 and 4,526."
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "The thousands are the same. What do we compare next?"},
   "boxes": ["is greater than", "is greater than"],
   "goal": "We decide: is 4,720 less than or greater than 4,635?",
   "steps": [
@@ -129,6 +137,7 @@
   "answer": "4,720 is greater than 4,635."
  },
  "youdo-0": {
+  "asks": {"n": 5, "3": "Which is less: 1 hundred or 5 hundreds?"},
   "goal": "We find: <, > or = for 3,195 and 3,591.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -146,6 +155,7 @@
   "answer": "3,195 < 3,591."
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "How many thousands does 800 have?"},
   "goal": "We find: <, > or = for 5,100 and 800.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -162,6 +172,7 @@
   "answer": "5,100 > 800."
  },
  "exit-0": {
+  "asks": {"n": 5, "2": "Which is the first place that is different?"},
   "goal": "We find: <, > or = for 3,867 and 3,876.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -181,6 +192,7 @@
   "keep": [{"k": "pv", "cols": "Th H T O", "rows": ["3,867", "3,876"]}, {"k": "pv", "cols": "Th H T O", "rows": ["3,867", "3,876"], "hl": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["3,867", "3,876"], "hl": [2]}, [{"k": "pv", "cols": "Th H T O", "rows": ["3,867", "3,876"], "hl": [2], "h": 210}, {"k": "eq", "rows": ["6 tens < 7 tens"]}], [{"k": "pv", "cols": "Th H T O", "rows": ["3,867", "3,876"], "hl": [2], "h": 210}, {"k": "eq", "rows": ["3,867 [<] 3,876"]}]]
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "Which has more tens: 7,050 or 7,005?"},
   "goal": "We find: the greater number, 7,050 or 7,005.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -200,6 +212,7 @@
   "keep": [{"k": "pv", "cols": "Th H T O", "rows": ["7,050", "7,005"]}, {"k": "pv", "cols": "Th H T O", "rows": ["7,050", "7,005"], "hl": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["7,050", "7,005"], "hl": [2]}, [{"k": "pv", "cols": "Th H T O", "rows": ["7,050", "7,005"], "hl": [2], "h": 210}, {"k": "eq", "rows": ["5 tens > 0 tens"]}], [{"k": "pv", "cols": "Th H T O", "rows": ["7,050", "7,005"], "hl": [2], "h": 210}, {"k": "eq", "rows": ["7,050 [>] 7,005"]}]]
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "Which place do we compare first?"},
   "goal": "We find: <, > or = for 1,490 and 2,075.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -216,6 +229,7 @@
   "answer": "1,490 < 2,075."
  },
  "youdo-2": {
+  "asks": {"n": 5, "3": "Which has fewer tens: 6,201 or 6,235?"},
   "goal": "We find: the greater number, 6,201 or 6,235.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -233,6 +247,7 @@
   "answer": "6,235 is the greater number."
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "Which is less: 1 ten or 2 tens?"},
   "goal": "We decide: is 4,512 > 4,521 true or false?",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -279,6 +294,7 @@
   "answer": "There are 5 hundreds in 509."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 47 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 4.",
@@ -297,6 +313,7 @@
   "answer": "47 rounds to 50."
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "How many thousands does 902 have?"},
   "goal": "We decide: is Laith right that 902 > 1,650?",
   "steps": [
    "Line up the ones, not the first digits.",
@@ -328,6 +345,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Which place tells us which car costs more?"},
   "goal": "We find: which car costs more.",
   "steps": [
    "Car A: QR 4,789. Car B: QR 4,795.",
@@ -359,6 +377,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 5, "3": "Is 4,538 greater than 4,632?"},
   "boxes": ["6", "6", "7", "8", "9"],
   "goal": "We find: all the digits that make 4,632 < 4,?38 true.",
   "steps": [
@@ -378,39 +397,25 @@
   "keep": [0, 3, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["4", "6", "3", "2"], ["4", "6", "3", "8"]], {"names": ["", ""], "hl": 3}], ["eq", "4,638 > 4,632  Yes", 30]]}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["4", "6", "3", "2"], ["4", "5", "3", "8"]], {"names": ["", ""], "hl": 1}], ["eq", "4,538 < 4,632  No", 30]]}, {"k": "gk", "p": [["row", ["col", ["eq", "4,632 < {b:4,638}", 36], ["eq", "4,632 < {b:4,838}", 36]], ["col", ["eq", "4,632 < {b:4,738}", 36], ["eq", "4,632 < {b:4,938}", 36]], {"gap": 50}]]}]
  },
  "youdo-7": {
-  "goal": "We find: the greatest number with the cards 1, 4, 5 and 7.",
+  "asks": {"n": 4, "1": "Which first digit always works: 4, 5 or 7?"},
+  "goal": "We find: 3 different numbers between 4,500 and 7,200.",
   "steps": [
-   "Put the greatest digit, 7, in the thousands.",
-   "Put the next greatest, 5, in the hundreds.",
-   "Then 4 in the tens and 1 in the ones.",
-   "So the greatest number is 7,541."
+   "The thousands digit can be 4, 5 or 7.",
+   "5 thousands is between 4,500 and 7,200.",
+   "Use 1, 4 and 7 after the 5.",
+   "So 5,147 works. There are other ways too."
   ],
-  "why": "The greatest digit goes in the greatest place.",
+  "why": "The thousands digit is worth the most.",
   "say": [
-   "Greatest digit first.",
-   "Then the next greatest.",
-   "The number is 7,541."
+   "Look at the thousands first,",
+   "then the hundreds.",
+   "4,500 < 5,147 < 7,200"
   ],
-  "answer": "The greatest number is 7,541.",
-  "note": "The cards are only in the card's picture; taken from the guide.",
-  "pic": {
-   "fp": "1hhb47x",
-   "make": [
-    ["Put the 4 cards next to a place value chart. The chart is empty.", [{"k": "own", "h": 120}, {"k": "pv", "cols": "Th H T O", "rows": [""]}]],
-    ["Try the 1 in the thousands. The number starts with 1 thousand.", [{"k": "own", "marks": [["x", 3, 3, 46, 60]], "h": 120}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["1", "", "", ""]]]]}]],
-    ["Try the 4 in the thousands. Is the number greater now? Try the other cards too.", [{"k": "own", "marks": [["x", 61, 3, 46, 60]], "h": 120}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["1", "", "", ""], ["4", "", "", ""]]]]}]]
-   ],
-   "see": [
-    ["Look at the 4 cards. We use each card once.", {"k": "own"}],
-    ["See what each card is worth in each place. The thousands place is worth the most.", [{"k": "own", "h": 120}, {"k": "tab", "head": ["Card", "1", "4", "5", "7"], "rows": [["in the ones", "1", "4", "5", "7"], ["in the thousands", "1,000", "4,000", "5,000", "7,000"]], "first": true, "hr": [1]}]],
-    ["Put the greatest card in the greatest place. Which card is it?", [{"k": "own", "h": 120}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["?", "", "", ""]], {"hl": 0}]]}]],
-    ["Look at the cards that are left. Put the next greatest card in the hundreds.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["?", "?", "", ""]], {"hl": 1}]]}]],
-    ["So go on with the last 2 cards. Write your number.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["?", "?", "?", "?"]]]]}]]
-   ]
-  },
-  "fill": ["7", "5", "4", "1"]
+  "answer": "4,500 < 5,147 < 7,200 · 4,500 < 4,751 < 7,200 · 4,500 < 7,154 < 7,200. There are 12. Any number that starts with 5 works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4,500 < ? < 7,200"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4,500 < ? < 7,200"]}], [{"k": "own"}, {"k": "eq", "rows": ["4,500 < ? < 7,200"]}], [{"k": "own"}, {"k": "eq", "rows": ["4,500 < ? < 7,200"]}], [{"k": "own"}, {"k": "eq", "rows": ["4,500 < 5,147 < 7,200", "4,500 < 4,751 < 7,200", "4,500 < 7,154 < 7,200"]}]]}
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "The hundreds are the same. Which has more tens?"},
   "goal": "We find: the sign for 145 and 129.",
   "steps": [
    "Line up the places. Start at the greatest place.",
@@ -428,7 +433,7 @@
   "keep": [-1, -1, -1, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["1", "4", "5"], ["1", "2", "9"]], {"names": ["", ""], "hl": 1}], ["eq", "145 {b:>} 129", 44]]}]
  },
  "warm-0": {
-  "goal": "We find: 46 + 37 = .",
+  "goal": "We find: 46 + 37 = ?",
   "steps": [
    "Write 46 over 37, ones under ones.",
    "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten. 3 ones left.",

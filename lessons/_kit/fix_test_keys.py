@@ -97,6 +97,7 @@ def mark(c, want):
 
 
 SVG = re.compile(r'<svg\b.*?</svg>', re.S)
+FILLED = re.compile(r'<g class="kf".*?</g>', re.S)
 
 
 def boxes(c):
@@ -140,6 +141,7 @@ def note(c, t):
     if not t.startswith('Answer'): t = 'Answer: ' + t
     c2, n = re.subn(r'(<div class="knote[^"]*">).*?(</div>)', lambda m: m.group(1) + t + m.group(2), c, flags=re.S)
     if n: return c2
+    if re.search(r'\bkr"', c[:c.index('>')]): return c                  # a finished key: its boxes say it all (key_fill/apply.py took the line off)
     c = re.sub(r'class="([^"]*)"', r'class="\1 kr"', c, count=1)
     row = f'<div class="knote krow">{t}</div>'
     if '<div class="mleft">' in c and 'mstep' in c[:300]:
@@ -158,11 +160,19 @@ def shrink(c, w, h, nw, nh):
     return re.sub(r'width:([\d.]+)px;height:([\d.]+)px;', one, c)
 
 
+def other_size(old, c):
+    """the same answer line as the builder drew it at another size this time (a page with other questions beside it), or None."""
+    if not old.startswith('<p class="ans'): return None
+    m = re.search(re.sub(r'\d+(?:\\\.\d+)?mm', lambda _: r'[\d.]+mm', re.escape(old)), c)
+    return m and m.group(0)
+
+
 def student(c, pairs, strict=True):
     for old, new in pairs or []:
         if old in new and new in c: continue                           # already added
         if old in c: c = c.replace(old, new)
         elif SIZE.match(old) and SIZE.match(new): c = shrink(c, *map(float, SIZE.match(old).groups()), *map(float, SIZE.match(new).groups()))
+        elif other_size(old, c): c = c.replace(other_size(old, c), new)
         elif strict and new not in c and not re.match(r'(width|height|font-size)\b', old): raise ValueError(f'not on the page: {old[:80]}')
     return c
 
@@ -179,11 +189,29 @@ def same_pictures(s, k):
     return k
 
 
+LINE = re.compile(r'<p class="ans\b[^>]*>.*?</p>', re.S)
+
+
+def words(x):
+    """the words of an answer line, without what is in its boxes."""
+    for a, z in reversed(boxes(x)): x = x[:a] + '_' + x[z:]
+    return plain(x)
+
+
+def same_line(c, pairs):
+    """a key whose answer line still asks the old question ("47,500 mm = __ m") takes the student's new line, blank: fill() writes the answer."""
+    for old, new in pairs or []:
+        if not (LINE.fullmatch(old) and LINE.fullmatch(new)) or words(old) == words(new): continue
+        c = LINE.sub(lambda m: new if words(m.group(0)) == words(old) else m.group(0), c)
+    return c
+
+
 def key_cell(c, e, done=False):
     if not done:                                                       # the page already has the new wording: its key too
         c = student(c, e.get('student'), False)
         c = student(c, e.get('student_key'), False)
     else: c = student(c, [p for p in e.get('student') or [] if SIZE.match(p[0])], False)     # only the size, which the builder may have changed
+    if e.get('fill'): c = same_line(c, e.get('student'))
     if 'mark' in e: c = mark(c, e['mark'])
     if e.get('fill'): c = fill(c, e['fill'])
     if e.get('pic'): c = pic(c, e['pic'])
@@ -300,7 +328,8 @@ def fix_dir(d, table, write=True, log=print):
                 continue
             try:
                 g = g[:a] + student(c, e.get('student')) + g[z:]
-                h = h[:ka] + key_cell(h[ka:kz], e, sig(c) == e.get('sig_now')) + h[kz:]
+                k = h[ka:kz]; bare = FILLED.sub('', k)                   # the answers key_fill wrote in the picture's boxes stay when nothing else changes
+                k2 = key_cell(bare, e, sig(c) == e.get('sig_now')); h = h[:ka] + (k if k2 == bare else k2) + h[kz:]
             except ValueError as x: raise ValueError(f'{os.path.basename(d)}/{base} question {number(c)}: {x}')
             if n < len(its): online(its[n], e)
             new = 'line' in e or e.get('prompt') or n < len(its) and '___' in str(its[n].get('prompt'))

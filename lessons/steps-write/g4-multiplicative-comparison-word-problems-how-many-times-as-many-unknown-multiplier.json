@@ -45,6 +45,7 @@
   "answer": "24 ÷ 6 = 4."
  },
  "ido-0": {
+  "asks": {"n": 4, "0": "How many 6s fit in 18?"},
   "goal": "We find: how many times as long the blue ribbon is. Red: 6 inches. Blue: 18 inches.",
   "steps": [
    "How many 6s fit in 18? 18 = n × 6.",
@@ -76,6 +77,7 @@
   "answer": "12 − 4 = 8 more. 12 ÷ 4 = 3 times as many."
  },
  "ido-2": {
+  "asks": {"n": 5, "3": "How much is in 1 of the 8 equal groups?"},
   "goal": "We find: the cost of the ball. The bike is QR 72. It costs 8 times as much as the ball.",
   "steps": [
    "8 copies of the ball make QR 72: 72 = 8 × b.",
@@ -108,6 +110,7 @@
   "answer": "24 − 6 = 18 more laps. 24 ÷ 6 = 4 times as many."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Count in 12s, 4 times. Where do we stop?"},
   "goal": "We find: the weight of the dog. The cat is 12 pounds. The dog weighs 4 times as much.",
   "steps": [
    "The times is known: multiply.",
@@ -123,6 +126,7 @@
   "answer": "d = 4 × 12 = 48 pounds."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "How many jumps of 4 make 20?"},
   "goal": "We find: how many times as many 20 is as 4.",
   "steps": [
    "Small bar: 4. Long bar: 20.",
@@ -138,6 +142,7 @@
   "answer": "20 ÷ 4 = 5. 20 is 5 times as many as 4."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 2. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 362 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 6.",
@@ -173,7 +178,7 @@
   "answer": "15 − 5 = 10 more cards."
  },
  "warm-2": {
-  "goal": "We find: 603 − 257 = .",
+  "goal": "We find: 603 − 257 = ?",
   "steps": [
    "Write 603 over 257, ones under ones.",
    "Ones: 3 is less than 7. No tens: exchange 1 hundred for 10 tens.",
@@ -225,16 +230,17 @@
   "keep": [{"k": "eq", "rows": ["rope: 45 feet", "string: 9 feet"], "size": 34}, {"k": "story", "nums": ["45 feet", "9 feet"], "q": "How many times as long is the rope?"}, {"k": "bar", "rows": [{"lab": "string", "parts": [[9, "9", "r"]]}, {"lab": "rope", "parts": [[45, "", "w", "d"]]}]}, {"k": "bar", "rows": [{"lab": "string", "parts": [[9, "9", "r"]]}, {"lab": "rope", "parts": [[45, "45", "b"]]}]}, [{"k": "bar", "rows": [{"lab": "string", "parts": [[9, "9", "r"]]}, {"lab": "rope", "parts": [[45, "45", "b"]]}]}, {"k": "eq", "rows": ["45 ÷ 9 = ?"]}], [{"k": "bar", "rows": [{"lab": "string", "parts": [[9, "9", "r"]]}, {"lab": "rope", "parts": [[9, "9", "b"], [9, "9", "b"], [9, "9", "b"], [9, "9", "b"], [9, "9", "b"]], "top": "45"}]}, {"k": "eq", "rows": ["n = 45 ÷ 9 = 5"]}]]
  },
  "exit-1": {
+  "asks": {"n": 6, "4": "How do we find how much 1 part is?"},
   "goal": "We find: how much money Saad has.",
   "steps": [
    "Read the story two times.",
    "Circle 28 and 4 times.",
-   "Draw a long bar for Lily: QR 28.",
+   "Draw a long bar for Huda: QR 28.",
    "Split it into 4 equal parts. Saad has 1 of those parts.",
    "1 part is 28 ÷ 4.",
    "So 28 = 4 × 7. s = 7. Saad has QR 7."
   ],
-  "why": "4 copies of Saad's bar make Lily's bar. Check: 4 × 7 = 28.",
+  "why": "4 copies of Saad's bar make Huda's bar. Check: 4 × 7 = 28.",
   "say": [
    "4 equal parts make QR 28.",
    "28 = 4 × 7.",
@@ -242,7 +248,7 @@
   ],
   "answer": "28 = 4 × 7. s = 7. Saad has QR 7.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "story", "nums": ["QR 28", "4 times"], "q": "How much does Saad have?"}, {"k": "story", "nums": ["QR 28", "4 times"], "q": "How much does Saad have?"}, {"k": "bar", "rows": [{"lab": "Lily", "parts": [[28, "QR 28", "o"]]}]}, {"k": "bar", "rows": [{"lab": "Lily", "n": [4, 7, "?", "o"], "top": "QR 28"}, {"lab": "Saad", "parts": [[7, "s", "g"]]}]}, [{"k": "bar", "rows": [{"lab": "Lily", "n": [4, 7, "?", "o"], "top": "QR 28"}, {"lab": "Saad", "parts": [[7, "?", "g"]]}]}, {"k": "eq", "rows": ["28 ÷ 4 = ?"]}], [{"k": "bar", "rows": [{"lab": "Lily", "n": [4, 7, "7", "o"], "top": "QR 28"}, {"lab": "Saad", "parts": [[7, "QR 7", "g"]]}]}, {"k": "eq", "rows": ["28 = 4 × 7", "s = 7"]}]]
+  "keep": [{"k": "story", "nums": ["QR 28", "4 times"], "q": "How much does Saad have?"}, {"k": "story", "nums": ["QR 28", "4 times"], "q": "How much does Saad have?"}, {"k": "bar", "rows": [{"lab": "Huda", "parts": [[28, "QR 28", "o"]]}]}, {"k": "bar", "rows": [{"lab": "Huda", "n": [4, 7, "?", "o"], "top": "QR 28"}, {"lab": "Saad", "parts": [[7, "s", "g"]]}]}, [{"k": "bar", "rows": [{"lab": "Huda", "n": [4, 7, "?", "o"], "top": "QR 28"}, {"lab": "Saad", "parts": [[7, "?", "g"]]}]}, {"k": "eq", "rows": ["28 ÷ 4 = ?"]}], [{"k": "bar", "rows": [{"lab": "Huda", "n": [4, 7, "7", "o"], "top": "QR 28"}, {"lab": "Saad", "parts": [[7, "QR 7", "g"]]}]}, {"k": "eq", "rows": ["28 = 4 × 7", "s = 7"]}]]
  },
  "pre-2": {
   "goal": "We find: how many times as many 15 is as 5.",
@@ -418,36 +424,22 @@
   "fill": ["4"]
  },
  "youdo-7": {
-  "goal": "We find: how many more pounds, and how many times as heavy.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The dog weighs 48 pounds. The cat weighs 6 pounds.",
-   "How many more? Subtract 6 from 48.",
-   "How many times? Divide 48 by 6.",
-   "So 48 − 6 = 42 pounds more, and 48 ÷ 6 = 8 times as heavy."
+   "Try 6 cards for Ali.",
+   "Mona has 6 + 12 = 18 cards.",
+   "18 ÷ 6 = 3.",
+   "So Mona has 3 times as many cards. There are other ways too."
   ],
-  "why": "More is the extra part. Times is how many copies.",
+  "why": "More means add. Times as many means multiply.",
   "say": [
-   "More: I subtract.",
-   "Times: I divide.",
-   "42 more, 8 times as heavy."
+   "Add 12 first.",
+   "Then divide.",
+   "Ali 6 Mona 18 3 times",
+   "as many"
   ],
-  "answer": "The dog weighs 42 pounds more. It is 8 times as heavy as the cat.",
-  "pic": {
-   "fp": "1ep1v5w",
-   "make": [
-    ["Build a row of 6 cubes for the cat.", {"k": "arr", "r": 1, "c": 6, "as": "cube"}],
-    ["Build 48 cubes for the dog in rows of 6.", {"k": "arr", "r": 8, "c": 6, "top": "dog: 48", "as": "cube"}],
-    ["Times: how many cat rows make the dog?", {"k": "arr", "r": 8, "c": 6, "top": "dog: 48", "hr": [0], "as": "cube"}],
-    ["More: take away 6, the same as the cat. How many cubes are left?", {"k": "arr", "r": 8, "c": 6, "top": "48 − 6 = ?", "xo": 6, "as": "cube"}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 48 pounds and 6 pounds.", {"k": "story", "nums": ["48 pounds", "6 pounds"], "q": "How many more? How many times as heavy?"}],
-    ["Draw a bar for the cat: 6. Draw a bar for the dog: 48.", {"k": "bar", "rows": [{"lab": "cat", "parts": [[6, "6", "o"]]}, {"lab": "dog", "parts": [[48, "48", "w"]]}]}],
-    ["How many more? Look at the extra part of the dog bar.", {"k": "bar", "rows": [{"lab": "cat", "parts": [[6, "6", "o"]]}, {"lab": "dog", "parts": [[6, "6", "w"], [42, "? more", "y"]]}]}],
-    ["How many times? Cut the dog bar into parts of 6.", {"k": "bar", "rows": [{"lab": "cat", "parts": [[6, "6", "o"]]}, {"lab": "dog", "n": [8, 6, "6", "g"], "under": [[0, 7, "? times 6"]]}]}],
-    ["So write 2 answers: how many more, and how many times as heavy.", {"k": "eq", "rows": ["48 − 6 = ?", "48 ÷ 6 = ?"]}]
-   ]
-  }
+  "answer": "Ali 6 Mona 18 3 times as many · Ali 4 Mona 16 4 times as many · Ali 3 Mona 15 5 times as many. Ali can have 1, 2, 3, 4, 6 or 12 cards.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Ali 6 Mona ? ? times as many"]}]], "write": [{"k": "eq", "rows": ["Ali 6 Mona ? ? times as many"]}, {"k": "eq", "rows": ["Ali 6 Mona 18 ? times as many"]}, {"k": "eq", "rows": ["Ali 6 Mona 18 3 times as many"]}, {"k": "eq", "rows": ["Ali 6 Mona 18 3 times as many", "Ali 4 Mona 16 4 times as many", "Ali 3 Mona 15 5 times as many"]}]}
  },
  "youdo-8": {
   "goal": "We find: how much the cap costs.",
@@ -468,5 +460,23 @@
   "answer": "54 = 6 × c. c = 54 ÷ 6 = 9. The cap costs QR 9.",
   "keep": [0, 1, 2, 4, [{"k": "bar", "rows": [{"lab": "Cap", "parts": [[9, "?", "y"]]}, {"lab": "Watch", "n": [6, 9, "?", "b"], "under": [[0, 5, "QR 54"]]}]}, {"k": "eq", "rows": ["54 ÷ 6 = ?"]}], [{"k": "bar", "rows": [{"lab": "Cap", "parts": [[9, "9", "y"]]}, {"lab": "Watch", "n": [6, 9, "9", "b"], "under": [[0, 5, "QR 54"]]}]}, {"k": "eq", "rows": ["c = 54 ÷ 6 = 9"]}]],
   "seePics": [-1, -1, -1, -1, -1, [{"k": "bar", "rows": [{"lab": "Cap", "parts": [[9, "?", "y"]]}, {"lab": "Watch", "n": [6, 9, "?", "b"], "under": [[0, 5, "QR 54"]]}]}, {"k": "eq", "rows": ["54 ÷ 6 = ?"]}], [{"k": "bar", "rows": [{"lab": "Cap", "parts": [[9, "?", "y"]]}, {"lab": "Watch", "n": [6, 9, "?", "b"], "under": [[0, 5, "QR 54"]]}]}, {"k": "eq", "rows": ["54 ÷ 6 = ?", "c = ?"], "size": 34}]]
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick 2 prices: QR 8 and QR 24.",
+   "24 = n × 8.",
+   "24 ÷ 8 = 3, so n = 3.",
+   "So QR 24 is 3 times as much as QR 8. There are other ways too."
+  ],
+  "why": "Division finds how many equal groups there are.",
+  "say": [
+   "Divide to find how many times",
+   "as much.",
+   "QR 24 is 3 times",
+   "as much as QR 8."
+  ],
+  "answer": "QR 24 is 3 times as much as QR 8 · QR 24 is 6 times as much as QR 4 · QR 48 is 6 times as much as QR 8. Any 2 cards work. Divide the greater price by the smaller.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["QR 24 is ? times as much as QR 8."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["QR 24 is ? times as much as QR 8."]}], [{"k": "own"}, {"k": "eq", "rows": ["QR 24 is ? times as much as QR 8."]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["QR 24 is 3 times as much as QR 8.", "QR 24 is 6 times as much as QR 4.", "QR 48 is 6 times as much as QR 8."]}]]}
  }
 }

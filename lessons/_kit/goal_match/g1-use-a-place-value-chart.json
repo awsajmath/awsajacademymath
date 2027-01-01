@@ -1,0 +1,198 @@
+{
+ "id": "G1_Use_a_place_value_chart",
+ "module": "g1_use_a_place_value_chart",
+ "gap": "The goal is 1 digit in each column. The Exit had no digits to write in the chart, and no You Do practiced it.",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-6"
+  ],
+  [
+   "youdo-2",
+   "youdo-5"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Write the digits in the chart.\", svg=chart(4, 6, digits=(None, None)), work=AN(fr(NUM), \"46\"), a=\"4 in Tens, 6 in Ones. 46.\")",
+   "g": {
+    "intro": "In this problem we write 1 digit in each column.",
+    "teach": "4 rods are 4 tens. 6 cubes are 6 ones. Write 4, then 6: 46.",
+    "how": [
+     "Count the rods. Write 4 under Tens.",
+     "Count the cubes. Write 6 under Ones.",
+     "Read the number: 46."
+    ],
+    "say": "A rod is *1 ten*. / A cube is 1 one. | I write [4] in Tens / and [6] in Ones. / The number is [46].",
+    "tier": "Count the rods only. Write 1 digit under Tens.",
+    "watch": "Writing 40 under Tens. Response: “How many rods? Write 1 digit.”",
+    "concrete": [
+     "Put a Tens | Ones mat on the desk.",
+     "Put 4 rods under Tens. Put 6 cubes under Ones.",
+     "Put 1 digit card under each column."
+    ],
+    "visual": [
+     "Draw a Tens | Ones chart.",
+     "Draw 4 sticks and 6 dots.",
+     "Write 4 and 6 under them."
+    ],
+    "words": "The column gives the value. 4 in Tens is 40. 6 in Ones is 6.",
+    "best": [
+     {
+      "k": "pvchart",
+      "cols": [
+       "T",
+       "O"
+      ],
+      "digits": 46
+     },
+     {
+      "k": "base10",
+      "a": 46,
+      "op": "show",
+      "cols": [
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "bundles",
+      "tens": 4,
+      "ones": 6
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "How many digits go in 1 column?",
+    "right": "4 in Tens, 6 in Ones. The number is 46.",
+    "mistake": "Writes 40 under Tens: writes the value, not 1 digit."
+   },
+   "steps": {
+    "goal": "We find: the digit in each column and the number.",
+    "steps": [
+     "Count the rods under Tens. There are 4.",
+     "Write 4 under Tens. Count the cubes: there are 6.",
+     "Write 6 under Ones.",
+     "So 4 tens and 6 ones is 46."
+    ],
+    "why": "4 in Tens is 40. 6 in Ones is 6. 40 and 6 is 46.",
+    "say": [
+     "4 rods: 4 in Tens.",
+     "6 cubes: 6 in Ones.",
+     "The number is 46."
+    ],
+    "answer": "4 in Tens, 6 in Ones. The number is 46.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M44 60H154V212H44Z",
+        "o"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        99,
+        258,
+        "4",
+        "b",
+        44
+       ],
+       [
+        "path",
+        "M200 60H378V218H200Z",
+        "o"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        99,
+        258,
+        "4",
+        "b",
+        44
+       ],
+       [
+        "t",
+        289,
+        258,
+        "6",
+        "b",
+        44
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         99,
+         258,
+         "4",
+         "b",
+         44
+        ],
+        [
+         "t",
+         289,
+         258,
+         "6",
+         "b",
+         44
+        ]
+       ],
+       "h": 250
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "40 + 6 = {b:46}",
+         38
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "t",
+     99,
+     258,
+     "4",
+     "r",
+     44
+    ],
+    [
+     "t",
+     289,
+     258,
+     "6",
+     "r",
+     44
+    ]
+   ],
+   "line": "Writes 1 digit in each column: 46.",
+   "materials": "4 ten rods, 6 cubes, a Tens and Ones mat"
+  }
+ }
+}

@@ -89,7 +89,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Color a necklace with your rule. Say: “My rule is ___.”",
              svg=plate_ring([], n=12, R=130, s=46, necklace=True), work="",
-             a="any rule repeated (e.g. red, red, blue 3 times); child says “My rule is red, red, blue.”"),
+             a="any rule repeated (e.g. red, red, blue 4 times); child says “My rule is red, red, blue.”"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -374,6 +374,6 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use cubes to show your rule 2 times.', correct_when='Builds it: the same 3-color rule in both boxes (e.g. red, blue, yellow)', tool={'k': 'patternmaker', 'pattern': 'ABC', 'items': 'colors', 'blanks': 0, 'repeats': 2}),
     ],
     "exit": [
-        dict(mode='say', prompt='Say: “My rule is ___.”?', frame='My rule is ___.', correct_when='Says it (or points while the adult says it): any rule repeated (e.g. red, red, blue 3 times); child says “My rule is red, red, blue.”', tool={'k': 'patternmaker', 'pattern': 'AAB', 'items': 'colors', 'blanks': 0, 'repeats': 4}),
+        dict(mode='say', prompt='Say: “My rule is ___.”?', frame='My rule is ___.', correct_when='Says it (or points while the adult says it): any rule repeated (e.g. red, red, blue 4 times); child says “My rule is red, red, blue.”', tool={'k': 'patternmaker', 'pattern': 'AAB', 'items': 'colors', 'blanks': 0, 'repeats': 4}),
     ],
 })

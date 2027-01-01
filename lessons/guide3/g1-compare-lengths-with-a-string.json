@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "This time we look for the shorter one.",
-   "ask": "Does the mat stop before the string?",
+   "say": "The string was on path A, and now it is straight.",
+   "ask": "Is the straight string longer than path B?",
    "look_for": {
-    "right": "mat",
-    "mistake": "Circles bench: looks for the longer one."
+    "right": "A",
+    "mistake": "Circles B: looks only at how far A goes across."
    }
   },
   {
@@ -93,20 +93,20 @@
   },
   {
    "n": 11,
-   "say": "Compare each one with the string.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is the crayon shorter than the string?",
    "look_for": {
-    "right": "ribbon",
-    "mistake": "Circles crayon: finds the shorter one."
+    "right": "Mariam: ribbon",
+    "mistake": "Hamad: finds the shorter one."
    }
   },
   {
    "n": 12,
-   "say": "The string was on path A, and now it is straight.",
-   "ask": "Is the straight string longer than path B?",
+   "say": "This time we look for the shorter one.",
+   "ask": "Does the mat stop before the string?",
    "look_for": {
-    "right": "A",
-    "mistake": "Circles B: looks only at how far A goes across."
+    "right": "mat",
+    "mistake": "Circles bench: looks for the longer one."
    }
   },
   {
@@ -156,20 +156,20 @@
   },
   {
    "n": 18,
-   "say": "There is no picture, so draw 3 lines to help.",
-   "ask": "Which line is as long as the string?",
+   "say": "Start at the left line. Look at both ends.",
+   "ask": "Where can the end of the belt be?",
    "look_for": {
-    "right": "rug",
-    "mistake": "Circles door: hears string and picks the match."
+    "right": "The belt is between the book and the string. Check: longer than the book, shorter than the string.",
+    "mistake": "Draws a belt longer than the string."
    }
   },
   {
    "n": 19,
    "say": "Mark your own work with a colored pen.",
-   "ask": "How does the string help us?",
+   "ask": "Does the belt stop before the string?",
    "look_for": {
-    "right": "1: longer · 2: belt · 3: stick · 4: rug",
-    "mistake": "4: circles door: does not draw the rug longer."
+    "right": "1: longer · 2: belt · 3: stick · 4: The belt is between the book and the string. Check: longer than the book, shorter than the string.",
+    "mistake": "2: Circles scarf: finds the longer one."
    }
   },
   {
@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Show me what you know on your own.",
+   "ask": "Which one is shorter than the string?",
+   "look_for": {
+    "right": "stick",
+    "mistake": "Circles broom: finds the longer one."
+   }
+  },
+  {
+   "n": 23,
    "say": "The string was on path A, and now it is straight.",
    "ask": "Is the straight string shorter than path B?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "This time, start with the longest.",
    "ask": "Which one is longer than the string?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Look where Hamad starts the string.",
    "ask": "Where must the string start?",
    "look_for": {
@@ -218,12 +227,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Show me what you know on your own.",
-   "ask": "Which one is shorter than the string?",
+   "n": 26,
+   "say": "Make your path turn or bend.",
+   "ask": "Is a straight path or a bent path longer?",
    "look_for": {
-    "right": "stick",
-    "mistake": "Circles broom: finds the longer one."
+    "right": "Both paths are longer than the string. Any path that is not straight is longer. Check with string.",
+    "mistake": "Draws the same straight path again."
    }
   }
  ]

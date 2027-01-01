@@ -58,8 +58,8 @@
   const ALIAS = { trees: 'forest', palm: 'palms', children: 'child', 'palm tree': 'palms', 'palm trees': 'palms', playground: 'slide' };
   function pic(kind, x, y, s) {
     const k0 = lc(kind), k = ALIAS[k0] || k0, T2 = (window.AwsajTools2 || {}).ICON || {};
-    const c = COL[k] || (P1 ? P1.kindCol(k) : '#e53935');
-    let body = OWN[k] ? OWN[k](c) : T2[k] ? T2[k](c) : null;
+    const c = (OWN[k] && window.AwsajSlide && window.AwsajSlide.shapeCol(k)) || COL[k] || (P1 ? P1.kindCol(k) : '#e53935');
+    let body = (window.AwsajSlide && window.AwsajSlide.art(k, c)) || (OWN[k] ? OWN[k](c) : T2[k] ? T2[k](c) : null);
     if (body) return `<svg x="${x}" y="${y}" width="${s}" height="${s}" viewBox="0 0 100 100" overflow="visible">${body}</svg>`;
     if (P1 && P1.hasKind(k)) return P1.pic(k, c, x, y, s);
     const mp = window.AwsajMapPics && window.AwsajMapPics(k); if (mp) return `<svg x="${x}" y="${y}" width="${s}" height="${s}" viewBox="0 0 100 100" overflow="visible">${mp()}</svg>`;
@@ -112,7 +112,7 @@
     if (R.two) { const d = 170 * R.sc, one = x => refSVG(Object.assign({}, R, { two: false, cx: x, x0: x - R.w / 2, x1: x + R.w / 2 }), open); return one(R.cx - d) + one(R.cx + d); }
     const st = `fill="#c98a4a" ${SW}`;
     if (R.k === 'table') return `<rect x="${R.x0}" y="${R.top}" width="${R.w}" height="24" rx="6" ${st}/><rect x="${R.x0 + 16}" y="${R.top + 24}" width="22" height="${R.floor - R.top - 24}" ${st}/><rect x="${R.x1 - 38}" y="${R.top + 24}" width="22" height="${R.floor - R.top - 24}" ${st}/>`;
-    if (R.k === 'chair') return `<rect x="${R.x1 - 26}" y="${R.top - 140}" width="22" height="160" ${st}/><rect x="${R.x0}" y="${R.top}" width="${R.w}" height="22" rx="5" ${st}/><rect x="${R.x0 + 8}" y="${R.top + 22}" width="18" height="${R.floor - R.top - 22}" ${st}/><rect x="${R.x1 - 26}" y="${R.top + 22}" width="18" height="${R.floor - R.top - 22}" ${st}/>`;
+    if (R.k === 'chair') return `<rect x="${R.x1 - 26}" y="${R.top - 140}" width="22" height="160" ${st.replace("#c98a4a", "#2f6fd0")}/><rect x="${R.x0}" y="${R.top}" width="${R.w}" height="22" rx="5" ${st.replace("#c98a4a", "#2f6fd0")}/><rect x="${R.x0 + 8}" y="${R.top + 22}" width="18" height="${R.floor - R.top - 22}" ${st.replace("#c98a4a", "#2f6fd0")}/><rect x="${R.x1 - 26}" y="${R.top + 22}" width="18" height="${R.floor - R.top - 22}" ${st.replace("#c98a4a", "#2f6fd0")}/>`;      // blue, as on the slides
     if (R.k === 'bench') return `<rect x="${R.x0}" y="${R.top - 70}" width="${R.w}" height="18" rx="5" ${st}/><rect x="${R.x0}" y="${R.top}" width="${R.w}" height="20" rx="5" ${st}/><rect x="${R.x0 + 20}" y="${R.top + 20}" width="16" height="${R.floor - R.top - 20}" fill="#555"/><rect x="${R.x1 - 36}" y="${R.top + 20}" width="16" height="${R.floor - R.top - 20}" fill="#555"/>`;
     if (R.k === 'box') return open ? `<path d="M${R.x0} ${R.top} l-30 -40 M${R.x1} ${R.top} l30 -40" stroke="#b0743c" stroke-width="10" stroke-linecap="round"/><rect x="${R.x0}" y="${R.top}" width="${R.w}" height="${R.floor - R.top}" fill="#d9a05b" ${SW}/>`
       : `<rect x="${R.x0}" y="${R.top}" width="${R.w}" height="${R.floor - R.top}" fill="#d9a05b" ${SW}/><rect x="${R.x0 - 8}" y="${R.top - 4}" width="${R.w + 16}" height="22" fill="#c98a4a" ${SW}/>`;

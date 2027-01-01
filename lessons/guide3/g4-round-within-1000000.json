@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "Look 1 column to the right: the ten thousands.",
-   "ask": "What does 350,931 round to?",
+   "say": "Look one column to the right for each place.",
+   "ask": "What is 547,639 to each place?",
    "look_for": {
-    "right": "400,000",
-    "mistake": "Looks at the 3 and writes 300,000."
+    "right": "547,600; 548,000; 550,000; 500,000",
+    "mistake": "Writes 547,000 for the nearest thousand: does not round up for the 6 hundreds."
    }
   },
   {
    "n": 10,
-   "say": "Halfway is 650,000.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What does 620,000 round to?",
    "look_for": {
-    "right": "600,000",
-    "mistake": "Writes 700,000: always rounds up."
+    "right": "Jassim: 600,000",
+    "mistake": "Reem: always rounds up."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Look one column to the right for each place.",
-   "ask": "What is 547,639 to each place?",
+   "say": "Look 1 column to the right: the ten thousands.",
+   "ask": "What does 350,931 round to?",
    "look_for": {
-    "right": "547,600; 548,000; 550,000; 500,000",
-    "mistake": "Writes 547,000 for the nearest thousand: does not round up for the 6 hundreds."
+    "right": "400,000",
+    "mistake": "Looks at the 3 and writes 300,000."
    }
   },
   {
@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Check if 8 boxes are enough.",
-   "ask": "Is Laith right?",
+   "say": "Find the ten thousand before and after. Then find halfway.",
+   "ask": "Is 57,348 before or after 55,000?",
    "look_for": {
-    "right": "False. Amir needs 9 boxes.",
-    "mistake": "Circles True: rounds 84 down to 80."
+    "right": "False. 60,000",
+    "mistake": "Circles True: keeps the 5 and does not look at the 7."
    }
   },
   {
@@ -138,105 +138,6 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What does 230,000 round to?",
-   "look_for": {
-    "right": "500,000",
-    "mistake": "Writes 300,000 for 230,000: always rounds up."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What does 230,000 round to?",
-   "look_for": {
-    "right": "800,000",
-    "mistake": "Writes 300,000 for 230,000: always rounds up."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What does 230,000 round to?",
-   "look_for": {
-    "right": "1: 200,000 · 2: 500,000 · 3: 800,000",
-    "mistake": "Writes 300,000 for 230,000: always rounds up."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What is 362,815 to the nearest 100,000 and 10,000?",
-   "look_for": {
-    "right": "1: 400,000; 360,000 · 2: 765,000",
-    "mistake": "Writes 300,000 for the nearest 100,000: looks at the 3, not the 6."
-   }
-  },
-  {
-   "n": 20,
-   "say": "5 or more goes to the next multiple.",
-   "ask": "What do 64,500 and 185,000 round to?",
-   "look_for": {
-    "right": "60,000; 190,000",
-    "mistake": "Writes 180,000: rounds halfway down."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Halfway rounds to the next multiple.",
-   "ask": "What do 612,000 and 450,000 round to?",
-   "look_for": {
-    "right": "600,000; 500,000",
-    "mistake": "Writes 400,000 for 450,000: rounds halfway down."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Look one column to the right for each place.",
-   "ask": "What is 432,442 to each place?",
-   "look_for": {
-    "right": "432,400; 432,000; 430,000; 400,000",
-    "mistake": "Writes 433,000: rounds up every time."
-   }
-  },
-  {
-   "n": 23,
-   "say": "350,000 is halfway, so it rounds up.",
-   "ask": "Which number rounds to 300,000?",
-   "look_for": {
-    "right": "c) 275,600",
-    "mistake": "Circles d) 350,000: thinks halfway rounds down."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Find the digit that decides each one.",
-   "ask": "Which sentence is true?",
-   "look_for": {
-    "right": "True; False (800,000)",
-    "mistake": "Circles True for both because of the 9s."
-   }
-  },
-  {
-   "n": 25,
-   "say": "650,000 rounds to 700,000.",
-   "ask": "What are the smallest and greatest numbers?",
-   "look_for": {
-    "right": "550,000; 649,999",
-    "mistake": "Writes 650,000 as the greatest: forgets that halfway rounds up."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Check if 6 boxes are enough.",
-   "ask": "Is Yousef right?",
-   "look_for": {
-    "right": "False. Dana needs 7 boxes.",
-    "mistake": "Circles True: rounds 63 down to 60."
-   }
-  },
-  {
-   "n": 27,
    "say": "A number rounded to 1,000 ends in 000.",
    "ask": "What does 46,538 round to?",
    "look_for": {
@@ -245,7 +146,115 @@
    }
   },
   {
+   "n": 17,
+   "say": "5 or more goes to the next multiple.",
+   "ask": "What do 64,500 and 185,000 round to?",
+   "look_for": {
+    "right": "60,000; 190,000",
+    "mistake": "Writes 180,000: rounds halfway down."
+   }
+  },
+  {
+   "n": 18,
+   "say": "The ten thousands digit must be 5 or more.",
+   "ask": "What is halfway between 300,000 and 400,000?",
+   "look_for": {
+    "right": "360,000 · 389,500 · 351,200. Any number from 350,000 to 399,999.",
+    "mistake": "Writes 320,000, but it rounds to 300,000."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What does 230,000 round to?",
+   "look_for": {
+    "right": "1: 200,000 · 2: c) 47,000 · 3: 60,000; 190,000 · 4: 360,000 · 389,500 · 351,200. Any number from 350,000 to 399,999.",
+    "mistake": "Writes 300,000 for 230,000: always rounds up."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 362,815 to the nearest 100,000 and 10,000?",
+   "look_for": {
+    "right": "1: 400,000; 360,000 · 2: 765,000",
+    "mistake": "Writes 300,000 for the nearest 100,000: looks at the 3, not the 6."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What does 230,000 round to?",
+   "look_for": {
+    "right": "800,000",
+    "mistake": "Writes 300,000 for 230,000: always rounds up."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Halfway rounds to the next multiple.",
+   "ask": "What do 612,000 and 450,000 round to?",
+   "look_for": {
+    "right": "600,000; 500,000",
+    "mistake": "Writes 400,000 for 450,000: rounds halfway down."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What does 230,000 round to?",
+   "look_for": {
+    "right": "500,000",
+    "mistake": "Writes 300,000 for 230,000: always rounds up."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Look one column to the right for each place.",
+   "ask": "What is 432,442 to each place?",
+   "look_for": {
+    "right": "432,400; 432,000; 430,000; 400,000",
+    "mistake": "Writes 433,000: rounds up every time."
+   }
+  },
+  {
+   "n": 25,
+   "say": "350,000 is halfway, so it rounds up.",
+   "ask": "Which number rounds to 300,000?",
+   "look_for": {
+    "right": "c) 275,600",
+    "mistake": "Circles d) 350,000: thinks halfway rounds down."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Find the digit that decides each one.",
+   "ask": "Which sentence is true?",
+   "look_for": {
+    "right": "True; False (800,000)",
+    "mistake": "Circles True for both because of the 9s."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Check if 6 boxes are enough.",
+   "ask": "Is Yousef right?",
+   "look_for": {
+    "right": "False. Dana needs 7 boxes.",
+    "mistake": "Circles True: rounds 63 down to 60."
+   }
+  },
+  {
    "n": 28,
+   "say": "Look at the ten thousands digit.",
+   "ask": "What is halfway between 600,000 and 700,000?",
+   "look_for": {
+    "right": "0, 1, 2, 3 and 4. 653,000 rounds to 700,000.",
+    "mistake": "Writes 5, but 653,000 rounds up to 700,000."
+   }
+  },
+  {
+   "n": 29,
    "say": "Check if 8 boxes are enough.",
    "ask": "How many boxes does the cafe need?",
    "look_for": {

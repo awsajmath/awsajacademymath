@@ -174,22 +174,27 @@
   "answer": "1 side is 7 cm."
  },
  "exit-0": {
-  "goal": "We find: the perimeter of the regular pentagon.",
+  "goal": "We find: the perimeter of A and of B.",
   "steps": [
-   "The pentagon is regular. All 5 sides are equal. Each side is 5 cm.",
-   "5 sides of 5 cm: 5 × 5.",
-   "Count in 5s, 5 jumps: 5, 10, 15, 20.",
-   "So 5 × 5 = 25. The perimeter is 25 cm."
+   "A: the sides are not all equal. Add every side.",
+   "4 + 5 + 7 + 4 = 20. The perimeter of A is 20 cm.",
+   "B is regular. All 5 sides are 5 cm.",
+   "5 sides of 5 cm: 5 × 5 = 25.",
+   "So A is 20 cm and B is 25 cm."
   ],
-  "why": "All 5 sides are the same length. 5 sides of 5 is 5 × 5.",
+  "why": "Perimeter is the distance all the way around. We count every side once.",
   "say": [
-   "All the sides are equal.",
-   "Count in 5s, 5 jumps.",
-   "The perimeter is 25 cm."
+   "Add every side of A: 20.",
+   "B has 5 equal sides.",
+   "5 × 5 = 25."
   ],
-  "answer": "The perimeter is 25 cm.",
-  "note": "The answer key is empty. The answer (25 cm) is worked out from the card's numbers.",
-  "keep": [{"k": "shape", "shapes": [{"reg": 5, "sides": ["5 cm", "5 cm", "5 cm", "5 cm", "5 cm"], "ticks": [1, 1, 1, 1, 1]}]}, [{"k": "shape", "shapes": [{"reg": 5, "sides": ["5 cm", "5 cm", "5 cm", "5 cm", "5 cm"], "ticks": [1, 1, 1, 1, 1]}]}, {"k": "eq", "rows": ["5 × 5 = ?"]}], {"k": "line", "lo": 0, "hi": 25, "step": 5, "lab": [0, 5, 10, 15, 20], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]], "ask": [25]}, [{"k": "line", "lo": 0, "hi": 25, "step": 5, "lab": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]]}, {"k": "eq", "rows": ["5 × 5 = 25"]}]]
+  "answer": "The perimeter of A is 20 cm. The perimeter of B is 25 cm.",
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 4], [4, 4], [7, 0], [0, 0]], "sides": ["4 cm", "5 cm", "7 cm", "4 cm"]}]}, [{"k": "shape", "shapes": [{"p": [[0, 4], [4, 4], [7, 0], [0, 0]], "sides": ["4 cm", "5 cm", "7 cm", "4 cm"], "trace": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["4 + 5 + 7 + 4 = 20"]}], {"k": "shape", "shapes": [{"reg": 5, "sides": ["5 cm", "5 cm", "5 cm", "5 cm", "5 cm"], "ticks": [1, 1, 1, 1, 1]}]}, [{"k": "shape", "shapes": [{"reg": 5, "sides": ["5 cm", "5 cm", "5 cm", "5 cm", "5 cm"], "ticks": [1, 1, 1, 1, 1]}]}, {"k": "eq", "rows": ["5 × 5 = 25"]}], {"k": "tab", "head": ["", "perimeter"], "rows": [["A", "20 cm"], ["B", "25 cm"]]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "20",
+   "25"
+  ]
  },
  "youdo-5": {
   "goal": "We find: the perimeter of the rectangle.",
@@ -261,12 +266,12 @@
     {"k": "bar", "rows": [{"top": "90", "parts": [[50, "50", "o"], [40, "40", "g"]]}]},
     {"k": "area", "w": [10, 8], "h": [5], "wl": ["10", ""], "cells": [["50", "40"]], "hi": [[0, 0]]},
     {"k": "area", "w": [10, 8], "h": [5], "wl": ["10", "?"], "cells": [["50", "40"]], "hi": [[0, 1]]},
-    [{"k": "area", "w": [10, 8], "h": [5], "wl": ["10", "8"], "cells": [["50", "40"]], "hi": []}, {"k": "eq", "rows": ["10 + 8 = ?"]}]
+    [{"k": "area", "w": [10, 8], "h": [5], "wl": ["10", "8"], "cells": [["50", "40"]], "hi": []}, {"k": "eq", "rows": ["10 + 8 = 18"]}]
    ]
   }
  },
  "warm-3": {
-  "goal": "We find: 500 − 125 = .",
+  "goal": "We find: 500 − 125 = ?",
   "steps": [
    "Write 500 over 125, ones under ones.",
    "Ones: 0 is less than 5, and there are no tens.",
@@ -285,7 +290,7 @@
   "answer": "500 − 125 = 375."
  },
  "warm-2": {
-  "goal": "We find: 250 + 350 = .",
+  "goal": "We find: 250 + 350 = ?",
   "steps": [
    "Write 250 over 350, ones under ones.",
    "Ones: 0 + 0 = 0.",
@@ -319,6 +324,7 @@
   "answer": "A square has 4 lines of symmetry."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Do the 6 corners look the same or different?"},
   "goal": "We decide: is the hexagon regular?",
   "steps": [
    "Every side has the same mark. The 6 sides are equal.",
@@ -343,6 +349,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 5, "1": "Are all 4 sides of B equal?"},
   "goal": "We find: the shapes where 1 side × the number of sides works.",
   "steps": [
    "This works only when all the sides are equal.",
@@ -408,35 +415,39 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the perimeter of the octagon.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "3 equal sides are 21 cm. Find 1 side: 21 ÷ 3 = 7.",
-   "1 side is 7 cm. An octagon has 8 equal sides.",
-   "So 7 × 8 = 56. The perimeter is 56 cm."
+   "Find a number in the 4s and the 6s: 24.",
+   "Square: 24 ÷ 4 = 6 cm.",
+   "Hexagon: 24 ÷ 6 = 4 cm.",
+   "So the sides are 6 cm and 4 cm. There are other ways too."
   ],
-  "why": "In a regular shape all sides are equal. Find 1 side, then multiply.",
+  "why": "Perimeter is 1 side × the number of sides.",
   "say": [
-   "1 side is 7 cm.",
-   "There are 8 sides.",
-   "7 times 8 is 56."
+   "A square has 4 sides.",
+   "A hexagon has 6 sides.",
+   "Square: 4 × 6 cm = 24 cm",
+   "Hexagon: 6 × 4 cm = 24 cm"
   ],
-  "answer": "The perimeter of the octagon is 56 cm.",
-  "pic": {
-   "fp": "18nmrp3",
-   "make": [
-    ["Cut a string of 21 cm. This is 3 sides of the octagon.", {"k": "rule", "hi": 21, "unit": "cm", "obj": [0, 21, "21 cm"]}],
-    ["Fold the string into 3 equal parts. How long is 1 part?", {"k": "bar", "rows": [{"top": "21 cm", "parts": [[7, "?", "o"], [7, "?", "o"], [7, "?", "o"]]}]}],
-    ["1 part is 7 cm. Cut the 3 parts.", {"k": "bar", "rows": [{"top": "21 cm", "parts": [[7, "7 cm", "o"], [7, "7 cm", "o"], [7, "7 cm", "o"]]}]}],
-    ["Put 1 piece on each side of the octagon. Cut more pieces for the other sides.", {"k": "own", "marks": [["path", "M50.5,18 L96.4,18 L128.9,50.5 L128.9,96.4", "r"]]}]
-   ],
-   "see": [
-    ["Look at the octagon. Count its sides.", {"k": "own", "marks": []}],
-    ["It has 8 equal sides. The 3 red sides are 21 cm in all.", {"k": "own", "marks": [["path", "M50.5,18 L96.4,18 L128.9,50.5 L128.9,96.4", "r"], ["t", 146, 24, "21 cm", "r", 15]], "crop": [-22, -14, 200, 170]}],
-    ["Share 21 cm between the 3 sides. 21 ÷ 3 = ?", [{"k": "own", "marks": [["path", "M50.5,18 L96.4,18 L128.9,50.5 L128.9,96.4", "r"], ["t", 146, 24, "21 cm", "r", 15]], "crop": [-22, -14, 200, 170], "h": 170}, {"k": "bar", "rows": [{"lab": "3 sides", "parts": [[7, "?", "o"], [7, "?", "o"], [7, "?", "o"]], "top": "21 cm"}]}]],
-    ["21 ÷ 3 = 7. Each side is 7 cm.", [{"k": "own", "marks": [["path", "M50.5,18 L96.4,18 L128.9,50.5 L128.9,96.4", "r"], ["t", 146, 24, "21 cm", "r", 15]], "crop": [-22, -14, 200, 170], "h": 170}, {"k": "bar", "rows": [{"lab": "3 sides", "parts": [[7, "7 cm", "o"], [7, "7 cm", "o"], [7, "7 cm", "o"]], "top": "21 cm"}]}]],
-    ["So go around all 8 sides. Multiply 7 by the number of sides.", [{"k": "own", "marks": [["path", "M96.4,18 L128.9,50.5 L128.9,96.4 L96.4,128.9 L50.5,128.9 L18,96.4 L18,50.5 L50.5,18 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "3 sides", "parts": [[7, "7", "o"], [7, "7", "o"], [7, "7", "o"]], "top": "21 cm"}, {"lab": "8 sides", "parts": [[7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"]], "under": [[0, 7, "? cm"]]}]}]]
-   ]
-  },
-  "fill": ["56"]
+  "answer": "Square: 4 × 6 cm = 24 cm Hexagon: 6 × 4 cm = 24 cm · Square: 4 × 9 cm = 36 cm Hexagon: 6 × 6 cm = 36 cm. Also square 3 cm and hexagon 2 cm.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Square: 4 × ? cm = 24 cm Hexagon: 6 × ? cm = 24 cm"]}]], "write": [{"k": "eq", "rows": ["Square: 4 × ? cm = 24 cm Hexagon: 6 × ? cm = 24 cm"]}, {"k": "eq", "rows": ["Square: 4 × 6 cm = 24 cm Hexagon: 6 × 4 cm = 24 cm"]}, {"k": "eq", "rows": ["Square: 4 × 6 cm = 24 cm Hexagon: 6 × 4 cm = 24 cm"]}, {"k": "eq", "rows": ["Square: 4 × 6 cm = 24 cm Hexagon: 6 × 4 cm = 24 cm", "Square: 4 × 9 cm = 36 cm Hexagon: 6 × 6 cm = 36 cm"]}]}
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "The number of sides × 1 side = 30.",
+   "5 × 6 = 30.",
+   "A regular pentagon has 5 equal sides.",
+   "So it can have 5 sides of 6 cm. There are other ways too."
+  ],
+  "why": "Equal sides mean we can multiply.",
+  "say": [
+   "All the sides",
+   "of a regular polygon are equal.",
+   "5 sides × 6 cm",
+   "= 30 cm"
+  ],
+  "answer": "5 sides × 6 cm = 30 cm · 6 sides × 5 cm = 30 cm · 3 sides × 10 cm = 30 cm. Also 10 sides of 3 cm, or 15 sides of 2 cm.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? sides × ? cm = 30 cm"]}]], "write": [{"k": "eq", "rows": ["? sides × ? cm = 30 cm"]}, {"k": "eq", "rows": ["5 sides × 6 cm = 30 cm"]}, {"k": "eq", "rows": ["5 sides × 6 cm = 30 cm"]}, {"k": "eq", "rows": ["5 sides × 6 cm = 30 cm", "6 sides × 5 cm = 30 cm", "3 sides × 10 cm = 30 cm"]}]}
  }
 }

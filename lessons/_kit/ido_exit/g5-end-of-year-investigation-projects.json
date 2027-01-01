@@ -1,0 +1,11 @@
+{
+ "id": "G5_Endofyear_investigation_projects",
+ "module": "g5_endofyear_investigation_projects",
+ "gap": "The second Exit question asks what fraction of a group chose a color. No I Do finds a fraction of a group.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ]
+}

@@ -84,20 +84,20 @@
   },
   {
    "n": 10,
-   "say": "Line up the points, then add.",
-   "ask": "What is the total cost?",
+   "say": "This has 2 steps. First the cups, then what is left.",
+   "ask": "What do we find first?",
    "look_for": {
-    "right": "QR 6.75",
-    "mistake": "Writes QR 6.57: puts the 7 tenths and 5 hundredths in the wrong places."
+    "right": "700 mL (2 × 150 = 300, 1,000 − 300 = 700)",
+    "mistake": "Writes 300 mL: finds the cups and stops."
    }
   },
   {
    "n": 11,
-   "say": "Change 2 kg to 2,000 g first.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How much flour is left?",
    "look_for": {
-    "right": "1,250 g (2 kg = 2,000 g)",
-    "mistake": "Writes 748: takes 2 from 750."
+    "right": "Omar: 1,250 g (2 kg = 2,000 g)",
+    "mistake": "Amna: takes 2 from 750 and mixes units."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Share 12 pounds into 6 equal parts, then change pounds to ounces.",
-   "ask": "How many pounds and ounces does 1 book weigh?",
+   "say": "1 L is 1,000 mL.",
+   "ask": "How many mL are in 1 L?",
    "look_for": {
-    "right": "2 pounds · 32 ounces",
-    "mistake": "Writes 72 pounds: multiplies 12 × 6 instead of sharing 12 into 6."
+    "right": "3 cups of 100 mL. 700 mL is left · 3 cups of 250 mL. 250 mL is left · 3 cups of 300 mL. 100 mL is left. Each cup must be less than 334 mL.",
+    "mistake": "Pours more than 1,000 mL."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 50 km · 2: 600 g · 3: 35 minutes (20 + 15) · 4: 2 pounds · 32 ounces (12 ÷ 6 = 2, 2 × 16 = 32)",
+    "right": "1: 50 km · 2: 600 g · 3: 35 minutes (20 + 15) · 4: 3 cups of 100 mL. 700 mL is left · 3 cups of 250 mL. 250 mL is left · 3 cups of 300 mL. 100 mL is left. Each cup must be less than 334 mL.",
     "mistake": "2: Writes 75 minutes: subtracts 1140 from 1215 as if 1 hour is 100 minutes."
    }
   },
@@ -177,17 +177,17 @@
    "say": "Work alone and show me what you learned today.",
    "ask": "How much juice is left?",
    "look_for": {
-    "right": "1: 400 mL (3 × 200 = 600, 1,000 − 600 = 400) · 2: 6:55 a.m.",
+    "right": "1: 400 mL (3 × 200 = 600, 1,000 − 600 = 400) · 2: 9:55 a.m.",
     "mistake": "Writes 997: takes 3 from 1,000 instead of 600 mL."
    }
   },
   {
    "n": 21,
-   "say": "Change 1 L to 1,000 mL first.",
-   "ask": "How much water is left?",
+   "say": "Line up the points, then add.",
+   "ask": "What is the total cost?",
    "look_for": {
-    "right": "600 mL (1 L = 1,000 mL)",
-    "mistake": "Writes 399: takes 1 from 400, mixes up L and mL."
+    "right": "QR 6.75",
+    "mistake": "Writes QR 6.57: puts the 7 tenths and 5 hundredths in the wrong places."
    }
   },
   {
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Find the cost first, then the change.",
-   "ask": "What are the cost and the change?",
+   "say": "Add the 2 prices. Then find the change.",
+   "ask": "How much must Omar spend to get less than QR 5?",
    "look_for": {
-    "right": "cost QR 13",
-    "mistake": "Stops at the cost and forgets the change."
+    "right": "QR 20 − QR 7.50 − QR 8.00 = QR 4.50 · QR 20 − QR 7.50 − QR 9.50 = QR 3 · QR 20 − QR 8.00 − QR 9.50 = QR 2.50. These are the only 3 ways. The pen costs too little.",
+    "mistake": "Finds the total, but not the change."
    }
   }
  ]

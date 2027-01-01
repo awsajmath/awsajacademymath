@@ -4,6 +4,8 @@
 // step must show it.
 //   python3 -m http.server PORT (repo root), then: node lessons/_kit/handoff/team/tests/tenframe_round2_test.js PORT
 'use strict';
+require('./teacher_view.js');
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8991);
@@ -17,19 +19,19 @@ const CASES = [
   ['count 8', 'Count the dots. How many?', [], null, { count: 8 }, { n: 3, total: 8, ans: 8, has: ['Count on: 6, 7, 8.', 'There are 8.', '5 and 3 make 8.'], nums: 3 }],
   ['count 13', 'Count the counters.', [], null, { count: 10, count2: 3 }, { n: 3, total: 13, ans: 13, has: ['A full frame is 10.', 'Count on: 11, 12, 13.', '10 and 3 make 13.'], nums: 3 }],
   ['count "seven ="', 'seven =', [], null, { count: 7 }, { n: 3, total: 7, ans: 7, has: ['There are 7.'] }],
-  ['count: answer not on the picture', 'Count the counters.', [7], null, { count: 8 }, null],
+  ['count: answer not on the picture', 'Count the counters.', [7], null, { count: 8 }, { says: ['5 and 2 make 7.'] }],
   ['count: "how many red"', 'How many counters are red?', [], null, { count: 4, count2: 3, frames: 1 }, null],
   ['double 6', 'Double 6 =', [], null, { count: 6, count2: 6, frames: 2 }, { n: 4, total: 12, ans: 12, has: ['Put in 6.', 'Double means 6 and 6 more.', 'Make a ten. Move 4.', '10 and 2 make 12. Double 6 is 12.', 'Double is the number 2 times.'], eq: 'Double', full: 0 }],
   ['double 4', 'Double 4 is', [], null, { count: 4, count2: 4 }, { n: 3, total: 8, ans: 8, has: ['4 and 4 make 8. Double 4 is 8.'] }],
   ['double 2 (draw)', '★Draw the same in the bottom row. Show double 2.2 dots drawn in the bottom row: double 2 is 4', [], null, { count: 2, count2: 2 }, { n: 3, total: 4, ans: 4, has: ['Double 2 is 4.'] }],
-  ['double: no number', 'Extra PracticeDoubles to 10 (find a double) ★★★ Circle 2 cards that make a double.', [5, 5, 10], null, { count: 5, count2: 5 }, null],
+  ['double: no number', 'Extra PracticeDoubles to 10 (find a double) ★★★ Circle 2 cards that make a double.', [5, 5, 10], null, { count: 5, count2: 5 }, { says: ['So 5 + 5 = 10.'] }],
   ['double: wrong answer', 'Double 6 =', [10], null, { count: 6, count2: 6, frames: 2 }, null],
   ['1 less than 17', '1 less than 17 is', [], null, { count: 10, count2: 7 }, { n: 3, total: 16, ans: 16, gone: 1, has: ['Here is 17.', '1 less: take 1 away.', '1 less than 17 is 16.'], eq: '1 less than' }],
   ['7 counters. 1 more.', '7 counters. 1 more. Circle how many. 678 8', [], null, { count: 7, count2: 1 }, { n: 3, total: 8, ans: 8, ring: 1, has: ['Here is 7.', '1 more: put in 1 counter.', '1 more than 7 is 8.'] }],
   ['1 more than 1', 'Extra Practice1 more ★ Circle 1 more than 1. 12345678', [2], null, { count: 1 }, { n: 3, total: 2, ans: 2, ring: 1, has: ['1 more than 1 is 2.'] }],
   ['1 less and 1 more than 15', 'Extra Practice1 more and 1 less ★★ Write 1 less and 1 more than 15. 1 lessNumber151 more', [14, 16], null, { count: 15, frames: 2 }, { n: 5, total: 16, ans: 16, ring: 1, has: ['1 less than 15 is 14.', 'Back to 15. 1 more: put in 1 counter.', '1 more than 15 is 16.'] }],
-  ['1 more: not on the picture', '1 more than 12 is', [], null, { count: 5 }, null],
-  ['more to make 10', '7 counters. How many more make 10?', [], null, { count: 7, frames: 1 }, { n: 3, total: 10, ans: 3, has: ['Fill the frame. That makes 10.', 'Count the blue ones: 1, 2, 3.'], eq: '?' }],
+  ['1 more: not on the picture', '1 more than 12 is', [], null, { count: 5 }, { says: ['1 more than 12 is 13.'] }],
+  ['more to make 10', '7 counters. How many more make 10?', [], null, { count: 7, frames: 1 }, { n: 3, total: 10, ans: 3, has: ['Fill the frame. That makes 10.', 'Count the green: 1, 2, 3.'], eq: '?' }],
   ['more to make 5 (five frame)', '3 counters. Find how many more make 5.', [], null, { count: 3 }, { n: 3, total: 5, ans: 2, five: true, has: ['Fill the frame. That makes 5.', 'So 3 + 2 = 5.'] }],
   ['more to make 10 (gaps)', 'We DoBonds to 10 (2 parts) Count the gaps. How many more make 10?', [4, 6, 4, 10], null, { count: 6 }, { n: 3, total: 10, ans: 4 }],
   ['more to make: words and picture differ', '5 counters. How many more make 10?', [], null, { count: 7 }, null],
@@ -48,7 +50,7 @@ const CASES = [
   for (const [name, text, ans, ex, cfg, want] of CASES) {
     const r = await p.evaluate(([text, ans, ex, cfg]) => {
       const d = window.AwsajTK.defs.tenframe, S0 = d.init(Object.assign({ k: 'tenframe' }, cfg)); S0.col = {};
-      const plan = d.demo({ start: JSON.stringify(S0) }, { text, ans, ex });
+      const plan = d.demo({ start: JSON.stringify(S0), s: S0, def: d, key: d.key, loaded: Object.assign({ k: 'tenframe' }, cfg) }, { text, ans, ex });
       if (!plan) return null;
       const T = x => x.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').replace(/ ([.,:])/g, '$1').trim();
       const S = JSON.parse(JSON.stringify(S0)), ansIn = [];
@@ -62,6 +64,7 @@ const CASES = [
     }, [text, ans, ex, cfg]);
     if (!want) { ok(!r, `${name}: no plan (got ${r && JSON.stringify(r.words)})`); continue; }
     ok(r, `${name}: Show me has a plan`); if (!r) continue;
+    if (want.says) { want.says.forEach(w => ok(r.words.some(x => x.includes(w)), `${name}: a step says "${w}" (${JSON.stringify(r.words)})`)); continue; }      // plans of 26 Dec for problems that had none
     ok(r.n === want.n, `${name}: ${r.n} steps (want ${want.n}) ${JSON.stringify(r.words)}`);
     ok(r.n >= 3 && r.n <= 5, `${name}: 3 to 5 steps`);
     ok(r.total === want.total, `${name}: ${r.total} counters at the end (want ${want.total})`);

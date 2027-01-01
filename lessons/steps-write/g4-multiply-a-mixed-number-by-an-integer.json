@@ -45,6 +45,7 @@
   "answer": "4 × 3 = 12."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 34,567 rounded to the nearest 1,000.",
   "steps": [
    "Circle the thousands digit: 4.",
@@ -63,7 +64,7 @@
   "answer": "34,567 rounds to 35,000."
  },
  "warm-1": {
-  "goal": "We find: 702 − 348 = .",
+  "goal": "We find: 702 − 348 = ?",
   "steps": [
    "Write 702 over 348, ones under ones.",
    "Ones: 2 − 8? There are no tens to exchange.",
@@ -98,25 +99,28 @@
   "answer": "6/5 = 1 1/5."
  },
  "exit-0": {
-  "boxes": ["3", "3", "7"],
-  "goal": "We find: 1 1/7 × 3.",
+  "goal": "We find: 2 2/3 × 2.",
   "steps": [
-   "Break apart 1 1/7 into 1 and 1/7.",
-   "1 1/7 × 3 is 3 groups of 1 1/7.",
-   "Multiply the wholes: 1 × 3 = 3.",
-   "Multiply the fraction: 1/7 × 3 = 3/7.",
-   "Add the wholes and the sevenths: 3 + 3/7.",
-   "So 3 + 3/7 = 3 3/7. 1 1/7 × 3 = 3 3/7."
+   "Break apart 2 2/3 into 2 and 2/3.",
+   "Multiply the wholes: 2 × 2 = 4.",
+   "Multiply the fraction: 2/3 × 2 = 4/3.",
+   "3 thirds make 1 whole: 4/3 = 1 1/3.",
+   "So 4 + 1 1/3 = 5 1/3. 2 2/3 × 2 = 5 1/3."
   ],
-  "why": "1 1/7 is 1 and 1/7. We multiply each part, then add the parts.",
+  "why": "2 2/3 is 2 and 2/3. We multiply each part, then add the parts.",
   "say": [
    "Break apart the mixed number.",
    "Multiply each part.",
    "Add the parts."
   ],
-  "answer": "3 3/7",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [[{"k": "frac", "items": [[8, 7, "1 1/7", "b"]]}, {"k": "eq", "rows": ["1 1/7 = 1 + 1/7"]}], {"k": "frac", "items": [[8, 7, "1 1/7"], [8, 7, "1 1/7"], [8, 7, "1 1/7"]]}, {"k": "tab", "head": ["group", "wholes", "sevenths"], "rows": [["1", "1", "1/7"], ["2", "1", "1/7"], ["3", "1", "1/7"], ["total", "3", "?"]], "first": true, "hc": [1]}, {"k": "tab", "head": ["group", "wholes", "sevenths"], "rows": [["1", "1", "1/7"], ["2", "1", "1/7"], ["3", "1", "1/7"], ["total", "3", "3/7"]], "first": true, "hc": [2]}, [{"k": "frac", "items": [[7, 7, "1"], [7, 7, "1"], [7, 7, "1"], [3, 7, "3/7", "g"]]}, {"k": "eq", "rows": ["3 + 3/7 = ?"]}], [{"k": "frac", "items": [[7, 7, "1"], [7, 7, "1"], [7, 7, "1"], [3, 7, "3/7", "g"]]}, {"k": "eq", "rows": ["1 1/7 × 3 = 3 3/7"]}]]
+  "answer": "2 2/3 × 2 = 5 1/3.",
+  "keep": [[{"k": "frac", "items": [[8, 3, "2 2/3", "b"]]}, {"k": "eq", "rows": ["2 2/3 = 2 + 2/3"]}], [{"k": "frac", "items": [[6, 3, "2"], [6, 3, "2"]]}, {"k": "eq", "rows": ["2 × 2 = 4"]}], [{"k": "frac", "items": [[2, 3, "2/3", "g"], [2, 3, "2/3", "g"]]}, {"k": "eq", "rows": ["2/3 × 2 = 4/3"]}], [{"k": "frac", "items": [[4, 3, "4/3", "g"]]}, {"k": "eq", "rows": ["4/3 = 1 1/3"]}], [{"k": "frac", "items": [[12, 3, "4"], [4, 3, "1 1/3", "g"]]}, {"k": "eq", "rows": ["4 + 1 1/3 = 5 1/3"]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "5",
+   "1",
+   "3"
+  ]
  },
  "ido-0": {
   "goal": "We find: 2 1/5 × 3.",
@@ -290,6 +294,7 @@
   "makePics": [-1, {"k": "frac", "items": [[3, 1, null, "b"], [3, 1, null, "b"], [6, 5]]}, {"k": "frac", "items": [[3, 1, "?", "b"], [3, 1, " ", "b"], [6, 5, "?"]]}]
  },
  "ido-1": {
+   "boxes": ["16", "5", "3", "1", "5", "4", "7", "1", "5"],
   "goal": "We find: 1 4/5 × 4.",
   "steps": [
    "Break apart 1 4/5 into 1 and 4/5. 1 4/5 × 4 is 4 groups of 1 4/5.",
@@ -310,6 +315,7 @@
   "seePics": [-1, -1, -1, -1, -1, {"k": "frac", "items": [[4, 1], [15, 5, null, "g"], [1, 5, null, "g"]], "ring": [1]}, [{"k": "frac", "items": [[4, 1], [15, 5, null, "g"], [1, 5, null, "g"]], "ring": [1]}, {"k": "eq", "rows": ["1 4/5 × 4 = ?"]}]]
  },
  "youdo-3": {
+   "boxes": ["9", "3", "5"],
   "goal": "We find: how many meters of ribbon Fatima needs.",
   "steps": [
    "Read the story two times.",
@@ -346,6 +352,7 @@
   "answer": "6/5"
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "Must we multiply the 1⁄4 by 3 too?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "Line 1: 2 × 1 = 2 and 2 × 1/3 = 2/3. That is 2 2/3: true.",
@@ -472,34 +479,21 @@
   "fill": ["7 4/5"]
  },
  "youdo-7": {
-  "goal": "We find: the missing whole number.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Check the fourths: 1/4 × 3 = 3/4. They match.",
-   "Look at the wholes: 3 equal groups make 9.",
-   "Divide to find the wholes in 1 group.",
-   "So 9 ÷ 3 = 3. The missing number is 3."
+   "Try 3.",
+   "1 × 3 = 3.",
+   "2 thirds × 3 = 6 thirds = 2.",
+   "3 + 2 = 5.",
+   "So 1 and 2 thirds × 3 = 5. There are other ways too."
   ],
-  "why": "The wholes and the fraction are both multiplied by 3.",
+  "why": "3 thirds make 1 whole.",
   "say": [
-   "The wholes make 9.",
-   "3 groups of 3 is 9."
+   "The thirds must make whole numbers.",
+   "1 2/3 × 3 = 5"
   ],
-  "answer": "The missing number is 3: 3 1/4 × 3 = 9 3/4.",
-  "pic": {
-   "fp": "1jm15x",
-   "make": [
-    ["Take 9 whole circles and 3 fourths. This is 9 3/4.", {"k": "frac", "items": [[9, 1], [3, 4]], "as": "circle"}],
-    ["× 3 means 3 equal groups. Share the 3 fourths: 1/4 in each group.", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "1/4"}],
-    ["Now share the 9 wholes into the 3 groups. Count the wholes in one group.", {"k": "grp", "n": 3, "each": 3, "names": "and 1/4", "c": "o"}]
-   ],
-   "see": [
-    ["Split 9 3/4 into 9 wholes and 3/4.", {"k": "bar", "rows": [{"lab": "9 3/4", "parts": [[9, "9", "o"], [0.75, "3/4", "g"]]}]}],
-    ["The same length is 3 equal groups. Each group is a missing whole number and 1/4.", {"k": "bar", "rows": [{"lab": "9 3/4", "parts": [[9, "9", "o"], [0.75, "3/4", "g"]]}, {"lab": "3 groups", "parts": [[3.25, "? and 1/4", "w"], [3.25, "? and 1/4", "w"], [3.25, "? and 1/4", "w"]]}]}],
-    ["Check the fourths: 1/4 × 3 = 3/4. They match.", {"k": "frac", "items": [[1, 4, "1/4", "g"], [3, 4, "1/4 × 3", "g"]]}],
-    ["Look at the wholes. 3 equal groups make 9.", {"k": "bar", "rows": [{"top": "9", "n": [3, 3, "?", "o"]}]}],
-    ["So write the whole number that is in each group.", {"k": "eq", "rows": ["? × 3 = 9"]}]
-   ]
-  }
+  "answer": "1 2/3 × 3 = 5 · 1 2/3 × 6 = 10 · 1 2/3 × 9 = 15. Multiply by any multiple of 3.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 2/3 × 3 = ?"]}]], "write": [{"k": "eq", "rows": ["1 2/3 × 3 = ?"]}, {"k": "eq", "rows": ["1 2/3 × 3 = ?"]}, {"k": "eq", "rows": ["1 2/3 × 3 = ?"]}, {"k": "eq", "rows": ["1 2/3 × 3 = 5"]}, {"k": "eq", "rows": ["1 2/3 × 3 = 5", "1 2/3 × 6 = 10", "1 2/3 × 9 = 15"]}]}
  },
  "youdo-8": {
   "goal": "We decide: true or false for each one.",
@@ -536,5 +530,23 @@
    "5 1/7"
   ],
   "ask": "What is 4 × 1 2/7? Circle it. // {a) 4 8/28|b) 4 2/7|c) 5 8/7|*d) 5 1/7}"
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Make a mixed number: 4 and 2 fifths. Multiply by 3.",
+   "4 × 3 = 12.",
+   "2 fifths × 3 = 6 fifths = 1 and 1 fifth.",
+   "12 + 1 and 1 fifth = 13 and 1 fifth.",
+   "So the answer is greater than 10. There are other ways too."
+  ],
+  "why": "We break the mixed number into a whole and a fraction.",
+  "say": [
+   "Multiply the whole. Multiply the fraction.",
+   "Then add.",
+   "4 2/5 × 3 = 13 1/5"
+  ],
+  "answer": "4 2/5 × 3 = 13 1/5 · 2 3/5 × 4 = 10 2/5. There are more ways. The fraction must be less than 1.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 2/? × 3 = ? ?/?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4 2/? × 3 = ? ?/?"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 2/? × 3 = ? ?/?"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 2/? × 3 = ? 1/?"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 2/? × 3 = 13 1/?"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 2/5 × 3 = 13 1/5", "2 3/5 × 4 = 10 2/5"]}]]}
  }
 }

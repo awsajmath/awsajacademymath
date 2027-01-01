@@ -1,0 +1,233 @@
+{
+ "id": "G3_Compare_decimals",
+ "module": "g3_compare_decimals",
+ "gap": "The Exit compares decimals with different numbers of digits (0.43 and 0.6) and equal decimals (0.4 and 0.40). Every I Do has 2 digits after the point in both numbers.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Write &lt;, &gt; or =.\", svg=__import__(\"svg\").side_by_side(pvrows([\"0.58\", \"0.9\"], cols=COLS, cw=120, zeros={1: [\"h\"]}), pvrows([\"0.2\", \"0.20\"], cols=COLS, cw=120, zeros={0: [\"h\"]}), gap=60), work=AN(frs(\"0.58 {B} 0.9\", \"0.2 {B} 0.20\"), \"&lt;\", \"=\"), a=\"0.58 &lt; 0.9 and 0.2 = 0.20\", notes=\"The red 0 is added. A 0 at the end does not change a decimal: 0.9 = 0.90 and 0.2 = 0.20.\")",
+   "g": {
+    "intro": "In this problem we compare decimals with different numbers of digits.",
+    "teach": "A 0 at the end does not change a decimal. 0.9 is 0.90, and 9 tenths are more than 5 tenths.",
+    "how": [
+     "Write 0.9 as 0.90. Now both have 2 digits after the point.",
+     "Tenths: 5 and 9. 5 is less, so 0.58 &lt; 0.9.",
+     "0.2 is 0.20. Every digit is the same, so 0.2 = 0.20."
+    ],
+    "say": "I add a *0* at the end. / 0.9 is the same as 0.90. | 5 tenths are less than 9 tenths. / 0.58 is [less than] 0.9. / 0.2 is [equal to] 0.20.",
+    "tier": "First: compare 5 tenths and 9 tenths alone. Then 0.58 and 0.9.",
+    "watch": "Writing 0.58 &gt; 0.9 because 58 is more than 9. Response: “Compare the tenths first: 5 or 9?”",
+    "concrete": [
+     "Shade 0.58 and 0.9 on 2 hundred squares: 5 columns and 8 squares, then 9 columns.",
+     "Shade 0.2 and 0.20 on 2 hundred squares.",
+     "They cover the same: 0.2 = 0.20."
+    ],
+    "visual": [
+     "Write 0.58 and 0.90 in a place value chart, one under the other.",
+     "Ring the tenths: 5 and 9.",
+     "Write 0.20 under 0.20. Every digit is the same."
+    ],
+    "words": "A 0 at the end does not change the number. Start with the tenths.",
+    "best": [
+     {
+      "k": "decimalgrid",
+      "shaded": 58,
+      "shaded2": 90
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h"
+      ],
+      "digits": "0.58"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 1,
+      "step": 0.1,
+      "decimals": 2,
+      "labels": "ends",
+      "marks": [
+       0.58,
+       0.9
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I write a 0 at the end: 0.9 is 0.90. Then I compare the tenths.",
+    "ask": "Which has more tenths, 0.58 or 0.9?",
+    "right": "0.58 < 0.9 and 0.2 = 0.20",
+    "mistake": "Writes 0.58 > 0.9: reads 58 and 9 as whole numbers."
+   },
+   "steps": {
+    "goal": "We find: <, > or = for each pair.",
+    "steps": [
+     "Line up the digits. Start at the left.",
+     "Write 0.9 as 0.90. The ones are the same.",
+     "Compare the tenths: 5 and 9. So 0.58 is less.",
+     "Write 0.2 as 0.20. Every digit is the same.",
+     "So 0.58 < 0.9 and 0.2 = 0.20."
+    ],
+    "why": "The first different column decides. A 0 at the end does not change a decimal.",
+    "say": [
+     "Write 0.9 as 0.90.",
+     "5 tenths are less than 9 tenths.",
+     "0.2 is equal to 0.20."
+    ],
+    "answer": "0.58 < 0.9 and 0.2 = 0.20.",
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "0.58",
+       "0.9"
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "0.58",
+       "0.90"
+      ],
+      "hl": [
+       "O"
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "0.58",
+       "0.90"
+      ],
+      "hl": [
+       "t"
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "0.20",
+       "0.20"
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "0.58 < 0.9",
+       "0.2 = 0.20"
+      ]
+     }
+    ],
+    "pic": {
+     "make": [
+      [
+       "Shade 0.58 on a hundred square: 5 columns and 8 squares.",
+       {
+        "k": "sq100",
+        "n": 50,
+        "n2": 8,
+        "names": [
+         "0.58"
+        ]
+       }
+      ],
+      [
+       "Shade 0.9 on a hundred square: 9 columns. Which has more squares, 0.58 or 0.9?",
+       {
+        "k": "sq100",
+        "n": 90,
+        "names": [
+         "0.9"
+        ]
+       }
+      ],
+      [
+       "Shade 0.2: 2 columns. Shade 0.20: 20 squares. Are they the same?",
+       {
+        "k": "sq100",
+        "n": 20,
+        "names": [
+         "0.2"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Write 0.58 and 0.9 in a place value chart.",
+       {
+        "k": "pv",
+        "cols": "O . t h",
+        "rows": [
+         "0.58",
+         "0.9"
+        ]
+       }
+      ],
+      [
+       "Write a 0 at the end of 0.9. Look at the tenths. Which is less?",
+       [
+        {
+         "k": "pv",
+         "cols": "O . t h",
+         "rows": [
+          "0.58",
+          "0.90"
+         ],
+         "hl": [
+          "t"
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "0.58 [?] 0.9",
+           36
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Write 0.2 and 0.20. Look at each digit. Are they the same?",
+       [
+        {
+         "k": "pv",
+         "cols": "O . t h",
+         "rows": [
+          "0.20",
+          "0.20"
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "0.2 [?] 0.20",
+           36
+          ]
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "materials": "2 hundred squares, 1 place value chart",
+   "show": [
+    "<",
+    "="
+   ]
+  }
+ }
+}

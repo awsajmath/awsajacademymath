@@ -4,7 +4,7 @@
   "a71c29f50e": "4 and [6] *make 10*. | 10 − 4 = [6].",
   "e7ac18dc62": "A *triangle* has / 3 straight sides / and 3 corners. | It [is] a triangle. / I circle [Yes].",
   "6cc05eeabf": "Counting in 5s / *adds 5* each time. | 30, 35, / [40].",
-  "0ebe65de28": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13].",
+  "0ebe65de28": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13]. / 8 + 5 = [13].",
   "e04079638c": "A *cone* has / 1 circle face / and a point. | I circle [B].",
   "a0c576954f": "I touch / each *face* once. | A cube has / [6] faces.",
   "6b5edd6604": "4 *vertices* at the bottom, / 1 at the top. | 4 + 1 = [5]. / It has [5] vertices.",
@@ -26,6 +26,8 @@
   "cab368fdb0": "A *curved surface* rolls. | [B], [the cylinder], / rolls.",
   "97d08fa671": "I count the *vertices*. / 3 at the front, / 3 at the back. | 3 + 3 = [6]. / It goes in / [6 or more].",
   "7525bb0579": "I check each shape / against the *rule*. | [C], the cylinder, / has a curved surface.",
-  "47fe497ab7": "I count the *faces*. / A cube and a rectangular prism / both have 6. | 6 faces: [A], [C], [D]. / Fewer than 6: [B], [E]."
+  "47fe497ab7": "I count the *faces*. / A cube and a rectangular prism / both have 6. | 6 faces: [A], [C], [D]. / Fewer than 6: [B], [E].",
+  "2ebc69289c": "A *curved surface* rolls. / Flat faces slide. | Rolls: [B], [D], [F]. / Does not roll: [A], [C], [E].",
+  "e3d28f0ae3": "Look at the faces, / vertices and *curved surfaces*. | [cube] and [rectangular prism]: [6 faces]"
  }
 }

@@ -1,10 +1,10 @@
 {
  "slug": "k-use-a-number-line-to-20",
  "scripts": {
+  "be73638418": "*Take away* 1 / is 1 less. | 9 take away 1 / is [8].",
   "16abe4d237": "I touch each counter *once*. / The last number is how many. | There are [9] counters.",
   "93c5aba964": "Each number / is *1 more*. | 11, 12, 13, [14].",
   "15fa8829ea": "[8] is more than 5. / [8] is *greater*. | [8] is greater / than 5.",
-  "ef35169a92": "*Add* makes it more. / I count on from 4. | 5, 6, [7]. / 4 + 3 = [7].",
   "5982368e1b": "Each box / is *1 more*. | 10, 11, [12], / 13, [14].",
   "78aeec7db1": "*1 more* / is the next number. | 1 more than 15 / is [16].",
   "87dda67390": "*1 less* is / the number before. | 1 less than 15 / is [14].",
@@ -33,6 +33,10 @@
   "f238e0c3a7": "Each mark is 1. / I *count* from 0. | Lulwa is [not right]. / It points to [7].",
   "8fd28a781f": "I *count on* / 1 for each mark. | [13], [16], [19].",
   "8ea3afc5dc": "I *count back* / from 20. | 19, 18, 17, 16. / The arrow / points to [16].",
-  "74c26faf05": "Each mark is 1. / I *count* from 0. | 1, 2, 3, 4, 5, 6, [7]. / The arrow / points to [7]."
+  "74c26faf05": "Each mark is 1. / I *count* from 0. | 1, 2, 3, 4, 5, 6, [7]. / The arrow / points to [7].",
+  "77bae904e6": "Each mark is 1. / I *count on* from 4. | 5, 6. / The arrow / points to [6].",
+  "dd5735ba91": "Cover 3 numbers. / Look before and after. | [15], [16], [17]",
+  "19e4eb942a": "Count the marks from 0. / Go past 5. | [6] and [9]",
+  "5e1616bf8c": "Each mark is 1. / I count from *10*. | The arrow / points to [15]. / 1 more is [16]."
  }
 }

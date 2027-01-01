@@ -93,20 +93,20 @@
   },
   {
    "n": 11,
-   "say": "A square has 4 equal sides.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How long is 1 side?",
    "look_for": {
-    "right": "9",
-    "mistake": "Writes 18: divides by 2."
+    "right": "Jassim: 9",
+    "mistake": "Noor: divides by 2, not by 4 sides."
    }
   },
   {
    "n": 12,
-   "say": "Each angle in an equilateral triangle is 60°.",
-   "ask": "What is angle a?",
+   "say": "What fact do you know about the corner of a rectangle?",
+   "ask": "What do 52° and a make together?",
    "look_for": {
-    "right": "120",
-    "mistake": "Writes 60: counts only one triangle."
+    "right": "38",
+    "mistake": "Writes 128: takes 52 from 180, not from 90."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Count only the sides on the outside of the shape.",
-   "ask": "How many 6 cm sides go around the outside?",
+   "say": "30 ÷ 5 = 6, so we need 6 outside sides.",
+   "ask": "How many sides of 5 cm make 30 cm?",
    "look_for": {
-    "right": "5 × 6 = 30 cm",
-    "mistake": "Writes 42: counts all 7 sides, but the shared side is inside the shape."
+    "right": "The perimeter is 6 × 5 = 30 cm. Count only the outside sides. There must be 6.",
+    "mistake": "Counts the sides inside the shape too."
    }
   },
   {
@@ -168,17 +168,17 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 30 · 2: 12; 5 · 3: 4; 4 · 4: 5 sides of 6 cm: 5 × 6 = 30 cm",
+    "right": "1: 30 · 2: 12; 5 · 3: 4; 4 · 4: The perimeter is 6 × 5 = 30 cm. Count only the outside sides. There must be 6.",
     "mistake": "Guesses from how the shape looks, not from facts."
    }
   },
   {
    "n": 20,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is angle a?",
+   "ask": "What is angle a? What are lengths a and b?",
    "look_for": {
-    "right": "1: 62 · 2: 5; 4",
-    "mistake": "Writes 152: takes 28 from 180, not from 90."
+    "right": "1: 62 · 2: a = 7, b = 6",
+    "mistake": "1: Writes 152: takes 28 from 180, not from 90."
    }
   },
   {
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "90; 45",
     "mistake": "Agrees with Mo: writes 50."
+   }
+  },
+  {
+   "n": 25,
+   "say": "The corner of a rectangle is 90°.",
+   "ask": "How big are the 2 angles if they are equal?",
+   "look_for": {
+    "right": "A = 50° b = 40° · a = 65° b = 25° · a = 80° b = 10°. Angle a is more than 45°. Together they make 90°.",
+    "mistake": "Makes the 2 angles add to 180°."
    }
   }
  ]

@@ -1,0 +1,14 @@
+{
+ "There are 10 boxes. Each box has 10 dates. How many dates?": [
+  "هناك 10 علب. في كل علبة 10 تمرات. كم عدد التمرات كلها؟",
+  0,
+  13343,
+  "e02d522503"
+ ],
+ "Ali and Sara have 60 pens. The pens are in bags of 10. How many bags each? Find 2 ways.": [
+  "لدى علي وسارة في المجموع 60 قلما. الأقلام في أكياس. في كل كيس 10 أقلام. كم كيسا لدى كل منهما؟ أوجد طريقتين.",
+  13343,
+  27597,
+  "12fa512f70"
+ ]
+}

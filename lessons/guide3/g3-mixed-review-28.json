@@ -1,0 +1,95 @@
+{
+ "slug": "g3-mixed-review-28",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the fraction at the arrow.",
+   "ask": "How many equal spaces are there from 0 to 1?",
+   "look_for": {
+    "right": "3/4",
+    "mistake": "Picks 3/5: counts the marks, not the spaces."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the number that goes with 9 to make 81.",
+   "ask": "Do we know the total?",
+   "look_for": {
+    "right": "9",
+    "mistake": "Subtracts: 81 − 9 = 72."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many days there are.",
+   "ask": "How many days are in 1 week?",
+   "look_for": {
+    "right": "23 days",
+    "mistake": "Adds 3 + 2 = 5."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many dots we draw.",
+   "ask": "What is 1 dot worth?",
+   "look_for": {
+    "right": "7 dots",
+    "mistake": "Draws 28 dots: does not read the key."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many players there are in all.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "8 × 9 = 72 players",
+    "mistake": "Adds the 2 numbers: 8 + 9 = 17."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the place of 2/6 on the line.",
+   "ask": "How many equal spaces are there from 0 to 1?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Picks A: counts the mark at 0."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find where the bar for Nuts stops.",
+   "ask": "Which bar do we read first?",
+   "look_for": {
+    "right": "45",
+    "mistake": "Stops at 15: does not look at the bar for Dates."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many months there are.",
+   "ask": "How many months are in 1 year?",
+   "look_for": {
+    "right": "36 months",
+    "mistake": "Adds: 3 + 12 = 15."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 8 × 9 = 72 players · 6: B · 7: 45 · 8: 36 months",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

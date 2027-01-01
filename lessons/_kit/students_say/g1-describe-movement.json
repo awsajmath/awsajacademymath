@@ -1,7 +1,7 @@
 {
  "slug": "g1-describe-movement",
  "scripts": {
-  "79de49c767": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "79de49c767": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15]. / 9 + 6 = [15].",
   "c02aea2f36": "*Equal parts* / are the same size. | Shape [B] has / 2 equal parts.",
   "b7e843a605": "The digit's place / gives its *value*. | 4 tens and 3 ones / is [43].",
   "0150db6e09": "4 equal parts / are *fourths*. | 3 of 4 parts shaded / is [3 fourths]. / I circle [B].",
@@ -26,6 +26,10 @@
   "f0913c079c": "A route can have / *2 moves*. | [3] squares up, / then [2] squares right.",
   "6a75f9778f": "I do *1 move* / at a time. | Up: 1. Right: 1, 2, 3. / The dot is / [1 up and 3 right].",
   "adc33ec9a9": "*Forward* is / the way it faces. | It faces [down]. / I circle [b].",
-  "11ad871033": "A route can have / *2 moves*. | [4] squares left, / then [2] squares down."
+  "11ad871033": "A route can have / *2 moves*. | [4] squares left, / then [2] squares down.",
+  "1d31688a6d": "I count the squares / it *moves into*. | [3] squares [up].",
+  "5548ab2e49": "I do *1 move* / at a time. | Up: 1, 2, 3. Right: 1, 2. / The dot is / [3 up and 2 right].",
+  "82d9ba69d3": "*Move* right first, or move up first. | [2] squares [right], then [1] square [up]",
+  "06de662a90": "Start at the counter each time. | There are [4] dots."
  }
 }

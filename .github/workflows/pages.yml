@@ -23,7 +23,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     outputs:
       source: ${{ steps.source.outputs.build_type }}
     steps:
@@ -39,8 +39,67 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      # The tool check (Tim, 25 Dec 2026): a Best tool whose Show me does not end on the problem's answer is left off the lesson
+      # that goes live. Only lessons that changed since they were last checked. It never stops the site from going live.
+      - name: Find the lessons whose tools are not checked yet
+        id: tools
+        continue-on-error: true
+        run: |
+          n=$(node lessons/_kit/tool_check.js --changed | grep -c . || true)
+          echo "$n lessons to check"; echo "n=$n" >> "$GITHUB_OUTPUT"
+      - name: Tool check
+        if: steps.tools.outputs.n != '' && steps.tools.outputs.n != '0'
+        continue-on-error: true
+        timeout-minutes: 14
+        env:
+          NODE_PATH: ${{ runner.temp }}/pw/node_modules
+        run: |
+          npm install --silent --no-save --prefix "$RUNNER_TEMP/pw" playwright@1
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps --only-shell chromium
+          node lessons/_kit/tool_check.js --publish
+      # The last check (Tim, 27 Dec 2026: "Stop it" and "And the fix"): a publish stops when a page does not open, a homework answer
+      # is wrong, a copy of a problem says something else than its slide, or a packed file is old. Nothing is published then and the
+      # site keeps its last good version. The errors of this run name the page, the question and what is wrong, in plain words.
+      # When the browser can not be put on the machine in 3 tries, or a check breaks, it stops too: "not checked" is never "right".
+      # The same check on a computer: python3 lessons/_kit/before_publish.py
+      - name: Check before publishing
+        env:
+          NODE_PATH: ${{ runner.temp }}/pw/node_modules
+        run: |
+          pw="$RUNNER_TEMP/pw/node_modules/.bin/playwright"
+          for i in 1 2 3; do
+            [ -x "$pw" ] || npm install --silent --no-save --prefix "$RUNNER_TEMP/pw" playwright@1 || true
+            "$pw" install --with-deps --only-shell chromium && break || sleep 15
+          done
+          python3 -m pip install --quiet pymupdf==2.3 || python3 -m pip install --quiet pymupdf==2.3
+          python3 lessons/_kit/before_publish.py
       - name: Copy the published files and pack the lesson data
         run: python3 lessons/_kit/publish.py --stage _site --compress
+      # the player's scripts without comments and spare spaces: a lesson opens about 2 seconds sooner on slow internet and the
+      # site is about 5 MB smaller. Names and code stay the same (spaces only). If it fails, the plain files are published.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Squeeze the scripts
+        run: |
+          cd _site
+          find lessons/player lessons/paper home -name '*.js' -not -path '*/vendor/*' > "$RUNNER_TEMP/js.txt"
+          npx -y esbuild@0.28.2 $(cat "$RUNNER_TEMP/js.txt") --minify-whitespace --charset=utf8 --outdir=. --outbase=. --allow-overwrite --log-level=error \
+            || echo "::warning::The scripts were not squeezed: the plain files are published."
+      # the packed copy that goes live, opened once more in the browser: packing or squeezing must not have broken it.
+      # All its scripts and packed data are read too
+      - name: Open the packed site
+        env:
+          NODE_PATH: ${{ runner.temp }}/pw/node_modules
+        run: |
+          ok=0
+          node lessons/_kit/player_check.js --files --root _site > open.txt || ok=1
+          node lessons/_kit/player_check.js --root _site >> open.txt || ok=1
+          cat open.txt; grep '^STOPPED' open.txt | head -10 | sed 's/^/::error title=Not published::/' || true
+          { echo '### The packed site'; cat open.txt; } >> "$GITHUB_STEP_SUMMARY"; rm open.txt; exit $ok
       - uses: actions/upload-pages-artifact@v3
         if: steps.source.outputs.build_type == 'workflow'
         with:

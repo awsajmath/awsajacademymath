@@ -210,8 +210,8 @@ def _add_support(L, sup):
 
 _add_support(L, {
     "prereq": [
-        _sup(["Build 92 and 47 with tens and ones.", "Join the tens: 13 tens. Join the ones: 9.", "Read 139."], ["Number line: 92, jump 40 to 132, jump 7 to 139."],
-             "“Add the tens, then the ones.”", [{"k": "numberline", "open": True, "from": 92, "to": 139, "jumps": [[92, 132, "+40"], [132, 139, "+7"]]}, {"k": "bundles", "tens": 9, "ones": 2}]),
+        _sup(["Build 92 and 47 with tens and ones.", "Join the tens: 13 tens. Join the ones: 9.", "Read 139."], ["Number line: 92, jump 7 to 99, jump 40 to 139."],
+             "“Add the ones, then the tens.”", [{"k": "numberline", "open": True, "from": 92, "to": 139, "jumps": [[92, 132, "+40"], [132, 139, "+7"]]}, {"k": "bundles", "tens": 9, "ones": 2}]),
         _sup(["Build 139 with tens and ones.", "Count on to 180: 1 one to 140, 4 tens to 180.", "1 + 40 = 41."], ["Number line from 139 to 180: jump 1, then 40."],
              "“Count on from 139 to 180. The jumps make the difference.”", [{"k": "numberline", "open": True, "from": 139, "to": 180, "jumps": [[139, 140, "+1"], [140, 180, "+40"]]}]),
         _sup(["Lay a ruler: a straight line is 180°.", "Fold a paper strip at 125°: the other side is a.", "180 − 125 = 55."], ["180° bar: 125 and a.", "a = 55°."],

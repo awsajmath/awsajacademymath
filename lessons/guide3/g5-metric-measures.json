@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "A car is very heavy.",
-   "ask": "What unit is best for a car?",
+   "say": "First I ask what I measure. Then I choose a small or a big unit.",
+   "ask": "What do we measure: length, mass or capacity?",
    "look_for": {
-    "right": "car: t. apple: g. bag of rice: kg.",
-    "mistake": "Chooses kg: knows a car is heavy but forgets the bigger unit, the ton (t)."
+    "right": "Pool: m. Car: t. Can: mL.",
+    "mistake": "Writes km for the pool: a km is 1,000 m, far too long."
    }
   },
   {
    "n": 10,
-   "say": "Think about how much water a glass holds.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What unit is best?",
    "look_for": {
-    "right": "mL (about 200 mL)",
-    "mistake": "Chooses L: thinks a glass holds a liter, but a liter fills about 5 glasses."
+    "right": "Ali: mL (about 200 mL)",
+    "mistake": "Hessa: thinks a glass holds many liters."
    }
   },
   {
@@ -121,68 +121,86 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you use to measure how long?",
    "look_for": {
     "right": "cm, km, mm, m",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles kg or L."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Is it longer or shorter than your hand?",
    "look_for": {
     "right": "b) cm",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles m: a pencil is much shorter than 1 m."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Does it hold more or less than a bottle?",
    "look_for": {
     "right": "L",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles mL: a drop is about that size."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Is it more or less than 1 kg?",
    "look_for": {
     "right": "a) 150 g",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles 150 kg: does not read the unit."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "” Is Eman right?",
+   "ask": "How far is 100 km?",
    "look_for": {
     "right": "No. 100 km is a long drive. A field is about 100 m long.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says Yes: does not picture how long 1 km is."
    }
   },
   {
    "n": 19,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "About how long is a soccer field?",
+   "say": "cm is for length. g is for mass.",
+   "ask": "Which units are for mass?",
    "look_for": {
-    "right": "1: cm, km, mm, m · 2: b) cm · 3: L · 4: a) 150 g · 5: No. 100 km is a long drive. A field is about 100 m long.",
-    "mistake": "Says yes for 5: does not picture how far 100 km is."
+    "right": "My thing: water bottle · length: about 20 cm · mass: about 500 g. Check: a length unit, then a mass unit, and sensible numbers.",
+    "mistake": "Uses a length unit for the mass."
    }
   },
   {
    "n": 20,
-   "say": "Work on your own now.",
-   "ask": "What unit is best?",
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "About how long is a soccer field?",
    "look_for": {
-    "right": "mL",
-    "mistake": "Guesses without looking at the picture."
+    "right": "1: cm, km, mm, m · 2: b) cm · 3: L · 4: a) 150 g · 5: No. 100 km is a long drive. A field is about 100 m long. · 6: My thing: water bottle · length: about 20 cm · mass: about 500 g. Check: a length unit, then a mass unit, and sensible numbers.",
+    "mistake": "Says yes for 5: does not picture how far 100 km is."
    }
   },
   {
    "n": 21,
+   "say": "Work on your own now.",
+   "ask": "What do we measure for each one?",
+   "look_for": {
+    "right": "Book: cm. Fish tank: L.",
+    "mistake": "Writes kg for the fish tank: thinks of how heavy it is, not how much it holds."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Now try this one on your own.",
+   "ask": "How far is 1 km?",
+   "look_for": {
+    "right": "m (about 100 m). A km is 1,000 m: too long.",
+    "mistake": "Circles km: thinks a big thing needs the biggest unit."
+   }
+  },
+  {
+   "n": 23,
    "say": "Think about each object.",
    "ask": "Is a door about 2 km tall?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "Match each object to a unit.",
    "ask": "What unit is best for a road?",
    "look_for": {
@@ -200,7 +218,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 25,
    "say": "Hamad picks a unit for the mass of a car.",
    "ask": "Is Hamad right?",
    "look_for": {
@@ -209,12 +227,12 @@
    }
   },
   {
-   "n": 24,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "n": 26,
+   "say": "The number is always 2, but the units are different.",
+   "ask": "What do you know that is about 1 m?",
    "look_for": {
-    "right": "m (about 100 m). A km is 1,000 m: too long.",
-    "mistake": "Guesses without looking at the picture."
+    "right": "A door is about 2 m tall · a big bottle holds about 2 L · a pineapple has a mass of about 2 kg. Many answers work. Check that each thing is a sensible size.",
+    "mistake": "Names a very small or very big thing."
    }
   }
  ]

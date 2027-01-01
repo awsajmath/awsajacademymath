@@ -1,5 +1,6 @@
 {
  "ido-1": {
+  "asks": {"n": 5, "3": "Start at 50 and jump +10. Which numbers do you land on?"},
   "goal": "We find: the missing numbers on the 5s track and the 10s track.",
   "steps": [
    "5s track: start at 40. Jump +5 each time.",
@@ -51,6 +52,7 @@
   "answer": "The missing numbers are 30, 50, 60 and 80."
  },
  "warm-1": {
+  "asks": {"n": 5, "3": "When do we stop counting the vertices?"},
   "goal": "We find: how many vertices the shape has.",
   "steps": [
    "A vertex is where 2 sides meet.",
@@ -100,6 +102,7 @@
   "answer": "Half of 8 = 4."
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "Start at 10. How do we count on with the other coins?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Start with the biggest coin: 10 dh.",
@@ -115,6 +118,7 @@
   "answer": "The total is 60 dirhams."
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "Start at 10. How do we count on with the other coins?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Start with the biggest coin: 10 dh.",
@@ -130,6 +134,7 @@
   "answer": "The total is 40 dirhams."
  },
  "exit-1": {
+  "asks": {"n": 6, "2": "Is 52 in the 5s count? How do you know?"},
   "goal": "We decide: which of 45, 52, 70, 63 are multiples of 5?",
   "steps": [
    "Count in 5s: 5, 10, 15 ... 45, 50, 55 ... 70.",
@@ -1570,6 +1575,7 @@
   "answer": "The missing number is 80."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Where is the ones digit in a number?"},
   "goal": "We find: the ones digit in 45.",
   "steps": [
    "45 is 4 tens and 5 ones.",
@@ -1584,6 +1590,7 @@
   "answer": "The ones digit in 45 is 5."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Is a desk taller or shorter than 1 meter stick?"},
   "goal": "We decide: 70 cm or 70 m?",
   "steps": [
    "1 m is as long as a meter stick. 70 m is taller than a big building.",
@@ -1598,6 +1605,7 @@
   "answer": "The unit is cm: a desk is 70 cm tall."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Are 5, 15 and 25 in the 10s count too?"},
   "goal": "We decide: true or false for each sentence.",
   "steps": [
    "10 = 5 + 5. Every ten is 2 fives.",
@@ -1736,6 +1744,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Count in 5s. What pattern do you see in the ones place?"},
   "goal": "We find: the ones digits of multiples of 10 and 5.",
   "steps": [
    "10, 20, 30, 40: each number ends in 0.",
@@ -1848,13 +1857,14 @@
   ]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "What ones digit will the other part have?"},
   "boxes": ["5", "60", "15", "50"],
   "goal": "We find: two pairs that add to 65.",
   "steps": [
    "Pick a multiple of 10: 60. Find the other part: 65 − 60.",
    "Pick a different multiple of 10: 50. Find the other part: 65 − 50.",
    "Look at the ones. 65 has 5 ones. 60 and 50 have 0 ones. Each other part ends in 5.",
-   "So 5 + 60 = 65 and 15 + 50 = 65."
+   "So 5 + 60 = 65 and 15 + 50 = 65. There are other ways too."
   ],
   "why": "A number ending in 5 and a number ending in 0 add to a number ending in 5.",
   "say": [
@@ -2471,6 +2481,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 5, "4": "What is the same in the ones place of the circled numbers?"},
   "goal": "We find: the multiples of 5 and the multiples of 10 to 50.",
   "steps": [
    "Shade the 5s: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50.",
@@ -3957,6 +3968,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "Which circled numbers end in 0?"},
   "boxes": ["40", "90"],
   "goal": "We decide: which numbers are multiples of 5, and which are also multiples of 10?",
   "steps": [
@@ -4525,6 +4537,11 @@
      {
       "k": "own",
       "marks": [
+       [
+        "path",
+        "M11,2 H61 Q70,2 70,11 V43 Q70,52 61,52 H11 Q2,52 2,43 V11 Q2,2 11,2 Z",
+        "b"
+       ],
        [
         "path",
         "M167,2 H217 Q226,2 226,11 V43 Q226,52 217,52 H167 Q158,52 158,43 V11 Q158,2 167,2 Z",
@@ -5111,553 +5128,26 @@
   }
  },
  "youdo-6": {
-  "goal": "We decide: which box does each number go in?",
+  "asks": {"n": 4, "2": "Which ones digits can a number in the “neither” box not have?"},
+  "goal": "We find: a number greater than 50 for each box.",
   "steps": [
-   "Ones digit 5: in the 5s, not the 10s.",
-   "Ones digit 0: in the 5s and the 10s.",
-   "Any other ones digit: neither.",
-   "So 35 and 45 are 5s, not 10s. 60 and 100 are 5s and 10s. 82 and 17 are neither."
+   "5s, not 10s: the ones digit is 5. Pick 65.",
+   "5s and 10s: the ones digit is 0. Pick 80.",
+   "Neither: the ones digit is not 5 or 0. Pick 72.",
+   "So 65, 80 and 72 work."
   ],
-  "why": "10 is two 5s. A number that ends in 0 is in both counts.",
+  "why": "The ones digit shows the multiples of 5 and 10.",
   "say": [
-   "35 and 45 end in 5.",
-   "60 and 100 end in 0.",
-   "82 and 17 are neither."
+   "Look at the ones digit.",
+   "5s, not 10s: 65",
+   "5s and 10s: 80",
+   "neither: 72"
   ],
-  "answer": "5s, not 10s: 35, 45. 5s and 10s: 60, 100. Neither: 82, 17.",
-  "pic": {
-   "fp": "1mjtsa5",
-   "make": [
-    [
-     "Build 35, 60 and 82 with rods and cubes.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "row",
-        [
-         "b10",
-         0,
-         3,
-         5,
-         {
-          "lab": "35"
-         }
-        ],
-        [
-         "b10",
-         0,
-         6,
-         0,
-         {
-          "lab": "60"
-         }
-        ]
-       ],
-       [
-        "b10",
-        0,
-        8,
-        2,
-        {
-         "lab": "82"
-        }
-       ]
-      ]
-     }
-    ],
-    [
-     "How many ones does each number have?",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "row",
-        [
-         "b10",
-         0,
-         3,
-         5,
-         {
-          "lab": "35: ? ones"
-         }
-        ],
-        [
-         "b10",
-         0,
-         6,
-         0,
-         {
-          "lab": "60: ? ones"
-         }
-        ]
-       ],
-       [
-        "b10",
-        0,
-        8,
-        2,
-        {
-         "lab": "82: ? ones"
-        }
-       ]
-      ]
-     }
-    ],
-    [
-     "35 has 5 ones. 60 has 0 ones. 82 has 2 ones.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "row",
-        [
-         "b10",
-         0,
-         3,
-         5,
-         {
-          "lab": "35: 5 ones"
-         }
-        ],
-        [
-         "b10",
-         0,
-         6,
-         0,
-         {
-          "lab": "60: 0 ones"
-         }
-        ]
-       ],
-       [
-        "b10",
-        0,
-        8,
-        2,
-        {
-         "lab": "82: 2 ones"
-        }
-       ]
-      ]
-     }
-    ],
-    [
-     "Now build 100, 45 and 17. How many ones does each number have?",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "row",
-        [
-         "b10",
-         1,
-         0,
-         0,
-         {
-          "lab": "100"
-         }
-        ],
-        [
-         "b10",
-         0,
-         4,
-         5,
-         {
-          "lab": "45"
-         }
-        ],
-        [
-         "b10",
-         0,
-         1,
-         7,
-         {
-          "lab": "17"
-         }
-        ]
-       ]
-      ]
-     }
-    ]
-   ],
-   "see": [
-    [
-     "Look at the table. It has 3 boxes. Read the 6 numbers.",
-     [
-      {
-       "k": "own",
-       "h": 200
-      },
-      {
-       "k": "cards",
-       "items": [
-        "35",
-        "60",
-        "82",
-        "100",
-        "45",
-        "17"
-       ],
-       "w": 6
-      }
-     ]
-    ],
-    [
-     "Count in 5s. Then count in 10s. The 10s are in both counts.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 30,
-      "step": 5,
-      "jumps": [
-       [
-        0,
-        5,
-        "+5"
-       ],
-       [
-        5,
-        10,
-        "+5"
-       ],
-       [
-        10,
-        15,
-        "+5"
-       ],
-       [
-        15,
-        20,
-        "+5"
-       ],
-       [
-        0,
-        10,
-        "+10",
-        "b"
-       ],
-       [
-        10,
-        20,
-        "+10",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "Count in 5s: the ones digit is 5 or 0. Count in 10s: the ones digit is 0.",
-     {
-      "k": "tab",
-      "first": true,
-      "head": [
-       "",
-       "ones digit"
-      ],
-      "rows": [
-       [
-        "5s, not 10s",
-        "5"
-       ],
-       [
-        "5s and 10s",
-        "0"
-       ],
-       [
-        "neither",
-        "any other digit"
-       ]
-      ]
-     }
-    ],
-    [
-     "Try 35. What is the ones digit? Which box is it?",
-     [
-      {
-       "k": "cards",
-       "items": [
-        "35",
-        "60",
-        "82",
-        "100",
-        "45",
-        "17"
-       ],
-       "w": 6,
-       "now": [
-        0
-       ]
-      },
-      {
-       "k": "tab",
-       "first": true,
-       "head": [
-        "",
-        "ones digit"
-       ],
-       "rows": [
-        [
-         "5s, not 10s",
-         "5"
-        ],
-        [
-         "5s and 10s",
-         "0"
-        ],
-        [
-         "neither",
-         "any other digit"
-        ]
-       ]
-      }
-     ]
-    ],
-    [
-     "The ones digit is 5. 35 goes in the box “5s, not 10s”.",
-     [
-      {
-       "k": "cards",
-       "items": [
-        "35",
-        "60",
-        "82",
-        "100",
-        "45",
-        "17"
-       ],
-       "w": 6,
-       "now": [
-        0
-       ]
-      },
-      {
-       "k": "tab",
-       "first": true,
-       "head": [
-        "",
-        "ones digit"
-       ],
-       "rows": [
-        [
-         "5s, not 10s",
-         "5"
-        ],
-        [
-         "5s and 10s",
-         "0"
-        ],
-        [
-         "neither",
-         "any other digit"
-        ]
-       ],
-       "hr": [
-        0
-       ]
-      }
-     ]
-    ],
-    [
-     "So check the ones digit of each number. Write it in the right box.",
-     [
-      {
-       "k": "own",
-       "h": 200
-      },
-      {
-       "k": "cards",
-       "items": [
-        "35",
-        "60",
-        "82",
-        "100",
-        "45",
-        "17"
-       ],
-       "w": 6
-      }
-     ]
-    ]
-   ],
-   "write": [
-    [
-     {
-      "k": "cards",
-      "items": [
-       "35",
-       "60",
-       "82",
-       "100",
-       "45",
-       "17"
-      ],
-      "w": 6,
-      "now": [
-       0,
-       4
-      ]
-     },
-     {
-      "k": "tab",
-      "first": true,
-      "head": [
-       "",
-       "ones digit"
-      ],
-      "rows": [
-       [
-        "5s, not 10s",
-        "5"
-       ],
-       [
-        "5s and 10s",
-        "0"
-       ],
-       [
-        "neither",
-        "any other digit"
-       ]
-      ],
-      "hr": [
-       0
-      ]
-     }
-    ],
-    [
-     {
-      "k": "cards",
-      "items": [
-       "35",
-       "60",
-       "82",
-       "100",
-       "45",
-       "17"
-      ],
-      "w": 6,
-      "now": [
-       1,
-       3
-      ]
-     },
-     {
-      "k": "tab",
-      "first": true,
-      "head": [
-       "",
-       "ones digit"
-      ],
-      "rows": [
-       [
-        "5s, not 10s",
-        "5"
-       ],
-       [
-        "5s and 10s",
-        "0"
-       ],
-       [
-        "neither",
-        "any other digit"
-       ]
-      ],
-      "hr": [
-       1
-      ]
-     }
-    ],
-    [
-     {
-      "k": "cards",
-      "items": [
-       "35",
-       "60",
-       "82",
-       "100",
-       "45",
-       "17"
-      ],
-      "w": 6,
-      "now": [
-       2,
-       5
-      ]
-     },
-     {
-      "k": "tab",
-      "first": true,
-      "head": [
-       "",
-       "ones digit"
-      ],
-      "rows": [
-       [
-        "5s, not 10s",
-        "5"
-       ],
-       [
-        "5s and 10s",
-        "0"
-       ],
-       [
-        "neither",
-        "any other digit"
-       ]
-      ],
-      "hr": [
-       2
-      ]
-     }
-    ],
-    [
-     {
-      "k": "own",
-      "marks": [
-       [
-        "t",
-        233,
-        31,
-        "35, 45",
-        "b",
-        28
-       ],
-       [
-        "t",
-        233,
-        87,
-        "60, 100",
-        "b",
-        28
-       ],
-       [
-        "t",
-        233,
-        143,
-        "82, 17",
-        "b",
-        28
-       ]
-      ],
-      "h": 210
-     },
-     {
-      "k": "cards",
-      "items": [
-       "35",
-       "60",
-       "82",
-       "100",
-       "45",
-       "17"
-      ],
-      "w": 6
-     }
-    ]
-   ]
-  }
+  "answer": "5s, not 10s: 65 5s and 10s: 80 neither: 72. Check the ones digit: 5, then 0, then any other digit.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5s, not 10s: 65 5s and 10s: ? neither: ?"]}]], "write": [{"k": "eq", "rows": ["5s, not 10s: 65 5s and 10s: ? neither: ?"]}, {"k": "eq", "rows": ["5s, not 10s: 65 5s and 10s: 80 neither: ?"]}, {"k": "eq", "rows": ["5s, not 10s: 65 5s and 10s: 80 neither: 72"]}, {"k": "eq", "rows": ["5s, not 10s: 65 5s and 10s: 80 neither: 72"]}]}
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "90 ends in 0. Which counts is it in: 5s, 10s or both?"},
   "goal": "We decide: is 90 a multiple of 5? Is it a multiple of 10?",
   "steps": [
    "Look at the ones digit of 90. It is 0.",
@@ -5986,6 +5476,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Is 35 in the 5s count, the 10s count or both?"},
   "goal": "We decide: true or false for each sentence.",
   "steps": [
    "10 = 5 + 5. Every ten is 2 fives.",
@@ -6668,6 +6159,7 @@
   }
  },
  "youdo-9": {
+  "asks": {"n": 3, "1": "Start at 10. How do we count on with the other coins?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Start with the biggest coin: 10 dh.",

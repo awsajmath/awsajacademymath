@@ -1,0 +1,766 @@
+{
+ "id": "G4_Understand_percentages",
+ "module": "g4_understand_percentages",
+ "gap": "The goal is to read, write and shade percents. Nothing was shaded in an I Do or in the Exit.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Shade 40% of the bar.\", svg=pbar(0, lab=None, top=\"100%\", write=True), work=AN(frs(\"Each part is {B}%.\", \"40% is {B} parts.\"), \"10\", \"4\"), a=\"10%. 40% is 4 parts.\", notes=\"The whole bar is 100%. 10 equal parts, so each part is 10%. Count in 10s to 40: 10, 20, 30, 40. Shade 4 parts.\")",
+   "g": {
+    "intro": "In this problem we shade 40% of a bar.",
+    "teach": "The whole bar is 100%. 10 equal parts, so each part is 10%. 40% is 4 parts.",
+    "how": [
+     "The whole bar is 100%.",
+     "10 equal parts: each part is 10%.",
+     "Count in 10s: 10, 20, 30, 40. That is 4 parts.",
+     "Shade 4 parts."
+    ],
+    "say": "The whole is *100%*. / Each part is [10]%. | 10, 20, 30, 40. / 40% is [4] parts.",
+    "tier": "Write 10% in each part first. Student counts in 10s and shades.",
+    "watch": "Shading 1 part and saying 10 is 40. Response: “Each part is 10%. Count in 10s to 40.”",
+    "concrete": [
+     "Lay 10 tenth strips under 1 whole strip. Each strip is 10%.",
+     "Pick up strips and count in 10s: 10, 20, 30, 40.",
+     "4 strips are 40%."
+    ],
+    "visual": [
+     "Draw a bar of 10 equal parts.",
+     "Write 10, 20, 30, 40 as you shade each part.",
+     "Shade 4 parts."
+    ],
+    "words": "What is each part worth? How far do we count?",
+    "best": [
+     {
+      "k": "fractionbar",
+      "den": 10,
+      "shaded": 4
+     },
+     {
+      "k": "percentgrid",
+      "shaded": 40
+     },
+     {
+      "k": "decimalgrid",
+      "shaded": 40
+     }
+    ]
+   },
+   "g3": {
+    "say": "I count in 10s. I stop at 40.",
+    "ask": "What percent is each part?",
+    "right": "10%. 40% is 4 parts.",
+    "mistake": "Says each part is 1%: thinks the bar has 100 parts."
+   },
+   "steps": {
+    "goal": "We show: 40% of the bar.",
+    "steps": [
+     "The whole bar is 100%. It has 10 equal parts.",
+     "100 ÷ 10 = 10. Each part is 10%.",
+     "Count in 10s to 40: 10, 20, 30, 40. That is 4 parts.",
+     "So 40% is 4 parts. Shade 4 parts."
+    ],
+    "why": "Each part is 10%, so 4 parts are 40%.",
+    "say": [
+     "The bar is 100%.",
+     "Each part is 10%.",
+     "4 parts are 40%."
+    ],
+    "answer": "Each part is 10%. 40% is 4 parts.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ],
+        "top": "100%"
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "10%",
+          "w"
+         ],
+         [
+          1,
+          "10%",
+          "w"
+         ],
+         [
+          1,
+          "10%",
+          "w"
+         ],
+         [
+          1,
+          "10%",
+          "w"
+         ],
+         [
+          1,
+          "10%",
+          "w"
+         ],
+         [
+          1,
+          "10%",
+          "w"
+         ],
+         [
+          1,
+          "10%",
+          "w"
+         ],
+         [
+          1,
+          "10%",
+          "w"
+         ],
+         [
+          1,
+          "10%",
+          "w"
+         ],
+         [
+          1,
+          "10%",
+          "w"
+         ]
+        ],
+        "top": "100%"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ]
+         ],
+         "top": "100%"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10, 20, 30, 40"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "10%",
+           "b"
+          ],
+          [
+           1,
+           "10%",
+           "b"
+          ],
+          [
+           1,
+           "10%",
+           "b"
+          ],
+          [
+           1,
+           "10%",
+           "b"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ]
+         ],
+         "top": "100%"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "40% = 4 parts"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "10",
+     "4"
+    ]
+   },
+   "materials": "1 paper strip in 10 equal parts, a colored pencil",
+   "draw": [
+    [
+     "fill",
+     8.0,
+     52,
+     60.4,
+     62,
+     "y"
+    ],
+    [
+     "fill",
+     68.4,
+     52,
+     60.4,
+     62,
+     "y"
+    ],
+    [
+     "fill",
+     128.8,
+     52,
+     60.4,
+     62,
+     "y"
+    ],
+    [
+     "fill",
+     189.2,
+     52,
+     60.4,
+     62,
+     "y"
+    ]
+   ]
+  },
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Shade 80% of the bar.\", svg=pbar(0, lab=None, w=440, h=60, write=True), work=AN(fr(\"80% is {B} parts.\"), \"8\"), a=\"80% is 8 parts.\")",
+   "g": {
+    "intro": "In this problem we shade 80% of a bar.",
+    "teach": "10 equal parts, so each part is 10%. 80% is 8 parts.",
+    "how": [
+     "Each part is 10%.",
+     "Count in 10s to 80: 8 parts.",
+     "Shade 8 parts."
+    ],
+    "say": "Each part is *10%*. | 10, 20, 30, 40, / 50, 60, 70, [80]. | 80% is [8] parts.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Shading all the parts. Note it; reteach “the whole bar is 100%”.",
+    "concrete": [
+     "Lay 10 tenth strips under 1 whole strip. Each strip is 10%.",
+     "Pick up strips and count in 10s to 80: 8 strips."
+    ],
+    "visual": [
+     "Draw a bar of 10 equal parts.",
+     "Count in 10s and shade 8 parts."
+    ],
+    "words": "The whole is 100%. What is each part worth?",
+    "best": [
+     {
+      "k": "fractionbar",
+      "den": 10,
+      "shaded": 8
+     },
+     {
+      "k": "percentgrid",
+      "shaded": 80
+     },
+     {
+      "k": "decimalgrid",
+      "shaded": 80
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "What percent is 24 squares? How many parts are 80%?",
+    "right": "1: 24% · 2: 8 parts shaded",
+    "mistake": "1: Writes 76%: counts the unshaded part."
+   },
+   "steps": {
+    "goal": "We show: 80% of the bar.",
+    "steps": [
+     "The whole bar is 100%. It has 10 equal parts.",
+     "100 ÷ 10 = 10. Each part is 10%.",
+     "Count in 10s to 80: that is 8 parts.",
+     "So 80% is 8 parts. Shade 8 parts."
+    ],
+    "why": "Each part is 10%, so 8 parts are 80%.",
+    "say": [
+     "Each part is 10%.",
+     "8 parts are 80%."
+    ],
+    "answer": "80% is 8 parts.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ],
+        "top": "100%"
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "10%",
+          "w"
+         ],
+         [
+          1,
+          "10%",
+          "w"
+         ],
+         [
+          1,
+          "10%",
+          "w"
+         ],
+         [
+          1,
+          "10%",
+          "w"
+         ],
+         [
+          1,
+          "10%",
+          "w"
+         ],
+         [
+          1,
+          "10%",
+          "w"
+         ],
+         [
+          1,
+          "10%",
+          "w"
+         ],
+         [
+          1,
+          "10%",
+          "w"
+         ],
+         [
+          1,
+          "10%",
+          "w"
+         ],
+         [
+          1,
+          "10%",
+          "w"
+         ]
+        ],
+        "top": "100%"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ]
+         ],
+         "top": "100%"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10, 20, 30, 40, 50, 60, 70, 80"
+       ],
+       "size": 30
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "10%",
+           "b"
+          ],
+          [
+           1,
+           "10%",
+           "b"
+          ],
+          [
+           1,
+           "10%",
+           "b"
+          ],
+          [
+           1,
+           "10%",
+           "b"
+          ],
+          [
+           1,
+           "10%",
+           "b"
+          ],
+          [
+           1,
+           "10%",
+           "b"
+          ],
+          [
+           1,
+           "10%",
+           "b"
+          ],
+          [
+           1,
+           "10%",
+           "b"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ],
+          [
+           1,
+           "10%",
+           "w"
+          ]
+         ],
+         "top": "100%"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "80% = 8 parts"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "8"
+    ]
+   },
+   "line": "Knows each part is 10% and shades 8 parts.",
+   "materials": "1 paper strip in 10 equal parts, a colored pencil",
+   "draw": [
+    [
+     "fill",
+     8.0,
+     8,
+     42.4,
+     60,
+     "y"
+    ],
+    [
+     "fill",
+     50.4,
+     8,
+     42.4,
+     60,
+     "y"
+    ],
+    [
+     "fill",
+     92.8,
+     8,
+     42.4,
+     60,
+     "y"
+    ],
+    [
+     "fill",
+     135.2,
+     8,
+     42.4,
+     60,
+     "y"
+    ],
+    [
+     "fill",
+     177.6,
+     8,
+     42.4,
+     60,
+     "y"
+    ],
+    [
+     "fill",
+     220.0,
+     8,
+     42.4,
+     60,
+     "y"
+    ],
+    [
+     "fill",
+     262.4,
+     8,
+     42.4,
+     60,
+     "y"
+    ],
+    [
+     "fill",
+     304.8,
+     8,
+     42.4,
+     60,
+     "y"
+    ]
+   ]
+  }
+ }
+}

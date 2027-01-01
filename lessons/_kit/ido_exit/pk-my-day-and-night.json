@@ -1,0 +1,309 @@
+{
+ "id": "PK_My_day_and_night",
+ "module": "pk_my_day_and_night",
+ "gap": "The Exit also asks the child to say \"First ..., then ...\". No I Do uses first and then.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"It is night. What do I do first? Then what?\", svg=stack(skycard(True, 130), side(caption(act(\"pjs\", sky=False, s=210), \"first\", fs=32), arrow(), caption(act(\"bed\", sky=False, s=210), \"then\", fs=32), gap=24), gap=14), a=\"At night, first I put on my pajamas, then I go to sleep.\", notes=\"Point to the moon: 'It is night. It is dark.' Point to the first card: 'First I put on my pajamas.' Point along the arrow: 'Then I go to sleep.' Children act it: pull on pajamas, lay heads on hands. All say: 'First I put on my pajamas, then I go to sleep.'\")",
+   "g": {
+    "intro": "In this problem we say what we do first at night, and then.",
+    "teach": "First is what we do before. Then is what comes next. We put on pajamas before we sleep.",
+    "how": [
+     "Point to the moon: night.",
+     "Point to the first card. Say: “First.”",
+     "Follow the arrow. Say: “Then.”"
+    ],
+    "say": "*First* I put on / my [pajamas]. | *Then* I / go to [sleep].",
+    "tier": "Act it out: put on pajamas, then sleep. Say “first” and “then” with 1 and 2 fingers.",
+    "watch": "Saying sleep first. Response: “Look at the arrow. Pajamas come first. Then we sleep.”",
+    "concrete": [
+     "Hold real pajamas and a pillow.",
+     "First pretend to put on the pajamas.",
+     "Then lie on the pillow."
+    ],
+    "visual": [
+     "Draw 2 cards with an arrow.",
+     "Draw pajamas first, then a bed."
+    ],
+    "words": "It is dark. What do I do first? What do I do then?",
+    "best": [
+     {
+      "k": "sequencecards",
+      "cards": [
+       "pajamas",
+       "bed"
+      ],
+      "slots": [
+       "First",
+       "Then"
+      ]
+     },
+     {
+      "k": "clock",
+      "time": "7:00",
+      "label": "Clock: pajamas 7:00, then sleep 8:00 (night)",
+      "to": "8:00",
+      "task": {
+       "t": "list",
+       "at": "7:00",
+       "rows": [
+        [
+         "first: put on pajamas",
+         "7:00"
+        ],
+        [
+         "then: go to sleep",
+         "8:00"
+        ]
+       ],
+       "steps": [
+        {
+         "say": "It is dark. We are not in bed yet.",
+         "at": "6:00",
+         "upto": -1
+        },
+        {
+         "say": "[o:First]: put on pajamas. It is 7 o'clock.",
+         "at": "7:00",
+         "upto": 0,
+         "hi": 0
+        },
+        {
+         "say": "[a:Then]: go to sleep. It is 8 o'clock.",
+         "at": "8:00",
+         "upto": 1,
+         "win": 1,
+         "why": "We put on pajamas before we sleep.",
+         "echo": "*First* pajamas, *then* sleep."
+        }
+       ],
+       "ans": [
+        "first i put on my pajamas"
+       ],
+       "h": "In order:",
+       "show": "pajamas, then sleep"
+      }
+     },
+     {
+      "k": "timeline",
+      "start": "7:00",
+      "end": "19:00",
+      "ticks": 60,
+      "task": {
+       "t": "strip",
+       "c": [
+        [
+         "pajamas",
+         "night"
+        ],
+        [
+         "bed",
+         "night"
+        ]
+       ],
+       "pick": [
+        0
+       ],
+       "fin": "Read from left to right. [a:First] I put on my pajamas. [a:Then] I go to sleep.",
+       "echo": "*First* pajamas, *then* sleep.",
+       "h": "In order:",
+       "show": "pajamas, sleep",
+       "ans": [
+        "first i put on my pajamas"
+       ],
+       "why": "We put on pajamas before we sleep."
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "It is night. I look at the first card.",
+    "ask": "What do I do first? Then what?",
+    "right": "First I put on my pajamas, then I go to sleep.",
+    "mistake": "Says sleep first: does not follow the arrow."
+   },
+   "steps": {
+    "goal": "We find: what I do first at night, and then.",
+    "steps": [
+     "Look at the moon. It is night.",
+     "Look at the first card. What do I do?",
+     "I put on my pajamas. Then what?",
+     "So first I put on my pajamas, then I go to sleep."
+    ],
+    "why": "We put on pajamas before we sleep.",
+    "say": [
+     "First I put on my pajamas.",
+     "Then I go to sleep."
+    ],
+    "answer": "First I put on my pajamas, then I go to sleep.",
+    "keep": [
+     {
+      "k": "own",
+      "crop": [
+       -8,
+       -8,
+       554,
+       360.5
+      ],
+      "marks": [
+       [
+        "ring",
+        201.0,
+        -3,
+        136,
+        110
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -8,
+       -8,
+       554,
+       360.5
+      ],
+      "marks": [
+       [
+        "ring",
+        3,
+        121.0,
+        204,
+        172.5
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -8,
+       -8,
+       554,
+       360.5
+      ],
+      "marks": [
+       [
+        "ring",
+        331,
+        121.0,
+        204,
+        172.5
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -8,
+       -8,
+       554,
+       360.5
+      ],
+      "marks": [
+       [
+        "ring",
+        3,
+        121.0,
+        204,
+        172.5,
+        "b"
+       ],
+       [
+        "ring",
+        331,
+        121.0,
+        204,
+        172.5,
+        "b"
+       ]
+      ]
+     }
+    ]
+   },
+   "keep": [
+    {
+     "k": "own",
+     "crop": [
+      -8,
+      -8,
+      554,
+      360.5
+     ],
+     "marks": [
+      [
+       "ring",
+       201.0,
+       -3,
+       136,
+       110
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      -8,
+      -8,
+      554,
+      360.5
+     ],
+     "marks": [
+      [
+       "ring",
+       3,
+       121.0,
+       204,
+       172.5
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      -8,
+      -8,
+      554,
+      360.5
+     ],
+     "marks": [
+      [
+       "ring",
+       331,
+       121.0,
+       204,
+       172.5
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      -8,
+      -8,
+      554,
+      360.5
+     ],
+     "marks": [
+      [
+       "ring",
+       3,
+       121.0,
+       204,
+       172.5,
+       "b"
+      ],
+      [
+       "ring",
+       331,
+       121.0,
+       204,
+       172.5,
+       "b"
+      ]
+     ]
+    }
+   ],
+   "materials": "1 pair of pajamas, 1 pillow"
+  }
+ }
+}

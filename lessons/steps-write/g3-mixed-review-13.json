@@ -1,0 +1,332 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many more coins Hamad has.",
+  "steps": [
+   "Compare the 2 bars. Hamad has the longer bar.",
+   "Find the difference, so subtract: 460 − 275.",
+   "460 − 275 = 185. Hamad has 185 more coins."
+  ],
+  "why": "How many more is the difference between the 2 bars.",
+  "say": [
+   "Compare the 2 bars.",
+   "Find the difference.",
+   "Hamad has 185 more coins."
+  ],
+  "answer": "Hamad has 185 more coins."
+ },
+ "wedo-1": {
+  "goal": "We find: the multiplication for the picture.",
+  "steps": [
+   "Count the groups: 7. Count 1 group: 2.",
+   "7 equal groups of 2 is 7 × 2.",
+   "7 × 2 = 14."
+  ],
+  "why": "The sign × means equal groups of.",
+  "say": [
+   "7 equal groups of 2.",
+   "Groups of means times.",
+   "7 × 2 = 14."
+  ],
+  "answer": "7 × 2 = 14.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 groups of 2 = 7 × 2"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 × 2 = [14]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many stamps for each child.",
+  "steps": [
+   "All the stamps: 45. Equal groups: 5.",
+   "Share equally, so divide: 45 ÷ 5.",
+   "9 × 5 = 45, so 45 ÷ 5 = 9."
+  ],
+  "why": "To share equally is to divide.",
+  "say": [
+   "Share equally, so divide.",
+   "45 shared into 5 groups.",
+   "9 stamps for each child."
+  ],
+  "answer": "9 stamps for each child.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       5,
+       9,
+       "9"
+      ],
+      "top": "45"
+     }
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 3, "0": "Do the 2 lines have the same length?"},
+  "goal": "We find: the fraction with 8 on the bottom that is the same as 1/2.",
+  "steps": [
+   "Find 1/2 on the top line.",
+   "Go straight down. It lines up with 4/8.",
+   "So 1/2 = 4/8."
+  ],
+  "why": "The same place on the line is the same amount.",
+  "say": [
+   "The lines have the same length.",
+   "Go straight down.",
+   "1/2 is the same as 4/8."
+  ],
+  "answer": "1/2 is the same as 4/8.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "frac",
+    "items": [
+     [
+      1,
+      2,
+      "1/2"
+     ],
+     [
+      4,
+      8,
+      "4/8"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      325.6,
+      272.4,
+      "4",
+      "b",
+      30.6
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many notes there are.",
+  "steps": [
+   "There are 40 in all. There are 5 riyals for each note.",
+   "Make equal groups of 5, so divide: 40 ÷ 5.",
+   "8 × 5 = 40, so 40 ÷ 5 = 8. There are 8 notes."
+  ],
+  "why": "We know the total and the size of 1 group. We divide.",
+  "say": [
+   "40 in all.",
+   "Groups of 5, so divide.",
+   "There are 8 notes."
+  ],
+  "answer": "There are 8 notes.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       8,
+       5,
+       "5"
+      ],
+      "top": "40"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many are boys.",
+  "steps": [
+   "The whole is 540. One part is 265 girls.",
+   "Find the other part, so subtract: 540 − 265.",
+   "540 − 265 = 275. There are 275 boys."
+  ],
+  "why": "When we know the whole and 1 part, we subtract.",
+  "say": [
+   "The whole is 540.",
+   "Find the other part, so subtract.",
+   "There are 275 boys."
+  ],
+  "answer": "There are 275 boys.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        265,
+        "265",
+        "o"
+       ],
+       [
+        275,
+        "275",
+        "b"
+       ]
+      ],
+      "top": "540"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "asks": {"n": 3, "0": "Do the 2 lines have the same length?"},
+  "goal": "We find: the fraction with 9 on the bottom that is the same as 2/3.",
+  "steps": [
+   "Find 2/3 on the top line.",
+   "Go straight down. It lines up with 6/9.",
+   "So 2/3 = 6/9."
+  ],
+  "why": "The same place on the line is the same amount.",
+  "say": [
+   "The lines have the same length.",
+   "Go straight down.",
+   "2/3 is the same as 6/9."
+  ],
+  "answer": "2/3 is the same as 6/9.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "frac",
+    "items": [
+     [
+      2,
+      3,
+      "2/3"
+     ],
+     [
+      6,
+      9,
+      "6/9"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      325.6,
+      272.4,
+      "6",
+      "b",
+      30.6
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the multiplication for the addition.",
+  "steps": [
+   "Count the 6s in the addition: there are 5.",
+   "5 groups of 6 is 5 × 6.",
+   "5 × 6 = 30."
+  ],
+  "why": "Adding the same number again and again is multiplying.",
+  "say": [
+   "5 groups of 6.",
+   "The same number again: multiply.",
+   "5 × 6 = 30."
+  ],
+  "answer": "5 × 6 = 30.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       5,
+       6,
+       "6"
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "6 + 6 + 6 + 6 + 6",
+     "5 groups of 6 = 5 × 6"
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "n": [
+        5,
+        6,
+        "6"
+       ],
+       "top": "30"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 × 6 = [30]"
+     ]
+    }
+   ]
+  ]
+ }
+}

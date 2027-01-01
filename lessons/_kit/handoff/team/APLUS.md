@@ -76,8 +76,8 @@ Touch + Context tool redesign comes next, in waves); they are wrapped in the new
   runA2 / featuresA2 checks on 15 real lessons PK–G5 at 1920×1080, 1366×768 and 1160×825, light and dark, with the
   invariants after every step (whole problem on screen and uncovered except overlay tools, no horizontal scroll, no
   console errors, targets ≥ 44 px and tabs ≥ 56 px, WCAG AA contrast). `--shots` writes `qa/aplus/*.jpg`.
-- The older suites run with the setting off (as before) and on (`APLUS=1`): `besttools_test.js`, `fb2_feedback_test.js`,
-  `pl1_player_test.js`, and the journeys (`handoff/fable/journeys`, `APLUS=1 node run.js ...`; `JOURNEY_PORT` picks the
+- Tests see lessons as teachers do (`teacher_view.js`, 27 Dec). These run in A+; `APLUS=0` runs them in the classic layout: `besttools_test.js`, `fb2_feedback_test.js`;
+  `pl1_player_test.js` and `pl1_pen_test.js` are about the classic layout and ask for it; and, with `APLUS=1`, the journeys (`handoff/fable/journeys`, `APLUS=1 node run.js ...`; `JOURNEY_PORT` picks the
   port). In A+ they press the A+ buttons that do the same thing (a small selector map) and accept a tool sitting in a
   tab or on the stage.
 

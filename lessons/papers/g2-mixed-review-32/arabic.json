@@ -1,0 +1,20 @@
+{
+ "A trip takes 2 days and 10 hours. How many hours is that?": [
+  "مدة الرحلة يومان و10 ساعات. كم ساعة مدة الرحلة؟",
+  0,
+  12034,
+  "3b50b28fee"
+ ],
+ "A shop has 240 red hats and 138 blue hats. How many hats are there?": [
+  "في المتجر 240 قبعة حمراء و138 قبعة زرقاء. كم عدد القبعات كلها؟",
+  12034,
+  28273,
+  "e794cf7478"
+ ],
+ "A ship sails for 1 day and 8 hours. How many hours is that?": [
+  "تبحر السفينة لمدة يوم واحد و8 ساعات. كم ساعة تبحر السفينة؟",
+  40307,
+  17911,
+  "abe79ee404"
+ ]
+}

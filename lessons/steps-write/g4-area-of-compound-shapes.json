@@ -146,20 +146,21 @@
   "answer": "The area is 36 cm²."
  },
  "youdo-6": {
-  "goal": "We find: the area of the grass.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The garden is 12 m by 8 m. The pond is inside it.",
-   "The whole rectangle: 8 rows of 12: 12 × 8 = 96 m².",
-   "Pond: 3 rows of 4: 4 × 3 = 12 m².",
-   "So 96 − 12 = 84. The area of the grass is 84 m²."
+   "The whole is 10 × 6 = 60 m².",
+   "60 − 48 = 12, so the cut-out is 12 m².",
+   "3 × 4 = 12.",
+   "So the cut-out can be 3 m by 4 m. There are other ways too."
   ],
-  "why": "Find the whole area. Take away the part that is cut out.",
+  "why": "Whole minus cut-out is the area left.",
   "say": [
-   "Find the whole area.",
-   "Take away the pond.",
-   "The grass is 84 m²."
+   "The part cut out is 12 m².",
+   "10 × 6 − 3 × 4",
+   "= 48"
   ],
-  "answer": "The area of the grass is 84 m²."
+  "answer": "10 × 6 − 3 × 4 = 48 · 10 × 6 − 2 × 6 = 48. Order does not matter. 1 × 12 is too long.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["10 × 6 − ? × ? = 48"]}]], "write": [[{"k": "pad", "h": 290, "marks": [["fill", 120, 34, 400, 240, "b"], ["line", 120, 34, 120, 274, "k"], ["line", 520, 34, 520, 274, "k"], ["line", 120, 34, 520, 34, "k"], ["line", 120, 274, 520, 274, "k"], ["t", 320, 16, "10 m", "k", 26], ["t", 80, 154, "6 m", "k", 26], ["t", 320, 154, "60 m²", "k", 32]]}, {"k": "eq", "rows": ["10 × 6 = 60"]}], [{"k": "pad", "h": 290, "marks": [["fill", 120, 34, 400, 240, "b"], ["line", 120, 34, 120, 274, "k"], ["line", 520, 34, 520, 274, "k"], ["line", 120, 34, 520, 34, "k"], ["line", 120, 274, 520, 274, "k"], ["t", 320, 16, "10 m", "k", 26], ["t", 80, 154, "6 m", "k", 26], ["t", 240, 154, "48 m² left", "k", 28], ["t", 440, 94.0, "12 m²", "r", 28]]}, {"k": "eq", "rows": ["60 − 48 = 12"]}], [{"k": "pad", "h": 290, "marks": [["fill", 120, 34, 400, 240, "b"], ["line", 120, 34, 120, 274, "k"], ["line", 520, 34, 520, 274, "k"], ["line", 120, 34, 520, 34, "k"], ["line", 120, 274, 520, 274, "k"], ["t", 320, 16, "10 m", "k", 26], ["t", 80, 154, "6 m", "k", 26], ["fill", 360, 34, 160, 120, "w"], ["line", 360, 34, 360, 154, "r"], ["line", 360, 154, 520, 154, "r"], ["line", 360, 34, 520, 34, "r"], ["line", 520, 34, 520, 154, "r"], ["t", 440, 94.0, "12 m²", "r", 28]]}, {"k": "eq", "rows": ["3 × 4 = 12"]}], [{"k": "pad", "h": 290, "marks": [["fill", 120, 34, 400, 240, "b"], ["line", 120, 34, 120, 274, "k"], ["line", 520, 34, 520, 274, "k"], ["line", 120, 34, 520, 34, "k"], ["line", 120, 274, 520, 274, "k"], ["t", 320, 16, "10 m", "k", 26], ["t", 80, 154, "6 m", "k", 26], ["fill", 360, 34, 160, 120, "w"], ["line", 360, 34, 360, 154, "r"], ["line", 360, 154, 520, 154, "r"], ["line", 360, 34, 520, 34, "r"], ["line", 520, 34, 520, 154, "r"], ["t", 440, 134.0, "4 m", "r", 26], ["t", 400, 82.0, "3 m", "r", 26], ["t", 240, 174.0, "48 m²", "k", 32]]}, {"k": "eq", "rows": ["10 × 6 − 3 × 4 = 48", "10 × 6 − 2 × 6 = 48"]}]]}
  },
  "exit-0": {
   "goal": "We find: the area of the shape.",
@@ -182,20 +183,23 @@
  "exit-1": {
   "goal": "We find: the area of the shape.",
   "steps": [
-   "The whole rectangle is 8 m by 6 m. The cut-out corner is inside it.",
-   "The whole rectangle: 6 rows of 8: 8 × 6 = 48 m².",
-   "Cut-out corner: 4 rows of 3: 3 × 4 = 12 m².",
-   "So 48 − 12 = 36. The area is 36 m²."
+   "The dashed lines show the whole rectangle: 10 m by 5 m.",
+   "The whole rectangle: 5 rows of 10: 10 × 5 = 50 m².",
+   "The cut-out: 2 rows of 4: 4 × 2 = 8 m².",
+   "So 50 − 8 = 42. The area is 42 m²."
   ],
   "why": "Find the whole area. Take away the part that is cut out.",
   "say": [
    "Find the whole area.",
-   "Take away the cut-out corner.",
-   "The area is 36 m²."
+   "Take away the cut-out.",
+   "The area is 42 m²."
   ],
-  "answer": "The area is 36 m².",
-  "note": "The answer key is empty. The answer (36 m²) is worked out from the card's numbers.",
-  "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 6], [0, 6]], "sides": ["8 m", "", "", "6 m"], "cut": [[5, 2, 5, 6], [5, 2, 8, 2]]}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 6], [0, 6]], "sides": ["8 m", "", "", "6 m"], "cut": [[5, 2, 5, 6], [5, 2, 8, 2]], "grid": true}], "h": 250}, {"k": "eq", "rows": ["8 × 6 = 48 m²"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 4], [0, 4]], "sides": ["3 m", "4 m"], "grid": true, "c": "o", "t": "cut-out corner"}], "h": 250}, {"k": "eq", "rows": ["3 × 4 = 12 m²"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 2], [5, 2], [5, 6], [0, 6]], "sides": ["8 m", "", "3 m", "4 m", "", "6 m"]}], "h": 250}, {"k": "eq", "rows": ["48 − 12 = 36 m²"]}]]
+  "answer": "The area is 42 m².",
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 5], [0, 5]], "sides": ["10 m", "", "", "5 m"], "cut": [[6, 3, 6, 5], [6, 3, 10, 3]]}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 5], [0, 5]], "sides": ["10 m", "", "", "5 m"], "cut": [[6, 3, 6, 5], [6, 3, 10, 3]], "grid": true}], "h": 250}, {"k": "eq", "rows": ["10 × 5 = 50 m²"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "sides": ["4 m", "2 m"], "grid": true, "c": "o", "t": "cut-out"}], "h": 220}, {"k": "eq", "rows": ["4 × 2 = 8 m²"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 3], [6, 3], [6, 5], [0, 5]], "sides": ["10 m", "3 m", "4 m", "2 m", "6 m", "5 m"]}], "h": 250}, {"k": "eq", "rows": ["50 − 8 = 42 m²"]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "42"
+  ]
  },
  "youdo-1": {
   "goal": "We find: the area of the shape.",
@@ -276,6 +280,7 @@
   "answer": "6 × 7 = 42."
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "Why is 10 × 9 too big?"},
   "goal": "We decide: which calculation finds the area of the shape? We circle it.",
   "steps": [
    "Split the shape into 2 rectangles.",
@@ -310,6 +315,7 @@
   "pic": {"fp": "ezms17", "first": true, "make": [["Draw a square on squared paper: 8 cm by 8 cm.", {"k": "grid", "x": [0, 8], "y": [0, 8], "step": 1, "polys": [{"p": [[0, 0], [8, 0], [8, 8], [0, 8]], "c": "o"}]}], ["Cut away the corner: 6 cm by 3 cm. This is the real shape.", {"k": "own", "marks": [["path", "M172.2 56.4H352.2V112", "r"]], "crop": [0, 0, 464, 405]}], ["Is the shape still a whole square?", {"k": "own", "marks": [["path", "M172.2 56.4H352.2V112", "r"]], "crop": [0, 0, 464, 405]}]], "see": [["Look at the real shape. Go around the sides with your finger.", {"k": "own", "marks": [], "crop": [0, 0, 464, 405]}], ["8 × 8 is for a whole square. Is this a whole square?", {"k": "own", "marks": [["ring", 57.0, 352.2, 350, 47.6], ["t", 232, 376, "The idea: 8 × 8 = 64 ?", "k", 28]], "crop": [0, 0, 464, 405]}], ["Look at the corner. What is missing?", {"k": "own", "marks": [["path", "M172.2 56.4H352.2V112", "r"], ["ring", 57.0, 352.2, 350, 47.6], ["t", 232, 376, "The idea: 8 × 8 = 64 ?", "k", 28]], "crop": [0, 0, 464, 405]}], ["Split the shape into 2 rectangles: 2 by 8, and 6 by 5.", {"k": "own", "marks": [["line", 172.2, 146.4, 172.2, 296.4, "r"]], "crop": [0, 0, 464, 405]}]], "write": [{"k": "own", "marks": [["ring", 57.0, 352.2, 350, 47.6], ["t", 232, 376, "The idea: 8 × 8 = 64 ?", "k", 28]], "crop": [0, 0, 464, 405]}, {"k": "own", "marks": [["path", "M172.2 56.4H352.2V112", "r"], ["ring", 57.0, 352.2, 350, 47.6], ["t", 232, 376, "The idea: 8 × 8 = 64 ?", "k", 28]], "crop": [0, 0, 464, 405]}, [{"k": "own", "marks": [["line", 172.2, 146.4, 172.2, 296.4, "r"], ["t", 142.2, 176.4, "16", "b", 30], ["t", 262.2, 221.4, "30", "b", 30]], "crop": [0, 0, 464, 353]}, {"k": "eq", "rows": ["16 + 30 = 46"]}], [{"k": "own", "marks": [["line", 172.2, 146.4, 172.2, 296.4, "r"], ["t", 142.2, 176.4, "16", "b", 30], ["t", 262.2, 221.4, "30", "b", 30]], "crop": [0, 0, 464, 353]}, {"k": "eq", "rows": ["16 + 30 = 46"]}]]}
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Must all 4 sides of a rectangle be equal?"},
   "goal": "We decide: is every rectangle a regular polygon?",
   "steps": [
    "A regular polygon has all sides equal and all angles equal.",
@@ -334,6 +340,7 @@
   "note": "A square is a rectangle too, and it is regular. One rectangle with 2 long and 2 short sides shows that not every rectangle is."
  },
  "warm-2": {
+  "asks": {"n": 3, "2": "The parts are the same size. Which fraction has more parts?"},
   "goal": "We decide: how 2/8 and 5/8 compare.",
   "steps": [
    "Both fractions are eighths. The parts are the same size.",
@@ -460,6 +467,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 5, "3": "Why is 10 × 8 too big?"},
   "goal": "We decide: which calculation finds the area of the shape.",
   "steps": [
    "Split the shape into 2 rectangles.",

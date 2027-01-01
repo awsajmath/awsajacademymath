@@ -1,0 +1,393 @@
+{
+ "id": "G5_Measure_and_classify_angles",
+ "module": "g5_measure_and_classify_angles",
+ "gap": "The Exit gives 122° and asks for the type. No I Do goes from a number of degrees to a type, and no I Do shows an obtuse angle.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Measure the angle. Then circle its type.\", svg=big_pic(protractor(115), 4), work=AN(fr(\"{B}°\"), \"115\") + choices([\"acute\", \"right\", \"obtuse\", \"reflex\"]), a=\"115°; obtuse\", notes=\"The bottom arm is on 0 of the inner scale. Follow that scale to the other arm: 115°. It is more than 90° and less than 180°, so it is obtuse.\")",
+   "g": {
+    "intro": "In this problem we measure an angle and name its type.",
+    "teach": "We read the scale that starts at 0: 115°. It is more than 90° and less than 180°, so it is obtuse.",
+    "how": [
+     "Find the 0 on the bottom arm.",
+     "Follow that scale to the other arm: 115.",
+     "115 is more than 90 and less than 180.",
+     "Circle obtuse."
+    ],
+    "say": "I read the scale / that *starts at 0*. | It is [115]°. / It is more than 90° / and less than 180°. / It is [obtuse].",
+    "tier": "Give the first step: point to the 0 on the bottom arm. Then ask: more than 90° or less?",
+    "watch": "Reading 65. Response: “Is it bigger than a square corner? Then more than 90.”",
+    "concrete": [
+     "Hold a square corner on the angle. The angle is bigger.",
+     "Lay a protractor: center on the vertex, 0 on one arm.",
+     "Follow that scale to 115. Name it: obtuse."
+    ],
+    "visual": [
+     "Trace the scale that starts at 0 to the other arm: 115°.",
+     "Mark 90 and 180 on a line. 115 is between them."
+    ],
+    "words": "First the number, then the type. Between 90 and 180 is obtuse.",
+    "best": [
+     {
+      "k": "protractor",
+      "deg": 115,
+      "protractor": true
+     },
+     {
+      "k": "angle",
+      "deg": 115
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 180,
+      "step": 10,
+      "labels": [
+       0,
+       90,
+       180
+      ],
+      "marks": [
+       115
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I read 115°. That is more than 90° and less than 180°, so it is obtuse.",
+    "ask": "What type is 115°?",
+    "right": "obtuse",
+    "mistake": "Reads 65° and circles acute: uses the wrong scale."
+   },
+   "steps": {
+    "goal": "We find: the size of the angle and its type.",
+    "steps": [
+     "Find the 0 on the right. Use the scale that starts at that 0.",
+     "Count up in 10s along that scale to the other arm.",
+     "The arm is halfway between 2 tens. Count 5 more: 115°.",
+     "Compare 115° with 90° and 180°. It is more than 90° and less than 180°.",
+     "So the angle is 115°. It is obtuse."
+    ],
+    "why": "Acute is less than 90°. Obtuse is between 90° and 180°.",
+    "say": [
+     "I start at the 0.",
+     "The angle is 115°.",
+     "More than 90°: obtuse."
+    ],
+    "answer": "The angle is 115°. It is obtuse.",
+    "keep": [
+     {
+      "k": "angle",
+      "parts": [
+       [
+        115,
+        "?"
+       ]
+      ],
+      "from": 0,
+      "prot": true
+     },
+     {
+      "k": "angle",
+      "parts": [
+       [
+        115,
+        "?"
+       ]
+      ],
+      "from": 0,
+      "prot": true
+     },
+     {
+      "k": "angle",
+      "parts": [
+       [
+        115,
+        "115°"
+       ]
+      ],
+      "from": 0,
+      "prot": true
+     },
+     {
+      "k": "angle",
+      "angles": [
+       {
+        "parts": [
+         [
+          90,
+          "90°"
+         ]
+        ],
+        "t": "right angle"
+       },
+       {
+        "parts": [
+         [
+          115,
+          "115°"
+         ]
+        ],
+        "t": "115°: ?"
+       },
+       {
+        "parts": [
+         [
+          180,
+          "180°"
+         ]
+        ],
+        "t": "straight line"
+       }
+      ]
+     },
+     [
+      {
+       "k": "angle",
+       "angles": [
+        {
+         "parts": [
+          [
+           115,
+           "115°"
+          ]
+         ],
+         "t": "obtuse"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "acute",
+          "right",
+          [
+           "obtuse",
+           "now"
+          ],
+          "reflex"
+         ],
+         {
+          "per": 4,
+          "z": 34
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "make": [
+      [
+       "Hold a square corner on the angle. Is the angle smaller or bigger?",
+       {
+        "k": "angle",
+        "angles": [
+         {
+          "parts": [
+           [
+            115,
+            "?"
+           ]
+          ],
+          "t": "the angle"
+         },
+         {
+          "parts": [
+           [
+            90,
+            "90°"
+           ]
+          ],
+          "t": "square corner"
+         }
+        ]
+       }
+      ],
+      [
+       "It is bigger. Lay the protractor: center on the vertex, 0 on one arm.",
+       {
+        "k": "angle",
+        "parts": [
+         [
+          115,
+          "?"
+         ]
+        ],
+        "from": 0,
+        "prot": true
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Find the 0 on the right. Follow that scale to the other arm. What number is it?",
+       {
+        "k": "angle",
+        "parts": [
+         [
+          115,
+          "?"
+         ]
+        ],
+        "from": 0,
+        "prot": true
+       }
+      ],
+      [
+       "It is 115°. Is it more than 90°? Is it less than 180°?",
+       {
+        "k": "angle",
+        "angles": [
+         {
+          "parts": [
+           [
+            90,
+            "90°"
+           ]
+          ],
+          "t": "right angle"
+         },
+         {
+          "parts": [
+           [
+            115,
+            "115°"
+           ]
+          ],
+          "t": "115°: ?"
+         },
+         {
+          "parts": [
+           [
+            180,
+            "180°"
+           ]
+          ],
+          "t": "straight line"
+         }
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "angle",
+       "parts": [
+        [
+         115,
+         "?"
+        ]
+       ],
+       "from": 0,
+       "prot": true
+      },
+      {
+       "k": "angle",
+       "parts": [
+        [
+         115,
+         "?"
+        ]
+       ],
+       "from": 0,
+       "prot": true
+      },
+      {
+       "k": "angle",
+       "parts": [
+        [
+         115,
+         "115°"
+        ]
+       ],
+       "from": 0,
+       "prot": true
+      },
+      {
+       "k": "angle",
+       "angles": [
+        {
+         "parts": [
+          [
+           90,
+           "90°"
+          ]
+         ],
+         "t": "right angle"
+        },
+        {
+         "parts": [
+          [
+           115,
+           "115°"
+          ]
+         ],
+         "t": "115°: ?"
+        },
+        {
+         "parts": [
+          [
+           180,
+           "180°"
+          ]
+         ],
+         "t": "straight line"
+        }
+       ]
+      },
+      [
+       {
+        "k": "angle",
+        "angles": [
+         {
+          "parts": [
+           [
+            115,
+            "115°"
+           ]
+          ],
+          "t": "obtuse"
+         }
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "acute",
+           "right",
+           [
+            "obtuse",
+            "now"
+           ],
+           "reflex"
+          ],
+          {
+           "per": 4,
+           "z": 34
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "1 protractor, 1 square corner card",
+   "show": {
+    "v": [
+     ""
+    ],
+    "pick": [
+     2
+    ]
+   }
+  }
+ }
+}

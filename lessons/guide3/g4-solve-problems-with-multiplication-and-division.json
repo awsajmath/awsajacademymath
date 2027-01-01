@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "The unknown is a part of the bar, so we subtract.",
-   "ask": "How many players scored 0 points?",
+   "say": "The 4 children left need a van too, so we need 1 more van.",
+   "ask": "How many vans, and how many empty seats?",
    "look_for": {
-    "right": "102 players",
-    "mistake": "Writes 858: adds 480 + 378 instead of subtracting."
+    "right": "22 vans and 2 empty seats",
+    "mistake": "Writes 21 vans: leaves 4 children behind."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The quotient is the boxes; the remainder is left over.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many full boxes, and how many left over?",
    "look_for": {
-    "right": "122 full boxes, 3 pencils left over",
-    "mistake": "Swaps them: 3 boxes and 122 left over."
+    "right": "Ali: 122 full boxes, 3 pencils left over",
+    "mistake": "Sara: swaps the answer and the remainder."
    }
   },
   {
@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Find the crayons first, then share them into pots.",
-   "ask": "How many pots does Mrs Rose need?",
+   "ask": "How many pots does Mona need?",
    "look_for": {
     "right": "9 pots",
     "mistake": "Writes 8 pots or 8 r 1: the last crayon needs a pot."
@@ -165,29 +165,29 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "How many eggs are in 7 boxes of 24?",
+   "say": "Find all the seats. Then take away 3.",
+   "ask": "How many seats are there at your tables?",
    "look_for": {
-    "right": "1: 24 × 7 = 168 eggs · 2: 96 ÷ 4 = 24 stickers · 3: 30 ÷ 4 = 7 r 2, so 8 cars · 4: 4 people share (Amir and 3 friends), so 60 ÷ 4 = 15 cards each, not 20.",
-    "mistake": "Writes 31 eggs in problem 1: adds 24 + 7 instead of multiplying."
+    "right": "5 tables: 40 seats − 3 = 37 people · 10 tables: 80 seats − 3 = 77 people · 25 tables: 200 seats − 3 = 197 people. Any number of tables works.",
+    "mistake": "Adds 3, not takes away 3."
    }
   },
   {
    "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "How many eggs are in 7 boxes of 24?",
+   "look_for": {
+    "right": "1: 24 × 7 = 168 eggs · 2: 96 ÷ 4 = 24 stickers · 3: 30 ÷ 4 = 7 r 2, so 8 cars · 4: 4 people share (Amir and 3 friends), so 60 ÷ 4 = 15 cards each, not 20. · 5: 5 tables: 40 seats − 3 = 37 people · 10 tables: 80 seats − 3 = 77 people · 25 tables: 200 seats − 3 = 197 people. Any number of tables works.",
+    "mistake": "Writes 31 eggs in problem 1: adds 24 + 7 instead of multiplying."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "How many tables are needed?",
    "look_for": {
     "right": "33 tables, 5 empty seats",
     "mistake": "Writes 3 empty seats: gives the remainder, not 8 − 3."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Find the markers first, then share them into pots.",
-   "ask": "How many pots does Mrs Amal need?",
-   "look_for": {
-    "right": "8 pots",
-    "mistake": "Writes 7 pots or 7 r 1: the last marker needs a pot."
    }
   },
   {
@@ -201,6 +201,15 @@
   },
   {
    "n": 23,
+   "say": "Find the markers first, then share them into pots.",
+   "ask": "How many pots does Mrs Amal need?",
+   "look_for": {
+    "right": "8 pots",
+    "mistake": "Writes 7 pots or 7 r 1: the last marker needs a pot."
+   }
+  },
+  {
+   "n": 24,
    "say": "Find the total pens first, then subtract.",
    "ask": "How many pens are left?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "The last 3 notebooks need a pack too.",
    "ask": "How many packs are needed?",
    "look_for": {
     "right": "49 packs",
     "mistake": "Writes 48 packs: drops the remainder."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Find the boxes first, then the cost.",
-   "ask": "How much does Sara pay?",
-   "look_for": {
-    "right": "QR 28 (7 boxes)",
-    "mistake": "Writes QR 24: buys 6 boxes and forgets the 4 cakes left over."
    }
   },
   {
@@ -233,6 +233,15 @@
    "look_for": {
     "right": "48 stickers each",
     "mistake": "Stops at 144, or finds 24 ÷ 3."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Pick the balls. Divide what is left by 6.",
+   "ask": "How much is left after 1 ball?",
+   "look_for": {
+    "right": "4 balls and 3 books: 32 + 18 = 50 · 1 ball and 7 books: 8 + 42 = 50. These are the only 2 ways.",
+    "mistake": "Has some money left over."
    }
   }
  ]

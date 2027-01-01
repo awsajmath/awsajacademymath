@@ -44,23 +44,23 @@
   {
    "id": "G5_Divide_decimals_by_integers-exit-2",
    "n": 2,
-   "prompt": "8.24 ÷ 4 = 2.06. What is 82.4 ÷ 4? How do you know?",
+   "prompt": "824 ÷ 4 = 206. What is 8.24 ÷ 4? How do you know?",
    "kind": "text",
-   "answer_line": "82.4 ÷ 4 = ___",
-   "read_aloud": "Say: \"8.24 ÷ 4 = 2.06. What is 82.4 ÷ 4? How do you know?\"",
+   "answer_line": "8.24 ÷ 4 = ⟦2.06⟧",
+   "read_aloud": "Say: \"824 ÷ 4 = 206. What is 8.24 ÷ 4? How do you know?\"",
    "ccss": "5.NBT.B.7",
    "source_lesson": {
     "title": "Divide decimals by integers",
     "url": "lessons/g5-divide-decimals-by-integers/",
     "problem": "Exit 2"
    },
-   "answer": "20.6. 82.4 is 10 times bigger than 8.24, so the answer is 10 times bigger.",
-   "answer_full": "20.6. 82.4 is 10 times bigger than 8.24, so the answer is 10 times bigger.",
-   "work": "<p class=\"frame\">82.4 ÷ 4 = <span class=\"box\" style=\"min-width:34mm;min-height:14mm\"></span></p><div class=\"wline\"></div>",
+   "answer": "2.06: 8.24 is 100 times smaller than 824.",
+   "answer_full": "2.06: 8.24 is 100 times smaller than 824.",
+   "work": "<p class=\"frame\" style=\"line-height:10mm\">8.24 ÷ 4 = <span class=\"box sm\" data-an=\"2.06\"></span></p><div class=\"wline\"></div>",
    "teacher": {
-    "introduce": "In this problem we use 8.24 ÷ 4 to find 82.4 ÷ 4.",
-    "ell": "Read it aloud. Teach “how do you know?” = explain.",
-    "tier2": "Allow a place value chart."
+    "introduce": "In this problem we use 824 ÷ 4 to find 8.24 ÷ 4.",
+    "ell": "Students say: “8.24 is *100 times smaller* / than 824. / The answer is / 100 times smaller. | 824 ÷ 4 = 206. / 8.24 ÷ 4 = [2.06].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   }
  ]

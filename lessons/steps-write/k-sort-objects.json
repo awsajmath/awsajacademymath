@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "3": "Which shape has no corners?"},
   "goal": "We find: the circle.",
   "steps": [
    "Look at each shape.",
@@ -17,6 +18,7 @@
   "answer": "The circle is the 3rd shape."
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Are the colors in a hoop the same?"},
   "goal": "We find: the rule for the hoops.",
   "steps": [
    "Read the hoops: all circles, all triangles.",
@@ -34,6 +36,7 @@
   "answer": "The rule is shape: circles in one hoop, triangles in the other."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "What numbers do we say?"},
   "goal": "We find: how many stars?",
   "steps": [
    "Touch each star once.",
@@ -49,6 +52,7 @@
   "answer": "There are 4 stars."
  },
  "youdo-8": {
+  "asks": {"n": 3, "1": "How many orange leaves are there?"},
   "goal": "We find: how many in each group.",
   "steps": [
    "Count the green leaves: 1, 2, 3, 4.",
@@ -64,282 +68,22 @@
   "answer": "There are 4 green leaves and 3 orange leaves."
  },
  "youdo-7": {
-  "goal": "We decide: are the shapes sorted by color? True or False.",
+  "asks": {"n": 4, "2": "What can we draw in group 2?"},
+  "goal": "We find: 3 things to draw in each group, and our rule.",
   "steps": [
-   "Look at the first hoop: all red.",
-   "Look at the second hoop: all blue.",
-   "Each hoop has 1 color.",
-   "So it is True. Circle True."
+   "Pick a rule: color.",
+   "Draw 3 red dots in group 1.",
+   "Draw 3 yellow dots in group 2.",
+   "So the groups are sorted by color."
   ],
-  "why": "Every shape in the first hoop is red and every shape in the second hoop is blue.",
+  "why": "A rule tells which group each thing goes in.",
   "say": [
-   "Check every hoop.",
-   "Red in one, blue in one.",
-   "It is True."
+   "Pick a rule.",
+   "Draw 3 things that match.",
+   "The groups are sorted by color."
   ],
-  "answer": "True. The red shapes are in one hoop and the blue shapes in the other.",
-  "pic": {
-   "fp": "kjeqyf",
-   "make": [
-    [
-     "Make 2 hoops of shape tiles like this.",
-     {
-      "k": "own",
-      "crop": [
-       0,
-       0,
-       396,
-       172
-      ]
-     }
-    ],
-    [
-     "Take these 2 tiles. What is the same?",
-     {
-      "k": "own",
-      "crop": [
-       0,
-       0,
-       396,
-       172
-      ],
-      "marks": [
-       [
-        "ring",
-        21,
-        49,
-        46,
-        42
-       ],
-       [
-        "ring",
-        76,
-        51,
-        40,
-        40
-       ],
-       [
-        "t",
-        96,
-        155,
-        "?",
-        "b",
-        22
-       ]
-      ]
-     }
-    ],
-    [
-     "They are both red.",
-     {
-      "k": "own",
-      "crop": [
-       0,
-       0,
-       396,
-       172
-      ],
-      "marks": [
-       [
-        "ring",
-        21,
-        49,
-        46,
-        42
-       ],
-       [
-        "ring",
-        76,
-        51,
-        40,
-        40
-       ],
-       [
-        "t",
-        96,
-        155,
-        "red",
-        "k",
-        25
-       ]
-      ]
-     }
-    ],
-    [
-     "Take these 2 tiles. What is the same?",
-     {
-      "k": "own",
-      "crop": [
-       0,
-       0,
-       396,
-       172
-      ],
-      "marks": [
-       [
-        "ring",
-        228,
-        51,
-        40,
-        40
-       ],
-       [
-        "ring",
-        277,
-        49,
-        46,
-        42
-       ],
-       [
-        "t",
-        96,
-        155,
-        "red",
-        "k",
-        25
-       ],
-       [
-        "t",
-        300,
-        155,
-        "?",
-        "b",
-        22
-       ]
-      ]
-     }
-    ]
-   ],
-   "see": [
-    [
-     "Look at the 2 hoops of shapes.",
-     {
-      "k": "own",
-      "crop": [
-       0,
-       0,
-       396,
-       172
-      ]
-     }
-    ],
-    [
-     "Look in this hoop. How many colors?",
-     {
-      "k": "own",
-      "crop": [
-       0,
-       0,
-       396,
-       172
-      ],
-      "marks": [
-       [
-        "path",
-        "M8,71 a88,63 0 1,0 176,0 a88,63 0 1,0 -176,0",
-        "y"
-       ],
-       [
-        "t",
-        96,
-        155,
-        "?",
-        "b",
-        22
-       ]
-      ]
-     }
-    ],
-    [
-     "1 color: red.",
-     {
-      "k": "own",
-      "crop": [
-       0,
-       0,
-       396,
-       172
-      ],
-      "marks": [
-       [
-        "path",
-        "M8,71 a88,63 0 1,0 176,0 a88,63 0 1,0 -176,0",
-        "y"
-       ],
-       [
-        "t",
-        96,
-        155,
-        "red",
-        "k",
-        25
-       ]
-      ]
-     }
-    ],
-    [
-     "Look in this hoop. How many colors?",
-     {
-      "k": "own",
-      "crop": [
-       0,
-       0,
-       396,
-       172
-      ],
-      "marks": [
-       [
-        "path",
-        "M212,71 a88,63 0 1,0 176,0 a88,63 0 1,0 -176,0",
-        "y"
-       ],
-       [
-        "t",
-        96,
-        155,
-        "red",
-        "k",
-        25
-       ],
-       [
-        "t",
-        300,
-        155,
-        "?",
-        "b",
-        22
-       ]
-      ]
-     }
-    ],
-    [
-     "So is each hoop 1 color? Circle True or False.",
-     [
-      {
-       "k": "own"
-      },
-      {
-       "k": "gk",
-       "p": [
-        [
-         "t",
-         "The shapes are sorted by color.",
-         "k",
-         28
-        ],
-        [
-         "opt",
-         [
-          "True",
-          "False"
-         ]
-        ]
-       ]
-      }
-     ]
-    ]
-   ]
-  }
+  "answer": "The groups are sorted by color. Like 3 red dots and 3 yellow dots: color.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own", "marks": [["paint", "M86.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"]]}, {"k": "own", "marks": [["paint", "M86.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}, {"k": "own", "marks": [["paint", "M86.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}]}
  },
  "warm-3": {
   "goal": "We find: 6, 7, ?",
@@ -357,6 +101,7 @@
   "answer": "The missing number is 8."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Do all the balls match?"},
   "goal": "We find: the ball in the wrong group.",
   "steps": [
    "The blue hoop has only blue balls. It is right.",
@@ -616,6 +361,7 @@
   }
  },
  "warm-2": {
+  "asks": {"n": 4, "3": "Which is more: 2 or 5?"},
   "goal": "We find: the group with more apples.",
   "steps": [
    "Count the first group: 1, 2.",
@@ -791,6 +537,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "What color is the middle ball?"},
   "goal": "We find: the blue ball.",
   "steps": [
    "Say each color.",
@@ -944,6 +691,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which picture does not match?"},
   "goal": "We find: the 2 that are the same.",
   "steps": [
    "Say each name.",
@@ -1120,6 +868,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Which car is not blue?"},
   "goal": "We find: the car that is a different color.",
   "steps": [
    "Say each color.",
@@ -1312,6 +1061,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "What is the same in both hoops?"},
   "goal": "We find: the rule for the 2 hoops.",
   "steps": [
    "The first hoop has red cubes.",
@@ -1624,6 +1374,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "How many colors do you see?"},
   "goal": "We find: another way to sort the fruit.",
   "steps": [
    "Now the rule is kind: apples and pears.",
@@ -1902,6 +1653,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How many colors do you see?"},
   "goal": "We find: another way to sort the shapes.",
   "steps": [
    "Now the rule is shape: circles and squares.",
@@ -2162,6 +1914,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "How many sizes do you see?"},
   "goal": "We find: another way to sort the apples.",
   "steps": [
    "Now the rule is color: red and green.",
@@ -2415,6 +2168,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "Which things go in 1 group?"},
   "goal": "We find: the 2 groups.",
   "steps": [
    "Say each name: car or ball.",
@@ -2685,6 +2439,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "Which things go in 1 group?"},
   "goal": "We find: the 2 groups.",
   "steps": [
    "Say each name: apple or pear.",
@@ -2955,6 +2710,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "What is the same in each hoop?"},
   "goal": "We find: the rule for the 3 hoops.",
   "steps": [
    "Look at the colors. Each hoop has 3 colors.",
@@ -3175,6 +2931,7 @@
   }
  },
  "wedo-4": {
+  "asks": {"n": 4, "0": "Is it color?"},
   "goal": "We find: the rule for the 2 hoops.",
   "steps": [
    "Is it color? No. Each hoop has 3 colors.",
@@ -3397,6 +3154,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "0": "Is it color?"},
   "goal": "We find: the rule for the balls.",
   "steps": [
    "Is it color? No. Each hoop has 3 colors.",
@@ -3620,6 +3378,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "0": "Is it color?"},
   "goal": "We find: the rule for the animals.",
   "steps": [
    "Is it color? No. Each hoop has 3 colors.",
@@ -3833,6 +3592,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "0": "Is it kind?"},
   "goal": "We find: the rule for the cars.",
   "steps": [
    "Is it kind? No. All of them are cars.",
@@ -6436,6 +6196,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "Is the rule shape?"},
   "goal": "We find: the rule for the sort.",
   "steps": [
    "Is the rule color? Each group has 3 colors. No.",
@@ -6940,6 +6701,7 @@
   }
  },
  "youdo-9": {
+  "asks": {"n": 4, "0": "Is it color?"},
   "goal": "We find: the rule for the 2 hoops.",
   "steps": [
    "Is it color? No. Each hoop has 3 colors.",
@@ -7295,5 +7057,23 @@
     }
    ]
   }
+ },
+ "youdo-10": {
+  "asks": {"n": 4, "1": "What else is an apple?"},
+  "goal": "We find: 3 things that go together, and our rule.",
+  "steps": [
+   "A is an apple.",
+   "B and C are apples too.",
+   "Circle A, B and C.",
+   "So the rule is kind."
+  ],
+  "why": "A group needs one rule that fits all.",
+  "say": [
+   "Find 3 that",
+   "are the same in one way.",
+   "The rule is kind."
+  ],
+  "answer": "The rule is kind. Color: ABE, CDF. Size: ADE, BCF. Kind: ABC, DEF.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 8, 6.6, 92.3, 131.4]]}, {"k": "own", "marks": [["ring", 114.5, 6.6, 92.3, 131.4], ["ring", 222.8, 6.6, 92.3, 131.4]]}, {"k": "own", "marks": [["ring", 4.0, 2, 98.66666666666667, 140, "r"], ["ring", 110.66666666666667, 2, 98.66666666666667, 140, "r"], ["ring", 217.33333333333334, 2, 98.66666666666667, 140, "r"]]}, {"k": "own", "marks": [["ring", 4.0, 2, 98.66666666666667, 140, "r"], ["ring", 110.66666666666667, 2, 98.66666666666667, 140, "r"], ["ring", 217.33333333333334, 2, 98.66666666666667, 140, "r"], ["ring", 452, 156, 96, 48, "b"]]}]}
  }
 }

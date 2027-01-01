@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 5, "3": "We counted 2 sides. How many with one more?"},
   "goal": "We find: how many sides the triangle has.",
   "steps": [
    "Count only the straight lines, not the corners.",
@@ -61,6 +62,7 @@
   "answer": "12 − 4 = 8."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "We said 6, 7, 8, 9. How many did we count on?"},
   "goal": "We find: the other part when the whole is 9 and one part is 5.",
   "steps": [
    "The whole is 9. One part is 5.",
@@ -77,6 +79,7 @@
   "answer": "The other part is 4."
  },
  "wedo-2": {
+  "asks": {"n": 5, "1": "Which number is the whole: 6 or 11?"},
   "goal": "We find: how many books Huda got. 6 + ? = 11",
   "steps": [
    "Huda has 6 books first. Now Huda has 11.",
@@ -137,18 +140,19 @@
   "goal": "We find: how many dates are left.",
   "steps": [
    "Read it two times. Teacher reads, class says it back.",
-   "Circle 15 and 6.",
-   "Draw a Take away bar. The whole is 15. 6 go away. The part that is left is the ? box.",
-   "Take the part from the whole: 15 − 6.",
-   "So 15 − 6 = 9. 9 dates are left."
+   "Circle 13 and 4.",
+   "13 is the whole: write it on top. 4 is a part. The part that is left is ?.",
+   "A part is missing. Take the part from the whole: 13 − 4.",
+   "So 13 − 4 = 9. 9 dates are left."
   ],
-  "why": "A part is missing. We take the part we know from the whole. Check: 6 + 9 = 15.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 4 + 9 = 13.",
   "say": [
-   "A part is missing.",
-   "15 − 6 = 9.",
-   "9 dates are left."
+   "The whole is 13.",
+   "A part is missing: subtract.",
+   "13 − 4 = 9."
   ],
-  "answer": "15 − 6 = 9 dates."
+  "answer": "Bar: 13 on top, 4 and ? below. 13 − 4 = 9 dates.",
+  "keep": [{"k": "story", "nums": ["There are 13 dates.", "Ali eats 4."], "q": "How many dates are left?"}, {"k": "story", "nums": ["13", "4"], "q": "How many dates are left?"}, {"k": "own", "marks": [["t", 55, 73, "4", "r", 34], ["t", 206, 73, "?", "b", 34], ["t", 154, 27, "13", "k", 34]]}, [{"k": "own", "marks": [["t", 55, 73, "4", "r", 34], ["t", 206, 73, "?", "b", 34], ["t", 154, 27, "13", "k", 34]]}, {"k": "gk", "p": [["eq", "13 − 4 = ?", 38]]}], [{"k": "own", "marks": [["t", 55, 73, "4", "r", 34], ["t", 206, 73, "9", "b", 34], ["t", 154, 27, "13", "k", 34]]}, {"k": "gk", "p": [["eq", "13 − 4 = {b:9}", 38]]}]]
  },
  "ido-2": {
   "goal": "We find: how many more stickers Omar has than Mona.",
@@ -317,23 +321,24 @@
   "answer": "16 − 9 = 7 fewer stickers."
  },
  "youdo-6": {
-  "goal": "We find: how many fish were in the tank at first.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Read it two times. Teacher reads, class says it back.",
-   "Circle 6 and 13.",
-   "Draw a Put together bar. The whole is 13. One part is 6. The ? box is the part at first.",
-   "Take the part from the whole: 13 − 6.",
-   "So 13 − 6 = 7. There were 7 fish at first."
+   "8 birds are left. 8 is one part.",
+   "Pick how many fly away: 7.",
+   "Add the parts: 7 + 8 = 15.",
+   "So there were 15 birds: 15 − 7 = 8. There are other ways too."
   ],
-  "why": "A part is missing. We take the part we know from the whole. Check: 6 + 7 = 13.",
+  "why": "The birds that fly away and the birds that are left make the whole.",
   "say": [
-   "A part is missing.",
-   "13 − 6 = 7.",
-   "There were 7 fish at first."
+   "8 is a part.",
+   "The first number is the whole.",
+   "15 − 7 = 8 birds"
   ],
-  "answer": "? + 6 = 13, so ? = 7. There were 7 fish at first."
+  "answer": "15 − 7 = 8 birds · 12 − 4 = 8 birds. Check: 8 and the birds that fly away make the whole.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? − ? = 8 birds"]}]]], "write": [[{"k": "own", "marks": [["ring", 154.5, 79.2, 149.1, 76.3]]}, {"k": "eq", "rows": ["? − ? = 8 birds"]}], [{"k": "own", "marks": [["t", 80, 118, "7", "r", 40]]}, {"k": "eq", "rows": ["? − 7 = 8 birds"]}], [{"k": "own", "marks": [["t", 154, 42, "15", "r", 40], ["t", 80, 118, "7", "r", 40]]}, {"k": "eq", "rows": ["? − 7 = 8 birds"]}], [{"k": "own", "marks": [["t", 154, 42, "15", "r", 40], ["t", 80, 118, "7", "r", 40], ["t", 486, 42, "12", "b", 40], ["t", 412, 118, "4", "b", 40]]}, {"k": "eq", "rows": ["15 − 7 = 8 birds", "12 − 4 = 8 birds"]}]]}
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Start at 10. What numbers do we say for 4 more?"},
   "goal": "We find: how many dots.",
   "steps": [
    "The full frame is 1 ten: 10.",
@@ -402,6 +407,7 @@
   "seePics": [{"k": "gk", "p": ["t", "Find how many cars there are in all.", "k", 26]}, {"k": "story", "nums": ["7", "8"], "q": "Find how many cars there are in all."}, {"k": "bar", "rows": [{"parts": [[7, "7", "r"], [8, "8", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[7, "7", "r"], [8, "8", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["7 + 8 = ?"]}], {"k": "line", "lo": 7, "hi": 16, "step": 1, "lab": 1, "jumps": [[8, 9, "1"], [9, 10, "2"], [10, 11, "3"], [11, 12, "4"], [12, 13, "5"], [13, 14, "6"], [14, 15, "7"]], "ask": [15], "ring": [8]}, [{"k": "bar", "rows": [{"parts": [[7, "7", "r"], [8, "8", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["7 + 8 = ?"]}]]
  },
  "youdo-7": {
+  "asks": {"n": 5, "2": "There are 18 cookies. Can 27 cookies be left?"},
   "goal": "We decide: is 18 + 9 = 27 true for this story?",
   "steps": [
    "18 is all the cookies. 9 is one part.",
@@ -456,5 +462,22 @@
   "answer": "9 + 4 = 13 shells.",
   "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Noor", "parts": [[9, "9", "r"]]}, {"lab": "Khalid", "parts": [[9, "9", "r"], [4, "4", "b"]], "under": [[0, 1, "13"]]}]}, {"k": "eq", "rows": ["9 + 4 = 13"]}]],
   "seePics": [{"k": "gk", "p": ["t", "Find how many shells Khalid has.", "k", 26]}, {"k": "story", "nums": ["9", "4"], "q": "Find how many shells Khalid has."}, {"k": "bar", "rows": [{"lab": "Noor", "parts": [[9, "9", "r"]]}, {"lab": "Khalid", "parts": [[9, "9", "r"], [4, "4", "b"]], "under": [[0, 1, "?"]]}]}, [{"k": "bar", "rows": [{"lab": "Noor", "parts": [[9, "9", "r"]]}, {"lab": "Khalid", "parts": [[9, "9", "r"], [4, "4", "b"]], "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["9 + 4 = ?"]}], {"k": "line", "lo": 8, "hi": 14, "step": 1, "lab": 1, "jumps": [[9, 10, "1"], [10, 11, "2"], [11, 12, "3"], [12, 13, "4"]], "ask": [13], "ring": [9]}, [{"k": "bar", "rows": [{"lab": "Noor", "parts": [[9, "9", "r"]]}, {"lab": "Khalid", "parts": [[9, "9", "r"], [4, "4", "b"]], "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["9 + 4 = ?"]}]]
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick a number for Mona: 7.",
+   "Omar has 6 more: 7 + 6 = 13.",
+   "Check: 13 − 7 = 6.",
+   "So Mona has 7 and Omar has 13. There are other ways too."
+  ],
+  "why": "The difference stays 6 when both numbers go up by the same amount.",
+  "say": [
+   "Pick a number for Mona.",
+   "Omar has 6 more.",
+   "Mona 7 · Omar 13"
+  ],
+  "answer": "Mona 4 · Omar 10 · Mona 7 · Omar 13 · Mona 9 · Omar 15. Check: Omar minus Mona is 6.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Mona ? · Omar ?"]}]]], "write": [[{"k": "own", "marks": [["t", 239.0, 39, "7", "r", 40]]}, {"k": "eq", "rows": ["Mona ? · Omar ?"]}], [{"k": "own", "marks": [["t", 239.0, 39, "7", "r", 40], ["t", 341.0, 218, "13", "r", 40]]}, {"k": "eq", "rows": ["Mona ? · Omar ?"]}], [{"k": "own", "marks": [["t", 239.0, 39, "7", "r", 40], ["t", 341.0, 218, "13", "r", 40]]}, {"k": "eq", "rows": ["Mona ? · Omar ?"]}], [{"k": "own", "marks": [["t", 239.0, 39, "7", "r", 40], ["t", 341.0, 218, "13", "r", 40]]}, {"k": "eq", "rows": ["Mona 4 · Omar 10", "Mona 7 · Omar 13", "Mona 9 · Omar 15"]}]]}
  }
 }

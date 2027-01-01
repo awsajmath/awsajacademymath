@@ -147,22 +147,27 @@
   "answer": "a = 3 cm. b = 4 cm. The perimeter is 34 cm."
  },
  "exit-0": {
-  "goal": "We find: the perimeter of the shape.",
+  "goal": "We find: side a, then the perimeter.",
   "steps": [
-   "Label every side: 4, 5, 3, 3, 7 and 8 cm.",
-   "Start at the dot. Add each side once: 4 + 5 = 9. 9 + 3 = 12.",
-   "Keep going: 12 + 3 = 15. 15 + 7 = 22.",
-   "So 22 + 8 = 30. The perimeter is 30 cm."
+   "Look at the side across from a. It is 11 cm.",
+   "3 and a make 11. So a = 11 − 3 = 8 cm.",
+   "Add each side once: 3 + 3 + 8 = 14.",
+   "Keep going: 14 + 2 + 11 = 27.",
+   "So 27 + 5 = 32. a = 8 cm. The perimeter is 32 cm."
   ],
-  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "why": "The 2 short sides together are as long as the side across from them. Then we add every side once.",
   "say": [
-   "Start at the dot.",
-   "Add each side once.",
-   "The perimeter is 30 cm."
+   "3 and a make 11.",
+   "a is 8 cm.",
+   "The perimeter is 32 cm."
   ],
-  "answer": "The perimeter is 30 cm.",
-  "note": "The answer key is empty. The answer (30 cm) is worked out from the card's numbers.",
-  "keep": [{"k": "shape", "shapes": [{"p": [[0, 8], [4, 8], [4, 3], [7, 3], [7, 0], [0, 0]], "sides": ["4 cm", "5 cm", "3 cm", "3 cm", "7 cm", "8 cm"]}]}, [{"k": "shape", "shapes": [{"p": [[0, 8], [4, 8], [4, 3], [7, 3], [7, 0], [0, 0]], "sides": ["4 cm", "5 cm", "3 cm", "3 cm", "7 cm", "8 cm"], "trace": [0, 1, 2]}]}, {"k": "eq", "rows": ["4 + 5 + 3 = 12"]}], [{"k": "shape", "shapes": [{"p": [[0, 8], [4, 8], [4, 3], [7, 3], [7, 0], [0, 0]], "sides": ["4 cm", "5 cm", "3 cm", "3 cm", "7 cm", "8 cm"], "trace": [0, 1, 2, 3, 4]}]}, {"k": "eq", "rows": ["12 + 3 + 7 = 22"]}], [{"k": "shape", "shapes": [{"p": [[0, 8], [4, 8], [4, 3], [7, 3], [7, 0], [0, 0]], "sides": ["4 cm", "5 cm", "3 cm", "3 cm", "7 cm", "8 cm"], "trace": [0, 1, 2, 3, 4, 5]}]}, {"k": "eq", "rows": ["22 + 8 = 30"]}]]
+  "answer": "a = 8 cm. The perimeter is 32 cm.",
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 5], [3, 5], [3, 2], [11, 2], [11, 0], [0, 0]], "sides": ["3 cm", "3 cm", "a", "2 cm", "11 cm", "5 cm"], "trace": [4]}]}, [{"k": "shape", "shapes": [{"p": [[0, 5], [3, 5], [3, 2], [11, 2], [11, 0], [0, 0]], "sides": ["3 cm", "3 cm", "a", "2 cm", "11 cm", "5 cm"], "trace": [0, 2]}]}, {"k": "bar", "rows": [{"parts": [[11, "11 cm", "r"]]}, {"parts": [[3, "3 cm", "o"], [8, "a = ?", "g"]]}]}], [{"k": "shape", "shapes": [{"p": [[0, 5], [3, 5], [3, 2], [11, 2], [11, 0], [0, 0]], "sides": ["3 cm", "3 cm", "8 cm", "2 cm", "11 cm", "5 cm"], "trace": [0, 1, 2]}]}, {"k": "eq", "rows": ["3 + 3 + 8 = 14"]}], [{"k": "shape", "shapes": [{"p": [[0, 5], [3, 5], [3, 2], [11, 2], [11, 0], [0, 0]], "sides": ["3 cm", "3 cm", "8 cm", "2 cm", "11 cm", "5 cm"], "trace": [0, 1, 2, 3, 4]}]}, {"k": "eq", "rows": ["14 + 2 + 11 = 27"]}], [{"k": "shape", "shapes": [{"p": [[0, 5], [3, 5], [3, 2], [11, 2], [11, 0], [0, 0]], "sides": ["3 cm", "3 cm", "8 cm", "2 cm", "11 cm", "5 cm"], "trace": [0, 1, 2, 3, 4, 5]}]}, {"k": "eq", "rows": ["27 + 5 = 32"]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "8",
+   "32"
+  ]
  },
  "youdo-1": {
   "goal": "We find: the perimeter of the shape.",
@@ -228,24 +233,21 @@
   "answer": "a = 7 cm."
  },
  "youdo-6": {
-  "goal": "We find: the area and the perimeter.",
+  "goal": "We find: 2 different L shapes with a perimeter of 20 cm.",
   "steps": [
-   "The sides are 9 cm and 3 cm. That makes 3 rows of 9 squares.",
-   "3 rows of 9: 9 × 3.",
-   "Count in 9s on the number line, 3 jumps: 9, 18.",
-   "9 × 3 = 27. The area is 27 square cm.",
-   "Now the perimeter. Start at the dot. Add each side once: 9 + 3 = 12. 12 + 9 = 21.",
-   "So 21 + 3 = 24. The perimeter is 24 cm. The area is 27 square cm."
+   "Draw a corner: 6 cm across and 4 cm up.",
+   "Finish the L: 2, 2, 4 and 2.",
+   "Add all 6 sides: 6 + 4 + 2 + 2 + 4 + 2 = 20.",
+   "So the perimeter is 20 cm. There are other ways too."
   ],
-  "why": "Area counts the squares inside: 9 × 3. Perimeter adds every side once.",
+  "why": "The perimeter is all the sides added together.",
   "say": [
-   "3 rows of 9.",
-   "Area is 27 square cm.",
-   "Add each side once.",
-   "Perimeter is 24 cm."
+   "Go around the shape.",
+   "Count every side.",
+   "The perimeter is 20 cm."
   ],
-  "answer": "The area is 27 square cm. The perimeter is 24 cm.",
-  "keep": [{"k": "arr", "r": 3, "c": 9, "as": "sq", "top": "9 cm", "side": "3 cm"}, [{"k": "arr", "r": 3, "c": 9, "as": "sq", "top": "9 cm", "side": "3 cm"}, {"k": "eq", "rows": ["9 × 3 = ?"], "size": 36}], 1, [{"k": "arr", "r": 3, "c": 9, "as": "sq", "top": "9 cm", "side": "3 cm"}, {"k": "eq", "rows": ["9 × 3 = 27", "Area = 27 square cm"], "size": 32}], 2, [{"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [9, 3], [0, 3]], "sides": ["9 cm", "3 cm", "9 cm", "3 cm"], "trace": [0, 1, 2, 3], "in": "27 square cm"}]}, {"k": "eq", "rows": ["21 + 3 = 24", "Perimeter = 24 cm"], "size": 32}]]
+  "answer": "Check: count 20 square sides around each shape.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 163, 300, "6", "k", 30], ["t", 22, 199, "4", "k", 30], ["path", "M280.75 277.75H45.25V120.75", "r"]]}, {"k": "own", "marks": [["fill", 45.25, 120.75, 39.25, 39.25, "y"], ["fill", 84.5, 120.75, 39.25, 39.25, "y"], ["fill", 45.25, 160.0, 39.25, 39.25, "y"], ["fill", 84.5, 160.0, 39.25, 39.25, "y"], ["fill", 45.25, 199.25, 39.25, 39.25, "y"], ["fill", 84.5, 199.25, 39.25, 39.25, "y"], ["fill", 123.75, 199.25, 39.25, 39.25, "y"], ["fill", 163.0, 199.25, 39.25, 39.25, "y"], ["fill", 202.25, 199.25, 39.25, 39.25, "y"], ["fill", 241.5, 199.25, 39.25, 39.25, "y"], ["fill", 45.25, 238.5, 39.25, 39.25, "y"], ["fill", 84.5, 238.5, 39.25, 39.25, "y"], ["fill", 123.75, 238.5, 39.25, 39.25, "y"], ["fill", 163.0, 238.5, 39.25, 39.25, "y"], ["fill", 202.25, 238.5, 39.25, 39.25, "y"], ["fill", 241.5, 238.5, 39.25, 39.25, "y"], ["path", "M45.25 277.75H280.75V199.25H123.75V120.75H45.25z", "r"], ["t", 163, 297.75, "6", "k", 22], ["t", 23.97, 199.25, "4", "k", 22], ["t", 84.5, 100.75, "2", "k", 22], ["t", 145.03, 160, "2", "k", 22], ["t", 202.25, 179.25, "4", "k", 22], ["t", 301, 238.5, "2", "k", 22]]}, {"k": "own", "marks": [["fill", 45.25, 120.75, 39.25, 39.25, "y"], ["fill", 84.5, 120.75, 39.25, 39.25, "y"], ["fill", 45.25, 160.0, 39.25, 39.25, "y"], ["fill", 84.5, 160.0, 39.25, 39.25, "y"], ["fill", 45.25, 199.25, 39.25, 39.25, "y"], ["fill", 84.5, 199.25, 39.25, 39.25, "y"], ["fill", 123.75, 199.25, 39.25, 39.25, "y"], ["fill", 163.0, 199.25, 39.25, 39.25, "y"], ["fill", 202.25, 199.25, 39.25, 39.25, "y"], ["fill", 241.5, 199.25, 39.25, 39.25, "y"], ["fill", 45.25, 238.5, 39.25, 39.25, "y"], ["fill", 84.5, 238.5, 39.25, 39.25, "y"], ["fill", 123.75, 238.5, 39.25, 39.25, "y"], ["fill", 163.0, 238.5, 39.25, 39.25, "y"], ["fill", 202.25, 238.5, 39.25, 39.25, "y"], ["fill", 241.5, 238.5, 39.25, 39.25, "y"], ["path", "M45.25 277.75H280.75V199.25H123.75V120.75H45.25z", "r"], ["t", 163, 297.75, "6", "k", 22], ["t", 23.97, 199.25, "4", "k", 22], ["t", 84.5, 100.75, "2", "k", 22], ["t", 145.03, 160, "2", "k", 22], ["t", 202.25, 179.25, "4", "k", 22], ["t", 301, 238.5, "2", "k", 22], ["path", "M45.25 277.75V120.75H123.75V199.25H280.75V277.75z", "o"]]}, {"k": "own", "marks": [["fill", 45.25, 120.75, 39.25, 39.25, "y"], ["fill", 84.5, 120.75, 39.25, 39.25, "y"], ["fill", 45.25, 160.0, 39.25, 39.25, "y"], ["fill", 84.5, 160.0, 39.25, 39.25, "y"], ["fill", 45.25, 199.25, 39.25, 39.25, "y"], ["fill", 84.5, 199.25, 39.25, 39.25, "y"], ["fill", 123.75, 199.25, 39.25, 39.25, "y"], ["fill", 163.0, 199.25, 39.25, 39.25, "y"], ["fill", 202.25, 199.25, 39.25, 39.25, "y"], ["fill", 241.5, 199.25, 39.25, 39.25, "y"], ["fill", 45.25, 238.5, 39.25, 39.25, "y"], ["fill", 84.5, 238.5, 39.25, 39.25, "y"], ["fill", 123.75, 238.5, 39.25, 39.25, "y"], ["fill", 163.0, 238.5, 39.25, 39.25, "y"], ["fill", 202.25, 238.5, 39.25, 39.25, "y"], ["fill", 241.5, 238.5, 39.25, 39.25, "y"], ["path", "M45.25 277.75H280.75V199.25H123.75V120.75H45.25z", "r"], ["t", 163, 297.75, "6", "k", 22], ["t", 23.97, 199.25, "4", "k", 22], ["t", 84.5, 100.75, "2", "k", 22], ["t", 145.03, 160, "2", "k", 22], ["t", 202.25, 179.25, "4", "k", 22], ["t", 301, 238.5, "2", "k", 22], ["fill", 320.0, 81.5, 39.25, 39.25, "y"], ["fill", 320.0, 120.75, 39.25, 39.25, "y"], ["fill", 320.0, 160.0, 39.25, 39.25, "y"], ["fill", 359.25, 81.5, 39.25, 39.25, "y"], ["fill", 359.25, 120.75, 39.25, 39.25, "y"], ["fill", 359.25, 160.0, 39.25, 39.25, "y"], ["fill", 398.5, 81.5, 39.25, 39.25, "y"], ["fill", 398.5, 120.75, 39.25, 39.25, "y"], ["fill", 398.5, 160.0, 39.25, 39.25, "y"], ["fill", 437.75, 160.0, 39.25, 39.25, "y"], ["fill", 477.0, 160.0, 39.25, 39.25, "y"], ["fill", 516.25, 160.0, 39.25, 39.25, "y"], ["fill", 555.5, 160.0, 39.25, 39.25, "y"], ["path", "M320 81.5L437.75 81.5L437.75 160L594.75 160L594.75 199.25L320 199.25z", "r"], ["t", 378.875, 61.5, "3", "k", 22], ["t", 459.03, 120.75, "2", "k", 22], ["t", 516.25, 140.0, "4", "k", 22], ["t", 616.03, 179.625, "1", "k", 22], ["t", 457.375, 219.25, "7", "k", 22], ["t", 298.72, 140.375, "3", "k", 22]]}]}
  },
  "warm-0": {
   "goal": "We find: 8 × 7 = ?",
@@ -277,6 +279,7 @@
   "answer": "b) 6 + 3 + 4 + 3 + 2 + 6 = 24 cm."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 2. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 6,250 rounded to the nearest 1,000.",
   "steps": [
    "Circle the thousands digit: 6.",
@@ -295,6 +298,7 @@
   "answer": "6,250 rounds to 6,000."
  },
  "warm-3": {
+  "asks": {"n": 5, "4": "Which is more: 3 parts or 5 parts?"},
   "goal": "We decide: which is greater, 3/8 or 5/8.",
   "steps": [
    "Draw 2 bars the same length, each in 8 equal parts.",
@@ -335,6 +339,7 @@
   "fill": ["28"]
  },
  "warm-2": {
+  "asks": {"n": 4, "1": "Does A open more or less than a right angle?"},
   "goal": "We find: which angle is obtuse.",
   "steps": [
    "An obtuse angle opens more than a right angle.",
@@ -450,5 +455,24 @@
     ["So put the 2 jumps together. Write the missing part.", [{"k": "own", "marks": [["ring", 226, 48, 198, 58]], "h": 130}, {"k": "line", "lo": 0, "hi": 17, "step": 1, "lab": [0, 9, 10, 17], "jumps": [[9, 10, "1"], [10, 17, "7"]]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "The left side is 8 cm, so a + b = 8.",
+   "Pick 3 and 5.",
+   "The 2 sides across the top add to 6, like the bottom.",
+   "8 + 8 + 6 + 6 = 28.",
+   "So a = 3, b = 5 and the perimeter is 28 cm. There are other ways too."
+  ],
+  "why": "Opposite sides add to the same length.",
+  "say": [
+   "The 2 short sides",
+   "on the right match the left side.",
+   "a = 3 cm b",
+   "= 5 cm Perimeter = 28 cm"
+  ],
+  "answer": "A = 3 cm b = 5 cm Perimeter = 28 cm · a = 2 cm b = 6 cm Perimeter = 28 cm · a = 4 cm b = 4 cm Perimeter = 28 cm. a and b add to 8. The perimeter is always 28 cm.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["a = ? cm b = ? cm Perimeter = ? cm"]}]]], "write": [[{"k": "own", "marks": [["ring", 115.4, 128.7, 81.7, 39.1], ["ring", 292.9, 45.2, 35.5, 35.5], ["ring", 408.3, 180.2, 35.5, 35.5]]}, {"k": "eq", "rows": ["a = ? cm b = ? cm Perimeter = ? cm"]}], [{"k": "own", "marks": [["t", 372.4, 61.0, "= 3 cm", "r", 27], ["t", 490, 197.0, "= 5 cm", "r", 27]]}, {"k": "eq", "rows": ["a = 3 cm b = 5 cm Perimeter = ? cm"]}], [{"k": "own", "marks": [["t", 372.4, 61.0, "= 3 cm", "r", 27], ["t", 490, 197.0, "= 5 cm", "r", 27], ["ring", 261, 288.5, 81.7, 39.1], ["path", "M199 10H289M289 113H404M199 282H404", "o"]]}, {"k": "eq", "rows": ["a = 3 cm b = 5 cm Perimeter = ? cm"]}], [{"k": "own", "marks": [["t", 372.4, 61.0, "= 3 cm", "r", 27], ["t", 490, 197.0, "= 5 cm", "r", 27], ["path", "M199 10H289V113H404V282H199z", "o"]]}, {"k": "eq", "rows": ["a = 3 cm b = 5 cm Perimeter = ? cm"]}], [{"k": "own", "marks": [["t", 372.4, 61.0, "= 3 cm", "r", 27], ["t", 490, 197.0, "= 5 cm", "r", 27]]}, {"k": "eq", "rows": ["a = 3 cm b = 5 cm Perimeter = 28 cm", "a = 2 cm b = 6 cm Perimeter = 28 cm", "a = 4 cm b = 4 cm Perimeter = 28 cm"]}]]}
  }
 }

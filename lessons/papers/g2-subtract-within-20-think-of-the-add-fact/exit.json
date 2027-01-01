@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Subtract within 20: think of the add fact",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Subtract_within_20_think_of_the_add_fact-exit-1",
+   "n": 1,
+   "prompt": "Think of the add fact. Then subtract.",
+   "kind": "text",
+   "answer_line": "9 + ___ = 13, so 13 − 9 = ___",
+   "read_aloud": "Say: \"Think of the add fact. Then subtract.\" Point to the picture.",
+   "ccss": "2.OA.B.2",
+   "source_lesson": {
+    "title": "Subtract within 20: think of the add fact",
+    "url": "lessons/g2-subtract-within-20-think-of-the-add-fact/",
+    "problem": "Exit 1"
+   },
+   "answer": "9 + 4 = 13 · 13 − 9 = 4",
+   "answer_full": "9 + 4 = 13 · 13 − 9 = 4",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 548 96\" width=\"548\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"540.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"274.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">13</text><rect x=\"4.0\" y=\"48\" width=\"373.8\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"190.9\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">9</text><rect x=\"377.8\" y=\"48\" width=\"166.2\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"460.9\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg>",
+   "work": "<p class=\"frame\">9 + <span class=\"box\"></span> = 13, so 13 − 9 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we subtract 9 from 13.",
+    "say": "“9 and what make 13?”",
+    "ell": "Frame: “9 and ___ make 13, so 13 take away 9 is ___.”",
+    "tier2": "Read it aloud. Allow cubes. No prompting."
+   }
+  },
+  {
+   "id": "G2_Subtract_within_20_think_of_the_add_fact-exit-2",
+   "n": 2,
+   "prompt": "Think of the add fact. Then subtract.",
+   "kind": "text",
+   "answer_line": "8 + ___ = 16, so 16 − 8 = ___",
+   "read_aloud": "Say: \"Think of the add fact. Then subtract.\" Point to the picture.",
+   "ccss": "2.OA.B.2",
+   "source_lesson": {
+    "title": "Subtract within 20: think of the add fact",
+    "url": "lessons/g2-subtract-within-20-think-of-the-add-fact/",
+    "problem": "Exit 2"
+   },
+   "answer": "8 + 8 = 16 · 16 − 8 = 8",
+   "answer_full": "8 + 8 = 16 · 16 − 8 = 8",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 548 96\" width=\"548\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"540.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"274.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">16</text><rect x=\"4.0\" y=\"48\" width=\"270.0\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"139.0\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">8</text><rect x=\"274.0\" y=\"48\" width=\"270.0\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"409.0\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg>",
+   "work": "<p class=\"frame\">8 + <span class=\"box\"></span> = 16, so 16 − 8 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we subtract 8 from 16.",
+    "say": "“8 and what make 16?”",
+    "ell": "Frame: “8 and ___ make 16, so 16 take away 8 is ___.”",
+    "tier2": "Read it aloud. Allow cubes. No prompting."
+   }
+  }
+ ]
+}

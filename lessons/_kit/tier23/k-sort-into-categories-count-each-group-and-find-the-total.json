@@ -1,7 +1,7 @@
 {
  "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
  "lines": {
-  "bab9ab1b94": "Smaller: 1 and 1 first, then 3 and 2.",
+  "19746ef234": "Smaller: count 3 birds first, then all 6. Say the last number.",
   "fd81429c9b": "Smaller: compare 2 and 8 first. Then 12 and 18.",
   "237e156aaa": "Smaller: 5, 4, 3, what comes next? Then 15, 14, 13.",
   "9bd8fcf3fc": "Prerequisite first: 10 and 1 make 11, 10 and 2 make 12. Then 10 and 6.",
@@ -26,6 +26,10 @@
   "3569cbab7a": "Choice of 2: a cat and the dog. Ask, which is not a cat?",
   "fff609db97": "Fewer: apples and pears only, total 9. Then add the oranges.",
   "d56227f96c": "Give the first step: say 5 for the frogs. Student counts on 6, 7, 8.",
-  "7a81ace643": "Choice of 2: a ball and the apple. Ask, which is not a ball?"
+  "7a81ace643": "Choice of 2: a ball and the apple. Ask, which is not a ball?",
+  "2041acca0b": "Smaller: 2 yellow and 1 red first. Then 5 and 3.",
+  "c12bbedd88": "Do 1 way together. Then the student makes a different one.",
+  "577493a0f0": "Do 1 way together. Then the student makes a different one.",
+  "0c0b6290fc": "2 balls and 1 bear first. How many in all?"
  }
 }

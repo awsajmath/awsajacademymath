@@ -5,9 +5,10 @@
 // The A+ player now opens in the one-top-bar layout ("ly44", design review 44a, Tim 19 Dec; lessons/player/coach.js). There
 // the same buttons live in named places, each with its word: the bottom bar (Back, the count, Next, Clear, Show answer, and
 // the pins), the pen rail (Pointer, Pen, Highlight, Magic, Board, zoom, Undo, Redo, Full screen; Eraser in the Pen's flyout), the top
-// bar (Back to..., VIEW Slides | PDF | Both, TOOLS Number Fluency, Resources, Print, How this works, More; Magic answer in
+// bar (Back to..., TOOLS Number Fluency, Resources, Print, How this works, More; Magic answer in
 // More). Each check below says what it protects and checks it on that layout (W3 Fixes, 20 Dec); classic keeps the 7.
 //   node lessons/_kit/handoff/team/tests/simplify_bar_test.js PORT [slug ...]
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const argv = process.argv.slice(2);
@@ -40,9 +41,9 @@ async function lyLayout(p, tag) {
   ok(/Slide \d+ of \d+/.test(L.count), `${tag}: the count between Back and Next (${L.count.replace(/\s+/g, ' ')})`);
   // the rail: the pens (Pen, Magic color), Board, zoom, Undo, Redo and Full screen, each with its word under it
   ok(L.rail.map(x => x.w).join() === 'Pointer,Pen,Highlight,Magic,Board,In,Out,Focus,Undo,Redo,Full screen', `${tag}: the rail reads Pointer, Pen, Highlight, Magic, Board, In, Out, Focus, Undo, Redo, Full screen (${L.rail.map(x => x.w)})`);
-  // the top bar: Back to..., VIEW Slides | PDF | Both, TOOLS Number Fluency, Resources, Print, How this works, More; every button has a word
-  ok(L.top.map(x => x.id).join() === 'apBack,lesson,nf,slides,pdf,both,apRes,apHdrPrint,lyHow,sbMoreBtn', `${tag}: top bar: Back, the VIEW switch (Slides | PDF | Both), the Lesson | Number Fluency switch (wave 3 puts it after Back), Resources, Print, How this works, More (${L.top.map(x => x.id)})`);
-  ok(L.top.every(x => x.w.length > 1) && /^Back to /.test(L.top[0].w), `${tag}: every top-bar button has a word; Back names its target (${L.top.map(x => x.w).join(' | ')})`);
+  // the top bar: Back to..., TOOLS Number Fluency, Resources, Print, How this works, More; every button has a word
+  ok(L.top.map(x => x.id).join() === 'apBack,lesson,nf,apRes,apHdrPrint,apHl,lyHow,sbMoreBtn', `${tag}: top bar: Back, the Lesson | Number Fluency switch (wave 3 puts it after Back), Resources, Print, the little highlight button (Ana, 28 Dec), How this works, More (${L.top.map(x => x.id)})`);
+  ok(L.top.every(x => x.w.length > 1 || x.id === 'apHl') && /^Back to /.test(L.top[0].w), `${tag}: every top-bar button has a word; Back names its target (${L.top.map(x => x.w).join(' | ')})`);
   // big: the teaching buttons (bottom bar and rail) 44 px or more each way (the site's touch size; the old simple bar was
   // 48 px tall). The top bar's buttons are built 38-40 px tall in a 64 px bar (design 44a): kept at 38 px or more
   const small = [...L.bot, ...L.rail].filter(x => x.bh < 44 || x.bw < 44), smallTop = L.top.filter(x => x.bh < 38 || x.bw < 44);
@@ -62,7 +63,7 @@ async function lesson(b, slug, layout) {
   await p.waitForTimeout(800);
   const tag = `${slug} ${layout}`;
   const ly = await p.evaluate(() => document.documentElement.classList.contains('ly44'));
-  const S = ly ? { pen: '#apPen [data-rk=pen]', point: '#apPen [data-rk=point]', mgcolor: '#apPen [data-rk=color]', fs: '#apPen [data-pa=fs]', pdf: '#aphdr [data-lv=pdf]', slides: '#aphdr [data-lv=slides]', view: '#aphdr .ly-view' }
+  const S = ly ? { pen: '#apPen [data-rk=pen]', point: '#apPen [data-rk=point]', mgcolor: '#apPen [data-rk=color]', fs: '#apPen [data-pa=fs]', pdf: '#lyBot [data-lv=pdf]', slides: '#lyBot [data-lv=slides]', view: '#lyBot .ly-view' }
     : { pen: '#sbar [data-sb=pen]', mgcolor: '#sbar [data-sb=mgcolor]', fs: '#sbar [data-sb=fs]', pdf: '#sbView [data-v=pdf]', slides: '#sbView [data-v=slides]', view: '#sbView' };
   if (layout === 'aplus') ok(ly, `${tag}: the A+ player opens in the one-top-bar layout (ly44)`);
   if (ly) await lyLayout(p, tag);
@@ -153,12 +154,15 @@ async function lesson(b, slug, layout) {
   if (ly) ok(menu.items.includes('mgans'), `${tag}: Magic answer is in More`);
   const SKIP = new Set(['colors', 'fs', 'sheet', 'guide', 'settings', 'lesson', 'fb', 'print', 'notes', 'big', 'stems', 'ican', 'sayit', 'regen']);   // (Full screen, Slides and PDF are on the bar now)   // these open dialogs or change the view: checked by click only
   // items added later with their own action and no old button (AwsajBar.add run: Board, M21; Stations timer): what they open
-  const RUN = { tour: { did: () => { const t = document.getElementById('flTour'); return !!t && !t.hidden; }, undo: () => window.AwsajTour.stop(), what: 'starts the tour' },
+  const RUN = { group: { did: () => window.AwsajShort.on() || !!document.querySelector('#shStart, .sh-start'), undo: () => window.AwsajShort.setOn(false), what: 'starts the Group lesson' },
+    tour: { did: () => { const t = document.getElementById('flTour'); return !!t && !t.hidden; }, undo: () => window.AwsajTour.stop(), what: 'starts the tour' },
     board: { did: () => !!(window.AwsajBoard && window.AwsajBoard.isOpen()), undo: () => window.AwsajBoard.close(), what: 'opens the blank board' },
     stimer: { did: () => { const T = window.AwsajStationTimer, P = document.getElementById('stPanel'); return !!T && T.state().shown && !!P && !P.hidden; },
       undo: () => { const c = document.querySelector('#stPanel [data-st-act=close]'); if (c) c.click(); else window.AwsajStationTimer.setVis('closed'); }, what: 'opens the Stations timer' } };
+  const at = await p.evaluate(() => window.AwsajPlayer.nav.cur());
   for (const id of menu.items) {
     if (SKIP.has(id)) continue;
+    if (await p.evaluate(i => { const N = window.AwsajPlayer.nav; if (N.cur() === i) return false; N.go(i); return true; }, at)) await p.waitForTimeout(400);      // the Group lesson goes to its first slide: back to this problem
     await p.evaluate(() => window.__hit.clear());
     if (await p.$eval('#sbMore', e => e.hidden)) await p.click('#sbMoreBtn');
     await p.click(`#sbMore [data-sb="${id}"]`); await p.waitForTimeout(200);
@@ -226,7 +230,7 @@ async function lesson(b, slug, layout) {
     r: Math.max(...[...document.querySelectorAll('#sbar .sb-b')].map(x => x.getBoundingClientRect().right)) }));
   ok(pinned.ids.join() === (ly ? 'xp' : 'hl,undo,xp'), `${tag}: 3 pins kept after reload (${pinned.ids})`);
   if (!ly) ok(pinned.sw <= pinned.cw && pinned.r <= 1366, `${tag}: with 3 pins nothing is cut off at 1366 px`);
-  else ok(await p.evaluate(() => { const bs = [...document.querySelectorAll('#lyBot .sb-b, #lyBot #sbCount, #lyBot #lyUnit, #lyBot #coachBarF')].filter(x => x.offsetWidth).map(x => x.getBoundingClientRect());
+  else ok(await p.evaluate(() => { const bs = [...document.querySelectorAll('#lyBot .sb-b, #lyBot #sbCount, #lyBot .ly-view, #lyBot #coachBarF')].filter(x => x.offsetWidth).map(x => x.getBoundingClientRect());
     return bs.every(b => b.left >= 0 && b.right <= innerWidth + 0.5) && bs.every((a, i) => bs.every((c, j) => i === j || !(a.left < c.right - 1 && c.left < a.right - 1))); }),
     `${tag}: with 3 pins nothing is cut off or overlapping in the bottom bar at 1366 px`);
   await p.evaluate(() => window.__hit = new Set()); await p.evaluate(() => document.addEventListener('click', e => window.__hit.add(e.target), true));
@@ -246,9 +250,9 @@ async function lesson(b, slug, layout) {
     try { await lesson(b, slug, lay); } catch (e) { fails++; console.log('  FAIL', slug, lay, e.message.split('\n')[0]); }
     console.log(`${slug} ${lay}: ${passes} pass, ${fails} fail so far`);
   }
-  // the old bar stays for automated browsers unless asked (the older suites)
-  const p = await b.newPage(); await p.goto(`http://localhost:${PORT}/lessons/${SLUGS[0]}/index.html?layout=classic`); await p.waitForTimeout(1500);
-  ok(!(await p.$('#sbar')) && await p.$eval('#bar', e => getComputedStyle(e).visibility) === 'visible', 'webdriver without ?bar=simple keeps the old bar');
+  // the old bar is still there when the address asks for it
+  const p = await b.newPage(); await p.goto(`http://localhost:${PORT}/lessons/${SLUGS[0]}/index.html?layout=classic&bar=full`); await p.waitForTimeout(1500);
+  ok(!(await p.$('#sbar')) && await p.$eval('#bar', e => getComputedStyle(e).visibility) === 'visible', '?bar=full keeps the old bar');
   await b.close();
   console.log(`simplify_bar: ${passes} passed, ${fails} failed`);
   process.exit(fails ? 1 : 0);

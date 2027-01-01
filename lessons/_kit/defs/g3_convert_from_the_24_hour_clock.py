@@ -186,8 +186,8 @@ _SUP = {
     "prereq": [
         S(["Put a finger on 12 on the day line strip.", "Count on 3 hours: 15."], ["Draw the day line.", "Jump 3 from 12 to 15."], "“After noon the 24-hour clock keeps counting: 13, 14, 15.”",
           "Count on from 12 with fingers.", [DLM(12, 15)]),
-        S(["Count back 12 on a number line from 18.", "Or take 12 counters from 18."], ["Draw a jump back of 10, then 2: 18, 8, 6."], "“18 − 12: take 10, then 2.”",
-          "Do 18 − 10 first.", [{"k": "numberline", "from": 0, "to": 24, "step": 1, "jumps": [[18, 8, "−10"], [8, 6, "−2"]]}]),
+        S(["Count back 12 on a number line from 18.", "Or take 12 counters from 18."], ["Draw a jump back of 10, then 2: 18, 8, 6."], "“18 − 12: take 2, then 10.”",
+          "Do 18 − 2 first.", [{"k": "numberline", "from": 0, "to": 24, "step": 1, "jumps": [[18, 8, "−10"], [8, 6, "−2"]]}]),
         S(["Show a picture of the night sky and the sun.", "Point to 8:00 p.m. on the day line strip: the evening part."], ["Draw the day line. Draw a moon over 20 (8:00 p.m.)."],
           "“p.m. is after noon. 8:00 p.m. is in the evening.”", "Talk about what students do at 8:00 p.m.", [DLM(20), CL("8:00")]),
     ],
@@ -242,7 +242,7 @@ L["warm4_guides"] = [
        watch="Writing 425 (5 − 0 = 5 in the ones). Response: “Top number first: 0 − 5. Exchange.”",
        tools=[{"k": "column", "op": "-", "a": 500, "b": 125}, {"k": "numberline", "from": 350, "to": 500, "step": 25, "jumps": [[500, 400, "−100"], [400, 375, "−25"]]}],
        support=S(["Make 500 with 5 hundred flats.", "Exchange 1 flat for 10 tens, then 1 ten for 10 ones.", "Take away 1 hundred, 2 tens, 5 ones.", "Count: 375."],
-                 ["Draw a number line.", "Jump back 100 from 500 to 400.", "Jump back 25 from 400 to 375."], "“We need ones and tens, so we exchange.”", "Do 500 − 100 first.",
+                 ["Draw a number line.", "Jump back 25 from 500 to 475.", "Jump back 100 from 475 to 375."], "“We need ones and tens, so we exchange.”", "Do 500 − 100 first.",
                  [{"k": "column", "op": "-", "a": 500, "b": 125}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

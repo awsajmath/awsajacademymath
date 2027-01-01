@@ -47,21 +47,22 @@
   "answer": "330 − 60 = 270."
  },
  "ido-1": {
-  "goal": "We find: 430 − 80. Jump back to the hundred.",
+  "goal": "We find: 528 − 60.",
   "steps": [
-   "The hundred before 430 is 400.",
-   "Split 80 into 30 and 50.",
-   "Jump − 30: 430 − 30 = 400.",
-   "Jump − 50: 400 − 50 = 350.",
-   "So 430 − 80 = 350."
+   "528 has 2 tens. Break apart 60 into 20 and 40.",
+   "Jump back 20: 528 − 20 = 508. The 8 ones stay.",
+   "Jump back 40 more: 508 − 40 = 468.",
+   "So 528 − 60 = 468."
   ],
-  "why": "30 and 50 make 80, and the jumps go 430, 400, 350.",
+  "why": "20 and 40 make 60. We take away only tens, so the ones digit is still 8.",
   "say": [
-   "The hundred before is 400.",
-   "Split 80 into 30 and 50.",
-   "430 − 80 = 350."
+   "60 is 20 and 40.",
+   "528 back 20 is 508.",
+   "508 back 40 is 468."
   ],
-  "answer": "430 − 80 = 350."
+  "answer": "528 − 60 = 468.",
+  "keep": [{"k": "gk", "p": [["pw", "60", ["20", "40"]]]}, {"k": "open", "stops": ["?", "508", "528"], "at": [0, 66.7, 100], "jumps": [[2, 1, "−20"]]}, {"k": "open", "stops": ["468", "508", "528"], "at": [0, 66.7, 100], "jumps": [[2, 1, "−20"], [1, 0, "−40"]]}, [{"k": "open", "stops": ["468", "508", "528"], "at": [0, 66.7, 100], "jumps": [[2, 1, "−20"], [1, 0, "−40"]]}, {"k": "eq", "rows": ["528 − 60 = 468"]}]],
+  "pic": {"first": true, "make": [["Make 528: 5 hundred flats, 2 ten rods, 8 cubes. Take the 2 rods away.", {"k": "gk", "p": [["b10", 5, 2, 8, {"x": [0, 2, 0]}]]}], ["Exchange 1 flat for 10 rods.", {"k": "gk", "p": [["b10", 4, 10, 8, {}]]}], ["Take 4 more rods away. Now you have taken 6 tens.", {"k": "gk", "p": [["b10", 4, 10, 8, {"x": [0, 4, 0]}]]}]], "see": [["Start at 528. Jump back 2 tens. Where do you land?", {"k": "open", "stops": ["", "?", "528"], "at": [0, 66.7, 100], "jumps": [[2, 1, "−20"]]}], ["Look at the ones. The 8 ones stay the same.", {"k": "pv", "cols": "H T O", "rows": ["528"], "hl": ["O"]}], ["So jump back 40 more. Where do you land?", {"k": "open", "stops": ["?", "508", "528"], "at": [0, 66.7, 100], "jumps": [[2, 1, "−20"], [1, 0, "−40"]]}]]}
  },
  "wedo-0": {
   "goal": "We find: 247 − 70. Fill in the jumps.",
@@ -81,6 +82,7 @@
   "answer": "247 − 70 = 177."
  },
  "wedo-1": {
+  "asks": {"n": 5, "1": "420 has 2 tens. Do we cross a hundred to take 5?"},
   "goal": "We decide: which subtractions cross a hundred.",
   "steps": [
    "450 − 30: 5 tens, take 3. No.",
@@ -271,6 +273,7 @@
   "answer": "210 − 30 = 180."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Count back 2 tens from 403. Where do we land?"},
   "goal": "We decide: is 403 − 20 = 383 true?",
   "steps": [
    "403 has 0 tens, so we go past 400.",
@@ -304,24 +307,20 @@
   "keep": [0, {"k": "gk", "p": [["nl", 460, 530, 10, {"j": [[462, 502, "+40", 1]], "m": {"462": "r", "502": "b"}, "l": [480]}], ["eq", "462 + 40 = 502", 38]]}, {"k": "gk", "p": [["nl", 460, 530, 10, {"j": [[462, 502, "+40", 0], [502, 522, "+20", 1]], "m": {"462": "r", "522": "?"}, "l": [480, 500]}], ["eq", "502 + 20 = [?]", 38]]}, {"k": "gk", "p": [["nl", 460, 530, 10, {"j": [[462, 502, "+40", 0], [502, 522, "+20", 0]], "m": {"462": "r", "522": "b"}, "l": [480, 500]}], ["eq", "5{b:2}2 − 60 = 462", 38], ["opt", ["0", "1", "2"], {}]]}]
  },
  "youdo-7": {
-  "goal": "We find: how many pens are left.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 325, 40 and 50.",
-   "Draw a Take away bar. The whole is 325. 40 and 50 go away. The part that is left is the ? box.",
-   "Step 1: take away 40: 325 − 40 = 285.",
-   "Step 2: take away 50 from 285.",
-   "So 285 − 50 = 235. 235 pens are left."
+   "Jump 50 back: 250 − 50 = 200.",
+   "80 − 50 = 30, so 30 more to go.",
+   "200 − 30 = 170.",
+   "So 250 − 50 − 30 = 170. There are other ways too."
   ],
-  "why": "Each part that goes away comes off the whole, one at a time.",
+  "why": "2 small jumps are the same as 1 big jump.",
   "say": [
-   "Step 1: 325 − 40 = 285.",
-   "Step 2: 285 − 50 = 235.",
-   "235 pens are left."
+   "The 2 jumps make 80.",
+   "250 − 50 − 30 = 170"
   ],
-  "answer": "235 pens are left.",
-  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[40, "40", "r", "x"], [50, "50", "b"], [235, "?", "o", "d"]], "top": "325", "under": [[1, 2, "285"]]}]}, {"k": "eq", "rows": ["325 − 40 = 285"]}], [{"k": "bar", "rows": [{"parts": [[40, "40", "r", "x"], [50, "50", "b"], [235, "?", "o", "d"]], "top": "325", "under": [[1, 2, "285"]]}]}, {"k": "eq", "rows": ["285 − 50 = ?"]}], [{"k": "bar", "rows": [{"parts": [[40, "40", "r", "x"], [50, "50", "b"], [235, "235", "g"]], "top": "325", "under": [[1, 2, "285"]]}]}, {"k": "eq", "rows": ["285 − 50 = 235"]}]],
-  "seePics": [{"k": "gk", "p": ["t", "Find how many pens are left.", "k", 26]}, {"k": "story", "nums": ["325", "40", "50"], "q": "Find how many pens are left."}, {"k": "bar", "rows": [{"parts": [[40, "40", "r"], [50, "50", "b"], [235, "?", "o", "d"]], "top": "325"}]}, {"k": "col", "op": "−", "rows": ["325", "40"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[40, "40", "r"], [50, "50", "b"], [235, "?", "o", "d"]], "top": "325"}]}, {"k": "eq", "rows": ["325 − 40 = ?"]}], [{"k": "bar", "rows": [{"parts": [[40, "40", "r", "x"], [50, "50", "b"], [235, "?", "o", "d"]], "top": "325", "under": [[1, 2, "Step 1"]]}]}, {"k": "eq", "rows": ["_ − 50 = ?"]}], [{"k": "bar", "rows": [{"parts": [[40, "40", "r"], [50, "50", "b"], [235, "?", "o", "d"]], "top": "325"}]}, {"k": "eq", "rows": ["325 − 40 = ?", "_ − 50 = ?"]}]]
+  "answer": "250 − 50 − 30 = 170 · 250 − 40 − 40 = 170 · 250 − 60 − 20 = 170. Turned around, like 30 then 50, is right too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["250 − 50 − ? = 170"]}]], "write": [{"k": "eq", "rows": ["250 − 50 − ? = 170"]}, {"k": "eq", "rows": ["250 − 50 − 30 = 170"]}, {"k": "eq", "rows": ["250 − 50 − 30 = 170"]}, {"k": "eq", "rows": ["250 − 50 − 30 = 170", "250 − 40 − 40 = 170", "250 − 60 − 20 = 170"]}]}
  },
  "exit-1": {
   "goal": "We find: 260 − 90, and which digits changed.",
@@ -356,6 +355,7 @@
   "answer": "15 − 8 = 7."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Start at 50. Where do 25, 10 and 5 more take us?"},
   "goal": "We find: the total of 50 dh, 25 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 50 dh.",
@@ -472,5 +472,21 @@
   ],
   "answer": "No. 648 − 70 = 578.",
   "ask": "Yousef says 648 − 70 = 641. Is Yousef right? {Yes|*No} // 648 − 70 = [578]"
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "430 − 30 = 400.",
+   "Take away more than 3 tens. Pick 6 tens.",
+   "3 more tens after 400 is 370.",
+   "So 430 − 60 = 370. There are other ways too."
+  ],
+  "why": "Past the hundred, the hundreds digit changes.",
+  "say": [
+   "Jump back to 400 first.",
+   "430 − 60 = 370"
+  ],
+  "answer": "430 − 40 = 390 · 430 − 60 = 370 · 430 − 90 = 340. 50, 70 and 80 work too. 430 − 30 is exactly 400.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["430 − ? = ?"]}]], "write": [{"k": "eq", "rows": ["430 − ? = ?"]}, {"k": "eq", "rows": ["430 − ? = ?"]}, {"k": "eq", "rows": ["430 − ? = ?"]}, {"k": "eq", "rows": ["430 − 40 = 390", "430 − 60 = 370", "430 − 90 = 340"]}]}
  }
 }

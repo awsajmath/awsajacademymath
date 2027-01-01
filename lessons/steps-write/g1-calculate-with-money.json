@@ -16,6 +16,7 @@
   "answer": "8 + 5 = 13."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "What is 10 dh and 5 dh and 1 dh?"},
   "goal": "We find: the total of 10 dh, 5 dh and 1 dh.",
   "steps": [
    "Start with the biggest coin: 10 dh.",
@@ -31,6 +32,7 @@
   "answer": "The total is 16 dirhams."
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Start at 25 dh. Count on. Where do you stop?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -46,6 +48,7 @@
   "answer": "The total is 40 dirhams."
  },
  "warm-2": {
+  "asks": {"n": 8, "3": "What number is 4 tens?"},
   "goal": "We find: 4 tens and 3 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40.",
@@ -79,20 +82,22 @@
   "keep": [[{"k": "own", "h": 170}, {"k": "gk", "p": [["bar", [["", [[4, "QR 4", "r"], [5, "QR 5", "b"]]]]]]}], [{"k": "own", "h": 170}, {"k": "gk", "p": [["bar", [["", [[4, "QR 4", "r"], [5, "QR 5", "b"]]]], {"top": "?"}]]}], {"k": "gk", "p": [["bar", [["", [[4, "QR 4", "r"], [5, "QR 5", "b"]]]], {"top": "?"}], ["nl", 4, 10, 1, {"j": [[5, 6, "+1"], [6, 7, "+1"], [7, 8, "+1"], [8, 9, "+1"]], "m": {"5": "b", "9": "?"}, "l": [4, 5, 6, 7, 8, 10]}]]}, {"k": "gk", "p": [["bar", [["", [[4, "QR 4", "r"], [5, "QR 5", "b"]]]], {"top": "QR 9"}], ["eq", "QR 4 + QR 5 = {b:QR 9}", 36]]}]
  },
  "exit-1": {
-  "goal": "We find: 30 dh − 22 dh = ?",
+  "goal": "We find: how much more Omar has than Sara.",
   "steps": [
-   "Find 30 on the number line.",
-   "Jump back 20 to 10.",
-   "So jump back 2 more to 8. 30 − 22 = 8. Omar has 8 dh more."
+   "Draw 2 bars: Omar 40 dh, Sara 34 dh.",
+   "How much more? Find the gap.",
+   "Count on from 34 to 40: 6 jumps of 1.",
+   "So 40 dh − 34 dh = 6 dh. Omar has 6 dh more."
   ],
-  "why": "22 is 20 and 2. Jump back 20, then 2.",
+  "why": "The gap from 34 to 40 is how much more.",
   "say": [
-   "Jump back 20.",
-   "Jump back 2 more."
+   "Start at 34.",
+   "Count on to 40.",
+   "Omar has 6 dh more."
   ],
-  "answer": "8 dh",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
-  "keep": [{"k": "line", "lo": 0, "hi": 32, "step": 2, "lab": [0, 10, 20, 30], "pts": [[30, "start", "r"]]}, {"k": "line", "lo": 0, "hi": 32, "step": 2, "lab": [0, 10, 20, 30], "jumps": [[30, 10, "−20"]], "ring": [10]}, [{"k": "line", "lo": 0, "hi": 32, "step": 2, "lab": [0, 8, 10, 20, 30], "jumps": [[30, 10, "−20"], [10, 8, "−2"]], "ring": [8]}, {"k": "gk", "p": [["eq", "30 dh − 22 dh = {b:8 dh}", 36]]}]]
+  "answer": "6 dh",
+  "keep": [{"k": "bar", "rows": [{"lab": "Omar", "parts": [[40, "40 dh", "r"]]}, {"lab": "Sara", "parts": [[34, "34 dh", "b"]]}]}, {"k": "bar", "rows": [{"lab": "Omar", "parts": [[40, "40 dh", "r"]]}, {"lab": "Sara", "parts": [[34, "34 dh", "b"], [6, "?", "y", "d"]]}]}, {"k": "gk", "p": [["nl", 33, 41, 1, {"j": [[34, 35, "+1"], [35, 36, "+1"], [36, 37, "+1"], [37, 38, "+1"], [38, 39, "+1"], [39, 40, "+1"]], "m": {"34": "r"}, "l": 1}]]}, [{"k": "bar", "rows": [{"lab": "Omar", "parts": [[40, "40 dh", "r"]]}, {"lab": "Sara", "parts": [[34, "34 dh", "b"], [6, "6", "y"]]}], "h": 200}, {"k": "gk", "p": [["eq", "40 dh − 34 dh = {b:6 dh}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "pre-1": {
   "goal": "We find: how much money QR 5 and QR 2 make.",
@@ -141,13 +146,13 @@
    "Draw a bar model. The parts are 20 dh and 15 dh.",
    "The whole is the total cost.",
    "Start at 20 dh. 15 is 10 and 5.",
-   "Add the 10: 20 dh + 10 dh = 30 dh.",
-   "So 30 dh + 5 dh = 35 dh. The total cost is 35 dh."
+   "Add the 5: 20 dh + 5 dh = 25 dh.",
+   "So 25 dh + 10 dh = 35 dh. The total cost is 35 dh."
   ],
-  "why": "We add the tens, then the ones.",
+  "why": "We add the ones, then the tens.",
   "say": [
    "Start at 20 dh.",
-   "Add 10, then add 5.",
+   "Add 5, then add 10.",
    "The total is 35 dh."
   ],
   "answer": "35 dh"
@@ -187,23 +192,21 @@
   "keep": [{"k": "col", "op": "+", "rows": ["25", "13"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["25", "13"], "ans": "?8", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["25", "13"], "ans": "?8", "heads": true, "hi": [1]}, {"k": "col", "op": "+", "rows": ["25", "13"], "ans": "38", "heads": true}]
  },
  "youdo-6": {
-  "goal": "We find: 20 dh + 15 dh, then what is left of 50 dh.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Draw a bar model. The whole is 50 dh, Huda's money.",
-   "The parts are the money spent and what is left.",
-   "Add the money spent: 20 dh + 15 dh = 35 dh.",
-   "Jump from 35 dh to 40 dh: 5 dh.",
-   "Jump from 40 dh to 50 dh: 10 dh.",
-   "So 5 dh + 10 dh = 15 dh. Huda has 15 dh left."
+   "Pick Omar's money: 20 dh.",
+   "Sara has 5 dh more.",
+   "20 + 5 = 25.",
+   "So Sara has 25 dh and Omar has 20 dh. There are other ways too."
   ],
-  "why": "First we find the money spent. Then we count up to the money at the start.",
+  "why": "5 more means add 5.",
   "say": [
-   "Add the prices first.",
-   "Count up to 50 dh.",
-   "15 dh is left."
+   "Pick Omar's money.",
+   "Then add 5 dh.",
+   "Sara 25 dh · Omar 20 dh"
   ],
-  "answer": "35 dh spent; 15 dh left",
-  "keep": [{"k": "bar", "rows": [{"top": "50 dh", "parts": [[20, "20 dh", "r"], [15, "15 dh", "b"], [15, "?", "y", "d"]]}]}, {"k": "bar", "rows": [{"top": "50 dh", "parts": [[20, "20 dh", "r"], [15, "15 dh", "b"], [15, "?", "y", "d"]]}]}, {"k": "bar", "rows": [{"top": "50 dh", "parts": [[20, "20 dh", "r"], [15, "15 dh", "b"], [15, "?", "y", "d"]], "under": [[0, 1, "35 dh"]]}]}, {"k": "open", "stops": ["35 dh", "40 dh", "50 dh"], "jumps": [[0, 1, "5 dh"]]}, {"k": "open", "stops": ["35 dh", "40 dh", "50 dh"], "jumps": [[0, 1, "5 dh"], [1, 2, "10 dh"]]}, {"k": "open", "stops": ["35 dh", "40 dh", "50 dh"], "jumps": [[0, 1, "5 dh"], [1, 2, "10 dh"], [0, 2, "15 dh", "b"]]}]
+  "answer": "Sara 25 dh · Omar 20 dh · Sara 40 dh · Omar 35 dh. Check: Sara's money − Omar's money = 5 dh.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Sara ? dh · Omar 20 dh"]}]], "write": [{"k": "eq", "rows": ["Sara ? dh · Omar 20 dh"]}, {"k": "eq", "rows": ["Sara ? dh · Omar 20 dh"]}, {"k": "eq", "rows": ["Sara 25 dh · Omar 20 dh"]}, {"k": "eq", "rows": ["Sara 25 dh · Omar 20 dh", "Sara 40 dh · Omar 35 dh"]}]}
  },
  "ido-0": {
   "goal": "We find: QR 5 + QR 2 = ?",
@@ -222,20 +225,22 @@
   "answer": "QR 7"
  },
  "wedo-2": {
-  "goal": "We find: 50 dh − 20 dh = ?",
+  "goal": "We find: who has more money, and how much more.",
   "steps": [
-   "Draw a number line. Write 50 dh at the end.",
-   "Huda spends 20 dh. Jump back 20 dh.",
-   "Jump back 10 dh to 40 dh, then 10 dh more.",
-   "So 50 dh − 20 dh = 30 dh. Huda has 30 dh left."
+   "Huda: 25, 35, 45. Huda has 45 dh.",
+   "Majid has 50 dh. 50 is more than 45.",
+   "How much more? Count on from 45 to 50.",
+   "So 50 − 45 = 5. Majid has 5 dh more."
   ],
-  "why": "Spending takes money away. We take the money spent away.",
+  "why": "The gap from 45 to 50 is how much more.",
   "say": [
-   "Start at 50 dh.",
-   "Jump back 20 dh.",
-   "30 dh is left."
+   "Huda has 45 dh.",
+   "Majid has 50 dh.",
+   "Majid has 5 dh more."
   ],
-  "answer": "30 dh"
+  "answer": "Majid has 5 dh more than Huda.",
+  "keep": [{"k": "bar", "rows": [{"lab": "Huda", "parts": [[25, "25", "b"], [10, "10", "b"], [10, "10", "b"]]}]}, {"k": "bar", "rows": [{"lab": "Huda", "parts": [[45, "45 dh", "b"]]}, {"lab": "Majid", "parts": [[50, "50 dh", "r"]]}]}, {"k": "bar", "rows": [{"lab": "Huda", "parts": [[45, "45 dh", "b"], [5, "?", "y", "d"]]}, {"lab": "Majid", "parts": [[50, "50 dh", "r"]]}]}, [{"k": "bar", "rows": [{"lab": "Huda", "parts": [[45, "45 dh", "b"], [5, "5", "y"]]}, {"lab": "Majid", "parts": [[50, "50 dh", "r"]]}], "h": 200}, {"k": "gk", "p": [["eq", "50 − 45 = {b:5} dh", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-4": {
   "goal": "We find: QR 6 + QR 3 = ?",
@@ -269,6 +274,7 @@
   "answer": "The missing number is 10."
  },
  "warm-3": {
+  "asks": {"n": 3, "2": "Which number is under the mark?"},
   "goal": "We find: the number the arrow is on.",
   "steps": [
    "Read the line: 0, 10, 20. It counts in 10s.",
@@ -291,6 +297,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which number has more tens: 10 or 25?"},
   "goal": "We decide: which coin is worth more?",
   "steps": [
    "Read the coins: 10 dh and 25 dh.",

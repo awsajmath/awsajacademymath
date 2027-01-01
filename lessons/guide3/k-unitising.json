@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Let's match a counter to a coin.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which coin is the same as the counter?",
    "look_for": {
-    "right": "the 10 dh coin",
-    "mistake": "Circles the 1 dh coin: counts 1 counter."
+    "right": "Ali: the 10 dh coin",
+    "mistake": "Reem: counts 1 counter, not its value."
    }
   },
   {
@@ -121,32 +121,41 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What is the value of the counter?",
+   "ask": "How many dots are on the counter?",
    "look_for": {
     "right": "2",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says 1: counts the counter, not its value."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the total value?",
+   "ask": "How much is each counter worth?",
    "look_for": {
     "right": "8",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Counts each counter as 1."
    }
   },
   {
    "n": 16,
-   "say": "Mark your work with a colored pen.",
-   "ask": "Which problems did you get right?",
+   "say": "Write 1, 2, 5 or 10 on all 3 counters.",
+   "ask": "What do you count in?",
    "look_for": {
-    "right": "1: 2 · 2: 8",
-    "mistake": "Writes 1 for the value: counts the counter, not the dots."
+    "right": "Each value is 5. The total is 15. Use 1, 2, 5 or 10. Totals: 3, 6, 15, 30.",
+    "mistake": "Counts the counters: the total is 3."
    }
   },
   {
    "n": 17,
+   "say": "Mark your work with a colored pen.",
+   "ask": "Which problems did you get right?",
+   "look_for": {
+    "right": "1: 2 · 2: 8 · 3: Each value is 5. The total is 15. Use 1, 2, 5 or 10. Totals: 3, 6, 15, 30.",
+    "mistake": "Writes 1 for the value: counts the counter, not the dots."
+   }
+  },
+  {
+   "n": 18,
    "say": "Show me what you learned today.",
    "ask": "What is the total value?",
    "look_for": {
@@ -155,7 +164,25 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
+   "say": "Now try this one on your own.",
+   "ask": "How many dots are on the counter?",
+   "look_for": {
+    "right": "10",
+    "mistake": "Says 1: counts the counter, not its value."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "How much is each counter worth?",
+   "look_for": {
+    "right": "3",
+    "mistake": "Counts one counter 2 times."
+   }
+  },
+  {
+   "n": 21,
    "say": "Dana says the total is 6.",
    "ask": "Is Dana right?",
    "look_for": {
@@ -164,66 +191,48 @@
    }
   },
   {
-   "n": 19,
-   "say": "Now try this one on your own.",
-   "ask": "What is the value of the counter?",
-   "look_for": {
-    "right": "10",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Now try this one on your own.",
-   "ask": "What is the total value?",
-   "look_for": {
-    "right": "3",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Now try this one on your own.",
-   "ask": "What is the total value?",
-   "look_for": {
-    "right": "15",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
    "n": 22,
    "say": "Now try this one on your own.",
-   "ask": "Which coin is the same as the counter?",
+   "ask": "How much is each counter worth?",
    "look_for": {
-    "right": "the 5 dh coin",
-    "mistake": "Guesses without looking at the picture."
+    "right": "15",
+    "mistake": "Counts each counter as 1."
    }
   },
   {
    "n": 23,
-   "say": "4 coins are worth 10 dirhams each.",
-   "ask": "What is the total value?",
+   "say": "Now try this one on your own.",
+   "ask": "How many dots are on the counter?",
    "look_for": {
-    "right": "40 dirhams",
-    "mistake": "Writes 4: counts the coins, not in 10s."
+    "right": "the 5 dh coin",
+    "mistake": "Picks by size, not by value."
    }
   },
   {
    "n": 24,
-   "say": "Let's find a total of 10.",
-   "ask": "Which set has a total value of 10?",
-   "look_for": {
-    "right": "A (5, 10). B is 6.",
-    "mistake": "Circles B (more counters)."
-   }
-  },
-  {
-   "n": 25,
    "say": "Let's match a counter to a coin.",
    "ask": "Which coin is the same as the counter?",
    "look_for": {
     "right": "the 1 dh coin",
     "mistake": "Circles the 10 dh coin: picks the biggest."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Count in 2s, or count in 5s.",
+   "ask": "Count in 5s. When do you get to 10?",
+   "look_for": {
+    "right": "2 counters of 5 make 10. 5 counters of 2, and 2 counters of 5.",
+    "mistake": "Circles 10 counters. Each counter is more than 1."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Let's find a total of 10.",
+   "ask": "Which set has a total value of 10?",
+   "look_for": {
+    "right": "A (5, 10). B is 6.",
+    "mistake": "Circles B (more counters)."
    }
   }
  ]

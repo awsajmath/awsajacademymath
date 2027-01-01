@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 4, "1": "How many sides can you touch and count?"},
   "goal": "We find: how many sides the shape has.",
   "steps": [
    "Put a finger on one side. Mark the start.",
@@ -49,6 +50,7 @@
   "answer": "60 + 10 = 70."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Start at 10 dh. What do we count on to?"},
   "goal": "We find: the total of 10 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 10 dh.",
@@ -64,6 +66,7 @@
   "answer": "The total is 25 dh."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which one goes further: A or B?"},
   "goal": "We decide: which is longer, A or B?",
   "steps": [
    "They start at the same line.",
@@ -78,21 +81,26 @@
   "answer": "A is longer."
  },
  "ido-1": {
-  "goal": "We decide: is the chair taller or shorter than 1 m?",
+  "asks": {"n": 5, "1": "Which top is higher: the flagpole or the stick?"},
+  "goal": "We decide: taller or shorter than 1 m, and cm or m.",
   "steps": [
-   "The chair and the 1 m stick stand on the same floor.",
-   "Look at the two tops.",
-   "The top of the chair is below the top of the stick.",
-   "So circle shorter. The chair is shorter than 1 m."
+   "The flagpole and the 1 m stick start on the same ground.",
+   "The top of the flagpole is higher. Circle taller.",
+   "1 cm is small, like the width of a finger. It is for small things.",
+   "1 m is long, like a meter stick. It is for big things.",
+   "So the flagpole is taller than 1 m. Circle m."
   ],
-  "why": "Both start on the floor. A lower top is shorter.",
+  "why": "A flagpole is big, so we use the big unit, meters.",
   "say": [
-   "Both start on the floor.",
-   "I compare the tops."
+   "The flagpole is taller than 1 m.",
+   "cm is for small things.",
+   "I circle m."
   ],
-  "answer": "The chair is shorter than 1 m."
+  "answer": "The flagpole is taller than 1 m. The better unit is m.",
+  "pic": {"make": [["Hold a 1 cm cube. It is very small.", {"k": "gk", "p": [["ruler", 10, {"o": [0, 1, "1 cm"], "u": "cm"}]]}], ["Stand a meter stick on the floor. It is long.", {"k": "gk", "p": [["grid", 3, 2, {"p": [[[[1, 0], [1.5, 0], [1.5, 2], [1, 2]], "b"]]}], ["t", "1 meter stick", "k", 24]]}], ["Which one do we use for a tall flagpole?", {"k": "gk", "p": [["grid", 6, 8, {"p": [[[[1, 0], [1.25, 0], [1.25, 8], [1, 8]], "y"], [[[1.25, 0.2], [3.3, 0.2], [3.3, 1.6], [1.25, 1.6]], "r"], [[[4.4, 6], [4.8, 6], [4.8, 8], [4.4, 8]], "b"]]}]]}]], "see": [["Look at the ground. The flagpole and the 1 m stick start there.", {"k": "gk", "p": [["grid", 6, 8, {"p": [[[[1, 0], [1.25, 0], [1.25, 8], [1, 8]], "y"], [[[1.25, 0.2], [3.3, 0.2], [3.3, 1.6], [1.25, 1.6]], "r"], [[[4.4, 6], [4.8, 6], [4.8, 8], [4.4, 8]], "b"]], "d": [[1.1, 8, "r"], [4.6, 8, "r"]]}]]}], ["Look at the 2 tops. Which top is higher?", {"k": "gk", "p": [["grid", 6, 8, {"p": [[[[1, 0], [1.25, 0], [1.25, 8], [1, 8]], "y"], [[[1.25, 0.2], [3.3, 0.2], [3.3, 1.6], [1.25, 1.6]], "r"], [[[4.4, 6], [4.8, 6], [4.8, 8], [4.4, 8]], "b"]], "d": [[1.1, 0, "r"], [4.6, 6, "r"]]}]]}], ["How many meter sticks tall is it? Is it big or small?", {"k": "gk", "p": [["grid", 6, 8, {"p": [[[[1, 0], [1.25, 0], [1.25, 8], [1, 8]], "y"], [[[1.25, 0.2], [3.3, 0.2], [3.3, 1.6], [1.25, 1.6]], "r"], [[[4.4, 0], [4.8, 0], [4.8, 2], [4.4, 2]], "o"], [[[4.4, 2], [4.8, 2], [4.8, 4], [4.4, 4]], "b"], [[[4.4, 4], [4.8, 4], [4.8, 6], [4.4, 6]], "o"], [[[4.4, 6], [4.8, 6], [4.8, 8], [4.4, 8]], "b"]]}]]}]], "write": [{"k": "gk", "p": [["grid", 6, 8, {"p": [[[[1, 0], [1.25, 0], [1.25, 8], [1, 8]], "y"], [[[1.25, 0.2], [3.3, 0.2], [3.3, 1.6], [1.25, 1.6]], "r"], [[[4.4, 6], [4.8, 6], [4.8, 8], [4.4, 8]], "b"]], "d": [[1.1, 8, "r"], [4.6, 8, "r"]]}]]}, [{"k": "gk", "p": [["grid", 6, 8, {"p": [[[[1, 0], [1.25, 0], [1.25, 8], [1, 8]], "y"], [[[1.25, 0.2], [3.3, 0.2], [3.3, 1.6], [1.25, 1.6]], "r"], [[[4.4, 6], [4.8, 6], [4.8, 8], [4.4, 8]], "b"]], "d": [[1.1, 0, "r"], [4.6, 6, "r"]]}]]}, {"k": "gk", "p": [["opt", [["taller", "now"], "shorter"], {"per": 4}]]}], {"k": "gk", "p": [["ruler", 10, {"o": [0, 1, "1 cm"], "u": "cm"}]]}, {"k": "gk", "p": [["grid", 6, 8, {"p": [[[[1, 0], [1.25, 0], [1.25, 8], [1, 8]], "y"], [[[1.25, 0.2], [3.3, 0.2], [3.3, 1.6], [1.25, 1.6]], "r"], [[[4.4, 0], [4.8, 0], [4.8, 2], [4.4, 2]], "o"], [[[4.4, 2], [4.8, 2], [4.8, 4], [4.4, 4]], "b"], [[[4.4, 4], [4.8, 4], [4.8, 6], [4.4, 6]], "o"], [[[4.4, 6], [4.8, 6], [4.8, 8], [4.4, 8]], "b"]]}]]}, [{"k": "gk", "p": [["grid", 6, 8, {"p": [[[[1, 0], [1.25, 0], [1.25, 8], [1, 8]], "y"], [[[1.25, 0.2], [3.3, 0.2], [3.3, 1.6], [1.25, 1.6]], "r"], [[[4.4, 6], [4.8, 6], [4.8, 8], [4.4, 8]], "b"]]}]]}, {"k": "gk", "p": [["opt", [["taller", "now"], "shorter", "cm", ["m", "now"]], {"per": 4}]]}]]}
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Is the top of the bookcase above or below the stick?"},
   "goal": "We decide: is the bookcase taller or shorter than 1 m?",
   "steps": [
    "The bookcase and the 1 m stick stand on the same floor.",
@@ -108,6 +116,7 @@
   "answer": "The bookcase is taller than 1 m."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Is the top of the bag above or below the stick?"},
   "goal": "We decide: is the school bag taller or shorter than 1 m?",
   "steps": [
    "Both stand on the same floor.",
@@ -125,22 +134,21 @@
   "note": "The bag and the meter stick are only in the picture; the steps follow the guide and the key (shorter). The card's teaching point in the dump is for another problem (a rug and meter sticks)."
  },
  "wedo-2": {
-  "goal": "We find: the length of the bench to the nearest meter.",
+  "asks": {"n": 4, "2": "Where does the wall end?"},
+  "goal": "We find: how long the wall is.",
   "steps": [
-   "One end of the bench is lined up with 0.",
-   "The other end is between 2 and 3.",
-   "Find the halfway mark: 2 and a half.",
-   "Is the end before the halfway mark, or past it?",
-   "So the end is past halfway. It is nearer to 3. The bench is about 3 m long."
+   "The wall starts at 0 m.",
+   "Count each meter: 1, 2, 3, 4, 5.",
+   "The wall ends at 5 m.",
+   "So the wall is 5 m long."
   ],
-  "why": "We pick the whole number that the end is nearer to.",
+  "why": "There are 5 meters from 0 m to 5 m.",
   "say": [
-   "The end is between 2 and 3.",
-   "Look at the halfway mark.",
-   "It is about 3 m."
+   "Start at 0 m.",
+   "The wall ends at 5 m.",
+   "It is 5 m long."
   ],
-  "answer": "The bench is about 3 m long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "The wall is 5 m long."
  },
  "pre-0": {
   "goal": "We find: how long the crayon is.",
@@ -176,6 +184,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "How many meter sticks fit along the rope?"},
   "goal": "We find: how long the rope is.",
   "steps": [
    "The meter sticks start at one end of the rope. They go end to end with no gaps.",
@@ -193,6 +202,7 @@
   "keep": [{"k": "own", "marks": [["path", "M18 66V150", "r"]]}, {"k": "own", "marks": [["t", 60, 133, "1", "k", 32], ["t", 144, 133, "2", "k", 32], ["t", 228, 133, "3", "k", 32], ["t", 312, 133, "?", "k", 32]]}, [{"k": "own", "marks": [["t", 60, 133, "1", "k", 32], ["t", 144, 133, "2", "k", 32], ["t", 228, 133, "3", "k", 32], ["t", 312, 133, "4", "k", 32]]}, {"k": "gk", "p": [["eq", "{b:4} m", 38]]}]]
  },
  "pre-1": {
+  "asks": {"n": 4, "3": "Which number is at the start of the ruler?"},
   "goal": "We find: where we start measuring.",
   "steps": [
    "Look at the first mark on the ruler.",
@@ -209,6 +219,7 @@
   "keep": [{"k": "rule", "hi": 6, "unit": "cm", "mark": [[0, "here"]]}, {"k": "rule", "hi": 6, "unit": "cm", "mark": [[0, "here"]]}, 0, {"k": "gk", "p": [["ruler", 6, {"o": [0, 4, "start here"]}], ["eq", "start at {b:0}", 36]]}]
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "How many 1 m sticks fit along the rug?"},
   "goal": "We find: the length of the rug.",
   "steps": [
    "Each stick is 1 m long.",
@@ -225,6 +236,7 @@
   "keep": [0, 0, 1, {"k": "gk", "p": [["bar", [["rug", [[3, "", "o"]]], ["sticks", [[1, "1 m", "r"], [1, "1 m", "b"], [1, "1 m", "r"]]]], {"top": "3 m"}], ["eq", "1 + 1 + 1 = {b:3} m", 32]]}]
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Is a playground a small thing or a long thing?"},
   "goal": "We decide: cm or m for the playground.",
   "steps": [
    "cm are for small things, like a pencil.",
@@ -259,37 +271,41 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["grid", 5, 5, {"f": [[0, 4, "r"], [0, 3, "b"], [0, 2, "r"], [0, 1, "b"]], "p": [[[[3.3, 5], [3.7, 5], [3.6, 1.7], [3.4, 1.7]], "o"], [[[3.5, 1], [3.8, 1.5], [4.7, 1.4], [4.1, 1.9], [4.4, 2.5], [3.5, 1.9], [2.6, 2.5], [2.9, 1.9], [2.3, 1.4], [3.2, 1.5]], "g"]], "a": []}], ["eq", "4 boxes up = {b:4} m", 34]]}]
  },
  "youdo-4": {
-  "goal": "We find: the length to the nearest meter.",
+  "asks": {"n": 5, "3": "Is a classroom longer or shorter than 1 m?"},
+  "goal": "We find: 2 things that are longer than 1 m.",
   "steps": [
-   "The whiteboard starts at 0 m.",
-   "It ends just after 2 m.",
-   "It is close to 2 m and far from 3 m.",
-   "So the whiteboard is about 2 m long."
+   "A pencil is shorter than 1 m. No.",
+   "A bus is longer than 1 m. Yes.",
+   "A spoon is shorter than 1 m. No.",
+   "A classroom: many meter sticks fit along it.",
+   "So circle a bus and a classroom."
   ],
-  "why": "The end is much closer to 2 m than to 3 m.",
+  "why": "Think of a meter stick. A bus and a classroom are longer than it.",
   "say": [
-   "It ends just after 2.",
-   "2 is nearer than 3.",
-   "About 2 m."
+   "A pencil and a spoon are short.",
+   "A bus is longer than 1 m.",
+   "A classroom is longer than 1 m."
   ],
-  "answer": "The whiteboard is about 2 m long.",
-  "keep": [0, 1, {"k": "gk", "p": [["nl", 2, 3, 0.1, {"j": [[2.2, 2, "close"], [2.2, 3, "far"]], "m": {"2.2": "k"}, "n": {"2.2": "end"}, "l": [2, 3]}]]}, {"k": "gk", "p": [["ruler", 3, {"o": [0, 2.2, "whiteboard"], "mm": 1, "u": "m"}], ["eq", "about {b:2} m", 40]]}]
+  "answer": "A bus and a classroom are longer than 1 m.",
+  "pic": {"fp": "1glfezd", "make": [["Put a pencil next to a meter stick. Is the pencil longer?", {"k": "bar", "rows": [{"lab": "meter stick", "parts": [[100, "1 m", "o"]]}, {"lab": "pencil", "parts": [[17, "", "y"]]}]}], ["Put a spoon next to the meter stick. Is the spoon longer?", {"k": "bar", "rows": [{"lab": "meter stick", "parts": [[100, "1 m", "o"]]}, {"lab": "spoon", "parts": [[18, "", "n"]]}]}], ["Put 1 meter stick on the classroom floor. Does it reach the other wall?", {"k": "bar", "rows": [{"lab": "classroom", "parts": [[8, "", "b"]]}, {"lab": "meter stick", "parts": [[1, "", "o"]]}]}]], "see": [["Look at the 4 things. Say each name.", {"k": "own"}], ["Look at the pencil. Is it longer than 1 m?", [{"k": "own", "marks": [["path", "M4 6H182V152H4Z", "b"]], "h": 170}, {"k": "bar", "rows": [{"lab": "meter stick", "parts": [[100, "1 m", "o"]]}, {"lab": "pencil", "parts": [[17, "", "y"]]}]}]], ["Look at the bus. Is it longer than 1 m?", [{"k": "own", "marks": [["path", "M204 6H382V152H204Z", "b"]], "h": 170}, {"k": "bar", "rows": [{"lab": "bus", "parts": [[10, "", "y"]]}, {"lab": "1 m", "parts": [[1, "", "o"]]}]}]], ["Look at the spoon. Is it longer than 1 m?", [{"k": "own", "marks": [["path", "M4 158H182V308H4Z", "b"]], "h": 170}, {"k": "bar", "rows": [{"lab": "meter stick", "parts": [[100, "1 m", "o"]]}, {"lab": "spoon", "parts": [[18, "", "n"]]}]}]], ["Look at the classroom. Is it longer than 1 m?", [{"k": "own", "marks": [["path", "M204 158H382V308H204Z", "b"]], "h": 170}, {"k": "bar", "rows": [{"lab": "classroom", "parts": [[8, "", "b"]]}, {"lab": "1 m", "parts": [[1, "", "o"]]}]}]], ["So circle the 2 things that are longer than 1 m.", {"k": "own"}]]}
  },
  "youdo-6": {
-  "goal": "We find: the length of the wall.",
+  "asks": {"n": 4, "2": "The first part is 4 m. How long is the other part?"},
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The stick is 1 m long.",
-   "Rashid puts it in 3 places with no gaps.",
-   "Count the places: 1 m, 2 m, 3 m.",
-   "So the wall is 3 m long."
+   "The rope is 6 m long.",
+   "Cut it on the 4 m mark. The first part is 4 m.",
+   "Count the meters from 4 to 6: 2 m.",
+   "So the parts are 4 m and 2 m. There are other ways too."
   ],
-  "why": "1 stick used 3 times measures 3 m.",
+  "why": "The 2 parts together are as long as the whole rope.",
   "say": [
-   "1 stick is 1 m.",
-   "1 m, 2 m, 3 m."
+   "Count the meters",
+   "on each side of the cut.",
+   "4 m and 2 m"
   ],
-  "answer": "The wall is 3 m long.",
-  "keep": [0, 3, 2, {"k": "gk", "p": [["bar", [["wall", [[3, "", "o"]]], ["stick", [[1, "1 m", "r"], [1, "1 m", "b"], [1, "1 m", "r"]]]], {"top": "3 m"}], ["eq", "1 + 1 + 1 = {b:3} m", 32]]}]
+  "answer": "4 m and 2 m · 1 m and 5 m · 3 m and 3 m. Check: the 2 parts make 6 m.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? m and ? m"]}]]], "write": [[{"k": "own", "marks": [["line", 42.6, 60.4, 596.5, 60.4, "o"]]}, {"k": "eq", "rows": ["? m and ? m"]}], [{"k": "own", "marks": [["line", 412, 58, 412, 128, "r"], ["t", 412, 36, "4 + 2", "r", 30]]}, {"k": "eq", "rows": ["4 m and ? m"]}], [{"k": "own", "marks": [["line", 412, 58, 412, 128, "r"], ["t", 412, 36, "4 + 2", "r", 30], ["t", 458, 122.5, "1", "k", 30], ["t", 550.4, 122.5, "2", "k", 30]]}, {"k": "eq", "rows": ["4 m and ? m"]}], [{"k": "own", "marks": [["line", 412, 58, 412, 128, "r"], ["t", 412, 36, "4 + 2", "r", 30], ["line", 136, 58, 136, 128, "b"], ["t", 136, 36, "1 + 5", "b", 30], ["line", 320, 58, 320, 128, "g"], ["t", 320, 36, "3 + 3", "g", 30]]}, {"k": "eq", "rows": ["4 m and 2 m", "1 m and 5 m", "3 m and 3 m"]}]]}
  },
  "wedo-1": {
   "goal": "We find: the height of the door.",
@@ -323,6 +339,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Is a pencil longer or shorter than 1 m?"},
   "goal": "We decide: is cm or m better to measure a pencil?",
   "steps": [
    "1 m is as long as a meter stick.",
@@ -352,39 +369,25 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: 2 things that are longer than 1 m.",
+  "asks": {"n": 4, "2": "Is the end closer to 2 m or 3 m?"},
+  "goal": "We find: the length to the nearest meter.",
   "steps": [
-   "A pencil is shorter than 1 m. No.",
-   "A bus is longer than 1 m. Yes.",
-   "A spoon is shorter than 1 m. No.",
-   "A classroom: many meter sticks fit along it.",
-   "So circle a bus and a classroom."
+   "The whiteboard starts at 0 m.",
+   "It ends just after 2 m.",
+   "It is close to 2 m and far from 3 m.",
+   "So the whiteboard is about 2 m long."
   ],
-  "why": "Think of a meter stick. A bus and a classroom are longer than it.",
+  "why": "The end is much closer to 2 m than to 3 m.",
   "say": [
-   "A pencil and a spoon are short.",
-   "A bus is longer than 1 m.",
-   "A classroom is longer than 1 m."
+   "It ends just after 2.",
+   "2 is nearer than 3.",
+   "About 2 m."
   ],
-  "answer": "A bus and a classroom are longer than 1 m.",
-  "pic": {
-   "fp": "1glfezd",
-   "make": [
-    ["Put a pencil next to a meter stick. Is the pencil longer?", {"k": "bar", "rows": [{"lab": "meter stick", "parts": [[100, "1 m", "o"]]}, {"lab": "pencil", "parts": [[17, "", "y"]]}]}],
-    ["Put a spoon next to the meter stick. Is the spoon longer?", {"k": "bar", "rows": [{"lab": "meter stick", "parts": [[100, "1 m", "o"]]}, {"lab": "spoon", "parts": [[18, "", "n"]]}]}],
-    ["Put 1 meter stick on the classroom floor. Does it reach the other wall?", {"k": "bar", "rows": [{"lab": "classroom", "parts": [[8, "", "b"]]}, {"lab": "meter stick", "parts": [[1, "", "o"]]}]}]
-   ],
-   "see": [
-    ["Look at the 4 things. Say each name.", {"k": "own"}],
-    ["Look at the pencil. Is it longer than 1 m?", [{"k": "own", "marks": [["path", "M4 6H182V152H4Z", "b"]], "h": 170}, {"k": "bar", "rows": [{"lab": "meter stick", "parts": [[100, "1 m", "o"]]}, {"lab": "pencil", "parts": [[17, "", "y"]]}]}]],
-    ["Look at the bus. Is it longer than 1 m?", [{"k": "own", "marks": [["path", "M204 6H382V152H204Z", "b"]], "h": 170}, {"k": "bar", "rows": [{"lab": "bus", "parts": [[10, "", "y"]]}, {"lab": "1 m", "parts": [[1, "", "o"]]}]}]],
-    ["Look at the spoon. Is it longer than 1 m?", [{"k": "own", "marks": [["path", "M4 158H182V308H4Z", "b"]], "h": 170}, {"k": "bar", "rows": [{"lab": "meter stick", "parts": [[100, "1 m", "o"]]}, {"lab": "spoon", "parts": [[18, "", "n"]]}]}]],
-    ["Look at the classroom. Is it longer than 1 m?", [{"k": "own", "marks": [["path", "M204 158H382V308H204Z", "b"]], "h": 170}, {"k": "bar", "rows": [{"lab": "classroom", "parts": [[8, "", "b"]]}, {"lab": "1 m", "parts": [[1, "", "o"]]}]}]],
-    ["So circle the 2 things that are longer than 1 m.", {"k": "own"}]
-   ]
-  }
+  "answer": "The whiteboard is about 2 m long.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 2, 3, 0.1, {"j": [[2.2, 2, "close"], [2.2, 3, "far"]], "m": {"2.2": "k"}, "n": {"2.2": "end"}, "l": [2, 3]}]]}, {"k": "gk", "p": [["ruler", 3, {"o": [0, 2.2, "whiteboard"], "mm": 1, "u": "m"}], ["eq", "about {b:2} m", 40]]}]
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Is a foot longer or shorter than 1 m?"},
   "goal": "We decide: is Omar correct, 18 m or 18 cm?",
   "steps": [
    "1 m is as long as a meter stick.",
@@ -416,6 +419,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which things do we measure in meters: small or big?"},
   "goal": "We decide: cm or m for the classroom door.",
   "steps": [
    "A door is big. It is taller than you.",
@@ -431,5 +435,24 @@
   ],
   "answer": "m",
   "keep": [{"k": "own"}, {"k": "gk", "p": [["ruler", 10, {"o": [0, 1, "1 cm"], "u": "cm"}]]}, {"k": "own", "marks": [["arrow", 60, 186, 60, 26, "b"], ["arrow", 60, 26, 60, 186, "b"], ["t", 35, 106, "? m", "b", 26]]}, [{"k": "own", "marks": [["arrow", 60, 186, 60, 26, "b"], ["arrow", 60, 26, 60, 186, "b"], ["t", 35, 106, "m", "b", 30]], "h": 280}, {"k": "gk", "p": [["opt", ["cm", ["m", "now"]], {"per": 4}]]}]]
+ },
+ "youdo-8": {
+  "asks": {"n": 4, "2": "Is a chair taller or shorter than the meter stick?"},
+  "goal": "We find: 2 things taller and 2 things shorter than 1 m.",
+  "steps": [
+   "Stand the meter stick on the floor.",
+   "A door is above the top, so it is taller.",
+   "A chair is below the top, so it is shorter.",
+   "So find 1 more thing for each line."
+  ],
+  "why": "A meter stick is 1 m, so we can compare things with it.",
+  "say": [
+   "Put the meter stick next",
+   "to the thing.",
+   "taller than 1 m: door",
+   "shorter than 1 m: chair"
+  ],
+  "answer": "Taller than 1 m: door and date palm · shorter than 1 m: chair and school bag. Check each thing next to a meter stick.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["taller than 1 m: ? and ?"]}]], "write": [{"k": "eq", "rows": ["taller than 1 m: ? and ?"]}, {"k": "eq", "rows": ["taller than 1 m: door and ?"]}, {"k": "eq", "rows": ["taller than 1 m: door and ?"]}, {"k": "eq", "rows": ["taller than 1 m: door and date palm", "shorter than 1 m: chair and school bag"]}]}
  }
 }

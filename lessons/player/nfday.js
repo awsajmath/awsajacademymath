@@ -563,7 +563,7 @@
   }
   function open(level, opt) {
     const D = make(level, opt), w = (opt && opt.win) || W.open('', '_blank'); if (!w) return D;
-    w.document.write(D.html); w.document.close(); return D;
+    w.document.write(D.html); w.document.close(); window.AwsajDocFb && window.AwsajDocFb(w); return D;
   }
 
   function css(F) {

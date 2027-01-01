@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Move both numbers up by 1.",
-   "ask": "What is 35 − 30?",
+   "say": "First I estimate. Then I pick a quick way.",
+   "ask": "Is our answer close to our estimate?",
    "look_for": {
-    "right": "5",
-    "mistake": "Moving only one number: 6."
+    "right": "About 400 − 300 = 100. The answer is 105.",
+    "mistake": "Adds 2 to 298 only: 403 − 300 = 103."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Add 20, then add 1.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 38 + 21?",
    "look_for": {
-    "right": "59 (38 + 20 + 1)",
-    "mistake": "Writing 69 by adding 30."
+    "right": "Rashid: 59 (38 + 20 + 1)",
+    "mistake": "Reem: adds 30, not 20."
    }
   },
   {
@@ -130,37 +130,37 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What are the tens and what are the ones?",
    "look_for": {
-    "right": "60, 13, 73",
-    "mistake": "Guesses without looking at the picture."
+    "right": "13, 60, 73",
+    "mistake": "Adds the tens and forgets the ones."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How much too much did you add?",
    "look_for": {
-    "right": "QR 130",
-    "mistake": "Guesses without looking at the picture."
+    "right": "QR 130 · QR 130 − QR 2 = QR 128",
+    "mistake": "Adds 2 at the end, not takes it away."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How much from 5.99 to 6?",
    "look_for": {
     "right": "QR 0.01 + QR 4 = QR 4.01",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes QR 5.01: miscounts the riyals."
    }
   },
   {
    "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Round both numbers up. Then take away 2.",
+   "ask": "What is 50 + 70? How much too big is it?",
    "look_for": {
-    "right": "4 × 5 = 20",
-    "mistake": "Guesses without looking at the picture."
+    "right": "49 + 69 = 118 · 39 + 79 = 118 · 29 + 89 = 118. Also 9 + 109, 19 + 99 and 59 + 59.",
+    "mistake": "Takes away 1, not 2."
    }
   },
   {
@@ -168,17 +168,17 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is QR 10 − QR 5.99?",
    "look_for": {
-    "right": "1: 60, 13, 73 · 2: QR 130 · 3: QR 0.01 + QR 4 = QR 4.01 · 4: 4 × 5 = 20",
+    "right": "1: 13, 60, 73 · 2: QR 130 · 3: QR 0.01 + QR 4 = QR 4.01 · 4: 49 + 69 = 118 · 39 + 79 = 118 · 29 + 89 = 118. Also 9 + 109, 19 + 99 and 59 + 59.",
     "mistake": "Writes QR 5.01 for 4: counts 5 from QR 6 to QR 10, not 4."
    }
   },
   {
    "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is 57 + 35?",
+   "ask": "About how much is 398 + 213? Which strategy did you use?",
    "look_for": {
-    "right": "92 (e.g. 50 + 30 = 80, 7 + 5 = 12, 80 + 12 = 92)",
-    "mistake": "Writing 82 by forgetting to carry."
+    "right": "400 + 200 = 600; 611 (e.g. 400 + 213 − 2)",
+    "mistake": "Writes 613: adds 400 + 213 and does not take away the 2."
    }
   },
   {
@@ -187,11 +187,20 @@
    "ask": "Is each strategy correct?",
    "look_for": {
     "right": "True. False (40 + 13 − 1: we added 1 too many). True.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Does not check how the number was changed."
    }
   },
   {
    "n": 22,
+   "say": "Round each number to the nearest 100.",
+   "ask": "What is 800 − 200?",
+   "look_for": {
+    "right": "≈ 800 − 200 = 600",
+    "mistake": "Writing 500 by rounding 790 down."
+   }
+  },
+  {
+   "n": 23,
    "say": "Round each number to the nearest 100.",
    "ask": "Which is the best estimate?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Round each price to the nearest QR 1,000.",
    "ask": "What is the total estimate?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Think about 30 × 60 first.",
    "ask": "Is 29 × 59 more or less than 1,800?",
    "look_for": {
@@ -218,12 +227,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Round each number to the nearest 100.",
-   "ask": "What is 800 − 200?",
+   "n": 26,
+   "say": "Look at the tens digit to round.",
+   "ask": "Does 750 round to 700 or to 800?",
    "look_for": {
-    "right": "≈ 800 − 200 = 600",
-    "mistake": "Writing 500 by rounding 790 down."
+    "right": "790 − 310 ≈ 800 − 300 · 812 − 285 ≈ 800 − 300 · 845 − 349 ≈ 800 − 300. First: 750 to 849. Second: 250 to 349.",
+    "mistake": "Uses 860, but 860 rounds to 900."
    }
   }
  ]

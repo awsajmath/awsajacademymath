@@ -32,6 +32,7 @@
   "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60], "lab": "a.m.: 1 time"}], ["clk", 12, 0, {"a": [0, 60], "lab": "p.m.: 2 times"}]]]}, 0, {"k": "gk", "p": [["nl", 0, 24, 1, {"j": [[0, 12, "12 hours", 1], [12, 24, "12 hours", 1]], "m": {"0": "r", "12": "k", "24": "b"}, "l": [0]}], ["eq", "12 + 12 = [24]", 36]]}]
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "What does the number after the dots tell us?"},
   "goal": "We find: the time on the stopwatch.",
   "steps": [
    "Find the dots on the stopwatch.",
@@ -68,8 +69,8 @@
   "steps": [
    "1 minute is 60 seconds.",
    "60 + 60 = 120.",
-   "120 + 10 = 130.",
-   "So 130 + 7 = 137. 2 minutes and 17 seconds = 137 seconds."
+   "120 + 7 = 127.",
+   "So 127 + 10 = 137. 2 minutes and 17 seconds = 137 seconds."
   ],
   "why": "Each minute is 60 seconds, so 2 minutes is 2 groups of 60. Then 17 more.",
   "say": [
@@ -90,28 +91,30 @@
     ["Look at the bar. Each 60 is 1 minute. The 17 is 17 seconds.", {"k": "own"}],
     ["Put the 2 minutes together. 60 + 60 = ?", {"k": "own", "marks": [["path", "M12,0 V-8 H499 V0", "r"], ["t", 255, -34, "?", "r", 24]], "crop": [0, -64, 580, 148]}],
     ["60 + 60 = 120. 2 minutes are 120 seconds.", {"k": "own", "marks": [["path", "M12,0 V-8 H499 V0", "r"], ["t", 255, -28, "120", "r", 24]], "crop": [0, -64, 580, 148]}],
-    ["Add 17. It is 10 and 7. 120 + 10 = ?", [{"k": "own", "marks": [["path", "M12,0 V-8 H499 V0", "r"], ["t", 255, -28, "120", "r", 24]], "crop": [0, -64, 580, 148], "h": 130}, {"k": "open", "stops": ["120", "?"], "jumps": [[0, 1, "+10"]], "at": [0, 10]}]],
-    ["120 + 10 = 130. 7 seconds are still left.", [{"k": "own", "marks": [["path", "M12,0 V-8 H499 V0", "r"], ["t", 255, -28, "120", "r", 24]], "crop": [0, -64, 580, 148], "h": 130}, {"k": "open", "stops": ["120", "130"], "jumps": [[0, 1, "+10"]], "at": [0, 10]}]],
-    ["So jump the last 7. Write how many seconds.", [{"k": "own", "marks": [["path", "M12,0 V-8 H499 V0", "r"], ["t", 255, -28, "120", "r", 24]], "crop": [0, -64, 580, 148], "h": 130}, {"k": "open", "stops": ["120", "130", "?"], "jumps": [[0, 1, "+10"], [1, 2, "+7"]], "at": [0, 10, 17]}]]
+    ["Add 17. It is 10 and 7. 120 + 7 = ?", [{"k": "own", "marks": [["path", "M12,0 V-8 H499 V0", "r"], ["t", 255, -28, "120", "r", 24]], "crop": [0, -64, 580, 148], "h": 130}, {"k": "open", "stops": ["120", "?"], "jumps": [[0, 1, "+7"]], "at": [0, 7]}]],
+    ["120 + 7 = 127. 10 seconds are still left.", [{"k": "own", "marks": [["path", "M12,0 V-8 H499 V0", "r"], ["t", 255, -28, "120", "r", 24]], "crop": [0, -64, 580, 148], "h": 130}, {"k": "open", "stops": ["120", "127"], "jumps": [[0, 1, "+7"]], "at": [0, 7]}]],
+    ["So jump the last 10. Write how many seconds.", [{"k": "own", "marks": [["path", "M12,0 V-8 H499 V0", "r"], ["t", 255, -28, "120", "r", 24]], "crop": [0, -64, 580, 148], "h": 130}, {"k": "open", "stops": ["120", "127", "?"], "jumps": [[0, 1, "+7"], [1, 2, "+10"]], "at": [0, 7, 17]}]]
    ]
   },
   "fill": ["137"]
  },
  "ido-2": {
-  "goal": "We find: 75 seconds in minutes and seconds.",
+  "goal": "We find: 135 seconds in minutes and seconds.",
   "steps": [
    "1 minute is 60 seconds.",
-   "Draw a bar of 75. Cut off 60 seconds: 1 minute.",
-   "75 − 60 = 15 seconds are left.",
-   "So 75 seconds = 1 minute and 15 seconds."
+   "Count in 60s: 60, 120. That is 2 minutes.",
+   "135 − 120 = 15 seconds are left.",
+   "So 135 seconds = 2 minutes and 15 seconds."
   ],
-  "why": "1 minute is 60 seconds, and 60 + 15 = 75.",
+  "why": "2 groups of 60 is 120, and 15 more is 135.",
   "say": [
-   "1 minute is 60 seconds.",
-   "Cut off 60: 1 minute.",
+   "Count in 60s: 60, 120.",
+   "That is 2 minutes.",
    "15 seconds are left."
   ],
-  "answer": "75 seconds = 1 minute and 15 seconds."
+  "answer": "135 seconds = 2 minutes and 15 seconds.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[60, "60", "b"], [75, "", "n"]], "top": "135 seconds", "lab": ""}]}, {"k": "bar", "rows": [{"parts": [[60, "60", "b"], [60, "60", "b"], [15, "?", "n"]], "under": [[0, 2, "2 minutes"]], "top": "135 seconds"}]}, [{"k": "bar", "rows": [{"parts": [[60, "60", "b"], [60, "60", "b"], [15, "15", "y"]], "under": [[0, 2, "120"]], "top": "135 seconds"}]}, {"k": "eq", "rows": ["135 − 120 = 15"]}], [{"k": "bar", "rows": [{"parts": [[60, "60", "b"], [60, "60", "b"], [15, "15", "y"]], "under": [[0, 2, "2 minutes"]], "top": "135 seconds"}]}, {"k": "gk", "p": [["eq", "{b:2} minutes and {b:15} seconds", 32]]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: 1 minute and 30 seconds in seconds.",
@@ -181,6 +184,7 @@
   "keep": [-1, 0, 1, 3, {"k": "gk", "p": [["nl", 0, 360, 60, {"j": [[0, 60, "+60", 0], [60, 120, "+60", 0], [120, 180, "+60", 0], [180, 240, "+60", 0], [240, 300, "+60", 0], [300, 327, "+27", 1]], "m": {"327": "b"}, "l": [0, 60, 120, 180, 240]}], ["t", "5 minutes and 27 seconds", "b"], ["eq", "60 + 60 + 60 = {b:180}", 30], ["opt", [["True", "dim"], ["False", "now"]]]]}]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Does the fastest runner have the most or the fewest seconds?"},
   "goal": "We find: the race order, fastest first.",
   "steps": [
    "All 3 times have 1 minute.",
@@ -214,19 +218,21 @@
   "fill": ["Sara", "Omar", "Ali"]
  },
  "youdo-0": {
-  "goal": "We find: the seconds in 1 minute.",
+  "goal": "We decide: which time is the same as 100 seconds.",
   "steps": [
-   "The second hand goes around once in 1 minute.",
-   "Count in 5s around the clock: 5, 10, 15 ... 60.",
-   "So 1 minute = 60 seconds."
+   "1 minute is 60 seconds. Cut 60 off 100.",
+   "Find the seconds left: 100 − 60 = 40.",
+   "Read a), c) and d). They are not 100 seconds.",
+   "So circle b) 1 minute and 40 seconds."
   ],
-  "why": "12 jumps of 5 seconds take the second hand all the way around: 60.",
+  "why": "60 + 40 = 100, so 100 seconds is 1 minute and 40 seconds.",
   "say": [
-   "The second hand goes around once.",
-   "Count in 5s.",
-   "1 minute is 60 seconds."
+   "100 has one 60 in it.",
+   "100 − 60 = 40.",
+   "1 minute and 40 seconds."
   ],
-  "answer": "1 minute = 60 seconds."
+  "answer": "100 seconds is b) 1 minute and 40 seconds.",
+  "keep": [1, {"k": "gk", "p": [["bar", [["", [[60, "1 minute", "b"], [40, "40 s", "y"]]]], {"top": "100 seconds"}], ["eq", "100 − 60 = [40]", 34]]}, {"k": "gk", "p": [["bar", [["", [[60, "1 minute", "b"], [40, "40 s", "y"]]]], {"top": "100 seconds"}], ["tbl", [["a) 1 minute", "60 seconds"], ["c) 2 minutes", "120 seconds"], ["d) 10 minutes", "600 seconds"]]]]}, {"k": "gk", "p": [["bar", [["", [[60, "1 minute", "b"], [40, "40 s", "y"]]]], {"top": "100 seconds"}], ["opt", ["a) 1 minute", ["b) 1 minute and 40 seconds", "now"], "c) 2 minutes", "d) 10 minutes"]]]}]
  },
  "youdo-3": {
   "goal": "We find: 4 minutes and 42 seconds in seconds.",
@@ -248,20 +254,21 @@
   "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60]}], ["t", "1 minute = 60 seconds", "k", 30]]]}, 0, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [42, "42", "g"]], "under": [[0, 3, "240"]], "top": "? seconds"}]}, {"k": "bar", "rows": [{"parts": [[240, "240", "g"], [42, "42", "g"]], "top": "? seconds"}]}, {"k": "bar", "rows": [{"parts": [[240, "240", "g"], [42, "42", "g"]], "top": "282 seconds"}]}]
  },
  "youdo-6": {
-  "goal": "We find: 2 minutes and 10 seconds in seconds, and the longer ride.",
+  "goal": "We find: 3 times that the ride could last.",
   "steps": [
-   "1. 1 minute is 60 seconds: 60 + 60 + 10 = 130 seconds.",
-   "2. Compare 137 and 130. 137 is greater.",
-   "So 2 minutes and 10 seconds = 130 seconds. The 137 second ride is longer."
+   "2 minutes = 60 + 60 = 120 seconds.",
+   "Add some seconds: 10.",
+   "120 + 10 = 130. 130 is less than 150.",
+   "So 2 minutes and 10 seconds works. There are other ways too."
   ],
-  "why": "137 seconds is 7 seconds more than 130 seconds.",
+  "why": "Every minute is 60 seconds.",
   "say": [
-   "Change to the same unit.",
-   "60 + 60 + 10 = 130.",
-   "The 137 second ride is longer."
+   "2 minutes is 120 seconds.",
+   "2 minutes and 10 seconds",
+   "= 130 seconds"
   ],
-  "answer": "2 minutes and 10 seconds = 130 seconds. The 137 second ride is longer.",
-  "keep": [2, 3, {"k": "gk", "p": [["bar", [["Ride 1", [[137, "137 seconds", "r"]]], ["Ride 2", [[60, "60", "b"], [60, "60", "b"], [10, "10", "b"]]]]], ["eq", "60 + 60 + 10 = {b:130}", 32], ["eq", "{r:137} > {b:130}", 32], ["t", "The 137 second ride is longer.", "b", 26]]}]
+  "answer": "2 minutes and 10 seconds = 130 seconds · 2 minutes and 5 seconds = 125 seconds · 2 minutes and 20 seconds = 140 seconds. Any time from 121 to 149 seconds is right.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 minutes and ? seconds = ? seconds"]}]], "write": [{"k": "eq", "rows": ["2 minutes and ? seconds = ? seconds"]}, {"k": "eq", "rows": ["2 minutes and 10 seconds = ? seconds"]}, {"k": "eq", "rows": ["2 minutes and 10 seconds = 130 seconds"]}, {"k": "eq", "rows": ["2 minutes and 10 seconds = 130 seconds", "2 minutes and 5 seconds = 125 seconds", "2 minutes and 20 seconds = 140 seconds"]}]}
  },
  "exit-0": {
   "goal": "We find: 3 minutes and 25 seconds in seconds.",
@@ -302,6 +309,7 @@
   "keep": [[{"k": "story", "nums": ["245 seconds", "2 minutes and 45 seconds"], "q": "Are they the same?"}, {"k": "bar", "rows": [{"parts": [[60, "60 seconds", "b"]], "lab": "1 minute"}]}], {"k": "line", "lo": 0, "hi": 240, "step": 60, "lab": 60, "jumps": [[0, 60, "1 min"], [60, 120, "2 min"], [120, 180, "3 min"], [180, 240, "4 min"]]}, [{"k": "line", "lo": 0, "hi": 300, "step": 60, "lab": [0, 60, 120, 180, 240], "jumps": [[0, 240, "4 minutes"], [240, 245, "5"]], "pts": [[245, "245", "r"]]}, {"k": "eq", "rows": ["245 − 240 = 5"]}], [{"k": "gk", "p": [["opt", ["Yes", ["No", "now"]]]]}, {"k": "gk", "p": [["eq", "245 seconds = {b:4} minutes and {b:5} seconds", 30]]}]]
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "Which number tells us the minutes?"},
   "goal": "We find: the time on the stopwatch.",
   "steps": [
    "Find the dots on the stopwatch.",
@@ -350,21 +358,20 @@
   "answer": "2 minutes = 120 seconds."
  },
  "youdo-4": {
-  "goal": "We decide: which time is the same as 100 seconds.",
+  "asks": {"n": 3, "1": "How can we count the seconds around the clock?"},
+  "goal": "We find: the seconds in 1 minute.",
   "steps": [
-   "1 minute is 60 seconds. Cut 60 off 100.",
-   "Find the seconds left: 100 − 60 = 40.",
-   "Read a), c) and d). They are not 100 seconds.",
-   "So circle b) 1 minute and 40 seconds."
+   "The second hand goes around once in 1 minute.",
+   "Count in 5s around the clock: 5, 10, 15 ... 60.",
+   "So 1 minute = 60 seconds."
   ],
-  "why": "60 + 40 = 100, so 100 seconds is 1 minute and 40 seconds.",
+  "why": "12 jumps of 5 seconds take the second hand all the way around: 60.",
   "say": [
-   "100 has one 60 in it.",
-   "100 − 60 = 40.",
-   "1 minute and 40 seconds."
+   "The second hand goes around once.",
+   "Count in 5s.",
+   "1 minute is 60 seconds."
   ],
-  "answer": "100 seconds is b) 1 minute and 40 seconds.",
-  "keep": [1, {"k": "gk", "p": [["bar", [["", [[60, "1 minute", "b"], [40, "40 s", "y"]]]], {"top": "100 seconds"}], ["eq", "100 − 60 = [40]", 34]]}, {"k": "gk", "p": [["bar", [["", [[60, "1 minute", "b"], [40, "40 s", "y"]]]], {"top": "100 seconds"}], ["tbl", [["a) 1 minute", "60 seconds"], ["c) 2 minutes", "120 seconds"], ["d) 10 minutes", "600 seconds"]]]]}, {"k": "gk", "p": [["bar", [["", [[60, "1 minute", "b"], [40, "40 s", "y"]]]], {"top": "100 seconds"}], ["opt", ["a) 1 minute", ["b) 1 minute and 40 seconds", "now"], "c) 2 minutes", "d) 10 minutes"]]]}]
+  "answer": "1 minute = 60 seconds."
  },
  "youdo-5": {
   "goal": "We decide: <, > or = for 89 seconds and 1 minute and 34 seconds.",
@@ -384,6 +391,7 @@
   "keep": [0, 1, 2, [{"k": "bar", "rows": [{"lab": "89 s", "parts": [[89, "89", "r"]]}, {"lab": "1 min 34 s", "parts": [[94, "94", "b"]]}]}, {"k": "gk", "p": [["eq", "{r:89 s}  <  {b:1 min 34 s}", 38]]}]]
  },
  "youdo-7": {
+  "asks": {"n": 5, "2": "Does finishing first take the most time or the least time?"},
   "goal": "We decide: is Omar right that the highest time wins?",
   "steps": [
    "The winner finishes first.",
@@ -402,19 +410,20 @@
   "seePics": [-1, {"k": "gk", "p": [["bar", [["Child 1", [[20, "20 seconds", "r"]]], ["Child 2", [[30, "30 seconds", "b"]]]], {}], ["t", "Child 1 stops at 20. Child 2 stops at 30.", "k", 24]]}, {"k": "gk", "p": [["bar", [["Child 1", [[20, "20 seconds", "r"]]], ["Child 2", [[30, "30 seconds", "b"]]]], {}], ["opt", ["lowest time", "highest time"]]]}, -1, {"k": "gk", "p": [["bar", [["Child 1", [[20, "20 seconds", "r"]]], ["Child 2", [[30, "30 seconds", "b"]]]], {}], ["opt", ["Yes", "No"]]]}]
  },
  "warm-0": {
-  "goal": "We find: 6 × 10 = ?",
+  "goal": "We find: 14 − 6 = ?",
   "steps": [
-   "Count in 10s, 6 times: 10, 20, 30, 40, 50, 60.",
-   "That is 6 jumps.",
-   "So 6 × 10 = 60."
+   "Start at 14.",
+   "Jump back 4 to 10. 6 is 4 and 2.",
+   "10 − 2 = 8.",
+   "So 14 − 6 = 8."
   ],
-  "why": "6 jumps of 10 land on 60.",
+  "why": "We jumped back to 10 first. Check: 8 + 6 = 14.",
   "say": [
-   "Count in 10s, 6 times.",
-   "10, 20, 30, 40, 50, 60.",
-   "6 × 10 = 60."
+   "Jump back 4 to 10.",
+   "2 more back is 8.",
+   "14 − 6 = 8."
   ],
-  "answer": "6 × 10 = 60."
+  "answer": "14 − 6 = 8."
  },
  "warm-1": {
   "goal": "We find: 45, 50, ?",
@@ -434,8 +443,8 @@
  "warm-2": {
   "goal": "We find: 60 + 17 = ?",
   "steps": [
-   "Add the tens: 60 + 10 = 70.",
    "Add the ones: 0 + 7 = 7.",
+   "Add the tens: 60 + 10 = 70.",
    "Put them together: 70 + 7.",
    "So 60 + 17 = 77."
   ],
@@ -445,7 +454,7 @@
    "60 + 17 = 77."
   ],
   "answer": "60 + 17 = 77.",
-  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "0"], ["1", "7"]], {"names": [" ", "+"], "hl": 0}], ["eq", "60 + 10 = {b:70}", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "0"], ["1", "7"]], {"names": [" ", "+"], "hl": 1}], ["eq", "0 + 7 = {b:7}", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "0"], ["1", "7"]], {"names": [" ", "+"], "hl": [0, 1]}], ["eq", "70 + 7 = [?]", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "0"], ["1", "7"], ["7", "7"]], {"names": [" ", "+", "="]}], ["eq", "70 + 7 = {b:77}", 38]]}]
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "0"], ["1", "7"]], {"names": [" ", "+"], "hl": 1}], ["eq", "0 + 7 = {b:7}", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "0"], ["1", "7"]], {"names": [" ", "+"], "hl": 0}], ["eq", "60 + 10 = {b:70}", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "0"], ["1", "7"]], {"names": [" ", "+"], "hl": [0, 1]}], ["eq", "70 + 7 = [?]", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "0"], ["1", "7"], ["7", "7"]], {"names": [" ", "+", "="]}], ["eq", "70 + 7 = {b:77}", 38]]}]
  },
  "pre-0": {
   "goal": "We find: 10, 20, 30, 40, 50, ?",
@@ -463,6 +472,7 @@
   "answer": "The missing number is 60."
  },
  "pre-2": {
+  "asks": {"n": 5, "3": "Which number is less: 1 or 60?"},
   "goal": "We find: which is shorter, 1 second or 1 minute?",
   "steps": [
    "1 second is about 1 clap.",
@@ -479,6 +489,7 @@
   "keep": [{"k": "gk", "p": [["opt", ["1 second", "1 minute"], {}]]}, 0, {"k": "gk", "p": [["bar", [["1 minute", [[60, "60 seconds", "b"]]]], {}]]}, {"k": "gk", "p": [["bar", [["1 second", [[1, "", "r"]]], ["1 minute", [[60, "60 seconds", "b"]]]], {}], ["eq", "1 < 60", 38]]}, {"k": "gk", "p": [["bar", [["1 second", [[1, "", "r"]]], ["1 minute", [[60, "60 seconds", "b"]]]], {}], ["opt", ["1 second", "1 minute"], {}]]}]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Does the fastest runner have the most or the fewest seconds?"},
   "goal": "We find: the race order, fastest first.",
   "steps": [
    "All 3 times have 2 minutes.",
@@ -500,5 +511,22 @@
    "Khalid"
   ],
   "ask": "Order the race times. Write the names, fastest first. // 1st [Noor] 2nd [Maryam] 3rd [Khalid]"
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick 2 minutes and 15 seconds.",
+   "60 + 60 = 120.",
+   "120 + 15 = 135.",
+   "So 2 minutes and 15 seconds is 135 seconds. There are other ways too."
+  ],
+  "why": "1 minute is 60 seconds.",
+  "say": [
+   "Write 60 for each minute.",
+   "2 minutes and 15 seconds",
+   "= 135 seconds"
+  ],
+  "answer": "2 minutes and 40 seconds = 160 seconds · 2 minutes and 15 seconds = 135 seconds · 3 minutes and 40 seconds = 220 seconds. Check: 60 for each minute, then add the seconds.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 minutes and ? seconds = ? seconds"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 minutes and ? seconds = ? seconds"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 minutes and ? seconds = ? seconds"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 minutes and ? seconds = ? seconds"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 minutes and 40 seconds = 160 seconds", "2 minutes and 15 seconds = 135 seconds", "3 minutes and 40 seconds = 220 seconds"]}]]}
  }
 }

@@ -31,19 +31,21 @@
   "answer": "The perimeter is 20 cm."
  },
  "ido-1": {
-  "goal": "We find: the perimeter of the square.",
+  "goal": "We find: how long one side of the square is.",
   "steps": [
-   "All 4 sides are equal. Each side is 6 m.",
-   "Start at the dot. Add each side once: 6 + 6 = 12. 12 + 6 = 18.",
-   "So 18 + 6 = 24. The perimeter is 24 m."
+   "The perimeter is 40 m. That is all 4 sides.",
+   "The 4 sides are equal. Share 40 into 4 equal parts.",
+   "40 ÷ 4 = 10.",
+   "Check: 10 + 10 + 10 + 10 = 40.",
+   "So one side is 10 m."
   ],
-  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "why": "4 equal sides make the perimeter, so 1 side is 40 ÷ 4.",
   "say": [
-   "Start at the dot.",
-   "Add each side once.",
-   "The perimeter is 24 m."
+   "4 equal sides make 40 m.",
+   "Share 40 into 4.",
+   "One side is 10 m."
   ],
-  "answer": "The perimeter is 24 m."
+  "answer": "One side is 10 m."
  },
  "wedo-0": {
   "goal": "We find: the perimeter of the shape.",
@@ -170,7 +172,7 @@
   "answer": "7 + 3 + 7 + 3 = 20."
  },
  "pre-1": {
-  "goal": "We find: 22 + 22 = .",
+  "goal": "We find: 22 + 22 = ?",
   "steps": [
    "Write 22 and 22 in columns, ones under ones.",
    "Ones: 2 + 2 = 4.",
@@ -204,6 +206,7 @@
   "keep": [{"k": "bar", "rows": [{"parts": [[36, "36 cm", "r"], [20, "20 cm", "b"]]}]}, 0, {"k": "col", "op": "+", "rows": ["36", "20"], "ans": "?6", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["36", "20"], "ans": "?6", "heads": true, "hi": [1]}, {"k": "bar", "rows": [{"parts": [[36, "36 cm", "r"], [20, "20 cm", "b"]], "top": "56 cm"}]}]
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "Put 3 dots in pairs. How many are left over?"},
   "goal": "We decide: is 63 odd or even.",
   "steps": [
    "Look at the ones digit of 63: 3.",
@@ -236,6 +239,7 @@
   "answer": "The missing number is 20."
  },
  "pre-0": {
+  "asks": {"n": 6, "0": "What is a side of a shape?"},
   "goal": "We find: how many sides a square has.",
   "steps": [
    "Start at one corner.",
@@ -251,6 +255,7 @@
   "answer": "A square has 4 sides."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Where does the first space on a ruler start and end?"},
   "goal": "We decide: do we start at 0 or at 1?",
   "steps": [
    "The length is the space from the start to the end.",
@@ -284,6 +289,7 @@
   "keep": [-1, {"k": "gk", "p": [["rect", ["8 cm", "8 cm", "8 cm", "8 cm"], {"r": 1, "t": "sticky note"}]]}, {"k": "gk", "p": [["rect", ["8 cm", "8 cm", "8 cm", "8 cm"], {"r": 1, "t": "sticky note"}], ["eq", "8 + 8 + 8 + 8 = [?]", 34]]}, {"k": "gk", "p": [["rect", ["8 cm", "8 cm", "8 cm", "8 cm"], {"r": 1, "t": "sticky note"}], ["eq", "8 + 8 + 8 + 8 = {b:32} cm", 34]]}]
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "What do we know about opposite sides of a rectangle?"},
   "goal": "We decide: can the top be 8 cm and the bottom 6 cm?",
   "steps": [
    "The top and the bottom are opposite sides.",
@@ -300,6 +306,7 @@
   "answer": "No. Opposite sides of a rectangle are equal. Faisal needs to measure again."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which 4 numbers do we add to find this perimeter?"},
   "boxes": ["5", "2", "14"],
   "goal": "We find: the perimeter of an eraser.",
   "steps": [
@@ -318,6 +325,7 @@
   "keep": [0, {"k": "gk", "p": [["rect", ["5 cm", "2 cm", "5 cm", "2 cm"], {"r": 2.5, "t": "eraser"}]]}, {"k": "gk", "p": [["rect", ["5 cm", "2 cm", "5 cm", "2 cm"], {"r": 2.5, "t": "eraser"}], ["eq", "5 + 2 + 5 + 2 = [?]", 36]]}, {"k": "gk", "p": [["rect", ["5 cm", "2 cm", "5 cm", "2 cm"], {"r": 2.5, "t": "eraser"}], ["eq", "5 + 2 + 5 + 2 = {b:14} cm", 36]]}]
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "Add every side of the rectangle. Do you get 8 cm?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "Square: 5 + 5 + 5 + 5 = 20 cm. It is the same as 20. True.",
@@ -409,5 +417,21 @@
    ]
   },
   "note": "3 cm by 3 cm (a square) is also correct. Any way of turning the rectangles is correct."
+ },
+ "youdo-8": {
+  "goal": "We find: 3 widths that the rectangle could have.",
+  "steps": [
+   "The 2 long sides are 6 + 6 = 12.",
+   "Try a width of 2: 2 + 2 = 4.",
+   "12 + 4 = 16. 16 is between 15 and 21.",
+   "So the width can be 2 cm. There are other ways too."
+  ],
+  "why": "Perimeter is all 4 sides added.",
+  "say": [
+   "Add all 4 sides.",
+   "width 2 cm, perimeter 16 cm"
+  ],
+  "answer": "Width 2 cm, perimeter 16 cm · width 3 cm, perimeter 18 cm · width 4 cm, perimeter 20 cm. These are the only 3 whole numbers.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["width 2 cm, perimeter ? cm"]}]], "write": [{"k": "eq", "rows": ["width 2 cm, perimeter ? cm"]}, {"k": "eq", "rows": ["width 2 cm, perimeter ? cm"]}, {"k": "eq", "rows": ["width 2 cm, perimeter 16 cm"]}, {"k": "eq", "rows": ["width 2 cm, perimeter 16 cm", "width 3 cm, perimeter 18 cm", "width 4 cm, perimeter 20 cm"]}]}
  }
 }

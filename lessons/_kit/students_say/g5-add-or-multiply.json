@@ -1,7 +1,7 @@
 {
  "slug": "g5-add-or-multiply",
  "scripts": {
-  "c39957c995": "12 is *10 and 2*. / I multiply each part. | 10 × 6 = [60]. / 2 × 6 = [12]. / [60] + [12] = [72].",
+  "c39957c995": "12 is *10 and 2*. / I multiply each part. | 10 × 6 = [60]. / 2 × 6 = [12]. / [60] + [12] = [72]. / 12 × 6 = [72].",
   "9ce71ff3ce": "I *divide* top and bottom / by the same number, 2. / Same amount, bigger parts. | 6 eighths = [3 fourths].",
   "27d363183f": "I add *each place*. / I exchange 10 for 1 / in the next place. | 4,358 + 2,764 = [7,122].",
   "5ce29eb2f7": "4,567,890 is between 4 and 5 million. / A 5 *rounds up* / to the next million. | It rounds to [5,000,000].",
@@ -29,6 +29,10 @@
   "492d3dfcd9": "A rule uses the *same step* again. / 7 to 21 is / + 14 or × 3. | 21 + 14 = [35]. / 21 × 3 = [63].",
   "8d32ede3b4": "*Times the size* / means multiply. | 5 × [6] = 30. / 30 is [6] times / the size of 5.",
   "0b2169caf6": "The step is [+ 4] / every time. | 12 + [4] = [16].",
-  "df1f6d9904": "One pair, *two links*. / 3 + [6] = 9. / 3 × [3] = 9. | 9 is [6] more than 3. / 9 is [3] times / the size of 3."
+  "df1f6d9904": "One pair, *two links*. / 3 + [6] = 9. / 3 × [3] = 9. | 9 is [6] more than 3. / 9 is [3] times / the size of 3.",
+  "6f4649f551": "One pair, *two links*. / 4 + 8 = 12. / 4 × 3 = 12. | 12 is [8] more than 4. / 12 is [3] times / the size of 4.",
+  "98cb03ed78": "Use the same times / rule for each step. | [4], [12], 36",
+  "e79c561fab": "Link the same number / to 24 in 2 ways. | [6] + [18] / = 24 [6] × [4] = 24",
+  "56785c2d23": "20 is [16] *more than* 4. / 20 is [5] *times the size* of 4. | Going back: / [− 16] or [÷ 5]."
  }
 }

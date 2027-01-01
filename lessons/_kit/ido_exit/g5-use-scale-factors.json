@@ -1,0 +1,432 @@
+{
+ "id": "G5_Use_scale_factors",
+ "module": "g5_use_scale_factors",
+ "gap": "The Exit gives the new side and asks for the original side (÷). All the I Dos go from the original to the new shape or find the scale factor.",
+ "new": {
+  "ido-2": {
+   "item": "dict(prompt=\"A rectangle is enlarged by scale factor 4. The new rectangle is 32 cm by 12 cm. Find the original sides.\", svg=svg.side_by_side(rtable([\"length\", \"width\"], [\"?\", \"?\"], [\"32 cm\", \"12 cm\"], sf=4), svg._svg(130, 176, '<path d=\"M4,144 C56,144 56,88 4,88\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"3\"/><path d=\"M14,80 L4,88 L14,96\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"3\"/><text x=\"54\" y=\"125\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#c0392b\">÷ 4</text>'), gap=4), work=AN(frs(\"32 ÷ 4 = {B} cm\", \"12 ÷ 4 = {B} cm\"), \"8\", \"3\"), a=\"8 cm; 3 cm\", notes=\"The original × 4 is the new. Go back: ÷ 4. 32 ÷ 4 = 8 cm and 12 ÷ 4 = 3 cm. Check: 8 × 4 = 32, 3 × 4 = 12.\")",
+   "g": {
+    "intro": "In this problem we know the new sides. We find the original sides.",
+    "teach": "Original to new is × 4. New back to original is ÷ 4: 32 ÷ 4 = 8 cm and 12 ÷ 4 = 3 cm.",
+    "how": [
+     "Write the new sides in the table.",
+     "Go back up: ÷ 4.",
+     "32 ÷ 4 = 8 and 12 ÷ 4 = 3.",
+     "Check: 8 × 4 = 32 and 3 × 4 = 12."
+    ],
+    "say": "To go *back* / to the original, / I divide by 4. | 32 ÷ 4 = [8] cm. / 12 ÷ 4 = [3] cm.",
+    "tier": "Fewer: do the width only first, 12 ÷ 4. Then the length.",
+    "watch": "Writing 128 and 48 (× 4). Response: “Is the original bigger or smaller than the new one?”",
+    "concrete": [
+     "Cut strips 32 cm and 12 cm: the new sides.",
+     "Fold each strip into 4 equal parts.",
+     "Measure 1 part: 8 cm and 3 cm. These are the original sides."
+    ],
+    "visual": [
+     "Draw the table: original on top, new under it.",
+     "Draw an arrow down (× 4) and an arrow up (÷ 4)."
+    ],
+    "words": "Enlarge is × 4. We go back, so we do the opposite: ÷ 4.",
+    "best": [
+     {
+      "k": "ruletable",
+      "rule": "× 4",
+      "inputs": [
+       8,
+       3
+      ]
+     },
+     {
+      "k": "multchart",
+      "col": 4
+     },
+     {
+      "k": "convert",
+      "from": "original",
+      "to": "new",
+      "factor": 4,
+      "rows": [
+       8,
+       3
+      ],
+      "job": {
+       "t": "scale",
+       "h": [
+        "original",
+        "new"
+       ],
+       "rows": [
+        [
+         8,
+         32,
+         "length"
+        ],
+        [
+         3,
+         12,
+         "width"
+        ]
+       ],
+       "by": "× 4",
+       "u": "cm"
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "We know the new sides. To go back to the original, I divide by 4.",
+    "ask": "What is 32 ÷ 4?",
+    "right": "8 cm, and 12 ÷ 4 = 3 cm.",
+    "mistake": "Writes 128 cm: multiplies by 4 again."
+   },
+   "steps": {
+    "goal": "We find: the sides of the original rectangle.",
+    "steps": [
+     "The new rectangle is 32 cm by 12 cm. Scale factor 4.",
+     "Original to new is × 4. Go back from new to original: ÷ 4.",
+     "Divide each new side by 4.",
+     "So the original sides are 32 ÷ 4 = 8 cm and 12 ÷ 4 = 3 cm."
+    ],
+    "why": "Division undoes multiplication. Check: 8 × 4 = 32 and 3 × 4 = 12.",
+    "say": [
+     "The new sides are × 4.",
+     "Go back: ÷ 4.",
+     "8 cm and 3 cm."
+    ],
+    "answer": "8 cm; 3 cm.",
+    "keep": [
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "length",
+       "width"
+      ],
+      "rows": [
+       [
+        "original",
+        "?",
+        "?"
+       ],
+       [
+        "new",
+        "32 cm",
+        "12 cm"
+       ]
+      ],
+      "first": true
+     },
+     [
+      {
+       "k": "tab",
+       "head": [
+        "",
+        "length",
+        "width"
+       ],
+       "rows": [
+        [
+         "original",
+         "?",
+         "?"
+        ],
+        [
+         "new",
+         "32 cm",
+         "12 cm"
+        ]
+       ],
+       "first": true
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "new ÷ 4 = original"
+       ]
+      }
+     ],
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "length",
+        "n": [
+         4,
+         8,
+         "?",
+         "b"
+        ],
+        "top": "32 cm"
+       },
+       {
+        "lab": "width",
+        "n": [
+         4,
+         3,
+         "?",
+         "g"
+        ],
+        "top": "12 cm"
+       }
+      ]
+     },
+     [
+      {
+       "k": "tab",
+       "head": [
+        "",
+        "length",
+        "width"
+       ],
+       "rows": [
+        [
+         "original",
+         "8 cm",
+         "3 cm"
+        ],
+        [
+         "new",
+         "32 cm",
+         "12 cm"
+        ]
+       ],
+       "first": true
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "32 ÷ 4 = 8 cm",
+        "12 ÷ 4 = 3 cm"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "make": [
+      [
+       "Cut strips of 32 cm and 12 cm. These are the new sides.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "length",
+          "parts": [
+           [
+            32,
+            "32 cm",
+            "b"
+           ]
+          ]
+         },
+         {
+          "lab": "width",
+          "parts": [
+           [
+            12,
+            "12 cm",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Fold each strip into 4 equal parts. How long is 1 part?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "length",
+          "n": [
+           4,
+           8,
+           "?",
+           "b"
+          ]
+         },
+         {
+          "lab": "width",
+          "n": [
+           4,
+           3,
+           "?",
+           "g"
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the table. We know the new sides. Which row is empty?",
+       {
+        "k": "tab",
+        "head": [
+         "",
+         "length",
+         "width"
+        ],
+        "rows": [
+         [
+          "original",
+          "?",
+          "?"
+         ],
+         [
+          "new",
+          "32 cm",
+          "12 cm"
+         ]
+        ],
+        "first": true
+       }
+      ],
+      [
+       "Down is × 4. We go back up. What do we do with 32 and 12?",
+       [
+        {
+         "k": "tab",
+         "head": [
+          "",
+          "length",
+          "width"
+         ],
+         "rows": [
+          [
+           "original",
+           "?",
+           "?"
+          ],
+          [
+           "new",
+           "32 cm",
+           "12 cm"
+          ]
+         ],
+         "first": true
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "32 ÷ 4 = ?",
+          "12 ÷ 4 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "tab",
+       "head": [
+        "",
+        "length",
+        "width"
+       ],
+       "rows": [
+        [
+         "original",
+         "?",
+         "?"
+        ],
+        [
+         "new",
+         "32 cm",
+         "12 cm"
+        ]
+       ],
+       "first": true
+      },
+      [
+       {
+        "k": "tab",
+        "head": [
+         "",
+         "length",
+         "width"
+        ],
+        "rows": [
+         [
+          "original",
+          "?",
+          "?"
+         ],
+         [
+          "new",
+          "32 cm",
+          "12 cm"
+         ]
+        ],
+        "first": true
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "new ÷ 4 = original"
+        ]
+       }
+      ],
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "length",
+         "n": [
+          4,
+          8,
+          "?",
+          "b"
+         ],
+         "top": "32 cm"
+        },
+        {
+         "lab": "width",
+         "n": [
+          4,
+          3,
+          "?",
+          "g"
+         ],
+         "top": "12 cm"
+        }
+       ]
+      },
+      [
+       {
+        "k": "tab",
+        "head": [
+         "",
+         "length",
+         "width"
+        ],
+        "rows": [
+         [
+          "original",
+          "8 cm",
+          "3 cm"
+         ],
+         [
+          "new",
+          "32 cm",
+          "12 cm"
+         ]
+        ],
+        "first": true
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "32 ÷ 4 = 8 cm",
+         "12 ÷ 4 = 3 cm"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "2 paper strips (32 cm and 12 cm), 1 ruler"
+  }
+ }
+}

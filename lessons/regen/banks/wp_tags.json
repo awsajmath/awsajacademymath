@@ -25,12 +25,6 @@
    "band": 0,
    "q": "3 red cars. 6 yellow cars. How many cars in all?"
   },
-  "K_Addition_add_together|youdo|5": {
-   "type": "wp_puttogether",
-   "unknown": "result",
-   "band": 0,
-   "q": "Rashid has 1 dog and 4 cats. How many pets?"
-  },
   "K_Addition_add_more|wedo|3": {
    "type": "wp_puttogether",
    "unknown": "part",
@@ -211,12 +205,6 @@
    "band": 1,
    "q": "Ali has 34 counters. 17 are blue. The rest are green. How many are green?"
   },
-  "G1_Mixed_addition_and_subtraction|youdo|6": {
-   "type": "wp_compare",
-   "unknown": "bigger",
-   "band": 2,
-   "q": "Yousef has 34 blue. Yousef has 17 more green than blue. How many green?"
-  },
   "G2_Add_two_numbers_across_a_100|ido|1": {
    "type": "wp_puttogether",
    "unknown": "result",
@@ -234,12 +222,6 @@
    "unknown": "smaller",
    "band": 2,
    "q": "Ahmed has 243 marbles. Ahmed has 135 more than Khalid. How many marbles does Khalid have?"
-  },
-  "G2_Add_2digit_and_3digit_numbers|ido|1": {
-   "type": "wp_puttogether",
-   "unknown": "result",
-   "band": 2,
-   "q": "Sara saves QR 105. Ali saves QR 87. How much do they save altogether?"
   },
   "G2_Add_2digit_and_3digit_numbers|wedo|4": {
    "type": "wp_puttogether",
@@ -294,12 +276,6 @@
    "unknown": "groups",
    "band": 1,
    "q": "Pencils come in packs of 10. A class has 40 pencils. How many packs?"
-  },
-  "G2_Multiples_of_2|ido|1": {
-   "type": "wp_equalgroups",
-   "unknown": "groups",
-   "band": 1,
-   "q": "16 counters. How many groups of 2?"
   },
   "G2_Multiply_by_4|youdo|1": {
    "type": "wp_equalgroups",
@@ -367,24 +343,6 @@
    "band": 2,
    "q": "Khadija has 84 beads. Khadija shares them equally between 6 friends. How many beads does each friend get?"
   },
-  "G4_Multiply_2digit_by_2digit|youdo|6": {
-   "type": "wp_equalgroups",
-   "unknown": "product",
-   "band": 2,
-   "q": "A school trip uses 28 buses. Each bus holds 52 students. How many students can go? |"
-  },
-  "G4_Short_division|youdo|7": {
-   "type": "wp_equalgroups",
-   "unknown": "share",
-   "band": 2,
-   "q": "Noor and 4 friends share 145 stickers equally. How many stickers does each person get? |"
-  },
-  "G4_Short_division|exit|0": {
-   "type": "wp_equalgroups",
-   "unknown": "share",
-   "band": 2,
-   "q": "Ali has 236 marbles. He shares them equally with himself and his 3 friends. How many marbles does each person get? |"
-  },
   "G4_Divide_4digit_by_1digit|ido|0": {
    "type": "wp_equalgroups",
    "unknown": "share",
@@ -396,12 +354,6 @@
    "unknown": "product",
    "band": 0,
    "q": "A pen costs QR 4. A book costs 5 times as much as the pen. How much is the book?"
-  },
-  "G4_Multiplicative_comparison_times_as_many|youdo|4": {
-   "type": "wp_timesmany",
-   "unknown": "product",
-   "band": 0,
-   "q": "Khadija has QR 8. Jaber has 4 times as much money. How much does Jaber have?"
   },
   "G4_Multiplicative_comparison_times_as_many|exit|1": {
    "type": "wp_timesmany",
@@ -467,7 +419,7 @@
    "type": "wp_timesmany",
    "unknown": "one",
    "band": 1,
-   "q": "Lily has QR 28. That is 4 times as much as Saad has. How much does Saad have?"
+   "q": "Huda has QR 28. That is 4 times as much as Saad has. How much does Saad have?"
   },
   "G4_Solve_problems_with_multiplication|youdo|2": {
    "type": "wp_equalgroups",
@@ -505,12 +457,6 @@
    "band": 1,
    "q": "A bus trip costs QR 3,264. 32 students share the cost equally. How much does each student pay?"
   },
-  "G1_Temperature|youdo|6": {
-   "type": "wp_compare",
-   "unknown": "difference",
-   "band": 2,
-   "q": "It is 32 °C in Doha. It is 14 °C in London. How much warmer is Doha?"
-  },
   "G2_Subtract_lengths|wedo|0": {
    "type": "wp_compare",
    "unknown": "difference",
@@ -545,7 +491,7 @@
    "type": "wp_takeaway",
    "unknown": "result",
    "band": 0,
-   "q": "There are 48 balloons. 23 pop. How many balloons are left?"
+   "q": "There are 48 balloons. 23 pop. How many balloons are left? Fill in the bar. Use ? for the unknown."
   },
   "G2_One_step_word_problems_bar_models|ido|2": {
    "type": "wp_compare",
@@ -600,12 +546,6 @@
    "unknown": "part",
    "band": 1,
    "q": "There were some apples. Mom bought 25 more. Now there are 61. How many apples were there at first?"
-  },
-  "G5_Endofyear_investigation_projects|ido|1": {
-   "type": "wp_equalgroups",
-   "unknown": "groups",
-   "band": 1,
-   "q": "QR 140 of the budget is left. A pizza costs QR 35. How many pizzas can we buy?"
   },
   "G5_Problem_solving_across_strands|youdo|3": {
    "type": "wp_equalgroups",
@@ -673,12 +613,6 @@
    "band": 0,
    "q": "There are 9 cookies. 4 are eaten. Count back. Complete."
   },
-  "K_Subtraction_counting_back|ido|1": {
-   "type": "wp_takeaway",
-   "unknown": "result",
-   "band": 0,
-   "q": "There are 8 stars. 5 go away. Count back. Complete."
-  },
   "K_Missing_number_problems|ido|0": {
    "type": "wp_takeaway",
    "unknown": "change",
@@ -713,7 +647,7 @@
    "type": "wp_takeaway",
    "unknown": "result",
    "band": 1,
-   "q": "There are 15 dates. Ali eats 6. Find how many dates are left."
+   "q": "Write the numbers in the bar model. There are 13 dates. Ali eats 4. Find how many dates are left."
   },
   "G1_Word_problems_within_20_bar_models|ido|2": {
    "type": "wp_compare",
@@ -780,12 +714,6 @@
    "unknown": "result",
    "band": 0,
    "q": "Write the numbers in the bar model. There are 7 red cars and 8 blue cars. Find how many cars in all."
-  },
-  "G1_Word_problems_within_20_bar_models|youdo|6": {
-   "type": "wp_puttogether",
-   "unknown": "part",
-   "band": 1,
-   "q": "Some fish are in a tank. 6 more fish go in. Now there are 13 fish. Find how many fish were in the tank at first."
   },
   "G1_Word_problems_within_20_bar_models|exit|0": {
    "type": "wp_puttogether",
@@ -973,18 +901,6 @@
    "band": 2,
    "q": "A school spends QR 23,450 on laptops. It spends QR 8,675 on tablets. Find how much the school spends in total."
   },
-  "G4_Solve_problems_mult_and_div|ido|1": {
-   "type": "wp_puttogether",
-   "unknown": "part",
-   "band": 1,
-   "q": "480 players. 378 players scored a point. How many players scored 0 points?"
-  },
-  "G2_Multiples_of_10|youdo|7": {
-   "type": "wp_equalgroups",
-   "unknown": "groups",
-   "band": 1,
-   "q": "Omar saves QR 10 each week. How many weeks to save 120 riyals?"
-  },
   "G3_Multiples_of_3|wedo|3": {
    "type": "wp_equalgroups",
    "unknown": "product",
@@ -1045,18 +961,6 @@
    "band": 1,
    "q": "Hamad pays QR 672 for 28 football shirts. Each shirt costs the same. How much is 1 shirt?"
   },
-  "G5_Introduction_to_long_division|youdo|12": {
-   "type": "wp_equalgroups",
-   "unknown": "share",
-   "band": 1,
-   "q": "A ferry carries 3,978 people in 17 trips. The same number of people go on each trip. How many people go on each trip?"
-  },
-  "G5_Divide_by_a_2digit_number_with_an_area_model|youdo|7": {
-   "type": "wp_equalgroups",
-   "unknown": "groups",
-   "band": 1,
-   "q": "A school packs 1,152 pencils in boxes of 32. How many boxes does it fill?"
-  },
   "G5_Solve_problems_with_division|exit|1": {
    "type": "wp_equalgroups",
    "unknown": "groups",
@@ -1068,12 +972,6 @@
    "unknown": "part",
    "band": 1,
    "q": "Khadija needs 8 more counters to make 10. Find how many counters Khadija has."
-  },
-  "G1_Bonds_to_10|youdo|7": {
-   "type": "wp_takeaway",
-   "unknown": "change",
-   "band": 1,
-   "q": "Ali has 10 dates. Ali eats some. 3 are left. Find how many Ali ate."
   },
   "G2_Add_and_subtract_100s|youdo|0": {
    "type": "wp_puttogether",
@@ -1110,6 +1008,798 @@
    "unknown": "product",
    "band": 1,
    "q": "A machine packs 1,010 boxes in 1 day. There are 32 machines. How many boxes in 1 day?"
+  },
+  "G1_Word_problems_join_and_take_away|ido|0": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "Noor has 7 shells. Noor finds some more. Now Noor has 12 shells. Find how many shells Noor found."
+  },
+  "G1_Word_problems_join_and_take_away|wedo|2": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "There are 9 cars in the parking lot. Some more cars come. Now there are 17 cars. Find how many cars came."
+  },
+  "G1_Word_problems_join_and_take_away|youdo|2": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "Ali has 9 stickers. Ali gets some more. Now Ali has 12 stickers. Find how many stickers Ali got."
+  },
+  "G1_Word_problems_join_and_take_away|exit|0": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "Lina has 6 beads. Lina gets some more. Now Lina has 13 beads. Find how many beads Lina got."
+  },
+  "G1_Word_problems_join_and_take_away|ido|1": {
+   "type": "wp_takeaway",
+   "unknown": "change",
+   "band": 1,
+   "q": "Adam has 13 grapes. Adam eats some. Now Adam has 7 grapes. Find how many grapes Adam ate."
+  },
+  "G1_Word_problems_join_and_take_away|youdo|6": {
+   "type": "wp_takeaway",
+   "unknown": "change",
+   "band": 1,
+   "q": "There are 17 apples on a tree. Some apples fall. Now there are 9 apples on the tree. Find how many apples fell."
+  },
+  "G1_Word_problems_join_and_take_away|wedo|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "8 children are in the pool. 6 more children get in. Find how many children are in the pool now."
+  },
+  "G1_Word_problems_join_and_take_away|youdo|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "6 ducks are on the pond. 5 more ducks come. Find how many ducks are on the pond now."
+  },
+  "G1_Word_problems_join_and_take_away|wedo|1": {
+   "type": "wp_takeaway",
+   "unknown": "start",
+   "band": 2,
+   "q": "Some birds are in a tree. 5 more birds come. Now there are 14 birds. Find how many birds were in the tree at first."
+  },
+  "G1_Word_problems_join_and_take_away|youdo|4": {
+   "type": "wp_takeaway",
+   "unknown": "start",
+   "band": 2,
+   "q": "Some children are on a bus. 8 children get off. Now 5 children are on the bus. Find how many children were on the bus at first."
+  },
+  "G1_Word_problems_join_and_take_away|exit|1": {
+   "type": "wp_takeaway",
+   "unknown": "start",
+   "band": 2,
+   "q": "Some cups are on a table. Hamad takes 3 cups. Now 9 cups are on the table. Find how many cups there were at first."
+  },
+  "G1_Word_problems_join_and_take_away|wedo|3": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": "There are 16 cupcakes. The children eat 7 cupcakes. Find how many cupcakes are left."
+  },
+  "G1_Word_problems_join_and_take_away|youdo|1": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": "Dana has 14 pencils. Dana gives away 6 pencils. Find how many pencils are left."
+  },
+  "G1_Word_problems_put_together_and_take_apart|ido|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "There are 6 red flowers and 8 yellow flowers. Find how many flowers there are in all."
+  },
+  "G1_Word_problems_put_together_and_take_apart|wedo|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "There are 9 big shells and 3 small shells. Find how many shells there are in all."
+  },
+  "G1_Word_problems_put_together_and_take_apart|youdo|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "There are 7 green apples and 4 red apples. Find how many apples there are in all."
+  },
+  "G1_Word_problems_put_together_and_take_apart|youdo|4": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "There are 9 hats and 9 scarves in a shop. Find how many hats and scarves there are in all."
+  },
+  "G1_Word_problems_put_together_and_take_apart|exit|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "There are 8 spoons and 7 forks. Find how many spoons and forks there are in all."
+  },
+  "G1_Word_problems_put_together_and_take_apart|ido|1": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "There are 13 children on a team. 5 children are girls. The rest are boys. Find how many boys are on the team."
+  },
+  "G1_Word_problems_put_together_and_take_apart|wedo|1": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "There are 16 cups. 7 cups are blue. The rest are green. Find how many cups are green."
+  },
+  "G1_Word_problems_put_together_and_take_apart|youdo|1": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "There are 12 balls. 3 balls are big. The rest are small. Find how many balls are small."
+  },
+  "G1_Word_problems_put_together_and_take_apart|youdo|2": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "There are 17 animals on a farm. 9 are goats. The rest are sheep. Find how many sheep are on the farm."
+  },
+  "G1_Word_problems_put_together_and_take_apart|youdo|6": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "There are 15 books. 6 books are on the table. The rest are on the shelf. Find how many books are on the shelf."
+  },
+  "G1_Word_problems_put_together_and_take_apart|exit|1": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "There are 12 chairs. 5 chairs are red. The rest are black. Find how many chairs are black."
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|ido|0": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 0,
+   "q": "Sara has 9 stickers. Ali has 5 stickers. Find how many more stickers Sara has than Ali."
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|wedo|0": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 0,
+   "q": "There are 13 red cars and 8 blue cars. Find how many fewer blue cars there are than red cars."
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|youdo|0": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 0,
+   "q": "Huda has 10 pens. Saad has 7 pens. Find how many more pens Huda has than Saad."
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|exit|0": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 0,
+   "q": "Ali has 13 marbles. Maryam has 6 marbles. Find how many more marbles Ali has than Maryam."
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|wedo|3": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 1,
+   "q": "There are 14 girls and 7 boys at the park. Find how many more girls there are than boys."
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|youdo|5": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 1,
+   "q": "There are 16 apples and 9 oranges. Find how many fewer oranges there are than apples."
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|ido|1": {
+   "type": "wp_compare",
+   "unknown": "bigger",
+   "band": 1,
+   "q": "Lulwa has 8 shells. Omar has 3 more shells than Lulwa. Find how many shells Omar has."
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|wedo|1": {
+   "type": "wp_compare",
+   "unknown": "bigger",
+   "band": 1,
+   "q": "Noor has 11 books. Adam has 5 more books than Noor. Find how many books Adam has."
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|youdo|1": {
+   "type": "wp_compare",
+   "unknown": "bigger",
+   "band": 1,
+   "q": "Mona has 6 cars. Bilal has 2 more cars than Mona. Find how many cars Bilal has."
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|youdo|4": {
+   "type": "wp_compare",
+   "unknown": "bigger",
+   "band": 1,
+   "q": "Maha has 9 stamps. Rami has 8 more stamps than Maha. Find how many stamps Rami has."
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|exit|1": {
+   "type": "wp_compare",
+   "unknown": "bigger",
+   "band": 1,
+   "q": "Dana has 8 beads. Omar has 4 more beads than Dana. Find how many beads Omar has."
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|ido|2": {
+   "type": "wp_compare",
+   "unknown": "smaller",
+   "band": 1,
+   "q": "Fatima has 12 beads. Hamad has 4 fewer beads than Fatima. Find how many beads Hamad has."
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|wedo|2": {
+   "type": "wp_compare",
+   "unknown": "smaller",
+   "band": 1,
+   "q": "Dana has 15 grapes. Rashid has 6 fewer grapes than Dana. Find how many grapes Rashid has."
+  },
+  "G1_Word_problems_how_many_more_how_many_fewer|youdo|2": {
+   "type": "wp_compare",
+   "unknown": "smaller",
+   "band": 1,
+   "q": "Asma has 14 dates. Khalid has 5 fewer dates than Asma. Find how many dates Khalid has."
+  },
+  "G1_Mixed_review_1|youdo|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "Sara has 5 red balls and 8 blue balls. How many balls does Sara have?"
+  },
+  "G1_Mixed_review_5|wedo|1": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "There are 7 cats and 8 dogs. How many animals are there in all?"
+  },
+  "G1_Mixed_review_14|youdo|1": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "There are 3 dogs and 5 cats. How many animals are there?"
+  },
+  "G1_Mixed_review_24|wedo|1": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "There are 6 red cars and 7 blue cars. How many cars are there in all?"
+  },
+  "G1_Mixed_review_30|wedo|1": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "Hamad has 8 red beads and 9 blue beads. How many beads in all?"
+  },
+  "G1_Mixed_review_2|wedo|1": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "7 children play. 9 more children come. How many children are there now?"
+  },
+  "G1_Mixed_review_21|wedo|1": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "8 birds are in a tree. 4 more birds come. How many birds are there now?"
+  },
+  "G1_Mixed_review_19|youdo|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "3 birds sit in a tree. 9 more birds come. How many birds are there now?"
+  },
+  "G1_Mixed_review_8|youdo|3": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 2,
+   "q": "Dana has 35 stamps. Dana gets 8 more stamps. How many stamps are there now?"
+  },
+  "G1_Mixed_review_5|youdo|3": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "There are 13 cars. 4 cars are red. The rest are blue. How many cars are blue?"
+  },
+  "G1_Mixed_review_24|youdo|2": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "There are 16 pets. 7 are cats. The rest are birds. How many are birds?"
+  },
+  "G1_Mixed_review_13|youdo|3": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "Khalid has 5 books. Khalid gets some more. Now there are 13 books. How many more did Khalid get?"
+  },
+  "G1_Mixed_review_12|youdo|2": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "Hamad has 65 stickers. He wants 70 stickers. How many more does he need?"
+  },
+  "G1_Mixed_review_14|youdo|2": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "A bike is 100 riyals. Dana has 10 riyals. How many more riyals does Dana need?"
+  },
+  "G1_Mixed_review_10|youdo|3": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": "There are 87 books. 40 books are taken. How many books are left?"
+  },
+  "G1_Mixed_review_13|wedo|1": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": "Maryam has 11 balloons. 4 balloons pop. How many balloons are left?"
+  },
+  "G1_Mixed_review_17|youdo|0": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": "There are 59 pens. 7 pens are lost. How many pens are left?"
+  },
+  "G1_Mixed_review_18|youdo|2": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": "Noor has 11 pears. Noor gives away 5 pears. How many pears are left?"
+  },
+  "G1_Mixed_review_21|youdo|3": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": "There are 14 grapes. Omar eats 6 grapes. How many grapes are left?"
+  },
+  "G1_Mixed_review_30|youdo|2": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": "There are 18 eggs. Mom uses 6 eggs. How many eggs are left?"
+  },
+  "G1_Mixed_review_27|wedo|1": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 0,
+   "q": "Sara has 8 dates. Rami has 12 dates. How many more dates does Rami have?"
+  },
+  "G1_Mixed_review_9|wedo|1": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 0,
+   "q": "There are 17 bees and 9 ants. How many more bees than ants are there?"
+  },
+  "G1_Mixed_review_27|youdo|3": {
+   "type": "wp_compare",
+   "unknown": "bigger",
+   "band": 1,
+   "q": "Noor has 6 pens. Ali has 5 more pens than Noor. How many pens does Ali have?"
+  },
+  "G1_Mixed_review_9|youdo|0": {
+   "type": "wp_compare",
+   "unknown": "bigger",
+   "band": 1,
+   "q": "Omar has 7 toy cars. Sara has 6 more cars than Omar. How many cars does Sara have?"
+  },
+  "G2_Mixed_review_1|youdo|3": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 2,
+   "q": "A farm has 159 sheep and 126 goats. How many animals are there in all?"
+  },
+  "G2_Mixed_review_10|youdo|3": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 2,
+   "q": "A shop has 475 pens. It gets 53 more. How many pens does it have now?"
+  },
+  "G2_Mixed_review_19|youdo|3": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 2,
+   "q": "There are 264 boys and 118 girls. How many children are there?"
+  },
+  "G2_Mixed_review_23|youdo|3": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 2,
+   "q": "Ali has 362 stamps. He gets 54 more. How many stamps does he have now?"
+  },
+  "G2_Mixed_review_25|youdo|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 2,
+   "q": "Sara has 382 beads. Noor has 245 beads. How many beads do they have together?"
+  },
+  "G2_Mixed_review_32|youdo|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 2,
+   "q": "A shop has 240 red hats and 138 blue hats. How many hats are there?"
+  },
+  "G2_Mixed_review_5|youdo|3": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 2,
+   "q": "A class has 391 red blocks and 254 blue blocks. How many blocks are there in all?"
+  },
+  "G2_Mixed_review_7|youdo|3": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 2,
+   "q": "A truck drives 315 km. Then it drives 243 km more. How many km does it drive in all?"
+  },
+  "G2_Mixed_review_13|wedo|3": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 1,
+   "q": "A red ribbon is 57 cm. A blue ribbon is 34 cm. How long are they in all?"
+  },
+  "G2_Mixed_review_13|youdo|1": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 1,
+   "q": "A plant is 35 cm tall. It grows 19 cm more. How tall is it now?"
+  },
+  "G2_Mixed_review_26|wedo|1": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 1,
+   "q": "A red ribbon is 46 cm. A blue ribbon is 28 cm. How long are they together?"
+  },
+  "G2_Mixed_review_26|youdo|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 1,
+   "q": "Ali walks 54 m. Then he walks 37 m more. How far does he walk?"
+  },
+  "G2_Mixed_review_5|wedo|3": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 1,
+   "q": "Omar has 35 cards. He gets 27 more. How many cards does he have now?"
+  },
+  "G2_Mixed_review_19|youdo|1": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "Sara has 34 stickers. She gets some more. Now she has 60. How many did she get?"
+  },
+  "G2_Mixed_review_12|youdo|3": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 2,
+   "q": "A farm has 587 dates. It sells 253 dates. How many dates are left?"
+  },
+  "G2_Mixed_review_22|youdo|2": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 2,
+   "q": "A shop has 860 eggs. It sells 325 eggs. How many eggs are left?"
+  },
+  "G2_Mixed_review_26|youdo|1": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 2,
+   "q": "A school has 768 pencils. Students take 245. How many are left?"
+  },
+  "G2_Mixed_review_28|youdo|3": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 2,
+   "q": "A farm has 426 sheep. It sells 181 sheep. How many sheep are left?"
+  },
+  "G2_Mixed_review_31|youdo|3": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 2,
+   "q": "A rope is 436 cm long. We cut off 72 cm. How long is it now?"
+  },
+  "G2_Mixed_review_4|youdo|3": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 2,
+   "q": "A shop has 351 dates. It sells 126 dates. How many dates are left?"
+  },
+  "G2_Mixed_review_8|youdo|3": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 2,
+   "q": "A baker makes 195 rolls. He sells 68 rolls. How many rolls are left?"
+  },
+  "G2_Mixed_review_9|youdo|3": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 2,
+   "q": "A library has 715 books. 342 books are out. How many books are left?"
+  },
+  "G2_Mixed_review_16|wedo|2": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": "A green ribbon is 75 cm. Dana cuts off 48 cm. How much ribbon is left?"
+  },
+  "G2_Mixed_review_2|youdo|3": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": "Sara has 91 stickers. She gives 47 to a friend. How many stickers does she have left?"
+  },
+  "G2_Mixed_review_20|youdo|1": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": "A box has 82 dates. We eat 47 dates. How many dates are left?"
+  },
+  "G2_Mixed_review_33|wedo|1": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": "A string is 90 cm. We cut off 34 cm. How long is it now?"
+  },
+  "G2_Mixed_review_5|youdo|1": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 1,
+   "q": "Noor has 73 beads. Ali has 48 beads. How many more beads does Noor have?"
+  },
+  "G2_Mixed_review_30|wedo|2": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 1,
+   "q": "Omar's rope is 64 cm. Sara's rope is 38 cm. How much longer is Omar's rope?"
+  },
+  "G2_Mixed_review_36|wedo|1": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 1,
+   "q": "A desk is 92 cm. A shelf is 55 cm. How much shorter is the shelf?"
+  },
+  "G2_Mixed_review_28|wedo|2": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 0,
+   "q": "There are 4 boxes. Each box has 3 toy cars. How many toy cars are there?"
+  },
+  "G2_Mixed_review_28|youdo|1": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 0,
+   "q": "There are 6 nests. Each nest has 2 eggs. How many eggs are there?"
+  },
+  "G3_Mixed_review_1|youdo|0": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": "A library has 613 books. Students take 245 books home. How many books are left?"
+  },
+  "G3_Mixed_review_11|youdo|3": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": "A shop has 438 water bottles. It sells 163 bottles. How many bottles are left?"
+  },
+  "G3_Mixed_review_14|youdo|2": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": "A book has 731 pages. Hamad reads 365 pages. How many pages are left?"
+  },
+  "G3_Mixed_review_22|youdo|0": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": "A tank has 85 liters of water. We use 37 liters. How many liters are left?"
+  },
+  "G3_Mixed_review_29|youdo|1": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": "A pitcher has 650 mL of juice. We pour out 400 mL. How many mL are left?"
+  },
+  "G3_Mixed_review_7|youdo|2": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": "Noor has 50 riyals. She spends 32 riyals. How much money does Noor have left?"
+  },
+  "G3_Mixed_review_10|youdo|2": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 1,
+   "q": "A farm has 459 date palms and 273 lemon trees. How many trees does it have in all?"
+  },
+  "G3_Mixed_review_3|youdo|3": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 1,
+   "q": "A shop has 467 red pens and 385 blue pens. How many pens does it have in all?"
+  },
+  "G3_Mixed_review_6|youdo|3": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 1,
+   "q": "A school has 236 boys and 258 girls. How many children are in the school?"
+  },
+  "G3_Mixed_review_7|wedo|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 1,
+   "q": "A toy costs 28 riyals. A book costs 15 riyals. How much do they cost together?"
+  },
+  "G3_Mixed_review_19|wedo|3": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 1,
+   "q": "A box of rice is 350 g. A box of dates is 270 g. What is the total mass?"
+  },
+  "G3_Mixed_review_13|youdo|1": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 2,
+   "q": "A school has 540 students. 265 students are girls. How many students are boys?"
+  },
+  "G3_Mixed_review_13|wedo|0": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 1,
+   "q": "Hamad has 460 coins. Noor has 275 coins. How many more coins does Hamad have?"
+  },
+  "G3_Mixed_review_6|wedo|1": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 1,
+   "q": "Ali has 325 stickers. Huda has 180 stickers. How many more stickers does Ali have?"
+  },
+  "G3_Mixed_review_1|wedo|0": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 0,
+   "q": "There are 6 bags. Each bag has 3 apples. How many apples are there?"
+  },
+  "G3_Mixed_review_1|youdo|2": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 1,
+   "q": "There are 4 boxes. Each box has 8 pencils. How many pencils are there?"
+  },
+  "G3_Mixed_review_14|youdo|1": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 1,
+   "q": "A tricycle has 3 wheels. How many wheels do 8 tricycles have?"
+  },
+  "G3_Mixed_review_17|youdo|2": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 1,
+   "q": "An octopus has 8 arms. How many arms do 5 octopuses have?"
+  },
+  "G3_Mixed_review_18|wedo|2": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 1,
+   "q": "7 children each hold up 5 fingers. How many fingers are there?"
+  },
+  "G3_Mixed_review_18|youdo|1": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 1,
+   "q": "Reem buys 7 tickets. Each ticket costs 9 riyals. How much does she pay?"
+  },
+  "G3_Mixed_review_22|wedo|2": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 1,
+   "q": "A big bottle holds 5 liters of water. How many liters do 6 bottles hold?"
+  },
+  "G3_Mixed_review_24|youdo|2": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 1,
+   "q": "There are 10 rows of chairs. Each row has 6 chairs. How many chairs are there?"
+  },
+  "G3_Mixed_review_6|wedo|2": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 1,
+   "q": "A spider has 8 legs. How many legs do 6 spiders have?"
+  },
+  "G3_Mixed_review_11|wedo|2": {
+   "type": "wp_equalgroups",
+   "unknown": "groups",
+   "band": 1,
+   "q": "There are 21 tennis balls. One can holds 3 balls. How many cans are there?"
+  },
+  "G3_Mixed_review_12|youdo|3": {
+   "type": "wp_equalgroups",
+   "unknown": "groups",
+   "band": 1,
+   "q": "There are 45 cupcakes. One box holds 5 cupcakes. How many boxes are there?"
+  },
+  "G3_Mixed_review_18|wedo|3": {
+   "type": "wp_equalgroups",
+   "unknown": "groups",
+   "band": 1,
+   "q": "There are 32 wheels. One car has 4 wheels. How many cars are there?"
+  },
+  "G3_Mixed_review_19|youdo|2": {
+   "type": "wp_equalgroups",
+   "unknown": "groups",
+   "band": 1,
+   "q": "There are 24 books. One shelf holds 8 books. How many shelves do we need?"
+  },
+  "G3_Mixed_review_8|wedo|1": {
+   "type": "wp_equalgroups",
+   "unknown": "groups",
+   "band": 1,
+   "q": "There are 28 chairs. Each row has 7 chairs. How many rows are there?"
+  },
+  "G3_Mixed_review_17|youdo|1": {
+   "type": "wp_equalgroups",
+   "unknown": "groups",
+   "band": 1,
+   "q": "There are 160 dates. One bag holds 10 dates. How many bags are there?"
+  },
+  "G4_Mixed_review_1|youdo|1": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 2,
+   "q": "A stadium has 4 stands. Each stand has 1,238 seats. How many seats are there?"
+  },
+  "G4_Mixed_review_1|youdo|2": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 2,
+   "q": "A stadium has 46,052 seats. 28,736 seats are full. How many seats are empty?"
+  },
+  "G4_Mixed_review_4|youdo|2": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 2,
+   "q": "A museum has 126,350 visitors in May and 48,275 in June. How many in all?"
+  },
+  "G5_Mixed_review_1|youdo|3": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 1,
+   "q": "A school buys 45 boxes of pencils. Each box has 126 pencils. How many pencils is that?"
+  },
+  "G5_Mixed_review_4|youdo|2": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 1,
+   "q": "A factory makes 1,425 toys each day. How many toys does it make in 32 days?"
+  },
+  "K_Mixed_review_21|wedo|2": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "Dana has 2 red balls and 5 blue balls. How many balls in all?"
+  },
+  "K_Mixed_review_7|youdo|2": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "Omar has 8 dates. Reem has 2 dates. How many dates in all?"
+  },
+  "K_Mixed_review_12|wedo|0": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "There are 9 marbles. Some are in the cup. How many are in the cup?"
+  },
+  "K_Mixed_review_12|youdo|1": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "There are 6 balls. Some are in the cup. How many are in the cup?"
+  },
+  "K_Mixed_review_18|wedo|0": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "There are 2 camels. More come. Now there are 7. How many more came?"
   }
  }
 }

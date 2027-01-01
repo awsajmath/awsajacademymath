@@ -1,0 +1,11 @@
+{
+ "id": "G2_Compare_angles",
+ "module": "g2_compare_angles",
+ "gap": "The Exit asks about the angle between clock hands. No I Do shows an angle on a clock.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-4"
+  ]
+ ]
+}

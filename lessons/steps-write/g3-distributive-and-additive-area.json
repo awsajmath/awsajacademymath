@@ -33,12 +33,16 @@
   "answer": "The area is 28 square units."
  },
  "ido-2": {
-  "boxes": ["12", "9", "21"],
-  "goal": "We find: the area of the shape.",
+  "boxes": [
+   "12",
+   "9",
+   "21"
+  ],
+  "goal": "We find: the area of the L shape.",
   "steps": [
-   "The red line splits the shape into 2 rectangles, A and B.",
-   "A is 2 rows of 6. Count in 6s: 6, 12. 6 × 2 = 12.",
-   "B is 3 rows of 3. Count in 3s: 3, 6, 9. 3 × 3 = 9.",
+   "It is not 1 rectangle. Draw a line to make 2 rectangles, A and B.",
+   "A is 2 rows of 6: 6 × 2 = 12.",
+   "B is 3 rows of 3: 3 × 3 = 9.",
    "So 12 + 9 = 21. The area is 21 square units."
   ],
   "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
@@ -47,7 +51,9 @@
    "Find each area.",
    "Add the 2 areas."
   ],
-  "answer": "The area is 21 square units."
+  "answer": "The area is 21 square units.",
+  "keep": [{"k": "own", "marks": [["line", 70, 106, 160, 106, "r"], ["t", 160, 76, "A", "n", 28], ["t", 115.0, 150, "B", "n", 28]]}, [{"k": "own", "marks": [["line", 70, 106, 160, 106, "r"], ["fill", 70, 46, 180, 60, "b"], ["t", 160, 76, "A", "n", 28], ["t", 115.0, 150, "B", "n", 28]], "h": 240}, {"k": "eq", "rows": ["6 × 2 = 12"]}], [{"k": "own", "marks": [["line", 70, 106, 160, 106, "r"], ["fill", 70, 106, 90, 90, "o"], ["t", 160, 76, "A", "n", 28], ["t", 115.0, 150, "B", "n", 28]], "h": 240}, {"k": "eq", "rows": ["6 × 2 = 12", "3 × 3 = 9"]}], [{"k": "own", "marks": [["line", 70, 106, 160, 106, "r"], ["fill", 70, 46, 180, 60, "b"], ["fill", 70, 106, 90, 90, "o"], ["t", 160, 76, "A", "n", 28], ["t", 115.0, 150, "B", "n", 28]], "h": 240}, {"k": "eq", "rows": ["12 + 9 = 21"]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-1": {
   "boxes": ["10", "6", "16"],
@@ -151,11 +157,16 @@
   "keep": [{"k": "own"}, [{"k": "own", "marks": [["ring", 70, 46, 170, 136]], "h": 240}, {"k": "eq", "rows": ["4 × 5 = 20"], "size": 36}], [{"k": "own", "marks": [["ring", 240, 46, 102, 136]], "h": 240}, {"k": "eq", "rows": ["4 × 5 = 20", "4 × 3 = 12"], "size": 36}], [{"k": "own", "h": 240}, {"k": "gk", "p": [["eq", "20 + 12 = {b:32} square units", 36]]}]]
  },
  "exit-1": {
-  "goal": "We find: the area of the shape.",
+  "boxes": [
+   "12",
+   "12",
+   "24"
+  ],
+  "goal": "We find: the area of the L shape.",
   "steps": [
-   "The red line splits the shape into 2 rectangles, A and B.",
-   "A is 2 rows of 6. Count in 6s: 6, 12. 6 × 2 = 12.",
-   "B is 3 rows of 4. Count in 4s: 4, 8, 12. 4 × 3 = 12.",
+   "It is not 1 rectangle. Draw a line to make 2 rectangles, A and B.",
+   "A is 2 rows of 6: 6 × 2 = 12.",
+   "B is 3 rows of 4: 4 × 3 = 12.",
    "So 12 + 12 = 24. The area is 24 square cm."
   ],
   "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
@@ -165,8 +176,8 @@
    "Add the 2 areas."
   ],
   "answer": "The area is 24 square cm.",
-  "note": "The answer key is empty. The answer (24 square cm) is worked out from the card's numbers.",
-  "keep": [{"k": "own"}, [{"k": "own", "marks": [["ring", 70, 46, 180, 60]], "h": 250}, {"k": "eq", "rows": ["6 × 2 = 12"], "size": 36}], [{"k": "own", "marks": [["ring", 70, 106, 120, 90]], "h": 250}, {"k": "eq", "rows": ["6 × 2 = 12", "4 × 3 = 12"], "size": 36}], [{"k": "own", "h": 250}, {"k": "gk", "p": [["eq", "12 + 12 = {b:24} square cm", 36]]}]]
+  "keep": [{"k": "own", "marks": [["line", 70, 106, 190, 106, "r"], ["t", 160, 76, "A", "n", 28], ["t", 130.0, 150, "B", "n", 28]]}, [{"k": "own", "marks": [["line", 70, 106, 190, 106, "r"], ["fill", 70, 46, 180, 60, "b"], ["t", 160, 76, "A", "n", 28], ["t", 130.0, 150, "B", "n", 28]], "h": 240}, {"k": "eq", "rows": ["6 × 2 = 12"]}], [{"k": "own", "marks": [["line", 70, 106, 190, 106, "r"], ["fill", 70, 106, 120, 90, "o"], ["t", 160, 76, "A", "n", 28], ["t", 130.0, 150, "B", "n", 28]], "h": 240}, {"k": "eq", "rows": ["6 × 2 = 12", "4 × 3 = 12"]}], [{"k": "own", "marks": [["line", 70, 106, 190, 106, "r"], ["fill", 70, 46, 180, 60, "b"], ["fill", 70, 106, 120, 90, "o"], ["t", 160, 76, "A", "n", 28], ["t", 130.0, 150, "B", "n", 28]], "h": 240}, {"k": "eq", "rows": ["12 + 12 = 24"]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-2": {
   "boxes": ["10", "8", "18"],
@@ -202,20 +213,21 @@
   "answer": "The area is 28 square m."
  },
  "youdo-7": {
-  "goal": "We find: the area of the shape.",
+  "goal": "We find: 2 rectangles with a total area of 20.",
   "steps": [
-   "The red line splits the shape into 2 rectangles, A and B.",
-   "A is 4 rows of 9. Count in 9s: 9, 18, 27, 36. 9 × 4 = 36.",
-   "B is 3 rows of 5. Count in 5s: 5, 10, 15. 5 × 3 = 15.",
-   "So 36 + 15 = 51. The area is 51 square m."
+   "Break apart 20 into 12 and 8.",
+   "Draw A: 2 rows of 6 squares. The area is 12.",
+   "Draw B under one end of A: 4 rows of 2. The area is 8.",
+   "So A + B = 12 + 8 = 20 square units."
   ],
-  "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
+  "why": "The area of the shape is the sum of its parts.",
   "say": [
-   "Split it into A and B.",
-   "Find each area.",
-   "Add the 2 areas."
+   "The 2 parts add to 20.",
+   "A 12 + B 8",
+   "= 20 square units"
   ],
-  "answer": "The area is 51 square m."
+  "answer": "A 12 + B 8 = 20 square units. Example: A is 2 by 6. B is 4 by 2.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 320, 20, "20 = 12 + 8", "k", 30]]}, {"k": "own", "marks": [["fill", 196.25, 44.25, 41.25, 41.25, "y"], ["fill", 237.5, 44.25, 41.25, 41.25, "y"], ["fill", 278.75, 44.25, 41.25, 41.25, "y"], ["fill", 320.0, 44.25, 41.25, 41.25, "y"], ["fill", 361.25, 44.25, 41.25, 41.25, "y"], ["fill", 402.5, 44.25, 41.25, 41.25, "y"], ["fill", 196.25, 85.5, 41.25, 41.25, "y"], ["fill", 237.5, 85.5, 41.25, 41.25, "y"], ["fill", 278.75, 85.5, 41.25, 41.25, "y"], ["fill", 320.0, 85.5, 41.25, 41.25, "y"], ["fill", 361.25, 85.5, 41.25, 41.25, "y"], ["fill", 402.5, 85.5, 41.25, 41.25, "y"], ["t", 320, 85.5, "A = 12", "k", 25], ["path", "M196.25 44.25H443.75V126.75H196.25z", "r"]]}, {"k": "own", "marks": [["fill", 196.25, 44.25, 41.25, 41.25, "y"], ["fill", 237.5, 44.25, 41.25, 41.25, "y"], ["fill", 278.75, 44.25, 41.25, 41.25, "y"], ["fill", 320.0, 44.25, 41.25, 41.25, "y"], ["fill", 361.25, 44.25, 41.25, 41.25, "y"], ["fill", 402.5, 44.25, 41.25, 41.25, "y"], ["fill", 196.25, 85.5, 41.25, 41.25, "y"], ["fill", 237.5, 85.5, 41.25, 41.25, "y"], ["fill", 278.75, 85.5, 41.25, 41.25, "y"], ["fill", 320.0, 85.5, 41.25, 41.25, "y"], ["fill", 361.25, 85.5, 41.25, 41.25, "y"], ["fill", 402.5, 85.5, 41.25, 41.25, "y"], ["fill", 196.25, 126.75, 41.25, 41.25, "y"], ["fill", 237.5, 126.75, 41.25, 41.25, "y"], ["fill", 196.25, 168.0, 41.25, 41.25, "y"], ["fill", 237.5, 168.0, 41.25, 41.25, "y"], ["fill", 196.25, 209.25, 41.25, 41.25, "y"], ["fill", 237.5, 209.25, 41.25, 41.25, "y"], ["fill", 196.25, 250.5, 41.25, 41.25, "y"], ["fill", 237.5, 250.5, 41.25, 41.25, "y"], ["path", "M196.25 44.25H443.75V126.75H278.75V291.75H196.25z", "r"], ["line", 196.25, 126.75, 278.75, 126.75, "b"], ["t", 320, 85.5, "A = 12", "k", 25], ["t", 237.5, 209.25, "B = 8", "k", 25]]}, [{"k": "own", "marks": [["fill", 196.25, 44.25, 41.25, 41.25, "y"], ["fill", 237.5, 44.25, 41.25, 41.25, "y"], ["fill", 278.75, 44.25, 41.25, 41.25, "y"], ["fill", 320.0, 44.25, 41.25, 41.25, "y"], ["fill", 361.25, 44.25, 41.25, 41.25, "y"], ["fill", 402.5, 44.25, 41.25, 41.25, "y"], ["fill", 196.25, 85.5, 41.25, 41.25, "y"], ["fill", 237.5, 85.5, 41.25, 41.25, "y"], ["fill", 278.75, 85.5, 41.25, 41.25, "y"], ["fill", 320.0, 85.5, 41.25, 41.25, "y"], ["fill", 361.25, 85.5, 41.25, 41.25, "y"], ["fill", 402.5, 85.5, 41.25, 41.25, "y"], ["fill", 196.25, 126.75, 41.25, 41.25, "y"], ["fill", 237.5, 126.75, 41.25, 41.25, "y"], ["fill", 196.25, 168.0, 41.25, 41.25, "y"], ["fill", 237.5, 168.0, 41.25, 41.25, "y"], ["fill", 196.25, 209.25, 41.25, 41.25, "y"], ["fill", 237.5, 209.25, 41.25, 41.25, "y"], ["fill", 196.25, 250.5, 41.25, 41.25, "y"], ["fill", 237.5, 250.5, 41.25, 41.25, "y"], ["path", "M196.25 44.25H443.75V126.75H278.75V291.75H196.25z", "r"], ["line", 196.25, 126.75, 278.75, 126.75, "b"], ["t", 320, 85.5, "A = 12", "k", 25], ["t", 237.5, 209.25, "B = 8", "k", 25]]}, {"k": "eq", "rows": ["A 12 + B 8 = 20 square units"]}]]}
  },
  "warm-3": {
   "goal": "We find: 8 × 7 = ?",
@@ -301,6 +313,7 @@
   "answer": "A = 35, B = 21. 35 + 21 = 56. So 7 × 8 = 56."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 4. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 347 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 3.",
@@ -319,6 +332,7 @@
   "answer": "347 rounds to 300."
  },
  "warm-2": {
+  "asks": {"n": 4, "1": "Is the hour 7 or 8? How do you know?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15.",
@@ -335,7 +349,7 @@
   "answer": "The time is 7:15 (quarter past 7)."
  },
  "pre-2": {
-  "goal": "We find: 24 + 18 = .",
+  "goal": "We find: 24 + 18 = ?",
   "steps": [
    "Write 24 over 18, ones under ones.",
    "Ones: 4 + 8 = 12. Exchange 10 ones for 1 ten. 2 ones left.",
@@ -352,7 +366,7 @@
   "answer": "24 + 18 = 42."
  },
  "warm-0": {
-  "goal": "We find: 56 + 27 = .",
+  "goal": "We find: 56 + 27 = ?",
   "steps": [
    "Write 56 over 27, ones under ones.",
    "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
@@ -369,6 +383,7 @@
   "answer": "56 + 27 = 83."
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "How do we write the orange rows with ×?"},
   "goal": "We find: the number sentence that matches the picture.",
   "steps": [
    "Blue: 4 rows of 4 is 4 × 4.",

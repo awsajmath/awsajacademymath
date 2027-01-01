@@ -155,4 +155,18 @@ def lessons():
     s = 'pk-even-and-odd-sharing'; O[s] = pk(s, [T_('Share on 2 plates', chEo('cookie', 4), [eoshare('apple', 2, 1)], [eachn('star', 6, 2), eoshare('ball', 8)]), T_('Even or odd?', chPar('apple', 6, 5), [parity('star', 4, 1)], [parity('ball', 7), eoshare('cookie', 5)])], [parity('fish', 3)])
     s = 'pk-explore-even-and-odd'; O[s] = pk(s, [T_('Find a partner', chAlone('apple', 5), [alone('star', 3, 1)], [alone('car', 7), joinp('ball', 6)]), T_('Even or odd?', chPar('ball', 4, 7), [parity('fish', 6, 1)], [parity('flower', 5), joinp('leaf', 9)])], [parity('apple', 8)])
     s = 'pk-make-pairs-odd-and-even'; O[s] = pk(s, [T_('Find a pair', chSock(), [socks(['b', 'a', 'b'], 1)], [socks(['c', 'd', 'a', 'd']), match2('abd', 'dab')]), T_('Even or odd?', chPar('star', 8, 9), [parity('cup', 2, 1)], [parity('ball', 9), joinp('hat', 7)])], [joinp('cup', 8)])
+    # the skill page (skill.py): new problems for each type
+    m = lambda s, *T: new(O, s, *T)
+    m('pk-double-to-8-find-a-double', [find([(1, 4), (3, 3), (2, 1)]), find([(4, 4), (3, 2), (1, 3)], True)], [dnum(2, (1, 8), 0, 'd'), ddom(3)])
+    m('pk-double-to-8-make-a-double', [dnum(4, [6, 7, 8], 0, 'd'), ddom(3)], [dnum(1, (1, 8)), dthing('star', 3)])
+    m('pk-doubles-to-10-find-a-double', [dnum(4, [7, 8, 9]), dframe(5)], [find([(1, 2), (3, 4), (2, 2)]), find([(5, 5), (2, 4), (4, 1)], True)])
+    m('pk-doubles-to-10-make-a-double', [dnum(2), dframe(3)], [dnum(5, None, 0, 'd'), dthing('apple', 4)])
+    m('pk-play-with-and-build-doubles', [bugn(3), dbug(4)], [twn(4, [7, 8, 9]), dtow(5)])
+    m('pk-explore-sharing', [fair('ball', [2, 4], [3, 3]), share('leaf', 6, 2)], [eachn('apple', 6, 2), share('flower', 8, 2)])
+    m('pk-sharing', [eachn('star', 8, 2), share('leaf', 4, 2)], [eachn('ball', 6, 3), share('cookie', 4, 4)])
+    m('pk-explore-grouping', [ngr('fish', 3, 2), loops('leaf', 2, 2)], [fair('cookie', [2, 1, 2], [2, 2, 2], 'Circle which groups are equal.', True), cook(2, 2)])
+    m('pk-grouping', [ngr('dot', 4, 2), cook(2, 4)], [ngr('car', 3, 2), loops('leaf', 2, 5)])
+    m('pk-even-and-odd-sharing', [eachn('ball', 4, 2), eoshare('star', 6)], [parity('flower', 6), eoshare('apple', 7)])
+    m('pk-explore-even-and-odd', [alone('cup', 9), joinp('star', 8)], [parity('leaf', 3), joinp('apple', 7)])
+    m('pk-make-pairs-odd-and-even', [socks(['a', 'c', 'c', 'b']), match2('dbc', 'cdb')], [parity('leaf', 6), joinp('star', 5)])
     return O

@@ -2,6 +2,7 @@
 // line), a "Say it" strip at the bottom (the general stem + this problem's ELL frame), the problem still large and
 // centered in the rest of the slide, nothing overlapping, two switches in More ("I can", "Say it"; Say it defaults on with the ELL group), remembered, pinnable; grid slides untouched.
 //   node lessons/_kit/handoff/team/tests/simplify_stems_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const argv = process.argv.slice(2), si = argv.indexOf('--shots'), SHOTS = si >= 0 ? argv.splice(si, 2)[1] : '';
@@ -74,7 +75,7 @@ const meets = (a, b) => a && b && a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.
     if (n) {
       const w = await p.evaluate(eval(GEO));
       await go(0, n); const wo = await p.evaluate(eval(GEO));
-      ok(!wo.layer, `${tag}: ?stems=0 hides them`);
+      ok(!wo.ican && !wo.say, `${tag}: ?stems=0 hides them`);
       if (w.ink && wo.ink) ok(w.ink.w * w.ink.h >= 0.6 * wo.ink.w * wo.ink.h, `${tag}: the problem keeps most of its size (${Math.round(100 * w.ink.w * w.ink.h / (wo.ink.w * wo.ink.h))}%)`);
       // two switches in More: "I can" line and "Say it" strip, each on its own, remembered over a reload
       const st = () => p.evaluate(() => ({ ican: !!document.querySelector('#stemLayer:not([hidden]) .st-ican'), say: !!document.querySelector('#stemLayer:not([hidden]) .st-say') }));
@@ -83,7 +84,8 @@ const meets = (a, b) => a && b && a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.
       await p.click('#sbMore [data-sb=ican]'); await p.waitForTimeout(500);
       let s1 = await st(); ok(s1.ican && !s1.say, `${tag}: I can on, Say it off ${JSON.stringify(s1)}`);
       const g1 = await p.evaluate(eval(GEO));
-      ok(g1.area && g1.area.y + g1.area.h >= 870, `${tag}: Say it off -> the problem takes the bottom back (${g1.area && Math.round(g1.area.y + g1.area.h)})`);
+      { const end = q => q.area ? Math.round(q.area.y + q.area.h) : 0;      // as far down as on the slide with no stems at all
+        ok(end(g1) && end(g1) >= end(wo) - 14, `${tag}: Say it off -> the problem takes the bottom back (${end(g1)}, no stems ${end(wo)})`); }
       await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=simple#slide=${n}`); await p.waitForTimeout(2600);
       s1 = await st(); ok(s1.ican && !s1.say, `${tag}: remembered after a reload`);
       await p.click('#sbMoreBtn');
@@ -97,8 +99,9 @@ const meets = (a, b) => a && b && a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.
       ok(g2.area && g2.bar && g2.area.y <= g2.bar.y + g2.bar.h + 20, `${tag}: I can off -> the problem takes the top back`);
       // pin both onto the toolbar
       await p.click('#sbMoreBtn'); await p.click('#sbMore [data-pin=ican]'); await p.click('#sbMore [data-pin=sayit]'); await p.keyboard.press('Escape');
-      ok(await p.$('#sbar [data-sb=ican].pinned') && await p.$('#sbar [data-sb=sayit].pinned'), `${tag}: both can be pinned to the toolbar`);
-      await p.click('#sbar [data-sb=ican]'); await p.waitForTimeout(400);
+      const at = lay === 'aplus' ? '#apPen' : '#sbar';      // A+: pinned buttons stand on the pen rail (Tim, 22 Dec)
+      await p.waitForTimeout(300); ok(await p.$(`${at} [data-sb=ican]`) && await p.$(`${at} [data-sb=sayit]`), `${tag}: both can be pinned to the toolbar`);
+      await p.click(`${at} [data-sb=ican]`); await p.waitForTimeout(400);
       ok((await st()).ican, `${tag}: the pinned I can button works`);
       await p.click('#sbMoreBtn'); await p.click('#sbReset'); await p.keyboard.press('Escape');
       // Class echo (Tim, 11 Dec) starts ON for every class, whatever the groups, until the teacher sets it

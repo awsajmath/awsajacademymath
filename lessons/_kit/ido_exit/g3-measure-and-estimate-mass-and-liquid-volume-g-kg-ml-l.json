@@ -1,0 +1,11 @@
+{
+ "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+ "module": "g3_measure_estimate_mass_liquid_volume",
+ "gap": "The Exit pointer is halfway between 2 numbers (450 g). Both I Do scales are read at a number.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ]
+}

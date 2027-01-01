@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "3": "Which shape has 3 straight sides?"},
   "goal": "We find: the triangle.",
   "steps": [
    "Look at each shape.",
@@ -17,6 +18,7 @@
   "answer": "The triangle is on the right."
  },
  "warm-0": {
+  "asks": {"n": 3, "2": "What number did you say last?"},
   "goal": "We find: how many stars?",
   "steps": [
    "Touch each star once.",
@@ -32,6 +34,7 @@
   "answer": "There are 7 stars."
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "What number did you say last?"},
   "goal": "We find: how many apples?",
   "steps": [
    "Touch each apple once.",
@@ -47,6 +50,7 @@
   "answer": "There are 6 apples."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "What are the 2 numbers after 3?"},
   "goal": "We find: the whole. The parts are 3 and 2.",
   "steps": [
    "The parts are 3 and 2.",
@@ -61,6 +65,7 @@
   "answer": "The whole is 5."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "How many more from 3 to 4?"},
   "goal": "We find: the whole is 4, one part is 3. What is the other part?",
   "steps": [
    "The whole is 4.",
@@ -315,6 +320,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Can 9 be right? Why?"},
   "goal": "We decide: Laith says now there are 9 cars. True or False?",
   "steps": [
    "First there were 7 cars.",
@@ -347,34 +353,23 @@
   "fill": ["5"]
  },
  "youdo-4": {
-  "goal": "We decide: Khadija says 5 are left. True or False?",
+  "asks": {"n": 4, "2": "How many dots are there in all?"},
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "First there were 8 candies.",
-   "3 are eaten.",
-   "Count the candies with no cross.",
-   "So 8 − 3 = 5. 5 are left. Circle True."
+   "Draw 4 dots. They are left.",
+   "Draw 2 more dots. Cross them out.",
+   "Count all the dots: 6.",
+   "So first there were 6. There are other ways too."
   ],
-  "why": "The candies with no cross are the ones left.",
+  "why": "The first number is all of them, crossed out too.",
   "say": [
-   "First 8 candies.",
-   "3 are eaten.",
-   "5 are left."
+   "Draw 4.",
+   "Draw some more and cross them out.",
+   "First 6. Take away 2.",
+   "Now 4."
   ],
-  "answer": "It is True. 8 take away 3 leaves 5.",
-  "pic": {
-   "fp": "4r4bz1",
-   "make": [
-    ["Put out 8 counters for the candies.", {"k": "gk", "p": [["cu", [[8, "r"]], {"per": 11}]]}],
-    ["Take 3 away. They are eaten.", {"k": "gk", "p": [["cu", [[8, "r"]], {"x": 3, "per": 11}]]}],
-    ["Count the ones still here. How many are left?", {"k": "gk", "p": [["cu", [[8, "r"]], {"x": 3, "lab": "? left", "per": 11}]]}]
-   ],
-   "see": [
-    ["Read it two times. Teacher reads, class says it back. Point to the 8 candies.", {"k": "own", "crop": [0, -6, 544, 112]}],
-    ["3 candies are eaten. Point to the 3 crosses.", {"k": "own", "crop": [0, -6, 544, 112], "marks": [["path", "M344,2 h196 v64 h-196 Z", "b"], ["t", 442, 88, "3 eaten", "b", 24]]}],
-    ["Count the candies with no cross: 1, 2 ...", {"k": "own", "crop": [0, -6, 544, 112], "marks": [["path", "M344,2 h196 v64 h-196 Z", "b"], ["t", 34, 88, "1", "b", 26], ["t", 102, 88, "2", "b", 26], ["t", 170, 88, "?", "b", 26], ["t", 238, 88, "?", "b", 26], ["t", 306, 88, "?", "b", 26]]}],
-    ["So is it 5? Circle True or False.", [{"k": "own", "crop": [0, -6, 544, 112], "h": 130}, {"k": "gk", "p": [["eq", "5 are left.", 38], ["opt", ["True", "False"]]]}]]
-   ]
-  }
+  "answer": "First 6. Take away 2. Now 4 · First 9. Take away 5. Now 4. First 5, 7, 8 or 10 also works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["First ?. Take away ?. Now 4."]}]], "write": [[{"k": "pad", "h": 104, "marks": [["paint", "M49 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "r"], ["paint", "M143 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "r"], ["paint", "M237 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "r"], ["paint", "M331 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "r"]]}, {"k": "eq", "rows": ["First ?. Take away ?. Now 4."]}], [{"k": "pad", "h": 104, "marks": [["paint", "M49 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "r"], ["paint", "M143 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "r"], ["paint", "M237 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "r"], ["paint", "M331 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "r"], ["paint", "M425 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "r"], ["paint", "M519 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "r"], ["x", 429, 18, 64, 64], ["x", 523, 18, 64, 64]]}, {"k": "eq", "rows": ["First ?. Take away 2. Now 4."]}], [{"k": "pad", "h": 104, "marks": [["paint", "M49 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "r"], ["paint", "M143 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "r"], ["paint", "M237 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "r"], ["paint", "M331 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "r"], ["paint", "M425 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "r"], ["paint", "M519 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "r"], ["x", 429, 18, 64, 64], ["x", 523, 18, 64, 64], ["t", 85, 50, "1", "k", 34], ["t", 179, 50, "2", "k", 34], ["t", 273, 50, "3", "k", 34], ["t", 367, 50, "4", "k", 34], ["t", 461, 50, "5", "k", 34], ["t", 555, 50, "6", "k", 34]]}, {"k": "eq", "rows": ["First 6. Take away 2. Now 4."]}], [{"k": "pad", "h": 104, "marks": [["paint", "M49 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "r"], ["paint", "M143 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "r"], ["paint", "M237 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "r"], ["paint", "M331 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "r"], ["paint", "M425 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "r"], ["paint", "M519 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "r"], ["x", 429, 18, 64, 64], ["x", 523, 18, 64, 64]]}, {"k": "eq", "rows": ["First 6. Take away 2. Now 4.", "First 9. Take away 5. Now 4."]}]]}
  },
  "youdo-5": {
   "goal": "We find: how many there were first.",
@@ -423,5 +418,24 @@
   ],
   "answer": "Now there are 3. (First there were 10. Then 7 were taken away.)",
   "pic": {"fp": "3vgkg", "first": true, "write": [{"k": "gk", "p": [["tf", 10, 0]]}, {"k": "gk", "p": [["tf", 10, 0, {"x": 7}]]}, {"k": "gk", "p": [["tf", 10, 0, {"x": 7}], ["eq", "10 − 7 = [?]", 40]]}, {"k": "gk", "p": [["tf", 10, 0, {"x": 7}], ["eq", "10 − 7 = {b:3}", 40]]}], "see": [["Look at the 10 counters.", {"k": "own"}], ["7 have a cross. They are taken away.", {"k": "own", "marks": [["path", "M160,4 H264 V108 H4 V56 H160 Z", "y"]]}], ["Count the counters with no cross.", {"k": "own", "marks": [["path", "M4,4 H160 V56 H4 Z", "b"]]}], ["So write how many there are now.", [{"k": "own", "h": 230, "marks": [["path", "M4,4 H160 V56 H4 Z", "b"]]}, {"k": "gk", "p": [["eq", "Now there are [?].", 36]]}]]], "make": [["Put 10 red counters on the ten frame.", {"k": "gk", "p": [["tf", 10, 0]]}], ["7 are taken away. Cross out 7.", {"k": "gk", "p": [["tf", 10, 0, {"x": 7}]]}], ["Count the counters left. How many?", {"k": "gk", "p": [["tf", 10, 0, {"x": 7}], ["eq", "10 − 7 = [?]", 40]]}]]}
+ },
+ "youdo-7": {
+  "asks": {"n": 4, "2": "How many have no cross?"},
+  "goal": "We find: how many there are now.",
+  "steps": [
+   "First there are 8 apples.",
+   "Cross out 3 apples.",
+   "Count the ones with no cross: 5.",
+   "So now there are 5."
+  ],
+  "why": "Cross out means take away.",
+  "say": [
+   "Cross out some.",
+   "Count the ones with no cross.",
+   "First 8. Take away 3.",
+   "Now there are 5."
+  ],
+  "answer": "First 8. Take away 3. Now there are 5. Check: count the apples with no cross.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["First 8. Take away ?. Now there are ?."]}]]], "write": [[{"k": "own", "marks": [["t", 39, 55.2, "1", "k", 30], ["t", 118.9, 55.2, "2", "k", 30], ["t", 198.8, 55.2, "3", "k", 30], ["t", 280.5, 55.2, "4", "k", 30], ["t", 360.4, 55.2, "5", "k", 30], ["t", 440.3, 55.2, "6", "k", 30], ["t", 520.2, 55.2, "7", "k", 30], ["t", 600.1, 55.2, "8", "k", 30]]}, {"k": "eq", "rows": ["First 8. Take away ?. Now there are ?."]}], [{"k": "own", "marks": [["x", 410, 24, 60, 60], ["x", 490, 24, 60, 60], ["x", 570, 24, 60, 60]]}, {"k": "eq", "rows": ["First 8. Take away 3. Now there are ?."]}], [{"k": "own", "marks": [["x", 410, 24, 60, 60], ["x", 490, 24, 60, 60], ["x", 570, 24, 60, 60], ["t", 39, 55.2, "1", "k", 30], ["t", 118.9, 55.2, "2", "k", 30], ["t", 198.8, 55.2, "3", "k", 30], ["t", 280.5, 55.2, "4", "k", 30], ["t", 360.4, 55.2, "5", "k", 30]]}, {"k": "eq", "rows": ["First 8. Take away 3. Now there are ?."]}], [{"k": "own", "marks": [["x", 410, 24, 60, 60], ["x", 490, 24, 60, 60], ["x", 570, 24, 60, 60]]}, {"k": "eq", "rows": ["First 8. Take away 3. Now there are 5."]}]]}
  }
 }

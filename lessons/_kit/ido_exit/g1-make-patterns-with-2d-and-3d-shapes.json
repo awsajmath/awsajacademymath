@@ -1,0 +1,723 @@
+{
+ "id": "G1_Make_patterns_with_2D_and_3D_shapes",
+ "module": "g1_make_patterns_with_2d_and_3d_shapes",
+ "gap": "The Exit asks for the 10th shape when only 6 are shown. No I Do counts on past the picture.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"What is the 8th shape? Circle its name.\", wide=True, svg=strip([(\"cylinder\", \"purple\"), (\"cone\", \"orange\"), (\"cube\", \"blue\")] * 2 + [\"?\", \"?\"], size=74, nums=True), work=choices([\"cylinder\", \"cone\", \"cube\"]), a=\"cone\", notes=\"Name each solid. Loop cylinder, cone, cube: 3 shapes repeat. Keep going past the picture: 7th is a cylinder, 8th is a cone.\")",
+   "g": {
+    "intro": "In this problem we find the 8th shape. We see only 6.",
+    "teach": "The same 3 shapes repeat, so we keep the pattern going and count to 8.",
+    "how": [
+     "Say the repeating part: cylinder, cone, cube.",
+     "6 shapes are 2 parts. Start the part again.",
+     "7th: cylinder. 8th: cone.",
+     "Circle cone."
+    ],
+    "say": "The *repeating part* / is cylinder, cone, cube. | 7th: cylinder. / 8th: [cone].",
+    "tier": "Smaller: find the 7th shape only. Then the 8th.",
+    "watch": "Circling cube, the last shape we see. Response: “That is number 6. Keep going to 8.”",
+    "concrete": [
+     "Lay out cylinder, cone, cube, cylinder, cone, cube with solids.",
+     "Put a cylinder next: 7. Then a cone: 8.",
+     "Touch and count to the 8th solid."
+    ],
+    "visual": [
+     "Circle each cylinder, cone, cube group.",
+     "Say the part again. Write cylinder in box 7 and cone in box 8."
+    ],
+    "words": "What repeats? Say it again from the start. Stop at 8.",
+    "best": [
+     {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "shapes",
+      "things": [
+       "cylinder",
+       "cone",
+       "cube"
+      ],
+      "cols": {
+       "cylinder": "purple",
+       "cone": "orange",
+       "cube": "blue"
+      },
+      "len": 6
+     },
+     {
+      "k": "actionpattern",
+      "pattern": "ABC",
+      "things": [
+       "cylinder",
+       "cone",
+       "cube"
+      ],
+      "cols": {
+       "cylinder": "purple",
+       "cone": "orange",
+       "cube": "blue"
+      },
+      "len": 6,
+      "actions": [
+       "cylinder",
+       "cone",
+       "cube"
+      ]
+     },
+     {
+      "k": "numbertrack",
+      "from": 1,
+      "to": 8
+     }
+    ]
+   },
+   "g3": {
+    "say": "Say the repeating part again and count on to 8.",
+    "ask": "What is the 7th shape?",
+    "right": "cone",
+    "mistake": "Circles cylinder: stops at the 7th shape."
+   },
+   "steps": {
+    "goal": "We find: the 8th shape in the pattern.",
+    "steps": [
+     "Touch each solid and say its name.",
+     "The part that repeats is cylinder, cone, cube.",
+     "6 shapes are 2 parts. Start the part again: the 7th is a cylinder.",
+     "Go 1 more. What comes after a cylinder?",
+     "So the 8th shape is a cone. Circle cone."
+    ],
+    "why": "The same 3 solids repeat in the same order.",
+    "say": [
+     "Cylinder, cone, cube repeats.",
+     "The 7th is a cylinder.",
+     "The 8th is a cone."
+    ],
+    "answer": "cone",
+    "pic": {
+     "make": [
+      [
+       "Lay out cylinder, cone, cube, cylinder, cone, cube.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "sol",
+           "cylinder",
+           "1"
+          ],
+          [
+           "sol",
+           "cone",
+           "2"
+          ],
+          [
+           "sol",
+           "cube",
+           "3"
+          ],
+          [
+           "sol",
+           "cylinder",
+           "4"
+          ],
+          [
+           "sol",
+           "cone",
+           "5"
+          ],
+          [
+           "sol",
+           "cube",
+           "6"
+          ],
+          {
+           "gap": 4
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Start again. Put a cylinder next. It is number 7.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "sol",
+            "cylinder",
+            "1"
+           ],
+           [
+            "sol",
+            "cone",
+            "2"
+           ],
+           [
+            "sol",
+            "cube",
+            "3"
+           ],
+           [
+            "sol",
+            "cylinder",
+            "4"
+           ],
+           [
+            "sol",
+            "cone",
+            "5"
+           ],
+           [
+            "sol",
+            "cube",
+            "6"
+           ],
+           {
+            "gap": 4
+           }
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "sol",
+            "cylinder",
+            "7"
+           ],
+           [
+            "trk",
+            [
+             "8 ?"
+            ],
+            {}
+           ],
+           {
+            "gap": 30
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "What comes after the cylinder? Put it next.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "sol",
+            "cylinder",
+            "1"
+           ],
+           [
+            "sol",
+            "cone",
+            "2"
+           ],
+           [
+            "sol",
+            "cube",
+            "3"
+           ],
+           [
+            "sol",
+            "cylinder",
+            "4"
+           ],
+           [
+            "sol",
+            "cone",
+            "5"
+           ],
+           [
+            "sol",
+            "cube",
+            "6"
+           ],
+           {
+            "gap": 4
+           }
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "sol",
+            "cylinder",
+            "7"
+           ],
+           [
+            "trk",
+            [
+             "8 ?"
+            ],
+            {}
+           ],
+           {
+            "gap": 30
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Touch each shape. Say its name.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "sol",
+           "cylinder",
+           "1"
+          ],
+          [
+           "sol",
+           "cone",
+           "2"
+          ],
+          [
+           "sol",
+           "cube",
+           "3"
+          ],
+          [
+           "sol",
+           "cylinder",
+           "4"
+          ],
+          [
+           "sol",
+           "cone",
+           "5"
+          ],
+          [
+           "sol",
+           "cube",
+           "6"
+          ],
+          {
+           "gap": 4
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "What part repeats? Say it.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "sol",
+           "cylinder",
+           "cylinder"
+          ],
+          [
+           "sol",
+           "cone",
+           "cone"
+          ],
+          [
+           "sol",
+           "cube",
+           "cube"
+          ],
+          {
+           "gap": 30
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Say the part again from the start. Go on to 7, then 8.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "sol",
+            "cylinder",
+            "1"
+           ],
+           [
+            "sol",
+            "cone",
+            "2"
+           ],
+           [
+            "sol",
+            "cube",
+            "3"
+           ],
+           [
+            "sol",
+            "cylinder",
+            "4"
+           ],
+           [
+            "sol",
+            "cone",
+            "5"
+           ],
+           [
+            "sol",
+            "cube",
+            "6"
+           ],
+           {
+            "gap": 4
+           }
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "trk",
+            [
+             "7 ?"
+            ],
+            {}
+           ],
+           [
+            "trk",
+            [
+             "8 ?"
+            ],
+            {}
+           ],
+           {
+            "gap": 30
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "sol",
+          "cylinder",
+          "1"
+         ],
+         [
+          "sol",
+          "cone",
+          "2"
+         ],
+         [
+          "sol",
+          "cube",
+          "3"
+         ],
+         [
+          "sol",
+          "cylinder",
+          "4"
+         ],
+         [
+          "sol",
+          "cone",
+          "5"
+         ],
+         [
+          "sol",
+          "cube",
+          "6"
+         ],
+         {
+          "gap": 4
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "sol",
+          "cylinder",
+          "cylinder"
+         ],
+         [
+          "sol",
+          "cone",
+          "cone"
+         ],
+         [
+          "sol",
+          "cube",
+          "cube"
+         ],
+         {
+          "gap": 30
+         }
+        ]
+       ]
+      },
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "sol",
+           "cylinder",
+           "1"
+          ],
+          [
+           "sol",
+           "cone",
+           "2"
+          ],
+          [
+           "sol",
+           "cube",
+           "3"
+          ],
+          [
+           "sol",
+           "cylinder",
+           "4"
+          ],
+          [
+           "sol",
+           "cone",
+           "5"
+          ],
+          [
+           "sol",
+           "cube",
+           "6"
+          ],
+          {
+           "gap": 4
+          }
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "sol",
+           "cylinder",
+           "7"
+          ],
+          [
+           "trk",
+           [
+            "8 ?"
+           ],
+           {}
+          ],
+          {
+           "gap": 30
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "sol",
+           "cylinder",
+           "1"
+          ],
+          [
+           "sol",
+           "cone",
+           "2"
+          ],
+          [
+           "sol",
+           "cube",
+           "3"
+          ],
+          [
+           "sol",
+           "cylinder",
+           "4"
+          ],
+          [
+           "sol",
+           "cone",
+           "5"
+          ],
+          [
+           "sol",
+           "cube",
+           "6"
+          ],
+          {
+           "gap": 4
+          }
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "sol",
+           "cylinder",
+           "7"
+          ],
+          [
+           "trk",
+           [
+            "8 ?"
+           ],
+           {}
+          ],
+          {
+           "gap": 30
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "sol",
+           "cylinder",
+           "1"
+          ],
+          [
+           "sol",
+           "cone",
+           "2"
+          ],
+          [
+           "sol",
+           "cube",
+           "3"
+          ],
+          [
+           "sol",
+           "cylinder",
+           "4"
+          ],
+          [
+           "sol",
+           "cone",
+           "5"
+          ],
+          [
+           "sol",
+           "cube",
+           "6"
+          ],
+          {
+           "gap": 4
+          }
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "sol",
+           "cylinder",
+           "7"
+          ],
+          [
+           "sol",
+           "cone",
+           "8"
+          ],
+          {
+           "gap": 30
+          }
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "cylinder",
+           [
+            "cone",
+            "now"
+           ],
+           "cube"
+          ],
+          {}
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "3 cylinders, 3 cones, 2 cubes",
+   "show": {
+    "v": [
+     "",
+     ""
+    ],
+    "pick": [
+     1
+    ]
+   }
+  }
+ }
+}

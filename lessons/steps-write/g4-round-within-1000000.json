@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 6, "2": "Look at 3. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 23,000 rounded to the nearest 10,000.",
   "steps": [
    "Circle the ten thousands digit: 2.",
@@ -18,6 +19,7 @@
   "answer": "23,000 rounds to 20,000."
  },
  "ido-0": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 370,000 rounded to the nearest 100,000.",
   "steps": [
    "Circle the hundred thousands digit: 3.",
@@ -36,60 +38,7 @@
   "answer": "370,000 rounds to 400,000."
  },
  "ido-1": {
-  "goal": "We find: 350,931 rounded to the nearest 100,000.",
-  "steps": [
-   "Circle the hundred thousands digit: 3.",
-   "Underline its neighbor: 5. The neighbor decides.",
-   "Look at 5. Is it 4 or less, or 5 or more? || 5 is 5 or more. Up the score.",
-   "3 hundred thousands and 1 more is how many? || 4 hundred thousands.",
-   "Every digit to the right of the hundred thousands becomes 0.",
-   "So 350,931 rounds to 400,000."
-  ],
-  "why": "350,931 is after halfway, 350,000, so it is nearer 400,000.",
-  "say": [
-   "5 is 5 or more.",
-   "Up the score.",
-   "350,931 rounds to 400,000."
-  ],
-  "answer": "350,931 rounds to 400,000."
- },
- "wedo-0": {
-  "goal": "We find: 620,000 rounded to the nearest 100,000.",
-  "steps": [
-   "Circle the hundred thousands digit: 6.",
-   "Underline its neighbor: 2. The neighbor decides.",
-   "Look at 2. Is it 4 or less, or 5 or more? || 2 is 4 or less. Let it rest.",
-   "The hundred thousands digit stays the same: 6.",
-   "Every digit to the right of the hundred thousands becomes 0.",
-   "So 620,000 rounds to 600,000."
-  ],
-  "why": "620,000 is before halfway, 650,000, so it is nearer 600,000.",
-  "say": [
-   "2 is 4 or less.",
-   "Let it rest.",
-   "620,000 rounds to 600,000."
-  ],
-  "answer": "620,000 rounds to 600,000."
- },
- "wedo-1": {
-  "goal": "We find: 704,872 rounded to the nearest 100,000.",
-  "steps": [
-   "Circle the hundred thousands digit: 7.",
-   "Underline its neighbor: 0. The neighbor decides.",
-   "Look at 0. Is it 4 or less, or 5 or more? || 0 is 4 or less. Let it rest.",
-   "The hundred thousands digit stays the same: 7.",
-   "Every digit to the right of the hundred thousands becomes 0.",
-   "So 704,872 rounds to 700,000."
-  ],
-  "why": "704,872 is before halfway, 750,000, so it is nearer 700,000.",
-  "say": [
-   "0 is 4 or less.",
-   "Let it rest.",
-   "704,872 rounds to 700,000."
-  ],
-  "answer": "704,872 rounds to 700,000."
- },
- "wedo-2": {
+  "asks": {"n": 10, "7": "The neighbor is 4. Does the 5 change or stay?"},
   "goal": "We find: 547,639 rounded to the nearest 100, 1,000, 10,000 and 100,000.",
   "steps": [
    "Nearest 100: circle the hundreds digit, 6. Its neighbor is 3.",
@@ -110,7 +59,65 @@
   ],
   "answer": "547,639 rounds to 547,600 (nearest 100), 548,000 (nearest 1,000), 550,000 (nearest 10,000) and 500,000 (nearest 100,000)."
  },
+ "wedo-0": {
+  "asks": {"n": 6, "2": "Look at 2. Is it 4 or less, or 5 or more?"},
+  "goal": "We find: 620,000 rounded to the nearest 100,000.",
+  "steps": [
+   "Circle the hundred thousands digit: 6.",
+   "Underline its neighbor: 2. The neighbor decides.",
+   "Look at 2. Is it 4 or less, or 5 or more? || 2 is 4 or less. Let it rest.",
+   "The hundred thousands digit stays the same: 6.",
+   "Every digit to the right of the hundred thousands becomes 0.",
+   "So 620,000 rounds to 600,000."
+  ],
+  "why": "620,000 is before halfway, 650,000, so it is nearer 600,000.",
+  "say": [
+   "2 is 4 or less.",
+   "Let it rest.",
+   "620,000 rounds to 600,000."
+  ],
+  "answer": "620,000 rounds to 600,000."
+ },
+ "wedo-1": {
+  "asks": {"n": 6, "2": "Look at 0. Is it 4 or less, or 5 or more?"},
+  "goal": "We find: 704,872 rounded to the nearest 100,000.",
+  "steps": [
+   "Circle the hundred thousands digit: 7.",
+   "Underline its neighbor: 0. The neighbor decides.",
+   "Look at 0. Is it 4 or less, or 5 or more? || 0 is 4 or less. Let it rest.",
+   "The hundred thousands digit stays the same: 7.",
+   "Every digit to the right of the hundred thousands becomes 0.",
+   "So 704,872 rounds to 700,000."
+  ],
+  "why": "704,872 is before halfway, 750,000, so it is nearer 700,000.",
+  "say": [
+   "0 is 4 or less.",
+   "Let it rest.",
+   "704,872 rounds to 700,000."
+  ],
+  "answer": "704,872 rounds to 700,000."
+ },
+ "wedo-2": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
+  "goal": "We find: 350,931 rounded to the nearest 100,000.",
+  "steps": [
+   "Circle the hundred thousands digit: 3.",
+   "Underline its neighbor: 5. The neighbor decides.",
+   "Look at 5. Is it 4 or less, or 5 or more? || 5 is 5 or more. Up the score.",
+   "3 hundred thousands and 1 more is how many? || 4 hundred thousands.",
+   "Every digit to the right of the hundred thousands becomes 0.",
+   "So 350,931 rounds to 400,000."
+  ],
+  "why": "350,931 is after halfway, 350,000, so it is nearer 400,000.",
+  "say": [
+   "5 is 5 or more.",
+   "Up the score.",
+   "350,931 rounds to 400,000."
+  ],
+  "answer": "350,931 rounds to 400,000."
+ },
  "wedo-3": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 82,519 rounded to the nearest 1,000.",
   "steps": [
    "Circle the thousands digit: 2.",
@@ -129,38 +136,26 @@
   "answer": "82,519 rounds to 83,000. Circle b) 83,000."
  },
  "wedo-4": {
-  "goal": "We decide: is Laith right that Amir needs 8 boxes?",
+  "asks": {"n": 4, "2": "Is 57,348 past halfway?"},
+  "goal": "We find: is Laith right? Then 57,348 to the nearest 10,000.",
   "steps": [
-   "1 box has 10 tiles. 8 boxes have 8 × 10 = 80 tiles.",
-   "84 − 80 = 4. There are 4 tiles left with no box.",
-   "The 4 tiles need 1 more box.",
-   "So circle False. 8 + 1 = 9. Amir needs 9 boxes."
+   "57,348 is between 50,000 and 60,000.",
+   "Halfway is 55,000.",
+   "57,348 is past halfway. It is nearer 60,000.",
+   "So it is False. 57,348 rounds to 60,000."
   ],
-  "why": "8 boxes are not enough. The last 4 tiles need a box too.",
+  "why": "The thousands digit is 7. 5 or more goes to the next ten thousand.",
   "say": [
-   "8 boxes hold 80 tiles.",
-   "4 tiles are left.",
-   "They need 1 more box."
+   "Halfway is 55,000.",
+   "57,348 is past halfway.",
+   "It rounds to 60,000."
   ],
-  "answer": "False. Amir needs 9 boxes.",
-  "pic": {
-   "fp": "1td1htw",
-   "make": [
-    ["Take 84 cubes. Each cube is 1 tile. Make rows of 10.", {"k": "arr", "r": 9, "c": 10, "as": "cube", "on": 84}],
-    ["Put 10 tiles in each box. Fill the 8 boxes.", {"k": "grp", "n": 8, "each": 10, "left": 4}],
-    ["Look at the 4 tiles at the end. Do they have a box?", {"+": 1, "names": "box"}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 10 tiles, 84 tiles and 8 boxes.", {"k": "story", "nums": ["10 tiles", "84 tiles", "8 boxes"], "q": "Is 8 boxes enough?"}],
-    ["Draw a bar for the 84 tiles Amir needs.", {"k": "bar", "rows": [{"lab": "Amir needs", "parts": [[84, "84 tiles", "b"]]}]}],
-    ["Draw 8 boxes of 10 under it. 8 × 10 = 80 tiles.", {"k": "bar", "rows": [{"lab": "Amir needs", "parts": [[84, "84 tiles", "b"]]}, {"lab": "8 boxes", "parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"]], "under": [[0, 7, "80 tiles"]]}]}],
-    ["The boxes bar is shorter. 84 − 80 = 4. There are 4 tiles with no box.", {"k": "bar", "rows": [{"lab": "Amir needs", "parts": [[80, "80", "b"], [4, "4", "y"]]}, {"lab": "8 boxes", "parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [4, "", "w", "d"]], "under": [[0, 7, "80 tiles"]]}]}],
-    ["So decide: is 8 boxes enough? How many boxes does Amir need?", {"k": "eq", "rows": ["8 boxes = 80 tiles", "84 tiles need ? boxes"]}]
-   ]
-  },
-  "fill": ["9"]
+  "answer": "False. 57,348 rounds to 60,000.",
+  "keep": [{"k": "line", "lo": 50000, "hi": 60000, "step": 1000, "lab": [50000, 60000], "pts": [[57348, "57,348", "r"]]}, {"k": "line", "lo": 50000, "hi": 60000, "step": 1000, "lab": [50000, 60000], "pts": [[55000, "halfway 55,000", "b"]]}, {"k": "line", "lo": 50000, "hi": 60000, "step": 1000, "lab": [50000, 60000], "pts": [[57348, "57,348", "r"]], "jumps": [[57348, 60000, "nearer"]]}, [{"k": "line", "lo": 50000, "hi": 60000, "step": 1000, "lab": [50000, 60000], "pts": [[57348, "57,348", "r"]], "jumps": [[57348, 60000, "nearer"]]}, {"k": "eq", "rows": ["57,348 rounds to 60,000"], "size": 30}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
+  "asks": {"n": 6, "2": "Look at 3. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 230,000 rounded to the nearest 100,000.",
   "steps": [
    "Circle the hundred thousands digit: 2.",
@@ -179,42 +174,44 @@
   "answer": "230,000 rounds to 200,000."
  },
  "youdo-1": {
-  "goal": "We find: 480,000 rounded to the nearest 100,000.",
+  "asks": {"n": 5, "2": "Is 46,538 before or after 46,500?"},
+  "goal": "We find: 46,538 rounded to the nearest 1,000.",
   "steps": [
-   "Circle the hundred thousands digit: 4.",
-   "Underline its neighbor: 8. The neighbor decides.",
-   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
-   "4 hundred thousands and 1 more is how many? || 5 hundred thousands.",
-   "Every digit to the right of the hundred thousands becomes 0.",
-   "So 480,000 rounds to 500,000."
+   "46,538 is between 46,000 and 47,000.",
+   "Mark halfway: 46,500.",
+   "46,538 is after halfway.",
+   "46,538 is nearer 47,000 than 46,000.",
+   "So 46,538 rounds to 47,000. Circle c) 47,000."
   ],
-  "why": "480,000 is after halfway, 450,000, so it is nearer 500,000.",
+  "why": "46,538 is after halfway, 46,500, so it is nearer 47,000.",
   "say": [
-   "8 is 5 or more.",
-   "Up the score.",
-   "480,000 rounds to 500,000."
+   "46,538 is between 46,000 and 47,000.",
+   "It is after halfway.",
+   "46,538 rounds to 47,000."
   ],
-  "answer": "480,000 rounds to 500,000."
+  "answer": "46,538 rounds to 47,000. Circle c) 47,000."
  },
  "youdo-2": {
-  "goal": "We find: 815,000 rounded to the nearest 100,000.",
+  "asks": {"n": 6, "3": "The neighbor is 5. Does 185,000 round up or down?"},
+  "goal": "We find: each number rounded to the nearest 10,000.",
   "steps": [
-   "Circle the hundred thousands digit: 8.",
-   "Underline its neighbor: 1. The neighbor decides.",
-   "Look at 1. Is it 4 or less, or 5 or more? || 1 is 4 or less. Let it rest.",
-   "The hundred thousands digit stays the same: 8.",
-   "Every digit to the right of the hundred thousands becomes 0.",
-   "So 815,000 rounds to 800,000."
+   "64,500: circle the ten thousands digit, 6. Its neighbor is 4.",
+   "4 is 4 or less. Let it rest. 64,500 rounds to 60,000.",
+   "185,000: circle the ten thousands digit, 8. Its neighbor is 5.",
+   "5 is 5 or more. Up the score. 185,000 rounds to 190,000.",
+   "Check on the number line. Each number goes to its nearer end. Halfway goes up.",
+   "So 64,500 → 60,000, 185,000 → 190,000."
   ],
-  "why": "815,000 is before halfway, 850,000, so it is nearer 800,000.",
+  "why": "Each number goes to the nearer ten thousand. 185,000 is exactly halfway, so it rounds up.",
   "say": [
-   "1 is 4 or less.",
-   "Let it rest.",
-   "815,000 rounds to 800,000."
+   "Circle the place.",
+   "Underline its neighbor.",
+   "The neighbor decides."
   ],
-  "answer": "815,000 rounds to 800,000."
+  "answer": "64,500 rounds to 60,000, 185,000 rounds to 190,000."
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "Is 362,815 before or after 365,000?"},
   "goal": "We find: 362,815 rounded to the nearest 100,000 and 10,000.",
   "steps": [
    "Nearest 100,000: 362,815 is between 300,000 and 400,000, after 350,000. It is nearer 400,000.",
@@ -232,6 +229,7 @@
   "keep": [-1, -1, {"k": "tab", "rows": [["nearest 100,000", "400,000"], ["nearest 10,000", "360,000"]], "head": ["362,815", "rounds to"], "hc": [1]}]
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "Is 765,210 before or after 765,500?"},
   "goal": "We find: 765,210 rounded to the nearest 1,000.",
   "steps": [
    "765,210 is between 765,000 and 766,000.",
@@ -250,24 +248,26 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
  },
  "youdo-3": {
-  "goal": "We find: each number rounded to the nearest 10,000.",
+  "asks": {"n": 6, "2": "Look at 1. Is it 4 or less, or 5 or more?"},
+  "goal": "We find: 815,000 rounded to the nearest 100,000.",
   "steps": [
-   "64,500: circle the ten thousands digit, 6. Its neighbor is 4.",
-   "4 is 4 or less. Let it rest. 64,500 rounds to 60,000.",
-   "185,000: circle the ten thousands digit, 8. Its neighbor is 5.",
-   "5 is 5 or more. Up the score. 185,000 rounds to 190,000.",
-   "Check on the number line. Each number goes to its nearer end. Halfway goes up.",
-   "So 64,500 → 60,000, 185,000 → 190,000."
+   "Circle the hundred thousands digit: 8.",
+   "Underline its neighbor: 1. The neighbor decides.",
+   "Look at 1. Is it 4 or less, or 5 or more? || 1 is 4 or less. Let it rest.",
+   "The hundred thousands digit stays the same: 8.",
+   "Every digit to the right of the hundred thousands becomes 0.",
+   "So 815,000 rounds to 800,000."
   ],
-  "why": "Each number goes to the nearer ten thousand. 185,000 is exactly halfway, so it rounds up.",
+  "why": "815,000 is before halfway, 850,000, so it is nearer 800,000.",
   "say": [
-   "Circle the place.",
-   "Underline its neighbor.",
-   "The neighbor decides."
+   "1 is 4 or less.",
+   "Let it rest.",
+   "815,000 rounds to 800,000."
   ],
-  "answer": "64,500 rounds to 60,000, 185,000 rounds to 190,000."
+  "answer": "815,000 rounds to 800,000."
  },
  "youdo-4": {
+  "asks": {"n": 6, "1": "The neighbor of 6 is 1. Does 612,000 round up or down?"},
   "goal": "We find: each number rounded to the nearest 100,000.",
   "steps": [
    "612,000: circle the hundred thousands digit, 6. Its neighbor is 1.",
@@ -286,6 +286,7 @@
   "answer": "612,000 rounds to 600,000, 450,000 rounds to 500,000."
  },
  "youdo-5": {
+  "asks": {"n": 10, "5": "The neighbor is 2. Does the 3 change or stay?"},
   "goal": "We find: 432,442 rounded to the nearest 100, 1,000, 10,000 and 100,000.",
   "steps": [
    "Nearest 100: circle the hundreds digit, 4. Its neighbor is 4.",
@@ -307,6 +308,7 @@
   "answer": "432,442 rounds to 432,400 (nearest 100), 432,000 (nearest 1,000), 430,000 (nearest 10,000) and 400,000 (nearest 100,000)."
  },
  "youdo-6": {
+  "asks": {"n": 7, "5": "How can we check on the number line?"},
   "goal": "We find: the number that rounds to 300,000.",
   "steps": [
    "Round each number to the nearest 100,000.",
@@ -327,6 +329,7 @@
   "pic": {"fp": "13q2wkl", "make": [["Lay a paper strip from 200,000 to 400,000. Put tape on the halfway numbers.", {"k": "line", "lo": 200000, "hi": 400000, "step": 50000, "ring": [250000, 350000], "lab": 50000}], ["Put a counter on 275,600 and on 350,000. 351,000 is just after 350,000.", {"k": "line", "lo": 200000, "hi": 400000, "step": 50000, "pts": [[275600, "275,600"], [350000]], "lab": 50000}], ["249,999 is 1 before 250,000. Look closely: is it past halfway?", {"k": "line", "lo": 249998, "hi": 250002, "step": 1, "half": 250000, "pts": [[249999]], "lab": 1}]], "see": [["Draw 200,000, 300,000 and 400,000. We look for a number that goes to 300,000.", {"k": "line", "lo": 200000, "hi": 400000, "step": 50000, "ring": [300000], "lab": 100000}], ["Look at a). Halfway is 250,000. 249,999 is 1 before it. It goes back to 200,000.", {"k": "line", "lo": 249998, "hi": 250002, "step": 1, "half": 250000, "pts": [[249999]], "lab": 1}], ["Look at b) and d). 350,000 is halfway and 351,000 is past it. Both round up to 400,000.", {"k": "line", "lo": 349000, "hi": 352000, "step": 1000, "half": 350000, "pts": [[350000, "", "b"], [351000]], "lab": 1000}], ["Look at c). 275,600 is past 250,000. Which hundred thousand is nearer?", {"k": "line", "lo": 200000, "hi": 300000, "step": 10000, "half": 250000, "pts": [[275600, "275,600"]], "lab": [200000, 250000, 300000]}], ["So circle the number that rounds to 300,000.", {"k": "cards", "items": ["a) 249,999", "b) 351,000", "c) 275,600", "d) 350,000"], "w": 4}]], "write": [{"k": "rnd", "rd": {"kind": "list", "it": [["249,999", 5], ["351,000", 5], ["275,600", 5], ["350,000", 5]], "target": "300,000"}, "at": "start"}, {"k": "rnd", "rd": {"kind": "list", "it": [["249,999", 5], ["351,000", 5], ["275,600", 5], ["350,000", 5]], "target": "300,000"}, "at": 0}, {"k": "rnd", "rd": {"kind": "list", "it": [["249,999", 5], ["351,000", 5], ["275,600", 5], ["350,000", 5]], "target": "300,000"}, "at": 1}, {"k": "rnd", "rd": {"kind": "list", "it": [["249,999", 5], ["351,000", 5], ["275,600", 5], ["350,000", 5]], "target": "300,000"}, "at": 2}, {"k": "rnd", "rd": {"kind": "list", "it": [["249,999", 5], ["351,000", 5], ["275,600", 5], ["350,000", 5]], "target": "300,000"}, "at": 3}, {"k": "rnd", "rd": {"kind": "list", "it": [["249,999", 5], ["351,000", 5], ["275,600", 5], ["350,000", 5]], "target": "300,000"}, "at": 4}, {"k": "rnd", "rd": {"kind": "list", "it": [["249,999", 5], ["351,000", 5], ["275,600", 5], ["350,000", 5]], "target": "300,000"}, "at": "end"}]}
  },
  "youdo-7": {
+  "asks": {"n": 6, "3": "The neighbor is 4. Does 849,999 round up or down?"},
   "goal": "We decide: True or False for each one.",
   "steps": [
    "96,000 to the nearest 10,000: circle the ten thousands digit, 9. Its neighbor is 6.",
@@ -345,41 +348,21 @@
   "pic": {"fp": "p2g8wi", "make": [["Put a paper strip from 90,000 to 100,000 on the floor. Put tape on halfway: 95,000.", {"k": "line", "lo": 90000, "hi": 100000, "step": 1000, "half": 95000, "lab": [90000, 95000, 100000]}], ["Stand on 96,000. Which end is nearer?", {"+": 1, "pts": [[96000, "96,000"]]}], ["Make a new strip: 800,000 to 900,000. Put tape on halfway: 850,000.", {"k": "line", "lo": 800000, "hi": 900000, "step": 10000, "half": 850000, "lab": [800000, 850000, 900000]}], ["849,999 is 1 before 850,000. Stand on it. Which end is nearer?", {"k": "line", "lo": 849998, "hi": 850002, "step": 1, "half": 850000, "pts": [[849999]], "lab": 1}]], "see": [["96,000 is between 90,000 and 100,000. Halfway is 95,000.", {"k": "line", "lo": 90000, "hi": 100000, "step": 1000, "half": 95000, "lab": [90000, 95000, 100000]}], ["96,000 is 4,000 from 100,000 and 6,000 from 90,000.", {"k": "line", "lo": 90000, "hi": 100000, "step": 1000, "pts": [[96000]], "jumps": [[96000, 100000, "4,000"], [96000, 90000, "6,000"]], "lab": [90000, 95000, 100000]}], ["849,999 is between 800,000 and 900,000. Halfway is 850,000.", {"k": "line", "lo": 800000, "hi": 900000, "step": 10000, "half": 850000, "lab": [800000, 850000, 900000]}], ["Look closely. 849,999 is 1 before halfway.", {"k": "line", "lo": 849998, "hi": 850002, "step": 1, "half": 850000, "pts": [[849999]], "lab": 1}], ["So check each sentence. Does the number round to the nearer end?", {"k": "cards", "items": [["96,000", "to 100,000?"], ["849,999", "to 900,000?"]]}]], "write": [{"k": "rnd", "rd": {"kind": "list", "it": [["96,000", 4], ["849,999", 5]]}, "at": 0}, {"k": "rnd", "rd": {"kind": "list", "it": [["96,000", 4], ["849,999", 5]]}, "at": 1}, {"k": "rnd", "rd": {"kind": "list", "it": [["96,000", 4], ["849,999", 5]]}, "at": 2}, {"k": "rnd", "rd": {"kind": "list", "it": [["96,000", 4], ["849,999", 5]]}, "at": 3}, {"k": "rnd", "rd": {"kind": "list", "it": [["96,000", 4], ["849,999", 5]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "list", "it": [["96,000", 4], ["849,999", 5]]}, "at": "end"}]}
  },
  "youdo-8": {
-  "goal": "We find: the smallest and greatest whole numbers that round to 600,000.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Find halfway between 500,000 and 600,000. Halfway rounds up. This is the smallest.",
-   "Halfway between 600,000 and 700,000 is 650,000. It rounds up to 700,000.",
-   "The greatest number is 1 less than 650,000.",
-   "So the smallest is 500,000 + 50,000 = 550,000. The greatest is 650,000 − 1 = 649,999."
+   "650,000 is halfway.",
+   "The number must be less than 650,000.",
+   "643,000 works. 653,000 is too big.",
+   "So the digits are 0, 1, 2, 3 and 4."
   ],
-  "why": "A halfway number rounds up. The halfway below 600,000 is in. The halfway above it is out.",
+  "why": "Less than 5 ten thousands rounds down.",
   "say": [
-   "Halfway rounds up.",
-   "The smallest is 550,000.",
-   "The greatest is 649,999."
+   "Look at the ten thousands digit.",
+   "The digits are 0,",
+   "1, 2, 3 and 4."
   ],
-  "answer": "The smallest is 550,000. The greatest is 649,999.",
-  "pic": {
-   "fp": "13v40yj",
-   "make": [
-    ["Put a paper line on the floor from 500,000 to 700,000. Stand on 600,000.", {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ring": [600000], "lab": [500000, 600000, 700000]}],
-    ["Walk left. Stop halfway to 500,000. Halfway rounds up, back to 600,000.", {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "jumps": [[600000, 550000, "50,000"]], "lab": [500000, 600000, 700000]}],
-    ["Walk right from 600,000. Halfway is 650,000. It rounds up to 700,000. Stop just before it.", {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "jumps": [[600000, 650000, "50,000"]], "lab": [500000, 600000, 700000, 650000]}]
-   ],
-   "see": [
-    ["Draw the line. We want every number that rounds to 600,000.", {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ring": [600000], "lab": [500000, 600000, 700000]}],
-    ["Jump 50,000 from 500,000. This is halfway. Halfway rounds up: it is in.", {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "jumps": [[500000, 550000, "50,000"]], "lab": [500000, 600000, 700000]}],
-    ["Jump 50,000 from 600,000. This is 650,000. It rounds up to 700,000: it is out.", {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "jumps": [[600000, 650000, "50,000"]], "shade": [[550000, 650000, "y"]], "lab": [500000, 600000, 700000, 650000]}],
-    ["Look closely at 650,000. What whole number is 1 before it?", {"k": "line", "lo": 649997, "hi": 650001, "step": 1, "lab": [649997, 649998, 650000, 650001], "ask": [649999], "jumps": [[650000, 649999, "1 less"]], "pts": [[650000]]}],
-    ["So write the smallest and the greatest number.", [{"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "shade": [[550000, 650000, "y"]], "lab": [500000, 600000, 700000]}, {"k": "line", "lo": 649997, "hi": 650001, "step": 1, "lab": [649997, 649998, 650000, 650001], "ask": [649999]}]]
-   ],
-   "write": [
-    {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "jumps": [[500000, 550000, "50,000"]], "lab": [500000, 600000, 700000]},
-    {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "jumps": [[600000, 650000, "50,000"]], "shade": [[550000, 650000, "y"]], "lab": [500000, 600000, 700000, 650000]},
-    {"k": "line", "lo": 649997, "hi": 650001, "step": 1, "lab": [649997, 649998, 650000, 650001], "ask": [649999], "jumps": [[650000, 649999, "1 less"]], "pts": [[650000]]},
-    [{"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "shade": [[550000, 650000, "y"]], "lab": [500000, 600000, 700000], "pts": [[550000, "550,000", "b"]]}, {"k": "line", "lo": 649997, "hi": 650001, "step": 1, "lab": [649997, 649998, 650000, 650001], "pts": [[649999, "649,999", "b"]]}]
-   ]
-  }
+  "answer": "0, 1, 2, 3 and 4. 653,000 rounds to 700,000.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6?3,000"]}]], "write": [{"k": "eq", "rows": ["6?3,000"]}, {"k": "eq", "rows": ["6?3,000"]}, {"k": "eq", "rows": ["6?3,000"]}, {"k": "eq", "rows": ["603,000", "613,000", "623,000", "633,000", "643,000"]}]}
  },
  "pre-2": {
   "goal": "We find: the number halfway between 20,000 and 30,000.",
@@ -442,6 +425,7 @@
   "answer": "96; 108. The cafe needs 9 boxes."
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "The hundred thousands are the same. Which place do we compare next?"},
   "goal": "We find: the greater number, 407,980 or 470,980.",
   "steps": [
    "Line up the places. Start at the greatest place.",
@@ -467,7 +451,7 @@
   }
  },
  "warm-1": {
-  "goal": "We find: 245 + 368 = .",
+  "goal": "We find: 245 + 368 = ?",
   "steps": [
    "Write 245 over 368, ones under ones.",
    "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
@@ -529,20 +513,40 @@
   ]
  },
  "youdo-11": {
-  "goal": "We find: 46,538 rounded to the nearest 1,000.",
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
+  "goal": "We find: 480,000 rounded to the nearest 100,000.",
   "steps": [
-   "46,538 is between 46,000 and 47,000.",
-   "Mark halfway: 46,500.",
-   "46,538 is after halfway.",
-   "46,538 is nearer 47,000 than 46,000.",
-   "So 46,538 rounds to 47,000. Circle c) 47,000."
+   "Circle the hundred thousands digit: 4.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "4 hundred thousands and 1 more is how many? || 5 hundred thousands.",
+   "Every digit to the right of the hundred thousands becomes 0.",
+   "So 480,000 rounds to 500,000."
   ],
-  "why": "46,538 is after halfway, 46,500, so it is nearer 47,000.",
+  "why": "480,000 is after halfway, 450,000, so it is nearer 500,000.",
   "say": [
-   "46,538 is between 46,000 and 47,000.",
-   "It is after halfway.",
-   "46,538 rounds to 47,000."
+   "8 is 5 or more.",
+   "Up the score.",
+   "480,000 rounds to 500,000."
   ],
-  "answer": "46,538 rounds to 47,000. Circle c) 47,000."
+  "answer": "480,000 rounds to 500,000."
+ },
+ "youdo-12": {
+  "asks": {"n": 4, "1": "How big must it be to round up to 400,000?"},
+  "goal": "We find: 3 numbers that round to 400,000.",
+  "steps": [
+   "The number starts with 3, so it must round up.",
+   "350,000 is halfway. It rounds up.",
+   "Pick 360,000.",
+   "So 360,000 rounds to 400,000. There are other ways too."
+  ],
+  "why": "Halfway or more rounds up.",
+  "say": [
+   "The ten thousands digit",
+   "must be 5 or more.",
+   "360,000"
+  ],
+  "answer": "360,000 · 389,500 · 351,200. Any number from 350,000 to 399,999.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["360,000"]}, {"k": "eq", "rows": ["360,000", "389,500", "351,200"]}]}
  }
 }

@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",
@@ -31,7 +31,7 @@
     {
      "id": "G5_Mental_calculations_and_estimation",
      "title": "Mental calculations and estimation",
-     "week": "W26",
+     "week": "W27",
      "codes": [
       "5.OA.A.2",
       "4.NBT.A.3"
@@ -58,7 +58,7 @@
     {
      "id": "G5_Order_of_operations",
      "title": "Order of operations",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "5.OA.A.1"
      ],
@@ -114,7 +114,7 @@
     {
      "id": "G5_Form_ordered_pairs",
      "title": "Form ordered pairs from corresponding terms",
-     "week": "W29",
+     "week": "W28",
      "codes": [
       "5.OA.B.3"
      ],
@@ -193,8 +193,8 @@
      "name": "Version A",
      "paper": "domain-g5-oa/domain-pre.pdf",
      "key": "domain-g5-oa/domain-pre-key.pdf",
-     "pages": 2,
-     "minutes": 16,
+     "pages": 3,
+     "minutes": 18,
      "items": [
       {
        "id": "DOMAIN_G5_OA-domain-pre-1",
@@ -335,7 +335,7 @@
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
         "url": "/lessons/g5-order-of-operations/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "Q",
         "slug": "g5-order-of-operations"
@@ -557,7 +557,7 @@
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
         "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "big",
         "slug": "g5-form-ordered-pairs-from-corresponding-terms"
@@ -626,6 +626,57 @@
          "weeks": "W26-W29"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G5_OA-domain-pre-9",
+       "n": 9,
+       "ccss": [
+        "5.OA.B.3"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.B.3",
+       "prompt": "Draw a dot for each pair: (1, 2), (2, 4), (3, 6).",
+       "form_prompt": "Draw a dot for each pair: (1, 2), (2, 4), (3, 6). (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "(1, 2); (2, 4); (3, 6)",
+       "answer_full": "dots at (1, 2), (2, 4) and (3, 6)",
+       "points": 1,
+       "help": "Say: \"Draw a dot for each pair: (1, 2), (2, 4), (3, 6).\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a dot for each pair: (1, 2), (2, 4), (3, 6).\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-9.png",
+       "source_lesson": {
+        "id": "G5_Form_ordered_pairs",
+        "title": "Form ordered pairs from corresponding terms",
+        "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
+        "week": "W28",
+        "problem": "New question",
+        "helper": "TP",
+        "slug": "g5-form-ordered-pairs-from-corresponding-terms"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W26-W29"
+        }
+       ]
       }
      ],
      "week": "W29"
@@ -634,8 +685,8 @@
      "name": "Version B",
      "paper": "domain-g5-oa/domain-post.pdf",
      "key": "domain-g5-oa/domain-post-key.pdf",
-     "pages": 2,
-     "minutes": 16,
+     "pages": 3,
+     "minutes": 18,
      "items": [
       {
        "id": "DOMAIN_G5_OA-domain-post-1",
@@ -776,7 +827,7 @@
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
         "url": "/lessons/g5-order-of-operations/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "Q",
         "slug": "g5-order-of-operations"
@@ -997,7 +1048,7 @@
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
         "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "big",
         "slug": "g5-form-ordered-pairs-from-corresponding-terms"
@@ -1065,6 +1116,57 @@
          "weeks": "W26-W29"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G5_OA-domain-post-9",
+       "n": 9,
+       "ccss": [
+        "5.OA.B.3"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.B.3",
+       "prompt": "Draw a dot for each pair: (1, 3), (2, 4), (3, 5).",
+       "form_prompt": "Draw a dot for each pair: (1, 3), (2, 4), (3, 5). (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "(1, 3); (2, 4); (3, 5)",
+       "answer_full": "dots at (1, 3), (2, 4) and (3, 5)",
+       "points": 1,
+       "help": "Say: \"Draw a dot for each pair: (1, 3), (2, 4), (3, 5).\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a dot for each pair: (1, 3), (2, 4), (3, 5).\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-9.png",
+       "source_lesson": {
+        "id": "G5_Form_ordered_pairs",
+        "title": "Form ordered pairs from corresponding terms",
+        "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
+        "week": "W28",
+        "problem": "New question",
+        "helper": "TP",
+        "slug": "g5-form-ordered-pairs-from-corresponding-terms"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W26-W29"
+        }
+       ]
       }
      ],
      "week": "W29"
@@ -1078,10 +1180,10 @@
  "blocks": [
   {
    "id": "2",
-   "weeks": "W26-W29"
+   "weeks": "W27-W29"
   }
  ],
- "pre_week": "W26",
+ "pre_week": "W27",
  "post_week": "W29",
  "standards_taught": [
   "5.OA.A.1",

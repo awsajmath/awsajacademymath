@@ -92,8 +92,8 @@ L = dict(
              work=LIST("15:") + LIST("10:") + S("Common: □ □ □"), a="30, 60, 90"),
         dict(stars=3, prompt="Scott uses 3 cm blocks. Dana uses 8 cm blocks. Their towers are the same height, taller than 50 cm and shorter than 100 cm. How tall?",
              work=LIST("3:", 24) + LIST("8:", 24) + S("□ cm or □ cm"), a="72 cm or 96 cm (common multiples of 3 and 8 are 24, 48, 72, 96)."),
-        dict(stars=3, prompt="Hot dogs come in packs of 10. Buns come in packs of 8. What is the smallest number of each you can buy to have the same number?",
-             work=S("Same number: □", "Packs of hot dogs: □ &nbsp; Packs of buns: □"), a="40: 4 packs of hot dogs and 5 packs of buns."),
+        dict(stars=3, prompt="Forks come in packs of 10. Spoons come in packs of 8. What is the smallest number of each you can buy to have the same number?",
+             work=S("Same number: □", "Packs of forks: □ &nbsp; Packs of spoons: □"), a="40: 4 packs of forks and 5 packs of spoons."),
     ],
     exit=[
         dict(wide=True, prompt="Find the first three common multiples of 4 and 8.",
@@ -122,7 +122,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Jassim's method:</b> adding on the product misses 12 and 36.</li><li><b>Times-table slips:</b> check on the times table square.</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Is 28 in the 4 times table? In the 7 times table?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Times table square on every desk.</p>
-<h4>Skip if overloaded</h4><p>Protect: listing multiples and ringing the common ones. Leave ★★★ (towers, hot dogs) until lists are secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: listing multiples and ringing the common ones. Leave ★★★ (towers, forks) until lists are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 and 8: 8, 16, 24. Shows: the first common multiple is not the product (32).</li><li>Every 4 and every 6 days: 12 days. Shows: uses the first common multiple in context.</li></ul>
 <h4>Show call</h4><p>Lulwa says: “4 × 10 = 40, so the common multiples of 4 and 10 are 40, 80, 120.” “What did Lulwa miss?” (20 and 60.) Then true or false: “Any two numbers have common multiples that never run out.” (True.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -216,7 +216,7 @@ for p, g in zip(L["youdo"], [
         watch="Answering 48. “Is 48 taller than 50?”", reveals="Applies common multiples with limits. Skip if overloaded."),
     _gd(point="★★★ First common multiple in context: 40.",
         steps="1. Count in 10s. 2. Count in 8s. 3. First match: 40. 4. Packs: 40 ÷ 10, 40 ÷ 8.",
-        tell="“Same number of hot dogs and buns. Find the first match.”",
+        tell="“Same number of forks and spoons. Find the first match.”",
         ell="Teach “packs of” with a picture.", tier2="Draw packs of 10 and 8 until they match.",
         watch="Answering 80 (10 × 8). “Is there a smaller match?”", reveals="Uses the first common multiple in context. Skip if overloaded."),
 ]): p["guide"] = g
@@ -269,7 +269,7 @@ upgrade28(L,
               "In this problem we decide who is right: Jassim or Reem.", "In this problem we find the first common multiple of 6 and 8."],
         youdo=["In this problem we ring the common multiples of 2 and 3.", "In this problem we check if 36 is a common multiple of 4 and 9.", "",
                "In this problem we write 5 common multiples of 3 and 12.", "In this problem we sort numbers into the Venn diagram.", "",
-               "In this problem we find the tower heights between 50 cm and 100 cm.", "In this problem we find the smallest same number of hot dogs and buns."],
+               "In this problem we find the tower heights between 50 cm and 100 cm.", "In this problem we find the smallest same number of forks and spoons."],
         exit=["In this problem we find 3 common multiples of 4 and 8.", "In this problem we find when Nia and Khadija next play on the same day."]),
     tools=dict(
         prereq=[[MC(7)], [MC(6, hit=[4, 6])], [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}]],

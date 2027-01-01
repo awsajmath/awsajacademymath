@@ -125,6 +125,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Which socks are the same color?"},
   "goal": "We find: the 2 socks that match.",
   "steps": [
    "Look at the 3 socks.",
@@ -311,6 +312,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "How many pairs are there?"},
   "goal": "We find: the pairs of socks.",
   "steps": [
    "Look at the 4 socks.",
@@ -361,29 +363,21 @@
   }
  },
  "youdo-2": {
-  "goal": "We find: the pairs of socks.",
+  "goal": "We find: if 7 cubes is odd or even.",
   "steps": [
-   "Look at the 8 socks.",
-   "Find 2 socks that match. Loop them.",
-   "So there are 4 pairs. Loop each pair."
+   "Look at the 7 cubes.",
+   "Loop each pair. Is one left over?",
+   "1 cube has no partner. Odd or even?",
+   "So 7 is odd. Circle odd."
   ],
-  "why": "A pair is 2 socks that match.",
+  "why": "3 pairs and 1 left over, so 7 is odd.",
   "say": [
-   "Find 2 the same.",
-   "Loop them.",
-   "4 pairs."
+   "3 pairs.",
+   "1 cube left over.",
+   "7 is odd."
   ],
-  "answer": "4 loops, each round 2 socks of one color.",
-  "pic": {
-   "fp": "127c3zc",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-12, -12, 792, 124]},
-    {"k": "own", "crop": [-12, -12, 792, 124], "marks": [["path", "M37.8 9.5h106.23999999999998a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.23999999999998a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "y"]]},
-    {"k": "own", "crop": [-12, -12, 792, 124], "marks": [["path", "M37.8 9.5h106.23999999999998a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.23999999999998a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "b"], ["path", "M235.8 9.5h106.24000000000001a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.24000000000001a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "b"], ["path", "M433.8 9.5h106.23999999999995a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.23999999999995a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "b"], ["path", "M631.8 9.5h106.24000000000001a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.24000000000001a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "b"]]}
-   ]
-  }
+  "answer": "3 pairs and 1 left over. 7 is odd.",
+  "pic": {"fp": "t0a99r", "first": true, "see": [], "write": [{"k": "own", "crop": [-6, -6, 358, 262]}, {"k": "own", "crop": [-6, -6, 358, 262], "marks": [["path", "M68 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["path", "M118 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["path", "M168 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"]]}, {"k": "own", "crop": [-6, -6, 358, 262], "marks": [["path", "M68 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["path", "M118 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["path", "M168 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["ring", 200, 6, 46, 46]]}, {"k": "own", "crop": [-6, -6, 358, 262], "marks": [["path", "M68 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["path", "M118 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["path", "M168 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["ring", 200, 6, 46, 46], ["path", "M200 130h134a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-134a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "youdo-3": {
   "goal": "We find: the pairs of socks.",
@@ -411,34 +405,24 @@
   }
  },
  "exit-0": {
-  "goal": "We find: if 6 is odd or even, then 7.",
+  "goal": "We find: which group is even and which group is odd.",
   "steps": [
-   "Look at the 6 cubes.",
-   "Loop each pair. Is one alone?",
-   "Put in 1 more cube. Pair again.",
-   "So 6 is even. 7 is odd."
+   "Loop the pairs. 5 cubes: 2 pairs.",
+   "1 cube is left over. Is 5 odd or even?",
+   "5 is odd. Now loop the 8 cubes.",
+   "So 8 is even. 4 pairs, none left over."
   ],
-  "why": "6 makes 3 pairs, none left. 7 makes 3 pairs and 1 left over.",
+  "why": "Even: all have a partner. Odd: 1 is left over.",
   "say": [
-   "6: 3 pairs.",
-   "6 is even.",
-   "7: 1 left over.",
-   "7 is odd."
+   "5: one left over. Odd.",
+   "8: all have a partner. Even."
   ],
-  "answer": "6 is even: 3 pairs, none left over. 7 is odd: 3 pairs and 1 left over.",
-  "pic": {
-   "fp": "19x8z7o",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -40, 780, 194]},
-    {"k": "own", "crop": [-8, -40, 780, 194], "marks": [["path", "M30 8h18a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-18a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "y"], ["path", "M100 8h18a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-18a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "y"], ["path", "M170 8h18a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-18a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "y"]]},
-    {"k": "own", "crop": [-8, -40, 780, 194], "marks": [["path", "M30 8h18a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-18a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "y"], ["path", "M100 8h18a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-18a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "y"], ["path", "M170 8h18a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-18a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "y"], ["paint", "M227.2 17.2h43.7v43.7h-43.7Z", "b", 1], ["ring", 219, 9, 60, 60]]},
-    {"k": "own", "crop": [-8, -40, 780, 194], "marks": [["path", "M30 8h18a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-18a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "y"], ["path", "M100 8h18a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-18a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "y"], ["path", "M170 8h18a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-18a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "y"], ["paint", "M227.2 17.2h43.7v43.7h-43.7Z", "b", 1], ["ring", 219, 9, 60, 60], ["t", 497, -13, "6", "b", 30], ["t", 685, -13, "7", "b", 30], ["path", "M430 13h134a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-134a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"], ["path", "M618 13h134a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-134a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "8 is even: 4 pairs. 5 is odd: 2 pairs and 1 left over.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["ring", 9, 8, 50, 112, "y"], ["ring", 69, 8, 50, 112, "y"]], "crop": [-8, -8, 682, 176.0]}, {"k": "own", "marks": [["ring", 9, 8, 50, 112, "y"], ["ring", 69, 8, 50, 112, "y"], ["ring", 129, 9, 50, 50, "r"]], "crop": [-8, -8, 682, 176.0]}, {"k": "own", "marks": [["ring", 9, 8, 50, 112, "y"], ["ring", 69, 8, 50, 112, "y"], ["ring", 129, 9, 50, 50, "r"], ["t", 154, 146, "odd", "k", 30], ["ring", 367, 8, 50, 112, "y"], ["ring", 427, 8, 50, 112, "y"], ["ring", 487, 8, 50, 112, "y"], ["ring", 547, 8, 50, 112, "y"]], "crop": [-8, -8, 682, 176.0]}, {"k": "own", "marks": [["ring", 9, 8, 50, 112, "y"], ["ring", 69, 8, 50, 112, "y"], ["ring", 129, 9, 50, 50, "r"], ["t", 154, 146, "odd", "k", 30], ["ring", 367, 8, 50, 112, "y"], ["ring", 427, 8, 50, 112, "y"], ["ring", 487, 8, 50, 112, "y"], ["ring", 547, 8, 50, 112, "y"], ["ring", 354, -4, 316, 136, "b"], ["t", 512, 150, "even", "b", 30]], "crop": [-8, -8, 682, 176.0]}]
  },
  "youdo-4": {
+  "asks": {"n": 3, "2": "Which color sock is alone?"},
   "goal": "We find: the sock with no partner.",
   "steps": [
    "Look at the 5 socks.",
@@ -463,57 +447,56 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: if 7 cubes is odd or even.",
+  "goal": "We find: the pairs of socks.",
   "steps": [
-   "Look at the 7 cubes.",
-   "Loop each pair. Is one left over?",
-   "1 cube has no partner. Odd or even?",
-   "So 7 is odd. Circle odd."
+   "Look at the 8 socks.",
+   "Find 2 socks that match. Loop them.",
+   "So there are 4 pairs. Loop each pair."
   ],
-  "why": "3 pairs and 1 left over, so 7 is odd.",
+  "why": "A pair is 2 socks that match.",
   "say": [
-   "3 pairs.",
-   "1 cube left over.",
-   "7 is odd."
+   "Find 2 the same.",
+   "Loop them.",
+   "4 pairs."
   ],
-  "answer": "3 pairs and 1 left over. 7 is odd.",
-  "pic": {
-   "fp": "t0a99r",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -6, 358, 262]},
-    {"k": "own", "crop": [-6, -6, 358, 262], "marks": [["path", "M68 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["path", "M118 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["path", "M168 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"]]},
-    {"k": "own", "crop": [-6, -6, 358, 262], "marks": [["path", "M68 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["path", "M118 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["path", "M168 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["ring", 200, 6, 46, 46]]},
-    {"k": "own", "crop": [-6, -6, 358, 262], "marks": [["path", "M68 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["path", "M118 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["path", "M168 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["ring", 200, 6, 46, 46], ["path", "M200 130h134a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-134a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "4 loops, each round 2 socks of one color.",
+  "pic": {"fp": "127c3zc", "first": true, "see": [], "write": [{"k": "own", "crop": [-12, -12, 792, 124]}, {"k": "own", "crop": [-12, -12, 792, 124], "marks": [["path", "M37.8 9.5h106.23999999999998a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.23999999999998a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "y"]]}, {"k": "own", "crop": [-12, -12, 792, 124], "marks": [["path", "M37.8 9.5h106.23999999999998a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.23999999999998a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "b"], ["path", "M235.8 9.5h106.24000000000001a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.24000000000001a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "b"], ["path", "M433.8 9.5h106.23999999999995a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.23999999999995a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "b"], ["path", "M631.8 9.5h106.24000000000001a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.24000000000001a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "b"]]}]}
  },
  "youdo-6": {
-  "goal": "We find: if 8 apples is odd or even.",
+  "asks": {"n": 4, "1": "Which groups have no ball left over?"},
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Look at the 8 apples.",
-   "Join 1 apple on top to 1 under.",
-   "Join them all. Is one left over?",
-   "So 8 is even. Circle even."
+   "Make pairs in each group.",
+   "4, 6 and 8 have no ball left over.",
+   "5 and 7 have 1 left over. They are odd.",
+   "So the even groups are 4, 6 and 8."
   ],
-  "why": "Every apple has a partner, so 8 is even.",
+  "why": "Even groups make pairs with none left over.",
   "say": [
-   "4 pairs.",
-   "None left over.",
-   "8 is even."
+   "Loop the pairs.",
+   "Look for one left over.",
+   "The even groups are 4,",
+   "6 and 8."
   ],
-  "answer": "4 pairs. 8 is even.",
-  "pic": {
-   "fp": "i9ppcs",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -6, 364, 296]},
-    {"k": "own", "crop": [-6, -6, 364, 296], "marks": [["line", 33, 53.6, 42.6, 93.6, "o"]]},
-    {"k": "own", "crop": [-6, -6, 364, 296], "marks": [["line", 33, 53.6, 42.6, 93.6, "o"], ["line", 115, 53.6, 124.6, 93.6, "o"], ["line", 197, 53.6, 206.6, 93.6, "o"], ["line", 279, 53.6, 288.6, 93.6, "o"]]},
-    {"k": "own", "crop": [-6, -6, 364, 296], "marks": [["line", 33, 53.6, 42.6, 93.6, "b"], ["line", 115, 53.6, 124.6, 93.6, "b"], ["line", 197, 53.6, 206.6, 93.6, "b"], ["line", 279, 53.6, 288.6, 93.6, "b"], ["path", "M15 164h134a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-134a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "There are 3 even groups: 4, 6 and 8.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own", "marks": [["oval", 16, 6, 184, 144, "k"], ["oval", 432, 6, 200, 144, "k"], ["oval", 326, 162, 248, 144, "k"]]}, {"k": "own", "marks": [["oval", 16, 6, 184, 144, "k"], ["oval", 432, 6, 200, 144, "k"], ["oval", 326, 162, 248, 144, "k"], ["ring", 246.8, 20.1, 138.5, 106.5], ["ring", 101.2, 178.1, 181.1, 106.5]]}, {"k": "own", "marks": [["oval", 16, 6, 184, 144, "k"], ["oval", 432, 6, 200, 144, "k"], ["oval", 326, 162, 248, 144, "k"]]}]}
+ },
+ "youdo-7": {
+  "asks": {"n": 4, "1": "Is 5 even or odd?"},
+  "goal": "We find: an odd group and an even group to draw.",
+  "steps": [
+   "Draw 5 dots. Make pairs.",
+   "There are 2 pairs and 1 left over. 5 is odd.",
+   "Draw 4 dots. There are 2 pairs and none left over.",
+   "So 5 is odd and 4 is even."
+  ],
+  "why": "Even means everyone has a partner.",
+  "say": [
+   "Loop the pairs.",
+   "Odd has 1 left over.",
+   "5 is odd and 4 is even."
+  ],
+  "answer": "5 is odd and 4 is even. Odd: 1, 3, 5, 7, 9. Even: 2, 4, 6, 8, 10.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["ring", 80.3, 42.3, 49.4, 101.4], ["ring", 132.3, 42.3, 49.4, 101.4]]}, {"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["ring", 80.3, 42.3, 49.4, 101.4], ["ring", 132.3, 42.3, 49.4, 101.4], ["ring", 183.3, 41.3, 51.4, 51.4]]}, {"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M412.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["ring", 406.3, 42.3, 49.4, 101.4], ["ring", 458.3, 42.3, 101.4, 49.4]]}, {"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M412.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}]}
  }
 }

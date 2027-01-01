@@ -44,9 +44,14 @@
 .pp-kb button{flex:1;min-height:64px;font:700 24px Lexend,sans-serif;border-radius:12px;border:3px solid #1F4E8C;background:#fff;color:#1F4E8C;cursor:pointer}
 .pp-kb button.pp-go{background:#1F4E8C;color:#fff}
 .pp-kb button:disabled{opacity:.35;cursor:default}
-.pp-ans.answer{position:static;margin-top:10px;display:flex;align-items:center;gap:16px;background:#fff5f5;border:3px solid #C62828;color:#C62828;border-radius:12px;padding:8px 16px;font:700 32px Lexend,sans-serif}
+.pp-ans.answer{position:static;transform:none;margin-top:10px;display:flex;align-items:center;gap:16px;background:#fff5f5;border:3px solid #C62828;color:#C62828;border-radius:12px;padding:8px 16px;font:700 32px Lexend,sans-serif}
 .pp-ans.answer[hidden]{display:none}
+.pp-kp:has(.pp-ans:not([hidden])){padding-bottom:46px}   /* the slide's corner buttons sit below the answer */
+.pp-ans.answer.pp-longans{font-size:22px;line-height:1.3;padding:6px 14px}
 .pp-ans .pp-box i{width:64px;height:76px;font-size:52px}
+.pp-ans:has(.pp-box i:nth-of-type(5)) .pp-box i{width:42px;height:60px;font-size:40px}
+.pp-ans:has(.pp-box i:nth-of-type(7)) .pp-box i{width:36px;height:54px;font-size:34px}
+.pp-kp:has(.pp-longans:not([hidden])) .pp-steps{gap:1px;overflow-y:auto}
 /* the picture acts with the step, in the step's color */
 .pp-fig .pp-lit{stroke:var(--lc)!important;stroke-width:5px!important;filter:drop-shadow(0 0 5px var(--lc))}
 .pp-fig .pp-lit.pp-lit-old{stroke-width:3px!important;filter:none}
@@ -83,6 +88,8 @@
 .pp-pick{display:inline-block;border:3px solid #8a939d;border-radius:40px;padding:0 24px;margin:0 8px;line-height:1.3}
 .pp-done .pp-pick.pp-right{border-color:#C62828;color:#C62828;outline:4px solid #C62828;outline-offset:3px}
 .pp-wline{flex:none;height:90px;border-bottom:4px solid #333;margin:10px 60px 14px}
+.pp-wl{display:inline-block;width:9em;max-width:70%;height:1em;border-bottom:4px solid #333}
+.pp-draw{flex:1;min-height:320px;margin:10px 40px 20px;border:4px solid #8a939d;border-radius:20px}
 .pp-isvg{display:inline-block;vertical-align:middle}.pp-isvg svg{width:auto;height:120px}
 .pp-aline{flex-wrap:wrap;row-gap:8px}
 /* grids, graphs and charts (Tim, 4 Dec, mockup C, question left): the question and its boxes in a left column, the
@@ -155,3 +162,10 @@ section[data-sec="Homework"] .pp-hascircle .pp-ch{padding-top:12px}
 /* a quick fact with a picture: the picture in the middle, as big as the room allows */
 section[data-sec="Homework"] .pp-fpic{flex:1 1 0;min-height:0;display:flex;align-items:center;justify-content:center}
 section[data-sec="Homework"] .pp-fpic svg{width:100%!important;height:100%!important;max-width:none!important;max-height:380px!important}
+
+/* a challenge task: its picture is the whole slide */
+#stage section.pp-full>.bar{display:none}#stage section.pp-full>.pp-body{position:absolute;inset:0;margin:0;padding:0}
+.pp-full .pp-pic img{width:100%;height:100%;border-radius:0;box-shadow:none}
+/* a long answer in the steps wraps in its panel, so the question keeps its room; long choices go under each other */
+.pp-kp{min-width:0}.pp-sc.pp-long{white-space:normal;min-width:0;overflow-wrap:break-word}.pp-step:has(.pp-long){flex-wrap:wrap}
+.pp-circle.pp-stack{flex-direction:column;align-items:flex-start;justify-content:space-evenly;gap:8px;line-height:1.2}

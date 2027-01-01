@@ -1,0 +1,370 @@
+{
+ "id": "G4_10_100_1000_10000_100000_more_or_less",
+ "module": "g4_10_100_1000_10000_100000_more_or_less",
+ "gap": "The Exit has a count in 1,000s with a mistake to find. No I Do shows a count or finds a mistake in one.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"The numbers go down by 1,000. Find the mistake. Write the correct number.\", svg=__import__(\"defs._yb42_dec\", fromlist=[\"x\"]).cards([\"32,368\", \"31,368\", \"30,368\", \"28,368\"], h=84, fs=40, gap=26), work=AN(fr(\"It should be {B}.\"), \"29,368\"), a=\"29,368 (not 28,368)\", notes=\"Check each jump. 32,368 to 31,368 to 30,368 is right. 30,368 − 1,000: exchange 1 ten thousand for 10 thousands. 29,368.\")",
+   "g": {
+    "intro": "In this problem we find a mistake in a count.",
+    "teach": "1,000 less than 30,368 is 29,368. There are 0 thousands, so we exchange 1 ten thousand for 10 thousands.",
+    "how": [
+     "Check each jump: is it 1,000 less?",
+     "32,368, 31,368, 30,368: right.",
+     "30 thousands − 1 thousand = 29 thousands.",
+     "Fix it: 29,368, not 28,368."
+    ],
+    "say": "Each jump is *1,000 less*. / 30 thousands take away 1 thousand / is 29 thousands. | It should be [29,368], / not 28,368.",
+    "tier": "Smaller: 1,000 less than 5,368 first (4,368). Then 1,000 less than 30,368.",
+    "watch": "Saying 28,368 is right. Response: “Count back 1 thousand from 30 thousand. What comes next?”",
+    "concrete": [
+     "Build 30,368 with place value counters.",
+     "Exchange 1 ten thousand for 10 thousands.",
+     "Take away 1 thousand. Read 29,368."
+    ],
+    "visual": [
+     "Draw a number line. Mark 32,368, 31,368 and 30,368.",
+     "Draw a jump of − 1,000 each time. Land on 29,368."
+    ],
+    "words": "Look at the thousands: 32, 31, 30. What comes next? Check every jump.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 28368,
+      "to": 32368,
+      "step": 1000,
+      "labels": "all"
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": "30368"
+     },
+     {
+      "k": "arrowcards",
+      "n": 30368,
+      "split": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Each jump is 1,000 less, so watch the thousands: 32, 31, 30.",
+    "ask": "Which number is wrong?",
+    "right": "28,368. It should be 29,368.",
+    "mistake": "Says all are right: does not check the last jump."
+   },
+   "steps": {
+    "goal": "We find: the mistake in 32,368, 31,368, 30,368, 28,368.",
+    "steps": [
+     "Each jump takes away 1,000.",
+     "32,368 to 31,368 to 30,368 is right.",
+     "30,368 − 1,000: there are 0 thousands. Exchange 1 ten thousand for 10 thousands.",
+     "Now take away 1 thousand: 10 − 1 = 9 thousands.",
+     "So it should be 29,368, not 28,368."
+    ],
+    "why": "30 thousands take away 1 thousand is 29 thousands.",
+    "say": [
+     "Each jump is 1,000 less.",
+     "I exchange.",
+     "It should be 29,368."
+    ],
+    "answer": "It should be 29,368.",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Build 30,368 with counters. How many thousands do you see?",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "TTh": 3,
+          "H": 3,
+          "T": 6,
+          "O": 8
+         }
+        ]
+       }
+      ],
+      [
+       "There are 0 thousands. Exchange 1 ten thousand for 10 thousands.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "TTh": 2,
+          "Th": 10,
+          "H": 3,
+          "T": 6,
+          "O": 8
+         }
+        ],
+        "add": {
+         "Th": 10
+        }
+       }
+      ],
+      [
+       "Take away 1 thousand. Read the number that is left.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "TTh": 2,
+          "Th": 10,
+          "H": 3,
+          "T": 6,
+          "O": 8
+         }
+        ],
+        "gone": {
+         "Th": 1
+        }
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the thousands: 32, 31, 30. What comes next?",
+       {
+        "k": "cards",
+        "items": [
+         "32,368",
+         "31,368",
+         "30,368",
+         "28,368"
+        ],
+        "w": 4
+       }
+      ],
+      [
+       "Each jump must be 1,000 less. The first 2 jumps are right.",
+       {
+        "k": "open",
+        "stops": [
+         "32,368",
+         "31,368",
+         "30,368",
+         "?"
+        ],
+        "jumps": [
+         [
+          0,
+          1,
+          "− 1,000"
+         ],
+         [
+          1,
+          2,
+          "− 1,000"
+         ]
+        ]
+       }
+      ],
+      [
+       "So jump 1,000 back from 30,368. Where do you land?",
+       {
+        "k": "open",
+        "stops": [
+         "32,368",
+         "31,368",
+         "30,368",
+         "?"
+        ],
+        "jumps": [
+         [
+          0,
+          1,
+          "− 1,000"
+         ],
+         [
+          1,
+          2,
+          "− 1,000"
+         ],
+         [
+          2,
+          3,
+          "− 1,000"
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "cards",
+        "items": [
+         "32,368",
+         "31,368",
+         "30,368",
+         "28,368"
+        ],
+        "w": 4
+       },
+       {
+        "k": "open",
+        "stops": [
+         "start",
+         "next"
+        ],
+        "jumps": [
+         [
+          0,
+          1,
+          "− 1,000"
+         ]
+        ]
+       }
+      ],
+      {
+       "k": "open",
+       "stops": [
+        "32,368",
+        "31,368",
+        "30,368",
+        "28,368"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "− 1,000"
+        ],
+        [
+         1,
+         2,
+         "− 1,000"
+        ]
+       ]
+      },
+      {
+       "k": "tab",
+       "first": true,
+       "head": [
+        "",
+        "TTh",
+        "Th",
+        "H",
+        "T",
+        "O"
+       ],
+       "rows": [
+        [
+         "30,368",
+         "3",
+         "0",
+         "3",
+         "6",
+         "8"
+        ],
+        [
+         "exchange",
+         "2",
+         "10",
+         "3",
+         "6",
+         "8"
+        ]
+       ],
+       "hc": [
+        1,
+        2
+       ]
+      },
+      {
+       "k": "tab",
+       "first": true,
+       "head": [
+        "",
+        "TTh",
+        "Th",
+        "H",
+        "T",
+        "O"
+       ],
+       "rows": [
+        [
+         "30,368",
+         "3",
+         "0",
+         "3",
+         "6",
+         "8"
+        ],
+        [
+         "exchange",
+         "2",
+         "10",
+         "3",
+         "6",
+         "8"
+        ],
+        [
+         "− 1,000",
+         "2",
+         "9",
+         "3",
+         "6",
+         "8"
+        ]
+       ],
+       "hc": [
+        2
+       ]
+      },
+      [
+       {
+        "k": "open",
+        "stops": [
+         "32,368",
+         "31,368",
+         "30,368",
+         "29,368"
+        ],
+        "jumps": [
+         [
+          0,
+          1,
+          "− 1,000"
+         ],
+         [
+          1,
+          2,
+          "− 1,000"
+         ],
+         [
+          2,
+          3,
+          "− 1,000"
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "It should be {b:29,368}",
+          40
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "4 number cards, 1 place value chart, counters"
+  }
+ }
+}

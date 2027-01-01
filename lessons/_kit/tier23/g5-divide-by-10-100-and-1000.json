@@ -25,6 +25,10 @@
   "801bbf6837": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "93a6ee2040": "Fewer: do 20.7 ÷ 100 only. Say the number of places first.",
   "eeb94f487d": "Fewer: do the first 2 steps only: 586 ÷ 10, then ÷ 10.",
-  "edb2057a61": "Smaller: 306 ÷ 100 first (3.06). Then 3,006 ÷ 100."
+  "edb2057a61": "Smaller: 306 ÷ 100 first (3.06). Then 3,006 ÷ 100.",
+  "6daba3bb27": "Give the first number. The student finds the rest, then tries a different first number.",
+  "877dd8072c": "Give the first number. The student finds the rest, then tries a different first number.",
+  "336cfdb674": "Smaller: 3.2 ÷ 10 = 0.32 first. Then move 1 more place: 0.032.",
+  "acfe48272f": "Give the first step: 4.5 ÷ 10 = 0.45 is written. Student moves 1 more place."
  }
 }

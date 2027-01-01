@@ -1,0 +1,166 @@
+{
+ "id": "G2_Compare_numbers_to_1000",
+ "module": "g2_compare_numbers_to_1000",
+ "gap": "Exit 2 needs the ones (454 and 450). No I Do had the same hundreds and the same tens.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, svg=__import__('svg').stack(pvt2(401, 426), pvt2(426, 423), gap=26).replace('<svg ', '<svg data-write=\"1\" ', 1), work='', a=\"401 &lt; 426 · 426 &gt; 423\")",
+   "g": {
+    "intro": "In this problem the hundreds are the same.",
+    "teach": "Same hundreds? Compare the tens. Same tens too? Compare the ones.",
+    "how": [
+     "401 and 426: hundreds the same. Tens: 0 and 2. Write <.",
+     "426 and 423: hundreds and tens the same.",
+     "Ones: 6 and 3. 6 is more. Write >."
+    ],
+    "say": "Same hundreds: compare the *tens*. / 401 [<] 426. | Same tens too: / compare the *ones*. / 426 [>] 423.",
+    "tier": "Do 401 and 426 only. Cover the hundreds: they are the same.",
+    "watch": "Writing > for 401 and 426. Response: “The hundreds are the same. Look at the tens: 0 and 2.”",
+    "concrete": [
+     "Build 401 and 426. The flats are the same. Compare the rods: 0 and 2.",
+     "Build 426 and 423. The flats and rods are the same.",
+     "Compare the cubes: 6 and 3."
+    ],
+    "visual": [
+     "Point to each column from the left.",
+     "Cross out the columns that are the same.",
+     "Circle the first column that is different."
+    ],
+    "words": "Start at the left. Which column is different first?",
+    "best": [
+     {
+      "k": "pvchart",
+      "digits": 426
+     },
+     {
+      "k": "numberline",
+      "from": 400,
+      "to": 430,
+      "step": 1,
+      "labels": [
+       400,
+       410,
+       420,
+       430
+      ],
+      "marks": [
+       401,
+       423,
+       426
+      ]
+     },
+     {
+      "k": "base10",
+      "a": 426,
+      "op": "show"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Start at the left. Same? Go to the next column.",
+    "ask": "Which column is different first?",
+    "right": "401 < 426 · 426 > 423",
+    "mistake": "Stops at the tens for 426 and 423 and writes =."
+   },
+   "steps": {
+    "goal": "We find: <, > or = for each pair.",
+    "steps": [
+     "401 and 426: the hundreds are the same.",
+     "Compare the tens: 0 is less than 2. Write <.",
+     "426 and 423: the hundreds and the tens are the same.",
+     "Compare the ones: 6 is more than 3. Write >.",
+     "So 401 < 426 and 426 > 423."
+    ],
+    "why": "The first different column decides.",
+    "say": [
+     "Start at the left.",
+     "Same? Go to the next column."
+    ],
+    "answer": "401 < 426. 426 > 423.",
+    "boxes": [
+     "<",
+     ">"
+    ],
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       "401",
+       "426"
+      ],
+      "hl": [
+       "H"
+      ]
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        "401",
+        "426"
+       ],
+       "hl": [
+        "T"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "401 < 426"
+       ]
+      }
+     ],
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       "426",
+       "423"
+      ],
+      "hl": [
+       "H",
+       "T"
+      ]
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        "426",
+        "423"
+       ],
+       "hl": [
+        "O"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "426 > 423"
+       ]
+      }
+     ],
+     {
+      "k": "eq",
+      "rows": [
+       "401 < 426",
+       "426 > 423"
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "show": [
+    "<",
+    ">"
+   ],
+   "materials": "base ten blocks, 2 H T O charts"
+  }
+ }
+}

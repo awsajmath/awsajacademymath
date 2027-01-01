@@ -1,9 +1,9 @@
 {
  "slug": "g2-measure-and-estimate-in-inches-and-feet",
  "scripts": {
+  "0b5661c7f8": "Not enough ones. / I *exchange* 1 ten / for 10 ones. | 12 − 8 = [4]. / [4] − 2 = [2] tens. / 52 − 28 = [24].",
   "0212129c36": "The long hand on 12 / means *o'clock*. / The short hand is on [3]. | It is [3 o'clock].",
   "e94e3a5e3c": "*Even* numbers make pairs / with none left over. | 7 has [1] left over. / [12] is even.",
-  "1a6c5aa551": "3 *groups* of 4. / Multiply is equal groups. | 4, 8, [12]. / 3 × 4 = [12].",
   "acdbd4b5f6": "7 and 3 *make 10*, / so 7 tens and 3 tens / make 10 tens. | 70 + [30] = 100.",
   "3a9a094141": "I line up the ends. / The one that goes further / is *longer*. | [The pencil] / is longer.",
   "400b48e147": "A ruler counts / from [0]. | I start at [0].",
@@ -28,6 +28,11 @@
   "24d1c80dd5": "Each foot is / *12 inches*. | 12 + 12 = [24]. / 2 feet is [24] inches.",
   "4977c30583": "I line up the end / with *0*. / I read the other end. | The crayon is / [4] inches long.",
   "d8af7764bd": "7 and 3 *make 10*, / so 7 tens and [3] tens / make 10 tens. | 70 + [30] = 100.",
-  "dbebc1ff13": "All say 6. / The *unit* decides the size. / 6 rulers is about a bed. | It is about / [6 feet] long. / I circle [c]."
+  "dbebc1ff13": "All say 6. / The *unit* decides the size. / 6 rulers is about a bed. | It is about / [6 feet] long. / I circle [c].",
+  "2706e632c7": "I line up the end / with *0*. / I read the other end. | The crayon is / [3] inches long.",
+  "f8cf40d68a": "All say 5. / I look at the *unit*. | 5 rulers is about / as tall as a teacher. / I circle [5 feet].",
+  "9898d04c36": "A pencil is about 6 inches. / A bed is about 6 feet. | 5 to 7 inches: [a pencil]",
+  "3395333fe6": "1 foot is 12 inches. / 2 feet is 24 inches. | [15] inches",
+  "2984e8453d": "It starts at 0. / It ends at 7. / The spoon is [7] inches. | *6 rulers* is about a bed. / I circle [6 feet]."
  }
 }

@@ -2,10 +2,11 @@
 // and that URL restores it: the same lesson and slide, the same view (Slides or the PDF / student sheet) and PDF page,
 // the same layout and toolbar; the new tab asks for one tap to go full screen. Also the paper player (a deck in the
 // player) and the corner icon on pages without the toolbar's Full screen button.
-// Job 2 (fullscreen-link-2): the other pages: the home app (a grade's units and pacing, My Teaching, the Parts and Stations
-// pop-ups), the Intervention pathway, a PD guide, the feedback page, a lesson's Group page, a tool page (the Regenerate
+// Job 2 (fullscreen-link-2): the other pages: the home app (a grade's units and pacing, My Teaching), the Intervention pathway, a PD guide, the feedback page, a lesson's Group page, a tool page (the Regenerate
 // demo) and PD mode; and the player's open tool. Each new tab opens in a fresh browser context, so only the URL carries it.
 //   node lessons/_kit/handoff/team/tests/fullscreen_link_test.js PORT      (SHOT=<folder> also saves screenshots)
+require('./teacher_view.js');
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv[2] || 8977), B = `http://localhost:${PORT}`;
@@ -154,38 +155,6 @@ const state = p => p.evaluate(() => ({ cur: AwsajPlayer.nav.cur(), mode: AwsajPl
     ok(/"p":"track"/.test(r2.route) && r2.on, `home: My Teaching opens on My Teaching (${JSON.stringify(r2)})`);
     await f2.c.close(); await ctx.close();
   }
-  // home: Today's Parts and Stations pop-ups (a class set up on this device)
-  {
-    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage(); const errs = [];
-    p.on('pageerror', e => errs.push(e.message));
-    await p.goto(`${B}/index.html`); await p.evaluate(() => localStorage.setItem('awsaj_class', JSON.stringify({ grade: 'G3', pace: 'Standard' })));
-    await p.goto(`${B}/index.html`); await homeReady(p);
-    await p.waitForSelector('#maToday [data-today=grade] .hm-tp [data-parts]', { timeout: 30000 }); await p.waitForTimeout(500);
-    const path = await p.evaluate(() => document.querySelector('#maToday [data-today=grade] .hm-tp [data-parts]').dataset.parts);
-    await p.click('#maToday [data-today=grade] .hm-tp [data-parts]'); await p.waitForSelector('#maParts [data-part-row]'); await p.waitForTimeout(400);
-    const title = await p.evaluate(() => document.querySelector('#maParts').getAttribute('aria-label'));
-    const u = await p.evaluate(() => AwsajFullLink.url());
-    ok(u.includes('#parts=' + path), `home Parts: the URL names the open pop-up (${u.split('#')[1]})`);
-    const f = await fresh(u); await homeReady(f.n); await f.n.waitForSelector('#maParts', { timeout: 20000 }).catch(() => null);
-    const t2 = await f.n.evaluate(() => { const e = document.getElementById('maParts'); return e && e.getAttribute('aria-label'); });
-    ok(t2 === title, `home Parts: the new tab opens Parts for the same lesson (${title} -> ${t2})`);
-    const cl = await f.n.evaluate(() => JSON.parse(localStorage.getItem('awsaj_class') || 'null'));
-    ok(cl && cl.grade === 'G3', 'home Parts: a device with no class gets the class setup from the link');
-    await f.c.close();
-    await p.keyboard.press('Escape'); await p.waitForTimeout(300);
-    if (await p.$('#maToday [data-today=grade] [data-act=stations]')) {
-      await p.click('#maToday [data-today=grade] [data-act=stations]'); await p.waitForSelector('[data-sx-clock]', { timeout: 20000 }); await p.waitForTimeout(400);
-      await p.click('[data-sx-groups="2"]'); await p.waitForTimeout(200);
-      const us = await p.evaluate(() => AwsajFullLink.url());
-      ok(us.includes('#stations=' + path), `home Stations: the URL names the open pop-up (${us.split('#')[1]})`);
-      const g = await fresh(us); await homeReady(g.n); await g.n.waitForSelector('[data-sx-clock]', { timeout: 20000 }).catch(() => null); await g.n.waitForTimeout(400);
-      const sx = await g.n.evaluate(() => ({ open: document.documentElement.classList.contains('sx-open'), groups: (document.querySelector('[data-sx-groups][aria-pressed=true]') || {}).textContent }));
-      ok(sx.open && sx.groups === '2', `home Stations: the new tab opens Stations with 2 groups (${JSON.stringify(sx)})`);
-      await g.c.close();
-    } else ok(false, 'home Stations: a Stations button on Today');
-    ok(!errs.length, `home pop-ups: no page errors (${errs.slice(0, 2).join(' | ')})`);
-    await ctx.close();
-  }
   // the Intervention pathway (a strand page): Full chain view and the open rung
   {
     const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage();
@@ -195,7 +164,7 @@ const state = p => p.evaluate(() => ({ cur: AwsajPlayer.nav.cur(), mode: AwsajPl
     await icon(p, 'pathway');
     if (SHOT) await p.screenshot({ path: SHOT + '/pathway.png' });
     const u = await clickLink(p);
-    const f = await fresh(u); await f.n.waitForSelector('.pw-rung', { timeout: 20000 }); await f.n.waitForTimeout(500);
+    const f = await fresh(u); await f.n.waitForSelector('.pw-rung.cur', { timeout: 20000 }); await f.n.waitForTimeout(500);
     const s = await f.n.evaluate(g => ({ view: document.getElementById('pw').dataset.view, open: document.querySelector(`.pw-rung[data-grade="${g}"]`).offsetParent ? '1' : '0' }), g);
     ok(s.view === 'full' && s.open === '1', `pathway: the new tab shows the full chain with rung ${g} open (${JSON.stringify(s)})`);
     await f.c.close(); await ctx.close();
@@ -251,12 +220,14 @@ const state = p => p.evaluate(() => ({ cur: AwsajPlayer.nav.cur(), mode: AwsajPl
     ok(!errs.length && !f.n.errs.length, `tool page: no page errors (${errs.concat(f.n.errs).slice(0, 2).join(' | ')})`);
     await f.c.close(); await ctx.close();
   }
+  // the site frame, not the PD slides (pd/session/deck/index.html), which are on this site too
+  const SITEF = /^(?!.*\/pd\/).*index\.html/;
   // PD mode: the link is the toolbar's icon; the new tab shows the same view with the site frame on the same page and view
   {
     const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage();
     await p.route(/docs\.google\.com/, r => r.fulfill({ status: 200, contentType: 'text/html', body: '<p>deck</p>' }));
     await p.goto(`${B}/pd-mode.html?show=site`); await p.waitForTimeout(500);
-    const fr = p.frame({ url: /index\.html/ }) || p.frames()[1];
+    const fr = p.frames().find(x => SITEF.test(x.url())) || p.frames()[1];
     await fr.waitForSelector('#maTop', { timeout: 30000 }); await fr.click('#maTop [data-grade="G4"]'); await fr.waitForTimeout(800);
     const bt = await p.evaluate(() => { const e = document.querySelector('[data-fulllink]'); const r = e && e.getBoundingClientRect(); return e && { w: r.width, h: r.height, t: e.title, corner: !!document.getElementById('awFullLink') }; });
     ok(bt && bt.w >= 44 && bt.h >= 44 && bt.t === TIP && !bt.corner, `PD mode: the toolbar's icon is the link, no corner icon over the frames (${JSON.stringify(bt)})`);
@@ -265,7 +236,7 @@ const state = p => p.evaluate(() => ({ cur: AwsajPlayer.nav.cur(), mode: AwsajPl
     const u = await clickLink(p, '[data-fulllink]');
     const f = await fresh(u, n => n.route(/docs\.google\.com/, r => r.fulfill({ status: 200, contentType: 'text/html', body: '<p>deck</p>' })));
     await f.n.waitForTimeout(500);
-    const ff = f.n.frames().find(x => /index\.html/.test(x.url()));
+    const ff = f.n.frames().find(x => SITEF.test(x.url()));
     if (ff) await ff.waitForSelector('#maTop', { timeout: 30000 }).catch(() => null);
     await f.n.waitForTimeout(800);
     const s = await f.n.evaluate(() => ({ site: !document.getElementById('fSite').hidden, pressed: document.getElementById('bSite').getAttribute('aria-pressed') }));

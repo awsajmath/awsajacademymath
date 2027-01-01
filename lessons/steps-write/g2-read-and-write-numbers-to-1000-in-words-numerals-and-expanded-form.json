@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 7, "3": "We have 30. What do we count on now: tens or ones?"},
   "goal": "We find: 3 tens and 6 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20, 30.",
@@ -46,6 +47,7 @@
   "answer": "100 = 10 tens."
  },
  "pre-2": {
+  "asks": {"n": 10, "3": "We have 300. What do we count on next: tens or ones?"},
   "goal": "We find: the number for 3 hundreds, 4 tens, 2 ones.",
   "steps": [
    "Hundreds: 3. Tens: 4. Ones: 2.",
@@ -60,6 +62,7 @@
   "answer": "The number is 342."
  },
  "ido-0": {
+  "asks": {"n": 5, "1": "How many hundreds, tens and ones are there?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count each kind of block. Write each count in its box.",
@@ -78,6 +81,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "How do we say 317 in words?"},
   "goal": "We find: 317 in words.",
   "steps": [
    "Write 317 in a place value chart.",
@@ -94,25 +98,26 @@
   "answer": "Three hundred seventeen."
  },
  "ido-2": {
-  "goal": "We find: the number shown.",
+  "asks": {"n": 4, "1": "There is no word for tens. What do we write?"},
+  "goal": "We find: the numeral, then the expanded form.",
   "steps": [
-   "Look at the chart. Each digit sits in its column.",
-   "Hundreds: 5. Tens: 0. Ones: 8. The 0 holds the place.",
-   "Read the digits from the left.",
-   "Write each value: the digit, then a 0 for each place after it.",
-   "So the number is 508. 508 = 500 + 8."
+   "five hundred: write 5 in the hundreds place.",
+   "There is no word for tens. Write 0.",
+   "eight: write 8 in the ones place.",
+   "So the numeral is 508. 508 = 500 + 8."
   ],
-  "why": "Each digit sits in its column: 5 hundreds, 0 tens and 8 ones is 508.",
+  "why": "0 holds the tens place, so 5 stays in the hundreds place.",
   "say": [
-   "Read each column.",
-   "The 0 holds the place.",
-   "Read the digits from the left.",
-   "The number is 508."
+   "5 hundreds.",
+   "0 tens.",
+   "8 ones: 508."
   ],
-  "answer": "The number is 508. 508 = 500 + 8.",
-  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+  "answer": "508. 500 + 8.",
+  "keep": [{"k": "own", "marks": [["ring", 6, 6, 186, 96, "r"]]}, {"k": "own", "marks": [["ring", 196, 6, 186, 96, "r"], ["t", 289, 74, "0", "r", 28]]}, {"k": "own", "marks": [["ring", 386, 6, 186, 96, "r"], ["t", 289, 74, "0", "r", 28]]}, [{"k": "pv", "cols": "H T O", "rows": ["508"]}, {"k": "eq", "rows": ["508 = 500 + 8"]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "We see 300 and 50. Which part of 351 is missing?"},
   "goal": "We find: the missing part in 351 = 300 + 50 + ?.",
   "steps": [
    "Write 351 in a place value chart.",
@@ -129,6 +134,7 @@
   "answer": "351 = 300 + 50 + 1."
  },
  "wedo-1": {
+  "asks": {"n": 10, "4": "We have 400. What do we count on next: tens or ones?"},
   "goal": "We find: the numeral for four hundred twenty-three.",
   "steps": [
    "\"Four hundred\" goes over the hundreds: 4.",
@@ -145,6 +151,7 @@
   "answer": "The numeral is 423."
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "What are 7 hundreds, 6 tens and 2 ones each worth?"},
   "goal": "We find: the parts of 762.",
   "steps": [
    "Write 762 in a place value chart.",
@@ -177,6 +184,7 @@
   "answer": "The numeral is 605."
  },
  "wedo-4": {
+  "asks": {"n": 4, "1": "How many tens are in fifty? How many ones?"},
   "goal": "We find: the numeral for six hundred fifty.",
   "steps": [
    "\"Six hundred\" goes over the hundreds: 6.",
@@ -210,6 +218,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "What are 6 hundreds, 8 tens and 4 ones each worth?"},
   "goal": "We find: the parts of 684.",
   "steps": [
    "Write 684 in a place value chart.",
@@ -226,6 +235,7 @@
   "answer": "684 = 600 + 80 + 4."
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "How do we say 560 in words?"},
   "goal": "We find: 560 in words.",
   "steps": [
    "Write 560 in a place value chart.",
@@ -242,24 +252,26 @@
   "answer": "Five hundred sixty."
  },
  "exit-0": {
-  "goal": "We find: how many hundreds, tens and ones 325 has, and their values.",
+  "asks": {"n": 4, "1": "There is no word for tens. What do we write?"},
+  "goal": "We find: the numeral for six hundred nine.",
   "steps": [
-   "Write 325 in a place value chart.",
-   "Hundreds: 3. Tens: 2. Ones: 5.",
-   "Write each value: the digit, then a 0 for each place after it.",
-   "So 325 has 3 hundreds, 2 tens and 5 ones: 300, 20 and 5."
+   "six hundred: write 6 in the hundreds place.",
+   "There is no word for tens. Write 0.",
+   "nine: write 9 in the ones place.",
+   "So six hundred nine is 609."
   ],
-  "why": "Each digit tells how many of its place. 325 = 300 + 20 + 5.",
+  "why": "0 holds the tens place, so 6 stays in the hundreds place.",
   "say": [
-   "Each digit tells how many.",
-   "3 hundreds, 2 tens, 5 ones.",
-   "300 + 20 + 5."
+   "6 hundreds.",
+   "0 tens.",
+   "9 ones: 609."
   ],
-  "answer": "325 has 3 hundreds, 2 tens and 5 ones. 3 hundreds = 300. 2 tens = 20. 5 ones = 5.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
-  "keep": [{"k": "pv", "cols": "H T O", "rows": ["325"]}, [{"k": "gk", "p": [["b10", 3, 2, 5]]}, {"k": "tab", "head": ["Hundreds", "Tens", "Ones"], "rows": [["3", "2", "5"]]}], {"k": "tab", "head": ["Hundreds", "Tens", "Ones"], "rows": [["3", "2", "5"], ["300", "20", "5"]], "hr": [1]}, [{"k": "tab", "head": ["Hundreds", "Tens", "Ones"], "rows": [["3", "2", "5"], ["300", "20", "5"]]}, {"k": "gk", "p": [["eq", "325 = {b:300} + {b:20} + {b:5}", 34]]}]]
+  "answer": "609.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": ["6  "]}, {"k": "pv", "cols": "H T O", "rows": ["60 "]}, {"k": "pv", "cols": "H T O", "rows": ["609"]}, [{"k": "pv", "cols": "H T O", "rows": ["609"]}, {"k": "gk", "p": [["b10", 6, 0, 9]]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
+  "asks": {"n": 5, "4": "What are the 3 parts of 359? How do we say it?"},
   "goal": "We find: 359 in expanded form and in words.",
   "steps": [
    "Write 359 in a place value chart.",
@@ -278,6 +290,7 @@
   "note": "The Exit key is empty; the answer is worked out from the card's numbers."
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "What are 4 hundreds, 8 tens and 2 ones each worth?"},
   "goal": "We find: the parts of 482.",
   "steps": [
    "Write 482 in a place value chart.",
@@ -294,6 +307,7 @@
   "answer": "482 = 400 + 80 + 2."
  },
  "youdo-4": {
+  "asks": {"n": 9, "2": "We have 200. What do we count on next: tens or ones?"},
   "goal": "We find: the numeral for two hundred thirty-nine.",
   "steps": [
    "\"Two hundred\" goes over the hundreds: 2.",
@@ -342,6 +356,7 @@
   "answer": "The numeral is 947."
  },
  "youdo-7": {
+  "asks": {"n": 5, "2": "There are 0 tens. Do we write a tens part?"},
   "goal": "We find: the parts of 805.",
   "steps": [
    "Write 805 in a place value chart.",
@@ -374,6 +389,7 @@
   "answer": "325 has 3 hundreds, 2 tens and 5 ones. 300 + 20 + 5 shows the same number."
  },
  "warm-0": {
+  "asks": {"n": 5, "2": "Can it be 7 o’clock? Where is the long hand?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",
@@ -410,22 +426,24 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["b10", 4, 7, 0, {"lab": "470"}], ["opt", ["400 + 70", "four hundred seven", "four hundred seventy", "4 + 7 + 0"], {}]]}]
  },
  "youdo-9": {
-  "goal": "We decide: is three hundred four written 3004?",
+  "asks": {"n": 4, "0": "Which digit makes 1 part go away?"},
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "three hundred: 3 in the hundreds.",
-   "No tens: 0. Four: 4 ones.",
-   "So Khawla is not right: circle No. Three hundred four is 304."
+   "Use a 0 so 1 part is gone.",
+   "Put 0 in the tens: 306.",
+   "306 is 3 hundreds and 6 ones.",
+   "So 306 = 300 + 6. There are other ways too."
   ],
-  "why": "Three hundred four has 3 places; 3004 has 4.",
+  "why": "0 tens or 0 ones adds nothing.",
   "say": [
-   "Three hundred is 3.",
-   "No tens: 0.",
-   "304, not 3004."
+   "A 0 gives no part.",
+   "306 = 300 + 6"
   ],
-  "answer": "No. Three hundred four is 304."
+  "answer": "306 = 300 + 6 · 470 = 400 + 70 · 902 = 900 + 2. The number has one 0: in the tens or the ones.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ? + ?"]}]], "write": [{"k": "eq", "rows": ["? = ? + ?"]}, {"k": "eq", "rows": ["306 = ? + ?"]}, {"k": "eq", "rows": ["306 = ? + 6"]}, {"k": "eq", "rows": ["306 = 300 + 6", "470 = 400 + 70", "902 = 900 + 2"]}]}
  },
  "warm-3": {
-  "goal": "We find: 56 − 23 = .",
+  "goal": "We find: 56 − 23 = ?",
   "steps": [
    "Write 56 and 23 in columns, ones under ones.",
    "Ones: 6 − 3 = 3.",
@@ -467,6 +485,7 @@
   "fill": ["25"]
  },
  "youdo-11": {
+  "asks": {"n": 12, "5": "We have 500. What do we count on next: tens or ones?"},
   "goal": "We find: the numeral for five hundred thirty-six.",
   "steps": [
    "\"Five hundred\" goes over the hundreds: 5.",
@@ -502,6 +521,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-13": {
+  "asks": {"n": 4, "1": "How many tens are in forty? How many ones?"},
   "goal": "We find: the numeral for eight hundred forty.",
   "steps": [
    "\"Eight hundred\" goes over the hundreds: 8.",
@@ -532,5 +552,23 @@
    "700 + 3 = 703."
   ],
   "answer": "The numeral is 703."
+ },
+ "youdo-15": {
+  "asks": {"n": 4, "1": "How many hundreds, tens and ones do these 3 cards make?"},
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick two hundred, thirty and four.",
+   "2 hundreds, 3 tens and 4 ones.",
+   "Write the digits: 2, 3, 4.",
+   "So two hundred thirty-four is 234. There are other ways too."
+  ],
+  "why": "Each word tells the value of 1 digit.",
+  "say": [
+   "Say the hundreds first,",
+   "then the tens, then the ones.",
+   "two hundred thirty four = 234"
+  ],
+  "answer": "Two hundred thirty four = 234 · six hundred seventy four = 674. 274 and 634 work too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["two hundred thirty four = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["two hundred thirty four = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["two hundred thirty four = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["two hundred thirty four = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["two hundred thirty four = 234", "six hundred seventy four = 674"]}]]}
  }
 }

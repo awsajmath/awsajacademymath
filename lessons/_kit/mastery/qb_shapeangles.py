@@ -290,3 +290,9 @@ def polygons(slug, r):
 LIST = {'g5-vertically-opposite-angles': vertical, 'g5-angles-in-a-triangle': triangles, 'g5-angles-in-a-triangle-missing-angles': missing, 'g5-angles-in-a-triangle-special-cases': special, 'g5-angles-in-quadrilaterals': quads, 'g5-angles-in-polygons': polygons}
 def lessons():
     I = index(); return {s: build(s, *f(s, random.Random(s)), I) for s, f in LIST.items()}
+
+
+# ------------------------------------------------------------------ the skill pages (skill.py): new problems for each type
+def skill_more():
+    r = random.Random('more')
+    return {'g5-angles-in-polygons': [[], [polyone(r, 5), polyone(r, 12), polyone(r, 3), polyone(r, 4), polyone(r, 5, True), polyone(r, 8, True), polyone(r, 6, True), polyone(r, 9, True)], []]}

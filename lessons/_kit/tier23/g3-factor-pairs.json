@@ -1,8 +1,8 @@
 {
  "slug": "g3-factor-pairs",
  "lines": {
+  "bde6d803b1": "Give the first step: double 7 = 14 is written. Student doubles 14.",
   "c4745141fd": "Give the first step: 90 is shown as 8 tens and 10 ones. Student subtracts.",
-  "53a90be94a": "Choice of 2: show only 2 fifths and 2 thirds. Count all the parts first.",
   "a5cdc10158": "Prerequisite first: count in 5s from 12 to 3 on a clock. Then read the hour.",
   "7019229b28": "Choice of 2: 36 or 306. Put each on a place value chart: which has 3 hundreds?",
   "124659e31b": "Smaller: 2 × 6 first, then 3 × 6. Count in 6s.",
@@ -27,6 +27,9 @@
   "c82bd00203": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "5a31c7aa91": "Fewer: find the pairs of 7 only (1 × 7). Then the pairs of 6.",
   "97cdc5b086": "Fewer: check 2 and 3 only with 14 counters. Ask, any left over?",
-  "470695888a": "Give the first step: 1 × 21 is written. Student tries 2, then 3."
+  "470695888a": "Give the first step: 1 × 21 is written. Student tries 2, then 3.",
+  "5658466fec": "Point: count the rows of each array first, then the counters in 1 row.",
+  "b1643e3091": "Trace each arc with a finger and say the 2 numbers. Then do 2 × ? = 18.",
+  "2cac1bffd9": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

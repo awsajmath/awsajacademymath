@@ -1,0 +1,13 @@
+{
+ "slug": "g1-mixed-review-10",
+ "scripts": {
+  "3b3d869b3e": "1 full frame is 10. / 1 more. | The number is [11].",
+  "c4e6043e09": "40 is 4 tens. / The ones stay the same. | The answer is [75].",
+  "75ba5e2743": "We need 4 equal parts. / 1 part is colored. | The answer is shape [C].",
+  "5838c86305": "Start at the same line. / Count the cubes. | The answer is [B].",
+  "442a8ca56f": "4 equal parts. / 1 part is colored. | The fraction is [1/4].",
+  "b73de329e8": "Count the cubes. / Start with the fewest. | The order is [3,] [5,] [9].",
+  "938df7aa38": "1 pack is 10. / 9 more. | There are [19] pencils.",
+  "078abf8acf": "40 is 4 tens. / The ones stay the same. | The answer is [47] books."
+ }
+}

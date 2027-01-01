@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 3, "2": "3 of 4 equal parts are shaded. What fraction is that?"},
   "goal": "We find: what fraction is shaded?",
   "steps": [
    "Count all the equal parts: 4. Write 4 at the bottom.",
@@ -94,40 +95,10 @@
  "youdo-0": {
   "goal": "We find: the perimeter of the shape.",
   "steps": [
-   "Count the square sides on each side: 3, 3, 3, 3.",
-   "Check off each side as you add it: 3 + 3 = 6. 6 + 3 = 9.",
-   "So 9 + 3 = 12. The perimeter is 12 cm."
-  ],
-  "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
-  "say": [
-   "Count the edge, not inside.",
-   "Add each side once.",
-   "The perimeter is 12 cm."
-  ],
-  "answer": "The perimeter is 12 cm."
- },
- "youdo-6": {
-  "goal": "We find: the perimeter of the octagon.",
-  "steps": [
-   "All 8 sides are equal. Each side is 4 cm.",
-   "8 sides of 4 cm: 8 × 4.",
-   "Count in 4s, 8 jumps: 4, 8, 12, 16, 20, 24, 28.",
-   "So 8 × 4 = 32. The perimeter is 32 cm."
-  ],
-  "why": "All 8 sides are the same length. 8 sides of 4 is 8 × 4.",
-  "say": [
-   "All the sides are equal.",
-   "Count in 4s, 8 jumps.",
-   "The perimeter is 32 cm."
-  ],
-  "answer": "The perimeter is 32 cm."
- },
- "exit-0": {
-  "goal": "We find: the perimeter of the shape.",
-  "steps": [
-   "Count the square sides on each side: 7, 2, 7, 2.",
-   "Check off each side as you add it: 7 + 2 = 9. 9 + 7 = 16.",
-   "So 16 + 2 = 18. The perimeter is 18 cm."
+   "Count the square sides on each side: 2, 2, 3, 2, 5, 4.",
+   "Check off each side as you add it: 2 + 2 = 4. 4 + 3 = 7.",
+   "Keep going: 7 + 2 = 9. 9 + 5 = 14.",
+   "So 14 + 4 = 18. The perimeter is 18 cm."
   ],
   "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
   "say": [
@@ -135,9 +106,42 @@
    "Add each side once.",
    "The perimeter is 18 cm."
   ],
-  "answer": "The perimeter is 18 cm.",
-  "note": "The answer key is empty. The answer (18 cm) is worked out from the card's numbers.",
-  "keep": [-1, -1, -1]
+  "answer": "The perimeter is 18 cm."
+ },
+ "youdo-6": {
+  "goal": "We find: 2 rectangles to draw, with perimeters 4 cm apart.",
+  "steps": [
+   "Draw A: 3 cm by 2 cm. 3 + 2 + 3 + 2 = 10 cm.",
+   "B must be 10 + 4 = 14 cm.",
+   "Draw B: 5 cm by 2 cm. 5 + 2 + 5 + 2 = 14 cm.",
+   "So A is 10 cm and B is 14 cm."
+  ],
+  "why": "2 more cm on the length adds 4 cm in all.",
+  "say": [
+   "Add all 4 sides of each rectangle.",
+   "A = 10 cm",
+   "B = 14 cm"
+  ],
+  "answer": "A = 10 cm B = 14 cm. Easy way: make 1 side of A 2 cm longer.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A = 10 cm B = ? cm"]}]]], "write": [[{"k": "own", "marks": [["fill", 84.5, 81.5, 39.25, 39.25, "y"], ["fill", 84.5, 120.75, 39.25, 39.25, "y"], ["fill", 123.75, 81.5, 39.25, 39.25, "y"], ["fill", 123.75, 120.75, 39.25, 39.25, "y"], ["fill", 163.0, 81.5, 39.25, 39.25, "y"], ["fill", 163.0, 120.75, 39.25, 39.25, "y"], ["path", "M84.5 81.5L202.25 81.5L202.25 160L84.5 160z", "r"], ["t", 143.375, 61.5, "3", "k", 22], ["t", 223.53, 120.75, "2", "k", 22], ["t", 143.375, 180.0, "3", "k", 22], ["t", 63.22, 120.75, "2", "k", 22], ["t", 143.375, 218.875, "A = 10 cm", "r", 25]]}, {"k": "eq", "rows": ["A = 10 cm B = ? cm"]}], [{"k": "own", "marks": [["fill", 84.5, 81.5, 39.25, 39.25, "y"], ["fill", 84.5, 120.75, 39.25, 39.25, "y"], ["fill", 123.75, 81.5, 39.25, 39.25, "y"], ["fill", 123.75, 120.75, 39.25, 39.25, "y"], ["fill", 163.0, 81.5, 39.25, 39.25, "y"], ["fill", 163.0, 120.75, 39.25, 39.25, "y"], ["path", "M84.5 81.5L202.25 81.5L202.25 160L84.5 160z", "r"], ["t", 143.375, 61.5, "3", "k", 22], ["t", 223.53, 120.75, "2", "k", 22], ["t", 143.375, 180.0, "3", "k", 22], ["t", 63.22, 120.75, "2", "k", 22], ["t", 143.375, 218.875, "A = 10 cm", "r", 25], ["t", 418, 121, "10 + 4 = 14", "k", 30]]}, {"k": "eq", "rows": ["A = 10 cm B = ? cm"]}], [{"k": "own", "marks": [["fill", 84.5, 81.5, 39.25, 39.25, "y"], ["fill", 84.5, 120.75, 39.25, 39.25, "y"], ["fill", 123.75, 81.5, 39.25, 39.25, "y"], ["fill", 123.75, 120.75, 39.25, 39.25, "y"], ["fill", 163.0, 81.5, 39.25, 39.25, "y"], ["fill", 163.0, 120.75, 39.25, 39.25, "y"], ["path", "M84.5 81.5L202.25 81.5L202.25 160L84.5 160z", "r"], ["t", 143.375, 61.5, "3", "k", 22], ["t", 223.53, 120.75, "2", "k", 22], ["t", 143.375, 180.0, "3", "k", 22], ["t", 63.22, 120.75, "2", "k", 22], ["fill", 320.0, 81.5, 39.25, 39.25, "y"], ["fill", 320.0, 120.75, 39.25, 39.25, "y"], ["fill", 359.25, 81.5, 39.25, 39.25, "y"], ["fill", 359.25, 120.75, 39.25, 39.25, "y"], ["fill", 398.5, 81.5, 39.25, 39.25, "y"], ["fill", 398.5, 120.75, 39.25, 39.25, "y"], ["fill", 437.75, 81.5, 39.25, 39.25, "y"], ["fill", 437.75, 120.75, 39.25, 39.25, "y"], ["fill", 477.0, 81.5, 39.25, 39.25, "y"], ["fill", 477.0, 120.75, 39.25, 39.25, "y"], ["path", "M320 81.5L516.25 81.5L516.25 160L320 160z", "r"], ["t", 418.125, 61.5, "5", "k", 22], ["t", 537.53, 120.75, "2", "k", 22], ["t", 418.125, 180.0, "5", "k", 22], ["t", 298.72, 120.75, "2", "k", 22], ["t", 143.375, 218.875, "A = 10 cm", "r", 25], ["t", 418.125, 218.875, "B = 14 cm", "r", 25]]}, {"k": "eq", "rows": ["A = 10 cm B = ? cm"]}], [{"k": "own", "marks": [["fill", 84.5, 81.5, 39.25, 39.25, "y"], ["fill", 84.5, 120.75, 39.25, 39.25, "y"], ["fill", 123.75, 81.5, 39.25, 39.25, "y"], ["fill", 123.75, 120.75, 39.25, 39.25, "y"], ["fill", 163.0, 81.5, 39.25, 39.25, "y"], ["fill", 163.0, 120.75, 39.25, 39.25, "y"], ["path", "M84.5 81.5L202.25 81.5L202.25 160L84.5 160z", "r"], ["t", 143.375, 61.5, "3", "k", 22], ["t", 223.53, 120.75, "2", "k", 22], ["t", 143.375, 180.0, "3", "k", 22], ["t", 63.22, 120.75, "2", "k", 22], ["fill", 320.0, 81.5, 39.25, 39.25, "y"], ["fill", 320.0, 120.75, 39.25, 39.25, "y"], ["fill", 359.25, 81.5, 39.25, 39.25, "y"], ["fill", 359.25, 120.75, 39.25, 39.25, "y"], ["fill", 398.5, 81.5, 39.25, 39.25, "y"], ["fill", 398.5, 120.75, 39.25, 39.25, "y"], ["fill", 437.75, 81.5, 39.25, 39.25, "y"], ["fill", 437.75, 120.75, 39.25, 39.25, "y"], ["fill", 477.0, 81.5, 39.25, 39.25, "y"], ["fill", 477.0, 120.75, 39.25, 39.25, "y"], ["path", "M320 81.5L516.25 81.5L516.25 160L320 160z", "r"], ["t", 418.125, 61.5, "5", "k", 22], ["t", 537.53, 120.75, "2", "k", 22], ["t", 418.125, 180.0, "5", "k", 22], ["t", 298.72, 120.75, "2", "k", 22], ["t", 143.375, 218.875, "A = 10 cm", "r", 25], ["t", 418.125, 218.875, "B = 14 cm", "r", 25]]}, {"k": "eq", "rows": ["A = 10 cm B = 14 cm"]}]]}
+ },
+ "exit-0": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Count the square sides on each side: 2, 2, 4, 2, 6, 4.",
+   "Check off each side as you add it: 2 + 2 = 4. 4 + 4 = 8.",
+   "Keep going: 8 + 2 = 10. 10 + 6 = 16.",
+   "So 16 + 4 = 20. The perimeter is 20 cm."
+  ],
+  "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
+  "say": [
+   "Count the edge, not inside.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm.",
+  "keep": [{"k": "own", "marks": [["t", 86, 34, "2", "r", 28], ["t", 144, 94, "2", "r", 28], ["t", 206, 114, "4", "r", 28], ["t", 304, 174, "2", "r", 28], ["t", 166, 234, "6", "r", 28], ["t", 28, 136, "4", "r", 28]]}, {"k": "own", "marks": [["t", 86, 34, "2", "r", 28], ["t", 144, 94, "2", "r", 28], ["t", 206, 114, "4", "r", 28], ["t", 304, 174, "2", "r", 28], ["t", 166, 234, "6", "r", 28], ["t", 28, 136, "4", "r", 28], ["path", "M46 46 L126 46 L126 126 L286 126", "r"], ["dot", 46, 46, "r"]]}, {"k": "own", "marks": [["t", 86, 34, "2", "r", 28], ["t", 144, 94, "2", "r", 28], ["t", 206, 114, "4", "r", 28], ["t", 304, 174, "2", "r", 28], ["t", 166, 234, "6", "r", 28], ["t", 28, 136, "4", "r", 28], ["path", "M46 46 L126 46 L126 126 L286 126 L286 206 L46 206", "r"], ["dot", 46, 46, "r"]]}, {"k": "own", "marks": [["t", 86, 34, "2", "r", 28], ["t", 144, 94, "2", "r", 28], ["t", 206, 114, "4", "r", 28], ["t", 304, 174, "2", "r", 28], ["t", 166, 234, "6", "r", 28], ["t", 28, 136, "4", "r", 28], ["path", "M46 46 L126 46 L126 126 L286 126 L286 206 L46 206 L46 46", "r"], ["dot", 46, 46, "r"]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "goal": "We find: the perimeter of the shape.",
@@ -172,18 +176,17 @@
  "youdo-4": {
   "goal": "We find: the perimeter of the shape.",
   "steps": [
-   "Count the square sides on each side: 2, 2, 3, 2, 5, 4.",
-   "Check off each side as you add it: 2 + 2 = 4. 4 + 3 = 7.",
-   "Keep going: 7 + 2 = 9. 9 + 5 = 14.",
-   "So 14 + 4 = 18. The perimeter is 18 cm."
+   "Count the square sides on each side: 3, 3, 3, 3.",
+   "Check off each side as you add it: 3 + 3 = 6. 6 + 3 = 9.",
+   "So 9 + 3 = 12. The perimeter is 12 cm."
   ],
   "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
   "say": [
    "Count the edge, not inside.",
    "Add each side once.",
-   "The perimeter is 18 cm."
+   "The perimeter is 12 cm."
   ],
-  "answer": "The perimeter is 18 cm."
+  "answer": "The perimeter is 12 cm."
  },
  "youdo-5": {
   "goal": "We find: the perimeter of the shape.",
@@ -251,7 +254,7 @@
   "keep": [{"k": "open", "stops": ["150 dh", "500 dh"], "jumps": []}, {"k": "open", "stops": ["150 dh", "200 dh", "500 dh"], "jumps": [[0, 1, "50 dh"]]}, {"k": "open", "stops": ["150 dh", "200 dh", "500 dh"], "jumps": [[0, 1, "50 dh"], [1, 2, "300 dh"]]}, {"k": "open", "stops": ["150 dh", "200 dh", "500 dh"], "jumps": [[0, 1, "50 dh"], [1, 2, "300 dh"], [0, 2, "350 dh", "b"]]}]
  },
  "warm-3": {
-  "goal": "We find: 356 + 128 = .",
+  "goal": "We find: 356 + 128 = ?",
   "steps": [
    "Write 356 over 128, ones under ones.",
    "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten: 4 ones left.",
@@ -268,6 +271,7 @@
   "answer": "356 + 128 = 484."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "We traced all around the edge. What is that length called?"},
   "goal": "We decide: what perimeter means.",
   "steps": [
    "Trace the edge of a shape, all the way around.",
@@ -297,6 +301,7 @@
   "answer": "8 + 2 + 8 + 2 = 20."
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How many squares long is the strip?"},
   "goal": "We find: how long the strip is.",
   "steps": [
    "Each square is 1 cm long.",
@@ -357,6 +362,7 @@
   "fill": ["14"]
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "5 + 2 = 7. How many sides is that?"},
   "goal": "We decide: is the perimeter 7 cm?",
   "steps": [
    "Perimeter is all 4 sides: 5 cm, 2 cm, 5 cm and 2 cm.",

@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",
@@ -31,7 +31,7 @@
     {
      "id": "G2_Partition_rectangle_rows_columns_squares",
      "title": "Partition a rectangle into rows and columns of squares",
-     "week": "W23",
+     "week": "W27",
      "codes": [
       "2.G.A.2"
      ],
@@ -45,7 +45,7 @@
     {
      "id": "G2_Understand_the_whole",
      "title": "Understand the whole",
-     "week": "W24",
+     "week": "W28",
      "codes": [
       "2.G.A.3",
       "3.NF.A.1"
@@ -60,7 +60,7 @@
     {
      "id": "G2_Recognise_and_describe_2D_shapes",
      "title": "Recognize and describe 2D shapes",
-     "week": "W25",
+     "week": "W28",
      "codes": [
       "2.G.A.1",
       "K.G.A.2"
@@ -75,7 +75,7 @@
     {
      "id": "G2_Recognise_and_describe_3D_shapes",
      "title": "Recognize and describe 3D shapes",
-     "week": "W25",
+     "week": "W29",
      "codes": [
       "2.G.A.1",
       "1.G.A.1"
@@ -90,7 +90,7 @@
     {
      "id": "G2_Turns_and_angles",
      "title": "Turns and angles",
-     "week": "W26",
+     "week": "W29",
      "codes": [
       "2.G.A.1"
      ],
@@ -103,7 +103,7 @@
     {
      "id": "G2_Make_3D_shapes",
      "title": "Make 3D shapes",
-     "week": "W26",
+     "week": "W29",
      "codes": [
       "2.G.A.1",
       "1.G.A.1",
@@ -118,7 +118,7 @@
     {
      "id": "G2_Right_angles",
      "title": "Right angles",
-     "week": "W26",
+     "week": "W29",
      "codes": [
       "2.G.A.1",
       "4.G.A.2"
@@ -133,7 +133,7 @@
     {
      "id": "G2_Draw_polygons",
      "title": "Draw polygons",
-     "week": "W26",
+     "week": "W29",
      "codes": [
       "2.G.A.1"
      ],
@@ -145,7 +145,7 @@
     {
      "id": "G2_Apply_number_bonds_within_10",
      "title": "Apply number bonds within 10",
-     "week": "W27",
+     "week": "W05",
      "codes": [
       "2.OA.B.2"
      ],
@@ -323,7 +323,7 @@
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W23",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "rect_grid",
         "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
@@ -373,7 +373,7 @@
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W23",
+        "week": "W27",
         "problem": "You Do 2",
         "helper": "rect_grid",
         "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
@@ -422,7 +422,7 @@
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W24",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "BAR",
         "slug": "g2-understand-the-whole"
@@ -476,7 +476,7 @@
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W24",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "BAR",
         "slug": "g2-understand-the-whole"
@@ -531,7 +531,7 @@
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W25",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "pshape",
         "slug": "g2-recognise-and-describe-2d-shapes"
@@ -582,7 +582,7 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W25",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "solid",
         "slug": "g2-recognise-and-describe-3d-shapes"
@@ -633,7 +633,7 @@
         "id": "G2_Make_3D_shapes",
         "title": "Make 3D shapes",
         "url": "/lessons/g2-make-3d-shapes/",
-        "week": "W26",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "solid",
         "slug": "g2-make-3d-shapes"
@@ -681,7 +681,7 @@
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
-        "week": "W26",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "dotpaper",
         "slug": "g2-draw-polygons"
@@ -699,7 +699,7 @@
        ]
       }
      ],
-     "week": "W28"
+     "week": "W31"
     },
     "post": {
      "name": "Version B",
@@ -740,7 +740,7 @@
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W23",
+        "week": "W27",
         "problem": "You Do 3",
         "helper": "rect_grid",
         "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
@@ -790,7 +790,7 @@
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W23",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "",
         "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
@@ -840,7 +840,7 @@
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W24",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "PIE",
         "slug": "g2-understand-the-whole"
@@ -890,7 +890,7 @@
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W24",
+        "week": "W28",
         "problem": "You Do 2",
         "helper": "BAR",
         "slug": "g2-understand-the-whole"
@@ -940,7 +940,7 @@
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W25",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "pshape",
         "slug": "g2-recognise-and-describe-2d-shapes"
@@ -990,7 +990,7 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W25",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "solid",
         "slug": "g2-recognise-and-describe-3d-shapes"
@@ -1041,7 +1041,7 @@
         "id": "G2_Make_3D_shapes",
         "title": "Make 3D shapes",
         "url": "/lessons/g2-make-3d-shapes/",
-        "week": "W26",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "skeleton",
         "slug": "g2-make-3d-shapes"
@@ -1089,7 +1089,7 @@
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
-        "week": "W26",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "shape",
         "slug": "g2-draw-polygons"
@@ -1107,7 +1107,7 @@
        ]
       }
      ],
-     "week": "W28"
+     "week": "W31"
     }
    }
   }
@@ -1118,11 +1118,11 @@
  "blocks": [
   {
    "id": "4",
-   "weeks": "W23-W28"
+   "weeks": "W27-W31"
   }
  ],
- "pre_week": "W23",
- "post_week": "W28",
+ "pre_week": "W27",
+ "post_week": "W31",
  "standards_taught": [
   "2.G.A.1",
   "2.G.A.2",

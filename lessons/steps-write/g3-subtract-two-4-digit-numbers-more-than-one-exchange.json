@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 3, "1": "Which column is the 4 in?"},
   "goal": "We find: the value of the 4 in 347.",
   "steps": [
    "Find the 4 in 347.",
@@ -29,56 +30,59 @@
   "answer": "1 hundred = 10 tens."
  },
  "warm-3": {
-  "goal": "We find: the perimeter of the square.",
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
+  "goal": "We find: 47 rounded to the nearest 10.",
   "steps": [
-   "Label every side: 5, 5, 5 and 5 cm.",
-   "Add: 5 + 5 = 10. 10 + 5 = 15.",
-   "So 15 + 5 = 20. The perimeter is 20 cm."
+   "Circle the tens digit: 4.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "4 tens and 1 more is how many? || 5 tens.",
+   "The digit to the right of the tens becomes 0.",
+   "So 47 rounds to 50."
   ],
-  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "why": "47 is after halfway, 45, so it is nearer 50.",
   "say": [
-   "Label every side.",
-   "Add each side once.",
-   "The perimeter is 20 cm."
+   "7 is 5 or more.",
+   "Up the score.",
+   "47 rounds to 50."
   ],
-  "answer": "The perimeter is 20 cm."
+  "answer": "47 rounds to 50."
  },
  "warm-0": {
-  "goal": "We find: 8 × 4 = ?",
+  "goal": "We find: 72 − 28 = ?",
   "steps": [
-   "Count in 4s, 8 times: 4, 8, 12, 16, 20, 24, 28, 32.",
-   "That is 8 jumps.",
-   "So 8 × 4 = 32."
+   "Take away the 8 ones in 2 jumps: 72 − 2 = 70.",
+   "70 − 6 = 64.",
+   "Take away 20: 64 − 20 = 44.",
+   "So 72 − 28 = 44."
   ],
-  "why": "8 jumps of 4 land on 32.",
+  "why": "We took 2, 6 and 20. That is 28. Check: 44 + 28 = 72.",
   "say": [
-   "Count in 4s, 8 times.",
-   "8 × 4 = 32."
+   "72 − 2 = 70.",
+   "70 − 6 = 64.",
+   "64 − 20 = 44."
   ],
-  "answer": "8 × 4 = 32."
+  "answer": "72 − 28 = 44."
  },
  "youdo-6": {
-  "goal": "We find: how much juice is left in the pitcher.",
+  "goal": "We find: our own problem that works.",
   "steps": [
-   "Draw a bar model. The whole is 900 ml.",
-   "Put 2 equal parts of 258 ml in it.",
-   "2 × 258 = 516 ml. That is 258 + 258.",
-   "Take that away: 900 − 516.",
-   "So 384 ml is left in the pitcher."
+   "The ones: 3 is less than 8. Exchange 1 ten. 13 − 8 = 5.",
+   "The tens: 1 is less than 6. Exchange 1 hundred. 11 − 6 = 5.",
+   "The hundreds: 4 − 2 = 2.",
+   "So 523 − 268 = 255."
   ],
-  "why": "First we find the juice Mo pours, then we take it away from the whole.",
+  "why": "We exchange when the top digit is too small.",
   "say": [
-   "Two steps.",
-   "258 + 258 = 516.",
-   "900 − 516 = 384.",
-   "384 ml is left."
+   "We exchange 1 ten.",
+   "Then we exchange 1 hundred.",
+   "523 − 268 = 255"
   ],
-  "answer": "384 ml (258 + 258 = 516; 900 − 516 = 384).",
-  "keep": [{"k": "bar", "rows": [{"parts": [[900, "", "y", "d"]], "top": "900 ml"}]}, 0, {"k": "bar", "rows": [{"parts": [[258, "258 ml", "b"], [258, "258 ml", "b"]], "top": "516 ml"}]}, {"k": "bar", "rows": [{"parts": [[516, "516 ml", "b", "x"], [384, "?", "y", "d"]], "top": "900 ml"}]}, {"k": "bar", "rows": [{"parts": [[516, "516 ml", "b", "x"], [384, "384 ml", "y"]], "top": "900 ml"}]}],
-  "seePics": [-1, {"k": "eq", "rows": ["2 × 258 ml = ? ml", "900 ml − ? ml = ? ml"]}, {"k": "eq", "rows": ["900 ml − 516 ml = ? ml"]}]
+  "answer": "523 − 268 = 255. Check with adding: 255 + 268 = 523.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? − ? = ?"]}]], "write": [{"k": "eq", "rows": ["? − ? = ?"]}, {"k": "eq", "rows": ["? − ? = ?"]}, {"k": "eq", "rows": ["? − ? = ?"]}, {"k": "eq", "rows": ["523 − 268 = 255"]}]}
  },
  "exit-0": {
-  "goal": "We find: 634 − 275 = .",
+  "goal": "We find: 634 − 275 = ?",
   "steps": [
    "Write 634 over 275, ones under ones.",
    "Ones: 4 is less than 5. Exchange 1 ten for 10 ones.",
@@ -97,7 +101,7 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
-  "goal": "We find: 702 − 128 = .",
+  "goal": "We find: 702 − 128 = ?",
   "steps": [
    "Write 702 over 128, ones under ones.",
    "Ones: 2 is less than 8, and there are no tens.",
@@ -116,7 +120,7 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-0": {
-  "goal": "We find: 435 − 268 = .",
+  "goal": "We find: 435 − 268 = ?",
   "steps": [
    "Write 435 over 268, ones under ones.",
    "Ones: 5 is less than 8. Exchange 1 ten for 10 ones.",
@@ -134,7 +138,7 @@
   "answer": "435 − 268 = 167."
  },
  "ido-1": {
-  "goal": "We find: 402 − 119 = .",
+  "goal": "We find: 402 − 119 = ?",
   "steps": [
    "Write 402 over 119, ones under ones.",
    "Ones: 2 is less than 9, and there are no tens.",
@@ -152,7 +156,7 @@
   "answer": "402 − 119 = 283."
  },
  "ido-2": {
-  "goal": "We find: 500 − 174 = .",
+  "goal": "We find: 500 − 174 = ?",
   "steps": [
    "Write 500 over 174, ones under ones.",
    "Ones: 0 is less than 4, and there are no tens.",
@@ -170,7 +174,7 @@
   "answer": "500 − 174 = 326."
  },
  "wedo-0": {
-  "goal": "We find: 461 − 278 = .",
+  "goal": "We find: 461 − 278 = ?",
   "steps": [
    "Write 461 over 278, ones under ones.",
    "Ones: 1 is less than 8. Exchange 1 ten for 10 ones.",
@@ -188,7 +192,7 @@
   "answer": "461 − 278 = 183."
  },
  "youdo-0": {
-  "goal": "We find: 725 − 436 = .",
+  "goal": "We find: 725 − 436 = ?",
   "steps": [
    "Write 725 over 436, ones under ones.",
    "Ones: 5 is less than 6. Exchange 1 ten for 10 ones.",
@@ -206,7 +210,7 @@
   "answer": "725 − 436 = 289."
  },
  "youdo-1": {
-  "goal": "We find: 712 − 398 = .",
+  "goal": "We find: 712 − 398 = ?",
   "steps": [
    "Write 712 over 398, ones under ones.",
    "Ones: 2 is less than 8. Exchange 1 ten for 10 ones.",
@@ -224,7 +228,7 @@
   "answer": "712 − 398 = 314."
  },
  "youdo-2": {
-  "goal": "We find: 654 − 178 = .",
+  "goal": "We find: 654 − 178 = ?",
   "steps": [
    "Write 654 over 178, ones under ones.",
    "Ones: 4 is less than 8. Exchange 1 ten for 10 ones.",
@@ -242,7 +246,7 @@
   "answer": "654 − 178 = 476."
  },
  "youdo-3": {
-  "goal": "We find: 502 − 263 = .",
+  "goal": "We find: 502 − 263 = ?",
   "steps": [
    "Write 502 over 263, ones under ones.",
    "Ones: 2 is less than 3, and there are no tens.",
@@ -260,7 +264,7 @@
   "answer": "502 − 263 = 239."
  },
  "youdo-4": {
-  "goal": "We find: 910 − 456 = .",
+  "goal": "We find: 910 − 456 = ?",
   "steps": [
    "Write 910 over 456, ones under ones.",
    "Ones: 0 is less than 6. Exchange 1 ten for 10 ones.",
@@ -297,8 +301,8 @@
  "warm-2": {
   "goal": "We find: 58 + 36 = ?",
   "steps": [
-   "Add the tens: 50 + 30 = 80.",
    "Add the ones: 8 + 6 = 14.",
+   "Add the tens: 50 + 30 = 80.",
    "Put them together: 80 + 14 = 94.",
    "So 58 + 36 = 94."
   ],
@@ -310,6 +314,7 @@
   "answer": "58 + 36 = 94."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "Why do we start with the smallest place?"},
   "goal": "We decide: which column do we start with?",
   "steps": [
    "The ones are the smallest place.",
@@ -324,6 +329,7 @@
   "answer": "We start with the ones."
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Which columns do not have enough in 435 − 136?"},
   "goal": "We find: which subtraction needs 2 exchanges?",
   "steps": [
    "a) 5 − 4, 3 − 2, 4 − 1. 0 exchanges.",
@@ -449,5 +455,22 @@
     [{"k": "own", "marks": [["path", "M42 3 h54 v200 h-54 Z", "r"], ["line", 112, 86, 132, 60, "r"], ["t", 137, 47, "2", "r", 26], ["line", 166, 86, 188, 54, "r"], ["t", 192, 46, "12", "r", 26], ["t", 69, 63, "8", "b", 36]], "h": 230}, {"k": "bar", "rows": [{"top": "8 hundreds", "parts": [[4, "4", "b"], [4, "4", "o"]]}]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick 2 digits: 4 and 5. The number is 345.",
+   "600 has no tens and no ones. Exchange 1 hundred, then 1 ten.",
+   "10 − 5 = 5, 9 − 4 = 5 and 5 − 3 = 2.",
+   "So 600 − 345 = 255. There are other ways too."
+  ],
+  "why": "600 is 5 hundreds, 9 tens and 10 ones.",
+  "say": [
+   "Exchange 1 hundred.",
+   "Then exchange 1 ten.",
+   "600 − 345 = 255"
+  ],
+  "answer": "600 − 345 = 255 · 600 − 372 = 228. Any digits from 1 to 9 work. Check: add back to 600.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["600 − 345 = ?"]}]], "write": [{"k": "eq", "rows": ["600 − 345 = ?"]}, {"k": "eq", "rows": ["600 − 345 = ?"]}, {"k": "eq", "rows": ["600 − 345 = ?"]}, {"k": "eq", "rows": ["600 − 345 = 255", "600 − 372 = 228"]}]}
  }
 }

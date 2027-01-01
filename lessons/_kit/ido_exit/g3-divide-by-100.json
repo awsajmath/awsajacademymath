@@ -1,0 +1,206 @@
+{
+ "id": "G3_Divide_by_100",
+ "module": "g3_divide_by_100",
+ "gap": "The Exit asks students to divide the same number by 10 and by 100 and say why the answers are different. No I Do compares ÷ 10 and ÷ 100.",
+ "new": {
+  "ido-2": {
+   "item": "dict(wide=True, prompt=\"Divide 400 by 10 and by 100. Why are the answers different?\", work='<div class=\"vis\" style=\"display:flex;justify-content:center;gap:40px\">' + \"\".join(__import__(\"defs._yb21\", fromlist=[\"pvd\"]).pvd([\"H\", \"T\", \"O\"], [{\"H\": \"4\", \"T\": \"0\", \"O\": \"0\"}, b], cw=104, rh=70, fs=44, shift=(k, \"right\"), labels={1: n}) for k, n, b in ((1, \"÷ 10\", {\"T\": None, \"O\": None}), (2, \"÷ 100\", {\"O\": None}))) + \"</div>\" + AN(fr(f\"400 ÷ 10 = {BOX}&nbsp;&nbsp;&nbsp;&nbsp; 400 ÷ 100 = {BOX}\"), \"40\", \"4\"), a=\"40 and 4. ÷ 10 moves the digits 1 place. ÷ 100 moves the digits 2 places.\", notes=\"÷ 10: the 4 moves 1 place right, 40. ÷ 100: the 4 moves 2 places right, 4.\")",
+   "g": {
+    "intro": "In this problem we divide 400 by 10 and by 100.",
+    "teach": "÷ 10 moves every digit 1 place right. ÷ 100 moves every digit 2 places right, so the answer is smaller.",
+    "how": [
+     "400 ÷ 10: move 1 place right. 4 hundreds become 4 tens: 40.",
+     "400 ÷ 100: move 2 places right. 4 hundreds become 4 ones: 4.",
+     "Say why the answers are different: 1 place or 2 places."
+    ],
+    "say": "÷ 10: move *1 place* right. / ÷ 100: move *2 places* right. | 400 ÷ 10 = [40]. / 400 ÷ 100 = [4].",
+    "tier": "Fewer: do 400 ÷ 10 on the chart first. Then move 1 more place for ÷ 100.",
+    "watch": "Writing 40 for both. Response: “100 is 10 × 10. Move 1 more place.”",
+    "concrete": [
+     "Put 4 counters in the hundreds of a place value chart: 400.",
+     "Move them 1 place right: 40. That is ÷ 10.",
+     "Go back to 400. Move them 2 places right: 4. That is ÷ 100."
+    ],
+    "visual": [
+     "Point to the 1 jump on the left chart: 40.",
+     "Point to the 2 jumps on the right chart: 4.",
+     "Circle the chart with more jumps: ÷ 100."
+    ],
+    "words": "How many places do the digits move? ÷ 10 is 1 place. ÷ 100 is 2 places.",
+    "best": [
+     {
+      "k": "pvslide",
+      "n": 400,
+      "op": "÷",
+      "by": 10
+     },
+     {
+      "k": "pvslide",
+      "n": 400,
+      "op": "÷",
+      "by": 100
+     },
+     {
+      "k": "base10",
+      "a": 400,
+      "op": "show",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "÷ 10 moves the digits 1 place right. ÷ 100 moves them 2 places right.",
+    "ask": "Why is 400 ÷ 100 smaller than 400 ÷ 10?",
+    "right": "40 and 4: the digits move 1 more place.",
+    "mistake": "Writes 40 for both: moves 1 place each time."
+   },
+   "steps": {
+    "goal": "We find: 400 ÷ 10 and 400 ÷ 100.",
+    "steps": [
+     "Write 400 in a place value chart.",
+     "400 ÷ 10: every digit moves 1 place right. 4 hundreds become 4 tens.",
+     "400 ÷ 100: every digit moves 2 places right. 4 hundreds become 4 ones.",
+     "So 400 ÷ 10 = 40 and 400 ÷ 100 = 4. The digits move 1 more place when we divide by 100."
+    ],
+    "why": "100 is 10 × 10, so ÷ 100 is ÷ 10 two times.",
+    "say": [
+     "÷ 10: 1 place right.",
+     "÷ 100: 2 places right.",
+     "40 and 4."
+    ],
+    "answer": "400 ÷ 10 = 40 and 400 ÷ 100 = 4.",
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       [
+        "start",
+        "400"
+       ],
+       [
+        "",
+        ""
+       ]
+      ],
+      "same": true
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        [
+         "start",
+         "400"
+        ],
+        [
+         "÷ 10",
+         "40"
+        ]
+       ],
+       "same": true,
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "400 ÷ 10 = {b:40}",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        [
+         "start",
+         "400"
+        ],
+        [
+         "÷ 100",
+         "4"
+        ]
+       ],
+       "same": true,
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "400 ÷ 100 = {b:4}",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        [
+         "start",
+         "400"
+        ],
+        [
+         "÷ 10",
+         "40"
+        ],
+        [
+         "÷ 100",
+         "4"
+        ]
+       ],
+       "same": true
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "400 ÷ 10 = {b:40}",
+         36
+        ],
+        [
+         "eq",
+         "400 ÷ 100 = {b:4}",
+         36
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "show": [
+    "",
+    "",
+    "4",
+    "",
+    "0",
+    "",
+    "",
+    "",
+    "4"
+   ],
+   "materials": "1 place value chart (hundreds, tens, ones), 4 counters"
+  }
+ }
+}

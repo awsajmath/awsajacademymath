@@ -16,6 +16,7 @@
   "answer": "5 × 4 is 20."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "Start at 50. Count on 25. What number do you get?"},
   "goal": "We find: how much money, 50 dh, 25 dh, 5 dh.",
   "steps": [
    "Start with the biggest coin: 50.",
@@ -32,6 +33,7 @@
   "answer": "There are 80 dirhams."
  },
  "warm-2": {
+  "asks": {"n": 9, "3": "There are no tens. What do we write in the tens place?"},
   "goal": "We find: 6 hundreds, 0 tens, 4 ones = ?",
   "steps": [
    "Hundreds: 6.",
@@ -48,6 +50,7 @@
   "answer": "The number is 604."
  },
  "warm-3": {
+  "asks": {"n": 6, "4": "Which bar has bigger parts: 3 equal parts or 5 equal parts?"},
   "goal": "We decide: which is greater, 1/3 or 1/5.",
   "steps": [
    "Look at 2 bars the same size.",
@@ -64,6 +67,7 @@
   "answer": "1/3 is greater."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Count on from 6 to 10. How many is that?"},
   "goal": "We find: 10 = 6 + ?",
   "steps": [
    "The whole is 10. One part is 6.",
@@ -79,6 +83,7 @@
   "answer": "The other part is 4."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which number goes on top of the fraction?"},
   "goal": "We find: what fraction is shaded, 2 of 5 equal parts.",
   "steps": [
    "Count all the equal parts: 5. That is the bottom number.",
@@ -94,6 +99,7 @@
   "answer": "2/5 is shaded."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Count each part once. How many do you count?"},
   "goal": "We find: how many equal parts the bar is split into.",
   "steps": [
    "Touch each part.",
@@ -267,6 +273,7 @@
   "fill": ["3/8", "3/8"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "We have 6 of 6 equal parts. Is that the whole?"},
   "goal": "We decide: true or false, 6/6 = 1.",
   "steps": [
    "The bottom number is 6. The whole has 6 equal parts.",
@@ -297,6 +304,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "0": "How many fourths make 1 whole?"},
   "goal": "We find: all the ways to make 1 with fourths.",
   "steps": [
    "1 whole is 4 fourths. The 2 top numbers must make 4.",
@@ -459,6 +467,7 @@
   "fill": ["5/7", "5/7"]
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "Look at the top and bottom of 8⁄8. Is it equal to 1?"},
   "goal": "We find: all the fractions equal to 1.",
   "steps": [
    "5/5: top and bottom are the same. Equal to 1.",
@@ -509,23 +518,20 @@
   "fill": ["3/6", "3", "6"]
  },
  "youdo-6": {
-  "goal": "We find: what fraction of the class drink juice.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The class is 28 children. That is 28 twenty-eighths.",
-   "Add milk and water: 12 + 9 = 21.",
-   "The rest drink juice. Take 21 from 28.",
-   "So 7/28 of the class drink juice."
+   "1 whole is 8 eighths.",
+   "Mona eats 5 eighths.",
+   "8 − 5 = 3, so Omar eats 3 eighths.",
+   "So 5 eighths + 3 eighths = 1. There are other ways too."
   ],
-  "why": "12 + 9 + 7 = 28, so the 3 parts make the whole class.",
+  "why": "The parts together make the whole.",
   "say": [
-   "The class is 1 whole.",
-   "12 + 9 = 21.",
-   "28 − 21 = 7.",
-   "Juice is 7 twenty-eighths."
+   "1 whole is 8 eighths.",
+   "Mona 5/8 Omar 3/8"
   ],
-  "answer": "7/28 of the class drink juice.",
-  "keep": [{"k": "gk", "p": [["bar", [["", [[28, "the whole class", "b"]]]], {"top": "28 children = 28/28"}]]}, {"k": "gk", "p": [["bar", [["", [[12, "milk 12", "o"], [9, "water 9", "g"], [7, "?", "e"]]]], {"top": "28 children"}], ["eq", "12 + 9 = [21]", 34]]}, {"k": "gk", "p": [["bar", [["", [[21, "milk and water 21", "g"], [7, "?", "e"]]]], {"top": "28 children"}], ["eq", "28 − 21 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[12, "milk 12", "o"], [9, "water 9", "g"], [7, "juice 7", "y"]]]], {"top": "28 children"}], ["eq", "juice = {b:7/28}", 40]]}],
-  "seePics": [-1, -1, -1, {"k": "gk", "p": [["bar", [["", [[21, "milk and water: 12 + 9", "g"], [7, "?", "e"]]]], {"top": "28 children"}], ["eq", "28 − [ ] = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[12, "milk 12", "o"], [9, "water 9", "g"], [7, "juice ?", "e"]]]], {"top": "28 children"}], ["eq", "juice = [?] out of 28", 34]]}]
+  "answer": "Mona 5/8 Omar 3/8 · Mona 6/8 Omar 2/8 · Mona 7/8 Omar 1/8. These are the only 3 ways if both eat some.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Mona ?/8 Omar ?/8"]}]], "write": [{"k": "eq", "rows": ["Mona ?/8 Omar ?/8"]}, {"k": "eq", "rows": ["Mona 5/8 Omar ?/8"]}, {"k": "eq", "rows": ["Mona 5/8 Omar 3/8"]}, {"k": "eq", "rows": ["Mona 5/8 Omar 3/8", "Mona 6/8 Omar 2/8", "Mona 7/8 Omar 1/8"]}]}
  },
  "youdo-7": {
   "goal": "We decide: is Rania right that 3/8 + 3/8 = 1?",
@@ -593,5 +599,21 @@
   ],
   "answer": "It is true.",
   "keep": [[{"k": "bar", "rows": [{"parts": [[1, "1", "b"], [1, "2", "b"], [1, "3", "b"], [1, "4", "b"]]}]}, {"k": "gk", "p": [["t", "4 of 4 parts", "k", 28]]}, {"k": "gk", "p": [["opt", ["True", "False"]]]}], [{"k": "bar", "rows": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "top": "1 whole"}]}, {"k": "gk", "p": [["opt", ["True", "False"]]]}], [{"k": "frac", "items": [[4, 4, "4/4 = 1", "b"]]}, {"k": "gk", "p": [["opt", [["True", "now"], ["False", "dim"]]]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "1 whole is 10 tenths.",
+   "Pick 2 tenths and 3 tenths. That is 5 tenths.",
+   "10 − 5 = 5 tenths are left.",
+   "So 1 = 2 tenths + 3 tenths + 5 tenths. There are other ways too."
+  ],
+  "why": "When all the parts are there, they make 1.",
+  "say": [
+   "1 whole is 10 tenths.",
+   "1 = 2/10 + 3/10 + 5/10"
+  ],
+  "answer": "1 = 2/10 + 3/10 + 5/10 · 1 = 1/10 + 1/10 + 8/10 · 1 = 4/10 + 4/10 + 2/10. The 3 numerators must add to 10.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 = ?/10 + ?/10 + ?/10"]}]], "write": [{"k": "eq", "rows": ["1 = ?/10 + ?/10 + ?/10"]}, {"k": "eq", "rows": ["1 = 2/10 + 3/10 + 5/10"]}, {"k": "eq", "rows": ["1 = 2/10 + 3/10 + 5/10"]}, {"k": "eq", "rows": ["1 = 2/10 + 3/10 + 5/10", "1 = 1/10 + 1/10 + 8/10", "1 = 4/10 + 4/10 + 2/10"]}]}
  }
 }

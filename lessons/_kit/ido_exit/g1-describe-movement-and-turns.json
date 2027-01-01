@@ -1,0 +1,11 @@
+{
+ "id": "G1_Describe_movement_and_turns",
+ "module": "g1_describe_movement_and_turns",
+ "gap": "The Exit asks which quarter turn (clockwise or counterclockwise) is the same as a left turn. No I Do links left and right turns to clockwise.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ]
+}

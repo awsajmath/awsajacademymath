@@ -1,7 +1,7 @@
 {
  "slug": "g2-reasoning-about-multiplication",
  "scripts": {
-  "66e79db60f": "6 is 1 and 5. / I *make 10* first. | 9 + 1 = [10]. / 10 + 5 = [15].",
+  "66e79db60f": "6 is 1 and 5. / I *make 10* first. | 9 + 1 = [10]. / 10 + 5 = [15]. / 9 + 6 = [15].",
   "6a17ce4ce7": "I start with the *greatest* coin / and count on. | 50, 60, [65]. / There are [65] dirhams.",
   "c7201a160c": "7 and 3 make 10, / so 7 tens and [3] tens / make *10 tens*. | 70 + [30] = 100.",
   "b899fcb3c7": "28 is 2 less than 30. / I take away 30, / then *add 2 back*. | 73 − 30 = [43]. / [43] + 2 = [45]. / 73 − 28 = [45].",
@@ -28,6 +28,8 @@
   "95f2ef9892": "*Divide* is sharing equally. / Fewer parts / means bigger parts. | 12 ÷ 4 = [3]. / 12 ÷ 3 = [4]. / A [plate] has more.",
   "ef9eee7e77": "*Multiply* is equal groups. / [2] rows of [5]. | The array is [2 × 5].",
   "eb2a2785e8": "The factors change places. / The total [stays the same]. | [20 = 20]. / 4 × 5 [=] 5 × 4.",
-  "45461aee48": "*Same factor*: 6. / I need fewer / than 4 groups. | 4 × 6 > 6 × [3]. / [0], [1], [2] or [3] / makes it true."
+  "45461aee48": "*Same factor*: 6. / I need fewer / than 4 groups. | 4 × 6 > 6 × [3]. / [0], [1], [2] or [3] / makes it true.",
+  "90f843114a": "The factors change places. / The *total stays* the same. | 15 = 15. / 3 × 5 [=] 5 × 3.",
+  "4195f20f3f": "Find 3 × 8 first. | 3 × 8 = [4] × [6]"
  }
 }

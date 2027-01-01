@@ -16,6 +16,7 @@
   "answer": "7/10 = 0.7."
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "Which column is the 4 in?"},
   "goal": "We find: the value of the 4 in 3.45.",
   "steps": [
    "Find the 4 in 3.45.",
@@ -32,6 +33,7 @@
   "answer": "The 4 in 3.45 is worth 0.4 (4 tenths)."
  },
  "pre-2": {
+  "asks": {"n": 5, "2": "Which place is the 6 in, in 0.06?"},
   "goal": "We decide: which number is 6 hundredths?",
   "steps": [
    "6 hundredths: 6 in the hundredths, the second place after the point.",
@@ -49,6 +51,7 @@
   "answer": "0.06"
  },
  "ido-0": {
+  "asks": {"n": 6, "3": "Which place does each digit of 456 hold?"},
   "goal": "We find: 0.456 in word form and in expanded form.",
   "steps": [
    "Write 0.456 in a place value chart.",
@@ -67,22 +70,28 @@
   "answer": "456 thousandths (four hundred fifty-six thousandths); 0.456 = 0.4 + 0.05 + 0.006."
  },
  "ido-1": {
-  "goal": "We find: 3.27 in word form and in expanded form.",
+  "boxes": [
+   "4",
+   "6",
+   "2",
+   "462"
+  ],
+  "goal": "We find: 7.462 in expanded form with fractions, then in words.",
   "steps": [
-   "Write 3.27 in a place value chart.",
-   "Say the whole number before the point. Then say \"and\".",
-   "Say the digits after the point as one number. The last digit is in the hundredths: say \"hundredths\".",
-   "Expanded form: the 3 is in the ones, the 2 in the tenths, the 7 in the hundredths.",
-   "Write each value: 0, the decimal point, a 0 for each empty place, then the digit.",
-   "So 3.27 is three and twenty-seven hundredths, and 3.27 = 3 + 0.2 + 0.07."
+   "Write 7.462 in a place value chart.",
+   "Each digit times its place: ones × 1, tenths × 1/10, hundredths × 1/100, thousandths × 1/1000.",
+   "Write each missing digit in its box.",
+   "Words: say the whole number, then \"and\".",
+   "Say the digits after the point as one number, then \"thousandths\".",
+   "So the boxes are 4, 6 and 2. In words: seven and four hundred sixty-two thousandths."
   ],
-  "why": "\"And\" stands for the decimal point. Each digit is worth that many of its column.",
+  "why": "Each digit is worth that many of its place: 1, 1/10, 1/100 or 1/1000.",
   "say": [
+   "Each digit times its place.",
    "Whole number, then \"and\".",
-   "Then say \"hundredths\".",
-   "3 + 0.2 + 0.07."
+   "Then say \"thousandths\"."
   ],
-  "answer": "3 and 27 hundredths (three and twenty-seven hundredths); 3.27 = 3 + 0.2 + 0.07."
+  "answer": "7.462 = 7 × 1 + 4 × 1/10 + 6 × 1/100 + 2 × 1/1000. Seven and four hundred sixty-two thousandths."
  },
  "ido-2": {
   "goal": "We find: 5 + 0.3 + 0.008 as one number.",
@@ -103,6 +112,7 @@
   "answer": "5 + 0.3 + 0.008 = 5.308."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Which column is the last digit in? What word do we say?"},
   "goal": "We find: 0.384 in word form.",
   "steps": [
    "Write 0.384 in a place value chart.",
@@ -118,6 +128,7 @@
   "answer": "384 thousandths (three hundred eighty-four thousandths)."
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "Which place is the 2 in? How do we write its value?"},
   "goal": "We find: 4.62 in expanded form.",
   "steps": [
    "Write 4.62 in a place value chart.",
@@ -168,6 +179,7 @@
   "answer": "6 + 0.04 + 0.009 = 6.049."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Is 7 hundredths the same as 0.7?"},
   "goal": "We decide: which is the word form of 0.7?",
   "steps": [
    "Write 0.7 in a place value chart. The 7 is in the tenths column.",
@@ -184,22 +196,30 @@
   "answer": "7 tenths"
  },
  "youdo-1": {
-  "goal": "We find: 0.25 in expanded form.",
+  "asks": {"n": 4, "1": "How do we write 6 tenths with ×?"},
+  "goal": "We find: 3.648 in expanded form with fractions.",
   "steps": [
-   "Write 0.25 in a place value chart.",
-   "The 2 is in the tenths: write 0, the point, then the digit.",
-   "The 5 is in the hundredths: write 0, the point, a 0 for the tenths, then the digit.",
-   "So 0.25 = 0.2 + 0.05."
+   "Write 3.648 in a chart: 3 ones, 6 tenths, 4 hundredths, 8 thousandths.",
+   "6 tenths is 6 × 1/10.",
+   "4 hundredths is 4 × 1/100. 8 thousandths is 8 × 1/1000.",
+   "So the boxes are 6, 4 and 8."
   ],
-  "why": "Each digit is worth that many of its column: 0.25 = 0.2 + 0.05.",
+  "why": "The digit says how many. The fraction names the place.",
   "say": [
-   "Find each digit's column.",
-   "Write each value.",
-   "0.25 = 0.2 + 0.05."
+   "Each digit times its place.",
+   "6 tenths, 4 hundredths, 8 thousandths."
   ],
-  "answer": "0.25 = 0.2 + 0.05."
+  "answer": "3 × 1 + 6 × 1/10 + 4 × 1/100 + 8 × 1/1000",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "pv", "cols": "O . t h th", "rows": ["3.648"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["3.648"], "hl": ["t"], "h": 170}, {"k": "eq", "rows": ["6 × 1/10"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["3.648"], "hl": ["h", "th"], "h": 170}, {"k": "eq", "rows": ["4 × 1/100 + 8 × 1/1000"], "size": 30}], [{"k": "pv", "cols": "O . t h th", "rows": ["3.648"], "h": 170}, {"k": "gk", "p": [["eq", "3 × 1 + {b:6} × 1/10 + {b:4} × 1/100 + {b:8} × 1/1000", 28]]}]],
+  "boxes": [
+   "6",
+   "4",
+   "8"
+  ]
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "How do we say 637 with the word \"thousandths\"?"},
   "goal": "We find: 0.637 in word form.",
   "steps": [
    "Write 0.637 in a place value chart.",
@@ -215,39 +235,47 @@
   "answer": "637 thousandths (six hundred thirty-seven thousandths)."
  },
  "youdo-8": {
-  "goal": "We find: the expanded form of 6.215, then 6.215 in words.",
+  "asks": {"n": 4, "2": "How many tenths, hundredths and thousandths are in 42 thousandths?"},
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Write 6.215 in a place value chart.",
-   "Each digit times its place: ones × 1, tenths × 1/10, hundredths × 1/100, thousandths × 1/1000.",
-   "Write each missing digit in its box.",
-   "Words: say the whole number, then \"and\".",
-   "Say the digits after the point as one number, then \"thousandths\".",
-   "So the boxes are 2, 1 and 5. In words: six and two hundred fifteen thousandths."
+   "Put “six” before “and”: 6 ones.",
+   "Put “forty-two thousandths” after “and”.",
+   "42 thousandths is 0 tenths, 4 hundredths and 2 thousandths.",
+   "So six and forty-two thousandths is 6.042. There are other ways too."
   ],
-  "why": "Each digit is worth that many of its place: 1, 1/10, 1/100 or 1/1000.",
+  "why": "Thousandths need 3 decimal places.",
   "say": [
-   "Each digit times its place.",
-   "Whole number, then \"and\".",
-   "Then say \"thousandths\"."
+   "The word “and” shows the decimal point.",
+   "six and forty-two thousandths = 6.042"
   ],
-  "answer": "6.215 = 6 × 1 + 2 × 1/10 + 1 × 1/100 + 5 × 1/1000. Six and two hundred fifteen thousandths."
+  "answer": "Six and forty-two thousandths = 6.042 · forty-two and six thousandths = 42.006. These are the only 2 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}]]], "write": [[{"k": "own", "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": ["6.___"]}, {"k": "eq", "rows": ["six and ? = ?"]}], [{"k": "own", "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": ["6.___"]}, {"k": "eq", "rows": ["six and forty-two thousandths = ?"]}], [{"k": "own", "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": ["6.042"]}, {"k": "eq", "rows": ["six and forty-two thousandths = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["six and forty-two thousandths = 6.042", "forty-two and six thousandths = 42.006"]}]]}
  },
  "exit-0": {
-  "goal": "We find: 5.093 in expanded form with fractions.",
+  "asks": {"n": 5, "3": "What place is the last digit in?"},
+  "goal": "We find: 5.093 in expanded form with fractions, then in words.",
   "steps": [
    "Write 5.093 in a place value chart.",
-   "Each digit times its place: ones × 1, tenths × 1/10, hundredths × 1/100, thousandths × 1/1000.",
-   "Look at the tenths, hundredths and thousandths digits. Each one goes in a box.",
-   "So the boxes are 0, 9 and 3."
+   "Each digit times its place: 0 × 1/10, 9 × 1/100, 3 × 1/1000.",
+   "Words: say the whole number, then “and”.",
+   "Read the digits after the point: 093 is 93. The last place is thousandths.",
+   "So the boxes are 0, 9, 3 and 93. In words: five and ninety-three thousandths."
   ],
-  "why": "Each digit is worth that many of its place: 1, 1/10, 1/100 or 1/1000.",
+  "why": "Each digit is worth that many of its place. 9 hundredths and 3 thousandths are 93 thousandths.",
   "say": [
    "Each digit times its place.",
-   "Write each digit in its box."
+   "Whole number, then “and”.",
+   "Then say “thousandths”."
   ],
-  "answer": "5.093 = 5 × 1 + 0 × 1/10 + 9 × 1/100 + 3 × 1/1000.",
-  "note": "Empty Exit key; the answer is worked out from the card. The 0 tenths is written as 0 × 1/10, as the card's teaching point shows.",
-  "keep": [{"k": "pv", "cols": "O . t h th", "rows": ["5.093"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["5.093"], "h": 170}, {"k": "eq", "rows": ["5.093 = 5 × 1 + ? × 1/10", "+ ? × 1/100 + ? × 1/1000"], "size": 32}], [{"k": "pv", "cols": "O . t h th", "rows": ["5.093"], "hl": ["t", "h", "th"], "h": 170}, {"k": "eq", "rows": ["5.093 = 5 × 1 + ? × 1/10", "+ ? × 1/100 + ? × 1/1000"], "size": 32}], [{"k": "pv", "cols": "O . t h th", "rows": ["5.093"], "hl": ["t", "h", "th"], "h": 170}, {"k": "gk", "p": [["eq", "5.093 = 5 × 1 + {b:0} × 1/10", 32], ["eq", "+ {b:9} × 1/100 + {b:3} × 1/1000", 32]]}]]
+  "answer": "5 × 1 + 0 × 1/10 + 9 × 1/100 + 3 × 1/1000. Five and ninety-three thousandths.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "pv", "cols": "O . t h th", "rows": ["5.093"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["5.093"], "hl": ["t", "h", "th"], "h": 170}, {"k": "eq", "rows": ["0 × 1/10 + 9 × 1/100", "+ 3 × 1/1000"], "size": 32}], [{"k": "pv", "cols": "O . t h th", "rows": ["5.093"], "hl": ["O"], "h": 170}, {"k": "eq", "rows": ["5 and ..."]}], [{"k": "pv", "cols": "O . t h th", "rows": ["5.093"], "hl": ["t", "h", "th"], "h": 170}, {"k": "eq", "rows": ["? thousandths"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["5.093"], "h": 150}, {"k": "gk", "p": [["eq", "5 × 1 + {b:0} × 1/10 + {b:9} × 1/100 + {b:3} × 1/1000", 28]]}, {"k": "gk", "p": [["eq", "5 and {b:93} thousandths", 32]]}]],
+  "boxes": [
+   "0",
+   "9",
+   "3",
+   "93"
+  ]
  },
  "youdo-2": {
   "goal": "We find: 3 + 0.4 + 0.06 as one number.",
@@ -267,25 +295,26 @@
   "answer": "3 + 0.4 + 0.06 = 3.46."
  },
  "youdo-4": {
-  "boxes": ["4", "6", "2", "462"],
-  "goal": "We find: 7.462 in expanded form with fractions, then in words.",
+  "asks": {"n": 6, "2": "The last digit is 7. Which word do we say at the end?"},
+  "goal": "We find: 3.27 in word form and in expanded form.",
   "steps": [
-   "Write 7.462 in a place value chart.",
-   "Each digit times its place: ones × 1, tenths × 1/10, hundredths × 1/100, thousandths × 1/1000.",
-   "Write each missing digit in its box.",
-   "Words: say the whole number, then \"and\".",
-   "Say the digits after the point as one number, then \"thousandths\".",
-   "So the boxes are 4, 6 and 2. In words: seven and four hundred sixty-two thousandths."
+   "Write 3.27 in a place value chart.",
+   "Say the whole number before the point. Then say \"and\".",
+   "Say the digits after the point as one number. The last digit is in the hundredths: say \"hundredths\".",
+   "Expanded form: the 3 is in the ones, the 2 in the tenths, the 7 in the hundredths.",
+   "Write each value: 0, the decimal point, a 0 for each empty place, then the digit.",
+   "So 3.27 is three and twenty-seven hundredths, and 3.27 = 3 + 0.2 + 0.07."
   ],
-  "why": "Each digit is worth that many of its place: 1, 1/10, 1/100 or 1/1000.",
+  "why": "\"And\" stands for the decimal point. Each digit is worth that many of its column.",
   "say": [
-   "Each digit times its place.",
    "Whole number, then \"and\".",
-   "Then say \"thousandths\"."
+   "Then say \"hundredths\".",
+   "3 + 0.2 + 0.07."
   ],
-  "answer": "7.462 = 7 × 1 + 4 × 1/10 + 6 × 1/100 + 2 × 1/1000. Seven and four hundred sixty-two thousandths."
+  "answer": "3 and 27 hundredths (three and twenty-seven hundredths); 3.27 = 3 + 0.2 + 0.07."
  },
  "youdo-5": {
+  "asks": {"n": 6, "3": "Does 8.502 have a hundredths part?"},
   "goal": "We find: 8.502 in expanded form.",
   "steps": [
    "Write 8.502 in a place value chart.",
@@ -320,6 +349,7 @@
   "answer": "Nine and forty-two thousandths = 9.042."
  },
  "youdo-7": {
+  "asks": {"n": 5, "3": "Is the last digit in the tenths or the hundredths?"},
   "goal": "We find: 4.09 in word form.",
   "steps": [
    "Write 4.09 in a place value chart.",
@@ -435,6 +465,7 @@
   "fill": ["3"]
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Look at 5.6. Which place did Ali write the 6 in?"},
   "goal": "We decide: is five and six hundredths the same as 5.6?",
   "steps": [
    "“Five” means 5 ones.",
@@ -486,5 +517,22 @@
   ],
   "answer": "7 + 0.05 + 0.002 = 7.052.",
   "ask": "Write the number. // 7 + 0.05 + 0.002 = [7.052]"
+ },
+ "youdo-11": {
+  "asks": {"n": 4, "2": "We have 4 ones and 6 thousandths. What goes in between?"},
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "3 decimal places means the last digit is thousandths. Pick 6.",
+   "Pick 1 more digit: 4 ones.",
+   "Put 0 in the tenths and in the hundredths.",
+   "So 4.006 = 4 + 0.006. There are other ways too."
+  ],
+  "why": "Expanded form has 1 part for each digit that is not 0.",
+  "say": [
+   "A digit 0 gives no part.",
+   "4.006 = 4 + 0.006"
+  ],
+  "answer": "4.006 = 4 + 0.006 · 0.305 = 0.3 + 0.005. Check: only 2 digits are not 0. One is the thousandths.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ? + ?"]}]], "write": [[{"k": "pv", "cols": "O . t h th", "rows": ["_.__6"]}, {"k": "eq", "rows": ["? = ? + ?"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["4.__6"]}, {"k": "eq", "rows": ["? = 4 + ?"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["4.006"]}, {"k": "eq", "rows": ["? = 4 + ?"]}], {"k": "eq", "rows": ["4.006 = 4 + 0.006", "0.305 = 0.3 + 0.005"]}]}
  }
 }

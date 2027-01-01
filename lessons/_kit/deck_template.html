@@ -283,7 +283,7 @@ function panel(id, title, bodyFn, x, y) {
 }
 const SHADES = ['', '#ffe08a', '#a8d5a2', '#9cc3f0', '#f4a6a6'];
 const TOOLS = {
-  hundred: ['🔢 100 square', () => panel('p-hundred', '100 square: click to shade (click again to change colour)', b => {
+  hundred: ['🔢 100 square', () => panel('p-hundred', '100 square: click to shade (click again to change color)', b => {
     let t = '<table class="hs">';
     for (let r = 0; r < 10; r++) { t += '<tr>'; for (let c = 1; c <= 10; c++) t += `<td data-s="0">${r * 10 + c}</td>`; t += '</tr>'; }
     b.innerHTML = t + '</table><div style="margin-top:6px"><button class="clr">Clear shading</button></div>';

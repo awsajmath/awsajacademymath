@@ -1,7 +1,7 @@
 {
  "slug": "g1-use-a-place-value-chart",
  "scripts": {
-  "c19120c83a": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13].",
+  "c19120c83a": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13]. / 8 + 5 = [13].",
   "db46a774e9": "A rod is *1 ten*. / A cube is 1 one. | [3] tens / and [4] ones.",
   "ef9c166c9a": "*Ones under ones*. / Take away the ones. / The ten stays. | 5 − 4 = [1]. / 15 − 4 = [11].",
   "4d91520a14": "I *count in tens*. / Each ten is 10 more. | 10, 20, 30, [40].",
@@ -25,11 +25,15 @@
   "2ae7deafb4": "36 is / [3] *tens* and [6] *ones*. | I draw [3] rods in Tens / and [6] cubes in Ones.",
   "93e2ec26d9": "1 digit / in each *column*. | [9] in Tens, [4] in Ones. / The number is [94].",
   "2d64c51901": "The *tens* digit / comes first. | 8 tens and 1 one / is [81]. / I circle [b)].",
-  "1f712cf2c4": "The digit's *place* / gives its value. | 6 is 6 tens: [true]. / 0 shows no ones: [true]. / 3 tens, 5 ones is 53: [false].",
   "a7ddce8b7d": "60 is / [6] tens and [0 ones]. | [6] in Tens, / [0] in Ones.",
   "24bddfca49": "The *tens* digit / comes first. | 6 tens and 3 ones / is [63]. / Saad is [correct].",
   "e721591618": "The *column* says tens. / So I write 8, / not 80. | Aisha is [not correct]. / The number is [84].",
   "231150a06d": "54 is / 5 *tens* and 4 *ones*. | I draw [5] rods in Tens / and [4] cubes in Ones.",
-  "e9a86fe764": "The digit's *place* / gives its value. | 5 tens and 8 ones / is [58]."
+  "e9a86fe764": "The digit's *place* / gives its value. | 5 tens and 8 ones / is [58].",
+  "88db3789ff": "Rods go in *Tens*. / Cubes go in Ones. | [3] tens and [8] ones. / The number is [38].",
+  "e71444f75b": "Rods go in Tens. / Cubes go in Ones. | [2] tens and [5] ones. / The number is [25].",
+  "74f3234b22": "The tens *digit* / must be 5 or 8. | [8] tens and [3] ones = [83]",
+  "d6263f2baf": "The digit's *place* / gives its value. | 6 is 6 tens: [true]. / 0 shows no ones: [true]. / 3 tens, 5 ones is 53: [false].",
+  "6442af4cf3": "A rod is *1 ten*. / A cube is 1 one. | I write [4] in Tens / and [6] in Ones. / The number is [46]."
  }
 }

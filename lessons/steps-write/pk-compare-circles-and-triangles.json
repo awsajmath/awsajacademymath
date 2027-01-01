@@ -1,31 +1,20 @@
 {
  "exit-0": {
-  "goal": "We find: if this shape is a triangle.",
+  "goal": "We find: which shape is the same and which is different.",
   "steps": [
-   "Look at the shape.",
-   "Trace the sides. How many?",
-   "Count the corners. How many?",
-   "So yes, it is a triangle."
+   "Look at my shape. It has 3 corners.",
+   "Look at the purple circle. Any corners? No.",
+   "It is different. Now look at the green shape.",
+   "So 3 corners: this is the same shape."
   ],
-  "why": "It has 3 straight sides and 3 corners.",
+  "why": "Color and turning do not change a shape. Corners and sides tell us.",
   "say": [
-   "3 straight sides.",
-   "3 corners.",
-   "It is a triangle."
+   "3 sides, 3 corners: the same.",
+   "Round: different."
   ],
-  "answer": "Yes, it is a triangle. It has 3 straight sides and 3 corners.",
-  "note": "Turning a triangle does not change it.",
-  "pic": {
-   "fp": "zfjsaz",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-34, -18, 296, 278]},
-    {"k": "own", "crop": [-34, -18, 296, 278], "marks": [["path", "M17 23.6L226 23.6L17 215Z", "r"], ["t", 121.5, 7.600000000000001, "1", "k", 30], ["t", 132.30596838018147, 131.09962064502577, "2", "k", 30], ["t", 1.0, 119.3, "?", "k", 26]]},
-    {"k": "own", "crop": [-34, -18, 296, 278], "marks": [["dot", 17, 23.6, "r"], ["dot", 226, 23.6, "r"], ["dot", 17, 215, "r"], ["t", 4.462903064660134, 12.118658596057179, "1", "k", 30], ["t", 241.45666872055492, 16.522472743745915, "2", "k", 30], ["t", 5.499067712801681, 236.0648654523422, "?", "k", 26]]},
-    {"k": "own", "crop": [-34, -18, 296, 278], "marks": [["path", "M17 23.6L226 23.6L17 215Z", "b"], ["t", 121.5, 7.600000000000001, "1", "k", 30], ["t", 132.30596838018147, 131.09962064502577, "2", "k", 30], ["t", 1.0, 119.3, "3", "k", 30], ["dot", 17, 23.6, "r"], ["dot", 226, 23.6, "r"], ["dot", 17, 215, "r"]]}
-   ]
-  }
+  "answer": "The triangle is the same shape. The circle is different: it is round.",
+  "keep": [{"k": "own", "marks": [["ring", 3, 8.0, 176, 176]]}, {"k": "own", "marks": [["ring", 463.0, 11.0, 170.0, 170.0, "b"]]}, {"k": "own", "marks": [["ring", 463.0, 11.0, 170.0, 170.0, "r"], ["t", 548.0, 220.0, "different", "r", 36], ["ring", 249.0, 11.0, 170.0, 170.0, "b"]]}, {"k": "own", "marks": [["ring", 463.0, 11.0, 170.0, 170.0, "r"], ["t", 548.0, 220.0, "different", "r", 36], ["ring", 249.0, 11.0, 170.0, 170.0, "g"], ["t", 334.0, 220.0, "same", "g", 36]]}],
+  "pic": {"first": true, "see": []}
  },
  "ido-0": {
   "goal": "We find: what shapes we see.",
@@ -55,32 +44,21 @@
   "note": "Other things to notice are right too: sizes, colors, turns."
  },
  "ido-1": {
-  "goal": "We find: if this shape is a triangle.",
+  "goal": "We find: which shape is the same and which is different.",
   "steps": [
-   "Look at this shape. It points down.",
-   "Trace the sides. How many?",
-   "Count the corners. How many?",
-   "So yes, it is a triangle."
+   "Look at my shape. It has 3 corners.",
+   "Look at the yellow circle. Any corners? No.",
+   "It is different. Now look at the blue shape.",
+   "So 3 corners: this is the same shape."
   ],
-  "why": "It has 3 straight sides and 3 corners.",
+  "why": "Color and turning do not change a shape. Corners and sides tell us.",
   "say": [
-   "3 straight sides.",
-   "3 corners.",
-   "It is a triangle."
+   "3 sides, 3 corners: the same.",
+   "Round: different."
   ],
-  "answer": "Yes, it is a triangle. It has 3 straight sides and 3 corners.",
-  "pic": {
-   "fp": "1y7fhu5",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-32, -18, 538, 274], "marks": [["path", "M4 2h204a14 14 0 0 1 14 14v186a14 14 0 0 1 -14 14h-204a14 14 0 0 1 -14 -14v-186a14 14 0 0 1 14 -14Z", "y"]]},
-    {"k": "own", "crop": [-32, -18, 538, 274], "marks": [["path", "M6 22L206 22L106 206Z", "r"], ["t", 106.0, 6.0, "1", "k", 30], ["t", 170.05799215316074, 121.6402131267178, "2", "k", 30], ["t", 41.94200784683925, 121.6402131267178, "?", "k", 26]]},
-    {"k": "own", "crop": [-32, -18, 538, 274], "marks": [["dot", 6, 22, "r"], ["dot", 206, 22, "r"], ["dot", 106, 206, "r"], ["t", -8.491443604214966, 13.111914589414821, "1", "k", 30], ["t", 220.49144360421496, 13.111914589414821, "2", "k", 30], ["t", 106.0, 230.0, "?", "k", 26]]},
-    {"k": "own", "crop": [-32, -18, 538, 274], "marks": [["path", "M6 22L206 22L106 206Z", "b"], ["t", 106.0, 6.0, "1", "k", 30], ["t", 170.05799215316074, 121.6402131267178, "2", "k", 30], ["t", 41.94200784683925, 121.6402131267178, "3", "k", 30], ["dot", 6, 22, "r"], ["dot", 206, 22, "r"], ["dot", 106, 206, "r"]]}
-   ]
-  },
-  "note": "Turning a triangle does not change it."
+  "answer": "The triangle is the same shape. The circle is different: it is round.",
+  "keep": [{"k": "own", "marks": [["ring", 3, 8.0, 176, 176]]}, {"k": "own", "marks": [["ring", 249.0, 11.0, 170.0, 170.0, "b"]]}, {"k": "own", "marks": [["ring", 249.0, 11.0, 170.0, 170.0, "r"], ["t", 334.0, 220.0, "different", "r", 36], ["ring", 463.0, 11.0, 170.0, 170.0, "b"]]}, {"k": "own", "marks": [["ring", 249.0, 11.0, 170.0, 170.0, "r"], ["t", 334.0, 220.0, "different", "r", 36], ["ring", 463.0, 11.0, 170.0, 170.0, "g"], ["t", 548.0, 220.0, "same", "g", 36]]}],
+  "pic": {"first": true, "see": []}
  },
  "pre-0": {
   "goal": "We find: the triangle.",
@@ -281,31 +259,22 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: how to draw a small triangle.",
+  "asks": {"n": 4, "1": "How many sides does a triangle have?"},
+  "goal": "We find: how many circles and triangles to draw.",
   "steps": [
-   "Look at the empty box.",
-   "Draw 3 dots. They are the corners.",
-   "Draw a side. How many sides?",
-   "So draw 3 sides. It is a triangle."
+   "Draw 2 circles. They are round.",
+   "Draw 3 triangles. Each has 3 straight sides.",
+   "Count all the shapes: 5.",
+   "So 2 circles and 3 triangles work."
   ],
-  "why": "A triangle has 3 sides and 3 corners.",
+  "why": "Circles are round. Triangles have 3 straight sides.",
   "say": [
-   "3 corners. 3 sides.",
-   "It is a small triangle."
+   "You can make them big,",
+   "small or turned.",
+   "2 circles and 3 triangles work."
   ],
-  "answer": "A small triangle has 3 straight sides and 3 corners.",
-  "pic": {
-   "fp": "i3zskv",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 336, 216]},
-    {"k": "own", "crop": [-4, -4, 336, 216], "marks": [["dot", 164, 62, "k"], ["dot", 208, 138, "k"], ["dot", 120, 138, "k"]]},
-    {"k": "own", "crop": [-4, -4, 336, 216], "marks": [["dot", 164, 62, "k"], ["dot", 208, 138, "k"], ["dot", 120, 138, "k"], ["line", 164, 62, 120, 138, "k"], ["t", 126, 96, "1", "k", 28], ["t", 202, 96, "?", "k", 24]]},
-    {"k": "own", "crop": [-4, -4, 336, 216], "marks": [["paint", "M164 62L208 138L120 138Z", "y"], ["dot", 164, 62, "k"], ["dot", 208, 138, "k"], ["dot", 120, 138, "k"], ["t", 126, 96, "1", "k", 28], ["t", 164, 158, "2", "k", 28], ["t", 204, 96, "3", "b", 34]]}
-   ]
-  },
-  "note": "Any small shape with 3 straight sides is right."
+  "answer": "2 circles and 3 triangles work. 1 and 4, 3 and 2, 4 and 1 also work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["path", "M126 75a44 44 0 1 1 88 0a44 44 0 1 1 -88 0z", "r"], ["path", "M370 180a50 50 0 1 1 100 0a50 50 0 1 1 -100 0z", "r"]]}, {"k": "own", "marks": [["path", "M126 75a44 44 0 1 1 88 0a44 44 0 1 1 -88 0z", "r"], ["path", "M370 180a50 50 0 1 1 100 0a50 50 0 1 1 -100 0z", "r"], ["path", "M250 115L350 115L300 28z", "b"], ["path", "M420 105L510 105L510 28z", "b"], ["path", "M135 225L325 225L210 150z", "b"]]}, {"k": "own", "marks": [["path", "M126 75a44 44 0 1 1 88 0a44 44 0 1 1 -88 0z", "r"], ["path", "M370 180a50 50 0 1 1 100 0a50 50 0 1 1 -100 0z", "r"], ["path", "M250 115L350 115L300 28z", "b"], ["path", "M420 105L510 105L510 28z", "b"], ["path", "M135 225L325 225L210 150z", "b"], ["t", 170, 75, "1", "k", 34], ["t", 420, 180, "2", "k", 34], ["t", 300, 71.5, "3", "k", 34], ["t", 465, 66.5, "4", "k", 34], ["t", 230, 187.5, "5", "k", 34]]}, {"k": "own", "marks": [["path", "M126 75a44 44 0 1 1 88 0a44 44 0 1 1 -88 0z", "r"], ["path", "M370 180a50 50 0 1 1 100 0a50 50 0 1 1 -100 0z", "r"], ["path", "M250 115L350 115L300 28z", "b"], ["path", "M420 105L510 105L510 28z", "b"], ["path", "M135 225L325 225L210 150z", "b"]]}]}
  },
  "warm-0": {
   "goal": "We find: how many fingers are up.",
@@ -427,5 +396,23 @@
     {"k": "own", "crop": [-6, -8, 310, 178], "marks": [["oval", 131, -1, 164, 164, "b"]]}
    ]
   }
+ },
+ "youdo-4": {
+  "asks": {"n": 4, "1": "How many straight lines make a triangle?"},
+  "goal": "We find: two different triangles to make.",
+  "steps": [
+   "Pick 3 dots that are not in one line.",
+   "Join them with 3 straight lines.",
+   "Do it again. Make a bigger one.",
+   "So I made 2 different triangles."
+  ],
+  "why": "Every triangle has 3 straight sides and 3 corners.",
+  "say": [
+   "Use 3 dots",
+   "and 3 straight lines each time.",
+   "I made 2 different triangles."
+  ],
+  "answer": "I made 2 different triangles. Check: 3 straight sides and 3 corners each time.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["dot", 74.55, 68.55, "r"], ["dot", 74.55, 177.64, "r"], ["dot", 183.64, 177.64, "r"]]}, {"k": "own", "marks": [["path", "M74.55 68.55L74.55 177.64L183.64 177.64z", "r"]]}, {"k": "own", "marks": [["path", "M74.55 68.55L74.55 177.64L183.64 177.64z", "r"], ["path", "M347.27 286.73L565.45 286.73L456.36 14z", "b"]]}, {"k": "own", "marks": [["path", "M74.55 68.55L74.55 177.64L183.64 177.64z", "r"], ["path", "M347.27 286.73L565.45 286.73L456.36 14z", "b"]]}]}
  }
 }

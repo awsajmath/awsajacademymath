@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Dark look for Number Fluency (UX wave 3; lessons/player/looks.css).
 
-Number Fluency's own styles (lessons/player/numfluency.js: CSS_IN and RD_CSS; number-fluency.html's page style) are
+Number Fluency's own styles (lessons/player/numfluency.js: CSS_IN and RD_CSS; nfwritten.js: WM and CSS; number-fluency.html's page style) are
 written with fixed colours. This script reads them and writes, for every rule that uses a light background or dark
 words, the same rule under html[data-look=dark] with the Dark colours, between the @generated markers in looks.css.
 Run it after changing those styles:   python3 lessons/_kit/build_looks.py        (--check: exit 1 if out of date)
@@ -25,7 +25,7 @@ def grp(m):
 BG = grp([
     ('#fff #ffffff', CARD),
     ('#f3f1ec #fbf7ef #f7f5f1 #f4f2ee #eceae4 #e6e2d9 #e9e6df #f4efe4 #fffdf8 #efe8d8 #f6eedc var(--rdcream) var(--cream) var(--bg)', PANEL),
-    ('#f3f6fb #f4f8ff #f5f9fe #e8f0fb #e6eef8 #eef2f7 #f4f7fb var(--soft)', BLUESOFT),
+    ('#f3f6fb #f4f8ff #f5f9fe #e8f0fb #e6eef8 #eef2f7 #f4f7fb var(--soft) var(--fb)', BLUESOFT),
     ('#e6f4e8 #e6f4ea #e9f5ec #f1f8f1 var(--oksoft)', GREENSOFT),
     ('#fff4dc #fff3d6 #fff9ea #fff1c9 #fff1de', GOLDSOFT),
     ('#fdecec', REDSOFT),
@@ -55,6 +55,8 @@ def css_of_nf():
     for name in ('CSS_IN', 'RD_CSS'):
         m = re.search(r'const ' + name + r' = `(.*?)`;', s, re.S)
         out.append(m.group(1))
+    w = open(os.path.join(ROOT, 'lessons/player/nfwritten.js'), encoding='utf-8').read()      # Written methods: its own styles, in the same panel
+    out += re.findall(r'const (?:WM = |CSS = WM \+ )`(.*?)`;', w, re.S)
     return '\n'.join(out)
 
 
@@ -145,6 +147,7 @@ HAND_NF = '''
 @D .nf .top .ttl small{color:#D2C7B4}
 @D .nf .pc,@D .nf .echo,@D .nf .bigc{background:#211D1A}
 @D .nf .pc{border-color:#8FB8F0}
+@D .nf .wmbar .b.nx{background:#F6C96A;color:#1A1614}@D .nf .wmbd .wmc.hc .wmh{color:#1A1614}
 @D .nf .pc .bigf,@D .nf .fb .bf,@D .nf .snm,@D .nf .srow,@D .nf .el,@D .nf .sst{color:#F6EEDC}
 @D .nf .n:not(.todo):not(.off):not(.miss):not(.done):not(.back){background:#8FB8F0;color:#0E0C0B}
 @D .nf .tbar{background:#3A332E}@D .nf .tbar i{background:#8FB8F0}
@@ -153,6 +156,13 @@ HAND_NF = '''
 @D .nf .playbox{background:#1F2A3A;border-left-color:#8FB8F0}@D .nf .playbox .gh{color:#8FB8F0}
 @D .nf .printbox{background:#18301E;border-left-color:#5FB86B}@D .nf .printbox .gh{color:#86D9A0}
 @D .nf .rdgo,@D .nf .rdgo small{color:#1A1614}
+@D .nf .fold{--k:#A39887;background:#2E2925;box-shadow:4px 4px 0 #0E0C0B}@D .nf .fold>.fh{background:#36302B;color:#F6EEDC}@D .nf .fold>.fh:hover{background:#453D36}@D .nf .fold .tl{color:#1A1614;background:var(--fc)}@D .nf .fold>.fh .chk{background:#0E0C0B;color:#F6C96A}
+@D .nf .fold.open>.fh{background:#0E0C0B;color:#fff}@D .nf .fold.open>.fh small,@D .nf .fold.open>.fh .ic{color:#F6C96A}@D .nf .fold.open>.fh .chk{background:#F6C96A;color:#1A1614}@D .nf .fold>.fh:focus-visible{outline-color:#F6C96A}
+@D .nf .one .tabpanel .row{background:#36302B;border-color:#A39887;color:#F6EEDC}@D .nf .one .tabpanel .row small{color:#D2C7B4}@D .nf .one .tabpanel .row .cb{background:#27221F;border-color:#A39887}
+@D .nf .one .tabpanel .row.on{background:#F6C96A;border-color:#F6C96A;color:#1A1614}@D .nf .one .tabpanel .row.on b,@D .nf .one .tabpanel .row.on small{color:#1A1614}@D .nf .one .tabpanel .row.on .cb{background:#1A1614;border-color:#1A1614;color:#fff}
+@D .nf .fold .xgrp{background:#27221F;border-color:#A39887}@D .nf .fold .lad .n.todo{background:#36302B;color:#F6EEDC;box-shadow:inset 0 0 0 2.5px #A39887}
+@D .nf .sgs button{background:#36302B;border-color:#A39887;color:#F6EEDC}@D .nf .sgs button.on{background:#F6C96A;border-color:#F6C96A;color:#1A1614}
+@D .nf .pgv{background:#fff;color:#1C2733}@D .nf .onk .pick small{color:#D2C7B4}@D .nf .ondr .go{background:#F6C96A;color:#1A1614}@D .nf .ondk button.on{background:#F6C96A;border-color:#F6C96A;color:#1A1614}
 @D .nf .rdh .rdt,@D .nf .rdh{color:#1A1614}
 @D .nf .rd{box-shadow:6px 6px 0 #000;border-color:#A39887}
 @D .nf .paused{background:rgba(33,29,26,.92)}

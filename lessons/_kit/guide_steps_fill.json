@@ -1195,7 +1195,7 @@
    "list": true
   },
   "youdo-7": {
-   "intro": "In this problem we explain Ray's mistake.",
+   "intro": "In this problem we explain Hamad's mistake.",
    "list": true
   }
  },
@@ -7217,7 +7217,7 @@
     "Step 1: 13 × 5 = 65 crayons.",
     "Step 2: 65 ÷ 8 = 8 r 1.",
     "The last crayon needs a pot too: round up.",
-    "Mrs Rose needs 9 pots."
+    "Mona needs 9 pots."
    ],
    "from": "written"
   },
@@ -8828,8 +8828,8 @@
    "intro": "In this problem we add 57 + 35 and say our strategy.",
    "steps": [
     "Break apart 35 into 30 and 5.",
-    "57 + 30 = 87.",
-    "87 + 5 = 92.",
+    "57 + 5 = 62.",
+    "62 + 30 = 92.",
     "57 + 35 = 92. I used breaking apart."
    ],
    "from": "written"

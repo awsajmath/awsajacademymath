@@ -20,6 +20,7 @@
     if (k === 'stick') return `<rect class="ru-o" x="${x}" y="${y + h * 0.2}" width="${w}" height="${h * 0.6}" rx="${h * 0.3}" style="fill:${c}"/>`;
     return `<path class="ru-o" d="M${x} ${y + h / 2} l${tip} ${-h / 2} h${w - tip} v${h} h${-(w - tip)} z" style="fill:${c}"/><path class="ru-lead" d="M${x} ${y + h / 2} l${Math.min(14, w / 8)} ${-h * 0.17} v${h * 0.34} z"/>`;
   }
+  const MAX = s => (s.cm ? s.max || 30 : 12);      // a problem with 36 cm and 52 cm needs a longer ruler: up to a meter stick
   const P = s => Math.min(s.cm ? 90 : 140, 880 / s.len);          // drawing units per cm / inch (the ruler fills the width)
   const WOf = s => RX0 + s.len * P(s) + 60;                          // the drawing is as wide as the ruler (no empty margin)
   const D = s => s.cm ? (s.mm ? 10 : 2) : s.sub;                      // marks per unit
@@ -194,7 +195,16 @@
   }
   const tx = (t, x, yy, fs, c, an, dt) => `<text x="${x.toFixed(1)}" y="${(yy + 1).toFixed(1)}" font-size="${fs.toFixed(1)}" font-weight="800" fill="${c || INK}" text-anchor="${an || 'middle'}" dominant-baseline="middle"${dt || ''}>${esc(t)}</text>`;
   const fit = (t, w, m) => Math.max(14, Math.min(m, w / (String(t).length * 0.58 + 0.3)));
+  // the slide's own things for this problem's things (tk/slidecolors.js), by their place in the list; {} = none
+  function own(ctx) {
+    const S = window.AwsajSlide, L = ctx._slobj; if (!S || !S.match || !L || !L.length) return {}; if (ctx._sld) return ctx._sld; const O = {};
+    try { const X = L.slice().sort((a, b) => a.i - b.i), T0 = X[0].a, two = X.length === 1 && T0 > 0 ? S.match([1, 2], []) : null, M = two && Math.abs(two[0].x - two[1].x) > 8 ? [two[0].x > two[1].x ? two[0] : two[1]] : S.match(X.map(x => x.v), [], X.length > 1); if (M && M.every(m => m.n)) X.forEach((x, k) => { O[x.i] = M[k]; }); } catch (e) { /* its own colors */ }
+    return ctx._sld = O;
+  }
+  let OW = {};
+  const cutOf = (m, x, y, w, h, win) => { const S = window.AwsajSlide, q = Math.max(12, Math.min(h, w * m.h / m.w)), v = m.stand || m.h > m.w ? '' : S.cut(m, x, y + (h - q) / 2, w, q); return (v || `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="${m.c}" stroke="${INK}" stroke-width="3"/>`) + (win ? `<rect x="${x - 3}" y="${y - 2}" width="${w + 6}" height="${h + 4}" rx="7" fill="none" stroke="${CO.b[1]}" stroke-width="6"/>` : ''); };
   function drawDm(ctx, Z) {
+    OW = Z.objs && Z.objs.some(q => q.row === 0 || q.cut) ? {} : own(ctx);
     if (Z.jt) return drawJob(ctx, Z);
     if (Z.nl) { const n = Z.nl, W = 520 / n, x = i => 40 + i * W; let g = ''; if (Z.sp) for (let i = 0; i < n; i++) g += `<g data-bk="${i}"><rect x="${x(i)}" y="70" width="${W}" height="60" fill="${i % 2 ? '#ffe9d3' : CO.o[0]}" stroke="none"/>${tx(String(i + 1), x(i) + W / 2, 100, 36)}</g>`; g += `<line x1="40" y1="140" x2="560" y2="140" stroke="${INK}" stroke-width="7"/>`; [0, n].forEach(i => { g += `<line x1="${x(i)}" y1="108" x2="${x(i)}" y2="172" stroke="${INK}" stroke-width="7"/>${tx(i ? '1' : '0', x(i), 202, 40)}`; });
       if (Z.mk) for (let i = 1; i < n; i++) g += `<g data-mk="${i}"><line x1="${x(i)}" y1="62" x2="${x(i)}" y2="172" stroke="${CO.b[1]}" stroke-width="7"/></g>${Z.mk > 1 ? `<g data-mn="${i}"><circle cx="${x(i)}" cy="38" r="22" fill="${CO.b[0]}" stroke="${CO.b[1]}" stroke-width="4"/>${tx(String(i), x(i), 38, 28, CO.b[1])}</g>` : ''}`;
@@ -203,11 +213,12 @@
     Z.objs.forEach((q, i) => {
       const x = X(q.a), w = Math.max(3, (q.b - q.a) * p), y0 = multi ? yy + i * (oh + 10) : yy, c = CO[q.c || (q.k === 'ribbon' || q.k === 'stick' ? 'p' : 'o')], win = Z.win && Z.win.includes(i), T = q.t, tw = T ? T.length * 17 + 16 : 0;
       g += `<g data-ob="${i}"${q.cut ? ' data-cutoff="1"' : ''}>`;
-      if (q.k === 'line') g += `<line x1="${x}" y1="${y0 + oh - 12}" x2="${x + w}" y2="${y0 + oh - 12}" stroke="#1857b8" stroke-width="10"/><circle cx="${x}" cy="${y0 + oh - 12}" r="9" fill="#1857b8"/><circle cx="${x + w}" cy="${y0 + oh - 12}" r="9" fill="#1857b8"/>`;
+      if (OW[i]) g += cutOf(OW[i], x, y0 + 2, w, oh - 4, win);
+      else if (q.k === 'line') g += `<line x1="${x}" y1="${y0 + oh - 12}" x2="${x + w}" y2="${y0 + oh - 12}" stroke="#1857b8" stroke-width="10"/><circle cx="${x}" cy="${y0 + oh - 12}" r="9" fill="#1857b8"/><circle cx="${x + w}" cy="${y0 + oh - 12}" r="9" fill="#1857b8"/>`;
       else if (q.k === 'pencil' || q.k === 'crayon') g += `<g transform="translate(${(2 * x + w).toFixed(1)} 0) scale(-1 1)">${objSVG(q.k, x, y0, w, oh, OBJC[q.k])}</g>`;
       else g += `<rect x="${x.toFixed(1)}" y="${y0}" width="${w.toFixed(1)}" height="${oh}" rx="${q.k === 'stick' ? 12 : 4}" fill="${q.cut ? '#fff' : c[0]}" stroke="${win ? CO.b[1] : c[1]}" stroke-width="${win ? 7 : 4}"${q.cut ? ' stroke-dasharray="9 7"' : ''}/>`;
       if (q.n) g += `<circle cx="${x + 24}" cy="${y0 + oh / 2}" r="17" fill="#fff" stroke="${INK}" stroke-width="3"/>${tx(q.n, x + 24, y0 + oh / 2, 24)}`;
-      if (T) { const ins = w > tw + (q.n ? 46 : 0); g += multi && !ins ? tx(T, x + w + 10 + (x + w + 10 + tw > 594 ? -w : 0), y0 + oh / 2, 26, Z.at === i || win ? CO.b[1] : INK, 'start', ` data-ol="${i}"`) : tx(T, x + w / 2 + (q.n ? 18 : 0), y0 + oh / 2, multi ? 27 : fit(T, w - 6, 34), Z.at === i || win ? CO.b[1] : INK, 'middle', ` data-ol="${i}"`); }
+      if (T) { const ins = w > tw + (q.n ? 46 : 0); g += multi && !ins ? tx(T, x + w + 10 + (x + w + 10 + tw > 594 ? -w : 0), y0 + oh / 2, 26, Z.at === i || win ? CO.b[1] : INK, 'start', ` data-ol="${i}"`) : tx(T, x + w / 2 + (q.n ? 18 : 0), y0 + oh / 2, multi ? 27 : fit(T, w - 6, 34), Z.at === i || win ? CO.b[1] : INK, 'middle', ` data-ol="${i}"${OW[i] ? ' style="paint-order:stroke;stroke:#fff;stroke-width:9px;stroke-linejoin:round"' : ''}`); }
       g += '</g>';
     });
     if (Z.rect) { const [w, h] = Z.rect, H = h * p, y1 = 12 + H, l = (a1, b1, a2, b2, c, k) => `<line data-rs="${k}" x1="${a1}" y1="${b1}" x2="${a2}" y2="${b2}" stroke="${c}" stroke-width="9" stroke-linecap="round"/>`; if (Z.rs > 2) g += `<rect data-rf="1" x="${X(0)}" y="12" width="${w * p}" height="${H}" fill="${CO.b[0]}"/>`; if (Z.rs > 1) g += l(X(0), y1, X(0), 12, CO.g[1], 2) + l(X(w), y1, X(w), 12, CO.g[1], 2) + tx(`${h} cm`, X(w) + 12, 12 + H / 2, 28, '#176b3b', 'start'); if (Z.rs > 2) g += l(X(0), 12, X(w), 12, CO.b[1], 3) + tx(`${w} cm`, X(w / 2), 40, 28, CO.b[1]); g += l(X(0), y1, X(w), y1, CO.o[1], 1) + tx(`${w} cm`, X(w / 2), y1 - 24, 28, INK); yy = y1 + 10; }
@@ -453,7 +464,7 @@
         if (Z.num) g += `<g data-num="1"><circle cx="24" cy="${y1 + 15}" r="13" fill="${CO.b[0]}" stroke="${CO.b[1]}" stroke-width="3"/>${tx(String(i + 1), 24, y1 + 14, 19, CO.b[1])}</g>`;
         g += tx(r.t, x0 + (Z.dash != null && Z.dash * p < 130 && r.i >= 0 ? Z.dash * p + 10 : x), y1 + 14, fit(r.t, tg ? 330 : 520, 27), win ? CO.b[1] : INK, 'start');
         if (tg) g += `<g data-tag="${r.i}">${tx(tg[1], 590, y1 + 15, 25, '#b3261e', 'end')}</g>`;
-        if (r.sh) g += `<g data-b="${r.i}">${over ? `<path d="M${x0} ${y1 + 29}H572L592 ${y1 + 29 + bh / 2}L572 ${y1 + 29 + bh}H${x0}Z" fill="${c[0]}" stroke="${win ? CO.b[1] : c[1]}" stroke-width="${win ? 7 : 4}"/>` : RC(x0, y1 + 29, Math.max(3, r.v * p), bh, c[0], win ? CO.b[1] : c[1], win ? 7 : r.v * p < 8 ? 2 : 4)}</g>`; g += '</g>'; });
+        if (r.sh) g += `<g data-b="${r.i}">${over ? `<path d="M${x0} ${y1 + 29}H572L592 ${y1 + 29 + bh / 2}L572 ${y1 + 29 + bh}H${x0}Z" fill="${c[0]}" stroke="${win ? CO.b[1] : c[1]}" stroke-width="${win ? 7 : 4}"/>` : OW[r.i] ? cutOf(OW[r.i], x0, y1 + 29, Math.max(3, r.v * p), bh, win) : RC(x0, y1 + 29, Math.max(3, r.v * p), bh, c[0], win ? CO.b[1] : c[1], win ? 7 : r.v * p < 8 ? 2 : 4)}</g>`; g += '</g>'; });
       if (Z.dif) { const [a, b, t] = Z.dif, y1 = y0 + rh + 29; g += `<g data-df="1"><rect x="${X(a)}" y="${y1}" width="${(b - a) * p}" height="${bh}" fill="#fff" stroke="${CO.b[1]}" stroke-width="4" stroke-dasharray="9 6"/>${tag(t, X((a + b) / 2), y1 - 14, CO.b[1], 25)}</g>`; }
       g += rul(x0, yy, pp, k, { ev, sub: mm <= 325 && !Z.imp && pp > 24 ? 2 : 1, un: '', f: v => String(v * ax[2]), h: 56, pad: 24 }) + tx(ax[1], 592, yy + 70, 19, '#5b4a12', 'end');
       const da = Z.dash != null ? Z.dash : th ? th.v : null; if (da != null) g += LN(X(da), th ? 6 : 0, X(da), yy + 20, '#c62828', 5, ' data-dash="1" stroke-dasharray="10 6"');
@@ -562,7 +573,7 @@
     },
   };
   const NM1x = w => UAL[w] ? NM1(UAL[w]) : w, PLU = w => /^(mm|cm|m|km)$/.test(w) ? w : UW[UAL[w]] || w + 's';
-  function drawJob(ctx, Z) { const [g, HH] = JD[Z.jt](Z); ctx.v.box.innerHTML = `<svg viewBox="0 0 600 ${Math.ceil(Math.max(200, HH))}" xmlns="${NS}" role="img" aria-label="Ruler">${g}</svg>`; size(ctx, 600, Math.ceil(Math.max(200, HH))); }
+  function drawJob(ctx, Z) { OW = Z.jt === 'bars' ? own(ctx) : {}; const [g, HH] = JD[Z.jt](Z); ctx.v.box.innerHTML = `<svg viewBox="0 0 600 ${Math.ceil(Math.max(200, HH))}" xmlns="${NS}" role="img" aria-label="Ruler">${g}</svg>`; size(ctx, 600, Math.ceil(Math.max(200, HH))); }
   // a job's step says what moves: [verb, selector, options], one after the other
   function moveJob(Z) {
     return (q, svg) => {
@@ -590,6 +601,7 @@
   function demo(ctx, Pb) {
     if (!ctx.start || !SM) return null; const s = JSON.parse(ctx.start); let p = null; try { const I = SM.info(Pb); p = s.job ? jobOf(s.job, I) : planOf(s, s.q ? Object.assign(I, { text: s.q, low: SM.lower(s.q) }) : I); } catch (e) { p = null; if (window.__jobErr) window.__jobErr(e); }
     if (p) p.steps = p.steps.filter(Boolean);
+    ctx._sld = null; ctx._slobj = p ? p.steps.map(x => (x.D.jt === 'bars' && x.D.rows ? x.D.rows.map(r => ({ i: r.i, v: r.v })) : (x.D.objs || []).filter(q => q.row !== 0 && !q.cut).map((q, i) => ({ i, v: q.b - q.a, a: q.a })))).sort((a, b) => b.length - a.length)[0] : null;
     const Y = window.AwsajTry, pl = p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map((x, i) => ({ say: x.say, run: S => { S.dm = x.D; }, mo: x.D.jt ? moveJob(x.D) : moveDm(x.D, i ? p.steps[i - 1].D : null) })) });
     return pl && Y ? Y.on(ctx, pl, p, tryOf(p, Y)) : pl;
   }
@@ -598,8 +610,8 @@
     key: 'ruler', title: 'Ruler', icon: '📏', place: 'overlay', kit: 'Line', ctrlAt: 'under', headH: 0, winId: 'p-ruler',
     winW: (ctx, AW) => Math.min(AW * 0.62, 960),
     init(cfg) {
-      const cm = /^c/i.test(cfg.unit || ''), len = clamp(int(cfg.length, cm ? 30 : 12), 2, cm ? 30 : 12);
-      const s = { cm, len, mm: !!cfg.mm, sub: cm ? 2 : [1, 2, 4, 8].includes(int(cfg.marks, 4)) ? int(cfg.marks, 4) : 4, object: OBJC[cfg.object] ? cfg.object : 'pencil', pins: [] };
+      const cm = /^c/i.test(cfg.unit || ''), far = Math.max(num(cfg.length) || 0, Math.ceil((num(cfg.end) || 0) / 10) * 10), max = cm && Math.max(num(cfg.length) || 0, num(cfg.end) || 0) > 30 ? clamp(far, 30, 100) : 30, len = clamp(max > 30 ? max : int(cfg.length, cm ? 30 : 12), 2, cm ? max : 12);
+      const s = { cm, len, max, mm: !!cfg.mm, sub: cm ? 2 : [1, 2, 4, 8].includes(int(cfg.marks, 4)) ? int(cfg.marks, 4) : 4, object: OBJC[cfg.object] ? cfg.object : 'pencil', pins: [] };
       const a = Number.isFinite(num(cfg.start)) ? num(cfg.start) : 0, z = Number.isFinite(num(cfg.end)) ? num(cfg.end) : Math.min(len - 1, cm ? 9 : 5);
       if (cfg.job) s.job = cfg.job; if (cfg.q) s.q = String(cfg.q);
       s.rx = RX0; s.ox = s.rx + clamp(a, 0, len) * P(s); s.olen = clamp(z - a, 1 / D(s), len);
@@ -615,7 +627,7 @@
       if (ctx.shown('l')) out.push(ftx(s, s.olen));
       return out;
     },
-    reset(s, o) { Object.assign(s, o); s.len = clamp(s.len, 2, s.cm ? 30 : 12); s.rx = RX0; s.ox = RX0; s.olen = Math.min(s.olen, s.len); s.pins = []; s.rev = {}; s.all = false; },
+    reset(s, o) { Object.assign(s, o); s.len = clamp(s.len, 2, MAX(s)); s.rx = RX0; s.ox = RX0; s.olen = Math.min(s.olen, s.len); s.pins = []; s.rev = {}; s.all = false; },
     start: s => snapU(s, val(s, s.ox)),
     controls(ctx) {
       const s = ctx.s, a = val(s, s.ox), lined = Math.abs(a) < 1e-6, two = Math.min(2, s.len - s.olen), at2 = Math.abs(a - two) < 1e-6;
@@ -623,7 +635,7 @@
         { t: 'btn', k: 'zero', label: 'Line up 0 with the ' + s.object, html: 'Line up 0', ic: 'tap', pri: !lined, dis: lined, why: 'It starts at 0 already', run: () => { s.rx = s.ox; } },
         { t: 'btn', k: 'two', label: 'Start it at ' + ftx(s, two), html: 'Start at ' + ftx(s, two), ic: 'next', dis: at2 || two <= 0, why: two <= 0 ? 'It is as long as the ruler' : 'It starts there already', run: () => { s.ox = s.rx + two * P(s); } },
         { t: 'seg', k: 'unit', label: 'Unit', val: s.cm ? 'cm' : 'in', opt: true, opts: [['in', 'inches'], ['cm', 'cm']], pick: v => { const cm = v === 'cm'; this.reset(s, { cm, len: cm ? 15 : 12, sub: cm ? 2 : 4, olen: cm ? 8 : 5 }); } },
-        { t: 'step', k: 'len', label: 'Ruler', val: s.len, min: 2, max: s.cm ? 30 : 12, opt: true, inc: () => this.reset(s, { len: s.len + 1 }), dec: () => this.reset(s, { len: s.len - 1 }) },
+        { t: 'step', k: 'len', label: 'Ruler', val: s.len, min: 2, max: MAX(s), opt: true, inc: () => this.reset(s, { len: s.len + 1 }), dec: () => this.reset(s, { len: s.len - 1 }) },
         s.cm ? { t: 'seg', k: 'sub', label: 'Marks', val: s.mm ? 'mm' : 'half', opt: true, opts: [['half', 'Half cm'], ['mm', 'mm']], pick: v => { s.mm = v === 'mm'; } }
           : { t: 'seg', k: 'sub', label: 'Marks', val: s.sub, opt: true, opts: MARKS_IN, pick: v => { s.sub = +v; s.olen = Math.max(1 / s.sub, snapU(s, s.olen)); s.pins = s.pins.map(u => snapU(s, u)); } },
         { t: 'step', k: 'olen', label: 'Length', val: s.olen, html: ctx.shown('l') ? W3.fracH(s.olen, D(s)) : '?', min: 1 / D(s), max: s.len, opt: true,
@@ -662,7 +674,7 @@
         const x = s.rx + k * p / D(s), d = D(s), whole = k % d === 0, half = !whole && (2 * k) % d === 0, q = !whole && !half && (4 * k) % d === 0;
         const h = whole ? 44 : half ? (s.cm && s.mm ? 30 : 32) : q ? 24 : 15;
         g += `<line class="ru-tick" x1="${x}" y1="${RY}" x2="${x}" y2="${RY + h}" stroke-width="${whole ? 3.2 : 2}"/>`;
-        if (whole) g += `<text class="ru-num" x="${x}" y="${RY + 70}" font-size="${p < 34 ? 22 : p < 60 ? 28 : 34}" text-anchor="middle" dominant-baseline="middle">${k / d}</text>`;
+        if (whole && (p > 26 || (k / d) % (p > 13 ? 5 : 10) === 0)) g += `<text class="ru-num" x="${x}" y="${RY + 70}" font-size="${p < 34 ? 22 : p < 60 ? 28 : 34}" text-anchor="middle" dominant-baseline="middle">${k / d}</text>`;
       }
       g += `<text class="ru-unit" x="${s.rx + s.len * p / 2}" y="${RY + 102}" font-size="22" text-anchor="middle" dominant-baseline="middle">${s.cm ? 'centimeters' : 'inches'}</text></g>`;
       // each unit of the object's length on the ruler, unseen until Show steps lights it (data-unit)

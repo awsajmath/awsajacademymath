@@ -1,6 +1,6 @@
 {
  "about": "Prerequisite chains, one entry per published small step (HANDOFF_STREAMS section 3). Built by build_prereq.py: do not hand-edit chain. requires = direct prerequisites; requires_kind says where each edge came from. A step with unit null is on no pacing (see coverage.md Leftovers); its strand is the proposed one.",
- "count": 689,
+ "count": 695,
  "to_build": [
   {
    "units": "",
@@ -4147,6 +4147,34 @@
    ]
   },
   {
+   "step": "g1-find-the-missing-number-within-20",
+   "title": "Find the missing number within 20",
+   "unit": "G1.OA.1",
+   "strand": "Addition and Subtraction",
+   "grade": "G1",
+   "ccss": [
+    "1.OA.D.8"
+   ],
+   "requires": [
+    "g1-subtract-across-10",
+    "k-missing-number-problems"
+   ],
+   "requires_kind": {
+    "g1-subtract-across-10": "hand",
+    "k-missing-number-problems": "cross-grade"
+   },
+   "chain": [
+    {
+     "grade": "K",
+     "step": "k-missing-number-problems"
+    },
+    {
+     "grade": "PK",
+     "step": "pk-how-many-did-i-add"
+    }
+   ]
+  },
+  {
    "step": "g1-compare-number-sentences",
    "title": "Compare number sentences",
    "unit": "G1.OA.1",
@@ -4195,6 +4223,90 @@
     {
      "grade": "K",
      "step": "k-missing-number-problems"
+    },
+    {
+     "grade": "PK",
+     "step": "pk-how-many-did-i-take-away"
+    }
+   ]
+  },
+  {
+   "step": "g1-word-problems-join-and-take-away",
+   "title": "Word problems: join and take away",
+   "unit": "G1.OA.1",
+   "strand": "Addition and Subtraction",
+   "grade": "G1",
+   "ccss": [
+    "1.OA.A.1"
+   ],
+   "requires": [
+    "g1-find-the-missing-number-within-20",
+    "k-subtraction-take-away-how-many-left"
+   ],
+   "requires_kind": {
+    "g1-find-the-missing-number-within-20": "hand",
+    "k-subtraction-take-away-how-many-left": "cross-grade"
+   },
+   "chain": [
+    {
+     "grade": "K",
+     "step": "k-subtraction-take-away-how-many-left"
+    },
+    {
+     "grade": "PK",
+     "step": "pk-how-many-did-i-take-away"
+    }
+   ]
+  },
+  {
+   "step": "g1-word-problems-put-together-and-take-apart",
+   "title": "Word problems: put together and take apart",
+   "unit": "G1.OA.1",
+   "strand": "Addition and Subtraction",
+   "grade": "G1",
+   "ccss": [
+    "1.OA.A.1"
+   ],
+   "requires": [
+    "g1-word-problems-join-and-take-away",
+    "k-part-whole-model"
+   ],
+   "requires_kind": {
+    "g1-word-problems-join-and-take-away": "hand",
+    "k-part-whole-model": "cross-grade"
+   },
+   "chain": [
+    {
+     "grade": "K",
+     "step": "k-part-whole-model"
+    },
+    {
+     "grade": "PK",
+     "step": "pk-add-more"
+    }
+   ]
+  },
+  {
+   "step": "g1-word-problems-how-many-more-how-many-fewer",
+   "title": "Word problems: how many more, how many fewer",
+   "unit": "G1.OA.1",
+   "strand": "Addition and Subtraction",
+   "grade": "G1",
+   "ccss": [
+    "1.OA.A.1"
+   ],
+   "requires": [
+    "g1-word-problems-put-together-and-take-apart",
+    "k-subtraction-finding-the-difference"
+   ],
+   "requires_kind": {
+    "g1-word-problems-put-together-and-take-apart": "hand",
+    "k-subtraction-finding-the-difference": "cross-grade"
+   },
+   "chain": [
+    {
+     "grade": "K",
+     "step": "k-subtraction-finding-the-difference"
     },
     {
      "grade": "PK",
@@ -6762,6 +6874,72 @@
     {
      "grade": "K",
      "step": "k-number-bonds-to-10"
+    },
+    {
+     "grade": "PK",
+     "step": "pk-how-many-did-i-take-away"
+    }
+   ]
+  },
+  {
+   "step": "g2-add-within-20-pick-a-fast-way",
+   "title": "Add within 20: pick a fast way",
+   "unit": "G2.NBT.2",
+   "strand": "Addition and Subtraction",
+   "grade": "G2",
+   "ccss": [
+    "2.OA.B.2"
+   ],
+   "requires": [
+    "g2-apply-number-bonds-within-10",
+    "g1-add-by-making-10",
+    "k-near-doubles"
+   ],
+   "requires_kind": {
+    "g2-apply-number-bonds-within-10": "hand",
+    "g1-add-by-making-10": "cross-grade",
+    "k-near-doubles": "cross-grade"
+   },
+   "chain": [
+    {
+     "grade": "G1",
+     "step": "g1-add-by-making-10"
+    },
+    {
+     "grade": "K",
+     "step": "k-near-doubles"
+    },
+    {
+     "grade": "PK",
+     "step": "pk-add-more"
+    }
+   ]
+  },
+  {
+   "step": "g2-subtract-within-20-think-of-the-add-fact",
+   "title": "Subtract within 20: think of the add fact",
+   "unit": "G2.NBT.2",
+   "strand": "Addition and Subtraction",
+   "grade": "G2",
+   "ccss": [
+    "2.OA.B.2"
+   ],
+   "requires": [
+    "g2-add-within-20-pick-a-fast-way",
+    "g1-fact-families-addition-and-subtraction-bonds-within-20"
+   ],
+   "requires_kind": {
+    "g2-add-within-20-pick-a-fast-way": "hand",
+    "g1-fact-families-addition-and-subtraction-bonds-within-20": "cross-grade"
+   },
+   "chain": [
+    {
+     "grade": "G1",
+     "step": "g1-fact-families-addition-and-subtraction-bonds-within-20"
+    },
+    {
+     "grade": "K",
+     "step": "k-find-and-make-number-bonds-to-20"
     },
     {
      "grade": "PK",

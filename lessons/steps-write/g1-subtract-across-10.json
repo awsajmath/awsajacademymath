@@ -31,6 +31,7 @@
   "answer": "8 + 5 = 13."
  },
  "warm-2": {
+  "asks": {"n": 3, "0": "How many tens and how many ones are in 15?"},
   "goal": "We find: 15 = 10 + ?",
   "steps": [
    "15 is 1 ten and 5 ones.",
@@ -46,6 +47,7 @@
   "answer": "15 = 10 + 5."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "How many boxes are empty on the ten frame?"},
   "goal": "We find: 10 = ? + 7",
   "steps": [
    "Show 7 on the ten frame.",
@@ -304,6 +306,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "How many do we count on from 8 to 10?"},
   "goal": "We find: 10 = ? + 8",
   "steps": [
    "Start at 8. We want 10.",
@@ -320,6 +323,7 @@
   "answer": "10 = 2 + 8."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "14 is 10 and 4. What is left without the 4?"},
   "goal": "We find: 14 − 4 = ?",
   "steps": [
    "14 is 10 and 4.",
@@ -335,6 +339,7 @@
   "answer": "14 − 4 = 10."
  },
  "ido-0": {
+  "asks": {"n": 3, "2": "We take the 8 ones from 18. What is left?"},
   "goal": "We find: 18 − 8 = ?",
   "steps": [
    "18 is 10 and 8.",
@@ -1006,6 +1011,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 5, "4": "Should Joud add 6 or take away 6?"},
   "goal": "We decide: is Joud right? True or false.",
   "steps": [
    "9 is 3 and 6.",
@@ -1414,6 +1420,24 @@
   "answer": "14 − 5 = 9."
  },
  "youdo-3": {
+  "goal": "We find: 11 − 4, 13 − 6 and 15 − 8, and what we notice.",
+  "steps": [
+   "11 − 4: 4 is 1 and 3. Jump back 1 to 10, then 3 more.",
+   "13 − 6: 6 is 3 and 3. Jump back 3 to 10, then 3 more.",
+   "15 − 8: 8 is 5 and 3. Jump back 5 to 10, then 3 more.",
+   "Look at the 3 answers. What do you notice?",
+   "So 11 − 4 = 7, 13 − 6 = 7 and 15 − 8 = 7. The answers are all 7."
+  ],
+  "why": "Both numbers go up by 2 each time. The answer stays the same.",
+  "say": [
+   "Get to 10 first.",
+   "Then 3 more each time.",
+   "The answers are all 7."
+  ],
+  "answer": "11 − 4 = 7, 13 − 6 = 7 and 15 − 8 = 7. The answers are all 7.",
+  "keep": [1, 3, 5, 6, {"k": "gk", "p": [["row", ["eq", "11 − 4 = {b:7}", 42], ["nl", 6, 16, 1, {"j": [[11, 10, "−1", 0], [10, 7, "−3", 1]], "m": {"11": "r", "7": "b"}, "w": 400, "l": [10]}], {"gap": 14}], ["row", ["eq", "13 − 6 = {b:7}", 42], ["nl", 6, 16, 1, {"j": [[13, 10, "−3", 0], [10, 7, "−3", 1]], "m": {"13": "r", "7": "b"}, "w": 400, "l": [10]}], {"gap": 14}], ["row", ["eq", "15 − 8 = {b:7}", 42], ["nl", 6, 16, 1, {"j": [[15, 10, "−5", 0], [10, 7, "−3", 1]], "m": {"15": "r", "7": "b"}, "w": 400, "l": [10]}], {"gap": 14}]]}]
+ },
+ "youdo-4": {
   "goal": "We find: 14 − 8, 12 − 5 and 16 − 9.",
   "steps": [
    "14 − 4 = 10. 8 is 4 and 4. Take 4 more.",
@@ -1437,24 +1461,6 @@
    "7",
    "7"
   ]
- },
- "youdo-4": {
-  "goal": "We find: 11 − 4, 13 − 6 and 15 − 8, and what we notice.",
-  "steps": [
-   "11 − 4: 4 is 1 and 3. Jump back 1 to 10, then 3 more.",
-   "13 − 6: 6 is 3 and 3. Jump back 3 to 10, then 3 more.",
-   "15 − 8: 8 is 5 and 3. Jump back 5 to 10, then 3 more.",
-   "Look at the 3 answers. What do you notice?",
-   "So 11 − 4 = 7, 13 − 6 = 7 and 15 − 8 = 7. The answers are all 7."
-  ],
-  "why": "Both numbers go up by 2 each time. The answer stays the same.",
-  "say": [
-   "Get to 10 first.",
-   "Then 3 more each time.",
-   "The answers are all 7."
-  ],
-  "answer": "11 − 4 = 7, 13 − 6 = 7 and 15 − 8 = 7. The answers are all 7.",
-  "keep": [1, 3, 5, 6, {"k": "gk", "p": [["row", ["eq", "11 − 4 = {b:7}", 42], ["nl", 6, 16, 1, {"j": [[11, 10, "−1", 0], [10, 7, "−3", 1]], "m": {"11": "r", "7": "b"}, "w": 400, "l": [10]}], {"gap": 14}], ["row", ["eq", "13 − 6 = {b:7}", 42], ["nl", 6, 16, 1, {"j": [[13, 10, "−3", 0], [10, 7, "−3", 1]], "m": {"13": "r", "7": "b"}, "w": 400, "l": [10]}], {"gap": 14}], ["row", ["eq", "15 − 8 = {b:7}", 42], ["nl", 6, 16, 1, {"j": [[15, 10, "−5", 0], [10, 7, "−3", 1]], "m": {"15": "r", "7": "b"}, "w": 400, "l": [10]}], {"gap": 14}]]}]
  },
  "youdo-5": {
   "goal": "We find: how many birds fly away.",
@@ -1683,6 +1689,7 @@
   ]
  },
  "youdo-6": {
+  "asks": {"n": 5, "4": "Do your 2 jumps match Amir's parts, 7 and 1?"},
   "goal": "We decide: is Amir right? True or false.",
   "steps": [
    "Split 8: get to the ten, then the rest.",
@@ -1836,309 +1843,20 @@
   ]
  },
  "youdo-7": {
-  "goal": "We find: how many stickers are left.",
+  "goal": "We find: 2 ways that Ali and Mona can get stickers.",
   "steps": [
-   "Read it two times. Teacher reads, class says it back.",
-   "Circle 12, 3 and 5.",
-   "Draw a Take away bar. The whole is 12. 3 and 5 go away. The part that is left is the ? box.",
-   "Step 1: take away 3: 12 − 3 = 9.",
-   "Step 2: take away 5 from 9.",
-   "So 9 − 5 = 4. 4 stickers are left."
+   "13 stickers. 6 are left, so 7 are gone.",
+   "Break apart 7: 3 and 4.",
+   "13 − 3 = 10. 10 − 4 = 6.",
+   "So Ali gets 3 and Mona gets 4."
   ],
-  "why": "Each part that goes away comes off the whole, one at a time.",
+  "why": "Taking away 3 and then 4 is the same as taking away 7.",
   "say": [
-   "Step 1: 12 − 3 = 9.",
-   "Step 2: 9 − 5 = 4.",
-   "4 stickers are left."
+   "Find how many stickers Noor gives away.",
+   "13 − 3 − 4 = 6"
   ],
-  "answer": "4 stickers are left.",
-  "keep": [
-   0,
-   1,
-   2,
-   [
-    {
-     "k": "bar",
-     "rows": [
-      {
-       "parts": [
-        [
-         3,
-         "3",
-         "r",
-         "x"
-        ],
-        [
-         5,
-         "5",
-         "b"
-        ],
-        [
-         4,
-         "?",
-         "o",
-         "d"
-        ]
-       ],
-       "top": "12",
-       "under": [
-        [
-         1,
-         2,
-         "9"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "12 − 3 = 9"
-     ]
-    }
-   ],
-   [
-    {
-     "k": "bar",
-     "rows": [
-      {
-       "parts": [
-        [
-         3,
-         "3",
-         "r",
-         "x"
-        ],
-        [
-         5,
-         "5",
-         "b"
-        ],
-        [
-         4,
-         "?",
-         "o",
-         "d"
-        ]
-       ],
-       "top": "12",
-       "under": [
-        [
-         1,
-         2,
-         "9"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "9 − 5 = ?"
-     ]
-    }
-   ],
-   [
-    {
-     "k": "bar",
-     "rows": [
-      {
-       "parts": [
-        [
-         3,
-         "3",
-         "r",
-         "x"
-        ],
-        [
-         5,
-         "5",
-         "b"
-        ],
-        [
-         4,
-         "4",
-         "g"
-        ]
-       ],
-       "top": "12",
-       "under": [
-        [
-         1,
-         2,
-         "9"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "9 − 5 = 4"
-     ]
-    }
-   ]
-  ],
-  "seePics": [
-   {
-    "k": "gk",
-    "p": [
-     "t",
-     "Find how many stickers are left.",
-     "k",
-     26
-    ]
-   },
-   {
-    "k": "story",
-    "nums": [
-     "12",
-     "3",
-     "5"
-    ],
-    "q": "Find how many stickers are left."
-   },
-   {
-    "k": "bar",
-    "rows": [
-     {
-      "parts": [
-       [
-        3,
-        "3",
-        "r"
-       ],
-       [
-        5,
-        "5",
-        "b"
-       ],
-       [
-        4,
-        "?",
-        "o",
-        "d"
-       ]
-      ],
-      "top": "12"
-     }
-    ]
-   },
-   [
-    {
-     "k": "bar",
-     "rows": [
-      {
-       "parts": [
-        [
-         3,
-         "3",
-         "r"
-        ],
-        [
-         5,
-         "5",
-         "b"
-        ],
-        [
-         4,
-         "?",
-         "o",
-         "d"
-        ]
-       ],
-       "top": "12"
-      }
-     ]
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "12 − 3 = ?"
-     ]
-    }
-   ],
-   [
-    {
-     "k": "bar",
-     "rows": [
-      {
-       "parts": [
-        [
-         3,
-         "3",
-         "r",
-         "x"
-        ],
-        [
-         5,
-         "5",
-         "b"
-        ],
-        [
-         4,
-         "?",
-         "o",
-         "d"
-        ]
-       ],
-       "top": "12",
-       "under": [
-        [
-         1,
-         2,
-         "Step 1"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "_ − 5 = ?"
-     ]
-    }
-   ],
-   [
-    {
-     "k": "bar",
-     "rows": [
-      {
-       "parts": [
-        [
-         3,
-         "3",
-         "r"
-        ],
-        [
-         5,
-         "5",
-         "b"
-        ],
-        [
-         4,
-         "?",
-         "o",
-         "d"
-        ]
-       ],
-       "top": "12"
-      }
-     ]
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "12 − 3 = ?",
-      "_ − 5 = ?"
-     ]
-    }
-   ]
-  ]
+  "answer": "13 − 3 − 4 = 6 · 13 − 5 − 2 = 6. Check: Ali and Mona get 7 stickers in all.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["13 − ? − ? = 6"]}]], "write": [{"k": "eq", "rows": ["13 − ? − ? = 6"]}, {"k": "eq", "rows": ["13 − 3 − 4 = 6"]}, {"k": "eq", "rows": ["13 − 3 − 4 = 6"]}, {"k": "eq", "rows": ["13 − 3 − 4 = 6", "13 − 5 − 2 = 6"]}]}
  },
  "exit-0": {
   "goal": "We find: 13 − 5 = ?",
@@ -2290,549 +2008,22 @@
   ]
  },
  "exit-1": {
-  "goal": "We find: 6 + 2, 7 − 4 and 17 − 9.",
+  "goal": "We find: 12 − 7 = ?",
   "steps": [
-   "Read each sign first.",
-   "6 + 2 = 8.",
-   "7 − 4 = 3.",
-   "17 − 9: 17 − 7 = 10. 10 − 2 = 8.",
-   "So: 6 + 2 = 8, 7 − 4 = 3, 17 − 9 = 8."
+   "7 is 2 and 5.",
+   "Start at 12. Jump back 2 to 10.",
+   "Jump back 5 more.",
+   "So 12 − 2 = 10 and 10 − 5 = 5. 12 − 7 = 5."
   ],
-  "why": "+ means add. − means take away. 17 − 9 gets to 10 first.",
+  "why": "We get to the ten first. Then we take away the rest.",
   "say": [
-   "Read each sign first.",
-   "6 + 2 = 8.",
-   "7 − 4 = 3.",
-   "17 − 9 = 8."
+   "7 is 2 and 5.",
+   "Jump back 2 to 10.",
+   "12 − 7 = 5."
   ],
-  "answer": "6 + 2 = 8, 7 − 4 = 3 and 17 − 9 = 8.",
-  "keep": [
-   {
-    "k": "own",
-    "marks": [
-     [
-      "ring",
-      6,
-      90,
-      44,
-      50
-     ],
-     [
-      "ring",
-      220,
-      90,
-      44,
-      50
-     ],
-     [
-      "ring",
-      434,
-      90,
-      44,
-      50
-     ]
-    ]
-   },
-   [
-    {
-     "k": "own",
-     "marks": [
-      [
-       "ring",
-       6,
-       90,
-       44,
-       50
-      ],
-      [
-       "t",
-       100,
-       198,
-       "8",
-       "b",
-       30
-      ]
-     ],
-     "h": 200
-    },
-    {
-     "k": "gk",
-     "p": [
-      [
-       "nl",
-       4,
-       10,
-       1,
-       {
-        "j": [
-         [
-          6,
-          8,
-          "+2"
-         ]
-        ],
-        "m": {
-         "6": "r",
-         "8": "b"
-        },
-        "l": 1
-       }
-      ]
-     ]
-    }
-   ],
-   [
-    {
-     "k": "own",
-     "marks": [
-      [
-       "ring",
-       220,
-       90,
-       44,
-       50
-      ],
-      [
-       "t",
-       100,
-       198,
-       "8",
-       "b",
-       30
-      ],
-      [
-       "t",
-       314,
-       198,
-       "3",
-       "b",
-       30
-      ]
-     ],
-     "h": 200
-    },
-    {
-     "k": "gk",
-     "p": [
-      [
-       "nl",
-       2,
-       8,
-       1,
-       {
-        "j": [
-         [
-          7,
-          3,
-          "−4"
-         ]
-        ],
-        "m": {
-         "7": "r",
-         "3": "b"
-        },
-        "l": 1
-       }
-      ]
-     ]
-    }
-   ],
-   [
-    {
-     "k": "own",
-     "marks": [
-      [
-       "ring",
-       434,
-       90,
-       44,
-       50
-      ],
-      [
-       "t",
-       100,
-       198,
-       "8",
-       "b",
-       30
-      ],
-      [
-       "t",
-       314,
-       198,
-       "3",
-       "b",
-       30
-      ],
-      [
-       "t",
-       528,
-       198,
-       "?",
-       "k",
-       30
-      ]
-     ],
-     "h": 200
-    },
-    {
-     "k": "gk",
-     "p": [
-      [
-       "nl",
-       7,
-       18,
-       1,
-       {
-        "j": [
-         [
-          17,
-          10,
-          "−7"
-         ],
-         [
-          10,
-          8,
-          "−2"
-         ]
-        ],
-        "m": {
-         "17": "r",
-         "10": "y",
-         "8": "?"
-        },
-        "l": 1
-       }
-      ]
-     ]
-    }
-   ],
-   {
-    "k": "own",
-    "marks": [
-     [
-      "t",
-      100,
-      198,
-      "8",
-      "b",
-      30
-     ],
-     [
-      "t",
-      314,
-      198,
-      "3",
-      "b",
-      30
-     ],
-     [
-      "t",
-      528,
-      198,
-      "8",
-      "b",
-      30
-     ]
-    ]
-   }
-  ],
-  "pic": {
-   "fp": "x0m4o7",
-   "make": [
-    [
-     "6 + 2: put 6 red counters. Put 2 blue. How many?",
-     [
-      {
-       "k": "gk",
-       "p": [
-        [
-         "tf",
-         6,
-         2
-        ]
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "6 + 2 = ?"
-       ]
-      }
-     ]
-    ],
-    [
-     "7 − 4: put 7 counters. Take away 4. How many are left?",
-     [
-      {
-       "k": "gk",
-       "p": [
-        [
-         "tf",
-         7,
-         0,
-         {
-          "x": 4
-         }
-        ]
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "7 − 4 = ?"
-       ]
-      }
-     ]
-    ],
-    [
-     "17 − 9: put 17 counters. Take away 7. 10 are left.",
-     [
-      {
-       "k": "gk",
-       "p": [
-        [
-         "tf",
-         17,
-         0,
-         {
-          "x": 7
-         }
-        ]
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "17 − 7 = 10"
-       ]
-      }
-     ]
-    ],
-    [
-     "9 is 7 and 2. Take away 2 more. How many are left?",
-     [
-      {
-       "k": "gk",
-       "p": [
-        [
-         "tf",
-         17,
-         0,
-         {
-          "x": 9
-         }
-        ]
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "10 − 2 = ?"
-       ]
-      }
-     ]
-    ]
-   ],
-   "see": [
-    [
-     "Read each sign. Do we add or subtract?",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "ring",
-        6,
-        90,
-        44,
-        50
-       ],
-       [
-        "ring",
-        220,
-        90,
-        44,
-        50
-       ],
-       [
-        "ring",
-        434,
-        90,
-        44,
-        50
-       ]
-      ]
-     }
-    ],
-    [
-     "6 + 2: start at 6. Jump on 2. Where do you land?",
-     [
-      {
-       "k": "own",
-       "marks": [
-        [
-         "ring",
-         6,
-         3,
-         146,
-         232
-        ]
-       ],
-       "h": 170
-      },
-      {
-       "k": "gk",
-       "p": [
-        [
-         "nl",
-         4,
-         10,
-         1,
-         {
-          "j": [
-           [
-            6,
-            8,
-            "+2"
-           ]
-          ],
-          "m": {
-           "6": "r",
-           "8": "?"
-          },
-          "l": 1
-         }
-        ]
-       ]
-      }
-     ]
-    ],
-    [
-     "7 − 4: start at 7. Jump back 4. Where do you land?",
-     [
-      {
-       "k": "own",
-       "marks": [
-        [
-         "ring",
-         220,
-         3,
-         146,
-         232
-        ]
-       ],
-       "h": 170
-      },
-      {
-       "k": "gk",
-       "p": [
-        [
-         "nl",
-         2,
-         8,
-         1,
-         {
-          "j": [
-           [
-            7,
-            3,
-            "−4"
-           ]
-          ],
-          "m": {
-           "7": "r",
-           "3": "?"
-          },
-          "l": 1
-         }
-        ]
-       ]
-      }
-     ]
-    ],
-    [
-     "17 − 9: jump back 7 to 10. Then jump back 2 more.",
-     [
-      {
-       "k": "own",
-       "marks": [
-        [
-         "ring",
-         434,
-         3,
-         146,
-         232
-        ]
-       ],
-       "h": 170
-      },
-      {
-       "k": "gk",
-       "p": [
-        [
-         "nl",
-         7,
-         18,
-         1,
-         {
-          "j": [
-           [
-            17,
-            10,
-            "−7"
-           ],
-           [
-            10,
-            8,
-            "−2"
-           ]
-          ],
-          "m": {
-           "17": "r",
-           "10": "y",
-           "8": "?"
-          },
-          "l": 1
-         }
-        ]
-       ]
-      }
-     ]
-    ],
-    [
-     "So write the 3 answers in the boxes.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "t",
-        100,
-        198,
-        "?",
-        "b",
-        32
-       ],
-       [
-        "t",
-        314,
-        198,
-        "?",
-        "b",
-        32
-       ],
-       [
-        "t",
-        528,
-        198,
-        "?",
-        "b",
-        32
-       ]
-      ]
-     }
-    ]
-   ]
-  }
+  "answer": "12 − 2 = 10. 10 − 5 = 5. 12 − 7 = 5.",
+  "keep": [{"k": "gk", "p": [["nl", 3, 13, 1, {"j": [], "m": {"12": "r"}, "l": 1}], ["pw", "7", ["2", "5"]]]}, {"k": "gk", "p": [["nl", 3, 13, 1, {"j": [[12, 10, "−2"]], "m": {"12": "r", "10": "y"}, "l": 1}]]}, {"k": "gk", "p": [["nl", 3, 13, 1, {"j": [[12, 10, "−2", 0], [10, 5, "−5"]], "m": {"12": "r", "10": "y", "5": "?"}, "l": 1}]]}, {"k": "gk", "p": [["nl", 3, 13, 1, {"j": [[12, 10, "−2", 0], [10, 5, "−5", 0]], "m": {"12": "r", "10": "y", "5": "b"}, "l": 1}], ["eq", "12 − 7 = {b:5}", 38]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
   "goal": "We find: 17 − 9 = ?",
@@ -2924,6 +2115,7 @@
   ]
  },
  "youdo-9": {
+  "asks": {"n": 5, "4": "Should Sara add 7 or take away 7?"},
   "goal": "We decide: is Sara right? True or false.",
   "steps": [
    "9 is 2 and 7.",
@@ -3136,5 +2328,23 @@
     ]
    }
   ]
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick 15. Take away 5 to get to 10.",
+   "Break apart 8 into 5 and 3.",
+   "Take away 3 more: 10 − 3 = 7.",
+   "So 15 − 8 = 7. There are other ways too."
+  ],
+  "why": "We break apart 8 to get to 10 first.",
+  "say": [
+   "Break apart 8.",
+   "Get to 10 first.",
+   "15 − 5",
+   "= 10 · 10 − 3 = 7"
+  ],
+  "answer": "15 − 5 = 10 · 10 − 3 = 7 · 13 − 3 = 10 · 10 − 5 = 5. Check: the 2 numbers you take away make 8.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["15 − 5 = 10 · 10 − ? = ?"]}]], "write": [{"k": "eq", "rows": ["15 − 5 = 10 · 10 − ? = ?"]}, {"k": "eq", "rows": ["15 − 5 = 10 · 10 − 3 = ?"]}, {"k": "eq", "rows": ["15 − 5 = 10 · 10 − 3 = 7"]}, {"k": "eq", "rows": ["15 − 5 = 10 · 10 − 3 = 7", "13 − 3 = 10 · 10 − 5 = 5"]}]}
  }
 }

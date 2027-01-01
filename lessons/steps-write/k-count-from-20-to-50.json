@@ -31,6 +31,7 @@
   "answer": "20 comes after 19."
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "What is 1 more than 20?"},
   "goal": "We find: the missing numbers, and the number after 20.",
   "steps": [
    "Read the track: 18, 19, 20.",
@@ -64,6 +65,7 @@
   "fill": ["21", "22", "23", "21"]
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "Is each box 1 more or 1 less?"},
   "goal": "We find: the missing numbers, and the number before 30.",
   "steps": [
    "Read the track: 32, 31. It counts back.",
@@ -96,6 +98,7 @@
   "fill": ["30", "29", "28", "27", "29"]
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "What is 1 more than 41?"},
   "goal": "We find: the missing number on the track.",
   "steps": [
    "Read the track: 38, 39, 40, 41.",
@@ -126,6 +129,7 @@
   "fill": ["42"]
  },
  "wedo-1": {
+  "asks": {"n": 6, "1": "Is 49 before or after 40?"},
   "goal": "We decide: which numbers does Dawood say?",
   "steps": [
    "Dawood starts at 24 and stops at 40.",
@@ -144,6 +148,7 @@
   "answer": "Dawood says 29 and 39."
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "Is 14 forty-one or fourteen?"},
   "goal": "We decide: which number is forty-one?",
   "steps": [
    "Forty means 4 tens.",
@@ -161,6 +166,7 @@
   "answer": "Forty-one is 41."
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "What number comes just before 19?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Find the numbers we know: 19, 20, 21.",
@@ -184,50 +190,58 @@
    "After 40, Rami says 41. That is 1 more.",
    "Rami turns around and counts forward.",
    "1 less than 40 is 39.",
-   "So Rami turns around at 40. Counting back, after 40 comes 39."
+   "So Rami turns around at 40. Counting back, the next number is 39."
   ],
   "why": "Counting back, the numbers get smaller. 1 less than 40 is 39.",
   "say": [
    "I keep going the same way.",
    "Counting back, 40 then 39."
   ],
-  "answer": "Rami turns around at 40. Counting back, after 40 comes 39."
+  "answer": "Rami turns around at 40. Counting back, the next number is 39."
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "What is 1 less than 27?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
-   "Read the track: 26, 27.",
-   "Each box is 1 more. Jump +1.",
-   "Count on: 28, 29.",
-   "After 29 comes a new ten: 30. Then 31.",
-   "So the boxes are 28, 29, 30, 31."
+   "Read the track: 28, 27. It counts back.",
+   "Each box is 1 less.",
+   "Start at 27. Jump back 1 each time.",
+   "So write 26, 25, 24, 23."
   ],
-  "why": "Each box is 1 more. 1 more than 29 is 30.",
+  "why": "When we count back, each box is 1 less.",
   "say": [
-   "I count forward past 30.",
-   "After 29 comes a new ten.",
-   "28, 29, 30, 31."
+   "1 less each time.",
+   "28, 27, 26, 25, 24, 23."
   ],
-  "answer": "The missing numbers are 28, 29, 30 and 31."
+  "answer": "The missing numbers are 26, 25, 24, 23.",
+  "pic": {"fp": "1wk8auj", "make": [["Build 28: 2 rods and 8 cubes.", {"k": "gk", "p": [["b10", 0, 2, 8, {"lab": "28"}]]}], ["Take 1 cube away. Say 27.", {"k": "gk", "p": [["b10", 0, 2, 8, {"x": [0, 0, 1], "lab": "27"}]]}], ["Take 1 more away. Say the number.", {"k": "gk", "p": [["b10", 0, 2, 8, {"x": [0, 0, 2], "lab": "?"}]]}], ["Take 1 away 3 more times. Say each number.", {"k": "gk", "p": [["b10", 0, 2, 8, {"x": [0, 0, 5], "lab": "?"}]]}]], "see": [["Point to 28, 27. Say them. We count back.", {"k": "own", "crop": [-4, -54, 388, 124], "marks": [["path", "M41.0,0 Q66.0,-36 91.0,0 M91.0,0 l-11,-4 M91.0,0 l-2,-12", "b"], ["t", 66.0, -32, "−1", "b", 22]]}], ["Each jump is 1 less. Jump from 27.", {"k": "own", "crop": [-4, -54, 388, 124], "marks": [["path", "M41.0,0 Q66.0,-36 91.0,0 M91.0,0 l-11,-4 M91.0,0 l-2,-12", "b"], ["t", 66.0, -32, "−1", "b", 22], ["path", "M103.0,0 Q128.0,-36 153.0,0 M153.0,0 l-11,-4 M153.0,0 l-2,-12", "b"], ["t", 128.0, -32, "−1", "b", 22], ["t", 159.0, 32, "?", "b", 32]]}], ["Keep jumping 1 less. Say each number.", {"k": "own", "crop": [-4, -54, 388, 124], "marks": [["path", "M41.0,0 Q66.0,-36 91.0,0 M91.0,0 l-11,-4 M91.0,0 l-2,-12", "b"], ["t", 66.0, -32, "−1", "b", 22], ["path", "M103.0,0 Q128.0,-36 153.0,0 M153.0,0 l-11,-4 M153.0,0 l-2,-12", "b"], ["t", 128.0, -32, "−1", "b", 22], ["path", "M165.0,0 Q190.0,-36 215.0,0 M215.0,0 l-11,-4 M215.0,0 l-2,-12", "b"], ["t", 190.0, -32, "−1", "b", 22], ["path", "M227.0,0 Q252.0,-36 277.0,0 M277.0,0 l-11,-4 M277.0,0 l-2,-12", "b"], ["t", 252.0, -32, "−1", "b", 22], ["path", "M289.0,0 Q314.0,-36 339.0,0 M339.0,0 l-11,-4 M339.0,0 l-2,-12", "b"], ["t", 314.0, -32, "−1", "b", 22], ["t", 159.0, 32, "?", "b", 32], ["t", 221.0, 32, "?", "b", 32], ["t", 283.0, 32, "?", "b", 32], ["t", 345.0, 32, "?", "b", 32]]}], ["So write the 4 missing numbers.", {"k": "own", "crop": [-4, -54, 388, 124], "marks": [["t", 159.0, 32, "?", "b", 32], ["t", 221.0, 32, "?", "b", 32], ["t", 283.0, 32, "?", "b", 32], ["t", 345.0, 32, "?", "b", 32]]}]], "w": [0, 1, 2, 3]},
+  "fill": [
+   "26",
+   "25",
+   "24",
+   "23"
+  ]
  },
  "exit-0": {
-  "goal": "We find: the missing numbers on the track.",
+  "asks": {"n": 4, "1": "What number comes after 48?"},
+  "goal": "We find: the missing numbers on both tracks.",
   "steps": [
-   "Read the track: 38, 39.",
-   "Each box is 1 more. Jump +1.",
-   "After 39 comes a new ten: 40. Then 41.",
-   "Check: 1 more than 41 is 42.",
-   "So the boxes are 40 and 41."
+   "Read the first track: 47, 48. It is 1 more each time.",
+   "After 48 come 49 and 50.",
+   "Read the second track: 42, 41. It is 1 less each time.",
+   "So the numbers are 49, 50 and then 40, 39."
   ],
-  "why": "1 more than 39 is 40, and 1 more than 40 is 41.",
+  "why": "1 less than 40 is 39. It has 3 tens and 9 ones.",
   "say": [
-   "1 more each time.",
-   "A new ten starts.",
-   "38, 39, 40, 41, 42."
+   "Forward: 47, 48, 49, 50.",
+   "Backward: 42, 41, 40, 39."
   ],
-  "answer": "The missing numbers are 40 and 41."
+  "answer": "Forward: 49, 50. Backward: 40, 39.",
+  "keep": [{"k": "gk", "p": [["trk", ["47", "48", "?", "?"], {"now": 1}], ["t", "+1 each time", "r", 26]]}, {"k": "gk", "p": [["trk", ["47", "48", "49", "50"], {"now": 3}]]}, {"k": "gk", "p": [["trk", ["42", "41", "?", "?"], {"now": 1}], ["t", "−1 each time", "r", 26]]}, {"k": "gk", "p": [["trk", ["47", "48", "49", "50"], {"now": 3}], ["trk", ["42", "41", "40", "39"], {"now": 3}]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
+  "asks": {"n": 5, "2": "What number comes after 46?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Read the track: 45, 46.",
@@ -244,6 +258,7 @@
   "answer": "The missing numbers are 47, 48 and 49."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "What number comes after 34?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Read the track: 33, 34.",
@@ -259,43 +274,25 @@
   "answer": "The missing numbers are 35, 36, 37 and 38."
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "What number comes after 29?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
-   "Read the track: 28, 27. It counts back.",
-   "Each box is 1 less.",
-   "Start at 27. Jump back 1 each time.",
-   "So write 26, 25, 24, 23."
+   "Read the track: 26, 27.",
+   "Each box is 1 more. Jump +1.",
+   "Count on: 28, 29.",
+   "After 29 comes a new ten: 30. Then 31.",
+   "So the boxes are 28, 29, 30, 31."
   ],
-  "why": "When we count back, each box is 1 less.",
+  "why": "Each box is 1 more. 1 more than 29 is 30.",
   "say": [
-   "1 less each time.",
-   "28, 27, 26, 25, 24, 23."
+   "I count forward past 30.",
+   "After 29 comes a new ten.",
+   "28, 29, 30, 31."
   ],
-  "answer": "The missing numbers are 26, 25, 24, 23.",
-  "pic": {
-   "fp": "1wk8auj",
-   "make": [
-    ["Build 28: 2 rods and 8 cubes.", {"k": "gk", "p": [["b10", 0, 2, 8, {"lab": "28"}]]}],
-    ["Take 1 cube away. Say 27.", {"k": "gk", "p": [["b10", 0, 2, 8, {"x": [0, 0, 1], "lab": "27"}]]}],
-    ["Take 1 more away. Say the number.", {"k": "gk", "p": [["b10", 0, 2, 8, {"x": [0, 0, 2], "lab": "?"}]]}],
-    ["Take 1 away 3 more times. Say each number.", {"k": "gk", "p": [["b10", 0, 2, 8, {"x": [0, 0, 5], "lab": "?"}]]}]
-   ],
-   "see": [
-    ["Point to 28, 27. Say them. We count back.", {"k": "own", "crop": [-4, -54, 388, 124], "marks": [["path", "M41.0,0 Q66.0,-36 91.0,0 M91.0,0 l-11,-4 M91.0,0 l-2,-12", "b"], ["t", 66.0, -32, "−1", "b", 22]]}],
-    ["Each jump is 1 less. Jump from 27.", {"k": "own", "crop": [-4, -54, 388, 124], "marks": [["path", "M41.0,0 Q66.0,-36 91.0,0 M91.0,0 l-11,-4 M91.0,0 l-2,-12", "b"], ["t", 66.0, -32, "−1", "b", 22], ["path", "M103.0,0 Q128.0,-36 153.0,0 M153.0,0 l-11,-4 M153.0,0 l-2,-12", "b"], ["t", 128.0, -32, "−1", "b", 22], ["t", 159.0, 32, "?", "b", 32]]}],
-    ["Keep jumping 1 less. Say each number.", {"k": "own", "crop": [-4, -54, 388, 124], "marks": [["path", "M41.0,0 Q66.0,-36 91.0,0 M91.0,0 l-11,-4 M91.0,0 l-2,-12", "b"], ["t", 66.0, -32, "−1", "b", 22], ["path", "M103.0,0 Q128.0,-36 153.0,0 M153.0,0 l-11,-4 M153.0,0 l-2,-12", "b"], ["t", 128.0, -32, "−1", "b", 22], ["path", "M165.0,0 Q190.0,-36 215.0,0 M215.0,0 l-11,-4 M215.0,0 l-2,-12", "b"], ["t", 190.0, -32, "−1", "b", 22], ["path", "M227.0,0 Q252.0,-36 277.0,0 M277.0,0 l-11,-4 M277.0,0 l-2,-12", "b"], ["t", 252.0, -32, "−1", "b", 22], ["path", "M289.0,0 Q314.0,-36 339.0,0 M339.0,0 l-11,-4 M339.0,0 l-2,-12", "b"], ["t", 314.0, -32, "−1", "b", 22], ["t", 159.0, 32, "?", "b", 32], ["t", 221.0, 32, "?", "b", 32], ["t", 283.0, 32, "?", "b", 32], ["t", 345.0, 32, "?", "b", 32]]}],
-    ["So write the 4 missing numbers.", {"k": "own", "crop": [-4, -54, 388, 124], "marks": [["t", 159.0, 32, "?", "b", 32], ["t", 221.0, 32, "?", "b", 32], ["t", 283.0, 32, "?", "b", 32], ["t", 345.0, 32, "?", "b", 32]]}]
-   ],
-   "w": [
-    0,
-    1,
-    2,
-    3
-   ]
-  },
-  "fill": ["26", "25", "24", "23"]
+  "answer": "The missing numbers are 28, 29, 30 and 31."
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "What is 1 less than 41?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Read the track: 41, 42, 43. It counts on.",
@@ -328,6 +325,7 @@
   "fill": ["40", "44", "45"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "What is 1 more than 36?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Read the track: 36, 35, 34. It counts back.",
@@ -359,6 +357,7 @@
   "fill": ["37", "33", "32"]
  },
  "youdo-6": {
+  "asks": {"n": 5, "3": "What is 1 more than 39?"},
   "goal": "We find: the number before 31, after 47 and after 39.",
   "steps": [
    "Before is 1 less. After is 1 more.",
@@ -375,23 +374,24 @@
   "answer": "Before 31 is 30, after 47 is 48, and after 39 is 40."
  },
  "youdo-7": {
-  "goal": "We find: the missing numbers on the backward track.",
+  "asks": {"n": 4, "1": "What number is just before 41?"},
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Read the track: 24, 23. It counts back.",
-   "Going left, each box is 1 more: 25, 26, 27.",
-   "Going right, each box is 1 less: 22, 21, 20.",
-   "Read it all: 27, 26, 25, 24, 23, 22, 21, 20.",
-   "So the boxes are 27, 26, 25 and 22, 21, 20."
+   "Start with 41.",
+   "Before 41 is 40.",
+   "Before 40 is 39.",
+   "So I count 41, 40, 39. There are other ways too."
   ],
-  "why": "Each box is 1 less than the box on its left.",
+  "why": "Counting backward is 1 less each time.",
   "say": [
-   "The track counts back.",
-   "Left is 1 more.",
-   "Right is 1 less."
+   "Start with the greatest number.",
+   "41, 40, 39"
   ],
-  "answer": "The missing numbers are 27, 26, 25 and 22, 21, 20."
+  "answer": "41, 40, 39 · 40, 39, 38. 42, 41, 40 also works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["41, ?, ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["41, ?, ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["41, 40, ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["41, 40, 39", "40, 39, 38"]}]]}
  },
  "youdo-8": {
+  "asks": {"n": 5, "3": "Does Yousef pass 29 too?"},
   "goal": "We decide: do Mariam and Yousef both say 29?",
   "steps": [
    "Find 21, 29 and 36 on a number track.",
@@ -409,6 +409,7 @@
   "answer": "Yes and yes: Mariam and Yousef both say 29."
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "What is 1 less than 44?"},
   "goal": "We find: the number before 44 and the number after 32.",
   "steps": [
    "Before is 1 less. After is 1 more.",
@@ -424,6 +425,7 @@
   "answer": "Before 44 is 43, and after 32 is 33."
  },
  "warm-0": {
+  "asks": {"n": 4, "2": "We said 6. What numbers come next?"},
   "goal": "We find: how many apples?",
   "steps": [
    "Touch each apple once.",
@@ -440,6 +442,7 @@
   "answer": "There are 9 apples."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which tower reaches higher?"},
   "goal": "We decide: which tower is taller?",
   "steps": [
    "They stand on the same floor.",
@@ -454,6 +457,7 @@
   "answer": "The 1st tower is taller."
  },
  "pre-2": {
+  "asks": {"n": 5, "1": "How many tens are in fourteen?"},
   "goal": "We find: which number is fourteen?",
   "steps": [
    "Say four-TEEN.",
@@ -471,6 +475,7 @@
   "answer": "Fourteen is 14."
  },
  "warm-2": {
+  "asks": {"n": 4, "1": "How many red counters have no partner?"},
   "goal": "We find: the row with fewer counters.",
   "steps": [
    "Match 1 red with 1 blue.",
@@ -494,6 +499,7 @@
   }
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "How many marks after 10 is the arrow?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "Find 10 on the number line.",
@@ -533,5 +539,23 @@
    "Counting back, 30 then 29."
   ],
   "answer": "Ali turns around at 30. Counting back, after 30 comes 29."
+ },
+ "youdo-10": {
+  "asks": {"n": 4, "1": "What number is just before 30?"},
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Write 30 in box 3.",
+   "Just before 30 is 29. Before 29 is 28.",
+   "After 30 is 31.",
+   "So the track is 28, 29, 30, 31. There are other ways too."
+  ],
+  "why": "Counting forward is 1 more each time.",
+  "say": [
+   "Put 30 in any box.",
+   "Then fill the track.",
+   "28, 29, 30, 31"
+  ],
+  "answer": "28, 29, 30, 31 · 30, 31, 32, 33. 27 to 30, and 29 to 32, also work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, 30, ?"]}]], "write": [{"k": "eq", "rows": ["?, ?, 30, ?"]}, {"k": "eq", "rows": ["28, 29, 30, ?"]}, {"k": "eq", "rows": ["28, 29, 30, 31"]}, {"k": "eq", "rows": ["28, 29, 30, 31", "30, 31, 32, 33"]}]}
  }
 }

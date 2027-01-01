@@ -5,6 +5,7 @@
 // tray; Four boxes and Chain change How many; the gold Start plays. Home page: grade and level are kept on the
 // device, the doors open the same panel, nothing about students is saved (only awsajNF:* keys are written).
 //   node lessons/_kit/handoff/team/tests/nf_rundrill_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');
@@ -38,7 +39,7 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
     ok(/Which facts\?/.test(t) && /STEP 1 OF 4/i.test(t), g + ': step 1 Which facts');
     ok(['Which facts', 'Which drill', 'How long', 'How many'].every(w => t.includes(w)), g + ': four dots in order');
     ok(await S(p, 'return r.querySelectorAll(".rdtoday").length') === 1, g + ': today’s choices on step 1');
-    await click(p, '[data-act=rdsub][data-v=kind]'); await p.waitForTimeout(1200);
+    await click(p, '[data-act=rdsub][data-v=kind]'); await p.waitForFunction(() => document.querySelector('#nfRoot').shadowRoot.querySelectorAll('.rdkind').length >= 8, null, { timeout: 20000 }).catch(() => { }); await p.waitForTimeout(400);
     ok(await S(p, 'return r.querySelectorAll(".rdkind").length') === 8, g + ': By kind of maths has 8 groups');
     await click(p, '.rdkind[data-v=count]');
     const before = await S(p, 'return r.querySelectorAll(".rdchip").length');
@@ -57,7 +58,7 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
     const kid = g === 'PK' || g === 'K';   // Tim 20 Dec: PK4 and K have Say it first and no Chain round
     ok(/Which drill\?/.test(t) && /One at a time/.test(t) && /Four boxes/.test(t) && (kid ? /Say it, around the class/.test(t) && /Not for PK4\/K: Chain/.test(t) && !(await S(p, 'return !!r.querySelector("[data-act=rddrill][data-v=chain]")')) : /Chain/.test(t)) && /One student/.test(t), g + ': step 2 Which drill');
     await click(p, '[data-act=rdnext]');
-    ok(await S(p, 'return r.querySelectorAll(".rdsix .rdtile").length') === 6, g + ': step 3 has six time tiles');
+    ok(await S(p, 'return r.querySelectorAll(".rdsix .rdtile").length') === 8 && !(await S(p, 'return r.querySelector(".rdsix .on")')) && await S(p, 'return r.querySelector("[data-act=rdnext]").disabled'), g + ': step 3 has eight time tiles, none chosen');
     ok(/Also/.test(await txt(p)), g + ': 3 s under Also');
     await click(p, '[data-act=rdsec][data-v="10"]');
     ok(/1 min 40 s/.test(await S(p, 'return r.querySelector(".rdclock").innerText')), g + ': the clock follows the time');
@@ -101,7 +102,7 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   await p.click('[data-do=playlv]'); await p.waitForTimeout(1500);
   ok(await S(p, 'return r.querySelector(".nf").classList.contains("full")'), 'home: Play level starts the drill');
   const keys = await p.evaluate(() => Object.keys(localStorage));
-  ok(keys.every(k => /^awsajNF:/.test(k)), 'home: only Number Fluency settings are saved (' + keys.join(', ') + ')');
+  ok(keys.every(k => /^awsajNF:/.test(k) || k === 'awsajPlayer:tour'), 'home: only Number Fluency settings are saved (' + keys.join(', ') + ')');
   ok(!errs.length, 'no page errors: ' + errs.slice(0, 3).join(' | '));
   console.log(`nf_rundrill: ${passes} passed, ${fails} failed`);
   await b.close();

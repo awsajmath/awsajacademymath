@@ -15,6 +15,7 @@
   "answer": "1 third of 18 is 6."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which is less, 2 or 4?"},
   "goal": "We find: < or > for 26 and 41.",
   "steps": [
    "Compare the tens: 2 and 4.",
@@ -30,6 +31,7 @@
   "answer": "26 < 41."
  },
  "pre-2": {
+  "asks": {"n": 3, "0": "Which number has hundreds?"},
   "goal": "We find: 52, 25 and 205 in order, smallest first.",
   "steps": [
    "Only 205 has hundreds.",
@@ -45,6 +47,7 @@
   "answer": "The order is 25, 52, 205."
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "Which is greater: 7 tenths or 1 tenth?"},
   "goal": "We find: < or > for 0.712 and 0.199.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -62,23 +65,32 @@
   "answer": "0.712 > 0.199."
  },
  "ido-1": {
-  "goal": "We find: < or > for 0.814 and 0.816.",
+  "asks": {"n": 4, "1": "Which of the 4 numbers is the smallest?"},
+  "goal": "We find: > or < for 0.518 and 0.516, then the order.",
   "steps": [
-   "Line up the digits. Start at the left.",
-   "The ones, tenths and hundredths are the same.",
-   "Compare the thousandths: 4 and 6.",
-   "4 is less than 6.",
-   "So write <: 0.814 < 0.816."
+   "0.518 and 0.516: same tenths, same hundredths. 8 thousandths are more than 6: 0.518 > 0.516.",
+   "Compare the tenths of all 4: 0.481 has 4 tenths. It is the smallest.",
+   "Compare the hundredths of the other 3: 0.520 has 2. It is the greatest.",
+   "So the order is 0.481, 0.516, 0.518, 0.520."
   ],
-  "why": "The first different column decides: 6 thousandths is more than 4 thousandths.",
+  "why": "Start at the left. When the digits are the same, go to the next column.",
   "say": [
    "Start at the left.",
-   "First different column: the thousandths.",
-   "0.816 is greater than 0.814."
+   "Same digits? Go to the next column."
   ],
-  "answer": "0.814 < 0.816."
+  "answer": "0.518 > 0.516. The order is 0.481, 0.516, 0.518, 0.520.",
+  "keep": [[{"k": "pv", "cols": "O . t h th", "rows": ["0.518", "0.516"], "hl": ["th"]}, {"k": "eq", "rows": ["0.518 > 0.516"]}], {"k": "pv", "cols": "O . t h th", "rows": ["0.520", "0.518", "0.481", "0.516"], "hl": ["t"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.520", "0.518", "0.516"], "hl": ["h"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["0.481", "0.516", "0.518", "0.520"]}, {"k": "eq", "rows": ["0.481 < 0.516 < 0.518 < 0.520"], "size": 30}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   ">",
+   "0.481",
+   "0.516",
+   "0.518",
+   "0.520"
+  ]
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Which numbers have the same tenths?"},
   "goal": "We find: 0.538, 0.385, 0.853 and 0.358 in order, smallest first.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -96,6 +108,7 @@
   "note": "Some numbers are only in the card picture or choice chips."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which has more hundredths: 0.423 or 0.413?"},
   "goal": "We find: < or > for each pair.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -112,6 +125,7 @@
   "answer": "0.932 > 0.798 and 0.423 > 0.413."
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "Which has the fewest tenths: 2.212, 2.214 or 2.002?"},
   "goal": "We find: the distances in order, shortest first.",
   "steps": [
    "Line up the decimal points.",
@@ -131,25 +145,29 @@
   "pic": {"fp": "1rq6b1b", "make": [["Make 2.002 with counters. Make 1.985 in the row under it.", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 2, "th": 2}, {"O": 1, "t": 9, "h": 8, "th": 5}]}], ["Now make 2.214 and 2.212 in the next rows.", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 2, "th": 2}, {"O": 1, "t": 9, "h": 8, "th": 5}, {"O": 2, "t": 2, "h": 1, "th": 4}, {"O": 2, "t": 2, "h": 1, "th": 2}]}], ["Start on the left. Which row has the fewest ones?", {"+": 1, "hl": ["O"]}], ["Row 2 has 1 one. It is the shortest. Now compare the tenths in the other rows.", {"+": 1, "hl": ["t"]}]], "see": [["Look at the 4 distances.", {"k": "own", "marks": []}], ["Write them in a chart. Compare the ones first. Which is the smallest?", [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "hl": ["O"]}]], ["1 is less than 2. 1.985 km is the shortest. Compare the tenths of the other 3.", [{"k": "own", "marks": [["ring", 195.8, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[0, "t"], [2, "t"], [3, "t"]]}]], ["0 tenths is less than 2 tenths. 2.002 km is next. 2 distances are left.", [{"k": "own", "marks": [["ring", 3, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[0, "t"]]}]], ["2.214 and 2.212 have the same tenths and hundredths. Compare the thousandths.", [{"k": "own", "marks": [["ring", 388.6, 2, 178.8, 68], ["ring", 581.4, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[2, "th"], [3, "th"]]}]], ["So write the 4 distances. Start with the shortest.", [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]]}]]], "write": [{"k": "own", "marks": []}, [{"k": "own", "marks": [["ring", 195.8, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[0, "t"], [2, "t"], [3, "t"]]}], [{"k": "own", "marks": [["ring", 3, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[0, "t"]]}], [{"k": "own", "marks": [["ring", 388.6, 2, 178.8, 68], ["ring", 581.4, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[2, "th"], [3, "th"]]}], [{"k": "cards", "items": [["1.985 km", "1st"], ["2.002 km", "2nd"], ["2.212 km", "3rd"], ["2.214 km", "4th"]], "w": 4}, {"k": "pv", "cols": "O . t h th", "rows": [["1.985 km", "1.985"], ["2.002 km", "2.002"], ["2.212 km", "2.212"], ["2.214 km", "2.214"]]}]]}
  },
  "exit-0": {
-  "boxes": [">", "="],
-  "goal": "We find: <, > or = for each pair.",
+  "asks": {"n": 4, "1": "Which is more, 5 hundredths or 1 hundredth?"},
+  "goal": "We find: < or > for each pair.",
   "steps": [
-   "Line up the digits. Start at the left.",
-   "0.756 and 0.719: same ones and tenths. Look at the hundredths: 5 and 1. Which is greater?",
-   "0.4 and 0.40: write 0.4 as 0.40. Now compare each digit.",
-   "So 0.756 > 0.719 and 0.4 = 0.40."
+   "0.756 and 0.719: the ones and tenths are the same. Look at the hundredths: 5 and 1.",
+   "5 is more than 1: 0.756 > 0.719.",
+   "2.416 and 2.461: the ones and tenths are the same. Look at the hundredths: 1 and 6.",
+   "So 0.756 > 0.719 and 2.416 < 2.461."
   ],
-  "why": "In each pair, the first different column decides. A 0 at the end does not change a decimal.",
+  "why": "In each pair, the first different column decides.",
   "say": [
-   "Line up the digits.",
    "Start at the left.",
    "Find the first different column."
   ],
-  "answer": "0.756 > 0.719 and 0.4 = 0.40.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers.",
-  "keep": [[{"k": "pv", "cols": "O . t h th", "rows": ["0.756", "0.719"], "hl": ["O"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.4", "0.40"], "hl": ["O"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["0.756", "0.719"], "hl": ["h"]}, {"k": "eq", "rows": ["0.756 ? 0.719"]}], [{"k": "pv", "cols": "O . t h", "rows": ["0.40", "0.40"], "hl": ["h"]}, {"k": "eq", "rows": ["0.4 ? 0.40"]}], {"k": "eq", "rows": ["0.756 [>] 0.719", "0.4 [=] 0.40"]}]
+  "answer": "0.756 > 0.719 and 2.416 < 2.461.",
+  "keep": [[{"k": "pv", "cols": "O . t h th", "rows": ["0.756", "0.719"], "hl": ["h"]}, {"k": "eq", "rows": ["0.756 ? 0.719"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["0.756", "0.719"], "hl": ["h"]}, {"k": "eq", "rows": ["0.756 > 0.719"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["2.416", "2.461"], "hl": ["h"]}, {"k": "eq", "rows": ["2.416 ? 2.461"]}], {"k": "eq", "rows": ["0.756 [>] 0.719", "2.416 [<] 2.461"]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   ">",
+   "<"
+  ]
  },
  "exit-1": {
+  "asks": {"n": 3, "2": "Which number has the fewest tenths? Which has the most?"},
   "goal": "We find: 0.379, 0.209, 0.693 and 0.172 in order, smallest first.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -167,6 +185,7 @@
   "keep": [{"k": "pv", "cols": "O . t h th", "rows": ["0.379", "0.209", "0.693", "0.172"], "hl": ["O"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.379", "0.209", "0.693", "0.172"], "hl": ["t"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["0.172", "0.209", "0.379", "0.693"], "hl": ["t"]}, {"k": "eq", "rows": ["0.172 < 0.209 < 0.379 < 0.693"], "size": 30}]]
  },
  "youdo-1": {
+  "asks": {"n": 5, "2": "The tenths are the same. What do we compare next?"},
   "goal": "We find: the greater number, 0.458 or 0.406.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -184,6 +203,7 @@
   "answer": "0.458 is the greater number."
  },
  "youdo-2": {
+  "asks": {"n": 5, "2": "Are 0.4 and 0.40 equal or different?"},
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -201,6 +221,7 @@
   "answer": "0.63 < 0.7, 0.4 = 0.40 and 0.5 > 0.29."
  },
  "youdo-5": {
+  "asks": {"n": 3, "2": "Which number has the most tenths?"},
   "goal": "We find: the greatest number, 0.719, 0.791, 0.917 or 0.197.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -216,6 +237,7 @@
   "answer": "0.917 is the greatest number."
  },
  "youdo-7": {
+  "asks": {"n": 5, "1": "Which columns are the same in both numbers?"},
   "goal": "We find: the greater number, 0.565 or 0.556.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -279,6 +301,7 @@
   "answer": "63 ÷ 7 = 9."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Which is less: 4 hundredths or 0 hundredths?"},
   "goal": "We find: which bag has a smaller mass.",
   "steps": [
    "Flour: 0.542 kg. Sugar: 0.508 kg.",
@@ -311,6 +334,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Which place decides? Do the 9s matter?"},
   "goal": "We decide: is Joud right that 0.299 is greater than 0.312?",
   "steps": [
    "Line up the decimal points.",
@@ -344,6 +368,7 @@
   "box": ["3", "2"]
  },
  "wedo-3": {
+  "asks": {"n": 5, "1": "Which letter is furthest right?"},
   "goal": "We find: A, B, C and D in descending order.",
   "steps": [
    "Descending order starts with the greatest. Start at the right.",
@@ -391,6 +416,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "Which numbers come after 1.236 and before 1.241?"},
   "goal": "We find: a number greater than 1.236 and less than 1.241.",
   "steps": [
    "Start at 1.236.",
@@ -424,6 +450,7 @@
   "fill": ["1.237", "1.238", "1.239", "1.240", "1.240"]
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "Which has more tenths: 1.208 or 1.198?"},
   "goal": "We find: < or > for each pair.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -455,5 +482,24 @@
    "Add the exchanged digit."
   ],
   "answer": "46 × 3 = 138."
+ },
+ "youdo-8": {
+  "asks": {"n": 5, "3": "Is 0.583 less than 0.583?"},
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Try 4: 0.543 is less than 0.546. No.",
+   "Try 5: 0.553 works.",
+   "6 and 7 work too: 0.563 and 0.573.",
+   "Try 8: 0.583 is not less than 0.583. No.",
+   "So the digits are 5, 6 and 7."
+  ],
+  "why": "We compare tenths, then hundredths, then thousandths.",
+  "say": [
+   "The tenths are the same.",
+   "Look at the hundredths.",
+   "The digits are 5, 6 and 7."
+  ],
+  "answer": "5, 6 and 7. With 8, the last 2 numbers are equal.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["0.546 < 0.5?3 < 0.583"]}]], "write": [{"k": "eq", "rows": ["0.546 < 0.5?3 < 0.583"]}, {"k": "eq", "rows": ["0.546 < 0.5?3 < 0.583"]}, {"k": "eq", "rows": ["0.546 < 0.5?3 < 0.583"]}, {"k": "eq", "rows": ["0.546 < 0.5?3 < 0.583"]}, {"k": "eq", "rows": ["0.546 < 0.553 < 0.583", "0.546 < 0.563 < 0.583", "0.546 < 0.573 < 0.583"]}]}
  }
 }

@@ -1,0 +1,397 @@
+{
+ "wedo-0": {
+  "goal": "We find: the number for Monday.",
+  "steps": [
+   "Read the key: 1 circle is 4 books.",
+   "3 whole circles: 3 × 4 = 12. Half a circle is 2.",
+   "12 + 2 = 14. There are 14 books."
+  ],
+  "why": "Each circle is 4. Half a circle is 2.",
+  "say": [
+   "1 circle is 4.",
+   "Half a circle is 2.",
+   "There are 14 books."
+  ],
+  "answer": "There are 14 books.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "12 + 2 = [14]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 3 × 80 and 240 ÷ 3.",
+  "steps": [
+   "80 is 8 tens, so 3 × 80 is 24 tens.",
+   "24 tens is 240, so 3 × 80 = 240.",
+   "Division goes back: 240 ÷ 3 = 80."
+  ],
+  "why": "Multiplication and division use the same 3 numbers.",
+  "say": [
+   "80 is 8 tens.",
+   "24 tens is 240.",
+   "240 ÷ 3 = 80."
+  ],
+  "answer": "240 ÷ 3 = 80.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       3,
+       80,
+       "80"
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       3,
+       80,
+       "80"
+      ],
+      "top": "240"
+     }
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "n": [
+        3,
+        80,
+        "80"
+       ],
+       "top": "240"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "240 ÷ 3 = [80]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many liters there are in all.",
+  "steps": [
+   "There are 6 equal groups of 5.",
+   "Equal groups, so multiply: 6 × 5.",
+   "6 × 5 = 30. There are 30 liters."
+  ],
+  "why": "Every group has the same number, so we can multiply.",
+  "say": [
+   "6 groups of 5.",
+   "Equal groups, so multiply.",
+   "There are 30 liters."
+  ],
+  "answer": "There are 30 liters."
+ },
+ "wedo-3": {
+  "goal": "We find: how many muffins there are in all.",
+  "steps": [
+   "Find 1 box first: 2 × 5 = 10.",
+   "Then multiply by 3: 10 × 3.",
+   "10 × 3 = 30. There are 30 muffins."
+  ],
+  "why": "We can multiply 3 numbers in any order. Pick an easy pair first.",
+  "say": [
+   "Pick 2 numbers first.",
+   "Then use the last number.",
+   "There are 30 muffins."
+  ],
+  "answer": "There are 30 muffins.",
+  "keep": [
+   [
+    {
+     "k": "arr",
+     "r": 2,
+     "c": 5
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 × 5 = 10"
+     ]
+    }
+   ],
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       3,
+       10,
+       "10"
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "n": [
+        3,
+        10,
+        "10"
+       ],
+       "top": "30"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 × 3 = [30]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many are liters.",
+  "steps": [
+   "The whole is 85. One part is 37 liters that we use.",
+   "Find the other part, so subtract: 85 − 37.",
+   "85 − 37 = 48. There are 48 liters."
+  ],
+  "why": "When we know the whole and 1 part, we subtract.",
+  "say": [
+   "The whole is 85.",
+   "Find the other part, so subtract.",
+   "There are 48 liters."
+  ],
+  "answer": "There are 48 liters.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        37,
+        "37",
+        "o"
+       ],
+       [
+        48,
+        "48",
+        "b"
+       ]
+      ],
+      "top": "85"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: 5 × 8 × 2.",
+  "steps": [
+   "Start with the easy pair: 5 × 2 = 10.",
+   "Then multiply by 8: 10 × 8.",
+   "10 × 8 = 80. The answer is 80."
+  ],
+  "why": "We can multiply 3 numbers in any order. Pick an easy pair first.",
+  "say": [
+   "Pick 2 numbers first.",
+   "Then use the last number.",
+   "The answer is 80."
+  ],
+  "answer": "The answer is 80.",
+  "keep": [
+   [
+    {
+     "k": "arr",
+     "r": 5,
+     "c": 2
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 × 2 = 10"
+     ]
+    }
+   ],
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       8,
+       10,
+       "10"
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "n": [
+        8,
+        10,
+        "10"
+       ],
+       "top": "80"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 × 8 = [80]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many more votes Red has.",
+  "steps": [
+   "Read Red: 5 circles of 10 is 50.",
+   "Read Blue: 2 circles of 10 is 20.",
+   "Find the difference: 50 − 20 = 30. There are 30 more votes."
+  ],
+  "why": "How many more is the difference between the 2 rows.",
+  "say": [
+   "Read the 2 rows.",
+   "Find the difference.",
+   "There are 30 more votes."
+  ],
+  "answer": "There are 30 more votes.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "Red",
+      "parts": [
+       [
+        50,
+        "50",
+        "b"
+       ]
+      ]
+     },
+     {
+      "lab": "Blue",
+      "parts": [
+       [
+        20,
+        "20",
+        "o"
+       ],
+       [
+        30,
+        "30",
+        "w",
+        "d"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many cups there are in all.",
+  "steps": [
+   "There are 4 equal groups of 70, so multiply: 4 × 70.",
+   "4 × 7 = 28, so 4 × 70 = 280.",
+   "4 × 70 = 280. There are 280 cups."
+  ],
+  "why": "10 times as many: each digit moves 1 place to the left.",
+  "say": [
+   "Equal groups, so multiply.",
+   "4 × 70.",
+   "There are 280 cups."
+  ],
+  "answer": "There are 280 cups.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       4,
+       70,
+       "70"
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       4,
+       70,
+       "70"
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       4,
+       70,
+       "70"
+      ],
+      "top": "280"
+     }
+    ]
+   }
+  ]
+ }
+}

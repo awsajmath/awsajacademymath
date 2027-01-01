@@ -1,9 +1,9 @@
 {
  "slug": "g3-add-two-4-digit-numbers-one-exchange",
  "scripts": {
-  "2b49e554bd": "8 × 7 means / 8 equal *groups* of 7. | 8 × 7 = [56].",
+  "5383a548cc": "46 is 40, 3 and 3. / I *stop at 40*. | 83 − 3 = [80]. / [80] − 3 = [77]. / 77 − 40 = [37]. / 83 − 46 = [37].",
+  "c5b7d66907": "I add the ones, then the tens. / [13] ones is / *1 ten and 3 ones*. | 7 + 6 = [13]. / 50 + 30 = [80]. / [80] + [13] = [93]. / 57 + 36 = [93].",
   "40bdbe025c": "I count the note first. / *100 dh* make QR 1. | 50, 75, [80] dh. / QR 1 and [80] dh.",
-  "d56fecbec6": "Same numerator. / *More equal parts* / means smaller parts. | 3 fifths is [greater] / than 3 eighths.",
   "3f59da92a1": "The digit's *place* / gives its value. | The 6 is in the [hundreds]. / It is worth [600].",
   "bfa9d52c61": "[12] ones: / I *exchange* 10 ones for 1 ten. | 5 + 3 + 1 = [9]. / 55 + 37 = [92].",
   "5248ddc356": "10 ones make *1 ten*. | 25 ones is / [2] tens and 5 ones.",
@@ -29,6 +29,9 @@
   "902925a8a8": "*Altogether* means / add the parts. | 5 + 6 = 11 tens: exchange. / 351 + 263 = [614]. / They run [614] m.",
   "03dda48d3a": "*More* books: I add. / [14] ones: I exchange. | 346 + 528 = [874]. / The school has [874] books.",
   "dfe44d32eb": "*Altogether* means / add the parts. | 8 + 5 = 13 tens: exchange. / 381 + 254 = [635]. / They run [635] m.",
-  "1363c34ca5": "I start with the *ones*. / 6 + 8 = 14: exchange. | [5] + 2 = 7. / The missing digit is [5]. / 536 + 228 = 764."
+  "1363c34ca5": "I start with the *ones*. / 6 + 8 = 14: exchange. | [5] + 2 = 7. / The missing digit is [5]. / 536 + 228 = 764.",
+  "b7b46ab51d": "10 or more? / I *exchange*. | 5 + 6 = 11. / The [ones] need an exchange. / 245 + 326 = [571].",
+  "38f399b6c4": "Look at each column. / Does it make 10 or more? | [315] + [428] = [743]",
+  "89d46f2fc6": "Pick big tens digits / and small ones digits. | [352] + [274] = [626]"
  }
 }

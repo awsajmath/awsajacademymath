@@ -233,7 +233,7 @@ L["warm4_guides"] = [
           tools=[{"k": "numberline", "from": 6450000, "to": 6460000, "step": 1000, "labels": "ends", "marks": [6451309, 6455000]}],
           support=_S(["Put 6,451,309 on a place value chart.", "Cover the digits after the ten thousands. The thousands digit is 1: round down."], ["Number line 6,450,000 to 6,460,000. Mark halfway and the number."],
                      "“Which ten thousand is it closer to?”", [{"k": "pvchart", "digits": "6,451,309"}])),
-    _gd26(intro="In this box we add QR 2.50 and QR 1.25.", steps=["Riyals: 2 + 1 = 3.", "Dirhams: 50 + 25 = 75.", "QR 3.75."], point="We add riyals to riyals and dirhams to dirhams: 50 dirhams + 25 dirhams = 75 dirhams.",
+    _gd26(intro="In this box we add QR 2.50 and QR 1.25.", steps=["Dirhams: 50 + 25 = 75.", "Riyals: 2 + 1 = 3.", "QR 3.75."], point="We add riyals to riyals and dirhams to dirhams: 50 dirhams + 25 dirhams = 75 dirhams.",
           ell="Frame: “The total is QR ___.”", tier2="Notes and coins.", watch="Writing QR 3.30 (5 + 2 tenths, lost the hundredths). Response: “50 dirhams + 25 dirhams?”",
           tools=[{"k": "coins", "bills": [1, 1, 1], "coins": [50, 25], "total": False}],
           support=_S(["Lay out QR 2 and 50 dirhams, then QR 1 and 25 dirhams.", "Count the notes: QR 3. Count the coins: 75 dirhams."], ["Draw the notes and coins in 2 rows. Add each row."],

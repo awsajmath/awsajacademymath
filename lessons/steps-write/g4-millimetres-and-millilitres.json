@@ -29,20 +29,21 @@
   "answer": "3 L = 3,000 mL."
  },
  "ido-1": {
-  "goal": "We find: 5,000 mm = ? m.",
+  "goal": "We find: 24,500 mm = ? m.",
   "steps": [
-   "1,000 mm = 1 m.",
-   "How many groups of 1,000 mm are in 5,000 mm?",
-   "mm to m is small to big, so divide.",
-   "So 5,000 mm = 5,000 ÷ 1,000 = 5 m."
+   "1,000 mm = 1 m. Small to big: divide by 1,000.",
+   "Write 24,500 in a place value chart.",
+   "÷ 1,000: every digit moves 3 places to the right.",
+   "So 24,500 mm = 24.5 m."
   ],
-  "why": "5 groups of 1,000 mm make 5,000 mm. Check: 5 × 1,000 = 5,000.",
+  "why": "24 m is 24,000 mm. 500 mm more is half a meter. Check: 24.5 × 1,000 = 24,500.",
   "say": [
    "1,000 mm = 1 m.",
    "Small to big: divide.",
-   "5,000 mm = 5 m."
+   "24,500 mm = 24.5 m."
   ],
-  "answer": "5,000 mm = 5 m."
+  "answer": "24,500 mm = 24.5 m.",
+  "keep": [{"k": "tab", "head": ["m", "mm"], "rows": [["1", "1,000"], ["?", "24,500"]], "side": [], "top": [[1, 0, "÷ 1,000"]]}, {"k": "pv", "cols": "TTh Th H T O t", "rows": ["24500", ""], "same": true}, {"k": "pv", "cols": "TTh Th H T O t", "rows": ["24500", "24.5"], "move": [0, 1], "same": true}, {"k": "eq", "rows": ["24,500 mm = 24.5 m"]}]
  },
  "ido-2": {
   "goal": "We find: 2 L 400 mL = ? mL.",
@@ -106,22 +107,25 @@
   "answer": "8 L = 8,000 mL."
  },
  "youdo-1": {
-  "goal": "We find: 3,000 mm = ? m.",
+  "goal": "We find: 3,500 mm = ? m.",
   "steps": [
-   "1,000 mm = 1 m.",
-   "How many groups of 1,000 mm are in 3,000 mm?",
-   "mm to m is small to big, so divide.",
-   "So 3,000 mm = 3,000 ÷ 1,000 = 3 m."
+   "1,000 mm = 1 m. Small to big: divide by 1,000.",
+   "Write 3,500 in a place value chart.",
+   "÷ 1,000: every digit moves 3 places to the right.",
+   "So 3,500 mm = 3.5 m."
   ],
-  "why": "3 groups of 1,000 mm make 3,000 mm. Check: 3 × 1,000 = 3,000.",
+  "why": "3 m is 3,000 mm. 500 mm more is half a meter. Check: 3.5 × 1,000 = 3,500.",
   "say": [
    "1,000 mm = 1 m.",
    "Small to big: divide.",
-   "3,000 mm = 3 m."
+   "3,500 mm = 3.5 m."
   ],
-  "answer": "3,000 mm = 3 m."
+  "answer": "3,500 mm = 3.5 m.",
+  "keep": [{"k": "tab", "head": ["m", "mm"], "rows": [["1", "1,000"], ["?", "3,500"]], "side": [], "top": [[1, 0, "÷ 1,000"]]}, {"k": "pv", "cols": "Th H T O . t", "rows": ["3,500", ""], "same": true}, {"k": "pv", "cols": "Th H T O . t", "rows": ["3,500", "3.5"], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["3,500 mm = 3.5 m"]}],
+  "pic": {"first": true, "see": []}
  },
  "exit-0": {
+  "asks": {"n": 6, "3": "What do 5 ones become when we multiply by 1,000?"},
   "goal": "We find: 15 L = ? mL.",
   "steps": [
    "1 L = 1,000 mL. Big to small: multiply by 1,000.",
@@ -142,6 +146,7 @@
   "keep": [{"k": "tab", "head": ["L", "mL"], "rows": [["1", "1,000"], ["15", "?"]], "side": [], "top": [[0, 1, "× 1,000"]]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["15", ""], "same": true}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["15", "??,???"], "move": [0, 1], "same": true}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["15", "15,???"], "move": [0, 1], "same": true}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["15", "15,000"], "move": [0, 1], "same": true, "hl": ["H", "T", "O"]}, [{"k": "tab", "head": ["L", "mL"], "rows": [["1", "1,000"], ["15", "15,000"]], "top": [[0, 1, "× 1,000"]]}, {"k": "eq", "rows": ["15 L = 15,000 mL"]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "We divide by 1,000. Which way do the digits move?"},
   "goal": "We find: 47,500 mm = ? m.",
   "steps": [
    "1 m = 1,000 mm. Small to big: divide by 1,000.",
@@ -196,6 +201,7 @@
   "answer": "2.5 L = 2,500 mL."
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "How many mL is half a liter?"},
   "goal": "We find: the greater capacity.",
   "steps": [
    "1 L = 1,000 mL. 1.5 L is 1 L and half a liter.",
@@ -255,6 +261,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "How many mL are 1 L and 250 mL together?"},
   "goal": "We decide: True or False for each.",
   "steps": [
    "5 L = 5 × 1,000 = 5,000 mL, not 500 mL. False.",
@@ -286,24 +293,24 @@
   "fill": ["✗", "✓", "✓"]
  },
  "youdo-6": {
-  "goal": "We find: how much juice is left.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Ali pours 3 × 300 = 900 mL.",
-   "1 L = 1,000 mL, so 2 L = 2,000 mL.",
-   "Take it away: 2,000 − 900.",
-   "So 3 × 300 = 900 mL, and 1,100 mL is left."
+   "2 L is 2,000 mL.",
+   "1 L 250 mL is 1,250 mL.",
+   "2,000 + 1,250 = 3,250. That is more than 2,500.",
+   "So 2 L and 1 L 250 mL work. There are other ways too."
   ],
-  "why": "2,000 − 900 = 1,100. Check: 1,100 + 900 = 2,000.",
+  "why": "1 L is 1,000 mL.",
   "say": [
-   "Ali pours 900 mL.",
-   "2 L = 2,000 mL.",
-   "1,100 mL is left."
+   "Change liters to milliliters first.",
+   "2,000 mL + 1,250 mL",
+   "= 3,250 mL"
   ],
-  "answer": "3 × 300 = 900 mL, and 1,100 mL is left.",
-  "keep": [{"k": "bar", "rows": [{"parts": [[300, "300 mL", "b"], [300, "300 mL", "b"], [300, "300 mL", "b"]], "top": "900 mL"}]}, {"k": "bar", "rows": [{"parts": [[1, "1 L", "b"], [1, "1 L", "b"]]}, {"parts": [[1, "1,000 mL", "g"], [1, "1,000 mL", "g"]], "under": [[0, 1, "2,000 mL"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[900, "900 mL", "b", "x"], [1100, "?", "y", "d"]], "top": "2,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[900, "900 mL", "b", "x"], [1100, "1,100 mL", "y"]], "top": "2,000 mL"}]}],
-  "seePics": [-1, -1, {"k": "eq", "rows": ["3 × 300 mL = ? mL", "2,000 mL − ? mL = ? mL"]}, {"k": "eq", "rows": ["2,000 mL − 900 mL = ? mL"]}]
+  "answer": "2,000 mL + 1,250 mL = 3,250 mL · 2,000 mL + 750 mL = 2,750 mL. Only 2 ways. 2 L and 500 mL is exactly 2,500.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2,000 mL + ? mL = ? mL"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2,000 mL + ? mL = ? mL"]}], [{"k": "own"}, {"k": "eq", "rows": ["2,000 mL + 1,250 mL = ? mL"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["2,000 mL + 1,250 mL = 3,250 mL", "2,000 mL + 750 mL = 2,750 mL"]}]]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Is 25 L too big or too small for a cup?"},
   "goal": "We decide: the best estimate for a cup.",
   "steps": [
    "1 L is a big bottle.",
@@ -424,7 +431,7 @@
   "answer": "9,000 ÷ 1,000 = 9."
  },
  "warm-3": {
-  "goal": "We find: 635 − 248 = .",
+  "goal": "We find: 635 − 248 = ?",
   "steps": [
    "Write 635 over 248, ones under ones.",
    "Ones: 5 is less than 8. Exchange 1 ten: 15 − 8 = 7.",
@@ -442,6 +449,7 @@
   "answer": "635 − 248 = 387."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "How many tenths do 40 hundredths make?"},
   "boxes": ["="],
   "goal": "We decide: <, > or = for 0.4 and 0.40.",
   "steps": [
@@ -464,5 +472,21 @@
     ["So compare the shaded parts. Write <, > or =.", [{"k": "sq100", "n": [40, 40], "names": ["0.4", "0.40"]}, {"k": "eq", "rows": ["0.4 ? 0.40"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 3 lengths that the rope could be.",
+  "steps": [
+   "Pick a length between 3 m and 4 m: 3.5 m.",
+   "1 m is 1,000 mm.",
+   "3.5 × 1,000 = 3,500.",
+   "So 3.5 m = 3,500 mm. There are other ways too."
+  ],
+  "why": "Every meter is 1,000 millimeters.",
+  "say": [
+   "1 m is 1,000 mm.",
+   "3.5 m = 3,500 mm"
+  ],
+  "answer": "3.5 m = 3,500 mm · 3.2 m = 3,200 mm · 3.9 m = 3,900 mm. Any length between 3,000 mm and 4,000 mm.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3.5 m = ? mm"]}]], "write": [{"k": "eq", "rows": ["3.5 m = ? mm"]}, {"k": "eq", "rows": ["3.5 m = ? mm"]}, {"k": "eq", "rows": ["3.5 m = 3,500 mm"]}, {"k": "eq", "rows": ["3.5 m = 3,500 mm", "3.2 m = 3,200 mm", "3.9 m = 3,900 mm"]}]}
  }
 }

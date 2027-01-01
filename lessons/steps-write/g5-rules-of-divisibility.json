@@ -61,6 +61,7 @@
   "answer": "72 ÷ 8 = 9."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4.68 rounded to the nearest tenth.",
   "steps": [
    "Circle the tenths digit: 6.",
@@ -185,6 +186,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 5, "2": "Which is divisible by 5: 70 or 91?"},
   "goal": "We decide: which numbers are divisible by 5?",
   "steps": [
    "Divisible by 5: the ones digit is 0 or 5.",
@@ -217,6 +219,7 @@
   "note": "The card's choice list runs together in the lesson text (35527091125). The numbers 35, 52, 70, 91, 125 are read from the guide and key."
  },
  "youdo-1": {
+  "asks": {"n": 5, "2": "Look at the ones digits. Is 108 or 251 divisible by 2?"},
   "goal": "We decide: which numbers are divisible by 2?",
   "steps": [
    "Divisible by 2: the ones digit is 0, 2, 4, 6 or 8.",
@@ -313,37 +316,22 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the box sizes that leave no books over.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Ones digit 5 is odd. Boxes of 2: no.",
-   "Ones digit 5. Boxes of 5: yes. Boxes of 10: no.",
-   "Digit sum: 3 + 1 + 5 = 9.",
-   "9 is in the 3s and in the 9s. Boxes of 3 and 9: yes.",
-   "So circle 3, 5 and 9."
+   "For 5, the ones digit is 0 or 5: 55, 60, 65, 70, 75, 80, 85, 90, 95.",
+   "For 3, the digit sum is divisible by 3.",
+   "6 + 0 = 6, 7 + 5 = 12 and 9 + 0 = 9 work.",
+   "So there could be 60, 75 or 90 books."
   ],
-  "why": "No books are left over when 315 is divisible by the box size.",
+  "why": "The number must be divisible by 3 and by 5.",
   "say": [
-   "Look at the ones digit.",
-   "Then add the digits."
+   "Use the rule for 5.",
+   "Then use the rule for 3.",
+   "There could be 60,",
+   "75 or 90 books."
   ],
-  "answer": "Boxes of 3, 5 and 9 leave no books over.",
-  "pic": {
-   "fp": "ekvdxl",
-   "make": [
-    ["Make 315 with counters. Look at the 5 ones first.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 1, "O": 5}], "hl": ["O"]}],
-    ["Put the 5 ones in pairs, for boxes of 2. Look at what is left over.", {"k": "grp", "n": 2, "each": 2, "as": "dot", "left": 1}],
-    ["A hundred is 99 and 1 more. A ten is 9 and 1 more. Take out the 99s and the 9.", {"k": "tab", "rows": [["3 hundreds", "99 + 99 + 99", "3 left"], ["1 ten", "9", "1 left"], ["5 ones", "", "5 left"]], "head": ["counters", "take out", "left"]}],
-    ["Put the ones that are left in rows of 3. Can you make groups of 3? Of 9?", {"k": "arr", "r": 3, "c": 3}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 315 and the box sizes.", {"k": "story", "nums": ["315 books", "2", "3", "5", "9", "10"], "q": "Which sizes leave no books over?"}],
-    ["Boxes of 2, 5 and 10: look at the ones digit. It is 5.", {"k": "pv", "cols": "H T O", "rows": ["315"], "hl": ["O"], "ring": [[0, "O"]]}],
-    ["Boxes of 3 and 9: take out the 99s and the orange 9. The green part is 3 + 1 + 5.", [{"k": "bar", "rows": [{"top": "315", "parts": [[99, "99"], [99, "99"], [99, "99"], [9, "9"], [9, "9", "g"]]}]}, {"k": "eq", "rows": ["left to test: 3 + 1 + 5 = 9"]}]],
-    ["Put the rules in a table. Compare each rule with 315.", {"k": "tab", "head": ["box of", "look for", "315 has"], "rows": [["2", "even ones digit", "ones digit 5"], ["5", "ones digit 0 or 5", "ones digit 5"], ["10", "ones digit 0", "ones digit 5"], ["3", "digit sum in the 3s", "digit sum 9"], ["9", "digit sum in the 9s", "digit sum 9"]]}],
-    ["So circle each box size where 315 fits the rule.", {"k": "cards", "items": ["2", "3", "5", "9", "10"]}]
-   ]
-  },
-  "note": "The card's choice list runs together in the lesson text (235910). The sizes 2, 3, 5, 9, 10 are in the question."
+  "answer": "60, 75 or 90 books. There are 3 answers.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["There could be ? books."]}]], "write": [{"k": "eq", "rows": ["There could be ? books."]}, {"k": "eq", "rows": ["There could be ? books."]}, {"k": "eq", "rows": ["There could be ? books."]}, {"k": "eq", "rows": ["There could be 60 books.", "There could be 75 books.", "There could be 90 books."]}]}
  },
  "ido-0": {
   "goal": "We find: the ones digits of multiples of 10 and of 5.",
@@ -380,37 +368,23 @@
   "fill": ["0", "0", "5"]
  },
  "ido-1": {
-  "goal": "We decide: is 513 divisible by 3? Is it divisible by 9?",
+  "goal": "We decide: is 522 divisible by 3 and by 9? Is the rule true?",
   "steps": [
-   "Add the digits: 5 + 1 + 3 = 9.",
-   "9 ÷ 3 = 3. The digit sum is divisible by 3.",
-   "9 ÷ 9 = 1. The digit sum is divisible by 9.",
-   "So 513 is divisible by 3 and by 9."
+   "Add the digits: 5 + 2 + 2 = 9.",
+   "9 is divisible by 3 and by 9. So 522 is too.",
+   "Now test the rule. 22 ends in 2.",
+   "Make groups of 4: 22 ÷ 4 = 5 r 2. 2 are left over.",
+   "So the rule is False. 22 ends in 2, but it is not divisible by 4."
   ],
-  "why": "Take the nines out of 513. The digit sum is what stays. It tells us about ÷ 3 and ÷ 9.",
+  "why": "“Every” means all numbers. 1 number that does not work is enough to show False.",
   "say": [
    "The digit sum is 9.",
-   "9 is divisible by 3.",
-   "9 is divisible by 9."
+   "Test 22 for the rule.",
+   "22 ÷ 4 = 5 r 2: False."
   ],
-  "answer": "513 is divisible by 3 and by 9.",
-  "pic": {
-   "fp": "14mhjv6",
-   "make": [
-    ["Make 513 with counters: 5 hundreds, 1 ten, 3 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 1, "O": 3}]}],
-    ["1 hundred is 99 and 1. 1 ten is 9 and 1. Take the nines away. 1 stays.", {"k": "tab", "head": ["1 counter", "take away", "stays"], "rows": [["100", "99", "1"], ["10", "9", "1"]]}],
-    ["1 stays from each counter. How many stay? 5 + 1 + 3 = ?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 1, "O": 3}]}, {"k": "eq", "rows": ["5 + 1 + 3 = ?"]}]],
-    ["9 counters stay. Can you make groups of 9? Can you make groups of 3?", {"k": "arr", "r": 1, "c": 9, "as": "dot"}]
-   ],
-   "see": [
-    ["Look at the digits of 513. Add them. 5 + 1 + 3 = ?", {"k": "own", "marks": [["t", 267.4, 48.2, "?", "r", 34]]}],
-    ["5 + 1 + 3 = 9. Write 9 in the box. This is the digit sum.", {"k": "own", "marks": [["t", 267.4, 48.2, "9", "b", 34]]}],
-    ["Is 9 divisible by 3? Start jumps of 3. Do they land on 9?", [{"k": "own", "marks": [["t", 267.4, 48.2, "9", "b", 34]], "h": 130}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [9]}]],
-    ["Is 9 divisible by 9? Look at the nines: 0, 9, 18. Is 9 there?", [{"k": "own", "marks": [["t", 267.4, 48.2, "9", "b", 34]], "h": 130}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 9, "pts": [[9, "digit sum", "r"]]}]],
-    ["So write yes or no for ÷ 3 and for ÷ 9.", [{"k": "own", "marks": [["t", 267.4, 48.2, "9", "b", 34]], "h": 130}, {"k": "tab", "head": ["Number", "÷ 3?", "÷ 9?"], "rows": [["513", "?", "?"]], "first": true}]]
-   ]
-  },
-  "fill": [null, null, "Yes", "Yes"]
+  "answer": "522 is divisible by 3 and by 9. The rule is False: 22 ÷ 4 = 5 r 2.",
+  "keep": [{"k": "eq", "rows": ["5 + 2 + 2 = 9"], "size": 36}, {"k": "tab", "head": ["rule", "digit sum", "works?"], "rows": [["÷ 3", "9", "Yes"], ["÷ 9", "9", "Yes"]]}, [{"k": "gk", "p": [["cu", [[22, "r"]], {"per": 11}]]}, {"k": "gk", "p": [["eq", "22 ends in 2", 36]]}], [{"k": "grp", "n": 5, "each": 4, "left": 2, "as": "dot"}, {"k": "eq", "rows": ["22 ÷ 4 = 5 r 2"], "size": 36}], [{"k": "grp", "n": 5, "each": 4, "left": 2, "as": "dot"}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]], {"per": 4}]]}]],
+  "pic": {"make": [["Make 522 with counters. How many counters are there? 5 + 2 + 2 = ?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 2, "O": 2}]}], ["The digit sum is 9. Put 9 counters in groups of 3. Are any left over?", {"k": "grp", "n": 3, "each": 3, "as": "dot"}], ["Now test the rule. Put 22 counters in groups of 4. How many groups? How many are left over?", {"k": "gk", "p": [["cu", [[22, "r"]], {"per": 11}]]}]], "see": [["Is 9 divisible by 3 and by 9? Look at the 3s and the 9s.", [{"k": "eq", "rows": ["5 + 2 + 2 = 9"], "size": 36}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 3, "ring": [9]}]], ["Read the rule again. It says every number. Look for 1 number that does not work.", {"k": "cards", "items": ["2", "12", "22", "32", "42"]}], ["12 works: 12 ÷ 4 = 3. Now test 22.", {"k": "cards", "items": ["2", "12", "22", "32", "42"], "now": [2]}], ["Jump in 4s. Do the jumps land on 22?", {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": 4, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"], [20, 24, "4"]], "ring": [22]}]]}
  },
  "ido-2": {
   "goal": "We decide: is 84 divisible by 6?",
@@ -446,6 +420,7 @@
   "fill": [null, null, null, "Yes", "Yes", "Yes"]
  },
  "wedo-0": {
+   "boxes": ["yes", "no"],
   "goal": "We decide: which numbers are divisible by 9?",
   "steps": [
    "63: 6 + 3 = 9.",
@@ -481,49 +456,22 @@
   "fill": [null, "Yes", "No"]
  },
  "wedo-3": {
-  "goal": "We decide: which boxes get a check mark for 36 and 93?",
+  "goal": "We find: are 36 and 93 divisible by 2, by 3 and by 6?",
   "steps": [
-   "36: 3 + 6 = 9. 9 is divisible by 3. Check ÷ 3.",
-   "93: 9 + 3 = 12. 12 is divisible by 3. Check ÷ 3.",
-   "36 ÷ 4 = 9. Check ÷ 4 for 36.",
-   "93 ÷ 4 = 23 r 1. 93 gets no tick mark for ÷ 4.",
-   "÷ 12 needs both ÷ 3 and ÷ 4.",
-   "So 36 gets 3 tick marks: ÷ 3, ÷ 4, ÷ 12. 93 gets 1 tick mark: ÷ 3."
+   "÷ 2: the ones digit must be even. 36 ends in 6: yes. 93 ends in 3: no.",
+   "÷ 3: add the digits. 3 + 6 = 9: yes. 9 + 3 = 12: yes.",
+   "÷ 6: it must be divisible by 2 and by 3.",
+   "So 36 is divisible by 6. 93 is not."
   ],
-  "why": "12 = 3 × 4. A number is divisible by 12 when it is divisible by 3 and by 4.",
+  "why": "6 = 2 × 3, so both rules must work.",
   "say": [
-   "Digit sum for ÷ 3.",
-   "4 equal parts for ÷ 4.",
-   "÷ 12 needs both."
+   "36 is even. 93 is odd.",
+   "Both digit sums are in the 3s.",
+   "Only 36 is divisible by 6."
   ],
-  "answer": "36: ÷ 3, ÷ 4 and ÷ 12. 93: only ÷ 3.",
-  "pic": {
-   "fp": "1yfi51p",
-   "make": [
-    ["Take 36 counters. Make 3 equal rows. Do any counters stay?", {"k": "arr", "r": 3, "c": 12, "as": "dot", "side": "3 rows"}],
-    ["Now make 4 equal rows with the 36 counters. Do any stay?", {"k": "arr", "r": 4, "c": 9, "as": "dot", "side": "4 rows"}],
-    ["Now start 12 equal groups with the 36 counters. Put 3 in each. Do they fit?", {"k": "grp", "n": 12, "each": 3, "done": 4}],
-    ["Take 93 counters. Make 3 equal rows. Do any stay?", {"k": "arr", "r": 3, "c": 31, "as": "dot", "side": "3 rows"}],
-    ["Now make 4 equal rows with the 93 counters. Do any stay? Look below the rows.", [{"k": "arr", "r": 4, "c": 23, "as": "dot", "side": "4 rows"}, {"k": "arr", "r": 1, "c": 1, "as": "dot"}]]
-   ],
-   "see": [
-    ["Look at the table. We test 36 and 93 for ÷ 3, ÷ 4 and ÷ 12.", {"k": "own", "marks": []}],
-    ["÷ 3: add the digits of each number.", [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["3 + 6 = ?", "9 + 3 = ?"]}]],
-    ["The digit sums are 9 and 12. Do jumps of 3 land on 9? On 12?", [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [9, 12]}]],
-    ["÷ 4: try to share 36 and 93 into 4 equal parts. How many in each part?", [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "36", "n": [4, 9, "?"]}, {"lab": "93", "n": [4, 23.25, "?"]}]}]],
-    ["36 makes 4 parts of 9. 93 makes 4 parts of 23, and 1 is left over.", [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "36", "n": [4, 9, "9"]}, {"lab": "93", "parts": [[23, "23"], [23, "23"], [23, "23"], [23, "23"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}]],
-    ["÷ 12 needs ÷ 3 and ÷ 4. Look along each row.", {"k": "own", "marks": [["path", "M326,54 H422 V154 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"]]}],
-    ["So put a check mark in each box that works.", {"k": "own", "marks": []}]
-   ],
-   "write": [
-    [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["3 + 6 = ?", "9 + 3 = ?"]}],
-    [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [9, 12]}],
-    [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "36", "n": [4, 9, "9"]}, {"lab": "93", "parts": [[23, "23"], [23, "23"], [23, "23"], [23, "23"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}],
-    [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "36", "n": [4, 9, "9"]}, {"lab": "93", "parts": [[23, "23"], [23, "23"], [23, "23"], [23, "23"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}],
-    {"k": "own", "marks": [["path", "M326,54 H422 V154 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"]]},
-    {"k": "own", "marks": [["path", "M169,80 l9,10 l18,-22", "b"], ["path", "M265,80 l9,10 l18,-22", "b"], ["path", "M361,80 l9,10 l18,-22", "b"], ["path", "M169,130 l9,10 l18,-22", "b"]]}
-   ]
-  }
+  "answer": "36: ÷2 yes, ÷3 yes, ÷6 yes. 93: ÷2 no, ÷3 yes, ÷6 no.",
+  "pic": {"make": [["Take 36 counters. Make 6 equal rows. Is any counter left over?", {"k": "arr", "r": 6, "c": 6}]], "see": [["Look at the ones digits. Which number is even?", {"k": "cards", "items": ["36", "93"]}], ["Add the digits of each number.", {"k": "eq", "rows": ["3 + 6 = ?", "9 + 3 = ?"], "size": 34}]]},
+  "keep": [{"k": "tab", "head": ["", "÷ 2?", "÷ 3?", "÷ 6?"], "rows": [["36", "✓", "", ""], ["93", "✗", "", ""]], "first": true}, [{"k": "tab", "head": ["", "÷ 2?", "÷ 3?", "÷ 6?"], "rows": [["36", "✓", "✓", ""], ["93", "✗", "✓", ""]], "first": true}], [{"k": "tab", "head": ["", "÷ 2?", "÷ 3?", "÷ 6?"], "rows": [["36", "✓", "✓", "?"], ["93", "✗", "✓", "?"]], "first": true}, {"k": "eq", "rows": ["÷ 6: ÷ 2 AND ÷ 3"], "size": 32}], {"k": "tab", "head": ["", "÷ 2?", "÷ 3?", "÷ 6?"], "rows": [["36", "✓", "✓", "✓"], ["93", "✗", "✓", "✗"]], "first": true}]
  },
  "youdo-3": {
   "goal": "We decide: is 7,425 divisible by 3, by 9 and by 5?",
@@ -713,5 +661,22 @@
   ],
   "answer": "48: ÷ 3, ÷ 4 and ÷ 12. 69: only ÷ 3.",
   "pic": {"fp": "1yfi51p", "make": [["Take 48 counters. Make 3 equal rows. Do any counters stay?", {"k": "arr", "r": 3, "c": 16, "as": "dot", "side": "3 rows"}], ["Now make 4 equal rows with the 48 counters. Do any stay?", {"k": "arr", "r": 4, "c": 12, "as": "dot", "side": "4 rows"}], ["Now start 12 equal groups with the 48 counters. Put 4 in each. Do they fit?", {"k": "grp", "n": 12, "each": 4, "done": 4}], ["Take 69 counters. Make 3 equal rows. Do any stay?", {"k": "arr", "r": 3, "c": 23, "as": "dot", "side": "3 rows"}], ["Now make 4 equal rows with the 69 counters. Do any stay? Look below the rows.", [{"k": "arr", "r": 4, "c": 17, "as": "dot", "side": "4 rows"}, {"k": "arr", "r": 1, "c": 1, "as": "dot"}]]], "see": [["Look at the table. We test 48 and 69 for ÷ 3, ÷ 4 and ÷ 12.", {"k": "own", "marks": []}], ["÷ 3: add the digits of each number.", [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["4 + 8 = ?", "6 + 9 = ?"]}]], ["The digit sums are 12 and 15. Do jumps of 3 land on 12? On 15?", [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [12, 15]}]], ["÷ 4: try to share 48 and 69 into 4 equal parts. How many in each part?", [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "?"]}, {"lab": "69", "n": [4, 17.25, "?"]}]}]], ["48 makes 4 parts of 12. 69 makes 4 parts of 17, and 1 is left over.", [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "12"]}, {"lab": "69", "parts": [[17, "17"], [17, "17"], [17, "17"], [17, "17"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}]], ["÷ 12 needs ÷ 3 and ÷ 4. Look along each row.", {"k": "own", "marks": [["path", "M326,54 H422 V154 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"]]}], ["So put a check mark in each box that works.", {"k": "own", "marks": []}]], "write": [[{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["4 + 8 = ?", "6 + 9 = ?"]}], [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [12, 15]}], [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "12"]}, {"lab": "69", "parts": [[17, "17"], [17, "17"], [17, "17"], [17, "17"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}], [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "12"]}, {"lab": "69", "parts": [[17, "17"], [17, "17"], [17, "17"], [17, "17"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}], {"k": "own", "marks": [["path", "M326,54 H422 V154 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"]]}, {"k": "own", "marks": [["path", "M169,80 l9,10 l18,-22", "b"], ["path", "M265,80 l9,10 l18,-22", "b"], ["path", "M361,80 l9,10 l18,-22", "b"], ["path", "M169,130 l9,10 l18,-22", "b"]]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "For 9, the digit sum must be divisible by 9.",
+   "4 + 5 + 0 = 9.",
+   "For 2, the ones digit must be even. Put 0 in the ones.",
+   "So 450 is divisible by 2 and by 9. There are other ways too."
+  ],
+  "why": "We use 2 rules: the digit sum and the ones digit.",
+  "say": [
+   "First find 3 cards",
+   "that add to 9.",
+   "450"
+  ],
+  "answer": "450 · 270 · 504. Also 540, 702 and 720. There are 6 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["???"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["???"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 + 5 + 0 = 9"]}], [{"k": "own"}, {"k": "pv", "cols": "H T O", "rows": ["__0"], "ring": [[0, "O"]]}], [{"k": "own"}, {"k": "eq", "rows": ["450", "270", "504"]}]]}
  }
 }

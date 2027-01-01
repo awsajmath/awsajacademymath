@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 5, "2": "What is 10 more than 30?"},
   "goal": "We find: 10, 20, 30, ? Is it 31 or 40?",
   "steps": [
    "Each number is 10 more.",
@@ -17,6 +18,7 @@
   "answer": "The next number is 40."
  },
  "exit-0": {
+  "asks": {"n": 5, "2": "What numbers come after 32?"},
   "goal": "We find: the missing numbers from 30 to 35. 30, 31, ?, ?, ?, 35",
   "steps": [
    "Each mark is 1 more.",
@@ -34,6 +36,7 @@
   "keep": [{"k": "line", "lo": 30, "hi": 35, "step": 1, "lab": [30, 31, 35], "ask": [32, 33, 34], "jumps": [[30, 31, "+1"]]}, {"k": "line", "lo": 30, "hi": 35, "step": 1, "lab": [30, 31, 32, 35], "ask": [33, 34], "jumps": [[31, 32, "+1"]]}, {"k": "line", "lo": 30, "hi": 35, "step": 1, "lab": 1, "jumps": [[31, 32, "+1"], [32, 33, "+1"], [33, 34, "+1"]]}, {"k": "line", "lo": 30, "hi": 35, "step": 1, "lab": 1, "jumps": [[34, 35, "+1"]]}, {"k": "line", "lo": 30, "hi": 35, "step": 1, "lab": 1, "ring": [32, 33, 34]}]
  },
  "warm-1": {
+  "asks": {"n": 4, "3": "Which shape has 3 straight sides?"},
   "goal": "We find: the triangle.",
   "steps": [
    "Look at each shape.",
@@ -66,6 +69,7 @@
   "answer": "1 more than 27 is 28."
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "What does a number line have?"},
   "goal": "We decide: where numbers go on a number line.",
   "steps": [
    "A track and a line both go from 0 to 50 in 10s.",
@@ -96,6 +100,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "What numbers come after 32?"},
   "boxes": ["30", "40", "1s"],
   "goal": "We find: the missing numbers, the first and last number, and what it goes up in.",
   "steps": [
@@ -113,6 +118,7 @@
   "answer": "The missing numbers are 33, 36 and 38. The first number is 30. The last number is 40. It goes up in 1s."
  },
  "wedo-0": {
+  "asks": {"n": 5, "4": "What number is 1 more than 42?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "The line starts at 35. Each mark is 1 more.",
@@ -129,6 +135,7 @@
   "answer": "The numbers are 37, 40 and 43."
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Are numbers less on the left or right?"},
   "goal": "We find: all the numbers less than 23.",
   "steps": [
    "Find 23.",
@@ -159,6 +166,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "Which numbers are to the right of 45?"},
   "goal": "We find: all the numbers greater than 45.",
   "steps": [
    "Find 45.",
@@ -189,6 +197,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "Count on from 30. Where do you stop?"},
   "goal": "We find: Omar's number.",
   "steps": [
    "The line starts at 30. Each mark is 1 more.",
@@ -203,6 +212,7 @@
   "answer": "Omar's number is 37."
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "What number is 1 more than 20?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Each mark is 1 more.",
@@ -219,6 +229,7 @@
   "answer": "The missing numbers are 21, 24 and 28."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "What numbers come after 44?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Each mark is 1 more.",
@@ -235,6 +246,7 @@
   "answer": "The missing numbers are 41, 44 and 48."
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "Count on from 10. What comes next?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Each mark is 1 more.",
@@ -251,6 +263,7 @@
   "answer": "The missing numbers are 11, 14 and 18."
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Count back from 28. What comes next?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Each mark is 1 more.",
@@ -267,6 +280,7 @@
   "answer": "The missing numbers are 25, 26, 27, 31 and 32."
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "What number is 6 jumps after 20?"},
   "goal": "We find: the number the arrow points to.",
   "steps": [
    "Each mark is 1 more.",
@@ -283,6 +297,7 @@
   "answer": "The arrow points to 26."
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "Count on in 10s. Where do you stop?"},
   "goal": "We find: the numbers the arrows point to.",
   "steps": [
    "Count in 10s from 0 to 50: 5 jumps.",
@@ -300,6 +315,7 @@
   "answer": "The arrows point to 10 and 40."
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "Which numbers are between 43 and 46?"},
   "goal": "We find: what Salma's number can be.",
   "steps": [
    "Noor's number is 43. Amir's number is 46.",
@@ -338,6 +354,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Is the next mark 1?"},
   "goal": "We decide: does this line go up in 1s?",
   "steps": [
    "The first number is 0.",
@@ -369,6 +386,7 @@
   "fill": ["10", "10s"]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "What is 10 more than 10?"},
   "goal": "We find: the missing numbers. And what the line goes up in.",
   "steps": [
    "Count in 10s from 0 to 50: 5 jumps.",
@@ -385,6 +403,7 @@
   "answer": "The missing numbers are 20 and 30. It goes up in 10s."
  },
  "warm-0": {
+  "asks": {"n": 4, "2": "What numbers come after 6?"},
   "goal": "We find: how many cars?",
   "steps": [
    "Touch each car once.",
@@ -401,6 +420,7 @@
   "answer": "There are 8 cars."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Which tower reaches higher?"},
   "goal": "We decide: which tower is taller?",
   "steps": [
    "They stand on the same floor.",
@@ -415,6 +435,7 @@
   "answer": "The 2nd tower is taller."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "How many ones do we have with 1 more?"},
   "goal": "We find: 36, 37, 38, ?",
   "steps": [
    "Each number is 1 more.",
@@ -430,6 +451,7 @@
   "answer": "The next number is 39."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "How many tens do we have with 1 more?"},
   "goal": "We find: 0, 10, 20, ?",
   "steps": [
    "Each jump is 10.",
@@ -445,6 +467,7 @@
   "answer": "The next number is 30."
  },
  "youdo-8": {
+  "asks": {"n": 3, "1": "Count on from 40. Where do you stop?"},
   "goal": "We find: Khalid's number.",
   "steps": [
    "The line starts at 40. Each mark is 1 more.",
@@ -457,5 +480,23 @@
    "Stop at the arrow."
   ],
   "answer": "Khalid's number is 48."
+ },
+ "youdo-9": {
+  "asks": {"n": 4, "2": "Go up in 10s. What comes after 30?"},
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Go up in 1s. Put 30 in the third box.",
+   "Count back: 29, 28. Count on: 31.",
+   "Go up in 10s. Before 30 is 20, then 10. After 30 is 40.",
+   "So 30 is on 2 different lines. There are other ways too."
+  ],
+  "why": "A number line can go up in 1s or in 10s.",
+  "say": [
+   "Put 30 in a box.",
+   "Then count on and back.",
+   "28, 29, 30, 31"
+  ],
+  "answer": "28, 29, 30, 31 · 10, 20, 30, 40. 20, 30, 40, 50 and 30, 31, 32, 33 also work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, 30, ?"]}]], "write": [{"k": "eq", "rows": ["?, ?, 30, ?"]}, {"k": "eq", "rows": ["28, 29, 30, 31"]}, {"k": "eq", "rows": ["28, 29, 30, 31"]}, {"k": "eq", "rows": ["28, 29, 30, 31", "10, 20, 30, 40"]}]}
  }
 }

@@ -1,7 +1,7 @@
 {
  "slug": "g2-use-am-and-pm",
  "lines": {
-  "3b819333f4": "Smaller: 2 groups of 5 first (10), then 3 groups.",
+  "1edbe6af3b": "Give the first step: 8 − 3 = 5 is written. Student does the tens: 6 − 2.",
   "f2faadb51c": "Point: student points to each inch mark on a foot ruler and counts to 12.",
   "84e781a85a": "Give the first step: 40 + 30 = 70 is written. Student adds the ones, 6 + 7.",
   "3dc999d068": "Smaller: read 4 o'clock first. Then move the long hand to 7 and count in 5s to 35.",
@@ -25,6 +25,11 @@
   "782ac2ad76": "Fewer: compare 12:13 a.m. and 7:59 a.m. only. Point to midnight on the time line.",
   "b7c60d0736": "Give the first step: the hour 9 is written. Student counts in 5s to the long hand.",
   "37b4eb39bc": "Choice of 2: before or after noon? Then ask, is 3:00 a.m. light or dark?",
-  "44ba2c2c6a": "Say it first: student says, a.m. comes before p.m. Then circle."
+  "44ba2c2c6a": "Say it first: student says, a.m. comes before p.m. Then circle.",
+  "d086081f78": "Prerequisite first: say midnight starts the day, so night after midnight is a.m.",
+  "d0b8a4a658": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "76abe24602": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "577ed253f0": "Put each picture card on the day line first.",
+  "bcf1efbe2a": "Ask: before lunch, or after lunch? Then write."
  }
 }

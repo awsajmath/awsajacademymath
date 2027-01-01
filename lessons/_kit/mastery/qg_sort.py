@@ -179,3 +179,15 @@ def lessons():
         ty('After', chBA(['wake up', 'school', 'dinner'], 'school', 'after'), [pick2('breakfast', 'bed', 'school', 'after', 1), pick2('wake up', 'school', 'breakfast', 'after')], [pick2('dinner', 'breakfast', 'school', 'after'), pick2('school', 'bed', 'dinner', 'after'), drawone('school', 'after', 'play'), drawone('wake up', 'after', 'breakfast')])],
         [order(['breakfast', 'bed', 'school']), pick2('wake up', 'dinner', 'breakfast', 'before')])
     return O
+
+# ---------------------------------------------------------------- the skill pages (skill.py): new problems for each type
+def skill_more():
+    B, b, K, k_ = (lambda n: (n, 1, 0)), (lambda n: (n, 0, 0)), (lambda n: (n, 1, 1)), (lambda n: (n, 0, 1))
+    return {
+        'k-sort-into-categories-count-each-group-and-find-the-total': [[], [total('ball', 5, 'car', 2), total('apple', 4, 'cup', 4), total('flower', 3, 'leaf', 6), total('fish', 5, 'star', 5), total('circle', 3, 'square', 3, draws=True), total('circle', 5, 'square', 4, draws=True)], []],
+        'k-sort-objects': [[findrule([[B('leaf'), B('fish')], [b('fish'), b('leaf')]], 'size'), findrule([[B('cup'), K('cup')], [b('apple'), B('apple')]], 'shape'), findrule([[b('star'), B('circle')], [K('circle'), k_('star')]], 'color'), findrule([[B('car'), B('star'), B('cup')], [b('star'), b('cup'), b('car')]], 'size')],
+                           [sortby([B('ball'), b('car'), B('car'), b('ball')], 'size'), sortby([K('star'), B('circle'), b('star'), k_('circle')], 'color'), sortby([B('cup'), b('leaf'), b('cup'), B('leaf')], 'shape', ['cup', 'leaf']), sortby([b('circle'), B('star'), B('circle'), b('star')], 'size', draws=True)],
+                           [wrong1([[B('leaf'), B('cup'), b('leaf')], [b('cup'), b('leaf')]], 'size'), wrong1([[B('apple'), b('apple')], [b('ball'), B('apple'), B('ball')]], 'shape', ['apple', 'ball']), wrong1([[B('fish'), K('star'), b('star')], [k_('fish'), K('star')]], 'color'), wrong1([[B('square'), B('circle')], [b('circle'), B('circle'), b('square')]], 'size', draws=True)]],
+        'k-before-and-after': [[order(['breakfast', 'school', 'wake up']), order(['bed', 'dinner', 'play']), order(['play', 'bed', 'breakfast']), order(['wake up', 'play', 'dinner']), gap(['breakfast', 'school', 'bed'], 1), gap(['wake up', 'breakfast', 'dinner'], 0)],
+                               [pick2('school', 'bed', 'play', 'before'), pick2('dinner', 'wake up', 'breakfast', 'before'), pick2('play', 'bed', 'dinner', 'before'), pick2('bed', 'breakfast', 'school', 'before'), drawone('dinner', 'before', 'play'), drawone('breakfast', 'before', 'wake up')],
+                               [pick2('bed', 'breakfast', 'dinner', 'after'), pick2('wake up', 'play', 'school', 'after'), pick2('breakfast', 'dinner', 'play', 'after'), pick2('dinner', 'wake up', 'breakfast', 'after'), drawone('dinner', 'after', 'bed'), drawone('breakfast', 'after', 'school')]]}

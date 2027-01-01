@@ -979,42 +979,38 @@
        "review_of": {
         "week": 2,
         "gap": 2,
-        "lesson": "G3_Add_two_4digit_numbers_one_exchange"
+        "lesson": "G3_Add_two_4digit_numbers_more_than_one_exchange"
        },
        "ccss": [
         "3.NBT.A.2"
        ],
-       "prompt": "True or false? Circle one.",
-       "form_prompt": "True or false? 509 + 416 = 925",
+       "prompt": "Work out.",
+       "form_prompt": "Work out. 658 + 247 = ___",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "True",
-        "False"
-       ],
-       "answer": "True",
+       "kind": "number",
+       "choices": [],
+       "answer": "905",
        "accept": [
-        "True",
-        "true"
+        "905"
        ],
-       "paper_answer": "True",
-       "answer_full": "True (ones 15: exchange)",
+       "paper_answer": "905",
+       "answer_full": "905",
        "points": 1,
-       "help": "True or false? Circle one.",
-       "read_aloud": "True or false? Circle one.",
+       "help": "Work out.",
+       "read_aloud": "Work out.",
        "model_boxes": false,
-       "answer_line": "509 + 416 = 925 True False",
+       "answer_line": "658 + 247 =",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G3_Add_two_4digit_numbers_one_exchange",
-        "title": "Add two 3-digit numbers - one exchange",
-        "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
-        "slug": "g3-add-two-4-digit-numbers-one-exchange",
+        "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+        "title": "Add two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
+        "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
         "week": "W02",
-        "problem": "You Do 6",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1354,39 +1350,39 @@
        "review_of": {
         "week": 1,
         "gap": 4,
-        "lesson": "G3_Round_to_the_nearest_100"
+        "lesson": "G3_Round_to_the_nearest_10"
        },
        "ccss": [
         "3.NBT.A.1"
        ],
-       "prompt": "Round each number to the nearest 100.",
-       "form_prompt": "Round each number to the nearest 100. 95 → (a) ___ 450 → (b) ___ 909 → (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Round each number to the nearest 10. Write it in the box.",
+       "form_prompt": "Round each number to the nearest 10. Write it in the box. 34 → (a) ___ 145 → (b) ___ 898 → (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "100; 500; 900",
+       "answer": "30; 150; 900",
        "accept": [
-        "100; 500; 900",
-        "100, 500, 900"
+        "30; 150; 900",
+        "30, 150, 900"
        ],
-       "paper_answer": "100",
-       "answer_full": "100 · 500 · 900",
+       "paper_answer": "34 → 30",
+       "answer_full": "34 → 30 · 145 → 150 · 898 → 900",
        "points": 1,
-       "help": "Round each number to the nearest 100.",
-       "read_aloud": "Round each number to the nearest 100.",
+       "help": "Round each number to the nearest 10. Write it in the box.",
+       "read_aloud": "Round each number to the nearest 10. Write it in the box.",
        "model_boxes": false,
-       "answer_line": "95 → ___ 450 → ___ 909 → ___",
+       "answer_line": "34 → ___ 145 → ___ 898 → ___",
        "scoring": "teacher",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G3_Round_to_the_nearest_100",
-        "title": "Round to the nearest 100",
-        "url": "/lessons/g3-round-to-the-nearest-100/",
-        "slug": "g3-round-to-the-nearest-100",
+        "id": "G3_Round_to_the_nearest_10",
+        "title": "Round to the nearest 10",
+        "url": "/lessons/g3-round-to-the-nearest-10/",
+        "slug": "g3-round-to-the-nearest-10",
         "week": "W01",
-        "problem": "You Do 5",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1429,7 +1425,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -1451,6 +1447,18 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g3-essential W06 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W06 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g3-essential W06 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -1463,7 +1471,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 3
      },
      "items": [
       {
@@ -1508,7 +1516,7 @@
         "helper": "coins_row"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1553,7 +1561,7 @@
         "helper": "Constant"
        },
        "how": "numbers changed",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
         "7": "8",
         "40": "60",
@@ -1623,42 +1631,46 @@
        "review_of": {
         "week": 2,
         "gap": 4,
-        "lesson": "G3_Add_two_4digit_numbers_one_exchange"
+        "lesson": "G3_Add_two_4digit_numbers_more_than_one_exchange"
        },
        "ccss": [
         "3.NBT.A.2"
        ],
-       "prompt": "A school has 346 books. It buys 528 more books. How many books does it have now?",
-       "form_prompt": "A school has 346 books. It buys 528 more books. How many books does it have now? 346 + 528 = ___ books",
+       "prompt": "How many exchanges are in 294 + 528? Circle one.",
+       "form_prompt": "How many exchanges are in 294 + 528? Circle one.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "874",
-       "accept": [
-        "874"
+       "kind": "choice",
+       "choices": [
+        "1",
+        "0",
+        "2"
        ],
-       "paper_answer": "874 books",
-       "answer_full": "874 books",
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (ones 12, tens 12). 822",
        "points": 1,
-       "help": "A school has 346 books. It buys 528 more books. How many books does it have now?",
-       "read_aloud": "A school has 346 books. It buys 528 more books. How many books does it have now?",
+       "help": "How many exchanges are in 294 + 528? Circle one. Is it 1, 0 or 2?",
+       "read_aloud": "How many exchanges are in 294 + 528? Circle one. Is it 1, 0 or 2?",
        "model_boxes": false,
-       "answer_line": "346 + 528 = ___ books",
+       "answer_line": "1 0 2",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G3_Add_two_4digit_numbers_one_exchange",
-        "title": "Add two 3-digit numbers - one exchange",
-        "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
-        "slug": "g3-add-two-4-digit-numbers-one-exchange",
+        "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+        "title": "Add two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
+        "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
         "week": "W02",
-        "problem": "You Do 4",
+        "problem": "Exit ticket 2",
         "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3226,16 +3238,16 @@
      "topic": "Multiply rules"
     },
     "w12": {
-     "name": "Week 7 quiz",
+     "name": "Week 8 quiz",
      "week": 12,
-     "unit_week": 7,
+     "unit_week": 8,
      "block": "Operations & Algebraic Thinking",
      "subtitle": "Multiplication and division",
      "paper": "quiz-g3-essential/w12.pdf",
      "key": "quiz-g3-essential/w12-key.pdf",
      "html": "quiz-g3-essential/w12.html",
      "key_html": "quiz-g3-essential/w12-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -3249,7 +3261,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -3271,12 +3283,6 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g3-essential W12 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-g3-essential W12 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -3289,7 +3295,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 0
      },
      "items": [
       {
@@ -3340,7 +3346,7 @@
         "helper": "side"
        },
        "how": "numbers changed",
-       "reuse": "same question as another assessment",
+       "reuse": "same lesson problem as another assessment, new numbers",
        "numbers_changed": {
         "5": "3",
         "6": "4",
@@ -3394,7 +3400,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3923,17 +3929,22 @@
      "week": 15,
      "unit_week": 11,
      "block": "Operations & Algebraic Thinking",
-     "subtitle": "Operations and algebra",
+     "subtitle": "Multiplication and division · Operations and algebra",
      "paper": "quiz-g3-essential/w15.pdf",
      "key": "quiz-g3-essential/w15-key.pdf",
      "html": "quiz-g3-essential/w15.html",
      "key_html": "quiz-g3-essential/w15-key.html",
-     "pages": 1,
-     "minutes": 4,
+     "pages": 2,
+     "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
+      {
+       "slug": "g3-factor-pairs",
+       "id": "G3_Factor_pairs",
+       "title": "Factor pairs"
+      },
       {
        "slug": "g3-patterns-on-the-multiplication-table",
        "id": "G3_Patterns_on_the_multiplication_table",
@@ -3942,31 +3953,31 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g3-essential W15",
-        "rule": "count",
-        "msg": "only 3 questions"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W15",
         "rule": "balance",
-        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
        },
        {
         "level": "WARN",
         "where": "quiz-g3-essential W15",
         "rule": "count",
-        "msg": "3 questions (aim 7)"
+        "msg": "4 questions (aim 7)"
        },
        {
         "level": "WARN",
         "where": "quiz-g3-essential W15 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W15 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -3979,15 +3990,72 @@
         "where": "quiz-g3-essential W15 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W15 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 5
      },
      "items": [
       {
        "id": "quiz-g3-essential-w15-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.A.4"
+       ],
+       "prompt": "Write the factor pair.",
+       "form_prompt": "Write the factor pair. (a) ___ × (b) ___ = 12 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 4",
+       "accept": [
+        "3; 4",
+        "4; 3",
+        "3, 4",
+        "4, 3"
+       ],
+       "paper_answer": "3 × 4 = 12",
+       "answer_full": "3 × 4 = 12 (or 4 × 3)",
+       "points": 1,
+       "help": "Write the factor pair. What numbers are missing in the number sentence?",
+       "read_aloud": "Write the factor pair. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "___ × ___ = 12",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w15.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G3_Factor_pairs",
+        "title": "Factor pairs",
+        "url": "/lessons/g3-factor-pairs/",
+        "slug": "g3-factor-pairs",
+        "week": "W15",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w15-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -4035,8 +4103,8 @@
        }
       },
       {
-       "id": "quiz-g3-essential-w15-2",
-       "n": 2,
+       "id": "quiz-g3-essential-w15-3",
+       "n": 3,
        "section": "review",
        "review_of": {
         "week": 14,
@@ -4044,7 +4112,7 @@
         "lesson": "G3_Calculate_with_money"
        },
        "ccss": [
-        "3.OA.D.8"
+        "3.NBT.A.2"
        ],
        "prompt": "Add. QR 3 and 75 dh + QR 2 and 50 dh",
        "form_prompt": "Add. QR 3 and 75 dh + QR 2 and 50 dh QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
@@ -4085,8 +4153,8 @@
        }
       },
       {
-       "id": "quiz-g3-essential-w15-3",
-       "n": 3,
+       "id": "quiz-g3-essential-w15-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 11,
@@ -4096,22 +4164,22 @@
        "ccss": [
         "3.OA.B.5"
        ],
-       "prompt": "4 × 9 = 36. Complete.",
-       "form_prompt": "4 × 9 = 36. Complete. 9 × 4 = ___",
+       "prompt": "3 × (4 + 5) = 27. Complete. Do not multiply.",
+       "form_prompt": "3 × (4 + 5) = 27. Complete. Do not multiply. (3 × 4) + (3 × 5) = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "36",
+       "answer": "27",
        "accept": [
-        "36"
+        "27"
        ],
-       "paper_answer": "36",
-       "answer_full": "36",
+       "paper_answer": "27",
+       "answer_full": "27 (distributive)",
        "points": 1,
-       "help": "4 × 9 = 36. Complete. What is 9 times 4?",
-       "read_aloud": "4 × 9 = 36. Complete. What is 9 times 4?",
+       "help": "3 × (4 + 5) = 27. Complete. Do not multiply. What is (3 times 4) plus (3 times 5)?",
+       "read_aloud": "3 × (4 + 5) = 27. Complete. Do not multiply. What is (3 times 4) plus (3 times 5)?",
        "model_boxes": false,
-       "answer_line": "9 × 4 = ___",
+       "answer_line": "(3 × 4) + (3 × 5) = ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -4122,7 +4190,7 @@
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
         "slug": "g3-properties-of-multiplication-commutative-identity-and-distributive",
         "week": "W11",
-        "problem": "You Do 3",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -4134,7 +4202,7 @@
        }
       }
      ],
-     "topic": "Multiplication table patterns"
+     "topic": "Factor pairs; patterns in the times tables"
     },
     "w16": {
      "name": "Week 1 quiz",
@@ -4146,7 +4214,7 @@
      "key": "quiz-g3-essential/w16-key.pdf",
      "html": "quiz-g3-essential/w16.html",
      "key_html": "quiz-g3-essential/w16-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
@@ -4193,7 +4261,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
@@ -4237,7 +4305,7 @@
         "helper": "BIG"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, new numbers",
        "numbers_changed": {
         "5": "4"
        },
@@ -4343,7 +4411,7 @@
         "url": "/lessons/g3-calculate-with-money-us-dollars-cents/",
         "slug": "g3-calculate-with-money-us-dollars-cents",
         "week": "W14",
-        "problem": "You Do 5",
+        "problem": "You Do 2",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -4359,54 +4427,48 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 12,
-        "gap": 4,
-        "lesson": "G3_One_step_multiplication_and_division_word_problems"
+        "week": 11,
+        "gap": 5,
+        "lesson": "G3_Properties_of_multiplication"
        },
        "ccss": [
-        "3.OA.A.3"
+        "3.OA.B.5"
        ],
-       "prompt": "There are 3 plates. Each plate has 6 dates. How many dates in all?",
-       "form_prompt": "There are 3 plates. Each plate has 6 dates. How many dates in all? Write: (a) ___ × (b) ___ = (c) ___ Solve: There are (d) ___ dates. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "3; 6; 18; 18",
+       "prompt": "Circle the property: 9 × 1 = 9",
+       "form_prompt": "Circle the property: 9 × 1 = 9",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "commutative",
+        "identity",
+        "distributive"
+       ],
+       "answer": "identity",
        "accept": [
-        "3; 6; 18; 18",
-        "6; 3; 18; 18",
-        "3; 6; ?; 18",
-        "6; 3; ?; 18",
-        "3, 6, 18, 18",
-        "6, 3, 18, 18",
-        "3, 6, ?, 18",
-        "6, 3, ?, 18"
+        "identity"
        ],
-       "paper_answer": "Bar: 3 equal parts, 6 in each part. 3 × 6 = 18. There are 18 dates.",
-       "answer_full": "Bar: 3 equal parts, 6 in each part. 3 × 6 = 18. There are 18 dates.",
+       "paper_answer": "identity",
+       "answer_full": "identity",
        "points": 1,
-       "help": "There are 3 plates. Each plate has 6 dates. How many dates in all?",
-       "read_aloud": "There are 3 plates. Each plate has 6 dates. How many dates in all?",
+       "help": "Circle the property: 9 × 1 = 9 Is it commutative, identity or distributive?",
+       "read_aloud": "Circle the property: 9 × 1 = 9 Is it commutative, identity or distributive?",
        "model_boxes": false,
-       "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ dates.",
+       "answer_line": "commutative identity distributive",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w16.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G3_One_step_multiplication_and_division_word_problems",
-        "title": "One-step multiplication and division word problems",
-        "url": "/lessons/g3-one-step-multiplication-and-division-word-problems/",
-        "slug": "g3-one-step-multiplication-and-division-word-problems",
-        "week": "W12",
-        "problem": "You Do 1",
-        "helper": "draw_box"
+        "id": "G3_Properties_of_multiplication",
+        "title": "Properties of multiplication: commutative, identity and distributive",
+        "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
+        "slug": "g3-properties-of-multiplication-commutative-identity-and-distributive",
+        "week": "W11",
+        "problem": "You Do 7",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4450,7 +4512,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -4463,6 +4525,12 @@
         "where": "quiz-g3-essential W17 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W17 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -4484,7 +4552,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -4495,22 +4563,23 @@
        "ccss": [
         "3.NF.A.1"
        ],
-       "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "How many equal parts make 1 whole? Write each part.",
+       "form_prompt": "How many equal parts make 1 whole? Write each part as a fraction. (a) ___ parts. Each part is (b) ___. Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "6; 1/6",
        "accept": [
-        "1"
+        "6; 1/6",
+        "6, 1/6"
        ],
-       "paper_answer": "5/10",
-       "answer_full": "5/10",
+       "paper_answer": "6 equal parts",
+       "answer_full": "6 equal parts. Each part is 1/6.",
        "points": 1,
-       "help": "Complete the part-whole model.",
-       "read_aloud": "Complete the part-whole model.",
+       "help": "How many equal parts make 1 whole? Write each part. How many parts?",
+       "read_aloud": "How many equal parts make 1 whole? Write each part. How many parts?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ parts",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4524,11 +4593,11 @@
         "url": "/lessons/g3-understand-the-whole/",
         "slug": "g3-understand-the-whole",
         "week": "W17",
-        "problem": "You Do 6",
-        "helper": "pw"
+        "problem": "You Do 1",
+        "helper": "BAR"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4678,7 +4747,7 @@
         "helper": "BIG"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, new numbers",
        "numbers_changed": {
         "5": "3"
        },
@@ -4823,7 +4892,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
@@ -4865,11 +4934,11 @@
         "url": "/lessons/g3-compare-and-order-non-unit-fractions/",
         "slug": "g3-compare-and-order-non-unit-fractions",
         "week": "W18",
-        "problem": "You Do 6",
+        "problem": "You Do 3",
         "helper": "ordr"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4985,22 +5054,25 @@
        "ccss": [
         "3.NF.A.1"
        ],
-       "prompt": "Draw a circle. Split it into 4 equal parts (fourths).",
-       "form_prompt": "Draw a circle. Split it into 4 equal parts (fourths). (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Complete the sentences.",
+       "form_prompt": "Complete the sentences. denominator: (a) ___ shaded: 1/(b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "6; 6",
        "accept": [
-        "1"
+        "6; 6",
+        "6; 1/6",
+        "6, 6",
+        "6, 1/6"
        ],
-       "paper_answer": "A circle cut by 2 lines through the middle",
-       "answer_full": "A circle cut by 2 lines through the middle (like a plus sign) into 4 equal parts.",
+       "paper_answer": "1 sixth",
+       "answer_full": "Denominator 6. 1 sixth",
        "points": 1,
-       "help": "Draw a circle. Split it into 4 equal parts (fourths).",
-       "read_aloud": "Draw a circle. Split it into 4 equal parts (fourths).",
+       "help": "Complete the sentences.",
+       "read_aloud": "Complete the sentences.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "denominator: ___ shaded: 1/",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -5014,8 +5086,8 @@
         "url": "/lessons/g2-understand-the-denominators-of-unit-fractions/",
         "slug": "g2-understand-the-denominators-of-unit-fractions",
         "week": "W16",
-        "problem": "Exit ticket 1",
-        "helper": "blank_draw"
+        "problem": "Exit ticket 2",
+        "helper": "BIG"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5102,7 +5174,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -5136,19 +5208,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g3-essential W19 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-g3-essential W19 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -5209,14 +5275,13 @@
        "review_of": {
         "week": 18,
         "gap": 1,
-        "lesson": "G3_Equivalent_fractions_on_a_number_line"
+        "lesson": "G2_Equivalent_fractions_as_bar_models"
        },
        "ccss": [
-        "3.NF.A.2",
-        "3.NF.A.3.A"
+        "3.NF.A.3.B"
        ],
-       "prompt": "Complete the equivalent fractions.",
-       "form_prompt": "Complete the equivalent fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Shade the bottom bar to show the same amount.",
+       "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -5224,11 +5289,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "1/3 = 2/6 and 2/3 = 4/6",
-       "answer_full": "1/3 = 2/6 and 2/3 = 4/6",
+       "paper_answer": "2/6",
+       "answer_full": "2/6",
        "points": 1,
-       "help": "Complete the equivalent fractions.",
-       "read_aloud": "Complete the equivalent fractions.",
+       "help": "Shade the bottom bar to show the same amount.",
+       "read_aloud": "Shade the bottom bar to show the same amount.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -5239,16 +5304,16 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G3_Equivalent_fractions_on_a_number_line",
-        "title": "Equivalent fractions on a number line",
-        "url": "/lessons/g3-equivalent-fractions-on-a-number-line/",
-        "slug": "g3-equivalent-fractions-on-a-number-line",
+        "id": "G2_Equivalent_fractions_as_bar_models",
+        "title": "Equivalent fractions as bar models",
+        "url": "/lessons/g2-equivalent-fractions-as-bar-models/",
+        "slug": "g2-equivalent-fractions-as-bar-models",
         "week": "W18",
-        "problem": "You Do 1",
-        "helper": "nc"
+        "problem": "You Do 2",
+        "helper": "pic"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5269,24 +5334,22 @@
         "3.OA.C.7"
        ],
        "prompt": "Circle even or odd.",
-       "form_prompt": "Is the product of 7 × 9 even or odd?",
+       "form_prompt": "Even or odd? 3 × 7 is (a) ___ 4 × 7 is (b) ___ 2 × 9 is (c) ___ Type even or odd. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "even",
-        "odd"
-       ],
-       "answer": "odd",
+       "kind": "text",
+       "choices": [],
+       "answer": "odd; even; even",
        "accept": [
-        "odd"
+        "odd; even; even",
+        "odd, even, even"
        ],
-       "paper_answer": "odd, odd: so the product is odd",
-       "answer_full": "odd, odd: so the product is odd (63)",
+       "paper_answer": "odd, even, even",
+       "answer_full": "odd, even, even",
        "points": 1,
-       "help": "Circle even or odd. Is it even or odd?",
-       "read_aloud": "Circle even or odd. Is it even or odd?",
+       "help": "Circle even or odd.",
+       "read_aloud": "Circle even or odd.",
        "model_boxes": false,
-       "answer_line": "7 × 9 7 is ___ . 9 is ___ . So the product is even odd",
+       "answer_line": "3 × 7 is even odd 4 × 7 is even odd 2 × 9 is even odd",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -5297,16 +5360,17 @@
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
         "slug": "g3-patterns-on-the-multiplication-table",
         "week": "W15",
-        "problem": "You Do 6",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       }
      ],
      "topic": "Equivalent fraction families"
@@ -5321,7 +5385,7 @@
      "key": "quiz-g3-essential/w20-key.pdf",
      "html": "quiz-g3-essential/w20.html",
      "key_html": "quiz-g3-essential/w20-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
@@ -5380,7 +5444,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 5
+      "layout_warn": 1
      },
      "items": [
       {
@@ -5446,34 +5510,37 @@
        "ccss": [
         "3.MD.C.6"
        ],
-       "prompt": "A rectangle has 3 rows of 4 squares. Find the area.",
-       "form_prompt": "A rectangle has 3 rows of 4 squares. Find the area. The area is ___ squares.",
+       "prompt": "This is 1 square unit. Find the area of the shaded shape.",
+       "form_prompt": "This is 1 square unit. Find the area of the shaded shape. The area is ___ square units.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "12",
+       "answer": "18",
        "accept": [
-        "12"
+        "18"
        ],
-       "paper_answer": "12 squares",
-       "answer_full": "12 squares",
+       "paper_answer": "18 square units",
+       "answer_full": "18 square units",
        "points": 1,
-       "help": "A rectangle has 3 rows of 4 squares. Find the area.",
-       "read_aloud": "A rectangle has 3 rows of 4 squares. Find the area.",
+       "help": "This is 1 square unit. Find the area of the shaded shape.",
+       "read_aloud": "This is 1 square unit. Find the area of the shaded shape.",
        "model_boxes": false,
-       "answer_line": "The area is ___ squares.",
+       "answer_line": "The area is ___ square units.",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w20.html",
+        "cell": "youdo-1"
+       },
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
         "url": "/lessons/g3-count-squares/",
         "slug": "g3-count-squares",
         "week": "W20",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 4",
+        "helper": "row_of"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5495,8 +5562,8 @@
        "ccss": [
         "3.NF.A.3.B"
        ],
-       "prompt": "Shade the bottom bar to show the same amount.",
-       "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Shade the bottom bar. Complete.",
+       "form_prompt": "Shade the bottom bar. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -5504,11 +5571,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "2/6",
-       "answer_full": "2/6",
+       "paper_answer": "6/9",
+       "answer_full": "6/9",
        "points": 1,
-       "help": "Shade the bottom bar to show the same amount.",
-       "read_aloud": "Shade the bottom bar to show the same amount.",
+       "help": "Shade the bottom bar. Complete.",
+       "read_aloud": "Shade the bottom bar. Complete.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -5524,7 +5591,7 @@
         "url": "/lessons/g2-equivalent-fractions-as-bar-models/",
         "slug": "g2-equivalent-fractions-as-bar-models",
         "week": "W18",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "pic"
        },
        "how": "as in the lesson, no number to change",
@@ -5547,25 +5614,28 @@
        "ccss": [
         "3.NF.A.1"
        ],
-       "prompt": "Complete the sentences.",
-       "form_prompt": "Complete the sentences. denominator: (a) ___ shaded: 1/(b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "6; 6",
-       "accept": [
-        "6; 6",
-        "6; 1/6",
-        "6, 6",
-        "6, 1/6"
+       "prompt": "Circle all the shapes with 1 third shaded.",
+       "form_prompt": "Circle all the shapes with 1 third shaded.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
        ],
-       "paper_answer": "1 sixth",
-       "answer_full": "Denominator 6. 1 sixth",
+       "answer": "A; C",
+       "accept": [
+        "A",
+        "C"
+       ],
+       "paper_answer": "A and C",
+       "answer_full": "A and C (B: parts not equal. D: 1 fourth)",
        "points": 1,
-       "help": "Complete the sentences.",
-       "read_aloud": "Complete the sentences.",
+       "help": "Circle all the shapes with 1 third shaded. Is it A, B, C or D?",
+       "read_aloud": "Circle all the shapes with 1 third shaded. Is it A, B, C or D?",
        "model_boxes": false,
-       "answer_line": "denominator: ___ shaded: 1/",
+       "answer_line": "A B C D",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -5579,8 +5649,8 @@
         "url": "/lessons/g2-understand-the-denominators-of-unit-fractions/",
         "slug": "g2-understand-the-denominators-of-unit-fractions",
         "week": "W16",
-        "problem": "Exit ticket 2",
-        "helper": "BIG"
+        "problem": "You Do 4",
+        "helper": "NC"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5588,7 +5658,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       }
      ],
      "topic": "Area: count squares"
@@ -5604,7 +5675,7 @@
      "html": "quiz-g3-essential/w21.html",
      "key_html": "quiz-g3-essential/w21-key.html",
      "pages": 2,
-     "minutes": 6,
+     "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -5613,11 +5684,6 @@
        "slug": "g3-compare-areas",
        "id": "G3_Compare_areas",
        "title": "Compare areas"
-      },
-      {
-       "slug": "g2-what-is-perimeter",
-       "id": "G2_What_is_perimeter",
-       "title": "What is perimeter?"
       }
      ],
      "gate": {
@@ -5627,14 +5693,20 @@
        {
         "level": "WARN",
         "where": "quiz-g3-essential W21",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W21",
         "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
        },
        {
         "level": "WARN",
         "where": "quiz-g3-essential W21",
         "rule": "count",
-        "msg": "4 questions (aim 7)"
+        "msg": "3 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -5647,16 +5719,10 @@
         "where": "quiz-g3-essential W21 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W21 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -5711,54 +5777,6 @@
       {
        "id": "quiz-g3-essential-w21-2",
        "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.MD.D.8"
-       ],
-       "prompt": "Each side is 4 cm. Find the perimeter.",
-       "form_prompt": "Each side is 4 cm. Find the perimeter. Perimeter = ___ cm",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "16",
-       "accept": [
-        "16"
-       ],
-       "paper_answer": "16 cm",
-       "answer_full": "16 cm (4 + 4 + 4 + 4)",
-       "points": 1,
-       "help": "Each side is 4 cm. Find the perimeter.",
-       "read_aloud": "Each side is 4 cm. Find the perimeter.",
-       "model_boxes": false,
-       "answer_line": "Perimeter = ___ cm",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w21.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G2_What_is_perimeter",
-        "title": "What is perimeter?",
-        "url": "/lessons/g2-what-is-perimeter/",
-        "slug": "g2-what-is-perimeter",
-        "week": "W21",
-        "problem": "Exit ticket 1",
-        "helper": "rect_lab"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-essential-w21-3",
-       "n": 3,
        "section": "review",
        "review_of": {
         "week": 20,
@@ -5794,7 +5812,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g3-essential/w21.html",
-        "cell": "youdo-2"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G3_What_is_area",
@@ -5814,8 +5832,8 @@
        }
       },
       {
-       "id": "quiz-g3-essential-w21-4",
-       "n": 4,
+       "id": "quiz-g3-essential-w21-3",
+       "n": 3,
        "section": "review",
        "review_of": {
         "week": 17,
@@ -5870,7 +5888,7 @@
        }
       }
      ],
-     "topic": "Compare areas; what is perimeter?"
+     "topic": "Compare areas"
     },
     "w22": {
      "name": "Week 3 quiz",
@@ -5883,25 +5901,20 @@
      "html": "quiz-g3-essential/w22.html",
      "key_html": "quiz-g3-essential/w22-key.html",
      "pages": 2,
-     "minutes": 8,
+     "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
+       "slug": "g2-what-is-perimeter",
+       "id": "G2_What_is_perimeter",
+       "title": "What is perimeter?"
+      },
+      {
        "slug": "g3-area-as-multiplication",
        "id": "G3_Area_as_multiplication",
        "title": "Area as multiplication"
-      },
-      {
-       "slug": "g3-distributive-and-additive-area",
-       "id": "G3_Distributive_and_additive_area",
-       "title": "Distributive and additive area"
-      },
-      {
-       "slug": "g3-perimeter-on-a-grid",
-       "id": "G3_Perimeter_on_a_grid",
-       "title": "Perimeter on a grid"
       }
      ],
      "gate": {
@@ -5911,14 +5924,26 @@
        {
         "level": "WARN",
         "where": "quiz-g3-essential W22",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W22",
         "rule": "count",
-        "msg": "5 questions (aim 7)"
+        "msg": "4 questions (aim 7)"
        },
        {
         "level": "WARN",
         "where": "quiz-g3-essential W22 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W22 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -5937,18 +5962,6 @@
         "where": "quiz-g3-essential W22 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W22 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W22 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -5958,6 +5971,54 @@
       {
        "id": "quiz-g3-essential-w22-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "Each side is 4 cm. Find the perimeter.",
+       "form_prompt": "Each side is 4 cm. Find the perimeter. Perimeter = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
+       "accept": [
+        "16"
+       ],
+       "paper_answer": "16 cm",
+       "answer_full": "16 cm (4 + 4 + 4 + 4)",
+       "points": 1,
+       "help": "Each side is 4 cm. Find the perimeter.",
+       "read_aloud": "Each side is 4 cm. Find the perimeter.",
+       "model_boxes": false,
+       "answer_line": "Perimeter = ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w22.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_What_is_perimeter",
+        "title": "What is perimeter?",
+        "url": "/lessons/g2-what-is-perimeter/",
+        "slug": "g2-what-is-perimeter",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "rect_lab"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w22-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -5988,7 +6049,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g3-essential/w22.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G3_Area_as_multiplication",
@@ -6008,8 +6069,198 @@
        }
       },
       {
-       "id": "quiz-g3-essential-w22-2",
-       "n": 2,
+       "id": "quiz-g3-essential-w22-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 20,
+        "gap": 2,
+        "lesson": "G3_Count_squares"
+       },
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Count the squares and the half squares. Find the area.",
+       "form_prompt": "Count the squares and the half squares. Find the area. (a) ___ squares and (b) ___ half squares. The area is (c) ___ squares. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 2; 7",
+       "accept": [
+        "6; 2; 7",
+        "6, 2, 7"
+       ],
+       "paper_answer": "6 squares and 2 half squares",
+       "answer_full": "6 squares and 2 half squares. The area is 7 squares.",
+       "points": 1,
+       "help": "Count the squares and the half squares. Find the area. How many squares and how many half squares?",
+       "read_aloud": "Count the squares and the half squares. Find the area. How many squares and how many half squares?",
+       "model_boxes": false,
+       "answer_line": "___ squares and ___ half squares. The area is ___ squares.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w22.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G3_Count_squares",
+        "title": "Count squares",
+        "url": "/lessons/g3-count-squares/",
+        "slug": "g3-count-squares",
+        "week": "W20",
+        "problem": "You Do 5",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w22-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 18,
+        "gap": 4,
+        "lesson": "G2_Equivalent_fractions_as_bar_models"
+       },
+       "ccss": [
+        "3.NF.A.3.B"
+       ],
+       "prompt": "Use the fraction wall. Is 1/4 equivalent to 2/10?",
+       "form_prompt": "Use the fraction wall. Is 1/4 equivalent to 2/10?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "is not",
+        "is"
+       ],
+       "answer": "is not",
+       "accept": [
+        "is not"
+       ],
+       "paper_answer": "is not",
+       "answer_full": "is not (2/10 is less than 1/4)",
+       "points": 1,
+       "help": "Use the fraction wall. Is 1/4 equivalent to 2/10? Is it is not or is?",
+       "read_aloud": "Use the fraction wall. Is 1/4 equivalent to 2/10? Is it is not or is?",
+       "model_boxes": false,
+       "answer_line": "is not is",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w22.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Equivalent_fractions_as_bar_models",
+        "title": "Equivalent fractions as bar models",
+        "url": "/lessons/g2-equivalent-fractions-as-bar-models/",
+        "slug": "g2-equivalent-fractions-as-bar-models",
+        "week": "W18",
+        "problem": "You Do 5",
+        "helper": "WL"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Area by multiplying; what is perimeter?"
+    },
+    "w23": {
+     "name": "Week 4 quiz",
+     "week": 23,
+     "unit_week": 4,
+     "block": "Measurement & Data",
+     "subtitle": "Measurement",
+     "paper": "quiz-g3-essential/w23.pdf",
+     "key": "quiz-g3-essential/w23-key.pdf",
+     "html": "quiz-g3-essential/w23.html",
+     "key_html": "quiz-g3-essential/w23-key.html",
+     "pages": 1,
+     "minutes": 4,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g3-distributive-and-additive-area",
+       "id": "G3_Distributive_and_additive_area",
+       "title": "Distributive and additive area"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 8,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W23",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W23",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W23",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W23 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W23 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W23 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W23 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W23 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-g3-essential-w23-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -6037,15 +6288,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-g3-essential/w22.html",
-        "cell": "youdo-1"
+        "html": "quiz-g3-essential/w23.html",
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
         "url": "/lessons/g3-distributive-and-additive-area/",
         "slug": "g3-distributive-and-additive-area",
-        "week": "W22",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "SPL"
        },
@@ -6058,321 +6309,33 @@
        }
       },
       {
-       "id": "quiz-g3-essential-w22-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.MD.D.8"
-       ],
-       "prompt": "Each square is 1 cm. Find the perimeter.",
-       "form_prompt": "Each square is 1 cm. Find the perimeter. (a) ___ + (b) ___ + (c) ___ + (d) ___ = (e) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "6; 2; 6; 2; 16",
-       "accept": [
-        "6; 2; 6; 2; 16",
-        "2; 2; 6; 6; 16",
-        "2; 6; 2; 6; 16",
-        "2; 6; 6; 2; 16",
-        "6; 2; 2; 6; 16",
-        "6; 6; 2; 2; 16",
-        "6, 2, 6, 2, 16",
-        "2, 2, 6, 6, 16",
-        "2, 6, 2, 6, 16",
-        "2, 6, 6, 2, 16",
-        "6, 2, 2, 6, 16",
-        "6, 6, 2, 2, 16"
-       ],
-       "paper_answer": "6 + 2 + 6 + 2 = 16 cm",
-       "answer_full": "6 + 2 + 6 + 2 = 16 cm",
-       "points": 1,
-       "help": "Each square is 1 cm. Find the perimeter. What numbers are missing in the number sentence?",
-       "read_aloud": "Each square is 1 cm. Find the perimeter. What numbers are missing in the number sentence?",
-       "model_boxes": false,
-       "answer_line": "___ + ___ + ___ + ___ = ___ cm",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w22.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G3_Perimeter_on_a_grid",
-        "title": "Perimeter on a grid",
-        "url": "/lessons/g3-perimeter-on-a-grid/",
-        "slug": "g3-perimeter-on-a-grid",
-        "week": "W22",
-        "problem": "You Do 2",
-        "helper": "pgrid"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-essential-w22-4",
-       "n": 4,
-       "section": "review",
-       "review_of": {
-        "week": 20,
-        "gap": 2,
-        "lesson": "G3_What_is_area"
-       },
-       "ccss": [
-        "3.MD.C.5"
-       ],
-       "prompt": "Circle all the shapes with an area of 6 square units.",
-       "form_prompt": "Circle all the shapes with an area of 6 square units.",
-       "form": "paper",
-       "kind": "choice",
-       "choices": [
-        "a",
-        "b",
-        "c",
-        "d"
-       ],
-       "answer": "a; c",
-       "accept": [
-        "a",
-        "c"
-       ],
-       "paper_answer": "a and c",
-       "answer_full": "a and c (b is 5, d is 7)",
-       "points": 1,
-       "help": "Circle all the shapes with an area of 6 square units.",
-       "read_aloud": "Circle all the shapes with an area of 6 square units.",
-       "model_boxes": false,
-       "answer_line": "a b c d",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w22.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G3_What_is_area",
-        "title": "What is area?",
-        "url": "/lessons/g3-what-is-area/",
-        "slug": "g3-what-is-area",
-        "week": "W20",
-        "problem": "You Do 5",
-        "helper": "shapes"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       },
-       "multi": true
-      },
-      {
-       "id": "quiz-g3-essential-w22-5",
-       "n": 5,
-       "section": "review",
-       "review_of": {
-        "week": 18,
-        "gap": 4,
-        "lesson": "G3_Equivalent_fractions_on_a_number_line"
-       },
-       "ccss": [
-        "3.NF.A.2",
-        "3.NF.A.3.A"
-       ],
-       "prompt": "Complete the equivalent fractions.",
-       "form_prompt": "Complete the equivalent fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "1/3 = 2/6 and 2/3 = 4/6",
-       "answer_full": "1/3 = 2/6 and 2/3 = 4/6",
-       "points": 1,
-       "help": "Complete the equivalent fractions.",
-       "read_aloud": "Complete the equivalent fractions.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w22.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "G3_Equivalent_fractions_on_a_number_line",
-        "title": "Equivalent fractions on a number line",
-        "url": "/lessons/g3-equivalent-fractions-on-a-number-line/",
-        "slug": "g3-equivalent-fractions-on-a-number-line",
-        "week": "W18",
-        "problem": "You Do 1",
-        "helper": "nc"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ],
-     "topic": "Area by multiplying; perimeter on a grid"
-    },
-    "w23": {
-     "name": "Week 4 quiz",
-     "week": 23,
-     "unit_week": 4,
-     "block": "Measurement & Data",
-     "subtitle": "Measurement",
-     "paper": "quiz-g3-essential/w23.pdf",
-     "key": "quiz-g3-essential/w23-key.pdf",
-     "html": "quiz-g3-essential/w23.html",
-     "key_html": "quiz-g3-essential/w23-key.html",
-     "pages": 2,
-     "minutes": 9,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "g3-perimeter-of-a-rectangle",
-       "id": "G3_Perimeter_of_a_rectangle",
-       "title": "Perimeter of a rectangle"
-      },
-      {
-       "slug": "g2-measure-mass-in-kilograms-and-grams",
-       "id": "G2_Measure_mass_in_kilograms_and_grams",
-       "title": "Measure mass in kilograms and grams"
-      },
-      {
-       "slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres",
-       "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
-       "title": "Measure capacity and volume in liters and milliliters"
-      },
-      {
-       "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
-       "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
-       "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 4,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W23 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W23 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W23 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W23 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 1
-     },
-     "items": [
-      {
-       "id": "quiz-g3-essential-w23-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.MD.D.8"
-       ],
-       "prompt": "The perimeter is 30 cm. Find the width.",
-       "form_prompt": "The perimeter is 30 cm. Find the width. The width is ___ cm.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4 cm",
-       "answer_full": "4 cm",
-       "points": 1,
-       "help": "The perimeter is 30 cm. Find the width.",
-       "read_aloud": "The perimeter is 30 cm. Find the width.",
-       "model_boxes": false,
-       "answer_line": "The width is ___ cm.",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w23.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G3_Perimeter_of_a_rectangle",
-        "title": "Perimeter of a rectangle",
-        "url": "/lessons/g3-perimeter-of-a-rectangle/",
-        "slug": "g3-perimeter-of-a-rectangle",
-        "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "rect"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
        "id": "quiz-g3-essential-w23-2",
        "n": 2,
-       "section": "week",
-       "review_of": null,
+       "section": "review",
+       "review_of": {
+        "week": 22,
+        "gap": 1,
+        "lesson": "G2_What_is_perimeter"
+       },
        "ccss": [
-        "3.MD.A.2"
+        "3.MD.D.8"
        ],
-       "prompt": "Write the mass.",
-       "form_prompt": "Write the mass. ___ kg",
+       "prompt": "Each side is 3 cm. Find the perimeter.",
+       "form_prompt": "Each side is 3 cm. Find the perimeter. 3 + 3 + 3 + 3 = ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "12",
        "accept": [
-        "3"
+        "12"
        ],
-       "paper_answer": "3 kg",
-       "answer_full": "3 kg",
+       "paper_answer": "12 cm",
+       "answer_full": "12 cm",
        "points": 1,
-       "help": "Write the mass. How many kg?",
-       "read_aloud": "Write the mass. How many kg?",
+       "help": "Each side is 3 cm. Find the perimeter.",
+       "read_aloud": "Each side is 3 cm. Find the perimeter.",
        "model_boxes": false,
-       "answer_line": "___ kg",
+       "answer_line": "3 + 3 + 3 + 3 = ___ cm",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6381,19 +6344,17 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G2_Measure_mass_in_kilograms_and_grams",
-        "title": "Measure mass in kilograms and grams",
-        "url": "/lessons/g2-measure-mass-in-kilograms-and-grams/",
-        "slug": "g2-measure-mass-in-kilograms-and-grams",
-        "week": "W23",
+        "id": "G2_What_is_perimeter",
+        "title": "What is perimeter?",
+        "url": "/lessons/g2-what-is-perimeter/",
+        "slug": "g2-what-is-perimeter",
+        "week": "W22",
         "problem": "You Do 1",
-        "helper": "kgdial"
+        "helper": "rect_lab"
        },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "2": "3"
-       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -6402,162 +6363,6 @@
       {
        "id": "quiz-g3-essential-w23-3",
        "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.MD.A.2"
-       ],
-       "prompt": "Write the volume.",
-       "form_prompt": "Write the volume. ___ mL",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "700",
-       "accept": [
-        "700"
-       ],
-       "paper_answer": "700 mL",
-       "answer_full": "700 mL",
-       "points": 1,
-       "help": "Write the volume. How many mL?",
-       "read_aloud": "Write the volume. How many mL?",
-       "model_boxes": false,
-       "answer_line": "___ mL",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w23.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
-        "title": "Measure capacity and volume in liters and milliliters",
-        "url": "/lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/",
-        "slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres",
-        "week": "W23",
-        "problem": "You Do 2",
-        "helper": "J"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "600": "700"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-essential-w23-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.MD.A.2"
-       ],
-       "prompt": "Read the mass.",
-       "form_prompt": "Read the mass. ___ g",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "450",
-       "accept": [
-        "450"
-       ],
-       "paper_answer": "450 g",
-       "answer_full": "450 g",
-       "points": 1,
-       "help": "Read the mass. How many g?",
-       "read_aloud": "Read the mass. How many g?",
-       "model_boxes": false,
-       "answer_line": "___ g",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w23.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
-        "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
-        "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
-        "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
-        "week": "W23",
-        "problem": "You Do 4",
-        "helper": "dial"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "750": "450"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-essential-w23-5",
-       "n": 5,
-       "section": "review",
-       "review_of": {
-        "week": 22,
-        "gap": 1,
-        "lesson": "G3_Area_as_multiplication"
-       },
-       "ccss": [
-        "3.MD.C.7",
-        "3.MD.C.7.A"
-       ],
-       "prompt": "A garden is 5 m wide and 7 m long. Find the area.",
-       "form_prompt": "A garden is 5 m wide and 7 m long. Find the area. (a) ___ × (b) ___ = (c) ___ square m Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5; 7; 35",
-       "accept": [
-        "5; 7; 35",
-        "7; 5; 35",
-        "5, 7, 35",
-        "7, 5, 35"
-       ],
-       "paper_answer": "5 × 7 = 35 square m",
-       "answer_full": "5 × 7 = 35 square m",
-       "points": 1,
-       "help": "A garden is 5 m wide and 7 m long. Find the area. What numbers are missing in the number sentence?",
-       "read_aloud": "A garden is 5 m wide and 7 m long. Find the area. What numbers are missing in the number sentence?",
-       "model_boxes": false,
-       "answer_line": "___ × ___ = ___ square m",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w23.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "G3_Area_as_multiplication",
-        "title": "Area as multiplication",
-        "url": "/lessons/g3-area-as-multiplication/",
-        "slug": "g3-area-as-multiplication",
-        "week": "W22",
-        "problem": "You Do 5",
-        "helper": "area"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-essential-w23-6",
-       "n": 6,
        "section": "review",
        "review_of": {
         "week": 19,
@@ -6567,23 +6372,21 @@
        "ccss": [
         "3.NF.A.3.B"
        ],
-       "prompt": "Use the fraction wall to complete the family.",
-       "form_prompt": "Use the fraction wall to complete the family. 1/5 = (a) ___/10 = (b) ___/15 Type the answers in order, with a ; between them.",
+       "prompt": "Split each third into 3 equal parts. Complete.",
+       "form_prompt": "Split each third into 3 equal parts. Complete. 2/3 = ___/9",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 3",
+       "answer": "6",
        "accept": [
-        "2; 3",
-        "2/10; 3/15",
-        "2, 3",
-        "2/10, 3/15"
+        "6",
+        "6/9"
        ],
-       "paper_answer": "1/5 = 2/10 = 3/15",
-       "answer_full": "1/5 = 2/10 = 3/15",
+       "paper_answer": "2/3 = 6/9",
+       "answer_full": "2/3 = 6/9",
        "points": 1,
-       "help": "Use the fraction wall to complete the family.",
-       "read_aloud": "Use the fraction wall to complete the family.",
+       "help": "Split each third into 3 equal parts. Complete.",
+       "read_aloud": "Split each third into 3 equal parts. Complete.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -6591,7 +6394,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g3-essential/w23.html",
-        "cell": "youdo-5"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
@@ -6599,11 +6402,11 @@
         "url": "/lessons/g3-equivalent-fraction-families/",
         "slug": "g3-equivalent-fraction-families",
         "week": "W19",
-        "problem": "You Do 5",
-        "helper": "pic"
+        "problem": "Exit ticket 1",
+        "helper": "row"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6611,7 +6414,7 @@
        }
       }
      ],
-     "topic": "Perimeter of a rectangle; mass and liquid volume"
+     "topic": "Split a shape to find its area"
     },
     "w24": {
      "name": "Week 5 quiz",
@@ -6623,16 +6426,16 @@
      "key": "quiz-g3-essential/w24-key.pdf",
      "html": "quiz-g3-essential/w24.html",
      "key_html": "quiz-g3-essential/w24-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "g3-measure-to-the-half-and-quarter-inch",
-       "id": "G3_Measure_to_the_half_and_quarter_inch",
-       "title": "Measure to the half and quarter inch"
+       "slug": "g3-perimeter-on-a-grid",
+       "id": "G3_Perimeter_on_a_grid",
+       "title": "Perimeter on a grid"
       }
      ],
      "gate": {
@@ -6677,11 +6480,801 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
        "id": "quiz-g3-essential-w24-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "Each square is 1 cm. Find the perimeter.",
+       "form_prompt": "Each square is 1 cm. Find the perimeter. (a) ___ + (b) ___ + (c) ___ + (d) ___ = (e) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 2; 6; 2; 16",
+       "accept": [
+        "6; 2; 6; 2; 16",
+        "2; 2; 6; 6; 16",
+        "2; 6; 2; 6; 16",
+        "2; 6; 6; 2; 16",
+        "6; 2; 2; 6; 16",
+        "6; 6; 2; 2; 16",
+        "6, 2, 6, 2, 16",
+        "2, 2, 6, 6, 16",
+        "2, 6, 2, 6, 16",
+        "2, 6, 6, 2, 16",
+        "6, 2, 2, 6, 16",
+        "6, 6, 2, 2, 16"
+       ],
+       "paper_answer": "6 + 2 + 6 + 2 = 16 cm",
+       "answer_full": "6 + 2 + 6 + 2 = 16 cm",
+       "points": 1,
+       "help": "Each square is 1 cm. Find the perimeter. What numbers are missing in the number sentence?",
+       "read_aloud": "Each square is 1 cm. Find the perimeter. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "___ + ___ + ___ + ___ = ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w24.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G3_Perimeter_on_a_grid",
+        "title": "Perimeter on a grid",
+        "url": "/lessons/g3-perimeter-on-a-grid/",
+        "slug": "g3-perimeter-on-a-grid",
+        "week": "W24",
+        "problem": "You Do 2",
+        "helper": "pgrid"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w24-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 22,
+        "gap": 2,
+        "lesson": "G2_What_is_perimeter"
+       },
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "Find the perimeter.",
+       "form_prompt": "Find the perimeter. Perimeter = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12 cm",
+       "answer_full": "12 cm (4 + 2 + 4 + 2)",
+       "points": 1,
+       "help": "Find the perimeter.",
+       "read_aloud": "Find the perimeter.",
+       "model_boxes": false,
+       "answer_line": "Perimeter = ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w24.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_What_is_perimeter",
+        "title": "What is perimeter?",
+        "url": "/lessons/g2-what-is-perimeter/",
+        "slug": "g2-what-is-perimeter",
+        "week": "W22",
+        "problem": "You Do 5",
+        "helper": "grid_shape"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w24-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 20,
+        "gap": 4,
+        "lesson": "G3_Count_squares"
+       },
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Circle all the shapes with an area of 8 squares.",
+       "form_prompt": "Circle all the shapes with an area of 8 squares.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": "A; B",
+       "accept": [
+        "A",
+        "B"
+       ],
+       "paper_answer": "A and B",
+       "answer_full": "A and B (C is 7)",
+       "points": 1,
+       "help": "Circle all the shapes with an area of 8 squares. Is it A, B or C?",
+       "read_aloud": "Circle all the shapes with an area of 8 squares. Is it A, B or C?",
+       "model_boxes": false,
+       "answer_line": "A B C",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w24.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G3_Count_squares",
+        "title": "Count squares",
+        "url": "/lessons/g3-count-squares/",
+        "slug": "g3-count-squares",
+        "week": "W20",
+        "problem": "You Do 6",
+        "helper": "labeled"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       },
+       "multi": true
+      }
+     ],
+     "topic": "Perimeter on a grid"
+    },
+    "w25": {
+     "name": "Week 6 quiz",
+     "week": 25,
+     "unit_week": 6,
+     "block": "Measurement & Data",
+     "subtitle": "Measurement",
+     "paper": "quiz-g3-essential/w25.pdf",
+     "key": "quiz-g3-essential/w25-key.pdf",
+     "html": "quiz-g3-essential/w25.html",
+     "key_html": "quiz-g3-essential/w25-key.html",
+     "pages": 1,
+     "minutes": 4,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g3-perimeter-of-a-rectangle",
+       "id": "G3_Perimeter_of_a_rectangle",
+       "title": "Perimeter of a rectangle"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W25",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W25",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W25",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W25 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W25 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W25 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W25 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-g3-essential-w25-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "The perimeter is 30 cm. Find the width.",
+       "form_prompt": "The perimeter is 30 cm. Find the width. The width is ___ cm.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 cm",
+       "answer_full": "4 cm",
+       "points": 1,
+       "help": "The perimeter is 30 cm. Find the width.",
+       "read_aloud": "The perimeter is 30 cm. Find the width.",
+       "model_boxes": false,
+       "answer_line": "The width is ___ cm.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w25.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G3_Perimeter_of_a_rectangle",
+        "title": "Perimeter of a rectangle",
+        "url": "/lessons/g3-perimeter-of-a-rectangle/",
+        "slug": "g3-perimeter-of-a-rectangle",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w25-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 24,
+        "gap": 1,
+        "lesson": "G3_Perimeter_on_a_grid"
+       },
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "Each square is 1 cm. Find the perimeter of the shape.",
+       "form_prompt": "Each square is 1 cm. Find the perimeter of the shape. Perimeter = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "18",
+       "accept": [
+        "18"
+       ],
+       "paper_answer": "18 cm",
+       "answer_full": "18 cm",
+       "points": 1,
+       "help": "Each square is 1 cm. Find the perimeter of the shape.",
+       "read_aloud": "Each square is 1 cm. Find the perimeter of the shape.",
+       "model_boxes": false,
+       "answer_line": "Perimeter = ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w25.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G3_Perimeter_on_a_grid",
+        "title": "Perimeter on a grid",
+        "url": "/lessons/g3-perimeter-on-a-grid/",
+        "slug": "g3-perimeter-on-a-grid",
+        "week": "W24",
+        "problem": "You Do 1",
+        "helper": "pgrid"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w25-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 21,
+        "gap": 4,
+        "lesson": "G3_Compare_areas"
+       },
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "This is 1 square unit. Find the area of the shaded shape.",
+       "form_prompt": "This is 1 square unit. Find the area of the shaded shape. The area is ___ square units.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
+       "accept": [
+        "30"
+       ],
+       "paper_answer": "30 square units",
+       "answer_full": "30 square units",
+       "points": 1,
+       "help": "This is 1 square unit. Find the area of the shaded shape.",
+       "read_aloud": "This is 1 square unit. Find the area of the shaded shape.",
+       "model_boxes": false,
+       "answer_line": "The area is ___ square units.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w25.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G3_Compare_areas",
+        "title": "Compare areas",
+        "url": "/lessons/g3-compare-areas/",
+        "slug": "g3-compare-areas",
+        "week": "W21",
+        "problem": "You Do 4",
+        "helper": "gmap"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Perimeter of a rectangle"
+    },
+    "w26": {
+     "name": "Week 7 quiz",
+     "week": 26,
+     "unit_week": 7,
+     "block": "Measurement & Data",
+     "subtitle": "Measurement",
+     "paper": "quiz-g3-essential/w26.pdf",
+     "key": "quiz-g3-essential/w26-key.pdf",
+     "html": "quiz-g3-essential/w26.html",
+     "key_html": "quiz-g3-essential/w26-key.html",
+     "pages": 2,
+     "minutes": 8,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-measure-mass-in-kilograms-and-grams",
+       "id": "G2_Measure_mass_in_kilograms_and_grams",
+       "title": "Measure mass in kilograms and grams"
+      },
+      {
+       "slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+       "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
+       "title": "Measure capacity and volume in liters and milliliters"
+      },
+      {
+       "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+       "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+       "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W26",
+        "rule": "count",
+        "msg": "5 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W26 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W26 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W26 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-g3-essential-w26-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.MD.A.2"
+       ],
+       "prompt": "Write the mass.",
+       "form_prompt": "Write the mass. ___ kg",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 kg",
+       "answer_full": "3 kg",
+       "points": 1,
+       "help": "Write the mass. How many kg?",
+       "read_aloud": "Write the mass. How many kg?",
+       "model_boxes": false,
+       "answer_line": "___ kg",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w26.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Measure_mass_in_kilograms_and_grams",
+        "title": "Measure mass in kilograms and grams",
+        "url": "/lessons/g2-measure-mass-in-kilograms-and-grams/",
+        "slug": "g2-measure-mass-in-kilograms-and-grams",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "kgdial"
+       },
+       "how": "numbers changed",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {
+        "2": "3"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w26-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.MD.A.2"
+       ],
+       "prompt": "Write the volume.",
+       "form_prompt": "Write the volume. ___ mL",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "600",
+       "accept": [
+        "600"
+       ],
+       "paper_answer": "600 mL",
+       "answer_full": "600 mL",
+       "points": 1,
+       "help": "Write the volume. How many mL?",
+       "read_aloud": "Write the volume. How many mL?",
+       "model_boxes": false,
+       "answer_line": "___ mL",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w26.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
+        "title": "Measure capacity and volume in liters and milliliters",
+        "url": "/lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/",
+        "slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+        "week": "W26",
+        "problem": "You Do 5",
+        "helper": "J"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "500": "600"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w26-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.MD.A.2"
+       ],
+       "prompt": "Read the mass.",
+       "form_prompt": "Read the mass. ___ g",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "450",
+       "accept": [
+        "450"
+       ],
+       "paper_answer": "450 g",
+       "answer_full": "450 g",
+       "points": 1,
+       "help": "Read the mass. How many g?",
+       "read_aloud": "Read the mass. How many g?",
+       "model_boxes": false,
+       "answer_line": "___ g",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w26.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+        "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+        "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
+        "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+        "week": "W26",
+        "problem": "You Do 4",
+        "helper": "dial"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "750": "450"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w26-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 24,
+        "gap": 2,
+        "lesson": "G3_Perimeter_on_a_grid"
+       },
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "Each square is 1 cm. Circle the perimeter of the shape.",
+       "form_prompt": "Each square is 1 cm. Circle the perimeter of the shape.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "22 cm",
+        "16 cm",
+        "11 cm"
+       ],
+       "answer": "22 cm",
+       "accept": [
+        "22 cm"
+       ],
+       "paper_answer": "22 cm",
+       "answer_full": "22 cm",
+       "points": 1,
+       "help": "Each square is 1 cm. Circle the perimeter of the shape. Is it 22 cm, 16 cm or 11 cm?",
+       "read_aloud": "Each square is 1 cm. Circle the perimeter of the shape. Is it 22 cm, 16 cm or 11 cm?",
+       "model_boxes": false,
+       "answer_line": "22 cm 16 cm 11 cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w26.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G3_Perimeter_on_a_grid",
+        "title": "Perimeter on a grid",
+        "url": "/lessons/g3-perimeter-on-a-grid/",
+        "slug": "g3-perimeter-on-a-grid",
+        "week": "W24",
+        "problem": "You Do 6",
+        "helper": "pgrid"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w26-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 22,
+        "gap": 4,
+        "lesson": "G2_What_is_perimeter"
+       },
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "Why does an open shape have no perimeter? Complete.",
+       "form_prompt": "Why does an open shape have no perimeter? Complete. An open shape has a (a) ___ . You cannot go all the way (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "gap; around",
+       "accept": [
+        "gap; around",
+        "gap, around"
+       ],
+       "paper_answer": "gap. around",
+       "answer_full": "gap. around.",
+       "points": 1,
+       "help": "Why does an open shape have no perimeter? Complete.",
+       "read_aloud": "Why does an open shape have no perimeter? Complete.",
+       "model_boxes": false,
+       "answer_line": "An open shape has a ___ . You cannot go all the way ___ .",
+       "scoring": "teacher",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_What_is_perimeter",
+        "title": "What is perimeter?",
+        "url": "/lessons/g2-what-is-perimeter/",
+        "slug": "g2-what-is-perimeter",
+        "week": "W22",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Measure mass and capacity"
+    },
+    "w27": {
+     "name": "Week 8 quiz",
+     "week": 27,
+     "unit_week": 8,
+     "block": "Measurement & Data",
+     "subtitle": "Measurement",
+     "paper": "quiz-g3-essential/w27.pdf",
+     "key": "quiz-g3-essential/w27-key.pdf",
+     "html": "quiz-g3-essential/w27.html",
+     "key_html": "quiz-g3-essential/w27-key.html",
+     "pages": 2,
+     "minutes": 6,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g3-measure-to-the-half-and-quarter-inch",
+       "id": "G3_Measure_to_the_half_and_quarter_inch",
+       "title": "Measure to the half and quarter inch"
+      },
+      {
+       "slug": "g3-build-a-line-plot-from-inch-measurements",
+       "id": "G3_Build_a_line_plot_from_inch_measurements",
+       "title": "Build a line plot from inch measurements"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 5,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W27",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W27",
+        "rule": "count",
+        "msg": "4 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W27 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W27 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W27 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-g3-essential-w27-1",
        "n": 1,
        "section": "week",
        "review_of": null,
@@ -6708,7 +7301,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-g3-essential/w24.html",
+        "html": "quiz-g3-essential/w27.html",
         "cell": "youdo-0"
        },
        "source_lesson": {
@@ -6716,7 +7309,7 @@
         "title": "Measure to the half and quarter inch",
         "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
         "slug": "g3-measure-to-the-half-and-quarter-inch",
-        "week": "W24",
+        "week": "W27",
         "problem": "You Do 3",
         "helper": "ruler_in"
        },
@@ -6729,200 +7322,8 @@
        }
       },
       {
-       "id": "quiz-g3-essential-w24-2",
+       "id": "quiz-g3-essential-w27-2",
        "n": 2,
-       "section": "review",
-       "review_of": {
-        "week": 22,
-        "gap": 2,
-        "lesson": "G3_Perimeter_on_a_grid"
-       },
-       "ccss": [
-        "3.MD.D.8"
-       ],
-       "prompt": "Each square is 1 cm. Find the perimeter of the shape.",
-       "form_prompt": "Each square is 1 cm. Find the perimeter of the shape. Perimeter = ___ cm",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "18",
-       "accept": [
-        "18"
-       ],
-       "paper_answer": "18 cm",
-       "answer_full": "18 cm",
-       "points": 1,
-       "help": "Each square is 1 cm. Find the perimeter of the shape.",
-       "read_aloud": "Each square is 1 cm. Find the perimeter of the shape.",
-       "model_boxes": false,
-       "answer_line": "Perimeter = ___ cm",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w24.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G3_Perimeter_on_a_grid",
-        "title": "Perimeter on a grid",
-        "url": "/lessons/g3-perimeter-on-a-grid/",
-        "slug": "g3-perimeter-on-a-grid",
-        "week": "W22",
-        "problem": "You Do 5",
-        "helper": "pgrid"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-essential-w24-3",
-       "n": 3,
-       "section": "review",
-       "review_of": {
-        "week": 20,
-        "gap": 4,
-        "lesson": "G3_What_is_area"
-       },
-       "ccss": [
-        "3.MD.C.5"
-       ],
-       "prompt": "Circle all the shapes with an area of 6 square units.",
-       "form_prompt": "Circle all the shapes with an area of 6 square units.",
-       "form": "paper",
-       "kind": "choice",
-       "choices": [
-        "a",
-        "b",
-        "c",
-        "d"
-       ],
-       "answer": "a; c",
-       "accept": [
-        "a",
-        "c"
-       ],
-       "paper_answer": "a and c",
-       "answer_full": "a and c (b is 5, d is 7)",
-       "points": 1,
-       "help": "Circle all the shapes with an area of 6 square units.",
-       "read_aloud": "Circle all the shapes with an area of 6 square units.",
-       "model_boxes": false,
-       "answer_line": "a b c d",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w24.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G3_What_is_area",
-        "title": "What is area?",
-        "url": "/lessons/g3-what-is-area/",
-        "slug": "g3-what-is-area",
-        "week": "W20",
-        "problem": "You Do 5",
-        "helper": "shapes"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       },
-       "multi": true
-      }
-     ],
-     "topic": "Measure to half and quarter inches"
-    },
-    "w25": {
-     "name": "Week 6 quiz",
-     "week": 25,
-     "unit_week": 6,
-     "block": "Measurement & Data",
-     "subtitle": "Measurement",
-     "paper": "quiz-g3-essential/w25.pdf",
-     "key": "quiz-g3-essential/w25-key.pdf",
-     "html": "quiz-g3-essential/w25.html",
-     "key_html": "quiz-g3-essential/w25-key.html",
-     "pages": 2,
-     "minutes": 6,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "g3-build-a-line-plot-from-inch-measurements",
-       "id": "G3_Build_a_line_plot_from_inch_measurements",
-       "title": "Build a line plot from inch measurements"
-      },
-      {
-       "slug": "g3-years-months-weeks-and-days",
-       "id": "G3_Years_months_weeks_and_days",
-       "title": "Years, months, weeks and days"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 7,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W25",
-        "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W25",
-        "rule": "count",
-        "msg": "4 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W25 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W25 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W25 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W25 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W25 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 1
-     },
-     "items": [
-      {
-       "id": "quiz-g3-essential-w25-1",
-       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -6948,15 +7349,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-g3-essential/w25.html",
-        "cell": "youdo-0"
+        "html": "quiz-g3-essential/w27.html",
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G3_Build_a_line_plot_from_inch_measurements",
         "title": "Build a line plot from inch measurements",
         "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
         "slug": "g3-build-a-line-plot-from-inch-measurements",
-        "week": "W25",
+        "week": "W27",
         "problem": "You Do 6",
         "helper": "lplot"
        },
@@ -6969,8 +7370,203 @@
        }
       },
       {
-       "id": "quiz-g3-essential-w25-2",
-       "n": 2,
+       "id": "quiz-g3-essential-w27-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 26,
+        "gap": 1,
+        "lesson": "G2_Measure_capacity_and_volume_in_litres_and_millilitres"
+       },
+       "ccss": [
+        "3.MD.A.2"
+       ],
+       "prompt": "Write the volume.",
+       "form_prompt": "Write the volume. ___ mL",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "700",
+       "accept": [
+        "700"
+       ],
+       "paper_answer": "700 mL",
+       "answer_full": "700 mL",
+       "points": 1,
+       "help": "Write the volume. How many mL?",
+       "read_aloud": "Write the volume. How many mL?",
+       "model_boxes": false,
+       "answer_line": "___ mL",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w27.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
+        "title": "Measure capacity and volume in liters and milliliters",
+        "url": "/lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/",
+        "slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+        "week": "W26",
+        "problem": "You Do 2",
+        "helper": "J"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as another assessment, new numbers",
+       "numbers_changed": {
+        "600": "700"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w27-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 23,
+        "gap": 4,
+        "lesson": "G3_Distributive_and_additive_area"
+       },
+       "ccss": [
+        "3.MD.C.7",
+        "3.MD.C.7.C"
+       ],
+       "prompt": "Find the area of the L shape.",
+       "form_prompt": "Find the area of the L shape. A (a) ___ + B (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "8; 4; 12",
+       "accept": [
+        "8; 4; 12",
+        "8, 4, 12"
+       ],
+       "paper_answer": "12 square units",
+       "answer_full": "A = 8. B = 4. 8 + 4 = 12 square units.",
+       "points": 1,
+       "help": "Find the area of the L shape. What is?",
+       "read_aloud": "Find the area of the L shape. What is?",
+       "model_boxes": false,
+       "answer_line": "A ___ + B ___ = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w27.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G3_Distributive_and_additive_area",
+        "title": "Distributive and additive area",
+        "url": "/lessons/g3-distributive-and-additive-area/",
+        "slug": "g3-distributive-and-additive-area",
+        "week": "W23",
+        "problem": "You Do 2",
+        "helper": "lshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Measure to the quarter inch; line plots"
+    },
+    "w28": {
+     "name": "Week 9 quiz",
+     "week": 28,
+     "unit_week": 9,
+     "block": "Measurement & Data",
+     "subtitle": "Measurement",
+     "paper": "quiz-g3-essential/w28.pdf",
+     "key": "quiz-g3-essential/w28-key.pdf",
+     "html": "quiz-g3-essential/w28.html",
+     "key_html": "quiz-g3-essential/w28-key.html",
+     "pages": 2,
+     "minutes": 6,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g3-years-months-weeks-and-days",
+       "id": "G3_Years_months_weeks_and_days",
+       "title": "Years, months, weeks and days"
+      },
+      {
+       "slug": "g3-hours-minutes-and-seconds",
+       "id": "G3_Hours_minutes_and_seconds",
+       "title": "Hours, minutes and seconds"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 8,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W28",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W28",
+        "rule": "count",
+        "msg": "4 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W28 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W28 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W28 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W28 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W28 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W28 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 3
+     },
+     "items": [
+      {
+       "id": "quiz-g3-essential-w28-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -6997,15 +7593,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-g3-essential/w25.html",
-        "cell": "youdo-1"
+        "html": "quiz-g3-essential/w28.html",
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
         "slug": "g3-years-months-weeks-and-days",
-        "week": "W25",
+        "week": "W28",
         "problem": "You Do 2",
         "helper": "ttable"
        },
@@ -7018,180 +7614,8 @@
        }
       },
       {
-       "id": "quiz-g3-essential-w25-3",
-       "n": 3,
-       "section": "review",
-       "review_of": {
-        "week": 24,
-        "gap": 1,
-        "lesson": "G3_Measure_to_the_half_and_quarter_inch"
-       },
-       "ccss": [
-        "3.MD.B.4"
-       ],
-       "prompt": "Measure the crayon to the nearest quarter inch.",
-       "form_prompt": "Measure the crayon to the nearest quarter inch. ___ inches",
-       "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "3 3/4",
-       "accept": [
-        "3 3/4"
-       ],
-       "paper_answer": "3 3/4 inches",
-       "answer_full": "3 3/4 inches",
-       "points": 1,
-       "help": "Measure the crayon to the nearest quarter inch. How many inches?",
-       "read_aloud": "Measure the crayon to the nearest quarter inch. How many inches?",
-       "model_boxes": false,
-       "answer_line": "___ inches",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w25.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G3_Measure_to_the_half_and_quarter_inch",
-        "title": "Measure to the half and quarter inch",
-        "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
-        "slug": "g3-measure-to-the-half-and-quarter-inch",
-        "week": "W24",
-        "problem": "You Do 4",
-        "helper": "R"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-essential-w25-4",
-       "n": 4,
-       "section": "review",
-       "review_of": {
-        "week": 21,
-        "gap": 4,
-        "lesson": "G2_What_is_perimeter"
-       },
-       "ccss": [
-        "3.MD.D.8"
-       ],
-       "prompt": "Each side is 3 cm. Find the perimeter.",
-       "form_prompt": "Each side is 3 cm. Find the perimeter. 3 + 3 + 3 + 3 = ___ cm",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "12",
-       "accept": [
-        "12"
-       ],
-       "paper_answer": "12 cm",
-       "answer_full": "12 cm",
-       "points": 1,
-       "help": "Each side is 3 cm. Find the perimeter.",
-       "read_aloud": "Each side is 3 cm. Find the perimeter.",
-       "model_boxes": false,
-       "answer_line": "3 + 3 + 3 + 3 = ___ cm",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w25.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G2_What_is_perimeter",
-        "title": "What is perimeter?",
-        "url": "/lessons/g2-what-is-perimeter/",
-        "slug": "g2-what-is-perimeter",
-        "week": "W21",
-        "problem": "You Do 1",
-        "helper": "rect_lab"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ],
-     "topic": "Line plots in inches; years, months, weeks and days"
-    },
-    "w26": {
-     "name": "Week 7 quiz",
-     "week": 26,
-     "unit_week": 7,
-     "block": "Measurement & Data",
-     "subtitle": "Measurement",
-     "paper": "quiz-g3-essential/w26.pdf",
-     "key": "quiz-g3-essential/w26-key.pdf",
-     "html": "quiz-g3-essential/w26.html",
-     "key_html": "quiz-g3-essential/w26-key.html",
-     "pages": 2,
-     "minutes": 8,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "g3-hours-minutes-and-seconds",
-       "id": "G3_Hours_minutes_and_seconds",
-       "title": "Hours, minutes and seconds"
-      },
-      {
-       "slug": "g2-tell-the-time-to-the-minute",
-       "id": "G2_Tell_the_time_to_the_minute",
-       "title": "Tell the time to the minute"
-      },
-      {
-       "slug": "g3-convert-between-analogue-and-digital-times",
-       "id": "G3_Convert_between_analogue_and_digital_times",
-       "title": "Convert between analogue and digital times"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 4,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W26",
-        "rule": "count",
-        "msg": "5 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W26 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W26 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W26 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 0
-     },
-     "items": [
-      {
-       "id": "quiz-g3-essential-w26-1",
-       "n": 1,
+       "id": "quiz-g3-essential-w28-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -7226,12 +7650,12 @@
         "title": "Hours, minutes and seconds",
         "url": "/lessons/g3-hours-minutes-and-seconds/",
         "slug": "g3-hours-minutes-and-seconds",
-        "week": "W26",
+        "week": "W28",
         "problem": "You Do 3",
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7239,8 +7663,189 @@
        }
       },
       {
-       "id": "quiz-g3-essential-w26-2",
-       "n": 2,
+       "id": "quiz-g3-essential-w28-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 26,
+        "gap": 2,
+        "lesson": "G2_Measure_mass_in_kilograms_and_grams"
+       },
+       "ccss": [
+        "3.MD.A.2"
+       ],
+       "prompt": "Write the mass.",
+       "form_prompt": "Write the mass. ___ kg",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 kg",
+       "answer_full": "4 kg",
+       "points": 1,
+       "help": "Write the mass. How many kg?",
+       "read_aloud": "Write the mass. How many kg?",
+       "model_boxes": false,
+       "answer_line": "___ kg",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w28.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Measure_mass_in_kilograms_and_grams",
+        "title": "Measure mass in kilograms and grams",
+        "url": "/lessons/g2-measure-mass-in-kilograms-and-grams/",
+        "slug": "g2-measure-mass-in-kilograms-and-grams",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "kgdial"
+       },
+       "how": "numbers changed",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {
+        "2": "4"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w28-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 24,
+        "gap": 4,
+        "lesson": "G3_Perimeter_on_a_grid"
+       },
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "True or false? The perimeter of this rectangle is 7 cm. Explain.",
+       "form_prompt": "True or false? The perimeter of this rectangle is 7 cm. Explain. True False It is ___ cm.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. 5 + 2 + 5 + 2 = 14 cm. 7 cm is only 2 sides.",
+       "points": 1,
+       "help": "True or false? The perimeter of this rectangle is 7 cm. Explain.",
+       "read_aloud": "True or false? The perimeter of this rectangle is 7 cm. Explain.",
+       "model_boxes": false,
+       "answer_line": "True False It is ___ cm.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w28.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G3_Perimeter_on_a_grid",
+        "title": "Perimeter on a grid",
+        "url": "/lessons/g3-perimeter-on-a-grid/",
+        "slug": "g3-perimeter-on-a-grid",
+        "week": "W24",
+        "problem": "You Do 4",
+        "helper": "plain_rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Units of time"
+    },
+    "w29": {
+     "name": "Week 10 quiz",
+     "week": 29,
+     "unit_week": 10,
+     "block": "Measurement & Data",
+     "subtitle": "Measurement",
+     "paper": "quiz-g3-essential/w29.pdf",
+     "key": "quiz-g3-essential/w29-key.pdf",
+     "html": "quiz-g3-essential/w29.html",
+     "key_html": "quiz-g3-essential/w29-key.html",
+     "pages": 2,
+     "minutes": 6,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-tell-the-time-to-the-minute",
+       "id": "G2_Tell_the_time_to_the_minute",
+       "title": "Tell the time to the minute"
+      },
+      {
+       "slug": "g3-convert-between-analogue-and-digital-times",
+       "id": "G3_Convert_between_analogue_and_digital_times",
+       "title": "Convert between analogue and digital times"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W29",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W29",
+        "rule": "count",
+        "msg": "4 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W29 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W29 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W29 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W29 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-g3-essential-w29-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -7267,15 +7872,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-g3-essential/w26.html",
-        "cell": "youdo-1"
+        "html": "quiz-g3-essential/w29.html",
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G2_Tell_the_time_to_the_minute",
         "title": "Tell the time to the minute",
         "url": "/lessons/g2-tell-the-time-to-the-minute/",
         "slug": "g2-tell-the-time-to-the-minute",
-        "week": "W26",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "clock"
        },
@@ -7290,8 +7895,8 @@
        }
       },
       {
-       "id": "quiz-g3-essential-w26-3",
-       "n": 3,
+       "id": "quiz-g3-essential-w29-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -7317,15 +7922,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-g3-essential/w26.html",
-        "cell": "youdo-2"
+        "html": "quiz-g3-essential/w29.html",
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
         "slug": "g3-convert-between-analogue-and-digital-times",
-        "week": "W26",
+        "week": "W29",
         "problem": "You Do 6",
         "helper": "clock"
        },
@@ -7340,618 +7945,12 @@
        }
       },
       {
-       "id": "quiz-g3-essential-w26-4",
-       "n": 4,
-       "section": "review",
-       "review_of": {
-        "week": 24,
-        "gap": 2,
-        "lesson": "G3_Measure_to_the_half_and_quarter_inch"
-       },
-       "ccss": [
-        "3.MD.B.4"
-       ],
-       "prompt": "Measure the pencil to the nearest quarter inch.",
-       "form_prompt": "Measure the pencil to the nearest quarter inch. ___ inches",
-       "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "5 1/4",
-       "accept": [
-        "5 1/4"
-       ],
-       "paper_answer": "5 1/4 inches",
-       "answer_full": "5 1/4 inches",
-       "points": 1,
-       "help": "Measure the pencil to the nearest quarter inch. How many inches?",
-       "read_aloud": "Measure the pencil to the nearest quarter inch. How many inches?",
-       "model_boxes": false,
-       "answer_line": "___ inches",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w26.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G3_Measure_to_the_half_and_quarter_inch",
-        "title": "Measure to the half and quarter inch",
-        "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
-        "slug": "g3-measure-to-the-half-and-quarter-inch",
-        "week": "W24",
-        "problem": "You Do 5",
-        "helper": "R"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-essential-w26-5",
-       "n": 5,
-       "section": "review",
-       "review_of": {
-        "week": 22,
-        "gap": 4,
-        "lesson": "G3_Area_as_multiplication"
-       },
-       "ccss": [
-        "3.MD.C.7",
-        "3.MD.C.7.A"
-       ],
-       "prompt": "The area is 24 square cm. Find the missing side length.",
-       "form_prompt": "The area is 24 square cm. Find the missing side length. 3 × (a) ___ = 24 The side is (b) ___ cm. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "8; 8",
-       "accept": [
-        "8; 8",
-        "8, 8"
-       ],
-       "paper_answer": "3 × 8 = 24",
-       "answer_full": "3 × 8 = 24. The side is 8 cm.",
-       "points": 1,
-       "help": "The area is 24 square cm. Find the missing side length. What number is missing in 3 times box equals 24?",
-       "read_aloud": "The area is 24 square cm. Find the missing side length. What number is missing in 3 times box equals 24?",
-       "model_boxes": false,
-       "answer_line": "3 × ___ = 24 The side is ___ cm.",
-       "scoring": "teacher",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w26.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "G3_Area_as_multiplication",
-        "title": "Area as multiplication",
-        "url": "/lessons/g3-area-as-multiplication/",
-        "slug": "g3-area-as-multiplication",
-        "week": "W22",
-        "problem": "You Do 6",
-        "helper": "area"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ],
-     "topic": "Tell time to the minute; analog and digital"
-    },
-    "w27": {
-     "name": "Week 8 quiz",
-     "week": 27,
-     "unit_week": 8,
-     "block": "Measurement & Data",
-     "subtitle": "Measurement",
-     "paper": "quiz-g3-essential/w27.pdf",
-     "key": "quiz-g3-essential/w27-key.pdf",
-     "html": "quiz-g3-essential/w27.html",
-     "key_html": "quiz-g3-essential/w27-key.html",
-     "pages": 1,
-     "minutes": 4,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "g2-hours-and-minutes-use-start-and-end-times",
-       "id": "G2_Hours_and_minutes_use_start_and_end_times",
-       "title": "Hours and minutes - use start and end times"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 4,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W27",
-        "rule": "count",
-        "msg": "only 3 questions"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W27",
-        "rule": "balance",
-        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W27",
-        "rule": "count",
-        "msg": "3 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W27 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 0
-     },
-     "items": [
-      {
-       "id": "quiz-g3-essential-w27-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.MD.A.1"
-       ],
-       "prompt": "Find the duration.",
-       "form_prompt": "Find the duration. ___ minutes",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "45",
-       "accept": [
-        "45"
-       ],
-       "paper_answer": "45",
-       "answer_full": "45",
-       "points": 1,
-       "help": "Find the duration. How many minutes?",
-       "read_aloud": "Find the duration. How many minutes?",
-       "model_boxes": false,
-       "answer_line": "___ minutes",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w27.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G2_Hours_and_minutes_use_start_and_end_times",
-        "title": "Hours and minutes - use start and end times",
-        "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
-        "slug": "g2-hours-and-minutes-use-start-and-end-times",
-        "week": "W27",
-        "problem": "You Do 2",
-        "helper": "se_digital"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-essential-w27-2",
-       "n": 2,
-       "section": "review",
-       "review_of": {
-        "week": 26,
-        "gap": 1,
-        "lesson": "G2_Tell_the_time_to_the_minute"
-       },
-       "ccss": [
-        "2.MD.C.7"
-       ],
-       "prompt": "Write the time.",
-       "form_prompt": "Write the time. (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "4; 7",
-       "accept": [
-        "4; 7",
-        "4, 7"
-       ],
-       "paper_answer": "4 minutes past 7",
-       "answer_full": "4 minutes past 7",
-       "points": 1,
-       "help": "Write the time.",
-       "read_aloud": "Write the time.",
-       "model_boxes": false,
-       "answer_line": "___ minutes past ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w27.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G2_Tell_the_time_to_the_minute",
-        "title": "Tell the time to the minute",
-        "url": "/lessons/g2-tell-the-time-to-the-minute/",
-        "slug": "g2-tell-the-time-to-the-minute",
-        "week": "W26",
-        "problem": "You Do 2",
-        "helper": "clock"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "3": "4"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-essential-w27-3",
-       "n": 3,
-       "section": "review",
-       "review_of": {
-        "week": 23,
-        "gap": 4,
-        "lesson": "G3_Measure_and_estimate_mass_and_liquid_volume"
-       },
-       "ccss": [
-        "3.MD.A.2"
-       ],
-       "prompt": "Read the mass.",
-       "form_prompt": "Read the mass. ___ g",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "750",
-       "accept": [
-        "750"
-       ],
-       "paper_answer": "750 g",
-       "answer_full": "750 g",
-       "points": 1,
-       "help": "Read the mass. How many g?",
-       "read_aloud": "Read the mass. How many g?",
-       "model_boxes": false,
-       "answer_line": "___ g",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w27.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
-        "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
-        "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
-        "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
-        "week": "W23",
-        "problem": "You Do 4",
-        "helper": "dial"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "750": "730"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ],
-     "topic": "Start and end times"
-    },
-    "w29": {
-     "name": "Week 9 quiz",
-     "week": 29,
-     "unit_week": 9,
-     "block": "Measurement & Data",
-     "subtitle": "Statistics and data",
-     "paper": "quiz-g3-essential/w29.pdf",
-     "key": "quiz-g3-essential/w29-key.pdf",
-     "html": "quiz-g3-essential/w29.html",
-     "key_html": "quiz-g3-essential/w29-key.html",
-     "pages": 2,
-     "minutes": 8,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "g3-interpret-charts",
-       "id": "G3_Interpret_charts",
-       "title": "Interpret charts"
-      },
-      {
-       "slug": "g3-comparison-sum-and-difference",
-       "id": "G3_Comparison_sum_and_difference",
-       "title": "Comparison, sum and difference"
-      },
-      {
-       "slug": "g3-draw-scaled-picture-and-bar-graphs",
-       "id": "G3_Draw_scaled_picture_and_bar_graphs",
-       "title": "Draw scaled picture and bar graphs"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 7,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W29",
-        "rule": "count",
-        "msg": "5 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W29 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W29 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W29 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W29 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W29 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W29 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 2
-     },
-     "items": [
-      {
-       "id": "quiz-g3-essential-w29-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.MD.B.3"
-       ],
-       "prompt": "How many goals did Team B score?",
-       "form_prompt": "How many goals did Team B score? ___ goals",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "9",
-       "accept": [
-        "9"
-       ],
-       "paper_answer": "9",
-       "answer_full": "9",
-       "points": 1,
-       "help": "How many goals did Team B score?",
-       "read_aloud": "How many goals did Team B score?",
-       "model_boxes": false,
-       "answer_line": "___ goals",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w29.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G3_Interpret_charts",
-        "title": "Interpret charts",
-        "url": "/lessons/g3-interpret-charts/",
-        "slug": "g3-interpret-charts",
-        "week": "W29",
-        "problem": "You Do 5",
-        "helper": "bar_graph"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-essential-w29-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.MD.B.3"
-       ],
-       "prompt": "Which 2 fruits make 20 together? Circle.",
-       "form_prompt": "Which 2 fruits make 20 together? Circle.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) apple and orange",
-        "b) grape and orange",
-        "c) apple and grape"
-       ],
-       "answer": "a) apple and orange",
-       "accept": [
-        "a) apple and orange",
-        "a",
-        "apple and orange"
-       ],
-       "paper_answer": "a) apple and orange",
-       "answer_full": "a) apple and orange (12 + 8 = 20)",
-       "points": 1,
-       "help": "Which 2 fruits make 20 together? Circle.",
-       "read_aloud": "Which 2 fruits make 20 together? Circle.",
-       "model_boxes": false,
-       "answer_line": "a) apple and orange b) grape and orange c) apple and grape",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w29.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G3_Comparison_sum_and_difference",
-        "title": "Comparison, sum and difference",
-        "url": "/lessons/g3-comparison-sum-and-difference/",
-        "slug": "g3-comparison-sum-and-difference",
-        "week": "W29",
-        "problem": "You Do 6",
-        "helper": "FRUIT"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
        "id": "quiz-g3-essential-w29-3",
        "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.MD.B.3"
-       ],
-       "prompt": "Draw the picture graph. 1 circle stands for 10 riyals.",
-       "form_prompt": "Draw the picture graph. 1 circle stands for 10 riyals. Class B needs ___ circles",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5",
-       "accept": [
-        "5"
-       ],
-       "paper_answer": "5 circles",
-       "answer_full": "5 circles (50 ÷ 10). Class A 3 circles, Class C 4 circles.",
-       "points": 1,
-       "help": "Draw the picture graph. 1 circle stands for 10 riyals.",
-       "read_aloud": "Draw the picture graph. 1 circle stands for 10 riyals.",
-       "model_boxes": false,
-       "answer_line": "Class B needs ___ circles",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w29.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G3_Draw_scaled_picture_and_bar_graphs",
-        "title": "Draw scaled picture and bar graphs",
-        "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "slug": "g3-draw-scaled-picture-and-bar-graphs",
-        "week": "W29",
-        "problem": "You Do 3",
-        "helper": "side"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-essential-w29-4",
-       "n": 4,
        "section": "review",
        "review_of": {
-        "week": 27,
-        "gap": 2,
-        "lesson": "G2_Hours_and_minutes_use_start_and_end_times"
-       },
-       "ccss": [
-        "3.MD.A.1"
-       ],
-       "prompt": "Find the duration.",
-       "form_prompt": "Find the duration. From 7:35 a.m. to 8:21 a.m. is ___ minutes.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "46",
-       "accept": [
-        "46"
-       ],
-       "paper_answer": "46",
-       "answer_full": "46 (25 + 21)",
-       "points": 1,
-       "help": "Find the duration.",
-       "read_aloud": "Find the duration.",
-       "model_boxes": false,
-       "answer_line": "From 7:35 a.m. to 8:21 a.m. is ___ minutes.",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G2_Hours_and_minutes_use_start_and_end_times",
-        "title": "Hours and minutes - use start and end times",
-        "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
-        "slug": "g2-hours-and-minutes-use-start-and-end-times",
-        "week": "W27",
-        "problem": "Exit ticket 1",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-essential-w29-5",
-       "n": 5,
-       "section": "review",
-       "review_of": {
-        "week": 25,
-        "gap": 4,
+        "week": 28,
+        "gap": 1,
         "lesson": "G3_Years_months_weeks_and_days"
        },
        "ccss": [
@@ -7982,7 +7981,7 @@
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
         "slug": "g3-years-months-weeks-and-days",
-        "week": "W25",
+        "week": "W28",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -7993,16 +7992,68 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
+      },
+      {
+       "id": "quiz-g3-essential-w29-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 25,
+        "gap": 4,
+        "lesson": "G3_Perimeter_of_a_rectangle"
+       },
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "Find the perimeter.",
+       "form_prompt": "Find the perimeter. 6 + 2 + 6 + 2 = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
+       "accept": [
+        "16"
+       ],
+       "paper_answer": "16 cm",
+       "answer_full": "16 cm",
+       "points": 1,
+       "help": "Find the perimeter.",
+       "read_aloud": "Find the perimeter.",
+       "model_boxes": false,
+       "answer_line": "6 + 2 + 6 + 2 = ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w29.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G3_Perimeter_of_a_rectangle",
+        "title": "Perimeter of a rectangle",
+        "url": "/lessons/g3-perimeter-of-a-rectangle/",
+        "slug": "g3-perimeter-of-a-rectangle",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
       }
      ],
-     "topic": "Read and draw scaled graphs"
+     "topic": "Time to the minute; analog and digital clocks"
     },
     "w30": {
-     "name": "Week 10 quiz",
+     "name": "Week 11 quiz",
      "week": 30,
-     "unit_week": 10,
+     "unit_week": 11,
      "block": "Measurement & Data",
-     "subtitle": "Geometry",
+     "subtitle": "Measurement",
      "paper": "quiz-g3-essential/w30.pdf",
      "key": "quiz-g3-essential/w30-key.pdf",
      "html": "quiz-g3-essential/w30.html",
@@ -8014,14 +8065,14 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "g3-polygons",
-       "id": "G3_Polygons",
-       "title": "Polygons"
+       "slug": "g2-hours-and-minutes-use-start-and-end-times",
+       "id": "G2_Hours_and_minutes_use_start_and_end_times",
+       "title": "Hours and minutes - use start and end times"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
@@ -8046,22 +8097,10 @@
         "where": "quiz-g3-essential W30 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W30 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W30 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 0
      },
      "items": [
       {
@@ -8070,42 +8109,39 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "3.G.A.1"
+        "3.MD.A.1"
        ],
-       "prompt": "A polygon has 8 sides. What is it? Circle.",
-       "form_prompt": "A polygon has 8 sides. What is it? Circle.",
+       "prompt": "Find the duration.",
+       "form_prompt": "Find the duration. ___ minutes",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) hexagon",
-        "b) octagon",
-        "c) pentagon"
-       ],
-       "answer": "b) octagon",
+       "kind": "number",
+       "choices": [],
+       "answer": "45",
        "accept": [
-        "b) octagon",
-        "b",
-        "octagon"
+        "45"
        ],
-       "paper_answer": "b) octagon",
-       "answer_full": "b) octagon",
+       "paper_answer": "45",
+       "answer_full": "45",
        "points": 1,
-       "help": "A polygon has 8 sides. What is it? Circle. Is it a) hexagon, b) octagon or c) pentagon?",
-       "read_aloud": "A polygon has 8 sides. What is it? Circle. Is it a) hexagon, b) octagon or c) pentagon?",
+       "help": "Find the duration. How many minutes?",
+       "read_aloud": "Find the duration. How many minutes?",
        "model_boxes": false,
-       "answer_line": "a) hexagon b) octagon c) pentagon",
+       "answer_line": "___ minutes",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w30.html",
+        "cell": "youdo-0"
+       },
        "source_lesson": {
-        "id": "G3_Polygons",
-        "title": "Polygons",
-        "url": "/lessons/g3-polygons/",
-        "slug": "g3-polygons",
+        "id": "G2_Hours_and_minutes_use_start_and_end_times",
+        "title": "Hours and minutes - use start and end times",
+        "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
+        "slug": "g2-hours-and-minutes-use-start-and-end-times",
         "week": "W30",
-        "problem": "You Do 4",
-        "helper": "Constant"
+        "problem": "You Do 2",
+        "helper": "se_digital"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -8120,49 +8156,47 @@
        "n": 2,
        "section": "review",
        "review_of": {
-        "week": 27,
-        "gap": 3,
-        "lesson": "G2_Hours_and_minutes_use_start_and_end_times"
+        "week": 29,
+        "gap": 1,
+        "lesson": "G3_Convert_between_analogue_and_digital_times"
        },
        "ccss": [
-        "3.MD.A.1"
+        "2.MD.C.7"
        ],
-       "prompt": "A is 3:00 to 3:40. B is 3:10 to 3:45. Circle the longer time.",
-       "form_prompt": "A is 3:00 to 3:40. B is 3:10 to 3:45. Circle the longer time.",
+       "prompt": "Write the digital time for quarter past 7 in the evening.",
+       "form_prompt": "Write the digital time for quarter past 7 in the evening. ___ p.m.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B"
-       ],
-       "answer": "A",
+       "kind": "time",
+       "choices": [],
+       "answer": "7:15",
        "accept": [
-        "A",
-        "a"
+        "7:15"
        ],
-       "paper_answer": "A",
-       "answer_full": "A (40 minutes; B is 35 minutes)",
+       "paper_answer": "7:15 p.m",
+       "answer_full": "7:15 p.m.",
        "points": 1,
-       "help": "A is 3:00 to 3:40. B is 3:10 to 3:45. Circle the longer time. Is it A or B?",
-       "read_aloud": "A is 3:00 to 3:40. B is 3:10 to 3:45. Circle the longer time. Is it A or B?",
+       "help": "Write the digital time for quarter past 7 in the evening.",
+       "read_aloud": "Write the digital time for quarter past 7 in the evening.",
        "model_boxes": false,
-       "answer_line": "A B",
+       "answer_line": "___ p.m.",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G2_Hours_and_minutes_use_start_and_end_times",
-        "title": "Hours and minutes - use start and end times",
-        "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
-        "slug": "g2-hours-and-minutes-use-start-and-end-times",
-        "week": "W27",
-        "problem": "Exit ticket 2",
+        "id": "G3_Convert_between_analogue_and_digital_times",
+        "title": "Convert between analogue and digital times",
+        "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
+        "slug": "g3-convert-between-analogue-and-digital-times",
+        "week": "W29",
+        "problem": "You Do 5",
         "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "9": "7"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -8175,28 +8209,27 @@
        "review_of": {
         "week": 26,
         "gap": 4,
-        "lesson": "G2_Tell_the_time_to_the_minute"
+        "lesson": "G2_Measure_capacity_and_volume_in_litres_and_millilitres"
        },
        "ccss": [
-        "3.MD.A.1"
+        "3.MD.A.2"
        ],
-       "prompt": "Write the time.",
-       "form_prompt": "Write the time. (a) ___ minutes to (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Write the volume.",
+       "form_prompt": "Write the volume. ___ mL",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "6; 1",
+       "answer": "900",
        "accept": [
-        "6; 1",
-        "6, 1"
+        "900"
        ],
-       "paper_answer": "6 minutes to 1",
-       "answer_full": "6 minutes to 1",
+       "paper_answer": "900 mL",
+       "answer_full": "900 mL",
        "points": 1,
-       "help": "Write the time.",
-       "read_aloud": "Write the time.",
+       "help": "Write the volume. How many mL?",
+       "read_aloud": "Write the volume. How many mL?",
        "model_boxes": false,
-       "answer_line": "___ minutes to ___",
+       "answer_line": "___ mL",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8205,31 +8238,33 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G2_Tell_the_time_to_the_minute",
-        "title": "Tell the time to the minute",
-        "url": "/lessons/g2-tell-the-time-to-the-minute/",
-        "slug": "g2-tell-the-time-to-the-minute",
+        "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
+        "title": "Measure capacity and volume in liters and milliliters",
+        "url": "/lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/",
+        "slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres",
         "week": "W26",
-        "problem": "Exit ticket 2",
-        "helper": "clock"
+        "problem": "You Do 2",
+        "helper": "J"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "same lesson problem as another assessment, new numbers",
+       "numbers_changed": {
+        "600": "900"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
      ],
-     "topic": "Polygons"
+     "topic": "Start and end times"
     },
     "w31": {
-     "name": "Week 1 quiz",
+     "name": "Week 12 quiz",
      "week": 31,
-     "unit_week": 1,
-     "block": "Geometry",
-     "subtitle": "Measurement",
+     "unit_week": 12,
+     "block": "Measurement & Data",
+     "subtitle": "Statistics and data",
      "paper": "quiz-g3-essential/w31.pdf",
      "key": "quiz-g3-essential/w31-key.pdf",
      "html": "quiz-g3-essential/w31.html",
@@ -8241,14 +8276,14 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "g3-partition-shapes-into-equal-areas",
-       "id": "G3_Partition_shapes_into_equal_areas",
-       "title": "Partition shapes into equal areas"
+       "slug": "g3-interpret-charts",
+       "id": "G3_Interpret_charts",
+       "title": "Interpret charts"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -8285,6 +8320,12 @@
         "where": "quiz-g3-essential W31 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W31 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -8297,27 +8338,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "3.G.A.2"
+        "3.MD.B.3"
        ],
-       "prompt": "Count the squares. Are the parts equal? What fraction of the area is each part?",
-       "form_prompt": "Count the squares. Are the parts equal? What fraction of the area is each part? (a) ___ (type equal or not equal) (b) ___ (type a fraction with a /) Type the answers in order, with a ; between them.",
+       "prompt": "How many goals did Team B score?",
+       "form_prompt": "How many goals did Team B score? ___ goals",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "equal; 1/3",
+       "answer": "9",
        "accept": [
-        "equal; 1/3",
-        "yes; 1/3",
-        "equal, 1/3",
-        "yes, 1/3"
+        "9"
        ],
-       "paper_answer": "Equal: 4 squares each",
-       "answer_full": "Equal: 4 squares each. 3 equal parts: each is 1/3 of the area.",
+       "paper_answer": "9",
+       "answer_full": "9",
        "points": 1,
-       "help": "Count the squares. Are the parts equal? What fraction of the area is each part? Is it not equal or equal?",
-       "read_aloud": "Count the squares. Are the parts equal? What fraction of the area is each part? Is it not equal or equal?",
+       "help": "How many goals did Team B score?",
+       "read_aloud": "How many goals did Team B score?",
        "model_boxes": false,
-       "answer_line": "not equal equal",
+       "answer_line": "___ goals",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8326,15 +8364,15 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G3_Partition_shapes_into_equal_areas",
-        "title": "Partition shapes into equal areas",
-        "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "slug": "g3-partition-shapes-into-equal-areas",
+        "id": "G3_Interpret_charts",
+        "title": "Interpret charts",
+        "url": "/lessons/g3-interpret-charts/",
+        "slug": "g3-interpret-charts",
         "week": "W31",
-        "problem": "You Do 4",
-        "helper": "G"
+        "problem": "You Do 5",
+        "helper": "bar_graph"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -8349,8 +8387,463 @@
        "review_of": {
         "week": 30,
         "gap": 1,
-        "lesson": "G3_Polygons"
+        "lesson": "G2_Hours_and_minutes_use_start_and_end_times"
        },
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "prompt": "Find the duration.",
+       "form_prompt": "Find the duration. From 7:35 a.m. to 8:21 a.m. is ___ minutes.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "46",
+       "accept": [
+        "46"
+       ],
+       "paper_answer": "46",
+       "answer_full": "46 (25 + 21)",
+       "points": 1,
+       "help": "Find the duration.",
+       "read_aloud": "Find the duration.",
+       "model_boxes": false,
+       "answer_line": "From 7:35 a.m. to 8:21 a.m. is ___ minutes.",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Hours_and_minutes_use_start_and_end_times",
+        "title": "Hours and minutes - use start and end times",
+        "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
+        "slug": "g2-hours-and-minutes-use-start-and-end-times",
+        "week": "W30",
+        "problem": "Exit ticket 1",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w31-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 27,
+        "gap": 4,
+        "lesson": "G3_Build_a_line_plot_from_inch_measurements"
+       },
+       "ccss": [
+        "3.MD.B.4"
+       ],
+       "prompt": "Find how many sticks are 1 3/4 inches long.",
+       "form_prompt": "Find how many sticks are 1 3/4 inches long. ___ sticks",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2 sticks",
+       "answer_full": "2 sticks",
+       "points": 1,
+       "help": "Find how many sticks are 1 3/4 inches long.",
+       "read_aloud": "Find how many sticks are 1 3/4 inches long.",
+       "model_boxes": false,
+       "answer_line": "___ sticks",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w31.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G3_Build_a_line_plot_from_inch_measurements",
+        "title": "Build a line plot from inch measurements",
+        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
+        "slug": "g3-build-a-line-plot-from-inch-measurements",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "lplot"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Read charts"
+    },
+    "w32": {
+     "name": "Week 13 quiz",
+     "week": 32,
+     "unit_week": 13,
+     "block": "Measurement & Data",
+     "subtitle": "Statistics and data",
+     "paper": "quiz-g3-essential/w32.pdf",
+     "key": "quiz-g3-essential/w32-key.pdf",
+     "html": "quiz-g3-essential/w32.html",
+     "key_html": "quiz-g3-essential/w32-key.html",
+     "pages": 2,
+     "minutes": 6,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g3-comparison-sum-and-difference",
+       "id": "G3_Comparison_sum_and_difference",
+       "title": "Comparison, sum and difference"
+      },
+      {
+       "slug": "g3-draw-scaled-picture-and-bar-graphs",
+       "id": "G3_Draw_scaled_picture_and_bar_graphs",
+       "title": "Draw scaled picture and bar graphs"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W32",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W32",
+        "rule": "count",
+        "msg": "4 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W32 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W32 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W32 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W32 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-g3-essential-w32-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "Which 2 fruits make 20 together? Circle.",
+       "form_prompt": "Which 2 fruits make 20 together? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) apple and orange",
+        "b) grape and orange",
+        "c) apple and grape"
+       ],
+       "answer": "a) apple and orange",
+       "accept": [
+        "a) apple and orange",
+        "a",
+        "apple and orange"
+       ],
+       "paper_answer": "a) apple and orange",
+       "answer_full": "a) apple and orange (12 + 8 = 20)",
+       "points": 1,
+       "help": "Which 2 fruits make 20 together? Circle.",
+       "read_aloud": "Which 2 fruits make 20 together? Circle.",
+       "model_boxes": false,
+       "answer_line": "a) apple and orange b) grape and orange c) apple and grape",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w32.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G3_Comparison_sum_and_difference",
+        "title": "Comparison, sum and difference",
+        "url": "/lessons/g3-comparison-sum-and-difference/",
+        "slug": "g3-comparison-sum-and-difference",
+        "week": "W32",
+        "problem": "You Do 6",
+        "helper": "FRUIT"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w32-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "Draw the picture graph. 1 circle stands for 10 riyals.",
+       "form_prompt": "Draw the picture graph. 1 circle stands for 10 riyals. Class B needs ___ circles",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5 circles",
+       "answer_full": "5 circles (50 ÷ 10). Class A 3 circles, Class C 4 circles.",
+       "points": 1,
+       "help": "Draw the picture graph. 1 circle stands for 10 riyals.",
+       "read_aloud": "Draw the picture graph. 1 circle stands for 10 riyals.",
+       "model_boxes": false,
+       "answer_line": "Class B needs ___ circles",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w32.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G3_Draw_scaled_picture_and_bar_graphs",
+        "title": "Draw scaled picture and bar graphs",
+        "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
+        "slug": "g3-draw-scaled-picture-and-bar-graphs",
+        "week": "W32",
+        "problem": "You Do 3",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w32-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 30,
+        "gap": 2,
+        "lesson": "G2_Hours_and_minutes_use_start_and_end_times"
+       },
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "prompt": "A is 3:00 to 3:40. B is 3:10 to 3:45. Circle the longer time.",
+       "form_prompt": "A is 3:00 to 3:40. B is 3:10 to 3:45. Circle the longer time.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "A",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "paper_answer": "A",
+       "answer_full": "A (40 minutes; B is 35 minutes)",
+       "points": 1,
+       "help": "A is 3:00 to 3:40. B is 3:10 to 3:45. Circle the longer time. Is it A or B?",
+       "read_aloud": "A is 3:00 to 3:40. B is 3:10 to 3:45. Circle the longer time. Is it A or B?",
+       "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Hours_and_minutes_use_start_and_end_times",
+        "title": "Hours and minutes - use start and end times",
+        "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
+        "slug": "g2-hours-and-minutes-use-start-and-end-times",
+        "week": "W30",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w32-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 29,
+        "gap": 3,
+        "lesson": "G2_Tell_the_time_to_the_minute"
+       },
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "prompt": "Write the time.",
+       "form_prompt": "Write the time. (a) ___ minutes to (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 1",
+       "accept": [
+        "6; 1",
+        "6, 1"
+       ],
+       "paper_answer": "6 minutes to 1",
+       "answer_full": "6 minutes to 1",
+       "points": 1,
+       "help": "Write the time.",
+       "read_aloud": "Write the time.",
+       "model_boxes": false,
+       "answer_line": "___ minutes to ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w32.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Tell_the_time_to_the_minute",
+        "title": "Tell the time to the minute",
+        "url": "/lessons/g2-tell-the-time-to-the-minute/",
+        "slug": "g2-tell-the-time-to-the-minute",
+        "week": "W29",
+        "problem": "Exit ticket 2",
+        "helper": "clock"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Draw scaled graphs; sum and difference"
+    },
+    "w33": {
+     "name": "Week 14 quiz",
+     "week": 33,
+     "unit_week": 14,
+     "block": "Measurement & Data",
+     "subtitle": "Geometry · Measurement",
+     "paper": "quiz-g3-essential/w33.pdf",
+     "key": "quiz-g3-essential/w33-key.pdf",
+     "html": "quiz-g3-essential/w33.html",
+     "key_html": "quiz-g3-essential/w33-key.html",
+     "pages": 2,
+     "minutes": 6,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g3-polygons",
+       "id": "G3_Polygons",
+       "title": "Polygons"
+      },
+      {
+       "slug": "g3-partition-shapes-into-equal-areas",
+       "id": "G3_Partition_shapes_into_equal_areas",
+       "title": "Partition shapes into equal areas"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W33",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W33",
+        "rule": "count",
+        "msg": "4 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W33 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W33 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W33 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W33 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 4
+     },
+     "items": [
+      {
+       "id": "quiz-g3-essential-w33-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
        "ccss": [
         "3.G.A.1"
        ],
@@ -8385,7 +8878,7 @@
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
         "slug": "g3-polygons",
-        "week": "W30",
+        "week": "W33",
         "problem": "You Do 4",
         "helper": "Constant"
        },
@@ -8398,70 +8891,175 @@
        }
       },
       {
-       "id": "quiz-g3-essential-w31-3",
-       "n": 3,
-       "section": "review",
-       "review_of": {
-        "week": 27,
-        "gap": 4,
-        "lesson": "G2_Hours_and_minutes_use_start_and_end_times"
-       },
+       "id": "quiz-g3-essential-w33-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
        "ccss": [
-        "3.MD.A.1"
+        "3.G.A.2"
        ],
-       "prompt": "Find the duration. Use the time line.",
-       "form_prompt": "Find the duration. Use the time line. From 7:40 to 8:15 is ___ minutes.",
+       "prompt": "Count the squares. Are the parts equal? What fraction of the area is each part?",
+       "form_prompt": "Count the squares. Are the parts equal? What fraction of the area is each part? (a) ___ (type equal or not equal) (b) ___ (type a fraction with a /) Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "35",
+       "answer": "equal; 1/3",
        "accept": [
-        "35"
+        "equal; 1/3",
+        "yes; 1/3",
+        "equal, 1/3",
+        "yes, 1/3"
        ],
-       "paper_answer": "35",
-       "answer_full": "35 (20 + 15)",
+       "paper_answer": "Equal: 4 squares each",
+       "answer_full": "Equal: 4 squares each. 3 equal parts: each is 1/3 of the area.",
        "points": 1,
-       "help": "Find the duration. Use the time line.",
-       "read_aloud": "Find the duration. Use the time line.",
+       "help": "Count the squares. Are the parts equal? What fraction of the area is each part? Is it not equal or equal?",
+       "read_aloud": "Count the squares. Are the parts equal? What fraction of the area is each part? Is it not equal or equal?",
        "model_boxes": false,
-       "answer_line": "From 7:40 to 8:15 is ___ minutes.",
+       "answer_line": "not equal equal",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-g3-essential/w31.html",
-        "cell": "youdo-2"
+        "html": "quiz-g3-essential/w33.html",
+        "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G2_Hours_and_minutes_use_start_and_end_times",
-        "title": "Hours and minutes - use start and end times",
-        "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
-        "slug": "g2-hours-and-minutes-use-start-and-end-times",
-        "week": "W27",
+        "id": "G3_Partition_shapes_into_equal_areas",
+        "title": "Partition shapes into equal areas",
+        "url": "/lessons/g3-partition-shapes-into-equal-areas/",
+        "slug": "g3-partition-shapes-into-equal-areas",
+        "week": "W33",
         "problem": "You Do 4",
-        "helper": "tline"
+        "helper": "G"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
+      },
+      {
+       "id": "quiz-g3-essential-w33-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 32,
+        "gap": 1,
+        "lesson": "G3_Comparison_sum_and_difference"
+       },
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many more hours of sun on Wednesday than on Friday?",
+       "form_prompt": "How many more hours of sun on Wednesday than on Friday? ___ more hours",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "How many more hours of sun on Wednesday than on Friday?",
+       "read_aloud": "How many more hours of sun on Wednesday than on Friday?",
+       "model_boxes": false,
+       "answer_line": "___ more hours",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w33.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G3_Comparison_sum_and_difference",
+        "title": "Comparison, sum and difference",
+        "url": "/lessons/g3-comparison-sum-and-difference/",
+        "slug": "g3-comparison-sum-and-difference",
+        "week": "W32",
+        "problem": "Exit ticket 1",
+        "helper": "SUN"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w33-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 29,
+        "gap": 4,
+        "lesson": "G3_Convert_between_analogue_and_digital_times"
+       },
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "It is just after midnight. Write the digital time.",
+       "form_prompt": "It is just after midnight. Write the digital time. ___ a.m.",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "12:03",
+       "accept": [
+        "12:03"
+       ],
+       "paper_answer": "12:03 a.m",
+       "answer_full": "12:03 a.m.",
+       "points": 1,
+       "help": "It is just after midnight. Write the digital time.",
+       "read_aloud": "It is just after midnight. Write the digital time.",
+       "model_boxes": false,
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w33.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G3_Convert_between_analogue_and_digital_times",
+        "title": "Convert between analogue and digital times",
+        "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
+        "slug": "g3-convert-between-analogue-and-digital-times",
+        "week": "W29",
+        "problem": "You Do 6",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5": "3"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
       }
      ],
-     "topic": "Split shapes into equal areas"
+     "topic": "Equal areas in shapes; polygons"
     },
-    "w32": {
+    "w35": {
      "name": "Week 1 quiz",
-     "week": 32,
+     "week": 35,
      "unit_week": 1,
      "block": "Geometry",
      "subtitle": "Geometry",
-     "paper": "quiz-g3-essential/w32.pdf",
-     "key": "quiz-g3-essential/w32-key.pdf",
-     "html": "quiz-g3-essential/w32.html",
-     "key_html": "quiz-g3-essential/w32-key.html",
+     "paper": "quiz-g3-essential/w35.pdf",
+     "key": "quiz-g3-essential/w35-key.pdf",
+     "html": "quiz-g3-essential/w35.html",
+     "key_html": "quiz-g3-essential/w35-key.html",
      "pages": 2,
      "minutes": 6,
      "merged_weeks": [],
@@ -8485,43 +9083,43 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-g3-essential W32",
+        "where": "quiz-g3-essential W35",
         "rule": "balance",
         "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
        },
        {
         "level": "WARN",
-        "where": "quiz-g3-essential W32",
+        "where": "quiz-g3-essential W35",
         "rule": "count",
         "msg": "4 questions (aim 7)"
        },
        {
         "level": "WARN",
-        "where": "quiz-g3-essential W32 1",
+        "where": "quiz-g3-essential W35 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-g3-essential W32 1",
+        "where": "quiz-g3-essential W35 1",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
-        "where": "quiz-g3-essential W32 2",
+        "where": "quiz-g3-essential W35 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-g3-essential W32 3",
+        "where": "quiz-g3-essential W35 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-g3-essential W32 4",
+        "where": "quiz-g3-essential W35 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -8531,7 +9129,7 @@
      },
      "items": [
       {
-       "id": "quiz-g3-essential-w32-1",
+       "id": "quiz-g3-essential-w35-1",
        "n": 1,
        "section": "week",
        "review_of": null,
@@ -8564,7 +9162,7 @@
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
         "slug": "g3-triangles",
-        "week": "W32",
+        "week": "W35",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -8577,43 +9175,35 @@
        }
       },
       {
-       "id": "quiz-g3-essential-w32-2",
+       "id": "quiz-g3-essential-w35-2",
        "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
         "3.G.A.1"
        ],
-       "prompt": "Luay says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
-       "form_prompt": "Luay says: “It has 4 equal sides, so it is a square.” True or False? (a) ___ Explain. It is a (b) ___. It has no right angles. Type the answers in order, with a ; between them.",
-       "form": "as on paper",
+       "prompt": "Write 2 attributes of this shape.",
+       "form_prompt": "Write 2 attributes of this shape. It has (a) ___ sides. It has (b) ___ pair of parallel sides. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "False; rhombus",
+       "answer": "4; 1",
        "accept": [
-        "False; rhombus",
-        "false; rhombus",
-        "F; rhombus",
-        "False; parallelogram",
-        "false; parallelogram",
-        "False, rhombus",
-        "false, rhombus",
-        "F, rhombus",
-        "False, parallelogram",
-        "false, parallelogram"
+        "4; 1",
+        "4, 1"
        ],
-       "paper_answer": "False",
-       "answer_full": "False. It is a rhombus.",
+       "paper_answer": "4 sides; 1 pair of parallel sides",
+       "answer_full": "4 sides; 1 pair of parallel sides",
        "points": 1,
-       "help": "Luay says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
-       "read_aloud": "Luay says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
+       "help": "Write 2 attributes of this shape.",
+       "read_aloud": "Write 2 attributes of this shape.",
        "model_boxes": false,
-       "answer_line": "True False It is a ___ . It has no right angles.",
-       "scoring": "auto",
+       "answer_line": "It has ___ sides. It has ___ pair of parallel sides.",
+       "scoring": "teacher",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-g3-essential/w32.html",
+        "html": "quiz-g3-essential/w35.html",
         "cell": "youdo-1"
        },
        "source_lesson": {
@@ -8621,64 +9211,9 @@
         "title": "Quadrilaterals",
         "url": "/lessons/g3-quadrilaterals/",
         "slug": "g3-quadrilaterals",
-        "week": "W32",
-        "problem": "You Do 6",
+        "week": "W35",
+        "problem": "You Do 5",
         "helper": "qshape"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-essential-w32-3",
-       "n": 3,
-       "section": "review",
-       "review_of": {
-        "week": 30,
-        "gap": 2,
-        "lesson": "G3_Polygons"
-       },
-       "ccss": [
-        "3.G.A.1"
-       ],
-       "prompt": "A polygon has 8 sides. What is it? Circle.",
-       "form_prompt": "A polygon has 8 sides. What is it? Circle.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) hexagon",
-        "b) octagon",
-        "c) pentagon"
-       ],
-       "answer": "b) octagon",
-       "accept": [
-        "b) octagon",
-        "b",
-        "octagon"
-       ],
-       "paper_answer": "b) octagon",
-       "answer_full": "b) octagon",
-       "points": 1,
-       "help": "A polygon has 8 sides. What is it? Circle. Is it a) hexagon, b) octagon or c) pentagon?",
-       "read_aloud": "A polygon has 8 sides. What is it? Circle. Is it a) hexagon, b) octagon or c) pentagon?",
-       "model_boxes": false,
-       "answer_line": "a) hexagon b) octagon c) pentagon",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G3_Polygons",
-        "title": "Polygons",
-        "url": "/lessons/g3-polygons/",
-        "slug": "g3-polygons",
-        "week": "W30",
-        "problem": "You Do 4",
-        "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -8689,48 +9224,100 @@
        }
       },
       {
-       "id": "quiz-g3-essential-w32-4",
-       "n": 4,
+       "id": "quiz-g3-essential-w35-3",
+       "n": 3,
        "section": "review",
        "review_of": {
-        "week": 27,
-        "gap": 5,
-        "lesson": "G2_Hours_and_minutes_use_start_and_end_times"
+        "week": 33,
+        "gap": 2,
+        "lesson": "G3_Polygons"
        },
        "ccss": [
-        "3.MD.A.1"
+        "3.MD.D.8"
        ],
-       "prompt": "Find the duration. Use the time line.",
-       "form_prompt": "Find the duration. Use the time line. From 7:40 to 8:15 is ___ minutes.",
+       "prompt": "A regular pentagon has sides of 5 cm. Find the perimeter.",
+       "form_prompt": "A regular pentagon has sides of 5 cm. Find the perimeter. ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "35",
+       "answer": "25",
        "accept": [
-        "35"
+        "25"
        ],
-       "paper_answer": "35",
-       "answer_full": "35 (20 + 15)",
+       "paper_answer": "25",
+       "answer_full": "25",
        "points": 1,
-       "help": "Find the duration. Use the time line.",
-       "read_aloud": "Find the duration. Use the time line.",
+       "help": "A regular pentagon has sides of 5 cm. Find the perimeter. How many cm?",
+       "read_aloud": "A regular pentagon has sides of 5 cm. Find the perimeter. How many cm?",
        "model_boxes": false,
-       "answer_line": "From 7:40 to 8:15 is ___ minutes.",
+       "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-g3-essential/w32.html",
+        "html": "quiz-g3-essential/w35.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G3_Polygons",
+        "title": "Polygons",
+        "url": "/lessons/g3-polygons/",
+        "slug": "g3-polygons",
+        "week": "W33",
+        "problem": "Exit ticket 2",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w35-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 31,
+        "gap": 4,
+        "lesson": "G3_Interpret_charts"
+       },
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many more children chose dates than pears?",
+       "form_prompt": "How many more children chose dates than pears? ___ more children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "How many more children chose dates than pears?",
+       "read_aloud": "How many more children chose dates than pears?",
+       "model_boxes": false,
+       "answer_line": "___ more children",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w35.html",
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G2_Hours_and_minutes_use_start_and_end_times",
-        "title": "Hours and minutes - use start and end times",
-        "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
-        "slug": "g2-hours-and-minutes-use-start-and-end-times",
-        "week": "W27",
-        "problem": "You Do 4",
-        "helper": "tline"
+        "id": "G3_Interpret_charts",
+        "title": "Interpret charts",
+        "url": "/lessons/g3-interpret-charts/",
+        "slug": "g3-interpret-charts",
+        "week": "W31",
+        "problem": "You Do 6",
+        "helper": "picgraph"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",

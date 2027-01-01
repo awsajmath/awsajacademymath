@@ -3,8 +3,8 @@
  "scripts": {
   "135202aaf1": "*Divide undoes* multiply. / 6 × [8] = 48. | 48 ÷ 6 = [8].",
   "90baf978ec": "6 rows of 6 / make a *square*. | 6 × 6 = [36].",
-  "4ebba7e6ee": "Angles on a *straight line* / make 180°. | 180 − 60 = [120]. / [120] − 5 = [115].",
-  "3b73e80f6e": "I multiply *each place*, / then add. | [4,000] + [800] + [20] / = [4,820].",
+  "4ebba7e6ee": "Angles on a *straight line* / make 180°. | 180 − 5 = [175]. / [175] − 60 = [115]. / 180 − 65 = [115].",
+  "3b73e80f6e": "I multiply *each place*, / then add. | [4,000] + [800] + [20] / = [4,820]. / 1,205 × 4 = [4,820].",
   "b9929393c6": "*Divide* is sharing equally. / How many 5s make 30? | 30 ÷ 5 = [6].",
   "eafe843859": "I *count* each square / along the long side. | The long side / is [4] squares.",
   "f41a57f6da": "*Half* of 14 is [7]. / Half of 1 is [0.5]. | 15 ÷ 2 = [7.5].",
@@ -26,6 +26,10 @@
   "85f159deeb": "A scale drawing / changes *both sides* / the same way. | [B], [C] and [E] / are scale drawings. / [D] is stretched.",
   "623afbb256": "*Half squares* are [fine]. | 3 ÷ 2 is / [1 and 1 half] squares. / It is [false].",
   "567303ce40": "Each square / *represents* 2 m. | 6 × 2 = [12] m. / 4 × 2 = [8] m.",
-  "cfa2c4b4b3": "Each square / *represents* 6 m. | 7 × 6 = [42]. / I circle [c) 42 m]."
+  "cfa2c4b4b3": "Each square / *represents* 6 m. | 7 × 6 = [42]. / I circle [c) 42 m].",
+  "8052286564": "Each square / *represents* 3 cm. | 30 ÷ 3 = [10]. / 6 ÷ 3 = [2]. / [10] squares by [2] squares.",
+  "c601d4944e": "Find how many squares / are in the perimeter. | [4] squares by [2] squares",
+  "dab8cbe520": "Divide the real length / by the meters for 1 square. | 1 square is [2] m: / draw [6] squares",
+  "43ff1d7a48": "Each square / *represents* 3 m. | 6 × 3 = [18] m. / 9 ÷ 3 = [3] squares."
  }
 }

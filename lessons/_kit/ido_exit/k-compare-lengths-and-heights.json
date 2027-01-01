@@ -1,0 +1,110 @@
+{
+ "id": "K_Compare_lengths_and_heights",
+ "module": "k_compare_lengths_and_heights",
+ "gap": "The Exit asks students to circle all the words (short, light, small) for 1 of 2 things. The I Do problems only ask for 1 word or 1 name.",
+ "new": {
+  "ido-1": {
+   "show": {
+    "v": [],
+    "pick": [
+     0,
+     2,
+     4
+    ]
+   },
+   "item": "dict(wide=True, prompt=\"Circle all the words for the tree. Look at the flower next to it.\", svg=tall([(\"tree\", \"tree\", 230), (\"flower\", \"flower\", 74)], gap=70), work=f'<p class=\"frame\">{pick(\"tall\", \"short\", \"heavy\")}</p><p class=\"frame\">{pick(\"light\", \"large\", \"small\")}</p>', a=\"tall, heavy, large\", notes=\"More than 1 word can fit. The tree is taller than the flower. The flower is shorter.\")",
+   "g": {
+    "intro": "In this problem we find all the words for a tree.",
+    "teach": "More than 1 word can fit. The tree is tall, heavy and large. It is taller than the flower.",
+    "how": [
+     "Look at the tree. Look at the flower.",
+     "Read each word. Ask, does it fit the tree?",
+     "Circle every word that fits: tall, heavy, large."
+    ],
+    "say": "*More* than 1 word can fit. | The tree is [tall], / [heavy] and [large]. | The tree is taller / than the flower.",
+    "tier": "Start with 2 words: tall or short? Point to the tree. Then do heavy or light.",
+    "watch": "Circling only tall. Response: “Good. Now read the next word. Does it fit too?”",
+    "concrete": [
+     "Stand a tall bottle of water and a small paper flower on the floor.",
+     "Look at the tops. Say tall or short.",
+     "Lift each one. Say heavy or light."
+    ],
+    "visual": [
+     "Point to the floor line, then to the top of the tree and the top of the flower.",
+     "Read each word. Nod for yes. Shake your head for no.",
+     "Circle each yes word."
+    ],
+    "words": "I do not stop at 1 word. I check every word.",
+    "best": [
+     {
+      "k": "sorter",
+      "items": [
+       "tall",
+       "short",
+       "heavy",
+       "light",
+       "large",
+       "small"
+      ],
+      "groups": [
+       "fits the tree",
+       "does not fit"
+      ],
+      "answers": [
+       0,
+       1,
+       0,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "k": "unitmeasure",
+      "mode": "height",
+      "items": [
+       {
+        "name": "tree",
+        "len": 9,
+        "color": "red"
+       },
+       {
+        "name": "flower",
+        "len": 3,
+        "color": "blue"
+       }
+      ]
+     },
+     {
+      "k": "compare",
+      "a": 9,
+      "b": 3
+     }
+    ]
+   },
+   "g3": {
+    "say": "I check every word. More than 1 word can fit.",
+    "ask": "Which words fit the tree?",
+    "right": "tall, heavy, large",
+    "mistake": "Circles only tall: stops after 1 word."
+   },
+   "steps": {
+    "goal": "We find: all the words for the tree.",
+    "steps": [
+     "Look at the tree and the flower.",
+     "Tall or short? The tree is tall.",
+     "Heavy or light? The tree is heavy.",
+     "Large or small? The tree is large.",
+     "So circle tall, heavy and large."
+    ],
+    "why": "More than 1 word can fit. Next to the flower, the tree is tall, heavy and large.",
+    "say": [
+     "More than 1 word can fit.",
+     "The tree is tall, heavy and large."
+    ],
+    "answer": "The tree is tall, heavy and large."
+   },
+   "materials": "1 tall bottle of water, 1 small paper flower"
+  }
+ }
+}

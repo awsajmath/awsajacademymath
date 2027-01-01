@@ -62,6 +62,7 @@
   "answer": "10 × 3 = 30."
  },
  "warm-1": {
+  "asks": {"n": 5, "1": "Which number has the short hand gone past?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",
@@ -79,6 +80,7 @@
   "answer": "The time is half past 6. Circle half past 6."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Does each dot have a partner?"},
   "goal": "We decide: is 18 odd or even.",
   "steps": [
    "Draw 18 dots in pairs: 2 in each column.",
@@ -97,6 +99,7 @@
   "keep": [{"k": "arr", "r": 2, "c": 9, "as": "dot"}, {"k": "arr", "r": 2, "c": 9, "as": "dot", "hc": [0, 1, 2, 3, 4, 5, 6, 7, 8]}, {"k": "arr", "r": 2, "c": 9, "as": "dot", "hc": [0, 1, 2, 3, 4, 5, 6, 7, 8]}, {"k": "arr", "r": 2, "c": 9, "as": "dot", "hc": [0, 1, 2, 3, 4, 5, 6, 7, 8]}]
  },
  "exit-1": {
+  "asks": {"n": 6, "5": "1 dot is left over. Is the number odd or even?"},
   "goal": "We decide: is a number that ends in 5 odd or even.",
   "steps": [
    "The number ends in 5. The ones digit is 5.",
@@ -115,6 +118,7 @@
   "keep": [-1, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["?", "5"]], {"hl": 1}]]}, {"k": "gk", "p": [["grp", 5, 2, {"k": "ring"}], ["t", "1 ten = 5 pairs", "k", 26]]}, 1, {"k": "gk", "p": [["row", ["grp", 2, 2, {"k": "ring"}], ["cu", [[1, "b"]], {}]], ["t", "1 dot left over", "k", 26]]}, {"k": "gk", "p": [["cu", [[3, "r"], [2, "b"]], {"per": 3}], ["t", "1 dot left over", "k", 26], ["opt", [["odd", "now"], ["even", "dim"]], {"z": 34}]]}]
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Does every dot have a partner?"},
   "goal": "We decide: is 12 odd or even.",
   "steps": [
    "Draw 12 dots in pairs: 2 in each column.",
@@ -132,6 +136,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["cu", [[6, "r"], [6, "b"]], {"per": 6}], ["t", "0 dots left over", "k", 26], ["opt", [["odd", "dim"], ["even", "now"]], {"z": 34}]]}]
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "How many dots are left over?"},
   "goal": "We decide: is 13 odd or even.",
   "steps": [
    "Draw 13 dots in pairs: 2 in each column.",
@@ -149,6 +154,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["cu", [[7, "r"], [6, "b"]], {"per": 7}], ["t", "1 dot left over", "k", 26], ["opt", [["odd", "now"], ["even", "dim"]], {"z": 34}]]}]
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "1 dot is left over. Is 9 odd or even?"},
   "goal": "We decide: is 9 odd or even.",
   "steps": [
    "Draw 9 dots in pairs: 2 in each column.",
@@ -166,6 +172,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["cu", [[5, "r"], [4, "b"]], {"per": 5}], ["t", "1 dot left over", "k", 26], ["opt", [["odd", "now"], ["even", "dim"]], {"z": 34}]]}]
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Look at the pairs. Is a dot left over?"},
   "goal": "We decide: is 16 odd or even.",
   "steps": [
    "Draw 16 dots in pairs: 2 in each column.",
@@ -183,6 +190,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["cu", [[8, "r"], [8, "b"]], {"per": 8}], ["t", "0 dots left over", "k", 26], ["opt", [["odd", "dim"], ["even", "now"]], {"z": 34}]]}]
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "No dot is left over. Is 8 odd or even?"},
   "goal": "We decide: is 8 odd or even.",
   "steps": [
    "Draw 8 dots in pairs: 2 in each column.",
@@ -200,6 +208,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["t", "0 dots left over", "k", 26], ["opt", [["odd", "dim"], ["even", "now"]], {"z": 34}]]}]
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Can all 11 dots make pairs?"},
   "goal": "We decide: is 11 odd or even.",
   "steps": [
    "Draw 11 dots in pairs: 2 in each column.",
@@ -217,6 +226,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["cu", [[6, "r"], [5, "b"]], {"per": 6}], ["t", "1 dot left over", "k", 26], ["opt", [["odd", "now"], ["even", "dim"]], {"z": 34}]]}]
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Can all 10 dots make pairs?"},
   "goal": "We decide: is 10 odd or even.",
   "steps": [
    "Draw 10 dots in pairs: 2 in each column.",
@@ -234,6 +244,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["cu", [[5, "r"], [5, "b"]], {"per": 5}], ["t", "0 dots left over", "k", 26], ["opt", [["odd", "dim"], ["even", "now"]], {"z": 34}]]}]
  },
  "ido-2": {
+  "asks": {"n": 5, "3": "Make pairs with 8 dots. Is a dot left over?"},
   "goal": "We decide: is 38 odd or even.",
   "steps": [
    "Look at the ones digit of 38. It is 8.",
@@ -252,6 +263,7 @@
   "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "8"]], {"hl": 1}]]}, {"k": "gk", "p": [["grp", 5, 2, {"k": "ring"}], ["t", "1 ten = 5 pairs", "k", 26]]}, 1, {"k": "gk", "p": [["grp", 4, 2, {"k": "ring"}], ["t", "0 dots left over", "k", 26]]}, {"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["t", "0 dots left over", "k", 26], ["opt", [["odd", "dim"], ["even", "now"]], {"z": 34}]]}]
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "Make pairs with 5 dots. How many are left over?"},
   "goal": "We find: the ones digit of 45. We decide: odd or even.",
   "steps": [
    "Look at the ones digit of 45. It is 5.",
@@ -270,24 +282,24 @@
   "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["4", "5"]], {"hl": 1}]]}, {"k": "gk", "p": [["grp", 5, 2, {"k": "ring"}], ["t", "1 ten = 5 pairs", "k", 26]]}, 1, {"k": "gk", "p": [["row", ["grp", 2, 2, {"k": "ring"}], ["cu", [[1, "b"]], {}]], ["t", "1 dot left over", "k", 26]]}, {"k": "gk", "p": [["cu", [[3, "r"], [2, "b"]], {"per": 3}], ["t", "1 dot left over", "k", 26], ["opt", [["odd", "now"], ["even", "dim"]], {"z": 34}]]}]
  },
  "youdo-6": {
-  "goal": "We decide: is the number odd or even?",
+  "asks": {"n": 4, "0": "Which cards can go in the ones place?"},
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Look at the ones digit: 6.",
-   "The tens are always in pairs.",
-   "Draw 6 dots in pairs. Draw a loop around each pair.",
-   "No dot is left over.",
-   "So the number is even."
+   "The ones digit must be even: 2 or 4.",
+   "2 in the ones: 12 and 42.",
+   "4 in the ones: 14 and 24.",
+   "So the even numbers are 12, 14, 24 and 42."
   ],
-  "why": "The tens are always in pairs. Only the ones digit can leave 1 over.",
+  "why": "The ones digit tells if a number is even.",
   "say": [
    "Look at the ones digit.",
-   "The ones digit is 6.",
-   "The number is even."
+   "12, 14, 24, 42"
   ],
-  "answer": "Even. The ones digit is 6.",
-  "keep": [-1, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["?", "6"]], {"hl": 1}]]}, {"k": "gk", "p": [["grp", 5, 2, {"k": "ring"}], ["t", "1 ten = 5 pairs", "k", 26]]}, 1, {"k": "gk", "p": [["grp", 3, 2, {"k": "ring"}], ["t", "0 dots left over", "k", 26]]}, {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["t", "0 dots left over", "k", 26], ["opt", [["odd", "dim"], ["even", "now"]], {"z": 34}]]}]
+  "answer": "12, 14, 24, 42. 4 numbers. 21 and 41 are odd.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?, ?, ?, ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?, ?, ?, ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["12, ?, ?, 42"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["12, 14, 24, 42"]}]]}
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Look at the ones: 22 and 27. Which is odd?"},
   "goal": "We find: the odd numbers.",
   "steps": [
    "Look at the ones digit of each number. The tens are always in pairs.",
@@ -306,6 +318,7 @@
   "seePics": [-1, {"k": "gk", "p": [["tbl", [["", "ones digit"], ["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]]]]}, {"k": "gk", "p": [["tbl", [["", "ones digit"], ["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]], {"hl": [[2, 0], [2, 1]]}], ["opt", ["5", "10", "13", "22", "27"], {"z": 26}]]}]
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Which are even: 12, 15 or 26?"},
   "goal": "We find: the even numbers.",
   "steps": [
    "Look at the ones digit of each number. The tens are always in pairs.",
@@ -338,6 +351,7 @@
   "answer": "2 + 2 + 2 = 6."
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Which ones digits do even numbers have?"},
   "goal": "We decide: is 70 odd?",
   "steps": [
    "The ones digit of 70 is 0.",
@@ -370,20 +384,22 @@
   "answer": "The next 2 even numbers are 18 and 20."
  },
  "youdo-7": {
-  "goal": "We find: 3 + 5, and is it odd or even?",
+  "asks": {"n": 4, "1": "How many shoes are in 6 pairs?"},
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Start at 3. Count on 5 to 8.",
-   "3 has 1 left over. 5 has 1 left over.",
-   "The 2 left-overs make a pair. Nothing is left over.",
-   "So 3 + 5 = 8, and 8 is even."
+   "A pair is 2 shoes, so the number is even.",
+   "Draw 6 pairs. Count in 2s: 12.",
+   "12 is in the numbers from 11 to 19.",
+   "So there could be 12 shoes. There are other ways too."
   ],
-  "why": "Two odd left-overs make 1 new pair.",
+  "why": "An even number makes groups of 2 with none left.",
   "say": [
-   "3 + 5 = 8.",
-   "8 makes 4 pairs.",
-   "8 is even."
+   "A pair is 2 shoes.",
+   "No shoe is left.",
+   "12 shoes = 6 pairs"
   ],
-  "answer": "3 + 5 = 8, and 8 is even."
+  "answer": "12 shoes = 6 pairs · 14 shoes = 7 pairs · 18 shoes = 9 pairs. 16 shoes also works. It is 8 pairs.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? shoes = ? pairs"]}]], "write": [[{"k": "pad", "h": 224, "marks": [["oval", 28, 6, 164, 84, "b"], ["paint", "M50 32h20q4 14 22 16q10 2 10 14h-52z", "b"], ["paint", "M122 32h20q4 14 22 16q10 2 10 14h-52z", "b"]]}, {"k": "eq", "rows": ["? shoes = ? pairs"]}], [{"k": "pad", "h": 224, "marks": [["oval", 28, 6, 164, 84, "b"], ["paint", "M50 32h20q4 14 22 16q10 2 10 14h-52z", "b"], ["paint", "M122 32h20q4 14 22 16q10 2 10 14h-52z", "b"], ["oval", 238, 6, 164, 84, "b"], ["paint", "M260 32h20q4 14 22 16q10 2 10 14h-52z", "b"], ["paint", "M332 32h20q4 14 22 16q10 2 10 14h-52z", "b"], ["oval", 448, 6, 164, 84, "b"], ["paint", "M470 32h20q4 14 22 16q10 2 10 14h-52z", "b"], ["paint", "M542 32h20q4 14 22 16q10 2 10 14h-52z", "b"], ["oval", 28, 116, 164, 84, "b"], ["paint", "M50 142h20q4 14 22 16q10 2 10 14h-52z", "b"], ["paint", "M122 142h20q4 14 22 16q10 2 10 14h-52z", "b"], ["oval", 238, 116, 164, 84, "b"], ["paint", "M260 142h20q4 14 22 16q10 2 10 14h-52z", "b"], ["paint", "M332 142h20q4 14 22 16q10 2 10 14h-52z", "b"], ["oval", 448, 116, 164, 84, "b"], ["paint", "M470 142h20q4 14 22 16q10 2 10 14h-52z", "b"], ["paint", "M542 142h20q4 14 22 16q10 2 10 14h-52z", "b"], ["t", 200, 76, "2", "k", 28], ["t", 410, 76, "4", "k", 28], ["t", 624, 76, "6", "k", 28], ["t", 200, 186, "8", "k", 28], ["t", 410, 186, "10", "k", 28], ["t", 624, 186, "12", "k", 28]]}, {"k": "eq", "rows": ["12 shoes = 6 pairs"]}], [{"k": "pad", "h": 224, "marks": [["oval", 28, 6, 164, 84, "b"], ["paint", "M50 32h20q4 14 22 16q10 2 10 14h-52z", "b"], ["paint", "M122 32h20q4 14 22 16q10 2 10 14h-52z", "b"], ["oval", 238, 6, 164, 84, "b"], ["paint", "M260 32h20q4 14 22 16q10 2 10 14h-52z", "b"], ["paint", "M332 32h20q4 14 22 16q10 2 10 14h-52z", "b"], ["oval", 448, 6, 164, 84, "b"], ["paint", "M470 32h20q4 14 22 16q10 2 10 14h-52z", "b"], ["paint", "M542 32h20q4 14 22 16q10 2 10 14h-52z", "b"], ["oval", 28, 116, 164, 84, "b"], ["paint", "M50 142h20q4 14 22 16q10 2 10 14h-52z", "b"], ["paint", "M122 142h20q4 14 22 16q10 2 10 14h-52z", "b"], ["oval", 238, 116, 164, 84, "b"], ["paint", "M260 142h20q4 14 22 16q10 2 10 14h-52z", "b"], ["paint", "M332 142h20q4 14 22 16q10 2 10 14h-52z", "b"], ["oval", 448, 116, 164, 84, "b"], ["paint", "M470 142h20q4 14 22 16q10 2 10 14h-52z", "b"], ["paint", "M542 142h20q4 14 22 16q10 2 10 14h-52z", "b"]]}, {"k": "eq", "rows": ["12 shoes = 6 pairs"]}], [{"k": "pad", "h": 224, "marks": [["oval", 28, 6, 164, 84, "b"], ["paint", "M50 32h20q4 14 22 16q10 2 10 14h-52z", "b"], ["paint", "M122 32h20q4 14 22 16q10 2 10 14h-52z", "b"], ["oval", 238, 6, 164, 84, "b"], ["paint", "M260 32h20q4 14 22 16q10 2 10 14h-52z", "b"], ["paint", "M332 32h20q4 14 22 16q10 2 10 14h-52z", "b"], ["oval", 448, 6, 164, 84, "b"], ["paint", "M470 32h20q4 14 22 16q10 2 10 14h-52z", "b"], ["paint", "M542 32h20q4 14 22 16q10 2 10 14h-52z", "b"], ["oval", 28, 116, 164, 84, "b"], ["paint", "M50 142h20q4 14 22 16q10 2 10 14h-52z", "b"], ["paint", "M122 142h20q4 14 22 16q10 2 10 14h-52z", "b"], ["oval", 238, 116, 164, 84, "b"], ["paint", "M260 142h20q4 14 22 16q10 2 10 14h-52z", "b"], ["paint", "M332 142h20q4 14 22 16q10 2 10 14h-52z", "b"], ["oval", 448, 116, 164, 84, "b"], ["paint", "M470 142h20q4 14 22 16q10 2 10 14h-52z", "b"], ["paint", "M542 142h20q4 14 22 16q10 2 10 14h-52z", "b"]]}, {"k": "eq", "rows": ["12 shoes = 6 pairs", "14 shoes = 7 pairs", "18 shoes = 9 pairs"]}]]}
  },
  "warm-2": {
   "goal": "We find: how many dirhams there are.",

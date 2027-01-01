@@ -313,3 +313,10 @@ def lessons():
     from benchmark import TYPES          # compare with 1/2 and with 1 (Tim, 23 Dec: both added to this lesson)
     I_ = index(); o = {s: fracmul.lesson(s, C, L, I_[s]) for s, (C, L) in EQV.items()}
     o.update({s: lesson(s, L, I_[s]) for s, L in CMP.items()}); o['g4-compare-fractions-less-than-1']['types'] += TYPES; return o
+
+
+# ------------------------------------------------------------------ the skill pages (skill.py): new problems for each type
+def skill_more():
+    from benchmark import halfq, oneq
+    return {'g4-compare-fractions-less-than-1': [[], [], [], [halfq(a, b) for a, b in (((1, 4), (4, 6)), ((5, 8), (2, 5)), ((3, 8), (6, 12)), ((7, 10), (4, 9)), ((5, 10), (3, 5)), ((2, 8), (4, 5)), ((8, 12), (3, 6)), ((1, 3), (6, 8)))],
+                                                 [oneq(a, b) for a, b in (((2, 3), (3, 4)), ((7, 8), (5, 6)), ((9, 10), (4, 5)), ((8, 10), (5, 6)), ((4, 5), (11, 12)), ((6, 8), (4, 5)), ((8, 9), (9, 10)), ((3, 5), (6, 8)))]]}

@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 5, "3": "Is 27 in the 3 times table? Is it prime?"},
   "goal": "We decide: which number is prime?",
   "steps": [
    "A prime has exactly 2 factors: 1 and itself.",
@@ -39,6 +40,7 @@
   "answer": "81 ÷ 9 = 9."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,850 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 8.",
@@ -57,7 +59,7 @@
   "answer": "4,850 rounds to 4,900."
  },
  "warm-3": {
-  "goal": "We find: 7,003 − 2,648 = .",
+  "goal": "We find: 7,003 − 2,648 = ?",
   "steps": [
    "Write 7,003 over 2,648. Ones: 3 − 8? No tens or hundreds.",
    "Exchange 1 thousand for 10 hundreds, then 1 hundred for 10 tens.",
@@ -93,6 +95,7 @@
   "answer": "Double 9 is 18."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Which comes first without ( ): × or +?"},
   "goal": "We find: an expression for 'add 9 and 6, then multiply by 5'.",
   "steps": [
    "Step 1: add 9 and 6: 9 + 6.",
@@ -108,9 +111,10 @@
   ],
   "answer": "5 × (9 + 6).",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [[{"k": "own", "marks": [["ring", 1, 1, 212, 53]]}, {"k": "eq", "rows": ["9 + 6"], "size": 36}], [{"k": "own", "marks": [["ring", 1, 80, 212, 53]]}, {"k": "eq", "rows": ["9 + 6      × 5"], "size": 36}], [{"k": "own", "marks": [["ring", 1, 1, 212, 53]]}, {"k": "eq", "rows": ["(9 + 6)      × 5"], "size": 36}], [{"k": "own"}, {"k": "gk", "p": [["eq", "{b:5 × (9 + 6)}", 44]]}]]
+  "keep": [[{"k": "eq", "rows": ["[add 9 and 6], then multiply by 5"], "size": 30}, {"k": "eq", "rows": ["9 + 6"], "size": 36}], [{"k": "eq", "rows": ["add 9 and 6, [then multiply by 5]"], "size": 30}, {"k": "eq", "rows": ["9 + 6      × 5"], "size": 36}], [{"k": "eq", "rows": ["[add 9 and 6], then multiply by 5"], "size": 30}, {"k": "eq", "rows": ["(9 + 6)      × 5"], "size": 36}], [{"k": "eq", "rows": ["add 9 and 6, then multiply by 5"], "size": 30}, {"k": "gk", "p": [["eq", "{b:5 × (9 + 6)}", 44]]}]]
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "× comes before +. How can we make 8 + 7 come first?"},
   "goal": "We find: an expression for 'add 8 and 7, then multiply by 2'.",
   "steps": [
    "Step 1: add 8 and 7: 8 + 7.",
@@ -129,6 +133,7 @@
   "makePics": [{"k": "gk", "p": [["grid", 15, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"], [6, 0, "r"], [7, 0, "r"], [8, 0, "b"], [9, 0, "b"], [10, 0, "b"], [11, 0, "b"], [12, 0, "b"], [13, 0, "b"], [14, 0, "b"]]}]]}, {"k": "gk", "p": [["grid", 15, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"], [6, 0, "r"], [7, 0, "r"], [8, 0, "b"], [9, 0, "b"], [10, 0, "b"], [11, 0, "b"], [12, 0, "b"], [13, 0, "b"], [14, 0, "b"]]}], ["grid", 15, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"], [6, 0, "r"], [7, 0, "r"], [8, 0, "b"], [9, 0, "b"], [10, 0, "b"], [11, 0, "b"], [12, 0, "b"], [13, 0, "b"], [14, 0, "b"]]}]]}, [{"k": "gk", "p": [["grid", 15, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"], [6, 0, "r"], [7, 0, "r"], [8, 0, "b"], [9, 0, "b"], [10, 0, "b"], [11, 0, "b"], [12, 0, "b"], [13, 0, "b"], [14, 0, "b"]]}], ["grid", 15, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "r"], [5, 0, "r"], [6, 0, "r"], [7, 0, "r"], [8, 0, "b"], [9, 0, "b"], [10, 0, "b"], [11, 0, "b"], [12, 0, "b"], [13, 0, "b"], [14, 0, "b"]]}]]}, {"k": "eq", "rows": ["First: ?", "Next: ?"], "size": 32}]]
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Which comes first without ( ): × or −?"},
   "goal": "We find: an expression for 'subtract 3 from 10, then multiply by 4'.",
   "steps": [
    "Step 1: subtract 3 from 10: 10 − 3.",
@@ -147,6 +152,7 @@
   "makePics": [{"k": "arr", "r": 1, "c": 10, "as": "cube", "xo": 3}, [{"k": "arr", "r": 1, "c": 10, "as": "cube", "xo": 3}, {"k": "arr", "r": 1, "c": 10, "as": "cube", "xo": 3}, {"k": "arr", "r": 1, "c": 10, "as": "cube", "xo": 3}, {"k": "arr", "r": 1, "c": 10, "as": "cube", "xo": 3}], [{"k": "arr", "r": 1, "c": 10, "as": "cube", "xo": 3}, {"k": "arr", "r": 1, "c": 10, "as": "cube", "xo": 3}, {"k": "arr", "r": 1, "c": 10, "as": "cube", "xo": 3}, {"k": "arr", "r": 1, "c": 10, "as": "cube", "xo": 3}, {"k": "eq", "rows": ["First: ?", "Next: ?"], "size": 32}]]
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "We must add first. Where do we put the ( )?"},
   "goal": "We find: an expression for 'add 6 and 9, then divide by 3'.",
   "steps": [
    "Step 1: add 6 and 9: 6 + 9.",
@@ -163,6 +169,7 @@
   "answer": "(6 + 9) ÷ 3."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "How can we show that 4 + 5 comes first?"},
   "goal": "We find: an expression for 'add 4 and 5, then multiply by 3'.",
   "steps": [
    "Step 1: add 4 and 5: 4 + 5.",
@@ -181,6 +188,7 @@
   "makePics": [{"k": "gk", "p": [["grid", 9, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"], [7, 0, "b"], [8, 0, "b"]]}]]}, {"k": "gk", "p": [["grid", 9, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"], [7, 0, "b"], [8, 0, "b"]]}], ["grid", 9, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"], [7, 0, "b"], [8, 0, "b"]]}], ["grid", 9, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"], [7, 0, "b"], [8, 0, "b"]]}]]}, [{"k": "gk", "p": [["grid", 9, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"], [7, 0, "b"], [8, 0, "b"]]}], ["grid", 9, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"], [7, 0, "b"], [8, 0, "b"]]}], ["grid", 9, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"], [7, 0, "b"], [8, 0, "b"]]}]]}, {"k": "eq", "rows": ["First: ?", "Next: ?"], "size": 32}]]
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "(9 − 2) comes first. How do we multiply it by 6?"},
   "goal": "We find: an expression for 'subtract 2 from 9, then multiply by 6'.",
   "steps": [
    "Step 1: subtract 2 from 9: 9 − 2.",
@@ -197,6 +205,7 @@
   "answer": "6 × (9 − 2)."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "What does 2 × (3,456 + 128) mean in groups?"},
   "goal": "We find: how many times as large 2 × (3,456 + 128) is.",
   "steps": [
    "Look inside the ( ): 3,456 + 128. It is the same in both.",
@@ -215,6 +224,7 @@
   "keep": [{"k": "eq", "rows": ["2 × [(3,456 + 128)]", "[3,456 + 128]"], "size": 36}, {"k": "bar", "rows": [{"parts": [[1, "3,456 + 128", "b"]], "lab": "( )"}]}, {"k": "bar", "rows": [{"parts": [[1, "3,456 + 128", "b"]], "lab": "( )"}, {"parts": [[1, "3,456 + 128", "b"], [1, "3,456 + 128", "b"]], "lab": "2 × ( )"}]}, [{"k": "bar", "rows": [{"parts": [[1, "3,456 + 128", "b"]], "lab": "( )"}, {"parts": [[1, "3,456 + 128", "b"], [1, "3,456 + 128", "b"]], "lab": "2 × ( )"}]}, {"k": "gk", "p": [["eq", "{b:2} times as large", 36]]}]]
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "What does 3 × mean here? How many groups?"},
   "goal": "We find: how many times as large 3 × (18,932 + 921) is.",
   "steps": [
    "Look inside the ( ): 18,932 + 921. It is the same in both.",
@@ -233,6 +243,7 @@
   "makePics": [[{"k": "gk", "p": [["row", ["grid", 1, 5, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"], [0, 4, "r"]]}], {"gap": 40}]]}, {"k": "eq", "rows": ["18,932 + 921"]}], [{"k": "gk", "p": [["row", ["grid", 1, 5, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "b"]]}], ["grid", 1, 5, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "b"]]}], ["grid", 1, 5, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "b"]]}], {"gap": 40}]]}, {"k": "eq", "rows": ["3 × (18,932 + 921)"]}], [{"k": "gk", "p": [["row", ["grid", 1, 5, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"], [0, 4, "r"]]}], ["grid", 1, 5, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "b"]]}], ["grid", 1, 5, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "b"]]}], ["grid", 1, 5, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "b"]]}], {"gap": 40}]]}, {"k": "eq", "rows": ["? times as large"]}]]
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How many groups of 2,345 + 678 does 4 × make?"},
   "goal": "We find: how many times as large 4 × (2,345 + 678) is.",
   "steps": [
    "Look inside the ( ): 2,345 + 678. It is the same in both.",
@@ -266,6 +277,7 @@
   "answer": "(5 + 7) × 2 = 24."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Look at 4 × 5 and 5 − 4. Do they add?"},
   "goal": "We find: which card is the sum of 4 and 5.",
   "steps": [
    "Sum means the total when we add.",
@@ -288,43 +300,25 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: one expression, and how many stickers each friend gets.",
+  "goal": "We find: 2 expressions for how many stickers each friend gets.",
   "steps": [
-   "First add: 12 + 8. Put it in parentheses: (12 + 8).",
-   "Then share among 4 friends: (12 + 8) ÷ 4.",
-   "Work out the parentheses first: 12 + 8 = 20.",
-   "So (12 + 8) ÷ 4 = 20 ÷ 4 = 5. Each friend gets 5 stickers."
+   "Choose how many more: 5.",
+   "10 + 5 = 15. This goes in the parentheses.",
+   "15 ÷ 5 = 3.",
+   "So (10 + 5) ÷ 5 = 3 for each friend."
   ],
-  "why": "Parentheses show that we add first. All the stickers are shared.",
+  "why": "The parentheses show what happens first.",
   "say": [
-   "Add first: 12 plus 8.",
-   "Then divide by 4.",
-   "Each friend gets 5."
+   "He gets more first.",
+   "That goes in the parentheses.",
+   "(10 + 5) ÷ 5",
+   "= 3 for each friend"
   ],
-  "answer": "(12 + 8) ÷ 4 = 5. Each friend gets 5 stickers.",
-  "pic": {
-   "fp": "uhkwlg",
-   "make": [
-    ["Take 12 cubes for the stickers. Take 8 more.", {"k": "arr", "r": 2, "c": 10, "as": "cube", "cuts": [6], "top": "12 and 8"}],
-    ["Push them together. Now there is one group of 20.", {"k": "arr", "r": 2, "c": 10, "as": "cube", "c1": "o", "top": "20"}],
-    ["Share the 20 cubes equally among 4 friends. How many does each friend get?", {"k": "grp", "n": 4, "as": "txt", "t": "?", "names": "friend", "each": 1}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 12, 8 more and 4 friends.", {"k": "story", "nums": ["12", "8 more", "4 friends"], "q": "How many stickers does each friend get?"}],
-    ["First Saad gets 8 more. Draw 12 and 8 together in one bar.", {"k": "bar", "rows": [{"parts": [[12, "12"], [8, "8", "g"]], "top": "all the stickers"}]}],
-    ["Then Saad shares all of them. Cut the same bar into 4 equal parts.", {"k": "bar", "rows": [{"parts": [[12, "12"], [8, "8", "g"]], "top": "all the stickers"}, {"n": [4, 5, "", "w"]}]}],
-    ["The adding comes first, before the sharing. Put ( ) around the adding.", [{"k": "bar", "rows": [{"parts": [[12, "12"], [8, "8", "g"]], "top": "all the stickers"}, {"n": [4, 5, "", "w"]}]}, {"k": "eq", "rows": ["( _ + _ )"]}]],
-    ["So write the expression. Then work out 1 of the 4 parts.", [{"k": "bar", "rows": [{"parts": [[12, "12"], [8, "8", "g"]], "top": "all the stickers"}, {"n": [4, 5, ["?", "", "", ""], "w"]}]}, {"k": "eq", "rows": ["( _ + _ ) ?"]}]]
-   ],
-   "write": [
-    [{"k": "bar", "rows": [{"parts": [[12, "12"], [8, "8", "g"]], "top": "all the stickers"}]}, {"k": "gk", "p": [["eq", "(12 + 8)", 36]]}],
-    [{"k": "bar", "rows": [{"parts": [[12, "12"], [8, "8", "g"]], "top": "all the stickers"}, {"n": [4, 5, "", "w"]}]}, {"k": "gk", "p": [["eq", "(12 + 8) ÷ 4", 36]]}],
-    [{"k": "bar", "rows": [{"parts": [[12, "12"], [8, "8", "g"]], "top": "20"}, {"n": [4, 5, "", "w"]}]}, {"k": "gk", "p": [["eq", "(12 + 8) ÷ 4", 36]]}],
-    [{"k": "bar", "rows": [{"parts": [[12, "12"], [8, "8", "g"]], "top": "20"}, {"n": [4, 5, ["5", "5", "5", "5"], "w"]}]}, {"k": "gk", "p": [["eq", "(12 + 8) ÷ 4 = {b:5}", 36]]}]
-   ]
-  }
+  "answer": "(10 + 5) ÷ 5 = 3 for each friend · (10 + 15) ÷ 5 = 5 for each friend. He can get 5, 10, 15 or 20 more, and so on.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["(10 + 5) ÷ 5 = ? for each friend"]}]], "write": [{"k": "eq", "rows": ["(10 + 5) ÷ 5 = ? for each friend"]}, {"k": "eq", "rows": ["(10 + 5) ÷ 5 = ? for each friend"]}, {"k": "eq", "rows": ["(10 + 5) ÷ 5 = 3 for each friend"]}, {"k": "eq", "rows": ["(10 + 5) ÷ 5 = 3 for each friend", "(10 + 15) ÷ 5 = 5 for each friend"]}]}
  },
  "youdo-7": {
+  "asks": {"n": 3, "1": "Do we add 3 or multiply by 3 to get 3 times as large?"},
   "goal": "We decide: is (1,250 + 375) + 3 three times as large as 1,250 + 375?",
   "steps": [
    "+ 3 makes the number only 3 greater.",
@@ -358,6 +352,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Look at A. Does it subtract first or multiply first?"},
   "goal": "We decide: which words match 5 × (12 − 4)?",
   "steps": [
    "The part in ( ) comes first: 12 − 4. Say: subtract 4 from 12.",
@@ -390,6 +385,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "What does ÷ 2 do to 562 + 438?"},
   "goal": "We decide: how big is (562 + 438) ÷ 2 next to 562 + 438?",
   "steps": [
    "Both have 562 + 438. This part is the same.",
@@ -421,6 +417,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Look at A. Does it double the whole sum?"},
   "goal": "We decide: which expression means the sum of 20 and 30, then double it?",
   "steps": [
    "The sum of 20 and 30 is done first: (20 + 30).",
@@ -454,6 +451,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "How do we say 15 − 6 with the word \"subtract\"?"},
   "goal": "We find: the words for (15 − 6) × 2.",
   "steps": [
    "The part in ( ) comes first: 15 − 6.",
@@ -485,6 +483,7 @@
   "fill": ["6", "15", "2"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "Which is more: 7 groups or 5 groups of the same number?"},
   "goal": "We decide: which is larger, A or B?",
   "steps": [
    "Inside the ( ) both have 48 + 25. This is the same.",
@@ -515,5 +514,23 @@
     ["So circle the one that is larger, A or B. Say how you know.", {"k": "own", "crop": [-40, 0, 312, 160], "marks": [["t", -18, 38, "A", "r", 40], ["t", -18, 124, "B", "r", 40]]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "All 3 expressions have the same (48 + 25).",
+   "So compare how many groups there are.",
+   "The number must be more than 3 and less than 8.",
+   "So the numbers are 4, 5, 6 and 7."
+  ],
+  "why": "More groups of the same amount make a larger total.",
+  "say": [
+   "The parentheses are the same.",
+   "Look at the first numbers.",
+   "The numbers are 4,",
+   "5, 6 and 7."
+  ],
+  "answer": "4, 5, 6 and 7. There are 4 numbers.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 × (48 + 25) < ? × (48 + 25) < 8 × (48 + 25)"]}]], "write": [{"k": "eq", "rows": ["3 × (48 + 25) < ? × (48 + 25) < 8 × (48 + 25)"]}, {"k": "eq", "rows": ["3 × (48 + 25) < ? × (48 + 25) < 8 × (48 + 25)"]}, {"k": "eq", "rows": ["3 × (48 + 25) < ? × (48 + 25) < 8 × (48 + 25)"]}, {"k": "eq", "rows": ["3 × (48 + 25) < 4 × (48 + 25) < 8 × (48 + 25)", "3 × (48 + 25) < 5 × (48 + 25) < 8 × (48 + 25)", "3 × (48 + 25) < 6 × (48 + 25) < 8 × (48 + 25)", "3 × (48 + 25) < 7 × (48 + 25) < 8 × (48 + 25)"]}]}
  }
 }

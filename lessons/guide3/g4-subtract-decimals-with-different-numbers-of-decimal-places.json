@@ -84,20 +84,20 @@
   },
   {
    "n": 10,
-   "say": "We can exchange 1 tenth for 10 hundredths.",
-   "ask": "Is Jassim right?",
+   "say": "Write 4.7 as 4.70 so both numbers have hundredths.",
+   "ask": "What digit goes in the empty hundredths place?",
    "look_for": {
-    "right": "False. 7.20 − 2.27 = 4.93",
-    "mistake": "Agrees with Jassim: thinks it cannot be done."
+    "right": "4.70 − 1.35 = 3.35",
+    "mistake": "Writes 3.45: does 5 − 0 in the hundredths instead of exchanging."
    }
   },
   {
    "n": 11,
-   "say": "Write 1.2 as 1.20 and line up the points.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 5.36 − 1.2?",
    "look_for": {
-    "right": "5.36 − 1.20 = 4.16",
-    "mistake": "Writes 5.24: lines up the right edges, so takes away 0.12."
+    "right": "Talal: 5.36 − 1.20 = 4.16",
+    "mistake": "Noor: lines up the last digits, not the points."
    }
   },
   {
@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "The change is what is left, so we subtract.",
-   "ask": "How much does the book cost?",
+   "say": "She cuts off a piece, so we subtract. Write the 0 first.",
+   "ask": "How many hundredths does 6.5 have?",
    "look_for": {
-    "right": "QR 4.45",
-    "mistake": "Writes QR 15.55: adds instead of subtracting."
+    "right": "4.26 m",
+    "mistake": "Writes 4.34: takes the top digit from the bottom digit."
    }
   },
   {
@@ -138,20 +138,20 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 5.36 − 3.5?",
+   "say": "Write 2.6 as 2.60, then subtract.",
+   "ask": "How long is the plank now?",
    "look_for": {
-    "right": "b) 4.35",
-    "mistake": "Writes 2.26: takes the top digit from the bottom."
+    "right": "2.08 m",
+    "mistake": "Writes 2.12: takes 0 from 2 in the hundredths instead of exchanging."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 5.36 − 3.5?",
+   "say": "Write a placeholder 0 first: 5.40.",
+   "ask": "What do you add to 3.25 to get your first number?",
    "look_for": {
-    "right": "32.56 g",
-    "mistake": "Writes 2.26: takes the top digit from the bottom."
+    "right": "5.4 − 2.15 = 3.25 · 7.8 − 4.55 = 3.25. The number we take away must have 5 hundredths.",
+    "mistake": "Takes away only the tenths."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 5.36 − 3.5?",
    "look_for": {
-    "right": "1: 5.36 − 3.50 = 1.86 · 2: b) 4.35 (8.00 − 3.65) · 3: 47.1 g; 47.10 − 14.54 = 32.56 g",
+    "right": "1: 5.36 − 3.50 = 1.86 · 2: 2.60 − 0.52 = 2.08 m · 3: 5.4 − 2.15 = 3.25 · 7.8 − 4.55 = 3.25. The number we take away must have 5 hundredths.",
     "mistake": "Writes 2.26: takes the top digit from the bottom."
    }
   },
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Write 4.7 as 4.70 so both numbers have hundredths.",
-   "ask": "What digit goes in the empty hundredths place?",
+   "say": "We can exchange 1 tenth for 10 hundredths.",
+   "ask": "Is Jassim right?",
    "look_for": {
-    "right": "4.70 − 1.35 = 3.35",
-    "mistake": "Writes 3.45: does 5 − 0 in the hundredths instead of exchanging."
+    "right": "False. 7.20 − 2.27 = 4.93",
+    "mistake": "Agrees with Jassim: thinks it cannot be done."
    }
   },
   {
@@ -192,24 +192,33 @@
   },
   {
    "n": 22,
-   "say": "Check all 4 calculations.",
-   "ask": "Which calculations have the answer 2.5?",
+   "say": "Write 9.5 as 9.50 and exchange.",
+   "ask": "What is 9.5 − 3.82?",
    "look_for": {
-    "right": "a), c) and d)",
-    "mistake": "Circles b) too: misses the 5 hundredths, as 4.75 − 2.20 = 2.55."
+    "right": "5.68",
+    "mistake": "Writes 6.32: takes the top digit from the bottom."
    }
   },
   {
    "n": 23,
-   "say": "Write 2.6 as 2.60, then subtract.",
-   "ask": "How long is the plank now?",
+   "say": "Check all 4 calculations.",
+   "ask": "Which calculations have the answer 2.5?",
    "look_for": {
-    "right": "2.08 m",
-    "mistake": "Writes 2.12: takes 0 from 2 in the hundredths instead of exchanging."
+    "right": "a), c) and d) · (4.75 − 2.20 = 2.55)",
+    "mistake": "Circles b) too: misses the 5 hundredths, as 4.75 − 2.20 = 2.55."
    }
   },
   {
    "n": 24,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 5.36 − 3.5?",
+   "look_for": {
+    "right": "b) 4.35",
+    "mistake": "Writes 2.26: takes the top digit from the bottom."
+   }
+  },
+  {
+   "n": 25,
    "say": "Write 4.9 as 4.90 first.",
    "ask": "Is Reem right?",
    "look_for": {
@@ -218,12 +227,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Write 9.5 as 9.50 and exchange.",
-   "ask": "What is 9.5 − 3.82?",
+   "n": 26,
+   "say": "Write 4.5 as 4.50. Then subtract.",
+   "ask": "How much is left if you cut 1.5 m?",
    "look_for": {
-    "right": "5.68",
-    "mistake": "Writes 6.32: takes the top digit from the bottom."
+    "right": "4.5 − 1.85 = 2.65 · 4.5 − 2.32 = 2.18. The piece is between 1.5 m and 2.5 m.",
+    "mistake": "Lines up the last digits, not the decimal points."
    }
   }
  ]

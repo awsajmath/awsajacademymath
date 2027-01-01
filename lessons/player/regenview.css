@@ -52,6 +52,7 @@
 .rg-ans.rg-circrow{justify-content:center;margin-top:auto}
 /* True or False for each one: a line per sentence, its own True and False to circle */
 .rg-frame.rg-tf{display:grid;grid-template-columns:auto auto auto auto;align-items:center;justify-content:center;gap:.35em .9em;white-space:nowrap;font-size:calc(22px * var(--fs, 1));font-family:Andika;line-height:1.15}
+.rg-pic.rg-tfpic{flex:1 1 0;max-height:34%}
 .rg-tf .rg-tfn{font-size:.6em;color:#6b7a90;font-weight:700}
 .rg-tf .rg-tfs{font-weight:700;margin-right:.4em}
 .rg-tf .rg-ci{position:relative;display:inline-flex;align-items:center;justify-content:center;padding:.15em .35em;user-select:none;-webkit-tap-highlight-color:transparent}
@@ -163,3 +164,7 @@
 .rg-page.rg-wpp .rg-wp-bar>svg{max-height:34mm;max-width:105mm}
 .rg-page.rg-wpp .rg-keynote{font-size:12px}
 .rg-page.rg-wpp .rg-wp-pics .rg-wp-bar>svg{height:24mm;max-height:none;max-width:100%}
+
+/* the Guide and the Support tab while the big view shows a new problem (regenbtns.js guideAside) */
+#guide.rg-new > #guideBody, #apSupport.rg-new > .doc { display: none !important; }
+.rg-aside { margin: 14px; padding: 14px 16px; border: 2px solid #1565C0; border-radius: 12px; background: #EAF3FD; color: #1A1614; font: 400 17px/1.45 Lexend, Andika, Arial, sans-serif; }

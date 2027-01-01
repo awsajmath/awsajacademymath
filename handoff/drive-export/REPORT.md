@@ -1,3 +1,11 @@
+# Drive export
+
+**Updated 30 Dec 2026.** The block folder names now come from the real school Drive, and every PDF on the site has a place: 6,368 files, 400 MB, 1,090 lessons.
+Papers that the site makes only when somebody prints (slides, homework, Advanced Practice, keys, group packets) are made by
+`lessons/_kit/drive_papers.js` and `drive_split.py`. The steps are at the top of each file. The report of 4 Dec is below.
+
+---
+
 # Drive export: report (4 Dec)
 
 Branch `drive-export`. Run on main at `0aa726716` ("Commas in joined boxes must be big"). Nothing was uploaded to Drive and no existing file was changed.
@@ -111,3 +119,23 @@ Only Year 3's folders were seen on Drive; its 12 names in the map match them exa
 2. **Block folder names**: 85 of 97 are guesses. Recommendation: before uploading, the coordinator lists the real block folders in each Year (read only), fixes drive_blocks.json, re-runs the script and the checks. Nothing new is made at block level.
 3. **Lessons with no WRM step (68)**: new folder "90 Awsaj custom lessons" in each Year. Recommendation: yes; one clear folder beats guessing a block for each.
 4. **Intervention pathway folder**: main has no pathway PDFs, so each rung folder gets a "Steps and lessons" list (CSV) pointing to the lesson folders, and the rung assessments sit in Training. Recommendation: also add Drive shortcuts to each rung's assessments in its rung folder, and upload weekly quizzes only if they stay as PDFs.
+
+## Update: names that Windows can open (30 December 2026)
+
+- Google Drive for desktop puts about 94 characters in front of each path, and Windows opens 260 at most. Lesson folder names are now cut at a word (48 characters or fewer), and a file inside a long folder is called "Lesson 07 - Homework.pdf". The longest whole path is 255.
+- Three Grade 1 lessons (Use arrays, The 5 times-table, The 5 and 10 times-tables) name Spring Block 1 (Money) in their own label. They are filed in Spring Block 2 (Multiplication and division) through `lesson_fixes` in `drive_blocks.json`. The labels on the site are not changed.
+- 13,308 files without the group packets.
+
+## Update: one folder that works without the site (30 December 2026, evening)
+
+Ana asked for the White Rose originals to stay in a folder of their own, and for a full copy that runs the curriculum apart from the site.
+Everything now goes in a new folder, **Awsaj Math Curriculum 2026-27**, beside White Rose Maths Primary. This replaces the layout above.
+
+- Lessons are filed by grade, unit and lesson. Units and their numbers come from the calendars (`home/sequence.json`), and lessons and assessments share the same unit folder names.
+- New: a calendar workbook for each grade (every row names its folder), an index of every lesson and paper, Number Fluency packets (`drive_fluency.js`, 375), teacher guides and a Start here page.
+- The site opens about 11,000 Drive files by their ids, including the handbooks, pacing guides and the 2 mapping sheets. Moving one keeps its link. Deleting one breaks it.
+- The calendars name 6 domain assessments (K to Grade 5) that are only on the Drive, in "Elementary Math Standards and Assessments > 2025-2026 Math Assessments (K-5)". After the load, copy them to `04 Assessments/Domain assessments/` with the same names (`copy_on_drive` in `drive_blocks.json`).
+- With the group packets: 18,092 files, 3.45 GB. Ana uploads them in the browser from 8 zip files. Part 1 makes the whole folder; parts 2 to 7 are one grade folder each and go inside its `02 Lessons`; part 8 is the folders 05 to 09 and goes inside the main folder. No part repeats a folder, because Drive's help page doesn't say what it does with a second folder of the same name.
+- 31 December, after PR 652 (first January week is 4 to 7 January): only `01 Calendars and pacing` changed, so part 9 replaces that folder. The 6 "CCSS Build Lessons" lists (lessons still to be written) are left out now, because those lessons exist. The PD book is in `10 Teacher guides/Getting started`. After PR 656 (school calendar) that folder and 10 week cells of the PK4 rows in the index changed again. The total is 18,087 files.
+- To make it all again: `drive_papers.js`, `drive_split.py`, `drive_fluency.js`, `drive_start.js`, then `drive_export.py --stage`, then `drive_zips.py`.
+- The browser upload skipped 49 of the files, mostly large Lesson slides. Compare the Drive with `drive_manifest.csv` by folder and name after an upload. Those 49 were added afterwards.

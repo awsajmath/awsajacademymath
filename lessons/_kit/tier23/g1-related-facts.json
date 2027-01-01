@@ -21,12 +21,16 @@
   "b23fc66ecb": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "ef441bf0be": "Give the fact: 5 − 3 = 2 is written. Student says 5 tens take away 3 tens.",
   "a4d0a01a3c": "Choice of 2: show only a) and b). Ask, are both numbers tens?",
-  "4e5500f3de": "Fewer: do 20 + 70 only. Check the ones fact 2 + 7 = 9 first.",
   "b6d9b4d862": "Smaller: ? + 2 = 5 and 5 − 2 = ? first. Then 11 and 4.",
   "535ca606d8": "Fewer: do the ones whole only (8). Then say it as tens.",
   "e3ad7a77d1": "Prerequisite first: 6 + 4 = 10. Then 16 + 4.",
   "6e922dfb07": "Smaller: ? + 3 = 5 and 5 − 3 = ? first. Then 13 and 7.",
   "e72d41bfa4": "Prerequisite first: 5 + 2 = 7, so 5 tens + 2 tens = 7 tens. Then ask, is it 700?",
-  "8826ba7650": "Smaller: ? + 3 = 5 and 5 − 3 = ? first. Then 14 and 5."
+  "8826ba7650": "Smaller: ? + 3 = 5 and 5 − 3 = ? first. Then 14 and 5.",
+  "53a736a065": "Fewer: do the ones whole only (8). Then say it as tens.",
+  "369408f131": "Give the first number. The student finds the rest, then tries a different first number.",
+  "f7b1fd94cb": "Give the first number. The student finds the rest, then tries a different first number.",
+  "8234a4010b": "Fewer: do 20 + 70 only. Check the ones fact 2 + 7 = 9 first.",
+  "c7b4aee40f": "Do 8 − 5 with cubes. Then change each cube for a rod."
  }
 }

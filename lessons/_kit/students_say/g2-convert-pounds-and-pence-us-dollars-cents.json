@@ -1,10 +1,10 @@
 {
  "slug": "g2-convert-pounds-and-pence-us-dollars-cents",
  "scripts": {
+  "96e11e0913": "5 is 3 and 2. / 13 − 3 = 10. / Then I *take away* 2 more. | 10 − 2 = [8]. / 13 − 5 = [8].",
   "851e488bf7": "7 and 3 make 10, / so 7 tens and 3 tens / make [100]. | 70 + 30 = [100].",
   "b3586d41f7": "Each step adds / *1 hundred*. | 300, [400], [500].",
   "7ee257dcc3": "The digit's *place* / gives its value. | 3 hundreds, 4 tens, / 5 ones is [345].",
-  "dbca5e4d3b": "*Multiply* is equal groups. / 4 groups of 5. | 5, 10, 15, [20]. / 4 × 5 = [20].",
   "7ab74f3cd6": "5 and 5 make 10, / so 50 and [50] / make 100. | 50 + [50] = 100.",
   "cecbe292c6": "I count the *greatest* coin first. | 50, 75, [85]. / There are [85] dh.",
   "22376f0dff": "The two parts / make the *whole* 100. | 45 + [55] = 100.",
@@ -25,6 +25,10 @@
   "6f7ea5b9f4": "QR 2 is [200 dh]. | [200] + 24 = [224]. / QR 2 and 24 dh / is [224] dh.",
   "5b499bde18": "Every 100 dh / is *1 riyal*. / 645 is 6 hundreds and 45. | 645 dh is QR [6] / and [45] dh.",
   "40bc002cc9": "2 coins of 50 dh / make *QR 1*. | QR 3 needs / 3 × 2 = [6] coins.",
-  "183c287121": "QR 6 is *600 dh*. | QR 6 and 2 dh / is [602] dh, not 62. / It is [false]."
+  "183c287121": "QR 6 is *600 dh*. | QR 6 and 2 dh / is [602] dh, not 62. / It is [false].",
+  "61d6ce5d87": "Each riyal is *100 dh*. / Notes first, then coins. | QR [2] and [66] dh / is [266] dh.",
+  "a56a10548a": "Each *100 dh* / makes 1 riyal. | QR 1 and 38 dh / is [138] dh. / 273 dh is / QR [2] and [73] dh.",
+  "c7061bfe0c": "QR 1 is 100 dh. | [175] dh = QR [1] / and [75] dh",
+  "227ff9751f": "308 is 3 hundreds and 8 ones. | [308] dh = QR [3] / and [8] dh"
  }
 }

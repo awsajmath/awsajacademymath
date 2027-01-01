@@ -1,0 +1,357 @@
+{
+ "id": "G3_Divide_a_1_or_2digit_number_by_100",
+ "module": "g3_divide_a_1_or_2digit_number_by_100",
+ "gap": "The Exit asks for the missing first number (□ ÷ 100 = 0.5). Both I Do problems give the first number.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Find the missing numbers.\", svg=chart(32, by=100, cols=[\"T\", \"O\", \"Tth\", \"Hth\"], cw=106), work=AN(fr(f\"32 ÷ 100 = {BOX}\") + fr(f\"{BOX} ÷ 100 = 0.7\"), \"0.32\", \"70\"), a=\"0.32 and 70\", notes=\"32 ÷ 100: every digit moves 2 places right: 0.32. To find the first number, go back: 0.7 moves 2 places left: 70.\")",
+   "g": {
+    "intro": "In this problem we divide by 100. Then we go back to find the first number.",
+    "teach": "÷ 100 moves every digit 2 places right. To go back, × 100: move 2 places left.",
+    "how": [
+     "32 ÷ 100: move the 3 and the 2 two places right.",
+     "Write 0 in the ones: 0.32.",
+     "___ ÷ 100 = 0.7: go back. 0.7 × 100.",
+     "7 tenths move 2 places left: 7 tens. Write 70."
+    ],
+    "say": "÷ 100: 2 places *right*. / Go back: 2 places *left*. | 32 ÷ 100 = [0.32]. / [70] ÷ 100 = 0.7.",
+    "tier": "First step only: do 32 ÷ 100 on the chart. Then find the missing number together.",
+    "watch": "Writing 0.007 for ___ ÷ 100 = 0.7. Response: “The first number is bigger. Go back 2 places left.”",
+    "concrete": [
+     "Build 32 with counters: 3 tens and 2 ones. Move them 2 places right: 0.32.",
+     "Now put 7 counters in the tenths: 0.7.",
+     "Move them back 2 places left: 7 tens, 70."
+    ],
+    "visual": [
+     "Follow the 2 jumps to the right: 32 to 0.32.",
+     "Write 0.7 on a new chart.",
+     "Draw 2 jumps to the left: 70."
+    ],
+    "words": "Divide by 100: 2 places right. Which number did we start with? Go back 2 places left.",
+    "best": [
+     {
+      "k": "pvslide",
+      "n": 32,
+      "op": "÷",
+      "by": 100
+     },
+     {
+      "k": "pvslide",
+      "n": 0.7,
+      "op": "×",
+      "by": 100
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "T",
+       "O",
+       "t",
+       "h"
+      ],
+      "digits": 32
+     }
+    ]
+   },
+   "g3": {
+    "say": "To divide by 100, I move 2 places right. To find the first number, I go back 2 places left.",
+    "ask": "Which number did we start with?",
+    "right": "0.32; 70",
+    "mistake": "Writes 0.007: divides 0.7 by 100 again."
+   },
+   "steps": {
+    "goal": "We find: 32 ÷ 100 = ? and ? ÷ 100 = 0.7.",
+    "steps": [
+     "32 ÷ 100: every digit moves 2 places to the right.",
+     "3 tens become 3 tenths. 2 ones become 2 hundredths. 32 ÷ 100 = 0.32.",
+     "? ÷ 100 = 0.7. Go back: 0.7 × 100.",
+     "× 100: the 7 moves 2 places to the left. 7 tenths become 7 tens.",
+     "So 32 ÷ 100 = 0.32 and 70 ÷ 100 = 0.7."
+    ],
+    "why": "× 100 undoes ÷ 100. Check: 70 ÷ 100 = 0.7.",
+    "say": [
+     "÷ 100: 2 places right.",
+     "Go back: 2 places left.",
+     "70 ÷ 100 = 0.7."
+    ],
+    "answer": "32 ÷ 100 = 0.32 and 70 ÷ 100 = 0.7.",
+    "keep": [
+     [
+      {
+       "k": "pv",
+       "cols": "T O . t h",
+       "rows": [
+        [
+         "start",
+         "32"
+        ],
+        [
+         "÷ 100",
+         ".??"
+        ]
+       ],
+       "same": true,
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "32 ÷ 100 = [?]",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "T O . t h",
+       "rows": [
+        [
+         "start",
+         "32"
+        ],
+        [
+         "÷ 100",
+         "0.32"
+        ]
+       ],
+       "same": true,
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "32 ÷ 100 = {b:0.32}",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "T O . t",
+       "rows": [
+        [
+         "start",
+         "0.7"
+        ],
+        [
+         "× 100",
+         ""
+        ]
+       ],
+       "same": true
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "[?] ÷ 100 = 0.7",
+         36
+        ],
+        [
+         "eq",
+         "0.7 × 100 = [?]",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "pv",
+       "cols": "T O . t",
+       "rows": [
+        [
+         "start",
+         "0.7"
+        ],
+        [
+         "× 100",
+         "70"
+        ]
+       ],
+       "same": true,
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "0.7 × 100 = {b:70}",
+         36
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "32 ÷ 100 = {b:0.32}",
+         36
+        ],
+        [
+         "eq",
+         "{b:70} ÷ 100 = 0.7",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "make": [
+      [
+       "Put 32 on a chart: 3 tens and 2 ones. Move every digit 2 places right.",
+       [
+        {
+         "k": "pv",
+         "cols": "T O . t h",
+         "rows": [
+          [
+           "start",
+           "32"
+          ],
+          [
+           "÷ 100",
+           ".??"
+          ]
+         ],
+         "same": true,
+         "move": [
+          0,
+          1
+         ]
+        }
+       ]
+      ],
+      [
+       "Now put 7 in the tenths: 0.7. Which number did we start with?",
+       [
+        {
+         "k": "pv",
+         "cols": "T O . t",
+         "rows": [
+          [
+           "start",
+           "??"
+          ],
+          [
+           "÷ 100",
+           "0.7"
+          ]
+         ],
+         "same": true
+        }
+       ]
+      ],
+      [
+       "Go back. Move the 7 two places left.",
+       [
+        {
+         "k": "pv",
+         "cols": "T O . t",
+         "rows": [
+          [
+           "now",
+           "0.7"
+          ],
+          [
+           "go back",
+           "??"
+          ]
+         ],
+         "same": true,
+         "move": [
+          0,
+          1
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the chart. ÷ 100: each digit jumps 2 places right.",
+       {
+        "k": "pv",
+        "cols": "T O . t h",
+        "rows": [
+         [
+          "start",
+          "32"
+         ],
+         [
+          "÷ 100",
+          "???"
+         ]
+        ],
+        "same": true,
+        "move": [
+         0,
+         1
+        ]
+       }
+      ],
+      [
+       "Look at ? ÷ 100 = 0.7. The first number is bigger. Jump 2 places left.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "[?] ÷ 100 = 0.7",
+           36
+          ],
+          [
+           "eq",
+           "0.7 × 100 = [?]",
+           36
+          ]
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "show": {
+    "v": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "at": {
+     "10": "0",
+     "12": "3",
+     "14": "2"
+    }
+   },
+   "materials": "1 place value chart (tens to hundredths), 7 counters"
+  }
+ }
+}

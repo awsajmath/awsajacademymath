@@ -1,0 +1,699 @@
+{
+ "id": "G2_Days_and_hours",
+ "module": "g2_days_and_hours",
+ "gap": "The Exit never changed hours to days. The We Do ordered the times of day, which is not in the goal.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, work=fr(\"1 day = {B} hours\") + fr(\"120 hours = {B} days\"), a=\"24; 5\")",
+   "g": {
+    "intro": "In this problem we write the hours in 1 day. Then we change hours to days.",
+    "teach": "1 day is 24 hours. Count in 24s to 120 to find the days.",
+    "how": [
+     "Write 24.",
+     "Count in 24s: 24, 48, 72, 96, 120.",
+     "Count the 24s: 5. Write 5 days."
+    ],
+    "say": "1 day is [24] hours. | I count in *24s* to 120. / 120 hours is [5] days.",
+    "tier": "Do 48 hours first: 24, 48. That is 2 days.",
+    "watch": "Writing 12 for 1 day. Response: “How many times does the hour hand go around in 1 day?”",
+    "concrete": [
+     "Make 24 with 2 ten rods and 4 cubes: 1 day.",
+     "Make more 24s until you have 120.",
+     "Count the groups of 24: 5 days."
+    ],
+    "visual": [
+     "Draw a number line from 0 to 120.",
+     "Jump 24 for each day.",
+     "Count the jumps: 5."
+    ],
+    "words": "How many hours in 1 day? How many 24s make 120?",
+    "best": [
+     {
+      "k": "convert",
+      "pair": "d-h",
+      "rows": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     },
+     {
+      "k": "doublenumberline",
+      "top": {
+       "from": 0,
+       "to": 5,
+       "step": 1,
+       "label": "days"
+      },
+      "bottom": {
+       "from": 0,
+       "to": 120,
+       "step": 24,
+       "label": "hours"
+      },
+      "pairs": [
+       [
+        1,
+        24
+       ],
+       [
+        2,
+        48
+       ],
+       [
+        3,
+        72
+       ],
+       [
+        4,
+        96
+       ],
+       [
+        5,
+        120
+       ]
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 5,
+      "each": 24,
+      "total": 120,
+      "unit": "hours",
+      "answer": 5
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "How many days are 120 hours? How many hours are 4 days?",
+    "right": "1: 24; 5 · 2: 96",
+    "mistake": "2: writes 28: adds 24 + 4, not 24 four times."
+   },
+   "steps": {
+    "goal": "We find: the hours in 1 day, and the days in 120 hours.",
+    "steps": [
+     "The hour hand goes around 2 times in a day: 12 + 12 = 24.",
+     "Count in 24s: 24, 48, 72, 96, 120.",
+     "Count the jumps: 1, 2, 3, 4, 5.",
+     "So 1 day = 24 hours, and 120 hours = 5 days."
+    ],
+    "why": "Each jump of 24 hours is 1 day.",
+    "say": [
+     "1 day is 24 hours.",
+     "Count in 24s to 120.",
+     "120 hours is 5 days."
+    ],
+    "answer": "1 day = 24 hours. 120 hours = 5 days.",
+    "keep": [
+     [
+      {
+       "k": "clock",
+       "times": [
+        "12:00",
+        "12:00"
+       ],
+       "names": [
+        "1 time: 12 hours",
+        "2 times: 12 more"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "12 + 12 = 24"
+       ]
+      }
+     ],
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 120,
+      "step": 24,
+      "lab": [
+       0,
+       24,
+       48,
+       72,
+       96,
+       120
+      ],
+      "jumps": [
+       [
+        0,
+        24,
+        "+24"
+       ],
+       [
+        24,
+        48,
+        "+24"
+       ],
+       [
+        48,
+        72,
+        "+24"
+       ],
+       [
+        72,
+        96,
+        "+24"
+       ],
+       [
+        96,
+        120,
+        "+24"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 120,
+      "step": 24,
+      "lab": [
+       0,
+       24,
+       48,
+       72,
+       96,
+       120
+      ],
+      "jumps": [
+       [
+        0,
+        24,
+        "day 1"
+       ],
+       [
+        24,
+        48,
+        "day 2"
+       ],
+       [
+        48,
+        72,
+        "day 3"
+       ],
+       [
+        72,
+        96,
+        "day 4"
+       ],
+       [
+        96,
+        120,
+        "day 5"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 120,
+       "step": 24,
+       "lab": [
+        0,
+        24,
+        48,
+        72,
+        96,
+        120
+       ],
+       "jumps": [
+        [
+         0,
+         24,
+         "day 1"
+        ],
+        [
+         24,
+         48,
+         "day 2"
+        ],
+        [
+         48,
+         72,
+         "day 3"
+        ],
+        [
+         72,
+         96,
+         "day 4"
+        ],
+        [
+         96,
+         120,
+         "day 5"
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1 day = 24 hours",
+        "120 hours = 5 days"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "1 day = 24 hours, 120 hours = 5 days: counts the 24s.",
+   "materials": "ten rods and cubes"
+  },
+  "wedo-1": {
+   "item": "dict(prompt=\"Huda is away for 50 hours. Is it more than 2 days?\", svg=\"\", wide=True, work=fr(\"2 days = {B} hours\") + choices([\"Yes\", \"No\"]), a=\"48; Yes\", notes=\"2 days = 24 + 24 = 48 hours. 50 is more than 48. Yes.\")",
+   "g": {
+    "intro": "In this problem we compare hours and days.",
+    "teach": "Change the days to hours. Then the units are the same.",
+    "how": [
+     "2 days: 24 + 24 = 48 hours.",
+     "Compare 50 and 48.",
+     "50 is more. Circle Yes."
+    ],
+    "say": "2 days is / 24 + 24 = [48] hours. | 50 is *more than* 48. / I circle [Yes].",
+    "tier": "Give 24 + 24. The student adds, then compares 50 and 48.",
+    "watch": "Circling No because 50 is not 24. Response: “How many hours are 2 days?”",
+    "concrete": [
+     "Make 24 two times with rods and cubes.",
+     "Count them: 48.",
+     "Make 50. Put it next to 48. 50 is more."
+    ],
+    "visual": [
+     "Draw 2 bars of 24: 48 hours.",
+     "Draw a bar of 50 under them.",
+     "The bar of 50 is longer."
+    ],
+    "words": "Are the units the same? Change the days to hours first.",
+    "best": [
+     {
+      "k": "convert",
+      "pair": "d-h",
+      "rows": [
+       1,
+       2
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "Huda",
+        "value": 50
+       },
+       {
+        "label": "2 days",
+        "value": 48
+       }
+      ],
+      "diff": "?",
+      "answer": 2,
+      "unit": "hours"
+     },
+     {
+      "k": "doublenumberline",
+      "top": {
+       "from": 0,
+       "to": 2,
+       "step": 1,
+       "label": "days"
+      },
+      "bottom": {
+       "from": 0,
+       "to": 48,
+       "step": 24,
+       "label": "hours"
+      },
+      "pairs": [
+       [
+        1,
+        24
+       ],
+       [
+        2,
+        48
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Let’s change the days to hours together.",
+    "ask": "How many hours are 2 days? Is 50 more?",
+    "right": "48 hours. Yes: 50 is more than 48.",
+    "mistake": "Circles No: compares 50 and 2 days without changing the units."
+   },
+   "steps": {
+    "goal": "We decide: is 50 hours more than 2 days?",
+    "steps": [
+     "Change 2 days to hours. 1 day is 24 hours.",
+     "24 + 24 = 48. 2 days = 48 hours.",
+     "Compare 50 hours and 48 hours.",
+     "So 50 is more than 48. Circle Yes."
+    ],
+    "why": "2 days is 48 hours, and 50 is more than 48.",
+    "say": [
+     "2 days is 48 hours.",
+     "50 is more than 48.",
+     "Yes, it is more than 2 days."
+    ],
+    "answer": "2 days = 48 hours. Yes, 50 hours is more.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "2 days",
+        "parts": [
+         [
+          24,
+          "24",
+          "b"
+         ],
+         [
+          24,
+          "24",
+          "b"
+         ]
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "2 days",
+         "parts": [
+          [
+           24,
+           "24",
+           "b"
+          ],
+          [
+           24,
+           "24",
+           "b"
+          ]
+         ],
+         "top": "48 hours"
+        }
+       ],
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "24 + 24 = 48"
+       ]
+      }
+     ],
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "2 days",
+        "parts": [
+         [
+          48,
+          "48 hours",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "Huda",
+        "parts": [
+         [
+          50,
+          "50 hours",
+          "o"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "50 > 48",
+        40
+       ],
+       [
+        "opt",
+        [
+         [
+          "Yes",
+          "now"
+         ],
+         "No"
+        ],
+        {
+         "per": 2
+        }
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "ten rods and cubes",
+   "pick": [
+    0
+   ]
+  },
+  "wedo-3": {
+   "item": "dict(prompt=\"3 days = 72 hours. Find the days in 144 hours.\", svg=DH([[1, 24], [3, 72], [None, 144]]), work=fr(\"72 + 72 = 144\") + fr(\"144 hours = {B} days\"), a=\"6 days\", notes=\"72 hours is 3 days. 72 + 72 = 144, so 3 days and 3 days: 6 days.\")",
+   "g": {
+    "intro": "In this problem we change hours to days.",
+    "teach": "3 days is 72 hours. 144 is 2 groups of 72, so it is 3 days and 3 days.",
+    "how": [
+     "3 days is 72 hours.",
+     "72 + 72 = 144.",
+     "3 + 3 = 6 days."
+    ],
+    "say": "72 hours is 3 days. / 72 + 72 = 144. | 3 days *and* 3 days. / 144 hours is [6] days.",
+    "tier": "Do 48 hours first: 24 + 24 = 48. That is 2 days.",
+    "watch": "Writing 2 (counts the 72s). Response: “Each 72 is how many days?”",
+    "concrete": [
+     "Make 72 with 7 ten rods and 2 cubes. Put a 3 days card on it.",
+     "Make 72 again. Put a 3 days card on it.",
+     "Put them together: 144 hours. Count the days: 6."
+    ],
+    "visual": [
+     "Draw 2 bars of 72.",
+     "Write 3 days in each bar.",
+     "Add the days: 3 + 3 = 6."
+    ],
+    "words": "72 hours is 3 days. How many days are 2 groups of 72?",
+    "best": [
+     {
+      "k": "convert",
+      "pair": "d-h",
+      "rows": [
+       1,
+       3,
+       6
+      ]
+     },
+     {
+      "k": "doublenumberline",
+      "top": {
+       "from": 0,
+       "to": 6,
+       "step": 3,
+       "label": "days"
+      },
+      "bottom": {
+       "from": 0,
+       "to": 144,
+       "step": 72,
+       "label": "hours"
+      },
+      "pairs": [
+       [
+        3,
+        72
+       ],
+       [
+        6,
+        144
+       ]
+      ]
+     },
+     {
+      "k": "partwhole",
+      "whole": 144,
+      "parts": [
+       72,
+       "?"
+      ],
+      "answer": 72
+     }
+    ]
+   },
+   "g3": {
+    "say": "72 hours is 3 days. We use it to find 144 hours.",
+    "ask": "How many 72s make 144?",
+    "right": "6 days",
+    "mistake": "Writes 2: counts the 72s, not the days."
+   },
+   "steps": {
+    "goal": "We find: how many days are 144 hours.",
+    "steps": [
+     "3 days is 72 hours.",
+     "72 + 72 = 144. That is 2 groups of 72 hours.",
+     "Each group is 3 days. Add: 3 + 3.",
+     "So 144 hours = 6 days."
+    ],
+    "why": "Each 72 hours is 3 days, and 2 groups make 6 days.",
+    "say": [
+     "72 hours is 3 days.",
+     "72 + 72 = 144.",
+     "144 hours is 6 days."
+    ],
+    "answer": "144 hours = 6 days.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          72,
+          "72 hours",
+          "b"
+         ]
+        ],
+        "top": "3 days"
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          72,
+          "72",
+          "b"
+         ],
+         [
+          72,
+          "72",
+          "y"
+         ]
+        ],
+        "top": "144 hours"
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          72,
+          "72",
+          "b"
+         ],
+         [
+          72,
+          "72",
+          "y"
+         ]
+        ],
+        "top": "144 hours",
+        "under": [
+         [
+          0,
+          0,
+          "3 days"
+         ],
+         [
+          1,
+          1,
+          "3 days"
+         ]
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           72,
+           "72",
+           "b"
+          ],
+          [
+           72,
+           "72",
+           "y"
+          ]
+         ],
+         "top": "144 hours",
+         "under": [
+          [
+           0,
+           0,
+           "3 days"
+          ],
+          [
+           1,
+           1,
+           "3 days"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 + 3 = 6 days"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "ten rods and cubes, 2 cards: 3 days",
+   "draw": [
+    [
+     "t",
+     104,
+     214,
+     "6",
+     "r",
+     28
+    ]
+   ]
+  }
+ }
+}

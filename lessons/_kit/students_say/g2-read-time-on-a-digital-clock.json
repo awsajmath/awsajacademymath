@@ -1,7 +1,7 @@
 {
  "slug": "g2-read-time-on-a-digital-clock",
  "scripts": {
-  "88a60c4a91": "*Multiply* is equal groups. / 6 groups of 5. | 5, 10, 15, 20, / 25, [30]. / 6 × 5 = [30].",
+  "a51438e6f4": "7 is 5 and 2. / I *stop at 10* first. | 15 − 5 = 10. / 10 − 2 = [8]. / 15 − 7 = [8].",
   "6ae52f974a": "Each number is / *5 more minutes*. / Long hand on 4. | 5, 10, 15, [20]. / It is [20] minutes past 4.",
   "6f4dff5119": "I *count on* / from 45 to 60. | 50, 55, 60. / 45 + [15] = 60.",
   "533efa9f8c": "I add the *ones*, / then the *tens*. | 0 + 5 = [5] ones. / 3 + 4 = [7] tens. / 30 + 45 = [75].",
@@ -28,6 +28,10 @@
   "626f572530": "Each number is / *5 more minutes*. / 40 minutes: long hand on [8]. | Long hand on [8]. / Short hand between [10 and 11].",
   "2499c8831d": "Each number is / *5 more minutes*. / 50 minutes: long hand on [10]. | Long hand on [10]. / Short hand between [1 and 2].",
   "80797089b1": "The *hour* comes first, / then the minutes. | 25:7 is [false]. / 25 past 7 is [7:25].",
-  "870f781d7b": "Each number is / *5 more minutes*. / 20 minutes: long hand on [4]. | Long hand on [4]. / Short hand between [8 and 9]."
+  "870f781d7b": "Each number is / *5 more minutes*. / 20 minutes: long hand on [4]. | Long hand on [4]. / Short hand between [8 and 9].",
+  "496041cc6e": "Half past is / *30 minutes past*. | Half past 11 / is [11:30].",
+  "429c3426df": "The *minutes* must be less than 60. | [3]:[57] [5]:[37] / [7]:[35] [7]:[53]",
+  "8caa30e9f5": "Count in 5s to the 4. | [3]:[20]",
+  "2ed4d8533d": "Clock A: the hour is [9]. / The minutes are [45]. | Clock B is *6:20*. / Long hand on [4]. / Short hand past [6]."
  }
 }

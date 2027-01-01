@@ -157,8 +157,8 @@ def steps_item(it):
     if sk == 'addsub':
         x, y = _nums(p)[:2]
         if x < 100 and y < 100 and x % 10 + y % 10 < 10:
-            return [S('Add the tens.', f'{x // 10 * 10} + {y // 10 * 10} = {x // 10 * 10 + y // 10 * 10}'),
-                    S('Add the ones.', f'{x % 10} + {y % 10} = {x % 10 + y % 10}'), S('Put them together.', f'{x + y}')]
+            return [S('Add the ones.', f'{x % 10} + {y % 10} = {x % 10 + y % 10}'),
+                    S('Add the tens.', f'{x // 10 * 10} + {y // 10 * 10} = {x // 10 * 10 + y // 10 * 10}'), S('Put them together.', f'{x + y}')]
         return [S('Line up the places.', f'{x} + {y}'), S('Add the ones; exchange 10 ones for 1 ten if you need to.', f'{x % 10} + {y % 10}'),
                 S('Add the tens, then the hundreds.', ''), S(f'{x} + {y} = {val}.', val)]
     if sk == 'array':

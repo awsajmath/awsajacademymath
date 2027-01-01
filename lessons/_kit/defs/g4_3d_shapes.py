@@ -297,7 +297,7 @@ L["warm4_guides"] = [
        tier2="Base 10 on a place value chart.", watch="Writing 6,814 or 684. Response: “14 ones is 1 ten and 4 ones.”",
        tools=[{"k": "column", "op": "+", "a": 456, "b": 238}],
        support=_sup(["Build 456 and 238 with base 10.", "Put the ones together: 14. Swap 10 ones for 1 ten.", "Count: 6 hundreds, 9 tens, 4 ones."],
-                    ["Number line: 456, jump 200 to 656, jump 30 to 686, jump 8 to 694."],
+                    ["Number line: 456, jump 8 to 464, jump 30 to 494, jump 200 to 694."],
                     "“10 ones make 1 ten.”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "456"},
                                               {"k": "numberline", "from": 450, "to": 700, "step": 50, "open": True, "jumps": [[456, 656, "+200"], [656, 686, "+30"], [686, 694, "+8"]]}])),
 ]

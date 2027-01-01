@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Look for the tallest home lunch bar.",
-   "ask": "Which day has the most home lunch?",
+   "say": "The numbers on the scale go up in 2s.",
+   "ask": "Where does the bar for 9 end?",
    "look_for": {
-    "right": "Mon (11)",
-    "mistake": "Choosing the tallest bar of either color."
+    "right": "Bars to 6, 9 (halfway between 8 and 10), 10 and 7 (halfway between 6 and 8).",
+    "mistake": "Drawing the bar for 9 at the 9th line."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The scale goes up in 200s.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many children visited in February?",
    "look_for": {
-    "right": "1,000",
-    "mistake": "Reading 10 or 100."
+    "right": "Lulwa: 1,000",
+    "mistake": "Talal: reads the bar for adults."
    }
   },
   {
@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "The numbers on the scale go up in 2s.",
-   "ask": "Where does the bar for 9 end?",
+   "say": "Look for the tallest home lunch bar.",
+   "ask": "Which day has the most home lunch?",
    "look_for": {
-    "right": "Bars to 6, 9 (halfway between 8 and 10), 10 and 7 (halfway between 6 and 8).",
-    "mistake": "Drawing the bar for 9 at the 9th line."
+    "right": "Mon (11)",
+    "mistake": "Choosing the tallest bar of either color."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How many Grade 4 students chose football?",
    "look_for": {
     "right": "14",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Reads the bar for Grade 5."
    }
   },
   {
@@ -151,34 +151,34 @@
    "ask": "How many more Grade 4 than Grade 5 students chose swimming?",
    "look_for": {
     "right": "4",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds the 2 bars, not subtracts."
    }
   },
   {
    "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "How many more students chose football than swimming?",
+   "say": "The 2 bars together show 20 students.",
+   "ask": "If Grade 4 is 8, how many are in Grade 5?",
    "look_for": {
-    "right": "Football 14 + 10 = 24",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Grade 4: 8 Grade 5: 12. Check: the bars add to 20. Grade 5 is taller.",
+    "mistake": "Draws both bars at 20."
    }
   },
   {
    "n": 19,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How many chose football in all?",
+   "ask": "How many more Grade 4 than Grade 5 students chose swimming?",
    "look_for": {
-    "right": "1: 14 · 2: 12 · 3: 4 · 4: Football 14 + 10 = 24",
-    "mistake": "Says 14 for football: uses only the Grade 4 bar, not both grades."
+    "right": "1: 14 · 2: 12 · 3: 4 · 4: Grade 4: 8 Grade 5: 12. Check: the bars add to 20. Grade 5 is taller.",
+    "mistake": "3: Adds the 2 bars, not subtracts."
    }
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "How many had school lunch on Thursday?",
+   "say": "Read both Thursday bars first. Then compare.",
+   "ask": "What is each Thursday bar? How many more is 15 than 5?",
    "look_for": {
-    "right": "15",
-    "mistake": "Reading 14 or 16 from the wrong line."
+    "right": "15 children · 10 more children",
+    "mistake": "Writes 5 more: reads the home lunch bar and does not subtract."
    }
   },
   {
@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "Read both bars for April and subtract.",
+   "ask": "What is the difference?",
+   "look_for": {
+    "right": "300 (900 − 600)",
+    "mistake": "Adding: 1,500."
+   }
+  },
+  {
+   "n": 25,
    "say": "Read both swimming bars.",
    "ask": "Which grade has more?",
    "look_for": {
@@ -218,12 +227,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Read both bars for April and subtract.",
-   "ask": "What is the difference?",
+   "n": 26,
+   "say": "Read the 2 bars. Subtract the smaller number.",
+   "ask": "Which months have 2 bars that are 1 line apart?",
    "look_for": {
-    "right": "300 (900 − 600)",
-    "mistake": "Adding: 1,500."
+    "right": "Jan: 500 − 300 = 200 · Mar: 600 − 400 = 200 · May: 1,000 − 800 = 200. In March there are more children than adults.",
+    "mistake": "Misses March, because the children bar is taller."
    }
   }
  ]

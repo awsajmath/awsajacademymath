@@ -21,26 +21,23 @@
   {
    "id": "K_Count_from_20_to_50-exit-1",
    "n": 1,
-   "prompt": "Count forward. Complete the number track.",
+   "prompt": "Count forward. Then count backward.",
    "kind": "text",
    "answer_line": "",
-   "read_aloud": "Say: \"Count forward. Complete the number track.\" Point to the picture.",
+   "read_aloud": "Say: \"Count forward. Then count backward.\" Point to the picture.",
    "ccss": "K.CC.A.1, 1.NBT.A.1",
    "source_lesson": {
     "title": "Count from 20 to 50",
     "url": "lessons/k-count-from-20-to-50/",
     "problem": "Exit 1"
    },
-   "answer": "40, 41",
-   "answer_full": "40, 41",
-   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 318 64\" width=\"318\" height=\"64\"><rect x=\"4\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"35.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">38</text><rect x=\"66\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"97.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">39</text><rect x=\"128\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"190\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"252\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"283.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">42</text></svg>",
-   "inline_answer": true,
+   "answer": "49, 50 · 40, 39",
+   "answer_full": "49, 50 · 40, 39",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 416.0 144.0\" width=\"416.0\" height=\"144.0\"><svg x=\"0\" y=\"0\" width=\"416.0\" height=\"64.0\" viewBox=\"0 0 416 64\"><g transform=\"translate(0.0,0.0)\"><text x=\"126\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"25\" text-anchor=\"end\">Forward</text></g><g transform=\"translate(160.0,0.0)\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"35.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">47</text><rect data-cell=\"0\" x=\"66\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"97.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">48</text><rect x=\"128\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"1\"/><rect x=\"190\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"1\"/></g></svg><svg x=\"0\" y=\"80.0\" width=\"416.0\" height=\"64.0\" viewBox=\"0 0 416 64\"><g transform=\"translate(0.0,0.0)\"><text x=\"126\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"25\" text-anchor=\"end\">Backward</text></g><g transform=\"translate(160.0,0.0)\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"35.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">42</text><rect data-cell=\"0\" x=\"66\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"97.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">41</text><rect x=\"128\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"1\"/><rect x=\"190\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"1\"/></g></svg></svg>",
    "teacher": {
-    "introduce": "In this problem we count forward across 40.",
-    "say": "“Read it yourself. 1 more each time.”",
-    "ell": "Read the numbers aloud.",
-    "tier2": "Read aloud; allow the grid.",
-    "if_stuck": "Reteach the prerequisite: a new ten. Build 29 with rods and cubes, add 1 cube: 10 cubes make a rod, 30."
+    "introduce": "In this problem we count forward. Then we count backward.",
+    "ell": "Students say: “*Forward* is 1 more. / *Backward* is 1 less. | 47, 48, [49], [50]. / 42, 41, [40], [39].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

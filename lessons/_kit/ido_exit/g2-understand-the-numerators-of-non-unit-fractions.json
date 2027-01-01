@@ -1,0 +1,11 @@
+{
+ "id": "G2_Understand_the_numerators_of_non_unit_fractions",
+ "module": "g2_understand_the_numerators_of_non_unit_fractions",
+ "gap": "Exit question 2 asks how many groups of 1/6 are in 5/6. No I Do shows a fraction as groups of a unit fraction.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ]
+}

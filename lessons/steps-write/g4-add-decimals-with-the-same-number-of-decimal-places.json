@@ -1,18 +1,20 @@
 {
  "youdo-6": {
-  "goal": "We find: the perimeter of the rectangle.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "A rectangle has 2 long sides and 2 short sides: 9.3 cm and 4.5 cm.",
-   "Start at the dot. Add each side once: 9.3 + 4.5 = 13.8. 13.8 + 9.3 = 23.1.",
-   "So 23.1 + 4.5 = 27.6. The perimeter is 27.6 cm."
+   "7 + 6 = 13 hundredths. Exchange 10 for 1 tenth.",
+   "The ones 5 + 2 = 7, but the total has 8.",
+   "So the tenths make 12: 1 + 2 + 9.",
+   "So 5.27 + 2.96 = 8.23. There are other ways too."
   ],
-  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "why": "10 hundredths make 1 tenth, and 10 tenths make 1.",
   "say": [
-   "Start at the dot.",
-   "Add each side once.",
-   "The perimeter is 27.6 cm."
+   "The hundredths make 13,",
+   "so 1 tenth is exchanged.",
+   "5.27 + 2.96 = 8.23"
   ],
-  "answer": "The perimeter is 27.6 cm."
+  "answer": "5.27 + 2.96 = 8.23 · 5.37 + 2.86 = 8.23 · 5.47 + 2.76 = 8.23. The 2 tenths digits add to 11. There are 8 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5.?7 + 2.?6 = 8.23"]}]], "write": [{"k": "eq", "rows": ["5.?7 + 2.?6 = 8.23"]}, {"k": "eq", "rows": ["5.27 + 2.?6 = 8.23"]}, {"k": "eq", "rows": ["5.27 + 2.96 = 8.23"]}, {"k": "eq", "rows": ["5.27 + 2.96 = 8.23", "5.37 + 2.86 = 8.23", "5.47 + 2.76 = 8.23"]}]}
  },
  "warm-3": {
   "goal": "We find: the area of the rectangle.",
@@ -32,6 +34,7 @@
   "keep": [{"k": "arr", "r": 6, "c": 8, "as": "sq", "top": "8 cm", "side": "6 cm"}, [{"k": "arr", "r": 6, "c": 8, "as": "sq", "top": "8 cm", "side": "6 cm"}, {"k": "eq", "rows": ["8 × 6 = ?"], "size": 36}], 0, [{"k": "arr", "r": 6, "c": 8, "as": "sq", "top": "8 cm", "side": "6 cm"}, {"k": "eq", "rows": ["8 × 6 = 48", "Area = 48 cm²"], "size": 32}]]
  },
  "pre-1": {
+  "asks": {"n": 5, "2": "The 4 is in the tenths column. What is it worth?"},
   "goal": "We decide: what is the 4 in 1.45 worth?",
   "steps": [
    "Find the 4 in 1.45. It is in the tenths column.",
@@ -79,6 +82,7 @@
   "answer": "9 × 6 = 54."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 367 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 6.",
@@ -134,7 +138,7 @@
   }
  },
  "warm-1": {
-  "goal": "We find: 632 − 258 = .",
+  "goal": "We find: 632 − 258 = ?",
   "steps": [
    "Write 632 over 258, ones under ones.",
    "Ones: 2 − 8? Exchange 1 ten for 10 ones. 12 − 8 = 4.",
@@ -152,7 +156,7 @@
   "answer": "632 − 258 = 374."
  },
  "pre-0": {
-  "goal": "We find: 457 + 286 = .",
+  "goal": "We find: 457 + 286 = ?",
   "steps": [
    "Write 457 over 286, ones under ones.",
    "Ones: 7 + 6 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
@@ -482,5 +486,22 @@
    ]
   },
   "fill": ["2.8"]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a number: 2.36.",
+   "Find what makes 1 with 0.36: 0.64.",
+   "Pick a whole number to put with it: 1.64.",
+   "So 2.36 + 1.64 = 4. There are other ways too."
+  ],
+  "why": "100 hundredths make 1 whole.",
+  "say": [
+   "The hundredths make 10.",
+   "We exchange, and exchange again.",
+   "2.36 + 1.64 = 4"
+  ],
+  "answer": "2.36 + 1.64 = 4 · 5.25 + 3.75 = 9. Check: the parts after the points make 1.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2.36 + ? = ?"]}]], "write": [{"k": "eq", "rows": ["2.36 + ? = ?"]}, {"k": "eq", "rows": ["2.36 + ? = ?"]}, {"k": "eq", "rows": ["2.36 + 1.64 = ?"]}, {"k": "eq", "rows": ["2.36 + 1.64 = 4", "5.25 + 3.75 = 9"]}]}
  }
 }

@@ -1,0 +1,11 @@
+{
+ "id": "G1_Count_in_3s",
+ "module": "g1_count_in_3s",
+ "gap": "The Exit and You Do 3 ask students to count back in 3s. Every I Do counts forward.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-13"
+  ]
+ ]
+}

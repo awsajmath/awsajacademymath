@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 5, "2": "What is 2 more than 16?"},
   "goal": "We find: the next 2 numbers in 2s: 12, 14, 16, ?, ?",
   "steps": [
    "Read 12, 14, 16.",
@@ -32,6 +33,7 @@
   "answer": "8 + 8 = 16."
  },
  "warm-1": {
+  "asks": {"n": 2, "0": "Start at QR 10. What is QR 5 more?"},
   "goal": "We find: the total of QR 10 and QR 5.",
   "steps": [
    "Count on the notes: QR 10, QR 15.",
@@ -46,6 +48,7 @@
   "answer": "The total is QR 15."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Start at 10 dh. What numbers do we count next?"},
   "goal": "We find: the total of 10 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 10 dh.",
@@ -61,6 +64,7 @@
   "answer": "The total is 25 dh."
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "How can we tell if A and B are the same?"},
   "goal": "We decide: are A and B the same amount?",
   "steps": [
    "Count A in 10s: 10, 20, 30, 40, 50, 60.",
@@ -95,45 +99,27 @@
   }
  },
  "ido-1": {
-  "goal": "We find: how many 5 dh coins are worth one 25 dh coin.",
+  "asks": {"n": 5, "1": "How many 5 dh coins make 25 dh?"},
+  "goal": "We find: another way to make 35 dh.",
   "steps": [
-   "Each small coin is 5 dh.",
-   "Count in 5s and stop at 25: 5, 10, 15, 20, 25.",
-   "Count the numbers you said.",
-   "So one 25 dh coin is worth 5 coins of 5 dh."
+   "25 dh and 10 dh make 35 dh.",
+   "Count in 5s to 25: 5, 10, 15, 20, 25. That is 5 coins.",
+   "Exchange the 25 dh coin for the 5 coins. The 10 dh coin stays.",
+   "Check: 5, 10, 15, 20, 25, 35.",
+   "So 5 coins of 5 dh and a 10 dh coin also make 35 dh."
   ],
-  "why": "Many small coins can be worth the same as 1 big coin.",
+  "why": "The 5 small coins are worth the same as the 25 dh coin, so the total does not change.",
   "say": [
-   "Count in 5s.",
-   "Stop at 25.",
-   "It is 5 coins."
+   "Count in 5s to 25: 5 coins.",
+   "The 10 dh coin stays.",
+   "It is still 35 dh."
   ],
-  "answer": "One 25 dh coin is worth the same as 5 coins of 5 dh.",
-  "pic": {
-   "fp": "m9mzx1",
-   "make": [
-    ["Put one 25 dh coin on the table.", {"k": "gk", "p": [["mon", ["c25"]]]}],
-    ["Put a 5 dh coin under it. Say 5.", {"k": "gk", "p": [["mon", ["c25"]], ["mon", ["c5"], {"q": 1}]]}],
-    ["Put 1 more coin. 5 + 5 = ?", {"k": "gk", "p": [["mon", ["c25"]], ["mon", ["c5", "c5"], {"q": 1}]]}],
-    ["5 + 5 = 10. Say 10. Put 1 more coin each time.", {"k": "gk", "p": [["mon", ["c25"]], ["mon", ["c5", "c5"], {"q": 1, "lab": "10 dh"}]]}],
-    ["Stop when you say 25. How many coins did you put?", {"k": "gk", "p": [["mon", ["c25"]], ["mon", ["c5", "c5", "c5"], {"q": 1, "lab": "5, 10, 15 ..."}]]}]
-   ],
-   "see": [
-    ["Look at the 25 dh coin. We need 25.", {"k": "own", "crop": [0, 85, 115, 115]}],
-    ["Find 25 on the line. Each 5 dh coin is a jump of 5.", [{"k": "own", "h": 120, "crop": [0, 85, 115, 115]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"]]}]],
-    ["Jump 5 more. Where are you now?", [{"k": "own", "h": 120, "crop": [0, 85, 115, 115]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"], [5, 10, "5 dh"]], "ask": [10]}]],
-    ["You are at 10. Keep jumping. Stop at 25.", [{"k": "own", "h": 120, "crop": [0, 85, 115, 115]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"], [5, 10, "5 dh"]]}]],
-    ["So count all your jumps to 25. Write how many coins.", [{"k": "own", "h": 120, "crop": [0, 85, 115, 115]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"], [5, 10, "5 dh"]]}]]
-   ],
-   "write": [
-    [{"k": "own", "crop": [0, 85, 115, 115], "h": 120}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"]]}],
-    [{"k": "own", "crop": [0, 85, 115, 115], "h": 120}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"], [5, 10, "5 dh"], [10, 15, "5 dh"], [15, 20, "5 dh"], [20, 25, "5 dh"]]}],
-    [{"k": "own", "crop": [0, 85, 115, 115], "h": 120}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"], [5, 10, "5 dh"], [10, 15, "5 dh"], [15, 20, "5 dh"], [20, 25, "5 dh"]]}, {"k": "gk", "p": [["eq", "? coins", 32]]}],
-    [{"k": "own", "crop": [0, 85, 115, 115], "h": 120}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "ring": [25], "jumps": [[0, 5, "5 dh"], [5, 10, "5 dh"], [10, 15, "5 dh"], [15, 20, "5 dh"], [20, 25, "5 dh"]]}, {"k": "gk", "p": [["eq", "25 dh = {b:5} coins of 5 dh", 32]]}]
-   ]
-  }
+  "answer": "5 dh, 5 dh, 5 dh, 5 dh, 5 dh and 10 dh make 35 dh.",
+  "keep": [{"k": "gk", "p": [["mon", ["c25", "c10"], {}], ["eq", "25 + 10 = 35 dh", 34]]}, {"k": "gk", "p": [["mon", ["c25"], {}], ["mon", ["c5", "c5", "c5", "c5", "c5"], {}], ["trk", ["5", "10", "15", "20", "25"], {}]]}, {"k": "gk", "p": [["mon", ["c5", "c5", "c5", "c5", "c5", "c10"], {}]]}, {"k": "gk", "p": [["mon", ["c5", "c5", "c5", "c5", "c5", "c10"], {}], ["trk", ["5", "10", "15", "20", "25", "35"], {}]]}, {"k": "gk", "p": [["mon", ["c25", "c10"], {}], ["eq", "25 + 10 = 35 dh", 30], ["mon", ["c5", "c5", "c5", "c5", "c5", "c10"], {}], ["eq", "5 + 5 + 5 + 5 + 5 + 10 = {b:35} dh", 30]]}],
+  "pic": {"first": true, "make": [["Put out a 25 dh coin and a 10 dh coin.", {"k": "gk", "p": [["mon", ["c25", "c10"], {}]]}], ["Put 5 dh coins under the 25 dh coin. Count in 5s. Stop at 25.", {"k": "gk", "p": [["mon", ["c25"], {}], ["mon", ["c5", "c5"], {"q": 1, "lab": "5, 10 ..."}]]}], ["Take the 25 dh coin away. Keep the 10 dh coin.", {"k": "gk", "p": [["mon", ["c5", "c5", "c5", "c5", "c5", "c10"], {}]]}], ["Count all the coins. Is it still 35 dh?", {"k": "gk", "p": [["mon", ["c5", "c5", "c5", "c5", "c5", "c10"], {}]]}]], "see": [["Draw a bar of 35. The parts are 25 and 10.", {"k": "bar", "rows": [{"lab": "35 dh", "parts": [[25, "25", "r"], [10, "10", "b"]]}]}], ["Split 25 into parts of 5. How many parts?", {"k": "bar", "rows": [{"lab": "35 dh", "parts": [[25, "25", "r"], [10, "10", "b"]]}, {"lab": "35 dh", "parts": [[5, "5", "r"], [5, "5", "r"], [5, "5", "r"], [5, "5", "r"], [5, "5", "r"], [10, "10", "b"]]}]}]]}
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Does B make 30 dh too?"},
   "goal": "We find: the set worth 30 dh.",
   "steps": [
    "Count A: 25, 30. A is 30 dh.",
@@ -170,6 +156,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "How many jumps of 5 make 10?"},
   "goal": "We find: how many QR 5 notes are worth QR 10.",
   "steps": [
    "Count in 5s to 10: 5, 10.",
@@ -185,6 +172,7 @@
   "answer": "QR 10 is worth the same as 2 notes of QR 5."
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "How much more is 75 than 50?"},
   "goal": "We find: the missing coin.",
   "steps": [
    "The whole is 75 dh.",
@@ -223,6 +211,8 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Which is more: 5 dh or 50 dh?"},
+  "mid": {"1": ["5"], "2": ["50"]},
   "goal": "We decide: are 5 coins always more money than 2 coins?",
   "steps": [
    "A has 5 coins. Add their values: 5 dh.",
@@ -257,6 +247,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "How many jumps of 5 make 10?"},
   "goal": "We find: how many 5 dh coins are worth one 10 dh coin.",
   "steps": [
    "Count in 5s to 10: 5, 10.",
@@ -273,6 +264,7 @@
   "keep": [1, 2, {"k": "gk", "p": [["bar", [["10 dh coin", [[10, "10", "r"]]], ["5 dh coins", [[5, "5", "b"], [5, "5", "b"]]]], {}], ["row", ["mon", ["c10"], {}], ["eq", "=", 40], ["mon", ["c5", "c5"], {}], {"gap": 20}], ["eq", "{b:2} coins of 5 dh", 30]]}]
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "How much more is 60 dh than 50 dh?"},
   "goal": "We find: the missing coin.",
   "steps": [
    "The whole is 60 dh. The part we have is 50 dh.",
@@ -290,23 +282,24 @@
   "keep": [1, 2, {"k": "gk", "p": [["bar", [["", [[50, "50 dh", "r"], [10, "10", "b"]]]], {"top": "60 dh"}], ["mon", ["c50", "c10"], {}], ["eq", "50 + {b:10} = 60 dh", 32]]}]
  },
  "youdo-6": {
-  "goal": "We find: how much money Mo has, then 3 coins for it.",
+  "asks": {"n": 4, "2": "Which coins are the same as one 10 dh coin?"},
+  "goal": "We find: 3 ways to make 35 dh with coins.",
   "steps": [
-   "Count the 25s: 25, 50. Count on the 10s: 60, 70, 80.",
-   "Mo has 80 dh.",
-   "3 coins: start with 50 dh. 30 dh more: 25 dh and 5 dh.",
-   "Check: 50, 75, 80.",
-   "So Mo has 80 dh. 50, 25 and 5 dh make 80 dh too."
+   "Start with 25 dh. 10 more is needed.",
+   "One 10 dh coin makes 35 dh: 25 + 10.",
+   "Two 5 dh coins are the same as 10 dh.",
+   "So 25 + 5 + 5 also makes 35 dh."
   ],
-  "why": "50 + 25 + 5 = 80, the same as 25 + 25 + 10 + 10 + 10.",
+  "why": "2 coins of 5 dh are worth the same as 1 coin of 10 dh.",
   "say": [
-   "Mo has 80 dh.",
-   "50, 75, 80.",
-   "Three coins make 80."
+   "Different coins can make the same amount.",
+   "25 + 5 + 5 = 35 dh"
   ],
-  "answer": "Mo has 80 dh. 50 dh, 25 dh and 5 dh make the same amount."
+  "answer": "25 + 10 = 35 dh · 25 + 5 + 5 = 35 dh · 10 + 10 + 10 + 5 = 35 dh. You do not have to use every kind of coin.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = 35 dh"]}]], "write": [{"k": "eq", "rows": ["? = 35 dh"]}, {"k": "eq", "rows": ["25 + 10 = 35 dh"]}, {"k": "eq", "rows": ["25 + 10 = 35 dh"]}, {"k": "eq", "rows": ["25 + 10 = 35 dh", "25 + 5 + 5 = 35 dh", "10 + 10 + 10 + 5 = 35 dh"]}]}
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Which coins can we use in place of the 50 dh coin?"},
   "boxes": ["25, 25, 10, 10"],
   "goal": "We find: another way to make 70 dh.",
   "steps": [
@@ -331,6 +324,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Do sets B and C make 20 dh too?"},
   "goal": "We find: the set worth 20 dh.",
   "steps": [
    "Count set A, the biggest coin first. It makes 20 dh.",
@@ -366,6 +360,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "How many jumps of 10 make 50?"},
   "goal": "We find: how many QR 10 notes are worth QR 50.",
   "steps": [
    "Count in 10s to 50: 10, 20, 30, 40, 50.",
@@ -399,6 +394,7 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["mon", ["c25", "c10", "c1"]], ["opt", [["a) 25 + 10 + 5 = 40", "dim"], ["b) 10 + 10 + 10 + 10 = 40", "dim"], ["c) 25 + 5 + 5 + 5 = 40", "dim"], ["d) 25 + 10 + 1 = 36", "now"]], {"per": 1}]]}]
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "How can we make QR 15 with only QR 5 notes?"},
   "boxes": ["10, 5", "5, 5, 5"],
   "goal": "We find: 2 ways to make QR 15.",
   "steps": [
@@ -416,6 +412,7 @@
   "answer": "Way 1: QR 10 + QR 5. Way 2: QR 5 + QR 5 + QR 5."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Sara has 2 coins. Which 2 coins make 50 dh?"},
   "boxes": ["10, 10, 10, 10, 10", "25, 25"],
   "goal": "We find: how 5 coins and 2 coins can be the same amount.",
   "steps": [
@@ -434,6 +431,7 @@
   "keep": [{"k": "gk", "p": [["bar", [["Ali", [[10, "?", "e"], [10, "?", "e"], [10, "?", "e"], [10, "?", "e"], [10, "?", "e"]]], ["Sara", [[25, "?", "e"], [25, "?", "e"]]]], {"top": "50 dh"}]]}, {"k": "gk", "p": [["bar", [["Ali", [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"]]], ["Sara", [[25, "?", "e"], [25, "?", "e"]]]], {"top": "50 dh"}], ["mon", ["c10", "c10", "c10", "c10", "c10"], {}]]}, {"k": "gk", "p": [["bar", [["Ali", [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"]]], ["Sara", [[25, "25", "b"], [25, "25", "b"]]]], {"top": "50 dh"}], ["mon", ["c25", "c25"], {}]]}, {"k": "gk", "p": [["row", ["t", "Ali", "r", 26], ["mon", ["c10", "c10", "c10", "c10", "c10"], {}], ["eq", "= {b:50} dh", 32], {"gap": 20}], ["row", ["t", "Sara", "b", 26], ["mon", ["c25", "c25"], {}], ["eq", "= {b:50} dh", 32], {"gap": 20}]]}]
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "Do sets B and C make 50 dh too?"},
   "goal": "We find: the set worth the same as 50 dh.",
   "steps": [
    "Count set A, the biggest coin first. It makes 50 dh.",
@@ -469,6 +467,7 @@
   }
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Which is less: 4 tens or 5 tens?"},
   "goal": "We find: the greater number, 45 or 54.",
   "steps": [
    "Compare the tens: 4 and 5.",
@@ -484,6 +483,7 @@
   "answer": "54 is the greater number."
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "Which number is on the coin: 25 or 1?"},
   "goal": "We find: what this coin is worth.",
   "steps": [
    "Look at the number on the coin.",
@@ -506,6 +506,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "10 and what number make 20?"},
   "goal": "We find: the missing part of 20.",
   "steps": [
    "The whole is 20.",

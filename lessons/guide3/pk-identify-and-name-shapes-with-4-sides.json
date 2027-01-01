@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Count the sides of each shape.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which shapes have 4 sides?",
    "look_for": {
-    "right": "The square, the tall rectangle and the wide rectangle.",
-    "mistake": "Picks shapes by color, not by sides."
+    "right": "Khalid: The square, the tall rectangle and the wide rectangle.",
+    "mistake": "Aisha: picks only the green shapes."
    }
   },
   {
@@ -96,7 +96,7 @@
    "say": "Sort the shapes: 4 sides or not 4 sides.",
    "ask": "Where does the turned square go?",
    "look_for": {
-    "right": "4 sides: the rectangle and the turned square.",
+    "right": "4 sides: the rectangle and the turned square · Not 4 sides: the circle and the triangle",
     "mistake": "Puts the turned square in not 4 sides."
    }
   },
@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which shape has 4 sides the same length?",
    "look_for": {
     "right": "the square (in the middle)",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Mixes up the shape names."
    }
   },
   {
@@ -138,33 +138,42 @@
   },
   {
    "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Find the rectangle.",
+   "ask": "Which has 2 long sides and 2 short sides?",
    "look_for": {
-    "right": "the tall rectangle (on the right)",
-    "mistake": "Guesses without looking at the picture."
+    "right": "C, the tall rectangle",
+    "mistake": "Circles the square: it has 4 sides too."
    }
   },
   {
    "n": 17,
-   "say": "Let's check our answers.",
-   "ask": "Which shape is the rectangle?",
+   "say": "All of these shapes have 4 sides.",
+   "ask": "Are all 4 sides the same length?",
    "look_for": {
-    "right": "1: the square (in the middle) · 2: the rectangle and the square · 3: the tall rectangle (on the right)",
-    "mistake": "Circles the triangle: it has 3 sides, not 4."
+    "right": "I have 3 shapes. Each one has 4 sides. Any size works. Count 4 sides on each shape.",
+    "mistake": "Draws 2 rectangles that are the same."
    }
   },
   {
    "n": 18,
-   "say": "Find the shapes with 4 sides.",
-   "ask": "Which shapes have 4 sides?",
+   "say": "Let's check our answers.",
+   "ask": "Which shape is the rectangle?",
    "look_for": {
-    "right": "The square and the rectangle.",
-    "mistake": "Circles only the square."
+    "right": "1: the square (in the middle) · 2: the rectangle and the square · 3: the tall rectangle (on the right) · 4: I have 3 shapes. Each one has 4 sides. Any size works. Count 4 sides on each shape.",
+    "mistake": "Circles the triangle: it has 3 sides, not 4."
    }
   },
   {
    "n": 19,
+   "say": "Find the square, then the rectangle.",
+   "ask": "Which is the square? Which is the rectangle?",
+   "look_for": {
+    "right": "The square is colored. The rectangle is circled.",
+    "mistake": "Mixes up the 2 names: both have 4 sides."
+   }
+  },
+  {
+   "n": 20,
    "say": "Count the sides. Circle the rectangle.",
    "ask": "Which shape has 2 long sides and 2 short sides?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Count the sides. Color each shape with 4 sides.",
    "ask": "How many sides does the tall shape have?",
    "look_for": {
@@ -182,12 +191,12 @@
    }
   },
   {
-   "n": 21,
-   "say": "Draw a shape with 4 sides.",
-   "ask": "What shape did you draw?",
+   "n": 22,
+   "say": "Count the sides: 1, 2, 3, 4.",
+   "ask": "Is it still a square when it is turned?",
    "look_for": {
-    "right": "A square or a rectangle (4 straight sides).",
-    "mistake": "Draws a circle, with no sides."
+    "right": "There are 3 to color. Count 4 sides on the new one.",
+    "mistake": "Does not color the turned square."
    }
   }
  ]

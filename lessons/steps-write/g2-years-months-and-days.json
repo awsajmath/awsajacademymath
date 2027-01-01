@@ -1,5 +1,6 @@
 {
  "youdo-0": {
+  "asks": {"n": 3, "1": "Count from January to December. How many months?"},
   "goal": "We find: the months in 1 year.",
   "steps": [
    "Say the months, January to December.",
@@ -30,19 +31,21 @@
   "answer": "Half of 8 = 4."
  },
  "warm-0": {
-  "goal": "We find: 4 × 10 = ?",
+  "goal": "We find: 36 + 42 = ?",
   "steps": [
-   "Count in 10s, 4 times: 10, 20, 30, 40.",
-   "That is 4 jumps.",
-   "So 4 × 10 = 40."
+   "Write 36 and 42 in columns, ones under ones.",
+   "Ones: 6 + 2 = 8.",
+   "Tens: 3 + 4 = 7. That is 70.",
+   "So 36 + 42 = 78."
   ],
-  "why": "4 jumps of 10 land on 40.",
+  "why": "We add ones to ones and tens to tens, so each place is right.",
   "say": [
-   "Count in 10s, 4 times.",
-   "10, 20, 30, 40.",
-   "4 × 10 = 40."
+   "Ones under ones.",
+   "6 + 2 = 8.",
+   "3 + 4 = 7 tens.",
+   "36 + 42 = 78."
   ],
-  "answer": "4 × 10 = 40."
+  "answer": "36 + 42 = 78."
  },
  "pre-2": {
   "goal": "We find: 2 × 7 = ?",
@@ -105,6 +108,7 @@
   "answer": "4 × 7 = 28 days."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "The short hand is between 2 numbers. Which one is the hour?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40.",
@@ -121,7 +125,7 @@
   "answer": "The time is 10:40."
  },
  "warm-2": {
-  "goal": "We find: 72 − 31 = .",
+  "goal": "We find: 72 − 31 = ?",
   "steps": [
    "Write 72 and 31 in columns, ones under ones.",
    "Ones: 2 − 1 = 1.",
@@ -138,6 +142,7 @@
   "answer": "72 − 31 = 41."
  },
  "ido-2": {
+  "mid": {"2": ["28"]},
   "goal": "We find: is 1 month the same as 4 weeks?",
   "steps": [
    "1 week has 7 days. 4 × 7 = 28.",
@@ -156,6 +161,7 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["bar", [["4 weeks", [[28, "28 days", "r"]]], ["March", [[28, "28 days", "b"], [3, "3", "y"]]]], {}], ["eq", "28 days is {b:not} 31 days.", 32], ["opt", ["Yes", "No"], {}]]}]
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Does “after” mean the next day or the day before?"},
   "goal": "We find: which day comes after Monday?",
   "steps": [
    "Say the days in order: Sunday, Monday.",
@@ -172,6 +178,7 @@
   "fill": ["Tuesday"]
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "January is first. Which month of the old year comes before it?"},
   "goal": "We find: which month comes before January?",
   "steps": [
    "January is the first month of a new year.",
@@ -223,6 +230,7 @@
   "keep": [0, 1, -1, {"k": "gk", "p": [["bar", [["leap year", [[80, "365 days", "r"], [14, "1 more", "g"]]]], {"top": "366 days"}], ["eq", "{r:365} + {g:1} = {b:366}", 38], ["opt", [["True", "now"], ["False", "dim"]]]]}]
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "April, May, June. Which month is next?"},
   "goal": "We find: which month comes after June?",
   "steps": [
    "Say the months in order: April, May, June.",
@@ -239,6 +247,7 @@
   "fill": ["July"]
  },
  "youdo-3": {
+  "asks": {"n": 5, "1": "April has 30 days. How many days does May have?"},
   "goal": "We find: which months have 30 days?",
   "steps": [
    "April has 30 days.",
@@ -307,37 +316,22 @@
   "keep": [{"k": "gk", "p": [["arr", 4, 7], ["eq", "4 × 7 = {b:28}", 36]]}, {"k": "gk", "p": [["trk", ["7", "14", "21", "28"], {"j": "+7"}], ["eq", "4 weeks = {b:28} days", 30]]}, 2, 3, {"k": "gk", "p": [["bar", [["4 weeks", [[28, "28 days", "r"]]], ["January", [[28, "28 days", "b"], [3, "3", "g"]]]], {}], ["eq", "4 weeks = {b:28} days", 28], ["eq", "January = {b:31} days", 28]]}]
  },
  "ido-1": {
-  "goal": "We find: the days in April.",
+  "goal": "We find: the days in a year and in a leap year.",
   "steps": [
-   "Look at the months chart.",
-   "Find the box for April.",
-   "Read the number in the April box.",
-   "So April has 30 days."
+   "Read the chart. April has 30 days.",
+   "Add the days in all 12 months. That is 1 year: 365 days.",
+   "In a leap year February has 29 days, not 28. That is 1 more day.",
+   "So a leap year has 365 + 1 = 366 days."
   ],
-  "why": "Each month has its own number of days. The chart tells us.",
+  "why": "A leap year has 1 more day: February 29.",
   "say": [
-   "Find April.",
-   "Read the number.",
-   "April has 30 days."
+   "April has 30 days.",
+   "A year has 365 days.",
+   "A leap year has 366 days."
   ],
-  "answer": "April has 30 days.",
-  "pic": {
-   "fp": "1gnicj5",
-   "make": [
-    ["Put 12 month cards in order. Start with January.", {"k": "cards", "items": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], "w": 4}],
-    ["Say the months. Point to each card. Which card is April?", {"k": "cards", "items": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], "w": 4, "now": [0]}],
-    ["April is the 4th card.", {"k": "cards", "items": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], "w": 4, "now": [3]}],
-    ["Put the April card on the April box of the chart. What number is in this box?", [{"k": "own", "marks": [["path", "M532,4 h176 v70 h-176 Z", "r"]]}, {"k": "cards", "items": ["April"]}]]
-   ],
-   "see": [
-    ["Look at the chart. Each box has a month. The small number tells the days.", {"k": "own"}],
-    ["Practice with January. How many days does January have?", {"k": "own", "marks": [["path", "M4,4 h176 v70 h-176 Z", "r"]]}],
-    ["January has 31 days.", [{"k": "own", "marks": [["path", "M4,4 h176 v70 h-176 Z", "r"]]}, {"k": "eq", "rows": ["January: 31 days"]}]],
-    ["Now find April. Read across the top row: January, February, March, ...", {"k": "own", "marks": [["ring", 534, 10, 70, 32]]}],
-    ["So read the number in the April box. Write the days.", [{"k": "own", "marks": [["path", "M532,4 h176 v70 h-176 Z", "r"]]}, {"k": "eq", "rows": ["April has ? days."]}]]
-   ]
-  },
-  "fill": ["30"]
+  "answer": "A year has 365 days. A leap year has 366 days.",
+  "keep": [{"k": "own", "marks": [["ring", 534, 3.0, 175, 70, "r"]]}, [{"k": "own", "marks": [["ring", 2, 2, 708, 214, "r"]], "h": 170}, {"k": "eq", "rows": ["1 year = 365 days"]}], [{"k": "own", "marks": [["ring", 180, 3.0, 175, 70, "r"]], "h": 170}, {"k": "eq", "rows": ["29 = 28 + 1"]}], [{"k": "bar", "rows": [{"parts": [[8, "365 days", "b"], [1, "1", "y"]], "lab": "leap year"}], "h": 150}, {"k": "eq", "rows": ["365 + 1 = 366"]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-1": {
   "goal": "We find: how many Mondays are in June.",
@@ -379,6 +373,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "We found 15. Where do we look for the day name?"},
   "goal": "We find: the day for June 15.",
   "steps": [
    "Find 15 on the calendar.",
@@ -412,6 +407,7 @@
   "fill": ["Tue"]
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "How is a leap year different from other years?"},
   "goal": "We find: the days in a year and in a leap year.",
   "steps": [
    "A year has 12 months.",
@@ -429,21 +425,57 @@
   "keep": [{"k": "cards", "items": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], "w": 6}, {"k": "cards", "items": [["Jan", "31 days"], ["Feb", "28 days"], ["Mar", "31 days"], ["Apr", "30 days"], ["May", "31 days"], ["Jun", "30 days"], ["Jul", "31 days"], ["Aug", "31 days"], ["Sep", "30 days"], ["Oct", "31 days"], ["Nov", "30 days"], ["Dec", "31 days"]], "w": 6}, {"k": "cards", "items": [["Jan", "31 days"], ["Feb", "29 days"], ["Mar", "31 days"], ["Apr", "30 days"], ["May", "31 days"], ["Jun", "30 days"], ["Jul", "31 days"], ["Aug", "31 days"], ["Sep", "30 days"], ["Oct", "31 days"], ["Nov", "30 days"], ["Dec", "31 days"]], "w": 6, "now": [1]}, {"k": "tab", "head": ["", "February", "days in all"], "rows": [["year", "28 days", "365"], ["leap year", "29 days", "366"]], "first": true, "hc": [2]}]
  },
  "exit-1": {
-  "goal": "We decide: <, > or = for 5 weeks and 1 month.",
+  "goal": "We find: <, > or = for 6 weeks and 1 month.",
   "steps": [
-   "Change weeks to days. 1 week is 7 days. Make 5 jumps of 7.",
-   "5 × 7 = 35. 5 weeks is 35 days.",
-   "1 month has 28, 29, 30 or 31 days. Draw 2 bars: 35 days and 31 days.",
-   "So 35 is more than 31: 5 weeks > 1 month."
+   "1 week is 7 days. 6 × 7 = 42 days.",
+   "The longest month has 31 days.",
+   "42 is more than 31.",
+   "So write >: 6 weeks > 1 month."
   ],
-  "why": "5 weeks is 35 days. The longest month has only 31 days.",
+  "why": "No month has 42 days.",
+  "say": [
+   "6 weeks is 42 days.",
+   "A month has 31 days or fewer.",
+   "6 weeks > 1 month."
+  ],
+  "answer": "6 weeks > 1 month.",
+  "boxes": [
+   ">"
+  ]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "4 weeks is 28 days. That is not enough.",
+   "5 weeks is 28 + 7 = 35 days.",
+   "35 is more than 30 and fewer than 60.",
+   "So 5 weeks works. There are other ways too."
+  ],
+  "why": "Each week adds 7 days.",
   "say": [
    "1 week is 7 days.",
-   "5 weeks is 35 days.",
-   "A month has 31 days at most.",
-   "5 weeks is longer."
+   "Count in 7s.",
+   "5 weeks = 35 days"
   ],
-  "answer": "5 weeks > 1 month.",
-  "keep": [{"k": "line", "lo": 0, "hi": 35, "step": 7, "jumps": [[0, 7, "1 week"], [7, 14, "1 week"], [14, 21, "1 week"], [21, 28, "1 week"], [28, 35, "1 week"]], "ask": [35]}, [{"k": "line", "lo": 0, "hi": 35, "step": 7, "jumps": [[0, 7, "1 week"], [7, 14, "1 week"], [14, 21, "1 week"], [21, 28, "1 week"], [28, 35, "1 week"]], "ring": [35], "h": 210}, {"k": "eq", "rows": ["5 × 7 = 35"]}], {"k": "bar", "rows": [{"lab": "5 weeks", "parts": [[35, "35 days", "b"]]}, {"lab": "1 month", "parts": [[31, "31 days at most", "o"]]}]}, [{"k": "bar", "rows": [{"lab": "5 weeks", "parts": [[35, "35 days", "b"]]}, {"lab": "1 month", "parts": [[31, "31 days at most", "o"]]}], "h": 210}, {"k": "eq", "rows": ["5 weeks [>] 1 month"]}]]
+  "answer": "5 weeks = 35 days · 6 weeks = 42 days · 8 weeks = 56 days. 7 weeks = 49 days works too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? weeks = ? days"]}]], "write": [{"k": "eq", "rows": ["? weeks = ? days"]}, {"k": "eq", "rows": ["5 weeks = 35 days"]}, {"k": "eq", "rows": ["5 weeks = 35 days"]}, {"k": "eq", "rows": ["5 weeks = 35 days", "6 weeks = 42 days", "8 weeks = 56 days"]}]}
+ },
+ "youdo-9": {
+  "asks": {"n": 4, "2": "July has 31 days. Does the next month have 31 too?"},
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Circle the months with 31 days.",
+   "Look for 2 that come one after the other.",
+   "July has 31 days. August is next. It has 31 days too.",
+   "So July and August work. There are other ways too."
+  ],
+  "why": "Months can have 28, 29, 30 or 31 days.",
+  "say": [
+   "Circle all the months",
+   "with 31 days first.",
+   "July and August"
+  ],
+  "answer": "July and August · December and January. These are the only 2 ways. January comes after December.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}]]], "write": [[{"k": "own", "marks": [["ring", 11.5, 10.2, 145.6, 65.7], ["ring", 325.8, 10.2, 147.4, 65.7], ["ring", 11.5, 88.3, 145.6, 65.7], ["ring", 325.8, 88.3, 147.4, 65.7], ["ring", 483.8, 88.3, 147.4, 65.7], ["ring", 167.8, 164.7, 147.4, 67.5], ["ring", 483.8, 164.7, 147.4, 67.5]]}, {"k": "eq", "rows": ["? and ?"]}], [{"k": "own", "marks": [["ring", 11.5, 10.2, 145.6, 65.7], ["ring", 325.8, 10.2, 147.4, 65.7], ["ring", 11.5, 88.3, 145.6, 65.7], ["ring", 325.8, 88.3, 147.4, 65.7], ["ring", 483.8, 88.3, 147.4, 65.7], ["ring", 167.8, 164.7, 147.4, 67.5], ["ring", 483.8, 164.7, 147.4, 67.5]]}, {"k": "eq", "rows": ["? and ?"]}], [{"k": "own", "marks": [["ring", 324, 86, 308, 70, "r"]]}, {"k": "eq", "rows": ["? and ?"]}], [{"k": "own", "marks": [["ring", 324, 86, 308, 70, "r"], ["ring", 482, 164, 150, 70, "b"], ["ring", 8, 8, 150, 70, "b"]]}, {"k": "eq", "rows": ["July and August", "December and January"]}]]}
  }
 }

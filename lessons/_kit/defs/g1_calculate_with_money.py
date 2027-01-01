@@ -138,7 +138,7 @@ attach(L, {
     "wedo": [
         N("In this problem we add 2 riyal prices.", "10 and 5 more is 15.", ["Read the tags.", "Start at 10.", "Count on 5: 15.", "QR 15."],
           "Partner A reads the tags, B counts on.", "Use a QR 10 note and a QR 5 note.", "Writing 105. Response: “Add the numbers.”", tools=[M(bills=[10, 5])]),
-        N("In this problem we add 2 dirham prices.", "20 + 15: add the tens, then the ones.", ["Start at 20.", "Add 10: 30.", "Add 5: 35.", "35 dh."],
+        N("In this problem we add 2 dirham prices.", "20 + 15: add the ones, then the tens.", ["Start at 20.", "Add 5: 25.", "Add 10: 35.", "35 dh."],
           "Frame: “The total is 35 dirhams.”", "Use a 10 dh coin and a 5 dh coin for 15.", "Writing 25. Response: “15 is 10 and 5.”", tools=[M(coins=[10, 10, 10, 5])]),
         N("In this problem Huda spends some money.", "Take away: find the part left. 50 − 20 = 30.", ["Huda has 50 dh.", "She spends 20 dh.", "Count back 2 tens: 40, 30.", "30 dh left."],
           "Pre-teach “left” = what she still has. Frame: “Huda has 30 dh left.”", "Show 5 tens; take away 2 tens.", "Adding (70). Response: “Did she get or spend?”",
@@ -205,7 +205,7 @@ add_support(L, {
         S(["Put out a QR 10 note and a QR 5 note.", "Start at 10. Count on 5: 15."], ["Draw the 2 notes in a bar.", "10 and 5 is 15."],
           "“Total cost means add.”", [COINS(bills=[10, 5]), BARPW("?", [10, 5], "QR")]),
         S(["Make 20 dh with 2 coins of 10 dh.", "Make 15 dh with 10 dh and 5 dh.", "Count in 10s, then on 5: 35."], ["Draw 20 and 15 as sticks and dots.", "3 tens and 5 ones: 35."],
-          "“Add the tens, then the ones.”", [COINS([10, 10, 10, 5]), COL("+", 20, 15)]),
+          "“Add the ones, then the tens.”", [COINS([10, 10, 10, 5]), COL("+", 20, 15)]),
         S(["Make 50 dh with 5 coins of 10 dh.", "Take away 2 coins for the juice.", "Count what is left: 30."], ["Draw 5 coins of 10. Cross out 2.", "3 coins left: 30 dh."],
           "“Take away: find the part left.”", [COINS([10, 10, 10, 10, 10]), NL(0, 50, [50, 30, "−20"], step=10)]),
         S(["Put out QR 9 in notes.", "Pick 2 things. Pay for them.", "Do you have enough? Try again."], ["Write the 2 prices.", "Add them. Is it 9 or less?"],

@@ -252,28 +252,26 @@
        "id": "GEO-G1-A3",
        "n": 3,
        "ccss": [
-        "K.G.A.1"
+        "1.G.A.2"
        ],
-       "prompt": "Choose the turn the arrow makes.",
-       "form_prompt": "Choose the turn the arrow makes.",
-       "help": "Before, the arrow points left. After, it points up. Is that a quarter turn, a half turn or a full turn?",
+       "prompt": "Choose the shape the 2 triangles make.",
+       "form_prompt": "Choose the shape the 2 triangles make.",
+       "help": "Put the 2 triangles together. Do they make a circle, a square or a hexagon?",
        "kind": "choice",
        "choices": [
-        "quarter turn",
-        "half turn",
-        "full turn"
+        "circle",
+        "square",
+        "hexagon"
        ],
-       "answer": "quarter turn",
+       "answer": "square",
        "accept": [
-        "quarter turn",
-        "quarter",
-        "a quarter turn",
-        "quarter turn clockwise"
+        "square",
+        "a square"
        ],
-       "read_aloud": "Before, the arrow points left. After, it points up. Is that a quarter turn, a half turn or a full turn?",
-       "picture": "The lesson picture with new directions: before_after(\"arrow\", \"left\", \"up\", s=110): a Before box with the arrow pointing left, then an After box with the arrow pointing up",
+       "read_aloud": "Put the 2 triangles together. Do they make a circle, a square or a hexagon?",
+       "picture": "2 triangles + = ?",
        "image": "/lessons/tests/strand-geometry/paper/GEO-G1-A3.png",
-       "source_lesson": "g1-describe-turns"
+       "source_lesson": "g1-compose-and-recompose-shapes"
       }
      ]
     },
@@ -285,20 +283,24 @@
        "id": "GEO-G2-A1",
        "n": 1,
        "ccss": [
-        "1.G.A.1"
+        "2.G.A.1"
        ],
-       "prompt": "Count the vertices of the shape.",
-       "form_prompt": "Count the vertices of the shape.",
-       "help": "Look at the shape. Count the vertices, the corners. How many vertices?",
-       "kind": "number",
-       "choices": [],
-       "answer": "7",
+       "prompt": "Choose the hexagon.",
+       "form_prompt": "Choose the hexagon.",
+       "help": "Look at the 3 shapes. Which shape is a hexagon: A, B or C?",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": "C",
        "accept": [
-        "7",
-        "seven"
+        "C",
+        "c"
        ],
-       "read_aloud": "Look at the shape. Count the vertices, the corners. How many vertices?",
-       "picture": "The lesson picture with a new shape: pshape(\"heptagon\", 110): one regular heptagon, pale fill and thick outline, no dots on the vertices",
+       "read_aloud": "Look at the 3 shapes. Which shape is a hexagon: A, B or C?",
+       "picture": "Three shapes in a row: A a 5-sided house shape, B a 4-sided kite, C a 6-sided L shape",
        "image": "/lessons/tests/strand-geometry/paper/GEO-G2-A1.png",
        "source_lesson": "g2-recognise-and-describe-2d-shapes"
       },
@@ -541,22 +543,22 @@
         "5.G.B.3",
         "5.G.B.4"
        ],
-       "prompt": "Find the missing angle in the triangle.",
-       "form_prompt": "Find the missing angle in the triangle.",
-       "help": "A triangle has angles of 48 degrees and 72 degrees. How many degrees is the missing angle?",
-       "kind": "measure",
-       "choices": [],
-       "answer": "60°",
-       "accept": [
-        "60",
-        "60°",
-        "60 °",
-        "60 degrees",
-        "sixty",
-        "sixty degrees"
+       "prompt": "What do all rhombuses have?",
+       "form_prompt": "What do all rhombuses have?",
+       "help": "Look at the rhombus. What do all rhombuses have: 4 equal sides or 4 right angles?",
+       "kind": "choice",
+       "choices": [
+        "4 equal sides",
+        "4 right angles"
        ],
-       "read_aloud": "A triangle has angles of 48 degrees and 72 degrees. How many degrees is the missing angle?",
-       "picture": "The lesson picture with new numbers: triangle_angles(48, 72): a pale orange triangle with angles labeled 48° and 72° and a red ? at the third",
+       "answer": "4 equal sides",
+       "accept": [
+        "4 equal sides",
+        "equal sides",
+        "four equal sides"
+       ],
+       "read_aloud": "Look at the rhombus. What do all rhombuses have: 4 equal sides or 4 right angles?",
+       "picture": "The lesson picture without marks: quad('rhombus', marks=[]): one light blue rhombus, no marks and no letter",
        "image": "/lessons/tests/strand-geometry/paper/GEO-G5-A2.png",
        "source_lesson": "g5-classify-two-dimensional-figures-in-a-hierarchy"
       },
@@ -817,27 +819,26 @@
        "id": "GEO-G1-B3",
        "n": 3,
        "ccss": [
-        "K.G.A.1"
+        "1.G.A.2"
        ],
-       "prompt": "Choose the turn the arrow makes.",
-       "form_prompt": "Choose the turn the arrow makes.",
-       "help": "Before, the arrow points right. After, it points left. Is that a quarter turn, a half turn or a full turn?",
+       "prompt": "Choose the shape the 2 half circles make.",
+       "form_prompt": "Choose the shape the 2 half circles make.",
+       "help": "Put the 2 half circles together. Do they make a circle, a triangle or a square?",
        "kind": "choice",
        "choices": [
-        "quarter turn",
-        "half turn",
-        "full turn"
+        "circle",
+        "triangle",
+        "square"
        ],
-       "answer": "half turn",
+       "answer": "circle",
        "accept": [
-        "half turn",
-        "half",
-        "a half turn"
+        "circle",
+        "a circle"
        ],
-       "read_aloud": "Before, the arrow points right. After, it points left. Is that a quarter turn, a half turn or a full turn?",
-       "picture": "The lesson picture with new directions: before_after(\"arrow\", \"right\", \"left\", s=110): a Before box with the arrow pointing right, then an After box with the arrow pointing left",
+       "read_aloud": "Put the 2 half circles together. Do they make a circle, a triangle or a square?",
+       "picture": "2 half circles + = ?",
        "image": "/lessons/tests/strand-geometry/paper/GEO-G1-B3.png",
-       "source_lesson": "g1-describe-turns"
+       "source_lesson": "g1-compose-and-recompose-shapes"
       }
      ]
     },
@@ -849,20 +850,24 @@
        "id": "GEO-G2-B1",
        "n": 1,
        "ccss": [
-        "1.G.A.1"
+        "2.G.A.1"
        ],
-       "prompt": "Count the vertices of the shape.",
-       "form_prompt": "Count the vertices of the shape.",
-       "help": "Look at the shape. Count the vertices, the corners. How many vertices?",
-       "kind": "number",
-       "choices": [],
-       "answer": "8",
+       "prompt": "Choose the pentagon.",
+       "form_prompt": "Choose the pentagon.",
+       "help": "Look at the 3 shapes. Which shape is a pentagon: A, B or C?",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": "B",
        "accept": [
-        "8",
-        "eight"
+        "B",
+        "b"
        ],
-       "read_aloud": "Look at the shape. Count the vertices, the corners. How many vertices?",
-       "picture": "The lesson picture with a new shape: pshape(\"oct_irr\", 110): one uneven 8-sided shape with a step cut into it, pale fill and thick outline, no dots on the vertices",
+       "read_aloud": "Look at the 3 shapes. Which shape is a pentagon: A, B or C?",
+       "picture": "Three shapes in a row: A a hexagon, B an uneven 5-sided shape, C a trapezoid",
        "image": "/lessons/tests/strand-geometry/paper/GEO-G2-B1.png",
        "source_lesson": "g2-recognise-and-describe-2d-shapes"
       },
@@ -1105,23 +1110,22 @@
         "5.G.B.3",
         "5.G.B.4"
        ],
-       "prompt": "Find the missing angle in the triangle.",
-       "form_prompt": "Find the missing angle in the triangle.",
-       "help": "A triangle has angles of 35 degrees and 80 degrees. How many degrees is the missing angle?",
-       "kind": "measure",
-       "choices": [],
-       "answer": "65°",
-       "accept": [
-        "65",
-        "65°",
-        "65 °",
-        "65 degrees",
-        "sixty-five",
-        "sixty-five degrees",
-        "sixty five"
+       "prompt": "What do all rectangles have?",
+       "form_prompt": "What do all rectangles have?",
+       "help": "Look at the rectangle. What do all rectangles have: 4 equal sides or 4 right angles?",
+       "kind": "choice",
+       "choices": [
+        "4 equal sides",
+        "4 right angles"
        ],
-       "read_aloud": "A triangle has angles of 35 degrees and 80 degrees. How many degrees is the missing angle?",
-       "picture": "The lesson picture with new numbers: triangle_angles(35, 80): a pale orange triangle with angles labeled 35° and 80° and a red ? at the third",
+       "answer": "4 right angles",
+       "accept": [
+        "4 right angles",
+        "right angles",
+        "four right angles"
+       ],
+       "read_aloud": "Look at the rectangle. What do all rectangles have: 4 equal sides or 4 right angles?",
+       "picture": "The lesson picture without marks: quad('rectangle', marks=[]): one light blue rectangle, no marks and no letter",
        "image": "/lessons/tests/strand-geometry/paper/GEO-G5-B2.png",
        "source_lesson": "g5-classify-two-dimensional-figures-in-a-hierarchy"
       },

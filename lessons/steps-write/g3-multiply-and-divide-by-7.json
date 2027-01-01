@@ -95,6 +95,7 @@
   "answer": "4 × 2 = 8."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "3 fives is how many groups of 5?"},
   "goal": "We find: 5 + 5 + 5 = ? × 5",
   "steps": [
    "Count the 5s: 1, 2, 3.",
@@ -126,24 +127,25 @@
   "answer": "7 + 7 + 7 + 7 = 28 and 4 × 7 = 28."
  },
  "ido-1": {
-  "goal": "We find: 7 × 6 by splitting 7 into 5 + 2.",
+  "goal": "We find: 7 × 11 and 77 ÷ 7.",
   "steps": [
-   "Split 7 groups of 6 into 5 groups and 2 groups.",
-   "Red: 5 × 6 = 30.",
-   "Blue: 2 × 6 = 12.",
-   "7 × 6 is 30 + 12. Add: 42.",
-   "So 5 × 6 = 30, 2 × 6 = 12, and 30 + 12 = 42."
+   "Split 7 rows into 5 rows and 2 rows.",
+   "Red: 5 × 11 = 55. Blue: 2 × 11 = 22.",
+   "Add: 55 + 22 = 77. 7 × 11 = 77.",
+   "77 ÷ 7: share 77 into 7 equal rows. How many are in each row?",
+   "So 7 × 11 = 77 and 77 ÷ 7 = 11."
   ],
-  "why": "5 sixes and 2 sixes make 7 sixes: 30 + 12 = 42.",
+  "why": "Divide undoes multiply. 7 rows of 11 make 77, so 77 ÷ 7 = 11.",
   "say": [
    "Split 7 into 5 and 2.",
-   "5 × 6 = 30.",
-   "2 × 6 = 12.",
-   "30 + 12 = 42."
+   "55 + 22 = 77.",
+   "77 ÷ 7 = 11."
   ],
-  "answer": "5 × 6 = 30, 2 × 6 = 12, and 30 + 12 = 42."
+  "answer": "5 × 11 = 55, 2 × 11 = 22, 7 × 11 = 77 and 77 ÷ 7 = 11.",
+  "keep": [[{"k": "arr", "r": 7, "c": 11, "rcuts": [5], "h": 210}, {"k": "gk", "p": [["eq", "7 = 5 + 2", 36]]}], [{"k": "arr", "r": 7, "c": 11, "rcuts": [5], "h": 210}, {"k": "gk", "p": [["eq", "5 × 11 = {b:55}", 30], ["eq", "2 × 11 = {b:22}", 30]]}], [{"k": "arr", "r": 7, "c": 11, "rcuts": [5], "h": 210}, {"k": "gk", "p": [["eq", "55 + 22 = {b:77}", 30], ["eq", "7 × 11 = {b:77}", 30]]}], [{"k": "arr", "r": 7, "c": 11, "rcuts": [5], "h": 210, "hr": [0]}, {"k": "gk", "p": [["eq", "77 ÷ 7 = [?]", 36]]}], [{"k": "arr", "r": 7, "c": 11, "rcuts": [5], "h": 210}, {"k": "gk", "p": [["eq", "7 × 11 = {b:77}", 30], ["eq", "77 ÷ 7 = {b:11}", 30]]}]]
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Count in 7s, 3 times. Where do we land?"},
   "goal": "We find: the days in 3 weeks.",
   "steps": [
    "1 week is 7 days.",
@@ -282,6 +284,7 @@
   "answer": "5 × 8 = 40, 2 × 8 = 16, 7 × 8 = 56."
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "How many jumps of 7 make 63?"},
   "goal": "We find: 14 ÷ 7 = ? and 63 ÷ 7 = ?",
   "steps": [
    "14 ÷ 7: count up in 7s to 14: 7, 14.",
@@ -299,6 +302,7 @@
   "answer": "14 ÷ 7 = 2 and 63 ÷ 7 = 9."
  },
  "youdo-5": {
+  "asks": {"n": 6, "2": "Which choice shows 5 nines and 2 nines?"},
   "goal": "We find: which is the same as 7 × 9? Then we circle it.",
   "steps": [
    "7 × 9 is 5 nines and 2 nines.",
@@ -317,23 +321,23 @@
   "answer": "Choice b) 5 × 9 + 2 × 9 is the same as 7 × 9."
  },
  "youdo-6": {
-  "goal": "We find: how many players are left?",
+  "goal": "We find: 2 multiplications and 1 division to make with cards.",
   "steps": [
-   "6 teams. 7 players in each team.",
-   "Multiply: 6 × 7. Count in 7s, 6 times.",
-   "7, 14, 21, 28, 35, 42. There are 42 players.",
-   "10 players go home. Subtract: 42 − 10 = 32.",
-   "So 32 players are left."
+   "Look for 7s facts. 3 × 7 = 21.",
+   "8 × 7 = 56.",
+   "Turn a multiplication into a division: 56 ÷ 7 = 8.",
+   "So the 3 facts are true."
   ],
-  "why": "6 teams of 7 is 42 players, and 42 − 10 = 32.",
+  "why": "Division undoes multiplication.",
   "say": [
-   "6 teams of 7.",
-   "6 × 7 = 42.",
-   "42 − 10 = 32."
+   "3 groups of 7 is 21.",
+   "3 × 7 = 21"
   ],
-  "answer": "32 players are left."
+  "answer": "3 × 7 = 21 · 7 × 8 = 56 · 56 ÷ 7 = 8. Also 21 ÷ 3 = 7. Turned-around facts count.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["3 × 7 = 21", "7 × 8 = 56", "56 ÷ 7 = 8"]}]]}
  },
  "youdo-7": {
+  "asks": {"n": 5, "3": "Which is more: Sara's days or Ali's days?"},
   "goal": "We decide: who is older, Sara or Ali?",
   "steps": [
    "Sara is 4 weeks old. 1 week is 7 days.",
@@ -407,5 +411,23 @@
   "answer": "False. 7 × 8 = 40 + 16 = 56, not 42.",
   "ask": "Yousef says: “7 × 8 = 5 × 8 + 2 = 42.” Circle True or False. {True|*False}",
   "pic": {"fp": "1d0g8h4", "first": true, "make": [["Make 7 rows of 8 counters.", {"k": "arr", "r": 7, "c": 8, "as": "dot"}], ["Move 2 rows down. Now there are 5 rows of 8 and 2 rows of 8.", {"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}], ["Look at the 2 rows. How many counters are in them? Is it 2?", {"k": "arr", "r": 2, "c": 8, "as": "dot"}]], "see": [["Draw 7 rows of 8. This is 7 × 8.", {"k": "arr", "r": 7, "c": 8, "as": "dot", "side": "7"}], ["Split it: 5 rows and 2 rows. First find 5 × 8.", [{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["5 × 8 = ?"]}]], ["Now find the 2 rows. Yousef wrote + 2. Is that right?", [{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["2 × 8 = ?"]}]], ["So add the 2 parts. Is the total 42? Circle True or False.", [{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["5 × 8 + 2 × 8 = ?"]}]]], "write": [[{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["7 × 8 = 5 × 8 + 2 × 8"]}], [{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["5 × 8 = ?"]}], [{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["2 × 8 = ?"]}], [{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["40 + 16 = ?"]}], [{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["7 × 8 = 56"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Split 7 into 4 and 3.",
+   "4 × 6 = 24. 3 × 6 = 18.",
+   "24 + 18 = 42.",
+   "So 7 × 6 = 42. There are other ways too."
+  ],
+  "why": "7 groups can be split in many ways.",
+  "say": [
+   "4 groups",
+   "and 3 groups make 7 groups.",
+   "4 × 6 + 3 × 6",
+   "= 42"
+  ],
+  "answer": "4 × 6 + 3 × 6 = 42 · 6 × 6 + 1 × 6 = 42. Only 4 and 3, or 6 and 1. The order can change.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4 × 6 + 3 × 6 = ?"]}]], "write": [{"k": "eq", "rows": ["4 × 6 + 3 × 6 = ?"]}, {"k": "eq", "rows": ["4 × 6 + 3 × 6 = ?"]}, {"k": "eq", "rows": ["4 × 6 + 3 × 6 = 42"]}, {"k": "eq", "rows": ["4 × 6 + 3 × 6 = 42", "6 × 6 + 1 × 6 = 42"]}]}
  }
 }

@@ -1,9 +1,9 @@
 {
  "slug": "g3-round-to-the-nearest-10",
  "lines": {
-  "f2849f2dac": "Prerequisite first: double 7 is 14. Then double 14.",
+  "ac4c9c0293": "Smaller: 4 tens and 2 ones first (42). Then add 3 hundreds: 342.",
+  "55438a2e8d": "Prerequisite first: 13 − 7 = 6 alone. Then show 63 as 5 tens and 13 ones.",
   "72a7e2d3e4": "Smaller: count the sides of a square (4) first. Put a dot on the first side, then count this shape.",
-  "02f7081d39": "Smaller: compare 1 third and 2 thirds first. Ask, which has more parts?",
   "86c3b5d8bb": "Smaller: 50 dh and 25 dh first: 75 dh. Then count on the 10s.",
   "2fdc526040": "Choice of 2: 7 or 3. Write 73 in a tens | ones chart first.",
   "089c701f9d": "Pattern first: count in tens: 50, 60, 70, 80. Ask, which ten comes after 73?",
@@ -29,6 +29,9 @@
   "9c41094342": "Pattern first: round 50, 51, 52, 53, 54, 55 one at a time. Ask, where does it change?",
   "7eec2a915a": "Prerequisite first: 700 is a multiple of 10. Then round 3 to the nearest 10 (0), so 703 rounds to 700.",
   "e8bf97ea47": "Smaller: round 52 first (50). Then put the hundred back: 252.",
-  "9d42b4b04c": "Fewer: check 3 numbers only: 611, 615, 617. Ask, closer to 610 or 620?"
+  "9d42b4b04c": "Fewer: check 3 numbers only: 611, 615, 617. Ask, closer to 610 or 620?",
+  "0704f679e2": "Choice of 2: 80 or 90. Count the jumps: 6 back to 80, 4 on to 90.",
+  "0f85716dcd": "Give the first number. The student finds the rest, then tries a different first number.",
+  "f84abe11dc": "Do 1 way together. Then the student makes a different one."
  }
 }

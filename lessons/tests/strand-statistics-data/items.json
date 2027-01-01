@@ -272,22 +272,23 @@
        "id": "STA-G2-A1",
        "n": 1,
        "ccss": [
-        "1.MD.C.4"
+        "2.MD.D.10"
        ],
-       "prompt": "Write the number the tally marks show.",
-       "form_prompt": "Write the number the tally marks show.",
-       "help": "Look at the tally marks. Each group is 5. What number do the tally marks show?",
+       "prompt": "Find how many children there are in all.",
+       "form_prompt": "Find how many children there are in all.",
+       "help": "Each circle is 1 child. Look at every row. How many children are there in all?",
        "kind": "number",
        "choices": [],
-       "answer": "17",
+       "answer": "18",
        "accept": [
-        "17",
-        "seventeen"
+        "18",
+        "eighteen",
+        "18 children"
        ],
-       "read_aloud": "Look at the tally marks. Each group is 5. What number do the tally marks show?",
-       "picture": "Tally marks: three groups of 5 (4 sticks with a line across) and 2 more sticks",
+       "read_aloud": "Each circle is 1 child. Look at every row. How many children are there in all?",
+       "picture": "A picture graph, one row per fruit, 1 circle = 1 child: Apple 6, Banana 4, Dates 5, Pear 3",
        "image": "/lessons/tests/strand-statistics-data/paper/STA-G2-A1.png",
-       "source_lesson": "g2-collect-and-represent-data"
+       "source_lesson": "g2-interpret-pictograms"
       },
       {
        "id": "STA-G2-A2",
@@ -415,24 +416,24 @@
        "id": "STA-G4-A1",
        "n": 1,
        "ccss": [
-        "3.MD.B.3"
+        "4.MD.B.4"
        ],
-       "prompt": "Find how many blue pencils there are.",
-       "form_prompt": "Find how many blue pencils there are.",
-       "help": "Look at the table. Find the Pencils row and the Blue column. How many blue pencils are there?",
-       "kind": "number",
+       "prompt": "Subtract the shortest length from the longest length.",
+       "form_prompt": "Subtract the shortest length from the longest length.",
+       "help": "Each X is 1 ribbon. Find the longest length. Find the shortest length. How much longer is the longest ribbon than the shortest ribbon?",
+       "kind": "fraction",
        "choices": [],
-       "answer": "13",
+       "answer": "5/8",
        "accept": [
-        "13",
-        "thirteen",
-        "13 pencils",
-        "13 blue pencils"
+        "5/8",
+        "5 / 8",
+        "5/8 inch",
+        "five eighths"
        ],
-       "read_aloud": "Look at the table. Find the Pencils row and the Blue column. How many blue pencils are there?",
-       "picture": "A two-way table with shaded headings: columns Red and Blue, rows Pens and Pencils; pens 10 red and 7 blue; pencils 6 red and 13 blue",
+       "read_aloud": "Each X is 1 ribbon. Find the longest length. Find the shortest length. How much longer is the longest ribbon than the shortest ribbon?",
+       "picture": "A line plot of ribbon lengths from 0 to 1 inch in eighths, X marks at 2/8, 3/8, 3/8, 5/8, 5/8, 7/8",
        "image": "/lessons/tests/strand-statistics-data/paper/STA-G4-A1.png",
-       "source_lesson": "g4-two-way-tables"
+       "source_lesson": "g4-line-plots-with-fractions"
       },
       {
        "id": "STA-G4-A2",
@@ -551,20 +552,27 @@
        "ccss": [
         "5.MD.B.2"
        ],
-       "prompt": "Find the mean of 8, 3 and 7.",
-       "form_prompt": "Find the mean of 8, 3 and 7.",
-       "help": "Look at the cube towers. Level the towers, or add and share. What is the mean of 8, 3 and 7?",
-       "kind": "number",
+       "prompt": "Find the total water in the 1/2-liter cups.",
+       "form_prompt": "Find the total water in the 1/2-liter cups.",
+       "help": "Look at the line plot. Each X is 1 cup. Find the X's above one half. How many liters of water are in all the one-half-liter cups?",
+       "kind": "measure",
        "choices": [],
-       "answer": "6",
+       "answer": "3 liters",
        "accept": [
-        "6",
-        "six"
+        "3 liters",
+        "3",
+        "3 L",
+        "3L",
+        "3 l",
+        "3l",
+        "3 liter",
+        "three",
+        "three liters"
        ],
-       "read_aloud": "Look at the cube towers. Level the towers, or add and share. What is the mean of 8, 3 and 7?",
-       "picture": "3 cube towers side by side, each its own color, 8, 3 and 7 cubes tall, with the number under each",
+       "read_aloud": "Look at the line plot. Each X is 1 cup. Find the X's above one half. How many liters of water are in all the one-half-liter cups?",
+       "picture": "A line plot from 0 to 1 in fourths, Water in cups (liters): 2 X's above 1/4, 6 above 1/2, 3 above 3/4, 1 above 1 (the lesson's fplot)",
        "image": "/lessons/tests/strand-statistics-data/paper/STA-G5-A3.png",
-       "source_lesson": "g5-the-mean"
+       "source_lesson": "g5-fraction-line-plots"
       }
      ]
     }
@@ -814,22 +822,23 @@
        "id": "STA-G2-B1",
        "n": 1,
        "ccss": [
-        "1.MD.C.4"
+        "2.MD.D.10"
        ],
-       "prompt": "Write the number the tally marks show.",
-       "form_prompt": "Write the number the tally marks show.",
-       "help": "Look at the tally marks. Each group is 5. What number do the tally marks show?",
+       "prompt": "Find how many children there are in all.",
+       "form_prompt": "Find how many children there are in all.",
+       "help": "Each circle is 1 child. Look at every row. How many children are there in all?",
        "kind": "number",
        "choices": [],
-       "answer": "14",
+       "answer": "19",
        "accept": [
-        "14",
-        "fourteen"
+        "19",
+        "nineteen",
+        "19 children"
        ],
-       "read_aloud": "Look at the tally marks. Each group is 5. What number do the tally marks show?",
-       "picture": "Tally marks: two groups of 5 (4 sticks with a line across) and 4 more sticks",
+       "read_aloud": "Each circle is 1 child. Look at every row. How many children are there in all?",
+       "picture": "A picture graph, one row per fruit, 1 circle = 1 child: Apple 4, Banana 7, Dates 2, Pear 6",
        "image": "/lessons/tests/strand-statistics-data/paper/STA-G2-B1.png",
-       "source_lesson": "g2-collect-and-represent-data"
+       "source_lesson": "g2-interpret-pictograms"
       },
       {
        "id": "STA-G2-B2",
@@ -957,24 +966,24 @@
        "id": "STA-G4-B1",
        "n": 1,
        "ccss": [
-        "3.MD.B.3"
+        "4.MD.B.4"
        ],
-       "prompt": "Find how many red pencils there are.",
-       "form_prompt": "Find how many red pencils there are.",
-       "help": "Look at the table. Find the Pencils row and the Red column. How many red pencils are there?",
-       "kind": "number",
+       "prompt": "Subtract the shortest length from the longest length.",
+       "form_prompt": "Subtract the shortest length from the longest length.",
+       "help": "Each X is 1 ribbon. Find the longest length. Find the shortest length. How much longer is the longest ribbon than the shortest ribbon?",
+       "kind": "fraction",
        "choices": [],
-       "answer": "8",
+       "answer": "5/8",
        "accept": [
-        "8",
-        "eight",
-        "8 pencils",
-        "8 red pencils"
+        "5/8",
+        "5 / 8",
+        "5/8 inch",
+        "five eighths"
        ],
-       "read_aloud": "Look at the table. Find the Pencils row and the Red column. How many red pencils are there?",
-       "picture": "A two-way table with shaded headings: columns Red and Blue, rows Pens and Pencils; pens 15 red and 4 blue; pencils 8 red and 11 blue",
+       "read_aloud": "Each X is 1 ribbon. Find the longest length. Find the shortest length. How much longer is the longest ribbon than the shortest ribbon?",
+       "picture": "A line plot of ribbon lengths from 0 to 1 inch in eighths, X marks at 1/8, 2/8, 2/8, 4/8, 4/8, 6/8",
        "image": "/lessons/tests/strand-statistics-data/paper/STA-G4-B1.png",
-       "source_lesson": "g4-two-way-tables"
+       "source_lesson": "g4-line-plots-with-fractions"
       },
       {
        "id": "STA-G4-B2",
@@ -1093,20 +1102,27 @@
        "ccss": [
         "5.MD.B.2"
        ],
-       "prompt": "Find the mean of 5, 9 and 7.",
-       "form_prompt": "Find the mean of 5, 9 and 7.",
-       "help": "Look at the cube towers. Level the towers, or add and share. What is the mean of 5, 9 and 7?",
-       "kind": "number",
+       "prompt": "Find the total milk in the 1/2-liter bottles.",
+       "form_prompt": "Find the total milk in the 1/2-liter bottles.",
+       "help": "Look at the line plot. Each X is 1 bottle. Find the X's above one half. How many liters of milk are in all the one-half-liter bottles?",
+       "kind": "measure",
        "choices": [],
-       "answer": "7",
+       "answer": "2 liters",
        "accept": [
-        "7",
-        "seven"
+        "2 liters",
+        "2",
+        "2 L",
+        "2L",
+        "2 l",
+        "2l",
+        "2 liter",
+        "two",
+        "two liters"
        ],
-       "read_aloud": "Look at the cube towers. Level the towers, or add and share. What is the mean of 5, 9 and 7?",
-       "picture": "3 cube towers side by side, each its own color, 5, 9 and 7 cubes tall, with the number under each",
+       "read_aloud": "Look at the line plot. Each X is 1 bottle. Find the X's above one half. How many liters of milk are in all the one-half-liter bottles?",
+       "picture": "A line plot from 0 to 1 in fourths, Milk in bottles (liters): 3 X's above 1/4, 4 above 1/2, 1 above 3/4, 2 above 1 (the lesson's fplot)",
        "image": "/lessons/tests/strand-statistics-data/paper/STA-G5-B3.png",
-       "source_lesson": "g5-the-mean"
+       "source_lesson": "g5-fraction-line-plots"
       }
      ]
     }

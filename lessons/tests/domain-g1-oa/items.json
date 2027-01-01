@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",
@@ -31,7 +31,7 @@
     {
      "id": "G1_Bonds_to_10",
      "title": "Bonds to 10",
-     "week": "W19",
+     "week": "W05",
      "codes": [
       "1.OA.C.6",
       "K.OA.A.4"
@@ -46,7 +46,7 @@
     {
      "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
      "title": "Fact families - addition and subtraction bonds within 20",
-     "week": "W20",
+     "week": "W23",
      "codes": [
       "1.OA.B.3",
       "1.OA.B.4",
@@ -62,7 +62,7 @@
     {
      "id": "G1_Related_facts",
      "title": "Related facts",
-     "week": "W20",
+     "week": "W24",
      "codes": [
       "1.OA.B.3",
       "1.OA.B.4"
@@ -76,7 +76,7 @@
     {
      "id": "G1_Add_and_subtract_1s",
      "title": "Add and subtract 1s",
-     "week": "W20",
+     "week": "W25",
      "codes": [
       "1.OA.C.5",
       "1.OA.C.6"
@@ -91,7 +91,7 @@
     {
      "id": "K_Add_by_counting_on_within_20",
      "title": "Add by counting on within 10",
-     "week": "W21",
+     "week": "W25",
      "codes": [
       "K.OA.A.1",
       "1.OA.C.6"
@@ -106,7 +106,7 @@
     {
      "id": "K_Subtraction_counting_back",
      "title": "Subtraction - counting back",
-     "week": "W21",
+     "week": "W25",
      "codes": [
       "K.OA.A.1",
       "1.OA.C.5"
@@ -120,7 +120,7 @@
     {
      "id": "G1_Add_by_making_10",
      "title": "Add by making 10",
-     "week": "W21",
+     "week": "W05",
      "codes": [
       "1.OA.B.3",
       "1.OA.C.6"
@@ -135,7 +135,7 @@
     {
      "id": "G1_Add_three_1digit_numbers",
      "title": "Add three 1-digit numbers",
-     "week": "W22",
+     "week": "W25",
      "codes": [
       "1.OA.A.2"
      ],
@@ -148,7 +148,7 @@
     {
      "id": "G1_Subtract_across_10",
      "title": "Subtract across 10",
-     "week": "W22",
+     "week": "W28",
      "codes": [
       "1.OA.C.6"
      ],
@@ -162,7 +162,7 @@
     {
      "id": "G1_Compare_number_sentences",
      "title": "Compare number sentences",
-     "week": "W22",
+     "week": "W30",
      "codes": [
       "1.OA.D.7"
      ],
@@ -176,7 +176,7 @@
     {
      "id": "G1_Missing_number_problems",
      "title": "Missing number problems",
-     "week": "W23",
+     "week": "W31",
      "codes": [
       "1.OA.D.8"
      ],
@@ -190,7 +190,7 @@
     {
      "id": "G1_Word_problems_within_20_bar_models",
      "title": "Solve one-step word problems within 20 using bar models",
-     "week": "W23",
+     "week": "W33",
      "codes": [
       "1.OA.A.1"
      ],
@@ -309,8 +309,8 @@
      "name": "Version A",
      "paper": "domain-g1-oa/domain-pre.pdf",
      "key": "domain-g1-oa/domain-pre-key.pdf",
-     "pages": 4,
-     "minutes": 20,
+     "pages": 5,
+     "minutes": 22,
      "items": [
       {
        "id": "DOMAIN_G1_OA-domain-pre-1",
@@ -344,7 +344,7 @@
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
         "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
-        "week": "W20",
+        "week": "W23",
         "problem": "You Do 2",
         "helper": "PW",
         "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20"
@@ -399,7 +399,7 @@
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
         "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "",
         "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20"
@@ -455,7 +455,7 @@
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
         "url": "/lessons/g1-add-and-subtract-1s/",
-        "week": "W20",
+        "week": "W25",
         "problem": "You Do 3",
         "helper": "",
         "slug": "g1-add-and-subtract-1s"
@@ -511,7 +511,7 @@
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
         "url": "/lessons/g1-add-and-subtract-1s/",
-        "week": "W20",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "b10t",
         "slug": "g1-add-and-subtract-1s"
@@ -561,7 +561,7 @@
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
         "url": "/lessons/k-add-by-counting-on-within-20/",
-        "week": "W21",
+        "week": "W25",
         "problem": "You Do 6",
         "helper": "",
         "slug": "k-add-by-counting-on-within-20"
@@ -616,7 +616,7 @@
         "id": "G1_Add_by_making_10",
         "title": "Add by making 10",
         "url": "/lessons/g1-add-by-making-10/",
-        "week": "W21",
+        "week": "W05",
         "problem": "You Do 1",
         "helper": "frames_start",
         "slug": "g1-add-by-making-10"
@@ -643,8 +643,8 @@
        ],
        "review": false,
        "ccss_label": "1.OA.A.2",
-       "prompt": "Find the total.",
-       "form_prompt": "Find the total. 2 + 5 + 8 = ___",
+       "prompt": "Sam has 2 red marbles, 5 blue marbles and 8 yellow marbles. How many in all?",
+       "form_prompt": "Sam has 2 red marbles, 5 blue marbles and 8 yellow marbles. How many in all? 2 + 5 + 8 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -655,8 +655,8 @@
        "paper_answer": "15",
        "answer_full": "15",
        "points": 1,
-       "help": "Say: \"Find the total.\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total.\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Sam has 2 red marbles, 5 blue marbles and 8 yellow marbles. How many in all?\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Sam has 2 red marbles, 5 blue marbles and 8 yellow marbles. How many in all?\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "2 + 5 + 8 = ___",
        "scoring": "auto",
@@ -666,12 +666,12 @@
         "id": "G1_Add_three_1digit_numbers",
         "title": "Add three 1-digit numbers",
         "url": "/lessons/g1-add-three-1-digit-numbers/",
-        "week": "W22",
-        "problem": "You Do 1",
+        "week": "W25",
+        "problem": "New question",
         "helper": "dots3",
         "slug": "g1-add-three-1-digit-numbers"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "pacings": [
         "S",
@@ -716,7 +716,7 @@
         "id": "G1_Add_three_1digit_numbers",
         "title": "Add three 1-digit numbers",
         "url": "/lessons/g1-add-three-1-digit-numbers/",
-        "week": "W22",
+        "week": "W25",
         "problem": "Exit ticket 2",
         "helper": "",
         "slug": "g1-add-three-1-digit-numbers"
@@ -765,7 +765,7 @@
         "id": "G1_Compare_number_sentences",
         "title": "Compare number sentences",
         "url": "/lessons/g1-compare-number-sentences/",
-        "week": "W22",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "two_bars",
         "slug": "g1-compare-number-sentences"
@@ -819,7 +819,7 @@
         "id": "G1_Compare_number_sentences",
         "title": "Compare number sentences",
         "url": "/lessons/g1-compare-number-sentences/",
-        "week": "W22",
+        "week": "W30",
         "problem": "You Do 2",
         "helper": "",
         "slug": "g1-compare-number-sentences"
@@ -873,7 +873,7 @@
         "id": "G1_Missing_number_problems",
         "title": "Missing number problems",
         "url": "/lessons/g1-missing-number-problems/",
-        "week": "W23",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "frames",
         "slug": "g1-missing-number-problems"
@@ -900,40 +900,87 @@
        ],
        "review": false,
        "ccss_label": "1.OA.A.1",
-       "prompt": "There are 9 green apples and 5 red apples. Find how many apples in all.",
-       "form_prompt": "There are 9 green apples and 5 red apples. Find how many apples in all. ? = ___",
+       "prompt": "Sam has 11 stickers. Kim has 5 stickers. How many more stickers does Sam have?",
+       "form_prompt": "Sam has 11 stickers. Kim has 5 stickers. How many more stickers does Sam have? ___ more stickers",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "14",
+       "answer": "6",
        "accept": [
-        "14"
+        "6"
        ],
-       "paper_answer": "9 + 5 = 14 apples",
-       "answer_full": "9 + 5 = 14 apples",
+       "paper_answer": "6",
+       "answer_full": "11 − 5 = 6 more stickers",
        "points": 1,
-       "help": "Say: \"There are 9 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"There are 9 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Sam has 11 stickers. Kim has 5 stickers. How many more stickers does Sam have?\" Point to the picture. Read the answer line: \"blank more stickers\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Sam has 11 stickers. Kim has 5 stickers. How many more stickers does Sam have?\" Point to the picture. Read the answer line: \"blank more stickers\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ more stickers",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-pre-12.png",
        "source_lesson": {
+        "id": "G1_Word_problems_how_many_more_how_many_fewer",
+        "title": "Word problems: how many more, how many fewer",
+        "url": "/lessons/g1-word-problems-how-many-more-how-many-fewer/",
+        "week": "W33",
+        "problem": "New question",
+        "helper": "",
+        "slug": "g1-word-problems-how-many-more-how-many-fewer"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-pre-13",
+       "n": 13,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.A.1",
+       "prompt": "There are 12 birds. 5 birds fly away. How many birds are left?",
+       "form_prompt": "There are 12 birds. 5 birds fly away. How many birds are left? 12 − 5 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Say: \"There are 12 birds. 5 birds fly away. How many birds are left?\" Read the answer line: \"12 − 5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 12 birds. 5 birds fly away. How many birds are left?\" Read the answer line: \"12 − 5 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "12 − 5 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
         "id": "G1_Word_problems_within_20_bar_models",
         "title": "Solve one-step word problems within 20 using bar models",
         "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
-        "week": "W23",
-        "problem": "You Do 1",
+        "week": "W33",
+        "problem": "New question",
         "helper": "bm",
         "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "5",
-        "7": "9",
-        "13": "14"
-       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
        "pacings": [
         "S",
         "P",
@@ -947,14 +994,14 @@
        ]
       }
      ],
-     "week": "W25"
+     "week": "W35"
     },
     "post": {
      "name": "Version B",
      "paper": "domain-g1-oa/domain-post.pdf",
      "key": "domain-g1-oa/domain-post-key.pdf",
-     "pages": 4,
-     "minutes": 20,
+     "pages": 5,
+     "minutes": 22,
      "items": [
       {
        "id": "DOMAIN_G1_OA-domain-post-1",
@@ -988,7 +1035,7 @@
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
         "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
-        "week": "W20",
+        "week": "W23",
         "problem": "You Do 2",
         "helper": "PW",
         "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20"
@@ -1043,7 +1090,7 @@
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
         "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "",
         "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20"
@@ -1099,7 +1146,7 @@
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
         "url": "/lessons/g1-add-and-subtract-1s/",
-        "week": "W20",
+        "week": "W25",
         "problem": "You Do 3",
         "helper": "",
         "slug": "g1-add-and-subtract-1s"
@@ -1127,27 +1174,26 @@
        "id": "DOMAIN_G1_OA-domain-post-4",
        "n": 4,
        "ccss": [
-        "1.OA.C.5",
         "1.OA.C.6"
        ],
        "review": false,
-       "ccss_label": "1.OA.C.5 · 1.OA.C.6",
-       "prompt": "Add 3 ones.",
-       "form_prompt": "Add 3 ones. 42 + 3 = ___",
+       "ccss_label": "1.OA.C.6",
+       "prompt": "Add 4 ones.",
+       "form_prompt": "Add 4 ones. 53 + 4 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "45",
+       "answer": "57",
        "accept": [
-        "45"
+        "57"
        ],
-       "paper_answer": "45",
-       "answer_full": "45",
+       "paper_answer": "57",
+       "answer_full": "57",
        "points": 1,
-       "help": "Say: \"Add 3 ones.\" Point to the picture. Read the answer line: \"42 + 3 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Add 3 ones.\" Point to the picture. Read the answer line: \"42 + 3 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Add 4 ones.\" Point to the picture. Read the answer line: \"53 + 4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add 4 ones.\" Point to the picture. Read the answer line: \"53 + 4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "42 + 3 = ___",
+       "answer_line": "53 + 4 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-4.png",
@@ -1155,12 +1201,12 @@
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
         "url": "/lessons/g1-add-and-subtract-1s/",
-        "week": "W20",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "b10t",
         "slug": "g1-add-and-subtract-1s"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "pacings": [
         "S",
@@ -1205,7 +1251,7 @@
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
         "url": "/lessons/k-add-by-counting-on-within-20/",
-        "week": "W21",
+        "week": "W25",
         "problem": "You Do 6",
         "helper": "",
         "slug": "k-add-by-counting-on-within-20"
@@ -1261,7 +1307,7 @@
         "id": "G1_Add_by_making_10",
         "title": "Add by making 10",
         "url": "/lessons/g1-add-by-making-10/",
-        "week": "W21",
+        "week": "W05",
         "problem": "You Do 2",
         "helper": "frames_start",
         "slug": "g1-add-by-making-10"
@@ -1288,35 +1334,35 @@
        ],
        "review": false,
        "ccss_label": "1.OA.A.2",
-       "prompt": "Work it out.",
-       "form_prompt": "Work it out.",
+       "prompt": "Huda has 4 red marbles, 7 blue marbles and 3 yellow marbles. How many in all?",
+       "form_prompt": "Huda has 4 red marbles, 7 blue marbles and 3 yellow marbles. How many in all? 4 + 7 + 3 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "15",
+       "answer": "14",
        "accept": [
-        "15"
+        "14"
        ],
-       "paper_answer": "15",
-       "answer_full": "15 (8 + 2 = 10, 10 + 5 = 15)",
+       "paper_answer": "14",
+       "answer_full": "14",
        "points": 1,
-       "help": "Say: \"Work it out.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work it out.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Huda has 4 red marbles, 7 blue marbles and 3 yellow marbles. How many in all?\" Point to the picture. Read the answer line: \"4 + 7 + 3 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Huda has 4 red marbles, 7 blue marbles and 3 yellow marbles. How many in all?\" Point to the picture. Read the answer line: \"4 + 7 + 3 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "8 + 5 + 2 =",
+       "answer_line": "4 + 7 + 3 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-7.png",
        "source_lesson": {
         "id": "G1_Add_three_1digit_numbers",
         "title": "Add three 1-digit numbers",
         "url": "/lessons/g1-add-three-1-digit-numbers/",
-        "week": "W22",
-        "problem": "Exit ticket 1",
-        "helper": "",
+        "week": "W25",
+        "problem": "New question",
+        "helper": "dots3",
         "slug": "g1-add-three-1-digit-numbers"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "pacings": [
         "S",
@@ -1361,7 +1407,7 @@
         "id": "G1_Add_three_1digit_numbers",
         "title": "Add three 1-digit numbers",
         "url": "/lessons/g1-add-three-1-digit-numbers/",
-        "week": "W22",
+        "week": "W25",
         "problem": "You Do 5",
         "helper": "tf_row",
         "slug": "g1-add-three-1-digit-numbers"
@@ -1410,7 +1456,7 @@
         "id": "G1_Compare_number_sentences",
         "title": "Compare number sentences",
         "url": "/lessons/g1-compare-number-sentences/",
-        "week": "W22",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "two_bars",
         "slug": "g1-compare-number-sentences"
@@ -1464,7 +1510,7 @@
         "id": "G1_Compare_number_sentences",
         "title": "Compare number sentences",
         "url": "/lessons/g1-compare-number-sentences/",
-        "week": "W22",
+        "week": "W30",
         "problem": "You Do 2",
         "helper": "",
         "slug": "g1-compare-number-sentences"
@@ -1518,7 +1564,7 @@
         "id": "G1_Missing_number_problems",
         "title": "Missing number problems",
         "url": "/lessons/g1-missing-number-problems/",
-        "week": "W23",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": "",
         "slug": "g1-missing-number-problems"
@@ -1545,40 +1591,87 @@
        ],
        "review": false,
        "ccss_label": "1.OA.A.1",
-       "prompt": "There are 8 green apples and 4 red apples. Find how many apples in all.",
-       "form_prompt": "There are 8 green apples and 4 red apples. Find how many apples in all. ? = ___",
+       "prompt": "Omar has 13 shells. Huda has 4 shells. How many more shells does Omar have?",
+       "form_prompt": "Omar has 13 shells. Huda has 4 shells. How many more shells does Omar have? ___ more shells",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "12",
+       "answer": "9",
        "accept": [
-        "12"
+        "9"
        ],
-       "paper_answer": "8 + 4 = 12 apples",
-       "answer_full": "8 + 4 = 12 apples",
+       "paper_answer": "9",
+       "answer_full": "13 − 4 = 9 more shells",
        "points": 1,
-       "help": "Say: \"There are 8 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"There are 8 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Omar has 13 shells. Huda has 4 shells. How many more shells does Omar have?\" Point to the picture. Read the answer line: \"blank more shells\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Omar has 13 shells. Huda has 4 shells. How many more shells does Omar have?\" Point to the picture. Read the answer line: \"blank more shells\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ more shells",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-12.png",
        "source_lesson": {
+        "id": "G1_Word_problems_how_many_more_how_many_fewer",
+        "title": "Word problems: how many more, how many fewer",
+        "url": "/lessons/g1-word-problems-how-many-more-how-many-fewer/",
+        "week": "W33",
+        "problem": "New question",
+        "helper": "",
+        "slug": "g1-word-problems-how-many-more-how-many-fewer"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-post-13",
+       "n": 13,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.A.1",
+       "prompt": "Huda has 14 dates. Huda eats 6 dates. How many dates are left?",
+       "form_prompt": "Huda has 14 dates. Huda eats 6 dates. How many dates are left? 14 − 6 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"Huda has 14 dates. Huda eats 6 dates. How many dates are left?\" Read the answer line: \"14 − 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Huda has 14 dates. Huda eats 6 dates. How many dates are left?\" Read the answer line: \"14 − 6 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "14 − 6 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
         "id": "G1_Word_problems_within_20_bar_models",
         "title": "Solve one-step word problems within 20 using bar models",
         "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
-        "week": "W23",
-        "problem": "You Do 1",
+        "week": "W33",
+        "problem": "New question",
         "helper": "bm",
         "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "4",
-        "7": "8",
-        "13": "12"
-       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
        "pacings": [
         "S",
         "P",
@@ -1592,7 +1685,7 @@
        ]
       }
      ],
-     "week": "W25"
+     "week": "W35"
     }
    }
   }
@@ -1603,11 +1696,11 @@
  "blocks": [
   {
    "id": "1",
-   "weeks": "W19-W25"
+   "weeks": "W23-W35"
   }
  ],
- "pre_week": "W19",
- "post_week": "W25",
+ "pre_week": "W23",
+ "post_week": "W35",
  "standards_taught": [
   "1.OA.A.1",
   "1.OA.A.2",

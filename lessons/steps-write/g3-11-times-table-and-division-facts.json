@@ -32,6 +32,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 0, 0], "lab": "60"}]]}, {"k": "gk", "p": [["b10", 0, 0, 0, {"a": [0, 0, 6], "lab": "6"}]]}, {"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 0, 6]}], ["eq", "6 tens + 6 ones = [?]", 30]]}, {"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 0, 6]}], ["nl", 58, 68, 1, {"j": [[60, 66, "+6"]], "m": {"60": "r", "66": "b"}, "l": 1}], ["eq", "60 + 6 = {b:66}", 36]]}]
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 67 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 6.",
@@ -50,6 +51,7 @@
   "answer": "67 rounds to 70."
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "How many jumps of 6 make 54?"},
   "goal": "We find: 54 ÷ 6 = ?",
   "steps": [
    "Count up in 6s: 6, 12, 18, 24, 30.",
@@ -95,6 +97,7 @@
   "answer": "1 × 7 = 7."
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "What are 4 tens worth?"},
   "goal": "We find: 44 = ? + ?",
   "steps": [
    "44 has 4 tens and 4 ones.",
@@ -129,6 +132,7 @@
   "answer": "10 × 7 = 70, 1 × 7 = 7, 11 × 7 = 77."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "How many groups of 11 make 33?"},
   "goal": "We find: 33 ÷ 11 = ?",
   "steps": [
    "Make groups of 11.",
@@ -300,7 +304,7 @@
     ["Look at the track. We know 11, 33 and 55. 3 boxes are empty.", {"k": "own", "marks": [["ring", 95, 7, 82, 60], ["ring", 271, 7, 82, 60], ["ring", 447, 7, 82, 60]]}],
     ["Draw a number line. Start at 0. Each jump is 11.", [{"k": "own", "h": 120, "marks": [["ring", 7, 7, 82, 60]]}, {"k": "line", "lo": 0, "hi": 66, "step": 11, "ask": [22, 44, 66], "jumps": [[0, 11, "+ 11"]]}]],
     ["Jump on from 11. Then jump on from 33 and 55.", [{"k": "own", "h": 120, "marks": [["ring", 95, 7, 82, 60], ["ring", 271, 7, 82, 60], ["ring", 447, 7, 82, 60]]}, {"k": "line", "lo": 0, "hi": 66, "step": 11, "ask": [22, 44, 66], "jumps": [[11, 22, "+ 11"], [33, 44, "+ 11"], [55, 66, "+ 11"]]}]],
-    ["To add 11, add 10, then add 1.", [{"k": "own", "h": 120, "marks": [["ring", 95, 7, 82, 60]]}, {"k": "open", "stops": ["11", "21", "?"], "jumps": [[0, 1, "+ 10"], [1, 2, "+ 1"]], "at": [0, 10, 11]}]],
+    ["To add 11, add 1, then add 10.", [{"k": "own", "h": 120, "marks": [["ring", 95, 7, 82, 60]]}, {"k": "open", "stops": ["11", "12", "?"], "jumps": [[0, 1, "+ 1"], [1, 2, "+ 10"]], "at": [0, 1, 11]}]],
     ["So add 11 to the number before each empty box. Write the 3 numbers.", {"k": "own"}]
    ],
    "write": [
@@ -330,6 +334,7 @@
   "answer": "11 × 7 = 77 and 44 ÷ 11 = 4."
  },
  "youdo-4": {
+  "asks": {"n": 6, "4": "Why is 45 not a multiple of 11?"},
   "goal": "We find: all the multiples of 11.",
   "steps": [
    "Count in 11s: 11, 22, 33, 44, 55.",
@@ -350,6 +355,7 @@
   "makePics": [-1, {"k": "gk", "p": [["row", ["col", ["grid", 1, 11, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"], [0, 4, "r"], [0, 5, "r"], [0, 6, "r"], [0, 7, "r"], [0, 8, "r"], [0, 9, "r"], [0, 10, "r"]]}], ["t", "11", "k", 26]], ["col", ["grid", 1, 11, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "b"], [0, 5, "b"], [0, 6, "b"], [0, 7, "b"], [0, 8, "b"], [0, 9, "b"], [0, 10, "b"]]}], ["t", "22", "k", 26]], ["col", ["grid", 1, 11, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"], [0, 4, "r"], [0, 5, "r"], [0, 6, "r"], [0, 7, "r"], [0, 8, "r"], [0, 9, "r"], [0, 10, "r"]]}], ["t", "33", "k", 26]], ["col", ["grid", 1, 11, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"], [0, 4, "b"], [0, 5, "b"], [0, 6, "b"], [0, 7, "b"], [0, 8, "b"], [0, 9, "b"], [0, 10, "b"]]}], ["t", "44", "k", 26]], ["col", ["grid", 1, 11, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"], [0, 4, "r"], [0, 5, "r"], [0, 6, "r"], [0, 7, "r"], [0, 8, "r"], [0, 9, "r"], [0, 10, "r"]]}], ["t", "55", "k", 26]], {"gap": 14}]]}, {"k": "line", "lo": 0, "hi": 121, "step": 11, "lab": [0, 11, 22, 33, 44, 55], "jumps": [[0, 11, "+11"], [11, 22, null], [22, 33, null], [33, 44, null], [44, 55, null]]}, [{"k": "line", "lo": 0, "hi": 121, "step": 11, "lab": [0, 11, 22, 33, 44, 55, 66, 77, 88, 99, 110, 121], "jumps": [[0, 11, "+11"], [11, 22, null], [22, 33, null], [33, 44, null], [44, 55, null], [55, 66, null], [66, 77, null], [77, 88, null], [88, 99, null], [99, 110, null], [110, 121, null]]}, {"k": "cards", "items": ["22", "45", "88", "121"], "w": 4}]]
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Is 10 elevens 110 or 1,010?"},
   "goal": "We decide: true or false, for each one.",
   "steps": [
    "11 × 8: 80 + 8 = 88. True.",
@@ -366,21 +372,22 @@
   "answer": "11 × 8 = 88 is true, 11 × 10 = 1,010 is false, and 99 ÷ 11 = 9 is true."
  },
  "youdo-6": {
-  "goal": "We find: how many players can still play?",
+  "asks": {"n": 4, "1": "Which multiple of 11 comes first after 40?"},
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "We know: 4 teams, 11 players in each. 2 are hurt.",
-   "Find all the players: 4 × 11.",
-   "Count in 11s, 4 times: 11, 22, 33, 44.",
-   "Take away the hurt players: 44 − 2 = 42.",
-   "So 42 players can still play."
+   "Count in 11s: 11, 22, 33, 44, 55, 66, 77, 88.",
+   "40 is less than 44, so start at 44.",
+   "88 is too many.",
+   "So the totals are 44, 55, 66 and 77."
   ],
-  "why": "4 teams of 11 is 44 players, and 44 − 2 = 42.",
+  "why": "Full teams of 11 always make a multiple of 11.",
   "say": [
-   "4 teams of 11.",
-   "4 × 11 = 44.",
-   "44 − 2 = 42."
+   "The total is a multiple of 11.",
+   "The totals are 44,",
+   "55, 66 and 77."
   ],
-  "answer": "42 players can still play."
+  "answer": "44, 55, 66 and 77.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Players: ?"]}]], "write": [{"k": "eq", "rows": ["Players: ?"]}, {"k": "eq", "rows": ["Players: ?"]}, {"k": "eq", "rows": ["Players: ?"]}, {"k": "eq", "rows": ["Players: 44", "Players: 55", "Players: 66", "Players: 77"]}]}
  },
  "youdo-7": {
   "goal": "We decide: how does 10 × 11 help us find 11 × 11?",
@@ -431,5 +438,22 @@
   ],
   "answer": "55 ÷ 11 = 5 and 44 ÷ 11 = 4.",
   "keep": [{"k": "line", "lo": 0, "hi": 55, "step": 11, "lab": [0, 11, 22, 33, 44, 55], "jumps": [[0, 11, "+11"], [11, 22, "+11"], [22, 33, "+11"], [33, 44, "+11"], [44, 55, "+11"]]}, {"k": "line", "lo": 0, "hi": 55, "step": 11, "lab": [0, 11, 22, 33, 44, 55], "jumps": [[0, 11, "+11"], [11, 22, "+11"], [22, 33, "+11"], [33, 44, "+11"], [44, 55, "+11"], [0, 11, "1", "b"], [11, 22, "2", "b"], [22, 33, "3", "b"], [33, 44, "4", "b"], [44, 55, "5", "b"]]}, {"k": "line", "lo": 0, "hi": 44, "step": 11, "lab": [0, 11, 22, 33, 44], "jumps": [[0, 11, "+11"], [11, 22, "+11"], [22, 33, "+11"], [33, 44, "+11"], [0, 11, "1", "b"]]}, [{"k": "line", "lo": 0, "hi": 55, "step": 11, "lab": [0, 11, 22, 33, 44, 55], "jumps": [[0, 11, "+11"], [11, 22, "+11"], [22, 33, "+11"], [33, 44, "+11"], [44, 55, "+11"], [0, 11, "1", "b"], [11, 22, "2", "b"], [22, 33, "3", "b"], [33, 44, "4", "b"], [44, 55, "5", "b"]], "h": 120}, {"k": "eq", "rows": ["55 ÷ 11 = 5", "44 ÷ 11 = 4"], "h": 90}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "22 is 2 groups of 11.",
+   "Take 3 groups away from 5 groups. 2 groups are left.",
+   "55 − 33 = 22.",
+   "So 5 and 3 work. There are other ways too."
+  ],
+  "why": "The difference is always 2 groups of 11.",
+  "say": [
+   "22 is 2 groups of 11.",
+   "11 × 5 − 11 × 3",
+   "= 22"
+  ],
+  "answer": "11 × 5 − 11 × 3 = 22 · 11 × 6 − 11 × 4 = 22 · 11 × 9 − 11 × 7 = 22. The first number is 2 more than the second number.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["11 × ? − 11 × ? = 22"]}]], "write": [{"k": "eq", "rows": ["11 × ? − 11 × ? = 22"]}, {"k": "eq", "rows": ["11 × 5 − 11 × 3 = 22"]}, {"k": "eq", "rows": ["11 × 5 − 11 × 3 = 22"]}, {"k": "eq", "rows": ["11 × 5 − 11 × 3 = 22", "11 × 6 − 11 × 4 = 22", "11 × 9 − 11 × 7 = 22"]}]}
  }
 }

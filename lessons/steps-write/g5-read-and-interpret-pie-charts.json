@@ -31,20 +31,27 @@
   "answer": "3/8 of 56 = 21."
  },
  "ido-1": {
-  "goal": "We find: how many children chose blue, 3/5 of 30.",
+  "boxes": [
+   "2",
+   "5",
+   "12"
+  ],
+  "goal": "We find: the fraction for red, and how many children.",
   "steps": [
-   "Draw a bar for 30 in 5 equal parts.",
+   "The circle has 5 equal parts. It is all 30 children.",
+   "Red is 2 of the 5 parts: 2/5.",
    "Find 1 part: 30 ÷ 5 = 6.",
-   "3/5 is 3 parts: 3 × 6 = 18.",
-   "So 3/5 of 30 = 18. 18 children chose blue."
+   "So 2 parts are 2 × 6 = 12. 2/5 of 30 = 12."
   ],
-  "why": "1 part is 6, and 3/5 is 3 parts: 3 × 6 = 18.",
+  "why": "1 part is 6, and 2/5 is 2 parts.",
   "say": [
-   "1 part: 30 ÷ 5 = 6.",
-   "3 parts: 3 × 6 = 18.",
-   "3/5 of 30 is 18."
+   "Red is 2 of 5 parts.",
+   "1 part is 6.",
+   "2 × 6 = 12."
   ],
-  "answer": "3/5 of 30 = 18. 18 children chose blue."
+  "answer": "2/5 of 30 = 12 children.",
+  "keep": [[{"k": "pie", "pies": [{"parts": [[1, "blue", "b"], [1, "blue", "b"], [1, "red", "r"], [1, "red", "r"], [1, "green", "g"]]}]}, {"k": "eq", "rows": ["5 equal parts = 30"]}], [{"k": "pie", "pies": [{"parts": [[1, "blue", "b"], [1, "blue", "b"], [1, "red", "r"], [1, "red", "r"], [1, "green", "g"]], "ring": [2, 3]}]}, {"k": "eq", "rows": ["red: 2/5"]}], [{"k": "pie", "pies": [{"parts": [[1, "6", "b"], [1, "6", "b"], [1, "6", "r"], [1, "6", "r"], [1, "6", "g"]]}]}, {"k": "eq", "rows": ["30 ÷ 5 = 6"]}], [{"k": "pie", "pies": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "6", "r"], [1, "6", "r"], [1, "", "g"]], "ring": [2, 3]}]}, {"k": "eq", "rows": ["2 × 6 = 12"]}]],
+  "pic": {"first": true, "see": []}
  },
  "warm-3": {
   "goal": "We find: the perimeter of the square.",
@@ -76,23 +83,27 @@
   "answer": "72 ÷ 8 = 9."
  },
  "exit-0": {
-  "goal": "We find: how many children have 1 TV.",
+  "boxes": [
+   "3",
+   "5",
+   "60"
+  ],
+  "goal": "We find: the fraction for 1 TV, and how many children.",
   "steps": [
-   "The whole circle is all 100 children, in 5 equal parts.",
-   "1 TV is 3 of the 5 parts: 3/5 of 100.",
+   "The circle has 5 equal parts. It is all 100 children.",
+   "1 TV is 3 of the 5 parts: 3/5.",
    "Find 1 part: 100 ÷ 5 = 20.",
-   "Multiply 1 part by 3: 3 × 20.",
-   "So 3 × 20 = 60. The 1 TV part is 60 children."
+   "So 3 parts are 3 × 20 = 60. 3/5 of 100 = 60."
   ],
-  "why": "1 fifth of 100 is 20, and 3 fifths is 3 times that.",
+  "why": "1 part is 20, and 3/5 is 3 parts.",
   "say": [
+   "1 TV is 3 of 5 parts.",
    "1 part is 20.",
-   "3 × 20 = 60.",
-   "60 children have 1 TV."
+   "3 × 20 = 60."
   ],
-  "answer": "3/5 of 100 = 60 children",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [[{"k": "own", "h": 230}, {"k": "eq", "rows": ["5 equal parts = 100 children"]}], [{"k": "pie", "pies": [{"parts": [[1, "1 TV", "b"], [1, "1 TV", "b"], [1, "1 TV", "b"], [1, "2 TVs", "o"], [1, "0 TVs", "g"]], "ring": [0, 1, 2]}]}, {"k": "eq", "rows": ["1 TV: 3/5 of 100"]}], [{"k": "pie", "pies": [{"parts": [[1, "20", "b"], [1, "20", "b"], [1, "20", "b"], [1, "20", "o"], [1, "20", "g"]]}]}, {"k": "eq", "rows": ["100 ÷ 5 = 20"]}], [{"k": "pie", "pies": [{"parts": [[1, "20", "b"], [1, "20", "b"], [1, "20", "b"], [1, "2 TVs", "o"], [1, "0 TVs", "g"]], "ring": [0, 1, 2]}]}, {"k": "eq", "rows": ["3 × 20 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "20", "b"], [1, "20", "b"], [1, "20", "b"], [1, "2 TVs", "o"], [1, "0 TVs", "g"]], "ring": [0, 1, 2]}]}, {"k": "gk", "p": [["eq", "1 TV: 3 × 20 = {b:60} children", 36]]}]]
+  "answer": "3/5 of 100 = 60 children.",
+  "keep": [[{"k": "pie", "pies": [{"parts": [[1, "1 TV", "b"], [1, "1 TV", "b"], [1, "1 TV", "b"], [1, "2 TVs", "o"], [1, "0 TVs", "g"]]}]}, {"k": "eq", "rows": ["5 equal parts = 100"]}], [{"k": "pie", "pies": [{"parts": [[1, "1 TV", "b"], [1, "1 TV", "b"], [1, "1 TV", "b"], [1, "2 TVs", "o"], [1, "0 TVs", "g"]], "ring": [0, 1, 2]}]}, {"k": "eq", "rows": ["1 TV: 3/5"]}], [{"k": "pie", "pies": [{"parts": [[1, "20", "b"], [1, "20", "b"], [1, "20", "b"], [1, "20", "o"], [1, "20", "g"]]}]}, {"k": "eq", "rows": ["100 ÷ 5 = 20"]}], [{"k": "pie", "pies": [{"parts": [[1, "20", "b"], [1, "20", "b"], [1, "20", "b"], [1, "", "o"], [1, "", "g"]], "ring": [0, 1, 2]}]}, {"k": "eq", "rows": ["3 × 20 = 60"]}]],
+  "pic": {"first": true, "see": []}
  },
  "ido-2": {
   "goal": "We find: how many chose mango or apple.",
@@ -188,21 +199,27 @@
   "seePics": [-1, -1, [{"k": "own", "marks": [["t", 112.8, 233.0, "1", "k", 32], ["t", 63.0, 183.2, "2", "k", 32]]}, {"k": "eq", "rows": ["? parts of 8"]}], [{"k": "own", "marks": [["t", 112.8, 233.0, "1", "k", 32], ["t", 63.0, 183.2, "2", "k", 32]]}, {"k": "eq", "rows": ["grapes: ?"]}]]
  },
  "youdo-3": {
-  "goal": "We find: how many people have 2 TVs.",
+  "boxes": [
+   "3",
+   "10",
+   "360"
+  ],
+  "goal": "We find: the fraction for 2 TVs, and how many people.",
   "steps": [
-   "The whole circle is all 1,200 people, in 10 equal parts.",
-   "2 TVs is 3 of the 10 parts: 3/10 of 1,200.",
-   "Find 1 part: 1,200 ÷ 10. That is 120.",
-   "Multiply 1 part by 3: 3 × 120.",
-   "So 3 × 120 = 360. The 2 TVs part is 360 people."
+   "The circle has 10 equal parts. It is all 1,200 people.",
+   "2 TVs is 3 of the 10 parts: 3/10.",
+   "Find 1 part: 1,200 ÷ 10 = 120.",
+   "So 3 parts are 3 × 120 = 360. 3/10 of 1,200 = 360."
   ],
-  "why": "1 tenth of 1,200 is 120, and 3 tenths is 3 times that.",
+  "why": "1 part is 120, and 3/10 is 3 parts.",
   "say": [
+   "2 TVs is 3 of 10 parts.",
    "1 part is 120.",
-   "3 × 120 = 360.",
-   "360 people have 2 TVs."
+   "3 × 120 = 360."
   ],
-  "answer": "3/10 of 1,200 = 360 people"
+  "answer": "3/10 of 1,200 = 360 people.",
+  "keep": [[{"k": "pie", "pies": [{"parts": [[1, "1 TV", "b"], [1, "1 TV", "b"], [1, "2 TVs", "o"], [1, "2 TVs", "o"], [1, "2 TVs", "o"], [1, "3 TVs", "g"], [1, "3 TVs", "g"], [1, "3 TVs", "g"], [1, "3 TVs", "g"], [1, "4 TVs", "y"]]}]}, {"k": "eq", "rows": ["10 equal parts = 1,200"]}], [{"k": "pie", "pies": [{"parts": [[1, "1 TV", "b"], [1, "1 TV", "b"], [1, "2 TVs", "o"], [1, "2 TVs", "o"], [1, "2 TVs", "o"], [1, "3 TVs", "g"], [1, "3 TVs", "g"], [1, "3 TVs", "g"], [1, "3 TVs", "g"], [1, "4 TVs", "y"]], "ring": [2, 3, 4]}]}, {"k": "eq", "rows": ["2 TVs: 3/10"]}], [{"k": "pie", "pies": [{"parts": [[1, "120", "b"], [1, "120", "b"], [1, "120", "o"], [1, "120", "o"], [1, "120", "o"], [1, "120", "g"], [1, "120", "g"], [1, "120", "g"], [1, "120", "g"], [1, "120", "y"]]}]}, {"k": "eq", "rows": ["1,200 ÷ 10 = 120"]}], [{"k": "pie", "pies": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "120", "o"], [1, "120", "o"], [1, "120", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"]], "ring": [2, 3, 4]}]}, {"k": "eq", "rows": ["3 × 120 = 360"]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-5": {
   "goal": "We find: what fraction have fewer than 3 TVs.",
@@ -226,25 +243,23 @@
   "seePics": [-1, -1, [{"k": "own", "marks": [["t", 176.4, 60.5, "1", "k", 32], ["t", 222.4, 93.9, "2", "k", 32], ["t", 240.0, 148.0, "3", "k", 32], ["t", 222.4, 202.1, "4", "k", 32], ["t", 176.4, 235.5, "5", "k", 32]]}, {"k": "eq", "rows": ["? parts of 10"]}], [{"k": "own", "marks": [["t", 176.4, 60.5, "1", "k", 32], ["t", 222.4, 93.9, "2", "k", 32], ["t", 240.0, 148.0, "3", "k", 32], ["t", 222.4, 202.1, "4", "k", 32], ["t", 176.4, 235.5, "5", "k", 32]]}, {"k": "eq", "rows": ["? parts of 10", "÷ top and bottom"]}], {"k": "eq", "rows": ["fewer than 3 TVs: ?"]}]
  },
  "youdo-7": {
-  "goal": "We find: how many yellow counters there are.",
+   "boxes": ["12, 18, 24, 30, 36"],
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 30 red counters.",
-   "The circle has 6 equal parts. Red is 2 parts: 30 counters.",
-   "Find 1 part: 30 ÷ 2 = 15.",
-   "Every part is worth the same. Yellow is 3 parts: 3 × 15.",
-   "So 3 × 15 = 45. There are 45 yellow counters."
+   "48 ÷ 8 = 6, so 1 part is 6 children.",
+   "1 part is 6. This is too few.",
+   "2, 3, 4, 5 and 6 parts are 12, 18, 24, 30 and 36.",
+   "So apple can be 12, 18, 24, 30 or 36 children."
   ],
-  "why": "Red tells us 2 parts, so we find 1 part, then 3 parts.",
+  "why": "Equal parts show equal numbers of children.",
   "say": [
-   "2 parts are 30.",
-   "1 part is 15.",
-   "3 × 15 = 45."
+   "Find how many children",
+   "are in 1 part.",
+   "Apple can be 12, 18,",
+   "24, 30 or 36 children."
   ],
-  "answer": "Yellow: 45 counters (1 part = 15)",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "keep": [-1, {"k": "story", "nums": ["30 red"], "q": "How many yellow counters are there?"}, 2, [{"k": "pie", "pies": [{"parts": [[1, "15", "r"], [1, "15", "r"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}]}, {"k": "eq", "rows": ["30 ÷ 2 = 15"]}], [{"k": "pie", "pies": [{"parts": [[1, "15", "r"], [1, "15", "r"], [1, "", "b"], [1, "15", "y"], [1, "15", "y"], [1, "15", "y"]]}]}, {"k": "eq", "rows": ["3 × 15 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "15", "r"], [1, "15", "r"], [1, "", "b"], [1, "15", "y"], [1, "15", "y"], [1, "15", "y"]]}]}, {"k": "eq", "rows": ["3 × 15 = 45"]}]],
-  "seePics": [-1, {"k": "story", "nums": ["30 red"], "q": "How many yellow counters are there?"}, -1, [{"k": "pie", "pies": [{"parts": [[1, "?", "r"], [1, "?", "r"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}]}, {"k": "eq", "rows": ["30 ÷ 2 = ?"]}], -1, [{"k": "pie", "pies": [{"parts": [[1, "15", "r"], [1, "15", "r"], [1, "", "b"], [1, "15", "y"], [1, "15", "y"], [1, "15", "y"]]}]}, {"k": "eq", "rows": ["3 × 15 = ?"]}], {"k": "eq", "rows": ["yellow: ?"]}]
+  "answer": "12, 18, 24, 30 or 36 children: 2 to 6 parts.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? children chose apple."]}]], "write": [{"k": "eq", "rows": ["? children chose apple."]}, {"k": "eq", "rows": ["? children chose apple."]}, {"k": "eq", "rows": ["? children chose apple."]}, {"k": "eq", "rows": ["12 children chose apple.", "18 children chose apple.", "24 children chose apple.", "30 children chose apple.", "36 children chose apple."]}]}
  },
  "warm-2": {
   "goal": "We find: the missing angle on a straight line.",
@@ -295,6 +310,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Does football go past the half line?"},
   "goal": "We decide: more or less than 1/2, and more or less than 1/4.",
   "steps": [
    "1/2 is one side of a line through the center.",
@@ -362,7 +378,7 @@
     ["So decide: did more children choose football at School A? Circle True or False.", [{"k": "bar", "rows": [{"lab": "School A", "n": [8, 8, "8", "b"], "shade": 3, "top": "64 children", "under": [[0, 2, "football: 24"]]}, {"lab": "School B", "n": [8, 12, "12", "b"], "shade": 3, "top": "96 children", "under": [[0, 2, "football: 36"]]}]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   },
-  "mid": {"4": ["12", "12", "12", "12", "12", "12", "12", "12"]}
+  "mid": {"4": ["12", "12", "12", "12", "12", "12", "12", "12"], "2": ["8", "8", "8", "8", "8", "8", "8", "8"]}
  },
  "exit-1": {
   "goal": "We find: the school where more children chose football.",
@@ -406,6 +422,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "How many parts does banana have? Is that the most?"},
   "goal": "We find: the fruit that the most children chose.",
   "steps": [
    "The biggest part of the chart shows the most children.",
@@ -537,5 +554,23 @@
     ["So read each sentence again. Circle all the true sentences.", [{"k": "own", "marks": [], "h": 150}, {"k": "cards", "items": ["a) 20 children walk.", "b) 10 children come by bus.", "c) More come by car than by bike.", "d) Half the children walk."], "w": 1}]]
    ]
   }
+ },
+ "youdo-8": {
+  "asks": {"n": 4, "1": "The pie has 8 parts. How many parts can be red?"},
+  "goal": "We find: how many parts to color red, blue and green.",
+  "steps": [
+   "The pie has 8 equal parts.",
+   "Red is less than 4 parts. Color 3 parts red.",
+   "Blue is more than 2 parts. Color 4 parts blue.",
+   "So 1 part is left for green."
+  ],
+  "why": "A half of 8 is 4, and a fourth of 8 is 2.",
+  "say": [
+   "The pie has 8 equal parts.",
+   "A half is 4 parts.",
+   "1 part is left for green."
+  ],
+  "answer": "1 part is left for green. Red is 1, 2 or 3 parts. Blue is 3 or more.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 354.4, 60.9, "1", "k", 32], ["t", 403.1, 109.6, "2", "k", 32], ["t", 403.1, 178.4, "3", "k", 32], ["t", 354.4, 227.1, "4", "k", 32], ["t", 285.6, 227.1, "5", "k", 32], ["t", 236.9, 178.4, "6", "k", 32], ["t", 236.9, 109.6, "7", "k", 32], ["t", 285.6, 60.9, "8", "k", 32]]}, {"k": "own", "marks": [["paint", "M320 144L320 6A138 138 0 0 1 417.58 46.42z", "r"], ["paint", "M320 144L417.58 46.42A138 138 0 0 1 458 144z", "r"], ["paint", "M320 144L458 144A138 138 0 0 1 417.58 241.58z", "r"]]}, {"k": "own", "marks": [["paint", "M320 144L320 6A138 138 0 0 1 417.58 46.42z", "r"], ["paint", "M320 144L417.58 46.42A138 138 0 0 1 458 144z", "r"], ["paint", "M320 144L458 144A138 138 0 0 1 417.58 241.58z", "r"], ["paint", "M320 144L417.58 241.58A138 138 0 0 1 320 282z", "b"], ["paint", "M320 144L320 282A138 138 0 0 1 222.42 241.58z", "b"], ["paint", "M320 144L222.42 241.58A138 138 0 0 1 182 144z", "b"], ["paint", "M320 144L182 144A138 138 0 0 1 222.42 46.42z", "b"]]}, {"k": "own", "marks": [["paint", "M320 144L320 6A138 138 0 0 1 417.58 46.42z", "r"], ["paint", "M320 144L417.58 46.42A138 138 0 0 1 458 144z", "r"], ["paint", "M320 144L458 144A138 138 0 0 1 417.58 241.58z", "r"], ["paint", "M320 144L417.58 241.58A138 138 0 0 1 320 282z", "b"], ["paint", "M320 144L320 282A138 138 0 0 1 222.42 241.58z", "b"], ["paint", "M320 144L222.42 241.58A138 138 0 0 1 182 144z", "b"], ["paint", "M320 144L182 144A138 138 0 0 1 222.42 46.42z", "b"], ["paint", "M320 144L222.42 46.42A138 138 0 0 1 320 6z", "g"]]}]}
  }
 }

@@ -1,0 +1,225 @@
+{
+ "id": "G4_Decimals_up_to_2_decimal_places",
+ "module": "g4_decimals_up_to_2_decimal_places",
+ "gap": "The Exit asks for the value of one digit (the 7 in 3.07). No I Do asks for the value of a digit.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Write the number. Then write the value of the 9.\", svg=pvd([2, 0, 9], cw=130, r=16), work=AN(frs(\"The number is {B}\", \"The value of the 9 is {B}\"), \"2.09\", \"0.09\"), a=\"2.09. The value of the 9 is 0.09 (9 hundredths).\", notes=\"2 ones, 0 tenths, 9 hundredths: 2.09. The 9 is in the hundredths column, so it is worth 9 hundredths: 0.09.\")",
+   "g": {
+    "intro": "In this problem we write a number and find the value of a digit.",
+    "teach": "The empty tenths column needs a 0: 2.09. The 9 is in the hundredths column, so its value is 9 hundredths: 0.09.",
+    "how": [
+     "Count each column: 2, 0, 9.",
+     "Write the number: 2.09.",
+     "Find the 9. It is in the hundredths.",
+     "9 hundredths is 0.09."
+    ],
+    "say": "An empty column / needs a 0: [2.09]. | The 9 is / in the *hundredths*. / Its value is [0.09].",
+    "tier": "Smaller: 2.9 first. The 9 is 9 tenths: 0.9. Then 2.09.",
+    "watch": "Writing 0.9 or 9. Response: “Which column is the 9 in?”",
+    "concrete": [
+     "Put 2 counters of 1 and 9 counters of 0.01 on the chart.",
+     "Write a digit under each column: 2, 0, 9.",
+     "Take only the 9 counters. Count them: 0.09."
+    ],
+    "visual": [
+     "Draw the chart. Write 2, 0, 9.",
+     "Ring the 9. Write 0.09 under the chart."
+    ],
+    "words": "The column of the digit gives its value.",
+    "best": [
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h"
+      ],
+      "digits": "2.09"
+     },
+     {
+      "k": "arrowcards",
+      "n": 2.09,
+      "split": true
+     },
+     {
+      "k": "decimalgrid",
+      "shaded": 9
+     }
+    ]
+   },
+   "g3": {
+    "say": "The 9 is in the hundredths column, so it is 9 hundredths.",
+    "ask": "What is the value of the 9?",
+    "right": "0.09 (9 hundredths)",
+    "mistake": "Writes 9 or 0.9: does not look at the column."
+   },
+   "steps": {
+    "goal": "We find: the number and the value of the 9.",
+    "steps": [
+     "Count each column. Ones: 2. Tenths: 0. Hundredths: 9.",
+     "Write a digit for each column. The number is 2.09.",
+     "Find the 9. It is in the hundredths column.",
+     "9 hundredths: 0 ones, 0 tenths, 9 hundredths.",
+     "So the value of the 9 is 0.09."
+    ],
+    "why": "The 9 counters are each 1 hundredth. 9 hundredths is 0.09.",
+    "say": [
+     "The number is 2.09.",
+     "The 9 is in the hundredths.",
+     "Its value is 0.09."
+    ],
+    "answer": "The number is 2.09. The value of the 9 is 0.09.",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Put 2 ones and 9 hundredths on the chart. Which column is empty?",
+       {
+        "k": "pv",
+        "cols": "O . t h",
+        "cnt": [
+         {
+          "O": 2,
+          "h": 9
+         }
+        ]
+       }
+      ],
+      [
+       "The tenths are empty. Write a 0 there. Read the number.",
+       {
+        "k": "pv",
+        "rows": [
+         "2.09"
+        ],
+        "cols": "O . t h",
+        "hl": [
+         "t"
+        ]
+       }
+      ],
+      [
+       "Take only the 9 counters. Each one is 0.01. How much are they?",
+       {
+        "k": "pv",
+        "cols": "O . t h",
+        "cnt": [
+         {
+          "h": 9
+         }
+        ],
+        "hl": [
+         "h"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw the chart. Count each column.",
+       {
+        "k": "pv",
+        "cols": "O . t h",
+        "cnt": [
+         {
+          "O": 2,
+          "h": 9
+         }
+        ]
+       }
+      ],
+      [
+       "Write 2, 0 and 9. Where is the 9?",
+       {
+        "k": "pv",
+        "rows": [
+         "2.09"
+        ],
+        "cols": "O . t h",
+        "ring": [
+         [
+          0,
+          "h"
+         ]
+        ]
+       }
+      ],
+      [
+       "The 9 is in the hundredths. Write only its value.",
+       {
+        "k": "pv",
+        "rows": [
+         "2.09",
+         "?.??"
+        ],
+        "cols": "O . t h",
+        "hl": [
+         "h"
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "pv",
+       "cols": "O . t h",
+       "cnt": [
+        {
+         "O": 2,
+         "h": 9
+        }
+       ]
+      },
+      {
+       "k": "pv",
+       "rows": [
+        "2.09"
+       ],
+       "cols": "O . t h"
+      },
+      {
+       "k": "pv",
+       "rows": [
+        "2.09"
+       ],
+       "cols": "O . t h",
+       "hl": [
+        "h"
+       ],
+       "ring": [
+        [
+         0,
+         "h"
+        ]
+       ]
+      },
+      {
+       "k": "pv",
+       "rows": [
+        "2.09",
+        "0.0?"
+       ],
+       "cols": "O . t h",
+       "hl": [
+        "h"
+       ]
+      },
+      {
+       "k": "pv",
+       "rows": [
+        "2.09",
+        "0.09"
+       ],
+       "cols": "O . t h",
+       "hl": [
+        "h"
+       ]
+      }
+     ]
+    }
+   },
+   "materials": "1 place value chart, place value counters (1 and 0.01)"
+  }
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "id": "G1_Make_patterns_with_2D_and_3D_shapes",
+ "module": "g1_make_patterns_with_2d_and_3d_shapes",
+ "gap": "The goal is to find the repeating part and say what comes next. The Exit asked only what comes next.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Circle the repeating part. Draw the next shape.\", a=\"repeating part: circle, triangle, square · next: circle\")",
+   "g": {
+    "intro": "In this problem we find the repeating part. Then we draw the next shape.",
+    "teach": "The repeating part is circle, triangle, square. After the square, it starts again.",
+    "how": [
+     "Say the shapes: circle, triangle, square, circle ...",
+     "It starts again at the circle. Circle the first 3 shapes.",
+     "The last shape is a square.",
+     "Draw a circle."
+    ],
+    "say": "The *repeating part* / is circle, triangle, square. | The last is a square. / Next is a [circle].",
+    "tier": "First task: say the shapes aloud and stop when they start again.",
+    "watch": "Circling only 2 shapes. Response: “Does circle, triangle come again next?”",
+    "concrete": [
+     "Lay out the 6 card shapes.",
+     "Put a string around circle, triangle, square.",
+     "Put the shape that comes next."
+    ],
+    "visual": [
+     "Point to each shape and say its name.",
+     "Draw a loop around the first 3 shapes.",
+     "Draw the next shape in the ? box."
+    ],
+    "words": "Where does the pattern start again?",
+    "best": [
+     {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "shapes",
+      "things": [
+       "circle",
+       "triangle",
+       "square"
+      ],
+      "cols": {
+       "circle": "blue",
+       "triangle": "yellow",
+       "square": "green"
+      },
+      "len": 6
+     },
+     {
+      "k": "actionpattern",
+      "pattern": "ABC",
+      "things": [
+       "circle",
+       "triangle",
+       "square"
+      ],
+      "cols": {
+       "circle": "blue",
+       "triangle": "yellow",
+       "square": "green"
+      },
+      "len": 6,
+      "actions": [
+       "circle",
+       "triangle",
+       "square"
+      ]
+     },
+     {
+      "k": "cube",
+      "towers": [
+       6
+      ],
+      "work": {
+       "do": "parts",
+       "row": [
+        "blue circle",
+        "yellow triangle",
+        "green square",
+        "blue circle",
+        "yellow triangle",
+        "green square"
+       ],
+       "u": 3,
+       "next": 1,
+       "fin": "A new part starts with a circle. Draw a [circle].",
+       "echo": "Next: <b>circle</b>."
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "What repeats? What comes next?",
+    "right": "1: repeating part circle, triangle, square; next: circle · 2: cone",
+    "mistake": "Circles only circle, triangle: leaves out the square."
+   },
+   "steps": {
+    "goal": "We find: the repeating part and the next shape.",
+    "steps": [
+     "Touch each shape and say its name.",
+     "The pattern starts again at the 4th shape.",
+     "So the repeating part is circle, triangle, square. Circle it.",
+     "After the square it starts again. So draw a circle."
+    ],
+    "why": "Circle, triangle, square repeats in the same order.",
+    "say": [
+     "Circle, triangle, square repeats.",
+     "Start the part again.",
+     "Next is a circle."
+    ],
+    "answer": "Repeating part: circle, triangle, square. Next: a circle.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        223,
+        3,
+        72,
+        72,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        1,
+        3,
+        220,
+        72,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        1,
+        3,
+        220,
+        72,
+        "r"
+       ],
+       [
+        "fill",
+        450,
+        8,
+        66,
+        62,
+        "w"
+       ],
+       [
+        "path",
+        "M453.1,39 a27.9,27.9 0 1 0 55.8,0 a27.9,27.9 0 1 0 -55.8,0",
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Circles circle, triangle, square. Draws a circle next.",
+   "materials": "3 circles, 2 triangles, 2 squares (paper)",
+   "pick": [
+    0
+   ],
+   "draw": [
+    [
+     "ring",
+     1,
+     3,
+     220,
+     72,
+     "r"
+    ],
+    [
+     "fill",
+     450,
+     8,
+     66,
+     62,
+     "w"
+    ],
+    [
+     "path",
+     "M453.1,39 a27.9,27.9 0 1 0 55.8,0 a27.9,27.9 0 1 0 -55.8,0",
+     "r"
+    ]
+   ]
+  }
+ }
+}

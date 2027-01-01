@@ -1,24 +1,25 @@
 {
  "exit-0": {
-  "goal": "We find: three fourths of 8.",
+  "asks": {"n": 4, "2": "How many groups do we need for three fourths?"},
+  "goal": "We find: three fourths of 28.",
   "steps": [
-   "Share 8 into 4 equal groups.",
-   "Each group has 2. One fourth of 8 is 2.",
-   "Three fourths is 3 groups: 2 + 2 + 2.",
-   "Count the 3 groups in 2s: 2, 4, and one more 2.",
-   "So three fourths of 8 is 6."
+   "28 is in 4 equal groups.",
+   "Count 1 group: 7. One fourth of 28 is 7.",
+   "Three fourths is 3 groups: 7 + 7 + 7.",
+   "Count on: 7, 14, 21. So three fourths of 28 is 21."
   ],
-  "why": "Each fourth of 8 is 2, and 3 groups of 2 make 6.",
+  "why": "Each fourth of 28 is 7, and 3 groups of 7 make 21.",
   "say": [
-   "One fourth of 8 is 2.",
+   "One fourth of 28 is 7.",
    "Three fourths is 3 groups.",
-   "2 + 2 + 2 = 6."
+   "7 + 7 + 7 = 21."
   ],
-  "answer": "Three fourths of 8 is 6.",
-  "note": "The answer key is empty; the answer 6 is from the guide.",
-  "keep": [{"k": "own", "crop": [0, 0, 498, 160]}, {"k": "own", "crop": [0, 0, 498, 160], "marks": [["ring", 3, 3, 114, 114], ["t", 60, 136, "2", "k", 30], ["t", 186, 136, "2", "k", 30], ["t", 312, 136, "2", "k", 30], ["t", 438, 136, "2", "k", 30]]}, [{"k": "own", "crop": [0, 0, 498, 160], "marks": [["ring", 3, 3, 114, 114], ["ring", 129, 3, 114, 114], ["ring", 255, 3, 114, 114], ["t", 60, 136, "2", "k", 30], ["t", 186, 136, "2", "k", 30], ["t", 312, 136, "2", "k", 30]]}, {"k": "gk", "p": [["eq", "2 + 2 + 2 = [?]", 36]]}], [{"k": "own", "crop": [0, 0, 498, 160], "marks": [["ring", 3, 3, 114, 114], ["ring", 129, 3, 114, 114], ["ring", 255, 3, 114, 114], ["t", 60, 136, "2", "k", 30], ["t", 186, 136, "4", "k", 30], ["t", 312, 136, "?", "k", 30]]}, {"k": "gk", "p": [["eq", "2 + 2 + 2 = [?]", 36]]}], [{"k": "own", "crop": [0, 0, 498, 160], "marks": [["ring", 3, 3, 114, 114], ["ring", 129, 3, 114, 114], ["ring", 255, 3, 114, 114], ["t", 60, 136, "2", "b", 30], ["t", 186, 136, "4", "b", 30], ["t", 312, 136, "6", "b", 30]]}, {"k": "gk", "p": [["eq", "3/4 of 8 = {b:6}", 44]]}]]
+  "answer": "Three fourths of 28 is 21.",
+  "keep": [{"k": "own", "marks": [], "crop": [0, 0, 570, 176]}, {"k": "own", "marks": [["ring", 2, 2, 134, 134, "r"], ["t", 69, 156, "7", "k", 30]], "crop": [0, 0, 570, 176]}, [{"k": "own", "marks": [["ring", 2, 2, 134, 134, "r"], ["ring", 146, 2, 134, 134, "r"], ["ring", 290, 2, 134, 134, "r"], ["t", 69, 156, "7", "k", 30], ["t", 213, 156, "7", "k", 30], ["t", 357, 156, "7", "k", 30]], "crop": [0, 0, 570, 176]}, {"k": "gk", "p": [["eq", "7 + 7 + 7 = ?", 36]]}], [{"k": "own", "marks": [["ring", 2, 2, 134, 134, "r"], ["ring", 146, 2, 134, 134, "r"], ["ring", 290, 2, 134, 134, "r"], ["t", 69, 156, "7", "k", 30], ["t", 213, 156, "14", "k", 30], ["t", 357, 156, "21", "k", 30]], "crop": [0, 0, 570, 176]}, {"k": "gk", "p": [["eq", "7 + 7 + 7 = {b:21}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "What is 5 + 5 + 5?"},
   "goal": "We find: three fourths of 20.",
   "steps": [
    "Share 20 into 4 equal groups.",
@@ -54,6 +55,7 @@
   "answer": "One fourth of 8 is 2, and three fourths of 8 is 6."
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "One part is one fourth. How many parts are three fourths?"},
   "goal": "We find: three fourths of 12 with the bar model.",
   "steps": [
    "The bar shows 12 in 4 equal parts.",
@@ -71,6 +73,7 @@
   "answer": "Three fourths of 12 is 9."
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "The bar has 4 equal parts. What are the parts called?"},
   "goal": "We find: how many fourths are shaded.",
   "steps": [
    "Count the equal parts in the bar: 4.",
@@ -153,6 +156,7 @@
   "answer": "Each part is 5, and three fourths of 20 is 15."
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "One group is 2. How much are 3 groups?"},
   "goal": "We find: three fourths of 8, and circle the answer.",
   "steps": [
    "Share 8 into 4 equal groups: 2 in each.",
@@ -172,6 +176,7 @@
   "keep": [1, {"k": "gk", "p": [["bar", [["", [[2, "2", "o"], [2, "2", "k"], [2, "2", "k"], [2, "2", "k"]]]], {"top": "8"}], ["eq", "1/4 of 8 = 2", 38]]}, {"k": "gk", "p": [["bar", [["", [[2, "2", "o"], [2, "2", "o"], [2, "2", "o"], [2, "2", "k"]]]], {"top": "8"}], ["eq", "2 + 2 + 2 = 6", 38]]}, {"k": "gk", "p": [["bar", [["", [[2, "2", "o"], [2, "2", "o"], [2, "2", "o"], [2, "2", "k"]]]], {"top": "8"}], ["eq", "3/4 of 8 = 6", 38], ["opt", ["A. 3", "B. 6", "C. 2", "D. 8"], {}]]}, {"k": "gk", "p": [["bar", [["", [[2, "2", "o"], [2, "2", "o"], [2, "2", "o"], [2, "2", "k"]]]], {"top": "8"}], ["eq", "3/4 of 8 = {b:6}", 38], ["opt", ["A. 3", ["B. 6", "now"], "C. 2", "D. 8"], {}]]}]
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "One fourth is 1 group. How many groups are three fourths?"},
   "goal": "We find: three fourths of 4.",
   "steps": [
    "Share 4 into 4 equal groups: 1 in each.",
@@ -188,6 +193,7 @@
   "answer": "Three fourths of 4 is 3."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "One fourth is 1 group. How many groups do we count?"},
   "goal": "We find: three fourths of 8.",
   "steps": [
    "Share 8 into 4 equal groups: 2 in each.",
@@ -204,6 +210,7 @@
   "answer": "Three fourths of 8 is 6."
  },
  "youdo-2": {
+  "asks": {"n": 5, "2": "1 row is one fourth. How many rows are three fourths?"},
   "goal": "We find: three fourths of 12 with the array.",
   "steps": [
    "The array has 4 equal rows of 3.",
@@ -319,22 +326,21 @@
   "fill": ["30", "30"]
  },
  "youdo-7": {
-  "goal": "We find: how many dates Sara eats, and how many are left.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Share 16 dates into 4 equal groups. How many in each?",
-   "One fourth of 16 is 4.",
-   "Sara eats 3 groups: 4 + 4 + 4. The last group is left.",
-   "So 1: Sara eats 12 dates. 2: 4 dates are left."
+   "Draw 4 groups with 2 dates each: 8 dates.",
+   "Sara eats 3 groups: 2 + 2 + 2 = 6.",
+   "1 group is left: 2.",
+   "So all is 8, eats 6 and left 2. There are other ways too."
   ],
-  "why": "Three fourths of 16 is 12, and 16 − 12 leaves 4 dates.",
+  "why": "3 fourths and 1 fourth make the whole.",
   "say": [
-   "One fourth of 16 is 4.",
-   "She eats 12 dates.",
-   "16 − 12 = 4.",
-   "4 dates are left."
+   "Draw 4 equal groups.",
+   "Cross out 3 groups.",
+   "All: 8 · eats 6 · left 2"
   ],
-  "answer": "Sara eats 12 dates, and 4 dates are left.",
-  "keep": [2, {"k": "bar", "rows": [{"lab": "", "parts": [[4, "4", "y"], [4, "4", "y"], [4, "4", "y"], [4, "4", "y"]], "top": "16 dates"}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[4, "4", "o"], [4, "4", "o"], [4, "4", "o"], [4, "4", "b"]], "top": "16 dates", "under": [[0, 2, "eats ?"], [3, 3, "left ?"]]}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[4, "4", "o"], [4, "4", "o"], [4, "4", "o"], [4, "4", "b"]], "top": "16 dates", "under": [[0, 2, "eats 12"], [3, 3, "left 4"]]}]}]
+  "answer": "All: 8 · eats 6 · left 2 · All: 20 · eats 15 · left 5. Check: 4 equal groups. Sara eats 3. 1 is left.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["All: 8 · eats ? · left 2"]}]], "write": [[{"k": "pad", "h": 196, "marks": [["oval", 12, 13, 140, 124, "b"], ["oval", 171, 13, 140, 124, "b"], ["oval", 330, 13, 140, 124, "b"], ["oval", 489, 13, 140, 124, "b"], ["paint", "M34 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M90 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M193 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M249 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M352 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M408 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M511 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M567 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"]]}, {"k": "eq", "rows": ["All: 8 · eats ? · left 2"]}], [{"k": "pad", "h": 196, "marks": [["oval", 12, 13, 140, 124, "b"], ["oval", 171, 13, 140, 124, "b"], ["oval", 330, 13, 140, 124, "b"], ["oval", 489, 13, 140, 124, "b"], ["paint", "M34 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M90 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M193 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M249 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M352 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M408 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M511 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M567 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["ring", 6, 6, 470, 140], ["t", 82, 170, "2", "k", 34], ["t", 241, 170, "4", "k", 34], ["t", 400, 170, "6", "k", 34]]}, {"k": "eq", "rows": ["All: 8 · eats 6 · left 2"]}], [{"k": "pad", "h": 196, "marks": [["oval", 12, 13, 140, 124, "b"], ["oval", 171, 13, 140, 124, "b"], ["oval", 330, 13, 140, 124, "b"], ["oval", 489, 13, 140, 124, "b"], ["paint", "M34 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M90 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M193 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M249 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M352 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M408 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M511 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M567 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["ring", 486, 6, 146, 140], ["t", 559, 170, "2", "k", 34]]}, {"k": "eq", "rows": ["All: 8 · eats 6 · left 2"]}], [{"k": "pad", "h": 196, "marks": [["oval", 12, 13, 140, 124, "b"], ["oval", 171, 13, 140, 124, "b"], ["oval", 330, 13, 140, 124, "b"], ["oval", 489, 13, 140, 124, "b"], ["paint", "M34 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M90 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M193 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M249 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M352 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M408 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M511 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["paint", "M567 75a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["t", 241, 170, "eats 6", "k", 32], ["t", 559, 170, "left 2", "k", 32]]}, {"k": "eq", "rows": ["All: 8 · eats 6 · left 2", "All: 20 · eats 15 · left 5"]}]]}
  },
  "warm-0": {
   "goal": "We find: 8 + 6 = ?",
@@ -415,6 +421,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 4, 5, {"a": [0, 1, 0]}], ["eq", "4 tens + 1 ten = 5 tens", 30]]}, {"k": "gk", "p": [["b10", 0, 4, 5, {"a": [0, 1, 0]}], ["eq", "5 tens and {r:5} ones", 30]]}, {"k": "gk", "p": [["nl", 40, 60, 1, {"j": [[45, 55, "+10", 0]], "m": {"45": "r", "55": "b"}, "l": [40, 50, 60]}], ["eq", "45 + 10 = {b:55}", 38]]}]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Are the numbers on the plates all the same?"},
   "goal": "We decide: are the 4 groups equal?",
   "steps": [
    "Count each plate: 3, 3, 2, 4.",
@@ -436,5 +443,23 @@
     ["So are all 4 numbers the same? Circle.", [{"k": "own", "marks": [["t", 58, 132, "3", "r", 30], ["t", 180, 132, "3", "r", 30], ["t", 302, 132, "2", "r", 30], ["t", 424, 132, "4", "r", 30]], "crop": [0, 0, 482, 154], "h": 190}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: one fourth and three fourths of our number.",
+  "steps": [
+   "Pick 16. Share it into 4 equal groups.",
+   "4 in each group. A fourth is 4.",
+   "3 groups: 4 + 4 + 4 = 12.",
+   "So three fourths of 16 is 12."
+  ],
+  "why": "Three fourths is 3 of the 4 equal groups.",
+  "say": [
+   "Pick a number",
+   "that makes 4 equal groups.",
+   "1/4 of 16 = 4,",
+   "so 3/4 of 16 = 12"
+  ],
+  "answer": "1/4 of 16 = 4, so 3/4 of 16 = 12. 12, 20, 24 and 28 also work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/4 of 16 = 4, so 3/4 of 16 = ?"]}]], "write": [{"k": "eq", "rows": ["1/4 of 16 = 4, so 3/4 of 16 = ?"]}, {"k": "eq", "rows": ["1/4 of 16 = 4, so 3/4 of 16 = ?"]}, {"k": "eq", "rows": ["1/4 of 16 = 4, so 3/4 of 16 = 12"]}, {"k": "eq", "rows": ["1/4 of 16 = 4, so 3/4 of 16 = 12"]}]}
  }
 }

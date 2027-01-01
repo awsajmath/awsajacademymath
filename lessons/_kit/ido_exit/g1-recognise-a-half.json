@@ -1,0 +1,84 @@
+{
+ "id": "G1_Recognise_a_half",
+ "module": "g1_recognise_a_half",
+ "gap": "The Exit asks students to split the shape in half first. Every I Do shape is already split.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Split the circle in half. Shade 1 part. Write the fraction.\", svg=blank(\"circle\", s=150), work=FR, a=\"1/2\", notes=\"Draw 1 line through the middle: 2 equal parts. Shade 1 part. Write 1 over 2.\")",
+   "g": {
+    "intro": "In this problem we make a half. Then we write the fraction.",
+    "teach": "1 line through the middle makes 2 equal parts. Shade 1 part. Write 1 over 2.",
+    "how": [
+     "Draw 1 line through the middle.",
+     "Shade 1 part.",
+     "2 equal parts: write 2 at the bottom.",
+     "1 part shaded: write 1 on top."
+    ],
+    "say": "1 line makes [2] *equal parts*. / I shade [1] part. | It is one *half*: / [1] over [2].",
+    "tier": "Partly done: put a dot in the middle. The student draws 1 line through the dot and shades 1 part.",
+    "watch": "Drawing the line near one side. Response: “Fold it. Are the 2 parts equal?”",
+    "concrete": [
+     "Fold a paper circle in half. Match the edges.",
+     "Open it. Draw on the fold.",
+     "Color 1 part. Say: 1 of 2 equal parts."
+    ],
+    "visual": [
+     "Draw a circle. Put a dot in the middle.",
+     "Draw 1 line through the dot.",
+     "Shade 1 part. Write 1 over 2."
+    ],
+    "words": "First 2 equal parts. Then shade 1. The fraction is 1 over 2.",
+    "best": [
+     {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 2,
+      "shade": 1
+     },
+     {
+      "k": "fractioncircles",
+      "den": 2,
+      "shaded": 1
+     },
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "circle"
+      ],
+      "show": [
+       "symmetry"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "First I make 2 equal parts. Then I shade 1.",
+    "ask": "How many equal parts are there?",
+    "right": "1 line through the middle, 1 part shaded, 1/2",
+    "mistake": "Writes 2 over 1: swaps the equal parts and the shaded part."
+   },
+   "steps": {
+    "goal": "We find: the fraction when we split the circle in half and shade 1 part.",
+    "steps": [
+     "Draw 1 line through the middle of the circle.",
+     "Check: 2 equal parts.",
+     "Shade 1 part.",
+     "Write 2 on the bottom and 1 on top.",
+     "So 1/2 (one half) is shaded."
+    ],
+    "why": "1 of the 2 equal parts is shaded, so it is 1/2.",
+    "say": [
+     "2 equal parts.",
+     "I shade 1 part.",
+     "It is one half: 1/2."
+    ],
+    "answer": "The fraction is 1/2 (one half)."
+   },
+   "materials": "1 paper circle for each student, colored pencils",
+   "show": [
+    "1",
+    "2"
+   ]
+  }
+ }
+}

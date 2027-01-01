@@ -924,6 +924,7 @@ MSTEP_RE = re.compile(r"\b(find the change|change\b|altogether|in all|in total|l
 
 
 def is_multistep(p):
+    if p.get('lc'): return False                           # a challenge problem: fit_lines.js gives it its room
     """A problem that needs room to work (teacher, 24 Nov): flagged multistep=True (or work=True), or a word problem
     with 3 or more numbers, or 2 or more numbers and words such as "find the change", "altogether", "how many more"."""
     if p.get('multistep') is not None: return bool(p['multistep'])
@@ -1026,6 +1027,14 @@ def _cell(p, n, cls='', stars=None):
     return gridify(html)
 
 
+def _talk(html, p):
+    """We Do 1 with its Talk first question (talk_first.py)"""
+    t = p.get('talk')
+    if not t: return html
+    import talk_first as TF
+    return TF.cell_talk(html, t['slug'], t, TF.words_of(t['slug']), not re.match(r'pk-|k-', t['slug']))
+
+
 def _tag(html, key):
     """mark a problem cell so the player can find it on the printed page (guide follows the sheet)."""
     return re.sub(r'<div class="((?:hasgrid )?cell)', lambda m: f'<div data-q="{key}" class="{m.group(1)}', html, count=1)
@@ -1084,7 +1093,7 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
     css = RS.css(s)
     css = re.sub(r'@page\s*\{.*?\}\s*\}', '', css, flags=re.S)            # drop the weasyprint page rules
     head = (f'<div class="hdr"><div>Name: <span style="width:78mm">&nbsp;</span></div><div>Date: <span style="width:34mm">&nbsp;</span></div></div>'
-            f'<div class="title">{RH.stack_fracs(L["title"])}{": Extra Practice" if extra is not None else ""}<small>{L["grade"]}</small></div>')
+            f'<div class="title">{RH.stack_fracs(L["title"])}{": Extra Practice" if extra is not None and not L.get("review") else ""}<small>{L["grade"]}</small></div>')
     foot = f'<span>{" · ".join(x for x in (L.get("grade", ""), L.get("wrm", ""), L.get("ccss", "")) if x and x.strip())}</span>'
     B_ = []                                                                 # blocks, in order
     def blk(inner, cls='', grow=False, newpage=False):
@@ -1101,7 +1110,7 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
         for c in cells:
             c = flatten_svgs(c)                             # nested pictures are sized as one drawing
             half, fits = _answers(c, G_, 84)
-            if not FULL.match(c) and (not fits or _needs_full(_num_space(c, G_), G_)):
+            if not L.get('review_half') and not FULL.match(c) and (not fits or _needs_full(_num_space(c, G_), G_)):
                 c = re.sub(r'class="((?:hasgrid )?)cell\b', r'class="\1cell full', c, count=1)
             if FULL.match(c):
                 if pend: out.append(pend); pend = []
@@ -1116,10 +1125,17 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
         items = [('youdo', x) if isinstance(x, int) else tuple(x) for x in extra]
         def xcell(n, kind, i):
             p = L[kind][i]
-            c = _plain(p, n + 1) if p.get('big') else _cell(p, n + 1, 'youdo', p.get('stars') if kind == 'youdo' else None)
+            if L.get('review_half'): p = dict(p, wide=False)      # a review sheet that ran past 2 pages: 2 problems in a row
+            c = _plain(p, n + 1) if p.get('big') else _cell(p, n + 1, 'youdo', p.get('stars') if kind == 'youdo' and not L.get('review') else None)
             return _tag(c, f'{kind}-{i}')
         rs = rows([xcell(n, k, i) for n, (k, i) in enumerate(items)])
-        if rs:
+        if L.get('review'):                                 # a mixed review day: 1 to 4 together, then 5 to 8 alone
+            nw = len(L['wedo'])
+            for sec, name, hint, part in (('wedo', 'We Do', f'Do 1 to {nw} together.', items[:nw]), ('youdo', 'You Do', f'Now do {nw + 1} to {len(items)} on your own.', items[nw:])):
+                ps = rows([xcell(n + (nw if sec == 'youdo' else 0), k, i) for n, (k, i) in enumerate(part)])
+                blk(f'<div class="bar sec-{sec}">{name}<span class="hint">{hint}</span></div>' + ps[0], grow=True, newpage=sec == 'youdo')
+                for r in ps[1:]: blk(r, grow=True)
+        elif rs:
             blk('<div class="bar sec-youdo">Extra Practice<span class="hint">More practice. Start at the top. Go as far as you can.</span></div>' + rs[0], grow=True)
             for r in rs[1:]: blk(r, grow=True)
     else: _main(L, blk, rows, G_, youdo, wedo, exits, exit_small)
@@ -1257,7 +1273,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
             [_tag(_cell(p, n + 1) if not p.get('big') else plain(p, n + 1), f'ido-{i}')     # sheet=False: an I Do on the slides only (page caps)
              for n, (i, p) in enumerate([(i, p) for i, p in enumerate(L['ido']) if p.get('sheet', True) is not False])])
     if 'wedo' not in skip: section('<div class="bar sec-wedo">We Do<span class="hint">Work with your partner.</span></div>',
-            [_tag(_cell(L['wedo'][i], n + 1) if not L['wedo'][i].get('big') else plain(L['wedo'][i], n + 1), f'wedo-{i}')
+            [_tag(_talk(_cell(L['wedo'][i], n + 1) if not L['wedo'][i].get('big') else plain(L['wedo'][i], n + 1), L['wedo'][i]), f'wedo-{i}')
              for n, i in enumerate(range(len(L['wedo'])) if wedo is None else wedo)])
     ys = L['youdo']
     keep = list(range(len(ys))) if youdo is None else list(youdo)

@@ -31,6 +31,7 @@
   "answer": "5 + 3 = 8."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Which side is down: the melon or the apple?"},
   "goal": "We decide: which is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -46,21 +47,28 @@
   "answer": "The melon is heavier."
  },
  "ido-2": {
-  "goal": "We decide: which is heavier?",
+  "asks": {"n": 4, "1": "The can side is down. What does that tell us?"},
+  "goal": "We decide: is the can heavier or lighter? How do we know?",
   "steps": [
-   "The cup balances 2 cubes.",
-   "The can balances 4 cubes.",
-   "4 is more than 2.",
-   "So circle the can. It is heavier."
+   "Look at the scale. The can side is down.",
+   "Down is heavier, so the can is heavier.",
+   "Check with cubes: 4 cubes is more than 2 cubes.",
+   "So circle heavier. I know because its side is down."
   ],
-  "why": "More cubes means heavier. Fewer cubes means lighter.",
+  "why": "The heavier side goes down. More cubes is more mass.",
   "say": [
-   "More cubes means heavier.",
-   "The can is heavier."
+   "The can is heavier than the cup.",
+   "I know because its side is down."
   ],
-  "answer": "The can is heavier."
+  "answer": "The can is heavier. I know because its side is down.",
+  "keep": [{"k": "own", "marks": [["arrow", 342, 112, 342, 170, "b"], ["t", 322, 80, "down", "b", 26]]}, {"k": "own", "marks": [["arrow", 342, 112, 342, 170, "b"], ["ring", 236, 92, 98, 100, "r"], ["t", 285, 76, "heavier", "r", 28]]}, {"k": "gk", "p": [["row", ["cu", [[2, "b"]], {"per": 2, "lab": "cup: 2 cubes"}], ["cu", [[4, "r"]], {"per": 4, "lab": "can: 4 cubes"}], {"gap": 50}], ["eq", "4 > 2", 40]]}, [{"k": "own", "marks": [["arrow", 342, 112, 342, 170, "b"], ["t", 285, 76, "heavier", "r", 28]], "h": 230}, {"k": "gk", "p": [["opt", [["heavier", "now"], "lighter"], {"per": 2}], ["t", "because its side is down", "b", 26]]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "its side is down"
+  ]
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Which side is up: the pencil or the apple?"},
   "goal": "We decide: is the pencil heavier or lighter than the apple?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -76,6 +84,7 @@
   "answer": "The pencil is lighter than the apple."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Which is fewer: 3 cubes or 5 cubes?"},
   "goal": "We decide: which is lighter?",
   "steps": [
    "The apple balances 3 cubes.",
@@ -91,6 +100,7 @@
   "answer": "The apple is lighter."
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "Which side is down: the melon or the spoon?"},
   "goal": "We decide: which is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -106,6 +116,7 @@
   "answer": "The melon is heavier."
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Is a side down?"},
   "goal": "We decide: which words match the cup?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -121,6 +132,7 @@
   "answer": "The cup is the same mass."
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "Which side is up: the book or the pencil?"},
   "goal": "We decide: which is lighter?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -136,6 +148,7 @@
   "answer": "The pencil is lighter."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which is fewer: 6 cubes or 2 cubes?"},
   "goal": "We decide: which is lighter?",
   "steps": [
    "The bag balances 6 cubes.",
@@ -151,6 +164,7 @@
   "answer": "The cup is lighter."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which is more: 3 cubes or 5 cubes?"},
   "goal": "We decide: which is heavier?",
   "steps": [
    "The apple balances 3 cubes.",
@@ -166,6 +180,7 @@
   "answer": "The melon is heavier."
  },
  "ido-1": {
+  "asks": {"n": 4, "0": "Look at the scale. Is a side down?"},
   "goal": "We find: how many cubes balance the book.",
   "steps": [
    "Look at the scale. Is a side down? No.",
@@ -196,6 +211,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "0": "Look at the scale. Is a side down?"},
   "goal": "We find: how many cubes balance the cup.",
   "steps": [
    "Look at the scale. Is a side down? No.",
@@ -226,6 +242,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Which side is down: the can or the cubes?"},
   "goal": "We decide: is the can heavier than 3 cubes?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -254,39 +271,45 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the heavier one, and how many more cubes.",
+  "asks": {"n": 3, "1": "Lighter than 7 cubes: how many cubes can it be?"},
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "The bag balances 7 cubes.",
-   "The book balances 4 cubes.",
-   "7 is more than 4.",
-   "Find the difference: 7 − 4 = 3.",
-   "So 1: circle the bag. 2: it is 3 more cubes."
+   "Heavier than 3 cubes: 4 or more.",
+   "Lighter than 7 cubes: 6 or less.",
+   "So the can could balance 4, 5 or 6 cubes."
   ],
-  "why": "More cubes means heavier. The difference is 7 − 4 = 3.",
+  "why": "More cubes means a greater mass.",
   "say": [
-   "More cubes means heavier.",
-   "The bag is heavier, by 3 cubes."
+   "Heavier needs more cubes.",
+   "The can could balance 4,",
+   "5 or 6 cubes."
   ],
-  "answer": "The bag is heavier, by 3 cubes."
+  "answer": "4, 5 and 6 cubes. Do not count 3 and 7.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["The can could balance ? cubes."]}]], "write": [{"k": "eq", "rows": ["The can could balance ? cubes."]}, {"k": "eq", "rows": ["The can could balance ? cubes."]}, {"k": "eq", "rows": ["The can could balance 4 cubes.", "The can could balance 5 cubes.", "The can could balance 6 cubes."]}]}
  },
  "exit-0": {
-  "goal": "We decide: which is heavier, and why?",
+  "asks": {"n": 4, "1": "The cup side is up. What does that tell us?"},
+  "goal": "We decide: is the cup heavier or lighter? How do we know?",
   "steps": [
-   "Look at the scale. Down is heavier. Up is lighter.",
-   "The ball side is down.",
-   "The apple side is up.",
-   "So circle the ball. I know because its side is down."
+   "Look at the scale. The cup side is up.",
+   "Up is lighter, so the cup is lighter.",
+   "Now say why. Use the scale: its side is up.",
+   "So circle lighter. I know because its side is up."
   ],
-  "why": "The heavier side goes down.",
+  "why": "The lighter side goes up. The heavier side goes down.",
   "say": [
-   "The heavier side goes down.",
-   "The ball side is down."
+   "The cup is lighter than the book.",
+   "I know because its side is up."
   ],
-  "answer": "The ball is heavier, because its side is down.",
-  "note": "Empty Exit key; the answer is from the guide.",
-  "keep": [{"k": "own", "marks": [["arrow", 20, 105, 20, 165, "b"], ["arrow", 345, 120, 345, 60, "b"], ["t", 40, 92, "heavier", "b", 26], ["t", 280, 30, "lighter", "b", 26]]}, {"k": "own", "marks": [["ring", 38, 107, 75, 77], ["arrow", 20, 105, 20, 165, "b"], ["t", 40, 92, "down", "b", 28]]}, {"k": "own", "marks": [["ring", 240, 60, 90, 84], ["arrow", 345, 120, 345, 60, "b"], ["t", 285, 30, "up", "b", 28]]}, [{"k": "own", "h": 270, "marks": [["ring", 38, 107, 75, 77], ["arrow", 20, 105, 20, 165, "b"], ["t", 40, 92, "down", "b", 28]]}, {"k": "gk", "p": [["opt", [["ball", "now"], "apple"], {"per": 2}]]}]]
+  "answer": "The cup is lighter. I know because its side is up.",
+  "keep": [{"k": "own", "marks": [["arrow", 18, 125, 18, 67, "b"], ["t", 30, 30, "up", "b", 26]]}, {"k": "own", "marks": [["arrow", 18, 125, 18, 67, "b"], ["ring", 26, 48, 98, 100, "r"], ["t", 75, 30, "lighter", "r", 28]]}, [{"k": "own", "marks": [["arrow", 18, 125, 18, 67, "b"], ["t", 30, 30, "up", "b", 26]], "h": 230}, {"k": "gk", "p": [["t", "because its side is ?", "b", 26]]}], [{"k": "own", "marks": [["arrow", 18, 125, 18, 67, "b"], ["t", 75, 30, "lighter", "r", 28]], "h": 230}, {"k": "gk", "p": [["opt", ["heavier", ["lighter", "now"]], {"per": 2}], ["t", "because its side is up", "b", 26]]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "its side is up"
+  ]
  },
  "youdo-2": {
+  "asks": {"n": 4, "0": "Look at the scale. Is a side down?"},
   "goal": "We find: how many cubes balance the car.",
   "steps": [
    "Look at the scale. Is a side down? No.",
@@ -317,6 +340,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "The pencil side is up. Is the pencil heavier?"},
   "goal": "We decide: which sentences are true?",
   "steps": [
    "Look at the scale. The bottle side is down. The pencil side is up.",
@@ -347,6 +371,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Which side goes down: the heavier or the lighter?"},
   "goal": "We decide: is Khawla right that the ball is heavier?",
   "steps": [
    "Look at the scale. The ball side is up.",
@@ -375,6 +400,7 @@
   }
  },
  "warm-1": {
+  "asks": {"n": 8, "1": "What number is 2 tens?"},
   "goal": "We find: 2 tens and 5 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20.",
@@ -390,6 +416,7 @@
   "answer": "2 tens and 5 ones is 25."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Which is less: 4 tens or 5 tens?"},
   "goal": "We find: < or > for 45 and 54.",
   "steps": [
    "Compare the tens: 4 and 5.",
@@ -405,6 +432,7 @@
   "answer": "45 < 54."
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "How many of the 7 dots have no partner?"},
   "goal": "We find: the bigger number, 7 or 4.",
   "steps": [
    "Line up 7 dots and 4 dots, one under the other.",
@@ -422,6 +450,7 @@
   "keep": [{"k": "gk", "p": [["col", ["row", ["cu", [[7, "r"]], {"per": 10}], ["t", "7", "r", 30]], ["row", ["cu", [[4, "b"]], {"per": 10}], ["t", "4", "b", 30]]]]}, 0, 0, {"k": "cards", "items": ["7", "4"], "now": [0]}]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which is easy to lift: the book or the pencil?"},
   "goal": "We find: the word that means harder to lift.",
   "steps": [
    "The book is harder to lift than the pencil.",
@@ -460,5 +489,22 @@
    ]
   },
   "fill": ["45", "50"]
+ },
+ "youdo-8": {
+  "asks": {"n": 4, "2": "Must the object on the right be heavy or light?"},
+  "goal": "We find: 1 heavy object and 1 lighter object to draw.",
+  "steps": [
+   "The left side is down. It is heavier.",
+   "Draw a heavy object on the left: a melon.",
+   "Draw a light object on the right: a spoon.",
+   "So the melon is heavier than the spoon."
+  ],
+  "why": "The heavier side of a balance goes down.",
+  "say": [
+   "The heavier side goes down.",
+   "The melon is heavier than the spoon."
+  ],
+  "answer": "The melon is heavier than the spoon. Check: the heavier object is on the left side.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The ? is heavier than the ?."]}]]], "write": [[{"k": "own", "marks": [["ring", 16.8, 158, 209.5, 53.3]]}, {"k": "eq", "rows": ["The ? is heavier than the ?."]}], [{"k": "own", "marks": [["paint", "M46 122a74 54 0 1 0 148 0a74 54 0 1 0 -148 0z", "g"], ["path", "M120 72V172M86 79Q70 122 86 165M154 79Q170 122 154 165", "k"], ["t", 120, 256, "melon", "k", 28]]}, {"k": "eq", "rows": ["The melon is heavier than the ?."]}], [{"k": "own", "marks": [["paint", "M46 122a74 54 0 1 0 148 0a74 54 0 1 0 -148 0z", "g"], ["path", "M120 72V172M86 79Q70 122 86 165M154 79Q170 122 154 165", "k"], ["path", "M516 100H594", "k"], ["paint", "M446 98a36 13 0 1 0 72 0a36 13 0 1 0 -72 0z", "y"], ["t", 120, 256, "melon", "k", 28], ["t", 520, 200, "spoon", "k", 28]]}, {"k": "eq", "rows": ["The melon is heavier than the ?."]}], [{"k": "own", "marks": [["paint", "M46 122a74 54 0 1 0 148 0a74 54 0 1 0 -148 0z", "g"], ["path", "M120 72V172M86 79Q70 122 86 165M154 79Q170 122 154 165", "k"], ["path", "M516 100H594", "k"], ["paint", "M446 98a36 13 0 1 0 72 0a36 13 0 1 0 -72 0z", "y"], ["t", 120, 256, "melon", "k", 28], ["t", 520, 200, "spoon", "k", 28]]}, {"k": "eq", "rows": ["The melon is heavier than the spoon."]}]]}
  }
 }

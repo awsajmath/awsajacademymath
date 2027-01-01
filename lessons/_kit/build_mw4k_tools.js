@@ -1,5 +1,7 @@
 /* The best tools of each MW4K sheet (Tim, 23 Dec: "Tools on all"), for the Tools tab of the sheet page (lessons/sheet/):
-   home/mw4k_tools.json { t: [tool set-ups], s: { sheet Drive id: [indexes into t] } }, up to 3 for a sheet.
+   home/mw4k_tools.json { t: [tool set-ups], s: { sheet Drive id: [indexes into t] } }, up to 3 for a sheet. Then, on every
+   sheet that adds, subtracts, multiplies or divides, the Column method, and the Area model when it multiplies or divides
+   (Ana, 29 Dec 2026: always there), so such a sheet can have 4 or 5.
    A tool is named only when it can work the sheet's own kind of problem (Tim's rule, 22 Dec), so some sheets get 1 or 2 and
    a few none (cut and paste of other things, a maze). The sheets are known by topic, title and grade: the PDFs are not read.
    MW4K money sheets use US coins, and our Money tool has QR and dh only, so money sheets get number tools.
@@ -148,8 +150,20 @@ RULES['Geometry - 2D Shapes'] = RULES.Geometry;
 function pick(full, grade) {
   const i = full.indexOf(' · '), topic = full.slice(0, i).replace(/^Math - (?!Geom)/, '').replace(/^Math - /, ''), t = full.slice(i + 3).replace(/^\d+\s+/, ''), g = grade === 'PK' ? -1 : grade === 'K' ? 0 : +String(grade).slice(1);
   if (!RULES[topic]) return null;
-  const seen = new Set();
-  return RULES[topic](t, g).map(x => typeof x === 'string' ? { k: x } : x).filter(x => !seen.has(x.k + (x.op || '')) && seen.add(x.k + (x.op || ''))).slice(0, 3);
+  const seen = new Set(), list = RULES[topic](t, g).map(x => typeof x === 'string' ? { k: x } : x).filter(x => !seen.has(x.k + (x.op || '')) && seen.add(x.k + (x.op || ''))).slice(0, 3);
+  ALWAYS(topic, t).forEach(c => { if (!list.some(x => x.k === c.k && (x.op || '') === (c.op || '') || x.k === c.k && c.k === 'areamodel')) list.push(c); });
+  return list;
+}
+// the signs a sheet works with, by its topic and title: fractions, a sheet about one sign only in its words, and numbers past our charts have none
+function ALWAYS(topic, t) {
+  if (/fraction|numerator|mixed number|millionth/i.test(t) || /^(Fractions|Integers|Percents|Ratios|Exponents)$/.test(topic)) return [];
+  const TOPIC = { Addition: '+', Subtraction: '-', Multiplication: 'x', Division: '÷' }, one = TOPIC[topic]; let ops = one ? [one] : [];
+  if (/^(Decimals|Money|Fact Families|Word Problems|Order of Operations|Holiday & Themed Math|Number Lines|Data & Graphs|Rounding & Estimation|Volume|Area & Perimeter|Equations|Number Sense)$/.test(topic)) {
+    if (/\badd(?!ress|ing zero)|\bsums?\b|total|perimeter/i.test(t)) ops.push('+'); if (/subtract|differen|\bchange\b/i.test(t)) ops.push('-'); if (/multipl(?:y|ic)|\bproduct(?! odd)|\bvolume\b|\barea of (?:a )?(?:rect|square)/i.test(t)) ops.push('x'); if (/divi(?!sib)|quotient/i.test(t)) ops.push('÷');
+  }
+  if (/subtract/i.test(t) && one === '+' ) ops.push('-'); if (/addition|\badd\b/i.test(t) && one === '-') ops.push('+'); if (/division/i.test(t) && one === 'x') ops.push('÷'); if (/multiplication/i.test(t) && one === '÷') ops.push('x');
+  const md = ops.filter(o => o === 'x' || o === '÷'), dec = topic === 'Decimals';
+  return [...new Set(ops)].slice(0, 1).map(col).concat(md.length ? [md.includes('x') ? (dec ? { k: 'areamodel', mode: 'decimal', a: 1.2, b: 0.4 } : { k: AM }) : { k: AM, mode: 'divide' }] : []);
 }
 module.exports = { pick };
 if (require.main === module) (async () => {

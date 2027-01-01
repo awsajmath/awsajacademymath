@@ -15,17 +15,17 @@
    "say": "Do the 4 warm-up boxes on your own.",
    "ask": "What is 90 − 36?",
    "look_for": {
-    "right": "1: 54 · 2: 2/5 · 3: 9:15 · 4: 306",
+    "right": "1: 54 · 2: 28 · 3: 9:15 · 4: 306",
     "mistake": "Writes 66 for 90 − 36: takes 0 from 6."
    }
   },
   {
    "n": 3,
    "say": "Let's check the warm-up answers.",
-   "ask": "How many equal parts are there in all?",
+   "ask": "What is 7 × 4?",
    "look_for": {
-    "right": "1: 54 · 2: 2/5 · 3: 9:15 · 4: 306",
-    "mistake": "Circles 2 thirds for box 2: puts shaded over not shaded."
+    "right": "1: 54 · 2: 28 · 3: 9:15 · 4: 306",
+    "mistake": "Writes 11 for 7 × 4: adds instead of multiplies."
    }
   },
   {
@@ -84,20 +84,20 @@
   },
   {
    "n": 10,
-   "say": "Each arc of the rainbow joins a factor pair of 18.",
-   "ask": "How many arcs are there?",
+   "say": "I follow the arc from 2. To find the first number in a division, I multiply.",
+   "ask": "What is 3 × 6?",
    "look_for": {
-    "right": "3 factor pairs and 6 factors",
-    "mistake": "Says 6 pairs: counts factors, not pairs."
+    "right": "9 and 18",
+    "mistake": "Writes 2 for ? ÷ 6 = 3: divides 6 by 3 and does not multiply."
    }
   },
   {
    "n": 11,
-   "say": "Write the factor pairs of 10 from the arrays.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is 5 × 2 a new pair?",
    "look_for": {
-    "right": "1 × 10 and 2 × 5",
-    "mistake": "Adds 5 × 2 as a new pair."
+    "right": "Reem: 1 × 10 and 2 × 5",
+    "mistake": "Nasser: counts 5 × 2 as a new pair."
    }
   },
   {
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we circle all the factors of 8.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1, 2, 4 and 8",
     "mistake": "Circles only 2 and 4."
@@ -166,7 +166,7 @@
   {
    "n": 19,
    "say": "In this problem we find all the factor pairs of 15.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1 and 15, 3 and 5",
     "mistake": "Writes 2 in a box."
@@ -184,7 +184,7 @@
   {
    "n": 21,
    "say": "In this problem 36 children stand in equal rows.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "Any 3 of: 1 row of 36, 2 rows of 18, 3 rows of 12, 4 rows of 9, 6 rows of",
     "mistake": "Writes 5 rows of 7."
@@ -233,6 +233,15 @@
    "look_for": {
     "right": "6 has 2 factor pairs, 7 has 1: 7 is greater but has fewer.",
     "mistake": "Agrees with Ali: thinks a bigger number always has more factors."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Every number has the pair 1 × itself. Find 1 more pair.",
+   "ask": "Does 3 go into your number?",
+   "look_for": {
+    "right": "10: 1 × 10 and 2 × 5 · 15: 1 × 15 and 3 × 5. Also 4, 6, 8, 9, 14, 21 and more.",
+    "mistake": "Uses 12. It has 3 pairs: 1 × 12, 2 × 6 and 3 × 4."
    }
   }
  ]

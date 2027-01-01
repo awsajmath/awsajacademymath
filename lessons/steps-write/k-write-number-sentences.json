@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "3": "Which shape has 3 straight sides?"},
   "goal": "We find: the triangle.",
   "steps": [
    "Look at each shape.",
@@ -17,6 +18,7 @@
   "answer": "The triangle is in the middle."
  },
  "warm-0": {
+  "asks": {"n": 3, "2": "What number did you say last?"},
   "goal": "We find: how many apples?",
   "steps": [
    "Touch each apple once.",
@@ -32,6 +34,7 @@
   "answer": "There are 6 apples."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "How many more from 2 to 5?"},
   "goal": "We find: the whole is 5, one part is 2. What is the other part?",
   "steps": [
    "The whole is 5.",
@@ -48,6 +51,7 @@
   "answer": "The other part is 3."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "What numbers come after 3?"},
   "goal": "We find: 3 red and 2 yellow. How many in all?",
   "steps": [
    "Count the red: 3.",
@@ -80,6 +84,7 @@
   "keep": [{"k": "gk", "p": [["pw", "?", ["3", "4"]]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [3], "jumps": [[3, 4, "1"], [4, 5, "2"], [5, 6, "3"], [6, 7, "4"]], "lab": [0, 1, 2, 3, 4, 5, 6, 8, 9, 10], "ask": [7]}, {"k": "gk", "p": [["pw", "?", ["3", "4"]], ["t", "part + part = whole", "k", 28], ["eq", "3 + 4 = [?]", 38]]}, {"k": "gk", "p": [["pw", "7", ["3", "4"]], ["eq", "3 + 4 = {b:7}", 38]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "How many more from 2 to 9?"},
   "goal": "We find: 9 = ? + 2",
   "steps": [
    "The whole is 9. It is first.",
@@ -112,6 +117,7 @@
   "answer": "4 + 1 = 5."
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "Start on 6. Where do 3 jumps land?"},
   "goal": "We find: ? = 6 + 3",
   "steps": [
    "The parts are 6 and 3.",
@@ -191,6 +197,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "What does = mean?"},
   "goal": "We find: the number that is the same as 4 counters.",
   "steps": [
    "Touch and count each counter.",
@@ -216,6 +223,7 @@
   "fill": ["4"]
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "How many are red and yellow together?"},
   "goal": "We find: the number sentence for the picture.",
   "steps": [
    "The red part is 2.",
@@ -326,38 +334,24 @@
   "fill": ["6", "2", "4", "6"]
  },
  "ido-1": {
-  "goal": "We find: the number sentence with the whole first.",
+  "goal": "We find: the whole. Then we write 2 sentences.",
   "steps": [
-   "The whole is 9. Write 9 first.",
-   "Write = after the 9.",
-   "The parts are 5 and 4.",
-   "So write 9 = 5 + 4."
+   "The parts are 6 and 4.",
+   "Count on from 6: 7, 8, 9, 10. The whole is 10.",
+   "Write the parts, then the whole: 6 + 4 = 10.",
+   "So put the whole first: 10 = 6 + 4."
   ],
-  "why": "= means both sides are the same amount. The whole can go first.",
+  "why": "6 and 4 together make 10. = means both sides are the same amount.",
   "say": [
-   "The whole is 9.",
-   "The parts are 5 and 4.",
-   "9 is equal to 5 plus 4."
+   "The parts are 6 and 4.",
+   "6 + 4 = 10.",
+   "10 = 6 + 4."
   ],
-  "answer": "9 = 5 + 4.",
-  "pic": {
-   "fp": "61gzmo",
-   "make": [
-    ["Put 9 green counters in a line.", {"k": "gk", "p": [["col", ["cu", [[9, "g"]], {"per": 11}]]]}],
-    ["Put 5 red counters under them.", {"k": "gk", "p": [["col", ["cu", [[9, "g"]], {"per": 11}], ["cu", [[5, "r"]], {"per": 11}]]]}],
-    ["Put 4 yellow counters next to the red.", {"k": "gk", "p": [["col", ["cu", [[9, "g"]], {"per": 11}], ["cu", [[5, "r"], [4, "y"]], {"per": 11}]]]}],
-    ["Look at the 2 lines. Are they the same amount?", [{"k": "gk", "p": [["col", ["cu", [[9, "g"]], {"per": 11}], ["cu", [[5, "r"], [4, "y"]], {"per": 11}]]]}, {"k": "gk", "p": [["eq", "9 = [?] + [?]", 44]]}]]
-   ],
-   "see": [
-    ["Look at the picture. Find the whole and the parts.", {"k": "own", "crop": [-4, -4, 744, 238]}],
-    ["Which number is the whole?", {"k": "own", "crop": [-4, -4, 232, 238], "marks": [["path", "M58.0,52 a54,54 0 1,0 108,0 a54,54 0 1,0 -108,0", "o"]]}],
-    ["The whole is 9. This time write it first.", [{"k": "own", "crop": [-4, -4, 232, 238], "h": 250, "marks": [["path", "M58.0,52 a54,54 0 1,0 108,0 a54,54 0 1,0 -108,0", "o"]]}, {"k": "gk", "p": [["eq", "9 = ", 44]]}]],
-    ["Which numbers are the parts?", [{"k": "own", "crop": [-4, -4, 232, 238], "h": 250, "marks": [["path", "M0.0,176.8 a52,52 0 1,0 104,0 a52,52 0 1,0 -104,0", "o"], ["path", "M120.0,176.8 a52,52 0 1,0 104,0 a52,52 0 1,0 -104,0", "o"]]}, {"k": "gk", "p": [["eq", "9 = [?] + [?]", 44]]}]],
-    ["So write the 2 parts after =.", [{"k": "own", "crop": [-4, -4, 744, 238], "h": 200}, {"k": "gk", "p": [["eq", "9 = [?] + [?]", 44]]}]]
-   ]
-  }
+  "answer": "The whole is 10. 6 + 4 = 10 and 10 = 6 + 4.",
+  "keep": [{"k": "gk", "p": [["pw", "?", ["6", "4"]], ["cu", [[6, "r"], [4, "y"]], {"per": 11}]]}, {"k": "gk", "p": [["pw", "10", ["6", "4"]], ["cu", [[6, "r"], [4, "y"]], {"per": 11, "lab": "10"}]]}, {"k": "gk", "p": [["pw", "10", ["6", "4"]], ["eq", "{r:6} + {b:4} = 10", 38]]}, {"k": "gk", "p": [["pw", "10", ["6", "4"]], ["eq", "{r:6} + {b:4} = 10", 38], ["eq", "10 = {r:6} + {b:4}", 38]]}]
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Is 1 the whole or a part?"},
   "goal": "We decide: is 1 = 6 + 7 right?",
   "steps": [
    "The red part is 1. The yellow part is 6.",
@@ -392,6 +386,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "How many are red and how many are yellow?"},
   "goal": "We find: 2 ways to make 4.",
   "steps": [
    "Color some red and the rest yellow.",
@@ -431,6 +426,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Does adding 0 change the whole?"},
   "goal": "We find: the number sentence for the parts 9 and 0.",
   "steps": [
    "One part is 9.",
@@ -464,6 +460,7 @@
   "fill": ["9", "9", "0", "9"]
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What whole do 2 and 5 make?"},
   "goal": "We decide: is 2 + 5 = 8 true or false?",
   "steps": [
    "The parts are 2 and 5.",
@@ -497,6 +494,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "How many are red and how many are yellow?"},
   "goal": "We find: 2 ways to make 6.",
   "steps": [
    "Color some red and the rest yellow.",
@@ -514,5 +512,40 @@
   "note": "Many answers are right: 0 + 6, 1 + 5, 2 + 4, 3 + 3, 4 + 2, 5 + 1, 6 + 0. The colors in the pictures are only one example.",
   "pic": {"fp": "hmvlgq", "make": [["Take 6 two-color counters.", {"k": "own"}], ["Shake them. Drop them.", {"k": "gk", "p": [["cu", [[1, "r"], [1, "y"], [1, "r"], [1, "y"], [1, "r"], [1, "y"]], {"per": 11, "d": 44}]]}], ["Count the red. Count the yellow. Write the numbers.", {"k": "gk", "p": [["cu", [[1, "r"], [1, "y"], [1, "r"], [1, "y"], [1, "r"], [1, "y"]], {"per": 11, "d": 44}], ["eq", "[?] + [?] = 6", 44]]}], ["Drop them again. Find a new way.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "[?] + [?] = 6", 44]]}]]], "see": [["Look at the circles. The whole is 6.", {"k": "own"}], ["Color some circles red.", {"k": "gk", "p": [["cu", [[1, "r"], [5, "e"]], {"per": 11, "d": 44}]]}], ["Color the rest yellow.", {"k": "gk", "p": [["cu", [[1, "r"], [5, "y"]], {"per": 11, "d": 44}]]}], ["Count the red. Count the yellow. Write the 2 parts.", {"k": "gk", "p": [["cu", [[1, "r"], [5, "y"]], {"per": 11, "d": 44}], ["eq", "[?] + [?] = 6", 44]]}], ["So color the circles a new way. Write a new sentence.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "[?] + [?] = 6", 44]]}]]], "write": [{"k": "gk", "p": [["cu", [[1, "r"], [5, "y"]], {"per": 11, "d": 44}]]}, {"k": "gk", "p": [["cu", [[1, "r"], [5, "y"]], {"per": 11, "d": 44}], ["eq", "1 + 5 = [?]", 40]]}, {"k": "gk", "p": [["cu", [[1, "r"], [5, "y"]], {"per": 11, "d": 44}], ["eq", "1 + 5 = [?]", 40], ["cu", [[3, "r"], [3, "y"]], {"per": 11, "d": 44}], ["eq", "3 + 3 = [?]", 40]]}, {"k": "gk", "p": [["cu", [[1, "r"], [5, "y"]], {"per": 11, "d": 44}], ["eq", "{b:1} + {b:5} = 6", 40], ["cu", [[3, "r"], [3, "y"]], {"per": 11, "d": 44}], ["eq", "{b:3} + {b:3} = 6", 40]]}], "first": true},
   "ask": "Find 2 ways to make 6. // [1] + [5] = 6  [3] + [3] = 6"
+ },
+ "youdo-6": {
+  "goal": "We find: 2 number sentences with the same 2 parts.",
+  "steps": [
+   "Pick the parts 4 and 3.",
+   "The whole is 7.",
+   "Write 4 + 3 = 7.",
+   "So with the whole first, 7 = 4 + 3."
+  ],
+  "why": "The whole is equal to the 2 parts together.",
+  "say": [
+   "Pick small parts. Find the whole.",
+   "Write 2 sentences.",
+   "4 + 3 = 7"
+  ],
+  "answer": "4 + 3 = 7 · 7 = 4 + 3. Check: both sentences use the same 3 numbers.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 + 3 = ?"]}]]], "write": [[{"k": "own", "marks": [["t", 180, 196, "4", "r", 48], ["t", 460, 196, "3", "r", 48]]}, {"k": "eq", "rows": ["4 + 3 = ?"]}], [{"k": "own", "marks": [["t", 320, 56, "7", "r", 48], ["t", 180, 196, "4", "r", 48], ["t", 460, 196, "3", "r", 48]]}, {"k": "eq", "rows": ["4 + 3 = ?"]}], [{"k": "own", "marks": [["t", 320, 56, "7", "r", 48], ["t", 180, 196, "4", "r", 48], ["t", 460, 196, "3", "r", 48]]}, {"k": "eq", "rows": ["4 + 3 = ?"]}], [{"k": "own", "marks": [["t", 320, 56, "7", "r", 48], ["t", 180, 196, "4", "r", 48], ["t", 460, 196, "3", "r", 48]]}, {"k": "eq", "rows": ["4 + 3 = 7", "7 = 4 + 3"]}]]}
+ },
+ "youdo-7": {
+  "asks": {"n": 4, "2": "Is 3 more or less than 5?"},
+  "goal": "We find: 3 number sentences with a whole less than 5.",
+  "steps": [
+   "Pick the parts 2 and 1.",
+   "The whole is 3.",
+   "3 is less than 5.",
+   "So 2 + 1 = 3 works. There are other ways too."
+  ],
+  "why": "Different parts make different wholes.",
+  "say": [
+   "Pick 2 small parts.",
+   "Check that the whole is small.",
+   "2 + 1 = 3"
+  ],
+  "answer": "2 + 1 = 3 · 2 + 2 = 4 · 1 + 0 = 1. 0 is fine. Turned around, 1 + 2, is a new sentence.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 + 1 = ?"]}]], "write": [{"k": "eq", "rows": ["2 + 1 = ?"]}, {"k": "eq", "rows": ["2 + 1 = 3"]}, {"k": "eq", "rows": ["2 + 1 = 3"]}, {"k": "eq", "rows": ["2 + 1 = 3", "2 + 2 = 4", "1 + 0 = 1"]}]}
  }
 }

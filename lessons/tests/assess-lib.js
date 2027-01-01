@@ -36,7 +36,7 @@
       const v = u.versions[pace], f = v.files || {}, dom = String(u.unit.split('.')[1] || '').toUpperCase();
       const sl = (((d.IU || {}).units || {})[u.unit] || {}).strand_slug;
       const row = { name: u.name, strand: sl, week: wn(v.test_week), pre: f.pre && f.pre.paper, preKey: f.pre && f.pre.key, post: f.post && f.post.paper, postKey: f.post && f.post.key,
-        items: (f.post && f.post.items) || (f.pre && f.pre.items) || 0 };
+        nPre: f.pre && f.pre.items ? f.pre.items + ((u.part1 || {}).items || 0) : 0, nPost: (f.post && f.post.items) || 0 };   // the pre also has Part 1, on earlier grades
       const b = blocks.find(x => x.dom === dom);
       (b ? b.units : other).push(row);
     });
@@ -77,14 +77,14 @@
         if (b.exam && u.strand && !shown[u.strand]) { shown[u.strand] = 1; const f = AA.placement(d.T || {}, u.strand), nm = (ST.find(x => x[0] === u.strand) || [u.strand, u.strand])[1];
           h += `<div class="al-row al-c-violet"><span class="al-wk"></span><div class="al-main"><div class="al-head">${AA.chip('strand')}<span class="al-rt">Strand assessment: ${esc(nm)}</span><span class="al-rs">Start of the unit below · Form A or Form B</span></div>` +
             `${AA.block3([['Form A', f.A, f.AKey], ['Form B', f.B, f.BKey]])}</div></div>`; }
-        h += `<div class="al-row al-c-blue"><span class="al-wk">${u.week ? W2(u.week) : ''}</span><div class="al-main"><div class="al-head">${AA.chip('unit')}<span class="al-rt">Unit: ${esc(u.name)}</span><span class="al-rs">Pre on the unit's first day · post on its last day${u.items ? ' · ' + plural(u.items, 'question') : ''}</span></div>` +
+        h += `<div class="al-row al-c-blue"><span class="al-wk">${u.week ? W2(u.week) : ''}</span><div class="al-main"><div class="al-head">${AA.chip('unit')}<span class="al-rt">Unit: ${esc(u.name)}</span><span class="al-rs">Pre on the unit's first day${u.nPre ? ' (' + plural(u.nPre, 'question') + ')' : ''} · post on its last day${u.nPost ? ' (' + plural(u.nPost, 'question') + ')' : ''}</span></div>` +
           `${AA.block3([['Pre', rel(u.pre), rel(u.preKey)], ['Post', rel(u.post), rel(u.postKey)]])}</div></div>`;
       });
       if (b.quizzes.length) h += `<div class="al-row al-c-teal"><span class="al-wk"></span><div class="al-main"><div class="al-head">${AA.chip('quiz')}<span class="al-rt al-rq">Weekly quizzes</span><span class="al-rs">One each week · tap a quiz</span></div><div class="al-qw">${quizChips(b.quizzes)}</div></div></div>`;
-      if (e && (e.pre || e.post)) h += `<div class="al-row al-c-red"><span class="al-wk">${esc(e.postWeek || '')}</span><div class="al-main"><div class="al-head">${AA.chip('domain')}<span class="al-rt">Domain assessment: ${esc(b.name)}</span><span class="al-rs">End of the domain · Version A for everyone, Version B to retake${b.items ? ' · ' + plural(b.items, 'question') : ''}</span></div>${AA.block3([['Version A', e.pre, e.preKey], ['Version B', e.post, e.postKey]])}</div></div>`;
+      if (e && (e.pre || e.post)) h += `<div class="al-row al-c-red"><span class="al-wk">${esc(e.postWeek || '')}</span><div class="al-main"><div class="al-head">${AA.chip('domain')}<span class="al-rt">Domain assessment: ${esc(b.name)}</span><span class="al-rs">End of the domain · Version A for everyone, Version B to retake${b.items ? ' · ' + plural(b.items, 'question') : ''}</span></div>${AA.block3(AA.examForms(e))}</div></div>`;
       h += '</section>';
     });
-    return h;
+    return h + ctBlock(ctRow(esc(gname(g)) + ' file', 'Both pathways, with or without groups', xl('Download', CT(g))));
   }
 
   function strandHtml(d, slug) {
@@ -110,7 +110,7 @@
     h += `<section class="al-blk al-place" data-al-end><div class="al-bh"><span class="al-bt">End of the domain: two tests</span><span class="al-bw">Both are required for Intervention groups</span></div>` +
       `<div class="al-row al-c-violet"><span class="al-wk"></span><div class="al-main"><div class="al-head">${AA.chip('strand', 'STRAND RETEST')}<span class="al-rt">1. Strand retest: ${esc(s[1])}</span><span class="al-rs">Form B · the school day before the domain assessment</span></div>${AA.block3([['Form B', f.B, f.BKey]])}</div></div>` +
       `<div class="al-row al-c-red"><span class="al-wk"></span><div class="al-main"><div class="al-head">${AA.chip('domain')}<span class="al-rt">2. Domain assessment of the grade</span><span class="al-rs">The last school day of the domain · open your grade's page to print it</span></div></div></div></section>`;
-    return h + trackerStrand(slug);
+    return h + ctBlock(ctRow('Intervention only', 'Every strand and step, PK4 to Grade 5', xl('Download', CT('intervention')))) + trackerStrand(slug);
   }
 
   function homeHtml(d) {
@@ -130,13 +130,22 @@
   // blank Excel workbooks the teacher keeps; nothing is saved on the site. Files: lessons/tests/skills-tracker/ (lessons/_kit/tracker/).
   const TK = 'lessons/tests/skills-tracker/';
   const xl = (label, f) => `<a class="as-b" href="${esc(A().url ? A().url(TK + f) : TK + f)}" download>${esc(label)}</a>`;
+  // Class tracker (Ana, 28 Dec 2026): one Excel file per class, scores + standards + groups; and one for Intervention only (build_class.py).
+  const CT = k => 'class-tracker-' + k.toLowerCase() + '.xlsx';
+  const ctRow = (title, sub, btns) => `<div class="al-row al-c-green">${tag('al-green', 'EXCEL')}<span class="al-rt">${title}</span><span class="al-rs">${sub}</span><span class="al-bs">${btns}</span></div>`;
+  const ctBlock = rows => `<section class="al-blk" data-al-class><div class="al-bh" style="background:#DDE8D3"><span class="al-bt">Class tracker</span><span class="al-bw">Scores, standards and groups in one file · keep it on your computer, nothing is saved here</span></div>${rows}</section>`;
+  function classHome() {
+    return `<div class="al-lbl al-sec">CLASS TRACKER · ONE EXCEL FILE FOR YOUR CLASS, ALL YEAR</div>` + ctBlock(
+      ctRow('Pick your grade', 'Both pathways, with or without groups', GR.map(([g, l]) => xl(l, CT(g)).replace('<a ', `<a aria-label="Class tracker, ${gname(g)}" `)).join('')) +
+      ctRow('Intervention only', 'Every strand and step, PK4 to Grade 5', xl('Download', CT('intervention'))));
+  }
   function trackerHtml() {
     const AA = A();
-    return `<div class="al-lbl al-sec">SKILLS TRACKER · ONE PER STUDENT · WHICH SKILLS THEY DO ON THEIR OWN</div>` +
+    return classHome() + `<div class="al-lbl al-sec">SKILLS TRACKER · ONE PER STUDENT · WHICH SKILLS THEY DO ON THEIR OWN</div>` +
       `<section class="al-blk"><div class="al-bh" style="background:#FFF4DC"><span class="al-bt">Skills I can do on my own</span><span class="al-bw">One page per strand, PK4 to Grade 5 · mark it from the codes on every assessment</span></div>` +
       `<div class="al-row al-c-violet">${tag('al-violet', 'PAPER')}<span class="al-rt">CCSS book (PK4 to Grade 5)</span><span class="al-rs">3 dated checks + On my own date</span><span class="al-bs">${AA.btn('Open', TK + 'ccss-tracker.pdf')}${AA.printBtn('Print', TK + 'ccss-tracker.pdf')}</span></div>` +
       `<div class="al-row al-c-violet">${tag('al-violet', 'PAPER')}<span class="al-rt">EE book (Essential Elements, K to Grade 5)</span><span class="al-rs">Same layout with EE codes</span><span class="al-bs">${AA.btn('Open', TK + 'ee-tracker.pdf')}${AA.printBtn('Print', TK + 'ee-tracker.pdf')}</span></div>` +
-      `<div class="al-row al-c-green">${tag('al-green', 'EXCEL')}<span class="al-rt">Class sheet</span><span class="al-rs">Standards down, students across · CCSS and EE tabs + Summary</span><span class="al-bs">${xl('Download', 'skills-tracker-class.xlsx')}</span></div>` +
+      `<div class="al-row al-c-green">${tag('al-green', 'EXCEL')}<span class="al-rt">Class sheet</span><span class="al-rs">Standards only, no scores · CCSS and EE tabs + Summary</span><span class="al-bs">${xl('Download', 'skills-tracker-class.xlsx')}</span></div>` +
       `<div class="al-row al-c-green">${tag('al-green', 'EXCEL')}<span class="al-rt">One tab per student</span><span class="al-rs">Like the paper sheet, with dates + Summary</span><span class="al-bs">${xl('CCSS', 'skills-tracker-students-ccss.xlsx')}${xl('EE', 'skills-tracker-students-ee.xlsx')}</span></div></section>`;
   }
   function trackerStrand(slug) {

@@ -15,6 +15,7 @@
   "answer": "8 + 2 = 10."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "We have 10. What do we get with one more ten?"},
   "goal": "We find: how much money is 2 coins of 10 dh?",
   "steps": [
    "Each coin is 10 dh.",
@@ -30,6 +31,7 @@
   "answer": "The 2 coins make 20 dirhams."
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "Which is more: 7 tens or 5 tens?"},
   "goal": "We find: the greater number, 75 or 57.",
   "steps": [
    "Look at the tens.",
@@ -117,6 +119,7 @@
   "answer": "5 + 5 + 5 = 15."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Each hand has 5 fingers. How many on 3 hands?"},
   "goal": "We find: how many fingers? We count in 5s.",
   "steps": [
    "Each hand has 5 fingers.",
@@ -134,22 +137,22 @@
   "answer": "There are 15 fingers. 3 × 5 = 15."
  },
  "ido-1": {
-  "goal": "We find: the missing numbers on the number line, and 7 × 5.",
+  "goal": "We find: the missing number in □ × 5 = 45.",
   "steps": [
+   "□ × 5 = 45 asks: how many 5s make 45?",
    "Start at 0. Each jump is 5.",
-   "Jump in 5s: 5, 10, 15, 20, 25, 30, 35.",
-   "Fill the gaps: 10, 20, 30.",
-   "Count the jumps: 7.",
-   "So the missing numbers are 10, 20, 30. 7 × 5 = 35."
+   "Count the jumps to 45: 1, 2, 3, 4, 5, 6, 7, 8, 9.",
+   "So the missing number is 9. 9 × 5 = 45."
   ],
-  "why": "7 jumps of 5 land on 35.",
+  "why": "9 jumps of 5 land on 45.",
   "say": [
-   "Each jump is 5.",
-   "The gaps are 10, 20, 30.",
-   "7 jumps of 5.",
-   "7 × 5 = 35."
+   "How many 5s make 45?",
+   "Count the jumps: 9.",
+   "9 × 5 = 45."
   ],
-  "answer": "The missing numbers are 10, 20 and 30. 7 × 5 = 35."
+  "answer": "The missing number is 9. 9 × 5 = 45.",
+  "pic": {"first": true, "make": [["Make 1 tower of 5 cubes.", {"k": "gk", "p": [["arr", 1, 5]]}], ["Make more towers of 5. Count in 5s. Stop at 45.", {"k": "gk", "p": [["arr", 9, 5]]}], ["Count the towers. How many 5s?", {"k": "gk", "p": [["arr", 9, 5]]}]], "see": [["Find 0 and 45 on the line. The total is 45.", {"k": "gk", "p": [["nl", 0, 45, 5, {"j": [[0, 5, "+5", 0], [5, 10, "+5", 0], [10, 15, "+5", 0], [15, 20, "+5", 0], [20, 25, "+5", 0], [25, 30, "+5", 0], [30, 35, "+5", 0], [35, 40, "+5", 0], [40, 45, "+5", 0]], "m": {}, "l": 5}]]}], ["Each jump is 5. Count 1, 2, 3 ...", {"k": "gk", "p": [["nl", 0, 45, 5, {"j": [[0, 5, "1", 0], [5, 10, "2", 0], [10, 15, "3", 0], [15, 20, "+5", 0], [20, 25, "+5", 0], [25, 30, "+5", 0], [30, 35, "+5", 0], [35, 40, "+5", 0], [40, 45, "+5", 0]], "m": {}, "l": 5}]]}], ["Keep counting. Stop at 45. How many jumps?", {"k": "gk", "p": [["nl", 0, 45, 5, {"j": [[0, 5, "1", 0], [5, 10, "2", 0], [10, 15, "3", 0], [15, 20, "+5", 0], [20, 25, "+5", 0], [25, 30, "+5", 0], [30, 35, "+5", 0], [35, 40, "+5", 0], [40, 45, "+5", 0]], "m": {}, "l": 5}]]}]]},
+  "keep": [{"k": "gk", "p": [["nl", 0, 45, 5, {"j": [[0, 5, "+5", 0], [5, 10, "+5", 0], [10, 15, "+5", 0], [15, 20, "+5", 0], [20, 25, "+5", 0], [25, 30, "+5", 0], [30, 35, "+5", 0], [35, 40, "+5", 0], [40, 45, "+5", 0]], "m": {}, "l": 5}]]}, {"k": "gk", "p": [["nl", 0, 45, 5, {"j": [[0, 5, "1", 0], [5, 10, "+5", 0], [10, 15, "+5", 0], [15, 20, "+5", 0], [20, 25, "+5", 0], [25, 30, "+5", 0], [30, 35, "+5", 0], [35, 40, "+5", 0], [40, 45, "+5", 0]], "m": {}, "l": 5}]]}, {"k": "gk", "p": [["nl", 0, 45, 5, {"j": [[0, 5, "1", 0], [5, 10, "2", 0], [10, 15, "3", 0], [15, 20, "4", 0], [20, 25, "5", 0], [25, 30, "6", 0], [30, 35, "7", 0], [35, 40, "8", 0], [40, 45, "9", 0]], "m": {}, "l": 5}]]}, [{"k": "gk", "p": [["nl", 0, 45, 5, {"j": [[0, 5, "1", 0], [5, 10, "2", 0], [10, 15, "3", 0], [15, 20, "4", 0], [20, 25, "5", 0], [25, 30, "6", 0], [30, 35, "7", 0], [35, 40, "8", 0], [40, 45, "9", 0]], "m": {}, "l": 5}]]}, {"k": "gk", "p": [["eq", "{b:9} × 5 = 45", 40]]}]]
  },
  "wedo-0": {
   "goal": "We find: how much money?",
@@ -186,24 +189,29 @@
   "answer": "4 × 5 = 20."
  },
  "wedo-2": {
-  "goal": "We decide: <, > or = for 7 × 5 and 5 × 8.",
+  "asks": {"n": 4, "2": "Which is less: 35 or 40?"},
+  "goal": "We decide: is 7 × 5 less than, more than or equal to 8 × 5?",
   "steps": [
-   "5 × 8 is the same as 8 × 5.",
-   "7 × 5 is 7 groups of 5.",
-   "8 × 5 is 8 groups of 5.",
-   "7 groups is less than 8 groups.",
-   "So 7 × 5 < 5 × 8. Circle <."
+   "7 × 5 is 7 jumps of 5: 35.",
+   "8 × 5 is 8 jumps of 5: 40.",
+   "35 is less than 40.",
+   "So 7 × 5 < 8 × 5. Circle <."
   ],
-  "why": "7 fives is less than 8 fives: 35 is less than 40.",
+  "why": "7 fives is 1 five less than 8 fives.",
   "say": [
-   "5 × 8 is 8 × 5.",
-   "7 fives or 8 fives.",
-   "More groups of 5 is more.",
-   "7 × 5 < 5 × 8."
+   "7 fives is 35.",
+   "8 fives is 40.",
+   "35 is less than 40."
   ],
-  "answer": "7 × 5 < 5 × 8."
+  "answer": "7 × 5 < 8 × 5",
+  "keep": [{"k": "gk", "p": [["nl", 0, 40, 5, {"j": [[0, 5, "1", 0], [5, 10, "2", 0], [10, 15, "3", 0], [15, 20, "4", 0], [20, 25, "5", 0], [25, 30, "6", 0], [30, 35, "7", 0]], "m": {"35": "r"}, "l": 5}]]}, {"k": "gk", "p": [["nl", 0, 40, 5, {"j": [[0, 5, "1", 0], [5, 10, "2", 0], [10, 15, "3", 0], [15, 20, "4", 0], [20, 25, "5", 0], [25, 30, "6", 0], [30, 35, "7", 0], [35, 40, "8", 0]], "m": {"40": "b"}, "l": 5}]]}, {"k": "gk", "p": [["nl", 0, 40, 5, {"m": {"35": "r", "40": "b"}, "l": 5}]]}, {"k": "gk", "p": [["eq", "7 × 5 {r:<} 8 × 5", 44], ["eq", "35 {r:<} 40", 36]]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "<"
+  ]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "How many fives make 40?"},
   "goal": "We find: ? = 9 × 5 and 40 = 5 × ?",
   "steps": [
    "Count in 5s, 9 times: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
@@ -221,6 +229,7 @@
   "answer": "45 = 9 × 5 and 40 = 5 × 8."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "How many are in 2 rows of 5?"},
   "goal": "We find: how many stars?",
   "steps": [
    "There are 2 rows of 5.",
@@ -285,24 +294,25 @@
   "fill": ["20", "25"]
  },
  "youdo-3": {
-  "goal": "We find: ? = 11 × 5, 35 = ? × 5, 5 × 0 = ?, 10 = 5 × ?",
+  "asks": {"n": 4, "2": "How many jumps of 5 make 35?"},
+  "goal": "We find: ? = 11 × 5 and 35 = ? × 5.",
   "steps": [
-   "11 × 5: count in 5s, 11 times. We land on 55.",
-   "35: count up in 5s to 35. That is 7 jumps.",
-   "5 × 0: 5 groups of 0 is 0.",
-   "10: count up in 5s: 5, 10. That is 2 jumps.",
-   "So 55 = 11 × 5, 35 = 7 × 5, 5 × 0 = 0, 10 = 5 × 2."
+   "11 × 5: count in 5s, 11 times.",
+   "5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55.",
+   "35: count the jumps of 5 to 35: 7 jumps.",
+   "So 55 = 11 × 5 and 35 = 7 × 5."
   ],
-  "why": "11 fives are 55, 7 fives are 35, 5 zeros are 0, 2 fives are 10.",
+  "why": "11 jumps of 5 land on 55. 7 jumps of 5 land on 35.",
   "say": [
-   "55 = 11 × 5.",
-   "35 = 7 × 5.",
-   "0 groups is 0.",
-   "10 = 5 × 2."
+   "11 fives make 55.",
+   "7 fives make 35."
   ],
-  "answer": "55 = 11 × 5, 35 = 7 × 5, 5 × 0 = 0 and 10 = 5 × 2."
+  "answer": "55 = 11 × 5 and 35 = 7 × 5.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 55, 5, {"j": [[0, 5, "1", 0], [5, 10, "2", 0], [10, 15, "3", 0], [15, 20, "4", 0], [20, 25, "5", 0], [25, 30, "6", 0], [30, 35, "7", 0], [35, 40, "8", 0], [40, 45, "9", 0], [45, 50, "10", 0], [50, 55, "11", 0]], "m": {"55": "?"}, "l": [0]}]]}, [{"k": "gk", "p": [["nl", 0, 55, 5, {"j": [[0, 5, "1", 0], [5, 10, "2", 0], [10, 15, "3", 0], [15, 20, "4", 0], [20, 25, "5", 0], [25, 30, "6", 0], [30, 35, "7", 0], [35, 40, "8", 0], [40, 45, "9", 0], [45, 50, "10", 0], [50, 55, "11", 0]], "m": {"55": "b"}, "l": 5}]]}, {"k": "gk", "p": [["eq", "{b:55} = 11 × 5", 36]]}], {"k": "gk", "p": [["nl", 0, 55, 5, {"j": [[0, 5, "1", 0], [5, 10, "2", 0], [10, 15, "3", 0], [15, 20, "4", 0], [20, 25, "5", 0], [25, 30, "6", 0], [30, 35, "7", 0]], "m": {"35": "r"}, "l": 5}]]}, {"k": "gk", "p": [["eq", "{b:55} = 11 × 5", 40], ["eq", "35 = {b:7} × 5", 40]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "How big is each jump on the number line?"},
   "goal": "We find: which times-table the number line shows.",
   "steps": [
    "Look at the jumps: 0, 5, 10, 15.",
@@ -353,25 +363,24 @@
   "answer": "6 × 5 = 4 × 5 + 2 × 5. Both are 30."
  },
  "youdo-6": {
-  "goal": "We find: 4 × 5 dh, then the change from 50 dh.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Draw a bar model. The whole is 50 dh, the money paid.",
-   "Find the cost: 4 × 5 dh. Count in 5s: 5, 10, 15, 20.",
-   "The cost is 20 dh.",
-   "Count up from 20 dh to 50 dh in jumps of 10 dh. Count the jumps.",
-   "So 3 jumps of 10 dh make 30 dh. Jassim gets 30 dh change."
+   "Pick a number of sandwiches: 4.",
+   "Count in 5s: 5, 10, 15, 20.",
+   "20 dh is less than 30 dh, so Ali can pay.",
+   "So 4 × 5 dh = 20 dh. There are other ways too."
   ],
-  "why": "First we find the total cost. Then we count up to the money paid.",
+  "why": "Each sandwich is 1 more group of 5.",
   "say": [
-   "4 sandwiches cost 20 dh.",
-   "Count up to 50 dh.",
-   "The change is 30 dh."
+   "Count in 5s.",
+   "Stop at 30.",
+   "4 × 5 dh = 20 dh"
   ],
-  "answer": "30 dh",
-  "keep": [0, {"k": "open", "stops": ["0", "5", "10", "15", "?"], "jumps": [[0, 1, "5 dh"], [1, 2, "5 dh"], [2, 3, "5 dh"], [3, 4, "5 dh"]]}, {"k": "bar", "rows": [{"parts": [[20, "20 dh", "r"], [30, "?", "y", "d"]], "top": "50 dh"}]}, {"k": "open", "stops": ["20 dh", "30 dh", "40 dh", "50 dh"], "jumps": [[0, 1, "10 dh"], [1, 2, "10 dh"], [2, 3, "10 dh"]]}, {"k": "open", "stops": ["20 dh", "30 dh", "40 dh", "50 dh"], "jumps": [[0, 1, "10 dh"], [1, 2, "10 dh"], [2, 3, "10 dh"], [0, 3, "30 dh", "b"]]}],
-  "makePics": [-1, -1, {"k": "open", "stops": ["20 dh", "50 dh"], "jumps": []}, {"k": "gk", "p": [["mon", ["c10", "c10", "c10"], {}], ["t", "20 dh → 50 dh", "b", 30]]}, {"k": "gk", "p": [["mon", ["c10", "c10", "c10"], {}], ["t", "?", "r", 40]]}]
+  "answer": "4 × 5 dh = 20 dh · 6 × 5 dh = 30 dh. Ali can buy 1, 2, 3, 4, 5 or 6 sandwiches.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4 × 5 dh = ? dh"]}]], "write": [{"k": "eq", "rows": ["4 × 5 dh = ? dh"]}, {"k": "eq", "rows": ["4 × 5 dh = 20 dh"]}, {"k": "eq", "rows": ["4 × 5 dh = 20 dh"]}, {"k": "eq", "rows": ["4 × 5 dh = 20 dh", "6 × 5 dh = 30 dh"]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Where do we land after 7 jumps of 5?"},
   "goal": "We decide: is Asma right that 5 × 7 = 30?",
   "steps": [
    "5 × 7 is the same as 7 × 5.",
@@ -389,22 +398,22 @@
   "answer": "No, Asma is not right. 5 × 7 = 35."
  },
  "exit-0": {
-  "goal": "We find: 10 × 5 = ? and ? × 5 = 15",
+  "goal": "We find: 10 × 5 = ? and ? × 5 = 60",
   "steps": [
    "10 × 5: count in 5s, 10 times.",
    "5, 10, 15, 20, 25, 30, 35, 40, 45, 50.",
-   "15: count up in 5s: 5, 10, 15. That is 3 jumps.",
-   "So 10 × 5 = 50 and 3 × 5 = 15."
+   "60: keep jumping in 5s to 60. Count the jumps: 12.",
+   "So 10 × 5 = 50 and 12 × 5 = 60."
   ],
-  "why": "10 jumps of 5 land on 50. 3 jumps of 5 land on 15.",
+  "why": "10 jumps of 5 land on 50. 2 more jumps land on 60.",
   "say": [
-   "Count in 5s 10 times.",
    "10 × 5 = 50.",
-   "5, 10, 15 is 3 jumps.",
-   "3 × 5 = 15."
+   "55, 60: 2 more jumps.",
+   "12 × 5 = 60."
   ],
-  "answer": "10 × 5 = 50 and 3 × 5 = 15.",
-  "keep": [[{"k": "gk", "p": [["nl", 0, 50, 5, {"j": [[0, 5, "+5", 0], [5, 10, "+5", 0], [10, 15, "+5", 0], [15, 20, "+5", 0], [20, 25, "+5", 0], [25, 30, "+5", 0], [30, 35, "+5", 0], [35, 40, "+5", 0], [40, 45, "+5", 0], [45, 50, "+5", 0]], "m": {"50": "?"}, "l": [0]}]]}, {"k": "gk", "p": [["eq", "10 × 5 = ?", 38]]}], [{"k": "gk", "p": [["nl", 0, 50, 5, {"j": [[0, 5, "+5", 0], [5, 10, "+5", 0], [10, 15, "+5", 0], [15, 20, "+5", 0], [20, 25, "+5", 0], [25, 30, "+5", 0], [30, 35, "+5", 0], [35, 40, "+5", 0], [40, 45, "+5", 0], [45, 50, "+5", 0]], "m": {}, "l": 5}]]}, {"k": "gk", "p": [["eq", "10 × 5 = 50", 38]]}], [{"k": "gk", "p": [["nl", 0, 20, 5, {"j": [[0, 5, "+5", 0], [5, 10, "+5", 0], [10, 15, "+5", 0]], "m": {"15": "r"}, "l": 5}]]}, {"k": "gk", "p": [["eq", "? × 5 = 15", 38]]}], {"k": "gk", "p": [["nl", 0, 50, 5, {"j": [[0, 5, "+5", 0], [5, 10, "+5", 0], [10, 15, "+5", 0], [15, 20, "+5", 0], [20, 25, "+5", 0], [25, 30, "+5", 0], [30, 35, "+5", 0], [35, 40, "+5", 0], [40, 45, "+5", 0], [45, 50, "+5", 0]], "m": {"50": "b"}, "l": 5}], ["eq", "10 × 5 = {b:50}", 38], ["nl", 0, 50, 5, {"j": [[0, 5, "+5", 0], [5, 10, "+5", 0], [10, 15, "+5", 0]], "m": {"15": "r"}, "l": 5}], ["eq", "{b:3} × 5 = 15", 38]]}]
+  "answer": "10 × 5 = 50 and 12 × 5 = 60.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 60, 5, {"j": [[0, 5, "1", 0], [5, 10, "2", 0], [10, 15, "3", 0], [15, 20, "4", 0], [20, 25, "5", 0], [25, 30, "6", 0], [30, 35, "7", 0], [35, 40, "8", 0], [40, 45, "9", 0], [45, 50, "10", 0]], "m": {"50": "?"}, "l": [0]}]]}, [{"k": "gk", "p": [["nl", 0, 60, 5, {"j": [[0, 5, "1", 0], [5, 10, "2", 0], [10, 15, "3", 0], [15, 20, "4", 0], [20, 25, "5", 0], [25, 30, "6", 0], [30, 35, "7", 0], [35, 40, "8", 0], [40, 45, "9", 0], [45, 50, "10", 0]], "m": {"50": "b"}, "l": 5}]]}, {"k": "gk", "p": [["eq", "10 × 5 = {b:50}", 36]]}], {"k": "gk", "p": [["nl", 0, 60, 5, {"j": [[0, 5, "1", 0], [5, 10, "2", 0], [10, 15, "3", 0], [15, 20, "4", 0], [20, 25, "5", 0], [25, 30, "6", 0], [30, 35, "7", 0], [35, 40, "8", 0], [40, 45, "9", 0], [45, 50, "10", 0], [50, 55, "11", 0], [55, 60, "12", 0]], "m": {"60": "r"}, "l": 5}]]}, {"k": "gk", "p": [["eq", "10 × 5 = {b:50}", 40], ["eq", "{b:12} × 5 = 60", 40]]}],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: how much money?",
@@ -424,6 +433,7 @@
   "answer": "There are 25 dirhams. 5 × 5 = 25."
  },
  "youdo-8": {
+  "asks": {"n": 5, "3": "Which is more: 9 groups of 5 or 6 groups of 5?"},
   "goal": "We decide: <, > or = for 5 × 9 and 6 × 5.",
   "steps": [
    "5 × 9 is the same as 9 × 5.",
@@ -444,6 +454,7 @@
   "pic": {"fp": "3siggl", "first": true, "make": [["Make 9 rows of 5 counters.", {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups of 5", "k", 24]]]]}], ["Next to it, make 6 rows of 5 counters.", {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups of 5", "k", 24]], ["col", ["arr", 6, 5, {}], ["t", "6 groups of 5", "k", 24]], {"gap": 60}]]}], ["Which has more rows of 5?", {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups of 5", "k", 24]], ["col", ["arr", 6, 5, {}], ["t", "6 groups of 5", "k", 24]], {"gap": 60}]]}]], "see": [["Turn 5 × 9 around. It is the same as 9 × 5.", {"k": "gk", "p": [["row", ["col", ["arr", 5, 9, {}], ["t", "5 × 9", "k", 24]], ["t", "=", "k", 40], ["col", ["arr", 9, 5, {}], ["t", "9 × 5", "k", 24]]]]}], ["9 × 5 is 9 groups of 5. 6 × 5 is 6 groups of 5.", {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups of 5", "k", 24]], ["col", ["arr", 6, 5, {}], ["t", "6 groups of 5", "k", 24]], {"gap": 60}]]}], ["Every group has 5. Which side has more groups?", {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups of 5", "k", 24]], ["col", ["arr", 6, 5, {}], ["t", "6 groups of 5", "k", 24]], {"gap": 60}]]}], ["So circle <, > or =.", {"k": "gk", "p": [["cmp", "9 fives", "6 fives", 36], ["opt", ["<", ">", "="], {}]]}]], "write": [{"k": "gk", "p": [["row", ["col", ["arr", 5, 9, {}], ["t", "5 × 9", "k", 24]], ["t", "=", "k", 40], ["col", ["arr", 9, 5, {}], ["t", "9 × 5", "k", 24]]]]}, {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups of 5", "k", 24]]]]}, {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups of 5", "k", 24]], ["col", ["arr", 6, 5, {}], ["t", "6 groups of 5", "k", 24]], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "9 groups: more", "k", 24]], ["col", ["arr", 6, 5, {}], ["t", "6 groups", "k", 24]], {"gap": 60}]]}, [{"k": "gk", "p": [["row", ["col", ["arr", 9, 5, {}], ["t", "5 × 9", "k", 24]], ["col", ["arr", 6, 5, {}], ["t", "6 × 5", "k", 24]], {"gap": 60}]]}, {"k": "eq", "rows": ["5 × 9 > 6 × 5"]}]]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "How many fives make 45?"},
   "goal": "We find: ? = 12 × 5 and 45 = 5 × ?",
   "steps": [
    "Count in 5s, 12 times: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60.",
@@ -459,5 +470,23 @@
    "45 = 5 × 9."
   ],
   "answer": "60 = 12 × 5 and 45 = 5 × 9."
+ },
+ "youdo-10": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "1 × 5 = 5 and 2 × 5 = 10.",
+   "3 × 5 = 15 and 4 × 5 = 20.",
+   "5 × 5 = 25. That is the same, not less.",
+   "So the numbers are 1, 2, 3 and 4."
+  ],
+  "why": "Fewer fives make a smaller answer.",
+  "say": [
+   "Count in 5s.",
+   "Stop before 25.",
+   "The numbers are 1,",
+   "2, 3 and 4."
+  ],
+  "answer": "1, 2, 3 and 4. 5 × 5 is 25.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 5 < 25"]}]], "write": [{"k": "eq", "rows": ["? × 5 < 25"]}, {"k": "eq", "rows": ["? × 5 < 25"]}, {"k": "eq", "rows": ["? × 5 < 25"]}, {"k": "eq", "rows": ["1 × 5 < 25", "2 × 5 < 25", "3 × 5 < 25", "4 × 5 < 25"]}]}
  }
 }

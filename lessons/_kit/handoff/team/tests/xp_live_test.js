@@ -5,6 +5,7 @@
 // (localStorage awsaj_trk, the sign-in lessons/feedback.html saves).
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/xp_live_test.js PORT
 'use strict';
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const { execFileSync } = require('child_process');
 const fs = require('fs'), path = require('path');
@@ -41,13 +42,13 @@ async function grade3(b, stale) {
   // every lesson the site lists: none says "coming" while its folder has Extra Practice
   let p = await grade3(b, false);
   const r = await p.evaluate(async () => {
-    const paths = new Set(Object.values(CUSTOM_LESSONS).map(v => v && v.path).filter(Boolean));
+    const paths = new Set(Object.values(CUSTOM_LESSONS).map(v => v && v.path).filter(x => x && !/mixed-review/.test(x)));      // a mixed review day has no Extra Practice of its own, and no button for it
     const res = await Promise.all([...paths].map(x => maXpHas(x).then(on => [x, on])));
     return { n: res.length, off: res.filter(x => !x[1]).map(x => x[0]) };
   });
   ok(r.n > 900 && !r.off.length, `no lesson shows "Extra Practice · coming" (${r.n} lessons; coming: ${r.off.slice(0, 5)})`);
   const a = await p.$eval(SEL, e => ({ tag: e.tagName, href: e.getAttribute('href'), txt: e.textContent.trim() }));
-  ok(a.tag === 'A' && a.href === LESSON + '#extra' && a.txt === 'Extra Practice', 'Grade 3 row: Extra Practice is live and opens ' + LESSON + '#extra ' + JSON.stringify(a));
+  ok(a.tag === 'A' && a.href === LESSON + '#extra' && /^Extra( Practice)?$/.test(a.txt), 'Grade 3 row: Extra Practice is live and opens ' + LESSON + '#extra ' + JSON.stringify(a));
   ok(!p.errs.length, 'errors ' + p.errs);
   await p.context().close();
 

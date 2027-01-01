@@ -1,0 +1,89 @@
+{
+ "id": "G4_Equivalent_fractions_and_decimals",
+ "module": "g4_equivalent_fractions_and_decimals",
+ "gap": "The Exit asks for twentieths (7/20) as a decimal. No I Do changes twentieths into hundredths.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Write 1/4 and 11/20 as hundredths and as decimals.\", svg=row(__import__(\"defs._yb17\", fromlist=[\"x\"]).scale(1, 4, 25, None, 100), __import__(\"defs._yb17\", fromlist=[\"x\"]).scale(11, 20, 5, None, 100), gap=70), work=AN(fr(f\"1/4 = {BOX}\") + fr(f\"11/20 = {BOX}\"), \"0.25\", \"0.55\"), a=\"25/100 = 0.25 and 55/100 = 0.55\", notes=\"ASK: “What times 4 makes 100?” (25.) “What times 20 makes 100?” (5.) Do the same to the top. 25/100 = 0.25. 55/100 = 0.55.\")",
+   "g": {
+    "intro": "In this problem we write 1/4 and 11/20 as decimals.",
+    "teach": "Make the denominator 100. Multiply the top by the same number. Then read the hundredths.",
+    "how": [
+     "4 × 25 = 100, so 1 × 25 = 25: 25/100 = 0.25.",
+     "20 × 5 = 100, so 11 × 5 = 55: 55/100 = 0.55."
+    ],
+    "say": "I make the denominator *100*. / I do the same to the top. | 1 fourth is [0.25]. / 11 twentieths is [0.55].",
+    "tier": "Give the first step: 20 × 5 = 100 is written. Student finds 11 × 5.",
+    "watch": "Writing 0.11 for 11/20. Response: “Twentieths are not hundredths. Make it over 100 first.”",
+    "concrete": [
+     "Share 100 cubes into 20 groups: 5 in each.",
+     "Take 11 groups. Count in 5s: 55.",
+     "55 out of 100 is 0.55."
+    ],
+    "visual": [
+     "Shade 25 squares on one hundred square.",
+     "Shade 55 squares on another one.",
+     "Write 0.25 and 0.55."
+    ],
+    "words": "What times 20 makes 100? Do the same to the top.",
+    "best": [
+     {
+      "k": "decimalgrid",
+      "shaded": 55
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 1,
+      "step": 0.1,
+      "decimals": 2,
+      "labels": "ends",
+      "marks": [
+       "0.25",
+       "0.55"
+      ]
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h"
+      ],
+      "digits": "0.55"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Make the denominator 100. Do the same to the top.",
+    "ask": "What is 11/20 as a decimal?",
+    "right": "55/100 = 0.55",
+    "mistake": "Writes 0.11: copies the numerator."
+   },
+   "steps": {
+    "goal": "We find: 1/4 and 11/20 as decimals.",
+    "steps": [
+     "Make each denominator 100.",
+     "1/4: 4 × 25 = 100. Multiply the top by 25 too.",
+     "11/20: 20 × 5 = 100. Multiply the top by 5 too.",
+     "So 1/4 = 25/100 = 0.25 and 11/20 = 55/100 = 0.55."
+    ],
+    "why": "The top and the bottom are multiplied by the same number, so the value stays the same.",
+    "say": [
+     "Make hundredths first.",
+     "1/4 is 0.25.",
+     "11/20 is 0.55."
+    ],
+    "answer": "1/4 = 0.25 and 11/20 = 0.55."
+   },
+   "materials": "2 hundred squares, 100 cubes",
+   "show": {
+    "v": [],
+    "at": {
+     "0": "25",
+     "1": "55"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,259 @@
+{
+ "id": "G3_Hundredths_as_decimals",
+ "module": "g3_hundredths_as_decimals",
+ "gap": "The Exit breaks apart 0.36 and asks for the missing part (0.36 = □ + 0.06). The I Do problems only put parts together.",
+ "new": {
+  "ido-2": {
+   "item": "dict(wide=True, prompt=\"13 hundredths is 1 tenth and 3 hundredths. Complete.\", svg=row(g(13), dcounters(0, 1, 3, r=19), gap=50), work=AN(frame(f'<span style=\"white-space:nowrap\">13 hundredths = {BOX}</span> &emsp; <span style=\"white-space:nowrap\">It is {BOX} + 0.03</span>'), \"0.13\", \"0.1\"), a=\"13 hundredths = 0.13. 0.13 = 0.1 + 0.03\", notes=\"1 full column is 1 tenth: 0.1. 3 more squares are 3 hundredths: 0.03. Together 0.13. Break it apart: 0.13 = 0.1 + 0.03.\")",
+   "g": {
+    "intro": "In this problem we write a decimal. Then we break it apart.",
+    "teach": "0.13 has 2 parts: 1 tenth (0.1) and 3 hundredths (0.03).",
+    "how": [
+     "1 full column: 1 tenth. 3 more squares: 3 hundredths. Write 0.13.",
+     "Break it apart: one part is 0.03.",
+     "The other part is 1 tenth: 0.1. So 0.13 = 0.1 + 0.03."
+    ],
+    "say": "13 hundredths is [0.13]. | I *break apart* 0.13: / 1 tenth and 3 hundredths. / 0.13 = [0.1] + 0.03.",
+    "tier": "First: point to the full column and say “1 tenth, 0.1”. Then point to the 3 squares and say “0.03”.",
+    "watch": "Writing 0.01 for the missing part. Response: “Is the 1 a full column or 1 small square?”",
+    "concrete": [
+     "Put out one 0.1 counter and three 0.01 counters: 0.13.",
+     "Slide the 0.01 counters away: 0.03.",
+     "The counter that is left is 0.1."
+    ],
+    "visual": [
+     "Color 1 column blue and 3 squares orange on a hundred square.",
+     "Write 0.1 by the blue part and 0.03 by the orange part.",
+     "Write 0.13 = 0.1 + 0.03."
+    ],
+    "words": "What is the full column worth? What are the 3 squares worth?",
+    "best": [
+     {
+      "k": "decimalgrid",
+      "shaded": 13
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h"
+      ],
+      "digits": "0.13"
+     },
+     {
+      "k": "numberline",
+      "from": 0.1,
+      "to": 0.2,
+      "decimals": 2,
+      "labels": "ends",
+      "marks": [
+       {
+        "at": 0.13,
+        "show": "?",
+        "answer": "0.13"
+       }
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I write 0.13. Then I break it into tenths and hundredths.",
+    "ask": "What is the 1 in 0.13 worth?",
+    "right": "0.13 and 0.1",
+    "mistake": "Writes 0.01: thinks the 1 is 1 hundredth."
+   },
+   "steps": {
+    "goal": "We find: 13 hundredths as a decimal, then its 2 parts.",
+    "steps": [
+     "13 hundredths is 1 tenth and 3 hundredths.",
+     "Write the 1 in the tenths and the 3 in the hundredths.",
+     "Break it apart. One part is 0.03: the 3 in the hundredths.",
+     "The other part is the 1 in the tenths.",
+     "So 0.13 = 0.1 + 0.03."
+    ],
+    "why": "Each digit shows one part: 1 tenth and 3 hundredths.",
+    "say": [
+     "13 hundredths is 0.13.",
+     "Break apart: tenths and hundredths.",
+     "0.13 = 0.1 + 0.03."
+    ],
+    "answer": "13 hundredths = 0.13, and 0.13 = 0.1 + 0.03.",
+    "keep": [
+     {
+      "k": "sq100",
+      "n": 10,
+      "n2": 3
+     },
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "0.13"
+      ],
+      "hl": [
+       "t",
+       "h"
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "0.13",
+       "0.03"
+      ],
+      "hl": [
+       "h"
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "0.13",
+       "0.03",
+       "0.?"
+      ],
+      "hl": [
+       "t"
+      ]
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h",
+       "rows": [
+        "0.13",
+        "0.03",
+        "0.1"
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "0.13 = {b:0.1} + 0.03",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "make": [
+      [
+       "Take one 0.1 counter and three 0.01 counters. This is 13 hundredths.",
+       {
+        "k": "pv",
+        "cols": "O . t h",
+        "cnt": [
+         {
+          "t": 1,
+          "h": 3
+         }
+        ]
+       }
+      ],
+      [
+       "Point to the three 0.01 counters. They are 3 hundredths: 0.03.",
+       {
+        "k": "pv",
+        "cols": "O . t h",
+        "cnt": [
+         {
+          "t": 1,
+          "h": 3
+         }
+        ],
+        "hl": [
+         "h"
+        ]
+       }
+      ],
+      [
+       "Take them away. Which counter is left?",
+       {
+        "k": "pv",
+        "cols": "O . t h",
+        "cnt": [
+         {
+          "t": 1
+         }
+        ],
+        "hl": [
+         "t"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the hundred square. The full column is 1 tenth.",
+       {
+        "k": "sq100",
+        "n": 10,
+        "names": [
+         "1 full column"
+        ]
+       }
+      ],
+      [
+       "3 more squares are 3 hundredths.",
+       {
+        "k": "sq100",
+        "n": 10,
+        "n2": 3,
+        "names": [
+         "1 column and 3 squares"
+        ]
+       }
+      ],
+      [
+       "Write the tenths, then the hundredths. What decimal is it?",
+       [
+        {
+         "k": "sq100",
+         "n": 10,
+         "n2": 3
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "13 hundredths = [?]",
+           36
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So break it apart. The 3 squares are 0.03. What is the full column worth?",
+       [
+        {
+         "k": "sq100",
+         "n": 10,
+         "n2": 3
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "[?] + 0.03",
+           36
+          ]
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "materials": "1 hundred square, one 0.1 counter, three 0.01 counters"
+  }
+ }
+}

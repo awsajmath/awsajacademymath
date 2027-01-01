@@ -1,0 +1,319 @@
+{
+ "id": "G2_Subtract_10s_across_a_100",
+ "module": "g2_subtract_10s_across_a_100",
+ "gap": "The Exit number has ones (436), so the first jump goes to 406, just past the hundred. Both I Do numbers have 0 ones and land on the hundred.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Work out 528 − 60. Jump back just past the hundred first.\", svg=back(528, 60, 508), work=AN(fr(f\"528 − 60 = {BOX}\"), \"468\"), a=\"−20 to 508 · −40 to 468 · 468\", notes=\"THINK ALOUD: 528 has 2 tens. I jump back 2 tens: 508. That is just past 500. 60 is 20 and 40, so I jump back 40 more: 468. The 8 ones stay the same.\")",
+   "g": {
+    "intro": "In this problem the number has ones: 528.",
+    "teach": "528 has 2 tens, so the first jump is 20. It lands on 508, not 500. The 8 ones stay the same.",
+    "how": [
+     "Jump back 2 tens: 528 − 20 = 508.",
+     "60 is 20 and 40. 40 is left to jump.",
+     "508 − 40 = 468."
+    ],
+    "say": "I jump back *in tens*. / The 8 ones stay. | 528 − 20 = [508]. / 508 − 40 = [468].",
+    "tier": "Smaller: 520 − 60 first (460). Then 528 − 60.",
+    "watch": "Writing 500, then 460. Response: “Take away tens only. The 8 ones stay.”",
+    "concrete": [
+     "Build 528: 5 flats, 2 rods, 8 cubes.",
+     "Take away 2 rods: 508.",
+     "Exchange 1 flat for 10 rods. Take 4 more rods: 468."
+    ],
+    "visual": [
+     "Point to 528 on the number line.",
+     "Jump back 20. Write 508.",
+     "Jump back 40. Write 468. Check: 20 + 40 = 60."
+    ],
+    "words": "How many tens can I take first? 2 tens.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 468,
+      "to": 528,
+      "step": 10,
+      "labels": [
+       468,
+       508,
+       528
+      ],
+      "jumps": [
+       [
+        528,
+        508,
+        "−20"
+       ],
+       [
+        508,
+        468,
+        "−40"
+       ]
+      ]
+     },
+     {
+      "k": "base10",
+      "a": 528,
+      "b": 60,
+      "op": "-"
+     },
+     {
+      "k": "pvchart",
+      "digits": 528,
+      "show": "hidden"
+     }
+    ]
+   },
+   "g3": {
+    "say": "528 has 2 tens, so I jump back 20 to 508. Then back 40.",
+    "ask": "Where does the first jump land?",
+    "right": "−20 to 508 · −40 to 468 · 468",
+    "mistake": "Lands on 500: takes away the 8 ones too."
+   },
+   "steps": {
+    "goal": "We find: 528 − 60.",
+    "steps": [
+     "528 has 2 tens. Break apart 60 into 20 and 40.",
+     "Jump back 20: 528 − 20 = 508. The 8 ones stay.",
+     "Jump back 40 more: 508 − 40 = 468.",
+     "So 528 − 60 = 468."
+    ],
+    "why": "20 and 40 make 60. We take away only tens, so the ones digit is still 8.",
+    "say": [
+     "60 is 20 and 40.",
+     "528 back 20 is 508.",
+     "508 back 40 is 468."
+    ],
+    "answer": "528 − 60 = 468.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pw",
+        "60",
+        [
+         "20",
+         "40"
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "?",
+       "508",
+       "528"
+      ],
+      "at": [
+       0,
+       66.7,
+       100
+      ],
+      "jumps": [
+       [
+        2,
+        1,
+        "−20"
+       ]
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "468",
+       "508",
+       "528"
+      ],
+      "at": [
+       0,
+       66.7,
+       100
+      ],
+      "jumps": [
+       [
+        2,
+        1,
+        "−20"
+       ],
+       [
+        1,
+        0,
+        "−40"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "open",
+       "stops": [
+        "468",
+        "508",
+        "528"
+       ],
+       "at": [
+        0,
+        66.7,
+        100
+       ],
+       "jumps": [
+        [
+         2,
+         1,
+         "−20"
+        ],
+        [
+         1,
+         0,
+         "−40"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "528 − 60 = 468"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Make 528: 5 hundred flats, 2 ten rods, 8 cubes. Take the 2 rods away.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          5,
+          2,
+          8,
+          {
+           "x": [
+            0,
+            2,
+            0
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Exchange 1 flat for 10 rods.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          4,
+          10,
+          8,
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "Take 4 more rods away. Now you have taken 6 tens.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          4,
+          10,
+          8,
+          {
+           "x": [
+            0,
+            4,
+            0
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Start at 528. Jump back 2 tens. Where do you land?",
+       {
+        "k": "open",
+        "stops": [
+         "",
+         "?",
+         "528"
+        ],
+        "at": [
+         0,
+         66.7,
+         100
+        ],
+        "jumps": [
+         [
+          2,
+          1,
+          "−20"
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the ones. The 8 ones stay the same.",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "rows": [
+         "528"
+        ],
+        "hl": [
+         "O"
+        ]
+       }
+      ],
+      [
+       "So jump back 40 more. Where do you land?",
+       {
+        "k": "open",
+        "stops": [
+         "?",
+         "508",
+         "528"
+        ],
+        "at": [
+         0,
+         66.7,
+         100
+        ],
+        "jumps": [
+         [
+          2,
+          1,
+          "−20"
+         ],
+         [
+          1,
+          0,
+          "−40"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "Base 10: 5 flats, 12 rods, 8 cubes",
+   "show": [
+    "−40",
+    "−20",
+    "468",
+    "508"
+   ]
+  }
+ }
+}

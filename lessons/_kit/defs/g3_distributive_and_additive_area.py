@@ -133,8 +133,8 @@ for p, g in zip(L["prereq"], [
     _gd(intro="We find the area.", steps=["2 rows.", "4 in each row.", "2 × 4 = 8."], tools=[AR(2, 4)], point="2 rows of 4 squares: 2 × 4.",
         ell="Frame: “The area is ___ square units.”", tier2="Count the squares.", watch="Writing 6. Response: “Multiply rows and squares.”",
         stuck="Gate: if this is not secure, reteach area with tiles first."),
-    _gd(intro="We add 24 and 18.", steps=["24 + 10 = 34.", "34 + 8 = 42."], tools=[{"k": "numberline", "from": 20, "to": 45, "jumps": [[24, 34, "+10"], [34, 42, "+8"]]}],
-        point="24 + 18: add tens, then ones.", ell="Frame: “24 plus 18 is ___.”", tier2="Base 10 blocks.", watch="Writing 32 (no exchange). Response: “4 + 8 = 12: exchange.”"),
+    _gd(intro="We add 24 and 18.", steps=["24 + 8 = 32.", "32 + 10 = 42."], tools=[{"k": "numberline", "from": 20, "to": 45, "jumps": [[24, 34, "+10"], [34, 42, "+8"]]}],
+        point="24 + 18: add ones, then tens.", ell="Frame: “24 plus 18 is ___.”", tier2="Base 10 blocks.", watch="Writing 32 (no exchange). Response: “4 + 8 = 12: exchange.”"),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
     _gd(intro="We split 4 × 7 into 2 parts.", steps=["A: 4 rows of 4: 4 × 4 = 16.", "B: 4 rows of 3: 4 × 3 = 12.", "Add: 16 + 12 = 28.", "Check: 4 × 7 = 28."],
@@ -194,7 +194,7 @@ _SUP = {
     "prereq": [
         S(["Make 6 cups with 3 counters in each.", "Count in 3s: 3, 6 ... 18."], ["Draw 6 rows of 3 dots.", "Count in 3s."], "“6 × 3 is 6 groups of 3.”", "Use 5 × 3 = 15, then 3 more.", [{"k": "array", "rows": 6, "cols": 3, "showTotal": True}]),
         S(["Make 2 rows of 4 square tiles.", "Count the tiles: 8."], ["Draw 2 rows of 4 squares.", "Count by rows: 4, 8."], "“Area is how many squares cover the shape.”", "Write 2 × 4 under the tiles.", [AR(2, 4)]),
-        S(["Make 24 and 18 with base 10 blocks.", "Put the ones together: 12 ones. Exchange 10 ones.", "Count: 4 tens and 2 ones."], ["Draw a number line.", "Jump 10 from 24 to 34.", "Jump 8 to 42."],
+        S(["Make 24 and 18 with base 10 blocks.", "Put the ones together: 12 ones. Exchange 10 ones.", "Count: 4 tens and 2 ones."], ["Draw a number line.", "Jump 8 from 24 to 32.", "Jump 10 to 42."],
           "“10 ones make 1 ten.”", "Do 24 + 10 first.", [{"k": "numberline", "from": 20, "to": 45, "jumps": [[24, 34, "+10"], [34, 42, "+8"]]}]),
     ],
     "ido": [
@@ -244,8 +244,8 @@ L["warm4_guides"] = [
     _gd(intro="In this box we add 56 and 27.", steps=["Ones: 6 + 7 = 13. Exchange 10 ones.", "Tens: 5 + 2 + 1 = 8.", "Write 83."],
         point="13 ones is 1 ten and 3 ones, so the tens go up by 1.", ell="Frame: “56 + 27 = ___.”", tier2="Base 10 blocks.",
         watch="Writing 713 (no exchange). Response: “13 ones: exchange 10 ones for 1 ten.”", tools=[{"k": "column", "op": "+", "a": 56, "b": 27}, {"k": "numberline", "from": 50, "to": 90, "step": 1, "labels": [50, 56, 76, 83, 90], "jumps": [[56, 76, "+20"], [76, 83, "+7"]]}],
-        support=dict(concrete=["Make 56 and 27 with base 10 blocks.", "Put the ones together: 13. Exchange 10 ones for 1 ten.", "Count: 8 tens and 3 ones."], visual=["Draw a number line.", "Jump 20 from 56 to 76.", "Jump 7 to 83."],
-                     say="“Add the tens, then the ones.”", ideas="Round to check: 60 + 30 = 90, close.", tools=[{"k": "bundles", "tens": 5, "ones": 6}])),
+        support=dict(concrete=["Make 56 and 27 with base 10 blocks.", "Put the ones together: 13. Exchange 10 ones for 1 ten.", "Count: 8 tens and 3 ones."], visual=["Draw a number line.", "Jump 7 from 56 to 63.", "Jump 20 to 83."],
+                     say="“Add the ones, then the tens.”", ideas="Round to check: 60 + 30 = 90, close.", tools=[{"k": "bundles", "tens": 5, "ones": 6}])),
     _gd(intro="In this box we round 347 to the nearest 100.", steps=["347 is between 300 and 400.", "Halfway is 350.", "347 is before 350: round down to 300."],
         point="347 is closer to 300 than to 400, so it rounds to 300.", ell="Frame: “347 rounds to ___.”", tier2="Number line 300 to 400 with 350 marked.",
         watch="Writing 350 or 400. Response: “Which hundred is closer?”", tools=[{"k": "numberline", "from": 300, "to": 400, "step": 10, "marks": [347, 350]}],

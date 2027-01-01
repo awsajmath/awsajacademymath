@@ -278,7 +278,7 @@ for _sec, _lst in SUP.items():
     for _p, _s in zip(L[_sec], _lst): _p["guide"] += _gd(support=_s)
 
 L["warm4_guides"] = [
-    _gd(intro="In this box we multiply.", steps=["12 × 2 is 2 groups of 12.", "Double 12: 10 + 10 and 2 + 2.", "Write 24."],
+    _gd(intro="In this box we multiply.", steps=["12 × 2 is 2 groups of 12.", "Double 12: 2 + 2 and 10 + 10.", "Write 24."],
         point="Times 2 is double. Double the tens and the ones.", ell="Frame: “2 groups of 12 is ___.”", tier2="Build 12 twice with base 10.",
         watch="Writing 14 (adds 2). Response: “× is groups of. 2 groups of 12.”",
         tools=[{"k": "equalgroups", "groups": 2, "each": 12, "total": 24}, {"k": "array", "rows": 2, "cols": 12, "split": 10}],

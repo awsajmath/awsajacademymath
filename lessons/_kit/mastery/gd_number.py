@@ -85,10 +85,10 @@ def nline(a, b, k, lab, mark=None, y=70):
     X = lambda j: 22 + j * 176 / k; o = f'<path d="M12 {y}H208" stroke="#222" stroke-width="2.4"/>' + ''.join(f'<path d="M{X(j):.1f} {y - 8}v16" stroke="#222" stroke-width="2.2"/>' for j in range(k + 1))
     for j, t in lab.items(): z = 14 if len(t) > 6 else 15; w = len(t) * z * .56; x = min(max(X(j), w / 2 + 2), 218 - w / 2); o += tx(round(x, 1), y + 28, t, z, BL)
     return o + (arr(X(mark), y - 42, X(mark), y - 12, OR) if mark is not None else '')
+NLV = [(0, 10000000, 10), (0, 10000000, 5), (0, 1000000, 10), (0, 10000000, 4), (0, 1000000, 5), (2000000, 3000000, 10), (4000000, 6000000, 5), (0, 5000000, 10)]
 def nlv(l):
-    Z = [(0, 10000000, 10), (0, 10000000, 5), (0, 1000000, 10), (0, 10000000, 4), (0, 1000000, 5), (2000000, 3000000, 10), (4000000, 6000000, 5), (0, 5000000, 10)]
     def mk(i):
-        a, b, k = Z[i]; t = b - a; v = t // k; A = n(v); w = f'{n(b)} {M} {n(a)}' if a else ''
+        a, b, k = NLV[i]; t = b - a; v = t // k; A = n(v); w = f'{n(b)} {M} {n(a)}' if a else ''
         ss = ([st('Find the length', '', w, n(t), nline(a, b, k, {0: n(a), k: n(b)}))] if a else []) + [st('Divide', f'There are {k} equal parts.', f'{n(t)} ÷ {k}', A, None if a else nline(a, b, k, {0: n(a), k: n(b)}))]
         s = G('The value of each part', f'A line goes from {n(a)} to {n(b)}. It has {k} equal parts. Find the value of each part.', ss, A, [f'{n(t)} ÷ {k} = ?', A, f'Each part is {A}.'], [bdiv(t, k), ex(f'{n(t)} ÷ {k}'), dict(k='pvslide', n=n(t), op='÷', by=10) if k == 10 else fm(t, [f'÷ {k}'], '?')], ('I find how long the line is. / I divide by the number of parts.', f'{n(t)} ÷ {k} = [{A}].'), (['Fold a paper strip into equal parts.', f'Write {n(a)} and {n(b)} at the ends.', 'Find 1 part.'], [f'Draw a line with {k} equal parts.', 'Write the 2 ends.', 'Divide to find 1 part.']), [nline(a, b, k, {0: n(a), k: n(b)}), nline(a, b, k, {0: n(a), 1 if k < 6 else 2: ('+ ' if a else '') + (A if k < 6 else n(2 * v))} if 0 else {0: n(a), k: n(b)}) + tx(110, 26, f'1 part = {A}', 20, OR)], f'Count the <b>parts</b>, not the marks. {k + 1} marks make {k} parts.', f'“{n(t)} divided by {k} is {A}.”', unit='Each part is')
         s.how = [f'Find the length: [[{n(t)}]]', f'Divide by {k}: [[{A}]]', f'Write: 1 part is [[{A}]]']
@@ -228,7 +228,7 @@ def zl(a, b, hop=None, lo=-10, hi=10, y=74, lab=()):
         if v in (lo, hi) and min(abs(v - x) for x in (a, b if b is not None else a)) in (1, 2): continue
         if v == 0 and 0 < min(abs(x) for x in (a, b if b is not None else a)) < 2: continue
         o += (hl(X(v) - 13, y + 10, 26, 22) if v in (a, b) and v != 0 and c == OR else '') + tx(round(X(v), 1), y + 27, g_(v), 16, c)
-    if hop: p, q, t = hop; m = (X(p) + X(q)) / 2; o += f'<path d="M{X(p):.1f} {y - 8}Q{m:.1f} {y - 52} {X(q):.1f} {y - 10}" fill="none" stroke="{RE}" stroke-width="2.4"/>' + f'<path d="M{X(q):.1f} {y - 6}l{-5 if q > p else 5} -9 l{8 if q > p else -8} 1z" fill="{RE}"/>' + tx(round(m, 1), y - 38, t, 18, RE)
+    if hop: p, q, t = hop; m = (X(p) + X(q)) / 2; o += f'<path d="M{X(p):.1f} {y - 8}Q{m:.1f} {y - 52} {X(q):.1f} {y - 10}" fill="none" stroke="{RE}" stroke-width="2.4"/>' + f'<path d="{jump_d(X(p), y - 8, m, y - 52, X(q), y - 10)}" fill="{RE}"/>' + tx(round(m, 1), y - 38, t, 18, RE)
     return o
 def ln(j=None): return dict(k='numberline', **{'from': -10}, to=10, step=1, labels='all', **({'jumps': [list(x) for x in j]} if j else {}))
 def cross(l):
@@ -272,8 +272,8 @@ def split(l):
     def mk(i):
         a, b = (l.R(12, 90), l.R(12, 90)) if i < 4 else (l.R(110, 600), l.R(12, 90)) if i < 6 else (l.R(110, 500), l.R(110, 400)); T_ = a // 10 * 10 + b // 10 * 10; O = a % 10 + b % 10; r = a + b
         if O < 11 or a == b: return
-        return G('Split the numbers', f'{a} + {b} =', [st('Add the tens', f'{a} is {a // 10 * 10} and {a % 10}. {b} is {b // 10 * 10} and {b % 10}.', f'{a // 10 * 10} + {b // 10 * 10}', T_), st('Add the ones', '', f'{a % 10} + {b % 10}', O), st('Put them together', '', f'{T_} + {O}', r)], str(r), [f'{a} + {b} = ?', str(r), f'{a} + {b} = {r}.'], [badd(a, b), nl(a // 10 * 10, r // 10 * 10 + 10 if r - a < 130 else r // 100 * 100 + 100, 10, (a, a + b // 10 * 10, f'+{b // 10 * 10}'), (a + b // 10 * 10, r, f'+{b % 10}')) if r - a < 130 else ex(f'{a} + {b}'), col('+', a, b)], ('I split each number. / I add the tens, then the ones.', f'[{T_}] and [{O}] make [{r}].'),
-                 ([f'Make {a} and {b} with tens and ones.', 'Put the tens together. Put the ones together.', 'Add them.'], [f'Write {a} = {a // 10 * 10} + {a % 10}.', f'Write {b} = {b // 10 * 10} + {b % 10}.', 'Add the tens. Add the ones.']), [tall([(f'{a} = {a // 10 * 10} + {a % 10}', BL), (f'{b} = {b // 10 * 10} + {b % 10}', OR)], 27, 54, 48), tall([(f'{T_} + {O}', BL), (f'= {r}', '#111', 1)], 32, 54, 50)], f'{a % 10} + {b % 10} is {O}, not {O - 10}. Do not lose the <b>10</b>.', f'“{T_} and {O} make {r}.”', q=False)
+        return G('Split the numbers', f'{a} + {b} =', [st('Add the ones', f'{a} is {a // 10 * 10} and {a % 10}. {b} is {b // 10 * 10} and {b % 10}.', f'{a % 10} + {b % 10}', O), st('Add the tens', '', f'{a // 10 * 10} + {b // 10 * 10}', T_), st('Put them together', '', f'{T_} + {O}', r)], str(r), [f'{a} + {b} = ?', str(r), f'{a} + {b} = {r}.'], [badd(a, b), nl(a // 10 * 10, r // 10 * 10 + 10 if r - a < 130 else r // 100 * 100 + 100, 10, (a, a + b % 10, f'+{b % 10}'), (a + b % 10, r, f'+{b // 10 * 10}')) if r - a < 130 else ex(f'{a} + {b}'), col('+', a, b)], ('I split each number. / I add the ones, then the tens.', f'[{T_}] and [{O}] make [{r}].'),
+                 ([f'Make {a} and {b} with tens and ones.', 'Put the ones together. Put the tens together.', 'Add them.'], [f'Write {a} = {a // 10 * 10} + {a % 10}.', f'Write {b} = {b // 10 * 10} + {b % 10}.', 'Add the ones. Add the tens.']), [tall([(f'{a} = {a // 10 * 10} + {a % 10}', BL), (f'{b} = {b // 10 * 10} + {b % 10}', OR)], 27, 54, 48), tall([(f'{T_} + {O}', BL), (f'= {r}', '#111', 1)], 32, 54, 50)], f'{a % 10} + {b % 10} is {O}, not {O - 10}. Do not lose the <b>10</b>.', f'“{T_} and {O} make {r}.”', q=False)
     return mk
 def adjust(l):
     def mk(i):
@@ -384,3 +384,10 @@ def lessons():
         for p in [p for t in x['types'] for p in t['finish'] + t['own']] + x['exit']:
             if p['how'][0].startswith('Solve: '): p['how'][0] = p['how'][0].replace('Solve: ', 'Solve it yourself: ') if len(p['how'][0]) < 40 else 'Solve it yourself: ' + re.search(r'\[\[.*?\]\]', p['how'][0])[0]
     return out
+
+
+# ------------------------------------------------------------------ the skill pages (skill.py): new problems for each type
+def skill_more():
+    k = len(NLV); NLV.extend([(0, 1000000, 4), (0, 2000000, 10), (0, 4000000, 5), (5000000, 6000000, 4), (0, 6000000, 10), (0, 8000000, 4), (1000000, 3000000, 10), (0, 3000000, 5), (7000000, 8000000, 5), (6000000, 10000000, 4)])
+    f = nlv(None); T = [prob(f(i)) for i in range(k, len(NLV))]; del NLV[k:]
+    return {'g5-number-line-to-10000000': [T, [], []]}

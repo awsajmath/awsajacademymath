@@ -329,3 +329,8 @@ def _(r, six, tell, right, one): return [lambda: six(cro(), cn), lambda: tell(TA
 
 def lessons():
     I_ = index(); return {s: lesson(s, I_[s], f) for s, f in S.items()}
+
+
+# ------------------------------------------------------------------ the skill pages (skill.py): new problems for each type
+def skill_more():
+    return {'k-count-backwards-within-10': [[prob(Seq(a, -1, n, g)) for a, n, g in ((9, 5, (1, 2)), (7, 4, (2, 3)), (10, 5, (2, 4)), (6, 5, (1, 3)), (8, 5, (3, 4)), (5, 4, (1, 3)), (10, 6, (3, 4, 5)), (6, 4, (2, 3)))], [], []]}

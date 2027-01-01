@@ -1,7 +1,7 @@
 {
  "slug": "g1-recognise-a-half",
  "scripts": {
-  "7d1e691271": "Take away 4 / to *get to 10*. / 6 is 4 and 2. | 14 − 4 = 10. / 10 − 2 = [8].",
+  "7d1e691271": "Take away 4 / to *get to 10*. / 6 is 4 and 2. | 14 − 4 = 10. / 10 − 2 = [8]. / 14 − 6 = [8].",
   "38ae7f592c": "*Equal parts* / are the same size. | There are [3] / equal parts.",
   "a3b197079b": "I compare the *tens* first. / 4 tens is [greater] / than 3 tens. | [43] is greater than 34.",
   "d36ae02e04": "This line / counts in *10s*. | The arrow is on [70].",
@@ -25,6 +25,10 @@
   "5814f4077a": "A *half* is 1 / of 2 equal parts. | There are [3] parts, / [not 2]. / I circle [No].",
   "4efdd36b25": "[1 line] through the *middle* / makes 2 equal parts. | I draw [1 line] / through the middle.",
   "a7fa1751ce": "*One half* means / share into 2 equal groups. | 8 shared onto 2 plates / is [4] each. / One half of 8 is [4].",
-  "e2d63cf6e8": "Halves must be / *equal* parts. | The parts are [not equal]. / I circle [No]."
+  "e2d63cf6e8": "Halves must be / *equal* parts. | The parts are [not equal]. / I circle [No].",
+  "78f8c721a7": "A *half* is 1 / of 2 equal parts. | I circle [A] and [B]. / C has 3 parts.",
+  "322ae5c7ed": "1 line makes [2] *equal parts*. / I shade [1] part. | It is one *half*: / [1] over [2].",
+  "9665766341": "The 2 parts must be equal. | Each square has [2] equal parts.",
+  "653f9e7aa4": "One *half* is the cubes / on 1 plate. | One half of [6] is [3]."
  }
 }

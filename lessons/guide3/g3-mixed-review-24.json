@@ -1,0 +1,95 @@
+{
+ "slug": "g3-mixed-review-24",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find 4 × 6 and 4 × 9.",
+   "ask": "How many threes make 6?",
+   "look_for": {
+    "right": "4 × 6 = 24; 4 × 9 = 36",
+    "mistake": "Adds 3 each time: 15 and 18."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the triangle with 2 equal sides.",
+   "ask": "What is special about an isosceles triangle?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Picks the biggest triangle: does not read the sides."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find 78 ÷ 3.",
+   "ask": "Which 2 parts are easy to divide?",
+   "look_for": {
+    "right": "60 ÷ 3 = 20; 18 ÷ 3 = 6; 20 + 6 = 26",
+    "mistake": "Divides only 1 part: 20."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find which fraction is greater.",
+   "ask": "Are the parts the same size?",
+   "look_for": {
+    "right": "2/3",
+    "mistake": "Picks 2/8 because 8 is more than 3."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find all the right triangles.",
+   "ask": "What is a right angle?",
+   "look_for": {
+    "right": "A and C",
+    "mistake": "Circles only A: the other one is turned."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find which fraction is greater.",
+   "ask": "Are the parts the same size?",
+   "look_for": {
+    "right": "3/8 < 7/8",
+    "mistake": "Writes >: mixes up the 2 signs."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many chairs there are in all.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "10 × 6 = 60 chairs",
+    "mistake": "Adds the 2 numbers: 10 + 6 = 16."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many pancakes there are for each one.",
+   "ask": "Which 2 parts are easy to divide?",
+   "look_for": {
+    "right": "40 ÷ 4 = 10; 16 ÷ 4 = 4; 10 + 4 = 14 pancakes",
+    "mistake": "Divides only 1 part: 10."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: A and C · 6: 3/8 < 7/8 · 7: 10 × 6 = 60 chairs · 8: 10 + 4 = 14 pancakes",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

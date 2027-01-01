@@ -1,0 +1,481 @@
+{
+ "id": "G2_Draw_polygons",
+ "module": "g2_draw_polygons",
+ "gap": "The Exit gives the length and the width in squares. No I Do draws a rectangle by counting squares for a given size.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Draw a rectangle. Make it 6 squares long and 3 squares wide.\", svg=dotpaper(9, 6, grid=True), work=\"\", a=\"A rectangle with 2 sides of 6 squares and 2 sides of 3 squares.\", notes=\"DO: Start on a corner of a square. Count 6 squares across. Draw with a ruler. Count 3 squares down from each end. Join the ends. SAY: Count the squares, not the lines.\")",
+   "g": {
+    "intro": "In this problem we draw a rectangle of a given size.",
+    "teach": "6 squares long and 3 squares wide. The opposite side is always the same length.",
+    "how": [
+     "Start on a corner. Draw a line 6 squares long.",
+     "Go down 3 squares from each end.",
+     "Join the 2 ends."
+    ],
+    "say": "It is 6 squares *long* / and 3 squares *wide*. | 2 sides are [6] squares. / 2 sides are [3] squares.",
+    "tier": "Partly done: the top side is drawn. Student draws the other 3 sides.",
+    "watch": "A side of 5 squares (counts the lines). Response: “Count the squares again. Start at the corner.”",
+    "concrete": [
+     "Make a side of 6 on a geoboard with a rubber band.",
+     "Go down 3 from each end.",
+     "Close the shape. Count each side."
+    ],
+    "visual": [
+     "Put your pencil on a corner of the grid.",
+     "Count 6 squares and draw the long side.",
+     "Count 3 squares down from each end. Join them."
+    ],
+    "words": "I count the squares, not the lines.",
+    "best": [
+     {
+      "k": "geoboard",
+      "size": 7,
+      "shapes": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         6,
+         0
+        ],
+        [
+         6,
+         3
+        ],
+        [
+         0,
+         3
+        ]
+       ]
+      ],
+      "show": [
+       "sides"
+      ]
+     },
+     {
+      "k": "grid",
+      "cols": 8,
+      "rows": 6
+     },
+     {
+      "k": "matchline",
+      "a": 6,
+      "b": 3,
+      "kind_a": "counter",
+      "kind_b": "counter",
+      "work": {
+       "do": "sidecmp",
+       "sides": [
+        6,
+        3,
+        6,
+        3
+       ],
+       "own": 1
+      },
+      "mode": "lengths"
+     }
+    ]
+   },
+   "g3": {
+    "say": "I count 6 squares across, then 3 squares down from each end.",
+    "ask": "How long is the opposite side?",
+    "right": "2 sides of 6 squares and 2 sides of 3 squares",
+    "mistake": "Draws 5 squares long: counts the lines, not the squares."
+   },
+   "steps": {
+    "goal": "We find: a rectangle 6 squares long and 3 squares wide.",
+    "steps": [
+     "Use a ruler. Start on a corner of a square.",
+     "Draw a long side, 6 squares across.",
+     "Draw 2 short sides, 3 squares down, one from each end.",
+     "Join their ends with a long side, 6 squares across.",
+     "So check: 4 sides, 4 right angles, 6 long and 3 wide."
+    ],
+    "why": "A rectangle has 4 right angles, and its opposite sides are the same length.",
+    "say": [
+     "6 squares long.",
+     "3 squares wide.",
+     "4 right angles."
+    ],
+    "answer": "I drew a rectangle with 2 sides of 6 squares and 2 sides of 3 squares.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "grid",
+        8,
+        5,
+        {
+         "d": [
+          [
+           1,
+           1
+          ]
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "grid",
+        8,
+        5,
+        {
+         "a": [
+          [
+           1,
+           1,
+           7,
+           1
+          ]
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "grid",
+        8,
+        5,
+        {
+         "a": [
+          [
+           1,
+           1,
+           7,
+           1
+          ],
+          [
+           1,
+           1,
+           1,
+           4
+          ],
+          [
+           7,
+           1,
+           7,
+           4
+          ]
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "grid",
+        8,
+        5,
+        {
+         "p": [
+          [
+           [
+            [
+             1,
+             1
+            ],
+            [
+             7,
+             1
+            ],
+            [
+             7,
+             4
+            ],
+            [
+             1,
+             4
+            ]
+           ],
+           "r"
+          ]
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "grid",
+        8,
+        5,
+        {
+         "p": [
+          [
+           [
+            [
+             1,
+             1
+            ],
+            [
+             7,
+             1
+            ],
+            [
+             7,
+             4
+            ],
+            [
+             1,
+             4
+            ]
+           ],
+           "b"
+          ]
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Put a rubber band on a geoboard. Make a side of 6.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          8,
+          5,
+          {
+           "a": [
+            [
+             1,
+             1,
+             7,
+             1
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Go down 3 from each end.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          8,
+          5,
+          {
+           "a": [
+            [
+             1,
+             1,
+             7,
+             1
+            ],
+            [
+             1,
+             1,
+             1,
+             4
+            ],
+            [
+             7,
+             1,
+             7,
+             4
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Close the shape. Count each side.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          8,
+          5,
+          {
+           "p": [
+            [
+             [
+              [
+               1,
+               1
+              ],
+              [
+               7,
+               1
+              ],
+              [
+               7,
+               4
+              ],
+              [
+               1,
+               4
+              ]
+             ],
+             "b"
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Start on a corner of a square.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          8,
+          5,
+          {
+           "d": [
+            [
+             1,
+             1
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Count 6 squares across. Draw the long side.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          8,
+          5,
+          {
+           "d": [
+            [
+             1,
+             1
+            ],
+            [
+             7,
+             1
+            ]
+           ],
+           "a": [
+            [
+             1,
+             1,
+             7,
+             1
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Count 3 squares down from each end.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          8,
+          5,
+          {
+           "a": [
+            [
+             1,
+             1,
+             7,
+             1
+            ],
+            [
+             1,
+             1,
+             1,
+             4
+            ],
+            [
+             7,
+             1,
+             7,
+             4
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "So join the ends. How long is this side?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grid",
+          8,
+          5,
+          {
+           "p": [
+            [
+             [
+              [
+               1,
+               1
+              ],
+              [
+               7,
+               1
+              ],
+              [
+               7,
+               4
+              ],
+              [
+               1,
+               4
+              ]
+             ],
+             "b"
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "1 ruler, grid paper, 1 geoboard and rubber bands"
+  }
+ }
+}

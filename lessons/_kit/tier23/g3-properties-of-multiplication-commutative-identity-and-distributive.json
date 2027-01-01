@@ -1,9 +1,9 @@
 {
  "slug": "g3-properties-of-multiplication-commutative-identity-and-distributive",
  "lines": {
+  "289b368ad7": "Prerequisite first: 10 × 4 = 40. Then take away 1 four for 9 × 4.",
   "2f14c1e380": "Prerequisite first: mark 70, 75 and 80 on a line. Ask, is 74 before or after 75?",
   "cf92d8b8c7": "Give the fact: 3 × 8 = 24 is written. Student says 24 ÷ 3.",
-  "3b7b2551a3": "Prerequisite first: count the equal parts (4). Then count the shaded part (1).",
   "9c0551b9ab": "Smaller: 52 − 27 first (exchange 1 ten for 10 ones). Then 352 − 27.",
   "e448f29ab6": "Give the fact: 5 × 4 = 20 is written. Student adds 1 more 4.",
   "73c590f402": "Smaller: 1 row of 5, then 2 rows. Then 3 rows.",
@@ -27,6 +27,11 @@
   "c0773d2e9f": "Give the first step: 4 + 5 = 9 is written. Ask, is it still 3 rows of 9?",
   "4f924feaed": "Choice of 2: identity or commutative. Ask, is there a × 1?",
   "51bf7fc06e": "Pair it: 2 × 5 and 5 × 2 first. Then 5 × 7 and 7 × 5.",
-  "cd91767122": "Give the first step: 5 × 6 = 30 is written. Student does 4 × 6, then adds."
+  "cd91767122": "Give the first step: 5 × 6 = 30 is written. Student does 4 × 6, then adds.",
+  "e4b152a30b": "Pair it: 3 × 2 and 2 × 3 first. Then 3 × 8 and 8 × 3.",
+  "988a513494": "Give the first step: 4 × 3 = 12 is written. Student finds 2 × 3, then adds.",
+  "00986eccba": "Give the first number. The student finds the rest, then tries a different first number.",
+  "a19380d68e": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "7d4efb674a": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

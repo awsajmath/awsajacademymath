@@ -21,13 +21,15 @@
   "2a622a7902": "The *column* / tells the value. | [1] hundred, [3] tens, / [5] ones is [135].",
   "1198b77c36": "The *column* / tells the value. | [5] hundreds, [2] tens, / [8] ones. / The number is [528].",
   "b7d9ceebd4": "Each digit says / *how many* / in its column. | I drew [4] hundreds, / [7] tens / and [6] ones.",
-  "06d39908ca": "The digit's *place* / gives its value. | 832 has [3] tens. / 457 has [4] hundreds.",
-  "bc7d500aab": "A 0 or / no digit / means *none*. | 209 has [0] tens. / 73 has [0] hundreds.",
+  "06d39908ca": "The digit's *place* / gives its value. | 832 has [3] in the tens place. / 457 has [4] in the hundreds place.",
+  "bc7d500aab": "A 0 or / no digit / means *none*. | 209 has [0] in the tens place. / 73 has [0] in the hundreds place.",
   "d4a48e7cb6": "The *label* / tells the value. | [5] hundreds and [1] one. / The number is [501]. / Hamad is [not right].",
   "27e347c7b2": "10 tens make / *1 hundred*. / 10 ones make 1 ten. | [400] + [210] + [14] / = [624].",
   "5b87ac8f0c": "Each column has / its *own value*. / 3 counters are tens or ones. | Mo can make [330], / [321], [312] or [303].",
   "c96be12c34": "The *order* does not / change the number. | [3] hundreds, [2] tens, / [6] ones is [326]. / Nouf is [not right].",
   "164aa4d4f8": "The order we say / does not change / the *number*. | 5 hundreds, 7 tens, / 2 ones. / Dana's number is [572].",
-  "aa654719b0": "Each column has / its *own value*. / 3 counters are tens or ones. | Ali can make [530], / [521], [512] or [503]."
+  "aa654719b0": "Each column has / its *own value*. / 3 counters are tens or ones. | Ali can make [530], / [521], [512] or [503].",
+  "affedf8b05": "The *column* / tells the value. | 200 + 40 + 9 / = [249].",
+  "54cdd9cd75": "442 has 4 hundreds, / 4 tens and 2 ones. | [442]"
  }
 }

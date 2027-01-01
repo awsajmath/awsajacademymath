@@ -12,11 +12,14 @@ Edit EXCLUDE here, then run --write and commit _config.yml and .assetsignore wit
 --write also rebuilds lessons/bundles/ (one file per lesson from the per-lesson papers, guide3, res and paper_matches
 files, which the site does not publish): after a builder changes those files, run --write and commit lessons/bundles/.
 --check fails while lessons/bundles/ is out of date.
+--check and --stage fail while a file holds the marks of an unfinished git join (<<<<<<<, >>>>>>>).
 home/calendar.js (the school calendar for the stand-alone strand pages) is made from index.html by
 lessons/_kit/build_calendar.js (Node + Playwright): --write runs it when the pacing calendar changed, and --check fails
 while home/calendar.js was made from another calendar.
 home/xp_index.json (the lessons with Extra Practice) is made from the lesson folders by lessons/_kit/build_xp_index.py:
 --write refreshes it and --check fails while it is stale.
+home/search_index.json (the search box) is made from the lessons, the calendar, the word bank and the tools by
+lessons/_kit/build_search.py, in the same way.
 Jekyll also skips every path part that starts with "_" or "." by itself: a RUNTIME folder whose name starts with "_"
 must be added to INCLUDE (e.g. "lessons/_pp" if a pilot folder ever goes live)."""
 import fnmatch, json, os, posixpath, re, shutil, struct, subprocess, sys, zlib
@@ -58,6 +61,8 @@ EXCLUDE = [
     #  - lesson answer-card HTML: the player opens cards.pdf (L.cards)
     'lessons/tests/*/*-key.html', 'lessons/*/cards.html',
     *('pd/jan3/img/' + n for n in PD_UNUSED),
+    # screenshots of a feedback button test (Tim, 27 Dec, 4 MB): no page uses them; they stay in git
+    '8805',
     '*.bundle', '*.lock', 'README.md', '_config.yml', '.assetsignore', '.gitignore', '.nojekyll',
 ]
 RAW_BASE = 'https://raw.githubusercontent.com/timjmills/awsajacademymath/main/'   # public repo: cut-outs live here
@@ -298,10 +303,23 @@ def write():
         if r.returncode:
             print(f'{CALENDAR}: could not rebuild it here (needs Node and Playwright): run node lessons/_kit/build_calendar.js')
     subprocess.run([sys.executable, os.path.join(ROOT, 'lessons/_kit/build_classgrade.py')], cwd=ROOT)   # from the calendar; the bundles use it
+    r = subprocess.run(['node', os.path.join(ROOT, 'lessons/_kit/build_tool_names.js')], cwd=ROOT)   # every tool's name, for lessons (tk/later.js)
+    if r.returncode:
+        print('lessons/player/tk/names.js: could not rebuild it here (needs Node and Playwright): run node lessons/_kit/build_tool_names.js')
     n = bundle(write=True)
     print(f'wrote {len(n)} changed lesson files in {BUNDLE_DIR}/' if n else f'{BUNDLE_DIR}/ already up to date')
     import build_xp_index
     print(f'wrote {build_xp_index.OUT}' if build_xp_index.write() else f'{build_xp_index.OUT} already up to date')
+    import build_search
+    print(f'wrote {build_search.OUT}' if build_search.write() else f'{build_search.OUT} already up to date')
+
+
+def conflict_marks():
+    """The files where a git join left its marks (<<<<<<< and >>>>>>>): two versions of the page in one file, which breaks it.
+    Every file git holds is read, published or not. 27 Dec: Grade 2 Understand the whole was on the site like this for 4 hours."""
+    r = subprocess.run(['git', 'grep', '-lIE', r'^(<<<<<<< |>>>>>>> |\|\|\|\|\|\|\| )'], cwd=ROOT, capture_output=True, text=True)
+    if r.returncode > 1: return ['git grep could not run: ' + r.stderr.strip()[:200]]
+    return r.stdout.split('\n')[:-1]
 
 
 def check():
@@ -315,7 +333,7 @@ def check():
     print(f"cloudflare: {len(files)} of {c['files']} files, largest under 25 MiB: {'OK' if r else 'OVER'}"); ok &= r
     if PAGES_PACKED:
         import compress_lessons as cl
-        total += cl.saving([os.path.join(ROOT, f) for f in files if cl.PAGE_RE.match(f)])
+        total += cl.saving([os.path.join(ROOT, f) for f in files if cl.PACKED_RE.match(f)])
         print(f'github pages copy, lesson data packed: {total / 1e6:.1f} MB')
     r = total <= g['bytes'] and big[1] <= g['file_bytes']
     print(f"github pages: {total / 1e9:.3f} of 1.000 GB: {'OK' if r else 'OVER'}"); ok &= r
@@ -328,6 +346,10 @@ def check():
     have = re.findall(r'^  - "(.*)"$', open(os.path.join(ROOT, '_config.yml'), encoding='utf-8').read(), re.M)
     r = have == jekyll_exclude() + INCLUDE
     print(f"_config.yml: {'up to date' if r else 'OUT OF DATE (GitHub Pages would skip or serve the wrong files): run publish.py --write and commit'}")
+    ok &= r
+    marks = conflict_marks()
+    r = not marks
+    print(f"conflict marks: {'none' if r else 'LEFT IN ' + str(len(marks)) + ' files: ' + ', '.join(marks[:10]) + ': join the two versions by hand, take the marks out and commit'}")
     ok &= r
     stale = share_styles(write=False)
     r = not stale
@@ -346,6 +368,10 @@ def check():
     r = build_xp_index.fresh()
     print(f"{build_xp_index.OUT}: {'up to date' if r else 'OUT OF DATE (lessons gained or lost Extra Practice): run publish.py --write (or lessons/_kit/build_xp_index.py) and commit'}")
     ok &= r
+    import build_search
+    r = build_search.fresh()
+    print(f"{build_search.OUT}: {'up to date' if r else 'OUT OF DATE (lessons, the calendar, key words, tools or fluency skills changed): run publish.py --write (or lessons/_kit/build_search.py) and commit'}")
+    ok &= r
     return ok
 
 
@@ -359,6 +385,7 @@ if __name__ == '__main__':
     a = sys.argv[1:]
     if '--write' in a: write()
     if '--stage' in a:
+        if conflict_marks(): sys.exit('conflict marks left in: ' + ', '.join(conflict_marks()[:10]))      # the live site keeps its last good version
         stage(a[a.index('--stage') + 1])
         if '--compress' in a:
             import compress_lessons

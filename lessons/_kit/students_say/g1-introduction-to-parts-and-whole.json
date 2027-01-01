@@ -1,7 +1,7 @@
 {
  "slug": "g1-introduction-to-parts-and-whole",
  "scripts": {
-  "99d1b11f73": "9 needs 1 / to *make 10*. / 5 is 1 and 4. | 9 + 1 = 10. / 10 + 4 = [14].",
+  "99d1b11f73": "9 needs 1 / to *make 10*. / 5 is 1 and 4. | 9 + 1 = 10. / 10 + 4 = [14]. / 9 + 5 = [14].",
   "ba8dfaf101": "The line *starts at 0*. / Read where it ends. | The line is [7] cm long.",
   "45fabcbb49": "Each step adds / *1 ten*. | 40, 50, 60, / then [70].",
   "752ff4e4ad": "A *vertex* is a corner. / I count each corner once. | The shape has / [5] vertices.",
@@ -23,6 +23,10 @@
   "b15cffa502": "The parts are 16 and 4. / 20 is the *whole*. | 16 is [greater] than 4. / The greater part is [16].",
   "b24585e73b": "A *part* is / in the whole. | The parts are [finger], / [thumb] and [nail].",
   "b45fde4bd6": "The *parts join* / to make the whole. | 4 + 3 = [7]. / [7] + 2 = [9]. / The tower has [9] cubes.",
-  "f5058f988d": "A *part* is / in the whole. | The parts are [roof], / [door] and [window]."
+  "f5058f988d": "A *part* is / in the whole. | The parts are [roof], / [door] and [window].",
+  "b0395a7441": "A *part* is / in the whole. | The parts are / [leaf] and [trunk].",
+  "af96ae1266": "The 2 colors are the 2 *parts*. | The whole is 8. / The parts are [5] and [3].",
+  "1b204bee12": "A part belongs to the *whole* thing. | The whole is a [tree].",
+  "67102a7652": "The *whole* is [7]. | The *parts* are / [4] and [3]."
  }
 }

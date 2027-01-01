@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Times 1, then times 20, then add.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 3,142 × 21?",
    "look_for": {
-    "right": "3,142 + 62,840 = 65,982",
-    "mistake": "Writes 9,426: forgets the 0 placeholder."
+    "right": "Amna: 3,142 + 62,840 = 65,982",
+    "mistake": "Rashid: forgets the 0 in the tens row."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Find each plane's total distance, then subtract to compare.",
-   "ask": "Which plane flies farther, and how much farther?",
+   "say": "Find the distance for one plane. Then match it.",
+   "ask": "How far does Plane B fly in 12 days?",
    "look_for": {
-    "right": "Plane A, 3,070 km farther",
-    "mistake": "Stops at 32,830 and 29,760: does not subtract to find how much farther."
+    "right": "1,250 × 24 days = 2,500 × 12 days = 30,000 km · 1,250 × 30 days = 2,500 × 15 days = 37,500 km. Plane A flies 2 times as many days as Plane B.",
+    "mistake": "Uses the same number of days for both planes."
    }
   },
   {
@@ -195,21 +195,30 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 6,396 + 21,320 = 27,716 · 2: 6,408 + 32,040 = 38,448 · 3: 28,460 · 4: 84,384 (14,064 + 70,320) · 5: a) 120,000 and c) 107,100 · 6: QR 30,000 (1,250 × 24) · 7: Plane A: 32,830 km; B: 29,760 km; 3,070 km farther",
+    "right": "1: 6,396 + 21,320 = 27,716 · 2: 6,408 + 32,040 = 38,448 · 3: 28,460 · 4: 84,384 (14,064 + 70,320) · 5: a) 120,000 and c) 107,100 · 6: QR 30,000 (1,250 × 24) · 7: 1,250 × 24 days = 2,500 × 12 days = 30,000 km · 1,250 × 30 days = 2,500 × 15 days = 37,500 km. Plane A flies 2 times as many days as Plane B.",
     "mistake": "Forgets the 0 placeholder in the tens row."
    }
   },
   {
    "n": 23,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is 1,234 × 21?",
+   "ask": "What is 1,243 × 23?",
    "look_for": {
-    "right": "25,914 (1,234 + 24,680)",
-    "mistake": "Writes 3,702: forgets the 0 placeholder."
+    "right": "28,589 (3,729 + 24,860)",
+    "mistake": "Writes 6,215: forgets the 0 placeholder."
    }
   },
   {
    "n": 24,
+   "say": "Read Dana's tens line and check it.",
+   "ask": "What is the mistake?",
+   "look_for": {
+    "right": "a) it should be × 30",
+    "mistake": "Circles c): thinks there is no mistake."
+   }
+  },
+  {
+   "n": 25,
    "say": "Read Khadija's tens line and check it.",
    "ask": "Is Khadija's tens line right?",
    "look_for": {
@@ -218,12 +227,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Read Dana's tens line and check it.",
-   "ask": "What is the mistake?",
+   "n": 26,
+   "say": "Estimate first: 2,500 × 20 = 50,000.",
+   "ask": "About what number × 20 makes 50,000?",
    "look_for": {
-    "right": "a) it should be × 30",
-    "mistake": "Circles c): thinks there is no mistake."
+    "right": "2,500 × 21 = 52,500. Another way: 1,830 × 30 = 54,900.",
+    "mistake": "Forgets the 0 placeholder in the tens line."
    }
   }
  ]

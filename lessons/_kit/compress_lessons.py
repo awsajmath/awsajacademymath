@@ -9,19 +9,28 @@ tools read and patch window.LESSON in them. .github/workflows/pages.yml runs bot
 A lesson page holds its data (the Guide, notes and problem cards) in two inline scripts:
   <script>window.LESSON = {...};</script>
   <script>Object.assign(window.LESSON, {...});</script>
-They become <script src="../player/databundles.js"></script> (the decoder) and, in the same two places,
+They become <script src="../player/databundles.js?v=2"></script> (the decoder) and, in the same two places,
   <script>window.LESSON = __awz("...");</script>  and  <script>Object.assign(window.LESSON, __awz(1));</script>
 The packed text is base64 of: the length of the JSON (4 bytes, little-endian), then raw deflate of a JSON list of pieces.
 A piece is text, or [start, length]: a copy of text that came earlier. (The same Guide text is often in the page twice, too
 far apart for deflate to see.) The pieces joined give '[first,second]', the two objects.
+The page's slides (everything inside <div id="stage">) are packed the same way (27 Dec 2026, about 100 MB): in their place stands
+  <script>__awzw("...");</script>, which writes them there while the page loads. The decoder then comes before the slides.
+window.awsajPageOf(html) puts the slides back in a page's text; fetch() of a lesson page does so by itself (databundles.js).
+A lesson's mastery.js (window.MASTERY = {...};) is packed the same way: window.MASTERY = __awz("..."); (25 Dec). It runs after the
+page's decoder; lessons/mastery/index.html loads the decoder itself. It stays plain when the page of its lesson does.
 window.awsajLessonOf(html), in databundles.js, reads the lesson data from a page's text, packed or plain."""
 import base64, json, os, re, struct, sys, zlib
 from concurrent.futures import ProcessPoolExecutor
 
 PAGE_RE = re.compile(r'^lessons/(?:pk|k|g[1-5])-[^/]+/index\.html$')
+PACKED_RE = re.compile(r'^lessons/(?:pk|k|g[1-5])-[^/]+/(?:index\.html|mastery\.js)$')   # everything this script packs
 FIRST_RE = re.compile(r'<script>window\.LESSON = (\{.*\});</script>')
 SECOND_RE = re.compile(r'<script>Object\.assign\(window\.LESSON, (\{.*\})\);</script>')
-DECODER = '<script src="../player/databundles.js"></script>'
+DECODER = '<script src="../player/databundles.js?v=2"></script>'   # a new v when the page needs a newer decoder: an old copy kept by the browser would show no slides
+MASTERY_RE = re.compile(r'^((?:/\*.*?\*/\s*)?)window\.MASTERY = (\{.*\});\s*$', re.S)
+STAGE = '<div id="stage">'
+WRITER_RE = re.compile(r'<script>__awzw\("([^"]*)"\);</script>')
 MIN_COPY = 120
 
 
@@ -89,8 +98,37 @@ def compress_html(h, name=''):
     z = pack(text)
     if json.loads(unpack(z)) != [first, second]:
         raise ValueError(f'{name}: the packed data does not read back the same')
-    h = FIRST_RE.sub(lambda m: f'{DECODER}\n<script>window.LESSON = __awz("{z}");</script>', h)
-    return SECOND_RE.sub(lambda m: '<script>Object.assign(window.LESSON, __awz(1));</script>', h)
+    head, tail = h[:h.index('<script>window.LESSON = ')], h[h.index('<script>window.LESSON = '):]
+    tail = FIRST_RE.sub(lambda m: f'<script>window.LESSON = __awz("{z}");</script>', tail)
+    tail = SECOND_RE.sub(lambda m: '<script>Object.assign(window.LESSON, __awz(1));</script>', tail)
+    return compress_slides(head, name) + tail
+
+
+def compress_slides(head, name=''):
+    """The page up to its data, with the slides packed and the decoder in front of them. Slides that cannot be packed
+    (a script inside, or not in the known shape) stay plain: the decoder then comes last, in front of the data."""
+    i, j = head.find(STAGE), head.rfind('</section>')
+    if head.count(STAGE) != 1 or j < i:
+        return head + DECODER + '\n'
+    i += len(STAGE); j += len('</section>')
+    slides = head[i:j]
+    if '<script' in slides or not slides.lstrip().startswith('<section'):
+        return head + DECODER + '\n'
+    z = pack(slides)
+    if WRITER_RE.search(slides) or join(json.loads(zlib.decompress(base64.b64decode(z)[4:], -15))) != slides:
+        raise ValueError(f'{name}: the packed slides do not read back the same')
+    return f'{head[:i]}{DECODER}<script>__awzw("{z}");</script>{head[j:]}'
+
+
+def compress_mastery(js, name=''):
+    """mastery.js with its data packed. Stops (ValueError) when the file is not in the known shape."""
+    m = MASTERY_RE.match(js)
+    if not m:
+        raise ValueError(f'{name}: no window.MASTERY = {{...}}; on its own')
+    z = pack('[' + m[2] + ',null]')
+    if json.loads(unpack(z)) != [json.loads(m[2]), None]:
+        raise ValueError(f'{name}: the packed data does not read back the same')
+    return f'{m[1]}window.MASTERY = __awz("{z}");\n'
 
 
 def one(p, write=True):
@@ -98,7 +136,13 @@ def one(p, write=True):
     h = open(p, encoding='utf-8', newline='').read()
     n = len(h.encode('utf-8'))
     try:
-        out = compress_html(h, p)
+        if p.endswith('mastery.js'):
+            # the decoder must be on the lesson's page before mastery.js: only when that page was packed too
+            if write and DECODER not in open(os.path.join(os.path.dirname(p), 'index.html'), encoding='utf-8').read():
+                raise ValueError(f'{p}: the page of its lesson is plain')
+            out = compress_mastery(h, p)
+        else:
+            out = compress_html(h, p)
     except ValueError as e:
         return n, n, str(e)
     if write:
@@ -124,11 +168,18 @@ def compress_dir(dest):
         raise SystemExit(f'no lesson pages in {root}')
     with ProcessPoolExecutor() as ex:
         sizes = list(ex.map(one, pages, chunksize=16))
+    report(sizes, 'lesson pages')
+    ms = [p for p in (os.path.join(os.path.dirname(x), 'mastery.js') for x in pages) if os.path.isfile(p)]
+    with ProcessPoolExecutor() as ex:
+        report(list(ex.map(one, ms, chunksize=16)), 'Mastery Practice files')
+
+
+def report(sizes, what):
     for s in sizes:
         if s[2]:
             print('left plain:', s[2])
     a, b = sum(s[0] for s in sizes), sum(s[1] for s in sizes)
-    print(f'packed {sum(not s[2] for s in sizes)} of {len(pages)} lesson pages: {a / 1e6:.1f} MB to {b / 1e6:.1f} MB (freed {(a - b) / 1e6:.1f} MB)')
+    print(f'packed {sum(not s[2] for s in sizes)} of {len(sizes)} {what}: {a / 1e6:.1f} MB to {b / 1e6:.1f} MB (freed {(a - b) / 1e6:.1f} MB)')
 
 
 if __name__ == '__main__':

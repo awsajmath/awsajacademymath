@@ -1,5 +1,6 @@
 {
  "pre-2": {
+  "asks": {"n": 5, "3": "We have 30. What is one more ten?"},
   "goal": "We find: 4 tens = ?",
   "steps": [
    "Each ten is 10.",
@@ -46,6 +47,7 @@
   "answer": "0.6 = 60 hundredths."
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "Which column is the 7 in?"},
   "goal": "We find: the value of the 7 in 0.307.",
   "steps": [
    "Find the 7 in 0.307.",
@@ -62,6 +64,7 @@
   "answer": "The 7 in 0.307 is worth 0.007 (7 thousandths)."
  },
  "ido-0": {
+  "asks": {"n": 6, "2": "There are no hundredths counters. What do we write there?"},
   "goal": "We find: the count in each column and the number.",
   "steps": [
    "Count the counters in each column. Write each count in its box.",
@@ -81,6 +84,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "ido-1": {
+  "asks": {"n": 6, "3": "Which place is the 2 in? How do we write its value?"},
   "goal": "We find: the value of each digit in 43.027.",
   "steps": [
    "Write 43.027 in a place value chart. Circle each digit and read its column.",
@@ -99,6 +103,7 @@
   "answer": "The 4 is worth 40. The 3 is worth 3. The 2 is worth 0.02. The 7 is worth 0.007."
  },
  "wedo-0": {
+  "asks": {"n": 6, "3": "7.08 has a 0 digit. Does the 0 need a column?"},
   "goal": "We find: 7.08 in the place value chart.",
   "steps": [
    "Say each digit of 7.08 and its place.",
@@ -117,6 +122,7 @@
   "answer": "Ones 7, tenths 0, hundredths 8."
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "Which place is the 5 in, in 0.512?"},
   "goal": "We find: the value of the 5 in each number.",
   "steps": [
    "Write each number in a place value chart. Find the 5.",
@@ -134,6 +140,7 @@
   "answer": "5.24: 5 (5 ones); 0.512: 0.5 (5 tenths); 50.6: 50 (5 tens)."
  },
  "youdo-0": {
+  "asks": {"n": 6, "2": "The tenths column is empty. Why do we write 0?"},
   "goal": "We find: the count in each column and the number.",
   "steps": [
    "Count the counters in each column. Write each count in its box.",
@@ -153,6 +160,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-3": {
+  "asks": {"n": 6, "1": "Does 36.205 have a hundredths part?"},
   "goal": "We find: the missing parts in 36.205 = 30 + 6 + ? + 0.005 and 8.47 = 8 + ? + ?.",
   "steps": [
    "Write 36.205 in a place value chart. 30, 6 and 0.005 are given.",
@@ -171,6 +179,7 @@
   "answer": "0.2; 0.4 + 0.07."
  },
  "exit-0": {
+  "asks": {"n": 5, "3": "Which place is the 3 in, in 0.003?"},
   "goal": "We find: the value of the 3 in each number.",
   "steps": [
    "Write each number in a place value chart. Find the 3.",
@@ -190,6 +199,7 @@
   "keep": [{"k": "pv", "cols": "T O . t h th", "rows": ["3.041", "70.36", "0.003"]}, [{"k": "pv", "cols": "T O . t h th", "rows": ["3.041", "70.36", "0.003"], "ring": [[0, "O"]]}], [{"k": "pv", "cols": "T O . t h th", "rows": ["3.041", "70.36", "0.003"], "ring": [[1, "t"]]}, {"k": "eq", "rows": ["0.?"]}], [{"k": "pv", "cols": "T O . t h th", "rows": ["3.041", "70.36", "0.003"], "ring": [[2, "th"]]}, {"k": "eq", "rows": ["0.00?"]}], {"k": "tab", "rows": [["3.041", "3"], ["70.36", "0.3"], ["0.003", "0.003"]], "head": ["number", "the 3 is worth"], "hc": [1]}]
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "Where do we put the decimal point?"},
   "goal": "We find: the number with 6 tens, 1 one, 0 tenths, 5 hundredths and 9 thousandths.",
   "steps": [
    "Draw a place value chart. Write each count in its column.",
@@ -226,6 +236,7 @@
   "answer": "The number is 50.38."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "4.50 has 0 hundredths. Do they add anything?"},
   "boxes": ["5", "5", "0"],
   "goal": "We find: why Rashid is wrong.",
   "steps": [
@@ -249,6 +260,7 @@
   ]
  },
  "youdo-4": {
+  "asks": {"n": 7, "4": "Which digit is in the thousandths place of 1.256?"},
   "goal": "We decide: which number has 6 thousandths?",
   "steps": [
    "Look at the thousandths column in each number.",
@@ -281,6 +293,7 @@
   "answer": "9 × 6 = 54."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 1. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 6,451,309 rounded to the nearest 10,000.",
   "steps": [
    "Circle the ten thousands digit: 5.",
@@ -301,19 +314,20 @@
  "warm-3": {
   "goal": "We find: QR 2.50 + QR 1.25 = ?",
   "steps": [
-   "Add the riyals: QR 2 + QR 1 = QR 3.",
    "Add the dirhams: 50 dh + 25 dh = 75 dh.",
+   "Add the riyals: QR 2 + QR 1 = QR 3.",
    "So the total is QR 3 and 75 dh: QR 3.75."
   ],
   "why": "Riyals add to riyals. Dirhams add to dirhams.",
   "say": [
-   "Add the riyals.",
    "Add the dirhams.",
+   "Add the riyals.",
    "QR 3.75."
   ],
   "answer": "QR 3.75"
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "Can we exchange 12 hundredths for tenths and hundredths?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "2.5 and 2.50 both have 2 ones and 5 tenths. 0 hundredths adds nothing. True.",
@@ -345,6 +359,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 6, "2": "Is the 3 in 4.03 worth 3 tenths or 3 hundredths?"},
   "goal": "We find: all the numbers equal to 4.3.",
   "steps": [
    "4.3 is 4 ones and 3 tenths.",
@@ -378,6 +393,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Which column is the 8 in?"},
   "goal": "We find: the value of the 8 in 2.381.",
   "steps": [
    "Write 2.381 in a place value chart.",
@@ -423,5 +439,41 @@
    ]
   },
   "fill": ["7", "3"]
+ },
+ "youdo-8": {
+  "asks": {"n": 4, "1": "Which 2 places are still empty?"},
+  "goal": "We find: 3 numbers with 4 tens, 0 tenths and 6 thousandths.",
+  "steps": [
+   "Put 4 in the tens. Put 0 in the tenths. Put 6 in the thousandths.",
+   "The ones and the hundredths are empty.",
+   "Choose 1 one and 2 hundredths.",
+   "So the number could be 41.026. There are other ways too."
+  ],
+  "why": "Each digit has its own place.",
+  "say": [
+   "Two places are not in the clues.",
+   "You choose them.",
+   "41.026"
+  ],
+  "answer": "41.026 · 40.006 · 45.096. Check: 4_.0_6. Any digits work in the 2 empty places.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "pv", "cols": "T O . t h th", "rows": ["4_.0_6"]}, {"k": "pv", "cols": "T O . t h th", "rows": ["4?.0?6"]}, {"k": "pv", "cols": "T O . t h th", "rows": ["41.026"]}, {"k": "eq", "rows": ["41.026", "40.006", "45.096"]}]}
+ },
+ "youdo-9": {
+  "asks": {"n": 4, "2": "We exchange 1 tenth. How many tenths and hundredths now?"},
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "0.45 is 4 tenths and 5 hundredths.",
+   "Exchange 1 tenth for 10 hundredths.",
+   "Now we have 3 tenths and 15 hundredths.",
+   "So 4 and 5 works, and 3 and 15 works too. There are other ways too."
+  ],
+  "why": "An exchange does not change the value.",
+  "say": [
+   "1 tenth",
+   "is the same as 10 hundredths.",
+   "0.45 = 3 tenths and 15 hundredths"
+  ],
+  "answer": "0.45 = 4 tenths and 5 hundredths · 0.45 = 3 tenths and 15 hundredths · 0.45 = 2 tenths and 25 hundredths. Also 1 and 35, or 0 and 45.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["0.45 = 4 tenths and 5 hundredths"]}]], "write": [{"k": "eq", "rows": ["0.45 = 4 tenths and 5 hundredths"]}, {"k": "eq", "rows": ["0.45 = 4 tenths and 5 hundredths"]}, {"k": "eq", "rows": ["0.45 = 4 tenths and 5 hundredths"]}, {"k": "eq", "rows": ["0.45 = 4 tenths and 5 hundredths", "0.45 = 3 tenths and 15 hundredths", "0.45 = 2 tenths and 25 hundredths"]}]}
  }
 }

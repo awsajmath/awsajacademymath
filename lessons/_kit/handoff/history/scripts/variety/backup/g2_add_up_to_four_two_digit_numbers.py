@@ -1,7 +1,7 @@
 """G2 · Add up to four two-digit numbers (custom CCSS lesson, 2.NBT.B.6).
 No White Rose step: written from the standard (strategies based on place value and properties of operations) and
 its Essential Element EE.2.NBT.6 (compose and decompose numbers up to 10 with concrete models). One routine all
-lesson: tens first, then ones, look for a 10 in the ones, then put them together. Base 10 pictures, a tens and ones
+lesson: ones first, then tens, look for a 10 in the ones, then put them together. Base 10 pictures, a tens and ones
 chart, US coins."""
 import svg
 from lessons import BOX, SBOX, _gd
@@ -16,7 +16,7 @@ L = dict(
     tools=["pv10", "pv1", "rod", "cube", "hundred"],
     grade="Grade 2",
     title="Add up to four two-digit numbers",
-    ican="I can add up to four 2-digit numbers: tens, then ones.",
+    ican="I can add up to four 2-digit numbers: ones, then tens.",
     ccss="2.NBT.B.6",
     wrm="Custom CCSS lesson · #16",
     warm_domains=["Time", "Fractions", "Multiply", "Length"],
@@ -117,7 +117,7 @@ L["guide"] = {
 <h4>Sentence stems</h4><p>“Tens: ___. Ones: ___. ___ + ___ = ___.” “___ and ___ make 10.”</p><h4>Support</h4><p>Base 10 rods and cubes, ten frames and coins.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock, a paper square cut into quarters and a ruler on the table.")
-L["learn_guide"] = _gd(point="Tens first, then ones; look for a 10.",
+L["learn_guide"] = _gd(point="Ones first, then tens; look for a 10.",
                        ell="Pre-teach tens, ones, make 10. Hold up a rod (“ten”) and a cube (“one”).",
                        student="“Tens: ___. Ones: ___. ___ + ___ = ___.” Choral, partner, alone.",
                        tier2="EE.2.NBT.6 access: make 10 with real cubes (7 and 3, 6 and 4) before using numbers.")
@@ -137,8 +137,8 @@ for p, g in zip(L["prereq"], [
         watch="Writing 3 tens 2 ones. Response: “The rods are tens. How many rods?”"),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
-    _gd(point="Tens, then ones, then together.", say="“Rods first. 20, 30, 60.”",
-        student="“Tens: 60. Ones: 8. 60 + 8 = 68.”",
+    _gd(point="Ones, then tens, then together.", say="“Cubes first. 3, 7, 8. Then rods.”",
+        student="“Ones: 8. Tens: 60. 60 + 8 = 68.”",
         ell="Point to rods for “tens”, cubes for “ones”.",
         tier2="Build all three numbers with base 10.",
         steps="1. Add the tens. 2. Add the ones. 3. Put them together.",

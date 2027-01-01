@@ -150,7 +150,7 @@ class Ratio(Base):
                 if (i, j) not in hide: o += tx(round(x + w / 2, 1), y + i * rh + 24, v, 18, col.get((i, j), '#111'))
         for p, q, l in ar or []:
             u, v = x0 + a + (p + .5) * w, x0 + a + (q + .5) * w
-            for yy, d in ((y - 2, -14), (y + 2 * rh + 2, 14)): o += f'<path d="M{u:.1f} {yy}Q{(u + v) / 2:.1f} {yy + 2 * d} {v - 2:.1f} {yy + d / 6:.1f}" fill="none" stroke="{RE}" stroke-width="2.2"/><path d="M{v - 9:.1f} {yy + d * .55:.1f}L{v - 1:.1f} {yy}L{v - 1:.1f} {yy + d * .85:.1f}" fill="none" stroke="{RE}" stroke-width="2.2"/>' + tx(round((u + v) / 2, 1), yy + d * 1.05 + (12 if d > 0 else -1), l, 14, RE)
+            for yy, d in ((y - 2, -14), (y + 2 * rh + 2, 14)): o += f'<path d="M{u:.1f} {yy}Q{(u + v) / 2:.1f} {yy + 2 * d} {v - 2:.1f} {yy + d / 6:.1f}" fill="none" stroke="{RE}" stroke-width="2.2"/><path d="{jump_d(u, yy, (u + v) / 2, yy + 2 * d, v - 2, yy + d / 6, 2.2)}" fill="{RE}"/>' + tx(round((u + v) / 2, 1), yy + d * 1.05 + (12 if d > 0 else -1), l, 14, RE)
         return svg(140, o, W)
     def bead(s, g, k, col=False, show=1, lab=False, W=220):
         """k rows, each row is 1 group; show = how many groups are drawn"""

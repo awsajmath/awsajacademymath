@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "2 − 7 does not work, so exchange 1 tenth.",
-   "ask": "What is 3.42 − 1.27?",
+   "say": "0 is not enough, so exchange 1 tenth. Then exchange 1 one.",
+   "ask": "How much is left?",
    "look_for": {
-    "right": "2.15",
-    "mistake": "Writes 2.25: takes 2 from 7 in the hundredths."
+    "right": "QR 3.45",
+    "mistake": "Writes QR 4.55: takes the top digit from the bottom digit."
    }
   },
   {
    "n": 10,
-   "say": "5 − 8 does not work, so exchange 1 one.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 7.5 − 2.8?",
    "look_for": {
-    "right": "4.7",
-    "mistake": "Writes 5.3: takes the top from the bottom."
+    "right": "Majid: 4.7",
+    "mistake": "Hessa: takes the top from the bottom."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "We cannot take 6 from 0, so exchange.",
-   "ask": "How much money is left?",
+   "say": "Now we do one together. We subtract money in columns.",
+   "ask": "0 hundredths take away 6: is it enough?",
    "look_for": {
-    "right": "QR 2.64",
-    "mistake": "Writes QR 3.36: takes the top from the bottom."
+    "right": "QR 2.84",
+    "mistake": "Writes 3.16: takes the top number from the bottom number."
    }
   },
   {
@@ -156,20 +156,20 @@
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 5.86 − 3.42?",
+   "say": "Check each line in columns.",
+   "ask": "Which lines are true?",
    "look_for": {
-    "right": "8.39",
-    "mistake": "Forgets to write the decimal point."
+    "right": "True. False (2.7). True.",
+    "mistake": "Calls line 2 true: does not exchange."
    }
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 5.86 − 3.42?",
+   "say": "The top tenths must be fewer than the bottom tenths.",
+   "ask": "Which tenths digit must be bigger?",
    "look_for": {
-    "right": "5.62 − 3.25 = 2.37 km. 5.62 + 3.25 = 8.87 km.",
-    "mistake": "Forgets to write the decimal point."
+    "right": "6.2 − 3.8 = 2.4 · 8.3 − 2.6 = 5.7. Also 6.3 − 2.8 = 3.5 and 8.2 − 3.6 = 4.6.",
+    "mistake": "Takes the small tenths from the big tenths."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 5.86 − 3.42?",
    "look_for": {
-    "right": "1: 2.44 · 2: 5.4 · 3: 0.3 · 4: 3.57 · 5: 8.39 · 6: 5.62 − 3.25 = 2.37 km. 5.62 + 3.25 = 8.87 km.",
+    "right": "1: 2.44 · 2: 5.4 · 3: 0.3 · 4: 3.57 · 5: True. False (2.7). True. · 6: 6.2 − 3.8 = 2.4 · 8.3 − 2.6 = 5.7. Also 6.3 − 2.8 = 3.5 and 8.2 − 3.6 = 4.6.",
     "mistake": "Forgets to write the decimal point."
    }
   },
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Check each line in columns.",
-   "ask": "Which lines are true?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 5.86 − 3.42?",
    "look_for": {
-    "right": "True. False (2.7). True.",
-    "mistake": "Calls line 2 true: does not exchange."
+    "right": "8.39",
+    "mistake": "Forgets to write the decimal point."
    }
   },
   {
@@ -206,6 +206,15 @@
    "look_for": {
     "right": "No. 3.7",
     "mistake": "Says Yes: takes 4 from 7."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Exchange 1 one for 10 tenths.",
+   "ask": "Are there enough tenths to subtract?",
+   "look_for": {
+    "right": "7.15 − 2.45 = 4.70 · 7.65 − 2.95 = 4.70. The second digit is always 3 more. There are 7 ways.",
+    "mistake": "Writes 8, because 8 − 1 = 7."
    }
   }
  ]

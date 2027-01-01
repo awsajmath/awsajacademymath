@@ -45,6 +45,7 @@
   "answer": "56 ÷ 7 = 8."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 67,450 rounded to the nearest 10,000.",
   "steps": [
    "Circle the ten thousands digit: 6.",
@@ -63,7 +64,7 @@
   "answer": "67,450 rounds to 70,000."
  },
  "ido-0": {
-  "goal": "We find: 36,582 − 13,201 = .",
+  "goal": "We find: 36,582 − 13,201 = ?",
   "steps": [
    "Write 36,582 and 13,201 in columns, ones under ones.",
    "Ones: 2 − 1 = 1. Tens: 8 − 0 = 8.",
@@ -80,7 +81,7 @@
   "answer": "36,582 − 13,201 = 23,381."
  },
  "exit-0": {
-  "goal": "We find: 52,413 − 18,265 = .",
+  "goal": "We find: 52,413 − 18,265 = ?",
   "steps": [
    "Write 52,413 over 18,265, ones under ones.",
    "Ones: exchange 1 ten. 13 − 5 = 8.",
@@ -100,7 +101,7 @@
   "keep": [-1, -1, -1, -1, -1, -1]
  },
  "exit-1": {
-  "goal": "We find: 10,000 − 3,456 = .",
+  "goal": "We find: 10,000 − 3,456 = ?",
   "steps": [
    "Write 10,000 over 3,456. There are no ones, tens, hundreds or thousands.",
    "Exchange down one place at a time, from the ten thousands to the ones.",
@@ -119,25 +120,26 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-1": {
-  "goal": "We find: 31,534 − 3,274 = .",
+  "goal": "We find: 20,000 − 7,358.",
   "steps": [
-   "Write 31,534 over 3,274, ones under ones.",
-   "Ones: 4 − 4 = 0. Tens: exchange 1 hundred. 13 − 7 = 6.",
-   "Hundreds: 4 − 2 = 2.",
-   "Thousands: exchange 1 ten thousand. 11 − 3 = 8.",
-   "Ten thousands: 2, nothing to take away.",
-   "So 31,534 − 3,274 = 28,260."
+   "Write 20,000 over 7,358, ones under ones. We cannot take 8 from 0.",
+   "Exchange 1 ten thousand for 10 thousands. 1 ten thousand is left.",
+   "Go on, one place at a time. The top is now 1, 9, 9, 9, 10.",
+   "Ones: 10 − 8 = 2. Tens: 9 − 5 = 4.",
+   "Hundreds: 9 − 3 = 6. Thousands: 9 − 7 = 2.",
+   "So 20,000 − 7,358 = 12,642."
   ],
-  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
+  "why": "1 ten thousand is 9 thousands, 9 hundreds, 9 tens and 10 ones. The value stays the same.",
   "say": [
-   "Ones under ones.",
-   "Not enough? Exchange 1.",
-   "31,534 − 3,274 = 28,260."
+   "No ones? Exchange.",
+   "1, 9, 9, 9, 10.",
+   "20,000 − 7,358 = 12,642."
   ],
-  "answer": "31,534 − 3,274 = 28,260."
+  "answer": "20,000 − 7,358 = 12,642.",
+  "pic": {"first": 1, "make": [["Put 2 ten thousands counters on the chart. Are there any ones?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 2}]}], ["No. Exchange 1 ten thousand for 10 thousands.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 1, "Th": 10}]}], ["Exchange 1 thousand for 10 hundreds. How many thousands stay?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 1, "Th": 9, "H": 10}]}], ["9 stay. Go on, one place at a time, to the ones.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 1, "Th": 9, "H": 9, "T": 9, "O": 10}]}]], "see": [["Look at the ones. Can we take 8 from 0?", {"k": "col", "op": "−", "rows": ["20,000", "7,358"], "ans": "?????", "heads": true, "hi": [0]}], ["No. All these places are 0. Go to the 2 ten thousands.", {"k": "col", "op": "−", "rows": ["20,000", "7,358"], "ans": "?????", "heads": true, "hi": [4]}], ["Exchange 1 ten thousand. 1 is left. We have 10 thousands.", {"k": "col", "op": "−", "rows": ["20,000", "7,358"], "ans": "?????", "heads": true, "hi": [4, 3], "ex": {"4": "1", "3": "10"}}], ["Go on to the ones: 9, 9, 9 and 10. Now subtract.", {"k": "col", "op": "−", "rows": ["20,000", "7,358"], "ans": "?????", "heads": true, "hi": [3, 2, 1, 0], "ex": {"4": "1", "3": "9", "2": "9", "1": "9", "0": "10"}}]], "write": [{"k": "col", "op": "−", "rows": ["20,000", "7,358"], "ans": "?????", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["20,000", "7,358"], "ans": "?????", "heads": true, "hi": [4, 3], "ex": {"4": "1", "3": "10"}}, {"k": "col", "op": "−", "rows": ["20,000", "7,358"], "ans": "?????", "heads": true, "hi": [3, 2, 1, 0], "ex": {"4": "1", "3": "9", "2": "9", "1": "9", "0": "10"}}, {"k": "col", "op": "−", "rows": ["20,000", "7,358"], "ans": "???42", "heads": true, "hi": [1, 0], "ex": {"4": "1", "3": "9", "2": "9", "1": "9", "0": "10"}}, {"k": "col", "op": "−", "rows": ["20,000", "7,358"], "ans": "?2642", "heads": true, "hi": [3, 2], "ex": {"4": "1", "3": "9", "2": "9", "1": "9", "0": "10"}}, {"k": "col", "op": "−", "rows": ["20,000", "7,358"], "ans": "12,642", "heads": true, "ex": {"4": "1", "3": "9", "2": "9", "1": "9", "0": "10"}}]}
  },
  "ido-2": {
-  "goal": "We find: 30,723 − 4,516 = .",
+  "goal": "We find: 30,723 − 4,516 = ?",
   "steps": [
    "Write 30,723 over 4,516, ones under ones.",
    "Ones: exchange 1 ten for 10 ones. 13 − 6 = 7.",
@@ -155,7 +157,7 @@
   "answer": "30,723 − 4,516 = 26,207."
  },
  "pre-0": {
-  "goal": "We find: 5,841 − 1,920 = .",
+  "goal": "We find: 5,841 − 1,920 = ?",
   "steps": [
    "Write 5,841 over 1,920, ones under ones.",
    "Ones: 1 − 0 = 1. Tens: 4 − 2 = 2.",
@@ -172,7 +174,7 @@
   "answer": "5,841 − 1,920 = 3,921."
  },
  "wedo-0": {
-  "goal": "We find: 4,214 − 2,539 = .",
+  "goal": "We find: 4,214 − 2,539 = ?",
   "steps": [
    "Write 4,214 over 2,539, ones under ones.",
    "Ones: exchange 1 ten for 10 ones. 14 − 9 = 5.",
@@ -191,7 +193,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
-  "goal": "We find: 46,832 − 19,024 = .",
+  "goal": "We find: 46,832 − 19,024 = ?",
   "steps": [
    "Write 46,832 over 19,024, ones under ones.",
    "Ones: exchange 1 ten for 10 ones. 12 − 4 = 8.",
@@ -210,7 +212,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
-  "goal": "We find: 34,520 − 679 = .",
+  "goal": "We find: 34,520 − 679 = ?",
   "steps": [
    "Write 34,520 over 679, ones under ones.",
    "Ones: exchange 1 ten for 10 ones. 10 − 9 = 1.",
@@ -228,7 +230,7 @@
   "answer": "34,520 − 679 = 33,841."
  },
  "youdo-3": {
-  "goal": "We find: 245,630 − 128,415 = .",
+  "goal": "We find: 245,630 − 128,415 = ?",
   "steps": [
    "Write 245,630 over 128,415, ones under ones.",
    "Ones: exchange 1 ten for 10 ones. 10 − 5 = 5.",
@@ -416,37 +418,20 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: Jassim's score and the total score.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "36,475 fewer means take away 36,475.",
-   "Jassim: 55,890 − 36,475 = 19,415.",
-   "Total means both scores together. Add them.",
-   "So 55,890 + 19,415 = 75,305. Jassim scores 19,415 points. The total is 75,305 points."
+   "Pick ones digits that need an exchange: 1 and 9.",
+   "Write 2 numbers that end in 1 and 9: 62,541 and 21,329.",
+   "Exchange 1 ten: 11 − 9 = 2.",
+   "So 62,541 − 21,329 = 41,212. There are other ways too."
   ],
-  "why": "Find Jassim's score first. We need it to find the total.",
+  "why": "When there are not enough ones, we use 1 ten.",
   "say": [
-   "Fewer: the bar is shorter.",
-   "Find Jassim's score first.",
-   "Then add both scores."
+   "Exchange 1 ten for 10 ones.",
+   "62,541 − 21,329 = 41,212"
   ],
-  "answer": "Jassim scores 19,415 points. The total is 75,305 points.",
-  "pic": {
-   "fp": "1p3z0yy",
-   "make": [
-    ["Build Talal's score: 55,890.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 5, "Th": 5, "H": 8, "T": 9}]}],
-    ["We take away 36,475. Exchange 1 ten thousand for 10 thousands. Exchange 1 ten for 10 ones.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 15, "H": 8, "T": 8, "O": 10}]}],
-    ["Take away 36,475. Count what is left. This is Jassim's score.", {"+": 1, "gone": {"TTh": 3, "Th": 6, "H": 4, "T": 7, "O": 5}}],
-    ["Cut a long paper strip for Talal and a short one for Jassim. Put them end to end for the total.", {"k": "bar", "rows": [{"top": "total", "parts": [[55890, "Talal", "o"], [19415, "Jassim", "g"]]}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 55,890 and 36,475 fewer.", {"k": "story", "nums": ["55,890", "36,475 fewer"], "q": "Find Jassim's score. Then find the total."}],
-    ["Draw Talal's bar. Jassim has fewer points. Draw a shorter bar. The gap is 36,475.", {"k": "bar", "rows": [{"lab": "Talal", "parts": [[55890, "55,890", "o"]]}, {"lab": "Jassim", "parts": [[19415, "?", "g"], [36475, "36,475 fewer", "w", "d"]]}]}],
-    ["1. Take the gap away from Talal's score. This is Jassim's score.", {"k": "col", "op": "−", "rows": ["55,890", "36,475"], "ans": "?", "heads": true}],
-    ["2. Total means both scores together. Put the 2 bars end to end.", {"k": "bar", "rows": [{"top": "?", "parts": [[55890, "55,890", "o"], [19415, "Jassim", "g"]]}]}],
-    ["So write Jassim's score first. Then add it to 55,890 and write the total.", [{"k": "bar", "rows": [{"top": "?", "parts": [[55890, "55,890", "o"], [19415, "Jassim", "g"]]}]}, {"k": "eq", "rows": ["Jassim = ?     Total = ?"]}]]
-   ]
-  },
-  "fill": ["75,305", "19,415", "75,305"]
+  "answer": "45,312 − 34,806 = 10,506 · 62,541 − 21,329 = 41,212. Check: the first ones digit is smaller than the second.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? − ? = ?"]}]], "write": [{"k": "eq", "rows": ["? − ? = ?"]}, {"k": "eq", "rows": ["? − ? = ?"]}, {"k": "eq", "rows": ["? − ? = ?"]}, {"k": "eq", "rows": ["45,312 − 34,806 = 10,506", "62,541 − 21,329 = 41,212"]}]}
  },
  "wedo-2": {
   "goal": "We find: how much money is left from QR 22,658 when they spend QR 3,600.",
@@ -566,5 +551,21 @@
     [{"k": "own", "marks": [["t", 20, 198, "Reem", "p", 18], ["t", 82, 198, "2", "p", 36], ["t", 138, 198, "0", "p", 36], ["t", 194, 198, "3", "p", 36], ["t", 250, 198, "2", "p", 36], ["t", 306, 198, "4", "p", 36], ["x", 291, 54, 30, 34], ["t", 306, 47, "11", "r", 19], ["x", 235, 54, 30, 34], ["t", 250, 47, "13", "r", 19], ["x", 179, 54, 30, 34], ["t", 194, 47, "14", "r", 19], ["x", 123, 54, 30, 34], ["t", 138, 47, "14", "r", 19], ["x", 67, 54, 30, 34], ["t", 82, 47, "3", "r", 19], ["t", 20, 258, "You", "b", 18], ["t", 306, 258, "6", "b", 36], ["t", 250, 258, "7", "b", 36], ["t", 194, 258, "6", "b", 36], ["t", 138, 258, "9", "b", 36], ["t", 82, 258, "1", "b", 36]], "crop": [-12, 0, 356, 292], "h": 300}, {"k": "cards", "items": ["True", "False"]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick more than 30,000 people: 35,000.",
+   "Take the people away from the seats.",
+   "50,000 − 35,000 = 15,000.",
+   "So 15,000 seats are empty. There are other ways too."
+  ],
+  "why": "The people and the empty seats make all the seats.",
+  "say": [
+   "Seats take away people is empty seats.",
+   "50,000 − 35,000 = 15,000"
+  ],
+  "answer": "50,000 − 35,000 = 15,000 · 50,000 − 42,700 = 7,300. Any number of people from 30,001 to 50,000.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["50,000 − 35,000 = ?"]}]], "write": [{"k": "eq", "rows": ["50,000 − 35,000 = ?"]}, {"k": "eq", "rows": ["50,000 − 35,000 = ?"]}, {"k": "eq", "rows": ["50,000 − 35,000 = 15,000"]}, {"k": "eq", "rows": ["50,000 − 35,000 = 15,000", "50,000 − 42,700 = 7,300"]}]}
  }
 }

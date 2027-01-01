@@ -1,10 +1,10 @@
 {
  "slug": "g1-recognise-the-equivalence-of-a-half-and-two-quarters",
  "scripts": {
-  "4620d0886b": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "4620d0886b": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15]. / 8 + 7 = [15].",
   "82870074e8": "A rod is *1 ten*. / Count tens, then ones. | [3] tens and [7] ones / is [37].",
   "48222c6d63": "Start with the *biggest coin*. / Then count on. | 10, 20, 25, / [26] dirhams.",
-  "37352c0f9a": "Take away 5 / to *get to 10*. / 8 is 5 and 3. | 15 − 5 = 10. / 10 − 3 = [7].",
+  "37352c0f9a": "Take away 5 / to *get to 10*. / 8 is 5 and 3. | 15 − 5 = 10. / 10 − 3 = [7]. / 15 − 8 = [7].",
   "b965c77679": "2 *equal parts*. / 1 part is shaded. | It is / [1 half].",
   "dd74ebe60f": "4 *equal parts*. / 1 part is shaded. | It is / [1 fourth].",
   "f290027499": "I count *all* the equal parts. / Then the shaded parts. | [4] equal parts. / [2] parts shaded.",
@@ -29,6 +29,9 @@
   "6bcc84a257": "[2] fourths fill / *1 half*. | 1 half = / [2] fourths.",
   "65d0a112a2": "Start with the *biggest coin*. / Then count on. | 10, 20, 25, / [26] dirhams.",
   "0c1b3fc05e": "A fourth is smaller, / but we have *2 of them*. | 1 half is / the same as 2 fourths. / I circle [No].",
-  "7bcd8fd1da": "24 in 4 *equal groups*. / Each group has 6. | 2 fourths of 24 / is 6 + 6 = [12]."
+  "7bcd8fd1da": "24 in 4 *equal groups*. / Each group has 6. | 2 fourths of 24 / is 6 + 6 = [12].",
+  "21b8c39008": "Same circle. / 1 half and 2 fourths / cover the *same amount*. | I circle [Yes].",
+  "663826cbc5": "Color any 2 / of the 4 equal parts. | Color [2] other parts / in the next squares.",
+  "fbecc4d97d": "1 *half* and 2 fourths / are the same amount. | 1/2 of [12] = [6]"
  }
 }

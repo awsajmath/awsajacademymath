@@ -1,8 +1,8 @@
 {
  "slug": "g2-subtract-two-numbers-across-a-100",
  "lines": {
+  "bea6319b80": "Give the split: 6 is 3 and 3 is written. Student makes 10, then adds 3.",
   "842a2751a3": "Prerequisite first: 9 − 4 = 5. Then say it as tens: 9 tens − 4 tens.",
-  "ee2e6a4b46": "Smaller: 2 groups of 10 first (20). Then count on in 10s to 6 groups.",
   "0ee5a1c860": "Prerequisite first: 5 − 2 = 3. Then 50 dirhams − 20 dirhams.",
   "4af703abff": "Act it out: hold a real cube. Student touches and counts each face.",
   "d06ec1b817": "Prerequisite first: 13 − 5 = 8. Then say it as tens.",
@@ -26,6 +26,9 @@
   "5eef8ff383": "Fewer: do the morning only, 852 − 167. Then the afternoon.",
   "11ab3ad0a7": "Prerequisite first: check the ones only, 1 − 5. Ask, is it enough?",
   "607df32bc8": "Choice of 2: show 94 and 194. Ask, how many hundreds are left?",
-  "1a960e65d8": "Prerequisite first: point to the bars. Ask, who has more? Then 647 − 285."
+  "1a960e65d8": "Prerequisite first: point to the bars. Ask, who has more? Then 647 − 285.",
+  "982ebc60cb": "Prerequisite first: 14 − 6 = 8. Then 444 − 262, the ones first.",
+  "05afae564f": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "22ac16e0cc": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

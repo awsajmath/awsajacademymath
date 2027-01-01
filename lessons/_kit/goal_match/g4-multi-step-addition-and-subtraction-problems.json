@@ -1,0 +1,216 @@
+{
+ "id": "G4_Multi_step_addition_and_subtraction_problems",
+ "module": "g4_multi_step_addition_and_subtraction_problems",
+ "gap": "We Do 4 needed a new idea (take off the extra, then halve) that no I Do shows, and no We Do practiced the kind of the first Exit problem.",
+ "new": {
+  "wedo-3": {
+   "item": "dict(multistep=False, prompt=\"There are 620 girls. There are 85 fewer boys than girls. Lulwa says there are 1,155 students. True or false?\", svg=bars([(\"Girls\", [(620, \"620\", BL)]), (\"Boys\", [(535, \"?\", GR), (85, \"85\", \"#fff\")])], 0.7, h=54, fs=28, lw=90), work=choices([\"True\", \"False\"]) + AN(fr(f\"Boys = {BOX}\") + fr(f\"All = {BOX}\"), \"535\", \"1,155\"), a=\"True. Boys: 535. All: 620 + 535 = 1,155.\")",
+   "g": {
+    "intro": "In this problem we check Lulwa: 1,155 students.",
+    "teach": "The boys are hidden: 620 − 85 = 535. Then add the girls and the boys.",
+    "how": [
+     "Boys: 620 − 85 = 535.",
+     "All: 620 + 535 = 1,155.",
+     "Lulwa is right. Circle True."
+    ],
+    "say": "The boys are *hidden*. / First I find the boys. | 620 − 85 = [535]. / 620 + [535] = [1,155]. / Lulwa is right: [True].",
+    "tier": "Give the first step: Boys = 535 is written. Student adds 620 + 535.",
+    "watch": "Adding 620 + 85. Response: “Is 85 the number of boys?”",
+    "concrete": [
+     "Cut a strip for the girls: 620.",
+     "Cut the boys strip shorter by 85: 535.",
+     "Put the 2 strips in 1 line: 1,155."
+    ],
+    "visual": [
+     "Draw the girls bar: 620.",
+     "Draw the boys bar 85 shorter: 535.",
+     "620 + 535 = 1,155."
+    ],
+    "words": "Find the boys first. Then find everyone.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "Girls",
+        "value": 620
+       },
+       {
+        "label": "Boys",
+        "value": 535
+       }
+      ],
+      "diff": "?"
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       620,
+       535
+      ]
+     },
+     {
+      "k": "column",
+      "op": "+",
+      "a": 620,
+      "b": 535,
+      "mode": "steps"
+     }
+    ]
+   },
+   "g3": {
+    "say": "85 is how many fewer. It is not the boys.",
+    "ask": "What must we find first?",
+    "right": "True. Boys: 535. All: 1,155.",
+    "mistake": "Adds 620 + 85 = 705: thinks 85 is the number of boys."
+   },
+   "steps": {
+    "goal": "We decide: are there 1,155 students?",
+    "steps": [
+     "85 is how many fewer boys. It is not the boys.",
+     "Find the boys first: 620 − 85 = 535.",
+     "Now add the girls and the boys: 620 + 535.",
+     "So 620 + 535 = 1,155. Lulwa is right. Circle True."
+    ],
+    "why": "The number of boys is hidden. We need it before we find everyone.",
+    "say": [
+     "First I find the boys: 535.",
+     "Then I add the girls.",
+     "1,155 students. True."
+    ],
+    "answer": "True. There are 535 boys and 1,155 students.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Girls",
+        "parts": [
+         [
+          620,
+          "620",
+          "b"
+         ]
+        ]
+       },
+       {
+        "lab": "Boys",
+        "parts": [
+         [
+          535,
+          "?",
+          "g"
+         ],
+         [
+          85,
+          "85",
+          "w",
+          "d"
+         ]
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Girls",
+         "parts": [
+          [
+           620,
+           "620",
+           "b"
+          ]
+         ]
+        },
+        {
+         "lab": "Boys",
+         "parts": [
+          [
+           535,
+           "535",
+           "g"
+          ],
+          [
+           85,
+           "85",
+           "w",
+           "d"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "620 − 85 = 535"
+       ]
+      }
+     ],
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          620,
+          "620",
+          "b"
+         ],
+         [
+          535,
+          "535",
+          "g"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           620,
+           "620",
+           "b"
+          ],
+          [
+           535,
+           "535",
+           "g"
+          ]
+         ],
+         "top": "1,155"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "620 + 535 = 1,155"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "pick": [
+    0
+   ],
+   "materials": "paper strips"
+  }
+ }
+}

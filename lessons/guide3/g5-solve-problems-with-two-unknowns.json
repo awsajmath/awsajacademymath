@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Look at the bar model for c and d.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 16 ÷ 2?",
    "look_for": {
-    "right": "16; 8; 12",
-    "mistake": "Writing d = 12 and c = 8: swaps them."
+    "right": "Amna: 16; 8; 12",
+    "mistake": "Rashid: swaps c and d."
    }
   },
   {
@@ -130,46 +130,46 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is left when you take away the 5 more?",
    "look_for": {
     "right": "12",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Shares 17 into 2 equal parts."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many equal parts are there?",
    "look_for": {
     "right": "8",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Shares 24 into 2 parts, not 3."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is left when you take away the 12?",
    "look_for": {
     "right": "40 − 12 = 28, 28 ÷ 2 = 14: 14 and 26",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Halves 40, then adds 12."
    }
   },
   {
    "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Choose the ruler. Then find the pen.",
+   "ask": "How much do 2 rulers cost?",
    "look_for": {
-    "right": "2 parts = 240 g, 1 part = 120 g: box 120 g, bag 360 g, total 480 g",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Pen QR 2, ruler QR 5 · pen QR 4, ruler QR 4 · pen QR 8, ruler QR 2. The ruler can be QR 1 to QR 5.",
+    "mistake": "Counts only 1 ruler."
    }
   },
   {
    "n": 19,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How many parts is 240 g?",
+   "ask": "Problem 1: What is left when you take away the 5 more?",
    "look_for": {
-    "right": "1: 12; 6; 11 · 2: 8; 8; 16 · 3: 40 − 12 = 28, 28 ÷ 2 = 14: 14 and 26 · 4: 2 parts = 240 g, 1 part = 120 g: box 120 g, bag 360 g, total 480 g",
-    "mistake": "Writes 20 and 32 for 3: halves 40 first, then adds the 12."
+    "right": "1: 12; 6; 11 · 2: 8; 8; 16 · 3: 40 − 12 = 28, 28 ÷ 2 = 14: 14 and 26 · 4: Pen QR 2, ruler QR 5 · pen QR 4, ruler QR 4 · pen QR 8, ruler QR 2. The ruler can be QR 1 to QR 5.",
+    "mistake": "Problem 1: Shares 17 into 2 equal parts."
    }
   },
   {
@@ -183,24 +183,6 @@
   },
   {
    "n": 21,
-   "say": "x is 3 parts and y is 1 part.",
-   "ask": "How many equal parts make 48?",
-   "look_for": {
-    "right": "c) y = 12",
-    "mistake": "Chooses a) y = 16: divides 48 by 3 and forgets to count y's part."
-   }
-  },
-  {
-   "n": 22,
-   "say": "a must be 8 more than b. Check 25 and 25.",
-   "ask": "Is Yousef right?",
-   "look_for": {
-    "right": "False. The bars are not equal. 50 − 8 = 42, 42 ÷ 2 = 21: b = 21, a = 29.",
-    "mistake": "Says true: 25 + 25 = 50, but does not check that a is 8 more than b."
-   }
-  },
-  {
-   "n": 23,
    "say": "Count the equal parts in the bar model.",
    "ask": "What is 18 ÷ 3?",
    "look_for": {
@@ -209,7 +191,34 @@
    }
   },
   {
+   "n": 22,
+   "say": "Draw a bar model for p and q.",
+   "ask": "What is 30 ÷ 3?",
+   "look_for": {
+    "right": "p = 10; q = 20",
+    "mistake": "Writing p = 15: halves 30."
+   }
+  },
+  {
+   "n": 23,
+   "say": "x is 3 parts and y is 1 part.",
+   "ask": "How many equal parts make 48?",
+   "look_for": {
+    "right": "c) y = 12",
+    "mistake": "Chooses a) y = 16: divides 48 by 3 and forgets to count y's part."
+   }
+  },
+  {
    "n": 24,
+   "say": "a must be 8 more than b. Check 25 and 25.",
+   "ask": "Is Yousef right?",
+   "look_for": {
+    "right": "False. The bars are not equal. 50 − 8 = 42, 42 ÷ 2 = 21: b = 21, a = 29.",
+    "mistake": "Says true: 25 + 25 = 50, but does not check that a is 8 more than b."
+   }
+  },
+  {
+   "n": 25,
    "say": "Check each pair: y must be double x.",
    "ask": "Is 2 double 4?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Compare the two sets of pens and rulers.",
    "ask": "What do 2 rulers cost?",
    "look_for": {
@@ -227,21 +236,12 @@
    }
   },
   {
-   "n": 26,
-   "say": "The difference is 56.",
-   "ask": "What is 184 − 56?",
-   "look_for": {
-    "right": "184 − 56 = 128, 128 ÷ 2 = 64: y = 64, x = 120",
-    "mistake": "Writing x = 64 and y = 120: swaps them."
-   }
-  },
-  {
    "n": 27,
-   "say": "Draw a bar model for p and q.",
-   "ask": "What is 30 ÷ 3?",
+   "say": "p is 1 part. How many parts are there in all?",
+   "ask": "If q is 2 times p, how many equal parts?",
    "look_for": {
-    "right": "p = 10; q = 20",
-    "mistake": "Writing p = 15: halves 30."
+    "right": "Q is 2 times p: p = 20, q = 40 · q is 3 times p: p = 15, q = 45 · q is 5 times p: p = 10, q = 50. p and q add to 60. Also 4 times: 12 and 48.",
+    "mistake": "Divides 60 by 2, not by 3 parts."
    }
   }
  ]

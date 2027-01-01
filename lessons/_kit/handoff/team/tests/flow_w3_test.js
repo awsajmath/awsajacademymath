@@ -4,6 +4,15 @@
 // button, flips both ways, the slide keeps its place, a round pauses and goes on, the end card has Back to the lesson);
 // the End of lesson card (Finish lesson opens it on any slide, Next after the last slide opens it, Mark as taught writes
 // My Teaching's mark, Not yet closes, groups on this lesson's grade first, no groups = no mark but the tiles stay).
+require('./teacher_view.js');
+// a round starts with 4 problems on today's skill (27 Dec): play them, then the time is asked
+const pastToday = async p => {
+  const q = s => p.locator('#nfRoot ' + s), ask = q('[data-act=asksec]').first();
+  for (let i = 0; i < 8 && !await ask.isVisible(); i++) {
+    const b = q('[data-act=cardgo]:visible, [data-act=next]:visible, [data-act=fnext]:visible').first(); if (!await b.count()) { await p.waitForTimeout(500); continue; }
+    await b.click(); await p.waitForTimeout(400);
+  }
+};
 const { chromium } = require('playwright');
 const port = process.argv[2] || '8752', slug = process.argv[3] || 'g2-multiplication-equal-groups', shots = process.argv[4] || '';
 const B = `http://127.0.0.1:${port}/lessons/${slug}/index.html?layout=aplus&bar=simple`;
@@ -39,9 +48,9 @@ const nf = (p, js) => p.evaluate(new Function('const h = document.getElementById
   ok(await p.isVisible('#flSw [data-sw=lesson]') && await p.isVisible('#flSw [data-sw=nf]'), 'the top bar has the Lesson | Number Fluency switch');
   ok(!(await p.isVisible('#apNF')), 'the Number Fluency tool button is replaced by the switch');
   ok(await p.evaluate(() => document.querySelector('#flSw [data-sw=lesson]').classList.contains('on')), 'Lesson is on at the start');
-  const t = await p.evaluate(() => { const r = e => document.querySelector(e).getBoundingClientRect(); const a = r('#apBack'), s = r('#flSw'), tt = r('#aphdr .ttl'), v = r('#aphdr .ly-view');
+  const t = await p.evaluate(() => { const r = e => document.querySelector(e).getBoundingClientRect(); const a = r('#apBack'), s = r('#flSw'), tt = r('#aphdr .ttl'), v = r('#aphdr .ly-tools');
     return { order: a.right <= s.left && s.right <= tt.left && tt.right <= v.left, tw: Math.round(tt.width), clip: (() => { const b = document.querySelector('#aphdr .ttl b'); return b.scrollHeight > b.clientHeight + 2; })() }; });
-  ok(t.order, 'Back, the switch, the title and View sit side by side');
+  ok(t.order, 'Back, the switch, the title and Tools sit side by side');
   ok(t.tw >= 120 && !t.clip, 'the title keeps room (' + t.tw + ' px, cut: ' + t.clip + ')');
   await p.click('#lyBot [data-sb="next"]'); await p.click('#lyBot [data-sb="next"]'); await p.waitForTimeout(400);
   const s0 = await slideI(p);
@@ -63,7 +72,7 @@ const nf = (p, js) => p.evaluate(new Function('const h = document.getElementById
   await p.reload(); await p.waitForTimeout(4500);
   const s2 = await slideI(p);
   await p.click('#flSw [data-sw=nf]'); await p.waitForTimeout(1500);
-  await nf(p, 'r.querySelector(".fdgo[data-act=today]").click()'); await p.waitForTimeout(4200);
+  await nf(p, 'r.querySelector(".fdgo[data-act=today]").click()'); await pastToday(p); await p.locator('#nfRoot [data-act=asksec][data-v="5"]').click(); await p.waitForTimeout(4200);
   ok(await nf(p, 'return r.querySelector(".nf").classList.contains("full")'), 'the round plays');
   const top = await p.evaluate(() => { const h = document.getElementById('nfRoot').shadowRoot.querySelector('.nf').getBoundingClientRect().top, a = document.querySelector('#aphdr').getBoundingClientRect().bottom; return [Math.round(h), Math.round(a)]; });
   ok(Math.abs(top[0] - top[1]) <= 2, 'the round sits under the top bar, so the switch stays in view (' + top + ')');
@@ -98,8 +107,8 @@ const nf = (p, js) => p.evaluate(new Function('const h = document.getElementById
   ok(await p.isVisible('#flEnd .fe-in'), 'Finish lesson opens the End of lesson card early');
   ok(/Mark as taught for Tigers/.test(await p.textContent('#flEnd .fe-gold')), 'the group on this lesson’s grade comes first (Tigers, G2)');
   ok(await p.evaluate(() => [...document.querySelectorAll('#flEnd .fe-gs button')].map(b => b.textContent.trim()).join('|')) === 'Tigers|Lions', 'every group can be picked, this grade’s first');
-  ok(await p.evaluate(() => document.querySelectorAll('#flEnd .fe-t').length) === 3, 'three tiles: next lesson, homework, upcoming assessment');
-  ok(/Next lesson/.test(await p.textContent('#flEnd .fe-t.nl')) && /Homework/.test(await p.textContent('#flEnd .fe-t.hw')) && /Upcoming assessment/.test(await p.textContent('#flEnd .fe-t.ua')), 'tile names');
+  ok(await p.evaluate(() => [...document.querySelectorAll('#flEnd .fe-t:not(.tm)')].length) === 2, 'tiles: homework, upcoming assessment (and exit ticket corrections, when the lesson has them)');
+  ok(/Next lesson/.test(await p.textContent('#flEnd .fe-hd ~ .fe-next:has(~ .fe-mark)')) && /Homework/.test(await p.textContent('#flEnd .fe-t.hw')) && /Upcoming assessment/.test(await p.textContent('#flEnd .fe-t.ua')), 'the next lesson first, then the tile names');
   ok(/Back to the Tigers week/.test(await p.textContent('#flEnd .fe-back')), 'Back to the Tigers week');
   ok(/stopped at slide/.test(await p.textContent('#flEnd .fe-meta')), 'early: says where the lesson stopped');
   await shot(p, 'end_early');

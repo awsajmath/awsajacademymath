@@ -1,0 +1,247 @@
+{
+ "id": "G4_Square_numbers",
+ "module": "g4_square_numbers",
+ "gap": "The Exit starts from 81 and asks for the factor (81 = 9 × 9 = 9²). The I Do shows only a number that is not square, and never goes from the number back to n².",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Which is a square number, 18 or 100? Circle.\", svg=sqrow([(3, 6), (2, 9), (10, 10)], labels=[\"18\", \"18\", \"100\"], cell=18, gap=44), work=f'<p class=\"frame\">{pick(\"18\", \"100\")}</p>' + AN(frs(\"100 = {B} × {B}\", \"100 = {B}²\"), \"10\", \"10\", \"10\"), a=\"100. 100 = 10 × 10 = 10². 18 makes only rectangles, never a square.\", notes=\"18 makes 3 × 6 and 2 × 9: long rectangles. 100 makes 10 rows of 10: a square. 100 = 10 × 10 = 10².\")",
+   "g": {
+    "intro": "In this problem we start with the number. We find the number times itself.",
+    "teach": "100 makes 10 rows of 10: a square. So 100 = 10 × 10 = 10². 18 makes only long rectangles.",
+    "how": [
+     "18: 3 × 6 and 2 × 9. Not squares.",
+     "100: 10 rows and 10 columns. A square.",
+     "100 = 10 × 10.",
+     "Write 10²."
+    ],
+    "say": "*Same* rows and columns / make a square. | 100 = [10] × [10]. / 100 = [10]².",
+    "tier": "Smaller: 16 first. 16 = 4 × 4 = 4². Then 100.",
+    "watch": "Writing 100 = 50². Response: “The small 2 means times itself. 50 × 50 is not 100.”",
+    "concrete": [
+     "Take 18 square tiles. Try to make a square. You cannot.",
+     "Lay out a hundred square: 10 rows of 10.",
+     "Count the rows, then the columns. They are the same."
+    ],
+    "visual": [
+     "Draw 3 × 6 and 2 × 9 for 18.",
+     "Draw a 10 by 10 square for 100. Write 10 on 2 sides."
+    ],
+    "words": "Which number times itself makes 100?",
+    "best": [
+     {
+      "k": "array",
+      "rows": 10,
+      "cols": 10,
+      "showTotal": true
+     },
+     {
+      "k": "multchart",
+      "col": 10,
+      "hit": [
+       10,
+       10
+      ]
+     },
+     {
+      "k": "array",
+      "rows": 3,
+      "cols": 6,
+      "showTotal": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "I look for the same number of rows and columns.",
+    "ask": "100 is which number times itself?",
+    "right": "10 × 10 = 10²; 18 makes only rectangles",
+    "mistake": "Writes 100 = 50²: thinks ² means times 2."
+   },
+   "steps": {
+    "goal": "We decide: which is a square number, 18 or 100?",
+    "steps": [
+     "A square has the same number of rows and columns.",
+     "18 makes 3 rows of 6 and 2 rows of 9. They are long rectangles.",
+     "100 makes 10 rows of 10. It is a square.",
+     "The same number 2 times: 100 = 10 × 10.",
+     "So circle 100. 100 = 10 × 10 = 10²."
+    ],
+    "why": "A square number is a number times itself. 4 × 4 = 16 and 5 × 5 = 25, so 18 is between them.",
+    "say": [
+     "18 makes long rectangles.",
+     "100 makes a square.",
+     "100 is 10 times 10."
+    ],
+    "answer": "100 is a square number. 100 = 10 × 10 = 10².",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Take 18 square tiles. Make 3 rows of 6.",
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 6,
+        "as": "sq"
+       }
+      ],
+      [
+       "Move the tiles. Make 2 rows of 9. Is it a square?",
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 9,
+        "as": "sq"
+       }
+      ],
+      [
+       "No. Try 4 rows of 4 with 18 tiles. 2 tiles are left over.",
+       {
+        "k": "arr",
+        "r": 4,
+        "c": 4,
+        "as": "sq",
+        "top": "2 tiles left over"
+       }
+      ],
+      [
+       "Now take a hundred square. Count the rows and the columns.",
+       {
+        "k": "arr",
+        "r": 10,
+        "c": 10,
+        "as": "sq"
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at 3 rows of 6 and 2 rows of 9. Are the 2 numbers the same?",
+       [
+        {
+         "k": "arr",
+         "r": 3,
+         "c": 6,
+         "as": "sq",
+         "top": "6",
+         "side": "3"
+        },
+        {
+         "k": "arr",
+         "r": 2,
+         "c": 9,
+         "as": "sq",
+         "top": "9",
+         "side": "2"
+        }
+       ]
+      ],
+      [
+       "No. They are long rectangles. Now look at 100. How many rows?",
+       {
+        "k": "arr",
+        "r": 10,
+        "c": 10,
+        "as": "sq",
+        "side": "?"
+       }
+      ],
+      [
+       "10 rows. How many columns?",
+       {
+        "k": "arr",
+        "r": 10,
+        "c": 10,
+        "as": "sq",
+        "side": "10",
+        "top": "?"
+       }
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 6,
+        "as": "sq"
+       },
+       {
+        "k": "arr",
+        "r": 10,
+        "c": 10,
+        "as": "sq"
+       }
+      ],
+      [
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 6,
+        "as": "sq",
+        "top": "6",
+        "side": "3"
+       },
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 9,
+        "as": "sq",
+        "top": "9",
+        "side": "2"
+       }
+      ],
+      {
+       "k": "arr",
+       "r": 10,
+       "c": 10,
+       "as": "sq",
+       "top": "10",
+       "side": "10"
+      },
+      [
+       {
+        "k": "arr",
+        "r": 10,
+        "c": 10,
+        "as": "sq",
+        "top": "10",
+        "side": "10",
+        "h": 230
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "100 = 10 × 10"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "arr",
+        "r": 10,
+        "c": 10,
+        "as": "sq",
+        "top": "10",
+        "side": "10",
+        "h": 230
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "100 = 10 × 10 = 10²"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "18 square tiles, 1 hundred square",
+   "show": {
+    "v": [],
+    "pick": [
+     1
+    ]
+   }
+  }
+ }
+}

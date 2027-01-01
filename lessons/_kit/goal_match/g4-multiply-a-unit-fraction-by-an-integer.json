@@ -1,0 +1,345 @@
+{
+ "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+ "module": "g4_multiply_a_unit_fraction_by_an_integer",
+ "gap": "I Do 2, You Do 4 and Exit 2 used non-unit fractions, which is the next lesson.",
+ "swap": [
+  [
+   "youdo-6",
+   "youdo-5"
+  ]
+ ],
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Write the answer 2 ways.\", svg=BAR(8, 11, w=420, h=40), work=f'<div class=\"vis\">{E(\"11\", \"×\", (1, 8), \"=\", FBOX, \"=\", MBOX)}</div>', a=\"11/8 = 1 3/8\", notes=\"11 groups of 1 eighth is 11 eighths. 8 eighths make 1 whole. 3 eighths are left: 1 and 3 eighths.\")",
+   "g": {
+    "intro": "In this problem we find 11 × 1 eighth. We write it 2 ways.",
+    "teach": "11 groups of 1 eighth is 11 eighths. 8 eighths make 1 whole, so 11 eighths is 1 and 3 eighths.",
+    "how": [
+     "11 × 1 = 11. The parts stay eighths: 11 eighths.",
+     "Take 8 eighths: 1 whole.",
+     "11 − 8 = 3 eighths left.",
+     "Write 1 and 3 eighths."
+    ],
+    "say": "11 × 1 eighth / = [11] eighths. | 8 eighths make / *1 whole*. | 11 eighths = / [1 and 3 eighths].",
+    "tier": "Smaller: 9 × 1 eighth first. Fill 1 bar. 1 eighth is left.",
+    "watch": "Writing 11 over 88. Response: “Count the shaded parts. What size is each part?”",
+    "concrete": [
+     "Lay 11 strips of 1 eighth.",
+     "Fill 1 whole strip with 8 eighths.",
+     "3 eighths are left: 1 and 3 eighths."
+    ],
+    "visual": [
+     "Draw 2 bars in 8 parts.",
+     "Shade 11 parts: 1 full bar and 3 parts."
+    ],
+    "words": "How many eighths make 1 whole? How many are left?",
+    "best": [
+     {
+      "k": "fractionbar",
+      "den": 8,
+      "shaded": 11,
+      "bars": 2
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 2,
+      "den": 8,
+      "labels": "ends",
+      "marks": [
+       {
+        "at": "11/8"
+       }
+      ]
+     },
+     {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       8
+      ],
+      "shade": {
+       "8": 8
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "I count the eighths. Then I make 1 whole.",
+    "ask": "How many eighths make 1 whole?",
+    "right": "11/8 = 1 3/8",
+    "mistake": "Writes 11/88: multiplies the denominator too."
+   },
+   "steps": {
+    "goal": "We find: 11 × 1/8 as a fraction and as a mixed number.",
+    "steps": [
+     "11 × 1/8 is 11 groups of 1 eighth.",
+     "Multiply the top number: 11 × 1 = 11. The parts stay eighths: 11/8.",
+     "8 eighths make 1 whole. Take 8 from 11: 3 are left.",
+     "So 11 × 1/8 = 11/8 = 1 3/8."
+    ],
+    "why": "Multiply only the number of parts. Then make 1 whole from 8 eighths.",
+    "say": [
+     "11 groups of 1 eighth.",
+     "It is 11 eighths.",
+     "8 eighths make 1 whole."
+    ],
+    "answer": "11 × 1/8 = 11/8 = 1 3/8.",
+    "keep": [
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         11,
+         8
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "11 × 1/8"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         11,
+         8
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "11 × 1/8 = 11/8"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         8,
+         8,
+         "1"
+        ],
+        [
+         3,
+         8,
+         "3/8",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "11/8 = 1 + 3/8"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         11,
+         8,
+         "1 3/8",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "11 × 1/8 = 11/8 = 1 3/8"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "fraction strips: 11 eighths, 2 whole strips",
+   "show": [
+    "11",
+    "1",
+    "3",
+    "8",
+    "8"
+   ]
+  },
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Write the multiplication.\", svg=BAR(9, 7, n=1), work=f'<div class=\"vis\">{E(\"box\", \"×\", (1, 9), \"=\", FBOX)}</div>', a=\"7 × 1/9 = 7/9\")",
+   "g": {
+    "intro": "In this problem we write a multiplication for a bar.",
+    "teach": "7 parts of 1 ninth are shaded: 7 × 1 ninth = 7 ninths.",
+    "how": [
+     "Count the shaded parts: 7.",
+     "Each part is 1 ninth. Write 7 × 1 ninth.",
+     "The parts stay ninths: 7 ninths."
+    ],
+    "say": "7 groups of *1 ninth* | 7 × 1 ninth / = [7 ninths].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 7 over 63. Note it; reteach “the parts stay ninths”.",
+    "concrete": [
+     "Lay 7 strips of 1 ninth on a whole strip.",
+     "Count: 7 ninths."
+    ],
+    "visual": [
+     "Draw a bar in 9 parts. Shade 7.",
+     "Write 1 ninth in each shaded part."
+    ],
+    "words": "How many parts? What size is each part?",
+    "best": [
+     {
+      "k": "fractionbar",
+      "den": 9,
+      "shaded": 7
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 1,
+      "den": 9,
+      "labels": "ends",
+      "marks": [
+       {
+        "at": "7/9"
+       }
+      ]
+     },
+     {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       9
+      ],
+      "shade": {
+       "9": 7
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "What is 5 × 1/3 as a mixed number? How many ninths are shaded?",
+    "right": "1: 5/3 = 1 2/3 · 2: 7 × 1/9 = 7/9",
+    "mistake": "Writes 5/15: multiplies the denominator too."
+   },
+   "steps": {
+    "goal": "We find: the multiplication for the shaded parts.",
+    "steps": [
+     "The bar has 9 equal parts. Each part is 1/9.",
+     "Count the shaded parts: 7. That is 7 × 1/9.",
+     "Multiply the top number: 7 × 1 = 7. The parts stay ninths.",
+     "So 7 × 1/9 = 7/9."
+    ],
+    "why": "7 × 1/9 is 7 groups of 1 ninth. The size of the parts does not change.",
+    "say": [
+     "7 groups of 1/9.",
+     "The parts stay ninths."
+    ],
+    "answer": "7 × 1/9 = 7/9.",
+    "keep": [
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         0,
+         9
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1 part = 1/9"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         7,
+         9
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 × 1/9"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         7,
+         9,
+         "7/9"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 × 1 = 7"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         7,
+         9,
+         "7/9",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 × 1/9 = 7/9"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Writes a multiplication of a unit fraction: 7 × 1/9 = 7/9.",
+   "materials": "fraction strips: 7 ninths, 1 whole strip",
+   "show": [
+    "5",
+    "1",
+    "2",
+    "3",
+    "3",
+    "7",
+    "7",
+    "9"
+   ]
+  }
+ }
+}

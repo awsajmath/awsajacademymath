@@ -1,0 +1,11 @@
+{
+ "id": "PK_Represent_1_2_and_3",
+ "module": "pk_represent_1_2_and_3",
+ "gap": "The Exit asks the child to put counters on an empty five frame. Both I Do problems only count things that are already there.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-4"
+  ]
+ ]
+}

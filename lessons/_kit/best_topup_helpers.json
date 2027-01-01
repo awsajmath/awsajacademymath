@@ -2011,7 +2011,7 @@
     }
    ],
    "why": [
-    "add numberline: from 20 add 10 then 5 to a ? at 35",
+    "add numberline: from 20 add 5 then 10 to a ? at 35",
     "add partwhole: 20 and 15 make ? (35)"
    ],
    "by": "helper"
@@ -10914,7 +10914,7 @@
    "src": "tools",
    "ctx": [
     "In this problem Ahmed gets more money.",
-    "Add the riyals, then the dirhams"
+    "Add the dirhams, then the riyals"
    ],
    "old": [
     {
@@ -29161,7 +29161,7 @@
     }
    ],
    "why": [
-    "add numberline: jump 10 then 5 more to 15 dh",
+    "add numberline: jump 5 then 10 more to 15 dh",
     "add tenframe: 10 and 5 more in two colours = 15"
    ],
    "by": "helper"
@@ -40650,7 +40650,7 @@
     }
    ],
    "why": [
-    "add datatable L | mL: 2 + 4 L, 300 + 200 mL",
+    "add datatable L | mL: 300 + 200 mL, 2 + 4 L",
     "add barmodel: whole ?"
    ],
    "by": "helper"
@@ -41406,7 +41406,7 @@
    "src": "tools",
    "ctx": [
     "In this problem we find the difference in kg and g.",
-    "Subtract the kilograms, then the grams."
+    "Subtract the grams, then the kilograms."
    ],
    "old": [
     {
@@ -41646,7 +41646,7 @@
    "src": "tools",
    "ctx": [
     "In this problem we add kg and g.",
-    "Add the kilograms, then the grams."
+    "Add the grams, then the kilograms."
    ],
    "old": [
     {
@@ -41726,7 +41726,7 @@
    "src": "tools",
    "ctx": [
     "In this problem we subtract kg and g.",
-    "Subtract the kilograms, then the grams."
+    "Subtract the grams, then the kilograms."
    ],
    "old": [
     {
@@ -65894,7 +65894,7 @@
    ],
    "why": [
     "add base10: take away 1 ten and 5 ones from 45 (Tier 2-3)",
-    "add numberline: back 10 to 35, back 5 to 30"
+    "add numberline: back 5 to 40, back 10 to 30"
    ],
    "by": "helper"
   },
@@ -93029,7 +93029,7 @@
    "src": "best",
    "ctx": [
     "In this problem we count back.",
-    "Take away the riyals, then the dirhams"
+    "Take away the dirhams, then the riyals"
    ],
    "old": [
     {
@@ -106498,7 +106498,7 @@
    "src": "tools",
    "ctx": [
     "In this box we add 2 amounts of money.",
-    "Add the hundreds, then the rest"
+    "Add the tens and ones, then the hundreds"
    ],
    "old": [
     {
@@ -128272,7 +128272,7 @@
     }
    ],
    "why": [
-    "add numberline: jump 4,000 then 800 to ? (4,800 m)"
+    "add numberline: jump 800 then 4,000 to ? (4,800 m)"
    ],
    "by": "helper"
   },
@@ -128491,7 +128491,7 @@
     }
    ],
    "why": [
-    "add numberline: jump 2,000 then 400 to ? (2,400 m)",
+    "add numberline: jump 400 then 2,000 to ? (2,400 m)",
     "add convert: 1 km and 2 km in m (2 km = 2,000 m first)"
    ],
    "by": "helper"
@@ -168268,7 +168268,7 @@
     },
     {
      "k": "barbuilder",
-     "story": "There are 15,600 people at a concert. 9,050 are adults. The rest are children. Find how many more adults than children.",
+     "story": "There are 15,600 people at a soccer match. 9,050 are adults. The rest are children. Find how many more adults than children.",
      "target": {
       "mode": "partwhole",
       "whole": 15600,
@@ -168291,7 +168291,7 @@
     },
     {
      "k": "barbuilder",
-     "story": "There are 15,600 people at a concert. 9,050 are adults. The rest are children. Find how many more adults than children.",
+     "story": "There are 15,600 people at a soccer match. 9,050 are adults. The rest are children. Find how many more adults than children.",
      "target": {
       "mode": "partwhole",
       "whole": 15600,
@@ -171521,7 +171521,7 @@
     },
     {
      "k": "barbuilder",
-     "story": "Lily has QR 28. That is 4 times as much as Saad has. How much does Saad have?",
+     "story": "Huda has QR 28. That is 4 times as much as Saad has. How much does Saad have?",
      "target": {
       "mode": "share",
       "total": 28,
@@ -171544,7 +171544,7 @@
     },
     {
      "k": "barbuilder",
-     "story": "Lily has QR 28. That is 4 times as much as Saad has. How much does Saad have?",
+     "story": "Huda has QR 28. That is 4 times as much as Saad has. How much does Saad have?",
      "target": {
       "mode": "share",
       "total": 28,

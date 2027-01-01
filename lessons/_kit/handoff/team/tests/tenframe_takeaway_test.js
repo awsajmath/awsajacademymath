@@ -2,6 +2,8 @@
 // through 10 when it crosses the ten (split the number, number bond), and the last step lands on the answer.
 //   python3 -m http.server PORT (repo root), then: node lessons/_kit/handoff/team/tests/tenframe_takeaway_test.js PORT
 'use strict';
+require('./teacher_view.js');
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8991);
@@ -22,7 +24,7 @@ const CASES = [
   for (const [text, ans, ex, cfg, left, gone, n, bond] of CASES) {
     const r = await p.evaluate(([text, ans, ex, cfg]) => {
       const d = window.AwsajTK.defs.tenframe, S0 = d.init(Object.assign({ k: 'tenframe' }, cfg)); S0.col = {};
-      const plan = d.demo({ start: JSON.stringify(S0) }, { text, ans: [ans], ex });
+      const plan = d.demo({ start: JSON.stringify(S0), s: S0, def: d, key: d.key, loaded: Object.assign({ k: 'tenframe' }, cfg) }, { text, ans: [ans], ex });
       if (!plan) return null;
       const S = JSON.parse(JSON.stringify(S0)); plan.steps.forEach(st => st.run(S));
       return { n: plan.steps.length, left: S.f.filter(Boolean).length, gone: Object.keys(S.gone || {}).length, last: plan.steps[plan.steps.length - 1].say.replace(/<[^>]+>/g, ' '),

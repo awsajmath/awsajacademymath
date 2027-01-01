@@ -2,11 +2,11 @@
  "slug": "g5-square-and-cube-numbers",
  "scripts": {
   "bf064635b7": "7 sevens is / *5 sevens* and 2 sevens. | [35] + [14] = [49]. / 7 × 7 = [49].",
-  "788bdb8f50": "I multiply 2 numbers, / then the answer / by the *third*. | 3 × 4 = [12]. / [12] × 2 = [24].",
+  "788bdb8f50": "I multiply 2 numbers, / then the answer / by the *third*. | 3 × 4 = [12]. / [12] × 2 = [24]. / 3 × 4 × 2 = [24].",
   "b84b7afaac": "A *prime number* / has exactly 2 factors: / 1 and itself. | 9 = 3 × 3. / 15 = 3 × 5. / [13] is prime.",
-  "d218434483": "I multiply *each part*, / then add. | 1,000 × 4 = [4,000]. / 250 × 4 = [1,000]. / [4,000] + [1,000] = [5,000].",
+  "d218434483": "I multiply *each part*, / then add. | 1,000 × 4 = [4,000]. / 250 × 4 = [1,000]. / [4,000] + [1,000] = [5,000]. / 1,250 × 4 = [5,000].",
   "e1edd44f34": "4 rows of 4 / make a *square*. | 4 × 4 = [16].",
-  "94326928b2": "I multiply 2 numbers, / then the answer / by the *third*. | 2 × 2 = [4]. / [4] × 2 = [8].",
+  "94326928b2": "I multiply 2 numbers, / then the answer / by the *third*. | 2 × 2 = [4]. / [4] × 2 = [8]. / 2 × 2 × 2 = [8].",
   "cc79af59b8": "*Multiply* is equal groups. / 3 rows of 4. | 3 × 4 = [12].",
   "5a112d2e54": "*Squared*: a number × itself. / *Cubed*: × itself again. | 2 cubed is / 2 × 2 × 2 = [8].",
   "fadffce459": "4 *squared* is / 4 × 4: / 4 rows of 4. | 4 × 4 = [16]. / 4 squared is [16].",
@@ -27,6 +27,12 @@
   "310019770f": "To *square*, multiply by itself. / To *cube*, do it again. | 8 squared is [64]. / 6 cubed is [216].",
   "9222f8ca26": "4 *squared* is 4 × 4, / [not] 4 × 2. | 4 × 4 = [16]. / It is [false].",
   "b7580ea884": "9 *squared* means 9 × 9. | 9 × 9 = [81]. / 81 is a square number.",
-  "9c6a76b9d7": "First I find each *value*. | 5² is [25] and 3³ is [27]. / 1² and 1³ are both [1]."
+  "9c6a76b9d7": "First I find each *value*. | 5² is [25] and 3³ is [27]. / 1² and 1³ are both [1].",
+  "f5c041ee3e": "A *square number* / makes a full square. | 3 rows of 3 is 9. / 9 [is] a square number. / I say [Yes].",
+  "9a21ae4446": "Find each square first. / Then add. | [6]² + [3]² = [45]",
+  "aa98df0f84": "Find 2³ and 4³ first. | The numbers are 3, / 4, 5, 6 and [7].",
+  "e74abce846": "3 × 3 × 3: *3 times* the same number. / I write [3³]. | 3 cubed is [27].",
+  "c9246b317d": "I find each number *first*. / 9 is [greater than] 8. | 16 is [less than] 27.",
+  "6ebc99cb52": "I *count* the same numbers. / 3 nines: [9³]. | 2 twelves: [12²]."
  }
 }

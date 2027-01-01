@@ -246,7 +246,7 @@ L["warm4_guides"] = [
          tools=[{"k": "equalgroups", "groups": 7, "each": 5}],
          support=dict(concrete=["Make 7 towers of 5 cubes.", "Count in 5s."], visual=["Draw 7 jumps of 5 on a number line.", "Read the end: 35."], say="“7 groups of 5.”",
                       tools=[{"k": "numberline", "from": 0, "to": 35, "step": 5, "labels": "all", "jumps": [[5 * i, 5 * i + 5, "5"] for i in range(7)]}])),
-    _G26(intro="In this box we subtract 47 from 92.", steps=["Take away 40: 52.", "Take away 2: 50.", "Take away 5: 45."], point="We take 47 in parts so each jump is easy; stopping at 50 avoids an exchange.",
+    _G26(intro="In this box we subtract 47 from 92.", steps=["Take away 40: 52.", "Take away 2: 50.", "Take away 5: 45."], point="We take 47 in parts so each jump is easy; stopping at 90 avoids an exchange.",
          ell="Frame: “92 take away 47 is ___.”", tier2="Base 10: exchange 1 ten for 10 ones.", watch="Writing 55 (7 − 2). Response: “Can we take 7 from 2? Exchange.”",
          tools=[{"k": "numberline", "from": 40, "to": 95, "step": 5, "labels": "all", "jumps": [[92, 52, "−40"], [52, 50, "−2"], [50, 45, "−5"]]}],
          support=dict(concrete=["Make 92 with 9 rods, 2 cubes.", "Swap 1 rod for 10 cubes.", "Take away 4 rods and 7 cubes: 45."], visual=["Draw a number line.", "Jump back 40, 2, then 5."],

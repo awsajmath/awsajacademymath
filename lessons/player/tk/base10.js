@@ -46,7 +46,7 @@
   const cell = (s, r, e) => (s.r[r] && s.r[r][e]) || [];
   const N = (s, r, e) => cell(s, r, e).length;
   // the moves in Try it (TK.hand in pvchart.js): a column's blocks as counts
-  const BA = { keys: S => S.pm || S.hv ? null : (S.bU != null || S.op !== 'show' ? [0, 1] : [0]).flatMap(r => exps(S).map(e => r + ':' + e)), n: (S, k) => N(S, +k[0], +k.slice(2)), row: k => +k[0], p: k => +k.slice(2), key: (r, e) => r + ':' + e,
+  const BA = { keys: S => S.pm || S.hv || S.tl ? null : (S.bU != null || S.op !== 'show' ? [0, 1] : [0]).flatMap(r => exps(S).map(e => r + ':' + e)), n: (S, k) => N(S, +k[0], +k.slice(2)), row: k => +k[0], p: k => +k.slice(2), key: (r, e) => r + ':' + e,
     set: (S, k, v) => { const r = +k[0], e = +k.slice(2), c = (S.r[r][e] || []).slice(0, v); while (c.length < v) c.push(S.nid++); S.r[r][e] = c; } };
   const hand = ctx => TK.hand && TK.hand.on(ctx), NF = (s, r, e) => Math.max(N(s, r, e), (s.tm && s.tm.fit && s.tm.fit[r + ':' + e]) || 0);
   const rowU = (s, r) => exps(s).reduce((a, e) => a + N(s, r, e) * Math.pow(10, e - s.lo), 0);       // in units of 10^lo
@@ -172,11 +172,11 @@
      true to scale, so a small cube is U, a rod 10 U long, a flat 10 x 10 U and a big cube's front face one flat; the blocks
      of a column are laid out in rows and grids (never piled on top of each other), so each one can be counted. In decimal
      mode the same blocks are re-valued (a flat is 1 whole, a rod a tenth, a cube a hundredth: one square of the flat). */
-  const U = 24, GAP = 12, FG = 24, BD = 4 * U, SD = BD / 10, PB = 12;  // cube, gap between cubes and rods, gap between flats / big cubes, big cube depth, small block depth (one cube deep, the same slant), cell padding
+  const U = 24, GAP = 12, FG = 24, BD = 4 * U, SD = 0, PB = 12;  // cube, gap between cubes and rods, gap between flats / big cubes, big cube depth, small block depth (none: flat since 26 Dec), cell padding
   // GUT: the + / − beside a second row; FC / TC: flats / big cubes in a row (chosen for the room); TS: the text scale, so
   // headings, digit boxes and the written column stay readable when the blocks are drawn small
   let GUT = 64, FC = 2, TC = 1, TS = 1, HEAD = 52, DIG = 66, CW = 50; const PAD = 12;
-  // a block's box takes its front face and its depth (the top and side faces, Tim 21 Dec: the old solid look is back)
+  // a block's box takes its front face (flat blocks, Tim 26 Dec); a big cube also its depth
   const UD = U + SD, RH = 10 * U + SD, side = k => k === 3 ? 10 * U + BD : 10 * U + SD;
   function blockWH(k, n) {                                // the width and height the blocks of one cell need
     n = Math.max(n, 1);
@@ -245,25 +245,24 @@
     return { r, e };
   };
 
-  /* ---------------- drawing: the old solid look (Tim, 21 Dec: "I like the old blocks, the new set-up"): strong fills, a
-     crisp grid in the block's dark edge colour (one square = one small cube), a front face square-on and a slanted top
-     (lighter) and side (darker) face, the grid carried over them; a thick dark outline on top. Every block is drawn the same
-     way, its depth one cube (a big cube's depth ten cubes), so the scale stays true */
-  function blockSVG(s, k, b, id, cls) {
-    const [x, y, w, h] = b, c = s.col[id], st = c ? ` style="fill:${esc(c)}"` : '', d = k >= 3 ? BD : SD, fw = w - d, fh = h - d, fy = y + d;
-    const top = `M${x} ${fy}L${x + d} ${y}H${x + fw + d}L${x + fw} ${fy}Z`, sd = `M${x + fw} ${fy}L${x + fw + d} ${y}V${y + fh}L${x + fw} ${fy + fh}Z`;
-    let g = `<rect class="b10-hit" x="${x - 5}" y="${y - 5}" width="${w + 10}" height="${h + 10}"/>` +
-      `<path class="b10-b top" d="${top}"${st}/><path class="b10-b side" d="${sd}"${st}/><path class="b10-shade t" d="${top}"/><path class="b10-shade s" d="${sd}"/>` +
-      `<rect class="b10-b front" x="${x}" y="${fy}" width="${fw}" height="${fh}"${st}/>`;
-    let p = '';
-    // a column line runs up the front and on over the top; a row line across the front and on over the side
-    if (k >= 2) for (let j = 1; j < 10; j++) p += `M${x + j * U} ${fy + fh}V${fy}l${d} ${-d}`;
-    if (k >= 1) for (let j = 1; j < 10; j++) p += `M${x} ${fy + j * U}h${fw}l${d} ${-d}`;
-    if (k >= 3) for (let j = 1; j < 10; j++) { const q = d * j / 10; p += `M${x + q} ${fy - q}h${fw}v${fh}`; }   // the big cube's depth, ten layers on its top and side
+  /* ---------------- drawing: flat blocks (Tim, 26 Dec, base-ten-look/4-rod-styles, style 1: "the ones on the left look a bit
+     better", the same as the slide's): strong fills, a thin grid in the block's dark edge colour (one square = one small cube),
+     a dark outline. Only the big cube keeps its slanted top and side face, else it looks like a flat. u = the side of a small
+     cube; lie: a rod lying down */
+  function blockG(k, x, y, u, o = {}) {
+    const f = v => Math.round(v * 100) / 100, st = o.c ? ` style="fill:${esc(o.c)}"` : '', d = k >= 3 ? u * BD / U : 0, w = (k >= 2 || (k === 1 && o.lie) ? 10 : 1) * u, h = (k >= 2 || (k === 1 && !o.lie) ? 10 : 1) * u, Y = y + d;
+    const top = `M${f(x)} ${f(Y)}L${f(x + d)} ${f(y)}H${f(x + w + d)}L${f(x + w)} ${f(Y)}Z`, sd = `M${f(x + w)} ${f(Y)}L${f(x + w + d)} ${f(y)}V${f(y + h)}L${f(x + w)} ${f(Y + h)}Z`;
+    let g = o.hit ? `<rect class="b10-hit" x="${x - 5}" y="${y - 5}" width="${w + d + 10}" height="${h + d + 10}"/>` : '';
+    if (d) g += `<path class="b10-b top" d="${top}"${st}/><path class="b10-b side" d="${sd}"${st}/><path class="b10-shade t" d="${top}"/><path class="b10-shade s" d="${sd}"/>`;
+    g += `<rect class="b10-b front" x="${f(x)}" y="${f(Y)}" width="${f(w)}" height="${f(h)}"${st}/>`;
+    let p = ''; const up = d ? `l${f(d)} ${f(-d)}` : '';
+    if (w > u) for (let j = 1; j < 10; j++) p += `M${f(x + j * u)} ${f(Y + h)}V${f(Y)}${up}`;
+    if (h > u) for (let j = 1; j < 10; j++) p += `M${f(x)} ${f(Y + j * u)}h${f(w)}${up}`;
+    if (d) for (let j = 1; j < 10; j++) { const q = d * j / 10; p += `M${f(x + q)} ${f(Y - q)}h${f(w)}v${f(h)}`; }   // the big cube's depth, ten layers on its top and side
     if (p) g += `<path class="b10-gl" d="${p}"/>`;
-    g += `<path class="b10-o" d="${top}${sd}M${x} ${fy}h${fw}v${fh}h${-fw}Z"/>`;
-    return `<g class="b10-p k${clamp(k, 0, 3)}${cls}" data-p="${id}">${g}</g>`;
+    return g + `<path class="b10-o" d="${d ? top + sd : ''}M${f(x)} ${f(Y)}h${f(w)}v${f(h)}h${f(-w)}Z"/>`;
   }
+  const blockSVG = (s, k, b, id, cls) => `<g class="b10-p k${clamp(k, 0, 3)}${cls}" data-p="${id}">${blockG(clamp(k, 0, 3), b[0], b[1], U, { c: s.col[id], hit: 1 })}</g>`;
   // a flat block for the equal groups picture: k 0 small cube, 1 rod, 2 flat; u the side of a small cube
   function flatBlock(k, x, y, u, [w, h]) {
     let p = ''; if (k >= 1) for (let j = 1; j < 10; j++) p += `M${x} ${y + j * u}h${w * u}`; if (k >= 2) for (let j = 1; j < 10; j++) p += `M${x + j * u} ${y}v${h * u}`;
@@ -300,8 +299,8 @@
   const SHORT = { 3: 'Th', 2: 'H', 1: 'T', 0: 'O' };
   function heading(s, G, e) {
     const nm = PL[e][0], w = G.cw[e] - 10, fs = 26 * TS, fit = W1.fitSize(nm, w, fs), k = clamp(si(s, e), 0, 3), cx = G.x[e] + G.cw[e] / 2;
-    const t = fit >= fs * 0.8 || SHORT[e] == null ? T(cx, HEAD * 0.42, nm, fit, 't-ink') : T(cx, HEAD * 0.42, SHORT[e], fs * 1.15, 't-ink');
-    return t + `<rect class="b10-hb k${k}" x="${cx - 22 * TS}" y="${HEAD * 0.8}" width="${44 * TS}" height="${6 * TS}" rx="${3 * TS}"/>`;
+    const full = fit >= fs * 0.8 || SHORT[e] == null, f = full ? fit : fs * 1.05, t = full ? nm : SHORT[e], pw = Math.min(G.cw[e] - 2, t.length * f * 0.6 + 16 * TS);
+    return `<rect class="b10-hp k${k}" x="${cx - pw / 2}" y="${HEAD * 0.06}" width="${pw}" height="${HEAD * 0.76}" rx="${8 * TS}"/>` + T(cx, HEAD * 0.45, t, f, 'b10-ht');
   }
   function render(ctx) {
     const { s } = ctx;
@@ -371,6 +370,163 @@
     return { svg: `<svg viewBox="0 0 ${Wd} ${H}" xmlns="${NS}" role="img" style="${lineW(ctx, { W: Wd, H })}" aria-label="${esc(fmt(h * 100))} and ${esc(fmt(t * 10))}${st >= 3 ? ' make ' + esc(fmt(v)) : ''}">${g}</svg>`, G };
   }
 
+  /* ---------------- the sum on 3 rows (Tim, 26 Dec, base-ten-look, layout A): both numbers stay on the picture and the
+     answer has its own row under the line. + : each place's blocks are copied down, 10 of them exchange for 1 of the next
+     place; − : the blocks taken away leave the top row for the dashed places of the second row, the ones left are copied down.
+     The place a step works on is wide with big blocks, the others wait beside it; the last step shows it all.
+     Only a picture of the state: the moves (nextStep, TK.hand) still work on s.r, and what each row shows is read back from it.
+     Units are screen pixels. sumView -> { it: { id: item }, sig, at, piece }; sumDraw moves the items from the last picture
+     to the new one (id by id), so every press of Next step moves by itself. */
+  const sumOn = ctx => { const s = ctx.s, p = ctx.dplan; return !!(p && p.sum && !p.sheetOwn && s && s.op === p.sum && s.bU != null && ctx.stp && ctx.stp.demo && (ctx.mode === 'show' || ctx.tr)); };
+  const digAt = (s, u, e) => Math.floor(u / Math.pow(10, e - s.lo) + 1e-6) % 10;
+  // the step on show: k, its places (null: the whole sum), what is still asked
+  function sumNow(ctx) {
+    const st = ctx.stp, tr = ctx.tr, L = ctx.dplan.steps, k = clamp(tr ? tr.k : st.ask ? st.i : st.i - 1, 0, L.length - 1), x = L[k], open = tr ? !tr.done && !tr.read : !!st.ask;
+    return { k, x, z: x.e == null ? null : x.x ? [x.e, x.e + 1] : [x.e], open, last: k === L.length - 1 };
+  }
+  // the ways to lay a place's blocks: how many in a line (lie: rods lying down)
+  const LAY = [[{ p: 5 }, { p: 10 }], [{ p: 1, lie: 1 }, { p: 2, lie: 1 }, { p: 3, lie: 1 }, { p: 5 }, { p: 10 }], [1, 2, 3, 4, 5].map(p => ({ p })), [1, 2, 3, 4, 5].map(p => ({ p }))];
+  const dimK = (k, o) => k === 0 ? [1, 1] : k === 1 ? (o.lie ? [10, 1] : [1, 10]) : k === 2 ? [10, 10] : [10 + BD / U, 10 + BD / U];
+  const gapY = (k, u) => k === 0 ? Math.max(2, u * 0.24) : k === 1 ? Math.max(2, u * 0.28) : Math.max(4, u * 0.6);
+  const gapX = (k, o, u) => k === 1 && o.lie ? Math.max(4, u * 0.55) : gapY(k, u);
+  const wide = (k, o, n, u) => { const m = Math.min(o.p, Math.max(1, ...n)); return m * dimK(k, o)[0] * u + (m - 1) * gapX(k, o, u); };
+  const tall = (k, o, n, u) => { const l = Math.ceil(n / o.p); return l ? l * dimK(k, o)[1] * u + (l - 1) * gapY(k, u) : 0; };
+  // More than 9 cubes in a wide place: 10 in a row, so 12 reads as 1 ten and 2 ones.
+  // the biggest small cube with which these places fit side by side (cols: [{ k, n: [3 counts] }])
+  function laySum(cols, w, h, pad, dw, max, r0) {
+    let best = null; const ch = [];
+    const opts = cols.map(c => { const m = Math.max(1, ...c.n), L = c.k === 0 && m > 9 && cols.length === 1 && w > 330 ? [{ p: 10 }] : LAY[c.k], up = L.filter(o => !o.lie && o.p >= m)[0]; return L.filter(o => o.lie ? o.p <= Math.max(1, m) : o.p < m || o === up); });
+    const room = u => { const cw = cols.map((c, i) => wide(c.k, ch[i], c.n, u) + 2 * pad + dw); if (cw.reduce((a, x) => a + x, 0) > w) return null; const rh = [0, 1, 2].map(r => Math.max(h * 0.17, r ? 0 : r0, ...cols.map((c, i) => tall(c.k, ch[i], c.n[r], u) + 2 * pad))); return rh[0] + rh[1] + rh[2] > h ? null : { cw, rh }; };
+    (function pick(i) {
+      if (i < cols.length) return opts[i].forEach(o => { ch[i] = o; pick(i + 1); });
+      let a = best ? best.u * 1.02 : 0.2, b = max; if (!room(a)) return;
+      if (room(b)) a = b; else for (let j = 0; j < 9; j++) { const m = (a + b) / 2; if (room(m)) a = m; else b = m; }
+      best = Object.assign({ u: a, ch: ch.slice() }, room(a));
+    })(0);
+    return best;
+  }
+  function sumView(ctx) {
+    const s = ctx.s, now = sumNow(ctx), add = s.op === '+', E = exps(s), rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, ok = rm.w > 40 && rm.h > 40;
+    const W = ok ? rm.w : 639, H = ok ? rm.h : 253, z = clamp(Math.min(Math.max(W / 639, Math.min(0.66, W / 430)), H / 253), 0.42, 2), tm = s.tm && hand(ctx) ? s.tm : null, z0 = now.z ? Math.min(...now.z) : null;
+    /* what each row shows, place by place from the ones */
+    const P = {}; let cin = 0;
+    exps(s).slice().reverse().forEach(e => {
+      const a = digAt(s, s.aU, e), b = digAt(s, s.bU, e), n0 = N(s, 0, e), n1 = N(s, 1, e), putting = tm && tm.t === 'add';
+      // no blocks in the second row: this place has no step, its blocks come down when the steps have passed it
+      const passed = !b && !putting && (now.z ? e < z0 || (add && now.x.x && e === now.x.e) : now.last), did = !putting && ((b > 0 && !n1) || passed);
+      const o = P[e] = { did, a: [], b: [], c: [], x: [], old: null, dig: ['', '', ''] };
+      if (add) {
+        const total = did ? a + b + cin : 0, off = did ? Math.max(0, total - n0) : 0, na = did ? a : putting ? n0 : Math.min(a, n0);
+        for (let i = 0; i < na; i++) o.a.push({ id: `a${e}_${i}` });
+        for (let i = 0; i < (did ? b : n1); i++) o.b.push({ id: `b${e}_${i}` });
+        const src = i => i < cin ? null : i < cin + a ? `a${e}_${i - cin}` : `b${e}_${i - cin - a}`;
+        for (let i = 0; i < (did ? total : cin); i++) (i < off ? o.x : o.c).push({ id: `c${e}_${i}`, src: did ? src(i) : null, to: i < off ? [`c${e + 1}_${Math.floor(i / 10)}`, i % 10] : null, nw: i < cin && now.x.x && !now.open && e === now.x.e + 1 });
+        o.dig = [String(a), String(b), did ? String(total - off) : '']; cin = Math.floor(off / 10);
+      } else {
+        const n = did ? n0 + b : n0;
+        for (let i = 0; i < n; i++) o.a.push({ id: `a${e}_${i}`, left: did && i >= n - b, nw: now.x.x && !now.open && e === now.x.e && i >= n - 10, up: i >= n - 10 ? [`a${e + 1}_`, i - n + 10] : null });
+        for (let i = 0; i < b; i++) o.b.push(did ? { id: `b${e}_${i}`, src: `a${e}_${n - b + i}` } : { id: `g${e}_${i}`, out: 1 });
+        if (did) for (let i = 0; i < n0; i++) o.c.push({ id: `c${e}_${i}`, src: `a${e}_${i}` });
+        o.dig = [String(n), String(b), did ? String(n0) : '']; if (n !== a) o.old = String(a);
+      }
+      if (now.open && now.z && !now.x.x && now.z.includes(e)) o.dig[2] = '?';
+      const lead = (D, u) => { if (e > 0 && u < Math.pow(10, e - s.lo)) return ''; return D; };      // no 0 in front of a number
+      o.dig[1] = lead(o.dig[1], s.bU); if (o.dig[2] === '0' && !now.z) o.dig[2] = lead('0', ansU(s)); if (o.dig[0] === '0' && !o.old) o.dig[0] = lead('0', s.aU);
+      if (putting) [0, 1].forEach(r => { if (r + ':' + e in tm.to) o.dig[r] = ''; });
+      // room for the most blocks this step will hold, so nothing changes size between the question and the answer
+      o.n = [o.a.length, o.b.length, Math.max(o.c.length, now.open && now.z && !now.x.x && now.z.includes(e) ? (add ? a + b + (o.c.length || 0) : n0 - b) : 0)];
+      if (tm && tm.fit) [0, 1].forEach(r => { o.n[r] = Math.max(o.n[r], tm.fit[r + ':' + e] || 0); });
+    });
+    /* the room of each place and row */
+    const lab = [fmtU(s, s.aU), fmtU(s, s.bU), now.last ? (now.open ? '?' : fmtU(s, ansU(s))) : ''], LF = 28 * z, wT = (t, f) => String(t).replace(/[.,]/g, '').length * f * 0.64 + (String(t).match(/[.,]/g) || []).length * f * 0.28;
+    const LW = Math.min(W * 0.24, Math.max(...lab.concat(fmtU(s, ansU(s))).map(t => wT(t, LF))) + 34 * z), lf = Math.min(LF, LF * (LW - 32 * z) / Math.max(1, ...lab.map(t => wT(t, LF))));
+    const act = now.z ? E.filter(e => now.z.includes(e)) : E, gc = 4 * z, gr = 7 * z, hd = 26 * z, sw = now.z ? Math.min((E.some(e => !act.includes(e) && PL[e][0].length > 8) ? 82 : 68) * z, W * 0.36 / Math.max(1, E.length - act.length)) : 0, pad = 7 * z, plus = tm && tm.t === 'add', dw = plus ? 60 * z : (Math.max(...act.map(e => Math.max(...P[e].dig.map(d => d.length), P[e].n[2] > 9 ? 2 : 1))) > 1 ? 1.35 : 1) * (now.z ? 40 : act.length > 2 ? 29 : 36) * z;
+    const w = W - LW - 3 - gc * (E.length - 1) - sw * (E.length - act.length), h = H - hd - 2 * gr - 3, C = e => ({ k: clamp(si(s, e), 0, 3), n: P[e].n });
+    const F = laySum(act.map(C), w, h, pad, dw, 34 * z, act.some(e => P[e].old) ? 54 * z : 0) || { u: 1, ch: act.map(e => LAY[C(e).k][0]), cw: act.map(() => w / act.length), rh: [h / 3, h / 3, h / 3] };
+    const spareW = (w - F.cw.reduce((a, x) => a + x, 0)) / act.length, spareH = (h - F.rh[0] - F.rh[1] - F.rh[2]) / 3, rh = F.rh.map(x => x + spareH), y = [hd, hd + rh[0] + gr / 2, hd + rh[0] + rh[1] + gr * 1.7];
+    const it = {}, at = {}, pos = {}; let x = LW;
+    const text = (id, X, Y, f, t, cls, o = 1, old) => { if (t !== '') it['t' + id] = { q: 't', x: X, y: Y, f, t: String(t), cls, o, old }; };
+    E.forEach(e => {
+      const on = act.includes(e), i = act.indexOf(e), k = C(e).k, o = P[e], cw = on ? F.cw[i] + spareW : sw, dim = on ? 1 : 0.34;
+      let u, lay; if (on) { u = F.u; lay = F.ch[i]; } else {
+        const best = LAY[k].map(q => { let a = 9 * z; while (a > 0.3 && (wide(k, q, o.n, a) > sw - (o.dig.some(d => d.length > 1) ? 33 : 24) * z || o.n.some((n, r) => tall(k, q, n, a) > rh[r] - 8 * z))) a -= 0.1; return { a, q }; }).sort((p, q) => q.a - p.a)[0]; u = best.a; lay = best.q; }
+      const hf0 = (on ? 18 : 14) * z, fitH = t => Math.min(hf0, (cw - 10 * z) / (t.length * 0.6)), nm = fitH(PL[e][0]) < Math.min(9, hf0) && SHORT[e] ? SHORT[e] : PL[e][0], hf = fitH(nm), hw = Math.min(cw, nm.length * hf * 0.6 + 14 * z);
+      it['1h' + e] = { q: 'r', x: x + (cw - hw) / 2, y: 1, w: hw, h: hd - 5 * z, rx: 7 * z, cls: `b10-hp k${k}`, o: on ? 1 : 0.55 };
+      text('h' + e, x + cw / 2, (hd - 5 * z) / 2 + 1, hf, nm, 'b10-ht', on ? 1 : 0.65);
+      [o.a, o.b, o.c].forEach((L, r) => {
+        it['0' + r + '_' + e] = { q: 'r', x, y: y[r], w: cw, h: rh[r], cls: `b10-sc${r === 2 ? ' ans' : ` k${k}${now.z && on ? ' z' : ''}`}`, z: now.z && on && r < 2 ? e : null, o: 1 }; at[r + ':' + e] = [x, y[r], cw, rh[r]];
+        const [bw, bh] = dimK(k, lay), gx = gapX(k, lay, u), gy = gapY(k, u), X0 = x + pad + (on ? 2 * z : 0), Y0 = y[r] + (rh[r] - tall(k, lay, o.n[r], u)) / 2;
+        const put = j => [X0 + (j % lay.p) * (bw * u + gx), Y0 + Math.floor(j / lay.p) * (bh * u + gy), bw * u, bh * u]; pos[r + ':' + e] = put;
+        L.forEach((b, j) => { const q = put(j); it['b' + b.id] = Object.assign({ q: 'b', k, x: q[0], y: q[1], u, lie: lay.lie ? 1 : 0, o: dim }, b); });
+        const f = (on ? (now.z ? 31 : 23) : 13) * z, D = o.dig[r], old = r === 0 && on && o.old, dx = x + cw - (on ? 8 : 5) * z - wT(D || '0', f) / 2, cy = y[r] + rh[r] / 2 + (old ? 8 * z : 0);
+        text(`d${r}_${e}`, dx, cy, f, D, r === 2 ? 'b10-anst' : 't-ink', on ? 1 : 0.5);
+        if (old) text(`o${e}`, dx, cy - f * 0.5 - 10 * z, 17 * z, o.old, 't-muted', 1, 1);
+        if (e === 0 && s.lo < 0 && D !== '') it[`p${r}`] = { q: 'c', x: x + cw + gc / 2, y: cy + f * 0.3, w: (on ? 4.5 : 3) * z, o: 1 };
+      });
+      // 10 exchanged for 1: where each of the 10 goes (the first picture still has them)
+      o.x.forEach(b => { it['b' + b.id] = { q: 'b', k, gone: 1, id: b.id, src: b.src, to: b.to, o: 0, x: 0, y: 0, u, lie: 0 }; });
+      x += cw + gc;
+    });
+    lab.forEach((t, r) => text('n' + r, LW - 8 * z - wT(t, lf) / 2, y[r] + rh[r] / 2, lf, t, r === 2 ? 'b10-anst' : 't-ink'));
+    text('sg', 11 * z, y[1] + rh[1] / 2, 28 * z, add ? '+' : '−', 't-ink');
+    it['1ln'] = { q: 'l', x: 2, y: y[2] - gr * 0.6, w: W - 4, o: 1 };
+    // the blocks of a place as TK.hand counts them (s.r, the top row): + after they are put together = the answer row, its first
+    // ten the last ten counted
+    const piece = (key, i) => { const r = +key[0], e = +key.slice(2), n = N(s, 0, e); if (add && r === 0 && P[e] && P[e].did) return pos['2:' + e](n >= 10 ? (i + 10) % n : i); return pos[key] ? pos[key](i) : null; };
+    const sig = [s.op, s.aU, s.bU].join(), say = `${lab[0]} ${add ? '+' : '−'} ${lab[1]}` + (now.last && !now.open ? ` = ${lab[2]}` : '');
+    return { it, at, piece, z, W, H, sum: sig, sig: [sig, now.k, now.open ? 1 : 0, JSON.stringify(s.r), tm ? JSON.stringify(tm.out) : ''].join('|'), say };
+  }
+  function sumItem(n) {
+    const f = v => Math.round(v * 100) / 100, op = n.o < 0.99 ? ` opacity="${f(n.o)}"` : '';
+    if (n.q === 'r') return `<rect class="${n.cls}"${n.z != null ? ` data-z="${n.z}"` : ''} x="${f(n.x)}" y="${f(n.y)}" width="${f(n.w)}" height="${f(n.h)}" rx="${f(n.rx || 10)}"${op}/>`;
+    if (n.q === 'l') return `<path class="b10-line" d="M${f(n.x)} ${f(n.y)}h${f(n.w)}"/>`;
+    if (n.q === 'c') return `<circle class="b10-dot" cx="${f(n.x)}" cy="${f(n.y)}" r="${f(n.w)}"/>`;
+    if (n.q === 't') return `<g${op}>` + T(f(n.x), f(n.y), n.t, f(n.f), n.cls) + (n.old ? `<path class="b10-old" d="M${f(n.x - n.f * 0.5)} ${f(n.y + n.f * 0.35)}l${f(n.f)} ${f(-n.f * 0.7)}"/>` : '') + '</g>';
+    return `<g class="b10-p k${n.k}${n.left ? ' left' : ''}${n.out ? ' out' : ''}${n.nw ? ' nw' : ''}" style="--b10-ow:${f(clamp(n.u * 0.13, 0.7, 2.4))}px;--b10-cw:${f(clamp(n.u * 0.13, 0.7, 2.4))}px;--b10-gw:${f(clamp(n.u * 0.07, 0.4, 1.3))}px"${op}>${blockG(n.k, n.x, n.y, n.u, { lie: n.lie })}</g>`;
+  }
+  // the picture t of the way from one view to the next: blocks move, a copied block starts on the one it is a copy of, 10
+  // exchanged for 1 close up into it, 1 broken into 10 comes apart; a new number is written at the end
+  function sumFrame(A, B, t) {
+    const a = A || {}, b = B, k = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2, out = [], rank = i => i[0] === '0' ? 0 : i[0] === '1' ? 1 : i[0] === 'b' ? 2 : 3;
+    // where cube i of the 10 in a bigger block is
+    const inside = (m, i, sm) => sm === 0 ? [m.x + (m.lie ? i * m.u : 0), m.y + (m.lie ? 0 : i * m.u)] : sm === 1 ? [m.x, m.y + i * m.u] : [m.x, m.y];
+    [...new Set(Object.keys(a).concat(Object.keys(b)))].sort((p, q) => rank(p) - rank(q)).forEach(id => {
+      let p = a[id], q = b[id]; if (t >= 1) { if (q && q.o > 0.01 && !q.gone) out.push(q); return; }
+      if (q && q.gone) {
+        if (p && p.gone) return; p = p || a['b' + q.src]; const d = b['b' + q.to[0]]; if (!p || !d) return; const [x, y] = inside(d, q.to[1], q.k); q = Object.assign({}, p, { x, y, u: d.u, lie: q.k === 1 ? 1 : 0, left: 0, out: 0 });
+      } else if (p && p.gone) { if (!q) return; p = null; }
+      if (!p) {
+        const src = q.src && a['b' + q.src], up = q.up && !src ? Object.keys(a).filter(i => i.startsWith('b' + q.up[0]) && !b[i] && !a[i].gone)[0] : null;
+        if (q.q === 'b' && Object.keys(b).some(i => b[i].gone && b[i].to[0] === q.id) && !(a['b' + q.id])) return;      // the 1 that 10 make: there when they have closed up
+        if (src) p = Object.assign({}, src, { o: q.o, left: 0 }); else if (up) { const m = a[up], [x, y] = inside(m, q.up[1], q.k); p = Object.assign({}, q, { x, y, u: m.u }); } else p = Object.assign({}, q, { o: 0 });
+      } else if (!q) { if (Object.keys(b).some(i => b[i].up && !a[i] && id.startsWith('b' + b[i].up[0]))) return; q = Object.assign({}, p, { o: 0 }); }
+      const n = Object.assign({}, q, { nw: 0 }); ['x', 'y', 'w', 'h', 'u', 'f', 'o'].forEach(m => { if (typeof q[m] === 'number' && typeof p[m] === 'number') n[m] = p[m] + (q[m] - p[m]) * k; });
+      if (n.q === 't' && p.t !== q.t) { n.t = p.t; if (t > 0.88) n.t = q.t; }
+      if (n.o > 0.01) out.push(n);
+    });
+    return out.map(sumItem).join('');
+  }
+  const still = () => !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+  const layer = ctx => ctx.v.box.querySelector('.b10-sum');
+  function endTween(ctx) { const w = ctx._tw; if (!w) return; ctx._tw = null; cancelAnimationFrame(w.raf); clearTimeout(w.tm); const g = layer(ctx); if (g && ctx._sv) g.innerHTML = sumFrame(null, ctx._sv.it, 1); w.ok(); }
+  function sumDraw(ctx) {
+    const V = sumView(ctx), was = ctx._sv, { v } = ctx; let w = ctx._tw;
+    if (w && w.sig === V.sig) { w.b = V.it; w.stop = false; }      // the same step in another room (its card grew): the move goes on there
+    else if (was && was.sig !== V.sig && was.sum === V.sum && !still()) {
+      if (w) { ctx._tw = null; cancelAnimationFrame(w.raf); clearTimeout(w.tm); w.ok(); }
+      const swap = Object.keys(V.it).some(i => V.it[i].gone && !(was.it[i] && was.it[i].gone)) || Object.keys(V.it).some(i => V.it[i].nw);
+      w = ctx._tw = { sig: V.sig, a: was.it, b: V.it, t0: performance.now(), ms: hand(ctx) ? 350 : swap ? 1500 : 1000 }; w.done = new Promise(r => { w.ok = r; });
+      const tick = () => { if (ctx._tw !== w) return; const t = (performance.now() - w.t0) / w.ms, g = layer(ctx); if (t >= 1 || w.stop || !g) return endTween(ctx); g.innerHTML = sumFrame(w.a, w.b, Math.max(0, t)); w.raf = requestAnimationFrame(tick); };
+      w.raf = requestAnimationFrame(tick); w.tm = setTimeout(() => { if (ctx._tw === w) endTween(ctx); }, w.ms + 500);
+    } else if (w) endTween(ctx);
+    ctx._sv = V; w = ctx._tw;
+    v.box.innerHTML = `<svg viewBox="0 0 ${V.W} ${V.H}" xmlns="${NS}" role="img" aria-label="Base-ten blocks: ${esc(V.say)}"><g class="b10-sum">${w ? sumFrame(w.a, w.b, Math.min(0.99, (performance.now() - w.t0) / w.ms)) : sumFrame(null, V.it, 1)}</g></svg>`;
+    size(ctx, V.W, V.H); ctx.s.fresh = [];
+    if (hand(ctx)) TK.hand.paint(ctx, BA, { piece: V.piece, plus: k => { const c = V.at[k], a = Math.min(50 * V.z, c[3] - 6); return [c[0] + c[2] - a - 5, c[1] + (c[3] - a) / 2, a, a]; } });
+  }
+  // the step's motion for the frame (Play steps waits for it): the move sumDraw has started
+  const sumAnim = ctx => { const w = ctx._tw; return w ? { ms: w.ms, done: w.done, stop: () => { w.stop = true; } } : null; };
+
   /* ---------------- Show me (M18, Tim 11 Dec): the problem's own numbers, one move a step, ones first, the answer last.
      + : make the numbers, add each place, exchange 10 for 1 when there are 10 or more; − : make the number, exchange
      1 for 10 when there are not enough, take away each place; one number: count each place (or put its blocks in);
@@ -386,10 +542,11 @@
   /* Show me (22 Dec: every place value kind, and every step moves): the sum (its missing part too), 2 numbers to compare,
      one question about one number (PV.placeRead: the same words as the place value chart and the arrow cards), what number? */
   function demo(ctx, P) {
+    if (ctx.start && ctx.loaded && ctx.loaded._p) return toldDemo(ctx, ctx.loaded._p);
     if (!ctx.start || !PV() || /missing digits?/i.test(String((P && P.text) || ''))) return null;      // the set-up has the missing digits filled in
     const pl = plan(ctx, P || {}); if (!pl) return null;
     { const S0 = JSON.parse(ctx.start), sum = pl.sum; TK.hand.counts(pl.steps, S0, BA, { ones: 'blocks', two: pl.cmp ? 'cmp' : sum, given: sum || pl.cmp ? undefined : PV().givenOf(P || {}, pl.v == null ? valOf(S0, S0.aU) : +String(pl.v).replace(/,/g, '')) }); }
-    return Object.assign(pl, { eq: pl.eq ? PV().fitRow(ctx, pl.eq) : null, steps: pl.steps.map((st, i) => Object.assign(st, { anim: st.pmAnim || moveBlocks(i) })) });
+    return Object.assign(pl, { eq: pl.eq ? PV().fitRow(ctx, pl.eq) : null, steps: pl.steps.map((st, i) => Object.assign(st, { anim: st.pmAnim || (pl.sum ? sumAnim : moveBlocks(i)) })) });
   }
   function plan(ctx, P) {
     const S0 = JSON.parse(ctx.start); S0.col = S0.col || {}; S0.rev = S0.rev || {};
@@ -403,7 +560,7 @@
     const has = (L, v) => L.some(x => near(x, v));
     const txt = String(P.text || '').replace(/(\d),(?=\d{3})/g, '$1'), inText = v => has(gives, v) || new RegExp(`${String(v).replace('.', '\\.')}(?![\\d]|\\.\\d)`).test(txt);
     // the place colours of the words: ones orange, tens green, hundreds purple (decimals: from the smallest place)
-    const pc = e => DK[e - S0.lo], sp = (e, x) => pc(e) ? SP(pc(e), x) : esc(String(x)), paint = () => {};
+    const pc = e => DK[e - S0.lo], sp = (e, x) => SP(`${pc(e) || 'p'} b10-w k${clamp(si(S0, e), 0, 3)}`, x), paint = () => {};
     if (S0.op === '+' || S0.op === '-') {
       if (B == null || S0.empty) return null;
       const R = +(S0.op === '+' ? A + B : A - B).toFixed(6); if (R < 0) return null;
@@ -420,8 +577,9 @@
         return { say: i ? st.say : `Make ${SP('y', PV().numTxt(A))} and ${SP('y', PV().numTxt(B))}.<br>${st.say}`, run: S => { S.lit = lit; exps(S).forEach(e => { S.rev['d0_' + e] = S.rev['d1_' + e] = true; }); }, hi: lit.flatMap(p => [`[data-cell="0:${p}"]`, `[data-cell="1:${p}"]`]) }; }) };
     }
     const K = PV().placeRead(P, A); if (K) { const p = placeDemo(S0, K); if (p) return p; }
-    // equal groups (84 ÷ 4, 23 × 4): blocks shared the biggest first, or put together (sharePlan in pvchart.js)
-    const z = K && K.kind === 'mul' ? PV().shareOf(P, A) : PV().groupsFor(P, A), zp = z && PV().sharePlan(z, 'blocks', 60); if (zp) { const an = zp.steps.map(x => x.anim); return { eq: zp.eq, steps: zp.steps.map((x, i) => Object.assign(x, { pmAnim: an[i] })) }; }
+    // equal groups (84 ÷ 4, 23 × 4): blocks shared the biggest first, or put together (sharePlan in pvchart.js); 5.2 × 4 = 20.8 has no
+    // block for its tens there (it stopped with an error, 27 Dec): tk/more/base10.js has it
+    const z = K && K.kind === 'mul' ? PV().shareOf(P, A) : PV().groupsFor(P, A), big = z && !Number.isInteger(z.a) && Math.max(z.a, z.q) >= 10, zp = z && !big && PV().sharePlan(z, 'blocks', 60); if (zp) { const an = zp.steps.map(x => x.anim); return { eq: zp.eq, steps: zp.steps.map((x, i) => Object.assign(x, { pmAnim: an[i] })) }; }
     const one = P.ex ? null : oneDemo(S0, A, ans, txt, inText, sp, P); if (one) return one;      // a sum in the problem, but the mat shows numbers
     const Km = PV().placeMore(P, A); return Km ? placeDemo(S0, Km) : null;
   }
@@ -523,8 +681,8 @@
           : `There are no ${PL[g][2]} to exchange.<br>Exchange 1 ${PL[f][1]} for 10 ${PL[g][2]}.`;
       }
       st.run();
-      const e = st.e, hi = st.x ? ['.b10-p.new', `[data-cell="0:${e}"]`] : [`[data-cell="0:${e}"]`, `[data-dig="${e}"]`];
-      steps.push({ say, hi, x: st.x, e, run: runOne });
+      const e = st.e;
+      steps.push({ say, hi: [`[data-z="${e}"]`].concat(st.x ? `[data-z="${e + 1}"]` : [], `[data-dig="${e}"]`), x: st.x, e, run: runOne });
     }
     if (!near(valOf(X, rowU(X, 0)), R) || steps.length < 2) return null;
     const wl = W.steps[W.steps.length - 1].say, last = `Now we have ${parts(X, 0, sp)}.<br>` + wl.slice(wl.indexOf('<br>') + 4), l0 = /^(.*?<br>)Make /.exec(W.steps[0].say); if (l0) steps[0].say = l0[1] + steps[0].say;
@@ -584,6 +742,70 @@
     document.head.appendChild(e);
   }
 
+  /* ---------------- steps told as a list (27 Dec; the set-ups of tk/more/base10.js): c._p is one of
+       { K: a placeDemo plan }: one number on the mat, its steps' words in say
+       { st: [{ s: words, T: trays }], end: { s, why, echo, T }, g: how many trays in each row, solo }: trays beside each other
+     A tray: { t: its name, n: { place: how many blocks }, c: 'z' (amber: look here) or 'a' (blue: the answer), f: the words
+     under its blocks, x: { place: how many of its last blocks are taken away (xf: 1, its first ones) }, w: its width (1) } or { op: a sign between two }.
+     In the words {y:} {o:} {g:} {p:} are colored numbers, {a:} the answer, {b:} bold, {c: r: f: s:} a cube, rod, flat, big cube word */
+  const tellTk = s => esc(s).replace(/\{([yogpabcrfs]):([^}]*)\}/g, (_, c, t) => c === 'b' ? `<b>${t}</b>` : 'crfs'.includes(c) ? `<span class="dm-p b10-w k${'crfs'.indexOf(c)}">${t}</span>` : `<span class="dm-${c}">${t}</span>`).replace(/\|/g, '<br>');
+  function toldDemo(ctx, T) {
+    const S0 = JSON.parse(ctx.start), E = TK.EQ, fin = o => tellTk(o.s) + E.end(tellTk(o.why), tellTk(o.echo)), eq = T.eq ? d => T.eq.map(([c, x]) => c === 'a' ? E.a(x, d) : c === 'g' ? E.g(x) : c === 'w' ? `<span class="eq-w">${esc(x)}</span>` : `<span class="eq-op">${esc(x)}</span>`).join('') : null;
+    if (T.K) {
+      const K = Object.assign({}, T.K, { eq, steps: T.K.steps.map(d => Object.assign({}, d, { say: d.why ? fin(d) : tellTk(d.s) })) }), pl = placeDemo(S0, K); if (!pl) return null;
+      TK.hand.counts(pl.steps, S0, BA, { ones: 'blocks', given: T.make ? SP('y', T.make) : undefined }); return Object.assign(pl, { steps: pl.steps.map((st, i) => Object.assign(st, { anim: moveBlocks(i) })) });
+    }
+    // steps with the same trays keep the same places on the board; solo (all, or one step): laid out by itself
+    const L = T.st.concat(T.end), sig = (o, i) => T.solo || o.solo ? 's' + i : o.T.map(t => t.op ? 'o' : 't').join(''), hd = L.some(o => o.T.some(t => t.t)) ? 1 : 0, ft = L.some(o => o.T.some(t => t.f)) ? 1 : 0;
+    const lay = L.map((o, i) => { const G = L.filter((x, k) => sig(x, k) === sig(o, i)); return { mx: o.T.map((t, k) => t.op ? { op: 1 } : { w: t.w || 1, n: G.reduce((m, x) => { const n = x.T[k].n || {}; Object.keys(n).forEach(e => { m[e] = Math.max(m[e] || 0, n[e]); }); return m; }, {}) }), g: T.g && T.g.reduce((a, x) => a + x, 0) === o.T.length ? T.g : null, off: T.off || 0, hd, ft }; });
+    return { eq, steps: L.map((o, i) => ({ say: o.why ? fin(o) : tellTk(o.s), hi: [], run: S => { S.tl = Object.assign({ T: o.T }, lay[i]); }, anim: tellAnim(i ? L[i - 1].T : null) })) };
+  }
+  // the blocks of one tray in a room of w by h: the biggest small cube (u), and how many of each block in a line
+  const TG = (k, u) => k < 2 ? Math.max(1.5, u * 0.28) : Math.max(3, u * 0.55), TS2 = k => k === 0 ? [1, 1] : k === 1 ? [1, 10] : k === 2 ? [10, 10] : [10 + BD / U, 10 + BD / U];
+  function trayLay(n, off, w, h, u) {
+    const L = []; let W = 0;
+    for (const e of Object.keys(n).map(Number).filter(e => n[e]).sort((a, b) => b - a)) {
+      const k = clamp(e + off, 0, 3), m = n[e], [bw, bh] = TS2(k), gp = TG(k, u), P = k === 0 ? (m > 25 ? [10] : [5]) : k === 1 ? (m > 10 ? [10, 20] : m > 5 ? [5, 10] : [5]) : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]; let best = null;
+      for (const p of P) { if (k > 1 && p > m) break; const c = Math.min(p, m), r = Math.ceil(m / p), ww = c * bw * u + (c - 1) * gp + (k < 2 ? Math.floor((c - 1) / 5) * gp : 0), hh = r * bh * u + (r - 1) * gp + (k === 0 ? Math.floor((r - 1) / 2) * gp : 0); if (hh <= h + 0.01 && (!best || ww < best.w)) best = { e, k, p, w: ww, h: hh, gp, bw, bh }; }
+      if (!best) return null; L.push(best); W += best.w;
+    }
+    W += Math.max(0, L.length - 1) * Math.max(6, u * 1.1); return W <= w + 0.01 ? { L, W, sp: Math.max(6, u * 1.1) } : null;
+  }
+  const trayU = (n, off, w, h, top) => { let a = 0, b = top; if (trayLay(n, off, w, h, b)) return b; for (let i = 0; i < 16; i++) { const m = (a + b) / 2; if (trayLay(n, off, w, h, m)) a = m; else b = m; } return a; };
+  function tellDraw(ctx) {
+    const s = ctx.s, m = s.tl, rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, ok = rm.w > 40 && rm.h > 40, W = ok ? rm.w : 639, H = ok ? rm.h : 300, z = clamp(Math.min(W / 639, H / 260), 0.45, 1.7), gap = 12 * z, pd = 9 * z, hd = m.hd ? 30 * z : 4 * z, ft = m.ft ? 30 * z : 4 * z, ow = 34 * z, N = m.mx.length;
+    // the rows: given, or the ones with the biggest blocks
+    const cut = R => { const o = [], per = Math.ceil(N / R); for (let i = 0; i < N; i += per) o.push(Math.min(per, N - i)); return o; }, tryG = m.g ? [m.g] : m.mx.some(x => x.op) ? [[N]] : [1, 2, 3].filter(r => r <= N).map(cut);
+    let F = null;
+    for (const G of tryG) for (const hr of G.length === 2 && m.g ? [0.28, 0.36, 0.43, 0.5, 0.57] : [0]) {
+      const box = []; let i = 0, y = 2, u = 27 * z; const H0 = H - 4 - (G.length - 1) * gap;
+      G.forEach((c, r) => { const R = m.mx.slice(i, i + c), h = hr ? H0 * (r ? 1 - hr : hr) : H0 / G.length, wt = R.reduce((a, x) => a + (x.op ? 0 : x.w), 0), full = W - 4 - (c - 1) * gap - R.filter(x => x.op).length * ow; let x = 2; const most = Math.min(full / wt, (G.length > 1 && G[0] !== G[1] && c > 1) ? 1e9 : 1e9); R.forEach(t => { const w = t.op ? ow : most * t.w; box.push([x, y, w, h]); if (!t.op) u = Math.min(u, trayU(t.n, m.off, w - 2 * pd, h - hd - ft - pd, u)); x += w + gap; }); y += h + gap; i += c; });
+      if (!F || u > F.u * 1.02) F = { u, box };
+    }
+    const u = F.u; let g = '';
+    const txt = (X, Y, t, w, f, c) => { t = String(t); f = Math.min(f, w / (Math.max(1, t.length) * 0.56)); return T(X, Y, t, f, c); };
+    m.T.forEach((t, i) => {
+      const [x, y, w, h] = F.box[i]; if (t.op) { g += T(x + w / 2, y + h / 2, t.op, 34 * z, t.c === 'a' ? 'b10-anst' : 't-ink'); return; }
+      g += `<rect class="b10-sc${t.c === 'z' ? ' z' : t.c === 'a' ? ' ans' : ''}" data-tr="${i}" x="${x}" y="${y}" width="${w}" height="${h}" rx="${10 * z}"/>`;
+      if (t.t) g += txt(x + w / 2, y + hd / 2 + 2 * z, t.t, w - 10 * z, 21 * z, t.c === 'a' ? 'b10-anst' : 't-ink');
+      if (t.f) g += txt(x + w / 2, y + h - ft / 2, t.f, w - 10 * z, 20 * z, t.c === 'a' ? 'b10-anst' : 't-ink');
+      const y0 = y + hd, h0 = h - hd - ft, Q = trayLay(m.mx[i].n, m.off, 1e9, h0, u); if (!Q) return; let bx = x + (w - Q.W) / 2;
+      // blocks far from the middle (the rest of the room is for another step): in the middle
+      { let X = 0, a0 = null, a1 = 0; Q.L.forEach(q => { const n = Math.min((t.n || {})[q.e] || 0, q.p); if (n) { if (a0 == null) a0 = X; a1 = X + n * q.bw * u + (n - 1) * q.gp + (q.k < 2 ? Math.floor((n - 1) / 5) * q.gp : 0); } X += q.w + Q.sp; }); const d = Q.W / 2 - ((a0 || 0) + a1) / 2; if (a0 != null && Math.abs(d) > w * 0.07) bx += d; }
+      Q.L.forEach(q => { const n = (t.n || {})[q.e] || 0, out = (t.x || {})[q.e] || 0;
+        for (let j = 0; j < n; j++) { const c = j % q.p, r = Math.floor(j / q.p), px = bx + c * (q.bw * u + q.gp) + (q.k < 2 ? Math.floor(c / 5) * q.gp : 0), py = y0 + (h0 - q.h) / 2 + r * (q.bh * u + q.gp) + (q.k === 0 ? Math.floor(r / 2) * q.gp : 0); g += sumItem({ q: 'b', k: q.k, x: px, y: py, u, o: 1, left: t.xf ? j < out : j >= n - out }).replace('<g ', `<g data-tb="${i}_${q.e}_${j}" `); }
+        bx += q.w + Q.sp; });
+    });
+    ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Base-ten blocks: ${esc(m.T.filter(t => t.t).map(t => t.t).join(', '))}"><g class="b10-sum">${g}</g></svg>`; size(ctx, W, H); s.fresh = [];
+  }
+  // what is new in this step comes in one at a time; nothing new: the tray to look at is ringed
+  const tellAnim = was => ctx => {
+    const Mo = window.AwsajMotion, svg = ctx.v.box.querySelector('svg'), m = ctx.s.tl; if (!Mo || !svg || !m) return null; const q = Mo.seq(svg), had = (i, e) => ((((was || [])[i] || {}).n) || {})[e] || 0;
+    const nw = [...svg.querySelectorAll('[data-tb]')].filter(b => { const [i, e, j] = b.dataset.tb.split('_').map(Number); return j >= had(i, e); });
+    if (nw.length) q.appear(nw, { gap: Math.min(200, 1400 / nw.length) }); else { const L = m.T.map((t, i) => t.c ? svg.querySelector(`[data-tr="${i}"]`) : null).filter(Boolean); if (L.length) q.ring(L, { gap: 450, pad: -3, sw: 6 }); }
+    return q.play();
+  };
+
   /* ---------------- the tool */
   const def = {
     key: 'base10', title: 'Base-ten blocks', icon: '🧱', place: 'split', kit: 'Place value', headH: 0, winId: 'p-base10', fluid: 'both', ctrlAt: 'side',
@@ -592,6 +814,7 @@
     swatches: [['#f2d39b', 'Wood']].concat(TK.util.COLORS),
     // 248 + 376 = with only 248 (or other numbers) loaded: both numbers, the sum's sign
     fromSum(c, ex) {
+      if (c._p) return null;
       if (c.a != null && c.b != null && (c.op === '+' || c.op === '-')) return null;      // the set-up has its own sum ("2 + 5 = 7" is a line of the column work): fromProb decides
       if (ex.a == null || ex.b == null) return null;           // a missing number: fromProb finds it
       if ((ex.op !== '+' && ex.op !== '-') || !(ex.a >= 0 && ex.b >= 0) || ex.a >= 1e4 || ex.b >= 1e4 || (ex.op === '-' && ex.b > ex.a)) return null;
@@ -601,7 +824,7 @@
     },
     // the problem's own numbers: a missing part (60 + ? = 100 is 100 − 60), 3/10 + 4/100 in blocks, both numbers of a comparison
     fromProb(c, P) {
-      if (!c || !P || !PV() || c.start || c.ask || c.words || /missing digits?/i.test(String((P && P.text) || ''))) return null;
+      if (!c || c._p || !P || !PV() || c.start || c.ask || c.words || /missing digits?/i.test(String((P && P.text) || ''))) return null;
       const n = x => { const D = digitsOf(x); return D ? +String(x).replace(/[,\s]/g, '') : null; }, a = n(c.a), t = String(P.text || ''), two0 = c.op === '+' || c.op === '-';
       if (a == null && !isQ(c.a)) return null;
       const fits = L => { const D = L.map(x => digitsOf(String(x))); if (D.some(d => !d || d.dp > 3)) return false; const dp = Math.max(...D.map(d => d.dp)); return Math.max(...D.map(d => d.hi)) <= (dp > 2 ? 0 : dp ? 1 : 3); };
@@ -685,9 +908,12 @@
     },
     summary: ctx => { const s = ctx.s; return { op: s.op, off: s.off, places: exps(s), rows: [0, 1].map(r => Object.fromEntries(exps(s).map(e => [e, N(s, r, e)]))), value: [rowU(s, 0), two(s) ? rowU(s, 1) : null].map(u => u == null ? null : fmtU(s, u)), a: fmtU(s, s.aU), b: s.bU == null ? null : fmtU(s, s.bU), steps: s.log.length, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      roomStyle(); const { s, v } = ctx; if (s.pm && PV().shareDraw(ctx, flatBlock)) { const w0 = ctx.root.querySelector(':scope > .b10-wside'); if (w0) w0.remove(); return; }
+      roomStyle(); const { s, v } = ctx; const wy = ctx.root.closest('.wyt') || ctx.root; [1, 2, 3].forEach(n => wy.classList.toggle('b10-d' + n, s.off === n));      // decimals: each place its own color (p1.css)
+      if (s.pm && PV().shareDraw(ctx, flatBlock)) { const w0 = ctx.root.querySelector(':scope > .b10-wside'); if (w0) w0.remove(); return; }
+      if (s.tl) { endTween(ctx); ctx._sv = null; tellDraw(ctx); const w0 = ctx.root.querySelector(':scope > .b10-wside'); if (w0) w0.remove(); return; }
        s.cmpE = s.op === 'show' && two(s) ? exps(s).find(x => N(s, 0, x) !== N(s, 1, x)) : null;
-      fitRoom(ctx);
+      if (sumOn(ctx)) { sumDraw(ctx); const w0 = ctx.root.querySelector(':scope > .b10-wside'); if (w0) w0.remove(); return; }
+      endTween(ctx); ctx._sv = null; fitRoom(ctx);
       const R = render(ctx); v.box.innerHTML = R.svg; size(ctx, R.G.W, R.G.H); s.fresh = [];
       if (hand(ctx)) { const G = R.G; TK.hand.paint(ctx, BA, { plus: k => { const r = +k[0], e = +k.slice(2); return [G.x[e] + 12, G.ry[r] + G.rh[r] - DIG + 2, G.cw[e] - 24, DIG - 10]; }, piece: (k, i) => blockAt(si(s, +k.slice(2)), i, G.bx[+k.slice(2)], G.ry[+k[0]] + 4) }); }
       let wb = ctx.root.querySelector(':scope > .b10-wside');
@@ -774,7 +1000,7 @@
           if (k) { const [r2, e2] = k.split(':').map(Number), m = why.make(s, r2, e2); if (!m) { ctx.act(() => make(s, r2, e2, by[k])); return ctx.toast(`10 ${PL[e2][2]} make 1 ${PL[e2 + 1][1]}`); } ctx.toast(m); }
           ctx.sel = { ids }; ctx.draw(); void e;
         },
-        inside: rr => { const s = ctx.s, G = geo(s), ids = [];
+        inside: rr => { if (sumOn(ctx)) return []; const s = ctx.s, G = geo(s), ids = [];
           for (let r = 0; r < G.R; r++) G.E.forEach(e => cell(s, r, e).forEach((id, i) => { const b = blockAt(si(s, e), i, G.bx[e], G.ry[r] + 4), inn = W1.inRect(rr, b[0] + b[2] / 2, b[1] + b[3] / 2);
             const el = v.box.querySelector(`[data-p="${id}"]`); if (el) el.classList.toggle('sel', inn); if (inn) ids.push(id); }));
           return ids; },
@@ -783,8 +1009,8 @@
       });
     },
     // help: screen points of a block / a column
-    blockC(ctx, r, e, i) { const s = ctx.s, G = geo(s); if (!G.x[e] && G.x[e] !== 0) return null; const b = blockAt(si(s, e), i, G.bx[e], G.ry[r] + 4); return P2S(ctx, b[0] + b[2] / 2, b[1] + Math.min(b[3], 60) / 2); },
-    cellC(ctx, r, e) { const s = ctx.s, G = geo(s); return G.x[e] == null ? null : P2S(ctx, G.x[e] + G.cw[e] / 2, G.ry[r] + G.rh[r] - DIG - 20); },
+    blockC(ctx, r, e, i) { if (sumOn(ctx) && ctx._sv) { const c = ctx._sv.piece(r + ':' + e, i); return c ? P2S(ctx, c[0] + c[2] / 2, c[1] + c[3] / 2) : null; } const s = ctx.s, G = geo(s); if (!G.x[e] && G.x[e] !== 0) return null; const b = blockAt(si(s, e), i, G.bx[e], G.ry[r] + 4); return P2S(ctx, b[0] + b[2] / 2, b[1] + Math.min(b[3], 60) / 2); },
+    cellC(ctx, r, e) { if (sumOn(ctx) && ctx._sv) { const c = ctx._sv.at[r + ':' + e]; return c ? P2S(ctx, c[0] + c[2] / 2, c[1] + c[3] / 2) : null; } const s = ctx.s, G = geo(s); return G.x[e] == null ? null : P2S(ctx, G.x[e] + G.cw[e] / 2, G.ry[r] + G.rh[r] - DIG - 20); },
     lowE: ctx => ctx.s.lo, topE: ctx => { const s = ctx.s; return exps(s).find(e => e > s.lo && N(s, 0, e)) != null ? exps(s).find(e => e > s.lo && N(s, 0, e)) : Math.min(s.hi, s.lo + 1); },
     help: [
       { demo: 'tap', say: 'Tap a ten (a rod), then Break 1 into 10 under the mat. Hundreds and thousands break the same way.', show: ctx => ({ tap: true, pts: [def.blockC(ctx, 0, def.topE(ctx), 0) || def.cellC(ctx, 0, def.topE(ctx))] }) },
@@ -802,6 +1028,7 @@
       { at: ctx => { const s = ctx.s, G = geo(s), e = s.lo; return R2S(ctx, G.x[e], G.ry[0], G.cw[e], 120); }, say: 'Fast way: ring 10 ones to make a ten.', side: 'below' },
       HELPBTN],
     geo, N, exps, rowU, fmtU, nextStep, digitsOf,
+    look: { blockG, PL, exps, N, fmtU, plural },      // for tk/base10_move.js (Move blocks)
   };
   (TK.again || (d => { (TK.againQ = TK.againQ || []).push(d); }))(def);      // a problem no plan reads, read once more as the sum it asks for (pvchart.js)
   TK.define(def);

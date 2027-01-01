@@ -1,0 +1,225 @@
+{
+ "id": "G1_Order_lengths_and_heights",
+ "module": "g1_order_lengths_and_heights",
+ "gap": "We Do 4 (9 cm, 12 cm, 2 m) needs meters. No I Do shows meters, and it is not the goal.",
+ "new": {
+  "wedo-3": {
+   "item": "dict(OLD, work=choices([\"24 cm\", \"42 cm\", \"14 cm\"]), a=\"42 cm\", notes=\"ASK: “Which has the most tens?” 4 tens is the most, so 42 cm is the longest. SAY: “All are in cm. Compare the tens first.”\")",
+   "g": {
+    "intro": "In this problem we find the longest length.",
+    "teach": "All are in cm, so the greatest number is the longest. Compare the tens first.",
+    "how": [
+     "Look at the tens: 2 tens, 4 tens, 1 ten.",
+     "4 tens is the most.",
+     "Circle 42 cm."
+    ],
+    "say": "All are in *cm*. / 4 tens is the most. | [42] cm is the [longest].",
+    "tier": "Fewer: compare 24 cm and 42 cm first. Then look at 14 cm.",
+    "watch": "Circling 24 cm. Response: “Count the tens. 2 tens or 4 tens?”",
+    "concrete": [
+     "Build 24, 42 and 14 with rods and cubes.",
+     "Count the rods: 2, 4 and 1.",
+     "The most rods is the longest: 42 cm."
+    ],
+    "visual": [
+     "Draw 3 bars from the same start line.",
+     "Write 24 cm, 42 cm and 14 cm.",
+     "Circle the longest bar."
+    ],
+    "words": "Compare the tens. The most tens is the longest.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "24 cm",
+        "value": 24
+       },
+       {
+        "label": "42 cm",
+        "value": 42
+       },
+       {
+        "label": "14 cm",
+        "value": 14
+       }
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 10,
+      "to": 50,
+      "step": 10,
+      "labels": "all",
+      "marks": [
+       {
+        "at": 24,
+        "label": "24 cm"
+       },
+       {
+        "at": 42,
+        "label": "42 cm"
+       },
+       {
+        "at": 14,
+        "label": "14 cm"
+       }
+      ]
+     },
+     {
+      "k": "hundred",
+      "end": 100,
+      "shade": [
+       14,
+       24,
+       42
+      ],
+      "window": [
+       11,
+       50
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "All are in cm. Compare the tens first.",
+    "ask": "Which has the most tens?",
+    "right": "42 cm",
+    "mistake": "Circles 24 cm: looks at the ones, not the tens."
+   },
+   "steps": {
+    "goal": "We find: the longest length.",
+    "steps": [
+     "All 3 lengths are in cm. Look at the tens.",
+     "2 tens, 4 tens and 1 ten. 4 tens is the most.",
+     "So 42 cm is the longest. Circle 42 cm."
+    ],
+    "why": "The same unit: the greatest number is the longest.",
+    "say": [
+     "All are in cm.",
+     "4 tens is the most.",
+     "42 cm is the longest."
+    ],
+    "answer": "42 cm is the longest.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "opt",
+        [
+         "24 cm",
+         "42 cm",
+         "14 cm"
+        ],
+        {
+         "per": 3
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         0,
+         2,
+         4,
+         {
+          "lab": "24"
+         }
+        ],
+        [
+         "b10",
+         0,
+         4,
+         2,
+         {
+          "lab": "42"
+         }
+        ],
+        [
+         "b10",
+         0,
+         1,
+         4,
+         {
+          "lab": "14"
+         }
+        ],
+        {
+         "gap": 36
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           24,
+           "24 cm",
+           "b"
+          ]
+         ]
+        },
+        {
+         "parts": [
+          [
+           42,
+           "42 cm",
+           "r"
+          ]
+         ]
+        },
+        {
+         "parts": [
+          [
+           14,
+           "14 cm",
+           "b"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "24 cm",
+          [
+           "42 cm",
+           "now"
+          ],
+          "14 cm"
+         ],
+         {
+          "per": 3
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "7 ten rods, 10 cubes",
+   "pick": [
+    1
+   ]
+  }
+ }
+}

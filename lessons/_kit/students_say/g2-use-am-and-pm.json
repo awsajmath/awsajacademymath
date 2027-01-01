@@ -1,7 +1,7 @@
 {
  "slug": "g2-use-am-and-pm",
  "scripts": {
-  "3b819333f4": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, [15]. / 5 × 3 = [15].",
+  "1edbe6af3b": "Ones from *ones*. / Tens from *tens*. | 8 − 3 = [5]. / 6 − 2 = [4]. / 68 − 23 = [45].",
   "f2faadb51c": "A foot ruler / has [12 inches]. | 1 foot = [12] inches.",
   "3dc999d068": "The long hand / counts *minutes* in 5s. | The short hand is past [4]. / The long hand is on 7: [35]. / It is [4:35].",
   "7ad812c889": "The long hand / counts *minutes* in 5s. | The short hand is past [3]. / The long hand is on 2: [10]. / It is [3:10].",
@@ -25,6 +25,11 @@
   "b7c60d0736": "The long hand / counts *minutes* in 5s. / Morning is a.m. | The long hand is on 5: [25]. / It is [9:25] [a.m.]",
   "37b4eb39bc": "*a.m.* is / [before] noon. | a.m. is [before] noon. / 3:00 a.m. is / in the [night].",
   "44ba2c2c6a": "*a.m.* comes / before p.m. | [10:00 a.m.] / is earlier.",
-  "57621ff999": "*Ones* with ones, / tens with tens. | 6 + 7 = [13]. / 40 + 30 = [70]. / [70] + [13] = [83]."
+  "57621ff999": "*Ones* with ones, / tens with tens. | 6 + 7 = [13]. / 40 + 30 = [70]. / [70] + [13] = [83]. / 46 + 37 = [83].",
+  "d086081f78": "Before noon is *a.m.* / Night after midnight / is a.m. | It is 1:45 [a.m.]",
+  "d0b8a4a658": "a.m. is before *noon*. / p.m. / is after noon. | 9:30 a.m. / , [11:00 a.m.] , / 1:15 p.m.",
+  "76abe24602": "7:00 comes 2 times every day. | 7:00 a.m.: / [eat breakfast] 7:00 p.m.: / [do homework]",
+  "577ed253f0": "The sun comes up / in the morning: [a.m.] | Lunch at 1:00 / is *after noon*: [p.m.]",
+  "bcf1efbe2a": "Breakfast is / in the morning: [a.m.] | Dinner is / in the evening. / *After noon* is [p.m.]"
  }
 }

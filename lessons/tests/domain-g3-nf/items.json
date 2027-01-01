@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",
@@ -45,7 +45,7 @@
     {
      "id": "G3_Understand_the_numerators_of_non_unit_fractions",
      "title": "Understand the numerators of non-unit fractions",
-     "week": "W17",
+     "week": "W16",
      "codes": [
       "2.G.A.3",
       "3.NF.A.1"
@@ -72,7 +72,7 @@
     {
      "id": "G3_Properties_of_multiplication",
      "title": "Properties of multiplication: commutative, identity and distributive",
-     "week": "W17",
+     "week": "W11",
      "codes": [
       "3.OA.B.5"
      ],
@@ -113,7 +113,7 @@
     {
      "id": "G3_Two_step_word_problems_with_the_four_operations",
      "title": "Two-step word problems with the four operations",
-     "week": "W17",
+     "week": "W13",
      "codes": [
       "3.OA.D.8"
      ],
@@ -139,7 +139,7 @@
     {
      "id": "G3_Understand_improper_fractions",
      "title": "Understand improper fractions",
-     "week": "W17",
+     "week": "W18",
      "codes": [
       "3.NF.A.1",
       "3.NF.A.3.C"
@@ -315,8 +315,8 @@
      "name": "Version A",
      "paper": "domain-g3-nf/domain-pre.pdf",
      "key": "domain-g3-nf/domain-pre-key.pdf",
-     "pages": 3,
-     "minutes": 15,
+     "pages": 4,
+     "minutes": 17,
      "items": [
       {
        "id": "DOMAIN_G3_NF-domain-pre-1",
@@ -349,7 +349,7 @@
         "id": "G3_Understand_the_numerators_of_non_unit_fractions",
         "title": "Understand the numerators of non-unit fractions",
         "url": "/lessons/g3-understand-the-numerators-of-non-unit-fractions/",
-        "week": "W17",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": "BAR",
         "slug": "g3-understand-the-numerators-of-non-unit-fractions"
@@ -609,7 +609,7 @@
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
         "url": "/lessons/g3-understand-improper-fractions/",
-        "week": "W17",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "B",
         "slug": "g3-understand-improper-fractions"
@@ -729,6 +729,57 @@
          "weeks": "W16-W19"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G3_NF-domain-pre-9",
+       "n": 9,
+       "ccss": [
+        "3.NF.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.2",
+       "prompt": "Draw a dot at 3/4 .",
+       "form_prompt": "Draw a dot at 3/4 . (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a dot on the third mark after 0",
+       "answer_full": "a dot on the third mark after 0",
+       "points": 1,
+       "help": "Say: \"Draw a dot at 3/4 .\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a dot at 3/4 .\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nf/img/DOMAIN_G3_NF-domain-pre-9.png",
+       "source_lesson": {
+        "id": "G3_Equivalent_fractions_on_a_number_line",
+        "title": "Equivalent fractions on a number line",
+        "url": "/lessons/g3-equivalent-fractions-on-a-number-line/",
+        "week": "W18",
+        "problem": "New question",
+        "helper": "nc",
+        "slug": "g3-equivalent-fractions-on-a-number-line"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W16-W19"
+        }
+       ]
       }
      ],
      "week": "W19"
@@ -737,8 +788,8 @@
      "name": "Version B",
      "paper": "domain-g3-nf/domain-post.pdf",
      "key": "domain-g3-nf/domain-post-key.pdf",
-     "pages": 3,
-     "minutes": 15,
+     "pages": 4,
+     "minutes": 17,
      "items": [
       {
        "id": "DOMAIN_G3_NF-domain-post-1",
@@ -771,7 +822,7 @@
         "id": "G3_Understand_the_numerators_of_non_unit_fractions",
         "title": "Understand the numerators of non-unit fractions",
         "url": "/lessons/g3-understand-the-numerators-of-non-unit-fractions/",
-        "week": "W17",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": "BAR",
         "slug": "g3-understand-the-numerators-of-non-unit-fractions"
@@ -1030,7 +1081,7 @@
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
         "url": "/lessons/g3-understand-improper-fractions/",
-        "week": "W17",
+        "week": "W18",
         "problem": "You Do 1",
         "helper": "col",
         "slug": "g3-understand-improper-fractions"
@@ -1144,6 +1195,57 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W16-W19"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NF-domain-post-9",
+       "n": 9,
+       "ccss": [
+        "3.NF.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.2",
+       "prompt": "Draw a dot at 2/3 .",
+       "form_prompt": "Draw a dot at 2/3 . (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a dot on the second mark after 0",
+       "answer_full": "a dot on the second mark after 0",
+       "points": 1,
+       "help": "Say: \"Draw a dot at 2/3 .\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a dot at 2/3 .\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nf/img/DOMAIN_G3_NF-domain-post-9.png",
+       "source_lesson": {
+        "id": "G3_Equivalent_fractions_on_a_number_line",
+        "title": "Equivalent fractions on a number line",
+        "url": "/lessons/g3-equivalent-fractions-on-a-number-line/",
+        "week": "W18",
+        "problem": "New question",
+        "helper": "nc",
+        "slug": "g3-equivalent-fractions-on-a-number-line"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
        "pacings": [
         "S",
         "P",

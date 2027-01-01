@@ -1,0 +1,11 @@
+{
+ "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+ "module": "g4_multiply_a_unit_fraction_by_an_integer",
+ "gap": "The second Exit problem multiplies 3/4, a fraction with more than 1 part. Both I Do problems only use unit fractions.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ]
+}

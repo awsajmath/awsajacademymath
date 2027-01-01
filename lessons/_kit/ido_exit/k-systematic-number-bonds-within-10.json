@@ -1,0 +1,11 @@
+{
+ "id": "K_Systematic_number_bonds_within_10",
+ "module": "k_systematic_number_bonds_within_10",
+ "gap": "The Exit asks if someone found all the bonds. No I Do checks a list for missing bonds.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ]
+}

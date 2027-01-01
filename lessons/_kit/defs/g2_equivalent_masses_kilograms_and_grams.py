@@ -216,7 +216,7 @@ close_gaps(L, {
         S(["Put the 2 weights on a scale: 1,000 g."], ["Draw a 1,000 g bar. Fill it with 500 and 500."], "“2 halves make 1 kg.”", [_bp([500, 500])]),
         _to1(400),
         S(["Put the weights on a scale: 200, 200, 100 is 500 g.", "Add weights to 1,000 g: 500 g more."], ["Draw a 1,000 g bar. Fill in the parts. What is left?"], "“The parts make 1,000.”", [_bp([200, 200, 100, "?"])]),
-        S(["Add each pair on a scale. Does it show 1,000 g?"], ["Add the hundreds first. Then the rest."], "“Exactly 1,000: 1 kg.”", [_bp([500, 500]), _bp([250, 750])]),
+        S(["Add each pair on a scale. Does it show 1,000 g?"], ["Add the tens first. Then the hundreds."], "“Exactly 1,000: 1 kg.”", [_bp([500, 500]), _bp([250, 750])]),
         S(["Share 1 kg of rice into 4 equal bags. Weigh one: 250 g."], ["Draw a 1,000 g bar. Split it in 4."], "“1 quarter of 1,000 g is 250 g.”", [_bp([250, 250, 250, 250])]),
         S(["Set a scale to 750 g. Add rice to 1,000 g.", "How much did you add? 250 g."], ["Draw the dial. Count on from 750 to 1,000."], "“Count on to 1,000.”", [_dial(750), NLJ(700, 1000, 50, [[750, 1000, "+250"]])]),
         S(["Put 300 g and 450 g on a scale: 750 g.", "Add rice to 1,000 g: 250 g more."], ["Draw a 1,000 g bar: 300, 450 and ?."], "“Add first. Then count on to 1,000.”", [_bp([300, 450, "?"])]),

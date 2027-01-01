@@ -6,7 +6,7 @@
   "1e09d706d0": "*Equal groups* / have the same number / in each group. | [4] groups, / [3] in each.",
   "26cb69643d": "Counting in 2s / *adds 2* each time. | 4, 6, [8], [10].",
   "4edab30f0f": "*Equal groups* / have the same number / in each group. | [3], [3], [2]. / The groups are [not equal].",
-  "d909eb9e6f": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, [15]. / 3 × 5 = [15].",
+  "d909eb9e6f": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, [15]. / 3 × 5 = [15]. / 5 × 3 = [15].",
   "b25a1c45e3": "*Divide* is sharing equally. / Share: I know the groups. / Group: I know the size. | 10 ÷ 2 = 5. / 10 in groups of 5 / is [2] groups.",
   "bf94d2933f": "*Share*: / I know there are 5 groups. / I deal 1 at a time. | [3] in each group. / 15 ÷ 5 = [3].",
   "daf2429f78": "*Group*: / I know each group has 5. / I take 5 at a time. | [3] groups of 5. / 15 ÷ 5 = [3].",
@@ -26,6 +26,8 @@
   "d10489c851": "12 makes / *equal groups* / in many ways. | 12 ÷ 2 = [6]. / 12 ÷ 3 = [4]. / 12 ÷ [4] = [3].",
   "73b07887ca": "[13] ones is / *1 ten* and 3 ones. | 6 + 7 = [13]. / 30 + 20 = [50]. / 36 + 27 = [63].",
   "bb6d7db11c": "The whole is 28. / *4 equal parts*. / Divide undoes multiply. | [7] × 4 = 28, / so 28 ÷ 4 = [7]. / [7] in each part.",
-  "66ae1d1eef": "Teams of 3: / I know the *size*. | 3, 6, 9, 12, 15, 18. / 18 ÷ 3 = [6] teams. / It is [grouping]."
+  "66ae1d1eef": "Teams of 3: / I know the *size*. | 3, 6, 9, 12, 15, 18. / 18 ÷ 3 = [6] teams. / It is [grouping].",
+  "747d040d03": "*Share*: / I deal 1 at a time / into 3 rings. | [4] in each. / 12 ÷ 3 = [4].",
+  "3db4a38fcb": "Put the same number in each bag. | [12] ÷ 4 = [3]"
  }
 }

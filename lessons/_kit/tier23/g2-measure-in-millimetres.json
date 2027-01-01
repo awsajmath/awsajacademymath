@@ -1,8 +1,8 @@
 {
  "slug": "g2-measure-in-millimetres",
  "lines": {
+  "cd47f1aab6": "Give the split: 5 is 2 and 3 is written. Student does 12 − 2, then 10 − 3.",
   "db9f1c3e6d": "Smaller: 10 more than 15 first. Then 10 more than 45. Ask, which digit changed?",
-  "86e85114c0": "Smaller: 2 groups of 5 first. Then 4 groups of 5.",
   "f02bb68d3e": "Smaller: count the sides of a triangle first (3). Then the hexagon.",
   "396b7833ad": "Give the first step: ones 6 + 7 = 13 is written. Student exchanges 10 ones and adds the tens.",
   "5cb603806f": "Point: student points to 0, then to the end. Then reads the number.",
@@ -28,6 +28,9 @@
   "4468b92d1b": "Prerequisite first: 1 cm = 10 mm, so 4 cm = 40 mm. Then compare.",
   "e1e0e3b147": "Partly done: 6 cm is marked with a sticker. Student counts on 8 small marks.",
   "0196edd86a": "Prerequisite first: a line from 20 mm to 50 mm is 30 mm. Then point to where this line starts.",
-  "a1eae0f3ec": "Partly done: 5 cm is marked with a sticker. Student counts on 7 small marks."
+  "a1eae0f3ec": "Partly done: 5 cm is marked with a sticker. Student counts on 7 small marks.",
+  "726b51856a": "Give the first step: 50 mm is marked. Student counts on 5 small marks.",
+  "e431770a49": "Give the first number. The student finds the rest, then tries a different first number.",
+  "08503fa90e": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

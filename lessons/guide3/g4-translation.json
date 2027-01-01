@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Point to the left first, then count.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Where is the new triangle?",
    "look_for": {
-    "right": "each vertex 5 squares left",
-    "mistake": "Moves the triangle right."
+    "right": "Yousef: each vertex 5 squares left",
+    "mistake": "Noor: counts the start point as 1."
    }
   },
   {
@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Check if B is to the left or right of A.",
-   "ask": "How far, and which way?",
+   "say": "Start at A. Go across first, then down.",
+   "ask": "Where is the point now?",
    "look_for": {
-    "right": "3 left; 1 up",
-    "mistake": "Circles right: reads the way wrong."
+    "right": "the point 3 right and 1 down from A",
+    "mistake": "Moves 3 left or 1 up: goes the wrong way."
    }
   },
   {
@@ -156,20 +156,20 @@
   },
   {
    "n": 18,
-   "say": "Compare A and B, and check how far each vertex moves.",
-   "ask": "Is Dawood right?",
+   "say": "Move each vertex, one at a time, then join them.",
+   "ask": "How far does each vertex move?",
    "look_for": {
-    "right": "No. B is bigger. Every vertex must move 3 squares.",
-    "mistake": "Circles Yes: does not check the size."
+    "right": "Each vertex moves 3 right and 2 up.",
+    "mistake": "Moves 2 right and 3 up: mixes up the two numbers."
    }
   },
   {
    "n": 19,
-   "say": "Compare A and B, and check how far each vertex moves.",
-   "ask": "Is Lulwa right?",
+   "say": "Pick one vertex on A. Find the same vertex on B.",
+   "ask": "How far, and which way?",
    "look_for": {
-    "right": "No. B is bigger. Every vertex must move 3 squares.",
-    "mistake": "Circles Yes: does not check the size."
+    "right": "2 left; 3 down",
+    "mistake": "Counts the gap between the shapes, not from vertex to vertex."
    }
   },
   {
@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "Where is the new point in problem 1?",
+   "say": "Left takes away from right. Up takes away from down.",
+   "ask": "How much more must A move after move 1?",
    "look_for": {
-    "right": "2 right; 2 down",
-    "mistake": "1: marks the point 1 square up, not 1 square down."
+    "right": "1 right, 1 down. Then 2 right, 1 down · 5 right, 3 down. Then 2 left, 1 up. Many ways. Check: the moves end 3 right and 2 down.",
+    "mistake": "Adds the left move and does not take it away."
    }
   },
   {
    "n": 22,
-   "say": "Compare A and B, and check how far each vertex moves.",
-   "ask": "Is Hamad right?",
+   "say": "Now go the opposite way, from B back to A.",
+   "ask": "Which way do we go to get back to A?",
    "look_for": {
-    "right": "No. B is bigger. Every vertex must move 3 squares.",
-    "mistake": "Circles Yes: does not check the size."
+    "right": "3 left; 2 up. Same squares, opposite way.",
+    "mistake": "Writes 3 right and 2 down: goes the same way again."
    }
   },
   {
@@ -204,17 +204,17 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "Where is the new point in problem 1?",
    "look_for": {
-    "right": "1: the point 3 right and 1 down from A · 2: each vertex 4 squares left · 3: 5 · 4: each vertex 3 right and 2 up · 5: 2 left; 3 down · 6: B and D (C is flipped) · 7: 2 right; 2 down · 8: 3 left; 2 up. Same squares, opposite way.",
+    "right": "1: the point 3 right and 1 down from A · 2: each vertex 4 squares left · 3: 5 · 4: each vertex 3 right and 2 up · 5: 2 left; 3 down · 6: B and D (C is flipped) · 7: 1 right, 1 down. Then 2 right, 1 down · 5 right, 3 down. Then 2 left, 1 up. Many ways. Check: the moves end 3 right and 2 down. · 8: 3 left; 2 up. Same squares, opposite way.",
     "mistake": "1: marks the point 1 square up, not 1 square down."
    }
   },
   {
    "n": 24,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "Where is the new shape?",
+   "say": "Do the exit ticket on your own.",
+   "ask": "How does A move to B? Where is the new shape?",
    "look_for": {
-    "right": "each vertex 5 right and 3 down",
-    "mistake": "Moves the shape 3 right and 5 down: swaps the 2 numbers."
+    "right": "6 right, 2 down. Each vertex of B moves 5 left, 1 down.",
+    "mistake": "Writes 4 right: counts the gap between A and B."
    }
   },
   {
@@ -228,6 +228,15 @@
   },
   {
    "n": 26,
+   "say": "Count from the same vertex on A and B.",
+   "ask": "How far, and which way?",
+   "look_for": {
+    "right": "3 right; 4 down",
+    "mistake": "Swaps up and down."
+   }
+  },
+  {
+   "n": 27,
    "say": "Compare A and B, and check how far each vertex moves.",
    "ask": "Is Noor right?",
    "look_for": {
@@ -236,12 +245,12 @@
    }
   },
   {
-   "n": 27,
-   "say": "Count from the same vertex on A and B.",
-   "ask": "How far, and which way?",
+   "n": 28,
+   "say": "Move 1 vertex at a time.",
+   "ask": "Where does your first vertex go?",
    "look_for": {
-    "right": "3 right; 4 down",
-    "mistake": "Swaps up and down."
+    "right": "6 squares right and 2 squares down. Check every vertex. Each one moves the same squares.",
+    "mistake": "Counts the space between the shapes, not vertex to vertex."
    }
   }
  ]

@@ -1,0 +1,11 @@
+{
+ "id": "G3_Multiply_and_divide_by_9",
+ "module": "g3_multiply_and_divide_by_9",
+ "gap": "The Exit asks for a fact family with 2 divisions. No I Do divides or shows a fact family.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ]
+}

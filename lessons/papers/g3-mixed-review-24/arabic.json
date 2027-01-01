@@ -1,0 +1,14 @@
+{
+ "There are 10 rows of chairs. Each row has 6 chairs. How many chairs are there?": [
+  "هناك 10 صفوف من الكراسي. في كل صف 6 كراسي. كم عدد الكراسي كلها؟",
+  0,
+  15980,
+  "364400b04c"
+ ],
+ "56 pancakes go on 4 plates equally. How many pancakes are on each plate?": [
+  "نضع 56 فطيرة على 4 أطباق بالتساوي. كم فطيرة على كل طبق؟",
+  15980,
+  19156,
+  "d8c5805367"
+ ]
+}

@@ -65,6 +65,7 @@
   "answer": "4,826 + 3,597 = 8,423."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "In yellow : red, which number goes first?"},
   "goal": "We find: red : yellow, then yellow : red.",
   "steps": [
    "For every 4 red, there are 5 yellow. Draw 1 group.",
@@ -114,23 +115,24 @@
   "answer": "4/5"
  },
  "youdo-7": {
-  "goal": "We find: the groups of 3, then the blue pens.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Ratio table: 3 red pens, 5 blue pens.",
-   "15 red pens: how many groups of 3? Find 15 ÷ 3.",
-   "Do the same to the blue pens: 5 × the number of groups.",
-   "So there are 15 ÷ 3 = 5 groups and 5 × 5 = 25 blue pens."
+   "1 group: 3 red + 5 blue = 8 pens.",
+   "2 groups: 6 red + 10 blue = 16 pens.",
+   "3 groups: 9 red + 15 blue = 24 pens. 4 groups are 32 pens.",
+   "So there are 3 ways."
   ],
-  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "why": "Every group has the same ratio.",
   "say": [
-   "For every 3 red, 5 blue.",
-   "Find the groups of 3.",
-   "Do the same to the blue.",
-   "5 groups, 25 blue pens."
+   "1 group is 3 red",
+   "and 5 blue.",
+   "3 red and 5 blue"
   ],
-  "answer": "5 groups; 25 blue pens"
+  "answer": "3 red and 5 blue · 6 red and 10 blue · 9 red and 15 blue. 12 red and 20 blue make 32. That is too many.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 red and 5 blue"]}]], "write": [{"k": "eq", "rows": ["3 red and 5 blue"]}, {"k": "eq", "rows": ["3 red and 5 blue"]}, {"k": "eq", "rows": ["3 red and 5 blue"]}, {"k": "eq", "rows": ["3 red and 5 blue", "6 red and 10 blue", "9 red and 15 blue"]}]}
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "With red first, what does 3 : 2 mean?"},
   "goal": "We decide: is 2 : 3 the same as 3 : 2?",
   "steps": [
    "Use the order red : blue.",
@@ -194,34 +196,23 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Red is named first. What is red : blue?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "3 : 2 is read “3 to 2”. True.",
    "Red is first: red : blue = 4 : 6, not 6 : 4. False.",
-   "4 × 2 = 8 and 5 × 2 = 10. Both numbers are doubled. True.",
+   "Green is first. 1 green, 3 blue: green : blue = 1 : 3. True.",
    "So circle True, False, True."
   ],
-  "why": "The order of a ratio matters. Multiply both numbers by the same number and the ratio stays the same.",
+  "why": "The order of the words is the order of the numbers.",
   "say": [
    "The two dots say “to”.",
    "Red first: 4 to 6.",
-   "Double both numbers."
+   "Green first: 1 to 3."
   ],
   "answer": "True. False (red : blue = 4 : 6). True.",
-  "pic": {
-   "fp": "1kp780c",
-   "make": [
-    ["Put out 3 red and 2 blue cubes. Point and say the ratio: the first number, to, the second number.", {"k": "arr", "r": 1, "c": 5, "as": "cube", "cuts": [3], "top": "3 : 2"}],
-    ["Put out 4 red and 6 blue cubes. Say red first, then blue.", {"k": "arr", "r": 1, "c": 10, "as": "cube", "cuts": [4]}],
-    ["Put out 4 red and 5 blue cubes. Make a second row the same. Count red and blue.", {"k": "arr", "r": 2, "c": 9, "as": "cube", "cuts": [4]}]
-   ],
-   "see": [
-    ["Look at 3 : 2. Read from left to right. The two dots are read “to”.", {"k": "tab", "rows": [["3", ":", "2"], ["three", "to", "two"]]}],
-    ["4 red and 6 blue. Red : blue means red first. Is 6 : 4 in that order?", {"k": "bar", "rows": [{"lab": "red", "n": [4, 1, "", "r"], "under": [[0, 3, "4"]]}, {"lab": "blue", "n": [6, 1, "", "b"], "under": [[0, 5, "6"]]}]}],
-    ["Look at 4 : 5 and 8 : 10. Both numbers are multiplied by 2.", {"k": "tab", "head": ["first", "second"], "rows": [["4", "5"], ["8", "10"]], "side": [[0, 1, "× 2"]]}],
-    ["So circle True or False for each one.", {"k": "eq", "rows": ["3 : 2 is read “3 to 2”", "4 red, 6 blue: red : blue = 6 : 4", "4 : 5 is the same as 8 : 10"], "size": 30}]
-   ]
-  }
+  "keep": [{"k": "tab", "rows": [["3", ":", "2"], ["3", "to", "2"]]}, {"k": "gk", "p": [["col", ["cu", [[4, "r"]], {"per": 11}], ["cu", [[6, "b"]], {"per": 11}]], ["eq", "red : blue = {b:4 : 6}", 36]]}, {"k": "gk", "p": [["col", ["cu", [[1, "g"]], {"per": 11}], ["cu", [[3, "b"]], {"per": 11}]], ["eq", "green : blue = {b:1 : 3}", 36]]}, {"k": "tab", "rows": [["line 1", "True"], ["line 2", "False"], ["line 3", "True"]]}],
+  "pic": {"first": true, "see": []}
  },
  "pre-0": {
   "goal": "We find: how many red circles there are for every 1 yellow.",
@@ -249,6 +240,7 @@
   "fill": ["2"]
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "In yellow to red, which color goes first?"},
   "goal": "We find: the ratio of red to yellow, then of yellow to red.",
   "steps": [
    "Count the red circles. There are 3.",
@@ -283,6 +275,7 @@
   "fill": ["2", "2"]
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "In what order do we write the 3 numbers?"},
   "goal": "We find: the ratio of carrots to apples to bananas.",
   "steps": [
    "Count the carrots. There are 3.",
@@ -316,6 +309,7 @@
   "fill": ["2"]
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "Which number goes first: 4 circles or 5 triangles?"},
   "goal": "We find: the ratio of circles to triangles.",
   "steps": [
    "Count the circles. There are 4.",
@@ -345,6 +339,7 @@
   "fill": ["5"]
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "In red to blue, which color goes first?"},
   "goal": "We find: the ratio of red to blue.",
   "steps": [
    "Count the red circles. There are 5.",
@@ -374,6 +369,7 @@
   "fill": ["3"]
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "Which number goes first: 2 or 7?"},
   "goal": "We find: the ratio of stars to circles.",
   "steps": [
    "Count the stars. There are 2.",
@@ -403,6 +399,7 @@
   "fill": ["7"]
  },
  "youdo-2": {
+  "asks": {"n": 3, "2": "Is orange to green 1 : 4 or 4 : 1?"},
   "goal": "We find: the ratio of orange to green.",
   "steps": [
    "Count the orange circles. There is 1.",
@@ -432,6 +429,7 @@
   "fill": ["4"]
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "Which number goes first, second and third?"},
   "goal": "We find: the ratio of A to B to C.",
   "steps": [
    "Count the parts of A. There are 2.",
@@ -464,6 +462,7 @@
   "fill": ["1"]
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "What does the 8 in c) count?"},
   "goal": "We decide: which ratio is green : purple?",
   "steps": [
    "Count the green parts. There are 2. The first number is 2.",
@@ -497,37 +496,23 @@
   }
  },
  "wedo-1": {
-  "goal": "We find: the missing blue numbers on the double number line.",
+  "asks": {"n": 4, "2": "Which number do we write first?"},
+  "goal": "We find: yellow : green, and how to say it.",
   "steps": [
-   "Red goes up by 4 each time: 0, 4, 8, 12.",
-   "Blue goes up by 5 each time.",
-   "The first box is 1 jump after 5. 5 + 5 = 10.",
-   "So the next box is 10 + 5 = 15. Write 10 and 15."
+   "Yellow is named first. Count the yellow: 5.",
+   "Next is green. Count the green: 2.",
+   "Write the numbers in order: 5 : 2.",
+   "So yellow : green = 5 : 2. We say “5 to 2”."
   ],
-  "why": "For every 4 red there are 5 blue. Each new group adds 4 red and 5 blue.",
+  "why": "The order of the words is the order of the numbers. The two dots say “to”.",
   "say": [
-   "Red goes up in 4s.",
-   "Blue goes up in 5s.",
-   "The boxes are 10 and 15."
+   "Yellow first: 5.",
+   "Then green: 2.",
+   "5 to 2."
   ],
-  "answer": "The missing blue numbers are 10 and 15.",
-  "pic": {
-   "fp": "1yir6gm",
-   "make": [
-    ["Make 1 group: 4 red counters and 5 blue counters.", {"k": "gk", "p": [["row", ["cu", [[4, "r"]], {"per": 11}], ["cu", [[5, "b"]], {"per": 11}]]]}],
-    ["Now put 4 more red counters under. How many red counters?", {"k": "gk", "p": [["col", ["row", ["cu", [[4, "r"]], {"per": 11}], ["cu", [[5, "b"]], {"per": 11}]], ["row", ["cu", [[4, "r"]], {"per": 11}]]]]}],
-    ["There are 8 red counters. That is 2 groups. How many blue counters go in the new group?", {"k": "gk", "p": [["col", ["row", ["cu", [[4, "r"]], {"per": 11}], ["cu", [[5, "b"]], {"per": 11}]], ["row", ["cu", [[4, "r"]], {"per": 11}], ["t", "? blue", "b", 28]]]]}],
-    ["Put them down. Then make group 3 the same way. Count all the blue.", {"k": "gk", "p": [["col", ["row", ["cu", [[4, "r"]], {"per": 11}], ["cu", [[5, "b"]], {"per": 11}]], ["row", ["cu", [[4, "r"]], {"per": 11}], ["t", "? blue", "b", 28]], ["row", ["cu", [[4, "r"]], {"per": 11}], ["t", "? blue", "b", 28]]]]}]
-   ],
-   "see": [
-    ["Look at the double number line. Red is on top. Blue is under it.", {"k": "own", "marks": [["t", 383.9, 179, "?", "r", 34], ["t", 517.7, 179, "?", "r", 34]]}],
-    ["Look at red: 0, 4, 8, 12. How big is each jump?", {"k": "own", "marks": [["t", 383.9, 179, "?", "r", 34], ["t", 517.7, 179, "?", "r", 34], ["path", "M122.2,8 Q183.1,-26 244,8", "r"], ["t", 183.1, -24, "+ ?", "r", 24], ["path", "M256,8 Q316.95,-26 377.9,8", "r"], ["t", 316.95, -24, "+ ?", "r", 24], ["path", "M389.9,8 Q450.8,-26 511.70000000000005,8", "r"], ["t", 450.8, -24, "+ ?", "r", 24]], "crop": [10, -50, 550, 256]}],
-    ["Each red jump is 4. Now look at blue: 0 to 5. How big is this jump?", {"k": "own", "marks": [["t", 383.9, 179, "?", "r", 34], ["t", 517.7, 179, "?", "r", 34], ["path", "M122.2,8 Q183.1,-26 244,8", "r"], ["t", 183.1, -24, "+ 4", "r", 24], ["path", "M256,8 Q316.95,-26 377.9,8", "r"], ["t", 316.95, -24, "+ 4", "r", 24], ["path", "M389.9,8 Q450.8,-26 511.70000000000005,8", "r"], ["t", 450.8, -24, "+ 4", "r", 24], ["path", "M122.2,126 Q183.1,92 244,126", "b"], ["t", 183.1, 94, "+ ?", "b", 24]], "crop": [10, -50, 550, 256]}],
-    ["The blue jump is 5. For every 4 red there are 5 blue.", {"k": "own", "marks": [["t", 383.9, 179, "?", "r", 34], ["t", 517.7, 179, "?", "r", 34], ["path", "M122.2,8 Q183.1,-26 244,8", "r"], ["t", 183.1, -24, "+ 4", "r", 24], ["path", "M256,8 Q316.95,-26 377.9,8", "r"], ["t", 316.95, -24, "+ 4", "r", 24], ["path", "M389.9,8 Q450.8,-26 511.70000000000005,8", "r"], ["t", 450.8, -24, "+ 4", "r", 24], ["path", "M122.2,126 Q183.1,92 244,126", "b"], ["t", 183.1, 94, "+ 5", "b", 24]], "crop": [10, -50, 550, 256]}],
-    ["So make 2 more blue jumps of 5. Fill the 2 boxes.", {"k": "own", "marks": [["t", 383.9, 179, "?", "r", 34], ["t", 517.7, 179, "?", "r", 34], ["path", "M122.2,8 Q183.1,-26 244,8", "r"], ["t", 183.1, -24, "+ 4", "r", 24], ["path", "M256,8 Q316.95,-26 377.9,8", "r"], ["t", 316.95, -24, "+ 4", "r", 24], ["path", "M389.9,8 Q450.8,-26 511.70000000000005,8", "r"], ["t", 450.8, -24, "+ 4", "r", 24], ["path", "M122.2,126 Q183.1,92 244,126", "b"], ["t", 183.1, 94, "+ 5", "b", 24], ["path", "M256,126 Q316.95,92 377.9,126", "b"], ["t", 316.95, 94, "+ 5", "b", 24], ["path", "M389.9,126 Q450.8,92 511.70000000000005,126", "b"], ["t", 450.8, 94, "+ 5", "b", 24]], "crop": [10, -50, 550, 256]}]
-   ]
-  },
-  "fill": ["10", "15"]
+  "answer": "yellow : green = 5 : 2. We say “5 to 2”.",
+  "keep": [{"k": "gk", "p": [["col", ["cu", [[2, "e"]], {"per": 11}], ["cu", [[5, "y"]], {"per": 11}]], ["eq", "yellow : green = {b:5} : ?", 36]]}, {"k": "gk", "p": [["col", ["cu", [[2, "g"]], {"per": 11}], ["cu", [[5, "e"]], {"per": 11}]], ["eq", "yellow : green = 5 : {b:2}", 36]]}, {"k": "gk", "p": [["col", ["cu", [[2, "g"]], {"per": 11}], ["cu", [[5, "y"]], {"per": 11}]], ["eq", "yellow : green = {b:5 : 2}", 36]]}, {"k": "tab", "rows": [["5", ":", "2"], ["5", "to", "2"]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-4": {
   "goal": "We find: the missing boats and cars on the double number line.",
@@ -563,6 +548,7 @@
   "fill": ["8", "16", "9", "12"]
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "Do 4 : 1 and 1 : 4 have the same picture?"},
   "goal": "We decide: is 4 : 1 the same as 1 : 4?",
   "steps": [
    "4 : 1 means 4 red for every 1 blue.",
@@ -578,5 +564,23 @@
   ],
   "answer": "False. 4 : 1 is not the same as 1 : 4; the order matters.",
   "keep": [-1, {"k": "gk", "p": [["cu", [[4, "r"], [1, "b"]], {"per": 11}], ["t", "4 : 1 → 4 red for every 1 blue", "k", 26]]}, {"k": "gk", "p": [["cu", [[4, "r"], [1, "b"]], {"per": 11}], ["cu", [[1, "r"], [4, "b"]], {"per": 11}], ["t", "1 : 4 → 1 red for every 4 blue", "k", 26]]}, [{"k": "gk", "p": [["cu", [[4, "r"], [1, "b"]], {"per": 11}], ["cu", [[1, "r"], [4, "b"]], {"per": 11}]]}, {"k": "eq", "rows": ["4 : 1 ≠ 1 : 4"]}, {"k": "cards", "items": ["True", "False"]}], [{"k": "gk", "p": [["cu", [[4, "r"], [1, "b"]], {"per": 11}], ["cu", [[1, "r"], [4, "b"]], {"per": 11}]]}, {"k": "cards", "items": ["True", "False"], "now": [1]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Color 5 red.",
+   "9 − 5 = 4 blue. 5 is more than 4.",
+   "red : blue is 5 : 4.",
+   "So blue : red is 4 : 5. There are other ways too."
+  ],
+  "why": "The order of the words is the order of the numbers.",
+  "say": [
+   "The first word goes",
+   "with the first number.",
+   "red : blue = 5 :",
+   "4 blue : red = 4 : 5"
+  ],
+  "answer": "Red : blue = 5 : 4 blue : red = 4 : 5 · red : blue = 7 : 2 blue : red = 2 : 7. Also 6 : 3 and 8 : 1.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["red : blue = 5 : ? blue : red = ? : 5"]}]]], "write": [[{"k": "own", "marks": [["paint", "M28 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M82 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M136 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M190 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M244 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"]]}, {"k": "eq", "rows": ["red : blue = ? : ? blue : red = ? : ?"]}], [{"k": "own", "marks": [["paint", "M28 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M82 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M136 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M190 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M244 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M28 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M82 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M136 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M190 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"]]}, {"k": "eq", "rows": ["red : blue = ? : ? blue : red = ? : ?"]}], [{"k": "own", "marks": [["paint", "M28 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M82 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M136 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M190 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M244 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M28 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M82 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M136 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M190 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["t", 125, 196, "5", "r", 32], ["t", 157, 196, ":", "k", 32], ["t", 189, 196, "4", "b", 32]]}, {"k": "eq", "rows": ["red : blue = 5 : 4 blue : red = ? : ?"]}], [{"k": "own", "marks": [["paint", "M28 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M82 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M136 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M190 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M244 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M28 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M82 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M136 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M190 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M354 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M408 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M462 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M516 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M570 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M354 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M408 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M462 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M516 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"]]}, {"k": "eq", "rows": ["red : blue = 5 : 4 blue : red = 4 : 5", "red : blue = 7 : 2 blue : red = 2 : 7"]}]]}
  }
 }

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Divide by 10, then by 2.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 260 ÷ 20?",
    "look_for": {
-    "right": "26, 13. 260 ÷ 20 = 13",
-    "mistake": "Writes 26: divides by 10 and forgets to divide by 2."
+    "right": "Aisha: 26, 13. 260 ÷ 20 = 13",
+    "mistake": "Majid: forgets to divide by 2."
    }
   },
   {
@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you do after ÷ 10?",
    "look_for": {
     "right": "36, 12",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Divides by 10 and adds 3."
    }
   },
   {
@@ -157,19 +157,19 @@
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many times do you divide by 5?",
    "look_for": {
     "right": "25",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Divides by 5 only once."
    }
   },
   {
    "n": 19,
-   "say": "Divide by 5, then by 3.",
-   "ask": "What is 1,275 ÷ 15?",
+   "say": "Pick the pair that is easy for you.",
+   "ask": "Which factor pair of 18 will you use?",
    "look_for": {
-    "right": "85 (1,275 ÷ 5 = 255, 255 ÷ 3 = 85)",
-    "mistake": "Divides by 10, then by 5: splits 15 into 10 + 5, not a factor pair."
+    "right": "18 = 2 × 9 (or 3 × 6). 1,350 ÷ 18 = 75",
+    "mistake": "Divides by 10, then by 8: 10 + 8 is 18, but 10 × 8 is 80."
    }
   },
   {
@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Find a factor pair of 48.",
+   "ask": "Which 2 numbers multiply to 48?",
    "look_for": {
-    "right": "QR 400",
-    "mistake": "Guesses without looking at the picture."
+    "right": "1,440 ÷ 6 ÷ 8 = 30 · 1,440 ÷ 4 ÷ 12 = 30 · 1,440 ÷ 2 ÷ 24 = 30. Also 3 and 16. Turned-around pairs count.",
+    "mistake": "Breaks 48 into 40 + 8 and divides by 40, then by 8."
    }
   },
   {
    "n": 22,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How much is 1 laptop?",
+   "ask": "Which factor pair of 18 will you use?",
    "look_for": {
-    "right": "1: 36, 12 · 2: 120, 20 · 3: 24, 4 · 4: 25 · 5: 85 · 6: 3,024 ÷ 6 ÷ 6 and 3,024 ÷ 9 ÷ 4 · 7: QR 400",
-    "mistake": "Divides 7,200 by 10, then by 8: splits 18 into 10 + 8."
+    "right": "1: 36, 12 · 2: 120, 20 · 3: 24, 4 · 4: 25 · 5: 18 = 2 × 9: 1,350 ÷ 2 = 675, 675 ÷ 9 = 75. 3 × 6 works too. · 6: 3,024 ÷ 6 ÷ 6 and 3,024 ÷ 9 ÷ 4 · 7: 1,440 ÷ 6 ÷ 8 = 30 · 1,440 ÷ 4 ÷ 12 = 30 · 1,440 ÷ 2 ÷ 24 = 30. Also 3 and 16. Turned-around pairs count.",
+    "mistake": "5: Divides by 10, then by 8: 10 + 8 is 18, but 10 × 8 is 80."
    }
   },
   {
@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "Check if Tamim's numbers multiply to 15.",
+   "ask": "Is Tamim correct?",
+   "look_for": {
+    "right": "b) 15 = 3 × 5 (5 × 10 = 50). 4,320 ÷ 15 = 288",
+    "mistake": "Choosing a) because 5 + 10 = 15."
+   }
+  },
+  {
+   "n": 25,
    "say": "Check that each pair of numbers multiplies to 16.",
    "ask": "Who is correct?",
    "look_for": {
@@ -218,12 +227,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Check if Tamim's numbers multiply to 15.",
-   "ask": "Is Tamim correct?",
+   "n": 26,
+   "say": "5 × 3 gives the 1 step.",
+   "ask": "5 × 3 = ?",
    "look_for": {
-    "right": "b) 15 = 3 × 5 (5 × 10 = 50). 4,320 ÷ 15 = 288",
-    "mistake": "Choosing a) because 5 + 10 = 15."
+    "right": "180 ÷ 5 ÷ 3 = 12, 180 ÷ 15 = 12 · 450 ÷ 5 ÷ 3 = 30, 450 ÷ 15 = 30. The number is a multiple of 15. 1 step: ÷ 15.",
+    "mistake": "Adds and writes ÷ 8."
    }
   }
  ]

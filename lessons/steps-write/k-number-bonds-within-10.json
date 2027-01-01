@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 3, "2": "How many balls did we touch?"},
   "goal": "We find: how many balls?",
   "steps": [
    "Touch each ball once.",
@@ -14,6 +15,7 @@
   "answer": "There are 8 balls."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Which line goes further?"},
   "goal": "We find: which line is longer?",
   "steps": [
    "Line up the ends.",
@@ -30,6 +32,7 @@
   "answer": "The bottom line is longer."
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "What is 1 less than 6?"},
   "goal": "We find: 8, 7, 6, ?",
   "steps": [
    "Each number is 1 less.",
@@ -45,6 +48,7 @@
   "answer": "The next number is 5."
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "Which tower is taller: 4 or 7?"},
   "goal": "We find: which is greater, 4 or 7?",
   "steps": [
    "Build 4 cubes and 7 cubes.",
@@ -83,6 +87,7 @@
   "fill": ["4"]
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "What is 3 more than 5?"},
   "goal": "We find: the parts are 5 and 3. What is the whole?",
   "steps": [
    "The parts are 5 and 3.",
@@ -98,6 +103,7 @@
   "answer": "The whole is 8."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "What is 3 more than 7?"},
   "goal": "We find: 3 red and 7 yellow. How many in all?",
   "steps": [
    "The parts are 3 and 7.",
@@ -145,36 +151,24 @@
   }
  },
  "ido-1": {
-  "goal": "We find: the number sentence for the 2 boxes",
+  "asks": {"n": 4, "1": "How many squares are yellow?"},
+  "goal": "We find: 2 ways to make 7.",
   "steps": [
-   "Count the dots in box 1: 8.",
-   "Box 2 is empty: 0.",
-   "0 adds nothing.",
-   "So 8 + 0 = 8."
+   "Way 1. Color 5 red. Color the rest yellow.",
+   "Count the parts: 5 red and 2 yellow.",
+   "Way 2. Color 6 red. 1 is yellow.",
+   "So 5 + 2 = 7 and 6 + 1 = 7."
   ],
-  "why": "0 is a part that adds nothing. 8 stays 8.",
+  "why": "The parts change, but the whole stays 7. Any 2 ways are right.",
   "say": [
-   "0 can be a part.",
-   "0 adds nothing.",
-   "8 + 0 = 8."
+   "The parts change.",
+   "The whole stays 7.",
+   "5 + 2 = 7.",
+   "6 + 1 = 7."
   ],
-  "answer": "8 + 0 = 8.",
-  "pic": {
-   "fp": "1ligu3q",
-   "make": [
-    ["Put 8 counters in box 1.", {"k": "own", "crop": [-6, -6, 502, 176]}],
-    ["Put 0 counters in box 2. It stays empty.", {"k": "own", "crop": [-6, -6, 502, 176], "marks": [["path", "M260,4 h226 v118 h-226 Z", "g"]]}],
-    ["Push all the counters together. How many?", [{"k": "own", "crop": [-6, -6, 502, 176], "h": 170}, {"k": "gk", "p": [["eq", "8 + 0 = [?]", 44]]}]]
-   ],
-   "see": [
-    ["Look at the 2 boxes. Each box is a part.", {"k": "own", "crop": [-6, -6, 502, 176]}],
-    ["Count the dots in box 1. How many?", {"k": "own", "crop": [-6, -6, 502, 176], "marks": [["path", "M4,4 h226 v118 h-226 Z", "g"], ["t", 117.0, 146, "?", "k", 30]]}],
-    ["There are 8 dots in box 1.", {"k": "own", "crop": [-6, -6, 502, 176], "marks": [["path", "M4,4 h226 v118 h-226 Z", "g"], ["t", 117.0, 146, "8", "k", 30]]}],
-    ["Look at box 2. How many dots?", {"k": "own", "crop": [-6, -6, 502, 176], "marks": [["path", "M260,4 h226 v118 h-226 Z", "g"], ["t", 117.0, 146, "8", "k", 30], ["t", 373.0, 146, "?", "k", 30]]}],
-    ["Box 2 is empty. We write 0. Did we get more dots?", {"k": "own", "crop": [-6, -6, 502, 176], "marks": [["path", "M260,4 h226 v118 h-226 Z", "g"], ["t", 117.0, 146, "8", "k", 30], ["t", 373.0, 146, "0", "k", 30]]}],
-    ["So write the number sentence.", [{"k": "own", "crop": [-6, -6, 502, 176], "h": 170}, {"k": "gk", "p": [["eq", "8 + 0 = [?]", 44]]}]]
-   ]
-  }
+  "answer": "For example, 5 + 2 = 7 and 6 + 1 = 7.",
+  "keep": [{"k": "gk", "p": [["cu", [[5, "r"], [2, "y"]], {"per": 11}]]}, {"k": "gk", "p": [["cu", [[5, "r"], [2, "y"]], {"per": 11}], ["eq", "{b:5} + {b:2} = 7", 38]]}, {"k": "gk", "p": [["cu", [[5, "r"], [2, "y"]], {"per": 11}], ["eq", "5 + 2 = 7", 38], ["cu", [[6, "r"], [1, "y"]], {"per": 11}], ["eq", "[?] + [?] = 7", 38]]}, {"k": "gk", "p": [["cu", [[5, "r"], [2, "y"]], {"per": 11}], ["eq", "{b:5} + {b:2} = 7", 38], ["cu", [[6, "r"], [1, "y"]], {"per": 11}], ["eq", "{b:6} + {b:1} = 7", 38]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: the number sentence for the dots",
@@ -210,6 +204,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "How many counters are yellow?"},
   "goal": "We find: the bond to 9 on the frame",
   "steps": [
    "Count the red: 8.",
@@ -242,6 +237,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "How many circles are yellow?"},
   "goal": "We find: 2 ways to make 4",
   "steps": [
    "Way 1. Color 3 circles red.",
@@ -283,6 +279,7 @@
   "fill": ["3", "1", "2", "2"]
  },
  "wedo-3": {
+  "asks": {"n": 5, "1": "Do 3 and 3 make 5?"},
   "goal": "We decide: which are bonds to 5? Circle them.",
   "steps": [
    "Check 1 + 4 = 5. Yes.",
@@ -385,6 +382,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "6 in all. How many are yellow?"},
   "boxes": ["5", "1", "4", "2"],
   "goal": "We find: 2 ways to make 6",
   "steps": [
@@ -432,6 +430,7 @@
   "note": "Many answers. Any 2 different bonds to 6 are right. Starting with 5 red is only an example."
  },
  "youdo-3": {
+  "asks": {"n": 5, "1": "Do 3 and 4 make 6?"},
   "goal": "We decide: which are bonds to 6? Circle them.",
   "steps": [
    "Check 0 + 6 = 6. Yes.",
@@ -468,6 +467,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Do 6 and 2 make 9?"},
   "goal": "We decide: which are bonds to 9? Color them.",
   "steps": [
    "Check 2 + 7 = 9. Yes. 8 + 2 = 10. No.",
@@ -539,23 +539,27 @@
   "fill": ["0", "0"]
  },
  "exit-0": {
-  "goal": "We find: the whole is 8. One part is 6. What is the other part?",
+  "asks": {"n": 4, "1": "How many squares are yellow?"},
+  "goal": "We find: 2 ways to make 8.",
   "steps": [
-   "The whole is 8. One part is 6.",
-   "Start at 6. Count on to 8.",
-   "Count the jumps. How many?",
-   "So the other part is 2. 6 + 2 = 8."
+   "Way 1. Color 5 red. Color the rest yellow.",
+   "Count the parts: 5 red and 3 yellow.",
+   "Way 2. Color 6 red. 2 are yellow.",
+   "So 5 + 3 = 8 and 6 + 2 = 8."
   ],
-  "why": "6 and 2 make 8.",
+  "why": "The parts change, but the whole stays 8. Any 2 ways are right.",
   "say": [
-   "The whole is 8.",
-   "One part is 6.",
+   "The parts change.",
+   "The whole stays 8.",
+   "5 + 3 = 8.",
    "6 + 2 = 8."
   ],
-  "answer": "The other part is 2.",
-  "keep": [{"k": "gk", "p": [["pw", "8", ["6", "?"]]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [6], "jumps": [[6, 7, ""], [7, 8, ""]], "lab": 1}, [{"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [6, 8], "jumps": [[6, 7, "1"], [7, 8, "?"]], "lab": 1}, {"k": "gk", "p": [["eq", "6 + [?] = 8", 38]]}], {"k": "gk", "p": [["pw", "8", ["6", "2"]], ["eq", "6 + {b:2} = 8", 38]]}]
+  "answer": "For example, 5 + 3 = 8 and 6 + 2 = 8.",
+  "keep": [{"k": "gk", "p": [["cu", [[5, "r"], [3, "y"]], {"per": 11}]]}, {"k": "gk", "p": [["cu", [[5, "r"], [3, "y"]], {"per": 11}], ["eq", "{b:5} + {b:3} = 8", 38]]}, {"k": "gk", "p": [["cu", [[5, "r"], [3, "y"]], {"per": 11}], ["eq", "5 + 3 = 8", 38], ["cu", [[6, "r"], [2, "y"]], {"per": 11}], ["eq", "[?] + [?] = 8", 38]]}, {"k": "gk", "p": [["cu", [[5, "r"], [3, "y"]], {"per": 11}], ["eq", "{b:5} + {b:3} = 8", 38], ["cu", [[6, "r"], [2, "y"]], {"per": 11}], ["eq", "{b:6} + {b:2} = 8", 38]]}],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Is the whole more than 5?"},
   "goal": "We decide: Joud says 5 + 1 is a bond to 5. Is Joud right?",
   "steps": [
    "There are 5 red and 1 yellow.",
@@ -588,6 +592,7 @@
   "fill": ["6"]
  },
  "youdo-6": {
+  "asks": {"n": 5, "3": "Do 5 and 2 make 7?"},
   "goal": "We find: the bonds to 7.",
   "steps": [
    "Check 2 + 5 = 7. Yes.",
@@ -606,5 +611,22 @@
   "answer": "2 + 5 and 5 + 2 are bonds to 7.",
   "pic": {"fp": "8y18tk", "make": [["Put 7 blue counters in a row. This is your check row.", {"k": "gk", "p": [["cu", [[7, "b"]], {"per": 11, "lab": "check: 7"}]]}], ["Build 2 + 5 under it. Is it as long as the check row?", {"k": "gk", "p": [["col", ["cu", [[7, "b"]], {"per": 11}], ["cu", [[2, "r"], [5, "y"]], {"per": 11}]], ["eq", "2 + 5", 38]]}], ["Build 4 + 2. Is it as long?", {"k": "gk", "p": [["col", ["cu", [[7, "b"]], {"per": 11}], ["cu", [[4, "r"], [2, "y"]], {"per": 11}]], ["eq", "4 + 2", 38]]}], ["Build the other boxes. Check each one.", [{"k": "own", "crop": [-4, -4, 252, 140], "h": 170}, {"k": "gk", "p": [["cu", [[7, "b"]], {"per": 11, "lab": "check: 7"}]]}]]], "see": [["Read each box. We look for a whole of 7.", {"k": "own", "crop": [-4, -4, 252, 140]}], ["2 + 5. How many? Is it the same as 7?", [{"k": "own", "marks": [["path", "M4,4 h118 v62 h-118 Z", "g"]], "crop": [-4, -4, 252, 140], "h": 150}, {"k": "gk", "p": [["col", ["cu", [[2, "r"], [5, "y"]], {"per": 11}], ["cu", [[7, "e"]], {"per": 11}]], ["eq", "2 + 5 = [?]", 38]]}]], ["4 + 2. How many counters in all?", [{"k": "own", "marks": [["path", "M122,4 h118 v62 h-118 Z", "g"]], "crop": [-4, -4, 252, 140], "h": 150}, {"k": "gk", "p": [["col", ["cu", [[4, "r"], [2, "y"]], {"per": 11}], ["cu", [[7, "e"]], {"per": 11}]], ["eq", "4 + 2 = [?]", 38]]}]], ["4 + 2 = 6. Is 6 the same as 7?", [{"k": "own", "marks": [["path", "M122,4 h118 v62 h-118 Z", "g"]], "crop": [-4, -4, 252, 140], "h": 150}, {"k": "gk", "p": [["col", ["cu", [[4, "r"], [2, "y"]], {"per": 11}], ["cu", [[7, "e"]], {"per": 11}]], ["eq", "4 + 2 = 6", 38]]}]], ["5 + 3. How many? Is it the same as 7?", [{"k": "own", "marks": [["path", "M4,66 h118 v62 h-118 Z", "g"]], "crop": [-4, -4, 252, 140], "h": 150}, {"k": "gk", "p": [["col", ["cu", [[5, "r"], [3, "y"]], {"per": 11}], ["cu", [[7, "e"]], {"per": 11}]], ["eq", "5 + 3 = [?]", 38]]}]], ["5 + 2. How many? Is it the same as 7?", [{"k": "own", "marks": [["path", "M122,66 h118 v62 h-118 Z", "g"]], "crop": [-4, -4, 252, 140], "h": 150}, {"k": "gk", "p": [["col", ["cu", [[5, "r"], [2, "y"]], {"per": 11}], ["cu", [[7, "e"]], {"per": 11}]], ["eq", "5 + 2 = [?]", 38]]}]], ["So circle the bonds to 7.", {"k": "own", "crop": [-4, -4, 252, 140]}]], "first": true, "write": [[{"k": "own", "marks": [["path", "M4,4 h118 v62 h-118 Z", "g"]], "crop": [-4, -4, 252, 140], "h": 150}, {"k": "gk", "p": [["col", ["cu", [[2, "r"], [5, "y"]], {"per": 11}], ["cu", [[7, "e"]], {"per": 11}]], ["eq", "2 + 5 = 7", 38]]}], [{"k": "own", "marks": [["path", "M122,4 h118 v62 h-118 Z", "g"]], "crop": [-4, -4, 252, 140], "h": 150}, {"k": "gk", "p": [["col", ["cu", [[4, "r"], [2, "y"]], {"per": 11}], ["cu", [[7, "e"]], {"per": 11}]], ["eq", "4 + 2 = 6", 38]]}], [{"k": "own", "marks": [["path", "M4,66 h118 v62 h-118 Z", "g"]], "crop": [-4, -4, 252, 140], "h": 150}, {"k": "gk", "p": [["col", ["cu", [[5, "r"], [3, "y"]], {"per": 11}], ["cu", [[7, "e"]], {"per": 11}]], ["eq", "5 + 3 = 8", 38]]}], [{"k": "own", "marks": [["path", "M122,66 h118 v62 h-118 Z", "g"]], "crop": [-4, -4, 252, 140], "h": 150}, {"k": "gk", "p": [["col", ["cu", [[5, "r"], [2, "y"]], {"per": 11}], ["cu", [[7, "e"]], {"per": 11}]], ["eq", "5 + 2 = 7", 38]]}], {"k": "own", "crop": [-4, -4, 252, 140], "marks": [["path", "M7,7 h112 v56 h-112 Z", "b"], ["path", "M125,69 h112 v56 h-112 Z", "b"]]}]},
   "ask": "Circle the bonds to 7."
+ },
+ "youdo-7": {
+  "goal": "We find: 3 number bonds with 4 as a part.",
+  "steps": [
+   "One part is 4.",
+   "Pick 2 for the other part.",
+   "Count on 2 from 4: 5, 6.",
+   "So 4 + 2 = 6. There are other ways too."
+  ],
+  "why": "4 can be a part of many wholes.",
+  "say": [
+   "Pick the other part.",
+   "Then find the whole.",
+   "4 + 2 = 6"
+  ],
+  "answer": "4 + 2 = 6 · 4 + 3 = 7 · 4 + 6 = 10. 0, 1, 4 and 5 also work for the other part.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4 + ? = ?"]}]], "write": [{"k": "eq", "rows": ["4 + ? = ?"]}, {"k": "eq", "rows": ["4 + 2 = ?"]}, {"k": "eq", "rows": ["4 + 2 = 6"]}, {"k": "eq", "rows": ["4 + 2 = 6", "4 + 3 = 7", "4 + 6 = 10"]}]}
  }
 }

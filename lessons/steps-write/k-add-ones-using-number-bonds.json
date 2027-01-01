@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 4, "2": "What is the last number we say?"},
   "goal": "We find: how many dots?",
   "steps": [
    "Touch each dot.",
@@ -15,6 +16,7 @@
   "answer": "There are 9 dots."
  },
  "warm-1": {
+  "asks": {"n": 4, "3": "Count on from 13. What comes next?"},
   "goal": "We find: 12, 13, ?, ?",
   "steps": [
    "Start at 12. Then say 13.",
@@ -45,6 +47,7 @@
   }
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "How many more from 5 to 7?"},
   "goal": "We find: the whole is 7, one part is 5. What is the other part?",
   "steps": [
    "The whole is 7.",
@@ -61,6 +64,7 @@
   "answer": "The other part is 2."
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "Which shape has 3 sides?"},
   "goal": "We find: the triangle.",
   "steps": [
    "Look at the 3 shapes.",
@@ -92,6 +96,7 @@
   "answer": "4 + 5 = 9."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "How many did we count on?"},
   "goal": "We find: 5 + ? = 9",
   "steps": [
    "The whole is 9. One part is 5.",
@@ -108,6 +113,7 @@
   "answer": "The missing part is 4."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Count on 5 from 10. What numbers?"},
   "goal": "We find: 1 full ten frame and 5 more. How many?",
   "steps": [
    "A full ten frame is 10.",
@@ -202,6 +208,7 @@
   "answer": "12 + 7 = 19 and 17 + 2 = 19."
  },
  "wedo-3": {
+  "asks": {"n": 5, "1": "Does 15 + 2 make 16?"},
   "goal": "We find: all the additions that make 16.",
   "steps": [
    "14 + 2: the ones make 6. 16. Yes.",
@@ -340,21 +347,21 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 1, 2, {"a": [0, 0, 4]}], ["eq", "{r:2} + {b:4} = 6 ones", 38]]}, {"k": "gk", "p": [["b10", 0, 1, 2, {"a": [0, 0, 4]}], ["eq", "{r:12} + {b:4} = 16", 38]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 2, {"a": [0, 0, 4], "lab": "12 + 4 = 16"}], ["b10", 0, 1, 5, {"a": [0, 0, 0], "lab": "15"}], {"gap": 70}]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 2, {"a": [0, 0, 4], "lab": "12 + 4 = 16"}], ["b10", 0, 1, 5, {"a": [0, 0, 0], "lab": "15"}], {"gap": 70}], ["eq", "12 + 4 = {b:16}, not 15", 32], ["opt", ["True", "False"], {}]]}]
  },
  "youdo-6": {
-  "goal": "We find: ? + 5 = 19",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "19 is 1 ten and 9 ones.",
-   "What and 5 make 9?",
-   "Count on from 5 to 9: 6, 7, 8, 9. That is 4.",
-   "Put back the ten: 14.",
-   "So 14 + 5 = 19."
+   "Look at the cards. 2 + 3 = 5.",
+   "Put 2 and 3 in the first boxes.",
+   "Put 5 in the last box.",
+   "So 12 + 3 = 15. There are other ways too."
   ],
-  "why": "4 + 5 = 9, and with the ten, 14 + 5 = 19.",
+  "why": "If 2 + 3 = 5, then 12 + 3 = 15.",
   "say": [
-   "19 is 1 ten, 9 ones.",
-   "4 and 5 make 9.",
-   "14 + 5 = 19."
+   "Find 3 cards",
+   "that make an add fact.",
+   "12 + 3 = 15"
   ],
-  "answer": "The missing number is 14."
+  "answer": "12 + 3 = 15 · 15 + 2 = 17. 13 + 2 and 12 + 5 also work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["12 + 3 = 15", "15 + 2 = 17"]}]]}
  },
  "youdo-7": {
   "goal": "We find: 15 + 4 is the same as 10 + ?",
@@ -430,6 +437,7 @@
   "mid": {"2": ["17"], "3": ["17"]}
  },
  "youdo-9": {
+  "asks": {"n": 5, "2": "Does 11 + 8 make 18?"},
   "goal": "We find: all the additions that make 18.",
   "steps": [
    "11 + 7 has 1 ten and 8 ones. It is 18. Yes.",
@@ -448,5 +456,21 @@
   "answer": "11 + 7, 10 + 8 and 14 + 4 make 18.",
   "pic": {"fp": "1ytsoh4", "first": true, "make": [["Build 18: 1 ten and 8 ones.", {"k": "gk", "p": [["row", ["tf", 10], ["tf", 8], {"gap": 26}], ["t", "18", "k", 28]]}], ["Now build 11 + 7. Is it 1 ten and 8 ones?", {"k": "gk", "p": [["row", ["tf", 10], ["tf", 1, 7], {"gap": 26}], ["eq", "11 + 7", 40]]}], ["Build 10 + 8. How many ones?", {"k": "gk", "p": [["row", ["tf", 10], ["tf", 0, 8, {"f": 1}], {"gap": 26}], ["eq", "10 + 8", 40]]}], ["Build 11 + 8 and 14 + 4 too. How many ones?", {"k": "gk", "p": [["row", ["tf", 10], ["tf", 1, 8], {"gap": 26}], ["t", "11 + 8", "k", 28], ["row", ["tf", 10], ["tf", 4, 4], {"gap": 26}], ["t", "14 + 4", "k", 28]]}]], "see": [["Each addition has 1 ten. We look at the ones.", {"k": "gk", "p": [["opt", ["11 + 7", "10 + 8", "11 + 8", "14 + 4"], {"per": 4}]]}], ["Look at the ones in 11 + 7 and 10 + 8. Count them.", {"k": "gk", "p": [["col", ["row", ["t", "11 + 7", "k", 28], ["cu", [[1, "r"], [7, "b"]]], {"gap": 30}], ["row", ["t", "10 + 8", "k", 28], ["cu", [[8, "b"]]], {"gap": 30}]]]}], ["Look at the ones in 11 + 8 and 14 + 4. Count them.", {"k": "gk", "p": [["col", ["row", ["t", "11 + 7", "k", 28], ["cu", [[1, "r"], [7, "b"]]], {"gap": 30}], ["row", ["t", "10 + 8", "k", 28], ["cu", [[8, "b"]]], {"gap": 30}], ["row", ["t", "11 + 8", "k", 28], ["cu", [[1, "r"], [8, "b"]]], {"gap": 30}], ["row", ["t", "14 + 4", "k", 28], ["cu", [[4, "r"], [4, "b"]]], {"gap": 30}]]]}], ["So circle each addition with 8 ones.", {"k": "gk", "p": [["opt", ["11 + 7", "10 + 8", "11 + 8", "14 + 4"], {"per": 4}]]}]], "write": [{"k": "gk", "p": [["row", ["tf", 10], ["tf", 1, 7], {"gap": 26}], ["eq", "11 + 7 = 18", 40]]}, {"k": "gk", "p": [["row", ["tf", 10], ["tf", 0, 8, {"f": 1}], {"gap": 26}], ["eq", "10 + 8 = 18", 40]]}, {"k": "gk", "p": [["row", ["tf", 10], ["tf", 1, 8], {"gap": 26}], ["eq", "11 + 8 = 19", 40]]}, {"k": "gk", "p": [["row", ["tf", 10], ["tf", 4, 4], {"gap": 26}], ["eq", "14 + 4 = 18", 40]]}, {"k": "gk", "p": [["opt", ["11 + 7", "10 + 8", "11 + 8", "14 + 4"], {"per": 4}]]}]},
   "ask": "Circle all the additions that make 18. // {*11 + 7|*10 + 8|11 + 8|*14 + 4}"
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "19 is 10 and 9.",
+   "The ones must make 9.",
+   "4 + 5 = 9.",
+   "So 14 + 5 = 19. There are other ways too."
+  ],
+  "why": "The ten stays the same. Only the ones are added.",
+  "say": [
+   "Use a bond of 9.",
+   "14 + 5 = 19"
+  ],
+  "answer": "14 + 5 = 19 · 12 + 7 = 19 · 18 + 1 = 19. The 2 missing numbers make 9. There are 10 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1? + ? = 19"]}]], "write": [{"k": "eq", "rows": ["1? + ? = 19"]}, {"k": "eq", "rows": ["1? + ? = 19"]}, {"k": "eq", "rows": ["14 + 5 = 19"]}, {"k": "eq", "rows": ["14 + 5 = 19", "12 + 7 = 19", "18 + 1 = 19"]}]}
  }
 }

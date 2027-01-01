@@ -1,0 +1,11 @@
+{
+ "id": "G5_Find_a_percent_of_a_number_with_a_percent_bar",
+ "module": "g5_find_a_percent_of_a_number_with_a_percent_bar",
+ "gap": "The Exit asks for 25% of 60. You Do 2 used the same bar of 60 (75% of 60) and no You Do had 25%.",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-9"
+  ]
+ ]
+}

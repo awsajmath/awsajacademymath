@@ -1,10 +1,10 @@
 {
  "slug": "g1-two-step-problems-us-dollars-cents",
  "scripts": {
-  "719945efbf": "Take away *to 10* first. / 6 is 4 and 2. | 14 − 4 = 10. / 10 − 2 = [8].",
+  "719945efbf": "Take away *to 10* first. / 6 is 4 and 2. | 14 − 4 = 10. / 10 − 2 = [8]. / 14 − 6 = [8].",
   "58af809f84": "100 dh / make *QR 1*. / 50 and 50 make 100. | QR 5 and QR 1 / is [QR 6].",
   "b173e37142": "3 and 7 *make 10*. / 10 more is 20. | 13 + [7] = 20.",
-  "ad5cef156c": "Add *tens* like ones. / 4 + 3 = [7]. | 4 tens + 3 tens / = [7] tens / = [70].",
+  "ad5cef156c": "Add *tens* like ones. / 4 + 3 = [7]. | 4 tens + 3 tens / = [7] tens / = [70]. / 40 + 30 = [70].",
   "ab3aa1a59e": "*Total* means / all together. | QR 15 + QR 12 / = [QR 27].",
   "7b20232e3d": "*Left* means / what we still have. | QR 20 − QR 7 / = [QR 13].",
   "e3d0ead26d": "Whole take away a part / is the *other part*. | 10 − 6 = [4]. / The part is [QR 4].",
@@ -41,6 +41,10 @@
   "0047ea45c0": "*Take away* / one part at a time. | 83 − 22 = [61]. / [61] − 37 = [24]. / [QR 24] is left.",
   "fa2bf85077": "*Left* means / what we still have. | QR 20 − QR 7 / = [QR 13].",
   "6980cf5429": "10 ones make *1 ten*. | 7 + 6 = [13]. / 4 + 2 + 1 = [7]. / So [QR 73].",
-  "f6de9498c8": "3 − 6? / I *exchange* 1 ten / for 10 ones. | 13 − 6 = [7]. / 6 − 4 = [2]. / 73 − 46 = [27]."
+  "f6de9498c8": "3 − 6? / I *exchange* 1 ten / for 10 ones. | 13 − 6 = [7]. / 6 − 4 = [2]. / 73 − 46 = [27].",
+  "b91d03cc02": "Step 1: the *total*. / Step 2: take away. | 10 + 10 = [20]. / [20] − 12 = [8]. / Tariq has [QR 8].",
+  "4c652f6df3": "First find how much money Omar spends. | 20 − [8] − [7] = 5",
+  "99a3ee6e9c": "Add first. / Then take away from 30. | [6] + [12] / = [18] · 30 − [18] = [12]",
+  "3ec7e83fd1": "Step 1: *add*. / Step 2: take away. | 40 + 25 = [65]. / [65] − 30 = [35]. / Joud has [QR 35]."
  }
 }

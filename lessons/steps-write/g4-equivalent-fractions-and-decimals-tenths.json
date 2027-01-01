@@ -143,54 +143,42 @@
   "fill": ["3", "3", "8", "8"]
  },
  "youdo-5": {
-  "goal": "We find: how much ribbon is left, as a fraction and a decimal.",
+  "goal": "We find: 3 numbers between 2.5 and 3, each in 2 ways.",
   "steps": [
-   "1 m is cut into 10 equal pieces: each is 1/10 m.",
-   "Sara uses 3 pieces. Take them from 10: 10 − 3 = 7.",
-   "7 pieces are 7 tenths of a meter.",
-   "So 7/10 m = 0.7 m is left."
+   "2.5 is 2 and 5 tenths.",
+   "1 tenth more is 2 and 6 tenths.",
+   "2 and 6 tenths is less than 3.",
+   "So 2 and 6 tenths = 2.6 works. There are other ways too."
   ],
-  "why": "7 of 10 equal pieces is 7 tenths of 1 m.",
+  "why": "The first place after the point is tenths.",
   "say": [
-   "Each piece is 1/10 m.",
-   "7 pieces are left.",
-   "7/10 m is 0.7 m."
+   "There are 10 tenths between 2",
+   "and 3.",
+   "2 6/10 = 2.6"
   ],
-  "answer": "7/10 m = 0.7 m is left.",
-  "pic": {
-   "fp": "soxig2",
-   "make": [
-    ["Take a paper ribbon. It is 1 meter: 1 whole.", {"k": "frac", "items": [[1, 1, "1 m"]]}],
-    ["Fold it into 10 equal pieces. Cut on the folds.", {"k": "frac", "items": [[10, 10, "1 m"]]}],
-    ["Sara uses 3 pieces. Take 3 pieces away.", {"k": "frac", "items": [[10, 10, "1 m"]], "x": [0, 3]}],
-    ["Count the pieces that are left. Say them in tenths.", {"k": "frac", "items": [[7, 10, "?"]]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 1 meter, 10 pieces and 3 pieces.", {"k": "story", "nums": ["1 meter", "10 equal pieces", "3 pieces"], "q": "How much ribbon is left?"}],
-    ["Draw a bar for 1 meter. Cut it into 10 equal parts. Each part is 1/10 of a meter.", {"k": "bar", "rows": [{"top": "1 m", "n": [10, 1, "1/10", "o"]}]}],
-    ["Sara uses 3 pieces. Cross out 3 parts.", {"k": "bar", "rows": [{"top": "1 m", "n": [10, 1, "1/10", "o"], "gone": 3, "under": [[7, 9, "used"]]}]}],
-    ["Each part is also 0.1 of a meter. Count the parts that are left in tenths.", {"k": "bar", "rows": [{"top": "1 m", "n": [10, 1, "0.1", "o"], "gone": 3, "under": [[7, 9, "used"], [0, 6, "?"]]}]}],
-    ["So write how many tenths of a meter are left, as a fraction and as a decimal.", [{"k": "bar", "rows": [{"top": "1 m", "n": [10, 1, "0.1", "o"], "gone": 3, "under": [[7, 9, "used"], [0, 6, "?"]]}]}, {"k": "eq", "rows": ["?/10 m = 0. ? m"]}]]
-   ]
-  },
-  "fill": ["0.7", "7", "7"]
+  "answer": "2 6/10 = 2.6 · 2 7/10 = 2.7 · 2 9/10 = 2.9. Also 2.8.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 ?/10 = ?"]}]], "write": [{"k": "eq", "rows": ["2 ?/10 = ?"]}, {"k": "eq", "rows": ["2 6/10 = ?"]}, {"k": "eq", "rows": ["2 6/10 = ?"]}, {"k": "eq", "rows": ["2 6/10 = 2.6", "2 7/10 = 2.7", "2 9/10 = 2.9"]}]}
  },
  "exit-0": {
-  "goal": "We find: 3/10 as a decimal.",
+  "asks": {"n": 3, "1": "How many tenths is 0.8?"},
+  "goal": "We find: 0.8 as a fraction.",
   "steps": [
-   "3/10 is 3 tenths.",
-   "Tenths go in the first place after the decimal point.",
-   "There are no ones, so write 0 in the ones place.",
-   "So 3/10 = 0.3."
+   "Read 0.8 in the chart. The 8 is in the tenths place.",
+   "0.8 is 8 tenths: 8 of 10 equal parts.",
+   "So 0.8 = 8/10."
   ],
-  "why": "3 tenths is 3 of 10 equal parts.",
+  "why": "Tenths means 10 equal parts in 1 whole, so the denominator is 10.",
   "say": [
-   "Tenths go 1 place after the point.",
-   "3/10 is 0.3."
+   "0.8 is 8 tenths.",
+   "Tenths: the denominator is 10."
   ],
-  "answer": "3/10 = 0.3.",
-  "note": "Empty Exit key; the answer is worked out from the guide.",
-  "keep": [-1, -1, -1, -1]
+  "answer": "0.8 = 8/10.",
+  "keep": [{"k": "pv", "cols": "O . t", "rows": ["0.8"], "hl": ["t"]}, [{"k": "frac", "items": [[8, 10]]}, {"k": "eq", "rows": ["0.8 = 8 tenths"]}], [{"k": "frac", "items": [[8, 10]]}, {"k": "eq", "rows": ["0.8 = 8/10"]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "8",
+   "10"
+  ]
  },
  "exit-1": {
   "goal": "We find: 2 7/10 as a decimal.",
@@ -231,6 +219,7 @@
   "answer": "3/10 = 0.3 and 9/10 = 0.9."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Is 0.07 the same as 7 tenths or 7 hundredths?"},
   "goal": "We decide: which are equal to 0.7?",
   "steps": [
    "0.7 is 7 tenths.",
@@ -261,6 +250,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Is 5⁄10 equal to 0.5 or 0.05?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "1/10 is 1 tenth: 0.1. True.",
@@ -297,6 +287,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "What do 10 tenths make?"},
   "goal": "We decide: is Laith right to count 0.8, 0.9, 0.10?",
   "steps": [
    "Count in tenths: 0.8, 0.9, then 10 tenths.",
@@ -327,6 +318,7 @@
   "fill": ["1"]
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How many whole bars do 10 tenths fill?"},
   "goal": "We find: how many wholes 10 tenths make.",
   "steps": [
    "Each tenth is 1 of 10 equal parts of a bar.",
@@ -341,6 +333,7 @@
   "answer": "10 tenths = 1 whole."
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "What is the denominator when the parts are tenths?"},
   "goal": "We find: the fraction of the bar that is shaded.",
   "steps": [
    "The bar has 10 equal parts. Each part is 1 tenth.",
@@ -372,7 +365,7 @@
   "answer": "9 × 6 = 54."
  },
  "warm-3": {
-  "goal": "We find: 418 + 365 = .",
+  "goal": "We find: 418 + 365 = ?",
   "steps": [
    "Write 418 over 365, ones under ones.",
    "Ones: 8 + 5 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
@@ -390,7 +383,7 @@
   "answer": "418 + 365 = 783."
  },
  "warm-2": {
-  "goal": "We find: 46 × 3 = .",
+  "goal": "We find: 46 × 3 = ?",
   "steps": [
    "Write 46 with 3 under the ones.",
    "Ones: 6 × 3 = 18. Write 8, exchange 1 ten.",
@@ -406,6 +399,7 @@
   "answer": "46 × 3 = 138."
  },
  "warm-1": {
+  "asks": {"n": 6, "4": "Which are bigger parts: thirds or fifths?"},
   "goal": "We decide: which is greater, 1 third or 1 fifth.",
   "steps": [
    "Draw 2 bars the same length, in 3 and 5 equal parts.",
@@ -421,5 +415,23 @@
    "1 third is greater."
   ],
   "answer": "1 third is greater."
+ },
+ "youdo-7": {
+  "asks": {"n": 4, "2": "Where does the decimal point go?"},
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Use 2 for the wholes.",
+   "Use 1 for the tenths: 2 and 1 tenth.",
+   "Write 2, the decimal point, then 1.",
+   "So 2 1/10 = 2.1. There are other ways too."
+  ],
+  "why": "Tenths go in the first place after the decimal point.",
+  "say": [
+   "The first digit after the point",
+   "is the tenths.",
+   "2 1/10 = 2.1"
+  ],
+  "answer": "2 1/10 = 2.1 · 2 3/10 = 2.3 · 3 1/10 = 3.1. 3 and 2 tenths = 3.2 works too. There are 4 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 ?/10 = ?"]}]]], "write": [[{"k": "own", "marks": [["ring", 284.9, -2.2, 76.3, 90.6]]}, {"k": "eq", "rows": ["2 ?/10 = ?"]}], [{"k": "own", "marks": [["ring", 208.6, -2.2, 76.3, 90.6]]}, {"k": "eq", "rows": ["2 1/10 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 1/10 = 2.1"]}], [{"k": "own", "marks": []}, {"k": "eq", "rows": ["2 1/10 = 2.1", "2 3/10 = 2.3", "3 1/10 = 3.1"]}]]}
  }
 }

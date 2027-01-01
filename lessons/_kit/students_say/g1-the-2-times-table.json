@@ -1,7 +1,7 @@
 {
  "slug": "g1-the-2-times-table",
  "scripts": {
-  "c7183d49a0": "6 needs 4 / to *make 10*. / 5 is 4 and 1. | 6 + 4 = 10. / 10 + 1 = [11].",
+  "c7183d49a0": "6 needs 4 / to *make 10*. / 5 is 4 and 1. | 6 + 4 = 10. / 10 + 1 = [11]. / 5 + 6 = [11].",
   "6f580cd21f": "A *triangle* / has 3 sides. | I circle / [the triangle].",
   "2e74fd7eb1": "*Longer* means / more length. | The [top line] / is longer.",
   "588b929f95": "58 is 5 tens, 8 ones. / Add *1 ten*. | 58 + 10 = [68].",
@@ -29,6 +29,9 @@
   "e83fc2e333": "I count in 2s. / 2s numbers are *even*. | The answers are [6], [8], [10], / [14] and [16].",
   "fb293cc08a": "Each column / is a *group of 2*. | 9 columns of 2. / 9 × 2 = [18].",
   "3bae79d3c9": "I count in 2s to 16. / I *count the 2s*. | [8] groups of 2 / is 16.",
-  "43ab648ea9": "I count in 2s to 16. / I *count the 2s*. | [8] groups of 2 / is 16."
+  "43ab648ea9": "I count in 2s to 16. / I *count the 2s*. | [8] groups of 2 / is 16.",
+  "f80eaa0355": "A *pair* / is a group of 2. | 7 groups of 2. / 7 × 2 = [14].",
+  "0aa179cb19": "Pick a card. / Make that many groups of 2. | [3] × 2 = [6]",
+  "4881b2888f": "Pick a number for Mona. / Times it by 2. | Mona [5] · Ali [10]"
  }
 }

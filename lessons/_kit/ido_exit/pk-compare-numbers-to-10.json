@@ -1,0 +1,11 @@
+{
+ "id": "PK_Compare_numbers_to_10",
+ "module": "pk_compare_numbers_to_10",
+ "gap": "Exit question 2 asks if 2 groups are the same or different. No I Do shows 2 groups with the same number.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-4"
+  ]
+ ]
+}

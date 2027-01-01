@@ -1,0 +1,1208 @@
+{
+ "id": "G4_Add_subtract_fractions_same_denominator",
+ "module": "g4_add_subtract_fractions_same_denominator",
+ "gap": "The Exit takes a fraction from whole numbers (3 − 5/7). No I Do starts with a whole number.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Find 2 − 3/8. Cross out the parts you take away.\", svg=col(subbar(8, 16, 0, nb=2, unit=230, h=50), xeq([\"2\", \"−\", (3, 8), \"=\", M], fs=42), gap=14), work=\"\", a=\"2 − 3/8 = 1 5/8\", notes=\"2 is 2 whole bars: 8/8 and 8/8. Cross out 3 eighths of the second bar. 8/8 − 3/8 = 5/8. 1 whole bar is left too: 1 5/8.\")",
+   "g": {
+    "intro": "In this problem we take a fraction from a whole number.",
+    "teach": "1 whole is 8 eighths. We take 3 eighths from 1 whole, and 5 eighths are left. The other whole stays: 1 5/8.",
+    "how": [
+     "2 is 2 wholes. Each whole is 8/8.",
+     "Cross out 3/8 of the second bar.",
+     "8/8 − 3/8 = 5/8.",
+     "1 whole and 5/8 are left: 1 5/8."
+    ],
+    "say": "1 whole is / *8 eighths*. | 8 eighths − 3 eighths / = [5] eighths. / 2 − 3 eighths = [1 and 5 eighths].",
+    "tier": "Smaller: 1 − 3/8 first, with 1 bar. Then 2 − 3/8.",
+    "watch": "Writing 2 5/8. Response: “We broke 1 whole. How many full bars are left?”",
+    "concrete": [
+     "Lay out 2 whole strips, each made of 8 eighths pieces.",
+     "Take away 3 eighths pieces.",
+     "1 whole strip and 5 pieces are left: 1 5/8."
+    ],
+    "visual": [
+     "Draw 2 bars in eighths. Shade both bars.",
+     "Cross out 3 parts. Count what is left."
+    ],
+    "words": "1 whole is 8 eighths. We take 3 eighths away from it.",
+    "best": [
+     {
+      "k": "fractionbar",
+      "den": 8,
+      "shaded": 16,
+      "bars": 2
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 2,
+      "den": 8,
+      "labels": "ends",
+      "marks": [
+       {
+        "at": "16/8"
+       }
+      ]
+     },
+     {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       8
+      ],
+      "shade": {
+       "8": 8
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "2 is 2 whole bars. I cross out 3 eighths of the second bar.",
+    "ask": "What is 2 − 3/8?",
+    "right": "1 5/8",
+    "mistake": "Writes 2 5/8: does not count the whole that we broke."
+   },
+   "steps": {
+    "goal": "We find: 2 − 3/8.",
+    "steps": [
+     "Draw 2 bars for 2 wholes. Split each bar into 8 equal parts.",
+     "1 whole is 8/8. Cross out 3/8 of the second bar.",
+     "Count the parts left in the second bar: 8 − 3 = 5.",
+     "Count the full bars that are left: 1.",
+     "So 1 whole and 5 eighths are left: 2 − 3/8 = 1 5/8."
+    ],
+    "why": "1 whole is 8 eighths. We can take eighths away from it.",
+    "say": [
+     "1 whole is 8 eighths.",
+     "Cross out 3 eighths.",
+     "1 whole and 5 eighths are left."
+    ],
+    "answer": "2 − 3/8 = 1 5/8",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Put down 2 whole strips. Each one is 8 eighths.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Take 3 eighths away from the second strip. How many eighths are left there?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "5 eighths are left. How many whole strips are left?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ]
+          ],
+          "lab": ""
+         },
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ]
+          ],
+          "lab": "5/8"
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw 2 bars. Cut each bar into 8 equal parts.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Cross out 3 eighths of the second bar. 8 − 3 = ?",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ]
+           ]
+          },
+          {
+           "parts": [
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o",
+             "x"
+            ],
+            [
+             1,
+             "",
+             "o",
+             "x"
+            ],
+            [
+             1,
+             "",
+             "o",
+             "x"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "8 − 3 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "5 eighths are left there. Now look at the first bar. Is it full?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ]
+          ],
+          "lab": ""
+         },
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ]
+          ],
+          "lab": "5/8"
+         }
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ]
+         ]
+        },
+        {
+         "parts": [
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ]
+         ]
+        }
+       ]
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "8/8 − 3/8 = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ]
+          ],
+          "lab": ""
+         },
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ]
+          ],
+          "lab": "5/8"
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "8/8 − 3/8 = 5/8"
+        ]
+       }
+      ],
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ]
+         ],
+         "lab": "1"
+        },
+        {
+         "parts": [
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o",
+           "x"
+          ],
+          [
+           1,
+           "",
+           "o",
+           "x"
+          ],
+          [
+           1,
+           "",
+           "o",
+           "x"
+          ]
+         ],
+         "lab": "5/8"
+        }
+       ]
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ]
+          ],
+          "lab": "1"
+         },
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ],
+           [
+            1,
+            "",
+            "o",
+            "x"
+           ]
+          ],
+          "lab": "5/8"
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "2 − 3/8 = 1 5/8"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "Fraction strips in eighths (2 whole strips)",
+   "show": [
+    "1",
+    "5",
+    "8"
+   ]
+  }
+ }
+}

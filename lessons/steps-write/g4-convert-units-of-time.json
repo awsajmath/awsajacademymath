@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 3, "1": "Count in 5s around the clock. Where do we stop?"},
   "goal": "We find: the seconds in 1 minute.",
   "steps": [
    "The second hand goes around once in 1 minute.",
@@ -15,6 +16,7 @@
   "answer": "1 minute = 60 seconds."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Count in 5s around the clock. Where do we stop?"},
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
    "The long hand goes around once in 1 hour.",
@@ -30,6 +32,7 @@
   "answer": "1 hour = 60 minutes."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "How many days are there from Sunday to Saturday?"},
   "goal": "We find: the days in 1 week.",
   "steps": [
    "Say the days of the week, Sunday to Saturday.",
@@ -45,6 +48,7 @@
   "answer": "1 week = 7 days."
  },
  "ido-0": {
+  "asks": {"n": 5, "1": "How many months are there from January to December?"},
   "goal": "We find: 4 time facts.",
   "steps": [
    "The hour hand goes around 2 times a day: 1 day = 24 hours.",
@@ -78,20 +82,21 @@
   "fill": ["24", "12", "52", "365"]
  },
  "ido-1": {
-  "goal": "We find: 3 weeks in days on the double number line.",
+  "goal": "We find: 5 minutes in seconds.",
   "steps": [
-   "1 week is 7 days.",
-   "Count on 7 for each week: 7, 14, 21.",
-   "3 groups of 7: 3 × 7 = 21.",
-   "So 3 weeks = 21 days."
+   "1 minute is 60 seconds.",
+   "Draw 5 bars of 60.",
+   "Count in 60s: 5 groups of 60 is 5 × 60.",
+   "So 5 minutes = 300 seconds."
   ],
-  "why": "Each week adds 7 days: 3 × 7 = 21.",
+  "why": "Each minute is 60 seconds, so 5 minutes is 5 groups of 60.",
   "say": [
-   "1 week is 7 days.",
-   "7, 14, 21.",
-   "3 weeks is 21 days."
+   "1 minute is 60 seconds.",
+   "5 × 60 = 300.",
+   "It is 300 seconds."
   ],
-  "answer": "3 weeks = 21 days."
+  "answer": "5 minutes = 300 seconds.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 minute", "b"]]}, {"parts": [[1, "60 seconds", "g"]]}], "fit": true}, 0, {"k": "open", "stops": ["0", "60", "120", "180", "240", "?"], "jumps": [[0, 1, "+60"], [1, 2, "+60"], [2, 3, "+60"], [3, 4, "+60"], [4, 5, "+60"]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"]], "top": "300 seconds"}]}]
  },
  "ido-2": {
   "goal": "We find: the weeks and days in 52 days.",
@@ -142,21 +147,20 @@
   "box": ["36", "48"]
  },
  "wedo-1": {
-  "goal": "We find: 5 minutes in seconds.",
+  "goal": "We find: 3 weeks in days on the double number line.",
   "steps": [
-   "1 minute is 60 seconds.",
-   "Draw 5 bars of 60.",
-   "Count in 60s: 5 groups of 60 is 5 × 60.",
-   "So 5 minutes = 300 seconds."
+   "1 week is 7 days.",
+   "Count on 7 for each week: 7, 14, 21.",
+   "3 groups of 7: 3 × 7 = 21.",
+   "So 3 weeks = 21 days."
   ],
-  "why": "Each minute is 60 seconds, so 5 minutes is 5 groups of 60.",
+  "why": "Each week adds 7 days: 3 × 7 = 21.",
   "say": [
-   "1 minute is 60 seconds.",
-   "5 × 60 = 300.",
-   "It is 300 seconds."
+   "1 week is 7 days.",
+   "7, 14, 21.",
+   "3 weeks is 21 days."
   ],
-  "answer": "5 minutes = 300 seconds.",
-  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 minute", "b"]]}, {"parts": [[1, "60 seconds", "g"]]}], "fit": true}, 0, {"k": "open", "stops": ["0", "60", "120", "180", "240", "?"], "jumps": [[0, 1, "+60"], [1, 2, "+60"], [2, 3, "+60"], [3, 4, "+60"], [4, 5, "+60"]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"]], "top": "300 seconds"}]}]
+  "answer": "3 weeks = 21 days."
  },
  "wedo-2": {
   "goal": "We find: 180 minutes in hours.",
@@ -175,6 +179,8 @@
   "answer": "180 minutes = 3 hours."
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "How many days are in 2 weeks?"},
+  "mid": {"2": ["14"], "3": ["48"]},
   "goal": "We decide: true or false for 3 time facts.",
   "steps": [
    "1 hour = 100 minutes: 1 hour is 60 minutes. False.",
@@ -357,6 +363,7 @@
   "answer": "30 days = 4 weeks and 2 days."
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "Which time is not too short and not too long?"},
   "goal": "We decide: the best estimate for a school day.",
   "steps": [
    "6 seconds is too short. Cross it out.",
@@ -449,6 +456,7 @@
   "answer": "7 × 8 = 56."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 647 rounded to the nearest ten.",
   "steps": [
    "Circle the tens digit: 4.",
@@ -467,7 +475,7 @@
   "answer": "647 rounds to 650."
  },
  "warm-3": {
-  "goal": "We find: 702 − 358 = .",
+  "goal": "We find: 702 − 358 = ?",
   "steps": [
    "Write 702 over 358, ones under ones.",
    "Ones: 2 − 8? There are no tens to exchange.",
@@ -484,5 +492,38 @@
    "702 − 358 = 344."
   ],
   "answer": "702 − 358 = 344."
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "2 × 7 = 14, so 2 weeks is 14 days.",
+   "Pick some more days, less than 7: 3.",
+   "14 + 3 = 17.",
+   "So 2 weeks and 3 days = 17 days. There are other ways too."
+  ],
+  "why": "Each week is 7 days.",
+  "say": [
+   "1 week is 7 days.",
+   "2 weeks and 3 days",
+   "= 17 days"
+  ],
+  "answer": "2 weeks and 3 days = 17 days · 2 weeks and 4 days = 18 days · 2 weeks and 6 days = 20 days. Any number from 15 to 20 days.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 weeks and ? days = ? days"]}]], "write": [{"k": "eq", "rows": ["2 weeks and ? days = ? days"]}, {"k": "eq", "rows": ["2 weeks and 3 days = ? days"]}, {"k": "eq", "rows": ["2 weeks and 3 days = 17 days"]}, {"k": "eq", "rows": ["2 weeks and 3 days = 17 days", "2 weeks and 4 days = 18 days", "2 weeks and 6 days = 20 days"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "120 ÷ 2 = 60.",
+   "I need a unit with 60 smaller units in it.",
+   "1 hour is 60 minutes.",
+   "So 2 hours = 120 minutes. There are other ways too."
+  ],
+  "why": "1 hour is 60 minutes, and 1 minute is 60 seconds.",
+  "say": [
+   "2 × 60 = 120.",
+   "2 hours = 120 minutes"
+  ],
+  "answer": "2 hours = 120 minutes · 2 minutes = 120 seconds. These are the only 2 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 ? = 120 ?"]}]], "write": [{"k": "eq", "rows": ["2 ? = 120 ?"]}, {"k": "eq", "rows": ["2 ? = 120 ?"]}, {"k": "eq", "rows": ["2 ? = 120 minutes"]}, {"k": "eq", "rows": ["2 hours = 120 minutes", "2 minutes = 120 seconds"]}]}
  }
 }

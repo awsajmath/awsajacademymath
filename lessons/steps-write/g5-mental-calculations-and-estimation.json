@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 6, "2": "Look at 9. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 39 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 3.",
@@ -84,19 +85,21 @@
   "answer": "9 × 7 = 63."
  },
  "youdo-6": {
-  "goal": "We find: 4 × 23 × 5. We choose the best order.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Look for a pair that makes 10, 20 or 100.",
-   "4 × 5 = 20.",
-   "Then 20 × 23: 23 × 2 = 46, and 46 × 10 = 460.",
-   "So 4 × 5 = 20 and 20 × 23 = 460."
+   "Both numbers are 1 less than a ten.",
+   "118 + 2 = 120, so the 2 tens make 120.",
+   "50 + 70 = 120.",
+   "So 49 + 69 = 118. There are other ways too."
   ],
-  "why": "We can multiply in any order. 4 × 5 first makes it easy.",
+  "why": "We added 1 two times, so we take away 2.",
   "say": [
-   "4 × 5 = 20.",
-   "20 × 23 = 460."
+   "Round both numbers up.",
+   "Then take away 2.",
+   "49 + 69 = 118"
   ],
-  "answer": "4 × 5 = 20. 20 × 23 = 460."
+  "answer": "49 + 69 = 118 · 39 + 79 = 118 · 29 + 89 = 118. Also 9 + 109, 19 + 99 and 59 + 59.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? + ? = 118"]}]], "write": [{"k": "eq", "rows": ["? + ? = 118"]}, {"k": "eq", "rows": ["? + ? = 118"]}, {"k": "eq", "rows": ["? + ? = 118"]}, {"k": "eq", "rows": ["49 + 69 = 118", "39 + 79 = 118", "29 + 89 = 118"]}]}
  },
  "warm-3": {
   "goal": "We find: 1/5 + 3/5.",
@@ -117,15 +120,15 @@
   "goal": "We find: double 18.",
   "steps": [
    "18 is 10 and 8.",
-   "Double 10 is 20. Double 8 is 16.",
+   "Double 8 is 16. Double 10 is 20.",
    "Add the two doubles: 20 + 16.",
    "So double 18 is 36."
   ],
   "why": "We double the tens and the ones, then add the parts.",
   "say": [
    "18 is 10 and 8.",
-   "Double 10 is 20.",
    "Double 8 is 16.",
+   "Double 10 is 20.",
    "Add the two doubles."
   ],
   "answer": "Double 18 is 36."
@@ -172,21 +175,21 @@
   "goal": "We find: 40 + 13.",
   "steps": [
    "13 is 10 and 3.",
-   "40 + 10 = 50.",
-   "So 50 + 3 = 53. 40 + 13 = 53."
+   "40 + 3 = 43.",
+   "So 43 + 10 = 53. 40 + 13 = 53."
   ],
-  "why": "Add the ten first. Then add the ones.",
+  "why": "Add the ones first. Then add the ten.",
   "say": [
-   "Add the ten first.",
-   "Then add the 3 ones."
+   "Add the 3 ones first.",
+   "Then add the ten."
   ],
   "answer": "40 + 13 = 53.",
   "pic": {
    "fp": "yjdkvm",
    "see": [
     ["Start at 40. 13 is 10 and 3.", {"k": "line", "lo": 38, "hi": 56, "step": 1, "lab": [40, 50], "pts": [[40]]}],
-    ["Jump 10 more. You land on 50.", {"+": 1, "jumps": [[40, 50, "+ 10"]]}],
-    ["So jump 3 more. Write where you land.", {"+": 1, "jumps": [[40, 50, "+ 10"], [50, 53, "+ 3"]], "ask": [53]}]
+    ["Jump 3 more. You land on 43.", {"+": 1, "jumps": [[40, 43, "+ 3"]]}],
+    ["So jump 10 more. Write where you land.", {"+": 1, "jumps": [[40, 43, "+ 3"], [43, 53, "+ 10"]], "ask": [53]}]
    ]
   }
  },
@@ -219,7 +222,7 @@
     ["So circle the strategy. Write where you land.", [{"k": "cards", "items": ["Break apart", "Round and adjust"]}, {"k": "line", "lo": 36, "hi": 62, "step": 1, "lab": [38], "pts": [[38]], "ask": [59], "jumps": [[38, 58, "+ 20"], [58, 59, "+ 1"]]}]]
    ]
   },
-  "note": "Break apart works too: 30 + 20 = 50, 8 + 1 = 9.",
+  "note": "Break apart works too: 8 + 1 = 9, 30 + 20 = 50.",
   "fill": ["59"]
  },
  "wedo-1": {
@@ -287,29 +290,29 @@
   "goal": "We find: 25 + 48. We break apart.",
   "steps": [
    "25 is 20 and 5. 48 is 40 and 8.",
-   "Add the tens: 20 + 40 = 60.",
    "Add the ones: 5 + 8 = 13.",
-   "So 60 + 13 = 73. 25 + 48 = 73."
+   "Add the tens: 20 + 40 = 60.",
+   "So 13 + 60 = 73. 25 + 48 = 73."
   ],
   "why": "Tens go with tens and ones go with ones. Then put the 2 parts together.",
   "say": [
-   "Add the tens.",
    "Add the ones.",
+   "Add the tens.",
    "Put the parts together."
   ],
   "answer": "25 + 48 = 73.",
   "pic": {
-   "fp": "rlkr2t",
+   "fp": "fk66tj",
    "make": [
     ["Build 25: 2 tens and 5 ones. Build 48 under it: 4 tens and 8 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 2, "O": 5}, {"T": 4, "O": 8}]}],
-    ["Put the tens together: 2 tens and 4 tens. How many tens?", {"+": 1, "hl": ["T"]}],
-    ["Put the ones together: 5 ones and 8 ones. How many ones? 10 of them make 1 more ten.", {"+": 1, "hl": ["O"]}]
+    ["Put the ones together: 5 ones and 8 ones. How many ones? 10 of them make 1 more ten.", {"+": 1, "hl": ["O"]}],
+    ["Put the tens together: 2 tens and 4 tens. How many tens? Then add the 1 more ten.", {"+": 1, "hl": ["T"]}]
    ],
    "see": [
     ["Break apart each number into tens and ones.", {"k": "bar", "rows": [{"parts": [[20, "20", "o"], [5, "5", "g"]], "lab": "25"}, {"parts": [[40, "40", "o"], [8, "8", "g"]], "lab": "48"}]}],
-    ["Put the tens together: 20 + 40 = 60.", {"k": "bar", "rows": [{"parts": [[20, "20", "o"], [40, "40", "o"], [5, "5", "g"], [8, "8", "g"]], "under": [[0, 1, "60"]]}]}],
-    ["Put the ones together: 5 + 8 = 13.", {"k": "bar", "rows": [{"parts": [[20, "20", "o"], [40, "40", "o"], [5, "5", "g"], [8, "8", "g"]], "under": [[0, 1, "60"], [2, 3, "13"]]}]}],
-    ["So add 60 and 13. Write the total.", {"k": "bar", "rows": [{"parts": [[60, "60", "o"], [13, "13", "g"]], "top": "?"}]}]
+    ["Put the ones together: 5 + 8 = 13.", {"k": "bar", "rows": [{"parts": [[20, "20", "o"], [40, "40", "o"], [5, "5", "g"], [8, "8", "g"]], "under": [[2, 3, "13"]]}]}],
+    ["Put the tens together: 20 + 40 = 60.", {"k": "bar", "rows": [{"parts": [[20, "20", "o"], [40, "40", "o"], [5, "5", "g"], [8, "8", "g"]], "under": [[0, 1, "60"], [2, 3, "13"]]}]}],
+    ["So add 13 and 60. Write the total.", {"k": "bar", "rows": [{"parts": [[60, "60", "o"], [13, "13", "g"]], "top": "?"}]}]
    ]
   },
   "fill": ["73"]
@@ -346,6 +349,7 @@
   "fill": ["128"]
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "40 is 1 too many. Add 1 or take 1 off?"},
   "goal": "We decide: is each strategy correct?",
   "steps": [
    "99 × 5: 100 × 5 = 500 is 5 too many. Take 5 off. True.",
@@ -377,6 +381,7 @@
   "fill": ["✓", "✗", "✓"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Are 29 and 59 smaller or greater than 30 and 60?"},
   "goal": "We decide: is 29 × 59 more or less than 1,800?",
   "steps": [
    "29 rounds up to 30. 59 rounds up to 60.",
@@ -410,10 +415,10 @@
  "ido-0": {
   "goal": "We find: 39 + 13, in 2 ways.",
   "steps": [
-   "Way 1: 30 + 10 = 40.",
-   "9 + 3 = 12. Then add 40 and 12.",
+   "Way 1: 9 + 3 = 12.",
+   "30 + 10 = 40. Then add 12 and 40.",
    "Way 2: 40 + 13 = 53. We added 1 too many.",
-   "So 53 − 1 = 52, and 40 + 12 = 52. 39 + 13 = 52."
+   "So 53 − 1 = 52, and 12 + 40 = 52. 39 + 13 = 52."
   ],
   "why": "40 is easy to add. We added 1 too many, and we take 1 off at the end.",
   "say": [
@@ -432,8 +437,8 @@
    ],
    "see": [
     ["Look at the 2 ways. Each way makes 39 + 13 easy.", {"k": "own", "marks": []}],
-    ["Way 1: Break apart. Add the tens, then the ones. 30 + 10 = ? and 9 + 3 = ?", [{"k": "own", "marks": [["ring", 8, 8, 372, 70]], "h": 150}, {"k": "bar", "rows": [{"parts": [[30, "30", "o"], [10, "10", "o"], [9, "9", "g"], [3, "3", "g"]], "under": [[0, 1, "?"], [2, 3, "?"]]}]}]],
-    ["30 + 10 = 40 and 9 + 3 = 12. Then add 40 + 12.", [{"k": "own", "marks": [["ring", 8, 8, 372, 70]], "h": 150}, {"k": "bar", "rows": [{"parts": [[30, "30", "o"], [10, "10", "o"], [9, "9", "g"], [3, "3", "g"]], "under": [[0, 1, "40"], [2, 3, "12"]], "top": "?"}]}]],
+    ["Way 1: Break apart. Add the ones, then the tens. 9 + 3 = ? and 30 + 10 = ?", [{"k": "own", "marks": [["ring", 8, 8, 372, 70]], "h": 150}, {"k": "bar", "rows": [{"parts": [[30, "30", "o"], [10, "10", "o"], [9, "9", "g"], [3, "3", "g"]], "under": [[0, 1, "?"], [2, 3, "?"]]}]}]],
+    ["9 + 3 = 12 and 30 + 10 = 40. Then add 12 + 40.", [{"k": "own", "marks": [["ring", 8, 8, 372, 70]], "h": 150}, {"k": "bar", "rows": [{"parts": [[30, "30", "o"], [10, "10", "o"], [9, "9", "g"], [3, "3", "g"]], "under": [[0, 1, "40"], [2, 3, "12"]], "top": "?"}]}]],
     ["Way 2: Round and adjust. 39 is nearly 40. Start at 40. 40 + 13 = ?", [{"k": "own", "marks": [["ring", 8, 92, 372, 70]], "h": 150}, {"k": "line", "lo": 36, "hi": 56, "step": 1, "lab": [36, 40], "jumps": [[40, 53, "+ 13"]], "pts": [[53, "?", "r"]]}]],
     ["40 + 13 = 53. But 40 is 1 more than 39.", [{"k": "own", "marks": [["ring", 8, 92, 372, 70]], "h": 150}, {"k": "line", "lo": 36, "hi": 56, "step": 1, "lab": [36, 40, 53], "jumps": [[40, 53, "+ 13"]], "pts": [[39, "39", "o"]]}]],
     ["So jump back 1 from 53. Write the answer. Both ways give the same number.", [{"k": "own", "marks": [["ring", 8, 92, 372, 70]], "h": 150}, {"k": "line", "lo": 36, "hi": 56, "step": 1, "lab": [36, 40, 53], "jumps": [[40, 53, "+ 13"], [53, 52, "− 1"]], "pts": [[52, "?", "r"]]}]]
@@ -442,36 +447,22 @@
   "fill": ["52"]
  },
  "ido-1": {
-  "goal": "We find: 34 − 29.",
+  "goal": "We find: about how much 403 − 298 is, then the answer.",
   "steps": [
-   "Add 1 to both numbers.",
-   "34 + 1 = 35.",
-   "29 + 1 = 30.",
-   "So 35 − 30 = 5. 34 − 29 = 5."
+   "Round to the nearest 100: 403 ≈ 400 and 298 ≈ 300.",
+   "400 − 300 = 100. The answer is about 100.",
+   "Now add 2 to both numbers: 405 and 300.",
+   "So 405 − 300 = 105. 403 − 298 = 105, close to 100."
   ],
-  "why": "When both numbers go up by 1, the difference stays the same.",
+  "why": "When both numbers go up by 2, the difference stays the same.",
   "say": [
-   "Add 1 to both.",
-   "The difference is the same.",
-   "35 minus 30 is easy."
+   "About 100.",
+   "Add 2 to both.",
+   "405 minus 300 is easy."
   ],
-  "answer": "34 − 29 = 5.",
-  "pic": {
-   "fp": "1edlp4",
-   "make": [
-    ["Cut 2 paper strips: 34 and 29. The gap is 34 − 29.", {"k": "bar", "rows": [{"parts": [[34, "34", "r"]]}, {"parts": [[29, "29", "b"], [5, "?", "w", "d"]]}]}],
-    ["Put 1 more on each strip. 34 + 1 = ? and 29 + 1 = ?", {"k": "bar", "rows": [{"parts": [[34, "34", "r"], [1, "", "o"]]}, {"parts": [[29, "29", "b"], [1, "", "o"], [5, "?", "w", "d"]]}]}],
-    ["34 + 1 = 35 and 29 + 1 = 30. Did the gap change? How long is it?", {"k": "bar", "rows": [{"parts": [[35, "35", "r"]]}, {"parts": [[30, "30", "b"], [5, "?", "w", "d"]]}]}]
-   ],
-   "see": [
-    ["Look at the box: “Same difference”. 29 is hard to take away. 30 is easy.", {"k": "own", "marks": []}],
-    ["The answer is the jump from 29 to 34.", [{"k": "own", "marks": [["ring", 10, 50, 102, 34]], "h": 110}, {"k": "line", "lo": 20, "hi": 40, "step": 10, "jumps": [[29, 34, "?"]], "pts": [[29, "29", "b"], [34, "34", "r"]]}]],
-    ["Add 1 to both numbers. 34 + 1 = ? and 29 + 1 = ?", [{"k": "eq", "rows": ["34 + 1 = ?", "29 + 1 = ?"]}, {"k": "line", "lo": 20, "hi": 40, "step": 10, "jumps": [[29, 34, "?"]], "pts": [[29, "29", "b"], [34, "34", "r"]]}]],
-    ["34 + 1 = 35 and 29 + 1 = 30. The 2 dots move 1 step. The jump stays the same.", [{"k": "eq", "rows": ["34 + 1 = 35", "29 + 1 = 30"]}, {"k": "line", "lo": 20, "hi": 40, "step": 10, "jumps": [[30, 35, "?"]], "pts": [[30, "30", "b"], [35, "35", "r"]]}]],
-    ["So write 35 − 30. It is the same as 34 − 29.", [{"k": "own", "marks": [["ring", 127, 50, 102, 34]], "h": 110}, {"k": "line", "lo": 20, "hi": 40, "step": 10, "jumps": [[30, 35, "?"]], "pts": [[30, "30", "b"], [35, "35", "r"]]}]]
-   ]
-  },
-  "fill": ["5"]
+  "answer": "403 − 298 ≈ 100. 403 − 298 = 105.",
+  "keep": [{"k": "eq", "rows": ["403 ≈ 400", "298 ≈ 300"], "size": 36}, {"k": "eq", "rows": ["403 − 298 ≈ 400 − 300", "about 100"], "size": 32}, {"k": "eq", "rows": ["403 + 2 = 405", "298 + 2 = 300"], "size": 36}, [{"k": "eq", "rows": ["403 − 298 = 405 − 300"], "size": 32}, {"k": "gk", "p": [["eq", "405 − 300 = {b:105}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "ido-2": {
   "goal": "We find: 36 × 5.",
@@ -562,20 +553,38 @@
   "fill": ["93,000"]
  },
  "exit-0": {
-  "goal": "We find: 57 + 35 in our head.",
+  "goal": "We find: about how much 398 + 213 is, then the answer.",
   "steps": [
-   "Split 35 into 30 and 5.",
-   "Add the tens first: 57 + 30 = 87.",
-   "Add the ones: 87 + 5 = 92.",
-   "So 57 + 35 = 92. I added the tens, then the ones."
+   "Round to the nearest 100: 398 ≈ 400 and 213 ≈ 200.",
+   "400 + 200 = 600. The answer is about 600.",
+   "398 is 2 less than 400. 400 + 213 = 613.",
+   "So take away 2: 613 − 2 = 611. I used round and adjust."
   ],
-  "why": "Adding 30 and then 5 is the same as adding 35.",
+  "why": "400 is 2 more than 398, so 613 is 2 too many.",
   "say": [
-   "35 is 30 and 5.",
-   "57 + 30 = 87.",
-   "87 + 5 = 92."
+   "About 600.",
+   "400 + 213 = 613.",
+   "Take away 2."
   ],
-  "answer": "57 + 35 = 92. I added the tens, then the ones.",
-  "keep": [[{"k": "eq", "rows": ["35 = 30 + 5"]}, {"k": "open", "stops": ["57", "?", "?"], "jumps": []}], {"k": "open", "stops": ["57", "87", "?"], "jumps": [[0, 1, "+ 30"]]}, {"k": "open", "stops": ["57", "87", "92"], "jumps": [[0, 1, "+ 30"], [1, 2, "+ 5"]]}, [{"k": "open", "stops": ["57", "87", "92"], "jumps": [[0, 1, "+ 30"], [1, 2, "+ 5"]]}, {"k": "gk", "p": [["eq", "57 + 35 = {b:92}", 36]]}]]
+  "answer": "398 + 213 ≈ 600. 398 + 213 = 611.",
+  "keep": [{"k": "eq", "rows": ["398 ≈ 400", "213 ≈ 200"], "size": 36}, {"k": "eq", "rows": ["398 + 213 ≈ 400 + 200", "about 600"], "size": 32}, {"k": "open", "stops": ["213", "613"], "jumps": [[0, 1, "+ 400"]]}, [{"k": "open", "stops": ["213", "611", "613"], "jumps": [[0, 2, "+ 400"], [2, 1, "− 2"]]}, {"k": "gk", "p": [["eq", "398 + 213 = {b:611}", 36]]}]],
+  "pic": {"first": true, "see": []}
+ },
+ "youdo-8": {
+  "asks": {"n": 4, "2": "What is 310 to the nearest 100?"},
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick a number near 800: 790.",
+   "790 rounds to 800.",
+   "310 rounds to 300.",
+   "So 790 − 310 is about 800 − 300. There are other ways too."
+  ],
+  "why": "Round numbers are easy to subtract in your head.",
+  "say": [
+   "Look at the tens digit to round.",
+   "790 − 310 ≈ 800 − 300"
+  ],
+  "answer": "790 − 310 ≈ 800 − 300 · 812 − 285 ≈ 800 − 300 · 845 − 349 ≈ 800 − 300. First: 750 to 849. Second: 250 to 349.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["790 − ? ≈ 800 − 300"]}]], "write": [{"k": "eq", "rows": ["790 − ? ≈ 800 − 300"]}, {"k": "eq", "rows": ["790 − ? ≈ 800 − 300"]}, {"k": "eq", "rows": ["790 − 310 ≈ 800 − 300"]}, {"k": "eq", "rows": ["790 − 310 ≈ 800 − 300", "812 − 285 ≈ 800 − 300", "845 − 349 ≈ 800 − 300"]}]}
  }
 }

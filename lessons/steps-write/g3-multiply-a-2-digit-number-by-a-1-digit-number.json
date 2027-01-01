@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 4, "2": "How can we write 110 dh with QR?"},
   "goal": "We find: the total of 50 dh, 25 dh, 25 dh and 10 dh.",
   "steps": [
    "Start with the biggest coin: 50 dh.",
@@ -61,6 +62,7 @@
   "answer": "4 × 6 = 24."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 462 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 4.",
@@ -79,7 +81,7 @@
   "answer": "462 rounds to 500."
  },
  "exit-0": {
-  "goal": "We find: 34 × 6 = .",
+  "goal": "We find: 34 × 6 = ?",
   "steps": [
    "Break apart 34: 30 + 4.",
    "4 × 6 = 24. 30 × 6 = 180.",
@@ -97,7 +99,7 @@
   "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
-  "goal": "We find: 71 × 3 = .",
+  "goal": "We find: 71 × 3 = ?",
   "steps": [
    "Write 71 with 3 under the ones.",
    "Ones: 1 × 3 = 3. Write it on the first row.",
@@ -115,7 +117,7 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-0": {
-  "goal": "We find: 21 × 4 = .",
+  "goal": "We find: 21 × 4 = ?",
   "steps": [
    "Break apart 21: 20 + 1.",
    "1 × 4 = 4. 20 × 4 = 80.",
@@ -131,7 +133,7 @@
   "answer": "21 × 4 = 84."
  },
  "ido-1": {
-  "goal": "We find: 32 × 4 = .",
+  "goal": "We find: 32 × 4 = ?",
   "steps": [
    "Write 32 with 4 under the ones.",
    "Ones: 2 × 4 = 8. Write it on the first row.",
@@ -148,7 +150,7 @@
   "answer": "32 × 4 = 128."
  },
  "ido-2": {
-  "goal": "We find: 24 × 4 = .",
+  "goal": "We find: 24 × 4 = ?",
   "steps": [
    "Write 24 with 4 under the ones.",
    "Ones: 4 × 4 = 16. Write 6, exchange 1 ten.",
@@ -164,11 +166,11 @@
   "answer": "24 × 4 = 96."
  },
  "wedo-0": {
-  "goal": "We find: 5 × 32 = .",
+  "goal": "We find: 5 × 32 = ?",
   "steps": [
    "Break apart 32: 30 + 2.",
-   "30 × 5 = 150. 2 × 5 = 10.",
-   "150 + 10 = 160.",
+   "2 × 5 = 10. 30 × 5 = 150.",
+   "10 + 150 = 160.",
    "So 5 × 32 = 160."
   ],
   "why": "Multiplying each part by 5 and adding gives the same as multiplying all of 32.",
@@ -180,7 +182,7 @@
   "answer": "5 × 32 = 160."
  },
  "wedo-1": {
-  "goal": "We find: 6 × 28 = .",
+  "goal": "We find: 6 × 28 = ?",
   "steps": [
    "Write 28 with 6 under the ones.",
    "Ones: 8 × 6 = 48. Write it on the first row.",
@@ -214,7 +216,7 @@
   "answer": "56 × 5 = 280. The money is QR 280."
  },
  "youdo-0": {
-  "goal": "We find: 4 × 23 = .",
+  "goal": "We find: 4 × 23 = ?",
   "steps": [
    "Break apart 23: 20 + 3.",
    "3 × 4 = 12. 20 × 4 = 80.",
@@ -230,7 +232,7 @@
   "answer": "4 × 23 = 92."
  },
  "youdo-1": {
-  "goal": "We find: 3 × 27 = .",
+  "goal": "We find: 3 × 27 = ?",
   "steps": [
    "Write 27 with 3 under the ones.",
    "Ones: 7 × 3 = 21. Write it on the first row.",
@@ -247,11 +249,11 @@
   "answer": "7 × 3 = 21. 20 × 3 = 60. 3 × 27 = 81."
  },
  "youdo-2": {
-  "goal": "We find: 52 × 5 = .",
+  "goal": "We find: 52 × 5 = ?",
   "steps": [
    "Break apart 52: 50 + 2.",
-   "50 × 5 = 250. 2 × 5 = 10.",
-   "250 + 10 = 260.",
+   "2 × 5 = 10. 50 × 5 = 250.",
+   "10 + 250 = 260.",
    "So 52 × 5 = 260."
   ],
   "why": "Multiplying each part by 5 and adding gives the same as multiplying all of 52.",
@@ -263,11 +265,11 @@
   "answer": "52 × 5 = 260."
  },
  "youdo-3": {
-  "goal": "We find: 38 × 6 = .",
+  "goal": "We find: 38 × 6 = ?",
   "steps": [
    "Break apart 38: 30 + 8.",
-   "30 × 6 = 180. 8 × 6 = 48.",
-   "180 + 48 = 228.",
+   "8 × 6 = 48. 30 × 6 = 180.",
+   "48 + 180 = 228.",
    "So 38 × 6 = 228."
   ],
   "why": "Multiplying each part by 6 and adding gives the same as multiplying all of 38.",
@@ -279,7 +281,7 @@
   "answer": "38 × 6 = 228."
  },
  "youdo-4": {
-  "goal": "We find: 45 × 9 = .",
+  "goal": "We find: 45 × 9 = ?",
   "steps": [
    "Write 45 with 9 under the ones.",
    "Ones: 5 × 9 = 45. Write it on the first row.",
@@ -344,34 +346,34 @@
   "answer": "29 × 8 = 232. Circle a)."
  },
  "youdo-6": {
-  "goal": "We find: how many flowers Reem has now.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "8 bunches of 17: 8 × 17.",
-   "8 × 10 = 80 and 8 × 7 = 56. 80 + 56 = 136.",
-   "Reem gives 20 to Noor: 136 − 20.",
-   "So Reem has 116 flowers now."
+   "Try 23 × 4.",
+   "3 × 4 = 12. 20 × 4 = 80.",
+   "12 + 80 = 92, and 92 is less than 100.",
+   "So 23 × 4 = 92 works. There are other ways too."
   ],
-  "why": "All the flowers less the 20 for Noor are left.",
+  "why": "Small tens make a small product.",
   "say": [
-   "8 × 17 = 136.",
-   "136 − 20 = 116.",
-   "Reem has 116 flowers."
+   "Multiply the ones.",
+   "Then multiply the tens.",
+   "23 × 4 = 92"
   ],
-  "answer": "Reem has 116 flowers now.",
-  "keep": [{"k": "bar", "rows": [{"n": [8, 17, "17", "r"], "top": "8 × 17"}]}, {"k": "gk", "p": [["tbl", [["×", "10", "7"], ["8", "80", "56"]]], ["eq", "80 + 56 = {r:136}"]]}, {"k": "bar", "rows": [{"parts": [[20, "20", "b"], [116, "?", "y", "d"]], "top": "136"}]}, {"k": "bar", "rows": [{"parts": [[20, "20", "b"], [116, "116", "g"]], "top": "136"}]}]
+  "answer": "23 × 4 = 92 · 34 × 2 = 68. Also 24 × 3 = 72 and 43 × 2 = 86.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?? × 4 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?? × 4 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?3 × 4 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?3 × 4 = 92"]}], [{"k": "own"}, {"k": "eq", "rows": ["23 × 4 = 92", "34 × 2 = 68"]}]]}
  },
  "youdo-7": {
   "goal": "We decide: true or false, for each one.",
   "steps": [
    "4 × 25: 25, 50, 75, 100. True.",
-   "3 × 40 = 120 and 3 × 6 = 18.",
-   "120 + 18 = 138, not 128. False.",
+   "3 × 6 = 18 and 3 × 40 = 120.",
+   "18 + 120 = 138, not 128. False.",
    "So circle True, then False."
   ],
   "why": "4 × 25 is 100. 3 × 46 is 138, not 128.",
   "say": [
    "4 × 25 = 100. True.",
-   "120 + 18 = 138.",
+   "18 + 120 = 138.",
    "138 is not 128. False."
   ],
   "answer": "4 × 25 = 100 is true. 3 × 46 = 128 is false: it is 138.",
@@ -460,5 +462,22 @@
    "Add the parts: 268."
   ],
   "answer": "67 × 4 = 268. The money is QR 268."
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Find 2 digits that make 12: 4 and 3.",
+   "Put 4 in the ones: 14.",
+   "Multiply: 4 × 3 = 12 and 10 × 3 = 30.",
+   "So 14 × 3 = 42. It ends in 2. There are other ways too."
+  ],
+  "why": "The ones digits decide the last digit.",
+  "say": [
+   "4 × 3 = 12.",
+   "The 2 stays in the ones.",
+   "14 × 3 = 42"
+  ],
+  "answer": "14 × 3 = 42 · 36 × 7 = 252. The ones can make 2, 12, 32, 42 or 72.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 3 = ?"]}]], "write": [{"k": "eq", "rows": ["? × 3 = ?"]}, {"k": "eq", "rows": ["14 × 3 = ?"]}, {"k": "eq", "rows": ["14 × 3 = ?"]}, {"k": "eq", "rows": ["14 × 3 = 42", "36 × 7 = 252"]}]}
  }
 }

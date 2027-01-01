@@ -15,7 +15,7 @@
     ['fractions-decimals-percentages', 'bars', 'Fractions'], ['measurement', 'ruler', 'Measure'], ['geometry', 'shape', 'Shapes'], ['statistics-data', 'chart', 'Data'], ['operations-algebra', 'algebra', 'Algebra']];
   const NAME = { 'counting-place-value': 'Counting and Place Value', 'addition-subtraction': 'Addition and Subtraction', 'multiplication-division-operations': 'Multiplication and Division',
     'fractions-decimals-percentages': 'Fractions, Decimals and Percentages', 'measurement': 'Measurement', 'geometry': 'Geometry', 'statistics-data': 'Statistics and Data', 'operations-algebra': 'Operations and Algebra' };
-  const PAGES = [['fluency', 'Fluency Up!', 'star'], ['boost', 'Power Up!', 'bolt'], ['assess', 'Assessments', 'check'], ['ccss', 'Standards', 'flag'], ['howto', 'How we teach', 'teach']];
+  const PAGES = [['assess', 'Assessments', 'check'], ['howto', 'How we teach', 'teach'], ['extra', 'Extra files', 'star']];
   const STEPS = [0.85, 1, 1.15, 1.3, 1.45];
   const get = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : v; } catch (e) { return d; } };
   const set = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { } };
@@ -42,7 +42,7 @@
 #maTop .sb-menu[hidden]{display:none}
 #maTop .sb-menu a{display:flex;align-items:center;gap:8px;width:100%;min-height:48px;padding:0 16px;border-radius:12px;color:var(--ink,#1A1614);text-decoration:none;font-size:17px;font-weight:600;box-sizing:border-box}
 #maTop .sb-menu a:hover{background:var(--bg,#FBF7EF)}#maTop .sb-menu a.sb-pd{border-top:1px solid var(--line,#E5DED1);border-radius:0}
-#maTop .sb-sp{flex:1}
+#maTop .sb-sp{flex:1 1 50px;min-width:50px;height:50px}
 #maTop .sb-ts{display:inline-flex;gap:3px;margin-left:auto;align-items:center}
 #maTop .sb-ts button{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;min-width:52px;min-height:50px;font-weight:700;cursor:pointer;line-height:1;border:1px solid var(--line-2,#D6CDBD);background:var(--paper,#fff);color:var(--ink-2,#3B322A);border-radius:10px;padding:0 10px}
 #maTop .sb-ts button:disabled{opacity:.35;cursor:default}#maTop .sb-ts .sb-rs{min-width:0;border:0;background:transparent;font-size:14px}
@@ -54,8 +54,9 @@
 .ma-crumbs a:hover{color:#1F4E8C}.ma-crumbs a:focus-visible{outline:3px solid #1F4E8C;outline-offset:2px;border-radius:4px}
 .ma-crumbs [aria-current]{font-weight:800}
 @media (max-width:1440px){#maTop{padding-left:16px;padding-right:16px;gap:6px}}
-@media (max-width:1420px){#maTop .sb-brand{display:none}#maTop [data-nav=track]>svg,#maTop [data-nav=assess]>svg,#maTop [data-nav=fluency]>svg{display:none}}
-@media (max-width:700px){#maTop .ma-toppw{flex:1 1 100%;order:5}#maTop .ma-toppw button{font-size:14px;padding:0 6px}}`;
+@media (max-width:1580px){#maTop .sb-brand{display:none}#maTop [data-nav=track]>svg,#maTop [data-nav=assess]>svg,#maTop [data-nav=fluency]>svg{display:none}}
+@media (max-width:1340px){#maTop .sb-b{padding:0 8px}}
+@media (max-width:700px){#maTop .ma-pills{flex-wrap:wrap}#maTop .ma-toppw{flex:1 1 100%;order:5}#maTop .ma-toppw button{font-size:14px;padding:0 6px}}`;
 
   function mount(o) {
     const root = o.root || '', up = o.up || '', slug = o.slug || '';
@@ -77,7 +78,7 @@
       `<a href="${root}number-fluency.html" data-nav="fluency" class="ma-tb sb-b" title="Number Fluency: 2 minutes a day of quick facts"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="#B8860B" style="flex:none">${IC.nf}</svg>Number Fluency</a>` +
       `<div role="group" aria-label="Pathway" class="ma-toppw"><button type="button" data-top-pathway="grade" aria-pressed="false" title="Show the Grade level pathway">Grade level</button><button type="button" data-top-pathway="intervention" aria-pressed="true" title="Show the Intervention pathway">Intervention</button></div>` +
       `<span class="ma-pills">${pills}</span>` +
-      `<div class="sb-more"><button type="button" class="ma-tb sb-b" data-nav="school" aria-haspopup="menu" aria-expanded="false" title="More pages: Fluency Up!, Power Up!, Standards, How we teach, PD guides">More${svg('down', 18)}</button>` +
+      `<div class="sb-more"><button type="button" class="ma-tb sb-b" data-nav="school" aria-haspopup="menu" aria-expanded="false" title="More pages: Assessments, How we teach, Extra files, PD guides">More${svg('down', 18)}</button>` +
       `<div class="sb-menu" role="menu" aria-label="Whole school" hidden>${PAGES.map(([p, label, icon]) => rt(`{"p":"${p}"}`, svg(icon) + esc(label), `role="menuitem" data-page="${p}"`)).join('')}<a role="menuitem" class="sb-pd" href="${root}lessons/pd/" data-act="pd">${svg('teach')}PD guides</a></div></div>` +
       `<span class="sb-sp"></span><span class="sb-ts" title="Text size · remembered on this device"></span>`;
     const crumbs = document.createElement('nav'); crumbs.className = 'ma-crumbs'; crumbs.setAttribute('aria-label', 'You are here');
@@ -98,6 +99,8 @@
     document.addEventListener('pointerdown', e => { if (!menu.hidden && !bar.querySelector('.sb-more').contains(e.target)) close(); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) { close(); mb.focus(); } });
     // A- / A+ : the site's text size (index.html TextSize: localStorage awsaj_textzoom, the page zoomed)
+    // the search box fills the free room (Tim, 25 Dec: "Yes, on every page"): home/search.js
+    { const sp = bar.querySelector('.sb-sp'), put = () => window.AwsajSearch && window.AwsajSearch.mount(sp); if (window.AwsajSearch) put(); else { const sc = document.createElement('script'); sc.src = root + 'home/search.js'; sc.onload = put; document.head.appendChild(sc); } }
     const ts = bar.querySelector('.sb-ts');
     const draw = () => {
       let z = parseFloat(get('awsaj_textzoom', '1')); if (STEPS.indexOf(z) < 0) z = 1; const i = STEPS.indexOf(z);

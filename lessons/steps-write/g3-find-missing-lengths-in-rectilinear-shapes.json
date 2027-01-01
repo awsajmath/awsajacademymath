@@ -46,6 +46,7 @@
   "answer": "6 × 4 = 24."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "The short hand is past which number: 3 or 4?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12: 5, 10, 15, 20, 25, 30, 35, 40, 45. Then count on the small marks in 1s: 46, 47.",
@@ -62,7 +63,7 @@
   "answer": "The time is 3:47."
  },
  "warm-2": {
-  "goal": "We find: 532 − 127 = .",
+  "goal": "We find: 532 − 127 = ?",
   "steps": [
    "Write 532 over 127, ones under ones.",
    "Ones: 2 − 7? Exchange 1 ten for 10 ones. 12 − 7 = 5.",
@@ -104,6 +105,7 @@
   "fill": ["6"]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "What do we know about opposite sides of a rectangle?"},
   "goal": "We find: the length of the bottom of the rectangle.",
   "steps": [
    "The top and the bottom are opposite sides.",
@@ -174,22 +176,7 @@
    "The missing side is 4 centimeters."
   ],
   "answer": "The missing side is 4 cm.",
-  "pic": {
-   "fp": "24i4l2",
-   "make": [
-    ["Cut an 8 cm paper strip. Put it on the bottom side.", {"k": "own", "marks": [["fill", 112.0, 232.0, 266.7, 26, "p"], ["path", "M112.0 232.0h266.7v26h-266.7Z", "n"], ["t", 245.35, 245.0, "8 cm", "k", 19]]}],
-    ["Cut a strip of 4 cm. Put it on the top.", {"k": "own", "marks": [["fill", 112.0, 232.0, 266.7, 26, "p"], ["path", "M112.0 232.0h266.7v26h-266.7Z", "n"], ["t", 245.35, 245.0, "8 cm", "k", 19], ["fill", 112.0, 58.0, 133.3, 26, "o"], ["path", "M112.0 58.0h133.3v26h-133.3Z", "n"], ["t", 178.65, 71.0, "4 cm", "k", 19]]}],
-    ["Slide the 4 cm strip straight down. Put it on the 8 cm strip. Look at the gap.", {"k": "own", "marks": [["fill", 112.0, 232.0, 266.7, 26, "p"], ["path", "M112.0 232.0h266.7v26h-266.7Z", "n"], ["t", 245.35, 245.0, "8 cm", "k", 19], ["fill", 112.0, 206.0, 133.3, 26, "o"], ["path", "M112.0 206.0h133.3v26h-133.3Z", "n"], ["t", 178.65, 219.0, "4 cm", "k", 19], ["t", 312.0, 219.0, "?", "r", 24]]}],
-    ["Put the 2 strips on the table. How many cm fit in the gap?", {"k": "bar", "rows": [{"parts": [[8, "8 cm", "p"]]}, {"parts": [[4, "4 cm", "o"], [4, "?", "w", "d"]]}]}]
-   ],
-   "see": [
-    ["Look at the shape. The ? side goes across. Is it the whole width or a part?", {"k": "own", "marks": [["ring", 311.3, 106.0, 44, 44]]}],
-    ["Trace the bottom. It goes all the way across. It is the whole: 8 cm.", {"k": "own", "marks": [["path", "M112.0 258.0L378.7 258.0", "p"]]}],
-    ["Draw a dashed line down. The top is one part: 4 cm. The ? side is the other part.", {"k": "own", "marks": [["path", "M112.0 258.0L378.7 258.0", "p"], ["line", 245.3, 164.0, 245.3, 172.0, "n"], ["line", 245.3, 182.0, 245.3, 190.0, "n"], ["line", 245.3, 200.0, 245.3, 208.0, "n"], ["line", 245.3, 218.0, 245.3, 226.0, "n"], ["line", 245.3, 236.0, 245.3, 244.0, "n"], ["path", "M112.0 58.0L245.3 58.0", "o"], ["path", "M245.3 158.0L378.7 158.0", "g"]]}],
-    ["Draw a bar. The whole is 8 cm. One part is 4 cm.", [{"k": "own", "marks": [["path", "M112.0 258.0L378.7 258.0", "p"], ["path", "M112.0 58.0L245.3 58.0", "o"], ["path", "M245.3 158.0L378.7 158.0", "g"]], "h": 160}, {"k": "bar", "rows": [{"parts": [[8, "8 cm", "p"]]}, {"parts": [[4, "4 cm", "o"], [4, "?", "w", "d"]]}]}]],
-    ["So take the known part away from the whole. Write the length.", [{"k": "own", "marks": [["ring", 311.3, 106.0, 44, 44]], "h": 170}, {"k": "eq", "rows": ["8 − 4 = ?"]}]]
-   ]
-  },
+  "pic": {"fp": "24i4l2", "make": [["Cut an 8 cm paper strip. Put it on the bottom side.", {"k": "own", "marks": [["fill", 112.0, 232.0, 266.7, 26, "p"], ["path", "M112.0 232.0h266.7v26h-266.7Z", "n"], ["t", 245.35, 245.0, "8 cm", "k", 19]]}], ["Cut a strip of 4 cm. Put it on the top.", {"k": "own", "marks": [["fill", 112.0, 232.0, 266.7, 26, "p"], ["path", "M112.0 232.0h266.7v26h-266.7Z", "n"], ["t", 245.35, 245.0, "8 cm", "k", 19], ["fill", 112.0, 58.0, 133.3, 26, "o"], ["path", "M112.0 58.0h133.3v26h-133.3Z", "n"], ["t", 178.65, 71.0, "4 cm", "k", 19]]}], ["Slide the 4 cm strip straight down. Put it on the 8 cm strip. Look at the gap.", {"k": "own", "marks": [["fill", 112.0, 232.0, 266.7, 26, "p"], ["path", "M112.0 232.0h266.7v26h-266.7Z", "n"], ["t", 245.35, 245.0, "8 cm", "k", 19], ["fill", 112.0, 206.0, 133.3, 26, "o"], ["path", "M112.0 206.0h133.3v26h-133.3Z", "n"], ["t", 178.65, 219.0, "4 cm", "k", 19], ["t", 312.0, 219.0, "?", "r", 24]]}], ["Put the 2 strips on the table. How many cm fit in the gap?", {"k": "bar", "rows": [{"parts": [[8, "8 cm", "p"]]}, {"parts": [[4, "4 cm", "o"], [4, "?", "w", "d"]]}]}]], "see": [["Look at the shape. The ? side goes across. Is it the whole width or a part?", {"k": "own", "marks": [["ring", 290, 160, 44, 44]]}], ["Trace the bottom. It goes all the way across. It is the whole: 8 cm.", {"k": "own", "marks": [["path", "M112.0 258.0L378.7 258.0", "p"]]}], ["Draw a dashed line down. The top is one part: 4 cm. The ? side is the other part.", {"k": "own", "marks": [["path", "M112.0 258.0L378.7 258.0", "p"], ["line", 245.3, 164.0, 245.3, 172.0, "n"], ["line", 245.3, 182.0, 245.3, 190.0, "n"], ["line", 245.3, 200.0, 245.3, 208.0, "n"], ["line", 245.3, 218.0, 245.3, 226.0, "n"], ["line", 245.3, 236.0, 245.3, 244.0, "n"], ["path", "M112.0 58.0L245.3 58.0", "o"], ["path", "M245.3 158.0L378.7 158.0", "g"]]}], ["Draw a bar. The whole is 8 cm. One part is 4 cm.", [{"k": "own", "marks": [["path", "M112.0 258.0L378.7 258.0", "p"], ["path", "M112.0 58.0L245.3 58.0", "o"], ["path", "M245.3 158.0L378.7 158.0", "g"]], "h": 160}, {"k": "bar", "rows": [{"parts": [[8, "8 cm", "p"]]}, {"parts": [[4, "4 cm", "o"], [4, "?", "w", "d"]]}]}]], ["So take the known part away from the whole. Write the length.", [{"k": "own", "marks": [["ring", 290, 160, 44, 44]], "h": 170}, {"k": "eq", "rows": ["8 − 4 = ?"]}]]]},
   "fill": ["4", "4"]
  },
  "ido-2": {
@@ -414,22 +401,7 @@
    "The missing side is 4 centimeters."
   ],
   "answer": "The missing side is 4 cm.",
-  "pic": {
-   "fp": "czck2v",
-   "make": [
-    ["Cut a 9 cm paper strip. Put it on the bottom side.", {"k": "own", "marks": [["fill", 112.0, 298.7, 400.0, 26, "p"], ["path", "M112.0 298.7h400.0v26h-400.0Z", "n"], ["t", 312.0, 311.7, "9 cm", "k", 19]]}],
-    ["Cut a strip of 5 cm. Put it on the top.", {"k": "own", "marks": [["fill", 112.0, 298.7, 400.0, 26, "p"], ["path", "M112.0 298.7h400.0v26h-400.0Z", "n"], ["t", 312.0, 311.7, "9 cm", "k", 19], ["fill", 112.0, 58.0, 222.2, 26, "o"], ["path", "M112.0 58.0h222.2v26h-222.2Z", "n"], ["t", 223.1, 71.0, "5 cm", "k", 19]]}],
-    ["Slide the 5 cm strip straight down. Put it on the 9 cm strip. Look at the gap.", {"k": "own", "marks": [["fill", 112.0, 298.7, 400.0, 26, "p"], ["path", "M112.0 298.7h400.0v26h-400.0Z", "n"], ["t", 312.0, 311.7, "9 cm", "k", 19], ["fill", 112.0, 272.7, 222.2, 26, "o"], ["path", "M112.0 272.7h222.2v26h-222.2Z", "n"], ["t", 223.1, 285.7, "5 cm", "k", 19], ["t", 423.1, 285.7, "?", "r", 24]]}],
-    ["Put the 2 strips on the table. How many cm fit in the gap?", {"k": "bar", "rows": [{"parts": [[9, "9 cm", "p"]]}, {"parts": [[5, "5 cm", "o"], [4, "?", "w", "d"]]}]}]
-   ],
-   "see": [
-    ["Look at the shape. The step has no number. It goes across.", {"k": "own", "marks": [["ring", 429.6, 106.0, 44, 44]]}],
-    ["Trace the bottom. It goes all the way across. It is the whole: 9 cm.", {"k": "own", "marks": [["path", "M112.0 324.7L512.0 324.7", "p"]]}],
-    ["Draw a dashed line down. The top is one part: 5 cm. The ? side is the other part.", {"k": "own", "marks": [["path", "M112.0 324.7L512.0 324.7", "p"], ["line", 334.2, 164.0, 334.2, 172.0, "n"], ["line", 334.2, 182.0, 334.2, 190.0, "n"], ["line", 334.2, 200.0, 334.2, 208.0, "n"], ["line", 334.2, 218.0, 334.2, 226.0, "n"], ["line", 334.2, 236.0, 334.2, 244.0, "n"], ["line", 334.2, 254.0, 334.2, 262.0, "n"], ["line", 334.2, 272.0, 334.2, 280.0, "n"], ["line", 334.2, 290.0, 334.2, 298.0, "n"], ["line", 334.2, 308.0, 334.2, 316.0, "n"], ["path", "M112.0 58.0L334.2 58.0", "o"], ["path", "M334.2 158.0L512.0 158.0", "g"]]}],
-    ["Draw a bar. The whole is 9 cm. One part is 5 cm.", [{"k": "own", "marks": [["path", "M112.0 324.7L512.0 324.7", "p"], ["path", "M112.0 58.0L334.2 58.0", "o"], ["path", "M334.2 158.0L512.0 158.0", "g"]], "h": 160}, {"k": "bar", "rows": [{"parts": [[9, "9 cm", "p"]]}, {"parts": [[5, "5 cm", "o"], [4, "?", "w", "d"]]}]}]],
-    ["So subtract the part from the whole. Write the length of the step.", {"k": "own", "marks": [["ring", 429.6, 106.0, 44, 44]]}]
-   ]
-  }
+  "pic": {"fp": "czck2v", "make": [["Cut a 9 cm paper strip. Put it on the bottom side.", {"k": "own", "marks": [["fill", 112.0, 298.7, 400.0, 26, "p"], ["path", "M112.0 298.7h400.0v26h-400.0Z", "n"], ["t", 312.0, 311.7, "9 cm", "k", 19]]}], ["Cut a strip of 5 cm. Put it on the top.", {"k": "own", "marks": [["fill", 112.0, 298.7, 400.0, 26, "p"], ["path", "M112.0 298.7h400.0v26h-400.0Z", "n"], ["t", 312.0, 311.7, "9 cm", "k", 19], ["fill", 112.0, 58.0, 222.2, 26, "o"], ["path", "M112.0 58.0h222.2v26h-222.2Z", "n"], ["t", 223.1, 71.0, "5 cm", "k", 19]]}], ["Slide the 5 cm strip straight down. Put it on the 9 cm strip. Look at the gap.", {"k": "own", "marks": [["fill", 112.0, 298.7, 400.0, 26, "p"], ["path", "M112.0 298.7h400.0v26h-400.0Z", "n"], ["t", 312.0, 311.7, "9 cm", "k", 19], ["fill", 112.0, 272.7, 222.2, 26, "o"], ["path", "M112.0 272.7h222.2v26h-222.2Z", "n"], ["t", 223.1, 285.7, "5 cm", "k", 19], ["t", 423.1, 285.7, "?", "r", 24]]}], ["Put the 2 strips on the table. How many cm fit in the gap?", {"k": "bar", "rows": [{"parts": [[9, "9 cm", "p"]]}, {"parts": [[5, "5 cm", "o"], [4, "?", "w", "d"]]}]}]], "see": [["Look at the shape. The step has no number. It goes across.", {"k": "own", "marks": [["ring", 401, 160, 44, 44]]}], ["Trace the bottom. It goes all the way across. It is the whole: 9 cm.", {"k": "own", "marks": [["path", "M112.0 324.7L512.0 324.7", "p"]]}], ["Draw a dashed line down. The top is one part: 5 cm. The ? side is the other part.", {"k": "own", "marks": [["path", "M112.0 324.7L512.0 324.7", "p"], ["line", 334.2, 164.0, 334.2, 172.0, "n"], ["line", 334.2, 182.0, 334.2, 190.0, "n"], ["line", 334.2, 200.0, 334.2, 208.0, "n"], ["line", 334.2, 218.0, 334.2, 226.0, "n"], ["line", 334.2, 236.0, 334.2, 244.0, "n"], ["line", 334.2, 254.0, 334.2, 262.0, "n"], ["line", 334.2, 272.0, 334.2, 280.0, "n"], ["line", 334.2, 290.0, 334.2, 298.0, "n"], ["line", 334.2, 308.0, 334.2, 316.0, "n"], ["path", "M112.0 58.0L334.2 58.0", "o"], ["path", "M334.2 158.0L512.0 158.0", "g"]]}], ["Draw a bar. The whole is 9 cm. One part is 5 cm.", [{"k": "own", "marks": [["path", "M112.0 324.7L512.0 324.7", "p"], ["path", "M112.0 58.0L334.2 58.0", "o"], ["path", "M334.2 158.0L512.0 158.0", "g"]], "h": 160}, {"k": "bar", "rows": [{"parts": [[9, "9 cm", "p"]]}, {"parts": [[5, "5 cm", "o"], [4, "?", "w", "d"]]}]}]], ["So subtract the part from the whole. Write the length of the step.", {"k": "own", "marks": [["ring", 401, 160, 44, 44]]}]]}
  },
  "youdo-2": {
   "goal": "We find: the length of the bottom of the rectangle.",
@@ -500,42 +472,20 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the length of side a and side b.",
+  "goal": "We find: side lengths for an L shape to draw.",
   "steps": [
-   "Side a is a part. The whole is 15 cm. The other part is 9 cm.",
-   "Subtract: 15 − 9 = 6.",
-   "Side b is a part too. The whole is 11 cm. The other part is 4 cm.",
-   "So 11 − 4 = 7. a = 6 cm and b = 7 cm."
+   "Draw the long sides: 9 across and 6 up.",
+   "Make a step at the top. The top parts are 4 and 5.",
+   "The sides on the right are 2 and 4.",
+   "So 4 + 5 = 9 and 2 + 4 = 6."
   ],
-  "why": "Both missing sides are parts. To find a part, subtract.",
+  "why": "Opposite sides cover the same length.",
   "say": [
-   "Sides a and b are parts.",
-   "15 − 9 = 6.",
-   "11 − 4 = 7."
+   "The 2 parts make the whole side.",
+   "4 + 5 = 9"
   ],
-  "answer": "a = 6 cm and b = 7 cm.",
-  "pic": {
-   "fp": "zjus5",
-   "make": [
-    ["Side a: put a 15 cm paper strip on the bottom. Put a 9 cm strip on the top.", {"k": "own", "marks": [["fill", 112.0, 307.0, 375.0, 26, "p"], ["path", "M112.0 307.0h375.0v26h-375.0Z", "n"], ["t", 299.5, 320.0, "15 cm", "k", 19], ["fill", 112.0, 58.0, 225.0, 26, "o"], ["path", "M112.0 58.0h225.0v26h-225.0Z", "n"], ["t", 224.5, 71.0, "9 cm", "k", 19]]}],
-    ["Slide the 9 cm strip down. Side a is as long as the gap.", {"k": "own", "marks": [["fill", 112.0, 307.0, 375.0, 26, "p"], ["path", "M112.0 307.0h375.0v26h-375.0Z", "n"], ["t", 299.5, 320.0, "15 cm", "k", 19], ["fill", 112.0, 281.0, 225.0, 26, "o"], ["path", "M112.0 281.0h225.0v26h-225.0Z", "n"], ["t", 224.5, 294.0, "9 cm", "k", 19], ["t", 412.0, 294.0, "?", "r", 24]]}],
-    ["Side b: put an 11 cm strip on the left. Put a 4 cm strip on the short side.", {"k": "own", "marks": [["fill", 112.0, 58.0, 26, 275.0, "p"], ["path", "M112.0 58.0h26v275.0h-26Z", "n"], ["fill", 311.0, 58.0, 26, 100.0, "o"], ["path", "M311.0 58.0h26v100.0h-26Z", "n"]]}],
-    ["Slide the 4 cm strip across. Side b is as long as the gap under it.", {"k": "own", "marks": [["fill", 112.0, 58.0, 26, 275.0, "p"], ["path", "M112.0 58.0h26v275.0h-26Z", "n"], ["fill", 138.0, 58.0, 26, 100.0, "o"], ["path", "M138.0 58.0h26v100.0h-26Z", "n"], ["t", 151.0, 245.5, "?", "r", 24]]}]
-   ],
-   "see": [
-    ["Look at the shape. 2 sides have no number: a and b.", {"k": "own", "marks": [["ring", 409, 101, 54, 54], ["ring", 490, 218, 54, 54]]}],
-    ["Side a goes across. The bottom is the whole. The top and a are the parts.", {"k": "own", "marks": [["path", "M112.0 333.0L487.0 333.0", "p"], ["line", 337.0, 164.0, 337.0, 172.0, "n"], ["line", 337.0, 182.0, 337.0, 190.0, "n"], ["line", 337.0, 200.0, 337.0, 208.0, "n"], ["line", 337.0, 218.0, 337.0, 226.0, "n"], ["line", 337.0, 236.0, 337.0, 244.0, "n"], ["line", 337.0, 254.0, 337.0, 262.0, "n"], ["line", 337.0, 272.0, 337.0, 280.0, "n"], ["line", 337.0, 290.0, 337.0, 298.0, "n"], ["line", 337.0, 308.0, 337.0, 316.0, "n"], ["line", 337.0, 326.0, 337.0, 330.0, "n"], ["path", "M112.0 58.0L337.0 58.0", "o"], ["path", "M337.0 158.0L487.0 158.0", "g"]]}],
-    ["Draw a bar for a. The whole is 15 cm. One part is 9 cm.", [{"k": "own", "marks": [["path", "M112.0 333.0L487.0 333.0", "p"], ["path", "M112.0 58.0L337.0 58.0", "o"], ["path", "M337.0 158.0L487.0 158.0", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[15, "15 cm", "p"]]}, {"parts": [[9, "9 cm", "o"], [6, "?", "w", "d"]]}]}]],
-    ["Side b goes down. The left side is the whole: 11 cm. One part is 4 cm.", [{"k": "own", "marks": [["path", "M112.0 58.0L112.0 333.0", "p"], ["line", 118.0, 158.0, 126.0, 158.0, "n"], ["line", 136.0, 158.0, 144.0, 158.0, "n"], ["line", 154.0, 158.0, 162.0, 158.0, "n"], ["line", 172.0, 158.0, 180.0, 158.0, "n"], ["line", 190.0, 158.0, 198.0, 158.0, "n"], ["line", 208.0, 158.0, 216.0, 158.0, "n"], ["line", 226.0, 158.0, 234.0, 158.0, "n"], ["line", 244.0, 158.0, 252.0, 158.0, "n"], ["line", 262.0, 158.0, 270.0, 158.0, "n"], ["line", 280.0, 158.0, 288.0, 158.0, "n"], ["line", 298.0, 158.0, 306.0, 158.0, "n"], ["line", 316.0, 158.0, 324.0, 158.0, "n"], ["path", "M337.0 58.0L337.0 158.0", "o"], ["path", "M487.0 158.0L487.0 333.0", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[11, "11 cm", "p"]]}, {"parts": [[4, "4 cm", "o"], [7, "?", "w", "d"]]}]}]],
-    ["So subtract 2 times. Write the length of a and of b.", {"k": "own", "marks": [["ring", 409, 101, 54, 54], ["ring", 490, 218, 54, 54]]}]
-   ],
-   "write": [
-    [{"k": "own", "marks": [["path", "M112.0 333.0L487.0 333.0", "p"], ["path", "M112.0 58.0L337.0 58.0", "o"], ["path", "M337.0 158.0L487.0 158.0", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[15, "15 cm", "p"]]}, {"parts": [[9, "9 cm", "o"], [6, "?", "w", "d"]]}]}],
-    [{"k": "own", "marks": [["path", "M112.0 333.0L487.0 333.0", "p"], ["path", "M112.0 58.0L337.0 58.0", "o"], ["path", "M337.0 158.0L487.0 158.0", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[15, "15 cm", "p"]]}, {"parts": [[9, "9 cm", "o"], [6, "6 cm", "g"]]}]}],
-    [{"k": "own", "marks": [["path", "M112.0 58.0L112.0 333.0", "p"], ["line", 118.0, 158.0, 126.0, 158.0, "n"], ["line", 136.0, 158.0, 144.0, 158.0, "n"], ["line", 154.0, 158.0, 162.0, 158.0, "n"], ["line", 172.0, 158.0, 180.0, 158.0, "n"], ["line", 190.0, 158.0, 198.0, 158.0, "n"], ["line", 208.0, 158.0, 216.0, 158.0, "n"], ["line", 226.0, 158.0, 234.0, 158.0, "n"], ["line", 244.0, 158.0, 252.0, 158.0, "n"], ["line", 262.0, 158.0, 270.0, 158.0, "n"], ["line", 280.0, 158.0, 288.0, 158.0, "n"], ["line", 298.0, 158.0, 306.0, 158.0, "n"], ["line", 316.0, 158.0, 324.0, 158.0, "n"], ["path", "M337.0 58.0L337.0 158.0", "o"], ["path", "M487.0 158.0L487.0 333.0", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[11, "11 cm", "p"]]}, {"parts": [[4, "4 cm", "o"], [7, "?", "w", "d"]]}]}],
-    {"k": "own", "marks": [["fill", 411, 103, 50, 50, "w"], ["t", 496, 128, "a = 6 cm", "b", 32], ["fill", 492, 221, 50, 50, "w"], ["t", 566, 246, "b = 7 cm", "b", 32]], "crop": [-6, 0, 650, 391]}
-   ]
-  }
+  "answer": "4 + 5 = 9 · 2 + 4 = 6. Check: the 2 short sides add to the long side.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? + ? = 9"]}]]], "write": [[{"k": "own", "marks": [["t", 299.375, 311.75, "9", "k", 22], ["t", 92.47, 168.0, "6", "k", 22], ["path", "M113.75 44.25V291.75H485", "r"]]}, {"k": "eq", "rows": ["? + ? = 9"]}], [{"k": "own", "marks": [["fill", 113.75, 44.25, 41.25, 41.25, "y"], ["fill", 113.75, 85.5, 41.25, 41.25, "y"], ["fill", 113.75, 126.75, 41.25, 41.25, "y"], ["fill", 113.75, 168.0, 41.25, 41.25, "y"], ["fill", 113.75, 209.25, 41.25, 41.25, "y"], ["fill", 113.75, 250.5, 41.25, 41.25, "y"], ["fill", 155.0, 44.25, 41.25, 41.25, "y"], ["fill", 155.0, 85.5, 41.25, 41.25, "y"], ["fill", 155.0, 126.75, 41.25, 41.25, "y"], ["fill", 155.0, 168.0, 41.25, 41.25, "y"], ["fill", 155.0, 209.25, 41.25, 41.25, "y"], ["fill", 155.0, 250.5, 41.25, 41.25, "y"], ["fill", 196.25, 44.25, 41.25, 41.25, "y"], ["fill", 196.25, 85.5, 41.25, 41.25, "y"], ["fill", 196.25, 126.75, 41.25, 41.25, "y"], ["fill", 196.25, 168.0, 41.25, 41.25, "y"], ["fill", 196.25, 209.25, 41.25, 41.25, "y"], ["fill", 196.25, 250.5, 41.25, 41.25, "y"], ["fill", 237.5, 44.25, 41.25, 41.25, "y"], ["fill", 237.5, 85.5, 41.25, 41.25, "y"], ["fill", 237.5, 126.75, 41.25, 41.25, "y"], ["fill", 237.5, 168.0, 41.25, 41.25, "y"], ["fill", 237.5, 209.25, 41.25, 41.25, "y"], ["fill", 237.5, 250.5, 41.25, 41.25, "y"], ["fill", 278.75, 126.75, 41.25, 41.25, "y"], ["fill", 278.75, 168.0, 41.25, 41.25, "y"], ["fill", 278.75, 209.25, 41.25, 41.25, "y"], ["fill", 278.75, 250.5, 41.25, 41.25, "y"], ["fill", 320.0, 126.75, 41.25, 41.25, "y"], ["fill", 320.0, 168.0, 41.25, 41.25, "y"], ["fill", 320.0, 209.25, 41.25, 41.25, "y"], ["fill", 320.0, 250.5, 41.25, 41.25, "y"], ["fill", 361.25, 126.75, 41.25, 41.25, "y"], ["fill", 361.25, 168.0, 41.25, 41.25, "y"], ["fill", 361.25, 209.25, 41.25, 41.25, "y"], ["fill", 361.25, 250.5, 41.25, 41.25, "y"], ["fill", 402.5, 126.75, 41.25, 41.25, "y"], ["fill", 402.5, 168.0, 41.25, 41.25, "y"], ["fill", 402.5, 209.25, 41.25, 41.25, "y"], ["fill", 402.5, 250.5, 41.25, 41.25, "y"], ["fill", 443.75, 126.75, 41.25, 41.25, "y"], ["fill", 443.75, 168.0, 41.25, 41.25, "y"], ["fill", 443.75, 209.25, 41.25, 41.25, "y"], ["fill", 443.75, 250.5, 41.25, 41.25, "y"], ["path", "M113.75 44.25L278.75 44.25L278.75 126.75L485 126.75L485 291.75L113.75 291.75z", "r"], ["t", 196.25, 24.25, "4", "k", 22], ["t", 381.875, 106.75, "5", "k", 22], ["t", 299.375, 311.75, "9", "k", 22], ["t", 92.47, 168.0, "6", "k", 22]]}, {"k": "eq", "rows": ["? + ? = 9"]}], [{"k": "own", "marks": [["fill", 113.75, 44.25, 41.25, 41.25, "y"], ["fill", 113.75, 85.5, 41.25, 41.25, "y"], ["fill", 113.75, 126.75, 41.25, 41.25, "y"], ["fill", 113.75, 168.0, 41.25, 41.25, "y"], ["fill", 113.75, 209.25, 41.25, 41.25, "y"], ["fill", 113.75, 250.5, 41.25, 41.25, "y"], ["fill", 155.0, 44.25, 41.25, 41.25, "y"], ["fill", 155.0, 85.5, 41.25, 41.25, "y"], ["fill", 155.0, 126.75, 41.25, 41.25, "y"], ["fill", 155.0, 168.0, 41.25, 41.25, "y"], ["fill", 155.0, 209.25, 41.25, 41.25, "y"], ["fill", 155.0, 250.5, 41.25, 41.25, "y"], ["fill", 196.25, 44.25, 41.25, 41.25, "y"], ["fill", 196.25, 85.5, 41.25, 41.25, "y"], ["fill", 196.25, 126.75, 41.25, 41.25, "y"], ["fill", 196.25, 168.0, 41.25, 41.25, "y"], ["fill", 196.25, 209.25, 41.25, 41.25, "y"], ["fill", 196.25, 250.5, 41.25, 41.25, "y"], ["fill", 237.5, 44.25, 41.25, 41.25, "y"], ["fill", 237.5, 85.5, 41.25, 41.25, "y"], ["fill", 237.5, 126.75, 41.25, 41.25, "y"], ["fill", 237.5, 168.0, 41.25, 41.25, "y"], ["fill", 237.5, 209.25, 41.25, 41.25, "y"], ["fill", 237.5, 250.5, 41.25, 41.25, "y"], ["fill", 278.75, 126.75, 41.25, 41.25, "y"], ["fill", 278.75, 168.0, 41.25, 41.25, "y"], ["fill", 278.75, 209.25, 41.25, 41.25, "y"], ["fill", 278.75, 250.5, 41.25, 41.25, "y"], ["fill", 320.0, 126.75, 41.25, 41.25, "y"], ["fill", 320.0, 168.0, 41.25, 41.25, "y"], ["fill", 320.0, 209.25, 41.25, 41.25, "y"], ["fill", 320.0, 250.5, 41.25, 41.25, "y"], ["fill", 361.25, 126.75, 41.25, 41.25, "y"], ["fill", 361.25, 168.0, 41.25, 41.25, "y"], ["fill", 361.25, 209.25, 41.25, 41.25, "y"], ["fill", 361.25, 250.5, 41.25, 41.25, "y"], ["fill", 402.5, 126.75, 41.25, 41.25, "y"], ["fill", 402.5, 168.0, 41.25, 41.25, "y"], ["fill", 402.5, 209.25, 41.25, 41.25, "y"], ["fill", 402.5, 250.5, 41.25, 41.25, "y"], ["fill", 443.75, 126.75, 41.25, 41.25, "y"], ["fill", 443.75, 168.0, 41.25, 41.25, "y"], ["fill", 443.75, 209.25, 41.25, 41.25, "y"], ["fill", 443.75, 250.5, 41.25, 41.25, "y"], ["path", "M113.75 44.25L278.75 44.25L278.75 126.75L485 126.75L485 291.75L113.75 291.75z", "r"], ["t", 196.25, 24.25, "4", "k", 22], ["t", 300.03, 85.5, "2", "k", 22], ["t", 381.875, 106.75, "5", "k", 22], ["t", 506.28, 209.25, "4", "k", 22], ["t", 299.375, 311.75, "9", "k", 22], ["t", 92.47, 168.0, "6", "k", 22]]}, {"k": "eq", "rows": ["? + ? = 9"]}], [{"k": "own", "marks": [["fill", 113.75, 44.25, 41.25, 41.25, "y"], ["fill", 113.75, 85.5, 41.25, 41.25, "y"], ["fill", 113.75, 126.75, 41.25, 41.25, "y"], ["fill", 113.75, 168.0, 41.25, 41.25, "y"], ["fill", 113.75, 209.25, 41.25, 41.25, "y"], ["fill", 113.75, 250.5, 41.25, 41.25, "y"], ["fill", 155.0, 44.25, 41.25, 41.25, "y"], ["fill", 155.0, 85.5, 41.25, 41.25, "y"], ["fill", 155.0, 126.75, 41.25, 41.25, "y"], ["fill", 155.0, 168.0, 41.25, 41.25, "y"], ["fill", 155.0, 209.25, 41.25, 41.25, "y"], ["fill", 155.0, 250.5, 41.25, 41.25, "y"], ["fill", 196.25, 44.25, 41.25, 41.25, "y"], ["fill", 196.25, 85.5, 41.25, 41.25, "y"], ["fill", 196.25, 126.75, 41.25, 41.25, "y"], ["fill", 196.25, 168.0, 41.25, 41.25, "y"], ["fill", 196.25, 209.25, 41.25, 41.25, "y"], ["fill", 196.25, 250.5, 41.25, 41.25, "y"], ["fill", 237.5, 44.25, 41.25, 41.25, "y"], ["fill", 237.5, 85.5, 41.25, 41.25, "y"], ["fill", 237.5, 126.75, 41.25, 41.25, "y"], ["fill", 237.5, 168.0, 41.25, 41.25, "y"], ["fill", 237.5, 209.25, 41.25, 41.25, "y"], ["fill", 237.5, 250.5, 41.25, 41.25, "y"], ["fill", 278.75, 126.75, 41.25, 41.25, "y"], ["fill", 278.75, 168.0, 41.25, 41.25, "y"], ["fill", 278.75, 209.25, 41.25, 41.25, "y"], ["fill", 278.75, 250.5, 41.25, 41.25, "y"], ["fill", 320.0, 126.75, 41.25, 41.25, "y"], ["fill", 320.0, 168.0, 41.25, 41.25, "y"], ["fill", 320.0, 209.25, 41.25, 41.25, "y"], ["fill", 320.0, 250.5, 41.25, 41.25, "y"], ["fill", 361.25, 126.75, 41.25, 41.25, "y"], ["fill", 361.25, 168.0, 41.25, 41.25, "y"], ["fill", 361.25, 209.25, 41.25, 41.25, "y"], ["fill", 361.25, 250.5, 41.25, 41.25, "y"], ["fill", 402.5, 126.75, 41.25, 41.25, "y"], ["fill", 402.5, 168.0, 41.25, 41.25, "y"], ["fill", 402.5, 209.25, 41.25, 41.25, "y"], ["fill", 402.5, 250.5, 41.25, 41.25, "y"], ["fill", 443.75, 126.75, 41.25, 41.25, "y"], ["fill", 443.75, 168.0, 41.25, 41.25, "y"], ["fill", 443.75, 209.25, 41.25, 41.25, "y"], ["fill", 443.75, 250.5, 41.25, 41.25, "y"], ["path", "M113.75 44.25L278.75 44.25L278.75 126.75L485 126.75L485 291.75L113.75 291.75z", "r"], ["t", 196.25, 24.25, "4", "k", 22], ["t", 300.03, 85.5, "2", "k", 22], ["t", 381.875, 106.75, "5", "k", 22], ["t", 506.28, 209.25, "4", "k", 22], ["t", 299.375, 311.75, "9", "k", 22], ["t", 92.47, 168.0, "6", "k", 22]]}, {"k": "eq", "rows": ["4 + 5 = 9", "2 + 4 = 6"]}]]}
  },
  "youdo-4": {
   "goal": "We find: the length of the missing side.",
@@ -586,22 +536,7 @@
    "I circle b)."
   ],
   "answer": "The number sentence is b) 14 − 6 = 8.",
-  "pic": {
-   "fp": "7n11me",
-   "make": [
-    ["Cut a 14 cm paper strip. Put it on the bottom side.", {"k": "own", "marks": [["fill", 112.0, 203.4, 400.0, 26, "p"], ["path", "M112.0 203.4h400.0v26h-400.0Z", "n"], ["t", 312.0, 216.4, "14 cm", "k", 19]]}],
-    ["Cut a strip of 6 cm. Put it on the top.", {"k": "own", "marks": [["fill", 112.0, 203.4, 400.0, 26, "p"], ["path", "M112.0 203.4h400.0v26h-400.0Z", "n"], ["t", 312.0, 216.4, "14 cm", "k", 19], ["fill", 112.0, 58.0, 171.39999999999998, 26, "o"], ["path", "M112.0 58.0h171.39999999999998v26h-171.39999999999998Z", "n"], ["t", 197.7, 71.0, "6 cm", "k", 19]]}],
-    ["Slide the 6 cm strip straight down. Put it on the 14 cm strip. Look at the gap.", {"k": "own", "marks": [["fill", 112.0, 203.4, 400.0, 26, "p"], ["path", "M112.0 203.4h400.0v26h-400.0Z", "n"], ["t", 312.0, 216.4, "14 cm", "k", 19], ["fill", 112.0, 177.4, 171.39999999999998, 26, "o"], ["path", "M112.0 177.4h171.39999999999998v26h-171.39999999999998Z", "n"], ["t", 197.7, 190.4, "6 cm", "k", 19], ["t", 397.7, 190.4, "?", "r", 24]]}],
-    ["Put the 2 strips on the table. How many cm fit in the gap?", {"k": "bar", "rows": [{"parts": [[14, "14 cm", "p"]]}, {"parts": [[6, "6 cm", "o"], [8, "?", "w", "d"]]}]}]
-   ],
-   "see": [
-    ["Look at the shape. The ? is on the step. Is it longer or shorter than the bottom?", {"k": "own", "marks": [["ring", 412.3, 106.0, 44, 44]]}],
-    ["Trace the bottom. It goes all the way across. It is the whole: 14 cm.", {"k": "own", "marks": [["path", "M112.0 229.4L512.0 229.4", "p"]]}],
-    ["Draw a dashed line down. The top is one part: 6 cm. The ? side is the other part.", {"k": "own", "marks": [["path", "M112.0 229.4L512.0 229.4", "p"], ["line", 283.4, 164.0, 283.4, 172.0, "n"], ["line", 283.4, 182.0, 283.4, 190.0, "n"], ["line", 283.4, 200.0, 283.4, 208.0, "n"], ["line", 283.4, 218.0, 283.4, 226.0, "n"], ["path", "M112.0 58.0L283.4 58.0", "o"], ["path", "M283.4 158.0L512.0 158.0", "g"]]}],
-    ["Draw a bar. The whole is 14 cm. One part is 6 cm.", [{"k": "own", "marks": [["path", "M112.0 229.4L512.0 229.4", "p"], ["path", "M112.0 58.0L283.4 58.0", "o"], ["path", "M283.4 158.0L512.0 158.0", "g"]], "h": 160}, {"k": "bar", "rows": [{"parts": [[14, "14 cm", "p"]]}, {"parts": [[6, "6 cm", "o"], [8, "?", "w", "d"]]}]}]],
-    ["So choose the number sentence that takes the part away from the whole. Circle it.", [{"k": "own", "marks": [["ring", 412.3, 106.0, 44, 44]], "h": 160}, {"k": "cards", "items": ["a) 14 + 6 = 20", "b) 14 − 6 = 8", "c) 8 − 6 = 2"], "w": 3}]]
-   ]
-  },
+  "pic": {"fp": "7n11me", "make": [["Cut a 14 cm paper strip. Put it on the bottom side.", {"k": "own", "marks": [["fill", 112.0, 203.4, 400.0, 26, "p"], ["path", "M112.0 203.4h400.0v26h-400.0Z", "n"], ["t", 312.0, 216.4, "14 cm", "k", 19]]}], ["Cut a strip of 6 cm. Put it on the top.", {"k": "own", "marks": [["fill", 112.0, 203.4, 400.0, 26, "p"], ["path", "M112.0 203.4h400.0v26h-400.0Z", "n"], ["t", 312.0, 216.4, "14 cm", "k", 19], ["fill", 112.0, 58.0, 171.39999999999998, 26, "o"], ["path", "M112.0 58.0h171.39999999999998v26h-171.39999999999998Z", "n"], ["t", 197.7, 71.0, "6 cm", "k", 19]]}], ["Slide the 6 cm strip straight down. Put it on the 14 cm strip. Look at the gap.", {"k": "own", "marks": [["fill", 112.0, 203.4, 400.0, 26, "p"], ["path", "M112.0 203.4h400.0v26h-400.0Z", "n"], ["t", 312.0, 216.4, "14 cm", "k", 19], ["fill", 112.0, 177.4, 171.39999999999998, 26, "o"], ["path", "M112.0 177.4h171.39999999999998v26h-171.39999999999998Z", "n"], ["t", 197.7, 190.4, "6 cm", "k", 19], ["t", 397.7, 190.4, "?", "r", 24]]}], ["Put the 2 strips on the table. How many cm fit in the gap?", {"k": "bar", "rows": [{"parts": [[14, "14 cm", "p"]]}, {"parts": [[6, "6 cm", "o"], [8, "?", "w", "d"]]}]}]], "see": [["Look at the shape. The ? is on the step. Is it longer or shorter than the bottom?", {"k": "own", "marks": [["ring", 375.7, 160, 44, 44]]}], ["Trace the bottom. It goes all the way across. It is the whole: 14 cm.", {"k": "own", "marks": [["path", "M112.0 229.4L512.0 229.4", "p"]]}], ["Draw a dashed line down. The top is one part: 6 cm. The ? side is the other part.", {"k": "own", "marks": [["path", "M112.0 229.4L512.0 229.4", "p"], ["line", 283.4, 164.0, 283.4, 172.0, "n"], ["line", 283.4, 182.0, 283.4, 190.0, "n"], ["line", 283.4, 200.0, 283.4, 208.0, "n"], ["line", 283.4, 218.0, 283.4, 226.0, "n"], ["path", "M112.0 58.0L283.4 58.0", "o"], ["path", "M283.4 158.0L512.0 158.0", "g"]]}], ["Draw a bar. The whole is 14 cm. One part is 6 cm.", [{"k": "own", "marks": [["path", "M112.0 229.4L512.0 229.4", "p"], ["path", "M112.0 58.0L283.4 58.0", "o"], ["path", "M283.4 158.0L512.0 158.0", "g"]], "h": 160}, {"k": "bar", "rows": [{"parts": [[14, "14 cm", "p"]]}, {"parts": [[6, "6 cm", "o"], [8, "?", "w", "d"]]}]}]], ["So choose the number sentence that takes the part away from the whole. Circle it.", [{"k": "own", "marks": [["ring", 375.7, 160, 44, 44]], "h": 160}, {"k": "cards", "items": ["a) 14 + 6 = 20", "b) 14 − 6 = 8", "c) 8 − 6 = 2"], "w": 3}]]]},
   "fill": ["8 cm"]
  },
  "youdo-7": {
@@ -620,22 +555,7 @@
    "13 − 9 = 4 centimeters."
   ],
   "answer": "Reem is wrong because the missing side is a part. 13 − 9 = 4, so it is 4 cm.",
-  "pic": {
-   "fp": "dzrl06",
-   "make": [
-    ["Cut a 13 cm paper strip. Put it on the bottom side.", {"k": "own", "marks": [["fill", 112.0, 247.39999999999998, 400.0, 26, "p"], ["path", "M112.0 247.39999999999998h400.0v26h-400.0Z", "n"], ["t", 312.0, 260.4, "13 cm", "k", 19]]}],
-    ["Cut a strip of 9 cm. Put it on the top.", {"k": "own", "marks": [["fill", 112.0, 247.39999999999998, 400.0, 26, "p"], ["path", "M112.0 247.39999999999998h400.0v26h-400.0Z", "n"], ["t", 312.0, 260.4, "13 cm", "k", 19], ["fill", 112.0, 58.0, 276.9, 26, "o"], ["path", "M112.0 58.0h276.9v26h-276.9Z", "n"], ["t", 250.45, 71.0, "9 cm", "k", 19]]}],
-    ["Slide the 9 cm strip straight down. Put it on the 13 cm strip. Look at the gap.", {"k": "own", "marks": [["fill", 112.0, 247.39999999999998, 400.0, 26, "p"], ["path", "M112.0 247.39999999999998h400.0v26h-400.0Z", "n"], ["t", 312.0, 260.4, "13 cm", "k", 19], ["fill", 112.0, 221.39999999999998, 276.9, 26, "o"], ["path", "M112.0 221.39999999999998h276.9v26h-276.9Z", "n"], ["t", 250.45, 234.39999999999998, "9 cm", "k", 19], ["t", 450.45, 234.39999999999998, "?", "r", 24]]}],
-    ["Put the 2 strips on the table. How many cm fit in the gap?", {"k": "bar", "rows": [{"parts": [[13, "13 cm", "p"]]}, {"parts": [[9, "9 cm", "o"], [4, "?", "w", "d"]]}]}]
-   ],
-   "see": [
-    ["Look at the shape. Reem adds 13 cm and 9 cm to find the ? side.", {"k": "own", "marks": [["ring", 254, 281.4, 116, 44], ["ring", 203, 6, 95, 44], ["ring", 448.2, 106.0, 44, 44]]}],
-    ["Draw Reem's sum: 22 cm. It is longer than the whole bottom!", [{"k": "own", "marks": [["path", "M112.0 273.4L512.0 273.4", "p"]], "h": 160}, {"k": "bar", "rows": [{"lab": "bottom", "parts": [[13, "13 cm", "p"]]}, {"lab": "Reem", "parts": [[13, "13 cm", "p"], [9, "9 cm", "o"]], "top": "22 cm"}]}]],
-    ["Draw a dashed line down. The top and the ? side fit over the bottom.", {"k": "own", "marks": [["path", "M112.0 273.4L512.0 273.4", "p"], ["line", 388.9, 164.0, 388.9, 172.0, "n"], ["line", 388.9, 182.0, 388.9, 190.0, "n"], ["line", 388.9, 200.0, 388.9, 208.0, "n"], ["line", 388.9, 218.0, 388.9, 226.0, "n"], ["line", 388.9, 236.0, 388.9, 244.0, "n"], ["line", 388.9, 254.0, 388.9, 262.0, "n"], ["path", "M112.0 58.0L388.9 58.0", "o"], ["path", "M388.9 158.0L512.0 158.0", "g"]]}],
-    ["Draw a bar for the bottom: 13 cm. The top is 9 cm of it.", [{"k": "own", "marks": [["path", "M112.0 273.4L512.0 273.4", "p"], ["path", "M112.0 58.0L388.9 58.0", "o"], ["path", "M388.9 158.0L512.0 158.0", "g"]], "h": 160}, {"k": "bar", "rows": [{"parts": [[13, "13 cm", "p"]]}, {"parts": [[9, "9 cm", "o"], [4, "?", "w", "d"]]}]}]],
-    ["So finish the sentence. Is the ? side a part or the whole? Then subtract.", [{"k": "own", "marks": [["ring", 448.2, 106.0, 44, 44]], "h": 160}, {"k": "cards", "items": ["part", "whole", "13 − 9 = ?"]}]]
-   ]
-  },
+  "pic": {"fp": "dzrl06", "make": [["Cut a 13 cm paper strip. Put it on the bottom side.", {"k": "own", "marks": [["fill", 112.0, 247.39999999999998, 400.0, 26, "p"], ["path", "M112.0 247.39999999999998h400.0v26h-400.0Z", "n"], ["t", 312.0, 260.4, "13 cm", "k", 19]]}], ["Cut a strip of 9 cm. Put it on the top.", {"k": "own", "marks": [["fill", 112.0, 247.39999999999998, 400.0, 26, "p"], ["path", "M112.0 247.39999999999998h400.0v26h-400.0Z", "n"], ["t", 312.0, 260.4, "13 cm", "k", 19], ["fill", 112.0, 58.0, 276.9, 26, "o"], ["path", "M112.0 58.0h276.9v26h-276.9Z", "n"], ["t", 250.45, 71.0, "9 cm", "k", 19]]}], ["Slide the 9 cm strip straight down. Put it on the 13 cm strip. Look at the gap.", {"k": "own", "marks": [["fill", 112.0, 247.39999999999998, 400.0, 26, "p"], ["path", "M112.0 247.39999999999998h400.0v26h-400.0Z", "n"], ["t", 312.0, 260.4, "13 cm", "k", 19], ["fill", 112.0, 221.39999999999998, 276.9, 26, "o"], ["path", "M112.0 221.39999999999998h276.9v26h-276.9Z", "n"], ["t", 250.45, 234.39999999999998, "9 cm", "k", 19], ["t", 450.45, 234.39999999999998, "?", "r", 24]]}], ["Put the 2 strips on the table. How many cm fit in the gap?", {"k": "bar", "rows": [{"parts": [[13, "13 cm", "p"]]}, {"parts": [[9, "9 cm", "o"], [4, "?", "w", "d"]]}]}]], "see": [["Look at the shape. Reem adds 13 cm and 9 cm to find the ? side.", {"k": "own", "marks": [["ring", 254, 281.4, 116, 44], ["ring", 207, 6, 95, 44], ["ring", 428.5, 160, 44, 44]]}], ["Draw Reem's sum: 22 cm. It is longer than the whole bottom!", [{"k": "own", "marks": [["path", "M112.0 273.4L512.0 273.4", "p"]], "h": 160}, {"k": "bar", "rows": [{"lab": "bottom", "parts": [[13, "13 cm", "p"]]}, {"lab": "Reem", "parts": [[13, "13 cm", "p"], [9, "9 cm", "o"]], "top": "22 cm"}]}]], ["Draw a dashed line down. The top and the ? side fit over the bottom.", {"k": "own", "marks": [["path", "M112.0 273.4L512.0 273.4", "p"], ["line", 388.9, 164.0, 388.9, 172.0, "n"], ["line", 388.9, 182.0, 388.9, 190.0, "n"], ["line", 388.9, 200.0, 388.9, 208.0, "n"], ["line", 388.9, 218.0, 388.9, 226.0, "n"], ["line", 388.9, 236.0, 388.9, 244.0, "n"], ["line", 388.9, 254.0, 388.9, 262.0, "n"], ["path", "M112.0 58.0L388.9 58.0", "o"], ["path", "M388.9 158.0L512.0 158.0", "g"]]}], ["Draw a bar for the bottom: 13 cm. The top is 9 cm of it.", [{"k": "own", "marks": [["path", "M112.0 273.4L512.0 273.4", "p"], ["path", "M112.0 58.0L388.9 58.0", "o"], ["path", "M388.9 158.0L512.0 158.0", "g"]], "h": 160}, {"k": "bar", "rows": [{"parts": [[13, "13 cm", "p"]]}, {"parts": [[9, "9 cm", "o"], [4, "?", "w", "d"]]}]}]], ["So finish the sentence. Is the ? side a part or the whole? Then subtract.", [{"k": "own", "marks": [["ring", 428.5, 160, 44, 44]], "h": 160}, {"k": "cards", "items": ["part", "whole", "13 − 9 = ?"]}]]]},
   "fill": ["4", "4"]
  },
  "exit-0": {
@@ -680,5 +600,24 @@
   ],
   "answer": "The missing side is 7 cm.",
   "keep": [{"k": "own", "marks": [["line", 112, 58, 112, 288, "o"]]}, {"k": "own", "marks": [["line", 112, 58, 112, 288, "o"], ["line", 210.6, 58, 210.6, 189.4, "r"], ["line", 342, 189.4, 342, 288, "r"]]}, [{"k": "own", "marks": [["line", 112, 58, 112, 288, "o"], ["line", 210.6, 58, 210.6, 189.4, "r"], ["line", 342, 189.4, 342, 288, "r"]], "h": 300}, {"k": "gk", "p": [["eq", "4 + 3 = [?]", 36]]}], [{"k": "own", "marks": [["line", 112, 58, 112, 288, "o"], ["line", 210.6, 58, 210.6, 189.4, "r"], ["line", 342, 189.4, 342, 288, "r"], ["fill", 50, 150, 54, 52, "w"], ["t", 58, 176, "7 cm", "b", 30]], "h": 300}, {"k": "gk", "p": [["eq", "4 + 3 = {b:7} cm", 36]]}]]
+ },
+ "youdo-8": {
+  "asks": {"n": 4, "2": "Which 3 different numbers add to 11?"},
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "The left side is the whole: 11 cm.",
+   "a, b and c are the 3 parts.",
+   "Pick 3 different numbers that add to 11: 2, 4 and 5.",
+   "So 2 cm + 4 cm + 5 cm = 11 cm. There are other ways too."
+  ],
+  "why": "The steps on the right are as tall as the left side.",
+  "say": [
+   "The 3 parts add",
+   "to the whole side.",
+   "2 cm + 4 cm",
+   "+ 5 cm = 11 cm"
+  ],
+  "answer": "2 cm + 4 cm + 5 cm = 11 cm · 1 cm + 3 cm + 7 cm = 11 cm. Also 1, 2, 8 or 1, 4, 6 or 2, 3, 6.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? cm + ? cm + ? cm = 11 cm"]}]]], "write": [[{"k": "own", "marks": [["ring", 94.1, 127.1, 92.3, 42.6], ["line", 189.9, 9.9, 189.9, 283.3, "o"]]}, {"k": "eq", "rows": ["? cm + ? cm + ? cm = 11 cm"]}], [{"k": "own", "marks": [["ring", 308.9, 18.8, 46.2, 35.5], ["ring", 399.5, 91.6, 46.2, 35.5], ["ring", 488.2, 205.2, 46.2, 35.5], ["line", 310.7, 9.9, 310.7, 59.6, "o"], ["line", 401.2, 59.6, 401.2, 159, "o"], ["line", 490, 159, 490, 283.3, "o"]]}, {"k": "eq", "rows": ["? cm + ? cm + ? cm = 11 cm"]}], [{"k": "own", "marks": [["t", 394, 35.0, "= 2 cm", "r", 27], ["t", 484, 110.0, "= 4 cm", "r", 27], ["t", 574, 222.5, "= 5 cm", "r", 27]]}, {"k": "eq", "rows": ["? cm + ? cm + ? cm = 11 cm"]}], [{"k": "own", "marks": [["t", 394, 35.0, "= 2 cm", "r", 27], ["t", 484, 110.0, "= 4 cm", "r", 27], ["t", 574, 222.5, "= 5 cm", "r", 27]]}, {"k": "eq", "rows": ["2 cm + 4 cm + 5 cm = 11 cm", "1 cm + 3 cm + 7 cm = 11 cm"]}]]}
  }
 }

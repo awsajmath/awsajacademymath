@@ -5,6 +5,9 @@
 // and its hint does not give the answer; then the right one says "Right!"; it goes on to the end. Touch places are 47 px or
 // more, the picture's touch places and the card stay inside the panel, no answer word shows before the end, no page errors.
 'use strict';
+require('./teacher_view.js');
+require('./tools_ready.js');
+const { report } = require('./still_there.js'), GONE = [];      // a tool that its problem does not offer any more is left out and named
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), A = process.argv.slice(2);
 const PART = (([i, n]) => (x, j) => !n || j % n === +i)((process.env.SHARD || '').split('/'));   // SHARD=0/4 runs the first of 4 parts
@@ -20,7 +23,7 @@ const CASES = [
   ['pvchart', 'g4-add-decimals-with-the-same-number-of-decimal-places', 'youdo-3'], ['pvchart', 'g3-divide-by-10', 'youdo-3'], ['pvchart', 'g5-multiply-by-10-100-and-1000', 'pre-0'], ['pvchart', 'g3-divide-by-100', 'youdo-5'], ['pvchart', 'g3-hundredths-on-a-place-value-chart', 'ido-1'], ['pvchart', 'g5-multiply-decimals-by-integers', 'ido-1'],
   ['decimalgrid', 'g3-make-a-whole-with-tenths', 'youdo-1'], ['decimalgrid', 'g4-complements-to-1', 'youdo-3'], ['decimalgrid', 'g3-tenths-as-decimals', 'youdo-4'], ['decimalgrid', 'g3-hundredths-as-decimals', 'youdo-5'], ['decimalgrid', 'g4-thousandths-as-fractions', 'wedo-2'], ['decimalgrid', 'g5-percentages-missing-values', 'pre-0'],
   ['tenframe', 'k-find-a-part', 'youdo-4'], ['tenframe', 'g1-add-by-making-10', 'youdo-1'], ['tenframe', 'g1-add-by-making-10', 'youdo-6'], ['tenframe', 'g1-add-by-making-10', 'pre-2'], ['tenframe', 'g1-10-more-10-less', 'warm-0'], ['tenframe', 'pk-1-more', 'youdo-0'], ['tenframe', 'pk-1-more', 'pre-0'], ['tenframe', 'pk-1-less', 'wedo-4'], ['tenframe', 'k-understand-20', 'ido-0'],
-  ['arrowcards', 'g2-flexible-partitioning-of-numbers-to-1000', 'youdo-4'], ['arrowcards', 'g1-write-numbers-to-100-in-words', 'ido-2'], ['arrowcards', 'g4-numbers-to-1000000', 'ido-0'], ['arrowcards', 'g4-numbers-to-1000000', 'exit-0'], ['arrowcards', 'g1-write-numbers-to-100-in-expanded-form', 'exit-0'], ['arrowcards', 'g1-write-numbers-to-100-in-expanded-form', 'youdo-3'],
+  ['arrowcards', 'g5-numbers-to-1000000', 'exit-0'],  ['arrowcards', 'g2-flexible-partitioning-of-numbers-to-1000', 'youdo-4'], ['arrowcards', 'g1-write-numbers-to-100-in-words', 'ido-2'], ['arrowcards', 'g4-numbers-to-1000000', 'ido-0'], ['arrowcards', 'g4-numbers-to-1000000', 'exit-0'], ['arrowcards', 'g1-write-numbers-to-100-in-expanded-form', 'exit-0'], ['arrowcards', 'g1-write-numbers-to-100-in-expanded-form', 'youdo-3'],
   ['numcards', 'k-before-and-after', 'youdo-1'], ['numcards', 'k-before-and-after', 'exit-0'], ['numcards', 'k-days-of-the-week', 'exit-0'], ['numcards', 'k-days-of-the-week', 'wedo-1'], ['numcards', 'k-order-numbers-to-20', 'exit-0'], ['numcards', 'k-ordinal-numbers', 'youdo-3'],
   ['pvslide', 'g4-divide-by-10-100-and-1000', 'wedo-1'], ['pvslide', 'g4-divide-by-10-100-and-1000', 'pre-0'], ['pvslide', 'g3-multiply-by-10', 'wedo-3'],
 ];
@@ -58,7 +61,8 @@ const T = (c, m) => { if (c) ok++; else { bad++; console.log('   FAIL ' + m); } 
     try {
       await p.goto(`http://127.0.0.1:${PORT}/lessons/${les}/index.html?layout=aplus&bar=simple`); await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready, null, { timeout: 60000 });
       await p.evaluate(q => { const N = AwsajNav.toc, t = (typeof N === 'function' ? N() : N).flatMap(x => x.items).find(x => x.key === q); AwsajPlayer.nav.go(t.slide, t.pick != null ? t.pick : -1); }, key); await ms(800);
-      await p.evaluate(k => [...document.querySelectorAll('.gbb')].find(x => x.dataset.k === k).click(), tool); await ms(1000); await click('[data-mode="try"]'); await ms(400);
+      if (!await p.evaluate(k => [...(document.querySelector('.gbest-top[data-best]') || document).querySelectorAll('.gbb')].some(x => x.dataset.k === k), tool)) { GONE.push(nm); await p.close(); continue; }
+      await p.evaluate(k => [...(document.querySelector('.gbest-top[data-best]') || document).querySelectorAll('.gbb')].find(x => x.dataset.k === k).click(), tool); await ms(1000); await click('[data-mode="try"]'); await ms(400);
       let end = false, mv = 0;
       for (let g = 0; g < 14 && !end; g++) {
         const t = await C(`c=>c.tr&&{k:c.tr.k,n:c.stp.list.length,read:c.tr.read,move:c.tr.move,slots:c.tr.slots.map(s=>({a:s.a,opts:s.opts,say:s.say})),kind:c.s.tm&&c.s.tm.t}`); if (!t) { T(false, `${nm}: no step to try`); break; }
@@ -83,5 +87,6 @@ const T = (c, m) => { if (c) ok++; else { bad++; console.log('   FAIL ' + m); } 
     } catch (e) { T(false, `${nm}: ${String(e).slice(0, 200)}`); }
     await p.close();
   }
+  if (!report(GONE, L.length)) bad++;
   await b.close(); console.log('moves:', Object.entries(moves).map(x => x.join(' ')).join(', ')); console.log(`${L.length} real problems, ${ok} checks passed, ${bad} failed`); process.exit(bad ? 1 : 0);
 })();

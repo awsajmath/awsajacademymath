@@ -32,6 +32,7 @@
   "answer": "16 − 9 = 7."
  },
  "warm-1": {
+  "asks": {"n": 9, "4": "What number is 5 tens?"},
   "goal": "We find: 5 tens and 3 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40, 50.",
@@ -63,6 +64,7 @@
   "answer": "42 = 4 tens and 2 ones."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which is less: 4 tens or 7 tens?"},
   "goal": "We find: the greater number, 47 or 74.",
   "steps": [
    "Compare the tens: 4 and 7.",
@@ -98,7 +100,7 @@
   "seePics": [{"k": "gk", "p": ["t", "Find how many pencils Omar and Ali have altogether.", "k", 26]}, {"k": "story", "nums": ["46", "23"], "q": "Find how many pencils Omar and Ali have altogether."}, {"k": "bar", "rows": [{"parts": [[46, "46", "r"], [23, "23", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[46, "46", "r"], [23, "23", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["46 + 23 = ?"]}], {"k": "col", "op": "+", "rows": ["46", "23"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[46, "46", "r"], [23, "23", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["46 + 23 = ?"]}]]
  },
  "exit-0": {
-  "goal": "We find: 43 + 25 = .",
+  "goal": "We find: 43 + 25 = ?",
   "steps": [
    "Write 43 and 25 in a place value chart, ones under ones.",
    "Ones: 3 + 5 = 8.",
@@ -117,7 +119,7 @@
   "keep": [{"k": "col", "op": "+", "rows": ["43", "25"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["43", "25"], "ans": "?8", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["43", "25"], "ans": "?8", "heads": true, "hi": [1]}, {"k": "col", "op": "+", "rows": ["43", "25"], "ans": "68", "heads": true}]
  },
  "ido-0": {
-  "goal": "We find: 34 + 25 = .",
+  "goal": "We find: 34 + 25 = ?",
   "steps": [
    "Write 34 and 25 in a place value chart, ones under ones.",
    "Ones: 4 + 5 = 9.",
@@ -135,7 +137,7 @@
   "keep": [{"k": "col", "op": "+", "rows": ["34", "25"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["34", "25"], "ans": "?9", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["34", "25"], "ans": "?9", "heads": true, "hi": [1]}, {"k": "col", "op": "+", "rows": ["34", "25"], "ans": "59", "heads": true}]
  },
  "wedo-0": {
-  "goal": "We find: 41 + 35 = .",
+  "goal": "We find: 41 + 35 = ?",
   "steps": [
    "Write 41 and 35 in a place value chart, ones under ones.",
    "Ones: 1 + 5 = 6.",
@@ -153,7 +155,7 @@
   "keep": [{"k": "col", "op": "+", "rows": ["41", "35"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["41", "35"], "ans": "?6", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["41", "35"], "ans": "?6", "heads": true, "hi": [1]}, {"k": "col", "op": "+", "rows": ["41", "35"], "ans": "76", "heads": true}]
  },
  "youdo-0": {
-  "goal": "We find: 32 + 15 = .",
+  "goal": "We find: 32 + 15 = ?",
   "steps": [
    "Write 32 and 15 in a place value chart, ones under ones.",
    "Ones: 2 + 5 = 7.",
@@ -171,7 +173,7 @@
   "keep": [{"k": "col", "op": "+", "rows": ["32", "15"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["32", "15"], "ans": "?7", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["32", "15"], "ans": "?7", "heads": true, "hi": [1]}, {"k": "col", "op": "+", "rows": ["32", "15"], "ans": "47", "heads": true}]
  },
  "youdo-1": {
-  "goal": "We find: 21 + 13 = ? and 17 + 32 = .",
+  "goal": "We find: 21 + 13 = ? and 17 + 32 = ?",
   "steps": [
    "Write 21 + 13 in columns, ones under ones.",
    "21 + 13: ones 1 + 3 = 4. Tens 2 + 1 = 3.",
@@ -189,23 +191,23 @@
   "keep": [{"k": "col", "op": "+", "rows": ["21", "13"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["21", "13"], "ans": "?4", "heads": true, "hi": [0, 1]}, {"k": "col", "op": "+", "rows": ["17", "32"], "ans": "?9", "heads": true, "hi": [0, 1]}, {"k": "eq", "rows": ["21 + 13 = 34", "17 + 32 = 49"]}]
  },
  "wedo-3": {
-  "goal": "We find: how many marbles Khalid has, then how many altogether.",
+  "goal": "We find: how many marbles Mariam has now.",
   "steps": [
-   "Read it two times. Teacher reads, class says it back.",
-   "Circle 12 and 13.",
-   "Draw a Compare bar. Mariam’s bar is 12. Khalid’s bar is the same and 13 more. Both bars together are the ? box.",
-   "Step 1: Khalid has 13 more than Mariam: 12 + 13 = 25.",
-   "Step 2: add Mariam’s 12 and 25.",
-   "So 12 + 25 = 37. Khalid has 25 marbles. They have 37 marbles altogether."
+   "Mariam has 42. Mariam gets 37 more. We add.",
+   "Ones: 2 + 7 = 9.",
+   "Tens: 4 + 3 = 7.",
+   "So 42 + 37 = 79. Mariam has 79 marbles now."
   ],
-  "why": "Step 1 finds the second bar. Both bars together make the whole.",
+  "why": "Ones go with ones and tens go with tens.",
   "say": [
-   "Step 1: 12 + 13 = 25.",
-   "Step 2: 12 + 25 = 37."
+   "Ones first, then tens.",
+   "2 + 7 = 9 ones.",
+   "4 + 3 = 7 tens.",
+   "42 + 37 = 79."
   ],
-  "answer": "Khalid has 25. Altogether 12 + 25 = 37.",
-  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[25, "25", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["12 + 13 = 25"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[25, "25", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["12 + 25 = ?"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[25, "25", "b"]]]], {"right": "37"}]]}, {"k": "eq", "rows": ["12 + 25 = 37"]}]],
-  "seePics": [{"k": "gk", "p": ["t", "Find how many marbles Khalid has, then how many altogether.", "k", 26]}, {"k": "story", "nums": ["12", "13"], "q": "Find how many marbles Khalid has, then how many altogether."}, {"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[12, "12", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "col", "op": "+", "rows": ["12", "13"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[12, "12", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["12 + 13 = ?"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[25, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["12 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[12, "12", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["12 + 13 = ?", "12 + _ = ?"]}]]
+  "answer": "42 + 37 = 79 marbles.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[42, "42", "r"], [37, "37", "b"]], "top": "?"}]}, {"k": "col", "op": "+", "rows": ["42", "37"], "ans": "?9", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["42", "37"], "ans": "79", "heads": true, "hi": [1]}, [{"k": "bar", "rows": [{"parts": [[42, "42", "r"], [37, "37", "b"]], "top": "79"}]}, {"k": "eq", "rows": ["42 + 37 = 79"]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-3": {
   "goal": "We find: how many stickers Noor has, then how many altogether.",
@@ -437,5 +439,21 @@
   "answer": "Yousef has 36. Altogether 21 + 36 = 57.",
   "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[36, "36", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["21 + 15 = 36"]}], [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[36, "36", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["21 + 36 = ?"]}], [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[36, "36", "b"]]]], {"right": "57"}]]}, {"k": "eq", "rows": ["21 + 36 = 57"]}]],
   "seePics": [{"k": "gk", "p": ["t", "Find how many marbles Yousef has, then how many altogether.", "k", 26]}, {"k": "story", "nums": ["21", "15"], "q": "Find how many marbles Yousef has, then how many altogether."}, {"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[21, "21", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, {"k": "col", "op": "+", "rows": ["21", "15"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[21, "21", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["21 + 15 = ?"]}], [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[36, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["21 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[21, "21", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["21 + 15 = ?", "21 + _ = ?"]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "The ones make 9: 3 and 6.",
+   "The tens make 5: 2 and 3.",
+   "So 23 + 36 = 59. There are other ways too."
+  ],
+  "why": "Add ones to ones and tens to tens.",
+  "say": [
+   "Make 9 ones.",
+   "Then make 5 tens.",
+   "23 + 36 = 59"
+  ],
+  "answer": "23 + 36 = 59 · 14 + 45 = 59 · 32 + 27 = 59. The ones make 9. The tens make 5.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? + ? = 59"]}]], "write": [{"k": "eq", "rows": ["? + ? = 59"]}, {"k": "eq", "rows": ["? + ? = 59"]}, {"k": "eq", "rows": ["23 + 36 = 59", "14 + 45 = 59", "32 + 27 = 59"]}]}
  }
 }

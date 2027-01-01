@@ -120,5 +120,11 @@ def lessons():
         'How many parts?', chParts(), [parts_('two', (1, 2, 3), 1), parts_('three', (2, 3, 4)), cutline('tri')], parts_('circ4', (3, 4, 5)))
     add('pk-copy-2-d-shape-pictures', 'Find the same picture', chSame3(), [same('house', 1, 1, 1), same('rocket', 2), missing('boat', 1)],
         'What is missing?', chMiss(), [missing('tree', 0, 1), part('boat', 2, ['triangle', 'circle', 'square']), missing('house', 2)], same('face', 0))
+    # the skill page (skill.py): new problems for each type
+    m = lambda s, *T: new(O, s, *T)
+    m('pk-compose-shapes', [pieces('boat', (2, 3, 4)), pieces('house', (2, 3, 4))], [which2('fish', ['triangle', 'circle', 'square']), missing('rocket', 1)])
+    m('pk-combine-shapes-with-4-sides', [together('squares', ['triangle', 'rectangle', 'circle']), together('triangles', ['circle', 'rectangle', 'square'])], [fold('half', ['circle', 'rectangle@90', 'triangle']), fold('sq', ['square', 'circle', 'triangle'])])
+    m('pk-decompose-shapes', [cut('half', ['2 rectangles', '2 triangles', '2 circles']), cut('sq', ['2 circles', '2 triangles', '2 squares'])], [parts_('four', (3, 4, 5)), parts_('circ4', (2, 3, 4))])
+    m('pk-copy-2-d-shape-pictures', [same('boat', 1), same('tree', 2)], [missing('boat', 2), missing('rocket', 2)])
     return O
 def chWhich2(): f = lambda c: svg(110, pict('lollipop', 110, 55, 104, col={0: LB, 1: LO} if c else {})); L = ['circle', 'triangle', 'rectangle@90']; return ch('Which 2 shapes?', 'Look at the lollipop.', [('Look', 'It has 2 shapes.', f(0)), ('Find', 'A {b:circle} and a {o:rectangle}.', f(1)), ('Circle', 'Put a {g:ring} on them.', show(L, [0, 2], col={0: LB, 2: LO}))], 'Look at the <b>sides</b> of each shape.', 'A circle and a rectangle make a lollipop.')

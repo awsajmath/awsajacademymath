@@ -1,0 +1,95 @@
+{
+ "slug": "g3-mixed-review-15",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the number at the arrow.",
+   "ask": "How many equal spaces are there?",
+   "look_for": {
+    "right": "60",
+    "mistake": "Writes 3: counts the marks in ones."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the number that goes with 6 to make 42.",
+   "ask": "Do we know the total?",
+   "look_for": {
+    "right": "7",
+    "mistake": "Subtracts: 42 − 6 = 36."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the rule and the missing output.",
+   "ask": "How does In change to Out?",
+   "look_for": {
+    "right": "multiply by 6; 42",
+    "mistake": "Looks along the row, not from In to Out."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find which shape has the greater area.",
+   "ask": "Around the shape, or inside the shape?",
+   "look_for": {
+    "right": "A = 11; B = 9; A",
+    "mistake": "Picks B because it is taller."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many beads on each string.",
+   "ask": "Do we make more, or do we share?",
+   "look_for": {
+    "right": "48 ÷ 6 = 8 beads",
+    "mistake": "Multiplies or subtracts: 48 − 6 = 42."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the rule and the missing output.",
+   "ask": "How does In change to Out?",
+   "look_for": {
+    "right": "subtract 7; 23",
+    "mistake": "Adds 7: 30 + 7 = 37."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the order of the 3 areas.",
+   "ask": "Around the shape, or inside the shape?",
+   "look_for": {
+    "right": "B, A, C",
+    "mistake": "Writes C, A, B: starts with the greatest."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the number at the arrow.",
+   "ask": "How many equal spaces are there?",
+   "look_for": {
+    "right": "800",
+    "mistake": "Writes 4: counts the marks in ones."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 48 ÷ 6 = 8 beads · 6: subtract 7; 23 · 7: B, A, C · 8: 800",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

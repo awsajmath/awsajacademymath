@@ -1,7 +1,7 @@
 {
  "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
  "scripts": {
-  "bab9ab1b94": "*Add* puts 2 groups together. | 3 and 2 / make [5].",
+  "19746ef234": "I touch each bird *once*. / The last number is how many. | There are [6] birds.",
   "fd81429c9b": "Both have 1 ten. / I compare the *ones*. | [18] is [greater] / than 12.",
   "237e156aaa": "Counting back, / each number is *1 less*. | 15, 14, 13, [12].",
   "9bd8fcf3fc": "A full ten frame is *10*. / 10 and some ones / is a teen number. | 10 + 6 = [16].",
@@ -26,6 +26,10 @@
   "3569cbab7a": "Every thing in a hoop / must *match the label*. | The [dog] is / in the cats hoop.",
   "fff609db97": "Sort into *3 groups*. | Apples [5], pears [4], oranges [3]. / The total is [12].",
   "d56227f96c": "I count each group. / Then the *total*. | Frogs [5], cats [3]. / The total is [8].",
-  "7a81ace643": "Every thing in a hoop / must *match the label*. | The [apple] is / in the balls hoop."
+  "7a81ace643": "Every thing in a hoop / must *match the label*. | The [apple] is / in the balls hoop.",
+  "2041acca0b": "Sort by *color*. / Then count on. | Yellow [5], red [3]. / The total is [8].",
+  "c12bbedd88": "Draw the apples. / Draw balls until there are 8. | apples [5] · balls [3] · total 8",
+  "577493a0f0": "*Sort* by kind first. / Then sort by color. | Group 1: [5] · Group 2: / [4] · Total: [9]",
+  "0c0b6290fc": "Balls [6], bears [3]. | I count all. / The *total* is [9]."
  }
 }

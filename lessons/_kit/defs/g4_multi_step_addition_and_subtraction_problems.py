@@ -82,7 +82,7 @@ L = dict(
              svg=bars([("", [(349, "349", BL), (199, "199", GR), (452, "?", "#fff")])], 0.3, h=58, fs=26, lw=6, total=True, total_lab="1,000"),
              work=fr(f"Spent = QR {BOX}") + fr(f"Left = QR {BOX}") + choices(["Yes", "No"]), a="QR 548 spent, QR 452 left. No: 452 is less than 479.",
              notes="SAY: 'First I find the money spent: 349 + 199 = 548.' 'Then the money left: 1,000 − 548 = 452.' ASK: 'Is QR 452 enough for QR 479?' (No.)"),
-        dict(multistep=False, prompt="There are 15,600 people at a concert. 9,050 are adults. The rest are children. Find how many more adults than children.",
+        dict(multistep=False, prompt="There are 15,600 people at a soccer match. 9,050 are adults. The rest are children. Find how many more adults than children.",
              svg=bars([("Adults", [(9050, "9,050", BL)]), ("Children", [(6550, "?", GR)])], 0.03, h=56, fs=28, lw=120),
              work=fr(f"Children = {BOX}") + fr(f"More adults = {BOX}"), a="Children 6,550. 2,500 more adults.",
              notes="ASK: 'Do we know the children?' (No: hidden step.) 15,600 − 9,050 = 6,550. 'How many more adults?' 9,050 − 6,550 = 2,500."),
@@ -370,7 +370,7 @@ _sb(L, {
     "wedo": [
         [{"k": "barmodel", "mode": "partwhole", "whole": 2900, "parts": [800, "?"]}, {"k": "barbuilder", "story": "Two numbers have a total of 2,900. One number is 800. Find the difference between the numbers.", "target": {"mode": "partwhole", "whole": 2900, "parts": [800, "?"]}}],
         [{"k": "barmodel", "mode": "partwhole", "whole": 1000, "parts": [349, 199, "?"]}, {"k": "barbuilder", "story": "Mo has QR 1,000. Mo buys a TV for QR 349 and a game for QR 199. Can Mo buy a phone for QR 479?", "target": {"mode": "partwhole", "whole": 1000, "parts": [349, 199, "?"]}}, {"k": "coins", "bills": [100, 100, 100, 100, 50], "price": "QR 479"}],
-        [{"k": "barmodel", "mode": "partwhole", "whole": 15600, "parts": [9050, "?"]}, {"k": "barbuilder", "story": "There are 15,600 people at a concert. 9,050 are adults. The rest are children. Find how many more adults than children.", "target": {"mode": "partwhole", "whole": 15600, "parts": [9050, "?"]}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 15600, "parts": [9050, "?"]}, {"k": "barbuilder", "story": "There are 15,600 people at a soccer match. 9,050 are adults. The rest are children. Find how many more adults than children.", "target": {"mode": "partwhole", "whole": 15600, "parts": [9050, "?"]}}],
         [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Boys", "value": 580}, {"label": "Girls", "value": 620}], "diff": "?"}, {"k": "barbuilder", "story": "There are 1,200 students. There are 40 more girls than boys. Lulwa says 600 boys and 640 girls. True or false?", "target": {"mode": "compare", "bars": [{"label": "Boys", "value": 580}, {"label": "Girls", "value": 620}], "diff": "?"}}],
     ],
     "youdo": [

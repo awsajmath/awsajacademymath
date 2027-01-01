@@ -7,6 +7,8 @@
 // sheet (PDF) view: click a best tool, Next three times, count the tools left open.
 //   node lessons/_kit/handoff/team/tests/tools_replace_test.js PORT          (all)
 //   SPOT=only node ... PORT                                                   (only the spot-check: counts, no unit checks)
+require('./teacher_view.js');
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');
@@ -34,7 +36,7 @@ const clickBest = async (p, n = 0) => { const b = p.locator('#guideBody .gbest-t
 (async () => {
   const b = await chromium.launch();
   const errs = [];
-  const open = async u => { const ctx = await b.newContext({ viewport: { width: 1366, height: 768 }, deviceScaleFactor: SHOTS ? 2 : 1 }); const p = await ctx.newPage(); p.on('pageerror', e => errs.push(u + ': ' + e.message)); await p.goto(B + '/' + u); await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready && window.AwsajTK, null, { timeout: 30000 }); await p.waitForTimeout(1500); return p; };
+  const open = async u => { const ctx = await b.newContext({ viewport: { width: 1366, height: 768 }, deviceScaleFactor: SHOTS ? 2 : 1 }); const p = await ctx.newPage(); await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } }); p.on('pageerror', e => errs.push(u + ': ' + e.message)); await p.goto(B + '/' + u); await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready && window.AwsajTK, null, { timeout: 30000 }); await p.waitForTimeout(1500); return p; };
 
   if (process.env.SPOT !== 'only') {
     const U = `lessons/g2-add-1s-across-a-10/index.html${Q}`;

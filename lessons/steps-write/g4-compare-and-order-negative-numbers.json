@@ -17,6 +17,7 @@
   "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 hour", "b"]]}, {"parts": [[1, "60 minutes", "g"]]}], "fit": true}, 0, {"k": "open", "stops": ["0", "60", "?"], "jumps": [[0, 1, "+60"], [1, 2, "+60"]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"]], "top": "120 minutes"}]}]
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which has fewer tens: 24 or 42?"},
   "goal": "We find: <, > or = for 24 and 42.",
   "steps": [
    "Compare the tens: 2 and 4.",
@@ -32,6 +33,7 @@
   "answer": "24 < 42."
  },
  "pre-2": {
+  "asks": {"n": 2, "1": "Which number has the most tens?"},
   "goal": "We find: the greatest number, 35, 53 or 5.",
   "steps": [
    "5 has no tens. Compare the tens: 3 and 5.",
@@ -77,7 +79,7 @@
   "answer": "9 × 6 = 54."
  },
  "warm-3": {
-  "goal": "We find: 345 + 278 = .",
+  "goal": "We find: 345 + 278 = ?",
   "steps": [
    "Write 345 over 278, ones under ones.",
    "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
@@ -96,6 +98,7 @@
   "answer": "345 + 278 = 623."
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "Which number is further left: −6 or −2?"},
   "goal": "We find: < or > for −6 and −2.",
   "steps": [
    "Find −6 and −2 on the number line.",
@@ -114,6 +117,7 @@
   "keep": [{"k": "line", "lo": -8, "hi": 0, "step": 1, "lab": 1, "pts": [[-6, "", "r"], [-2, "", "b"]]}, [{"k": "line", "lo": -8, "hi": 0, "step": 1, "lab": 1, "pts": [[-6, "", "r"], [-2, "", "b"]]}, {"k": "gk", "p": [["row", ["t", "← less", "r", 30], ["t", "greater →", "b", 30], {"gap": 220}]]}], {"k": "line", "lo": -8, "hi": 0, "step": 1, "lab": 1, "pts": [[-6, "", "r"], [-2, "", "b"]], "ring": [-6]}, [{"k": "line", "lo": -8, "hi": 0, "step": 1, "lab": 1, "pts": [[-6, "", "r"], [-2, "", "b"]], "ring": [-6]}, {"k": "eq", "rows": ["−6 < −2"]}]]
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "Which number is further left: −7 or −4?"},
   "goal": "We find: < or > for −7 and −4.",
   "steps": [
    "Find −7 and −4 on the number line.",
@@ -130,6 +134,7 @@
   "answer": "−7 < −4"
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "Which temperature is higher on the thermometer?"},
   "goal": "We find: < or > for −3 and −1, and the warmer one.",
   "steps": [
    "Find −3 and −1 on the thermometer.",
@@ -161,6 +166,7 @@
   "answer": "−1"
  },
  "wedo-0": {
+  "asks": {"n": 5, "4": "Which number is further left in each pair?"},
   "goal": "We find: < or > for each pair.",
   "steps": [
    "First: find −2 and 1 on the number line.",
@@ -180,6 +186,7 @@
   "seePics": [-1, -1, [{"k": "line", "lo": -3, "hi": 2, "step": 1, "lab": 1, "pts": [[-2, "−2", "r"], [1, "1", "b"]], "h": 130}, {"k": "gk", "p": [["t", "← less          greater →", "b", 24]]}, {"k": "line", "lo": -10, "hi": 1, "step": 1, "lab": 1, "pts": [[-6, "−6", "r"], [-9, "−9", "b"]], "h": 130}], [{"k": "line", "lo": -3, "hi": 2, "step": 1, "lab": 1, "pts": [[-2, "−2", "r"], [1, "1", "b"]], "h": 130}, {"k": "line", "lo": -10, "hi": 1, "step": 1, "lab": 1, "pts": [[-6, "−6", "r"], [-9, "−9", "b"]], "h": 130}, {"k": "eq", "rows": ["−2 ? 1", "−6 ? −9"]}]]
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "Which number is further left: −5 or −2?"},
   "goal": "We find: < or > for −5 and −2.",
   "steps": [
    "Find −5 and −2 on the number line.",
@@ -196,6 +203,7 @@
   "answer": "−5 < −2"
  },
  "youdo-1": {
+  "asks": {"n": 5, "4": "Which number is further left in each pair?"},
   "goal": "We find: < or > for each pair.",
   "steps": [
    "First: find −3 and 2 on the number line.",
@@ -215,6 +223,7 @@
   "seePics": [-1, -1, [{"k": "line", "lo": -4, "hi": 3, "step": 1, "lab": 1, "pts": [[-3, "−3", "r"], [2, "2", "b"]], "h": 130}, {"k": "gk", "p": [["t", "← less          greater →", "b", 24]]}, {"k": "line", "lo": -5, "hi": 1, "step": 1, "lab": 1, "pts": [[0, "0", "r"], [-4, "−4", "b"]], "h": 130}], [{"k": "line", "lo": -4, "hi": 3, "step": 1, "lab": 1, "pts": [[-3, "−3", "r"], [2, "2", "b"]], "h": 130}, {"k": "line", "lo": -5, "hi": 1, "step": 1, "lab": 1, "pts": [[0, "0", "r"], [-4, "−4", "b"]], "h": 130}, {"k": "eq", "rows": ["−3 ? 2", "0 ? −4"]}]]
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "Which temperature is higher on the thermometer?"},
   "goal": "We decide: which temperature is warmer.",
   "steps": [
    "Find −6 and −2 on the thermometer.",
@@ -231,6 +240,7 @@
   "answer": "B: −2 °C"
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "Which is less: −10 or 5?"},
   "goal": "We decide: is −10 greater than 5?",
   "steps": [
    "−10 is left of 0.",
@@ -262,6 +272,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "Which numbers are left of −3?"},
   "goal": "We find: the numbers less than −3.",
   "steps": [
    "Less than −3 means left of −3.",
@@ -294,6 +305,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which is further left: −10 or −4?"},
   "goal": "We find: the smallest number.",
   "steps": [
    "Put −4, 0, −10 and 3 on a number line.",
@@ -324,6 +336,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Is −1 left or right of 0?"},
   "goal": "We decide: True or False for each sentence.",
   "steps": [
    "−8 is left of −3. −8 < −3 is True.",
@@ -356,6 +369,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "Which whole numbers are between −4 and 0?"},
   "goal": "We find: 3 numbers greater than −4 and less than 0.",
   "steps": [
    "Greater than −4: right of −4.",
@@ -394,6 +408,7 @@
   "note": "With whole numbers the only answer is −3, −2, −1. A number such as −1.5 is also between −4 and 0."
  },
  "ido-2": {
+  "asks": {"n": 5, "2": "Which is further left: −5 or −1?"},
   "goal": "We find: the order of the numbers, smallest to greatest.",
   "steps": [
    "Put each number on the number line. Negative numbers are left of 0.",
@@ -433,6 +448,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "Which is greater: −4 or −7?"},
   "goal": "We find: the order of the numbers, greatest to smallest.",
   "steps": [
    "Put each number on the number line. Descending means greatest first.",
@@ -472,6 +488,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 5, "1": "Which is less: −8 or −2?"},
   "goal": "We find: the order of the numbers, smallest to greatest.",
   "steps": [
    "Put each number on the number line. Ascending means smallest first.",
@@ -511,6 +528,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "Which negative numbers are greater: near 0 or far from 0?"},
   "goal": "We find: the order of the numbers, greatest to smallest.",
   "steps": [
    "Put each number on the number line. Descending means greatest first.",
@@ -550,6 +568,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "What is the order from the left end to the right end?"},
   "goal": "We find: −6, −3, 0 and 2 in order, smallest first.",
   "steps": [
    "Mark −6, −3, 0 and 2 on a number line.",
@@ -565,5 +584,40 @@
   ],
   "answer": "−6, −3, 0, 2",
   "keep": [{"k": "line", "lo": -7, "hi": 3, "step": 1, "pts": [[-6, "", "b"], [-3, "", "b"], [0, "", "b"], [2, "", "b"]]}, {"k": "line", "lo": -7, "hi": 3, "step": 1, "pts": [[-6, "", "b"], [-3, "", "b"], [0, "", "b"], [2, "", "b"]], "ring": [-6]}, {"k": "line", "lo": -7, "hi": 3, "step": 1, "pts": [[-6, "", "b"], [-3, "", "b"], [0, "", "b"], [2, "", "b"]], "ring": [-6, -3]}, [{"k": "line", "lo": -7, "hi": 3, "step": 1, "pts": [[-6, "", "b"], [-3, "", "b"], [0, "", "b"], [2, "", "b"]], "ring": [-6, -3, 0, 2]}, {"k": "gk", "p": [["eq", "{b:−6}, {b:−3}, {b:0}, {b:2}", 34]]}]]
+ },
+ "youdo-8": {
+  "asks": {"n": 3, "1": "Which is farther left: −8 or −5?"},
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Both numbers must be less than 0. That is −8, −5 or −1.",
+   "−8 is farther left than −5.",
+   "So −8 < −5 < 0. There are other ways too."
+  ],
+  "why": "On the number line, smaller numbers are on the left.",
+  "say": [
+   "Numbers get smaller as we go left.",
+   "−8 < −5 < 0"
+  ],
+  "answer": "−8 < −5 < 0 · −8 < −1 < 0 · −5 < −1 < 0. These are the only 3 ways. 3 is not less than 0.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["−8 < −5 < 0", "−8 < −1 < 0", "−5 < −1 < 0"]}]]}
+ },
+ "youdo-9": {
+  "asks": {"n": 4, "2": "Which number could be between −6 and 0?"},
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a number less than −4: −6.",
+   "Tuesday is greater than −6 and less than 0.",
+   "−3 is between −6 and 0.",
+   "So Monday is −6 °C and Tuesday is −3 °C. There are other ways too."
+  ],
+  "why": "A colder temperature is a smaller number.",
+  "say": [
+   "Colder means farther left",
+   "on the number line.",
+   "Monday −6 °C",
+   "Tuesday −3 °C"
+  ],
+  "answer": "Monday −6 °C Tuesday −3 °C · Monday −9 °C Tuesday −7 °C. Check: Monday, Tuesday, 0 go from smallest to greatest.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Monday −6 °C Tuesday ? °C"]}]], "write": [{"k": "eq", "rows": ["Monday −6 °C Tuesday ? °C"]}, {"k": "eq", "rows": ["Monday −6 °C Tuesday ? °C"]}, {"k": "eq", "rows": ["Monday −6 °C Tuesday −3 °C"]}, {"k": "eq", "rows": ["Monday −6 °C Tuesday −3 °C", "Monday −9 °C Tuesday −7 °C"]}]}
  }
 }

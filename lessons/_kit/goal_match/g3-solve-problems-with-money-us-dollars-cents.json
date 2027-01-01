@@ -1,0 +1,326 @@
+{
+ "id": "G3_Solve_problems_with_money",
+ "module": "g3_solve_problems_with_money",
+ "gap": "We Do 2 shares money equally. No I Do shows sharing and the Exit does not ask it.",
+ "new": {
+  "wedo-1": {
+   "item": "dict(prompt=\"A ball costs QR 3 and 60 dh. A bat costs QR 7 and 25 dh. How much more does the bat cost?\", svg=\"\", work=AN(QR, \"3\", \"65\"), a=\"QR 3 and 65 dh\", notes=\"How much more: find the difference. Count up. + 40 dh to QR 4, + QR 3 to QR 7, + 25 dh to QR 7 and 25 dh. QR 3 and 65 dh.\")",
+   "g": {
+    "intro": "In this problem we find how much more the bat costs.",
+    "teach": "How much more means find the difference. Count up from the smaller price.",
+    "how": [
+     "Start at QR 3 and 60 dh. Jump 40 dh to QR 4.",
+     "Jump QR 3 to QR 7. Jump 25 dh to QR 7 and 25 dh.",
+     "Add the jumps: QR 3 and 65 dh."
+    ],
+    "say": "*How much more*: / I find the difference. | + [40] dh, + QR [3], / + [25] dh. / QR [3] and [65] dh.",
+    "tier": "Draw the number line with QR 4 and QR 7 written. Students write the jumps.",
+    "watch": "Writing QR 10 and 85 dh (adds). Response: “Is the answer the total or the difference?”",
+    "concrete": [
+     "Make QR 3 and 60 dh with play money.",
+     "Add coins to make QR 4. Add bills to make QR 7. Add 25 dh.",
+     "Count the money you added: QR 3 and 65 dh."
+    ],
+    "visual": [
+     "Draw a number line from QR 3 and 60 dh to QR 7 and 25 dh.",
+     "Jump to QR 4, to QR 7, then to the end.",
+     "Add the 3 jumps."
+    ],
+    "words": "Which costs more? How far is it from the ball price to the bat price?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 360,
+      "to": 730,
+      "step": 10,
+      "labels": "ends",
+      "jumps": [
+       [
+        360,
+        400,
+        "+40 dh"
+       ],
+       [
+        400,
+        700,
+        "+QR 3"
+       ],
+       [
+        700,
+        725,
+        "+25 dh"
+       ]
+      ]
+     },
+     {
+      "k": "coins",
+      "bills": [
+       5,
+       1,
+       1
+      ],
+      "coins": [
+       25
+      ],
+      "grade": 3
+     },
+     {
+      "k": "barmodel",
+      "unit": "dh",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "bat",
+        "value": 725
+       },
+       {
+        "label": "ball",
+        "value": 360
+       }
+      ],
+      "diff": "?"
+     }
+    ]
+   },
+   "g3": {
+    "say": "In this problem we find how much more the bat costs.",
+    "ask": "Do we add or find the difference?",
+    "right": "QR 3 and 65 dh",
+    "mistake": "Writes QR 10 and 85 dh: adds the 2 prices."
+   },
+   "steps": {
+    "goal": "We find: how much more the bat costs than the ball.",
+    "steps": [
+     "Draw a number line from QR 3 and 60 dh to QR 7 and 25 dh.",
+     "Jump from QR 3 and 60 dh to QR 4: 40 dh.",
+     "Jump from QR 4 to QR 7: QR 3.",
+     "Jump from QR 7 to QR 7 and 25 dh: 25 dh.",
+     "So 40 dh + 25 dh = 65 dh. The bat costs QR 3 and 65 dh more."
+    ],
+    "why": "The difference is the gap from the smaller price up to the bigger price.",
+    "say": [
+     "Count up from the smaller.",
+     "Add the jumps.",
+     "QR 3 and 65 dh more."
+    ],
+    "answer": "The bat costs QR 3 and 65 dh more.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        1,
+        50,
+        7,
+        {
+         "j": [],
+         "m": {
+          "8": "r",
+          "22": "k",
+          "29": "k",
+          "43": "b"
+         },
+         "n": {
+          "8": "QR 3 and 60 dh",
+          "22": "QR 4",
+          "29": "QR 7",
+          "43": "QR 7 and 25 dh"
+         },
+         "l": [
+          8
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        1,
+        50,
+        7,
+        {
+         "j": [
+          [
+           8,
+           22,
+           "40 dh",
+           1
+          ]
+         ],
+         "m": {
+          "8": "r",
+          "22": "k",
+          "29": "k",
+          "43": "b"
+         },
+         "n": {
+          "8": "QR 3 and 60 dh",
+          "22": "QR 4",
+          "29": "QR 7",
+          "43": "QR 7 and 25 dh"
+         },
+         "l": [
+          8
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        1,
+        50,
+        7,
+        {
+         "j": [
+          [
+           8,
+           22,
+           "40 dh",
+           1
+          ],
+          [
+           22,
+           29,
+           "QR 3",
+           1
+          ]
+         ],
+         "m": {
+          "8": "r",
+          "22": "k",
+          "29": "k",
+          "43": "b"
+         },
+         "n": {
+          "8": "QR 3 and 60 dh",
+          "22": "QR 4",
+          "29": "QR 7",
+          "43": "QR 7 and 25 dh"
+         },
+         "l": [
+          8
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        1,
+        50,
+        7,
+        {
+         "j": [
+          [
+           8,
+           22,
+           "40 dh",
+           1
+          ],
+          [
+           22,
+           29,
+           "QR 3",
+           1
+          ],
+          [
+           29,
+           43,
+           "25 dh",
+           1
+          ]
+         ],
+         "m": {
+          "8": "r",
+          "22": "k",
+          "29": "k",
+          "43": "b"
+         },
+         "n": {
+          "8": "QR 3 and 60 dh",
+          "22": "QR 4",
+          "29": "QR 7",
+          "43": "QR 7 and 25 dh"
+         },
+         "l": [
+          8
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        1,
+        50,
+        7,
+        {
+         "j": [
+          [
+           8,
+           22,
+           "40 dh",
+           1
+          ],
+          [
+           22,
+           29,
+           "QR 3",
+           1
+          ],
+          [
+           29,
+           43,
+           "25 dh",
+           1
+          ]
+         ],
+         "m": {
+          "8": "r",
+          "22": "k",
+          "29": "k",
+          "43": "b"
+         },
+         "n": {
+          "8": "QR 3 and 60 dh",
+          "22": "QR 4",
+          "29": "QR 7",
+          "43": "QR 7 and 25 dh"
+         },
+         "l": [
+          8
+         ]
+        }
+       ],
+       [
+        "t",
+        "The jumps together: QR 3 and 65 dh",
+        "k",
+        26
+       ]
+      ]
+     }
+    ]
+   },
+   "materials": "play money, 1 number line"
+  }
+ }
+}

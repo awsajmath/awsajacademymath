@@ -214,7 +214,7 @@ _sup(L, {
                  ARR_T(3, 8), ARR_T(7, 4), ARR_T(10, 8)),
               _S(["Make 6 packs of 8 cubes: 48.", "Take away 20 cubes (2 tens). Count what is left: 28."], ["Draw a bar of 6 parts of 8 = 48.", "Draw 20 taken away. 28 left."],
                  "“First find all the stickers. Then take away the ones she used.”", EQG_T(6, 8), {"k": "barmodel", "mode": "partwhole", "whole": 48, "parts": [20, "?"], "answer": 28}),
-              _S(["Build 4 rows of 6: 24.", "Copy the 4 rows: 8 rows of 6 = 48."], ["Draw 4 × 6 and copy it.", "Double 24: 20 + 20 and 4 + 4 = 48."], "“8 × 6 is double 4 × 6. Double 24 is 48, not 46.”",
+              _S(["Build 4 rows of 6: 24.", "Copy the 4 rows: 8 rows of 6 = 48."], ["Draw 4 × 6 and copy it.", "Double 24: 4 + 4 = 48 and 20 + 20."], "“8 × 6 is double 4 × 6. Double 24 is 48, not 46.”",
                  ARR_T(4, 6), ARR_T(8, 6))],
     "exit": [_dbl(6), _dbl(5)],
 })

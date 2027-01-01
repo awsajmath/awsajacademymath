@@ -391,3 +391,14 @@ def lessons():
     for l in O.values():
         for p in [p for t in l['types'] for p in t['finish'] + t['own']] + l['exit']: p['how'][0] = re.sub('^Solve: ', 'Solve it yourself: ', p['how'][0])
     return O
+
+
+# ------------------------------------------------------------------ the skill pages (skill.py): new problems for each type
+def skill_more():
+    from gd_mixed import more_
+    len_, mass, capa = OBJ['len'], OBJ['mass'], OBJ['cap']; nl, nm_, nc = len(len_), len(mass), len(capa)
+    len_ += [('a door', 2, 'm'), ('a ladybug', 7, 'mm'), ('a flight to another country', 900, 'km'), ('a phone', 15, 'cm'), ('a swimming pool', 25, 'm'), ('a shoe', 24, 'cm'), ('a grain of sand', 1, 'mm')]
+    mass += [('a watermelon', 6, 'kg'), ('a bus', 12, 't'), ('a tomato', 120, 'g'), ('an elephant', 5, 't')]; capa += [('a teacup', 200, 'mL'), ('a swimming pool', 50000, 'L'), ('a medicine cup', 15, 'mL')]
+    a = [prob(bu(None, [('len', nl + j)])(0)) for j in range(7)]; b = [prob(bu(None, [x])(0)) for x in (('mass', nm_), ('cap', nc), ('mass', nm_ + 1), ('cap', nc + 1), ('mass', nm_ + 2), ('cap', nc + 2), ('mass', nm_ + 3))]
+    del len_[nl:], mass[nm_:], capa[nc:]
+    return {'g5-metric-measures': [a, b, more_(EST, [('len', 'a door', 2, 'm', 'cm'), ('mass', 'a tomato', 120, 'g', 'kg'), ('cap', 'a bucket', 10, 'L', 'mL'), ('len', 'a pencil', 15, 'cm', 'm'), ('mass', 'a dog', 20, 'kg', 'g'), ('cap', 'a spoon', 5, 'mL', 'L'), ('len', 'a drive to the next city', 40, 'km', 'm'), ('mass', 'a big truck', 10, 't', 'kg')], be)]}

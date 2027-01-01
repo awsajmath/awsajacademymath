@@ -1,0 +1,13 @@
+{
+ "slug": "g3-mixed-review-16",
+ "lines": {
+  "b65fd02f25": "Pattern first: count in 60s. 60, 120, 180 ...",
+  "295c12697b": "Prerequisite first: count all the parts, 1 to 6. Then count the shaded parts.",
+  "2f165cdcbe": "Fewer: add the ones first, 6 + 8 = 14. Then stop and check.",
+  "092fb82616": "Fewer: do 7 × 2 and 7 × 4 first. Then double again.",
+  "accd897412": "Give the first step: write 282 + 354 in the H, T, O chart.",
+  "3c2cab55ef": "Give the first step: 2 hours is 120 minutes. Students add 15.",
+  "43f6fad38c": "Give the first step: 8 is double 4. Students double 36.",
+  "ff5ff30fb9": "Point: touch each piece and count 1 to 10. Then point to 3 pieces."
+ }
+}

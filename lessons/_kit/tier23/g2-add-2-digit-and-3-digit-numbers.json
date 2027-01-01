@@ -1,8 +1,8 @@
 {
  "slug": "g2-add-2-digit-and-3-digit-numbers",
  "lines": {
+  "95bcf9e53c": "Prerequisite first: double 8 is 16. Then 16 − 8.",
   "e38bb2ce89": "Prerequisite first: 4 + 5 = 9. Then say it in tens: 4 tens + 5 tens.",
-  "e877ff1937": "Pattern first: count in 4s: 4, 8, 12, 16, 20. Point to a group for each number.",
   "d13d478793": "Prerequisite first: compare 76 and 67, tens first. Then 476 and 467.",
   "1318f5ef04": "Smaller: half of 10 first (5 and 5). Then half of 18.",
   "ed54a427b9": "Prerequisite first: say 252 as 2 hundreds, 5 tens, 2 ones. Then point to the 5.",
@@ -27,6 +27,8 @@
   "9e96b5ce0c": "Give the first step: the ones digit 7 is written. Student finds the tens digit: 5 + ? + 1 = 10.",
   "2f3a961298": "Prerequisite first: say 84 as 8 tens and 4 ones. Then line it up under 307.",
   "83a9a9956a": "Prerequisite first: 5 + 5 = 10 and 7 + 3 = 10. Then 275 + 35.",
-  "c7eec686a9": "Fewer: do the ones column only: 3 + 7 = 10, exchange. Then the tens."
+  "c7eec686a9": "Fewer: do the ones column only: 3 + 7 = 10, exchange. Then the tens.",
+  "dfa34363b8": "Choice of 2: show 52 lined up two ways, right and wrong. Ask, which has ones under ones?",
+  "4148186565": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

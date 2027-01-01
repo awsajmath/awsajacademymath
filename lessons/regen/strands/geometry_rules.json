@@ -1,0 +1,226 @@
+{
+ "strand": "geometry",
+ "about": "Coverage rules for the geometry strand (geometry.js, geometry2d.js, geometry3d.js, geometrypos.js). The geo_ rules match any words on purpose: coverage_strands._chart_ok keeps a match only when geometry_params.match names that type for the problem's words, answer and picture, so every wording lives in one table there. The other rules are the number problems of the geometry lessons.",
+ "rules": [
+  {
+   "type": "geo_angle",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_equal",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_anglename",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_measure",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_estimate",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_drawangle",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_turndeg",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_face",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_turn",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_linename",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_linepair",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_sides",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_name",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_yn",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_pick",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_tri",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_sym",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_symcount",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_symdraw",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_regular",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_perim",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_quadtf",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_compose",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_tiles",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_grid",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_solid",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_solidcount",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_solidyn",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_solidpick",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_facename",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_cubes",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_odd",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_side",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_move",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_gridmove",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_ord",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_coord",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "geo_pat",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "pattern": "."
+  },
+  {
+   "type": "rj_ruler",
+   "grades": "G2 G4 G5",
+   "pattern": "^(?:\\| )?How long is the (?:line|blue line|pencil)\\?(?: \\[PIC\\])?(?: \\|)? (?:cm|mm)$",
+   "note": "the lesson's ruler, read by rulerjug_params"
+  },
+  {
+   "type": "addsub_tens",
+   "grades": "G2",
+   "pattern": "^\\| \\d+ \\+ \\d =$",
+   "note": "40 + 6 ="
+  },
+  {
+   "type": "addsub_column",
+   "grades": "G4 G5",
+   "pattern": "^\\| \\d+ [+−] \\d+ =$",
+   "note": "90 − 35 =, 180 − 146 ="
+  },
+  {
+   "type": "sequence",
+   "grades": "G2 G4",
+   "pattern": "^\\| \\d+, \\d+, \\d+,$",
+   "note": "15, 20, 25,"
+  },
+  {
+   "type": "count",
+   "grades": "PK K",
+   "pattern": "^\\| (?:Count the (?:cubes|cars|triangles)|Touch and count the dots|Count the cubes\\. Touch each one)\\.(?: \\[PIC\\])+$",
+   "note": "Count the cars. [PIC]"
+  }
+ ]
+}

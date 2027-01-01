@@ -3,7 +3,7 @@
  "lines": {
   "09955e5dc2": "Smaller: 2 groups of 5 first (10). Then 4 groups of 5.",
   "aafd95954d": "Smaller: half of 8 first (4 and 4). Then half of 18.",
-  "218a372a66": "Give the first step: 30 + 20 = 50 is written. Student adds the ones.",
+  "218a372a66": "Give the first step: 4 + 5 = 9 is written. Student adds the tens.",
   "28a61fd659": "Give the fact: 60 + 26 = 86 is written. Ask, 86 − ? = 60.",
   "4ef781d928": "Say it first: count in 3s to 30 together. Then check 12, 18, 20 and 30.",
   "84b187f011": "Smaller: 6 ÷ 3 first (2). Then 12 ÷ 3.",
@@ -25,6 +25,10 @@
   "3cc5cec061": "Give the split: 57 is 30 and 27 is written. Student divides each part by 3.",
   "a221ad8b6c": "Give the split: 75 is 50 and 25 is written. Student divides each part by 5.",
   "fedf260450": "Choice of 2: 70 and 5, or 60 and 15. Ask, which are both multiples of 3?",
-  "de43c5e3df": "Choice of 2: show only a) and b). Count in 3s to 27 first."
+  "de43c5e3df": "Choice of 2: show only a) and b). Count in 3s to 27 first.",
+  "5fe718f135": "Smaller: 30 ÷ 3 and 6 ÷ 3 first (36 ÷ 3 = 12). Then 48 ÷ 3.",
+  "712125730d": "Give the first part: 60 is written. Student finds the other part, 24.",
+  "73d68e580f": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "b4e04d8a38": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

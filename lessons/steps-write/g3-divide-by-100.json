@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 7, "5": "We counted 4 sides. There is 1 more. What number is next?"},
   "goal": "We find: how many sides a pentagon has.",
   "steps": [
    "Put a dot on the side you start on.",
@@ -79,20 +80,21 @@
   "fill": ["21"]
  },
  "ido-2": {
-  "goal": "We find: 4,300 ÷ 100.",
+  "goal": "We find: 400 ÷ 10 and 400 ÷ 100.",
   "steps": [
-   "Write 4,300 in a place value chart: 4 thousands and 3 hundreds.",
-   "÷ 100: every digit moves 2 places to the right.",
-   "4 thousands become 4 tens. 3 hundreds become 3 ones.",
-   "So 4,300 ÷ 100 = 43."
+   "Write 400 in a place value chart.",
+   "400 ÷ 10: every digit moves 1 place right. 4 hundreds become 4 tens.",
+   "400 ÷ 100: every digit moves 2 places right. 4 hundreds become 4 ones.",
+   "So 400 ÷ 10 = 40 and 400 ÷ 100 = 4. The digits move 1 more place when we divide by 100."
   ],
-  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 43 × 100 = 4,300.",
+  "why": "100 is 10 × 10, so ÷ 100 is ÷ 10 two times.",
   "say": [
+   "÷ 10: 1 place right.",
    "÷ 100: 2 places right.",
-   "The digits move.",
-   "4,300 ÷ 100 = 43."
+   "40 and 4."
   ],
-  "answer": "4,300 ÷ 100 = 43."
+  "answer": "400 ÷ 10 = 40 and 400 ÷ 100 = 4.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": [["start", "400"], ["", ""]], "same": true}, [{"k": "pv", "cols": "H T O", "rows": [["start", "400"], ["÷ 10", "40"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "400 ÷ 10 = {b:40}", 36]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "400"], ["÷ 100", "4"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "400 ÷ 100 = {b:4}", 36]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "400"], ["÷ 10", "40"], ["÷ 100", "4"]], "same": true}, {"k": "gk", "p": [["eq", "400 ÷ 10 = {b:40}", 36], ["eq", "400 ÷ 100 = {b:4}", 36]]}]]
  },
  "wedo-0": {
   "goal": "We find: 900 ÷ 100.",
@@ -133,6 +135,7 @@
   "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"H": 6}, {}]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 6}, {"O": 1}], "gone": {"H": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 6}, {"O": 6}], "gone": {"H": 6}, "hl": ["O"]}, {"k": "pv", "cols": "H T O", "cnt": [{"O": 6}], "rows": ["?"]}]
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "What is the inverse of × 100?"},
   "goal": "We decide: do we multiply 1,600 by 100?",
   "steps": [
    "We know 100 × the missing number = 1,600.",
@@ -266,6 +269,7 @@
   "answer": "2,500 ÷ 100 = 25."
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Move 8 thousands 2 places right. What do they become?"},
   "goal": "We find: the one equal to 8,000 ÷ 100.",
   "steps": [
    "÷ 100: every digit moves 2 places right.",
@@ -282,6 +286,7 @@
   "keep": [1, 1, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["8", "0", "0", "0"], ["", "", "8", "0"]], {"names": ["8,000", "÷ 100"]}], ["opt", [["a) 8", "dim"], ["b) 80", "now"], ["c) 800", "dim"], ["d) 8,000", "dim"]]]]}]
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Move the digits of 3,000 two places right. What is the number?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "600 ÷ 100: digits move 2 places right. 6. True.",
@@ -318,21 +323,21 @@
   "makePics": [{"k": "pv", "cols": "Th H T O", "cnt": [{"T": 5, "O": 2}, {}]}, {"k": "eq", "rows": ["? ÷ 100 = 52", "52 × 100 = ?"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 5, "O": 2}, {"Th": 1, "H": 1}], "gone": {"T": 1, "O": 1}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 5, "O": 2}, {"Th": 5, "H": 2}], "gone": {"T": 5, "O": 2}, "hl": ["Th", "H"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 2}], "rows": ["????"]}, {"k": "eq", "rows": ["100 × ? = 1,800"]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "1800"], ["÷ 100", "??"]], "move": [0, 1]}]
  },
  "youdo-7": {
-  "goal": "We find: how many gems they have in total.",
+  "asks": {"n": 4, "1": "Each gem is 100 points. How many points are 20 gems?"},
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Each gem is 100 points, so divide by 100.",
-   "Sara: 4,300 ÷ 100 = 43 gems.",
-   "Yousef: 800 ÷ 100 = 8 gems.",
-   "Add: 43 + 8 = 51.",
-   "So they have 51 gems in total."
+   "Break apart 25 gems into 20 and 5.",
+   "20 gems are 20 hundreds: 2,000 points.",
+   "5 gems are 5 hundreds: 500 points.",
+   "So Sara has 2,000 points and Ali has 500 points. There are other ways too."
   ],
-  "why": "43 gems and 8 gems make 51 gems.",
+  "why": "2,500 ÷ 100 = 25.",
   "say": [
-   "Divide by 100.",
-   "43 and 8 gems.",
-   "51 gems in total."
+   "25 gems are 25 hundreds.",
+   "Sara: 2,000 points Ali: 500 points"
   ],
-  "answer": "Sara: 43 gems. Yousef: 8 gems. They have 51 gems in total."
+  "answer": "Sara: 2,000 points Ali: 500 points · Sara: 1,300 points Ali: 1,200 points · Sara: 900 points Ali: 1,600 points. The points add to 2,500. Each number is full hundreds.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Sara: ? points Ali: ? points"]}]], "write": [{"k": "eq", "rows": ["Sara: ? points Ali: ? points"]}, {"k": "eq", "rows": ["Sara: 2,000 points Ali: ? points"]}, {"k": "eq", "rows": ["Sara: 2,000 points Ali: 500 points"]}, {"k": "eq", "rows": ["Sara: 2,000 points Ali: 500 points", "Sara: 1,300 points Ali: 1,200 points", "Sara: 900 points Ali: 1,600 points"]}]}
  },
  "pre-0": {
   "goal": "We find: 1,000 = ? hundreds.",
@@ -349,7 +354,7 @@
   "answer": "1,000 = 10 hundreds."
  },
  "warm-0": {
-  "goal": "We find: 47 + 38 = .",
+  "goal": "We find: 47 + 38 = ?",
   "steps": [
    "Write 47 over 38, ones under ones.",
    "Ones: 7 + 8 = 15. Exchange 10 ones for 1 ten: 5 ones left.",
@@ -365,7 +370,7 @@
   "answer": "47 + 38 = 85."
  },
  "warm-1": {
-  "goal": "We find: 5,000 − 1,250 = .",
+  "goal": "We find: 5,000 − 1,250 = ?",
   "steps": [
    "Write 5,000 over 1,250, ones under ones. Ones: 0 − 0 = 0.",
    "Tens: 0 is less than 5, and there are no hundreds.",
@@ -413,6 +418,7 @@
   "answer": "3 and 4 is a factor pair of 12."
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Divide by 100. What do 1 thousand and 9 hundreds become?"},
   "goal": "We decide: do we multiply 1,900 by 100?",
   "steps": [
    "We know 100 × the missing number = 1,900.",
@@ -431,5 +437,22 @@
    "9"
   ],
   "ask": "Hamad says: “To find 100 × □ = 1,900, I multiply 1,900 by 100.” Is Hamad right? {Yes|*No} // 1,900 ÷ 100 = [19]"
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "3,000 is 30 hundreds. 3,000 ÷ 100 = 30.",
+   "The other side must be 30 too.",
+   "300 ÷ 10 = 30.",
+   "So 3,000 ÷ 100 = 300 ÷ 10. There are other ways too."
+  ],
+  "why": "÷ 100 is the same as ÷ 10 two times.",
+  "say": [
+   "Find both answers.",
+   "They must be the same.",
+   "3,000 ÷ 100 = 300 ÷ 10"
+  ],
+  "answer": "3,000 ÷ 100 = 300 ÷ 10 · 700 ÷ 100 = 70 ÷ 10 · 2,500 ÷ 100 = 250 ÷ 10. The first number is 10 times the second number.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3,000 ÷ 100 = ? ÷ 10"]}]], "write": [{"k": "eq", "rows": ["3,000 ÷ 100 = ? ÷ 10"]}, {"k": "eq", "rows": ["3,000 ÷ 100 = ? ÷ 10"]}, {"k": "eq", "rows": ["3,000 ÷ 100 = 300 ÷ 10"]}, {"k": "eq", "rows": ["3,000 ÷ 100 = 300 ÷ 10", "700 ÷ 100 = 70 ÷ 10", "2,500 ÷ 100 = 250 ÷ 10"]}]}
  }
 }

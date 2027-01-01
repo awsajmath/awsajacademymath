@@ -1,5 +1,6 @@
 {
  "pre-1": {
+  "asks": {"n": 3, "1": "How can we count the minutes around the clock?"},
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
    "The long hand goes around once in 1 hour.",
@@ -15,21 +16,23 @@
   "answer": "1 hour = 60 minutes."
  },
  "warm-0": {
-  "goal": "We find: 6 × 5 = ?",
+  "goal": "We find: 15 − 7 = ?",
   "steps": [
-   "Count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
-   "That is 6 jumps.",
-   "So 6 × 5 = 30."
+   "Split 7 into 5 and 2.",
+   "15 − 5 = 10.",
+   "10 − 2 = 8.",
+   "So 15 − 7 = 8."
   ],
-  "why": "6 jumps of 5 land on 30.",
+  "why": "We stopped at 10 first. Check: 8 + 7 = 15.",
   "say": [
-   "Count in 5s, 6 times.",
-   "5, 10, 15, 20, 25, 30.",
-   "6 × 5 = 30."
+   "7 is 5 and 2.",
+   "I stop at 10 first.",
+   "15 − 7 = 8."
   ],
-  "answer": "6 × 5 = 30."
+  "answer": "15 − 7 is 8."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "The short hand is between 4 and 5. Which number is the hour?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
@@ -45,6 +48,7 @@
   "answer": "The time is 20 minutes past 4."
  },
  "pre-0": {
+  "asks": {"n": 3, "0": "The long hand points to 3. How far around has it gone?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 3. It has gone a quarter of the way around: quarter past.",
@@ -60,6 +64,7 @@
   "answer": "The time is quarter past 9."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "The short hand is between 3 and 4. Which number is the hour?"},
   "goal": "We find: the digital time.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
@@ -76,6 +81,7 @@
   "answer": "The time is 3:20."
  },
  "ido-1": {
+  "asks": {"n": 4, "0": "The long hand is just past 5 minutes. How do we count on?"},
   "goal": "We find: the digital time.",
   "steps": [
    "Count in 5s from 12: 5. Then count on the small marks in 1s: 6, 7.",
@@ -92,54 +98,7 @@
   "answer": "The time is 8:07."
  },
  "ido-2": {
-  "goal": "We find: the digital time.",
-  "steps": [
-   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55.",
-   "The short hand is nearly at 6, but not there yet. It has gone past 5. That is the hour.",
-   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
-   "So the time is 5:55."
-  ],
-  "why": "The long hand shows 55 minutes, and the short hand has gone past 5.",
-  "say": [
-   "Count in 5s to the long hand.",
-   "The short hand is past 5.",
-   "It is 5:55."
-  ],
-  "answer": "The time is 5:55."
- },
- "wedo-0": {
-  "goal": "We find: the digital time.",
-  "steps": [
-   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
-   "The short hand is halfway between 11 and 12. It has gone past 11.",
-   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
-   "So the time is 11:30."
-  ],
-  "why": "The long hand shows 30 minutes, and the short hand has gone past 11.",
-  "say": [
-   "Count in 5s to the long hand.",
-   "The short hand is past 11.",
-   "It is 11:30."
-  ],
-  "answer": "The time is 11:30."
- },
- "wedo-1": {
-  "goal": "We find: the digital time.",
-  "steps": [
-   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
-   "The short hand is between 6 and 7. It has gone past 6. That is the hour.",
-   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
-   "So the time is 6:45."
-  ],
-  "why": "The long hand shows 45 minutes, and the short hand has gone past 6.",
-  "say": [
-   "Count in 5s to the long hand.",
-   "The short hand is past 6.",
-   "It is 6:45."
-  ],
-  "answer": "The time is 6:45."
- },
- "wedo-2": {
+  "asks": {"n": 5, "4": "What number does the long hand point to?"},
   "goal": "We find: where the hands go for 10:40.",
   "steps": [
    "Read the digital clock: 10:40. The hour is before the :. The minutes are after it.",
@@ -156,23 +115,77 @@
   ],
   "answer": "The long hand points to 8. The short hand is between 10 and 11."
  },
- "youdo-0": {
+ "wedo-0": {
+  "asks": {"n": 4, "1": "The short hand is between 11 and 12. Which has it gone past?"},
   "goal": "We find: the digital time.",
   "steps": [
-   "Count in 5s from 12 to the long hand: 5, 10.",
-   "The short hand has just gone past 7. That is the hour.",
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
+   "The short hand is halfway between 11 and 12. It has gone past 11.",
    "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
-   "So the time is 7:10."
+   "So the time is 11:30."
   ],
-  "why": "The long hand shows 10 minutes, and the short hand has gone past 7.",
+  "why": "The long hand shows 30 minutes, and the short hand has gone past 11.",
   "say": [
    "Count in 5s to the long hand.",
-   "The short hand is past 7.",
-   "It is 7:10."
+   "The short hand is past 11.",
+   "It is 11:30."
   ],
-  "answer": "The time is 7:10."
+  "answer": "The time is 11:30."
+ },
+ "wedo-1": {
+  "asks": {"n": 4, "2": "Which do we write first: the hour or the minutes?"},
+  "goal": "We find: the digital time.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+   "The short hand is between 6 and 7. It has gone past 6. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 6:45."
+  ],
+  "why": "The long hand shows 45 minutes, and the short hand has gone past 6.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 6.",
+   "It is 6:45."
+  ],
+  "answer": "The time is 6:45."
+ },
+ "wedo-2": {
+  "asks": {"n": 4, "1": "The short hand is nearly at the next number. What is the hour?"},
+  "goal": "We find: the digital time.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55.",
+   "The short hand is nearly at 6, but not there yet. It has gone past 5. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 5:55."
+  ],
+  "why": "The long hand shows 55 minutes, and the short hand has gone past 5.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 5.",
+   "It is 5:55."
+  ],
+  "answer": "The time is 5:55."
+ },
+ "youdo-0": {
+  "asks": {"n": 5, "3": "It is 25 minutes past 4. Is the short hand still on 4?"},
+  "goal": "We find: where the hands go for 4:25.",
+  "steps": [
+   "Read the digital clock: 4:25. The hour is before the :. The minutes are after it.",
+   "4:25 is 25 minutes past 4.",
+   "Count in 5s from 12: 5, 10, 15, 20, 25. Stop there.",
+   "The short hand has gone past the hour. It is between the hour and the next number.",
+   "So draw both hands: the long hand points to 5, and the short hand is between 4 and 5."
+  ],
+  "why": "25 minutes past 4: the long hand counts the minutes, and the short hand has gone past 4.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 4:25."
+  ],
+  "answer": "The long hand points to 5. The short hand is between 4 and 5."
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "How do we write 5 minutes with 2 digits? What is the time?"},
   "goal": "We find: the digital time.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5.",
@@ -189,24 +202,26 @@
   "answer": "The time is 8:05."
  },
  "exit-0": {
-  "goal": "We find: the digital time.",
+  "asks": {"n": 4, "2": "6:20 is 20 minutes past 6. Where does the long hand point?"},
+  "goal": "We find: the digital time for clock A, and the hands for 6:20.",
   "steps": [
-   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
-   "The short hand is between 9 and 10. It has gone past 9. That is the hour.",
-   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
-   "So the time is 9:45."
+   "Clock A: count in 5s from 12 to the long hand: 45 minutes.",
+   "The short hand has passed 9. Write 9:45.",
+   "Clock B: 6:20 is 20 minutes past 6. Count in 5s to 20. The long hand points to 4.",
+   "So draw the long hand to 4 and the short hand a little past 6."
   ],
-  "why": "The long hand shows 45 minutes, and the short hand has gone past 9.",
+  "why": "A digital clock shows the hour, then the minutes past the hour.",
   "say": [
-   "Count in 5s to the long hand.",
-   "The short hand is past 9.",
-   "It is 9:45."
+   "A is 9:45.",
+   "6:20 is 20 minutes past 6.",
+   "Long hand on 4."
   ],
-  "answer": "The time is 9:45.",
-  "note": "Exit key is empty on the card; the time 9:45 is read from the card’s clock.",
-  "keep": [{"k": "own", "marks": [["t", 154.0, 6.5, "5", "r", 21], ["t", 193.5, 46.0, "10", "r", 21], ["t", 208.0, 100.0, "15", "r", 21], ["t", 193.5, 154.0, "20", "r", 21], ["t", 154.0, 193.5, "25", "r", 21], ["t", 100.0, 208.0, "30", "r", 21], ["t", 46.0, 193.5, "35", "r", 21], ["t", 6.5, 154.0, "40", "r", 21], ["t", -8.0, 100.0, "45", "r", 21]], "crop": [-24, -24, 248, 248]}, {"k": "own", "marks": [["ring", 18, 50, 46, 64]], "crop": [-24, -24, 248, 248]}, [{"k": "own", "h": 230}, {"k": "gk", "p": [["eq", "9 : ? ?", 50]]}], [{"k": "own", "h": 230}, {"k": "gk", "p": [["dig", "9:45"]]}]]
+  "answer": "A is 9:45. B: the long hand points to 4, and the short hand is between 6 and 7.",
+  "keep": [{"k": "gk", "p": [["clk", 9, 45, {"r": 120, "a": [0, 45]}]]}, {"k": "gk", "p": [["row", ["clk", 9, 45, {"r": 100}], ["dig", "9:45"], {"gap": 30}]]}, {"k": "gk", "p": [["clk", null, null, {"r": 120, "a": [0, 20]}]]}, {"k": "gk", "p": [["row", ["dig", "6:20"], ["clk", 6, 20, {"r": 100}], {"gap": 30}]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "The short hand is between 2 and 3. Which has it gone past?"},
   "goal": "We find: the digital time.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
@@ -223,6 +238,7 @@
   "answer": "The time is 2:30."
  },
  "youdo-2": {
+  "asks": {"n": 5, "3": "Is 9:15 before or after 9 o’clock?"},
   "goal": "We decide: which words say the digital time 9:15.",
   "steps": [
    "The number before the : is the hour: 9. The number after it is the minutes past: 15.",
@@ -240,6 +256,7 @@
   "answer": "9:15 is 15 minutes past 9. Circle a)."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "The short hand is nearly at the next number. What is the hour?"},
   "goal": "We find: the digital time.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50.",
@@ -256,23 +273,24 @@
   "answer": "The time is 10:50."
  },
  "youdo-5": {
-  "goal": "We find: where the hands go for 4:25.",
+  "asks": {"n": 4, "3": "How do we write 10 minutes past 7 on a digital clock?"},
+  "goal": "We find: the digital time.",
   "steps": [
-   "Read the digital clock: 4:25. The hour is before the :. The minutes are after it.",
-   "4:25 is 25 minutes past 4.",
-   "Count in 5s from 12: 5, 10, 15, 20, 25. Stop there.",
-   "The short hand has gone past the hour. It is between the hour and the next number.",
-   "So draw both hands: the long hand points to 5, and the short hand is between 4 and 5."
+   "Count in 5s from 12 to the long hand: 5, 10.",
+   "The short hand has just gone past 7. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 7:10."
   ],
-  "why": "25 minutes past 4: the long hand counts the minutes, and the short hand has gone past 4.",
+  "why": "The long hand shows 10 minutes, and the short hand has gone past 7.",
   "say": [
-   "The long hand shows the minutes.",
-   "The short hand shows the hour.",
-   "Draw 4:25."
+   "Count in 5s to the long hand.",
+   "The short hand is past 7.",
+   "It is 7:10."
   ],
-  "answer": "The long hand points to 5. The short hand is between 4 and 5."
+  "answer": "The time is 7:10."
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "How do we count in 5s to 40 minutes?"},
   "goal": "We find: where the hands go for 10:40.",
   "steps": [
    "Read the digital clock: 10:40. The hour is before the :. The minutes are after it.",
@@ -324,8 +342,8 @@
  "warm-3": {
   "goal": "We find: 30 + 45 = ?",
   "steps": [
-   "Add the tens: 30 + 40 = 70.",
    "Add the ones: 0 + 5 = 5.",
+   "Add the tens: 30 + 40 = 70.",
    "Put them together: 70 + 5.",
    "So 30 + 45 = 75."
   ],
@@ -335,9 +353,10 @@
    "30 + 45 = 75."
   ],
   "answer": "30 + 45 = 75.",
-  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "0"], ["4", "5"]], {"names": [" ", "+"], "hl": 0}], ["eq", "30 + 40 = {b:70}", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "0"], ["4", "5"]], {"names": [" ", "+"], "hl": 1}], ["eq", "0 + 5 = {b:5}", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "0"], ["4", "5"]], {"names": [" ", "+"], "hl": [0, 1]}], ["eq", "70 + 5 = [?]", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "0"], ["4", "5"], ["7", "5"]], {"names": [" ", "+", "="]}], ["eq", "70 + 5 = {b:75}", 38]]}]
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "0"], ["4", "5"]], {"names": [" ", "+"], "hl": 1}], ["eq", "0 + 5 = {b:5}", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "0"], ["4", "5"]], {"names": [" ", "+"], "hl": 0}], ["eq", "30 + 40 = {b:70}", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "0"], ["4", "5"]], {"names": [" ", "+"], "hl": [0, 1]}], ["eq", "70 + 5 = [?]", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "0"], ["4", "5"], ["7", "5"]], {"names": [" ", "+", "="]}], ["eq", "70 + 5 = {b:75}", 38]]}]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Look at 20:4. What did Khawla write first?"},
   "goal": "We decide: is 20 past 4 written 20:4?",
   "steps": [
    "The hour comes first: 4.",
@@ -354,40 +373,22 @@
   "answer": "False. 20 past 4 is 4:20."
  },
  "youdo-6": {
-  "goal": "We find: all the clocks that show 6:35.",
+  "asks": {"n": 4, "1": "Can the minutes be 75? Why?"},
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "A: the minute hand is at 35. The hour hand is past 6.",
-   "B: the hour is 6. The minutes are 35.",
-   "C: the hour hand is past 7. It shows 7:35.",
-   "D: the hour is 7. It shows 7:25.",
-   "So circle A and B. They show 6:35."
+   "Pick 3 for the hour.",
+   "75 minutes is too many. Use 57.",
+   "Do the same with 5 and with 7 for the hour.",
+   "So the times are 3:57, 5:37, 7:35 and 7:53."
   ],
-  "why": "The hour and the minutes must both match.",
+  "why": "After 59 minutes, a new hour starts.",
   "say": [
-   "Read the hour.",
-   "Read the minutes.",
-   "A and B show 6:35."
+   "The minutes must be less than 60.",
+   "3:57 5:37",
+   "7:35 7:53"
   ],
-  "answer": "A and B show 6:35.",
-  "pic": {
-   "fp": "fbn9qu",
-   "make": [
-    ["Take a toy clock. Show 6 o'clock.", {"k": "gk", "p": [["clk", 6, 0]]}],
-    ["Turn the minute hand to 35. Count in 5s: 5, 10, ... At which number do you stop?", {"k": "gk", "p": [["clk", 6, 0, {"a": [0, 10]}]]}],
-    ["35 is at the 7. The hour hand moved past 6. This is 6:35.", {"k": "gk", "p": [["clk", 6, 35, {"a": [0, 35]}]]}],
-    ["Hold your clock beside A, B, C and D. Which clocks show the same time?", [{"k": "gk", "p": [["clk", 6, 35, {"r": 60}]]}, {"k": "own", "h": 250}]]
-   ],
-   "see": [
-    ["Look at the 4 clocks. We look for 6:35. That is 35 minutes after 6.", {"k": "own", "crop": [-190, -6, 670, 512], "h": 420, "marks": []}],
-    ["Look at A and C. The red minute hands point to 7. How many minutes is that?", {"k": "own", "crop": [-190, -6, 670, 512], "h": 420, "marks": [["ring", 3, 0, 203, 203], ["ring", 3, 259, 203, 203]]}],
-    ["Count in 5s to the 7: 5, 10, 15, 20, 25, 30, 35. It is 35 minutes.", {"k": "own", "crop": [-190, -6, 670, 512], "h": 420, "marks": [["ring", 3, 0, 203, 203], ["ring", 3, 259, 203, 203], ["t", -98, 86, "35 minutes", "b", 24], ["t", -98, 345, "35 minutes", "b", 24]]}],
-    ["Now look at the blue hour hands. Which number did each hand pass last?", {"k": "own", "crop": [-190, -6, 670, 512], "h": 420, "marks": [["ring", 3, 0, 203, 203], ["ring", 3, 259, 203, 203], ["t", -98, 86, "35 minutes", "b", 24], ["t", -98, 345, "35 minutes", "b", 24], ["t", -98, 118, "hour: ?", "r", 24], ["t", -98, 377, "hour: ?", "r", 24]]}],
-    ["On A, the hour hand passed 6. The hour is 6. Do the same for C.", {"k": "own", "crop": [-190, -6, 670, 512], "h": 420, "marks": [["ring", 3, 0, 203, 203], ["ring", 3, 259, 203, 203], ["t", -98, 86, "35 minutes", "b", 24], ["t", -98, 345, "35 minutes", "b", 24], ["t", -98, 118, "hour: 6", "b", 24], ["t", -98, 377, "hour: ?", "r", 24]]}],
-    ["Look at B and D. The hour is before the dots. The minutes are after the dots.", {"k": "own", "crop": [-190, -6, 670, 512], "h": 420, "marks": [["ring", 256, 85, 218, 118], ["ring", 256, 341, 218, 118], ["t", -98, 86, "35 minutes", "b", 24], ["t", -98, 345, "35 minutes", "b", 24], ["t", -98, 118, "hour: 6", "b", 24], ["t", -98, 377, "hour: ?", "r", 24]]}],
-    ["So check each clock. The hour must be 6. The minutes must be 35. Circle all of them.", {"k": "own", "crop": [-190, -6, 670, 512], "h": 420, "marks": [["t", -98, 86, "35 minutes", "b", 24], ["t", -98, 345, "35 minutes", "b", 24], ["t", -98, 118, "hour: 6", "b", 24], ["t", -98, 377, "hour: ?", "r", 24]]}]
-   ]
-  },
-  "fill": ["7"]
+  "answer": "3:57 5:37 7:35 7:53. Not 3:75 or 5:73. There are only 60 minutes.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3:? ?:? ?:? ?:?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3:? ?:? ?:? ?:?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3:57 ?:? ?:? ?:?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3:57 5:? 7:? 7:?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3:57 5:37 7:35 7:53"]}]]}
  },
  "youdo-7": {
   "boxes": ["55", "5", "55"],
@@ -424,6 +425,7 @@
   "fill": ["55", "5", "55"]
  },
  "youdo-8": {
+  "asks": {"n": 5, "3": "Has the short hand gone less or more than half way?"},
   "goal": "We find: where the hands go for 1:50.",
   "steps": [
    "Read the digital clock: 1:50. The hour is before the :. The minutes are after it.",
@@ -441,6 +443,7 @@
   "answer": "The long hand points to 10. The short hand is between 1 and 2."
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Look at 25:7. What did Hamad write first?"},
   "goal": "We decide: is 25 past 7 written 25:7?",
   "steps": [
    "The hour comes first: 7.",
@@ -459,6 +462,7 @@
   "pic": {"fp": "k1q488", "first": true, "make": [["Set a clock to 25 past 7.", {"k": "gk", "p": [["clk", 7, 25, {"r": 100, "lab": "25 past 7"}]]}], ["Read the hour. Then read the minutes.", {"k": "gk", "p": [["row", ["clk", 7, 25, {"r": 88, "lab": "25 past 7"}], ["col", ["pv", ["Hour", "Minutes"], [["?", "?"]], {}]], {"gap": 40}]]}], ["Look at what Hamad writes. Which number comes first?", {"k": "gk", "p": [["row", ["clk", 7, 25, {"r": 88, "lab": "25 past 7"}], ["col", ["t", "Hamad writes:", "k", 24], ["dig", "25:7"]], {"gap": 40}]]}]], "see": [["A digital clock has the hour first, then the minutes.", {"k": "gk", "p": [["pv", ["Hour", "Minutes"], [["", ""]], {}]]}], ["The time is 25 past 7. Which number is the hour?", {"k": "gk", "p": [["t", "25 past 7", "b", 34], ["pv", ["Hour", "Minutes"], [["?", ""]], {}]]}], ["Which number is the minutes?", {"k": "gk", "p": [["t", "25 past 7", "b", 34], ["pv", ["Hour", "Minutes"], [["?", "?"]], {}]]}], ["So write the hour, then the minutes. Is it 25:7? Circle True or False.", {"k": "gk", "p": [["row", ["pv", ["Hour", "Minutes"], [["?", "?"]], {}], ["col", ["t", "Hamad writes:", "k", 24], ["dig", "25:7"]], {"gap": 40}], ["opt", ["True", "False"], {"per": 2}]]}]], "write": [{"k": "gk", "p": [["t", "25 past 7", "b", 34], ["pv", ["Hour", "Minutes"], [["7", ""]], {}]]}, {"k": "gk", "p": [["t", "25 past 7", "b", 34], ["pv", ["Hour", "Minutes"], [["7", "25"]], {}]]}, {"k": "gk", "p": [["row", ["pv", ["Hour", "Minutes"], [["7", "25"]], {}], ["col", ["t", "Hamad writes:", "k", 24], ["dig", "25:7"]], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["pv", ["Hour", "Minutes"], [["7", "25"]], {}], ["dig", "7:25"], {"gap": 40}], ["opt", ["True", "False"], {"per": 2}]]}]}
  },
  "youdo-10": {
+  "asks": {"n": 5, "3": "Has the short hand gone less or more than half way?"},
   "goal": "We find: where the hands go for 8:20.",
   "steps": [
    "Read the digital clock: 8:20. The hour is before the :. The minutes are after it.",
@@ -474,5 +478,22 @@
    "Draw 8:20."
   ],
   "answer": "The long hand points to 4. The short hand is between 8 and 9."
+ },
+ "youdo-11": {
+  "asks": {"n": 4, "0": "The minute hand is on 4. How do we count the minutes?"},
+  "goal": "We find: 3 times with the minute hand on 4.",
+  "steps": [
+   "Count in 5s to the 4: 5, 10, 15, 20.",
+   "The minutes are 20.",
+   "Pick any hour: 3.",
+   "So it could be 3:20. There are other ways too."
+  ],
+  "why": "Each number on the clock is 5 more minutes.",
+  "say": [
+   "Count in 5s to the 4.",
+   "3:20"
+  ],
+  "answer": "3:20 · 7:20 · 11:20. Any hour from 1 to 12 works. The minutes are 20.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?:20"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?:20"]}], [{"k": "own"}, {"k": "eq", "rows": ["?:20"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["3:20", "7:20", "11:20"]}]]}
  }
 }

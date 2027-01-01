@@ -10,7 +10,7 @@
   "d349d300d0": "Smaller: 3 eighths and 4 eighths first. Cover the denominators, compare 3 and 4.",
   "ca87ad57df": "Prerequisite first: 1 half = 2 fourths. Ask, same amount? Then 2 thirds = 8 twelfths.",
   "f12b332963": "Give the first step: 2 thirds = 12 eighteenths is written. Student compares 12 and 11.",
-  "b9d915fe44": "Give the fact: 3 × 4 = 12. Student makes 2 thirds and 3 fourths into twelfths, then compares.",
+  "b9d915fe44": "Bars cut into 12: shade 8 and 9. Which is longer?",
   "99cca28324": "Fewer: order 3 eighths and 1 half only. Give the first step: 1 half = 4 eighths.",
   "76db646ef5": "Give the first step: 3 fifths = 6 tenths is written. Student compares 6 and 7.",
   "231ad47ce7": "Give the first step: 5 sixths = 10 twelfths is written. Student compares 10 and 7.",
@@ -20,12 +20,16 @@
   "176045bb66": "Give the first step: 2 fifths = 4 tenths is written. Student compares 4 and 3.",
   "2ea77b4fbc": "Give the first step: 3 fourths = 6 eighths is written. Student compares 6 and 7.",
   "85f9dce542": "Give the first step: 2 thirds = 4 sixths is written. Student compares 5 and 4.",
-  "760eeb5718": "Give the fact: 12 is in the 4s and the 6s. Student makes both into twelfths, then compares.",
+  "760eeb5718": "Bars cut into 12: shade 9 and 10. Which is longer?",
   "64f7785a16": "Fewer: order 5 ninths and 7 ninths first. Then place 2 thirds = 6 ninths between them.",
   "4e5443d2cd": "Partly done: 5 sixths = 25 thirtieths is written. Student makes 4 fifths into thirtieths, then says who eats more.",
   "1215633c8d": "Fewer: order 3 fourths and 5 eighths only (3 fourths = 6 eighths). Then add 7 twelfths.",
   "81fe481a06": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "7f452aee1d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "3d7e177ef2": "Fewer: order 3 fourths and 5 eighths only (3 fourths = 6 eighths). Then add 7 twelfths."
+  "3d7e177ef2": "Fewer: order 3 fourths and 5 eighths only (3 fourths = 6 eighths). Then add 7 twelfths.",
+  "649512403a": "Give the first step: 3 fifths = 6 tenths is written. Student compares 6 and 7.",
+  "a2e5885c7a": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "891922fed8": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "252bd3c593": "Give the denominator 10. Student finds the numerators."
  }
 }

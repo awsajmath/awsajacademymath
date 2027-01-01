@@ -3,6 +3,7 @@
 // and the deck carries LESSON.partsNav for the part bar. No console errors.
 //   python3 -m http.server PORT (repo root)   then   node lessons/_kit/handoff/team/tests/papers_land_test.js PORT [--all]
 // Default: every parts.json and its counts, plus 30 papers opened (spread over the grades); --all opens all of them.
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8982), ALL = process.argv.includes('--all');
@@ -11,7 +12,7 @@ let passes = 0, fails = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
 const nItems = d => (d.sections || [{ items: d.items || [] }]).reduce((a, s) => a + (s.items || []).length, 0);
 (async () => {
-  const dir = path.join(ROOT, 'lessons/papers'), slugs = fs.readdirSync(dir).filter(x => x !== 'fluency' && fs.statSync(path.join(dir, x)).isDirectory()); // fluency/: the grade ladders (warmups-all), not a lesson
+  const dir = path.join(ROOT, 'lessons/papers'), slugs = fs.readdirSync(dir).filter(x => x !== 'fluency' && !/-mixed-review-\d+$/.test(x) && fs.statSync(path.join(dir, x)).isDirectory()); // fluency/: the grade ladders (warmups-all), not a lesson; a mixed review day has no warm-up or homework paper
   const papers = [];
   for (const s of slugs) {
     // every lesson folder in lessons/papers has a parts.json (an Exit-only lesson too: land_papers.py --parts-only writes it)

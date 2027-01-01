@@ -1,0 +1,11 @@
+{
+ "id": "G3_Compare_amounts_of_money",
+ "module": "g3_compare_amounts_of_money",
+ "gap": "The Exit orders 4 amounts of money. No I Do puts amounts in order.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ]
+}

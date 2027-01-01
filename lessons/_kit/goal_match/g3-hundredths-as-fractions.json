@@ -1,0 +1,243 @@
+{
+ "id": "G3_Hundredths_as_fractions",
+ "module": "g3_hundredths_as_fractions",
+ "gap": "The Exit only asks 7/100, the number in the goal. It does not ask 10 hundredths = 1 tenth (I Do 1).",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, wide=True, prompt=\"What fraction is shaded? Then complete.\", svg=hsq(38, cell=14), work=AN(big(\"{F}\"), \"38\", \"100\") + AN(fr(sf(50, 100) + \" = \" + BF(10)), \"5\"), a=\"38/100. 50/100 = 5/10\")",
+   "g": {
+    "intro": "In this problem we write the shaded fraction. Then we change hundredths to tenths.",
+    "teach": "The whole is 100 squares, so the bottom number is 100. 10 hundredths = 1 tenth.",
+    "how": [
+     "Count the full columns in 10s: 30.",
+     "Count on the extra squares: 38. Write 38 over 100.",
+     "50 squares are 5 full columns: 5 tenths."
+    ],
+    "say": "I count the *shaded squares*. / [38/100] is shaded. | 50 hundredths are / [5] *tenths*.",
+    "tier": "Count only the full columns first: 10, 20, 30.",
+    "watch": "Writing 38/10. Response: “How many small squares are in the whole?”",
+    "concrete": [
+     "Shade 3 columns and 8 more squares on a printed hundred square.",
+     "Count in 10s, then in 1s: 38.",
+     "Shade 50 squares. Count the full columns: 5."
+    ],
+    "visual": [
+     "Point to the 3 full columns: 10, 20, 30.",
+     "Count on the 8 extra squares: 38.",
+     "Draw 5 full columns for 50 hundredths."
+    ],
+    "words": "How many squares are in the whole? How many hundredths make 1 tenth?",
+    "best": [
+     {
+      "k": "decimalgrid",
+      "shaded": 38
+     },
+     {
+      "k": "datatable",
+      "corner": "Part",
+      "cols": [
+       "Squares"
+      ],
+      "rows": [
+       "3 full columns",
+       "extra squares",
+       "shaded",
+       "all"
+      ],
+      "data": [
+       [
+        30
+       ],
+       [
+        8
+       ],
+       [
+        38
+       ],
+       [
+        100
+       ]
+      ],
+      "work": {
+       "do": "table",
+       "head": [
+        "Part",
+        "Squares"
+       ],
+       "rows": [
+        [
+         "3 full columns",
+         "30@1"
+        ],
+        [
+         "extra squares",
+         "8@2"
+        ],
+        [
+         "shaded",
+         "38@3"
+        ],
+        [
+         "all",
+         "100"
+        ]
+       ],
+       "hl": [
+        -1,
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "The big square has {100 small squares}. 1 column is 10.",
+        "3 columns are full: |30|.",
+        "Count the extra squares: ~8~.",
+        "30 + 8 = 38. 38 of 100 are shaded: [38/100]. // The bottom number tells all the squares. // *38* hundredths."
+       ],
+       "eq": [
+        "Shaded:",
+        "38/100"
+       ]
+      }
+     },
+     {
+      "k": "decimalgrid",
+      "shaded": 50
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "How many squares make the whole? How many squares are in 1 column?",
+    "right": "38/100. 50/100 = 5/10",
+    "mistake": "Writes 38/10: thinks each small square is a tenth."
+   },
+   "steps": {
+    "boxes": [
+     "38",
+     "100",
+     "5"
+    ],
+    "goal": "We find: the shaded fraction, and 50 hundredths in tenths.",
+    "steps": [
+     "Count the full columns: 3. That is 30 squares.",
+     "Count on the 8 extra squares: 38.",
+     "The whole has 100 squares, so 38/100 is shaded.",
+     "So 38/100 is shaded. 50 squares are 5 full columns: 50/100 = 5/10."
+    ],
+    "why": "1 column is 10 hundredths. That is 1 tenth.",
+    "say": [
+     "38 out of 100 squares.",
+     "10 hundredths are 1 tenth.",
+     "50/100 = 5/10."
+    ],
+    "answer": "38/100 is shaded. 50/100 = 5/10.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        4,
+        14,
+        140
+       ],
+       [
+        "ring",
+        18,
+        4,
+        14,
+        140
+       ],
+       [
+        "ring",
+        32,
+        4,
+        14,
+        140
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        4,
+        14,
+        140
+       ],
+       [
+        "ring",
+        18,
+        4,
+        14,
+        140
+       ],
+       [
+        "ring",
+        32,
+        4,
+        14,
+        140
+       ],
+       [
+        "ring",
+        46,
+        4,
+        14,
+        112
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         4,
+         4,
+         140,
+         140
+        ]
+       ],
+       "h": 300
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "38/100"
+       ],
+       "size": 36
+      }
+     ],
+     [
+      {
+       "k": "sq100",
+       "n": 50,
+       "names": [
+        "50/100"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "50/100 = 5/10"
+       ],
+       "size": 36
+      }
+     ]
+    ]
+   },
+   "line": "Reads hundredths as a fraction and changes hundredths to tenths.",
+   "materials": "1 printed hundred square"
+  }
+ }
+}

@@ -1,0 +1,320 @@
+{
+ "id": "G4_Estimate_capacity",
+ "module": "g4_estimate_capacity",
+ "gap": "The goal is to look at how full a container is. The Exit had no picture, and every I Do told students how full it was.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, prompt=\"Look at the tank. How full is it? 2,000 mL is inside. Estimate the capacity.\")",
+   "g": {
+    "intro": "In this problem we look at the tank. We decide how full it is. Then we find how much it holds.",
+    "teach": "Look: the water fills 1 of 4 equal parts. It is a quarter full. 4 quarters make the full tank: 4 × 2,000 = 8,000 mL.",
+    "how": [
+     "Look at the water. How many parts like this fill the tank? 4.",
+     "So the tank is a quarter full.",
+     "4 × 2,000 = 8,000 mL.",
+     "1,000 mL = 1 L, so 8,000 mL = 8 L."
+    ],
+    "say": "It looks a *quarter* full. / 4 quarters make it full. | 4 × 2,000 = [8,000] mL. / That is [8] L.",
+    "tier": "Point to the 4 parts first. Say: 1 part has water, 4 parts in all.",
+    "watch": "Writing 4,000 mL (thinks it is half full). Response: “Look again. How many parts like this make a full tank?”",
+    "concrete": [
+     "Pour 200 mL of water into a clear tub. Mark the level.",
+     "Pour 200 mL 3 more times. Count: 4 equal parts.",
+     "Say: our tank is the same, but each part is 2,000 mL."
+    ],
+    "visual": [
+     "Draw the tank. Split it into 4 equal parts.",
+     "Write 2,000 mL in each part. 4 × 2,000 = 8,000."
+    ],
+    "words": "Look first: how full is it? Then find all the parts.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 8000,
+      "groups": 4,
+      "each": 2000
+     },
+     {
+      "k": "jug",
+      "value": 2000,
+      "max": 8000,
+      "step": 1000,
+      "unit": "ml"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 8000,
+      "step": 1000,
+      "labels": "all",
+      "marks": [
+       2000
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Look first. How full is the tank? Then find the full tank.",
+    "ask": "How full does the tank look?",
+    "right": "8,000 mL = 8 L",
+    "mistake": "Writes 4,000 mL: thinks the tank is half full."
+   },
+   "steps": {
+    "goal": "We find: how full the tank looks, and about how much it holds.",
+    "steps": [
+     "Look at the water. It fills 1 of 4 equal parts.",
+     "So the tank is a quarter full. 1 quarter is 2,000 mL.",
+     "4 quarters make the full tank: 4 × 2,000.",
+     "So 4 × 2,000 = 8,000. The capacity is about 8,000 mL = 8 L."
+    ],
+    "why": "A quarter is 1 of 4 equal parts. 1,000 mL is 1 L, so 8,000 mL is 8 L.",
+    "say": [
+     "It looks a quarter full.",
+     "1 quarter is 2,000 mL.",
+     "Full is 4 × 2,000 = 8,000 mL."
+    ],
+    "answer": "The capacity is about 8,000 mL = 8 L.",
+    "keep": [
+     {
+      "k": "own"
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "2,000",
+          "b"
+         ],
+         [
+          3,
+          "",
+          "w",
+          "d"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "2,000",
+           "b"
+          ],
+          [
+           1,
+           "2,000",
+           "b"
+          ],
+          [
+           1,
+           "2,000",
+           "b"
+          ],
+          [
+           1,
+           "2,000",
+           "b"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 × 2,000 = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "2,000",
+           "b"
+          ],
+          [
+           1,
+           "2,000",
+           "b"
+          ],
+          [
+           1,
+           "2,000",
+           "b"
+          ],
+          [
+           1,
+           "2,000",
+           "b"
+          ]
+         ],
+         "top": "8,000 mL"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8,000 mL = 8 L"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 clear tub, 200 mL cup, water"
+  },
+  "exit-0": {
+   "item": "dict(prompt=\"Look at the pitcher. 350 mL is inside. Estimate its capacity.\", svg=cont(\"jug\", .5, None, s=2.6), work=AN(fr(\"{B} mL\"), \"700\"), a=\"700 mL\")",
+   "g": {
+    "intro": "In this problem we look at how full the pitcher is.",
+    "teach": "The pitcher looks half full. 2 halves make it full: 350 + 350 = 700 mL.",
+    "how": [
+     "Look: the water is at the middle. Half full.",
+     "Half is 350 mL.",
+     "Double it: 350 + 350 = 700."
+    ],
+    "say": "It looks *half* full. / 2 halves make the whole. | 350 + 350 = [700]. / The capacity is about [700] mL.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 350. Note it: this is the water inside now, not the capacity.",
+    "concrete": [
+     "Fill a clear pitcher to the middle: 350 mL.",
+     "Pour 350 mL more. Now it is full.",
+     "Count: 350 + 350 = 700 mL."
+    ],
+    "visual": [
+     "Draw the pitcher. Draw a line at the middle.",
+     "Write 350 mL in each half. 350 + 350 = 700."
+    ],
+    "words": "It looks half full. 2 halves make it full.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 700,
+      "groups": 2,
+      "each": 350
+     },
+     {
+      "k": "jug",
+      "value": 350,
+      "max": 700,
+      "step": 50,
+      "unit": "ml"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 700,
+      "step": 50,
+      "labels": "all",
+      "marks": [
+       350
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "How full does the pitcher look?",
+    "right": "1: 700 mL · 2: 600 mL",
+    "mistake": "Writes 350 mL: gives the volume, not the capacity."
+   },
+   "steps": {
+    "goal": "We find: about how much the pitcher holds.",
+    "steps": [
+     "Look at the water. It is at the middle: half full.",
+     "Half of the pitcher is 350 mL.",
+     "So 350 + 350 = 700. The pitcher holds about 700 mL."
+    ],
+    "why": "2 halves make a whole, so double 350.",
+    "say": [
+     "It looks half full.",
+     "Half is 350 mL.",
+     "Double it: 700 mL."
+    ],
+    "answer": "About 700 mL",
+    "keep": [
+     {
+      "k": "own"
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "350 mL",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "w",
+          "d"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           1,
+           "350 mL",
+           "b"
+          ],
+          [
+           1,
+           "350 mL",
+           "b"
+          ]
+         ],
+         "top": "700 mL"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "350 + 350 = 700"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Sees half full and doubles.",
+   "materials": "1 clear pitcher, water"
+  }
+ }
+}

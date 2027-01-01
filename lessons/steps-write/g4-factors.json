@@ -17,6 +17,7 @@
   "answer": "47 × 10 = 470."
  },
  "ido-0": {
+  "asks": {"n": 5, "2": "Can 21 counters make 3 equal rows?"},
   "goal": "We find: the factors of 21 by making arrays.",
   "steps": [
    "Make 1 row of 21: 1 × 21.",
@@ -34,23 +35,25 @@
   "answer": "The factors of 21 are 1, 3, 7 and 21."
  },
  "ido-1": {
-  "goal": "We find: the factor pairs of 28 for the bug.",
+  "goal": "We find: the number with only 2 factors, 20 or 19.",
   "steps": [
-   "Go in order. Start at 1: 1 × 28 = 28.",
-   "Try 2: 2 × 14 = 28.",
-   "3 does not work. Try 4: 4 × 7 = 28.",
-   "5 and 6 do not work. 7 is in a pair already. Stop.",
-   "So the bug shows 1 × 28, 2 × 14 and 4 × 7."
+   "20: start at 1. 1 × 20, 2 × 10 and 4 × 5 work.",
+   "19: start at 1. 1 × 19 = 19.",
+   "Try 2 rows of 19, then 3 rows and 4 rows. Counters are left over.",
+   "No other number works for 19.",
+   "So 19 has only 2 factors: 1 and 19."
   ],
-  "why": "1 × 28, 2 × 14 and 4 × 7 each make 28. Every other number leaves a remainder.",
+  "why": "1 and the number itself are always factors. 19 makes only 1 row.",
   "say": [
-   "Go in order from 1.",
-   "Stop when the pairs repeat.",
-   "28 has 6 factors."
+   "Start at 1.",
+   "1 × 19 is the only pair.",
+   "19 has 2 factors: 1 and 19."
   ],
-  "answer": "The factors of 28 are 1, 2, 4, 7, 14 and 28."
+  "answer": "19 has only 2 factors: 1 and 19.",
+  "pic": {"first": 1, "make": [["Take 20 counters. Make equal rows. 4 rows of 5 work.", {"k": "arr", "r": 4, "c": 5, "as": "dot", "top": "5", "side": "4"}], ["2 rows of 10 work too. Now take 19 counters. Do 2 equal rows work?", {"k": "arr", "r": 2, "c": 10, "as": "dot", "on": 19}], ["No. 1 place is empty. Try 3 rows and 4 rows of 19.", [{"k": "arr", "r": 3, "c": 7, "as": "dot", "on": 19}, {"k": "arr", "r": 4, "c": 5, "as": "dot", "on": 19}]], ["They do not work. Which rows work for 19?", {"k": "arr", "r": 1, "c": 19, "as": "dot", "top": "19", "side": "1"}]], "see": [["Draw 20 dots in equal rows: 1 × 20, 2 × 10 and 4 × 5.", [{"k": "arr", "r": 1, "c": 20, "as": "dot", "top": "1 × 20"}, {"k": "arr", "r": 4, "c": 5, "as": "dot", "top": "4 × 5"}]], ["Write each pair in the bug for 20. Then draw 19 dots in 1 row.", {"k": "arr", "r": 1, "c": 19, "as": "dot", "top": "19", "side": "1"}], ["Try 2, 3 and 4 rows of 19. Are all the rows full?", [{"k": "arr", "r": 2, "c": 10, "as": "dot", "on": 19}, {"k": "arr", "r": 4, "c": 5, "as": "dot", "on": 19}]], ["No. So how many pairs go in the bug for 19?", [{"k": "arr", "r": 1, "c": 19, "as": "dot", "top": "19", "side": "1"}, {"k": "eq", "rows": ["? × ? = 19"]}]]], "write": [[{"k": "arr", "r": 2, "c": 10, "as": "dot", "top": "2 × 10"}, {"k": "arr", "r": 4, "c": 5, "as": "dot", "top": "4 × 5"}], {"k": "arr", "r": 1, "c": 19, "as": "dot", "top": "19", "side": "1"}, [{"k": "arr", "r": 2, "c": 10, "as": "dot", "on": 19}, {"k": "arr", "r": 4, "c": 5, "as": "dot", "on": 19}], [{"k": "arr", "r": 1, "c": 19, "as": "dot", "top": "19", "side": "1"}, {"k": "eq", "rows": ["19 = 1 × 19"]}], [{"k": "arr", "r": 1, "c": 19, "as": "dot", "top": "19", "side": "1"}, {"k": "eq", "rows": ["factors of 19: 1 and 19"]}]]}
  },
  "ido-2": {
+  "asks": {"n": 6, "4": "Do we write 6 one time or two times?"},
   "goal": "We find: all the factors of 36, using a factor rainbow.",
   "steps": [
    "Go in order. Start at 1: 1 × 36 = 36.",
@@ -69,6 +72,7 @@
   "answer": "The factors of 36 are 1, 2, 3, 4, 6, 9, 12, 18 and 36."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "When can we stop looking for pairs?"},
   "goal": "We find: the factor pairs of 22 for the bug.",
   "steps": [
    "Go in order. Start at 1: 1 × 22 = 22.",
@@ -85,6 +89,7 @@
   "answer": "The factors of 22 are 1, 2, 11 and 22."
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "How many jumps of 6 land on 42?"},
   "goal": "We decide: is 6 a factor of 42?",
   "steps": [
    "Count in 6s: 6, 12, 18, 24, 30, 36, 42.",
@@ -102,6 +107,7 @@
   "makePics": [-1, [{"k": "arr", "r": 2, "c": 6}, {"k": "eq", "rows": ["30 counters still to put in rows"], "size": 26}], {"k": "arr", "r": 7, "c": 6}]
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "What times 5 makes 45?"},
   "goal": "We find: all the factors of 45.",
   "steps": [
    "Go in order. Start at 1: 1 × 45 = 45.",
@@ -119,6 +125,7 @@
   "answer": "The factors of 45 are 1, 3, 5, 9, 15 and 45."
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "Are 18, 27 and 36 factors or multiples of 9?"},
   "goal": "We decide: is Mo right that 18, 27 and 36 are factors of 9?",
   "steps": [
    "Factors of 9 divide 9. They are not bigger than 9.",
@@ -157,6 +164,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "Which factors of 15 does the array show?"},
   "goal": "We find: the factor pair of 15 shown by the array.",
   "steps": [
    "Count the rows: 3.",
@@ -175,6 +183,7 @@
   "seePics": [{"k": "arr", "r": 3, "c": 5, "c1": "b", "side": "?"}, {"k": "arr", "r": 3, "c": 5, "c1": "b", "top": "?", "hr": [0]}, [{"k": "arr", "r": 3, "c": 5, "c1": "b", "side": "?", "top": "?"}, {"k": "eq", "rows": ["? × ? = 15"]}]]
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Do any numbers from 3 to 12 work?"},
   "goal": "We find: the factor pairs of 26 for the bug.",
   "steps": [
    "Go in order. Start at 1: 1 × 26 = 26.",
@@ -191,6 +200,7 @@
   "answer": "The factors of 26 are 1, 2, 13 and 26."
  },
  "youdo-2": {
+  "asks": {"n": 6, "4": "Why can 70 not be a factor of 35?"},
   "goal": "We decide: which numbers are factors of 35?",
   "steps": [
    "1: 1 × 35 = 35. Yes.",
@@ -244,6 +254,7 @@
   "makePics": [-1, {"k": "gk", "p": [["cu", [[50, "r"]], {"per": 50, "d": 12}]]}, -1, [{"k": "eq", "rows": ["3 rows of 16: 2 left over", "4 rows of 12: 2 left over", "5 rows of 10: none left over"], "size": 26}, {"k": "arr", "r": 5, "c": 10}], [{"k": "arr", "r": 5, "c": 10}, {"k": "arr", "r": 10, "c": 5}]]
  },
  "youdo-6": {
+  "asks": {"n": 5, "4": "Which numbers between 30 and 40 are left?"},
   "goal": "We find: Maryam's number between 30 and 40 with exactly 2 factors.",
   "steps": [
    "Exactly 2 factors means only 1 and itself.",
@@ -276,6 +287,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 6, "3": "Which number works after 3?"},
   "goal": "We find: all the factors of 54.",
   "steps": [
    "Go in order. Start at 1: 1 × 54 = 54.",
@@ -324,6 +336,7 @@
     ["So circle Yes or No: is Amal right?", [{"k": "eq", "rows": ["1 × 17 = 17", "factors: 1 and 17"]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 2}]]}]]]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How many jumps of 7 land on 56?"},
   "goal": "We decide: is 7 a factor of 56?",
   "steps": [
    "Count in 7s: 7, 14, 21, 28, 35, 42.",
@@ -342,6 +355,7 @@
   "makePics": [-1, [{"k": "arr", "r": 2, "c": 7}, {"k": "eq", "rows": ["42 counters still to put in rows"], "size": 26}], {"k": "arr", "r": 8, "c": 7}]
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "Is there a remainder when we divide 32 by 5?"},
   "goal": "We decide: true or false for each factor claim.",
   "steps": [
    "A factor divides with no remainder.",
@@ -447,7 +461,7 @@
   "answer": "9 × 3 = 27."
  },
  "warm-2": {
-  "goal": "We find: 736 − 258 = .",
+  "goal": "We find: 736 − 258 = ?",
   "steps": [
    "Write 736 over 258, ones under ones.",
    "Ones: 6 is less than 8. Exchange 1 ten: 16 − 8 = 8.",

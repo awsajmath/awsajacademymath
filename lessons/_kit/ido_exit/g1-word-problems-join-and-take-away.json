@@ -1,0 +1,11 @@
+{
+ "id": "G1_Word_problems_join_and_take_away",
+ "module": "g1_word_problems_join_and_take_away",
+ "gap": "Exit 2 asks for the start number of a take-away story (? − 3 = 9). No I Do shows a take-away story with the start number missing.",
+ "swap": [
+  [
+   "ido-2",
+   "wedo-1"
+  ]
+ ]
+}

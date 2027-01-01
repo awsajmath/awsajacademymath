@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "6 apples is 6 groups of 1.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How many oranges?",
    "look_for": {
-    "right": "18",
-    "mistake": "Writing 8 by adding 5."
+    "right": "Saad: 18",
+    "mistake": "Fatima: adds 5 and does not multiply by 6."
    }
   },
   {
@@ -130,37 +130,37 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many students for 2 teachers?",
    "look_for": {
     "right": "20",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds 5 to 4, not multiplies."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many groups of 3 are there?",
    "look_for": {
     "right": "8 red, 4 blue",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Counts beads without making groups of 3."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you multiply by?",
    "look_for": {
     "right": "8",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds the same number to both rows."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "If 3 parts are 12, how much is 1 part?",
    "look_for": {
     "right": "20",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 14: adds 2, not multiplies."
    }
   },
   {
@@ -174,29 +174,29 @@
   },
   {
    "n": 20,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "How many pencils go with 12 pens?",
+   "say": "Multiply both numbers in a ratio by the same number.",
+   "ask": "2 × what number is 4?",
    "look_for": {
-    "right": "1: 20 · 2: 8 red, 4 blue · 3: 8 · 15 · 4: 20 · 5: 18",
-    "mistake": "Writing 14 by adding 9 to both."
+    "right": "2 : 3 = 4 : 6 · 2 : 4 = 3 : 6. 8 ways work. Check: both numbers × or ÷ the same number.",
+    "mistake": "Adds the same number to both, like 2 : 4 = 4 : 6."
    }
   },
   {
    "n": 21,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How many pencils go with 12 pens?",
+   "look_for": {
+    "right": "1: 20 · 2: 8 red, 4 blue · 3: 8 · 15 · 4: 20 · 5: 18 · 6: 2 : 3 = 4 : 6 · 2 : 4 = 3 : 6. 8 ways work. Check: both numbers × or ÷ the same number.",
+    "mistake": "Writing 14 by adding 9 to both."
+   }
+  },
+  {
+   "n": 22,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "How many oranges go with 10 apples?",
    "look_for": {
     "right": "1: 40 · 2: 10",
     "mistake": "Writing 13 by adding 9 to both."
-   }
-  },
-  {
-   "n": 22,
-   "say": "18 cups of milk is 6 groups of 3.",
-   "ask": "How many cups of flour?",
-   "look_for": {
-    "right": "24",
-    "mistake": "Writing 19 by adding 1."
    }
   },
   {
@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "18 cups of milk is 6 groups of 3.",
+   "ask": "How many cups of flour?",
+   "look_for": {
+    "right": "24",
+    "mistake": "Writing 19 by adding 1."
+   }
+  },
+  {
+   "n": 25,
    "say": "Multiply both numbers by the same amount.",
    "ask": "Which ratios are the same as 1 : 4?",
    "look_for": {
@@ -218,16 +227,16 @@
    }
   },
   {
-   "n": 25,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "n": 26,
+   "say": "Girls have 2 more parts than boys.",
+   "ask": "How many girls are there if 1 part is 2?",
    "look_for": {
-    "right": "20",
-    "mistake": "Guesses without looking at the picture."
+    "right": "2, 4, 6, 8 or 10 more girls.",
+    "mistake": "Finds the girls, not how many more."
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Let's check if adding keeps a ratio the same.",
    "ask": "Is Wafa right?",
    "look_for": {

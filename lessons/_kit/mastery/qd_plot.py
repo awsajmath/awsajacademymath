@@ -61,7 +61,7 @@ def rule(k, d, L, obj, y=0, col=None, W=220, cap=''):
     o += bx(x0 - 6, y + 32, x1 - x0 + 12, 42, '#fff')
     for i in range(L * d + 1): x = x0 + i * u / d; q = 17 if i % d == 0 else 12 if d == 4 and i % 2 == 0 or d == 2 else 8; o += ln(x, y + 32, x, y + 32 + q, '#222', 1.7 if i % d == 0 else 1.2)
     for i in range(L + 1): o += tx(round(x0 + i * u, 1), y + 63, i, 14)
-    return o + tx(W / 2, y + 88, 'inches', 12.5) + (cap and tx(W / 2, y + 88, cap, 14, OK))
+    return o + (tx(W / 2, y + 88, cap, 14, OK) if cap else tx(W / 2, y + 88, 'inches', 12.5))
 def shift(o, dy): return f'<g transform="translate(0 {dy})">{o}</g>'
 def inner(s): return re.sub(r'^<svg[^>]*>|</svg>$', '', s.strip())
 def hgt(s): return float(re.search(r'viewBox="0 0 [\d.]+ ([\d.]+)"', s)[1])

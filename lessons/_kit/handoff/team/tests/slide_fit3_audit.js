@@ -9,6 +9,7 @@
 // Measured in the player (A+ layout, guide open, "I can" on: ?stems=auto), in slide px (1600 x 900).
 //   node slide_fit3_audit.js PORT [out.jsonl] [--sizes=1366x768,1920x1080] [--only=regex] [--every=N] [--part=i/n] [--jobs=4] [--sec=Learn]
 // Writes one JSON line per hit; prints counts per check. Serve the repo root first: python3 -m http.server PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');

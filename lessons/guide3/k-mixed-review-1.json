@@ -1,0 +1,95 @@
+{
+ "slug": "k-mixed-review-1",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find how many fruits in all.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "5 + 3 = 8",
+    "mistake": "Counts 1 group only: 5."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find how many birds there are.",
+   "ask": "How can we count and not miss one?",
+   "look_for": {
+    "right": "9 birds",
+    "mistake": "Counts 1 bird 2 times: 10."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find what Ali has: fewer or more.",
+   "ask": "Who has extra?",
+   "look_for": {
+    "right": "fewer",
+    "mistake": "Answers for Noor, not for Ali."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the triangle.",
+   "ask": "What does a triangle look like?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Picks a shape and does not think of the name."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many camels there are.",
+   "ask": "How can we count and not miss one?",
+   "look_for": {
+    "right": "6 camels",
+    "mistake": "Counts 1 camel 2 times: 7."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the name of the shape.",
+   "ask": "What do you see?",
+   "look_for": {
+    "right": "rectangle",
+    "mistake": "Says circle."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many animals in all.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "2 + 7 = 9",
+    "mistake": "Counts 1 group only: 7."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find what Sara has: fewer or more.",
+   "ask": "Who has extra?",
+   "look_for": {
+    "right": "more",
+    "mistake": "Answers for Omar, not for Sara."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem in color.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 6 camels · 6: rectangle · 7: 2 + 7 = 9 · 8: more",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

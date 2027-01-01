@@ -1,0 +1,403 @@
+{
+ "id": "G1_Make_the_same_amount",
+ "module": "g1_make_the_same_amount",
+ "gap": "The Exit asks students to make an amount a different way and write the coins. The I Dos only compare or count coins that are shown.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"This is 35 dh. Exchange the 25 dh coin for 5 dh coins. Show 35 dh a different way.\", wide=True, svg=svg.stack(C(25, 10, per=2, k=1.6), W(svg._svg(520, 84, '<text x=\"4\" y=\"54\" font-family=\"Andika, sans-serif\" font-size=\"34\">Coins:</text><rect x=\"120\" y=\"4\" width=\"396\" height=\"76\" fill=\"white\" stroke=\"#222\" stroke-width=\"3\"/>')), gap=14), work=AN(fr(\"25 dh = {B} coins of 5 dh\"), \"5\"), a=\"5 coins · 5, 5, 5, 5, 5 and 10 dh\", notes=\"Count in 5s to 25: that is 5 coins. The 10 dh coin stays. Check: 5, 10, 15, 20, 25, 35.\")",
+   "g": {
+    "intro": "In this problem we make 35 dh a different way.",
+    "teach": "Exchange a coin for smaller coins with the same value. The total stays 35 dh.",
+    "how": [
+     "Count in 5s to 25: 5 coins.",
+     "Put 5 coins of 5 dh for the 25 dh coin.",
+     "The 10 dh coin stays. Write all the coins.",
+     "Check: 5, 10, 15, 20, 25, 35."
+    ],
+    "say": "I *exchange* 25 dh / for [5] coins of 5 dh. | The 10 dh coin stays. / It is *still* [35] dh.",
+    "tier": "Smaller: 10 dh and 5 dh make 15 dh. Exchange the 10 dh coin for 2 coins of 5 dh first.",
+    "watch": "Writing the same coins, 25 and 10. Response: “Same total, but different coins. Which coin can we exchange?”",
+    "concrete": [
+     "Put out a 25 dh coin and a 10 dh coin: 35 dh.",
+     "Take the 25 dh coin away. Put 5 coins of 5 dh.",
+     "Count to check: 5, 10, 15, 20, 25, 35."
+    ],
+    "visual": [
+     "Draw a bar of 35 with parts 25 and 10.",
+     "Split the 25 part into 5 parts of 5.",
+     "The whole is still 35."
+    ],
+    "words": "Different coins, same value. It is still 35 dh.",
+    "best": [
+     {
+      "k": "coins",
+      "bills": [],
+      "coins": [
+       25,
+       10
+      ]
+     },
+     {
+      "k": "coins",
+      "bills": [],
+      "coins": [
+       5,
+       5,
+       5,
+       5,
+       5,
+       10
+      ]
+     },
+     {
+      "k": "partwhole",
+      "whole": 35,
+      "parts": [
+       5,
+       5,
+       5,
+       5,
+       5,
+       10
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Exchange the 25 dh coin for 5 dh coins. The total stays 35 dh.",
+    "ask": "How many 5s make 25?",
+    "right": "5 coins. 5, 5, 5, 5, 5 and 10 make 35 dh.",
+    "mistake": "Writes only the 5s: 25 dh. Forgets the 10 dh coin."
+   },
+   "steps": {
+    "goal": "We find: another way to make 35 dh.",
+    "steps": [
+     "25 dh and 10 dh make 35 dh.",
+     "Count in 5s to 25: 5, 10, 15, 20, 25. That is 5 coins.",
+     "Exchange the 25 dh coin for the 5 coins. The 10 dh coin stays.",
+     "Check: 5, 10, 15, 20, 25, 35.",
+     "So 5 coins of 5 dh and a 10 dh coin also make 35 dh."
+    ],
+    "why": "The 5 small coins are worth the same as the 25 dh coin, so the total does not change.",
+    "say": [
+     "Count in 5s to 25: 5 coins.",
+     "The 10 dh coin stays.",
+     "It is still 35 dh."
+    ],
+    "answer": "5 dh, 5 dh, 5 dh, 5 dh, 5 dh and 10 dh make 35 dh.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "mon",
+        [
+         "c25",
+         "c10"
+        ],
+        {}
+       ],
+       [
+        "eq",
+        "25 + 10 = 35 dh",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "mon",
+        [
+         "c25"
+        ],
+        {}
+       ],
+       [
+        "mon",
+        [
+         "c5",
+         "c5",
+         "c5",
+         "c5",
+         "c5"
+        ],
+        {}
+       ],
+       [
+        "trk",
+        [
+         "5",
+         "10",
+         "15",
+         "20",
+         "25"
+        ],
+        {}
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "mon",
+        [
+         "c5",
+         "c5",
+         "c5",
+         "c5",
+         "c5",
+         "c10"
+        ],
+        {}
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "mon",
+        [
+         "c5",
+         "c5",
+         "c5",
+         "c5",
+         "c5",
+         "c10"
+        ],
+        {}
+       ],
+       [
+        "trk",
+        [
+         "5",
+         "10",
+         "15",
+         "20",
+         "25",
+         "35"
+        ],
+        {}
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "mon",
+        [
+         "c25",
+         "c10"
+        ],
+        {}
+       ],
+       [
+        "eq",
+        "25 + 10 = 35 dh",
+        30
+       ],
+       [
+        "mon",
+        [
+         "c5",
+         "c5",
+         "c5",
+         "c5",
+         "c5",
+         "c10"
+        ],
+        {}
+       ],
+       [
+        "eq",
+        "5 + 5 + 5 + 5 + 5 + 10 = {b:35} dh",
+        30
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Put out a 25 dh coin and a 10 dh coin.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "c25",
+           "c10"
+          ],
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "Put 5 dh coins under the 25 dh coin. Count in 5s. Stop at 25.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "c25"
+          ],
+          {}
+         ],
+         [
+          "mon",
+          [
+           "c5",
+           "c5"
+          ],
+          {
+           "q": 1,
+           "lab": "5, 10 ..."
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Take the 25 dh coin away. Keep the 10 dh coin.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "c5",
+           "c5",
+           "c5",
+           "c5",
+           "c5",
+           "c10"
+          ],
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "Count all the coins. Is it still 35 dh?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "c5",
+           "c5",
+           "c5",
+           "c5",
+           "c5",
+           "c10"
+          ],
+          {}
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a bar of 35. The parts are 25 and 10.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "35 dh",
+          "parts": [
+           [
+            25,
+            "25",
+            "r"
+           ],
+           [
+            10,
+            "10",
+            "b"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Split 25 into parts of 5. How many parts?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "35 dh",
+          "parts": [
+           [
+            25,
+            "25",
+            "r"
+           ],
+           [
+            10,
+            "10",
+            "b"
+           ]
+          ]
+         },
+         {
+          "lab": "35 dh",
+          "parts": [
+           [
+            5,
+            "5",
+            "r"
+           ],
+           [
+            5,
+            "5",
+            "r"
+           ],
+           [
+            5,
+            "5",
+            "r"
+           ],
+           [
+            5,
+            "5",
+            "r"
+           ],
+           [
+            5,
+            "5",
+            "r"
+           ],
+           [
+            10,
+            "10",
+            "b"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "Play coins: one 25 dh, one 10 dh, five 5 dh",
+   "show": {
+    "v": [],
+    "at": {
+     "2": "5, 5, 5, 5, 5, 10"
+    }
+   }
+  }
+ }
+}

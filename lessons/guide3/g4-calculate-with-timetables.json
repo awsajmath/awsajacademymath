@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Find the School row, then go across to Bus B.",
-   "ask": "When does Bus B get to the Park?",
+   "say": "Read the School row and find the first time after 08:20.",
+   "ask": "Which bus leaves School next after 08:20?",
    "look_for": {
-    "right": "08:37",
-    "mistake": "Writes 08:12: reads the Park time for Bus A, not Bus B."
+    "right": "Bus C; 09:20",
+    "mistake": "Picks Bus B: it left at 08:10, before Yousef got there."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count on to 12:00 first, then count the extra minutes.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the duration from 11:56 to 12:25?",
    "look_for": {
-    "right": "4 + 25 = 29 minutes",
-    "mistake": "Writes 69 minutes: subtracts 1225 − 1156."
+    "right": "Nasser: 4 + 25 = 29 minutes",
+    "mistake": "Fatima: subtracts the times like whole numbers."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Read the Stadium row and find the last time before 11:10.",
-   "ask": "Which is the latest train Sara can take?",
+   "say": "Go to 10:00 first. Then add the rest.",
+   "ask": "How many minutes from your start to 10:00?",
    "look_for": {
-    "right": "Train 2 (gets there at 11:05). 10:20 to 11:05 is 45 minutes.",
-    "mistake": "Picks Train 3: it gets to the Stadium at 11:33, too late."
+    "right": "09:45 to 10:20 · 09:30 to 10:05 · 09:50 to 10:25. The start can be any time from 09:26 to 09:59.",
+    "mistake": "Adds 45 + 35 = 80 and writes 09:80."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 15 + 10 = 25 minutes · 2: 09:50 to 10:35: 10 + 35 = 45 minutes · 3: Train 2 (gets there at 11:05). 10:20 to 11:05 is 45 minutes.",
+    "right": "1: 15 + 10 = 25 minutes · 2: 09:50 to 10:35: 10 + 35 = 45 minutes · 3: 09:45 to 10:20 · 09:30 to 10:05 · 09:50 to 10:25. The start can be any time from 09:26 to 09:59.",
     "mistake": "Writes 65 minutes for 10:45 to 11:10: subtracts 1110 − 1045."
    }
   },
@@ -174,24 +174,15 @@
   },
   {
    "n": 20,
-   "say": "Read the School row and find the first time after 08:20.",
-   "ask": "Which bus leaves School next after 08:20?",
+   "say": "Find the School row, then go across to Bus B.",
+   "ask": "When does Bus B get to the Park?",
    "look_for": {
-    "right": "Bus C; 09:20",
-    "mistake": "Picks Bus B: it left at 08:10, before Yousef got there."
+    "right": "08:37",
+    "mistake": "Writes 08:12: reads the Park time for Bus A, not Bus B."
    }
   },
   {
    "n": 21,
-   "say": "Count on to 08:00, then add the extra minutes.",
-   "ask": "How long is it from 07:45 to 08:20?",
-   "look_for": {
-    "right": "False. 07:45 to 08:00 is 15 min, then 20 min: 35 minutes.",
-    "mistake": "Agrees with Sara: subtracts like whole numbers."
-   }
-  },
-  {
-   "n": 22,
    "say": "Find the row first, then the column.",
    "ask": "When does Train 2 get to the Museum?",
    "look_for": {
@@ -200,12 +191,21 @@
    }
   },
   {
-   "n": 23,
+   "n": 22,
    "say": "Write both the hours and the minutes.",
    "ask": "What is the duration from 13:50 to 15:05?",
    "look_for": {
     "right": "10 min + 1 h + 5 min = 1 h 15 min",
     "mistake": "Writes 1 h 55 min: subtracts 1505 − 1350."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Count on to 08:00, then add the extra minutes.",
+   "ask": "How long is it from 07:45 to 08:20?",
+   "look_for": {
+    "right": "False. 07:45 to 08:00 is 15 min, then 20 min: 35 minutes.",
+    "mistake": "Agrees with Sara: subtracts like whole numbers."
    }
   },
   {
@@ -228,11 +228,11 @@
   },
   {
    "n": 26,
-   "say": "Count on 25 minutes each time and cross the hour.",
-   "ask": "What are the next 3 bus times?",
+   "say": "The Park time is between the other 2 times.",
+   "ask": "What time is 1 hour after your start?",
    "look_for": {
-    "right": "08:15, 08:40, 09:05",
-    "mistake": "Writes 07:75: does not change 60 minutes to 1 hour."
+    "right": "School 08:10 Park 08:40 Library 09:25. Check: School to Library is 1 h 15 min.",
+    "mistake": "Makes Park to Library 1 h 15 min."
    }
   }
  ]

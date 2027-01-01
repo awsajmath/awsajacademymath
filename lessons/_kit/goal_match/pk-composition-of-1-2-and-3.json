@@ -1,0 +1,824 @@
+{
+ "id": "PK_Composition_of_1_2_and_3",
+ "module": "pk_composition_of_1_2_and_3",
+ "gap": "The goal is the parts of 2 and 3. The Exit asked only for 3, and You Do 1 asked only to count.",
+ "new": {
+  "youdo-0": {
+   "item": "dict(stars=1, wide=True, prompt=\"Draw 2 sheep in the 2 fields.\", svg=fields(0, 0, w=300, h=125), a=\"1 and 1. 2 and 0 is right too.\")",
+   "g": {
+    "intro": "In this problem we put 2 sheep in 2 fields.",
+    "teach": "2 is made up of 1 and 1.",
+    "how": [
+     "Draw 1 sheep here.",
+     "Draw 1 sheep there.",
+     "Count all: 2."
+    ],
+    "say": "1 here. / 1 *there*. | 2 is made up / of [1] and [1].",
+    "tier": "Put 2 toy sheep in 1 field. Then move 1.",
+    "watch": "Drawing 2 in each field. Response: “2 sheep in all. Count them all.”",
+    "concrete": [
+     "Take 2 toy sheep and 2 paper fields.",
+     "Put 1 in each field.",
+     "Count all the sheep: 2."
+    ],
+    "visual": [
+     "Draw 1 dot in each field.",
+     "Count both dots: 2."
+    ],
+    "words": "How many here? How many there? How many in all?",
+    "best": [
+     {
+      "k": "partmat",
+      "whole": 2,
+      "parts": [
+       1,
+       1
+      ],
+      "start": "whole",
+      "kind": "sheep"
+     },
+     {
+      "k": "partwhole",
+      "whole": 2,
+      "parts": [
+       1,
+       1
+      ]
+     },
+     {
+      "k": "cube",
+      "towers": [
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Draw 2 sheep. Use both fields.",
+    "ask": "What is 2 made up of?",
+    "right": "1 and 1. 2 and 0 is right too.",
+    "mistake": "Draws 2 in each field: thinks each field needs 2."
+   },
+   "steps": {
+    "goal": "We find: how to put 2 sheep in 2 fields.",
+    "steps": [
+     "Here are 2 empty fields.",
+     "Draw 1 sheep here.",
+     "Draw 1 more here. How many in all?",
+     "So 1 and 1 make 2."
+    ],
+    "why": "We can put 2 in 2 parts.",
+    "say": [
+     "1 here.",
+     "1 there.",
+     "2 is 1 and 1."
+    ],
+    "answer": "2 is made up of 1 and 1.",
+    "note": "2 and 0 is right too.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        145.2,
+        91.4,
+        145.2,
+        114.6,
+        "k"
+       ],
+       [
+        "line",
+        182.8,
+        91.4,
+        182.8,
+        114.6,
+        "k"
+       ],
+       [
+        "paint",
+        "M196.0 74.0 A13.3 13.3 0 0 1 186.6 88.8 A13.3 13.3 0 0 1 164.0 95.0 A13.3 13.3 0 0 1 141.4 88.8 A13.3 13.3 0 0 1 132.0 74.0 A13.3 13.3 0 0 1 141.4 59.2 A13.3 13.3 0 0 1 164.0 53.0 A13.3 13.3 0 0 1 186.6 59.2 A13.3 13.3 0 0 1 196.0 74.0Z",
+        "w",
+        1
+       ],
+       [
+        "line",
+        118.3,
+        60.8,
+        118.3,
+        72.8,
+        "k"
+       ],
+       [
+        "line",
+        121.3,
+        56.8,
+        121.3,
+        76.8,
+        "k"
+       ],
+       [
+        "line",
+        124.3,
+        54.8,
+        124.3,
+        78.8,
+        "k"
+       ],
+       [
+        "line",
+        127.3,
+        54.8,
+        127.3,
+        78.8,
+        "k"
+       ],
+       [
+        "line",
+        130.3,
+        54.8,
+        130.3,
+        78.8,
+        "k"
+       ],
+       [
+        "line",
+        133.3,
+        58.8,
+        133.3,
+        74.8,
+        "k"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        145.2,
+        91.4,
+        145.2,
+        114.6,
+        "k"
+       ],
+       [
+        "line",
+        182.8,
+        91.4,
+        182.8,
+        114.6,
+        "k"
+       ],
+       [
+        "paint",
+        "M196.0 74.0 A13.3 13.3 0 0 1 186.6 88.8 A13.3 13.3 0 0 1 164.0 95.0 A13.3 13.3 0 0 1 141.4 88.8 A13.3 13.3 0 0 1 132.0 74.0 A13.3 13.3 0 0 1 141.4 59.2 A13.3 13.3 0 0 1 164.0 53.0 A13.3 13.3 0 0 1 186.6 59.2 A13.3 13.3 0 0 1 196.0 74.0Z",
+        "w",
+        1
+       ],
+       [
+        "line",
+        118.3,
+        60.8,
+        118.3,
+        72.8,
+        "k"
+       ],
+       [
+        "line",
+        121.3,
+        56.8,
+        121.3,
+        76.8,
+        "k"
+       ],
+       [
+        "line",
+        124.3,
+        54.8,
+        124.3,
+        78.8,
+        "k"
+       ],
+       [
+        "line",
+        127.3,
+        54.8,
+        127.3,
+        78.8,
+        "k"
+       ],
+       [
+        "line",
+        130.3,
+        54.8,
+        130.3,
+        78.8,
+        "k"
+       ],
+       [
+        "line",
+        133.3,
+        58.8,
+        133.3,
+        74.8,
+        "k"
+       ],
+       [
+        "line",
+        483.1,
+        91.4,
+        483.1,
+        114.6,
+        "k"
+       ],
+       [
+        "line",
+        520.9,
+        91.4,
+        520.9,
+        114.6,
+        "k"
+       ],
+       [
+        "paint",
+        "M534.0 74.0 A13.3 13.3 0 0 1 524.6 88.8 A13.3 13.3 0 0 1 502.0 95.0 A13.3 13.3 0 0 1 479.4 88.8 A13.3 13.3 0 0 1 470.0 74.0 A13.3 13.3 0 0 1 479.4 59.2 A13.3 13.3 0 0 1 502.0 53.0 A13.3 13.3 0 0 1 524.6 59.2 A13.3 13.3 0 0 1 534.0 74.0Z",
+        "w",
+        1
+       ],
+       [
+        "line",
+        456.3,
+        60.8,
+        456.3,
+        72.8,
+        "k"
+       ],
+       [
+        "line",
+        459.3,
+        56.8,
+        459.3,
+        76.8,
+        "k"
+       ],
+       [
+        "line",
+        462.3,
+        54.8,
+        462.3,
+        78.8,
+        "k"
+       ],
+       [
+        "line",
+        465.3,
+        54.8,
+        465.3,
+        78.8,
+        "k"
+       ],
+       [
+        "line",
+        468.3,
+        54.8,
+        468.3,
+        78.8,
+        "k"
+       ],
+       [
+        "line",
+        471.3,
+        58.8,
+        471.3,
+        74.8,
+        "k"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        145.2,
+        91.4,
+        145.2,
+        114.6,
+        "k"
+       ],
+       [
+        "line",
+        182.8,
+        91.4,
+        182.8,
+        114.6,
+        "k"
+       ],
+       [
+        "paint",
+        "M196.0 74.0 A13.3 13.3 0 0 1 186.6 88.8 A13.3 13.3 0 0 1 164.0 95.0 A13.3 13.3 0 0 1 141.4 88.8 A13.3 13.3 0 0 1 132.0 74.0 A13.3 13.3 0 0 1 141.4 59.2 A13.3 13.3 0 0 1 164.0 53.0 A13.3 13.3 0 0 1 186.6 59.2 A13.3 13.3 0 0 1 196.0 74.0Z",
+        "w",
+        1
+       ],
+       [
+        "line",
+        118.3,
+        60.8,
+        118.3,
+        72.8,
+        "k"
+       ],
+       [
+        "line",
+        121.3,
+        56.8,
+        121.3,
+        76.8,
+        "k"
+       ],
+       [
+        "line",
+        124.3,
+        54.8,
+        124.3,
+        78.8,
+        "k"
+       ],
+       [
+        "line",
+        127.3,
+        54.8,
+        127.3,
+        78.8,
+        "k"
+       ],
+       [
+        "line",
+        130.3,
+        54.8,
+        130.3,
+        78.8,
+        "k"
+       ],
+       [
+        "line",
+        133.3,
+        58.8,
+        133.3,
+        74.8,
+        "k"
+       ],
+       [
+        "line",
+        483.1,
+        91.4,
+        483.1,
+        114.6,
+        "k"
+       ],
+       [
+        "line",
+        520.9,
+        91.4,
+        520.9,
+        114.6,
+        "k"
+       ],
+       [
+        "paint",
+        "M534.0 74.0 A13.3 13.3 0 0 1 524.6 88.8 A13.3 13.3 0 0 1 502.0 95.0 A13.3 13.3 0 0 1 479.4 88.8 A13.3 13.3 0 0 1 470.0 74.0 A13.3 13.3 0 0 1 479.4 59.2 A13.3 13.3 0 0 1 502.0 53.0 A13.3 13.3 0 0 1 524.6 59.2 A13.3 13.3 0 0 1 534.0 74.0Z",
+        "w",
+        1
+       ],
+       [
+        "line",
+        456.3,
+        60.8,
+        456.3,
+        72.8,
+        "k"
+       ],
+       [
+        "line",
+        459.3,
+        56.8,
+        459.3,
+        76.8,
+        "k"
+       ],
+       [
+        "line",
+        462.3,
+        54.8,
+        462.3,
+        78.8,
+        "k"
+       ],
+       [
+        "line",
+        465.3,
+        54.8,
+        465.3,
+        78.8,
+        "k"
+       ],
+       [
+        "line",
+        468.3,
+        54.8,
+        468.3,
+        78.8,
+        "k"
+       ],
+       [
+        "line",
+        471.3,
+        58.8,
+        471.3,
+        74.8,
+        "k"
+       ],
+       [
+        "t",
+        166,
+        74,
+        "1",
+        "b",
+        40
+       ],
+       [
+        "t",
+        504,
+        74,
+        "1",
+        "b",
+        40
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "2 toy sheep, 2 paper fields",
+   "draw": [
+    [
+     "line",
+     145.2,
+     91.4,
+     145.2,
+     114.6,
+     "k"
+    ],
+    [
+     "line",
+     182.8,
+     91.4,
+     182.8,
+     114.6,
+     "k"
+    ],
+    [
+     "paint",
+     "M196.0 74.0 A13.3 13.3 0 0 1 186.6 88.8 A13.3 13.3 0 0 1 164.0 95.0 A13.3 13.3 0 0 1 141.4 88.8 A13.3 13.3 0 0 1 132.0 74.0 A13.3 13.3 0 0 1 141.4 59.2 A13.3 13.3 0 0 1 164.0 53.0 A13.3 13.3 0 0 1 186.6 59.2 A13.3 13.3 0 0 1 196.0 74.0Z",
+     "w",
+     1
+    ],
+    [
+     "line",
+     118.3,
+     60.8,
+     118.3,
+     72.8,
+     "k"
+    ],
+    [
+     "line",
+     121.3,
+     56.8,
+     121.3,
+     76.8,
+     "k"
+    ],
+    [
+     "line",
+     124.3,
+     54.8,
+     124.3,
+     78.8,
+     "k"
+    ],
+    [
+     "line",
+     127.3,
+     54.8,
+     127.3,
+     78.8,
+     "k"
+    ],
+    [
+     "line",
+     130.3,
+     54.8,
+     130.3,
+     78.8,
+     "k"
+    ],
+    [
+     "line",
+     133.3,
+     58.8,
+     133.3,
+     74.8,
+     "k"
+    ],
+    [
+     "line",
+     483.1,
+     91.4,
+     483.1,
+     114.6,
+     "k"
+    ],
+    [
+     "line",
+     520.9,
+     91.4,
+     520.9,
+     114.6,
+     "k"
+    ],
+    [
+     "paint",
+     "M534.0 74.0 A13.3 13.3 0 0 1 524.6 88.8 A13.3 13.3 0 0 1 502.0 95.0 A13.3 13.3 0 0 1 479.4 88.8 A13.3 13.3 0 0 1 470.0 74.0 A13.3 13.3 0 0 1 479.4 59.2 A13.3 13.3 0 0 1 502.0 53.0 A13.3 13.3 0 0 1 524.6 59.2 A13.3 13.3 0 0 1 534.0 74.0Z",
+     "w",
+     1
+    ],
+    [
+     "line",
+     456.3,
+     60.8,
+     456.3,
+     72.8,
+     "k"
+    ],
+    [
+     "line",
+     459.3,
+     56.8,
+     459.3,
+     76.8,
+     "k"
+    ],
+    [
+     "line",
+     462.3,
+     54.8,
+     462.3,
+     78.8,
+     "k"
+    ],
+    [
+     "line",
+     465.3,
+     54.8,
+     465.3,
+     78.8,
+     "k"
+    ],
+    [
+     "line",
+     468.3,
+     54.8,
+     468.3,
+     78.8,
+     "k"
+    ],
+    [
+     "line",
+     471.3,
+     58.8,
+     471.3,
+     74.8,
+     "k"
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Draw dots in the 2 hoops. Make 2. Make 3.\", svg=stack(side(numcards([2], w=78, h=92, fs=60), hoop(0, w=210, h=100), hoop(0, w=210, h=100), gap=30), side(numcards([3], w=78, h=92, fs=60), hoop(0, w=210, h=100), hoop(0, w=210, h=100), gap=30), gap=18), work=\"\", a=\"2: 1 and 1. 3: 2 and 1, or 1 and 2.\")",
+   "g": {
+    "intro": "In this problem we find the parts of 2 and the parts of 3.",
+    "teach": "2 is made up of 1 and 1. 3 is made up of 2 and 1.",
+    "how": [
+     "Read the number: 2.",
+     "Draw 2 dots. Use both hoops.",
+     "Read the next number: 3.",
+     "Draw 3 dots. Use both hoops."
+    ],
+    "say": "2 is made up / of *1 and 1*. | 3 is made up / of [2] and [1].",
+    "tier": "Use 2 counters and 2 hoops first.",
+    "watch": "Drawing 3 dots in each hoop. Response: “3 dots in all. Count both hoops.”",
+    "concrete": [
+     "Give the child 2 cubes and 2 hoops.",
+     "Put the cubes in. Say the parts.",
+     "Do it again with 3 cubes."
+    ],
+    "visual": [
+     "Draw 1 dot in each hoop: 2.",
+     "Draw 2 dots and 1 dot: 3."
+    ],
+    "words": "How many here? How many there? How many in all?",
+    "best": [
+     {
+      "k": "partmat",
+      "whole": 3,
+      "parts": [
+       2,
+       1
+      ],
+      "start": "whole",
+      "kind": "cube"
+     },
+     {
+      "k": "partwhole",
+      "whole": 3,
+      "parts": [
+       2,
+       1
+      ]
+     },
+     {
+      "k": "cube",
+      "towers": [
+       2,
+       1
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Draw 2 dots. Then draw 3 dots.",
+    "ask": "What is 2 made up of? What is 3 made up of?",
+    "right": "2 is 1 and 1. 3 is 2 and 1, or 1 and 2.",
+    "mistake": "Draws 3 dots in each hoop: thinks each hoop needs 3."
+   },
+   "steps": {
+    "goal": "We find: the parts of 2 and the parts of 3.",
+    "steps": [
+     "Look at the top. Make 2.",
+     "1 dot here and 1 dot here make 2.",
+     "Now make 3. Draw 2 dots here.",
+     "So 2 and 1 make 3."
+    ],
+    "why": "We can put 2 and 3 in 2 parts.",
+    "say": [
+     "2 is 1 and 1.",
+     "3 is 2 and 1."
+    ],
+    "answer": "2 is made up of 1 and 1. 3 is made up of 2 and 1.",
+    "note": "Other answers are right too: 2 and 0, 1 and 2, 3 and 0.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        2,
+        4,
+        82.0,
+        100
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M210,54a15,15 0 1,0 30,0a15,15 0 1,0 -30,0Z",
+        "b",
+        1
+       ],
+       [
+        "paint",
+        "M458,54a15,15 0 1,0 30,0a15,15 0 1,0 -30,0Z",
+        "b",
+        1
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M210,54a15,15 0 1,0 30,0a15,15 0 1,0 -30,0Z",
+        "b",
+        1
+       ],
+       [
+        "paint",
+        "M458,54a15,15 0 1,0 30,0a15,15 0 1,0 -30,0Z",
+        "b",
+        1
+       ],
+       [
+        "paint",
+        "M188,180a15,15 0 1,0 30,0a15,15 0 1,0 -30,0Z",
+        "b",
+        1
+       ],
+       [
+        "paint",
+        "M232,180a15,15 0 1,0 30,0a15,15 0 1,0 -30,0Z",
+        "b",
+        1
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M210,54a15,15 0 1,0 30,0a15,15 0 1,0 -30,0Z",
+        "b",
+        1
+       ],
+       [
+        "paint",
+        "M458,54a15,15 0 1,0 30,0a15,15 0 1,0 -30,0Z",
+        "b",
+        1
+       ],
+       [
+        "paint",
+        "M188,180a15,15 0 1,0 30,0a15,15 0 1,0 -30,0Z",
+        "b",
+        1
+       ],
+       [
+        "paint",
+        "M232,180a15,15 0 1,0 30,0a15,15 0 1,0 -30,0Z",
+        "b",
+        1
+       ],
+       [
+        "paint",
+        "M458,180a15,15 0 1,0 30,0a15,15 0 1,0 -30,0Z",
+        "b",
+        1
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Splits 2 and 3 into 2 parts and says the parts.",
+   "materials": "3 cubes, 2 hoops",
+   "draw": [
+    [
+     "paint",
+     "M210,54a15,15 0 1,0 30,0a15,15 0 1,0 -30,0Z",
+     "b",
+     1
+    ],
+    [
+     "paint",
+     "M458,54a15,15 0 1,0 30,0a15,15 0 1,0 -30,0Z",
+     "b",
+     1
+    ],
+    [
+     "paint",
+     "M188,180a15,15 0 1,0 30,0a15,15 0 1,0 -30,0Z",
+     "b",
+     1
+    ],
+    [
+     "paint",
+     "M232,180a15,15 0 1,0 30,0a15,15 0 1,0 -30,0Z",
+     "b",
+     1
+    ],
+    [
+     "paint",
+     "M458,180a15,15 0 1,0 30,0a15,15 0 1,0 -30,0Z",
+     "b",
+     1
+    ]
+   ]
+  }
+ }
+}

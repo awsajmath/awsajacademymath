@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Work it out with your partner.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Is 15 the whole or a part?",
    "look_for": {
-    "right": "9 (check: 9 + 6 = 15)",
-    "mistake": "Does the same operation, not the inverse: n = 21."
+    "right": "Khalid: 9 (check: 9 + 6 = 15)",
+    "mistake": "Amna: adds 6 and does not use the inverse."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Use the bar model on your own.",
-   "ask": "Is 30 the whole or a part?",
+   "say": "The equal parts add to 24.",
+   "ask": "If there are 3 parts, how big is 1 part?",
    "look_for": {
-    "right": "18 (check: 18 + 12 = 30)",
-    "mistake": "Does the same operation, not the inverse: n = 42."
+    "right": "3 × n = 24, n = 8 · 4 × n = 24, n = 6. Also 2 and 12, 6 and 4, and more.",
+    "mistake": "Makes parts that are not equal."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Let's check your answers.",
    "ask": "How did you check n − 8 = 17?",
    "look_for": {
-    "right": "1: 5 (check: 5 + 7 = 12) · 2: 25 (check: 25 − 8 = 17) · 3: 18 (check: 18 + 12 = 30)",
+    "right": "1: 5 (check: 5 + 7 = 12) · 2: 25 (check: 25 − 8 = 17) · 3: 3 × n = 24, n = 8 · 4 × n = 24, n = 6. Also 2 and 12, 6 and 4, and more.",
     "mistake": "Writes n = 9 for n − 8 = 17: subtracts."
    }
   },
@@ -193,6 +193,15 @@
   {
    "n": 22,
    "say": "Use the bar model on your own.",
+   "ask": "Is 34 the whole or a part?",
+   "look_for": {
+    "right": "26 (check: 26 + 8 = 34)",
+    "mistake": "Does the same operation, not the inverse: n = 42."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Use the bar model on your own.",
    "ask": "Is 42 the whole or a part?",
    "look_for": {
     "right": "7 (check: 6 × 7 = 42)",
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Use the bar model on your own.",
    "ask": "Is n the whole or a part?",
    "look_for": {
@@ -209,30 +218,21 @@
    }
   },
   {
-   "n": 24,
-   "say": "Use the bar model on your own.",
-   "ask": "Is 40 the whole or a part?",
-   "look_for": {
-    "right": "5 × n = 40; n = 8 (check: 5 × 8 = 40)",
-    "mistake": "Does the same operation, not the inverse: n = 200."
-   }
-  },
-  {
    "n": 25,
-   "say": "Use the bar model on your own.",
-   "ask": "Is 16 + 6 = 10?",
+   "say": "n is the whole bar. The 2 parts are eaten and left.",
+   "ask": "If Ali eats 5, how do you find n?",
    "look_for": {
-    "right": "4 (False: the inverse of + 6 is − 6, n = 10 − 6 = 4)",
-    "mistake": "Circles True: does not put 16 back in."
+    "right": "N − 5 = 12, n = 17 · n − 3 = 12, n = 15 · n − 7 = 12, n = 19. He can eat 1 to 7 dates.",
+    "mistake": "Subtracts 5 from 12 and gets n = 7."
    }
   },
   {
    "n": 26,
    "say": "Use the bar model on your own.",
-   "ask": "Is 34 the whole or a part?",
+   "ask": "Is 16 + 6 = 10?",
    "look_for": {
-    "right": "26 (check: 26 + 8 = 34)",
-    "mistake": "Does the same operation, not the inverse: n = 42."
+    "right": "4 (False: the inverse of + 6 is − 6, n = 10 − 6 = 4)",
+    "mistake": "Circles True: does not put 16 back in."
    }
   }
  ]

@@ -6,7 +6,7 @@ from lessons import BOX, SBOX, choices, yes_no, lines, _gd
 from defs._g4_problems import S
 from defs._g5_w09 import card, round_line, price_tag, LIST
 
-STRAT = [("Partition", "39 + 13 = 30 + 10 + 9 + 3"), ("Round and adjust", "39 + 13 = 40 + 13 − 1"),
+STRAT = [("Partition", "39 + 13 = 9 + 3 + 30 + 10"), ("Round and adjust", "39 + 13 = 40 + 13 − 1"),
          ("Same difference", "34 − 29 = 35 − 30"), ("Double and halve", "36 × 5 = 18 × 10")]
 
 L = dict(
@@ -71,7 +71,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Break apart to add.",
-             work=S("25 + 48", "20 + 40 = □ &nbsp; 5 + 8 = □", "25 + 48 = □"), a="60, 13, 73"),
+             work=S("25 + 48", "20 + 40 = □ &nbsp; 5 + 8 = □", "25 + 48 = □"), a="13, 60, 73"),
         dict(stars=1, prompt="Round and adjust: QR 49 + QR 79",
              work=S("QR 50 + QR 80 = □", "QR 49 + QR 79 = □"), a="QR 130. QR 130 − QR 2 = QR 128."),
         dict(stars=1, prompt="Round and adjust: 99 cm × 5",
@@ -173,10 +173,10 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Break apart: tens, then ones, then add.",
-        steps=["Ones: 5 + 8 = 13.", "Tens: 20 + 40 = 60.", "60 + 13 = 73."],
+        steps=["Ones: 5 + 8 = 13.", "Tens: 20 + 40 = 60.", "13 + 60 = 73."],
         tell="“Tens with tens, ones with ones.”",
         ell="Frame: “20 plus 40 is 60.”", tier2="Base 10 blocks for 25 and 48.",
-        watch="Writing 613. “Add 60 and 13: 73.”"),
+        watch="Writing 613. “Add 13 and 60: 73.”"),
     _gd(point="Round up, add, then take back QR 2.",
         steps="1. QR 49 → QR 50, QR 79 → QR 80. 2. QR 50 + QR 80 = QR 130. 3. You added QR 2: take QR 2 off.",
         tell="“Look out: you rounded TWO numbers, so take 2 off.”",
@@ -309,7 +309,7 @@ _sup(L, {
     "prereq": [
         ([NLJ(30, 40, [], labels="all", marks=[39]), BU(3, 9)], ["Show 39 with 3 ten rods and 9 cubes.", "Add 1 cube: it makes 4 tens. 39 is 1 away from 40."], ["Number line 30 to 40. Mark 39.", "It is 1 from 40, 9 from 30."], "“39 is closer to 40.”"),
         ([BU(1, 8), {"k": "barmodel", "mode": "equal", "groups": 2, "each": 18, "total": "?", "answer": 36}], ["Show 18 twice with rods and cubes.", "Join the rods (2 tens) and the cubes (16): 36."], ["Draw 2 bars of 18.", "Double 10 is 20, double 8 is 16: 36."], "“Double means 2 lots of 18.”"),
-        (None, ["Show 40 with 4 rods. Add 1 rod and 3 cubes.", "Count: 50, 53."], ["Number line: jump + 10 to 50, + 3 to 53."], "“Add the ten first, then the ones.”"),
+        (None, ["Show 40 with 4 rods. Add 1 rod and 3 cubes.", "Count: 50, 53."], ["Number line: jump + 3 to 43, + 10 to 53."], "“Add the ones first, then the ten.”"),
     ],
     "ido": [
         (None, ["Show 39 and 13 with rods and cubes.", "Borrow 1 cube to make 39 into 40; add 13: 53.", "Give the cube back: 52."], ["Number line: 39 → 40 (+ 1), + 13 to 53, back 1 to 52."], "“We added 1 to make it easy, so we take 1 back.”"),
@@ -323,7 +323,7 @@ _sup(L, {
         ([{"k": "array", "rows": 7, "cols": 30, "showTotal": True}, {"k": "multchart", "col": 7}], ["Make an array of 14 rows of 15.", "Cut it in half and join: 7 rows of 30.", "7 × 30 = 210."], ["Draw 15 × 14 as a rectangle.", "Halve 14, double 15: 30 × 7."], "“Halve the even number, double the other.”"),
     ],
     "youdo": [
-        ([BU(2, 5), BU(4, 8), NLJ(20, 80, [[25, 65, "+ 40"], [65, 73, "+ 8"]], step=5)], ["Show 25 and 48 with rods and cubes.", "Join the rods: 6 tens. Join the cubes: 13.", "60 + 13 = 73."], ["Write 20 + 40 and 5 + 8.", "Add the parts."], "“Tens with tens, ones with ones.”"),
+        ([BU(2, 5), BU(4, 8), NLJ(20, 80, [[25, 65, "+ 40"], [65, 73, "+ 8"]], step=5)], ["Show 25 and 48 with rods and cubes.", "Join the rods: 6 tens. Join the cubes: 13.", "13 + 60 = 73."], ["Write 20 + 40 and 5 + 8.", "Add the parts."], "“Tens with tens, ones with ones.”"),
         (None, ["Pay QR 50 + QR 80 in play notes: QR 130.", "Each price was QR 1 less: take back QR 2.", "QR 128."], ["Number line: 49 → 50 and 79 → 80, then back 2."], "“We rounded 2 prices up by 1 each, so take 2 off.”"),
         (None, ["Line 1: make 5 bars of 100 cm; cut 1 cm off each: 495.", "Line 2: 39 → 40 was + 1, so take 1 off, not add.", "Line 3: move both numbers up 1."], ["Number line for 39 + 13: + 1, + 13, − 1."], "“Rounded up? Take the extra back off.”"),
         (None, ["Pay QR 5.99 with coins.", "Add 1 dirham: QR 6. Add QR 4 in notes: QR 10.", "Count what you added: QR 4.01."], ["Number line 5.99 → 6 → 10.", "Label the jumps 0.01 and 4."], "“Jump to the next riyal, then to 10.”"),

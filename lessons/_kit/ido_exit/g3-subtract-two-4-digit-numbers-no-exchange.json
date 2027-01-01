@@ -1,0 +1,93 @@
+{
+ "id": "G3_Subtract_two_4_digit_numbers_no_exchange",
+ "module": "g3_subtract_two_4_digit_numbers_no_exchange",
+ "gap": "Exit question 2 takes a 3-digit number from a 4-digit number and asks students to line up the digits. In every I Do both numbers have 4 digits.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Subtract 6,859 − 437. Line up the digits.\", svg=S(6859, 437), a=\"6,422\", notes=\"437 has no thousands. The 7 goes under the 9 ones. Ones 2, tens 2, hundreds 4, and the 6 thousands stay.\")",
+   "g": {
+    "intro": "In this problem we subtract a 3-digit number from a 4-digit number.",
+    "teach": "437 has no thousands. Its 7 goes under the ones. The 6 thousands stay the same.",
+    "how": [
+     "Line up the ones: the 7 is under the 9.",
+     "Ones: 9 − 7 = 2. Tens: 5 − 3 = 2.",
+     "Hundreds: 8 − 4 = 4.",
+     "Thousands: nothing to take away. 6 stays."
+    ],
+    "say": "437 has *no thousands*. / Its 7 goes under the ones. | Ones [2], tens [2], hundreds [4]. / 6 thousands stay: [6,422].",
+    "tier": "Smaller: 59 − 37 first. Then line up 437 under 6,859.",
+    "watch": "Writing the 4 under the 6 thousands. Response: “Where are the ones of 437?”",
+    "concrete": [
+     "Make only 6,859 with place value counters on a Th H T O chart.",
+     "Take away 437, ones first: 7 ones, 3 tens, 4 hundreds.",
+     "Count the counters left: 6,422."
+    ],
+    "visual": [
+     "Point to each digit of 437 and name its place.",
+     "Trace the empty space under the thousands.",
+     "Subtract each column, ones first."
+    ],
+    "words": "Start with the ones. Which places does 437 have? It has no thousands, so the 6 thousands stay.",
+    "best": [
+     {
+      "k": "column",
+      "a": "6,859",
+      "b": "437",
+      "op": "-",
+      "mode": "steps"
+     },
+     {
+      "k": "base10",
+      "a": 6859,
+      "b": 437,
+      "op": "-"
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": 6859
+     }
+    ]
+   },
+   "g3": {
+    "say": "I line up the ones first. 437 has no thousands.",
+    "ask": "What do we take away from the 6 thousands?",
+    "right": "Nothing, so 6 stays: 6,422",
+    "mistake": "Writes 2,489: lines up 437 on the left."
+   },
+   "steps": {
+    "goal": "We find: 6,859 − 437.",
+    "steps": [
+     "Write 6,859 and 437 in a place value chart, ones under ones.",
+     "Ones: 9 − 7 = 2.",
+     "Tens: 5 − 3 = 2.",
+     "Hundreds: 8 − 4 = 4.",
+     "Thousands: 437 has none. 6 stays.",
+     "So 6,859 − 437 = 6,422."
+    ],
+    "why": "We take each place from the same place. 437 has no thousands, so the thousands do not change.",
+    "say": [
+     "Ones under ones.",
+     "Start with the ones.",
+     "6,859 − 437 = 6,422."
+    ],
+    "answer": "6,859 − 437 = 6,422."
+   },
+   "show": {
+    "v": [],
+    "at": {
+     "0": "6",
+     "1": "4",
+     "2": "2",
+     "3": "2"
+    }
+   },
+   "materials": "place value counters, 1 place value chart (Th H T O), squared paper"
+  }
+ }
+}

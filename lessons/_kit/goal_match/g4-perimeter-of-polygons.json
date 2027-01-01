@@ -1,0 +1,270 @@
+{
+ "id": "G4_Perimeter_of_polygons",
+ "module": "g4_perimeter_of_polygons",
+ "gap": "The Exit only asked for a regular polygon. The goal is any polygon.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Find each perimeter. B is regular.\", svg=__import__('defs._yb48', fromlist=['raw_row']).raw_row([__import__('defs._yb48', fromlist=['poly']).poly([(0, 0), (4, 0), (7, 4), (0, 4)], [4, 5, 7, 4], \"cm\", 44, 40), pshape(\"pentagon\", 96, ticks=True, labels=[5] + [None] * 4, fs=40)], gap=70, fs=44), work=AN(frs(\"A = {B} cm\", \"B = {B} cm\"), \"20\", \"25\"), a=\"A 20 cm; B 25 cm\")",
+   "g": {
+    "intro": "In this problem we find 2 perimeters. A is irregular. B is regular.",
+    "teach": "A: the sides are different, so add every side. B: all 5 sides are 5 cm, so 5 × 5.",
+    "how": [
+     "A: 4 + 5 + 7 + 4 = 20 cm.",
+     "B: count the sides: 5. Each side is 5 cm.",
+     "5 × 5 = 25 cm."
+    ],
+    "say": "A: I *add* every side. / The perimeter is [20] cm. | B is *regular*. / 5 × 5 = [25]. / The perimeter is [25] cm.",
+    "tier": "Do A only. Touch each side and say its length.",
+    "watch": "Writing 5 for B. Response: “How many sides does B have? Each one is 5 cm.”",
+    "concrete": [
+     "A: lay string on the 4 sides. Mark 4, 5, 7 and 4 cm.",
+     "B: make a pentagon with 5 straws of 5 cm.",
+     "Open each shape into a line. Read the length."
+    ],
+    "visual": [
+     "A: draw a bar with parts 4, 5, 7 and 4.",
+     "B: draw a bar with 5 equal parts of 5."
+    ],
+    "words": "Are all the sides equal? Then multiply. If not, add every side.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       4,
+       5,
+       7,
+       4
+      ],
+      "answer": 20,
+      "unit": "cm"
+     },
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 5,
+      "each": 5,
+      "total": "?",
+      "answer": 25,
+      "unit": "cm"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 25,
+      "step": 5,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        5,
+        "5"
+       ],
+       [
+        5,
+        10,
+        "5"
+       ],
+       [
+        10,
+        15,
+        "5"
+       ],
+       [
+        15,
+        20,
+        "5"
+       ],
+       [
+        20,
+        25,
+        "5"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "What is the perimeter of A? Of B?",
+    "right": "A: 20 cm · B: 25 cm",
+    "mistake": "B: writes 10: adds 5 + 5."
+   },
+   "steps": {
+    "goal": "We find: the perimeter of A and of B.",
+    "steps": [
+     "A: the sides are not all equal. Add every side.",
+     "4 + 5 + 7 + 4 = 20. The perimeter of A is 20 cm.",
+     "B is regular. All 5 sides are 5 cm.",
+     "5 sides of 5 cm: 5 × 5 = 25.",
+     "So A is 20 cm and B is 25 cm."
+    ],
+    "why": "Perimeter is the distance all the way around. We count every side once.",
+    "say": [
+     "Add every side of A: 20.",
+     "B has 5 equal sides.",
+     "5 × 5 = 25."
+    ],
+    "answer": "The perimeter of A is 20 cm. The perimeter of B is 25 cm.",
+    "keep": [
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          4
+         ],
+         [
+          4,
+          4
+         ],
+         [
+          7,
+          0
+         ],
+         [
+          0,
+          0
+         ]
+        ],
+        "sides": [
+         "4 cm",
+         "5 cm",
+         "7 cm",
+         "4 cm"
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "p": [
+          [
+           0,
+           4
+          ],
+          [
+           4,
+           4
+          ],
+          [
+           7,
+           0
+          ],
+          [
+           0,
+           0
+          ]
+         ],
+         "sides": [
+          "4 cm",
+          "5 cm",
+          "7 cm",
+          "4 cm"
+         ],
+         "trace": [
+          0,
+          1,
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 + 5 + 7 + 4 = 20"
+       ]
+      }
+     ],
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "reg": 5,
+        "sides": [
+         "5 cm",
+         "5 cm",
+         "5 cm",
+         "5 cm",
+         "5 cm"
+        ],
+        "ticks": [
+         1,
+         1,
+         1,
+         1,
+         1
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "reg": 5,
+         "sides": [
+          "5 cm",
+          "5 cm",
+          "5 cm",
+          "5 cm",
+          "5 cm"
+         ],
+         "ticks": [
+          1,
+          1,
+          1,
+          1,
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 × 5 = 25"
+       ]
+      }
+     ],
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "perimeter"
+      ],
+      "rows": [
+       [
+        "A",
+        "20 cm"
+       ],
+       [
+        "B",
+        "25 cm"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "20",
+     "25"
+    ]
+   },
+   "line": "A: adds 4 sides. B: 5 equal sides, 5 × 5.",
+   "materials": "string, 5 straws of 5 cm, a ruler"
+  }
+ }
+}

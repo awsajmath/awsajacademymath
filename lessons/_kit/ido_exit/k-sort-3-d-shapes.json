@@ -1,0 +1,106 @@
+{
+ "id": "K_Sort_3_D_shapes",
+ "module": "k_sort_3_d_shapes",
+ "gap": "The Exit asks for the odd one out. The only I Do sorts objects into 2 hoops and never asks which one does not belong.",
+ "new": {
+  "ido-0": {
+   "show": {
+    "v": [],
+    "at": {
+     "7": "D",
+     "9": "ABC"
+    },
+    "ring": [
+     "D"
+    ]
+   },
+   "item": "dict(wide=True, prompt=\"Sort the shapes. Write the letters in the hoops. Then circle the odd one out.\", svg=__import__(\"re\").sub(r'(<text x=\"([0-9.]+)\" y=\"([0-9.]+)\"[^>]*>D</text>)', lambda m: f'<rect x=\"{float(m[2]) - 19}\" y=\"{float(m[3]) - 23}\" width=\"38\" height=\"29\" rx=\"9\" fill=\"white\" stroke=\"none\"/>' + m[1], __import__(\"svg\").stack(row3([(\"cylinder\", \"green\"), (\"cylinder\", \"green\"), (\"cylinder\", \"green\"), (\"cuboid\", \"green\")], size=80), hoops3([[], []], [FLAT, CURVED], w=250, h=150), gap=22)).replace(\"<svg \", '<svg data-write=\"1\" ', 1), work=\"\", a=f\"{FLAT}: D · {CURVED}: A, B, C · odd one out: D, the rectangular prism\", notes=\"A, B and C are cylinders. They have a curved surface. D has only flat faces, so D is the odd one out. The color is the same, so the rule is not color.\")",
+   "g": {
+    "intro": "In this problem we sort 4 shapes. Then we find the odd one out.",
+    "teach": "A, B and C have a curved surface. D has only flat faces. D does not belong with the others: it is the odd one out.",
+    "how": [
+     "Look at each shape: flat or curved?",
+     "Write its letter in the hoop.",
+     "Find the hoop with only 1 letter: D.",
+     "Circle D. Say why."
+    ],
+    "say": "3 shapes have / a *curved* surface: [A], [B], [C]. | [D] has only flat faces. | [D] is the odd one out.",
+    "tier": "Fewer: look at A, B and D only. Which one is not a cylinder?",
+    "watch": "Saying no shape is different because all are green. Response: “Do not look at color. Feel the side. Is it curved?”",
+    "concrete": [
+     "Put 3 cans and 1 box on the table.",
+     "Run a finger around each side. Is it curved?",
+     "Sort them. Hold up the one that is alone: the box."
+    ],
+    "visual": [
+     "Point to each shape. Say curved or flat.",
+     "Write A, B, C in the curved surface hoop. Write D in the other hoop.",
+     "Circle the shape that is alone: D."
+    ],
+    "words": "3 are the same. 1 is different. The different one is the odd one out.",
+    "best": [
+     {
+      "k": "sorter",
+      "items": [
+       "A cylinder",
+       "B cylinder",
+       "C cylinder",
+       "D rectangular prism"
+      ],
+      "groups": [
+       "only flat faces",
+       "curved surface"
+      ]
+     },
+     {
+      "k": "shapes3d",
+      "shapes": [
+       "cylinder",
+       "cylinder",
+       "cylinder",
+       "cuboid"
+      ],
+      "show": [
+       "faces"
+      ]
+     },
+     {
+      "k": "shapes3d",
+      "shapes": [
+       "cylinder",
+       "cylinder",
+       "cylinder",
+       "cuboid"
+      ],
+      "show": [
+       "faces2d"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I sort by surface. Then I look for the one that is different.",
+    "ask": "Which one is the odd one out? Why?",
+    "right": "D. It has no curved surface.",
+    "mistake": "Says none: looks at color, not shape."
+   },
+   "steps": {
+    "goal": "We find: the odd one out.",
+    "steps": [
+     "A, B and C are cylinders. They have a curved surface. Write A, B, C.",
+     "D is a rectangular prism. It has only flat faces. Write D.",
+     "3 shapes are the same. 1 is different.",
+     "So D is the odd one out. Circle D."
+    ],
+    "why": "A, B and C have a curved surface. D does not.",
+    "say": [
+     "A, B, C: curved surface.",
+     "D: only flat faces.",
+     "D is the odd one out."
+    ],
+    "answer": "D is the odd one out. It has no curved surface."
+   },
+   "materials": "3 cans, 1 box, 2 hoops"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "PK_Compare_capacity",
+ "module": "pk_compare_capacity",
+ "gap": "The Exit asks which of 2 cups holds more. The I Do problems only ask what could fit inside a box.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ]
+}

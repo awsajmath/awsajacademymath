@@ -1,8 +1,8 @@
 """PK4 · Represent 4 and 5.
 Sources: WRM Reception Autumn Block 5 (1, 2, 3, 4, 5) Step 3: the teaching slides (4 shells in a line, then 4 shown
 different ways: 1 and 3, 2 and 2, 3 and 1; I know there are ___ because I can see ___ and ___), the step page (notes
-and guidance, key questions, sentence stems, adult-led activities: Kipper's birthday dough cakes with candles matched to
-birthday cards 1 to 5, shells in patterns, fingers on one or two hands, 4 or 5 tiles) and its Guide D teaching guide.
+and guidance, key questions, sentence stems, adult-led activities: play dough cakes with candles matched to
+number cards 1 to 5, shells in patterns, fingers on one or two hands, 4 or 5 tiles) and its Guide D teaching guide.
 Sheet ideas: MW4K Count and Color, Matching Objects and Numbers and Coloring the Candies sheets. All pictures are redrawn."""
 import svg
 from lessons import _gd
@@ -79,7 +79,7 @@ L = dict(
         dict(prompt="Joud is 4. Which cake has the right candles?", svg=side(numcard(4, w=100, h=120, fs=80, fill="#fff3c4"), cake(5, s=210), cake(4, s=210), gap=44),
              a="the cake on the right (4 candles)",
              notes="SAY: 'Kipper is 4 today. The birthday card says 4.' ASK: 'Which cake has 4 candles?' Count each cake together: 4, then 5. "
-                   "A child points to the cake with 4. Then children make dough cakes with 4 or 5 straws for candles and match them to birthday cards 4 and 5."),
+                   "A child points to the cake with 4. Then children make dough cakes with 4 or 5 straws for candles and match them to number cards 4 and 5."),
     ],
     youdo=[
         dict(stars=1, prompt="Draw 5 candles on the cake.", svg=_w(cake(0, s=300)),
@@ -115,7 +115,7 @@ L["guide"] = {
 <h4>Routine</h4><p>Make it, move it, count to check, say it: “I can see ___ and ___.”</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>4 shells in a line: count, 4.</li><li>Move them to 2 and 2: still 4.</li><li>Say: different way, same number.</li></ol>
 <h4>Watch for</h4><ul><li><b>Thinks the new shape has more:</b> “Did I add any? Count to check.”</li></ul>""",
-    "We Do": """<h4>Whole-class activities</h4><p>See 1 and 3 dates, show 5 on one or two hands, a five frame with a gap, Kipper's birthday cakes matched to the card, then dough cakes with candles.</p>
+    "We Do": """<h4>Whole-class activities</h4><p>See 1 and 3 dates, show 5 on one or two hands, a five frame with a gap, play cakes matched to the card, then dough cakes with candles.</p>
 <h4>Watch for</h4><ul><li><b>Counts the gap on the five frame:</b> “Count only the counters.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Check every child's first ★ problem within 2 minutes. Counters and a five frame on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: make 5, make 4. Leave the camels (★★) and the new arrangement (★★★) until children can make 4 and 5 with objects.</p>""",
@@ -123,7 +123,7 @@ L["guide"] = {
 <h4>Show call</h4><p>Show 5 on one hand and 5 on two hands (3 and 2). “Is it the same number? How do you know?” A child counts to prove it.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4-box warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“There are ___ in all.” “I can see ___ and ___.” “It is still ___.”</p><h4>Support</h4><p>Counters to place on the pictures; a five frame to check 4 or 5.</p>
-<h4>Resources</h4><p>WRM Reception Autumn Block 5 Step 3 slides and adult-led ideas (Kipper's birthday dough cakes and cards, shells in patterns, fingers, tiles); sheet ideas from the MW4K Count and Color, Matching Objects and Numbers, and Coloring the Candies sheets, redrawn. Materials: shells or dates, five frames, counters, play dough, straws for candles, birthday cards 1 to 5, square tiles.</p>""",
+<h4>Resources</h4><p>WRM Reception Autumn Block 5 Step 3 slides and adult-led ideas (play dough cakes and cards, shells in patterns, fingers, tiles); sheet ideas from the MW4K Count and Color, Matching Objects and Numbers, and Coloring the Candies sheets, redrawn. Materials: shells or dates, five frames, counters, play dough, straws for candles, number cards 1 to 5, square tiles.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
                       tier2="Read every question aloud. Let children point before they circle. Help: put a real ball in a box and next to it; hold a big and a small apple side by side.")

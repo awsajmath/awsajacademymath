@@ -1,10 +1,10 @@
 /* Guides (home/guides.js): the step-by-step pop-up, the Guides page, the PDFs and the section guides.
    Same bold look as "How this works" (home/howto.css): cream panel, 3 px ink border, black heading bar, gold numbers. */
-.awg,.awg-tour,.awg-page,.awg-sheets{--ink:#1A1614;--cream:#F6EEDC;--gold:#F6C96A;font:500 16px/1.45 Archivo,"Helvetica Neue",Arial,sans-serif;color:#1A1614;text-align:left}
-.awg *,.awg-tour *,.awg-page *,.awg-sheets *{box-sizing:border-box}
+.awg,.awg-page,.awg-sheets{--ink:#1A1614;--cream:#F6EEDC;--gold:#F6C96A;font:500 16px/1.45 Archivo,"Helvetica Neue",Arial,sans-serif;color:#1A1614;text-align:left}
+.awg *,.awg-page *,.awg-sheets *{box-sizing:border-box}
 .awg-mono{font-family:"JetBrains Mono",ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase}
-.awg button,.awg-tour button,.awg-page button{font:inherit;color:inherit;cursor:pointer}
-.awg button:focus-visible,.awg-tour button:focus-visible,.awg-page button:focus-visible{outline:3px solid #1F4E8C;outline-offset:2px}
+.awg button,.awg-page button{font:inherit;color:inherit;cursor:pointer}
+.awg button:focus-visible,.awg-page button:focus-visible{outline:3px solid #1F4E8C;outline-offset:2px}
 /* the pop-up */
 .awg{position:fixed;inset:0;z-index:2147483000;background:rgba(26,22,20,.45);display:grid;grid-template-rows:minmax(0,1fr);place-items:center;padding:20px}
 .awg-p{width:min(1140px,100%);max-height:100%;overflow:auto;background:var(--cream);border:3px solid var(--ink);border-radius:8px;box-shadow:8px 8px 0 var(--ink)}
@@ -84,20 +84,7 @@
 @media (max-width:1100px){.awg-path{grid-template-columns:1fr}.awg-b{grid-template-columns:1fr}}
 @media (max-width:640px){.awg-row{grid-template-columns:44px 1fr}.awg-rm{grid-column:1/-1}.awg-dots em{display:none}}
 /* the section guides */
-.awg-tour{position:fixed;inset:0;z-index:2147483000}
-.awg-hole{position:fixed;border:4px solid var(--gold);border-radius:10px;box-shadow:0 0 0 9999px rgba(26,22,20,.55);pointer-events:none}
-.awg-tour.awg-dimall{background:rgba(26,22,20,.55)}
-.awg-tc{position:fixed;background:var(--cream);border:3px solid var(--ink);border-radius:8px;box-shadow:8px 8px 0 var(--ink)}
-.awg-arrow{position:absolute;width:24px;height:24px;background:var(--ink);transform:rotate(45deg);display:none}
-.awg-tc[data-awg-at=below] .awg-arrow{display:block;top:-14px}.awg-tc[data-awg-at=above] .awg-arrow{display:block;bottom:-14px;background:var(--cream);border-right:3px solid var(--ink);border-bottom:3px solid var(--ink)}
 .awg-h.sm{position:relative;padding:10px 10px 10px 14px}.awg-h.sm .awg-t b{font-size:20px}
-.awg-tb{padding:14px 16px 6px;font-size:17.5px}.awg-tb p{margin:0 0 8px}
-.awg-tn{background:#fff;border:2px solid var(--ink);border-radius:6px;padding:8px 10px;font-size:16px}.awg-tn b{display:block;font:700 12px/1.3 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase}
-.awg-tf{display:flex;align-items:center;gap:6px;padding:6px 16px 14px;flex-wrap:wrap}
-.awg-td{display:flex;gap:3px;flex:1}.awg-td button{width:32px;height:32px;border-radius:50%;border:2px solid var(--ink);background:#fff;font-weight:800!important;font-size:13px!important;padding:0}
-.awg-td button.done{background:var(--ink);color:#fff!important}.awg-td button.now{background:var(--gold)}
-.awg-lk{min-height:32px;background:none;border:0;text-decoration:underline;font-weight:600!important;font-size:14px!important;padding:6px 2px}
-.awg-tf .awg-w{min-height:44px;padding:0 14px}.awg-tf .awg-k{min-height:44px;padding:0 18px}
 /* the PDFs (guides.html?print=...): a landscape poster then a portrait checklist for each guide */
 @page awgland{size:A4 landscape;margin:10mm}@page awgport{size:A4 portrait;margin:12mm}
 .awg-sheets{background:#E9E6DF;padding:20px;display:flex;flex-direction:column;align-items:center;gap:20px}

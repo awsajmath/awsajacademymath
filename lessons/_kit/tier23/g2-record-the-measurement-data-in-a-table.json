@@ -1,9 +1,9 @@
 {
  "slug": "g2-record-the-measurement-data-in-a-table",
  "lines": {
+  "b6f1383f6d": "Give the split: 7 is 1 and 6 is written. Student does 9 + 1 = 10, then 10 + 6.",
   "34ff3af8e6": "Fewer: 2 coins only, 25 dh and 5 dh (30). Then add the 1 dh.",
   "03cac2f29c": "Pattern first: count in 5s from 5 to 20. Then 25, 30, 35, next?",
-  "98cb90b5ef": "Smaller: 5 × 3 first (5, 10, 15). Then count on to 5 × 7.",
   "e1aee96357": "Prerequisite first: 6 − 4 = 2. Then 6 tens − 4 tens, the 5 ones stay.",
   "e598eb5985": "Point: slide a finger from Noor across the row. Say the number.",
   "d2afca4727": "Smaller: a 1 inch line first. Ask, where does it end? Then the crayon.",
@@ -25,6 +25,9 @@
   "f5fdcca5b7": "Fewer: count the 3s only (3). Then the 4s and 5s.",
   "568e782b11": "Prerequisite first: 8 − 6 = 2 alone. Then say it in inches: 2 inches longer.",
   "37d4c82d94": "Prerequisite first: 7 − 4 = 3 alone. Then say it in inches: 3 inches shorter.",
-  "ced2163d46": "Prerequisite first: which is least, 3, 6 or 7? Then circle that object."
+  "ced2163d46": "Prerequisite first: which is least, 3, 6 or 7? Then circle that object.",
+  "6c3b8814a9": "Fewer: measure A only and write it in row A. Then B and C.",
+  "2b3d671514": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "12fa9af56b": "Do 1 way together. Then the student makes a different one."
  }
 }

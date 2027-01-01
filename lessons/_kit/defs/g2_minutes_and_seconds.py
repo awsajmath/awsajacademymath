@@ -254,7 +254,7 @@ warm(L, [
        S(["Move the long hand of a toy clock round: 45, 50, 55 minutes."], ["Draw a number line in 5s. Jump from 50 to 55."],
          "“5 more each time.”", [NL(30, 60, 5, marks=[45, 50, 55]), CLK("3:55", digital=False, hands=True)])),
     Wn("In this box we add 60 and 17.", ["60 is 6 tens.", "17 is 1 ten and 7 ones.", "7 tens and 7 ones: 77."],
-       "Add the tens, then the ones.", "Frame: “6 tens and 1 ten is 7 tens.”", "Build 60 and 17 with base 10.",
+       "Add the ones, then the tens.", "Frame: “6 tens and 1 ten is 7 tens.”", "Build 60 and 17 with base 10.",
        "Writing 67. Response: “17 has 1 ten. Count all the tens.”", [BUN(77), HUND([60, 70, 77])],
        S(["Build 60 with 6 rods. Add 1 rod and 7 cubes.", "Count: 7 tens and 7 ones."], ["Draw 6 sticks, then 1 stick and 7 dots.", "77."],
          "“Tens with tens. Ones with ones.”", [BUN(77)])),

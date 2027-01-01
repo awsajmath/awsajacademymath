@@ -7,7 +7,7 @@
   "1321697f08": "I share into *5 equal parts*, / then take 2. | 30 ÷ 5 = [6]. / 2 × [6] = [12]. / 2 fifths of 30 = [12].",
   "7b98be4d74": "I start at *0*. / I read the end. | The pencil is [7] cm.",
   "dcfa08e0fb": "I find *0* on the arm. / I follow that scale. | The angle is [50] degrees.",
-  "575e000b4a": "The angles in a triangle / *sum to 180* degrees. | 180 − 30 = [150]. / [150] − 80 = [70].",
+  "575e000b4a": "The angles in a triangle / *sum to 180* degrees. | 180 − 30 = [150]. / [150] − 80 = [70]. / 180 − 30 − 80 = [70].",
   "271aaebccc": "I draw the *base* first. / Angles measure from it. | The protractor goes / [on the end of the base].",
   "4a4461a2a3": "Grid lines meet / at *right angles*. | [6] squares along, / [4] squares up. / All corners are [right angles].",
   "5f72a94615": "I draw the *base* first. | Base [8] cm. / [30] degrees at one end, / [80] degrees at the other.",
@@ -26,6 +26,9 @@
   "9bb8690adf": "The angles in a triangle / *sum to 180* degrees. / 2 angles must be less than 180. | 60 + 60 = [120]. / I circle [b].",
   "5194b10f72": "Pairs that make *12*: / check the perimeter. | Perimeter of [4 by 3] is 14. / It is [4 by 3].",
   "486b2f34d4": "The angles in a triangle / *sum to 180* degrees. | 180 − 30 − 80 = [70]. / The 3rd angle should be [70], / not 80.",
-  "57409fd4c6": "The 3 angles *make 180* degrees. | 110 + 85 = [195], / more than 180. / It is [false]."
+  "57409fd4c6": "The 3 angles *make 180* degrees. | 110 + 85 = [195], / more than 180. / It is [false].",
+  "76efd2a1a4": "Choose the base angles first. / Then draw. | [40]° + [60]° + 80° = 180°",
+  "d5f33640a6": "The 4 sides add to 16. | [6] + [2] + [6] + [2] / = 16",
+  "8a67fdd7f6": "I count [7] squares across. / I count [3] squares down. | All 4 corners / are *right angles*."
  }
 }

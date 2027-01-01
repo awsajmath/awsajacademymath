@@ -1,10 +1,10 @@
 {
  "slug": "k-understand-20",
  "lines": {
+  "f8156ac992": "Smaller: 1 more than 2 first. Then 1 more than 5.",
   "7775252260": "Prerequisite first: say the top row is 5. Then count on 6, 7, 8, 9.",
   "21e7bdd562": "Smaller: count the corners of a triangle first (3). Then the square.",
   "7efcef6354": "Smaller: share 2 counters on 2 plates first. Then 4 on 4.",
-  "517805d8e9": "Smaller: 4 take away 2 first, then 7 take away 2.",
   "9dbb12a692": "Smaller: count the top row of 5 first. Then count on to 10.",
   "ee1518a1a8": "Smaller: 6, 7, 8, ? first. Then 16, 17, 18, ?",
   "83f83bc7ae": "Prerequisite first: 11 is 1 ten and 1 one. Then 1 ten and 4 ones.",
@@ -30,6 +30,10 @@
   "3c1a166899": "Choice of 2: 2 or 20? Count the counters with a finger first.",
   "b29060fc62": "Smaller: 6, 7, 8, ? first. Then 16, 17, 18, ?",
   "0db7508d1e": "Give the first step: 10 red is said. Student counts on 11 to 20.",
-  "b143537f8f": "Choice of 2: show only 2 and 20. Ask, which is 2 tens?"
+  "b143537f8f": "Choice of 2: show only 2 and 20. Ask, which is 2 tens?",
+  "e22a9680c1": "Give the first step: 10 is said for the first frame. Student counts on 11 to 20.",
+  "12f013e5a1": "Do the first picture only: 1 full frame, 0 left over. 10 is 1 ten and 0 ones.",
+  "c76d2b4a34": "Do 1 way together. Then the student makes a different one.",
+  "bf0230fe6b": "Do 1 way together. Then the student makes a different one."
  }
 }

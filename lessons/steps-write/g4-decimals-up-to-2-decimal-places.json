@@ -32,25 +32,25 @@
   "answer": "7 tenths = 0.7."
  },
  "ido-1": {
-  "goal": "We find: the number shown.",
+  "goal": "We find: the number and the value of the 9.",
   "steps": [
-   "Count the counters in each column. Write each count in its box.",
-   "Ones: 4. Tenths: 0. Hundredths: 6.",
-   "No tenths: write 0. The 0 holds the place.",
-   "Put the decimal point after the ones.",
-   "So the number is 4.06."
+   "Count each column. Ones: 2. Tenths: 0. Hundredths: 9.",
+   "Write a digit for each column. The number is 2.09.",
+   "Find the 9. It is in the hundredths column.",
+   "9 hundredths: 0 ones, 0 tenths, 9 hundredths.",
+   "So the value of the 9 is 0.09."
   ],
-  "why": "Each count is the digit in its column: 4 ones, 0 tenths and 6 hundredths is 4.06.",
+  "why": "The 9 counters are each 1 hundredth. 9 hundredths is 0.09.",
   "say": [
-   "Count each column.",
-   "The 0 holds the place.",
-   "Point after the ones.",
-   "The number is 4.06."
+   "The number is 2.09.",
+   "The 9 is in the hundredths.",
+   "Its value is 0.09."
   ],
-  "answer": "4 ones, 0 tenths, 6 hundredths. The number is 4.06.",
-  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+  "answer": "The number is 2.09. The value of the 9 is 0.09.",
+  "pic": {"first": 1, "make": [["Put 2 ones and 9 hundredths on the chart. Which column is empty?", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 2, "h": 9}]}], ["The tenths are empty. Write a 0 there. Read the number.", {"k": "pv", "rows": ["2.09"], "cols": "O . t h", "hl": ["t"]}], ["Take only the 9 counters. Each one is 0.01. How much are they?", {"k": "pv", "cols": "O . t h", "cnt": [{"h": 9}], "hl": ["h"]}]], "see": [["Draw the chart. Count each column.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 2, "h": 9}]}], ["Write 2, 0 and 9. Where is the 9?", {"k": "pv", "rows": ["2.09"], "cols": "O . t h", "ring": [[0, "h"]]}], ["The 9 is in the hundredths. Write only its value.", {"k": "pv", "rows": ["2.09", "?.??"], "cols": "O . t h", "hl": ["h"]}]], "write": [{"k": "pv", "cols": "O . t h", "cnt": [{"O": 2, "h": 9}]}, {"k": "pv", "rows": ["2.09"], "cols": "O . t h"}, {"k": "pv", "rows": ["2.09"], "cols": "O . t h", "hl": ["h"], "ring": [[0, "h"]]}, {"k": "pv", "rows": ["2.09", "0.0?"], "cols": "O . t h", "hl": ["h"]}, {"k": "pv", "rows": ["2.09", "0.09"], "cols": "O . t h", "hl": ["h"]}]}
  },
  "wedo-3": {
+  "asks": {"n": 7, "4": "What digit is in the tenths column of 0.53?"},
   "goal": "We decide: which number has 5 in the tenths?",
   "steps": [
    "Look at the tenths column in each number.",
@@ -88,6 +88,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "exit-0": {
+  "asks": {"n": 5, "4": "Put the digits and the point together. What is the number?"},
   "goal": "We find: the number with 0 ones, 5 tenths and 6 hundredths.",
   "steps": [
    "0 ones: write 0 in the ones. The 0 holds the place.",
@@ -107,6 +108,7 @@
   "keep": [{"k": "pv", "cols": "O . t h", "rows": ["0"], "same": true, "hl": ["O"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.5"], "same": true, "hl": ["t"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.56"], "same": true, "hl": ["h"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.56"], "same": true, "hl": ["."]}, [{"k": "pv", "cols": "O . t h", "rows": ["0.56"], "same": true}, {"k": "gk", "p": [["eq", "The number is {b:0.56}.", 34]]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Which column is the 7 in?"},
   "goal": "We find: the value of the 7 in 3.07.",
   "steps": [
    "Write 3.07 in a place value chart.",
@@ -143,29 +145,21 @@
   "answer": "0.35 and 0.86."
  },
  "youdo-4": {
-  "goal": "We find: the greatest and the smallest number with 0, 2 and 5.",
+  "goal": "We find: 3 decimals with hundredths 2 more than the tenths.",
   "steps": [
-   "Greatest: put the biggest digit, 5, in the ones.",
-   "Then put 2 in the tenths and 0 in the hundredths.",
-   "Smallest: put the smallest digit, 0, in the ones.",
-   "Then put 2 in the tenths and 5 in the hundredths.",
-   "So the greatest number is 5.20. The smallest number is 0.25."
+   "Pick a tenths digit: 1.",
+   "1 + 2 = 3, so the hundredths digit is 3.",
+   "Write tenths first, then hundredths.",
+   "So one number is 3.13. There are other ways too."
   ],
-  "why": "The ones place is worth the most, then tenths, then hundredths.",
+  "why": "The first place after the point is tenths.",
   "say": [
-   "Greatest: biggest digit first.",
-   "Smallest: smallest digit first."
+   "Tenths come first after the point.",
+   "Then hundredths.",
+   "3.13"
   ],
-  "answer": "The greatest number is 5.20. The smallest number is 0.25.",
-  "pic": {"fp": "1zfe4d", "make": [["Put cards 0, 2 and 5 on the table. Draw a chart: 1 place before the point, 2 places after it.", [{"k": "cards", "items": ["0", "2", "5"]}, {"k": "pv", "cols": "O . t h", "rows": ["?.??"]}]], ["Try each card in the ones place. Which one makes the biggest number? Which one makes the smallest?", {"k": "pv", "cols": "O . t h", "rows": ["0.??", "2.??", "5.??"], "hl": ["O"]}], ["Try the other 2 cards both ways. Here is 2 in the ones. Which number is more?", {"k": "pv", "cols": "O . t h", "rows": ["2.05", "2.50"], "hl": ["t"]}]], "see": [["Look at the 3 cards. Use each card one time in each number.", {"k": "own", "marks": []}], ["The ones place is worth the most. For the greatest number, find the biggest digit for the ones.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": [["Greatest", "?.??"]], "hl": ["O"]}]], ["Next is the tenths place. Put the bigger digit that is left there.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": [["Greatest", "?.??"]], "hl": ["t"]}]], ["For the smallest number, start with the smallest digit in the ones. Then use the next smallest.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": [["Greatest", "?.??"], ["Smallest", "?.??"]], "hl": ["O"]}]], ["So write both numbers. Check that you used 0, 2 and 5 in each one.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": [["Greatest", "?.??"], ["Smallest", "?.??"]]}]]]},
-  "fill": [
-   "5",
-   "2",
-   "0",
-   "0",
-   "2",
-   "5"
-  ]
+  "answer": "3.13 · 3.46 · 3.79. 3.02, 3.13, 3.24, 3.35, 3.46, 3.57, 3.68 or 3.79.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3.1?"]}]], "write": [{"k": "eq", "rows": ["3.1?"]}, {"k": "eq", "rows": ["3.13"]}, {"k": "eq", "rows": ["3.13"]}, {"k": "eq", "rows": ["3.13", "3.46", "3.79"]}]}
  },
  "warm-0": {
   "goal": "We find: 8 × 7 = ?",
@@ -182,7 +176,7 @@
   "answer": "8 × 7 = 56."
  },
  "warm-3": {
-  "goal": "We find: 406 − 258 = .",
+  "goal": "We find: 406 − 258 = ?",
   "steps": [
    "Write 406 over 258, ones under ones.",
    "Ones: 6 is less than 8, and there are no tens.",
@@ -201,7 +195,7 @@
   "answer": "406 − 258 = 148."
  },
  "warm-2": {
-  "goal": "We find: 35 × 4 = .",
+  "goal": "We find: 35 × 4 = ?",
   "steps": [
    "Write 35 with 4 under the ones.",
    "Ones: 5 × 4 = 20. Write 0, exchange 2 tens.",
@@ -218,6 +212,7 @@
   "answer": "35 × 4 = 140."
  },
  "warm-1": {
+  "asks": {"n": 5, "3": "Which parts are smaller: thirds or fifths?"},
   "goal": "We decide: <, > or = for 1 third and 1 fifth.",
   "steps": [
    "Draw 2 bars the same length, in 3 and 5 equal parts.",
@@ -270,6 +265,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "How many hundredths is 0.03?"},
   "goal": "We decide: is each sentence true or false?",
   "steps": [
    "0.5 is 5 tenths. 0.50 is 50 hundredths. Same: True.",
@@ -393,6 +389,7 @@
   "fill": ["3", "5"]
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "How many hundredths are the same as 8 tenths?"},
   "goal": "We find: the tenths and hundredths in 0.83.",
   "steps": [
    "Count the 0.1 counters. There are 8 tenths.",
@@ -455,6 +452,7 @@
   "fill": ["0"]
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "C is 0.02. Is it close to 0 or close to 1?"},
   "goal": "We find: the place of A, B, C and D on the number line.",
   "steps": [
    "Each mark is 1 tenth. A is 4 tenths.",
@@ -494,6 +492,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 5, "2": "Which column is the 4 in for 8.04?"},
   "boxes": ["4", "0.04", "40"],
   "goal": "We find: the value of the 4 in each number.",
   "steps": [
@@ -541,5 +540,21 @@
    ]
   },
   "fill": ["0", "8"]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 decimals we can make with 4 counters.",
+  "steps": [
+   "Put 1 counter in the Tenths column.",
+   "Put the other 3 in the Hundredths column.",
+   "1 tenth and 3 hundredths is 0.13.",
+   "So one decimal is 0.13."
+  ],
+  "why": "The column tells what each counter is worth.",
+  "say": [
+   "Each counter in Tenths is worth 0.1.",
+   "0.13"
+  ],
+  "answer": "0.13 · 0.22 · 0.40. Also 0.31 and 0.04. There are 5 decimals.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["0.1?"]}]]], "write": [[{"k": "own", "marks": [["paint", "M290 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["x", 185.0, 212, 48, 48]]}, {"k": "eq", "rows": ["0.1?"]}], [{"k": "own", "marks": [["paint", "M290 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M468 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M536 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M502 155a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["x", 185.0, 212, 48, 48], ["x", 259.0, 212, 48, 48], ["x", 333.0, 212, 48, 48], ["x", 407.0, 212, 48, 48]]}, {"k": "eq", "rows": ["0.1?"]}], [{"k": "own", "marks": [["paint", "M290 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M468 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M536 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M502 155a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["x", 185.0, 212, 48, 48], ["x", 259.0, 212, 48, 48], ["x", 333.0, 212, 48, 48], ["x", 407.0, 212, 48, 48], ["ring", 283, 84, 74, 74], ["ring", 462, 51, 140, 140]]}, {"k": "eq", "rows": ["0.1?"]}], [{"k": "own", "marks": [["paint", "M290 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M468 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M536 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M502 155a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["x", 185.0, 212, 48, 48], ["x", 259.0, 212, 48, 48], ["x", 333.0, 212, 48, 48], ["x", 407.0, 212, 48, 48]]}, {"k": "eq", "rows": ["0.13", "0.22", "0.40"]}]]}
  }
 }

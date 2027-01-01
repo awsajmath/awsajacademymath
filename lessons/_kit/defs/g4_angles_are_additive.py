@@ -271,7 +271,7 @@ L["warm4_guides"] = [
         tier2="Base 10 on a place value chart.", watch="Writing 6,124. Response: “Only 1 digit in each place. Exchange.”",
         tools=[{"k": "column", "op": "+", "a": 456, "b": 278}],
         support=_sup(["Build 456 and 278 with base 10.", "14 ones: swap 10 for 1 ten.", "13 tens: swap 10 for 1 hundred. Count: 734."],
-                     ["Number line: 456, jump 200 to 656, jump 70 to 726, jump 8 to 734."],
+                     ["Number line: 456, jump 8 to 464, jump 70 to 534, jump 200 to 734."],
                      "“10 ones make 1 ten. 10 tens make 1 hundred.”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 456},
                                                                     {"k": "numberline", "from": 450, "to": 750, "step": 50, "open": True, "jumps": [[456, 656, "+200"], [656, 726, "+70"], [726, 734, "+8"]]}])),
     _gd(intro="In this box we find the minutes from 3:35 to 4:10.", steps=["3:35 to 4:00 is 25 minutes.", "4:00 to 4:10 is 10 minutes.", "25 + 10 = 35 minutes."],

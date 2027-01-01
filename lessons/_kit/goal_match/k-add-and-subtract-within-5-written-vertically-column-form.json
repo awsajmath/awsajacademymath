@@ -1,0 +1,197 @@
+{
+ "id": "K_Add_subtract_within_5_column",
+ "module": "k_add_subtract_within_5_column",
+ "gap": "Take away is half of the goal. The Exit asked only for adding.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Count. Write the answers.\", svg=__import__('defs._yb24', fromlist=['hstack']).hstack(col(4, '+', 1, pic=row('cookie', 4, s=60, add=1)), col(3, M, 2, pic=row('marble', 3, take=2, s=60)), gap=90, write=True), work='', a=\"5 · 1\")",
+   "g": {
+    "intro": "In this problem we add. Then we take away.",
+    "teach": "Look at the sign. + means add. − means take away.",
+    "how": [
+     "4 cookies and 1 more: 5. Write 5.",
+     "3 marbles. Take away 2: 1 is left. Write 1."
+    ],
+    "say": "*Add* makes it more. / 4 add 1 is [5]. | *Take away* makes it less. / 3 take away 2 is [1].",
+    "tier": "Use 4 cubes. Put 1 more. How many?",
+    "watch": "Writing 5 for 3 − 2 (adds). Response: “Touch the sign. It is take away.”",
+    "concrete": [
+     "Put 4 cubes in a row. Put 1 more. Count: 5.",
+     "Put 3 cubes in a row. Take 2 away.",
+     "Count the cubes left: 1."
+    ],
+    "visual": [
+     "Count the cookies: 4, then 5.",
+     "Find the marbles with no cross: 1.",
+     "Write each answer under the line."
+    ],
+    "words": "What is the sign? Add or take away?",
+    "best": [
+     {
+      "k": "cube",
+      "towers": [
+       4,
+       1
+      ]
+     },
+     {
+      "k": "storymat",
+      "scene": "plate",
+      "item": "counter",
+      "start": 3,
+      "change": 2,
+      "action": "leave"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 5,
+      "labels": "all",
+      "marks": [
+       3
+      ],
+      "jumps": [
+       [
+        3,
+        2,
+        "-1"
+       ],
+       [
+        2,
+        1,
+        "-1"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "What is 4 + 1? What is 3 − 2?",
+    "right": "5 · 1",
+    "mistake": "Writes 5 for 3 − 2: adds, does not look at the sign."
+   },
+   "steps": {
+    "goal": "We find: 4 + 1 and 3 − 2.",
+    "steps": [
+     "The sign is +. Count 4 cookies and 1 more: 1, 2, 3, 4, 5. Write 5.",
+     "The sign is −. 3 marbles. 2 are crossed out. 1 is left.",
+     "So 3 − 2 = 1. Write 1."
+    ],
+    "why": "+ makes it more. − makes it less.",
+    "say": [
+     "4 add 1 is 5.",
+     "3 take away 2 is 1."
+    ],
+    "answer": "4 + 1 = 5 and 3 − 2 = 1.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        36,
+        36,
+        "1",
+        "w",
+        26
+       ],
+       [
+        "t",
+        106,
+        36,
+        "2",
+        "w",
+        26
+       ],
+       [
+        "t",
+        176,
+        36,
+        "3",
+        "w",
+        26
+       ],
+       [
+        "t",
+        246,
+        36,
+        "4",
+        "w",
+        26
+       ],
+       [
+        "t",
+        346,
+        36,
+        "5",
+        "w",
+        26
+       ],
+       [
+        "t",
+        218,
+        280,
+        "5",
+        "b",
+        44
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        218,
+        280,
+        "5",
+        "b",
+        44
+       ],
+       [
+        "ring",
+        482,
+        8,
+        56,
+        56,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        218,
+        280,
+        "5",
+        "b",
+        44
+       ],
+       [
+        "t",
+        605,
+        280,
+        "1",
+        "b",
+        44
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Adds and takes away: looks at the sign.",
+   "materials": "5 cubes",
+   "show": [
+    "5",
+    "1"
+   ]
+  }
+ }
+}

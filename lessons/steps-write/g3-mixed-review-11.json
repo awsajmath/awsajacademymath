@@ -1,0 +1,410 @@
+{
+ "wedo-0": {
+  "asks": {"n": 3, "0": "Which hand shows the hour?"},
+  "goal": "We find: the digital time.",
+  "steps": [
+   "The short hand is just past 7. The hour is 7.",
+   "Count in 5s from 12 to the long hand: 25 minutes.",
+   "The digital time is 7:25 a.m."
+  ],
+  "why": "The hour comes first. Then the minutes.",
+  "say": [
+   "Short hand: the hour.",
+   "Long hand: the minutes.",
+   "The time is 7:25 a.m."
+  ],
+  "answer": "The time is 7:25 a.m.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "clock",
+    "times": [
+     "7:25"
+    ],
+    "names": [
+     "25 minutes"
+    ],
+    "shade": [
+     0,
+     25
+    ]
+   },
+   {
+    "k": "clock",
+    "times": [
+     "7:25"
+    ],
+    "names": [
+     "7:25 a.m."
+    ],
+    "shade": [
+     0,
+     25
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 572 − 236.",
+  "steps": [
+   "2 ones is not enough to take 6. Exchange: 12 − 6 = 6.",
+   "6 tens − 3 tens = 3 tens.",
+   "5 hundreds − 2 hundreds = 3 hundreds. The answer is 336."
+  ],
+  "why": "When the top digit is too small, exchange 1 from the next column.",
+  "say": [
+   "Not enough? Exchange.",
+   "Subtract each column.",
+   "The answer is 336."
+  ],
+  "answer": "The answer is 336."
+ },
+ "wedo-2": {
+  "goal": "We find: how many cans there are.",
+  "steps": [
+   "There are 21 in all. There are 3 balls in each can.",
+   "Make equal groups of 3, so divide: 21 ÷ 3.",
+   "7 × 3 = 21, so 21 ÷ 3 = 7. There are 7 cans."
+  ],
+  "why": "We know the total and the size of 1 group. We divide.",
+  "say": [
+   "21 in all.",
+   "Groups of 3, so divide.",
+   "There are 7 cans."
+  ],
+  "answer": "There are 7 cans.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       7,
+       3,
+       "3"
+      ],
+      "top": "21"
+     }
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: where the bar for Tennis stops.",
+  "steps": [
+   "Read the bar for Running: 6.",
+   "3 more, so add: 6 + 3 = 9.",
+   "The bar for Tennis stops at 9."
+  ],
+  "why": "The top of a bar shows the number.",
+  "say": [
+   "Running is 6.",
+   "6 + 3 = 9.",
+   "The bar stops at 9."
+  ],
+  "answer": "The bar stops at 9.",
+  "keep": [
+   {
+    "k": "chart",
+    "cats": [
+     "Football",
+     "Tennis",
+     "Running"
+    ],
+    "vals": [
+     12,
+     null,
+     6
+    ],
+    "max": 14,
+    "step": 2,
+    "read": [
+     2
+    ]
+   },
+   {
+    "k": "chart",
+    "cats": [
+     "Football",
+     "Tennis",
+     "Running"
+    ],
+    "vals": [
+     12,
+     null,
+     6
+    ],
+    "max": 14,
+    "step": 2,
+    "read": [
+     2
+    ]
+   },
+   {
+    "k": "chart",
+    "cats": [
+     "Football",
+     "Tennis",
+     "Running"
+    ],
+    "vals": [
+     12,
+     9,
+     6
+    ],
+    "max": 14,
+    "step": 2,
+    "read": [
+     1
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: where the bar for Blue stops.",
+  "steps": [
+   "Read the bar for Red: 35.",
+   "10 fewer, so subtract: 35 − 10 = 25.",
+   "The bar for Blue stops at 25."
+  ],
+  "why": "The top of a bar shows the number.",
+  "say": [
+   "Red is 35.",
+   "35 − 10 = 25.",
+   "The bar stops at 25."
+  ],
+  "answer": "The bar stops at 25.",
+  "keep": [
+   {
+    "k": "chart",
+    "cats": [
+     "Red",
+     "Blue",
+     "Green"
+    ],
+    "vals": [
+     35,
+     null,
+     20
+    ],
+    "max": 40,
+    "step": 5,
+    "read": [
+     0
+    ]
+   },
+   {
+    "k": "chart",
+    "cats": [
+     "Red",
+     "Blue",
+     "Green"
+    ],
+    "vals": [
+     35,
+     null,
+     20
+    ],
+    "max": 40,
+    "step": 5,
+    "read": [
+     0
+    ]
+   },
+   {
+    "k": "chart",
+    "cats": [
+     "Red",
+     "Blue",
+     "Green"
+    ],
+    "vals": [
+     35,
+     25,
+     20
+    ],
+    "max": 40,
+    "step": 5,
+    "read": [
+     1
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many cards for each friend.",
+  "steps": [
+   "All the cards: 36. Equal groups: 3.",
+   "Share equally, so divide: 36 ÷ 3.",
+   "12 × 3 = 36, so 36 ÷ 3 = 12."
+  ],
+  "why": "To share equally is to divide.",
+  "say": [
+   "Share equally, so divide.",
+   "36 shared into 3 groups.",
+   "12 cards for each friend."
+  ],
+  "answer": "12 cards for each friend.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       3,
+       12,
+       "12"
+      ],
+      "top": "36"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "asks": {"n": 3, "0": "Which hand shows the hour?"},
+  "goal": "We find: the digital time.",
+  "steps": [
+   "The short hand is nearly at 5. The hour is 4.",
+   "Count in 5s from 12 to the long hand: 45 minutes.",
+   "The digital time is 4:45 p.m."
+  ],
+  "why": "The hour comes first. Then the minutes.",
+  "say": [
+   "Short hand: the hour.",
+   "Long hand: the minutes.",
+   "The time is 4:45 p.m."
+  ],
+  "answer": "The time is 4:45 p.m.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "clock",
+    "times": [
+     "4:45"
+    ],
+    "names": [
+     "45 minutes"
+    ],
+    "shade": [
+     0,
+     45
+    ]
+   },
+   {
+    "k": "clock",
+    "times": [
+     "4:45"
+    ],
+    "names": [
+     "4:45 p.m."
+    ],
+    "shade": [
+     0,
+     45
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many bottles are left.",
+  "steps": [
+   "Some go away, so subtract: 438 − 163.",
+   "8 ones − 3 ones = 5 ones.",
+   "3 tens is not enough to take 6. Exchange: 13 − 6 = 7.",
+   "3 hundreds − 1 hundred = 2 hundreds. 275 bottles are left."
+  ],
+  "why": "When the top digit is too small, exchange 1 from the next column.",
+  "say": [
+   "Not enough? Exchange.",
+   "Subtract each column.",
+   "The answer is 275 bottles."
+  ],
+  "answer": "The answer is 275 bottles.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        163,
+        "163",
+        "o"
+       ],
+       [
+        275,
+        "?",
+        "b"
+       ]
+      ],
+      "top": "438"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "438",
+     "163"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__5"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "438",
+     "163"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_75",
+    "ex": {
+     "1": "13",
+     "2": "3"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "438",
+     "163"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "275",
+    "ex": {
+     "1": "13",
+     "2": "3"
+    }
+   }
+  ]
+ }
+}

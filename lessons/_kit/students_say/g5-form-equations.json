@@ -7,7 +7,7 @@
   "910cb06697": "1 fifth means / 1 of 5 *equal parts*. / I divide by 5. | 35 ÷ 5 = [7]. / 1 fifth of 35 / is [7].",
   "d92a94d9ef": "Each cube is *x*. / Each counter is 1. | 2 cubes are [2x]. / 3 counters are [3]. / The expression is [2x + 3].",
   "f51011cc69": "x + x + x / is *3 groups of x*. | x + x + x / = [3x].",
-  "166fc763b9": "I *multiply* / before I add. | 3 × 7 = [21]. / [21] + 2 = [23].",
+  "166fc763b9": "I *multiply* / before I add. | 3 × 7 = [21]. / [21] + 2 = [23]. / 3 × 7 + 2 = [23].",
   "5200daed69": "An *equation* / has an = sign. / Both sides are equal. | 2 cubes and 3 counters / equal 11. / So [2x + 3 = 11].",
   "19c0c84f8f": "Each cube is *x*. / Each counter is 1. | 2 cubes and 3 counters / equal 11. / So [2x + 3 = 11].",
   "ee28ea57bb": "a + a + a / is *3a*. | 3 equal parts make 21. / So [3a = 21].",
@@ -27,6 +27,8 @@
   "01151b61af": "Each pen costs *p*. / 5 pens cost [5p]. | 5 pens and a ruler / cost 18 in all. / So [5p + 3 = 18].",
   "1033f2face": "The parts change places. / The *whole stays* the same. | 2n + 3 / = [3] + 2n. / Badr is [right].",
   "63b35b9a3d": "I see [3] cubes / and [2] counters. | The *equation* is / 3x + 2 = 17.",
-  "6e2d0d3c95": "I read the story / *in order*. | Start with m. Take away [8]. / It is equal to [15]."
+  "6e2d0d3c95": "I read the story / *in order*. | Start with m. Take away [8]. / It is equal to [15].",
+  "54c8c8c92d": "Each cube is *x*. / 3 cubes are 3x. | 3 cubes equal 18. / So [3x = 18].",
+  "90f053135b": "All the parts together make 25. | [2]x + [5] = 25"
  }
 }

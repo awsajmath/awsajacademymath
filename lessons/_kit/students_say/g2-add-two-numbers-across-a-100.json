@@ -1,8 +1,8 @@
 {
  "slug": "g2-add-two-numbers-across-a-100",
  "scripts": {
+  "7d1e691271": "6 is 4 and 2. / Take 4 / to *get to 10*. | 14 − 4 = 10. / 10 − 2 = [8]. / 14 − 6 = [8].",
   "6b9345d6be": "I add *tens* like ones. / 9 + 4 = [13]. | 9 tens + 4 tens / = [13] tens. / 90 + 40 = [130].",
-  "6c3e1bd2f9": "*Multiply* is equal groups. / 5 groups of 6 / is 6 groups of 5. | 5, 10, 15, 20, 25, [30]. / 5 × 6 = [30].",
   "e6ee576788": "A *vertex* is a corner. / I touch each corner once. | A triangle has / [3] vertices.",
   "15350d85db": "I start with the *greatest* coin / and count on. | 25, [35], [40]. / The total is [40] dh.",
   "703bedde53": "I add *tens* like ones. / 7 + 6 = [13]. | 7 tens + 6 tens / = [13] tens.",
@@ -31,6 +31,9 @@
   "855cae4319": "5 + 6 = [11]: I exchange. / 4 + 5 + 1 = [10]: / I *exchange again*. | 245 + 356 = [601]. / It is [false].",
   "dccbb95db5": "4 tens + 7 tens / = 11 tens. / I *add the new hundred*. | 3 + 2 + 1 = [6]. / 348 + 271 = [619], not 519. / I circle [No].",
   "ad575ff8b9": "I work back / from the answer. / 13 tens: I *exchange*. | 3 + [6] = 9. / [4] + 9 = 13. / 543 + 296 = 839.",
-  "e99142ff53": "8 + 6 = 14: I exchange. / 5 + 7 + 1 = 13: / I *exchange again*. | 458 + 376 = [834]. / I made [2] exchanges."
+  "e99142ff53": "8 + 6 = 14: I exchange. / 5 + 7 + 1 = 13: / I *exchange again*. | 458 + 376 = [834]. / I made [2] exchanges.",
+  "4ba705254f": "5 tens + 6 tens / = 11 tens. / I *exchange* 10 tens for 1 hundred. | 254 + 162 = [416].",
+  "99c62da7af": "6 tens / and 5 tens make 11 tens. | [362] + [254] = [616]",
+  "d70829d684": "Look at the tens digits. | [152] + [264] = [416]"
  }
 }

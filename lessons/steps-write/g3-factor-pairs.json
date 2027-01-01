@@ -1,5 +1,6 @@
 {
  "ido-0": {
+  "asks": {"n": 4, "1": "How many rows of how many are in the next array?"},
   "goal": "We find: the factors of 6, using the arrays.",
   "steps": [
    "Look at the first array: 1 row of 6. 1 × 6 = 6.",
@@ -25,7 +26,7 @@
    "5 does not work. 6 is in a pair already. Stop.",
    "So the pairs are 1 × 24, 2 × 12, 3 × 8 and 4 × 6."
   ],
-  "why": "5 rows of 24 leave 4 over, so 5 is not a factor. Then the pairs repeat.",
+  "why": "5 rows of 4 make 20, and 4 are left over, so 5 is not a factor. Then the pairs repeat.",
   "say": [
    "I try 1, 2, 3 in order.",
    "I stop when a pair repeats.",
@@ -36,44 +37,27 @@
   "makePics": [-1, {"k": "arr", "r": 1, "c": 24}, -1, [{"k": "arr", "r": 3, "c": 8}, {"k": "arr", "r": 4, "c": 6}], [{"k": "arr", "r": 4, "c": 6}, {"k": "arr", "r": 6, "c": 4}]]
  },
  "ido-2": {
-  "goal": "We find: how many factor pairs and factors 18 has.",
+  "asks": {"n": 5, "1": "Which number does the arc from 2 join?"},
+  "goal": "We find: the missing numbers in 2 × ? = 18 and ? ÷ 6 = 3.",
   "steps": [
-   "Each arc joins a factor pair.",
-   "The arcs join 1 and 18, 2 and 9, 3 and 6.",
-   "Count the arcs.",
-   "Count the numbers on the rainbow.",
-   "So 18 has 3 factor pairs and 6 factors."
+   "2 × ? = 18. Find 2 on the rainbow.",
+   "Follow the arc from 2. It joins 9.",
+   "? ÷ 6 = 3. Multiply to go back: 3 × 6.",
+   "3 rows of 6 make 18.",
+   "So 2 × 9 = 18 and 18 ÷ 6 = 3."
   ],
-  "why": "Each pair has 2 numbers. 3 pairs give 6 factors: 1, 2, 3, 6, 9, 18.",
+  "why": "Multiply undoes divide: 3 × 6 = 18, so 18 ÷ 6 = 3.",
   "say": [
-   "Each arc joins a factor pair.",
-   "1 and 18. 2 and 9.",
-   "3 and 6.",
-   "3 pairs, 6 factors."
+   "2 and 9 make 18.",
+   "3 × 6 = 18.",
+   "So 18 ÷ 6 = 3."
   ],
-  "answer": "18 has 3 factor pairs and 6 factors.",
-  "pic": {
-   "fp": "6jnkym",
-   "make": [
-    ["Take 18 counters. Put them in 1 row of 18.", {"k": "arr", "r": 1, "c": 18, "as": "dot"}],
-    ["Make 2 equal rows with the 18 counters. How many are in each row?", {"k": "arr", "r": 2, "c": 9, "as": "dot", "top": "?"}],
-    ["There are 9 in each row. 2 and 9 are factors of 18.", {"k": "arr", "r": 2, "c": 9, "as": "dot", "top": "9"}],
-    ["Now make 3 equal rows. How many are in each row?", {"k": "arr", "r": 3, "c": 6, "as": "dot", "top": "?"}],
-    ["There are 6 in each row. 3 and 6 are factors of 18.", {"k": "arr", "r": 3, "c": 6, "as": "dot", "top": "6"}],
-    ["Try 4 equal groups. How many counters are left over?", {"k": "grp", "n": 4, "each": 4, "left": 2, "names": "group"}],
-    ["2 counters are left over. 4 is not a factor of 18.", {"k": "grp", "n": 4, "each": 4, "left": 2, "names": "group"}]
-   ],
-   "see": [
-    ["Look at the biggest arc. It joins 1 and 18. 1 × 18 = ?", [{"k": "own", "marks": [["ring", 17, 137, 38, 36], ["ring", 337, 137, 38, 36]]}, {"k": "eq", "rows": ["1 × 18 = ?"]}]],
-    ["1 × 18 = 18. 1 and 18 are a factor pair.", [{"k": "own", "marks": [["ring", 17, 137, 38, 36], ["ring", 337, 137, 38, 36]]}, {"k": "eq", "rows": ["1 × 18 = 18"]}]],
-    ["The next arc joins 2 and 9. 2 rows of 9 make 18.", [{"k": "own", "marks": [["ring", 81, 137, 38, 36], ["ring", 273, 137, 38, 36]], "h": 170}, {"k": "arr", "r": 2, "c": 9, "as": "sq", "side": "2", "top": "9"}]],
-    ["The smallest arc joins 3 and 6. 3 rows of 6 make 18.", [{"k": "own", "marks": [["ring", 145, 137, 38, 36], ["ring", 209, 137, 38, 36]], "h": 170}, {"k": "arr", "r": 3, "c": 6, "as": "sq", "side": "3", "top": "6"}]],
-    ["So count the arcs. This is the number of factor pairs. Then count the numbers under the arcs.", [{"k": "own"}, {"k": "eq", "rows": ["Factor pairs: ?", "Factors: ?"]}]]
-   ]
-  },
-  "fill": ["3", "6"]
+  "answer": "2 × 9 = 18 and 18 ÷ 6 = 3.",
+  "keep": [[{"k": "open", "stops": ["1", "2", "3", "6", "9", "18"], "jumps": [[0, 5], [1, 4], [2, 3]]}, {"k": "gk", "p": [["eq", "2 × [?] = 18", 36]]}], [{"k": "open", "stops": ["1", "2", "3", "6", "9", "18"], "jumps": [[1, 4]]}, {"k": "gk", "p": [["eq", "2 × [?] = 18", 36]]}], [{"k": "open", "stops": ["1", "2", "3", "6", "9", "18"], "jumps": [[2, 3]]}, {"k": "gk", "p": [["eq", "[?] ÷ 6 = 3", 36], ["eq", "3 × 6 = [?]", 36]]}], [{"k": "arr", "r": 3, "c": 6, "as": "dot", "side": "3", "top": "6"}, {"k": "gk", "p": [["eq", "3 × 6 = [?]", 36]]}], {"k": "gk", "p": [["eq", "2 × {b:9} = 18", 48], ["eq", "{b:18} ÷ 6 = 3", 48]]}],
+  "pic": {"make": [["Take 18 counters. Make 2 equal rows. How many are in each row?", {"k": "arr", "r": 2, "c": 9, "as": "dot", "side": "2", "top": "?"}], ["There are 9 in each row. 2 and 9 are a factor pair.", {"k": "arr", "r": 2, "c": 9, "as": "dot", "side": "2", "top": "9"}], ["Look at ? ÷ 6 = 3. The first number makes 3 rows of 6. Make 3 rows of 6.", [{"k": "arr", "r": 3, "c": 6, "as": "dot", "side": "3", "top": "6"}, {"k": "gk", "p": [["eq", "[?] ÷ 6 = 3", 36]]}]], ["Count all the counters. How many are there?", [{"k": "arr", "r": 3, "c": 6, "as": "dot", "side": "3", "top": "6"}, {"k": "gk", "p": [["eq", "3 × 6 = [?]", 36]]}]]], "see": [["Look at 2 × ? = 18. Find 2 on the factor rainbow.", [{"k": "open", "stops": ["1", "2", "3", "6", "9", "18"], "jumps": [[0, 5], [1, 4], [2, 3]]}, {"k": "gk", "p": [["eq", "2 × [?] = 18", 36]]}]], ["Follow the arc from 2. Which number does it join?", [{"k": "open", "stops": ["1", "2", "3", "6", "9", "18"], "jumps": [[1, 4]]}, {"k": "gk", "p": [["eq", "2 × [?] = 18", 36]]}]], ["Look at ? ÷ 6 = 3. Find the arc that joins 3 and 6.", [{"k": "open", "stops": ["1", "2", "3", "6", "9", "18"], "jumps": [[2, 3]]}, {"k": "gk", "p": [["eq", "[?] ÷ 6 = 3", 36]]}]], ["So multiply 3 and 6 to find the first number. Then write the 2 missing numbers.", [{"k": "open", "stops": ["1", "2", "3", "6", "9", "18"], "jumps": [[2, 3]]}, {"k": "gk", "p": [["eq", "3 × 6 = [?]", 36]]}]]]}
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "What multiplication do 2 rows of 5 show?"},
   "goal": "We find: the factor pairs of 10.",
   "steps": [
    "Read the first array: 1 row of 10.",
@@ -91,6 +75,7 @@
   "answer": "The factor pairs of 10 are 1 × 10 and 2 × 5."
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "Try 3 and then 4. Which one is a factor of 28?"},
   "goal": "We find: the missing factors in the rainbow for 28.",
   "steps": [
    "1 and 28 are given. Go in order from 2.",
@@ -108,6 +93,7 @@
   "answer": "The factors of 28 are 1, 2, 4, 7, 14 and 28."
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "Make rows of 3 from 20. Are any left over?"},
   "goal": "We decide: is 3 a factor of 20?",
   "steps": [
    "A factor leaves none over.",
@@ -125,6 +111,7 @@
   "keep": [-1, 0, {"k": "gk", "p": [["nl", 0, 21, 1, {"j": [[0, 3, "", 1], [3, 6, "", 1], [6, 9, "", 1], [9, 12, "", 1], [12, 15, "", 1], [15, 18, "", 1], [18, 21, "", 1]], "l": 3, "m": {"20": "r"}}]]}, {"k": "gk", "p": [["cu", [[18, "b"], [2, "r"]], {"per": 3}], ["t", "6 rows of 3 is 18. 2 left over.", "r"]]}, {"k": "gk", "p": [["opt", [["True", "dim"], ["False", "now"]]], ["eq", "20 = 6 × 3 + {r:2}"], ["t", "2 left over: 3 is not a factor of 20"]]}]
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "Is 2 and a half a whole number?"},
   "goal": "We decide: is 2 and a half a factor of 5?",
   "steps": [
    "Factors are whole numbers.",
@@ -141,6 +128,7 @@
   "keep": [0, 1, [{"k": "line", "lo": 0, "hi": 5, "step": 1, "lab": 1, "pts": [[2.5, "2 1/2", "r"]]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}]]}]]
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "What do 3 rows of 4 make?"},
   "goal": "We find: a factor pair of 12 from the array.",
   "steps": [
    "Count the rows: 3.",
@@ -194,6 +182,7 @@
   "keep": [{"k": "gk", "p": [["nl", 0, 18, 1, {"l": 3, "m": {"18": "b"}}], ["eq", "3 × [?] = 18"]]}, 0, {"k": "gk", "p": [["nl", 0, 18, 1, {"j": [[0, 3, "1", 1], [3, 6, "2", 1], [6, 9, "3", 1], [9, 12, "4", 1], [12, 15, "5", 1], [15, 18, "?", 1]], "l": 3, "m": {"18": "b"}}], ["eq", "3 × [?] = 18"]]}, {"k": "gk", "p": [["nl", 0, 18, 1, {"j": [[0, 3, "1", 0], [3, 6, "2", 0], [6, 9, "3", 0], [9, 12, "4", 0], [12, 15, "5", 0], [15, 18, "6", 0]], "l": 3, "m": {"18": "b"}}], ["eq", "3 × {r:6} = 18"]]}]
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Which multiplication helps us find □ ÷ 7 = 10?"},
   "goal": "We find: the missing numbers in ☐ ÷ 7 = 10 and ☐ ÷ 9 = 5.",
   "steps": [
    "Multiply undoes divide.",
@@ -210,6 +199,7 @@
   "answer": "The missing numbers are 70 and 45."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Try 2 and then 3. Which one is a factor of 15?"},
   "goal": "We find: all the factor pairs of 15.",
   "steps": [
    "Go in order. Start at 1: 1 × 15 = 15.",
@@ -226,6 +216,7 @@
   "answer": "The factor pairs of 15 are 1 × 15 and 3 × 5."
  },
  "youdo-5": {
+  "asks": {"n": 5, "1": "How many factor pairs does 16 have?"},
   "goal": "We decide: which has the most factor pairs, 14, 16 or 21?",
   "steps": [
    "Pairs of 14: 1 × 14 and 2 × 7. That is 2.",
@@ -250,7 +241,7 @@
    "Try 2 rows: 2 × 18 = 36.",
    "Try 3 rows: 3 × 12 = 36.",
    "Try 4 rows: 4 × 9 = 36.",
-   "So 2 rows of 18, 3 rows of 12 and 4 rows of 9 work."
+   "So 2 rows of 18, 3 rows of 12 and 4 rows of 9 work. There are other ways too."
   ],
   "why": "Each way uses all 36 children with none left over. 1 × 36 and 6 × 6 work too.",
   "say": [
@@ -263,6 +254,7 @@
   "keep": [4, {"k": "gk", "p": [["arr", 2, 18], ["eq", "2 × {b:18} = 36", 36]]}, {"k": "gk", "p": [["arr", 3, 12], ["eq", "3 × {b:12} = 36", 36]]}, {"k": "gk", "p": [["arr", 4, 9], ["eq", "4 × {b:9} = 36", 36]]}, {"k": "gk", "p": [["row", ["arr", 2, 18], ["eq", "2 × {b:18}", 40], {"gap": 40}], ["row", ["arr", 3, 12], ["eq", "3 × {b:12}", 40], {"gap": 40}], ["row", ["arr", 4, 9], ["eq", "4 × {b:9}", 40], {"gap": 40}]]}]
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "How many jumps of 5 get to 35?"},
   "goal": "We find: the missing numbers in 5 × ☐ = 35 and ☐ ÷ 4 = 8.",
   "steps": [
    "5 × ☐ = 35: count in 5s to 35.",
@@ -281,6 +273,7 @@
   "keep": [{"k": "line", "lo": 0, "hi": 35, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30, 35], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"], [30, 35, "5"]]}, {"k": "line", "lo": 0, "hi": 35, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30, 35], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"], [30, 35, "5"], [0, 5, "1", "b"], [5, 10, "2", "b"], [10, 15, "3", "b"], [15, 20, "4", "b"], [20, 25, "5", "b"], [25, 30, "6", "b"], [30, 35, "7", "b"]]}, {"k": "arr", "r": 8, "c": 4, "as": "dot", "top": "8 rows of 4"}, {"k": "eq", "rows": ["5 × 7 = 35", "32 ÷ 4 = 8"]}]
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "Which number works after 2?"},
   "goal": "We find: the factor pairs of 20 for the rainbow.",
   "steps": [
    "Go in order. Start at 1: 1 × 20 = 20.",
@@ -300,6 +293,7 @@
   "keep": [[{"k": "own", "marks": [["ring", 12, 130, 34, 46], ["ring", 260, 130, 40, 46]], "h": 300}, {"k": "gk", "p": [["eq", "1 × 20 = 20", 36]]}], [{"k": "own", "marks": [["t", 79, 152, "2", "b", 48], ["t", 229, 152, "10", "b", 48], ["ring", 57, 126, 44, 52], ["ring", 207, 126, 44, 52]], "h": 300}, {"k": "gk", "p": [["eq", "2 × 10 = 20", 36]]}], [{"k": "own", "marks": [["t", 79, 152, "2", "b", 48], ["t", 229, 152, "10", "b", 48], ["t", 129, 152, "4", "b", 48], ["t", 179, 152, "5", "b", 48], ["ring", 107, 126, 44, 52], ["ring", 157, 126, 44, 52]], "h": 300}, {"k": "gk", "p": [["eq", "4 × 5 = 20", 36]]}], [{"k": "own", "marks": [["t", 79, 152, "2", "b", 48], ["t", 229, 152, "10", "b", 48], ["t", 129, 152, "4", "b", 48], ["t", 179, 152, "5", "b", 48], ["ring", 157, 126, 44, 52]], "h": 300}, {"k": "gk", "p": [["eq", "5 × 4 = 20", 36]]}], [{"k": "own", "marks": [["t", 79, 152, "2", "b", 48], ["t", 229, 152, "10", "b", 48], ["t", 129, 152, "4", "b", 48], ["t", 179, 152, "5", "b", 48]], "h": 300}, {"k": "gk", "p": [["eq", "1 × 20,  2 × 10,  4 × 5", 36]]}]]
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "How many factor pairs does 7 have?"},
   "boxes": ["1 × 6, 2 × 3", "1 × 7"],
   "goal": "We decide: is Ali right that a greater number has more factor pairs?",
   "steps": [
@@ -318,21 +312,21 @@
   "keep": [0, 1, {"k": "gk", "p": [["cu", [[7, "b"]]], ["cu", [[6, "r"]]], ["eq", "7 > 6", 36]]}, {"k": "gk", "p": [["tbl", [["Number", "Factor pairs", "How many"], ["6", "1 × 6, 2 × 3", "2"], ["7", "1 × 7", "1"]], {"hl": [[1, 2], [2, 2]]}], ["eq", "7 > 6, but {b:1 pair} < {b:2 pairs}", 30]]}]
  },
  "warm-1": {
-  "goal": "We decide: is 2 fifths, 3 fifths or 2 thirds shaded?",
+  "goal": "We find: 7 × 4 = ?",
   "steps": [
-   "Count all the equal parts: 5. That is the denominator.",
-   "Count the shaded parts: 2. That is the numerator.",
-   "So 2/5 is shaded. Circle 2 fifths."
+   "Count in 4s, 7 times: 4, 8, 12, 16, 20, 24, 28.",
+   "That is 7 jumps.",
+   "So 7 × 4 = 28."
   ],
-  "why": "2 of the 5 equal parts are shaded, so it is 2/5, not thirds.",
+  "why": "7 jumps of 4 land on 28.",
   "say": [
-   "5 equal parts: the denominator.",
-   "2 shaded: the numerator.",
-   "It is 2 fifths."
+   "Count in 4s, 7 times.",
+   "7 × 4 = 28."
   ],
-  "answer": "2/5 (2 fifths) is shaded."
+  "answer": "7 × 4 = 28."
  },
  "warm-3": {
+  "asks": {"n": 8, "3": "There are no tens. What do we write in the tens?"},
   "goal": "We find: the number for 3 hundreds, 0 tens, 6 ones.",
   "steps": [
    "Hundreds: 3. Tens: 0. Ones: 6.",
@@ -394,6 +388,7 @@
   "answer": "2 × 5 = 10."
  },
  "warm-2": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15.",
@@ -446,6 +441,7 @@
   "pic": {"first": true, "make": [["Take 14 counters. Make 1 row.", {"k": "arr", "r": 1, "c": 14}], ["Make 2 equal rows. How many are in each row?", {"k": "arr", "r": 2, "c": 7, "top": "?"}], ["Make rows of 3. Is the last row full?", {"k": "arr", "r": 5, "c": 3, "on": 14, "top": "rows of 3"}], ["Make rows of 5. Is the last row full?", {"k": "arr", "r": 3, "c": 5, "on": 14, "top": "rows of 5"}]], "see": [["Draw 14 dots in 1 row. 1 and 14 are factors.", {"k": "arr", "r": 1, "c": 14, "top": "14"}], ["Draw 14 dots in 2 rows. How many are in each row?", {"k": "arr", "r": 2, "c": 7, "top": "?"}], ["Try rows of 3. Is the last row full?", {"k": "arr", "r": 5, "c": 3, "on": 14, "top": "rows of 3"}], ["Try rows of 5. Is the last row full?", {"k": "arr", "r": 3, "c": 5, "on": 14, "top": "rows of 5"}]], "write": [{"k": "arr", "r": 1, "c": 14, "top": "1 × 14"}, {"k": "arr", "r": 2, "c": 7, "top": "2 × 7"}, {"k": "arr", "r": 5, "c": 3, "on": 14, "top": "rows of 3"}, {"k": "arr", "r": 3, "c": 5, "on": 14, "top": "rows of 5"}, {"k": "arr", "r": 7, "c": 2, "top": "7 × 2"}, {"k": "eq", "rows": ["1 × 14 = 14", "2 × 7 = 14"]}]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Try 4, 5 and 6. Do they work? When do we stop?"},
   "goal": "We find: all the factor pairs of 21.",
   "steps": [
    "Go in order. Start at 1: 1 × 21 = 21.",
@@ -460,5 +456,24 @@
    "21 has 2 factor pairs."
   ],
   "answer": "The factor pairs of 21 are 1 × 21 and 3 × 7."
+ },
+ "youdo-10": {
+  "goal": "We find: 2 numbers that have exactly 2 factor pairs.",
+  "steps": [
+   "Try 10.",
+   "1 × 10 = 10 and 2 × 5 = 10.",
+   "3 and 4 are not factors of 10.",
+   "So 10 has exactly 2 factor pairs. There are other ways too."
+  ],
+  "why": "Going in order finds every factor pair.",
+  "say": [
+   "Every number has",
+   "the pair 1 × itself.",
+   "Find 1 more pair.",
+   "10: 1 × 10",
+   "and 2 × 5"
+  ],
+  "answer": "10: 1 × 10 and 2 × 5 · 15: 1 × 15 and 3 × 5. Also 4, 6, 8, 9, 14, 21 and more.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["10: ? × 10 and ? × ?"]}]], "write": [{"k": "eq", "rows": ["10: ? × 10 and ? × ?"]}, {"k": "eq", "rows": ["10: 1 × 10 and 2 × 5"]}, {"k": "eq", "rows": ["10: 1 × 10 and 2 × 5"]}, {"k": "eq", "rows": ["10: 1 × 10 and 2 × 5", "15: 1 × 15 and 3 × 5"]}]}
  }
 }

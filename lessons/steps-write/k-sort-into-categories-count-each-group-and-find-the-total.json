@@ -1,20 +1,23 @@
 {
  "warm-0": {
-  "goal": "We find: 3 + 2 = ?",
+  "asks": {"n": 4, "2": "What is the last number we say?"},
+  "goal": "We find: how many birds?",
   "steps": [
-   "Count the red counters: 3.",
-   "Keep counting the blue: 4, 5.",
-   "So 3 + 2 = 5."
+   "Touch each bird once.",
+   "Say one number for each bird.",
+   "The last number we say is 6.",
+   "So there are 6 birds."
   ],
-  "why": "3 and 2 more make 5.",
+  "why": "We said 6 for the last bird, so there are 6.",
   "say": [
-   "3 and 2 more.",
-   "I count them all.",
-   "3 + 2 = 5."
+   "I touch each bird once.",
+   "The last number is how many.",
+   "There are 6 birds."
   ],
-  "answer": "3 + 2 = 5."
+  "answer": "There are 6 birds."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "What numbers do we say?"},
   "goal": "We find: how many bears?",
   "steps": [
    "Touch each bear once.",
@@ -30,6 +33,7 @@
   "answer": "There are 6 bears."
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "How do we count on from 3?"},
   "goal": "We find: how many in each group, and the total.",
   "steps": [
    "Count the apples: 1, 2, 3.",
@@ -46,6 +50,7 @@
   "answer": "There are 3 apples and 2 cars. The total is 5."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "How do we count on from 4?"},
   "goal": "We find: how many in each group, and the total.",
   "steps": [
    "Count the red balls: 1, 2, 3, 4.",
@@ -62,6 +67,7 @@
   "answer": "There are 4 red balls and 3 blue balls. The total is 7."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How do we count on from 5?"},
   "goal": "We find: how many in each group, and the total.",
   "steps": [
    "Count the yellow stars: 1, 2, 3, 4, 5.",
@@ -78,6 +84,7 @@
   "answer": "There are 5 yellow stars and 3 red stars. The total is 8."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "How many are 6 cookies and 4 balls?"},
   "goal": "We find: how many in each group, and the total.",
   "steps": [
    "Count the cookies: 1, 2, 3, 4, 5, 6.",
@@ -94,6 +101,7 @@
   "answer": "There are 6 cookies and 4 balls. The total is 10."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "How many are 3 apples and 2 balls?"},
   "goal": "We find: how many in each group, and the total.",
   "steps": [
    "Count the apples: 1, 2, 3.",
@@ -110,6 +118,7 @@
   "answer": "There are 3 apples and 2 balls. The total is 5."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "How many are 4 frogs and 2 birds?"},
   "goal": "We find: how many in each group, and the total.",
   "steps": [
    "Count the frogs: 1, 2, 3, 4.",
@@ -126,24 +135,26 @@
   "answer": "There are 4 frogs and 2 birds. The total is 6."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "How many are there in all?"},
   "goal": "We find: how many in each group, and the total.",
   "steps": [
-   "Count the balls: 1, 2, 3, 4.",
+   "Count the balls: 1, 2, 3, 4, 5, 6.",
    "Count the bears: 1, 2, 3.",
-   "Now count all. The balls are 4. Keep counting the bears: 5, 6, 7.",
-   "So there are 4 balls and 3 bears. The total is 7."
+   "Now count all. The balls are 6. Count the bears: 7, 8, 9.",
+   "So there are 6 balls and 3 bears. The total is 9."
   ],
-  "why": "4 and 3 make 7.",
+  "why": "6 and 3 make 9.",
   "say": [
    "Count each group.",
    "Then count all.",
-   "The total is 7."
+   "The total is 9."
   ],
-  "answer": "There are 4 balls and 3 bears. The total is 7.",
-  "note": "The Exit key is empty; the answer is worked out from the guide.",
-  "keep": [{"k": "own", "marks": [["t", 105, 46.4, "1", "w", 26], ["t", 164.4, 46.2, "2", "w", 26], ["t", 217.3, 41.7, "3", "w", 26], ["t", 106, 98.1, "4", "w", 26], ["t", 426, 71, "4", "b", 28]]}, {"k": "own", "marks": [["t", 43.2, 44.3, "1", "w", 28], ["t", 46.4, 103.3, "2", "w", 28], ["t", 161.7, 99.3, "3", "w", 28], ["t", 426, 71, "4", "b", 28], ["t", 426, 125, "3", "b", 28]]}, {"k": "own", "marks": [["t", 105, 46.4, "1", "w", 26], ["t", 164.4, 46.2, "2", "w", 26], ["t", 217.3, 41.7, "3", "w", 26], ["t", 106, 98.1, "4", "w", 26], ["t", 43.2, 44.3, "5", "w", 28], ["t", 46.4, 103.3, "6", "w", 28], ["t", 161.7, 99.3, "?", "w", 28], ["t", 426, 71, "4", "b", 28], ["t", 426, 125, "3", "b", 28], ["t", 426, 179, "?", "b", 28]]}, {"k": "own", "marks": [["t", 105, 46.4, "1", "w", 26], ["t", 164.4, 46.2, "2", "w", 26], ["t", 217.3, 41.7, "3", "w", 26], ["t", 106, 98.1, "4", "w", 26], ["t", 43.2, 44.3, "5", "w", 28], ["t", 46.4, 103.3, "6", "w", 28], ["t", 161.7, 99.3, "7", "w", 28], ["t", 426, 71, "4", "b", 28], ["t", 426, 125, "3", "b", 28], ["t", 426, 179, "7", "b", 28]]}]
+  "answer": "There are 6 balls and 3 bears. The total is 9.",
+  "keep": [{"k": "own", "marks": [["t", 39.4, 48.4, "1", "w", 26], ["t", 100.7, 49.0, "2", "w", 26], ["t", 37.1, 111.4, "3", "w", 26], ["t", 167.0, 107.7, "4", "w", 26], ["t", 103.4, 164.5, "5", "w", 26], ["t", 163.3, 171.7, "6", "w", 26], ["t", 366, 71, "6", "b", 28]]}, {"k": "own", "marks": [["t", 163.3, 45.7, "1", "w", 28], ["t", 99.6, 107.3, "2", "w", 28], ["t", 45.4, 169.8, "3", "w", 28], ["t", 366, 71, "6", "b", 28], ["t", 366, 125, "3", "b", 28]]}, {"k": "own", "marks": [["t", 39.4, 48.4, "1", "w", 26], ["t", 100.7, 49.0, "2", "w", 26], ["t", 37.1, 111.4, "3", "w", 26], ["t", 167.0, 107.7, "4", "w", 26], ["t", 103.4, 164.5, "5", "w", 26], ["t", 163.3, 171.7, "6", "w", 26], ["t", 163.3, 45.7, "7", "w", 28], ["t", 99.6, 107.3, "8", "w", 28], ["t", 45.4, 169.8, "?", "w", 28], ["t", 366, 71, "6", "b", 28], ["t", 366, 125, "3", "b", 28], ["t", 366, 179, "?", "b", 28]]}, {"k": "own", "marks": [["t", 39.4, 48.4, "1", "w", 26], ["t", 100.7, 49.0, "2", "w", 26], ["t", 37.1, 111.4, "3", "w", 26], ["t", 167.0, 107.7, "4", "w", 26], ["t", 103.4, 164.5, "5", "w", 26], ["t", 163.3, 171.7, "6", "w", 26], ["t", 163.3, 45.7, "7", "w", 28], ["t", 99.6, 107.3, "8", "w", 28], ["t", 45.4, 169.8, "9", "w", 28], ["t", 366, 71, "6", "b", 28], ["t", 366, 125, "3", "b", 28], ["t", 366, 179, "9", "b", 28]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "How many are there in all 3 groups?"},
   "goal": "We find: how many in each group, and the total.",
   "steps": [
    "Count the bears: 1, 2, 3.",
@@ -161,6 +172,7 @@
   "answer": "There are 3 bears, 4 balls and 2 cars. The total is 9."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How many are 7 cookies and 5 stars?"},
   "goal": "We find: how many in each group, and the total.",
   "steps": [
    "Count the cookies: 1, 2, 3, 4, 5, 6, 7.",
@@ -177,6 +189,7 @@
   "answer": "There are 7 cookies and 5 stars. The total is 12."
  },
  "youdo-8": {
+  "asks": {"n": 5, "3": "How many pieces of fruit in all?"},
   "goal": "We find: how many in each group, and the total.",
   "steps": [
    "Count the apples: 1, 2, 3, 4, 5.",
@@ -194,6 +207,7 @@
   "answer": "There are 5 apples, 4 pears and 3 oranges. The total is 12."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "How many are 5 frogs and 3 cats?"},
   "goal": "We find: how many in each group, and the total.",
   "steps": [
    "Count the frogs: 1, 2, 3, 4, 5.",
@@ -280,6 +294,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Which is fewer: 4 or 6?"},
   "goal": "We find: the group with fewer.",
   "steps": [
    "Count the cars: 1, 2, 3, 4.",
@@ -313,6 +328,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which is more: 5 or 7?"},
   "goal": "We find: the group with more.",
   "steps": [
    "Count the balloons: 1, 2, 3, 4, 5.",
@@ -346,6 +362,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "Which thing is not an apple?"},
   "goal": "We find: the one in the wrong group.",
   "steps": [
    "This hoop is for apples.",
@@ -378,6 +395,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "Which animal is not a cat?"},
   "goal": "We find: the one in the wrong group.",
   "steps": [
    "Say the name of each one in each hoop.",
@@ -425,6 +443,7 @@
   "answer": "10 and 6 more is 16."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "How do we count on from 3?"},
   "goal": "We find: how many balls in all, 3 balls and 2 balls.",
   "steps": [
    "The parts are 3 balls and 2 balls.",
@@ -490,6 +509,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Which one is different?"},
   "goal": "We find: the one that is not an apple.",
   "steps": [
    "The first one is an apple.",
@@ -520,6 +540,7 @@
   }
  },
  "youdo-9": {
+  "asks": {"n": 4, "3": "Which thing is not a ball?"},
   "goal": "We find: the one in the wrong group.",
   "steps": [
    "This hoop is for balls.",
@@ -535,5 +556,43 @@
   ],
   "answer": "Circle the apple in the balls hoop.",
   "pic": {"fp": "1lilzzz", "make": [["Make 2 hoops of real things like this.", {"k": "own", "crop": [0, 0, 456, 215]}], ["Pick up this one. Is it a ball?", {"k": "own", "crop": [0, 0, 456, 215], "marks": [["ring", 271, 56, 44, 46], ["t", 293, 115, "?", "b", 30]]}], ["Yes. It is a ball. It stays.", {"k": "own", "crop": [0, 0, 456, 215], "marks": [["ring", 271, 56, 44, 46], ["t", 293, 115, "ball", "k", 24]]}], ["Pick up the others here. Is each one a ball?", {"k": "own", "crop": [0, 0, 456, 215], "marks": [["ring", 323, 56, 44, 46], ["ring", 375, 56, 44, 46], ["ring", 323, 108, 44, 46], ["t", 345, 198, "?", "b", 30]]}]], "see": [["Read the name on each hoop.", {"k": "own", "crop": [0, 0, 456, 215], "marks": [["ring", 76, 2, 70, 35], ["ring", 306, 2, 78, 35]]}], ["Look in this hoop. Is each one a cat?", {"k": "own", "crop": [0, 0, 456, 215], "marks": [["path", "M8,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0", "y"], ["t", 111, 198, "?", "b", 30]]}], ["Yes. Each one is a cat.", {"k": "own", "crop": [0, 0, 456, 215], "marks": [["path", "M8,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0", "y"], ["t", 111, 198, "yes", "k", 26]]}], ["Look in this hoop. Is each one a ball?", {"k": "own", "crop": [0, 0, 456, 215], "marks": [["path", "M242,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0", "y"], ["t", 111, 198, "yes", "k", 26], ["t", 345, 198, "?", "b", 30]]}], ["So circle the one that is not a ball.", {"k": "own"}]], "first": true, "write": [{"k": "own", "crop": [0, 0, 456, 215], "marks": [["path", "M242,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0", "y"]]}, {"k": "own", "crop": [0, 0, 456, 215], "marks": [["path", "M242,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0", "y"], ["t", 345, 198, "?", "b", 30]]}, {"k": "own", "crop": [0, 0, 456, 215], "marks": [["path", "M242,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0", "y"], ["t", 345, 198, "?", "b", 30]]}, {"k": "own", "crop": [0, 0, 456, 215], "marks": [["ring", 323, 56, 44, 46, "b"]]}]}
+ },
+ "youdo-10": {
+  "asks": {"n": 4, "2": "How many balls did you draw?"},
+  "goal": "We find: how many apples and balls make 8 in all.",
+  "steps": [
+   "Draw 5 apples.",
+   "Draw balls. Count on: 6, 7, 8.",
+   "That is 3 balls.",
+   "So 5 apples and 3 balls is a total of 8."
+  ],
+  "why": "The 2 groups together make the total.",
+  "say": [
+   "Draw the apples.",
+   "Draw balls until there are 8.",
+   "apples 5 · balls 3 · total 8"
+  ],
+  "answer": "Apples 5 · balls 3 · total 8. Any 2 numbers that make 8, like 4 and 4.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["apples 5 · balls ? · total 8"]}]]], "write": [[{"k": "own", "marks": [["path", "M140 53L146 33.5", "k"], ["paint", "M140 52.4C167 36.5 180.5 77 158 99.5Q149 107 140 101Q131 107 122 99.5C99.5 77 113 36.5 140 52.4z", "r"], ["path", "M230 53L236 33.5", "k"], ["paint", "M230 52.4C257 36.5 270.5 77 248 99.5Q239 107 230 101Q221 107 212 99.5C189.5 77 203 36.5 230 52.4z", "r"], ["path", "M320 53L326 33.5", "k"], ["paint", "M320 52.4C347 36.5 360.5 77 338 99.5Q329 107 320 101Q311 107 302 99.5C279.5 77 293 36.5 320 52.4z", "r"], ["path", "M410 53L416 33.5", "k"], ["paint", "M410 52.4C437 36.5 450.5 77 428 99.5Q419 107 410 101Q401 107 392 99.5C369.5 77 383 36.5 410 52.4z", "r"], ["path", "M500 53L506 33.5", "k"], ["paint", "M500 52.4C527 36.5 540.5 77 518 99.5Q509 107 500 101Q491 107 482 99.5C459.5 77 473 36.5 500 52.4z", "r"]]}, {"k": "eq", "rows": ["apples 5 · balls ? · total 8"]}], [{"k": "own", "marks": [["path", "M140 53L146 33.5", "k"], ["paint", "M140 52.4C167 36.5 180.5 77 158 99.5Q149 107 140 101Q131 107 122 99.5C99.5 77 113 36.5 140 52.4z", "r"], ["path", "M230 53L236 33.5", "k"], ["paint", "M230 52.4C257 36.5 270.5 77 248 99.5Q239 107 230 101Q221 107 212 99.5C189.5 77 203 36.5 230 52.4z", "r"], ["path", "M320 53L326 33.5", "k"], ["paint", "M320 52.4C347 36.5 360.5 77 338 99.5Q329 107 320 101Q311 107 302 99.5C279.5 77 293 36.5 320 52.4z", "r"], ["path", "M410 53L416 33.5", "k"], ["paint", "M410 52.4C437 36.5 450.5 77 428 99.5Q419 107 410 101Q401 107 392 99.5C369.5 77 383 36.5 410 52.4z", "r"], ["path", "M500 53L506 33.5", "k"], ["paint", "M500 52.4C527 36.5 540.5 77 518 99.5Q509 107 500 101Q491 107 482 99.5C459.5 77 473 36.5 500 52.4z", "r"], ["paint", "M106 176a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "b"], ["path", "M110 176Q140 152.2 170 176", "k"], ["paint", "M196 176a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "b"], ["path", "M200 176Q230 152.2 260 176", "k"], ["paint", "M286 176a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "b"], ["path", "M290 176Q320 152.2 350 176", "k"], ["t", 140, 176, "6", "k", 34], ["t", 230, 176, "7", "k", 34], ["t", 320, 176, "8", "k", 34]]}, {"k": "eq", "rows": ["apples 5 · balls ? · total 8"]}], [{"k": "own", "marks": [["path", "M140 53L146 33.5", "k"], ["paint", "M140 52.4C167 36.5 180.5 77 158 99.5Q149 107 140 101Q131 107 122 99.5C99.5 77 113 36.5 140 52.4z", "r"], ["path", "M230 53L236 33.5", "k"], ["paint", "M230 52.4C257 36.5 270.5 77 248 99.5Q239 107 230 101Q221 107 212 99.5C189.5 77 203 36.5 230 52.4z", "r"], ["path", "M320 53L326 33.5", "k"], ["paint", "M320 52.4C347 36.5 360.5 77 338 99.5Q329 107 320 101Q311 107 302 99.5C279.5 77 293 36.5 320 52.4z", "r"], ["path", "M410 53L416 33.5", "k"], ["paint", "M410 52.4C437 36.5 450.5 77 428 99.5Q419 107 410 101Q401 107 392 99.5C369.5 77 383 36.5 410 52.4z", "r"], ["path", "M500 53L506 33.5", "k"], ["paint", "M500 52.4C527 36.5 540.5 77 518 99.5Q509 107 500 101Q491 107 482 99.5C459.5 77 473 36.5 500 52.4z", "r"], ["paint", "M106 176a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "b"], ["path", "M110 176Q140 152.2 170 176", "k"], ["paint", "M196 176a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "b"], ["path", "M200 176Q230 152.2 260 176", "k"], ["paint", "M286 176a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "b"], ["path", "M290 176Q320 152.2 350 176", "k"], ["t", 140, 176, "1", "k", 34], ["t", 230, 176, "2", "k", 34], ["t", 320, 176, "3", "k", 34]]}, {"k": "eq", "rows": ["apples 5 · balls ? · total 8"]}], [{"k": "own", "marks": [["path", "M140 53L146 33.5", "k"], ["paint", "M140 52.4C167 36.5 180.5 77 158 99.5Q149 107 140 101Q131 107 122 99.5C99.5 77 113 36.5 140 52.4z", "r"], ["path", "M230 53L236 33.5", "k"], ["paint", "M230 52.4C257 36.5 270.5 77 248 99.5Q239 107 230 101Q221 107 212 99.5C189.5 77 203 36.5 230 52.4z", "r"], ["path", "M320 53L326 33.5", "k"], ["paint", "M320 52.4C347 36.5 360.5 77 338 99.5Q329 107 320 101Q311 107 302 99.5C279.5 77 293 36.5 320 52.4z", "r"], ["path", "M410 53L416 33.5", "k"], ["paint", "M410 52.4C437 36.5 450.5 77 428 99.5Q419 107 410 101Q401 107 392 99.5C369.5 77 383 36.5 410 52.4z", "r"], ["path", "M500 53L506 33.5", "k"], ["paint", "M500 52.4C527 36.5 540.5 77 518 99.5Q509 107 500 101Q491 107 482 99.5C459.5 77 473 36.5 500 52.4z", "r"], ["paint", "M106 176a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "b"], ["path", "M110 176Q140 152.2 170 176", "k"], ["paint", "M196 176a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "b"], ["path", "M200 176Q230 152.2 260 176", "k"], ["paint", "M286 176a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "b"], ["path", "M290 176Q320 152.2 350 176", "k"]]}, {"k": "eq", "rows": ["apples 5 · balls 3 · total 8"]}]]}
+ },
+ "youdo-11": {
+  "asks": {"n": 4, "3": "Does the total change when we sort again?"},
+  "goal": "We find: 2 ways to sort, and the total each time.",
+  "steps": [
+   "Sort by kind: cars and balls.",
+   "Count: 5 cars and 4 balls. The total is 9.",
+   "Sort by color: 6 red and 3 blue.",
+   "So the total is 9 both times."
+  ],
+  "why": "A new way to sort does not change the total.",
+  "say": [
+   "Sort by kind first.",
+   "Then sort by color.",
+   "Group 1: 5",
+   "Group 2: 4",
+   "Total: 9"
+  ],
+  "answer": "Group 1: 5 · Group 2: 4 · Total: 9 · Group 1: 6 · Group 2: 3 · Total: 9. Cars 5, balls 4. Or red 6, blue 3.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Group 1: ? · Group 2: ? · Total: ?"]}]]], "write": [[{"k": "own", "marks": [["ring", 150, 19.6, 81.7, 81.7], ["ring", 391.5, 21.4, 81.7, 81.7], ["ring", 70.1, 120.8, 81.7, 81.7], ["ring", 350.6, 122.6, 81.7, 81.7]]}, {"k": "eq", "rows": ["Group 1: ? · Group 2: ? · Total: ?"]}], [{"k": "own", "marks": [["t", 70.1, 48, "1", "k", 30], ["t", 309.8, 42.7, "2", "k", 30], ["t", 560.1, 51.5, "3", "k", 30], ["t", 251.2, 154.5, "4", "k", 30], ["t", 529.9, 154.5, "5", "k", 30], ["t", 189.1, 60.4, "1", "k", 30], ["t", 430.5, 62.2, "2", "k", 30], ["t", 109.2, 159.8, "3", "k", 30], ["t", 389.7, 163.4, "4", "k", 30]]}, {"k": "eq", "rows": ["Group 1: ? · Group 2: ? · Total: ?"]}], [{"k": "own", "marks": [["t", 70.1, 48, "1", "k", 30], ["t", 309.8, 42.7, "2", "k", 30], ["t", 430.5, 62.2, "3", "k", 30], ["t", 109.2, 159.8, "4", "k", 30], ["t", 251.2, 154.5, "5", "k", 30], ["t", 529.9, 154.5, "6", "k", 30], ["t", 189.1, 60.4, "1", "k", 30], ["t", 560.1, 51.5, "2", "k", 30], ["t", 389.7, 163.4, "3", "k", 30]]}, {"k": "eq", "rows": ["Group 1: ? · Group 2: ? · Total: ?"]}], [{"k": "own", "marks": []}, {"k": "eq", "rows": ["Group 1: 5 · Group 2: 4 · Total: 9", "Group 1: 6 · Group 2: 3 · Total: 9"]}]]}
  }
 }

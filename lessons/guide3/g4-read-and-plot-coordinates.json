@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Every point on this line has the same y-coordinate.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are 2 more points on the line?",
    "look_for": {
-    "right": "Any (x, 4), for example (7, 4) and (9, 4).",
-    "mistake": "Writes (4, 7): swaps x and y."
+    "right": "Sara: Any (x, 4), for example (7, 4) and (9, 4).",
+    "mistake": "Hamad: swaps x and y."
    }
   },
   {
@@ -105,7 +105,7 @@
    "say": "For each point, go across first, then up.",
    "ask": "What are the coordinates of A and B?",
    "look_for": {
-    "right": "A (2, 4), B (2, 8)",
+    "right": "A (2, 4), B (2, 8) · B is 4 more up",
     "mistake": "Writes B (8, 2): swaps x and y."
    }
   },
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Start at the origin: go across first, then up.",
-   "ask": "Where is B?",
+   "ask": "What changes from one point to the next?",
    "look_for": {
-    "right": "B on the y-axis at 7.",
-    "mistake": "Plots (7, 0) on the x-axis."
+    "right": "A straight line. Next: (7, 8).",
+    "mistake": "Writes (6, 7): adds 1, not 2."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What are the coordinates of A, B and C?",
+   "say": "C is straight up or down from B.",
+   "ask": "Which number is the same for B and C?",
    "look_for": {
-    "right": "(2, 6)",
-    "mistake": "1: writes A (7, 1): goes up first, then across."
+    "right": "C (7, 8) D (3, 8) · C (7, 1) D (3, 1). C is (7, any number but 4). D has the same y.",
+    "mistake": "Mixes up x and y and writes (8, 7)."
    }
   },
   {
@@ -195,35 +195,35 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What are the coordinates of A, B and C?",
    "look_for": {
-    "right": "1: A (1, 7), B (6, 9), C (8, 2) · 2: D (3, 8), E (6, 2), F (0, 4) on the y-axis. · 3: Q · 4: Any (x, 5), for example (6, 5) and (9, 5). · 5: A straight line. Next: (7, 8). · 6: D (1, 5) · 7: (2, 6)",
+    "right": "1: A (1, 7), B (6, 9), C (8, 2) · 2: D (3, 8), E (6, 2), F (0, 4) on the y-axis. · 3: Q · 4: Any (x, 5), for example (6, 5) and (9, 5). · 5: A straight line. Next: (7, 8). · 6: D (1, 5) · 7: C (7, 8) D (3, 8) · C (7, 1) D (3, 1). C is (7, any number but 4). D has the same y.",
     "mistake": "1: writes A (7, 1): goes up first, then across."
    }
   },
   {
    "n": 23,
-   "say": "Work alone and show me what you learned today.",
-   "ask": "What are the coordinates of A?",
+   "say": "Do the exit ticket on your own.",
+   "ask": "What are the coordinates of A? Where is B?",
    "look_for": {
-    "right": "(6, 3)",
-    "mistake": "Writes (3, 6): goes up first."
+    "right": "A (6, 3). B is 3 across and 9 up.",
+    "mistake": "Writes (3, 6) or plots B at (9, 3): goes up first."
    }
   },
   {
    "n": 24,
-   "say": "Pick points where the 2 numbers match.",
-   "ask": "What do you notice?",
-   "look_for": {
-    "right": "For example (1, 1), (2, 2), (3, 3), (4, 4): a straight diagonal line.",
-    "mistake": "Plots (1, 2): the numbers do not match."
-   }
-  },
-  {
-   "n": 25,
    "say": "Start at the origin: go across first, then up.",
    "ask": "Where is B?",
    "look_for": {
     "right": "B on the y-axis at 7.",
     "mistake": "Plots (7, 0) on the x-axis."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Pick points where the 2 numbers match.",
+   "ask": "What do you notice?",
+   "look_for": {
+    "right": "For example (1, 1), (2, 2), (3, 3), (4, 4): a straight diagonal line.",
+    "mistake": "Plots (1, 2): the numbers do not match."
    }
   }
  ]

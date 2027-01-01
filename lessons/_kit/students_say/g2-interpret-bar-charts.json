@@ -1,10 +1,10 @@
 {
  "slug": "g2-interpret-bar-charts",
  "scripts": {
-  "8d5b9ba986": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, [15]. / 5 × 3 = [15].",
+  "7db728f8ec": "The digit's *place* / gives its value. | 300 + 60 + 9 / = [369].",
   "3b7134d645": "A gate is *5*. / I count on. | 5, 6, 7, [8]. / There are [8] marks.",
-  "afa33bcada": "I take away / *tens*, then ones. | 60 − 20 = [40]. / [40] − 4 = [36]. / So 60 − 24 = [36].",
-  "c3c98b3236": "I add the *tens*, / then make the next ten. | 45 + 30 = [75]. / [75] + 5 = [80]. / [80] + 3 = [83].",
+  "afa33bcada": "I take away / *ones*, then tens. | 60 − 4 = [56]. / [56] − 20 = [36]. / So 60 − 24 = [36].",
+  "c3c98b3236": "I *make the next ten*, / then add the tens. | 45 + 5 = [50]. / [50] + 3 = [53]. / [53] + 30 = [83]. / 45 + 38 = [83].",
   "e5443e80c2": "I count in 10s. / Each jump is *10 more*. | 10, 20, 30, [40].",
   "155d1a94cd": "I take away *tens*. / 5 − 3 = [2]. | 5 tens − 3 tens / = [2] tens. / 50 − 30 = [20].",
   "2c87372315": "A gate is *5*. / I count on. | 5, 6, [7]. / There are [7] marks.",
@@ -24,6 +24,12 @@
   "71190c9fef": "I read each bar, / then *check* each sentence. | Ali 6: [true]. / Mona most: [false]. / Sara 2 more: [false], [1 more].",
   "2d9b3baabd": "I *add* every bar. | 8 + 6 = 14. / 14 + 4 = 18. / 18 + 3 = [21] children.",
   "58db82f978": "How many more / is the *difference*. | Saad 70, Talal 40. / 70 − 40 = [30] more.",
-  "78c040978d": "I *add* every bar. | 8 + 6 = [14]. / [14] + 4 = [18]. / [18] + 3 = [21] children."
+  "78c040978d": "I *add* every bar. | 8 + 6 = [14]. / [14] + 4 = [18]. / [18] + 3 = [21] children.",
+  "7d197e98eb": "The *tallest* bar / shows the most. | Wednesday is 50. / I circle [c], [Wednesday].",
+  "073d62bb26": "Dog is 7 and fish is 3. / 7 − 3 = 4. | [dog] has [4] more than [fish].",
+  "d9eb4ad538": "The *scale* goes up in 2s. / Halfway is 1 more. | [Noor] [4] + [Hamad] [8] = 12",
+  "de9f9d1ce7": "The *scale* / goes up in [2s]. / Bus is halfway: 5. | 8 − 5 = [3] more.",
+  "644bd810df": "The *scale* / goes up in [2s]. | Halfway between / 10 and 12 is 11. / Ali got [11] points.",
+  "103f2b07c7": "I go to the *top* / of the bar / and look across. | The rabbit bar / reaches [7]."
  }
 }

@@ -1,0 +1,95 @@
+{
+ "slug": "k-mixed-review-20",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find 3 + 1.",
+   "ask": "What does the sign tell us?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Does not look at the sign: writes 2."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find which number 13 is closer to.",
+   "ask": "What number is halfway?",
+   "look_for": {
+    "right": "10",
+    "mistake": "Circles 20: does not look for halfway."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find who is 4th in the line.",
+   "ask": "Where is the front?",
+   "look_for": {
+    "right": "sheep",
+    "mistake": "Starts from the back of the line."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find which one holds more.",
+   "ask": "What do the cups tell us?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Looks at the size and does not count the cups."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find which one holds less.",
+   "ask": "What do the cups tell us?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Looks at the size and does not count the cups."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the place of the star.",
+   "ask": "Where is the front?",
+   "look_for": {
+    "right": "3rd",
+    "mistake": "Counts from the back: 2nd."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the arrow at 18.",
+   "ask": "What number is halfway?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Picks arrow A: does not use 15."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find 5 − 3.",
+   "ask": "What does the sign tell us?",
+   "look_for": {
+    "right": "2",
+    "mistake": "Does not look at the sign: writes 8."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem in color.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: B · 6: 3rd · 7: B · 8: 2",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

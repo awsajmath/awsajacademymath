@@ -1,12 +1,12 @@
 {
  "slug": "g3-two-step-word-problems-with-the-four-operations",
  "scripts": {
+  "7b3fe9dbbc": "*Divide undoes multiply*. | [8] × 5 = 40. / So 40 ÷ 5 = [8].",
   "d84c223710": "The *same rule* / works for every row. / 1 + [3] = 4. | The rule is [add 3]. / 3 + [3] = [6].",
   "eca20087b4": "*Multiply* is equal groups. / 5 × 7 = 35, / then 1 more 7. | 6 × 7 = [42].",
-  "67deca7334": "[2] *equal parts*. / [1] is shaded. | It is [1 half].",
   "beab41fe56": "I add the *ones*, / then the tens. / [14] ones is 1 ten, 4 ones. | 8 + 6 = [14]. / 50 + 30 = [80]. / 58 + 36 = [94].",
   "49cb694e52": "*Multiply* is equal groups. / 6 groups of 4. | 4, 8, 12, 16, 20, [24]. / 6 × 4 = [24].",
-  "cd013c6df2": "I take away / 2 *ones*, then 1 *ten*. | 35 − 2 = [33]. / [33] − 10 = [23].",
+  "cd013c6df2": "I take away / 2 *ones*, then 1 *ten*. | 35 − 2 = [33]. / [33] − 10 = [23]. / 35 − 12 = [23].",
   "015521f83c": "*Whole* take away a part / is the other part. | 20 − 12 = [8]. / The missing part is [8].",
   "dcbf611bff": "*Step 1* finds the number I need. / *Step 2* answers the question. | 3 × 5 = [15]. / [15] − 4 = [11]. / I check it [makes sense].",
   "a3edb33e1e": "I need *all* the dates first. / Then I take away 4. | 3 × 5 = [15]. / 15 − 4 = [11]. / [11] dates are left.",
@@ -32,6 +32,12 @@
   "5bbe3514b8": "The pens are *one part*. / The money left / is the other part. | 2 × 7 = [14]. / 30 − [14] = [16]. / Huda has [QR 16] left.",
   "f3861cbec1": "I find *all* the children first. / Then I *divide* into 4s. | 16 + 12 = [28]. / [28] ÷ 4 = [7]. / There are [7] teams.",
   "106d1b1b79": "*n* is the money left. / Whole take away the caps. | 2 × 25 = [50]. / n = 80 − [50] = [30]. / Maryam has [QR 30] left.",
-  "2c8c31b741": "Left must be *less* / than the start. | 6 × 5 = [30]. / 38 [does not make sense]. / [30] − 8 = [22]."
+  "2c8c31b741": "Left must be *less* / than the start. | 6 × 5 = [30]. / 38 [does not make sense]. / [30] − 8 = [22].",
+  "d0e912ead6": "I find *all* the chairs first. / Then I take away the empty ones. | 4 × 6 = [24]. / [24] − 5 = [19]. / [19] chairs have a student.",
+  "fb319f8f71": "*First* I multiply. *Then* I subtract. | 15 − 2 = [13] dates. / 3 × 4 = [12]. / 20 − 12 = [8]. / QR [8] is left.",
+  "3c1297b71f": "She can spend less than QR 30. | Noor can buy 1, / 2, 3 or [4] toys.",
+  "d79c8620f3": "4 × 5 = 20. / 20 − 3 = 17. | [4] bags of [5] dates. / Ali eats [3] dates.",
+  "33d44584b5": "First I find / *all* the dates. / Then I take away 2. | 15 − 2 = [13]. / 13 is less than 15. / It [makes sense].",
+  "1ae4f207ef": "There were [45] pens / at the start. / *Left* must be less. | 51 is more than 45. / It [does not make sense]."
  }
 }

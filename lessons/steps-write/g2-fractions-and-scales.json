@@ -32,7 +32,7 @@
   "answer": "5 × 4 = 20."
  },
  "warm-3": {
-  "goal": "We find: 68 − 23 = .",
+  "goal": "We find: 68 − 23 = ?",
   "steps": [
    "Write 68 and 23 in columns, ones under ones.",
    "Ones: 8 − 3 = 5.",
@@ -48,6 +48,7 @@
   "answer": "68 − 23 = 45."
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "How much is each small step?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "Find 2 labeled marks: 0 and 5. There are 5 small steps between them.",
@@ -141,6 +142,7 @@
   "fill": ["2"]
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "How many parts are from 0 to the arrow?"},
   "goal": "We find: the fraction at the arrow.",
   "steps": [
    "Count all the equal parts: 4. This is the bottom number.",
@@ -172,6 +174,7 @@
   "fill": ["3", "3"]
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "What fraction is 1 of 3 equal parts?"},
   "goal": "We find: the fraction at the arrow.",
   "steps": [
    "Count all the equal parts: 3. This is the bottom number.",
@@ -202,6 +205,7 @@
   "fill": ["1", "1"]
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "How do we find the top number?"},
   "goal": "We find: the fraction at the arrow.",
   "steps": [
    "Count all the equal parts: 2. This is the bottom number.",
@@ -232,6 +236,7 @@
   "fill": ["1", "1"]
  },
  "youdo-4": {
+  "asks": {"n": 3, "1": "How many parts are from 0 to the arrow?"},
   "goal": "We decide: which fraction is at the arrow?",
   "steps": [
    "Count all the equal parts: 3. This is the bottom number.",
@@ -267,36 +272,28 @@
   }
  },
  "ido-1": {
-  "goal": "We find: how long the ribbon is.",
+  "asks": {"n": 3, "2": "What fraction is 1 of 4 equal parts?"},
+  "goal": "We find: how heavy the bag is.",
   "steps": [
-   "Count all the equal parts: 2. This is the bottom number.",
-   "Count the parts next to the ribbon: 1. This is the top number.",
-   "So write 1/2. The ribbon is 1/2 m."
+   "Count all the equal parts: 4. This is the bottom number.",
+   "Count the parts from 0 to the needle: 1. This is the top number.",
+   "So write 1/4. The bag is 1/4 kg."
   ],
   "why": "The bottom number counts all the equal parts. The top number counts the parts from 0.",
   "say": [
-   "2 equal parts.",
-   "1 part next to the ribbon.",
-   "It is 1 half of a meter."
+   "4 equal parts.",
+   "1 part from 0 to the needle.",
+   "It is 1 fourth of a kilogram."
   ],
-  "answer": "The ribbon is 1/2 m.",
-  "pic": {
-   "fp": "27xvuf",
-   "make": [
-    ["Take a paper strip. The whole strip is 1 meter.", {"k": "frac", "items": [[0, 1, "1 meter"]]}],
-    ["Fold it into 2 equal parts. Open it.", {"k": "frac", "items": [[0, 2]]}],
-    ["Put the strip under the meter stick. Start at 0. Do the folds match the marks?", {"k": "own", "marks": [["path", "M50,176 H450 V208 H50 Z", "n"], ["line", 250.0, 176, 250.0, 208, "n"]], "crop": [0, 0, 500, 216]}],
-    ["Color from 0 to the end of the ribbon. Now count: how many parts do you color?", {"k": "own", "marks": [["path", "M50,176 H450 V208 H50 Z", "n"], ["line", 250.0, 176, 250.0, 208, "n"], ["t", 150.0, 192, "?", "r", 26]], "crop": [0, 0, 500, 216]}]
-   ],
-   "see": [
-    ["Look at the pink ribbon and the meter stick. The stick is 1 meter long.", {"k": "own"}],
-    ["Count all the equal parts from 0 to 1: 1, 2. Write 2 at the bottom.", [{"k": "own", "marks": [["t", 150.0, 115, "1", "g", 26], ["t", 350.0, 115, "2", "g", 26]]}, {"k": "cards", "items": ["?/2 m"]}]],
-    ["So count the parts next to the ribbon. Write the top number.", [{"k": "own", "marks": [["t", 150.0, 115, "?", "r", 26]]}, {"k": "cards", "items": ["?/2 m"]}]]
-   ]
-  },
-  "fill": ["1", "1"]
+  "answer": "The bag is 1/4 kg.",
+  "pic": {"fp": "je55yv", "make": [["Take a paper strip. The whole strip is 1 kg.", {"k": "frac", "items": [[0, 1, "1 kg"]]}], ["Fold it into 4 equal parts. Open it.", {"k": "frac", "items": [[0, 4]]}], ["Bend the strip around the scale, from 0 to 1 kg. The folds match the marks.", {"k": "own", "marks": [["path", "M37.0,180.0 L15.0,180.0 A175,175 0 0 1 66.3,56.3 L81.8,71.8 A153,153 0 0 0 37.0,180.0 Z", "n"], ["path", "M81.8,71.8 L66.3,56.3 A175,175 0 0 1 190.0,5.0 L190.0,27.0 A153,153 0 0 0 81.8,71.8 Z", "n"], ["path", "M190.0,27.0 L190.0,5.0 A175,175 0 0 1 313.7,56.3 L298.2,71.8 A153,153 0 0 0 190.0,27.0 Z", "n"], ["path", "M298.2,71.8 L313.7,56.3 A175,175 0 0 1 365.0,180.0 L343.0,180.0 A153,153 0 0 0 298.2,71.8 Z", "n"]], "crop": [0, -8, 380, 262]}], ["Color from 0 to the red needle. Now count: how many parts do you color?", {"k": "own", "marks": [["path", "M37.0,180.0 L15.0,180.0 A175,175 0 0 1 66.3,56.3 L81.8,71.8 A153,153 0 0 0 37.0,180.0 Z", "n"], ["path", "M81.8,71.8 L66.3,56.3 A175,175 0 0 1 190.0,5.0 L190.0,27.0 A153,153 0 0 0 81.8,71.8 Z", "n"], ["path", "M190.0,27.0 L190.0,5.0 A175,175 0 0 1 313.7,56.3 L298.2,71.8 A153,153 0 0 0 190.0,27.0 Z", "n"], ["path", "M298.2,71.8 L313.7,56.3 A175,175 0 0 1 365.0,180.0 L343.0,180.0 A153,153 0 0 0 298.2,71.8 Z", "n"], ["t", 86.5, 137.1, "?", "r", 26]], "crop": [0, -8, 380, 262]}]], "see": [["Look at the scale. It goes from 0 to 1 kg. Find the red needle.", {"k": "own"}], ["Count all the equal parts from 0 to 1 kg: 1, 2, 3, 4. Write 4 at the bottom.", [{"k": "own", "marks": [["t", 86.5, 137.1, "1", "g", 26], ["t", 147.1, 76.5, "2", "g", 26], ["t", 232.9, 76.5, "3", "g", 26], ["t", 293.5, 137.1, "4", "g", 26]], "h": 240}, {"k": "cards", "items": ["?/4 kg"]}]], ["So count the parts from 0 to the needle. Write the top number.", [{"k": "own", "marks": [["t", 86.5, 137.1, "?", "r", 26]], "h": 240}, {"k": "cards", "items": ["?/4 kg"]}]]]},
+  "fill": [
+   "1",
+   "1"
+  ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "How many parts are next to the ribbon?"},
   "goal": "We find: how long the ribbon is.",
   "steps": [
    "Count all the equal parts: 4. This is the bottom number.",
@@ -327,6 +324,7 @@
   "fill": ["1", "1"]
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "How many parts have water?"},
   "goal": "We find: how much water is in the pitcher.",
   "steps": [
    "Count all the equal parts: 4. This is the bottom number.",
@@ -358,6 +356,7 @@
   "fill": ["3", "3"]
  },
  "youdo-2": {
+  "asks": {"n": 3, "2": "How do we write 2 of 3 equal parts?"},
   "goal": "We find: how much water is in the pitcher.",
   "steps": [
    "Count all the equal parts: 3. This is the bottom number.",
@@ -389,36 +388,28 @@
   "fill": ["2", "2"]
  },
  "wedo-2": {
-  "goal": "We find: how heavy the bag is.",
+  "asks": {"n": 3, "2": "How do we write 1 of 2 equal parts?"},
+  "goal": "We find: how long the ribbon is.",
   "steps": [
-   "Count all the equal parts: 4. This is the bottom number.",
-   "Count the parts from 0 to the needle: 1. This is the top number.",
-   "So write 1/4. The bag is 1/4 kg."
+   "Count all the equal parts: 2. This is the bottom number.",
+   "Count the parts next to the ribbon: 1. This is the top number.",
+   "So write 1/2. The ribbon is 1/2 m."
   ],
   "why": "The bottom number counts all the equal parts. The top number counts the parts from 0.",
   "say": [
-   "4 equal parts.",
-   "1 part from 0 to the needle.",
-   "It is 1 fourth of a kilogram."
+   "2 equal parts.",
+   "1 part next to the ribbon.",
+   "It is 1 half of a meter."
   ],
-  "answer": "The bag is 1/4 kg.",
-  "pic": {
-   "fp": "je55yv",
-   "make": [
-    ["Take a paper strip. The whole strip is 1 kg.", {"k": "frac", "items": [[0, 1, "1 kg"]]}],
-    ["Fold it into 4 equal parts. Open it.", {"k": "frac", "items": [[0, 4]]}],
-    ["Bend the strip around the scale, from 0 to 1 kg. The folds match the marks.", {"k": "own", "marks": [["path", "M37.0,180.0 L15.0,180.0 A175,175 0 0 1 66.3,56.3 L81.8,71.8 A153,153 0 0 0 37.0,180.0 Z", "n"], ["path", "M81.8,71.8 L66.3,56.3 A175,175 0 0 1 190.0,5.0 L190.0,27.0 A153,153 0 0 0 81.8,71.8 Z", "n"], ["path", "M190.0,27.0 L190.0,5.0 A175,175 0 0 1 313.7,56.3 L298.2,71.8 A153,153 0 0 0 190.0,27.0 Z", "n"], ["path", "M298.2,71.8 L313.7,56.3 A175,175 0 0 1 365.0,180.0 L343.0,180.0 A153,153 0 0 0 298.2,71.8 Z", "n"]], "crop": [0, -8, 380, 262]}],
-    ["Color from 0 to the red needle. Now count: how many parts do you color?", {"k": "own", "marks": [["path", "M37.0,180.0 L15.0,180.0 A175,175 0 0 1 66.3,56.3 L81.8,71.8 A153,153 0 0 0 37.0,180.0 Z", "n"], ["path", "M81.8,71.8 L66.3,56.3 A175,175 0 0 1 190.0,5.0 L190.0,27.0 A153,153 0 0 0 81.8,71.8 Z", "n"], ["path", "M190.0,27.0 L190.0,5.0 A175,175 0 0 1 313.7,56.3 L298.2,71.8 A153,153 0 0 0 190.0,27.0 Z", "n"], ["path", "M298.2,71.8 L313.7,56.3 A175,175 0 0 1 365.0,180.0 L343.0,180.0 A153,153 0 0 0 298.2,71.8 Z", "n"], ["t", 86.5, 137.1, "?", "r", 26]], "crop": [0, -8, 380, 262]}]
-   ],
-   "see": [
-    ["Look at the scale. It goes from 0 to 1 kg. Find the red needle.", {"k": "own"}],
-    ["Count all the equal parts from 0 to 1 kg: 1, 2, 3, 4. Write 4 at the bottom.", [{"k": "own", "marks": [["t", 86.5, 137.1, "1", "g", 26], ["t", 147.1, 76.5, "2", "g", 26], ["t", 232.9, 76.5, "3", "g", 26], ["t", 293.5, 137.1, "4", "g", 26]], "h": 240}, {"k": "cards", "items": ["?/4 kg"]}]],
-    ["So count the parts from 0 to the needle. Write the top number.", [{"k": "own", "marks": [["t", 86.5, 137.1, "?", "r", 26]], "h": 240}, {"k": "cards", "items": ["?/4 kg"]}]]
-   ]
-  },
-  "fill": ["1", "1"]
+  "answer": "The ribbon is 1/2 m.",
+  "pic": {"fp": "27xvuf", "make": [["Take a paper strip. The whole strip is 1 meter.", {"k": "frac", "items": [[0, 1, "1 meter"]]}], ["Fold it into 2 equal parts. Open it.", {"k": "frac", "items": [[0, 2]]}], ["Put the strip under the meter stick. Start at 0. Do the folds match the marks?", {"k": "own", "marks": [["path", "M50,176 H450 V208 H50 Z", "n"], ["line", 250.0, 176, 250.0, 208, "n"]], "crop": [0, 0, 500, 216]}], ["Color from 0 to the end of the ribbon. Now count: how many parts do you color?", {"k": "own", "marks": [["path", "M50,176 H450 V208 H50 Z", "n"], ["line", 250.0, 176, 250.0, 208, "n"], ["t", 150.0, 192, "?", "r", 26]], "crop": [0, 0, 500, 216]}]], "see": [["Look at the pink ribbon and the meter stick. The stick is 1 meter long.", {"k": "own"}], ["Count all the equal parts from 0 to 1: 1, 2. Write 2 at the bottom.", [{"k": "own", "marks": [["t", 150.0, 115, "1", "g", 26], ["t", 350.0, 115, "2", "g", 26]]}, {"k": "cards", "items": ["?/2 m"]}]], ["So count the parts next to the ribbon. Write the top number.", [{"k": "own", "marks": [["t", 150.0, 115, "?", "r", 26]]}, {"k": "cards", "items": ["?/2 m"]}]]]},
+  "fill": [
+   "1",
+   "1"
+  ]
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "How many parts are from 0 to the needle?"},
   "goal": "We find: how heavy the box is.",
   "steps": [
    "Count all the equal parts: 4. This is the bottom number.",
@@ -481,6 +472,7 @@
   "fill": ["1", "2", "3"]
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "How many parts do we count for 1 fourth?"},
   "goal": "We find: where 1 fourth is on the line.",
   "steps": [
    "There are 4 equal parts from 0 to 1. Each part is 1 fourth.",
@@ -516,6 +508,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How many parts does the water fill in pitcher B?"},
   "goal": "We decide: does pitcher A have more water than pitcher B?",
   "steps": [
    "Both pitchers hold 1 liter. Each pitcher has 2 equal parts.",
@@ -547,6 +540,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "How many parts does the water fill in pitcher B?"},
   "goal": "We decide: which pitcher has more water?",
   "steps": [
    "Both pitchers hold 1 liter. Each pitcher has 2 equal parts.",
@@ -578,38 +572,24 @@
   }
  },
  "youdo-7": {
-  "goal": "We decide: which bag is the heaviest?",
+  "asks": {"n": 4, "2": "B must be heavier. Where can its arrow go?"},
+  "goal": "We find: 2 masses to show, with bag B heavier.",
   "steps": [
-   "Bag A is 1/4 kg.",
-   "Bag B is 3/4 kg.",
-   "Bag C is 2/4 kg.",
-   "So 3 fourths is the most. Circle b) B."
+   "The scale has 4 equal parts. Each part is 1 fourth.",
+   "Draw A at the first mark: 1 fourth kg.",
+   "Draw B at the third mark: 3 fourths kg.",
+   "So B is heavier than A."
   ],
-  "why": "All the scales have 4 equal parts, so more parts means heavier.",
+  "why": "Farther along the scale is a heavier mass.",
   "say": [
-   "1 fourth, 3 fourths, 2 fourths.",
-   "3 fourths is the most.",
-   "B is the heaviest."
+   "Each scale has 4 equal parts.",
+   "A: 1/4 kg B: 3/4 kg"
   ],
-  "answer": "Bag B is the heaviest. It is 3/4 kg.",
-  "pic": {
-   "fp": "1vvx4yo",
-   "make": [
-    ["Take 3 paper strips, A, B and C. Each strip is 1 kg. Fold each one into 4 equal parts.", {"k": "frac", "items": [[0, 4, "A"], [0, 4, "B"], [0, 4, "C"]]}],
-    ["Look at scale A. The needle is 1 part from 0. Color 1 part of strip A.", [{"k": "own", "marks": [["path", "M8,3 H280 V202 H8 Z", "r"]], "h": 150}, {"k": "frac", "items": [[1, 4, "A"], [0, 4, "B"], [0, 4, "C"]]}]],
-    ["Scale C: the needle is 2 parts from 0. Color 2 parts of strip C.", [{"k": "own", "marks": [["path", "M628,3 H900 V202 H628 Z", "r"]], "h": 150}, {"k": "frac", "items": [[1, 4, "A"], [0, 4, "B"], [2, 4, "C"]]}]],
-    ["Now look at scale B. How many parts do you color? Which strip has the most?", [{"k": "own", "marks": [["path", "M318,3 H590 V202 H318 Z", "r"]], "h": 150}, {"k": "frac", "items": [[1, 4, "A"], [0, 4, "B"], [2, 4, "C"]]}]]
-   ],
-   "see": [
-    ["Look at the 3 scales. Each one goes from 0 to 1 kg, in 4 equal parts.", {"k": "own"}],
-    ["Scale A: count from 0 to the needle. It is 1 part. Bag A is 1/4 kg.", [{"k": "own", "marks": [["path", "M8,3 H280 V202 H8 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "B", "parts": [[1, "?", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "C", "parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]],
-    ["Scale C: count from 0 to the needle. It is 2 parts. Bag C is 2/4 kg.", [{"k": "own", "marks": [["path", "M628,3 H900 V202 H628 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "B", "parts": [[1, "?", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "C", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"]]}]}]],
-    ["So count the parts on scale B. Then circle the heaviest bag.", [{"k": "own", "marks": [["path", "M318,3 H590 V202 H318 Z", "r"]], "h": 150}, {"k": "cards", "items": [["a) A", "1/4 kg"], ["b) B", "?/4 kg"], ["c) C", "2/4 kg"]]}]]
-   ]
-  },
-  "fill": ["3"]
+  "answer": "A: 1/4 kg B: 3/4 kg. Check: the arrow for B is closer to 1 kg.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A: 1/4 kg B: ?/4 kg"]}]]], "write": [[{"k": "own", "marks": [["t", 160.7, 46.6, "1", "k", 30], ["t", 281.4, 46.6, "2", "k", 30], ["t", 400.3, 46.6, "3", "k", 30], ["t", 521.1, 46.6, "4", "k", 30]]}, {"k": "eq", "rows": ["A: 1/4 kg B: ?/4 kg"]}], [{"k": "own", "marks": [["arrow", 220.0, 8, 220.0, 56, "r"], ["t", 220.0, 100.16, 1, "r", 22], ["path", "M208.96 116h22.08", "r"], ["t", 220.0, 133.16, 4, "r", 22]]}, {"k": "eq", "rows": ["A: 1/4 kg B: ?/4 kg"]}], [{"k": "own", "marks": [["arrow", 220.0, 8, 220.0, 56, "r"], ["t", 220.0, 100.16, 1, "r", 22], ["path", "M208.96 116h22.08", "r"], ["t", 220.0, 133.16, 4, "r", 22], ["arrow", 460.0, 158, 460.0, 206, "b"], ["t", 460.0, 250.16, 3, "b", 22], ["path", "M448.96 266h22.08", "b"], ["t", 460.0, 283.16, 4, "b", 22]]}, {"k": "eq", "rows": ["A: 1/4 kg B: ?/4 kg"]}], [{"k": "own", "marks": [["arrow", 220.0, 8, 220.0, 56, "r"], ["t", 220.0, 100.16, 1, "r", 22], ["path", "M208.96 116h22.08", "r"], ["t", 220.0, 133.16, 4, "r", 22], ["arrow", 460.0, 158, 460.0, 206, "b"], ["t", 460.0, 250.16, 3, "b", 22], ["path", "M448.96 266h22.08", "b"], ["t", 460.0, 283.16, 4, "b", 22]]}, {"k": "eq", "rows": ["A: 1/4 kg B: 3/4 kg"]}]]}
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "3 equal parts make 1 kg. How much is each part?"},
   "boxes": ["2/3"],
   "goal": "We find: how heavy the bag is.",
   "steps": [
@@ -626,5 +606,23 @@
   ],
   "answer": "2/3 kg.",
   "keep": [{"k": "gk", "p": [["fr", [[0, 3, "3 parts"]]]]}, {"k": "gk", "p": [["fr", [[1, 3, "1/3"]]]]}, {"k": "gk", "p": [["fr", [[1, 3, "1/3"], [2, 3, "2/3"]]]]}, {"k": "gk", "p": [["fr", [[2, 3, "2/3 kg"]]]]}]
+ },
+ "youdo-8": {
+  "asks": {"n": 4, "2": "Which fifths come next, before 1 kg?"},
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Each mark is 1 fifth kg more.",
+   "Start after 1 fifth: 2 fifths.",
+   "Go on: 3 fifths, 4 fifths. 5 fifths is 1 kg.",
+   "So the numerators are 2, 3 and 4."
+  ],
+  "why": "5 equal parts make 1 whole kilogram.",
+  "say": [
+   "Each part is 1 fifth",
+   "of a kilogram.",
+   "The numerators are 2, 3 and 4."
+  ],
+  "answer": "2, 3 and 4.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1/5 kg < ?/5 kg < 1 kg"]}]]], "write": [[{"k": "own", "marks": [["t", 163.3, 92.8, "1", "k", 30], ["t", 163.3, 128.3, "5", "k", 30], ["path", "M152 112L175 112", "k"]]}, {"k": "eq", "rows": ["1/5 kg < ?/5 kg < 1 kg"]}], [{"k": "own", "marks": [["oval", 251.0, 24, 34, 52, "r"], ["t", 268.0, 94.72, 2, "r", 24], ["path", "M256.32 112h23.36", "r"], ["t", 268.0, 130.72, 5, "r", 24]]}, {"k": "eq", "rows": ["1/5 kg < ?/5 kg < 1 kg"]}], [{"k": "own", "marks": [["oval", 251.0, 24, 34, 52, "r"], ["t", 268.0, 94.72, 2, "r", 24], ["path", "M256.32 112h23.36", "r"], ["t", 268.0, 130.72, 5, "r", 24], ["oval", 355.0, 24, 34, 52, "r"], ["t", 372.0, 94.72, 3, "r", 24], ["path", "M360.32 112h23.36", "r"], ["t", 372.0, 130.72, 5, "r", 24], ["oval", 459.0, 24, 34, 52, "r"], ["t", 476.0, 94.72, 4, "r", 24], ["path", "M464.32 112h23.36", "r"], ["t", 476.0, 130.72, 5, "r", 24], ["ring", 546.8, 69.7, 67.5, 39.1]]}, {"k": "eq", "rows": ["1/5 kg < ?/5 kg < 1 kg"]}], [{"k": "own", "marks": [["oval", 251.0, 24, 34, 52, "r"], ["t", 268.0, 94.72, 2, "r", 24], ["path", "M256.32 112h23.36", "r"], ["t", 268.0, 130.72, 5, "r", 24], ["oval", 355.0, 24, 34, 52, "r"], ["t", 372.0, 94.72, 3, "r", 24], ["path", "M360.32 112h23.36", "r"], ["t", 372.0, 130.72, 5, "r", 24], ["oval", 459.0, 24, 34, 52, "r"], ["t", 476.0, 94.72, 4, "r", 24], ["path", "M464.32 112h23.36", "r"], ["t", 476.0, 130.72, 5, "r", 24]]}, {"k": "eq", "rows": ["1/5 kg < 2/5 kg < 1 kg", "1/5 kg < 3/5 kg < 1 kg", "1/5 kg < 4/5 kg < 1 kg"]}]]}
  }
 }

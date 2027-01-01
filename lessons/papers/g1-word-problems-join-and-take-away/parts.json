@@ -1,0 +1,32 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-word-problems-join-and-take-away",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g1-word-problems-join-and-take-away/warmup-core.json",
+    "support": "lessons/papers/g1-word-problems-join-and-take-away/warmup-support.json"
+   }
+  },
+  {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/g1-word-problems-join-and-take-away/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g1-word-problems-join-and-take-away/homework-core.json",
+    "support": "lessons/papers/g1-word-problems-join-and-take-away/homework-support.json"
+   }
+  }
+ ]
+}

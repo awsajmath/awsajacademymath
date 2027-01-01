@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "3": "Which shape is round with no corners?"},
   "goal": "We find: the circle.",
   "steps": [
    "Look at each shape.",
@@ -35,21 +36,20 @@
  "exit-0": {
   "goal": "We find: how many more cars Ali has than Mo.",
   "steps": [
-   "Read it two times. Teacher reads, class says it back.",
-   "Circle 5 and 9.",
-   "Draw a Compare bar: 2 bars that start together. Ali: 9. Mo: 5. The extra piece of the long bar is the ? box.",
-   "Find the difference: 9 − 5.",
-   "So 9 − 5 = 4. Ali has 4 more cars."
+   "Mo has 4. Ali has 10.",
+   "Line them up. Find the extra piece.",
+   "The extra piece is 10 − 4.",
+   "So 10 − 4 = 6. Ali has 6 more."
   ],
-  "why": "The extra piece of the long bar is the difference. Check: 5 + 4 = 9.",
+  "why": "The extra piece is the difference. Check: 4 + 6 = 10.",
   "say": [
    "I find the extra piece.",
-   "9 − 5 = 4.",
-   "Ali has 4 more cars."
+   "10 − 4 = 6.",
+   "Ali has 6 more."
   ],
-  "answer": "9 − 5 = 4. Ali has 4 more cars.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own"}, {"k": "story", "nums": ["Mo: 5 cars", "Ali: 9 cars"], "q": "How many more does Ali have?"}, {"k": "bar", "rows": [{"lab": "Ali", "top": "9", "parts": [[5, "5", "b"], [4, "?", "y"]]}, {"lab": "Mo", "parts": [[5, "5", "r"]]}]}, [{"k": "bar", "rows": [{"lab": "Ali", "top": "9", "parts": [[5, "5", "b"], [4, "?", "y"]]}, {"lab": "Mo", "parts": [[5, "5", "r"]]}]}, {"k": "gk", "p": [["eq", "9 − 5 = [?]", 38]]}], [{"k": "bar", "rows": [{"lab": "Ali", "top": "9", "parts": [[5, "5", "b"], [4, "4", "y"]]}, {"lab": "Mo", "parts": [[5, "5", "r"]]}]}, {"k": "gk", "p": [["eq", "9 − 5 = {b:4}", 38]]}]]
+  "answer": "10 − 4 = 6. Ali has 6 more cars.",
+  "keep": [{"k": "own"}, {"k": "bar", "rows": [{"lab": "Ali", "top": "10", "parts": [[4, "4", "b"], [6, "?", "y"]]}, {"lab": "Mo", "parts": [[4, "4", "r"]]}]}, [{"k": "bar", "rows": [{"lab": "Ali", "top": "10", "parts": [[4, "4", "b"], [6, "?", "y"]]}, {"lab": "Mo", "parts": [[4, "4", "r"]]}]}, {"k": "gk", "p": [["eq", "10 − 4 = [?]", 38]]}], [{"k": "bar", "rows": [{"lab": "Ali", "top": "10", "parts": [[4, "4", "b"], [6, "6", "y"]]}, {"lab": "Mo", "parts": [[4, "4", "r"]]}]}, {"k": "gk", "p": [["eq", "10 − 4 = {b:6}", 38]]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: how many fewer cookies Bilal has than Joud.",
@@ -107,22 +107,23 @@
   "keep": [-1, {"k": "grid", "x": [0, 2000], "y": [-600, 0], "step": 100, "noax": true, "polys": [{"p": [[-464, 379], [2464, 379], [2464, -3157], [-464, -3157]], "c": "w"}, {"p": [[-464, 379], [2464, 379], [2464, -3157], [-464, -3157]], "c": "w"}, {"p": [[-464, 379], [2464, 379], [2464, -3157], [-464, -3157]], "c": "w"}, {"p": [[-70, -39], [123, -39], [123, -175], [-70, -175]], "c": "r", "t": "17"}, {"p": [[-70, -411], [123, -411], [123, -546], [-70, -546]], "c": "b", "t": "12"}], "cir": [[230, -107, 43, "r"], [330, -107, 43, "r"], [430, -107, 43, "r"], [530, -107, 43, "r"], [630, -107, 43, "r"], [770, -107, 43, "r"], [870, -107, 43, "r"], [970, -107, 43, "r"], [1070, -107, 43, "r"], [1170, -107, 43, "r"], [1310, -107, 43, "r"], [1410, -107, 43, "r"], [1510, -107, 43, "r"], [1610, -107, 43, "r"], [1710, -107, 43, "r"], [1850, -107, 43, "r"], [1950, -107, 43, "r"], [230, -479, 43, "b"], [330, -479, 43, "b"], [430, -479, 43, "b"], [530, -479, 43, "b"], [630, -479, 43, "b"], [770, -479, 43, "b"], [870, -479, 43, "b"], [970, -479, 43, "b"], [1070, -479, 43, "b"], [1170, -479, 43, "b"], [1310, -479, 43, "b"], [1410, -479, 43, "b"]]}, {"k": "grid", "x": [0, 2000], "y": [-600, 0], "step": 100, "noax": true, "polys": [{"p": [[-464, 379], [2464, 379], [2464, -3157], [-464, -3157]], "c": "w"}, {"p": [[-464, 379], [2464, 379], [2464, -3157], [-464, -3157]], "c": "w"}, {"p": [[-464, 379], [2464, 379], [2464, -3157], [-464, -3157]], "c": "w"}, {"p": [[230, -154], [230, -432]], "c": "k"}, {"p": [[330, -154], [330, -432]], "c": "k"}, {"p": [[430, -154], [430, -432]], "c": "k"}, {"p": [[530, -154], [530, -432]], "c": "k"}, {"p": [[630, -154], [630, -432]], "c": "k"}, {"p": [[770, -154], [770, -432]], "c": "k"}, {"p": [[870, -154], [870, -432]], "c": "k"}, {"p": [[970, -154], [970, -432]], "c": "k"}, {"p": [[1070, -154], [1070, -432]], "c": "k"}, {"p": [[1170, -154], [1170, -432]], "c": "k"}, {"p": [[1310, -154], [1310, -432]], "c": "k"}, {"p": [[1410, -154], [1410, -432]], "c": "k"}, {"p": [[-70, -39], [123, -39], [123, -175], [-70, -175]], "c": "r", "t": "17"}, {"p": [[-70, -411], [123, -411], [123, -546], [-70, -546]], "c": "b", "t": "12"}], "cir": [[230, -107, 43, "r"], [330, -107, 43, "r"], [430, -107, 43, "r"], [530, -107, 43, "r"], [630, -107, 43, "r"], [770, -107, 43, "r"], [870, -107, 43, "r"], [970, -107, 43, "r"], [1070, -107, 43, "r"], [1170, -107, 43, "r"], [1310, -107, 43, "r"], [1410, -107, 43, "r"], [1510, -107, 43, "r"], [1610, -107, 43, "r"], [1710, -107, 43, "r"], [1850, -107, 43, "r"], [1950, -107, 43, "r"], [230, -479, 43, "b"], [330, -479, 43, "b"], [430, -479, 43, "b"], [530, -479, 43, "b"], [630, -479, 43, "b"], [770, -479, 43, "b"], [870, -479, 43, "b"], [970, -479, 43, "b"], [1070, -479, 43, "b"], [1170, -479, 43, "b"], [1310, -479, 43, "b"], [1410, -479, 43, "b"]]}, {"k": "grid", "x": [0, 2000], "y": [-600, 0], "step": 100, "noax": true, "polys": [{"p": [[-464, 379], [2464, 379], [2464, -3157], [-464, -3157]], "c": "w"}, {"p": [[-464, 379], [2464, 379], [2464, -3157], [-464, -3157]], "c": "w"}, {"p": [[-464, 379], [2464, 379], [2464, -3157], [-464, -3157]], "c": "w"}, {"p": [[1957, -32], [1987, -45], [2000, -75], [2000, -139], [1987, -170], [1957, -182], [1503, -182], [1473, -170], [1460, -139], [1460, -75], [1473, -45], [1503, -32]], "c": "y"}, {"p": [[230, -154], [230, -432]], "c": "k"}, {"p": [[330, -154], [330, -432]], "c": "k"}, {"p": [[430, -154], [430, -432]], "c": "k"}, {"p": [[530, -154], [530, -432]], "c": "k"}, {"p": [[630, -154], [630, -432]], "c": "k"}, {"p": [[770, -154], [770, -432]], "c": "k"}, {"p": [[870, -154], [870, -432]], "c": "k"}, {"p": [[970, -154], [970, -432]], "c": "k"}, {"p": [[1070, -154], [1070, -432]], "c": "k"}, {"p": [[1170, -154], [1170, -432]], "c": "k"}, {"p": [[1310, -154], [1310, -432]], "c": "k"}, {"p": [[1410, -154], [1410, -432]], "c": "k"}, {"p": [[-70, -39], [123, -39], [123, -175], [-70, -175]], "c": "r", "t": "17"}, {"p": [[-70, -411], [123, -411], [123, -546], [-70, -546]], "c": "b", "t": "12"}], "cir": [[230, -107, 43, "r"], [330, -107, 43, "r"], [430, -107, 43, "r"], [530, -107, 43, "r"], [630, -107, 43, "r"], [770, -107, 43, "r"], [870, -107, 43, "r"], [970, -107, 43, "r"], [1070, -107, 43, "r"], [1170, -107, 43, "r"], [1310, -107, 43, "r"], [1410, -107, 43, "r"], [1510, -107, 43, "r"], [1610, -107, 43, "r"], [1710, -107, 43, "r"], [1850, -107, 43, "r"], [1950, -107, 43, "r"], [230, -479, 43, "b"], [330, -479, 43, "b"], [430, -479, 43, "b"], [530, -479, 43, "b"], [630, -479, 43, "b"], [770, -479, 43, "b"], [870, -479, 43, "b"], [970, -479, 43, "b"], [1070, -479, 43, "b"], [1170, -479, 43, "b"], [1310, -479, 43, "b"], [1410, -479, 43, "b"]]}, {"k": "grid", "x": [0, 2000], "y": [-600, 0], "step": 100, "noax": true, "polys": [{"p": [[-464, 379], [2464, 379], [2464, -3157], [-464, -3157]], "c": "w"}, {"p": [[-464, 379], [2464, 379], [2464, -3157], [-464, -3157]], "c": "w"}, {"p": [[-464, 379], [2464, 379], [2464, -3157], [-464, -3157]], "c": "w"}, {"p": [[1957, -32], [1987, -45], [2000, -75], [2000, -139], [1987, -170], [1957, -182], [1503, -182], [1473, -170], [1460, -139], [1460, -75], [1473, -45], [1503, -32]], "c": "y"}, {"p": [[230, -154], [230, -432]], "c": "k"}, {"p": [[330, -154], [330, -432]], "c": "k"}, {"p": [[430, -154], [430, -432]], "c": "k"}, {"p": [[530, -154], [530, -432]], "c": "k"}, {"p": [[630, -154], [630, -432]], "c": "k"}, {"p": [[770, -154], [770, -432]], "c": "k"}, {"p": [[870, -154], [870, -432]], "c": "k"}, {"p": [[970, -154], [970, -432]], "c": "k"}, {"p": [[1070, -154], [1070, -432]], "c": "k"}, {"p": [[1170, -154], [1170, -432]], "c": "k"}, {"p": [[1310, -154], [1310, -432]], "c": "k"}, {"p": [[1410, -154], [1410, -432]], "c": "k"}, {"p": [[-70, -39], [123, -39], [123, -175], [-70, -175]], "c": "r", "t": "17"}, {"p": [[-70, -411], [123, -411], [123, -546], [-70, -546]], "c": "b", "t": "12"}], "cir": [[230, -107, 43, "r"], [330, -107, 43, "r"], [430, -107, 43, "r"], [530, -107, 43, "r"], [630, -107, 43, "r"], [770, -107, 43, "r"], [870, -107, 43, "r"], [970, -107, 43, "r"], [1070, -107, 43, "r"], [1170, -107, 43, "r"], [1310, -107, 43, "r"], [1410, -107, 43, "r"], [1510, -107, 43, "r"], [1610, -107, 43, "r"], [1710, -107, 43, "r"], [1850, -107, 43, "r"], [1950, -107, 43, "r"], [230, -479, 43, "b"], [330, -479, 43, "b"], [430, -479, 43, "b"], [530, -479, 43, "b"], [630, -479, 43, "b"], [770, -479, 43, "b"], [870, -479, 43, "b"], [970, -479, 43, "b"], [1070, -479, 43, "b"], [1170, -479, 43, "b"], [1310, -479, 43, "b"], [1410, -479, 43, "b"]]}, {"k": "grid", "x": [0, 2000], "y": [-600, 0], "step": 100, "noax": true, "polys": [{"p": [[-464, 379], [2464, 379], [2464, -3157], [-464, -3157]], "c": "w"}, {"p": [[-464, 379], [2464, 379], [2464, -3157], [-464, -3157]], "c": "w"}, {"p": [[-464, 379], [2464, 379], [2464, -3157], [-464, -3157]], "c": "w"}, {"p": [[1957, -32], [1987, -45], [2000, -75], [2000, -139], [1987, -170], [1957, -182], [1503, -182], [1473, -170], [1460, -139], [1460, -75], [1473, -45], [1503, -32]], "c": "y"}, {"p": [[230, -154], [230, -432]], "c": "k"}, {"p": [[330, -154], [330, -432]], "c": "k"}, {"p": [[430, -154], [430, -432]], "c": "k"}, {"p": [[530, -154], [530, -432]], "c": "k"}, {"p": [[630, -154], [630, -432]], "c": "k"}, {"p": [[770, -154], [770, -432]], "c": "k"}, {"p": [[870, -154], [870, -432]], "c": "k"}, {"p": [[970, -154], [970, -432]], "c": "k"}, {"p": [[1070, -154], [1070, -432]], "c": "k"}, {"p": [[1170, -154], [1170, -432]], "c": "k"}, {"p": [[1310, -154], [1310, -432]], "c": "k"}, {"p": [[1410, -154], [1410, -432]], "c": "k"}, {"p": [[-70, -39], [123, -39], [123, -175], [-70, -175]], "c": "r", "t": "17"}, {"p": [[101, -386], [132, -398], [144, -429], [144, -529], [132, -559], [101, -571], [-49, -571], [-79, -559], [-91, -529], [-91, -429], [-79, -398], [-49, -386]], "c": "y"}, {"p": [[-70, -411], [123, -411], [123, -546], [-70, -546]], "c": "b", "t": "12"}], "cir": [[230, -107, 43, "r"], [330, -107, 43, "r"], [430, -107, 43, "r"], [530, -107, 43, "r"], [630, -107, 43, "r"], [770, -107, 43, "r"], [870, -107, 43, "r"], [970, -107, 43, "r"], [1070, -107, 43, "r"], [1170, -107, 43, "r"], [1310, -107, 43, "r"], [1410, -107, 43, "r"], [1510, -107, 43, "r"], [1610, -107, 43, "r"], [1710, -107, 43, "r"], [1850, -107, 43, "r"], [1950, -107, 43, "r"], [230, -479, 43, "b"], [330, -479, 43, "b"], [430, -479, 43, "b"], [530, -479, 43, "b"], [630, -479, 43, "b"], [770, -479, 43, "b"], [870, -479, 43, "b"], [970, -479, 43, "b"], [1070, -479, 43, "b"], [1170, -479, 43, "b"], [1310, -479, 43, "b"], [1410, -479, 43, "b"]]}]
  },
  "ido-0": {
-  "goal": "We find: how many more apples Fatima has than Mo.",
+  "goal": "We find: how many more, how many fewer, and the difference.",
   "steps": [
-   "Read it two times. Teacher reads, class says it back.",
-   "Circle 3 and 5.",
-   "Draw a row of 3 for Mo. Draw a row of 5 for Fatima.",
+   "Look at 3 apples and 5 apples. Line them up.",
    "Match them 1 to 1.",
-   "How many have no match?",
-   "So Fatima has 2 more than Mo. The difference between 5 and 3 is 2."
+   "How many have no match? 2.",
+   "Fatima has 2 more. Mo has 2 fewer.",
+   "So the difference between 5 and 3 is 2."
   ],
-  "why": "The apples with no match show how many more Fatima has.",
+  "why": "The 2 apples with no match are the difference.",
   "say": [
    "Match 1 to 1.",
-   "Count the ones with no match.",
-   "Fatima has 2 more."
+   "Fatima has 2 more. Mo has 2 fewer.",
+   "The difference is 2."
   ],
-  "answer": "Fatima has 2 more than Mo. The difference between 5 and 3 is 2."
+  "answer": "Fatima has 2 more. Mo has 2 fewer. The difference between 5 and 3 is 2.",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["line", 133, 66, 133, 86, "r"], ["line", 197, 66, 197, 86, "r"], ["line", 261, 66, 261, 86, "r"]]}, {"k": "own", "marks": [["line", 133, 66, 133, 86, "r"], ["line", 197, 66, 197, 86, "r"], ["line", 261, 66, 261, 86, "r"], ["ring", 288, 73, 137, 72, "r"]]}, [{"k": "own", "marks": [["line", 133, 66, 133, 86, "r"], ["line", 197, 66, 197, 86, "r"], ["line", 261, 66, 261, 86, "r"], ["ring", 288, 73, 137, 72, "r"]], "h": 190}, {"k": "gk", "p": [["t", "2 more. 2 fewer.", "k", 30]]}], [{"k": "own", "marks": [["line", 133, 66, 133, 86, "r"], ["line", 197, 66, 197, 86, "r"], ["line", 261, 66, 261, 86, "r"], ["ring", 288, 73, 137, 72, "r"]], "h": 190}, {"k": "gk", "p": [["t", "The difference is 2.", "b", 30]]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-1": {
   "goal": "We find: the difference between 7 and 4.",
@@ -173,42 +174,38 @@
   "answer": "The difference between 10 and 7 is 3. 10 − 7 = 3."
  },
  "wedo-3": {
-  "goal": "We find: how many marbles Khawla has.",
+  "goal": "We find: how many fewer marbles Khawla has.",
   "steps": [
-   "Read it two times. Teacher reads, class says it back.",
-   "Circle 6 and 2.",
-   "Draw a Compare bar. Hamad’s bar is 6. Khawla’s bar is 2 shorter. Khawla’s bar is the ? box.",
-   "Khawla has 2 fewer: 6 − 2.",
-   "So 6 − 2 = 4. Khawla has 4 marbles."
+   "Hamad has 6. Khawla has 4.",
+   "Line them up. Find the extra piece.",
+   "The extra piece is 6 − 4.",
+   "So 6 − 4 = 2. Khawla has 2 fewer."
   ],
-  "why": "The bar we find is shorter. A part of the long bar is missing. Check: 2 + 4 = 6.",
+  "why": "The extra piece is the difference. Check: 4 + 2 = 6.",
   "say": [
-   "A part is missing.",
-   "6 − 2 = 4.",
-   "Khawla has 4 marbles."
+   "I find the extra piece.",
+   "6 − 4 = 2.",
+   "Khawla has 2 fewer."
   ],
-  "answer": "4. 6 − 2 = 4.",
-  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"lab": "Hamad", "parts": [[6, "6", "r"]]}, {"lab": "Khawla", "parts": [[4, "4", "b"], [2, "2", "o", "x"]]}]}, {"k": "eq", "rows": ["6 − 2 = 4"]}]],
-  "seePics": [{"k": "gk", "p": ["t", "Find how many marbles Khawla has.", "k", 26]}, {"k": "story", "nums": ["6", "2"], "q": "Find how many marbles Khawla has."}, {"k": "bar", "rows": [{"lab": "Hamad", "parts": [[6, "6", "r"]]}, {"lab": "Khawla", "parts": [[4, "?", "o", "d"], [2, "2", "o", "x"]]}]}, [{"k": "bar", "rows": [{"lab": "Hamad", "parts": [[6, "6", "r"]]}, {"lab": "Khawla", "parts": [[4, "?", "o", "d"], [2, "2", "o", "x"]]}]}, {"k": "eq", "rows": ["6 − 2 = ?"]}], [{"k": "bar", "rows": [{"lab": "Hamad", "parts": [[6, "6", "r"]]}, {"lab": "Khawla", "parts": [[4, "?", "o", "d"], [2, "2", "o", "x"]]}]}, {"k": "eq", "rows": ["6 − 2 = ?"]}]]
+  "answer": "6 − 4 = 2. Khawla has 2 fewer.",
+  "keep": [{"k": "own"}, {"k": "bar", "rows": [{"lab": "Hamad", "top": "6", "parts": [[4, "4", "b"], [2, "?", "y"]]}, {"lab": "Khawla", "parts": [[4, "4", "r"]]}]}, [{"k": "bar", "rows": [{"lab": "Hamad", "top": "6", "parts": [[4, "4", "b"], [2, "?", "y"]]}, {"lab": "Khawla", "parts": [[4, "4", "r"]]}]}, {"k": "gk", "p": [["eq", "6 − 4 = [?]", 38]]}], [{"k": "bar", "rows": [{"lab": "Hamad", "top": "6", "parts": [[4, "4", "b"], [2, "2", "y"]]}, {"lab": "Khawla", "parts": [[4, "4", "r"]]}]}, {"k": "gk", "p": [["eq", "6 − 4 = {b:2}", 38]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-6": {
-  "goal": "We find: how many marbles Khawla has.",
+  "goal": "We find: 2 answers for how many cars Sara could have.",
   "steps": [
-   "Read it two times. Teacher reads, class says it back.",
-   "Circle 12 and 4.",
-   "Draw a Compare bar. Hamad’s bar is 12. Khawla’s bar is 4 shorter. Khawla’s bar is the ? box.",
-   "Khawla has 4 fewer: 12 − 4.",
-   "So 12 − 4 = 8. Khawla has 8 marbles."
+   "Sara could have 2 fewer: 8 − 2 = 6.",
+   "Sara could have 2 more: 8 and 2 more is 10.",
+   "So Sara has 6 cars or 10 cars."
   ],
-  "why": "The bar we find is shorter. A part of the long bar is missing. Check: 4 + 8 = 12.",
+  "why": "A difference can go both ways: fewer or more.",
   "say": [
-   "A part is missing.",
-   "12 − 4 = 8.",
-   "Khawla has 8 marbles."
+   "Sara can have fewer",
+   "or more than Ali.",
+   "Sara has 6 cars."
   ],
-  "answer": "8. 12 − 4 = 8.",
-  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"lab": "Hamad", "parts": [[12, "12", "r"]]}, {"lab": "Khawla", "parts": [[8, "8", "b"], [4, "4", "o", "x"]]}]}, {"k": "eq", "rows": ["12 − 4 = 8"]}]],
-  "seePics": [{"k": "gk", "p": ["t", "Find how many marbles Khawla has.", "k", 26]}, {"k": "story", "nums": ["12", "4"], "q": "Find how many marbles Khawla has."}, {"k": "bar", "rows": [{"lab": "Hamad", "parts": [[12, "12", "r"]]}, {"lab": "Khawla", "parts": [[8, "?", "o", "d"], [4, "4", "o", "x"]]}]}, [{"k": "bar", "rows": [{"lab": "Hamad", "parts": [[12, "12", "r"]]}, {"lab": "Khawla", "parts": [[8, "?", "o", "d"], [4, "4", "o", "x"]]}]}, {"k": "eq", "rows": ["12 − 4 = ?"]}], [{"k": "bar", "rows": [{"lab": "Hamad", "parts": [[12, "12", "r"]]}, {"lab": "Khawla", "parts": [[8, "?", "o", "d"], [4, "4", "o", "x"]]}]}, {"k": "eq", "rows": ["12 − 4 = ?"]}]]
+  "answer": "Sara has 6 cars · Sara has 10 cars. 6 and 10 are the only answers.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Sara has 6 cars."]}]], "write": [{"k": "eq", "rows": ["Sara has 6 cars."]}, {"k": "eq", "rows": ["Sara has 6 cars."]}, {"k": "eq", "rows": ["Sara has 6 cars.", "Sara has 10 cars."]}]}
  },
  "pre-2": {
   "goal": "We find: 5, 6, 7, ?",
@@ -276,6 +273,7 @@
   "fill": ["60"]
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "Do all the B dots have a partner?"},
   "goal": "We find: which row has more.",
   "steps": [
    "Join each A dot to a B dot.",
@@ -301,6 +299,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 3, "2": "How many have no partner?"},
   "goal": "We decide: the difference between 11 and 4 is 7. True or False?",
   "steps": [
    "Match 4 to 4 of the 11.",
@@ -423,6 +422,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Is 16 the difference, or both together?"},
   "goal": "We decide: the difference between 6 and 10 is 16. True or False?",
   "steps": [
    "Match 6 to 6 of the 10.",
@@ -456,6 +456,7 @@
   "fill": ["4"]
  },
  "exit-1": {
+  "asks": {"n": 3, "2": "How many have no partner?"},
   "goal": "We decide: the difference between 8 and 3 is 5. True or False?",
   "steps": [
    "Match 3 to 3 of the 8.",
@@ -503,5 +504,22 @@
   "answer": "6. 9 − 3 = 6.",
   "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"lab": "Aisha", "parts": [[9, "9", "r"]]}, {"lab": "Yousef", "parts": [[6, "6", "b"], [3, "3", "o", "x"]]}]}, {"k": "eq", "rows": ["9 − 3 = 6"]}]],
   "seePics": [{"k": "gk", "p": ["t", "Find how many balls Yousef has.", "k", 26]}, {"k": "story", "nums": ["9", "3"], "q": "Find how many balls Yousef has."}, {"k": "bar", "rows": [{"lab": "Aisha", "parts": [[9, "9", "r"]]}, {"lab": "Yousef", "parts": [[6, "?", "o", "d"], [3, "3", "o", "x"]]}]}, [{"k": "bar", "rows": [{"lab": "Aisha", "parts": [[9, "9", "r"]]}, {"lab": "Yousef", "parts": [[6, "?", "o", "d"], [3, "3", "o", "x"]]}]}, {"k": "eq", "rows": ["9 − 3 = ?"]}], [{"k": "bar", "rows": [{"lab": "Aisha", "parts": [[9, "9", "r"]]}, {"lab": "Yousef", "parts": [[6, "?", "o", "d"], [3, "3", "o", "x"]]}]}, {"k": "eq", "rows": ["9 − 3 = ?"]}]]
+ },
+ "youdo-9": {
+  "goal": "We find: 2 rows of dots with a difference of 3.",
+  "steps": [
+   "Draw 2 dots in each row.",
+   "Draw 3 more dots in row A.",
+   "Row A has 5. Row B has 2.",
+   "So the difference is 5 − 2 = 3."
+  ],
+  "why": "The difference is how many more.",
+  "say": [
+   "Draw the same in both rows.",
+   "Draw 3 more in A.",
+   "5 − 2 = 3"
+  ],
+  "answer": "5 − 2 = 3. Row A has 3 more than row B.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? − 2 = 3"]}]]], "write": [[{"k": "own", "marks": [["paint", "M120 48a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M182 48a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M120 148a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "y"], ["paint", "M182 148a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "y"]]}, {"k": "eq", "rows": ["? − 2 = 3"]}], [{"k": "own", "marks": [["paint", "M120 48a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M182 48a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M244 48a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M306 48a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M368 48a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M120 148a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "y"], ["paint", "M182 148a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "y"]]}, {"k": "eq", "rows": ["? − 2 = 3"]}], [{"k": "own", "marks": [["paint", "M120 48a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M182 48a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M244 48a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M306 48a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M368 48a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M120 148a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "y"], ["paint", "M182 148a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "y"], ["t", 146, 48, "1", "k", 28], ["t", 208, 48, "2", "k", 28], ["t", 270, 48, "3", "k", 28], ["t", 332, 48, "4", "k", 28], ["t", 394, 48, "5", "k", 28], ["t", 146, 148, "1", "k", 28], ["t", 208, 148, "2", "k", 28]]}, {"k": "eq", "rows": ["? − 2 = 3"]}], [{"k": "own", "marks": [["paint", "M120 48a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M182 48a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M244 48a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M306 48a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M368 48a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M120 148a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "y"], ["paint", "M182 148a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "y"]]}, {"k": "eq", "rows": ["5 − 2 = 3"]}]]}
  }
 }

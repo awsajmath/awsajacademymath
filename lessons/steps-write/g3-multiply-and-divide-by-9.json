@@ -127,24 +127,27 @@
   "answer": "There are 4 groups, so 4 × 9 = 36."
  },
  "ido-1": {
-  "goal": "We find: 6 × 9, using 6 × 10.",
+  "goal": "We find: the 4 facts in the fact family for the array.",
   "steps": [
-   "9 is 1 less than 10.",
-   "6 × 10 = 60.",
-   "Each of the 6 rows has 1 extra. Take away 6.",
-   "60 − 6 = 54.",
-   "So 6 × 10 = 60, and 6 × 9 = 60 − 6 = 54."
+   "Start with a 10s fact: 3 × 10 = 30.",
+   "9 is 1 less than 10. Take 1 from each row: 30 − 3 = 27.",
+   "So 3 × 9 = 27. Turn it: 9 × 3 = 27.",
+   "Divide undoes multiply: 27 ÷ 3 = 9, 27 ÷ 9 = 3.",
+   "So 3 × 9 = 27, 9 × 3 = 27, 27 ÷ 3 = 9, 27 ÷ 9 = 3."
   ],
-  "why": "6 rows of 10, with 1 taken from each row, is 6 rows of 9: 54.",
+  "why": "3 rows of 9 is 3 less than 3 rows of 10.",
   "say": [
-   "9 is 1 less than 10.",
-   "6 × 10 = 60.",
-   "Take away 6.",
-   "60 − 6 = 54."
+   "3 × 10 = 30.",
+   "30 − 3 = 27.",
+   "27 ÷ 3 = 9.",
+   "27 ÷ 9 = 3."
   ],
-  "answer": "6 × 10 = 60, and 6 × 9 = 60 − 6 = 54."
+  "answer": "3 × 9 = 27, 9 × 3 = 27, 27 ÷ 3 = 9, 27 ÷ 9 = 3.",
+  "keep": [[{"k": "arr", "r": 3, "c": 10, "h": 180}, {"k": "eq", "rows": ["3 × 10 = 30"]}], [{"k": "arr", "r": 3, "c": 10, "hc": [9], "h": 180}, {"k": "eq", "rows": ["30 − 3 = 27"]}], [{"k": "arr", "r": 9, "c": 3, "h": 230}, {"k": "eq", "rows": ["3 × 9 = 27", "9 × 3 = 27"]}], [{"k": "arr", "r": 3, "c": 9, "h": 180}, {"k": "eq", "rows": ["27 ÷ 3 = 9", "27 ÷ 9 = 3"]}], [{"k": "arr", "r": 3, "c": 9, "h": 140}, {"k": "gk", "p": [["eq", "3 × 9 = {b:27}", 28], ["eq", "9 × 3 = {b:27}", 28], ["eq", "27 ÷ 3 = {b:9}", 28], ["eq", "27 ÷ 9 = {b:3}", 28]]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
+  "asks": {"n": 5, "1": "Do we multiply or divide to share equally?"},
   "goal": "We find: how many fish in each tank?",
   "steps": [
    "27 fish. 9 tanks.",
@@ -163,24 +166,25 @@
   "answer": "There are 3 fish in each tank."
  },
  "wedo-1": {
-  "goal": "We find: the 4 facts in the fact family for the array.",
+  "goal": "We find: 6 × 9, using 6 × 10.",
   "steps": [
-   "Count the rows: 3. In each row: 9.",
-   "Count in 9s, 3 times: 9, 18, 27.",
-   "3 × 9 = 27. Turn it: 9 × 3 = 27.",
-   "Divide undoes multiply: 27 ÷ 3 = 9, 27 ÷ 9 = 3.",
-   "So 3 × 9 = 27, 9 × 3 = 27, 27 ÷ 3 = 9, 27 ÷ 9 = 3."
+   "9 is 1 less than 10.",
+   "6 × 10 = 60.",
+   "Each of the 6 rows has 1 extra. Take away 6.",
+   "60 − 6 = 54.",
+   "So 6 × 10 = 60, and 6 × 9 = 60 − 6 = 54."
   ],
-  "why": "3 rows of 9 is 27, so 27 splits back into 3 and 9.",
+  "why": "6 rows of 10, with 1 taken from each row, is 6 rows of 9: 54.",
   "say": [
-   "3 rows of 9 is 27.",
-   "9 × 3 = 27.",
-   "27 ÷ 3 = 9.",
-   "27 ÷ 9 = 3."
+   "9 is 1 less than 10.",
+   "6 × 10 = 60.",
+   "Take away 6.",
+   "60 − 6 = 54."
   ],
-  "answer": "3 × 9 = 27, 9 × 3 = 27, 27 ÷ 3 = 9, 27 ÷ 9 = 3."
+  "answer": "6 × 10 = 60, and 6 × 9 = 60 − 6 = 54."
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "How can 10 × 4 help us find 9 × 4?"},
   "goal": "We decide: true or false, for each one.",
   "steps": [
    "Check 9 × 3 = 3 × 9. Turn the array: same dots.",
@@ -263,6 +267,7 @@
   "answer": "5 prisms have 45 edges."
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "How many groups of 9 make 81?"},
   "goal": "We find: how many teams?",
   "steps": [
    "81 players. 9 in each team.",
@@ -297,20 +302,22 @@
   "answer": "11 × 9 = 99, so we circle c) 99."
  },
  "youdo-6": {
-  "goal": "We find: how many pens does Sara have now?",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "4 boxes. 9 pens in each box.",
-   "4 × 9: 4 × 10 = 40. Take away 4: 36.",
-   "Sara gives away 6. Subtract: 36 − 6 = 30.",
-   "So 4 × 9 = 36. Sara has 30 pens now."
+   "6 × 10 = 60, so 6 × 9 = 54. That is too small.",
+   "7 × 10 = 70, so 7 × 9 = 63. That is greater than 60.",
+   "8, 9 and 10 make even more.",
+   "So the numbers are 7, 8, 9 and 10."
   ],
-  "why": "4 boxes of 9 is 36 pens, and 36 − 6 = 30.",
+  "why": "Each new group adds 9.",
   "say": [
-   "4 × 10 = 40.",
-   "40 − 4 = 36.",
-   "36 − 6 = 30."
+   "Think of 10s first.",
+   "Then take away.",
+   "The numbers are 7,",
+   "8, 9 and 10."
   ],
-  "answer": "4 × 9 = 36, so Sara has 30 pens now."
+  "answer": "7, 8, 9 and 10.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 9 > 60"]}]], "write": [{"k": "eq", "rows": ["? × 9 > 60"]}, {"k": "eq", "rows": ["? × 9 > 60"]}, {"k": "eq", "rows": ["? × 9 > 60"]}, {"k": "eq", "rows": ["7 × 9 > 60", "8 × 9 > 60", "9 × 9 > 60", "10 × 9 > 60"]}]}
  },
  "youdo-7": {
   "goal": "We decide: is Majid right that 7 × 9 = 70 − 7?",
@@ -384,6 +391,7 @@
   "pic": {"first": true, "make": [["Make 3 rows of 10 cubes. How many cubes?", {"k": "arr", "r": 3, "c": 10, "as": "cube", "top": "10 in each row"}], ["Each row needs only 9. Take 1 cube from each row.", {"k": "arr", "r": 3, "c": 10, "as": "cube", "cuts": [9]}], ["Count what is left: 9, 18 ... How many chairs?", {"k": "arr", "r": 3, "c": 9, "as": "cube", "top": "9 in each row"}]], "see": [["Draw 3 rows of 10 dots. That is easy to count.", {"k": "arr", "r": 3, "c": 10, "top": "10 in each row"}], ["Take 1 dot from each row. How many do we take away?", {"k": "arr", "r": 3, "c": 10, "cuts": [9]}], ["So how many are left?", [{"k": "arr", "r": 3, "c": 9, "top": "9 in each row"}, {"k": "eq", "rows": ["30 − 3 = ?"]}]]], "write": [{"k": "arr", "r": 3, "c": 9, "top": "9 chairs in each row"}, {"k": "arr", "r": 3, "c": 9, "top": "3 × 9"}, {"k": "arr", "r": 3, "c": 10, "top": "3 × 10 = 30"}, [{"k": "arr", "r": 3, "c": 10, "cuts": [9]}, {"k": "eq", "rows": ["30 − 3 = 27"]}], [{"k": "arr", "r": 3, "c": 9, "top": "27 chairs"}, {"k": "eq", "rows": ["3 × 9 = 27"]}]]}
  },
  "youdo-9": {
+  "asks": {"n": 5, "2": "How can we count to find the groups in 54?"},
   "goal": "We find: how many boxes?",
   "steps": [
    "54 pens. 9 in each box.",
@@ -399,5 +407,23 @@
    "That is 6 boxes."
   ],
   "answer": "There are 6 boxes."
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a number: 5.",
+   "5 × 10 = 50.",
+   "Each group has 1 too many. Take away 5.",
+   "So 5 × 9 = 50 − 5 = 45. There are other ways too."
+  ],
+  "why": "9 is 1 less than 10 in every group.",
+  "say": [
+   "5 tens is 50.",
+   "Take away 5.",
+   "5 × 9",
+   "= 50 − 5 = 45"
+  ],
+  "answer": "5 × 9 = 50 − 5 = 45 · 8 × 9 = 80 − 8 = 72. Check: take away the number you picked.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5 × 9 = ? − 5 = ?"]}]], "write": [{"k": "eq", "rows": ["5 × 9 = ? − 5 = ?"]}, {"k": "eq", "rows": ["5 × 9 = 50 − 5 = ?"]}, {"k": "eq", "rows": ["5 × 9 = 50 − 5 = ?"]}, {"k": "eq", "rows": ["5 × 9 = 50 − 5 = 45", "8 × 9 = 80 − 8 = 72"]}]}
  }
 }

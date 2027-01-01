@@ -1,0 +1,11 @@
+{
+ "id": "G5_Read_and_plot_points_in_four_quadrants",
+ "module": "g5_read_and_plot_points_in_four_quadrants",
+ "gap": "The Exit asks for the quadrant of a point from its coordinates. All 3 I Dos only read coordinates.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-3"
+  ]
+ ]
+}

@@ -1,12 +1,12 @@
 {
  "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
  "scripts": {
+  "9dff7011b1": "The digit's *place* / gives its value. | The 4 is in the [tens]. / It is worth [40].",
+  "e499664f27": "I take away 17 / in *parts*: 2, 5, 10. | 52 − 2 = [50]. / [50] − 5 = [45]. / [45] − 10 = [35]. / 52 − 17 = [35].",
   "73a4d4fb34": "74 is between / 70 and 80. / It is *closer* to [70]. | 74 rounds to [70].",
-  "7bb7855806": "8 is *double* 4. / 7 × 4 = 28. | Double 28 is [56]. / 7 × 8 = [56].",
   "ed493b7a12": "I *round* to friendly numbers. / 398 is about [400]. / 205 is about [200]. | [400] + [200] = [600]. / 398 + 205 is about [600].",
-  "2772d1b51f": "The *same rule* / works for every input. / 2 makes 8, 3 makes 12. | The rule is [multiply by 4]. / 4 × 4 = [16].",
   "cfe8410a5a": "Only the *hundreds* change. / 3 hundreds + 2 hundreds. | 345 + 200 = [545].",
-  "0fa7d9cdbd": "I take away 200, / *then 50*. / 600 − 200 = [400]. | [400] − 50 = [350]. / 600 − 250 = [350].",
+  "0fa7d9cdbd": "I take away 50, / *then 200*. / 600 − 50 = [550]. | [550] − 200 = [350]. / 600 − 250 = [350].",
   "aabc9f714f": "The 2 *parts* / make the whole. | 30 + 40 = [70]. / The whole is [70].",
   "096663d205": "The *parts* make the whole. | The parts are 268 and 245. / I [add] to find the whole.",
   "810f669731": "Boys and girls / are the *parts*. / I add to find the whole. | 268 + 245 = [513]. / There are [513] children.",
@@ -40,6 +40,9 @@
   "f7c76670ce": "690 is the *whole*. / 250 is a part. / I subtract. | 690 − 250 = [440]. / [440] seats are empty.",
   "dc34501065": "The *difference* / is the gap / between the 2 bars. | 560 − 340 = [220]. / Huda has [220] more.",
   "7cd2de5ebb": "Khalid's bar is / Ali's bar and *147 more*. / I add. | 386 + 147 = [533]. / Khalid has [533] marbles.",
-  "1737c2bcfe": "I *round* to check. / 500 + 400 = 900. / 807 is not close to 900. | It [does not make sense]. / 523 + 384 = [907]."
+  "1737c2bcfe": "I *round* to check. / 500 + 400 = 900. / 807 is not close to 900. | It [does not make sense]. / 523 + 384 = [907].",
+  "de50a5ecd9": "376 and 158 / are the *parts*. / I add. | 376 + 158 = [534]. / The library has [534] books.",
+  "40aa80e0a9": "The shop sells 350 pens / in 2 days. | Monday [200], Tuesday [150]",
+  "582347b9da": "Huda has the same as Noor / and 125 more. | Noor 200, Huda [325]"
  }
 }

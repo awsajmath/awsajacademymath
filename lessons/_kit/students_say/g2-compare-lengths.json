@@ -1,7 +1,7 @@
 {
  "slug": "g2-compare-lengths",
  "scripts": {
-  "4ecbf2c1ec": "I take away *tens*, / then ones. | 90 − 40 = [50]. / [50] − 5 = [45]. / 90 − 45 = [45].",
+  "4ecbf2c1ec": "I take away *ones*, / then tens. | 90 − 5 = [85]. / [85] − 40 = [45]. / 90 − 45 = [45].",
   "1cd4399489": "1 cm is *10 mm*. | 6 cm = [60] mm.",
   "4af7f58a3c": "I compare the *greatest place* first. | 0 tens is [less] / than 5 tens. / 405 [<] 450.",
   "ff32a0034c": "*Ones* from ones, / tens from tens. | 7 − 5 = [2] ones. / 4 − 2 = [2] tens. / 47 − 25 = [22].",
@@ -26,6 +26,9 @@
   "9e7cc5d4bb": "*Same unit* first. / Then compare the numbers. | 390 mm = [39] cm. / 1 m = 100 cm. / It is [false].",
   "804bc02bce": "I measure from *0*. / *Difference* is longer / take away shorter. | Length − width / = the [difference] in cm.",
   "3c2a4b5a28": "*Same unit* first. / Then compare the numbers. | 2 m = [200] cm. / [200] − 145 = [55]. / Red is [55] cm longer.",
-  "4aa2b4abfe": "*Same unit* first. / Then compare the numbers. | 9 cm = [90] mm. / [90] [>] 85. / [9 cm] is longer."
+  "4aa2b4abfe": "*Same unit* first. / Then compare the numbers. | 9 cm = [90] mm. / [90] [>] 85. / [9 cm] is longer.",
+  "b5fa73e85a": "*Same unit* first. / Then compare the numbers. | 250 mm = [25] cm. / [25] > 20. / [250 mm] is longer.",
+  "08a6080008": "6 cm is 60 mm. / 7 cm is 70 mm. | 6 cm < [61] / mm < 7 cm",
+  "224e06a41d": "90 mm is 9 cm, / so it is the shortest. | [90 mm] < [12 / cm] < [150 cm]"
  }
 }

@@ -1,0 +1,266 @@
+{
+ "id": "G2_Years_months_and_days",
+ "module": "g2_years_months_and_days",
+ "gap": "The Exit asks for the days in a year and in a leap year. No I Do taught them.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, prompt=\"Use the chart. How many days?\", svg=months_chart().replace('viewBox=\"0 0 712 218\"', 'viewBox=\"-90 0 892 218\"').replace('width=\"712\"', 'width=\"892\"'), work=fr(\"Year {B} Leap year {B}\"), a=\"365; 366\", notes=\"April has 30 days. All 12 months together have 365 days: 1 year. In a leap year February has 29 days, 1 more: 366.\")",
+   "g": {
+    "intro": "In this problem we read the months chart. Then we find the days in a year and in a leap year.",
+    "teach": "April has 30 days. All 12 months make 365 days. A leap year has 1 more day: 366.",
+    "how": [
+     "Read some months: April has 30 days, May has 31.",
+     "All 12 months: 365 days.",
+     "Leap year: 1 more day in February. 365 + 1 = 366."
+    ],
+    "say": "April has [30] days. | A year has [365] days. / A *leap year* has 1 more: / [366] days.",
+    "tier": "Point: the student puts a finger on April and reads the days.",
+    "watch": "Writing 364 for a leap year. Response: “Is it 1 more day or 1 less day?”",
+    "concrete": [
+     "Find April on a year calendar. Read the last number: 30.",
+     "Add the days in all 12 months with a calculator: 365.",
+     "Find February 29 in a leap year. Add 1."
+    ],
+    "visual": [
+     "Point to April on the chart: 30.",
+     "Draw a bar for 1 year: 365 days.",
+     "Add 1 small box for February 29: 366."
+    ],
+    "words": "All the months together make 1 year. When do we add 1 more day?",
+    "best": [
+     {
+      "k": "calendar",
+      "mode": "year"
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       365,
+       1
+      ],
+      "answer": 366,
+      "unit": "days"
+     },
+     {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       365,
+       1
+      ],
+      "answer": 366
+     }
+    ]
+   },
+   "g3": {
+    "say": "I read April on the chart. Then I count the days in a whole year.",
+    "ask": "How many more days does a leap year have?",
+    "right": "year: 365 · leap year: 366",
+    "mistake": "Writes 365 for a leap year: forgets February 29."
+   },
+   "steps": {
+    "goal": "We find: the days in a year and in a leap year.",
+    "steps": [
+     "Read the chart. April has 30 days.",
+     "Add the days in all 12 months. That is 1 year: 365 days.",
+     "In a leap year February has 29 days, not 28. That is 1 more day.",
+     "So a leap year has 365 + 1 = 366 days."
+    ],
+    "why": "A leap year has 1 more day: February 29.",
+    "say": [
+     "April has 30 days.",
+     "A year has 365 days.",
+     "A leap year has 366 days."
+    ],
+    "answer": "A year has 365 days. A leap year has 366 days.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        534,
+        3.0,
+        175,
+        70,
+        "r"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         2,
+         2,
+         708,
+         214,
+         "r"
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1 year = 365 days"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         180,
+         3.0,
+         175,
+         70,
+         "r"
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "29 = 28 + 1"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           8,
+           "365 days",
+           "b"
+          ],
+          [
+           1,
+           "1",
+           "y"
+          ]
+         ],
+         "lab": "leap year"
+        }
+       ],
+       "h": 150
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "365 + 1 = 366"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 year calendar, 1 calculator"
+  },
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"Write &lt;, &gt; or =.\", work=AN(fr(\"6 weeks {B} 1 month\"), \"&gt;\"), a=\"6 weeks > 1 month (42 days is more than any month)\")",
+   "g": {
+    "intro": "In this problem we compare weeks and a month.",
+    "teach": "6 weeks is 42 days. The longest month has 31 days, so 6 weeks is more.",
+    "how": [
+     "6 weeks: 6 × 7 = 42 days.",
+     "1 month: 31 days or fewer.",
+     "42 is more than 31. Write >."
+    ],
+    "say": "6 weeks is [42] days. / A month is *31 or fewer*. | 6 weeks [>] 1 month.",
+    "tier": "Count in 7s first: 7, 14, 21, 28, 35, 42.",
+    "watch": "Writing < (a month is a bigger unit). Response: “How many days are in 6 weeks?”",
+    "concrete": [
+     "Lay 6 strips of 7 squares: 42.",
+     "Lay a strip of 31 squares next to them.",
+     "The 6 weeks go past the month."
+    ],
+    "visual": [
+     "Draw 6 jumps of 7 on a number line: 42.",
+     "Mark 31.",
+     "42 is further along."
+    ],
+    "words": "Change both to days. Then compare.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "6 weeks",
+        "value": 42
+       },
+       {
+        "label": "1 month (31)",
+        "value": 31
+       }
+      ],
+      "diff": "?",
+      "answer": 11,
+      "unit": "days"
+     },
+     {
+      "k": "equalgroups",
+      "groups": 6,
+      "each": 7,
+      "total": "?",
+      "answer": 42
+     },
+     {
+      "k": "compare",
+      "a": 42,
+      "b": 31,
+      "towers": false
+     }
+    ]
+   },
+   "steps": {
+    "goal": "We find: <, > or = for 6 weeks and 1 month.",
+    "steps": [
+     "1 week is 7 days. 6 × 7 = 42 days.",
+     "The longest month has 31 days.",
+     "42 is more than 31.",
+     "So write >: 6 weeks > 1 month."
+    ],
+    "why": "No month has 42 days.",
+    "say": [
+     "6 weeks is 42 days.",
+     "A month has 31 days or fewer.",
+     "6 weeks > 1 month."
+    ],
+    "answer": "6 weeks > 1 month.",
+    "boxes": [
+     ">"
+    ]
+   },
+   "line": "Changes weeks to days: 42 is more than any month.",
+   "materials": "1 year calendar",
+   "show": [
+    ">"
+   ],
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "How many days are in 6 weeks?",
+    "right": "1: 365; 366 · 2: 6 weeks > 1 month",
+    "mistake": "2: writes <: thinks a month is always more."
+   }
+  },
+  "exit-0": {
+   "item": "dict(OLD, work=AN(fr(\"Year: {B} days\") + fr(\"Leap year: {B} days\"), \"365\", \"366\"), a=\"365; 366\")",
+   "text": []
+  }
+ }
+}

@@ -1,8 +1,8 @@
 {
  "slug": "g2-compare-numbers-to-1000",
  "lines": {
+  "4620d0886b": "Give the split: 7 is 2 and 5 is written. Student makes 10, then adds 5.",
   "7fc49ccd51": "Prerequisite first: 4 + 3 = 7. Then 4 tens + 3 tens. Then 45 + 30.",
-  "76581152c3": "Smaller: 2 groups of 5, then 3 groups of 5. Count in 5s each time.",
   "a7ec3610b0": "Prerequisite first: 50 + 50 = 100. Then 150 + 50.",
   "9ecffe64bf": "Pattern first: 10 more than 6, 16, 26, then 46. Ask, what changes?",
   "567ec3214d": "Prerequisite first: compare 4 and 6. Then 4 tens and 6 tens.",
@@ -26,6 +26,9 @@
   "e0f58ba537": "Give the first step: 300 + 90 + 2 = 392 is written. Student compares 392 and 392.",
   "0235058c93": "Fewer: compare 2 only, 849 and 839.",
   "e47b37926e": "Prerequisite first: compare 2 hundreds and 1 hundred. Then 200 and 185.",
-  "e53a072bde": "Choice of 2: 0 or 5. Ask, which makes 621 greater?"
+  "e53a072bde": "Choice of 2: 0 or 5. Ask, which makes 621 greater?",
+  "2af6e75941": "Choice of 2: show > and <. Ask, 3 tens or 1 ten, which is more?",
+  "1ff5f28a1d": "Give the first number. The student finds the rest, then tries a different first number.",
+  "2e40dd7846": "Do 401 and 426 only. Cover the hundreds: they are the same."
  }
 }

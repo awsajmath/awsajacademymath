@@ -1,22 +1,24 @@
 {
  "exit-0": {
-  "goal": "We find: what fraction of the area each part is.",
+  "goal": "We find: 6 equal parts, and the fraction for 1 part.",
   "steps": [
-   "Count the parts of the rectangle: 3.",
-   "The parts are equal: they have the same area.",
-   "Each part is 1 of the 3 equal parts.",
-   "So each part is 1/3 of the area."
+   "Count the squares: 12.",
+   "Share 12 squares into 6 equal parts: 12 ÷ 6 = 2.",
+   "Draw lines. Each part has 2 squares.",
+   "So there are 6 equal parts. Each part is 1/6 of the area."
   ],
-  "why": "The rectangle has 3 equal parts, so each part is 1 of 3: 1/3.",
+  "why": "The 6 parts have the same number of squares, so 1 part is 1 of 6 equal parts.",
   "say": [
-   "3 equal parts.",
-   "Each part is 1 third",
-   "of the area."
+   "12 squares, 6 equal parts.",
+   "2 squares in each part.",
+   "Each part is 1 sixth."
   ],
-  "answer": "Each part is 1/3 of the area.",
-  "keep": [{"k": "bar", "rows": [{"n": [3, 1, ["1", "2", "3"], "b"]}]}, {"k": "bar", "rows": [{"n": [3, 1, "equal", "b"]}]}, [{"k": "frac", "items": [[1, 3, "?"]]}, {"k": "gk", "p": [["eq", "1 of 3 equal parts", 30]]}], [{"k": "frac", "items": [[1, 3, "1/3"]]}, {"k": "own", "marks": [["t", 37, 30, "1", "b", 45], ["t", 37, 82, "3", "b", 45]], "h": 170}]]
+  "answer": "Each part has 2 squares. Each part is 1/6 of the area.",
+  "keep": [{"k": "own", "marks": []}, [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["12 ÷ 6 = 2"]}], {"k": "own", "marks": [["line", 46, 6, 46, 86, "r"], ["line", 86, 6, 86, 86, "r"], ["line", 126, 6, 126, 86, "r"], ["line", 166, 6, 166, 86, "r"], ["line", 206, 6, 206, 86, "r"]]}, [{"k": "own", "marks": [["line", 46, 6, 46, 86, "r"], ["line", 86, 6, 86, 86, "r"], ["line", 126, 6, 126, 86, "r"], ["line", 166, 6, 166, 86, "r"], ["line", 206, 6, 206, 86, "r"], ["fill", 6, 6, 40, 80, "y"]], "h": 170}, {"k": "gk", "p": [["eq", "1 part = {b:1/6}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "What is the same about all 3 parts?"},
   "goal": "We decide: are the 3 parts equal?",
   "steps": [
    "Count the squares in the first part: 3.",
@@ -86,38 +88,25 @@
   }
  },
  "ido-2": {
-  "goal": "We decide: is each part 1/4 of the area?",
+  "goal": "We find: how to split the rectangle into 4 equal parts and shade 1/4.",
   "steps": [
-   "There are 4 parts.",
-   "Count the squares in each part: 1, 2, 2, 3.",
-   "Fourths are 4 parts with the same number of squares.",
-   "So these parts are not equal. They are not fourths: circle No."
+   "Count the squares: 16.",
+   "16 shared into 4 equal parts is 16 ÷ 4 = 4.",
+   "Draw lines every 2 columns: 4 squares in each part.",
+   "Count each part to check: 4, 4, 4, 4.",
+   "Shade 1 part.",
+   "So 1 of the 4 equal parts is shaded: 1/4."
   ],
-  "why": "4 parts is not enough. Fourths must be 4 equal parts.",
+  "why": "Each part has 4 of the 16 squares, so the 4 parts are equal and 1 part is 1/4.",
   "say": [
-   "Fourths must be equal.",
-   "I count 1, 2, 2, 3 squares.",
-   "These are not fourths."
+   "16 squares, 4 equal parts.",
+   "Each part has 4 squares.",
+   "I shade 1 part."
   ],
-  "answer": "No. The parts have 1, 2, 2 and 3 squares. They are not equal.",
-  "pic": {
-   "fp": "1fm7vsq",
-   "make": [
-    ["Take square tiles. Build the blue part.", {"k": "gk", "p": [["grid", 4, 2, {"f": [[0, 0, "b"]]}]]}],
-    ["Build the other 3 parts. Use a new color for each part.", {"k": "gk", "p": [["grid", 4, 2, {"f": [[0, 0, "b"], [0, 1, "o"], [1, 1, "o"], [1, 0, "g"], [2, 0, "g"], [3, 0, "p"], [2, 1, "p"], [3, 1, "p"]]}]]}],
-    ["Take the blue and orange parts apart. Put the tiles in 2 lines. How many in each line?", {"k": "gk", "p": [["grid", 4, 2, {"f": [[0, 0, "b"], [0, 1, "o"], [1, 1, "o"]]}]]}],
-    ["Make a line for the other parts too. Is every line the same length?", {"k": "gk", "p": [["row", ["grid", 4, 4, {"f": [[0, 0, "b"], [0, 1, "o"], [1, 1, "o"]]}], ["grid", 4, 2, {"f": [[1, 0, "g"], [2, 0, "g"], [3, 0, "p"], [2, 1, "p"], [3, 1, "p"]]}]]]}]
-   ],
-   "see": [
-    ["Look at the 4 parts. For fourths, all 4 parts must have the same area.", {"k": "own"}],
-    ["Start with the blue part. Count its squares. How many?", {"k": "own", "marks": [["path", "M6.0,6.0 L50.0,6.0 L50.0,50.0 L6.0,50.0 Z", "r"]]}],
-    ["The blue part has 1 square. Now count the orange, green and pink parts.", {"k": "own", "marks": [["t", 28, 28, "1", "r", 26], ["t", 28, 72, "?", "r", 26], ["t", 72, 28, "?", "r", 26], ["t", 160, 28, "?", "r", 26]]}],
-    ["The numbers are 1, 2, 2 and 3. Compare them.", {"k": "own", "marks": [["t", 28, 28, "1", "r", 26], ["t", 28, 72, "2", "r", 26], ["t", 72, 28, "2", "r", 26], ["t", 160, 28, "3", "r", 26]]}],
-    ["So circle Yes or No. Is each part 1/4 of the area?", [{"k": "own", "marks": [["t", 28, 28, "1", "r", 26], ["t", 28, 72, "2", "r", 26], ["t", 72, 28, "2", "r", 26], ["t", 160, 28, "3", "r", 26]], "h": 170}, {"k": "cards", "items": ["Yes", "No"]}]]
-   ]
-  }
+  "answer": "Each part has 4 squares, and 1 part is shaded to show 1/4."
  },
  "pre-1": {
+  "asks": {"n": 3, "0": "A: are the 2 parts the same size?"},
   "goal": "We decide: which shape is cut into halves, A or B?",
   "steps": [
    "A: are the 2 parts the same size? Yes.",
@@ -132,6 +121,7 @@
   "answer": "Shape A is cut into halves."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "What do we call 1 of 4 equal parts?"},
   "goal": "We find: what 1 of 4 equal parts is called.",
   "steps": [
    "Count the equal parts: 4.",
@@ -214,6 +204,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "Are part 1 and part 2 the same size?"},
   "goal": "We decide: is the circle split into fourths?",
   "steps": [
    "Count the parts of the circle: 4.",
@@ -262,6 +253,7 @@
   "answer": "The shaded part is 1/8 of the area."
  },
  "youdo-2": {
+  "asks": {"n": 5, "0": "A: are the parts the same size?"},
   "goal": "We find: which shapes are split into equal parts.",
   "steps": [
    "A: are the parts the same size? Yes.",
@@ -312,24 +304,25 @@
   "fill": ["1/3"]
  },
  "youdo-4": {
-  "goal": "We find: how to split the rectangle into 4 equal parts and shade 1/4.",
+  "asks": {"n": 4, "3": "The parts have 1, 2, 2 and 3 squares. Are they fourths?"},
+  "goal": "We decide: is each part 1/4 of the area?",
   "steps": [
-   "Count the squares: 16.",
-   "16 shared into 4 equal parts is 16 ÷ 4 = 4.",
-   "Draw lines every 2 columns: 4 squares in each part.",
-   "Count each part to check: 4, 4, 4, 4.",
-   "Shade 1 part.",
-   "So 1 of the 4 equal parts is shaded: 1/4."
+   "There are 4 parts.",
+   "Count the squares in each part: 1, 2, 2, 3.",
+   "Fourths are 4 parts with the same number of squares.",
+   "So these parts are not equal. They are not fourths: circle No."
   ],
-  "why": "Each part has 4 of the 16 squares, so the 4 parts are equal and 1 part is 1/4.",
+  "why": "4 parts is not enough. Fourths must be 4 equal parts.",
   "say": [
-   "16 squares, 4 equal parts.",
-   "Each part has 4 squares.",
-   "I shade 1 part."
+   "Fourths must be equal.",
+   "I count 1, 2, 2, 3 squares.",
+   "These are not fourths."
   ],
-  "answer": "Each part has 4 squares, and 1 part is shaded to show 1/4."
+  "answer": "No. The parts have 1, 2, 2 and 3 squares. They are not equal.",
+  "pic": {"fp": "1fm7vsq", "make": [["Take square tiles. Build the blue part.", {"k": "gk", "p": [["grid", 4, 2, {"f": [[0, 0, "b"]]}]]}], ["Build the other 3 parts. Use a new color for each part.", {"k": "gk", "p": [["grid", 4, 2, {"f": [[0, 0, "b"], [0, 1, "o"], [1, 1, "o"], [1, 0, "g"], [2, 0, "g"], [3, 0, "p"], [2, 1, "p"], [3, 1, "p"]]}]]}], ["Take the blue and orange parts apart. Put the tiles in 2 lines. How many in each line?", {"k": "gk", "p": [["grid", 4, 2, {"f": [[0, 0, "b"], [0, 1, "o"], [1, 1, "o"]]}]]}], ["Make a line for the other parts too. Is every line the same length?", {"k": "gk", "p": [["row", ["grid", 4, 4, {"f": [[0, 0, "b"], [0, 1, "o"], [1, 1, "o"]]}], ["grid", 4, 2, {"f": [[1, 0, "g"], [2, 0, "g"], [3, 0, "p"], [2, 1, "p"], [3, 1, "p"]]}]]]}]], "see": [["Look at the 4 parts. For fourths, all 4 parts must have the same area.", {"k": "own"}], ["Start with the blue part. Count its squares. How many?", {"k": "own", "marks": [["path", "M6.0,6.0 L50.0,6.0 L50.0,50.0 L6.0,50.0 Z", "r"]]}], ["The blue part has 1 square. Now count the orange, green and pink parts.", {"k": "own", "marks": [["t", 28, 28, "1", "r", 26], ["t", 28, 72, "?", "r", 26], ["t", 72, 28, "?", "r", 26], ["t", 160, 28, "?", "r", 26]]}], ["The numbers are 1, 2, 2 and 3. Compare them.", {"k": "own", "marks": [["t", 28, 28, "1", "r", 26], ["t", 28, 72, "2", "r", 26], ["t", 72, 28, "2", "r", 26], ["t", 160, 28, "3", "r", 26]]}], ["So circle Yes or No. Is each part 1/4 of the area?", [{"k": "own", "marks": [["t", 28, 28, "1", "r", 26], ["t", 28, 72, "2", "r", 26], ["t", 72, 28, "2", "r", 26], ["t", 160, 28, "3", "r", 26]], "h": 170}, {"k": "cards", "items": ["Yes", "No"]}]]]}
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "What kind of parts do thirds need?"},
   "goal": "We decide: is the shape split into thirds because it has 3 parts?",
   "steps": [
    "Count the squares in each part: 2, 2, 4.",
@@ -347,36 +340,21 @@
   "answer": "Rashid is not right: the parts have 2, 2 and 4 squares, so they are not thirds."
  },
  "youdo-6": {
-  "goal": "We decide: who shaded more, Amira or Omar?",
+  "goal": "We find: 2 ways to split a square into 4 equal parts.",
   "steps": [
-   "The 2 squares are the same size.",
-   "Each square is cut into 4 equal parts.",
-   "Amira shaded 1 part: 1/4. Omar shaded 1 part: 1/4.",
-   "So Amira and Omar shaded the same area. Circle The same."
+   "Count the small squares: 16.",
+   "16 ÷ 4 = 4, so each part has 4 squares.",
+   "Split the first into 4 rows. Split the second into 4 blocks of 2 by 2.",
+   "So 1 part is 1 fourth of each square."
   ],
-  "why": "1/4 of a square is the same area as 1/4 of another square of the same size. The shape can be different.",
+  "why": "Equal parts have the same area.",
   "say": [
-   "The squares are the same size.",
-   "Both shaded 1 fourth.",
-   "The areas are the same."
+   "Each part has 4 small squares.",
+   "1 part is 1 fourth",
+   "of each square."
   ],
-  "answer": "The same. Both shaded 1/4 of a square of the same size.",
-  "pic": {
-   "fp": "1jpelob",
-   "make": [
-    ["Take 2 paper squares of the same size.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "t": "Amira"}, {"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "t": "Omar"}]}],
-    ["Fold Amira's square corner to corner, 2 times. Fold Omar's square into 4 equal strips.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "t": "Amira", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "t": "Omar", "cut": [[0, 1, 4, 1], [0, 2, 4, 2], [0, 3, 4, 3]]}]}],
-    ["Cut out 1 triangle from Amira's square. Cut it into 3 pieces, like this.", {"k": "gk", "p": [["grid", 10, 6, {"p": [[[[0, 5], [8, 5], [6, 3], [2, 3]], "b"], [[[4, 1], [4, 3], [2, 3]], "g"], [[[4, 1], [6, 3], [4, 3]], "o"]]}]]}],
-    ["Turn the green piece into the corner. Do the same with orange. Compare with Omar's purple strip.", {"k": "gk", "p": [["grid", 10, 9, {"p": [[[[0, 5], [8, 5], [6, 3], [2, 3]], "b"], [[[0, 5], [0, 3], [2, 3]], "g"], [[[4, 1], [6, 3], [4, 3]], "o"], [[[0, 6], [8, 6], [8, 8], [0, 8]], "p"]]}]]}]
-   ],
-   "see": [
-    ["Look at the 2 squares. They are the same size.", {"k": "own"}],
-    ["Each square is cut into equal parts. Count the parts in each square. How many?", {"k": "own", "marks": [["ring", 1, 1, 140, 140], ["ring", 193, 1, 140, 140]], "crop": [-4, -4, 342, 190]}],
-    ["There are 4 equal parts in each square. Amira shaded 1 part. Omar shaded 1 part.", {"k": "own", "marks": [["t", 71, 24, "1", "r"], ["t", 116, 71, "2", "r"], ["t", 71, 118, "3", "r"], ["t", 26, 71, "4", "r"], ["t", 263, 22.0, "1", "r"], ["t", 263, 54.5, "2", "r"], ["t", 263, 87.0, "3", "r"], ["t", 263, 119.5, "4", "r"]]}],
-    ["Draw 2 bars of the same length for the 2 squares. Amira's 1/4 is colored. Color 1/4 for Omar.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "Amira", "n": [4, 1, "", "b"], "shade": 1}, {"lab": "Omar", "n": [4, 1, "", "w"]}]}]],
-    ["So compare the 2 shaded parts. Circle Amira, Omar or The same.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["Amira", "Omar", "The same"]}]]
-   ]
-  }
+  "answer": "1 part is 1 fourth of each square. Check: every part has 4 small squares.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 79, 32, "1", "k", 30], ["t", 137, 32, "2", "k", 30], ["t", 195, 32, "3", "k", 30], ["t", 253, 32, "4", "k", 30], ["t", 79, 90, "5", "k", 30], ["t", 137, 90, "6", "k", 30], ["t", 195, 90, "7", "k", 30], ["t", 253, 90, "8", "k", 30], ["t", 79, 148, "9", "k", 30], ["t", 137, 148, "10", "k", 30], ["t", 195, 148, "11", "k", 30], ["t", 253, 148, "12", "k", 30], ["t", 79, 206, "13", "k", 30], ["t", 137, 206, "14", "k", 30], ["t", 195, 206, "15", "k", 30], ["t", 253, 206, "16", "k", 30]]}, {"k": "own", "marks": [["fill", 50, 3, 58, 58, "r"], ["fill", 108, 3, 58, 58, "r"], ["fill", 166, 3, 58, 58, "r"], ["fill", 224, 3, 58, 58, "r"], ["t", 79, 32, "1", "k", 34], ["t", 137, 32, "2", "k", 34], ["t", 195, 32, "3", "k", 34], ["t", 253, 32, "4", "k", 34]]}, {"k": "own", "marks": [["fill", 50, 3, 58, 58, "r"], ["fill", 108, 3, 58, 58, "r"], ["fill", 166, 3, 58, 58, "r"], ["fill", 224, 3, 58, 58, "r"], ["line", 50, 61, 282, 61, "b"], ["line", 50, 119, 282, 119, "b"], ["line", 50, 177, 282, 177, "b"], ["fill", 358, 3, 58, 58, "r"], ["fill", 416, 3, 58, 58, "r"], ["fill", 358, 61, 58, 58, "r"], ["fill", 416, 61, 58, 58, "r"], ["line", 474, 3, 474, 235, "b"], ["line", 358, 119, 590, 119, "b"]]}, {"k": "own", "marks": [["fill", 50, 3, 58, 58, "r"], ["fill", 108, 3, 58, 58, "r"], ["fill", 166, 3, 58, 58, "r"], ["fill", 224, 3, 58, 58, "r"], ["line", 50, 61, 282, 61, "b"], ["line", 50, 119, 282, 119, "b"], ["line", 50, 177, 282, 177, "b"], ["fill", 358, 3, 58, 58, "r"], ["fill", 416, 3, 58, 58, "r"], ["fill", 358, 61, 58, 58, "r"], ["fill", 416, 61, 58, 58, "r"], ["line", 474, 3, 474, 235, "b"], ["line", 358, 119, 590, 119, "b"]]}]}
  },
  "youdo-7": {
   "goal": "We find: how to split the rectangle into 3 equal parts with at least 2 different shapes.",
@@ -399,6 +377,7 @@
   "note": "In the 2 by 6 rectangle (guide), the key's two L shapes are the same shape turned; no split of 2 by 6 into parts of 4 squares gives 3 different shapes, so the question asks for at least 2 different shapes."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Count on the coins. How many dirhams is that?"},
   "goal": "We find: the total of QR 1, 50 dh, 25 dh and 10 dh.",
   "steps": [
    "Start with the note: QR 1.",
@@ -430,6 +409,7 @@
   "answer": "4 × 9 = 36."
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40.",
