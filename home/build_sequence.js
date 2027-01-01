@@ -88,7 +88,9 @@ function serve() {
               const oi = open.indexOf(r.id); if (oi >= 0) open.splice(oi, 1);
             }
           });
-          if (ex && B.rows.length) items.push({ k: 'x', p: pill, g: gid, w: ex.wk, h: 'https://drive.google.com/file/d/' + ex.exam.t[1] + '/view', dn: ex.exam.n });
+          // our own domain assessment for the end of the domain (Audit 4.0: the marks opened the old 2025 Drive papers)
+          const dx = ex && A.domainExam(a.D || {}, gid, u.dom);
+          if (ex && B.rows.length) items.push({ k: 'x', p: pill, g: gid, w: ex.wk, h: (dx && dx.post) || 'https://drive.google.com/file/d/' + ex.exam.t[1] + '/view', dn: (DOMAINS[u.dom] || {}).name || ex.exam.n });
         });
       }
       out.paces[pace] = { items, pills };

@@ -106,6 +106,16 @@
     }
     return null;
   }
+  // the lessons before and after `slug` on the grade's calendar at this pace, in day order ("Where we are" in the lesson player):
+  // { last, next } (slugs, '' at the two ends of the grade's year), or null when the lesson is not on that pace's calendar
+  function around(slug, grade, pace, wk) {
+    var c = lessonAt(slug, grade, pace, wk); if (!c || c.other) return null;
+    var C = CAL(), S = schoolDays(), keys = C.lk[grade] || [], ki = keys.indexOf(slug), all = [], at = -1;
+    (C.grades[grade + '|' + c.pace] || []).forEach(function (X) { (X.l || []).forEach(function (r) { if (at < 0 && X === c.block && r[0] === ki && (S[r[1]] || '') === c.date) at = all.length; all.push(r[0]); }); });
+    if (at < 0) return null;
+    var near = function (d) { for (var i = at + d; i >= 0 && i < all.length; i += d) if (all[i] !== ki && !/-mixed-review-/.test(keys[all[i]] || '')) return keys[all[i]] || ''; return ''; };      // (a lesson of two days is one lesson; a review day has no card of its own)
+    return { last: near(-1), next: near(1) };
+  }
   // the teacher's pace for a grade: a grade-level group of that grade (My Teaching), else the class's (Home), else the Assessments pace
   function paceFor(grade) {
     var get = function (k) { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } };
@@ -244,7 +254,7 @@
 
   window.AwsajWhen = { RULE: RULE, WHEN_STRAND: WHEN_STRAND, strandDay: strandDay, today: today, nice: nice, wn: wn, okDay: okDay, schoolDays: schoolDays, isSchool: isSchool, daysOf: daysOf, weekOf: weekOf, weekWord: weekWord,
     daysBefore: daysBefore, nextSchoolDay: nextSchoolDay, prevSchoolDay: prevSchoolDay, whenTxt: whenTxt, countdownTxt: countdownTxt,
-    distinct: distinct, placeIn: placeIn, lessonLine: lessonLine, lessonAt: lessonAt, paceFor: paceFor, groupFor: groupFor,
+    distinct: distinct, placeIn: placeIn, lessonLine: lessonLine, lessonAt: lessonAt, around: around, paceFor: paceFor, groupFor: groupFor,
     slotOf: slotOf, ownSlot: ownSlot, keyLessons: keyLessons, isReq: isReq, arrange: arrange, calTests: calTests, quizWeeks: quizWeeks, upcoming: upcoming, whereLine: whereLine,
     tagHtml: tagHtml, ruleHtml: ruleHtml, whereHtml: whereHtml, Tag: Tag, Rule: Rule, Where: Where, GN: GN };
 })();
