@@ -33,7 +33,7 @@ const walk = (d, out = []) => { for (const e of fs.readdirSync(d, { withFileType
 const missing = {};
 // the data that compress_lessons.py packed into a page or a mastery.js of the live copy: "" when all of it opens, else what is wrong
 function awz(t, count) {
-  for (const m of t.matchAll(/__awzw?\("([^"]*)"\)/g)) {
+  for (const m of t.matchAll(/__awzw?\("([^"]*)"(?:,1)?\)/g)) {
     count.packed++;
     try { const b = Buffer.from(m[1], 'base64'), r = zlib.inflateRawSync(b.subarray(4)); if (r.length !== b.readUInt32LE(0)) throw new Error('its length is wrong'); JSON.parse(r.toString('utf8')); } catch (e) { return e.message; }
   }
@@ -79,6 +79,10 @@ function checkFiles() {
     }
     const z = lesson && !SOURCE ? awz(t, count) : ''; if (z) stop(`The lesson ${page}`, `its packed data can not be opened: ${z}`, 'Look at lessons/_kit/compress_lessons.py. ' + PUSH);
     if (lesson && SOURCE && (!sections || !data)) stop(`The lesson ${page}`, !sections ? 'it has no slides' : 'its data is missing', 'Take the last good copy of the file (git log). ' + PUSH);
+  }
+  // the live copy's student sheets, Extra Practice and assessment pages are packed too
+  if (!SOURCE) for (const f of [...lessons.flatMap(s => ['sheet.html', 'extra.html'].map(x => path.join(LESSONS, s, x))).filter(exists), ...walk(path.join(LESSONS, 'tests')).filter(f => f.endsWith('.html'))]) {
+    const z = awz(read(f), count); if (z) stop(`The page ${rel(f)}`, `its packed data can not be opened: ${z}`, 'Look at lessons/_kit/compress_lessons.py. ' + PUSH);
   }
   for (const [f, P] of Object.entries(missing)) stop(P.length > 1 ? `${P.length} pages (for example ${P[0]})` : `The page ${P[0]}`, `${P.length > 1 ? 'they need' : 'it needs'} the file ${f}, which is not there`, 'Put the file back (or commit it). ' + PUSH);
   const B = path.join(LESSONS, 'bundles');

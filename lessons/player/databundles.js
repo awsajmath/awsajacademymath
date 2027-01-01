@@ -284,9 +284,15 @@
   // the slides of a lesson page on the live site: <script>__awzw("<base64>");</script> stands where they were and writes them
   // there while the page loads. window.awsajPageOf(html) puts them back in another lesson page's text; fetch() below does it by
   // itself, so code that fetches a lesson page gets its slides as before.
-  window.__awzw = function (z) { document.write(unpackText(z)); };
+  // A student sheet, an Extra Practice page and an assessment page are packed the same way (1 Jan 2027), with a 1 after the text:
+  // then this script and the decoder's own tag go away again, so the page holds exactly what the plain page holds.
+  window.__awzw = function (z, own) {
+    var s = own && document.currentScript, d = s && s.previousElementSibling;
+    document.write(unpackText(z));
+    if (s) { if (d && /databundles\.js\?v=3$/.test(d.src || '')) d.remove(); s.remove(); }
+  };
   window.awsajPageOf = function (html) {
-    return String(html || '').replace(/<script>__awzw\("([^"]*)"\);<\/script>/, function (m, z) { try { return unpackText(z); } catch (e) { return m; } });
+    return String(html || '').replace(/(?:<script src="[^"]*databundles\.js\?v=3"><\/script>)?<script>__awzw\("([^"]*)"(?:,1)?\);<\/script>/, function (m, z) { try { return unpackText(z); } catch (e) { return m; } });
   };
   window.__awz = function (z) {
     if (z === 1) { var r = rest; rest = null; return r; }
@@ -341,7 +347,7 @@
       return Object.prototype.hasOwnProperty.call(d, t.key) ? JSON.stringify(d[t.key]) : null;
     } catch (e) { return null; }
   };
-  var PAGE = new RegExp('/lessons/' + G + '/(?:index\\.html)?$');
+  var PAGE = new RegExp('/lessons/(?:' + G + '/(?:(?:index|sheet|extra)\\.html)?|tests/(?!quiz-).+\\.html)$');
   window.fetch = function (input, init) {
     try {
       var pu = new URL(typeof input === 'string' ? input : (input && input.url) || String(input), location.href);
