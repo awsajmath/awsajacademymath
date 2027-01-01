@@ -42,7 +42,7 @@
     Q => {
       const L = [], put = x => { x = x.trim(); if (!L.some(o => flat(o.x) === flat(x))) L.push(sum(x)); };
       const re = new RegExp('(' + NB + X + ')\\s*=(?!\\s*\\d)|=\\s*(?:QR|[a-zA-Z]{1,9})?\\s*(?:[A-Z][a-z]+:\\s*)?([+−×÷])\\s*(?:QR )?(' + N + ')\\s*(?:QR|[a-zA-Z]{1,9})?\\s*=(?!\\s*\\d)|' + NB + '(' + N + ')\\s*([+−×])\\s*=(?!\\s*\\d)', 'g'); let m, prev = null; const W = Q.W.replace(/QR\s*/g, '');
-      while ((m = re.exec(W))) { if (m[1]) { prev = val(m[1]); put(m[1]); } else if (prev != null) { put(`${txt(prev)} ${m[2]} ${m[3]}`); prev = val(`${txt(prev)} ${m[2]} ${m[3]}`); }
+      while ((m = re.exec(W))) { if (m[1]) { prev = val(m[1]); put(m[1]); } else if (m[2] && prev != null) { put(`${txt(prev)} ${m[2]} ${m[3]}`); prev = val(`${txt(prev)} ${m[2]} ${m[3]}`); }
         // "Noor: 11 + 14 =   Altogether: 11 +  =": the empty box is the answer before it
         else if (m[4] && prev != null) { const x = `${m[4]} ${m[5]} ${txt(prev)}`; if (nums(Q.K).some(k => near(k, val(x))) || !Q.K) { put(x); prev = val(x); } } re.lastIndex -= 1; }
       all(Q.K.replace(/QR\s*/g, ''), NB + '(' + X + ')\\s*=\\s*(?:QR )?(' + N + ')(?!\\s*[+−×÷/])').forEach(k => { if (near(val(k[1]), num(k[2]))) put(k[1]); });

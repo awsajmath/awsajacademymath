@@ -569,7 +569,7 @@
         if (q.op === '-' && near(q.a, v) && v === T && q.b <= T && T <= 144 && !i && !plate) x.x = q.b;
         else if (q.op === '+' && v === T && other <= Math.min(24, 3 * C) && !i && !plate) x.add = other;
         const D2 = Object.assign(D(false), x, { tot: null, parts: null, join: 1, cap: { t: sum + (end ? n0(q.r) : n0(q.r)), k: end ? 'a' : 'n' } });
-        const w = q.op === '-' ? `Take away ${Y(n0(other))}.` : q.op === '+' ? `Add ${Y(n0(other))}.` : q.op === '*' ? `Now multiply by ${Y(n0(other))}.` : `Now divide by ${Y(n0(other))}.`;
+        const w = q.op === '-' ? `${near(q.a, v) ? 'Take away' : 'Take it from'} ${Y(n0(other))}.` : q.op === '+' ? `Add ${Y(n0(other))}.` : q.op === '*' ? `Now multiply by ${Y(n0(other))}.` : `Now divide by ${Y(n0(other))}.`;
         if (end) { why = `First ${W.many}, then the next step.`; echo = `${B(n0(r))}, then ${B(n0(q.r))}.`; }
         add(`${w} ${sum}${end ? A(n0(q.r)) : n0(q.r)}.` + (end ? vEnd() + TK.EQ.end(P.length > 1 || G.pre.length ? `One sum at a time, in order.` : `${n0(r)} is only the first part of the problem.`, `First ${B(n0(r))}, then ${B(n0(q.r))}.`) : ''), D2, x.x ? [['draw', 'x'], ['in', 'cap']] : x.add ? [['pop', 'ad', { gap: 200 }], ['in', 'cap']] : [['in', 'cap']]);
         v = q.r;
