@@ -358,7 +358,7 @@
     ["Start all the trains at the same edge. Which train is the longest?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "Mon", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"]]}, {"lab": "Tue", "parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "o"]]}, {"lab": "Wed", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"]]}]}]]
    ],
    "see": [
-    ["Look at the bar chart. Each bar is one day. A tall bar shows many children.", {"k": "own"}],
+    ["Look at the bar graph. Each bar is one day. A tall bar shows many children.", {"k": "own"}],
     ["Read the numbers at the side. They go up in 10s.", {"k": "own", "marks": [["path", "M44,28 H92 V332 H44 Z", "g"]]}],
     ["Point to the top of the Monday bar. Go across to the numbers. Monday is 40.", {"k": "own", "marks": [["line", 174, 134, 94, 134, "r"]]}],
     ["Do the same for Tuesday. Tuesday is 30.", {"k": "own", "marks": [["line", 174, 134, 94, 134, "r"], ["line", 273, 178, 94, 178, "r"]]}],
@@ -406,11 +406,11 @@
    "make": [
     ["Take a paper strip. Write 0, 10, 20, 30, 40, 50, 60 on it.", {"k": "line", "lo": 0, "hi": 60, "step": 5, "lab": 10}],
     ["Find the middle of 20 and 30. This is 25. Put a counter there.", {"k": "line", "lo": 0, "hi": 60, "step": 5, "lab": 10, "pts": [[25, "25", "r"]]}],
-    ["Now put the counter at 25 on the side of the chart. This is Jassim's number.", [{"k": "own", "marks": [["dot", 94, 200, "r"]], "h": 230}, {"k": "line", "lo": 0, "hi": 60, "step": 5, "lab": 10, "pts": [[25, "25", "r"]]}]],
+    ["Now put the counter at 25 on the side of the graph. This is Jassim's number.", [{"k": "own", "marks": [["dot", 94, 200, "r"]], "h": 230}, {"k": "line", "lo": 0, "hi": 60, "step": 5, "lab": 10, "pts": [[25, "25", "r"]]}]],
     ["Hold a ruler flat on top of the Tuesday bar. Does it touch the counter?", {"k": "own", "marks": [["dot", 94, 200, "r"], ["line", 280, 178, 94, 178, "n"]]}]
    ],
    "see": [
-    ["Look at the bar chart. Find the bar for Tuesday.", {"k": "own", "marks": [["path", "M205,168 H287 V354 H205 Z", "r"]]}],
+    ["Look at the bar graph. Find the bar for Tuesday.", {"k": "own", "marks": [["path", "M205,168 H287 V354 H205 Z", "r"]]}],
     ["Read the numbers at the side. They go up in 10s.", {"k": "own", "marks": [["path", "M44,28 H92 V332 H44 Z", "g"]]}],
     ["Jassim says 25. 25 is halfway between 20 and 30. The red line is at 25.", {"k": "own", "marks": [["line", 94, 200, 508, 200, "r"], ["t", 534, 200, "25", "r", 24]], "crop": [0, 0, 560, 360]}],
     ["So look at the top of the Tuesday bar. Is it at the red line? Circle Yes or No.", [{"k": "own", "marks": [["line", 94, 200, 508, 200, "r"], ["t", 534, 200, "25", "r", 24]], "h": 250, "crop": [0, 0, 560, 360]}, {"k": "cards", "items": ["Yes", "No"]}]]
@@ -442,7 +442,7 @@
     ["Put Sara's train over Omar's train. Is Sara 2 cubes longer?", {"k": "bar", "rows": [{"lab": "Sara", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"]]}, {"lab": "Omar", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]]}]}]
    ],
    "see": [
-    ["Look at the bar chart. The numbers go up in 2s. The small lines are 1 book.", {"k": "own", "marks": [["path", "M44,28 H92 V332 H44 Z", "g"]]}],
+    ["Look at the bar graph. The numbers go up in 2s. The small lines are 1 book.", {"k": "own", "marks": [["path", "M44,28 H92 V332 H44 Z", "g"]]}],
     ["“Ali read 6 books.” Go across from the top of the Ali bar. Read the number.", {"k": "own", "marks": [["line", 176, 178, 94, 178, "r"]]}],
     ["“Mona read the most books.” Is the Mona bar the tallest?", {"k": "own", "marks": [["path", "M407,212 H489 V354 H407 Z", "r"]]}],
     ["“Sara read 2 more than Omar.” 1 small space is 1 book. Count the spaces between the red lines.", {"k": "own", "marks": [["line", 277, 90, 94, 90, "r"], ["line", 378, 112, 94, 112, "r"]]}],

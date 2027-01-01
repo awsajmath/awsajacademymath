@@ -33,7 +33,7 @@
    "say": "Look at our path: today we draw a bar graph from a table.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to read a bar chart.",
+    "right": "We learned to read a bar graph.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },

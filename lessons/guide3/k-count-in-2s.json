@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "Let's learn 3 words: pair, count in 2s and altogether.",
+   "say": "Let's learn 3 words: pair, count in 2s and in all.",
    "ask": "What does “pair” mean?",
    "look_for": {
     "right": "Pair means 2 things that go together.",
@@ -87,7 +87,7 @@
    "say": "Talk to your partner about who is right and why.",
    "ask": "How many socks in all?",
    "look_for": {
-    "right": "Dana: 12 socks altogether (6 equal groups of 2)",
+    "right": "Dana: 12 socks in all (6 equal groups of 2)",
     "mistake": "Rashid: counts the pairs, not the socks."
    }
   },
@@ -195,7 +195,7 @@
    "say": "Let's count shoes.",
    "ask": "How many shoes in all?",
    "look_for": {
-    "right": "16 shoes altogether (8 equal groups of 2)",
+    "right": "16 shoes in all (8 equal groups of 2)",
     "mistake": "Writes 8: counts the pairs, not the shoes."
    }
   },

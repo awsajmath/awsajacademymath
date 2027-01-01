@@ -3,8 +3,8 @@
  "slides": [
   {
    "n": 1,
-   "say": "Today we read a bar chart, and we check the scale first.",
-   "ask": "What do we read first on a bar chart?",
+   "say": "Today we read a bar graph, and we check the scale first.",
+   "ask": "What do we read first on a bar graph?",
    "look_for": {
     "right": "The scale.",
     "mistake": "Reading the bar label, not the scale."
@@ -30,7 +30,7 @@
   },
   {
    "n": 4,
-   "say": "Look at our path: today we read a bar chart.",
+   "say": "Look at our path: today we read a bar graph.",
    "ask": "What did we learn last lesson?",
    "look_for": {
     "right": "We learned to subtract amounts of money in riyals and dirhams.",
