@@ -106,7 +106,8 @@
           const css = (await Promise.all([...d.querySelectorAll('style, link[data-shared-style]')].map(x => x.tagName === 'STYLE' ? x.textContent
             : fetch(x.href).then(r => (r.ok ? r.text() : '')).catch(() => '')))).join('\n');
           const pg = d.querySelector('#pages');
-          const res = { css, bodyClass: d.body.className, level: pg ? pg.dataset.level || '' : '', pages, base: src };
+          let ans = {}; try { ans = JSON.parse(d.getElementById('aw-key').textContent).q || {}; } catch (e) { }   // the sheet's own key: each printed problem's answer
+          const res = { ans, css, bodyClass: d.body.className, level: pg ? pg.dataset.level || '' : '', pages, base: src };
           pages.length ? fin(ok, res) : fin(no, new Error('no pages'));
         } catch (e) { fin(no, e); }
       };
@@ -129,6 +130,16 @@
     const one = n => { const t = strip(sec(n)); return /^[“"][^“"]*[”"]$/.test(t) ? t.slice(1, -1) : t; };
     return { intro: strip(sec('Introduce')) || strip(g.intro || ''), point: one('Teaching point'), steps, ask: one('Teacher words'), say: one('Students say'), watch: one('Watch for'), label: g.label || '' };
   }
+  // the question of a printed problem (or of its slide) as one line: an answer box is ___, each line of the problem is kept apart
+  // ("Write <, > or =. 41 ___ 19", never "=.41 19"), and the lettered choices are left out
+  function askOf(el) {
+    const q = el.querySelector('.prompt, .qtxt, .etxt, .cq, .ptxt, .q'), t = (q || el).cloneNode(true);
+    $$('.num, .dtag, .badge, .wtag, .bar, svg, style, .vis, .evis, .pvis, .st, .stars, .lch, .choices, .answer, .tick, button', t).forEach(x => x.remove());
+    $$('.box', t).filter(b => !b.textContent.replace(/[,.:\s]/g, '')).forEach(b => b.replaceWith('\u00a0___\u00a0'));
+    $$('p, div, span.u, li', t).forEach(x => { if (x.previousSibling || x.parentElement !== t) x.before('\u00b6'); }); $$('br', t).forEach(x => x.replaceWith(' '));
+    return flat(t).replace(/★/g, '').replace(/\u00a0/g, ' ').replace(/\s*\u00b6[\s\u00b6]*/g, '\u00b6').replace(/^\u00b6|\u00b6$/g, '').replace(/([.?!:,])\u00b6/g, '$1 ').replace(/\u00b6/g, ' · ').replace(/\s+/g, ' ').replace(/ ([.,?])/g, '$1').trim();
+  }
+  const same = (a, b) => { const f = s => strip(s).toLowerCase().replace(/ · \w+ is right$/, '').replace(/[^a-z\d<>=+\/.,:-]/g, ''); return !!f(a) && f(a) === f(b); };
   const nums = s => new Set((String(s || '').replace(/(\d),(\d{3})/g, '$1$2').match(/\d+(?:\.\d+)?/g) || []).map(Number));
   // does the guide talk about the printed problem? every number of its Introduce is on the printed box
   // (or every number of the printed problem is in the guide's words: "jump past 400 to work out 376 + 50")
@@ -137,7 +148,10 @@
     if (!gn.length || !pn.size) return true;
     if (gn.every(n => n < 10 || pn.has(n) || pn.has(n * 10) || pn.has(n * 100) || pn.has(n * 1000))) return true;
     const all = nums([G.intro, G.steps.join(' '), G.say, G.point].join(' ')), qn = [...nums(prompt || printed)].filter(n => n >= 10);
-    return qn.length > 0 && qn.every(n => all.has(n));
+    if (qn.length) return qn.every(n => all.has(n));
+    // "What comes next?" over 16, 17, 18: the numbers of the picture are the problem
+    const pic = nums(prompt).size ? [] : [...pn];
+    return pic.length > 1 && pic.every(n => all.has(n));
   }
 
   /* ------------------------------------------------------------------ the labels: CSS and the guard (in the print window) */
@@ -381,6 +395,8 @@ ${main}
 .fold .shsh{background:none!important;width:auto!important;height:auto!important;min-height:0!important;padding:0!important;margin:0!important;display:block!important;box-shadow:none!important}
 .fmi [data-q]{height:auto!important;min-height:0!important;margin:0!important;box-sizing:border-box}
 .fmi .gapfill,.fmi .cgrid{display:none!important}
+.fmpage::after,.fmpage .pfoot{display:none!important}   /* the sheet's own foot line lay over the words of the card: the folded page has its own */
+.fold::after{content:"\\00a9  2027 Cultivating the Digital";position:absolute;left:0;right:0;bottom:2mm;text-align:center;font:6pt Arial,"Liberation Sans",sans-serif;color:#666}
 .fold .strip{display:flex;flex-wrap:wrap;align-items:center;gap:1.5mm;margin-bottom:2.5mm;flex:none}
 .fold .strip span{border:1.5px solid #1f5fa8;color:#1f5fa8;border-radius:999px;padding:.6mm 3mm;font:700 11.5px Lexend,sans-serif;white-space:nowrap}
 .fold .strip span.now{background:#1f5fa8;color:#fff}.fold .strip span.done{border-color:#999;color:#888}.fold .strip i{font-style:normal;color:#555;font-weight:700}
@@ -393,7 +409,7 @@ ${main}
 .fold .it{border:1.5px solid #d6dbe4;border-radius:2mm;padding:2mm 3mm;display:grid;grid-template-columns:auto 1fr auto;column-gap:3mm;align-items:start}
 .fold .it .bn{width:40px;height:40px;font-size:22px;grid-row:1 / span 6}
 .fold .ip{font-weight:700;font-size:1.12em;line-height:1.25}.fold .ip small{font-weight:400;color:#777;font-size:.7em;margin-left:4px}
-.fold .ia{color:#1E7B34;font:700 1.35em Lexend,sans-serif;text-align:right;grid-column:3;grid-row:1;max-width:60mm}
+.fold .ia{color:#1E7B34;font:700 1.35em Lexend,sans-serif;text-align:right;grid-column:3;grid-row:1;max-width:60mm}.fold .ia.ial{font-size:1em}
 .fold .ln{grid-column:2 / span 2;display:flex;gap:6px;align-items:flex-start;margin-top:1mm}
 .fold .tg{flex:none;min-width:21mm;text-align:center;background:#1F5FA8;color:#fff;border-radius:4px;font-size:.78em;font-weight:700;padding:1px 6px;margin-top:1px;box-sizing:border-box}
 .fold .tg.t2{background:#fff;color:#1F5FA8;border:1.5px solid #1F5FA8}.fold .tg.t3{background:#e7eef9;color:#1F5FA8}.fold .tg.t4{background:#fdecec;color:#b3261e}
@@ -443,8 +459,8 @@ document.querySelectorAll('.fold .its').forEach(function(b){var k=1,over=functio
         c.style.width = wpx + 'px'; c.style.height = 'auto'; c.style.minHeight = '0';
         const n = c.querySelector('.num'); if (n) n.textContent = it.order;
         out.push({ html: `<div class="shsh ${esc(R.bodyClass)}"><div class="page fmpage"><div class="pbody fmbody"><div class="${esc(blk ? blk.className : 'blk')} fmblk"><div class="${esc(row ? row.className : 'row')} fmrow">${c.outerHTML}</div></div></div></div></div>`, text: (() => { const t = c.cloneNode(true); $$('.num, .dtag', t).forEach(x => x.remove()); return textOf(t); })(),
-          prompt: (() => { const q = c.querySelector('.prompt, .qtxt, .cq, .ptxt, .q'); const t = (q || c).cloneNode(true); $$('.num, .dtag, svg, .vis, .st, .stars', t).forEach(x => x.remove()); return flat(t).replace(/★/g, '').replace(/\s+/g, ' ').trim(); })(), num: !n });
-      } else if (it.slide) out.push({ html: slideBox(it.slide, styles, 700), text: '', num: true });
+          prompt: askOf(c), key: R.ans[it.key] || '', num: !n });
+      } else if (it.slide) { const d = document.createElement('div'); d.innerHTML = it.slide; out.push({ html: slideBox(it.slide, styles, 700), text: '', prompt: askOf(d.querySelector('section') || d), num: true }); }
       else out.push({ html: '', text: '', num: true });
     }
     return out;
@@ -464,12 +480,15 @@ document.querySelectorAll('.fold .its').forEach(function(b){var k=1,over=functio
     return out;
   }
   function adultItem(it, model, part) {
-    const G = guideLines(it.M, it.key), printed = model.text || '', ok = matches(G, printed, model.prompt);
+    const G = guideLines(it.M, it.key), printed = model.text || '', ok = same(it.answer, model.key) || matches(G, printed, model.prompt);
+    // the answer: the slide's, or the sheet's own key when the slide has none or has another problem; the whole of it when it is short enough
+    const ans = strip(it.answer && ok ? it.answer : model.key || '').replace(/ · \S+ is right$/, ''), bits = ans.split(/\s+·\s+/); while (ans.length > 90 && bits.length > 1 && /^(also|check|next)\b/i.test(bits[bits.length - 1])) bits.pop();
+    const last = bits.join(' · ').length > 90 ? bits.pop() : bits.join(' · ');
     const pn = nums(printed + ' ' + it.answer + ' ' + G.steps.join(' ') + ' ' + G.intro);
     const safe = s => ok ? true : !nums(s).size;
     const prob = it.key === 'learn' ? 'Key words: ' + ((it.M.L.keyWords || []).map(k => k.w).join(', ') || 'the lesson\'s words') : (strip(model.prompt || '').slice(0, 140) || it.label);
     const pos = it.pos;
-    let h = `<div class="it" data-key="${esc(it.key)}"><span class="bn">${it.order}</span><div class="ip">${esc(prob)}<small>${esc(it.label)}${pos ? ' · ' + pos : ''}</small></div>${it.answer && ok ? `<div class="ia">${esc(String(it.answer).split(/\s+·\s+/).pop())}</div>` : '<div></div>'}`;
+    let h = `<div class="it" data-key="${esc(it.key)}"><span class="bn">${it.order}</span><div class="ip">${esc(prob)}<small>${esc(it.label)}${pos ? ' · ' + pos : ''}</small></div>${last ? `<div class="ia${last.length > 36 ? ' ial' : ''}">${esc(last)}</div>` : '<div></div>'}`;
     if (it.key === 'learn') {
       if (G.point) h += `<div class="ln"><span class="tg">Teach</span><span>${esc(G.point)}</span></div>`;
       const kw = (it.M.L.keyWords || []).slice(0, 4).map(k => `<b>${esc(k.w)}</b>: ${esc(k.m)}`).join(' · ');
