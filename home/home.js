@@ -1092,6 +1092,7 @@
       if (inc.quiz && A.weeklyQuiz) Object.keys(byWk).sort().forEach(function (wk) {
         if (byWk[wk].length && byWk[wk].every(function (l) { return l.st && l.st.rv && l.st.on != null; })) return;   // a week that only repeats lessons (PK4, W15) has no quiz
         var q = A.weeklyQuiz(W, c.grade, pace, parseInt(wk.slice(1), 10));
+        if (!q && W && (W.quizzes || []).length) return;   // no quiz was made for this week
         add({ wk: wk, day: weekInfo(wk).days - 1, path: "grade", kind: "quiz", type: "Weekly quiz · " + pace, name: "Week " + parseInt(wk.slice(1), 10) + " quiz" + (q && q.topic ? ": " + q.topic : ""), topic: q ? q.topic : "", order: 3, key: "wq:" + c.grade + ":" + wk,
           ccss: q ? q.ccss : [], links: q ? lk("Print", q.paper, "Key", q.key) : [] });
       });
@@ -1401,7 +1402,7 @@
       "When a unit ends, this step comes back as \u201cCheck my groups\u201d: a quick look that each group is still on the right pathway."],
     ["The site follows the school calendar: 38 school weeks, one domain at a time. This step shows the week, the domain you are in, its domain assessment day and the domain that comes next.",
       "Schedule by: the grade level pathway is highly recommended when any students are on it, because every strand is assessed at each transition."],
-    ["Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. Intervention groups also take the strand retest (Form B) at the end of the domain. The rest are suggested. Give the strand assessment to the whole class. How to read the results: 0 or 1 right is a missed grade. Stop after 2 missed grades in a row, and start at the first of the two. This is a guide, not a rule: use your judgement.",
+    ["Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. Intervention groups also take the strand retest (Form B) at the end of the domain. The rest are suggested. Give the strand assessment to the whole class. How to read the results: 0 or 1 right is a missed grade. It is a guide: after 2 missed grades in a row you can stop, and start at the first of the two. Use your judgment.",
       "It helps to give it before you make groups, so the groups come from what you see. You can give it later and come back to this step."],
     ["Look for natural groupings: students whose starting places sit close together. Balance scores with how your students work together.",
       "It is recommended to form 1 to 3 groups. Whole-group learning is generally best when possible: it gives the most direct teaching time.",
@@ -1602,19 +1603,19 @@
         var ad = !cls && !I.ended && I.test && x && I.test.key === x.key, pap = ad && x.files && x.files.paper;
         // the day's own assessment is not the next required one (a unit assessment, or a class with no groups): its name is on top, so the button opens ITS paper; the next lesson stays in the line under it
         var own = !ad && !I.ended && !q && I.test && I.test.files && I.test.files.paper ? I.test : null;
-        var note = I.ended ? "" : [q && TT().reviewNote ? TT().reviewNote(q) : "", ad ? (x.req ? "Required \u00b7 " : "") + niceD(x.date) + (x.date === td ? " (today)" : "") : own ? (own.req ? "Required" : "Suggested") + " \u00b7 " + niceD(I.qday) + (I.qday === td ? " (today)" : "") : (q || I.test) && I.qday !== day ? niceD(I.qday) : "", I.nl && !ad ? "Next lesson " + niceD(I.nl.d) + ": " + I.nl.q.x.title : "", due && !ad && !(own && (own.key === x.key || !cls)) && (cls || x.date !== td) ? (x.date === td ? "Today: " : "To give: ") + x.name : I.later ? "Strand assessment not given yet" : ""].filter(Boolean).join(" \u00b7 ");
+        var note = I.ended ? "" : [q && TT().reviewNote ? TT().reviewNote(q) : "", ad ? (x.req ? "Required \u00b7 " : "") + niceD(x.date) + (x.date === td ? " (today)" : "") : own ? (own.req ? "Required" : "Suggested") + " \u00b7 " + niceD(I.qday) + (I.qday === td ? " (today)" : "") : (q || I.test) && I.qday !== day ? niceD(I.qday) : "", I.nl && !ad ? "Next lesson " + niceD(I.nl.d) + ": " + I.nl.q.x.title : "", due && !ad && !(own && (own.key === x.key || !cls)) && (cls || x.date !== td) ? (x.date === td ? "Today: " : "To give: ") + nmOf(x) : I.later ? "Strand assessment not given yet" : ""].filter(Boolean).join(" \u00b7 ");
         // S07 A: Intervention = the strand's short name + the starting grade, on the strand colour; the full words in the hover tip
         var ivs = !cls && I.v.iv && g.strand, from = ivs && g.start ? gradeOf(g.start).name : "", sfull = ivs ? strandNm(props.D, g.strand) : "";
         var tip = ivs ? g.name + " \u00b7 Intervention \u00b7 " + sfull + (from ? ", from " + from : "") : "Open the full card: today's lesson, the next assessment and Your path";
         // S06 A: each row's next assessment (S02: the next REQUIRED one), with its tag, day and Paper
         var xd = niceD(x && x.date) + (x && x.date < td ? " (not marked given yet)" : "");
-        var nx = ad ? (I.nl ? h("div", { className: "hm2-rnx one", "data-hm2-rnl": I.nl.q.key, title: "Next lesson " + niceD(I.nl.d) + ": " + I.nl.q.x.title }, "Next: ", h("b", null, I.nl.q.x.title), " \u00b7 " + niceD(I.nl.d)) : null) : !cls && !I.ended && x ? h("div", { className: "hm2-rnx" + (x.date < td ? " late" : ""), "data-hm2-rnx": g.id, title: "Next assessment: " + (x.req ? "required" : "suggested") + ", " + x.name + " \u00b7 " + xd },
+        var nx = ad ? (I.nl ? h("div", { className: "hm2-rnx one", "data-hm2-rnl": I.nl.q.key, title: "Next lesson " + niceD(I.nl.d) + ": " + I.nl.q.x.title }, "Next: ", h("b", null, I.nl.q.x.title), " \u00b7 " + niceD(I.nl.d)) : null) : !cls && !I.ended && x ? h("div", { className: "hm2-rnx" + (x.date < td ? " late" : ""), "data-hm2-rnx": g.id, title: "Next assessment: " + (x.req ? "required" : "suggested") + ", " + nmOf(x) + " \u00b7 " + xd },
           h("span", { className: "hm2-rnxk" }, x.date === td ? "Today" : "Next", x.date === td ? null : h("span", { className: "hm2-rnxw" }, " assessment"), ":"),
-          window.AwsajWhen ? AwsajWhen.Tag(h, !!x.req) : null, h("span", { className: "hm2-rnxt" }, h("b", null, x.name), h("span", { className: "hm2-rnxs" }, "\u00b7"), h("span", { className: "hm2-rnxd" }, xd)),
+          window.AwsajWhen ? AwsajWhen.Tag(h, !!x.req) : null, h("span", { className: "hm2-rnxt" }, h("b", null, nmOf(x)), h("span", { className: "hm2-rnxs" }, "\u00b7"), h("span", { className: "hm2-rnxd" }, xd)),
           x.files && x.files.paper ? h("a", { className: "hm2-rnxp", href: x.files.paper, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print" }, Ic("play", 13), "Paper") : null) : null;
         var ns = !cls && NX && NX.on(g), st = ns && nX ? NX.now(NX.groupNow(g.id) || g, nX) : null;
         // the row says the same step as the card; its button opens the paper, the lesson, or (start grade, step check) the card
-        if (ns) { var sx = st && I.v.nst && I.v.nst.key === st.key ? I.v.nst : null, sp = sx && st.req && sx.files && sx.files.paper, sq = st && st.lesson && NX.wayOf(g) !== "catch" ? I.v.seq.find(function (y) { return y.key === st.key; }) : null;
+        if (ns) { var sx = st && I.v.nst && I.v.nst.key === st.key ? I.v.nst : null, sp = sx && st.req && sx.files && sx.files.paper, sq = st && st.lesson && (NX.wayOf(g) !== "catch" || st.lesson.whole) ? I.v.seq.find(function (y) { return y.key === st.key; }) : null;
           var say = !st ? "" : st.date && st.kind !== "wait" ? (st.req ? "Required \u00b7 " : "") + niceD(st.date) + (st.date === td ? " (today)" : st.late ? " (not marked given yet)" : "") : st.why;
           return h("article", { key: g.id, className: "hm2-rc", "data-hm2-rc": g.id, "data-ns-row": st ? st.kind : "", style: { "--pc": I.col } },
           h("button", { type: "button", className: "hm2-rn", title: tip, "aria-label": tip + ". Open the full card", onClick: openGroupsView }, h("b", null, g.name),
@@ -1627,10 +1628,10 @@
         return h("article", { key: g.id, className: "hm2-rc", "data-hm2-rc": g.id, style: { "--pc": I.col } },
           h("button", { type: "button", className: "hm2-rn", title: tip, "aria-label": ivs ? tip + ". Open the full card" : null, onClick: openGroupsView }, h("b", null, cls ? "My class" : g.name),
             ivs ? h("small", { className: "hm2-rstr", "data-hm2-rstr": g.strand }, h("i", null, STRAND_SHORT[g.strand] || sfull), from ? " from " + from : "") : h("small", null, sub)),
-          h("div", { className: "hm2-rl" }, h("b", null, I.ended ? "Unit finished: check my groups" : q ? q.x.title : I.test ? I.test.name : I.v.C ? I.free : "Pathway not set yet"), note ? h("small", null, note) : null, nx),
+          h("div", { className: "hm2-rl" }, h("b", null, I.ended ? "Unit finished: check my groups" : q ? q.x.title : I.test ? nmOf(I.test) : I.v.C ? I.free : "Pathway not set yet"), note ? h("small", null, note) : null, nx),
           I.ended ? h("button", { type: "button", className: "hm2-black", "data-act": "checkgroups", onClick: function () { openSetup2(0, "check"); } }, "Check")
-            : pap ? h("a", { className: "hm2-black", "data-hm2-paper": g.id, href: pap, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print: " + x.name }, "Paper")
-            : own ? h("a", { className: "hm2-black", "data-hm2-paper": g.id, href: own.files.paper, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print: " + own.name }, "Paper")
+            : pap ? h("a", { className: "hm2-black", "data-hm2-paper": g.id, href: pap, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print: " + nmOf(x) }, "Paper")
+            : own ? h("a", { className: "hm2-black", "data-hm2-paper": g.id, href: own.files.paper, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print: " + nmOf(own) }, "Paper")
             : q || I.nl ? h("button", { type: "button", className: "hm2-black", "data-hm2-lessonbtn": g.id, "data-glance-pop": 1, "aria-haspopup": "dialog", "aria-expanded": !!(pop && pop.I.g.id === g.id), title: "This lesson's PDF, Slides, practice and help",
               onClick: function (e) { var at = e.currentTarget; ps[1](pop && pop.I.g.id === g.id ? null : { at: at, I: I, q: q || I.nl.q, day: q ? I.qday : I.nl.d }); } }, q ? "Lesson" : "Next lesson") : null);
       }), cls ? h("button", { type: "button", className: "hm2-rc hm2-radd", "data-act": "makegroups", onClick: function () { openSetup2(props.step); } }, h("b", null, props.step === 3 ? "+ Make groups" : "Continue the set-up \u203a"), h("small", null, "Up to 3 groups, each with its own lessons")) : null),
@@ -1719,20 +1720,31 @@
     var slugs = function (B) { return B ? (B.start || []).map(function (s) { return String(s.key).indexOf("strand:") === 0 ? s.key.slice(7) : ""; }).filter(Boolean) : []; };
     // the strand assessment to give: the domain now, or the next one when this domain has 10 school days or fewer left
     var aB = nx && slugs(nx).length && (cur.z < td || days <= 10) ? nx : cur;
-    return { L: L, cur: cur, next: nx, xd: xd, left: days, aB: aB, slugs: slugs(aB), slugsOf: slugs };
+    // the strand assessments of a domain that the calendar gives now: each comes before its strand is first taught, so a strand of a
+    // later month (Statistics and Data, in Grades 1 and 2) waits. now: taught already, or in the next 10 school days; later: [[strand, day]]
+    var split = function (B) {
+      var A = slugs(B).map(function (sl) { return [sl, t.strandDay ? t.strandDay(B, sl, D) || B.a : B.a]; }), near = A.filter(function (x) { return x[1] <= td || !t.sdBetween || t.sdBetween(td, x[1]) <= 10; });
+      if (!near.length && A.length) { var d0 = A.map(function (x) { return x[1]; }).sort()[0]; near = A.filter(function (x) { return x[1] === d0; }); }
+      return { now: near.map(function (x) { return x[0]; }), later: A.filter(function (x) { return near.indexOf(x) < 0; }) };
+    };
+    // the day of a domain's first lesson: its strand assessment can take the days before it
+    var first = function (B) { var q = B && t.sched ? t.sched(B)[0] : null; return q ? q.date : ""; };
+    return { L: L, cur: cur, next: nx, xd: xd, left: days, aB: aB, slugs: slugs(aB), slugsOf: slugs, split: split, first: first };
   }
   var WK_ALL = function () { return weeks().length; };
+  // an assessment's name on a Home card: a domain assessment says which domain (two can come in one week: Grade 3, 7 and 10 January)
+  function nmOf(x) { return x ? x.full || x.name : ""; }
   function Seg2(props) {
     return h("div", { className: "hm2-seg", role: "group", "aria-label": props.label }, props.items.map(function (it) {
       return h("button", { key: it[0], type: "button", "aria-pressed": props.value === it[0], "data-hm2-seg": it[0], onClick: function () { props.onChange(it[0]); } }, it[1]); }));
   }
   // S05 A (23 Dec): "How to read the results" in 3 small steps (no second "rule": the RULE chip is about when to give it),
   // and Tim's note: the stop rule is a guide for the teacher's judgement, not a rule
-  var JUDGE = "The stop rule is a guide, not a rule. A student can miss one grade and then pass the next, so always try the next grade. Use your judgement: can they access grade level work? Think about class dynamics and resources too.";
+  var JUDGE = "Stopping after 2 missed grades in a row is a guide. Use your judgment. A student can miss one grade and then pass the next, so always try the next grade. Ask: can they access grade level work? Think about class dynamics and resources too.";
   function ReadResults() {
     return h("div", { className: "hm2-read", "data-hm2-read": 1 }, h("b", { className: "hm2-readh" }, "How to read the results"),
       h("ol", { className: "hm2-read3" }, [["Give it", "Whole class, on Paper or On the board."], ["Mark it", "Use the Key. Count right answers per grade."],
-        ["Stop after 2 missed grades in a row", "Missed = 0 or 1 right. Start at the first of the two."]].map(function (x, k) {
+        ["2 missed grades in a row: you can stop", "Missed = 0 or 1 right. Start at the first of the two. It is a guide: use your judgment."]].map(function (x, k) {
           return h("li", { key: k, className: k === 2 ? "stop" : null }, h("span", { className: "hm2-readn" }, h("i", null, k + 1), h("b", null, x[0])), h("small", null, x[1])); })));
   }
   function Guide10c() {
@@ -1763,7 +1775,7 @@
     React.useEffect(function () { var k = function (e) { if (e.key === "Escape" && !e.defaultPrevented) { e.preventDefault(); props.onClose(); } }; document.addEventListener("keydown", k); return function () { document.removeEventListener("keydown", k); }; }, []);
     React.useEffect(function () { if (ref.current) { ref.current.scrollTop = 0; var b = ref.current.querySelector("[data-hm2-focus]"); if (b) b.focus({ preventScroll: true }); } }, [step]);
     var G = f.grade || f.grades[0] || "", Y = G && D ? yearOf(G, D) : null, w = when(), nW = WK_ALL(), wN = parseInt(w.wk.slice(1), 10);
-    var aB = Y ? (f.aDom && Y.L.find(function (x) { return x.id === f.aDom; })) || Y.aB : null, aSl = Y && aB ? Y.slugsOf(aB) : [];
+    var aB = Y ? (f.aDom && Y.L.find(function (x) { return x.id === f.aDom; })) || Y.aB : null, aTwo = Y && aB ? Y.split(aB) : { now: [], later: [] }, aSl = aTwo.now;
     var who = (f.name || "You") + (G ? " \u00b7 " + gradeOf(G).name : "");
     var go = function (k) {
       if (step === 0 && k > 0) { if (!f.grades.length) return; saveWho(f.name, f.grades); }
@@ -1775,7 +1787,7 @@
     var bb = [
       [h("span", { className: "mono" }, "Saved on this device"), h("div", { className: "hm2-big" }, h("b", null, "0"), h("em", { className: "serif" }, "student names.")), h("p", null, "Only your name and the names you give your groups.")],
       [h("span", { className: "mono" }, G ? gradeLabel(G) + " \u00b7 today " + niceD(w.today) : "The school year"), h("div", { className: "hm2-big" }, h("b", null, wN), h("em", { className: "serif" }, "of " + nW + " weeks.")), h("p", null, "Week " + wN + (typeof maWkDate === "function" ? " \u00b7 " + maWkDate(w.wk).replace(/ \u00b7 Q\d$/, "") : "") + ". From the school calendar.")],
-      [h("span", { className: "mono" }, "How to read the results"), h("div", { className: "hm2-big" }, h("b", null, "2"), h("em", { className: "serif" }, "missed grades in a row? Stop.")), h("p", null, "Missed = 0 or 1 right. Start at the first of the two. Give it before you make groups.")],
+      [h("span", { className: "mono" }, "How to read the results"), h("div", { className: "hm2-big" }, h("b", null, "2"), h("em", { className: "serif" }, "missed grades in a row? You can stop.")), h("p", null, "Missed = 0 or 1 right. Start at the first of the two. It is a guide. Give it before you make groups.")],
       [h("span", { className: "mono" }, "The guide"), h("div", { className: "hm2-big" }, h("b", null, "1"), h("em", { className: "serif" }, "to"), h("b", null, "3"), h("em", { className: "serif" }, "groups.")), h("p", null, "Recommended. You can change the number of groups and their pathways at any time.")]][step];
     var titles = [["Who you are", "your name and grades."], ["Where we are", "in the year."], ["Give the assessment", "before you make groups."], ["Make 1 to 3 groups", "from what you see in your class."]][step];
     var subs = [who, "Week " + wN + " of " + nW, ss.a === "given" ? "Given" : ss.a === "later" ? "Later \u00b7 To do" : "To do", ""];
@@ -1800,9 +1812,9 @@
             return h("div", { key: B.id, role: "listitem", className: "hm2-yb" + (now ? " now" : ""), style: { flex: B.wks.length + " 1 0", background: col } },
               h("b", null, B.name), h("small", null, B.wks[0] + (B.wks.length > 1 ? " to " + B.wks[B.wks.length - 1] : "")), now ? h("em", null, "You are here \u00b7 W" + String(wN).padStart(2, "0")) : null); })),
           h("div", { className: "hm2-y3" },
-            h("div", { className: "hm2-card" }, h("div", { className: "hm2-ch" }, "Domain now"), h("div", { className: "hm2-cb" }, h("b", { className: "hm2-yn", "data-hm2-dom": Y.cur.id }, Y.cur.name), h("small", null, Y.cur.wks[0] + " to " + Y.cur.wks[Y.cur.wks.length - 1] + " \u00b7 " + niceD(Y.cur.a) + " to " + niceD(Y.cur.z)))),
+            h("div", { className: "hm2-card" }, h("div", { className: "hm2-ch" }, "Domain now"), h("div", { className: "hm2-cb" }, h("b", { className: "hm2-yn", "data-hm2-dom": Y.cur.id }, Y.cur.name), h("small", null, Y.cur.wks[0] + " to " + Y.cur.wks[Y.cur.wks.length - 1] + " \u00b7 " + niceD(Y.cur.a) + " to " + niceD(Y.cur.z) + (Y.first(Y.cur) > Y.cur.a ? ". It starts with the assessments. First lesson: " + niceD(Y.first(Y.cur)) + "." : "")))),
             h("div", { className: "hm2-card red" }, h("div", { className: "hm2-ch" }, "Domain assessment"), h("div", { className: "hm2-cb" }, h("b", { className: "hm2-yd", "data-hm2-exam": Y.xd }, niceD(Y.xd)), h("small", null, (Y.xd > Y.cur.z ? "The first school day after the last lesson of " : "The last school day of ") + Y.cur.name + (Y.left > 0 ? " \u00b7 in " + plural(Y.left, "school day") : Y.xd === tday() ? " \u00b7 today" : "")))),
-            h("div", { className: "hm2-card" }, h("div", { className: "hm2-ch" }, "Next domain"), h("div", { className: "hm2-cb" }, Y.next ? h(React.Fragment, null, h("b", { className: "hm2-yn" }, Y.next.name), h("small", null, "From " + niceD(Y.next.a) + ". Its strand assessment comes in step 3.")) : h("small", null, "This is the last domain of the year."))))),
+            h("div", { className: "hm2-card" }, h("div", { className: "hm2-ch" }, "Next domain"), h("div", { className: "hm2-cb" }, Y.next ? h(React.Fragment, null, h("b", { className: "hm2-yn" }, Y.next.name), h("small", null, "Starts " + niceD(Y.next.a) + (Y.first(Y.next) > Y.next.a ? " with the assessments. First lesson: " + niceD(Y.first(Y.next)) : "") + ". Its strand assessment comes in step 3.")) : h("small", null, "This is the last domain of the year."))))),
         h("div", { className: "hm2-card" }, h("div", { className: "hm2-ch" }, "Schedule by", h("span", { className: "hm2-chs" }, "the stop day and test day for each group")),
           h("div", { className: "hm2-cb" }, h("div", { className: "hm2-sched", role: "group", "aria-label": "Schedule by" }, [["grade", "The grade level pathway", "Highly recommended"], ["pathway", "The Intervention pathway itself", ""], ["own", "My own dates", ""]].map(function (o) {
             return h("button", { key: o[0], type: "button", "aria-pressed": f.sched === o[0], "data-hm2-sched": o[0], onClick: function () { set({ sched: o[0] }); } }, h("b", null, o[1]), o[2] ? h("em", { className: "mono" }, o[2]) : null); })),
@@ -1818,6 +1830,7 @@
             aSl.map(function (sl) { var p = A ? A.pick(A.strandTest(T, sl)) : {};
               return h("div", { key: sl, className: "hm2-sa", "data-hm2-strand": sl }, h("b", null, strandNm(D, sl)),
                 A && A.block3 ? h("div", { dangerouslySetInnerHTML: { __html: A.block3([["Form A", p.A, p.AKey], ["Form B", p.B, p.BKey]]) } }) : null); }),
+            aTwo.later.length ? h("p", { className: "hm2-fine", "data-hm2-slater": 1 }, h("b", null, "Later in this domain: "), aTwo.later.map(function (x) { return strandNm(D, x[0]) + ", " + niceD(x[1]); }).join(" \u00b7 ") + ". Give it then, before that strand is first taught.") : null,
             window.AwsajWhen ? AwsajWhen.Rule(h) : null,
             h(ReadResults, null),
             h("div", { className: "hm2-ex", "aria-label": "Example" }, h("span", { className: "mono" }, "Example"),
