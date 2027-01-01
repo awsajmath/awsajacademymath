@@ -77,14 +77,14 @@
 "name": "Building 9 and 10",
 "domain": "Building 9 and 10",
 "from": "W20",
-"to": "W24"
+"to": "W23"
 },
 {
 "id": "12",
 "name": "Explore 3-D shapes",
 "domain": "Explore 3-D shapes",
-"from": "W24",
-"to": "W27"
+"from": "W23",
+"to": "W26"
 },
 {
 "id": "13",
@@ -1248,9 +1248,90 @@
 {
 "wk": "W15",
 "block": "9",
-"standard": [],
-"priority": [],
-"essential": []
+"standard": [
+{
+"slug": "pk-represent-0-to-5",
+"name": "Represent 0 to 5",
+"ccss": [
+"K.CC.A.3",
+"K.CC.B.5"
+],
+"review": true
+},
+{
+"slug": "pk-composition",
+"name": "Composition",
+"ccss": [
+"K.OA.A.3"
+],
+"review": true
+},
+{
+"slug": "pk-find-6-7-and-8",
+"name": "Find 6, 7 and 8",
+"ccss": [
+"K.CC.B.4",
+"K.CC.B.5"
+],
+"review": true
+}
+],
+"priority": [
+{
+"slug": "pk-represent-0-to-5",
+"name": "Represent 0 to 5",
+"ccss": [
+"K.CC.A.3",
+"K.CC.B.5"
+],
+"review": true
+},
+{
+"slug": "pk-composition",
+"name": "Composition",
+"ccss": [
+"K.OA.A.3"
+],
+"review": true
+},
+{
+"slug": "pk-find-6-7-and-8",
+"name": "Find 6, 7 and 8",
+"ccss": [
+"K.CC.B.4",
+"K.CC.B.5"
+],
+"review": true
+}
+],
+"essential": [
+{
+"slug": "pk-represent-0-to-5",
+"name": "Represent 0 to 5",
+"ccss": [
+"K.CC.A.3",
+"K.CC.B.5"
+],
+"review": true
+},
+{
+"slug": "pk-composition",
+"name": "Composition",
+"ccss": [
+"K.OA.A.3"
+],
+"review": true
+},
+{
+"slug": "pk-find-6-7-and-8",
+"name": "Find 6, 7 and 8",
+"ccss": [
+"K.CC.B.4",
+"K.CC.B.5"
+],
+"review": true
+}
+]
 },
 {
 "wk": "W16",
@@ -1677,6 +1758,14 @@
 "K.CC.B.4"
 ],
 "review": false
+},
+{
+"slug": "pk-composition-to-10",
+"name": "Composition to 10",
+"ccss": [
+"K.OA.A.3"
+],
+"review": false
 }
 ],
 "priority": [
@@ -1692,6 +1781,14 @@
 {
 "slug": "pk-1-more",
 "name": "1 more",
+"ccss": [
+"K.CC.B.4"
+],
+"review": false
+},
+{
+"slug": "pk-1-less",
+"name": "1 less",
 "ccss": [
 "K.CC.B.4"
 ],
@@ -1724,6 +1821,35 @@
 "block": "11",
 "standard": [
 {
+"slug": "pk-bonds-to-10-2-parts",
+"name": "Bonds to 10 (2 parts)",
+"ccss": [
+"K.OA.A.3",
+"K.OA.A.4"
+],
+"review": false
+},
+{
+"slug": "pk-make-arrangements-of-10",
+"name": "Make arrangements of 10",
+"ccss": [
+"K.CC.B.5",
+"K.OA.A.3"
+],
+"review": false
+},
+{
+"slug": "pk-bonds-to-10-3-parts",
+"name": "Bonds to 10 (3 parts)",
+"ccss": [
+"K.OA.A.1",
+"K.OA.A.4"
+],
+"review": false
+}
+],
+"priority": [
+{
 "slug": "pk-composition-to-10",
 "name": "Composition to 10",
 "ccss": [
@@ -1746,33 +1872,6 @@
 "ccss": [
 "K.CC.B.5",
 "K.OA.A.3"
-],
-"review": false
-}
-],
-"priority": [
-{
-"slug": "pk-1-less",
-"name": "1 less",
-"ccss": [
-"K.CC.B.4"
-],
-"review": false
-},
-{
-"slug": "pk-composition-to-10",
-"name": "Composition to 10",
-"ccss": [
-"K.OA.A.3"
-],
-"review": false
-},
-{
-"slug": "pk-bonds-to-10-2-parts",
-"name": "Bonds to 10 (2 parts)",
-"ccss": [
-"K.OA.A.3",
-"K.OA.A.4"
 ],
 "review": false
 }
@@ -1801,6 +1900,39 @@
 "block": "11",
 "standard": [
 {
+"slug": "pk-doubles-to-10-find-a-double",
+"name": "Doubles to 10 (find a double)",
+"ccss": [
+"K.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "pk-doubles-to-10-make-a-double",
+"name": "Doubles to 10 (make a double)",
+"ccss": [
+"K.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "pk-explore-even-and-odd",
+"name": "Explore even and odd",
+"ccss": [],
+"review": false
+},
+{
+"slug": "pk-recognise-and-name-3-d-shapes",
+"name": "Recognize and name 3-D shapes",
+"ccss": [
+"K.G.A.2",
+"K.G.A.3"
+],
+"review": false
+}
+],
+"priority": [
+{
 "slug": "pk-bonds-to-10-3-parts",
 "name": "Bonds to 10 (3 parts)",
 "ccss": [
@@ -1824,33 +1956,11 @@
 "K.OA.A.1"
 ],
 "review": false
-}
-],
-"priority": [
-{
-"slug": "pk-make-arrangements-of-10",
-"name": "Make arrangements of 10",
-"ccss": [
-"K.CC.B.5",
-"K.OA.A.3"
-],
-"review": false
 },
 {
-"slug": "pk-bonds-to-10-3-parts",
-"name": "Bonds to 10 (3 parts)",
-"ccss": [
-"K.OA.A.1",
-"K.OA.A.4"
-],
-"review": false
-},
-{
-"slug": "pk-doubles-to-10-find-a-double",
-"name": "Doubles to 10 (find a double)",
-"ccss": [
-"K.OA.A.1"
-],
+"slug": "pk-explore-even-and-odd",
+"name": "Explore even and odd",
+"ccss": [],
 "review": false
 }
 ],
@@ -1871,28 +1981,22 @@
 "K.OA.A.4"
 ],
 "review": false
+},
+{
+"slug": "pk-make-arrangements-of-10",
+"name": "Make arrangements of 10",
+"ccss": [
+"K.CC.B.5",
+"K.OA.A.3"
+],
+"review": false
 }
 ]
 },
 {
 "wk": "W24",
-"block": "11",
+"block": "12",
 "standard": [
-{
-"slug": "pk-explore-even-and-odd",
-"name": "Explore even and odd",
-"ccss": [],
-"review": false
-},
-{
-"slug": "pk-recognise-and-name-3-d-shapes",
-"name": "Recognize and name 3-D shapes",
-"ccss": [
-"K.G.A.2",
-"K.G.A.3"
-],
-"review": false
-},
 {
 "slug": "pk-find-2-d-shapes-within-3-d-shapes",
 "name": "Find 2-D shapes within 3-D shapes",
@@ -1905,20 +2009,6 @@
 ],
 "priority": [
 {
-"slug": "pk-doubles-to-10-make-a-double",
-"name": "Doubles to 10 (make a double)",
-"ccss": [
-"K.OA.A.1"
-],
-"review": false
-},
-{
-"slug": "pk-explore-even-and-odd",
-"name": "Explore even and odd",
-"ccss": [],
-"review": false
-},
-{
 "slug": "pk-recognise-and-name-3-d-shapes",
 "name": "Recognize and name 3-D shapes",
 "ccss": [
@@ -1929,15 +2019,6 @@
 }
 ],
 "essential": [
-{
-"slug": "pk-make-arrangements-of-10",
-"name": "Make arrangements of 10",
-"ccss": [
-"K.CC.B.5",
-"K.OA.A.3"
-],
-"review": false
-},
 {
 "slug": "pk-recognise-and-name-3-d-shapes",
 "name": "Recognize and name 3-D shapes",
@@ -2005,6 +2086,12 @@
 "name": "Copy and continue patterns",
 "ccss": [],
 "review": false
+},
+{
+"slug": "pk-patterns-in-the-environment",
+"name": "Patterns in the environment",
+"ccss": [],
+"review": false
 }
 ],
 "priority": [
@@ -2015,20 +2102,20 @@
 "K.G.A.1"
 ],
 "review": false
+},
+{
+"slug": "pk-copy-and-continue-patterns",
+"name": "Copy and continue patterns",
+"ccss": [],
+"review": false
 }
 ],
 "essential": []
 },
 {
 "wk": "W27",
-"block": "12",
+"block": "13",
 "standard": [
-{
-"slug": "pk-patterns-in-the-environment",
-"name": "Patterns in the environment",
-"ccss": [],
-"review": false
-},
 {
 "slug": "pk-build-numbers-beyond-10-10-13",
 "name": "Build numbers beyond 10 (10 -13)",
@@ -2058,12 +2145,6 @@
 }
 ],
 "priority": [
-{
-"slug": "pk-copy-and-continue-patterns",
-"name": "Copy and continue patterns",
-"ccss": [],
-"review": false
-},
 {
 "slug": "pk-build-numbers-beyond-10-10-13",
 "name": "Build numbers beyond 10 (10 -13)",
@@ -17780,8 +17861,8 @@
 "block": "3",
 "standard": [
 {
-"slug": "g4-subtract-two-mixed-numbers",
-"name": "Subtract two mixed numbers",
+"slug": "g4-subtract-from-a-mixed-number",
+"name": "Subtract from a mixed number",
 "ccss": [
 "4.NF.B.3"
 ],
@@ -17796,8 +17877,8 @@
 "review": false
 },
 {
-"slug": "g4-subtract-from-a-mixed-number",
-"name": "Subtract from a mixed number",
+"slug": "g4-subtract-two-mixed-numbers",
+"name": "Subtract two mixed numbers",
 "ccss": [
 "4.NF.B.3"
 ],
@@ -17842,6 +17923,14 @@
 {
 "slug": "g4-add-two-mixed-numbers",
 "name": "Add two mixed numbers",
+"ccss": [
+"4.NF.B.3"
+],
+"review": false
+},
+{
+"slug": "g4-subtract-from-a-mixed-number-breaking-the-whole",
+"name": "Subtract from a mixed number - breaking the whole",
 "ccss": [
 "4.NF.B.3"
 ],
@@ -17894,8 +17983,8 @@
 ],
 "priority": [
 {
-"slug": "g4-subtract-two-mixed-numbers",
-"name": "Subtract two mixed numbers",
+"slug": "g4-subtract-from-a-mixed-number",
+"name": "Subtract from a mixed number",
 "ccss": [
 "4.NF.B.3"
 ],
@@ -17910,8 +17999,8 @@
 "review": false
 },
 {
-"slug": "g4-subtract-from-a-mixed-number",
-"name": "Subtract from a mixed number",
+"slug": "g4-subtract-two-mixed-numbers",
+"name": "Subtract two mixed numbers",
 "ccss": [
 "4.NF.B.3"
 ],
