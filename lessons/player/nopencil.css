@@ -32,9 +32,15 @@ html.aplus .np-strip .np-sb button,html.aplus .np-strip .np-sb a{color:#3d2a7a}h
 .np-body{display:flex;flex-direction:column;align-items:center;gap:16px}
 .np-ref,.np-zwrap{display:flex;justify-content:center;max-width:100%}
 .np-ref svg,.np-ref img{max-height:30vh;max-width:90vw;width:auto;height:auto}
+.np-ref>*{height:auto!important;min-height:0!important;margin:0!important}
+.np-ref svg[viewBox]{width:auto!important;height:30vh!important;min-width:0!important;max-width:min(1100px,86vw)!important}
+/* the child points and the adult marks: no answers below, so the picture is larger */
+.np-body:has(>.np-adultrow) .np-ref svg{max-height:42vh}.np-body:has(>.np-adultrow) .np-ref svg[viewBox]{height:42vh!important}
 .np-zwrap{position:relative}
 .np-zwrap svg,.np-zwrap img{max-height:52vh;max-width:88vw;min-height:200px;width:auto;height:auto;display:block}
-.np-zwrap .vis{display:flex;justify-content:center}
+.np-zwrap .vis{display:flex;justify-content:center;max-width:100%;height:auto!important;min-height:0!important;margin:0!important}
+/* pictures side by side (4 cards to point at) all fit: none is cut off at the edge of the window */
+.np-zwrap .vis svg{min-width:0;max-width:100%;max-height:46vh}
 .np-zone{position:absolute;border:3px dashed rgba(122,92,196,.45);background:rgba(122,92,196,.04);border-radius:16px;cursor:pointer}
 .np-zone:hover{background:rgba(122,92,196,.12)}
 .np-zone.np-right{border:5px solid #2e9a4a;background:rgba(46,154,74,.12)}

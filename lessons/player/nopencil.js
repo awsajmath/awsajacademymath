@@ -105,18 +105,29 @@
   function itemOf(key) {
     let f = null; ((window.AwsajNav || {}).toc || []).forEach(pt => (pt.items || []).forEach(it => { if (!f && it.key === key) f = it; })); return f;
   }
-  function visualOf(key) {
+  // the problem's box on its slide (a line of the You Do answers has the words only: its own slide also has the picture)
+  function hostOf(key) {
     const it = itemOf(key), sl = (P().slides || [])[it ? it.slide : -1];
     if (!sl) return null;
-    let host = sl;
-    if (it.pick != null) host = sl.querySelectorAll('.wcell, .acell, .ccell, .ylist > li, .ecell')[it.pick] || sl;
-    // (the slide's own buttons hold icons too: those are never the problem's picture)
-    const v = host.querySelector('.vis') || [...host.querySelectorAll('svg, img')].find(x => !x.closest('button, .bar, .pm, .answer') && !x.classList.contains('lu'));
-    return v ? v.cloneNode(true) : null;
+    const host = it.pick != null ? sl.querySelectorAll('.wcell, .acell, .ccell, .ylist > li, .ecell')[it.pick] || sl : sl;
+    if (host.closest('.ylist')) { const m = document.querySelector('#stage section .pm[data-q="' + key + '"]'); if (m && m.parentElement && !m.closest('.ylist')) return m.parentElement; }
+    return host;
   }
-  // no picture: the board covers the slide, so it shows the problem's own words
+  function visualOf(key) {
+    const host = hostOf(key); if (!host) return null;
+    // (the slide's own buttons hold icons too: those are never the problem's picture)
+    const v = [...host.querySelectorAll('.vis, .wvis, .cvis, .evis, .avis, .pvis, .ymini')].find(x => x.querySelector('svg, img')) || [...host.querySelectorAll('svg, img')].find(x => !x.closest('button, .bar, .pm, .answer') && !x.classList.contains('lu'));
+    if (!v) return null;
+    const c = v.cloneNode(true); [c, ...c.querySelectorAll('svg, img, div')].forEach(x => ['zoom', 'width', 'height'].forEach(k => x.style.removeProperty(k)));      // the slide's own zoom does not fit this window (4 cards to point at were cut off at the sides)
+    return c;
+  }
+  // the window covers the slide, so it shows the problem's own words; an answer box shows as an empty box, never with its answer
   function wordsOf(e) {
-    const t = String((itemOf(e.key) || {}).text || '').replace(/^[★\s]+/, '').trim(); if (!t || same(t, e.prompt)) return null;
+    const host = hostOf(e.key); if (!host) return null;
+    const pick = host.querySelector('.wtxt, .ctxt, .etxt, .atxt, .yq, .q') ? [host.querySelector('.wtxt, .ctxt, .etxt, .atxt, .yq, .q')] : [...host.querySelectorAll('.prompt, .frame')].slice(0, 2);
+    const t = pick.map(x => { const c = x.cloneNode(true); c.querySelectorAll('svg, style, button, .pm, .answer, .badge, .st').forEach(y => y.remove()); c.querySelectorAll('.jbox, .sbox, .kd, .ans').forEach(y => { if (c.contains(y)) y.replaceWith(' \u25A1 '); });
+      c.querySelectorAll('.sfrac, .fr, .frac').forEach(f => { const q = [...f.children].map(y => y.textContent.trim()); if (q.length > 1) f.replaceWith(' ' + q[0] + '/' + q[q.length - 1] + ' '); }); return c.textContent; }).join(' ').replace(/[\u2605\s]+/g, ' ').trim();
+    if (!t || same(t, e.prompt)) return null;
     const p = document.createElement('p'); p.className = 'np-qw'; p.textContent = t; return p;
   }
 
@@ -202,9 +213,10 @@
   }
   function tiles(e, body) {
     if (e.steps && e.steps.length) return stepped(e, body);
-    const v = e.mode !== 'hold_up' || e.card === 'picture' ? visualOf(e.key) : null;
+    // the window covers the slide, so the problem's picture stands above the answers; without one its words do
+    const v = visualOf(e.key), w = v ? null : wordsOf(e);
+    if (w) body.appendChild(w);
     if (v) { const pv = document.createElement('div'); pv.className = 'np-pic np-ref'; pv.appendChild(v); body.appendChild(pv); }
-    else if (e.mode !== 'hold_up') { const w = wordsOf(e); if (w) body.appendChild(w); }
     const row = document.createElement('div'); row.className = 'np-tiles';
     (e.choices || []).forEach(c => {
       const b = document.createElement('button'); b.type = 'button'; b.className = 'np-tile'; b.dataset.v = c; b.innerHTML = face(c, e);
