@@ -111,7 +111,7 @@
     function noteShow() {
       remember();
       note = document.createElement('div'); note.id = 'wwnote'; note.setAttribute('role', 'dialog'); note.setAttribute('aria-label', 'Start the lesson');
-      note.innerHTML = `<div class="wwn-star" aria-hidden="true">⭐</div><div class="wwn-t"><div class="wwn-h">Start the lesson:<br>title and Where we are</div>` +
+      note.innerHTML = `<div class="wwn-star" aria-hidden="true">⭐</div><div class="wwn-t"><div class="wwn-h">Start the lesson: <br>title and Where we are</div>` +
         `<div class="wwn-s">2 slides before I Do. Show them to the class first.</div></div><div class="wwn-ths"></div>` +
         `<div class="wwn-b"><button type="button" class="wwn-go">▶ Show intro</button><button type="button" class="wwn-skip">Skip</button></div>`;
       const ths = note.querySelector('.wwn-ths');
