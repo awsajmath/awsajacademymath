@@ -259,7 +259,7 @@
       const TX = [...cell.querySelectorAll('svg text')], X = (window.KEY_FIXES || {})[o.sig];
       if (X && X.skip) { o.c = []; o.how = 'skip'; o.open = D.slots.map(e => D.shapes.indexOf(e)); }
       else if (X) { ['b', 'c', 'r', 'o'].forEach(k => { if (X[k]) o[k] = X[k]; }); o.how = 'table'; if (X.c) o.open = []; if (X.b && X.b.length) delete o.bopen; if (X.t) o.w = TX.map((t, i) => t.textContent.trim() === '?' ? i : -1).filter(i => i >= 0).map((i, k) => [i, X.t[k], 1]); }
-      { const u = TX.findIndex(t => t.textContent.trim() === 'Rule:'), m = /^(?:Rule: )?((?:add|subtract|multiply by|divide by) [\d.,]*\d)/i.exec(ans); if (u >= 0 && m) o.w = [[u, m[1]]]; }
+      { const u = TX.findIndex(t => t.textContent.trim() === 'Rule:'), m = /^(?:Rule: )?((?:add|subtract|multiply by|divide by) [\d.,]*\d)/i.exec(ans); if (u >= 0 && m && !D.shapes.some(e => e.dataset.an === m[1])) o.w = [[u, m[1]]]; }      // not when the box of the rule holds its own answer: it printed twice
       // a "?" that stands in a box now filled goes
       const Z = o.c.map(([k]) => D.R(D.shapes[k])); TX.forEach((t, k) => { if (t.textContent.trim() !== '?') return; const b = D.R(t), x = b.left + b.width / 2, y = b.top + b.height / 2; if (Z.some(r => x > r.left && x < r.right && y > r.top && y < r.bottom)) (o.x = o.x || []).push(k); });
       if (cell.querySelector('.kc') || [...cell.querySelectorAll(CH)].some(e => /#?c62828|198, 40, 40/i.test(e.getAttribute('style') || ''))) { o.kc = 1; if (!X || !X.r) o.r = []; }

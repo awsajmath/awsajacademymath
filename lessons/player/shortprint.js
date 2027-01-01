@@ -331,6 +331,7 @@ html,body{margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .shw{contain:strict;position:relative;overflow:hidden;margin:0 auto;border:1.5px solid #bbb;border-radius:4px;background:#fff}
 .shs{position:absolute;left:0;top:0;width:1600px;height:900px;transform-origin:0 0;background:#fff;overflow:hidden;font-family:Andika,'Segoe UI',sans-serif}
 .shs section{display:block!important}
+.shs .egrid:not(:has(>.ecell + .ecell)){grid-template-columns:1fr}.shs .ecell{height:640px;box-sizing:border-box}
 .tpage,.fold,.imgpage,.flupg,.pk-blank,.hnote{width:210mm;height:297mm;box-sizing:border-box;background:#fff;break-after:page;page-break-after:always;overflow:hidden;position:relative}
 .flupg{padding:10mm 10mm}.pk-blank{height:279mm}
 .tpage{padding:10mm 12mm;font:13px Lexend,sans-serif;color:#1a1614}
@@ -411,6 +412,12 @@ ${main}
 .hnote .cn{display:inline-flex;width:30px;height:30px;border-radius:50%;background:#1F4E8C;color:#fff;font:800 16px Lexend,sans-serif;align-items:center;justify-content:center;margin-right:3px;vertical-align:middle}`;
   // in the print window: each model scaled to fill its box (never more than 1.9x), then the adult's words fit their half
   const FOLD_JS = `window.__fitFolds=function(){
+// an exit ticket card holds its whole problem: less room above the boxes, then a smaller picture, then smaller words (never over "Then check")
+document.querySelectorAll('.shs .ecell').forEach(function(c){var f=[].slice.call(c.querySelectorAll('.frame')),k,z,
+  over=function(){var s=c.offsetWidth?c.getBoundingClientRect().width/c.offsetWidth:1,B=c.getBoundingClientRect().bottom-16*s;return [].some.call(c.querySelectorAll('*'),function(e){var r=e.getBoundingClientRect();return r.height&&r.bottom>B;});};
+  for(k=100;k>=20&&over();k-=20)f.forEach(function(e){e.style.marginTop=k+'px';});
+  for(z=.95;z>.5&&over();z-=.05)c.querySelectorAll('.evis').forEach(function(e){e.style.zoom=z;});
+  for(z=.95;z>.5&&over();z-=.05)f.forEach(function(e){e.style.zoom=z;});});
 document.querySelectorAll('.fold .fm').forEach(function(fm){var i=fm.querySelector('.fmi');if(!i)return;i.style.zoom=1;var q=i.querySelector('[data-q]');if(q&&(i.scrollWidth>q.offsetWidth+4||i.scrollHeight>q.offsetHeight+4)){i.style.width=q.offsetWidth+'px';i.style.height=q.offsetHeight+'px';i.style.overflow='hidden';}var W=fm.clientWidth-8,H=fm.clientHeight-8,w=i.scrollWidth,h=i.scrollHeight;if(q&&i.style.overflow==='hidden'){w=q.offsetWidth;h=q.offsetHeight;}if(!w||!h)return;var k=Math.min(W/w,H/h,2.8);i.style.zoom=Math.max(.3,k);fm.dataset.zoom=k.toFixed(2);});
 document.querySelectorAll('.shsh .pbody:not(.fmbody)').forEach(function(p){var b=[].slice.call(p.querySelectorAll('.blk')),z,H=b.map(function(x){return Math.min(parseFloat(x.dataset.fh||(x.dataset.fh=x.style.height))||0,p.clientHeight)});
   function low(c){return Math.max.apply(0,[].map.call(c.children,function(x){return x.getBoundingClientRect().bottom}))}
