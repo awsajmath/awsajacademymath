@@ -1981,7 +1981,8 @@
   const TRACKER = 'https://awsaj-math-tracker-api.tjm-my-worker.workers.dev';
   const FBQ = 'awsaj_feedback_queue', FBQ_MAX = 500;
   const fbQueue = () => { try { const q = JSON.parse(localStorage.getItem(FBQ) || '[]'); return Array.isArray(q) ? q : []; } catch (e) { return []; } };
-  const fbSetQueue = q => { try { localStorage.setItem(FBQ, JSON.stringify(q.slice(-FBQ_MAX))); } catch (e) { /* private mode */ } };
+  const fbSetQueue = q => { try { localStorage.setItem(FBQ, JSON.stringify(q.slice(-FBQ_MAX))); return true; } catch (e) { return false; /* private mode */ } };
+  const fbSending = new Set();   // notes on their way now, so fbFlush() leaves them alone
   const fbAuth = () => { try { return JSON.parse(localStorage.getItem('awsaj_trk') || 'null') || {}; } catch (e) { return {}; } };
   function fbUa() {
     const u = navigator.userAgent || '', b = u.match(/(Edg|OPR|Firefox|Chrome|Version)\/(\d+)/) || [];
@@ -1992,20 +1993,22 @@
     return { ua: `${name} ${b[2] || ''} · ${os} · ${device} · screen ${sw}x${sh} · window ${innerWidth}x${innerHeight}`.replace(/\s+/g, ' '), device };
   }
   // the tracker refuses any field named student, name, id or score: tool values travel as JSON text
-  const fbWire = it => { const o = Object.assign({}, it); delete o.name;
+  const fbWire = it => { const o = Object.assign({}, it); delete o.name; delete o.no; o.note = String(o.note || '').slice(0, 8000);
     ['toolCfg', 'toolState'].forEach(k => { if (o[k] != null && typeof o[k] !== 'string') o[k] = JSON.stringify(o[k]); }); return o; };
   async function fbSend(item) {
     const a = fbAuth(), h = { 'content-type': 'application/json' }; if (a.token) h.authorization = 'Bearer ' + a.token;
-    const r = await fetch(TRACKER + '/api/feedback', { method: 'POST', headers: h, body: JSON.stringify(fbWire(item)) });
+    const body = JSON.stringify(fbWire(item)), stop = new AbortController(), tm = setTimeout(() => stop.abort(), 20000); // no answer in 20 s (a slow line) counts as not sent; keepalive: the send goes on when the page closes
+    const r = await fetch(TRACKER + '/api/feedback', { method: 'POST', headers: h, body, signal: stop.signal, keepalive: body.length < 20000 }).finally(() => clearTimeout(tm));
     if (!r.ok) { const e = new Error('tracker ' + r.status); e.status = r.status; throw e; }
   }
+  const fbRefused = e => e.status === 400 || e.status === 413 || e.status === 422, fbDrafts = {};   // fbDrafts: words typed for a tool and not sent yet
   let fbFlushing = false;
   async function fbFlush() {
     if (fbFlushing || (window.AwsajPlayer && window.AwsajPlayer.feedbackFlush) || window.AwsajSiteFb) return;   // they send the queue
-    const q = fbQueue(); if (!q.length) return;
+    const q = fbQueue().filter(x => !fbSending.has(x.cid) && !(x.no >= 5)); if (!q.length) return;
     fbFlushing = true; const left = []; let stop = false; const qid = x => x.cid || (x.at + '|' + x.note);
     try { for (const it of q) { if (stop) { left.push(it); continue; }
-      try { await fbSend(it); } catch (e) { left.push(it); if (!(e.status === 400 || e.status === 413 || e.status === 422)) stop = true; } } }
+      try { await fbSend(it); } catch (e) { left.push(it); if (fbRefused(e)) it.no = (it.no || 0) + 1; else stop = true; } } }
     finally { const was = new Set(q.map(qid)); fbSetQueue(left.concat(fbQueue().filter(x => !was.has(qid(x))))); fbFlushing = false; }
   }
   setTimeout(() => fbFlush().catch(() => { }), 4000);
@@ -2033,23 +2036,29 @@
     const p = popup(`<div class="wy-fbh">${icon('chat')}<b>Feedback on this tool</b><span>${esc(ctx.def.title)}</span></div>` +
       `<div class="wy-fbq">What is it about? Pick any that fit.</div>` +
       `<div class="wy-fbtags" role="group" aria-label="What is it about?"><div class="wy-fbg wy-fbg-bad">Something wrong?</div>${TOOL_FB_TAGS.map(t => `<button type="button" data-t="${esc(t)}" aria-pressed="false">${esc(t)}</button>`).join('')}<div class="wy-fbg wy-fbg-good">What works, or an idea</div>${TOOL_FB_GOOD.map(t => `<button type="button" data-t="${esc(t)}" aria-pressed="false">${esc(t)}</button>`).join('')}</div>` +
-      `<textarea aria-label="Your note" placeholder="${esc(TOOL_FB_ASK)}"></textarea>` +
-      `<div class="wy-fbctx">Sent with your note: this tool, its settings, what it shows now, the lesson and your device.</div>` +
-      `<div class="wy-fbmsg" role="status"></div><div class="wy-fbrow"><button type="button" class="wy-back cx">Cancel</button><button type="button" class="wy-back send">Send to the team</button></div>`,
+      `<textarea aria-label="Your note" maxlength="4000" placeholder="${esc(TOOL_FB_ASK)}"></textarea>` +
+      `<div class="wy-fbctx">Sent with your note: this tool, its settings, what it shows now, the lesson and your device. Only the site owner reads it. <b>Do not write student names.</b></div>` +
+      `<div class="wy-fbmsg" role="status"></div><div class="wy-fbrow"><button type="button" class="wy-back cx">Cancel</button><button type="button" class="wy-back send">Send</button></div>`,
       anchor.getBoundingClientRect(), 'wy-fb');
     p.setAttribute('role', 'dialog'); p.setAttribute('aria-label', 'Feedback on this tool');
     const msg = p.querySelector('.wy-fbmsg');
     p.querySelector('.wy-fbtags').addEventListener('click', e => { const b = e.target.closest('button[data-t]'); if (b) { b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true')); msg.textContent = ''; } });
-    p.querySelector('textarea').addEventListener('input', () => { msg.textContent = ''; });
+    const ta = p.querySelector('textarea'); ta.value = fbDrafts[ctx.key] || '';      // a tap outside closes the form: the words come back
+    ta.addEventListener('input', () => { msg.textContent = ''; fbDrafts[ctx.key] = ta.value; });
     p.querySelector('textarea').focus();
-    p.querySelector('.cx').onclick = () => closePops();
+    p.querySelector('.cx').onclick = () => { delete fbDrafts[ctx.key]; closePops(); };
     p.querySelector('.send').onclick = async () => {
       const note = p.querySelector('textarea').value.trim(), tags = [...p.querySelectorAll('.wy-fbtags [aria-pressed="true"]')].map(b => b.dataset.t);
       if (!note && !tags.length) { p.querySelector('.wy-fbmsg').textContent = 'Please pick what it is about, or write a note first.'; return; }
       const item = fbToolItem(ctx, tool, note, tags);
-      closePops();
-      try { await fbSend(item); ctx.toast('Thank you. Your feedback was sent.'); fbFlush().catch(() => { }); }
-      catch (e) { fbSetQueue(fbQueue().concat([item])); ctx.toast('Saved on this device. It will be sent later.'); }
+      // saved on this device first, so a page that closes on a slow connection cannot lose it (the same in player.js and sitefb.js)
+      const kept = fbSetQueue(fbQueue().concat([item])), go = p.querySelector('.send');
+      if (kept) { closePops(); ctx.toast('Saved. Sending…'); } else { go.disabled = true; msg.textContent = 'Sending…'; }
+      fbSending.add(item.cid);
+      try { await fbSend(item); fbSetQueue(fbQueue().filter(x => x.cid !== item.cid)); if (!kept) closePops(); delete fbDrafts[ctx.key]; ctx.toast('Thank you. Your feedback was sent.'); setTimeout(() => fbFlush().catch(() => { })); }
+      catch (e) { if (fbRefused(e)) { fbSetQueue(fbQueue().filter(x => x.cid !== item.cid)); if (kept) ctx.toast('Not sent. Please open Feedback again and make the note shorter.'); else msg.textContent = 'Not sent. Please make the note shorter and press Send again.'; }
+        else if (kept) ctx.toast('Saved on this device. It will be sent when you are online.'); else msg.textContent = 'Not sent. Please check the internet and press Send again.'; }
+      finally { fbSending.delete(item.cid); go.disabled = false; }
     };
   }
 

@@ -24,6 +24,7 @@ const CATCH = 'lessons/g4-factors/index.html?layout=aplus&bar=simple#slides&pw=m
 const shut = async p => { await p.waitForSelector('#partbar .g-cu'); await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.state().open, null, { timeout: 8000 }).catch(() => { }); await wait(p, 500); await p.evaluate(() => window.AwsajSteps && window.AwsajSteps.close()); await wait(p, 300); };
 const wait = (p, n) => p.waitForTimeout(n);
 const route = r => p => p.addInitScript(r => { if (!sessionStorage.getItem('hr')) { sessionStorage.setItem('hr', 1); localStorage.setItem('awsaj_route', JSON.stringify(r)); } }, r);
+const keep = p => p.addInitScript(() => Object.defineProperty(window, 'AwsajHelp', { get: () => window.__help, set: v => { window.__help = v; }, configurable: true }));   // the PD pages take the name away, so the pages inside them get their own Help: kept here for the test
 const nx = n => async p => { for (let i = 0; i < n; i++) { await p.click('#lyBot [data-sb=next]'); await wait(p, 350); } };
 // [area id, address, before the page loads, what to press to get there, parts that may be missing (0 = none)]
 const A = [
@@ -31,12 +32,12 @@ const A = [
   ['setup', 'index.html', p => p.addInitScript(() => localStorage.removeItem('awsaj_my_teaching_v1')), p => p.click('[data-act=setup2]')],
   ['grade', 'index.html', route({ g: 'G3' })], ['print', 'index.html', route({ g: 'G3' }), async p => { await p.locator('.ll-pdf:visible').first().click(); await p.click('#gpPop .gp-p'); }],
   ['assign', 'index.html', route({ g: 'G3' }), p => p.evaluate(() => document.querySelector('.ll-asg').click())],
-  ['teaching', 'index.html', route({ p: 'track' })], ['assess', 'index.html', route({ p: 'assess' })],
+  ['teaching', 'index.html', route({ p: 'track' })], ['teaching-start', 'index.html', p => p.addInitScript(() => { localStorage.removeItem('awsaj_my_teaching_v1'); localStorage.setItem('awsaj_route', '{"p":"track"}'); })], ['mybook', 'pd/session/my-book.html', keep, p => p.evaluate(() => { const b = [...document.querySelectorAll('button')].find(x => /Open my book/.test(x.textContent)); b.click(); })], ['nf-time', 'number-fluency.html', 0, async p => { await p.click('[data-do=today]'); await p.waitForSelector('.tqb'); }], ['assess', 'index.html', route({ p: 'assess' })],
   ['assess-grade', 'index.html', route({ p: 'assess' }), p => p.click('[data-al-grade=G3]')], ['assess-strand', 'index.html', route({ p: 'assess' }), p => p.click('[data-al-strand=geometry]')],
   ['extrafiles', 'index.html', route({ p: 'extra' })],
   ['howteach', 'index.html', route({ p: 'howto' })], ['progress', 'index.html', route({ p: 'progress' })],
   ['family', 'lessons/tests/view.html?paper=lessons/family/g3/domain-nf.pdf&mode=paper'], ['challengepaper', 'lessons/tests/view.html?paper=lessons/challenge/g1/addition-subtraction-key.pdf&mode=paper'], ['strands', 'lessons/intervention/index.html'], ['strand', 'lessons/intervention/geometry/index.html'],
-  ['nf', 'number-fluency.html'], ['guides', 'guides.html'], ['about', 'about.html'], ['pd', 'lessons/pd/index.html'], ['pd', 'pd-mode.html'], ['feedback', 'lessons/feedback.html'],
+  ['nf', 'number-fluency.html'], ['guides', 'guides.html'], ['about', 'about.html'], ['pd', 'lessons/pd/index.html'], ['pdmode', 'pd-mode.html', keep], ['feedback', 'lessons/feedback.html'],
   ['view', 'lessons/tests/view.html?paper=lessons/tests/g3-fractions/standard-pre.pdf&mode=paper&b=1&kb=1'], ['paper', 'lessons/paper/index.html?pdf=lessons/tests/g3-fractions/standard-pre.pdf'],
   ['paper', 'lessons/paper/index.html?pdf=lessons/tests/g3-fractions/standard-pre.pdf&layout=aplus&bar=simple'],
   ['testlists', 'lessons/tests/unit-tests.html'], ['key', 'lessons/tests/quiz-g2-standard/w03-key.html'], ['studentsheet', 'lessons/sheet/index.html'], ['wordcards', 'lessons/player/wordwall.html'], ['materials', 'lessons/materials/print.html?lesson=g3-fractions-on-a-number-line'],
@@ -64,13 +65,13 @@ async function one(b, [id, url, pre, act], n) {
     ok(!(await p.evaluate(() => [...document.querySelectorAll('button')].some(e => e.offsetWidth && /^\W*How this works/.test(e.innerText)))), L + ': no How this works button is left');
     const over = await p.evaluate(() => { const a = document.getElementById('awHelpBtn'), f = document.getElementById('sfbBtn'); if (!a || !f) return false; const x = a.getBoundingClientRect(), y = f.getBoundingClientRect(); return x.right > y.left && x.left < y.right; }); ok(!over, L + ': the Help and Feedback buttons do not touch');
     // the button a teacher would press: the one on top
-    const q = await p.evaluate(() => { const t = [...document.querySelectorAll('.ah-qb, #lyHow, #awHelpBtn')].filter(e => { const r = e.getBoundingClientRect(); if (!r.width) return false; const h = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); return h && e.contains(h); }); if (!t.length) return ''; t[0].click(); return t[0].id || t[0].className; });
-    ok(!!q, L + ': a Help button can be pressed'); if (!q) await p.evaluate(() => window.AwsajHelp.open());
+    const q = await p.evaluate(() => { const t = [...document.querySelectorAll('.ah-qb, #lyHow, #awHelpBtn')].filter(e => { const r = e.getBoundingClientRect(); if (!r.width) return false; const h = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); return h && e.contains(h); }); { const n = document.getElementById('nfRoot'), h = !t.length && n && n.shadowRoot && n.shadowRoot.querySelector('[data-act=help]'); if (h && h.offsetWidth) t.push(h); } if (!t.length) return ''; t[0].click(); return t[0].id || t[0].className; });
+    ok(!!q, L + ': a Help button can be pressed'); if (!q) await p.evaluate(() => (window.AwsajHelp || window.__help).open());
     await p.waitForSelector('.ah-panel', { timeout: 5000 }); const at = await p.getAttribute('.ah-panel', 'data-area');
     ok(at === id, `${L}: Help knows the area (it said ${at})`);
     if (SHOTS) await p.screenshot({ path: `${SHOTS}/${n}-${id}-panel.jpg`, type: 'jpeg' });
     const N = await p.evaluate(id => { const a = window.AwsajHelpWords.AREAS.find(x => x.id === id); return [a.see.length, (a.jobs || []).length, a.jobs]; }, id);
-    if (at !== id) await p.evaluate(id => window.AwsajHelp.open(id), id);
+    if (at !== id) await p.evaluate(id => (window.AwsajHelp || window.__help).open(id), id);
     await p.click('[data-ah=show]'); await p.waitForSelector('.ah-run');
     let miss = [];
     for (let i = 0; i < N[0]; i++) { await wait(p, 200); const s = await state(p); if (!s) { ok(false, `${L}: Show me stopped at part ${i + 1}`); break; }
@@ -79,11 +80,23 @@ async function one(b, [id, url, pre, act], n) {
       await p.click('[data-ah=next]'); }
     ok(!(await p.$('.ah')), L + ': Done closes it'); if (LIST && miss.length) console.log('  not on the screen:', L, miss.join(' | ')); ok(miss.length < N[0] && miss.length <= Math.ceil(N[0] / 4), `${L}: lights up its parts (missing ${miss.join(', ')})`);
     let bad = [];
-    for (let j = 0; j < N[1]; j++) { await p.evaluate(([id, j]) => window.AwsajHelp.job(id, j), [id, j]); await wait(p, 200); const s = await state(p); if (!s || !s.found) bad.push(N[2][j][0]); else ok(s.card && s.hole, `${L}: job ${j + 1}, light and card on the screen`); await p.keyboard.press('Escape'); await wait(p, 60); }
+    for (let j = 0; j < N[1]; j++) { await p.evaluate(([id, j]) => (window.AwsajHelp || window.__help).job(id, j), [id, j]); await wait(p, 200); const s = await state(p); if (!s || !s.found) bad.push(N[2][j][0]); else ok(s.card && s.hole, `${L}: job ${j + 1}, light and card on the screen`); await p.keyboard.press('Escape'); await wait(p, 60); }
     if (LIST && bad.length) console.log('  jobs with no button now:', L, bad.join(' | ')); ok(!N[1] || bad.length <= N[1] / 2, `${L}: jobs find their button (missing ${bad.join(', ')})`);
     ok(!(await p.$('.ah')), L + ': Esc closes it'); ok(!errs.length, L + ': no page errors ' + errs.slice(0, 2).join(' | '));
   } catch (e) { ok(false, L + ': ' + String(e.message).split('\n')[0]); }
   await ctx.close();
+}
+// audit 4, 1 Jan 2027: the light is on the part that the words name: [area, part, the words on it]
+const LIT = [['setup', 'Go on', /^(Next|Tap a grade first)/], ['assess-strand', 'Step checks', /step check/i], ['assess-strand', 'At the end', /strand retest[\s\S]*domain assessment/i], ['assess-grade', 'Unit assessments', /unit: /i], ['strand', 'When to stop', /^\W*required[\s\S]*retest/i],
+  ['teaching-start', 'Set up my groups', /^Set up my groups$/], ['studentsheet', 'Go back', /back/i], ['finish', 'Mark as taught', /mark as taught|taught/i], ['nf-time', 'Pick a time', /No timer/]];
+async function named(b, [id, part, re]) {
+  const a = A.find(x => x[0] === id), ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
+  await ctx.addInitScript(mt => { window.AWSAJ_TODAY = '2027-01-04'; if (sessionStorage.getItem('hw')) return; sessionStorage.setItem('hw', '1'); sessionStorage.setItem('awsajSeen', '1'); localStorage.setItem('awsaj_my_teaching_v1', JSON.stringify(mt)); }, MT);
+  const p = await ctx.newPage(); p.setDefaultTimeout(15000);
+  try { if (a[2]) await a[2](p); await p.goto(B + a[1], { waitUntil: 'domcontentloaded' }); await p.waitForSelector('#awHelpBtn, #lyHow', { state: 'attached' }); await wait(p, 1800); if (a[3]) { await a[3](p); await wait(p, 800); }
+    const t = await p.evaluate(([id, part]) => new Promise(r => window.AwsajHelp.words(() => { const x = window.AwsajHelpWords.AREAS.find(x => x.id === id).see.find(s => s[0] === part), e = window.AwsajHelp.find(x[2]); r(e ? (e.innerText || e.getAttribute('aria-label') || '').trim() : ''); })), [id, part]);
+    ok(re.test(t), `${id}, "${part}": the light is on that part (it is on "${t.replace(/\s+/g, ' ').slice(0, 60)}")`);
+  } catch (e) { ok(false, `${id}, ${part}: ` + String(e.message).split('\n')[0]); } await ctx.close();
 }
 async function flows(b) {
   const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' })); await ctx.addInitScript(mt => { sessionStorage.setItem('awsajSeen', '1'); if (!localStorage.getItem('awsaj_my_teaching_v1')) localStorage.setItem('awsaj_my_teaching_v1', JSON.stringify(mt)); }, MT);
@@ -146,6 +159,6 @@ async function presses(b) {
 (async () => {
   const b = await chromium.launch(), list = A.map((a, i) => [a, i]).filter(([a]) => !ONLY || ONLY.split(',').includes(a[0])); let k = 0;
   const work = async () => { while (k < list.length) { const [a, i] = list[k++]; await one(b, a, i); } };
-  await Promise.all([!ONLY || ONLY.split(',').includes('flows') ? flows(b) : 0, !ONLY || ONLY.split(',').includes('presses') ? presses(b) : 0, work(), work(), work(), work()]);
+  await Promise.all([!ONLY || ONLY.split(',').includes('flows') ? flows(b) : 0, !ONLY || ONLY.split(',').includes('presses') ? presses(b) : 0, (async () => { for (const x of LIT) if (!ONLY || ONLY.split(',').includes('lit') || ONLY.split(',').includes(x[0])) await named(b, x); })(), work(), work(), work(), work()]);
   await b.close(); console.log(`help_test: ${passes} passed, ${fails} failed`); process.exit(fails ? 1 : 0);
 })();

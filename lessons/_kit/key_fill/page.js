@@ -190,6 +190,19 @@
     return { all, right: r.map(x => all.indexOf(x.e)) };
   }
 
+  // "Circle all ..." (or "Circle the multiples of 10"): every choice the answer names, by its letter ("a), b) and d)") or by its words; null when the answer doesn't name 2 or more
+  function named(q, ans, texts) {
+    const norm = s => flat(s).toLowerCase().replace(/[’‘`]/g, "'").replace(/^[a-h]\) ?/, '').replace(/[.\s]+$/, ''), T = texts.map(norm), a = flat(ans).toLowerCase().replace(/[’‘`]/g, "'");
+    if (T.length < 2 || T.some((t, i) => !t || T.indexOf(t) !== i) || /\b(order|sort|cross out|match)\b/i.test(q)) return null;
+    const open = a.replace(/\([^()]*\)/g, m => T.some(t => t.includes(m)) ? m : ' '), first = open.split(/\.\s+(?=[a-z\d(])/)[0], L = [...first.matchAll(/(?:^|[ ,(])([a-h])\)/g)].map(m => m[1].charCodeAt(0) - 97).filter((x, i, y) => x < T.length && y.indexOf(x) === i);
+    if (L.length && /^[a-h]\)/.test(a)) return L.sort((x, y) => x - y);
+    if (T.length < 3 || !/\b(all|every|both|them|two|three|\d facts)\b|\b(circle|ring|check|tick|color) (the |all )?([a-z\d-]+ )*?(?!this|is|has|less|does)[a-z]+s\b|\bwhich ([a-z-]+ )?([a-z]+s|ones) (are|have|round|will|could)\b/i.test(q)) return null;
+    const hits = s => { const H = []; T.map((t, i) => [t, i]).sort((x, y) => y[0].length - x[0].length).forEach(([t, i]) => { const re = new RegExp('(^|[^\\w/.])' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\w/%°]|[.,:]\\d| ?\\/)', 'g'); let n = 0; s = s.replace(re, (m, p) => { n++; return p + '\u0001'; }); if (n) H.push(i); }); return H.sort((x, y) => x - y); };
+    const h = hits(first); if (h.length > 1) return h;
+    const all = hits(open.split(/\bnot\b/)[0]); return all.length > 1 && all.length < T.length ? all : null;
+  }
+  const says = e => { const c = e.cloneNode(true); c.querySelectorAll('svg, style, .L').forEach(x => x.remove()); c.querySelectorAll('.sfrac').forEach(f => f.replaceWith(' ' + (f.querySelector('.fn') || f).textContent + '/' + (f.querySelector('.fd') || f).textContent + ' ')); return c.textContent; };
+
   // "(−3, 2)": the solver reads 3 and 2, so the minus goes back in. When the numbers don't follow the answer in order, the box stays empty.
   const signs = (o, bx, ans) => {
     if (!o.b.length || !/(^|[(,;·:→]|and|to|or|is)\s*[−-]\d/.test(ans)) return;
@@ -229,6 +242,7 @@
         P.forEach((v, e) => { if (v !== '') o.c.push([D.shapes.indexOf(e), v]); }); if (P.size) o.how = how;
         if (!P.size) o.open = D.slots.map(e => D.shapes.indexOf(e));
         const R = rings(cell, ans, S); o.r = R.right; o.nr = R.all.length;
+        const N = K && R.all.length ? named(says(cell.querySelector('.prompt, .qtxt') || cell), ans, R.all.map(says)) : null; if (N && N.length > 1) o.r = N;
       }
       // "17 ÷ 3 = [ ]" with 5 r 2 in the answer: the whole quotient; "A is a [ ]": the word without its letter
       o.b.forEach(x => { const r = document.createRange(); r.selectNodeContents(cell); r.setEndBefore(bx[x[0]]); const before = flat(r.toString()).slice(-40), after = flat((bx[x[0]].nextSibling || {}).textContent), m = /(?:(\d[\d,]*)|[a-z]) ÷ (\d+) =$/.exec(before);

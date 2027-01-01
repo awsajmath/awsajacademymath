@@ -57,8 +57,8 @@
   function page() { for (const [name, test, bad] of PAGES) { try { if (test()) return { name, bad }; } catch (e) { } }
     return { name: '', bad: ['Bug', 'Hard to find', 'Slow'] }; }
   const queue = () => { try { const q = JSON.parse(localStorage.getItem(QKEY) || '[]'); return Array.isArray(q) ? q : []; } catch (e) { return []; } };
-  const setQueue = q => { try { localStorage.setItem(QKEY, JSON.stringify(q.slice(-Q_MAX))); } catch (e) { } count(); };
-  const qid = x => x.cid || (x.at + '|' + x.note);
+  const setQueue = q => { let ok = true; try { localStorage.setItem(QKEY, JSON.stringify(q.slice(-Q_MAX))); } catch (e) { ok = false; } count(); return ok; };   // false: this browser keeps nothing
+  const qid = x => x.cid || (x.at + '|' + x.note), sending = new Set();   // sending: notes on their way now, so flush() leaves them alone
   const auth = () => { try { return JSON.parse(localStorage.getItem('awsaj_trk') || 'null') || {}; } catch (e) { return {}; } };
   function uaShort() {
     const u = navigator.userAgent || '', b = u.match(/(Edg|OPR|Firefox|Chrome|Version)\/(\d+)/) || [];
@@ -70,19 +70,22 @@
   }
 // the tracker refuses any field named student, name, id or score (HANDOFF_STREAMS 4.5): the typed name travels as
   // 'teacher', and tool values as JSON text
-  const wire = it => { const o = Object.assign({}, it); if (o.name && !o.teacher) o.teacher = o.name; delete o.name;
+  // the tracker takes a note of 8,000 letters at most. no: how many times it refused this note; after 5 it is kept here and not sent again
+  const wire = it => { const o = Object.assign({}, it); delete o.no; o.note = String(o.note || '').slice(0, 8000); if (o.name && !o.teacher) o.teacher = o.name; delete o.name;
     ['toolCfg', 'toolState'].forEach(k => { if (o[k] != null && typeof o[k] !== 'string') o[k] = JSON.stringify(o[k]); }); return o; };
   async function sendOne(item) {
     const a = auth(), h = { 'content-type': 'application/json' }; if (a.token) h.authorization = 'Bearer ' + a.token;
-    const r = await fetch(TRACKER + '/api/feedback', { method: 'POST', headers: h, body: JSON.stringify(wire(item)) });
+    const body = JSON.stringify(wire(item)), stop = new AbortController(), tm = setTimeout(() => stop.abort(), 20000); // no answer in 20 s (a slow line) counts as not sent; keepalive: the send goes on when the page closes
+    const r = await fetch(TRACKER + '/api/feedback', { method: 'POST', headers: h, body, signal: stop.signal, keepalive: body.length < 20000 }).finally(() => clearTimeout(tm));
     if (!r.ok) { const e = new Error('tracker ' + r.status); e.status = r.status; throw e; }
   }
+  const refused = e => e.status === 400 || e.status === 413 || e.status === 422, waiting = () => queue().filter(x => !(x.no >= 5));
   let flushing = false;
   async function flush() {
-    if (flushing) return; const q = queue(); if (!q.length) return;
+    if (flushing) return; const q = waiting().filter(x => !sending.has(qid(x))); if (!q.length) return;
     flushing = true; const left = []; let stop = false;
     try { for (const it of q) { if (stop) { left.push(it); continue; }
-      try { await sendOne(it); } catch (e) { left.push(it); if (!(e.status === 400 || e.status === 413 || e.status === 422)) stop = true; } } }
+      try { await sendOne(it); } catch (e) { left.push(it); if (refused(e)) it.no = (it.no || 0) + 1; else stop = true; } } }
     finally { const was = new Set(q.map(qid)); setQueue(left.concat(queue().filter(x => !was.has(qid(x))))); flushing = false; }
   }
 
@@ -100,6 +103,7 @@
 #sfbM .row a{margin-right:auto;font-size:13px;color:#1F5FA8}#sfbM .row button{font:14px system-ui,sans-serif;padding:8px 16px;border-radius:8px;border:1px solid #888;background:#f3f3f3;cursor:pointer}
 #sfbM .row button.go{background:#1F5FA8;color:#fff;border-color:#1F5FA8}#sfbM .msg{font-size:13px;min-height:16px;margin-top:6px;color:#B3261E}
 #sfbM .nm{margin:0 0 10px;font-size:15px;font-weight:700;color:#1a1614}
+#sfbM .sent{margin:0 0 8px;font-size:13px;color:#555}
 #sfbM .wait{font-size:12px;color:#8a4b00;margin:-4px 0 8px}#sfbM .wait:empty{display:none}
 #sfbToast{position:fixed;left:50%;bottom:60px;transform:translateX(-50%);background:#222;color:#fff;padding:9px 16px;border-radius:10px;font:14px system-ui,sans-serif;z-index:2147483601;display:none}
 #sfbM::backdrop{background:none}
@@ -107,21 +111,23 @@
 .sfb2 svg{margin:0!important;width:16px;height:16px;vertical-align:0!important}.sfb2:hover{background:rgba(127,127,127,.22)}.sfb2:focus-visible{outline:3px solid #F6C96A;outline-offset:2px}
 .sfb2.i{padding:0}.sfb2.i span{display:none}.mr-h .sfb2{margin-left:auto}.mr-h .sfb2+.mr-x{margin-left:0}.sp-h .sfb2{margin-left:auto}.ss-p>.sfb2{margin:8px 10px 10px}
 @media (max-width:760px){.sfb2{padding:0}.sfb2 span{display:none}}
+/* a phone: the picture only, so the corner buttons cover less (Audit 4, SD-16) */
+@media (max-width:760px){#sfbBtn{min-width:44px;height:44px;padding:0 12px;border-radius:22px}#sfbBtn .w{display:none}#sfbBtn>svg{margin:0!important}}
 @media print{.sfb2,#sfbBtn,#sfbM,#sfbToast{display:none!important}}`;
   document.head.appendChild(css);
   const FBI = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-4px;margin-right:6px;flex:none"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></svg>';   // Lucide message-square (ISC, lessons/player/vendor/LUCIDE_LICENSE.txt)
   const btn = document.createElement('button'); btn.type = 'button'; btn.id = 'sfbBtn'; btn.title = 'Feedback on the site: ideas, bugs, anything';
-  btn.innerHTML = FBI + 'Feedback<span class="ct" hidden></span>';
+  btn.setAttribute('aria-label', 'Feedback'); btn.innerHTML = FBI + '<span class="w">Feedback</span><span class="ct" hidden></span>';
   // a modal dialog: it is always on top, and a window under it cannot take the typing back
   const m = document.createElement('dialog'); m.id = 'sfbM';
   m.innerHTML = `<div class="box" role="dialog" aria-label="Feedback"><h3>${FBI}Feedback</h3><div class="sub">About the site and the lesson player overall. (For one problem or tool, use the 💬 inside a lesson.)</div>
 <div class="tags"></div>
-<label>Your note<textarea id="sfbText" placeholder="What's wrong, what you like, or an idea to make it better."></textarea></label>
-<label id="sfbNameRow">Teacher name (optional)<input id="sfbName" placeholder="So we can ask you about it"></label><p class="nm">Do not write student names.</p><div class="wait" id="sfbWait"></div>
+<label>Your note<textarea id="sfbText" maxlength="4000" placeholder="What's wrong, what you like, or an idea to make it better."></textarea></label>
+<label id="sfbNameRow">Teacher name (optional)<input id="sfbName" placeholder="So we can ask you about it"></label><p class="nm">Do not write student names.</p><p class="sent">Sent with your note: this page’s address and your device. Only the site owner reads it.</p><div class="wait" id="sfbWait"></div>
 <div class="row"><span></span><button type="button" id="sfbCancel">Cancel</button><button type="button" class="go" id="sfbSend">Send</button></div><div class="msg" id="sfbMsg"></div></div>`;
   const toastEl = document.createElement('div'); toastEl.id = 'sfbToast';
   const toast = t => { toastEl.textContent = t; toastEl.style.display = 'block'; clearTimeout(toast.t); toast.t = setTimeout(() => toastEl.style.display = 'none', 3200); };
-  function count() { const n = queue().length, c = btn.querySelector('.ct'); c.hidden = !n; c.textContent = n; c.title = n + ' note(s) waiting on this device'; }
+  function count() { const n = waiting().length, c = btn.querySelector('.ct'); c.hidden = !n; c.textContent = n; c.title = n + ' note(s) waiting on this device'; }
   const $ = id => document.getElementById(id);
   function open(o) {
     const part = o && o.part ? String(o.part) : '', bad = part && (PARTS.find(x => x[0].test(part)) || [0, ['Bug', 'Hard to find', 'Slow']])[1];
@@ -129,11 +135,18 @@
     m.querySelector('.tags').innerHTML = `<div class="g bad">Something wrong?</div>` + pg.bad.concat(['Other']).map(chip).join('') +
       `<div class="g good">What works, or an idea</div>` + GOOD.map(chip).join('');
     m.querySelector('.sub').textContent = (part ? 'About: ' + part + '.' : pg.name ? 'About this page: ' + pg.name + '.' : 'About the site.') + ' (For one problem or tool, use the 💬 inside a lesson.)';
-    $('sfbText').value = ''; $('sfbMsg').textContent = ''; $('sfbNameRow').style.display = auth().teacher ? 'none' : '';
-    const n = queue().length; $('sfbWait').textContent = n ? `${n} note${n === 1 ? ' is' : 's are'} waiting on this device. They will be sent when the tracker can take them.` : '';
+    const d = drafts[open.dk = location.pathname + '|' + (part || pg.name)]; open.opt = o; $('sfbText').value = d ? d.text : '';      // words that were not sent come back
+    if (d) m.querySelectorAll('.tags button').forEach(b => b.classList.toggle('on', d.tags.includes(b.dataset.t)));
+    $('sfbMsg').textContent = ''; $('sfbNameRow').style.display = auth().teacher ? 'none' : '';
+    const n = waiting().length; $('sfbWait').textContent = n ? `${n} note${n === 1 ? ' is' : 's are'} waiting on this device. They will be sent when you are online.` : '';
     m.classList.add('open'); if (m.showModal && !m.open) m.showModal(); $('sfbText').focus();
   }
-  const close = () => { m.classList.remove('open'); if (m.open) m.close(); };
+  /* A tap outside the form, or Esc, keeps its words for the same page or window until they are sent, also after the next page (Audit 4, HF-22). Cancel drops them. */
+  const DK = 'awsaj_feedback_draft'; let drafts = {}; try { drafts = JSON.parse(sessionStorage.getItem(DK) || '{}') || {}; } catch (e) { }
+  const keep = (k, d) => { if (d) drafts[k] = d; else delete drafts[k]; try { sessionStorage.setItem(DK, JSON.stringify(drafts)); } catch (e) { } };
+  const typed = () => ({ text: $('sfbText').value, tags: [...m.querySelectorAll('.tags button.on')].map(b => b.dataset.t) });
+  const close = drop => { const on = m.classList.contains('open'), d = typed(); m.classList.remove('open'); if (m.open) m.close(); if (!on) return;
+    keep(open.dk, drop === true || !(d.text.trim() || d.tags.length) ? null : d); if (drop !== true && d.text.trim()) toast('Your words are kept. Open Feedback here again to finish.'); };
   /* the windows: [their close button, the part's name (text or a function of the close button), 'i' = the picture only (small pop-ups)] */
   const txt = (e, s) => { const x = e && e.querySelector(s); return x ? x.textContent.replace(/\s+/g, ' ').trim().slice(0, 90) : ''; };
   const SPOTS = [
@@ -171,7 +184,7 @@
       const x = b.nextElementSibling, s = x && SPOTS.find(q => x.matches(q[0])); open({ part: s ? s[1](x) : b.dataset.part }); }, true);
     // typing in the form is only for the form: a window under it does not turn its page, or close, on a key
     window.addEventListener('keydown', e => { if (!m.classList.contains('open')) return; if (e.key === 'Escape') { e.preventDefault(); close(); } e.stopImmediatePropagation(); }, true);
-    btn.onclick = () => open(); $('sfbCancel').onclick = close;
+    btn.onclick = () => open(); $('sfbCancel').onclick = () => close(true); window.addEventListener('pagehide', () => { if (m.classList.contains('open') && $('sfbText').value.trim()) keep(open.dk, typed()); });
     m.addEventListener('click', e => { if (e.target === m) close(); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && m.classList.contains('open')) close(); });
     m.querySelector('.tags').addEventListener('click', e => { const b = e.target.closest('button[data-t]'); if (b) b.classList.toggle('on'); });
@@ -185,9 +198,17 @@
         problem: null, problemLabel: null, problemText: null, tool: null, toolCfg: null, toolState: null,
         at: new Date().toISOString(), url: location.pathname + location.search + location.hash, ua: U.ua, device: U.device, version: VER,
         cid: Date.now().toString(36) + Math.random().toString(36).slice(2, 8) };
-      close();
-      try { await sendOne(item); toast('Thank you. Your feedback was sent.'); flush().catch(() => { }); }
-      catch (e) { setQueue(queue().concat([item])); toast('Saved on this device. It will be sent when the tracker can take it.'); }
+      // saved on this device first, so a page that closes on a slow connection cannot lose it (the same in player.js and tk.js)
+      const kept = setQueue(queue().concat([item])), go = $('sfbSend'), was = { dk: open.dk, opt: open.opt, d: { text: note, tags } };
+      if (kept) { close(true); toast('Saved. Sending…'); } else { go.disabled = true; $('sfbMsg').textContent = 'Sending…'; }      // nothing can be saved here: the words stay on the screen until they are sent
+      sending.add(item.cid);
+      try { await sendOne(item); setQueue(queue().filter(x => qid(x) !== item.cid)); if (!kept) close(true); toast('Thank you. Your feedback was sent.'); setTimeout(() => flush().catch(() => { })); }
+      catch (e) {
+        if (refused(e)) {      // the tracker will not take this note: it does not wait, its words come back on the screen
+          setQueue(queue().filter(x => qid(x) !== item.cid)); keep(was.dk, was.d); if (kept && !m.classList.contains('open')) open(was.opt);
+          if (open.dk === was.dk) $('sfbMsg').textContent = 'Not sent. Please make the note shorter and press Send again.'; else toast('Your last note was not sent. Its words are kept.');
+        } else if (kept) toast('Saved on this device. It will be sent when you are online.'); else $('sfbMsg').textContent = 'Not sent. Please check the internet and press Send again.'; }
+      finally { sending.delete(item.cid); go.disabled = false; }
     };
     count(); flush().catch(() => { });
     setInterval(() => flush().catch(() => { }), 3 * 60 * 1000);
