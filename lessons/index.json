@@ -905,7 +905,7 @@
   {
    "id": "G1_Measure_in_litres",
    "grade": "G1",
-   "title": "Measure in litres",
+   "title": "Measure in liters",
    "path": "lessons/g1-measure-in-litres/",
    "sheet": "lessons/g1-measure-in-litres/sheet.pdf",
    "extra": "lessons/g1-measure-in-litres/extra.pdf",
@@ -929,7 +929,7 @@
   {
    "id": "G1_Measure_in_millilitres",
    "grade": "G1",
-   "title": "Measure in millilitres",
+   "title": "Measure in milliliters",
    "path": "lessons/g1-measure-in-millilitres/",
    "sheet": "lessons/g1-measure-in-millilitres/sheet.pdf",
    "extra": "lessons/g1-measure-in-millilitres/extra.pdf",
@@ -1088,7 +1088,7 @@
   {
    "id": "G1_Recognise_2D_and_3D_shapes",
    "grade": "G1",
-   "title": "Recognise 2D and 3D shapes",
+   "title": "Recognize 2D and 3D shapes",
    "path": "lessons/g1-recognise-2d-and-3d-shapes/",
    "sheet": "lessons/g1-recognise-2d-and-3d-shapes/sheet.pdf",
    "extra": "lessons/g1-recognise-2d-and-3d-shapes/extra.pdf",
@@ -1099,7 +1099,7 @@
   {
    "id": "G1_Recognise_a_half",
    "grade": "G1",
-   "title": "Recognise a half",
+   "title": "Recognize a half",
    "path": "lessons/g1-recognise-a-half/",
    "sheet": "lessons/g1-recognise-a-half/sheet.pdf",
    "extra": "lessons/g1-recognise-a-half/extra.pdf",
@@ -1110,7 +1110,7 @@
   {
    "id": "G1_Recognise_a_quarter",
    "grade": "G1",
-   "title": "Recognise a quarter",
+   "title": "Recognize a quarter",
    "path": "lessons/g1-recognise-a-quarter/",
    "sheet": "lessons/g1-recognise-a-quarter/sheet.pdf",
    "extra": "lessons/g1-recognise-a-quarter/extra.pdf",
@@ -1121,7 +1121,7 @@
   {
    "id": "G1_Recognise_a_third",
    "grade": "G1",
-   "title": "Recognise a third",
+   "title": "Recognize a third",
    "path": "lessons/g1-recognise-a-third/",
    "sheet": "lessons/g1-recognise-a-third/sheet.pdf",
    "extra": "lessons/g1-recognise-a-third/extra.pdf",
@@ -1133,7 +1133,7 @@
   {
    "id": "G1_Recognise_equal_groups",
    "grade": "G1",
-   "title": "Recognise equal groups",
+   "title": "Recognize equal groups",
    "path": "lessons/g1-recognise-equal-groups/",
    "sheet": "lessons/g1-recognise-equal-groups/sheet.pdf",
    "extra": "lessons/g1-recognise-equal-groups/extra.pdf",
@@ -1145,7 +1145,7 @@
   {
    "id": "G1_Recognise_three_quarters",
    "grade": "G1",
-   "title": "Recognise three quarters",
+   "title": "Recognize three quarters",
    "path": "lessons/g1-recognise-three-quarters/",
    "sheet": "lessons/g1-recognise-three-quarters/sheet.pdf",
    "extra": "lessons/g1-recognise-three-quarters/extra.pdf",
@@ -1999,7 +1999,7 @@
   {
    "id": "G2_Equivalent_capacities_and_volumes_litres_and_millilitres",
    "grade": "G2",
-   "title": "Equivalent capacities and volumes (litres and millilitres)",
+   "title": "Equivalent capacities and volumes (liters and milliliters)",
    "path": "lessons/g2-equivalent-capacities-and-volumes-litres-and-millilitres/",
    "sheet": "lessons/g2-equivalent-capacities-and-volumes-litres-and-millilitres/sheet.pdf",
    "extra": "lessons/g2-equivalent-capacities-and-volumes-litres-and-millilitres/extra.pdf",
@@ -2035,7 +2035,7 @@
   {
    "id": "G2_Equivalent_lengths_cm_and_mm",
    "grade": "G2",
-   "title": "Equivalent lengths (centimetres and millimetres)",
+   "title": "Equivalent lengths (centimeters and millimeters)",
    "path": "lessons/g2-equivalent-lengths-centimetres-and-millimetres/",
    "sheet": "lessons/g2-equivalent-lengths-centimetres-and-millimetres/sheet.pdf",
    "extra": "lessons/g2-equivalent-lengths-centimetres-and-millimetres/extra.pdf",
@@ -2047,7 +2047,7 @@
   {
    "id": "G2_Equivalent_lengths_m_and_cm",
    "grade": "G2",
-   "title": "Equivalent lengths (metres and centimetres)",
+   "title": "Equivalent lengths (meters and centimeters)",
    "path": "lessons/g2-equivalent-lengths-metres-and-centimetres/",
    "sheet": "lessons/g2-equivalent-lengths-metres-and-centimetres/sheet.pdf",
    "extra": "lessons/g2-equivalent-lengths-metres-and-centimetres/extra.pdf",
@@ -2320,7 +2320,7 @@
   {
    "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
    "grade": "G2",
-   "title": "Measure capacity and volume in litres and millilitres",
+   "title": "Measure capacity and volume in liters and milliliters",
    "path": "lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/",
    "sheet": "lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/sheet.pdf",
    "extra": "lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/extra.pdf",
@@ -2701,7 +2701,7 @@
   {
    "id": "G2_Recognise_and_describe_2D_shapes",
    "grade": "G2",
-   "title": "Recognise and describe 2D shapes",
+   "title": "Recognize and describe 2D shapes",
    "path": "lessons/g2-recognise-and-describe-2d-shapes/",
    "sheet": "lessons/g2-recognise-and-describe-2d-shapes/sheet.pdf",
    "extra": "lessons/g2-recognise-and-describe-2d-shapes/extra.pdf",
@@ -2712,7 +2712,7 @@
   {
    "id": "G2_Recognise_and_describe_3D_shapes",
    "grade": "G2",
-   "title": "Recognise and describe 3D shapes",
+   "title": "Recognize and describe 3D shapes",
    "path": "lessons/g2-recognise-and-describe-3d-shapes/",
    "sheet": "lessons/g2-recognise-and-describe-3d-shapes/sheet.pdf",
    "extra": "lessons/g2-recognise-and-describe-3d-shapes/extra.pdf",
@@ -3818,7 +3818,7 @@
   {
    "id": "G3_Equivalent_lengths_kilometres_and_metres",
    "grade": "G3",
-   "title": "Equivalent lengths (kilometres and metres)",
+   "title": "Equivalent lengths (kilometers and meters)",
    "path": "lessons/g3-equivalent-lengths-kilometres-and-metres/",
    "sheet": "lessons/g3-equivalent-lengths-kilometres-and-metres/sheet.pdf",
    "extra": "lessons/g3-equivalent-lengths-kilometres-and-metres/extra.pdf",
@@ -4100,7 +4100,7 @@
   {
    "id": "G3_Measure_in_kilometres_and_metres",
    "grade": "G3",
-   "title": "Measure in kilometres and metres",
+   "title": "Measure in kilometers and meters",
    "path": "lessons/g3-measure-in-kilometres-and-metres/",
    "sheet": "lessons/g3-measure-in-kilometres-and-metres/sheet.pdf",
    "extra": "lessons/g3-measure-in-kilometres-and-metres/extra.pdf",
@@ -5280,7 +5280,7 @@
   {
    "id": "G4_Cubic_centimetres",
    "grade": "G4",
-   "title": "Cubic centimetres",
+   "title": "Cubic centimeters",
    "path": "lessons/g4-cubic-centimetres/",
    "sheet": "lessons/g4-cubic-centimetres/sheet.pdf",
    "extra": "lessons/g4-cubic-centimetres/extra.pdf",
@@ -5643,7 +5643,7 @@
   {
    "id": "G4_Kilograms_and_kilometres",
    "grade": "G4",
-   "title": "Kilograms and kilometres",
+   "title": "Kilograms and kilometers",
    "path": "lessons/g4-kilograms-and-kilometres/",
    "sheet": "lessons/g4-kilograms-and-kilometres/sheet.pdf",
    "extra": null,
@@ -5720,7 +5720,7 @@
   {
    "id": "G4_Millimetres_and_millilitres",
    "grade": "G4",
-   "title": "Millimetres and millilitres",
+   "title": "Millimeters and milliliters",
    "path": "lessons/g4-millimetres-and-millilitres/",
    "sheet": "lessons/g4-millimetres-and-millilitres/sheet.pdf",
    "extra": "lessons/g4-millimetres-and-millilitres/extra.pdf",
@@ -7331,7 +7331,7 @@
   {
    "id": "G5_Miles_and_kilometres",
    "grade": "G5",
-   "title": "Miles and kilometres",
+   "title": "Miles and kilometers",
    "path": "lessons/g5-miles-and-kilometres/",
    "sheet": "lessons/g5-miles-and-kilometres/sheet.pdf",
    "extra": "lessons/g5-miles-and-kilometres/extra.pdf",

@@ -6,7 +6,7 @@ recommended action not requirements").
     python3 lessons/_kit/key_actions.py --check                     1 if a key has no table, or an old one
 
 Domain and unit keys: one row per lesson, read from the key's own answer table. Strand keys: who may go to the Intervention
-pathway, and its first lesson at each grade (home/sequence-intervention.json: run this again when that file changes).
+pathway, and the first lesson at each grade on each path (pathways.json and catchup.json in lessons/intervention: run this again when they change).
 A domain key also names the standards with only 1 question ("Look again"). Its Paced column is refreshed from the pacing calendar: run this after any
 pacing change. Student pages and scores never change. render_unit_test.py and render_domain_exam.py call add() for new keys.
 The table has class nx, never kt: the guided strand assessment reads table.kt.
@@ -58,20 +58,26 @@ def lessons(notes, kind):
 
 
 def strand(sid):
-    d = json.load(open(os.path.join(ROOT, 'home', 'sequence-intervention.json'), encoding='utf-8')); s = d['strands'][sid]; first = {}
-    for x in s['items']:
-        if x.get('k') != 'l': continue
-        first.setdefault(s['pills'][x['p']].get('g'), d['L'][x['l']])
+    """who may go to the Intervention pathway, and the first lesson at each grade on each path (Audit 4, AF-16: the key named the Full
+    path's lesson only, and a group mostly starts on the Catch-up or the Short path)."""
+    J = lambda *p: json.load(open(os.path.join(ROOT, 'lessons', *p), encoding='utf-8'))
+    by = {l['id']: l for l in J('index.json')['lessons']}; slug = {l['path'].strip('/').split('/')[-1]: l for l in by.values()}
+    s = next(x for x in J('intervention', 'pathways.json')['strands'] if x['id'] == sid); cu = J('intervention', 'catchup.json')['strands'].get(sid, {}); first = {}
+    for r in s['rungs']:
+        L = lambda key: next((by[i] for t in r['steps'] if key(t) for i in t['lessons'] if i in by), None)
+        sh = L(lambda t: t.get('short')); first[r['grade']] = (slug.get((cu.get(r['grade']) or [''])[0]), sh, L(lambda t: True))
     b = f'<p>{SOFT} You know the student best.</p><table class="nx"><tr><th style="width:104mm">The student starts at</th><th>Recommended action</th></tr>'
     for a, c in (('Their own grade, or 1 or 2 grades below', 'Stay on the grade level pathway. Help in a small group before the lesson: Short lesson, Review part.'),
                  ('More than 2 grades below, and <b>can</b> access grade level work', 'Stay on the grade level pathway with the supports.'),
-                 ('More than 2 grades below, and <b>cannot</b> access grade level work', 'Use the Intervention pathway. Begin at the lesson below.')):
+                 ('More than 2 grades below, and <b>cannot</b> access grade level work', 'Use the Intervention pathway. Begin at the lesson below, on the path the group follows.')):
         b += f'<tr><td>{a}</td><td>{c}</td></tr>'
-    b += '</table><table class="nx" style="break-inside: avoid"><tr><th style="width:34mm">Start at</th><th>First lesson on the Intervention pathway</th></tr>'
+    b += ('</table><table class="nx" style="break-inside: avoid"><tr><th style="width:24mm">Start at</th><th>Catch-up path: first lesson<br>(1 or 2 grades behind)</th>'
+          '<th>Short path: first lesson<br>(3 or more grades behind)</th><th>Full path: first lesson<br>(every lesson)</th></tr>')
     for g, name in (('PK', 'PK4'), ('K', 'Kindergarten'), *((f'G{i}', f'Grade {i}') for i in range(1, 6))):
-        l = first.get(g)
-        to = f'<a href="../../../{l[0]}">{H.escape(l[1])}</a>' if l else f'No Intervention lessons at {name}. Use the {name} lessons.'
-        b += f'<tr><td><b>{name}</b></td><td>{to}</td></tr>'
+        a = lambda l: f'<a href="../../../{l["path"]}">{H.escape(l["title"])}</a>' if l else ''
+        if g not in first: b += f'<tr><td><b>{name}</b></td><td colspan="3">No Intervention lessons at {name}. Use the {name} lessons.</td></tr>'; continue
+        c, sh, fu = first[g]
+        b += f'<tr><td><b>{name}</b></td><td>{a(c) or "No Catch-up lessons here. Use the Short path."}</td><td>{a(sh)}</td><td>{a(fu)}</td></tr>'
     return wrap(b + '</table>')
 
 
