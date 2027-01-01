@@ -1981,7 +1981,8 @@
   const TRACKER = 'https://awsaj-math-tracker-api.tjm-my-worker.workers.dev';
   const FBQ = 'awsaj_feedback_queue', FBQ_MAX = 500;
   const fbQueue = () => { try { const q = JSON.parse(localStorage.getItem(FBQ) || '[]'); return Array.isArray(q) ? q : []; } catch (e) { return []; } };
-  const fbSetQueue = q => { try { localStorage.setItem(FBQ, JSON.stringify(q.slice(-FBQ_MAX))); } catch (e) { /* private mode */ } };
+  const fbSetQueue = q => { try { localStorage.setItem(FBQ, JSON.stringify(q.slice(-FBQ_MAX))); return true; } catch (e) { return false; /* private mode */ } };
+  const fbSending = new Set();   // notes on their way now, so fbFlush() leaves them alone
   const fbAuth = () => { try { return JSON.parse(localStorage.getItem('awsaj_trk') || 'null') || {}; } catch (e) { return {}; } };
   function fbUa() {
     const u = navigator.userAgent || '', b = u.match(/(Edg|OPR|Firefox|Chrome|Version)\/(\d+)/) || [];
@@ -1996,13 +1997,14 @@
     ['toolCfg', 'toolState'].forEach(k => { if (o[k] != null && typeof o[k] !== 'string') o[k] = JSON.stringify(o[k]); }); return o; };
   async function fbSend(item) {
     const a = fbAuth(), h = { 'content-type': 'application/json' }; if (a.token) h.authorization = 'Bearer ' + a.token;
-    const r = await fetch(TRACKER + '/api/feedback', { method: 'POST', headers: h, body: JSON.stringify(fbWire(item)) });
+    const body = JSON.stringify(fbWire(item)), stop = new AbortController(), tm = setTimeout(() => stop.abort(), 20000); // no answer in 20 s (a slow line) counts as not sent; keepalive: the send goes on when the page closes
+    const r = await fetch(TRACKER + '/api/feedback', { method: 'POST', headers: h, body, signal: stop.signal, keepalive: body.length < 20000 }).finally(() => clearTimeout(tm));
     if (!r.ok) { const e = new Error('tracker ' + r.status); e.status = r.status; throw e; }
   }
   let fbFlushing = false;
   async function fbFlush() {
     if (fbFlushing || (window.AwsajPlayer && window.AwsajPlayer.feedbackFlush) || window.AwsajSiteFb) return;   // they send the queue
-    const q = fbQueue(); if (!q.length) return;
+    const q = fbQueue().filter(x => !fbSending.has(x.cid)); if (!q.length) return;
     fbFlushing = true; const left = []; let stop = false; const qid = x => x.cid || (x.at + '|' + x.note);
     try { for (const it of q) { if (stop) { left.push(it); continue; }
       try { await fbSend(it); } catch (e) { left.push(it); if (!(e.status === 400 || e.status === 413 || e.status === 422)) stop = true; } } }
@@ -2047,9 +2049,13 @@
       const note = p.querySelector('textarea').value.trim(), tags = [...p.querySelectorAll('.wy-fbtags [aria-pressed="true"]')].map(b => b.dataset.t);
       if (!note && !tags.length) { p.querySelector('.wy-fbmsg').textContent = 'Please pick what it is about, or write a note first.'; return; }
       const item = fbToolItem(ctx, tool, note, tags);
-      closePops();
-      try { await fbSend(item); ctx.toast('Thank you. Your feedback was sent.'); fbFlush().catch(() => { }); }
-      catch (e) { fbSetQueue(fbQueue().concat([item])); ctx.toast('Saved on this device. It will be sent later.'); }
+      // saved on this device first, so a page that closes on a slow connection cannot lose it (the same in player.js and sitefb.js)
+      const kept = fbSetQueue(fbQueue().concat([item])), go = p.querySelector('.send');
+      if (kept) { closePops(); ctx.toast('Saved. Sending…'); } else { go.disabled = true; msg.textContent = 'Sending…'; }
+      fbSending.add(item.cid);
+      try { await fbSend(item); fbSetQueue(fbQueue().filter(x => x.cid !== item.cid)); if (!kept) closePops(); ctx.toast('Thank you. Your feedback was sent.'); setTimeout(() => fbFlush().catch(() => { })); }
+      catch (e) { if (kept) ctx.toast('Saved on this device. It will be sent when you are online.'); else msg.textContent = 'Not sent. Please check the internet and press Send again.'; }
+      finally { fbSending.delete(item.cid); go.disabled = false; }
     };
   }
 

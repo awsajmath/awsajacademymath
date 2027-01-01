@@ -24,8 +24,9 @@
   if (window.AwsajShortPrint) return;
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  // tags out; a bare < or > stays ("Write < or >.")
-  const strip = s => String(s || '').replace(/<\/?[a-z][^>]*>/gi, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
+  // tags out; a bare < or > stays ("Write < or >."); a stacked fraction is "1/3", never "1 3", and a mixed number keeps its space ("2 1/3")
+  const FR = /<span class="sfrac[^"]*"[^>]*>\s*<span class="fn"[^>]*>([\s\S]*?)<\/span>\s*<span class="fd"[^>]*>([\s\S]*?)<\/span>\s*<\/span>/gi;
+  const strip = s => String(s || '').replace(FR, (m, n, d, i, all) => (/[\d>]$/.test(all.slice(0, i)) ? ' ' : '') + n.trim() + '/' + d.trim()).replace(/<\/?[a-z][^>]*>/gi, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').replace(/([(“]) (?=\d)/g, '$1').trim();
   const svg = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
   // the label pictures (Lucide: rotate-ccw, presentation, pencil, house)
   const ICON = {

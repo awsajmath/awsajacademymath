@@ -3307,8 +3307,8 @@
      (localStorage awsaj_feedback_queue) and is sent on the next load, every 3 minutes, and when the network comes back. */
   const QKEY = 'awsaj_feedback_queue', Q_MAX = 500, FB_DATE = '2026-11-27';
   const queue = () => { try { const q = JSON.parse(localStorage.getItem(QKEY) || '[]'); return Array.isArray(q) ? q : []; } catch (e) { return []; } };
-  const setQueue = q => { try { localStorage.setItem(QKEY, JSON.stringify(q.slice(-Q_MAX))); } catch (e) { } updateFbCount(); };
-  const qid = x => x.cid || (x.at + '|' + x.note);
+  const setQueue = q => { let ok = true; try { localStorage.setItem(QKEY, JSON.stringify(q.slice(-Q_MAX))); } catch (e) { ok = false; } updateFbCount(); return ok; };   // false: this browser keeps nothing
+  const qid = x => x.cid || (x.at + '|' + x.note), sending = new Set();   // sending: notes on their way now, so flush() leaves them alone
   function trkAuth() { try { return JSON.parse(localStorage.getItem('awsaj_trk') || 'null') || {}; } catch (e) { return {}; } }
   function where() {
     if (mode === 'sheet') { const p = visiblePage(); return { view: 'sheet', page: p + 1, label: `Student sheet · page ${p + 1} of ${sheetPages.length || '?'}` }; }
@@ -3335,14 +3335,15 @@
   async function sendOne(item) {
     const a = trkAuth(); const h = { 'content-type': 'application/json' };
     if (a.token) h.authorization = 'Bearer ' + a.token;
-    const r = await fetch(TRACKER + '/api/feedback', { method: 'POST', headers: h, body: JSON.stringify(wire(item)) });
+    const body = JSON.stringify(wire(item)), stop = new AbortController(), tm = setTimeout(() => stop.abort(), 20000); // no answer in 20 s (a slow line) counts as not sent; keepalive: the send goes on when the page closes
+    const r = await fetch(TRACKER + '/api/feedback', { method: 'POST', headers: h, body, signal: stop.signal, keepalive: body.length < 20000 }).finally(() => clearTimeout(tm));
     if (!r.ok) { const e = new Error('tracker ' + r.status); e.status = r.status; throw e; }
   }
   // send what is waiting, oldest first; stop at the first "not set up / not reachable" (404, 5xx, offline), so the tracker
   // is asked once and not once per note. A note the tracker refuses (400) stays, and the rest still go.
   let flushing = false;
   async function flush() {
-    if (flushing) return; const q = queue(); if (!q.length) return;
+    if (flushing) return; const q = queue().filter(x => !sending.has(qid(x))); if (!q.length) return;
     flushing = true; const left = []; let stop = false;
     try {
       for (const it of q) {
@@ -3357,7 +3358,7 @@
   }
   function updateFbCount() {
     const n = queue().length, ct = $('fbCt'); if (!ct) return;
-    ct.innerHTML = n ? `<span class="badge-ct" title="${n} feedback note${n === 1 ? '' : 's'} waiting on this device, to be sent when the tracker can take ${n === 1 ? 'it' : 'them'}">${n}</span>` : '';
+    ct.innerHTML = n ? `<span class="badge-ct" title="${n} feedback note${n === 1 ? '' : 's'} waiting on this device, to be sent when you are online">${n}</span>` : '';
   }
   const clip = (s, n) => { s = String(s || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); n = n || 160; return s.length > n ? s.slice(0, n - 3) + '…' : s; };
   // a problem by its data-q key (the sheet, the guide): { key, label, text }
@@ -3519,7 +3520,7 @@
     fbScope(type, type === 'tool' && fb.planned ? ['Need a feature'] : []);
     $('fbNameRow').style.display = trkAuth().teacher ? 'none' : '';
     const n = queue().length;
-    $('fbWait').textContent = n ? `${n} note${n === 1 ? ' is' : 's are'} waiting on this device. They will be sent when the tracker can take them.` : '';
+    $('fbWait').textContent = n ? `${n} note${n === 1 ? ' is' : 's are'} waiting on this device. They will be sent when you are online.` : '';
     $('fbMsg').textContent = ''; $('fbMsg').className = 'msg'; $('fbText').value = '';
     $('fbm').classList.add('open'); setTimeout(() => $('fbText').focus(), 50);
   }
@@ -3551,9 +3552,18 @@
     const note = $('fbText').value.trim(), tags = [...document.querySelectorAll('#fbTags button.on')].map(b => b.dataset.t);
     if (!note && !tags.length) { $('fbMsg').textContent = 'Please pick a tag or write a note first.'; $('fbMsg').className = 'msg err'; return; }
     const item = fbItem(note, tags);
-    $('fbm').classList.remove('open');
-    try { await sendOne(item); toast('Thank you. Your feedback was sent.'); flush().catch(() => { }); }
-    catch (e) { setQueue(queue().concat([item])); toast('Saved on this device. It will be sent when the tracker can take it.'); }
+    // saved on this device first, so a page that closes on a slow connection cannot lose it (the tracker takes a note once: cid)
+    const kept = setQueue(queue().concat([item])), go = $('fbSend');
+    if (kept) { $('fbm').classList.remove('open'); toast('Saved. Sending…'); }
+    else { go.disabled = true; $('fbMsg').textContent = 'Sending…'; $('fbMsg').className = 'msg'; }      // nothing can be saved here: the words stay on the screen until they are sent
+    sending.add(item.cid);
+    try {
+      await sendOne(item); setQueue(queue().filter(x => qid(x) !== item.cid)); if (!kept) $('fbm').classList.remove('open');
+      toast('Thank you. Your feedback was sent.'); setTimeout(() => flush().catch(() => { }));
+    } catch (e) {
+      if (kept) toast('Saved on this device. It will be sent when you are online.');
+      else { $('fbMsg').textContent = 'Not sent. Please check the internet and press Send again.'; $('fbMsg').className = 'msg err'; }
+    } finally { sending.delete(item.cid); go.disabled = false; }
   };
   // 💬 on each problem's heading in the guide (slides: "This problem", or each problem's own card; sheet: "This problem: ...")
   function fbMark(host, getP, label) {

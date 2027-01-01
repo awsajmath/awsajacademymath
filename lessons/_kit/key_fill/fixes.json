@@ -4352,5 +4352,14 @@
 "etyopl": {"pt": "Explain why 5,002,000 needs 2 zeros between the 5 and the 2.", "ans": "hundred thousands and ten thousands. Without the zeros the 5 moves to the wrong place (fifty-two thousand).", "b": [[0, "hundred thousands"], [1, "ten thousands"]]},
 "17xwa0f": {"pt": "2 children share 7 cakes. How much cake each?", "ans": "7 ÷ 2 = 3 r 1. Share it: 3 1/2 cakes each.", "b": [[0, "3 r 1"], [1, "3 1/2"]], "r": [3]},
 "1oq4es8": {"pt": "How much taller is the first plant?", "ans": "4 1/8 − 2 1/2 = 33/8 − 20/8 = 13/8 = 1 5/8 inches", "b": [[0, "1 5/8"]]},
-"7szaek": {"pt": "How much taller is the sunflower?", "ans": "21/4 − 10/4 = 11/4 = 2 3/4 feet", "b": [[0, "2 3/4"]]}
+"7szaek": {"pt": "How much taller is the sunflower?", "ans": "21/4 − 10/4 = 11/4 = 2 3/4 feet", "b": [[0, "2 3/4"]]},
+"11nt0j8": {"pt": "Is the flagpole taller or shorter than 1 m? Circle. Then circle the better unit.", "ans": "taller; m", "r": [0, 3]},
+"i9l2rc": {"pt": "Badr says: “84 is the greatest. 8 is the biggest digit.” Is Badr right? Circle Yes or No.", "ans": "No. 84 has no hundreds. 435 is the greatest.", "r": [4]},
+"1e578in": {"pt": "Talal says: “I reflected the pattern.” True or False? Explain.", "ans": "False. Talal slid the pattern: the squares are not the same distance from the line on both sides. slid", "r": [1, 3]},
+"s2rfwu": {"pt": "Circle all the true sentences.", "ans": "The first 3 are true. C to A is 3 left and 3 down.", "r": [0, 1, 2]},
+"1jdeqtl": {"pt": "Circle all that are true for 10 and 100.", "ans": "The first 3 are true. 100 is 90 more than 10, not 10 more.", "r": [0, 1, 2]},
+"b0inf7": {"pt": "A is 2 cm by 3 cm. Circle all the rectangles similar to A.", "ans": "4 by 6, 6 by 9 and 10 by 15", "r": [0, 1, 3]},
+"6cp5kn": {"pt": "Circle the month before and the month after.", "ans": "Before April: March. After April: May.", "r": [0, 1]},
+"1kwldwd": {"pt": "Circle the month before and the month after.", "ans": "Before September: August. After September: October.", "r": [0, 2]},
+"9rgg2d": {"pt": "A is 2:45 to 3:15. B is 2:35 to 3:10. Circle the longer time.", "ans": "A: 15 + 15 = 30 minutes. B: 25 + 10 = 35 minutes. B is longer", "r": [1]}
 }

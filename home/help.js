@@ -83,7 +83,7 @@
       const H = here(), a = (id && area(id)) || H[0] || area('site'), more = H.filter(x => x !== a).slice(0, 5);
       put('ah-panel', `<div class="ah-dim" data-ah="close"></div><aside class="ah-side">${head('Help', 'You are on: ' + nameOf(a))}<div class="ah-b">` +
         `<p class="ah-about">${say(aboutOf(a))}</p>` +
-        `<button type="button" class="ah-big" data-ah="show"><span>Show me this ${a.kind || 'page'}<small>${a.see.length} short steps. It lights up each part.</small></span><i aria-hidden="true">›</i></button>` +
+        `<button type="button" class="ah-big" data-ah="show"><span>Show me this ${a.kind || 'page'}<small>${a.see.length} short step${a.see.length === 1 ? '' : 's'}. It lights up each part.</small></span><i aria-hidden="true">›</i></button>` +
         (a.jobs && a.jobs.length ? `<div class="ah-cap">How do I…</div>` + a.jobs.map((j, i) => `<button type="button" class="ah-job" data-ah="job" data-n="${i}">${esc(j[0])}</button>`).join('') : '') +
         (more.length ? `<div class="ah-cap">Also on this screen</div><div class="ah-more">${more.map(x => `<button type="button" data-ah="area" data-id="${x.id}">${esc(nameOf(x))}</button>`).join('')}</div>` : '') +
         `<div class="ah-cap ah-end">The big picture</div><button type="button" class="ah-cur" data-ah="curr"><span>How the curriculum works<small>Pathways, domains, units, lessons, assessments, groups</small></span><i aria-hidden="true">›</i></button>` +
@@ -261,7 +261,7 @@
       const b = document.createElement('button'); b.type = 'button'; b.id = 'awHelpBtn'; b.dataset.help = ''; b.title = 'Help: see how this page works, or how to do a job'; b.innerHTML = '<span aria-hidden="true">?</span>Help';
       document.body.appendChild(b);
       const beside = () => { const f = document.getElementById('sfbBtn'); if (f) b.style.right = f.offsetWidth + 24 + 'px'; };
-      beside(); setTimeout(beside, 800); addEventListener('load', beside); addEventListener('resize', beside);
+      beside(); setTimeout(() => { beside(); const f = document.getElementById('sfbBtn'); if (f && window.ResizeObserver) new ResizeObserver(beside).observe(f); }, 800); addEventListener('load', beside);   // Feedback gets wider when a note waits addEventListener('resize', beside);
     };
     // a lesson has Help in its top bar (coach.js #lyHow); the older layouts of the player have no such bar: the button, above their bars
     if (!inPlayer()) pill(); else setTimeout(() => { if (!document.getElementById('lyHow')) { document.documentElement.classList.add('ah-low'); pill(); } }, 3500);
