@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many cars are there?",
    "look_for": {
     "right": "1: 7 · 2: 4 · 3: 17 · 4: 10",

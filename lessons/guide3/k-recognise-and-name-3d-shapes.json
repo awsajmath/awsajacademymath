@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many counters are there?",
    "look_for": {
     "right": "1: 9 · 2: the star · 3: B · 4: 18",
@@ -43,7 +43,7 @@
    "ask": "Which is the circle: A, B or C?",
    "look_for": {
     "right": "5: B · 6: B (the cube) · 7: B (the sphere)",
-    "mistake": "A: circles A, the square: mixes up circle and square."
+    "mistake": "5: circles A, the square: mixes up circle and square."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Which shape rolls: A or B?",
    "look_for": {
     "right": "5: B · 6: B (the cube) · 7: B (the sphere)",
-    "mistake": "C: circles the cube: thinks all solid shapes roll."
+    "mistake": "7: circles the cube: thinks all solid shapes roll."
    }
   },
   {

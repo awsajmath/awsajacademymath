@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "What number is missing?",
    "look_for": {
     "right": "1: 20 · 2: 8 · 3: the circle (in the middle) · 4: 12",
@@ -43,7 +43,7 @@
    "ask": "How many counters on the plate?",
    "look_for": {
     "right": "5: 4 · 6: A · 7: Yes",
-    "mistake": "A: says 5: counts one counter twice."
+    "mistake": "5: says 5: counts one counter twice."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Is 3 the same as 3?",
    "look_for": {
     "right": "5: 4 · 6: A · 7: Yes",
-    "mistake": "B: says B: does not count each plate."
+    "mistake": "6: says B: does not count each plate."
    }
   },
   {

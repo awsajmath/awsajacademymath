@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many counters?",
    "look_for": {
     "right": "1: 8 · 2: a circle · 3: 8 · 4: 16",
@@ -52,7 +52,7 @@
    "ask": "Which is bigger: 6 or 9?",
    "look_for": {
     "right": "5: 16 · 6: the 2nd tower · 7: 9",
-    "mistake": "C: circles 6, picks the first number it sees."
+    "mistake": "7: circles 6, picks the first number it sees."
    }
   },
   {

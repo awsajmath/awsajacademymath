@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many apples are there?",
    "look_for": {
     "right": "1: 6 · 2: 20 · 3: 16 · 4: 15",
@@ -43,7 +43,7 @@
    "ask": "What number is 2 tens and 4 ones?",
    "look_for": {
     "right": "5: 24 · 6: 4 · 7: 10",
-    "mistake": "A: writes 6: adds 2 and 4."
+    "mistake": "5: writes 6: adds 2 and 4."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "How many ones make 1 ten?",
    "look_for": {
     "right": "5: 24 · 6: 4 · 7: 10",
-    "mistake": "C: writes 1: thinks 1 ten is 1 one."
+    "mistake": "7: writes 1: thinks 1 ten is 1 one."
    }
   },
   {

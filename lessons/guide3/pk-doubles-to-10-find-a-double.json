@@ -1,7 +1,7 @@
 {"slug": "pk-doubles-to-10-find-a-double",
  "slides": [
   {"n": 1, "say": "Today we find a double.", "ask": "What does a double have?", "look_for": {"right": "The same number on each side.", "mistake": "Calls 3 and 4 a double: they are close."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "What comes after 4, 5, 6?", "look_for": {"right": "1: 7 · 2: the full cup · 3: the pink one · 4: 10", "mistake": "Says 5: goes back."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "What comes after 4, 5, 6?", "look_for": {"right": "1: 7 · 2: the full cup · 3: the pink one · 4: 10", "mistake": "Says 5: goes back."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What are 6 and 4 in all?", "look_for": {"right": "1: 7 · 2: the full cup · 3: the pink one · 4: 10", "mistake": "Circles 6 or 4: one part only."}},
   {"n": 4, "say": "Look at our path: today we find a double.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to make 10 with 3 parts.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "How many fingers?", "look_for": {"right": "5: 4 · 6: 4", "mistake": "Counts the thumb that is down."}},

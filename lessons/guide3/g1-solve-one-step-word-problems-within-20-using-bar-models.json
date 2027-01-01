@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 2?",
+   "ask": "Which part of the 12 birds do we know?",
    "look_for": {
     "right": "12 − 4 = 8 birds",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Writes 16: adds 12 and 4."
    }
   },
   {

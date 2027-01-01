@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many stars are there?",
    "look_for": {
     "right": "1: 7 · 2: 4 · 3: 18 · 4: bucket",
@@ -43,7 +43,7 @@
    "ask": "Which container is the biggest?",
    "look_for": {
     "right": "5: C · 6: A · 7: B",
-    "mistake": "Circles B for A: thinks the tall glass is biggest."
+    "mistake": "5: circles B (thinks the tall glass is biggest)."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Which glass is empty?",
    "look_for": {
     "right": "5: C · 6: A · 7: B",
-    "mistake": "Circles A for C: mixes up full and empty."
+    "mistake": "7: circles A (mixes up full and empty)."
    }
   },
   {

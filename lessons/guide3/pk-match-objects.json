@@ -1,7 +1,7 @@
 {"slug": "pk-match-objects",
  "slides": [
   {"n": 1, "say": "Today we find a match.", "ask": "When do 2 things match?", "look_for": {"right": "When they are the same.", "mistake": "Says match for things that are only a bit alike."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which ball is red?", "look_for": {"right": "1: the red ball (middle) · 2: the circle (right) · 3: 2 · 4: the big teddy (on the right)", "mistake": "Circles the small teddy for big."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "Which ball is red?", "look_for": {"right": "1: the red ball (middle) · 2: the circle (right) · 3: 2 · 4: the big teddy (on the right)", "mistake": "Circles the small teddy for big."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many dots?", "look_for": {"right": "1: the red ball (middle) · 2: the circle (right) · 3: 2 · 4: the big teddy (on the right)", "mistake": "Touches a dot twice and says 3."}},
   {"n": 4, "say": "Look at our path: today we find a match.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to find a match.", "mistake": "Talks about the warm-up, not today’s lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Which one is the cow?", "look_for": {"right": "5: the cow (middle). Then say: “I can see a cow.” · 6: same", "mistake": "Circles the sheep: it looks like the cow."}},

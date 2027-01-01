@@ -43,7 +43,7 @@
    "ask": "How long is the line?",
    "look_for": {
     "right": "5: 6 cm · 6: A · 7: 8",
-    "mistake": "A: writes 7 cm: counts the 0 mark as 1."
+    "mistake": "5: writes 7 cm: counts the 0 mark as 1."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Which is greatest, 8, 5 or 7?",
    "look_for": {
     "right": "5: 6 cm · 6: A · 7: 8",
-    "mistake": "C: circles 7: picks the last number, not the greatest."
+    "mistake": "7: circles 7: picks the last number, not the greatest."
    }
   },
   {

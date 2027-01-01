@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many stars?",
    "look_for": {
     "right": "1: 7 · 2: the circle (3rd shape) · 3: 39 · 4: the 2nd group (9 apples)",
@@ -43,7 +43,7 @@
    "ask": "How many does a full ten frame hold?",
    "look_for": {
     "right": "5: 10 · 6: 50 · 7: 40",
-    "mistake": "A: says 5: counts only one row."
+    "mistake": "5: says 5: counts only one row."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What comes after 10, 20, 30?",
    "look_for": {
     "right": "5: 10 · 6: 50 · 7: 40",
-    "mistake": "C: says 31: counts on 1, not 10."
+    "mistake": "7: says 31: counts on 1, not 10."
    }
   },
   {

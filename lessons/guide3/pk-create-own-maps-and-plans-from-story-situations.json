@@ -1,7 +1,7 @@
 {"slug": "pk-create-own-maps-and-plans-from-story-situations",
  "slides": [
   {"n": 1, "say": "Today we make a map of a story.", "ask": "What does a story map show?", "look_for": {"right": "The route, in order.", "mistake": "Draws the places in any order."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots?", "look_for": {"right": "1: 5 · 2: 7 · 3: the teddy · 4: the banana", "mistake": "Counts a dot twice and says 6."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many dots?", "look_for": {"right": "1: 5 · 2: 7 · 3: the teddy · 4: the banana", "mistake": "Counts a dot twice and says 6."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes next: apple, banana, apple?", "look_for": {"right": "1: 5 · 2: 7 · 3: the teddy · 4: the banana", "mistake": "Circles the apple: repeats the last one."}},
   {"n": 4, "say": "Today we make a map of a story.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to draw a map of a place we know.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "What do you pass first?", "look_for": {"right": "5: the shop · 6: the egg, at the top", "mistake": "Says the blue house: names the end, not the first."}},

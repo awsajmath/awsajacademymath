@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "What is 3 + 2?",
    "look_for": {
     "right": "1: 5 · 2: 12 · 3: Tuesday · 4: the circle",
@@ -43,7 +43,7 @@
    "ask": "How many days are in a week?",
    "look_for": {
     "right": "5: 7 · 6: Thursday · 7: 12",
-    "mistake": "A: writes 5, counts only the school days."
+    "mistake": "5: writes 5, counts only the school days."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What number comes after 11?",
    "look_for": {
     "right": "5: 7 · 6: Thursday · 7: 12",
-    "mistake": "C: writes 13, skips 12."
+    "mistake": "7: writes 13, skips 12."
    }
   },
   {

@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "What is 5 + 5?",
    "look_for": {
     "right": "1: 10 · 2: 10 · 3: 13 · 4: 40",
@@ -43,7 +43,7 @@
    "ask": "What number is missing?",
    "look_for": {
     "right": "5: 13 · 6: 8 · 7: 2",
-    "mistake": "A: writes 14, skips 13."
+    "mistake": "5: writes 14, skips 13."
    }
   },
   {

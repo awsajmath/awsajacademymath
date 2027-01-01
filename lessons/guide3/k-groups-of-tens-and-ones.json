@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many balls are there?",
    "look_for": {
     "right": "1: 6 · 2: the circle (on the right) · 3: 7 · 4: 20",
@@ -52,7 +52,7 @@
    "ask": "How many is 5 tens?",
    "look_for": {
     "right": "5: 14 · 6: 40 · 7: 50",
-    "mistake": "Says 5 for C: counts the tens in 1s."
+    "mistake": "7: says 5 (counts the tens in 1s)."
    }
   },
   {

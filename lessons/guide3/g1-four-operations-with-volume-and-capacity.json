@@ -193,10 +193,10 @@
   {
    "n": 22,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 2?",
+   "ask": "Which digits are the ones in 45 and 32?",
    "look_for": {
     "right": "77 mL",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Writes 95: adds the 2 digits of each number, 4 + 5 and 3 + 2."
    }
   },
   {

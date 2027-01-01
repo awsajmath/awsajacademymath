@@ -43,7 +43,7 @@
    "ask": "Which circle has 1 fourth shaded?",
    "look_for": {
     "right": "5: A · 6: A · 7: 2",
-    "mistake": "C: writes 4, counting all the parts."
+    "mistake": "7: writes 4, counting all the parts."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "How many fourths are shaded?",
    "look_for": {
     "right": "5: A · 6: A · 7: 2",
-    "mistake": "A: picks a shape with unequal parts."
+    "mistake": "5: picks a shape with unequal parts."
    }
   },
   {

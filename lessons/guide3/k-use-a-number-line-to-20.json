@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many counters are there?",
    "look_for": {
     "right": "1: 9 · 2: 14 · 3: 8 · 4: 8",
@@ -52,7 +52,7 @@
    "ask": "What is 1 less than 15?",
    "look_for": {
     "right": "5: 12, 14 · 6: 16 · 7: 14",
-    "mistake": "Writes 16 for C: finds 1 more, not 1 less."
+    "mistake": "7: writes 16 (finds 1 more, not 1 less)."
    }
   },
   {

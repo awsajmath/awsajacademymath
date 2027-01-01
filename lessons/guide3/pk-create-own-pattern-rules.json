@@ -1,7 +1,7 @@
 {"slug": "pk-create-own-pattern-rules",
  "slides": [
   {"n": 1, "say": "Today we make a pattern with our own rule.", "ask": "What is a rule?", "look_for": {"right": "What I choose to repeat.", "mistake": "Makes a random line with no rule."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many stars?", "look_for": {"right": "1: 6 · 2: the first ladybug · 3: the second picture · 4: the melon", "mistake": "Counts a star twice and says 7."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many stars?", "look_for": {"right": "1: 6 · 2: the first ladybug · 3: the second picture · 4: the melon", "mistake": "Counts a star twice and says 7."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which ladybug shows a double?", "look_for": {"right": "1: 6 · 2: the first ladybug · 3: the second picture · 4: the melon", "mistake": "Circles 3 and 2: not the same."}},
   {"n": 4, "say": "Today we make a pattern with our own rule.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find the repeat in a pattern.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "What is the repeat?", "look_for": {"right": "5: the red, red, blue card · 6: the stick", "mistake": "Circles red, blue: misses a red."}},

@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "What is 3 + 3?",
    "look_for": {
     "right": "1: 6 · 2: the circle · 3: the apple · 4: 5",

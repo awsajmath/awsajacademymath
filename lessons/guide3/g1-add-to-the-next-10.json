@@ -129,7 +129,7 @@
   },
   {
    "n": 15,
-   "say": "Start at the star on page 4 and go as far as you can.",
+   "say": "Start with problem 1. Go as far as you can.",
    "ask": "What is 28 + 2?",
    "look_for": {
     "right": "10 · 30",

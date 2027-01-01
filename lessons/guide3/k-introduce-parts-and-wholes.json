@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many counters are there?",
    "look_for": {
     "right": "1: 8 · 2: the triangle (2nd shape) · 3: 9 · 4: 6",
@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "Turn to your page and start at 1 star.",
+   "say": "Start with problem 1. Go as far as you can.",
    "ask": "What are the parts and the whole?",
    "look_for": {
     "right": "6 is a part. 1 is a part. The whole is 7.",
@@ -129,8 +129,8 @@
   },
   {
    "n": 15,
-   "say": "In this problem we find the dogs, the cats and.",
-   "ask": "What is your answer?",
+   "say": "In this problem we find the dogs, the cats and all the animals.",
+   "ask": "How many animals are there in all?",
    "look_for": {
     "right": "2 is a part. 1 is a part. The whole is 3.",
     "mistake": "Miscounting a group."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "Count each band.",
-   "ask": "What is your answer?",
+   "ask": "How many frogs are there in all?",
    "look_for": {
     "right": "2 is a part. 6 is a part. The whole is 8.",
     "mistake": "Writing 6 for the whole."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem we draw 5 counters in 2 groups.",
-   "ask": "What is your answer?",
+   "ask": "How many counters are in each of your 2 groups?",
    "look_for": {
     "right": "Any 2 parts that make 5, e.g. 2 and 3.",
     "mistake": "Drawing 5 in each circle."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "Both rows have 6.",
-   "ask": "What is your answer?",
+   "ask": "Is the whole the same both times?",
    "look_for": {
     "right": "1 and 5 make 6. 3 and 3 make 6.",
     "mistake": "Thinking the wholes are different."

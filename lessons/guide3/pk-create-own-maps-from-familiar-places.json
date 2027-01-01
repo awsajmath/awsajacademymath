@@ -1,7 +1,7 @@
 {"slug": "pk-create-own-maps-from-familiar-places",
  "slides": [
   {"n": 1, "say": "Today we draw a map of a place we know.", "ask": "What does a map show?", "look_for": {"right": "Where places are and the way we go.", "mistake": "Draws the places in any order."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots?", "look_for": {"right": "1: 6 · 2: the square · 3: the brick · 4: the apple", "mistake": "Counts a dot twice and circles 7."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many dots?", "look_for": {"right": "1: 6 · 2: the square · 3: the brick · 4: the apple", "mistake": "Counts a dot twice and circles 7."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes next: apple, pear, apple, pear?", "look_for": {"right": "1: 6 · 2: the square · 3: the brick · 4: the apple", "mistake": "Circles the pear: repeats the last one."}},
   {"n": 4, "say": "Today we draw a map of a place we know.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to build a model of a map.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Which model matches the map?", "look_for": {"right": "5: the model on the right · 6: the house, on the left", "mistake": "Circles the first model: the tree is on the wrong side."}},

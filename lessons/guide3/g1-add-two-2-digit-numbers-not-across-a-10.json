@@ -130,28 +130,28 @@
   {
    "n": 15,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 14?",
+   "ask": "Which digits are the ones in 17 + 32?",
    "look_for": {
     "right": "34 · 49",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Writes 52 for 21 + 13: adds 2 tens to 3 ones."
    }
   },
   {
    "n": 16,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 2?",
+   "ask": "How many tens do 3 tens and 1 ten make?",
    "look_for": {
     "right": "No. 31 + 14 = 45",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Circles Yes: does not see that 54 is 45 with the digits swapped."
    }
   },
   {
    "n": 17,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 3?",
+   "ask": "65 has how many tens?",
    "look_for": {
     "right": "Any tens that make 6: 12 + 53, 22 + 43, 32 + 33, 42 +",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Picks 6 and 5, the digits of 65, for the missing tens."
    }
   },
   {

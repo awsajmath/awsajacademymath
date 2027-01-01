@@ -139,19 +139,19 @@
   {
    "n": 16,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 2?",
+   "ask": "How many are in 2 groups of 10?",
    "look_for": {
     "right": "20",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Writes 12: adds 2 and 10."
    }
   },
   {
    "n": 17,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 4?",
+   "ask": "How big is each jump?",
    "look_for": {
     "right": "20, 40, 50",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Writes 31 after 30: counts on 1, not 10."
    }
   },
   {
@@ -193,19 +193,19 @@
   {
    "n": 22,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 5?",
+   "ask": "How many are in 9 groups of 10?",
    "look_for": {
     "right": "90",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Circles 19: adds 9 and 10."
    }
   },
   {
    "n": 23,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 6?",
+   "ask": "How many are in 10 groups of 0?",
    "look_for": {
     "right": "False. 0 groups of 10 is 0.",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Circles True: adds 10 and 0."
    }
   },
   {

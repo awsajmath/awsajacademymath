@@ -1,7 +1,7 @@
 {"slug": "pk-doubles-to-10-make-a-double",
  "slides": [
   {"n": 1, "say": "Today we make a double.", "ask": "How do we make a double?", "look_for": {"right": "Make the same amount again.", "mistake": "Adds 1 more, not the same again."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many fingers?", "look_for": {"right": "1: 4 · 2: the triangle · 3: the brick · 4: 7", "mistake": "Says 5: counts the thumb that is down."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many fingers?", "look_for": {"right": "1: 4 · 2: the triangle · 3: the brick · 4: 7", "mistake": "Says 5: counts the thumb that is down."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What is 6 and 1 more?", "look_for": {"right": "1: 4 · 2: the triangle · 3: the brick · 4: 7", "mistake": "Circles 6: does not count the new one."}},
   {"n": 4, "say": "Look at our path: today we make a double.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find a double.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "How many in the top row?", "look_for": {"right": "5: 3 · 6: the left frame (2 and 2)", "mistake": "Circles 4: counts one counter twice."}},

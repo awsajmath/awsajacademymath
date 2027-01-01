@@ -1,7 +1,7 @@
 {"slug": "pk-represent-maps-with-models",
  "slides": [
   {"n": 1, "say": "Today we build a model of a map.", "ask": "What is a map?", "look_for": {"right": "A picture that shows where things are.", "mistake": "Thinks a model only needs the same things, not places."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which cup is full?", "look_for": {"right": "1: 6 · 2: the cup on the right · 3: 5 · 4: the star (in the middle)", "mistake": "Circles the empty cup."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "Which cup is full?", "look_for": {"right": "1: 6 · 2: the cup on the right · 3: 5 · 4: the star (in the middle)", "mistake": "Circles the empty cup."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes after ball?", "look_for": {"right": "1: 6 · 2: the cup on the right · 3: 5 · 4: the star (in the middle)", "mistake": "Circles the ball again."}},
   {"n": 4, "say": "Today we build a model of a map.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find places on a map.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Which cat is next to the box?", "look_for": {"right": "5: the bottom picture (the cat is next to the box) · 6: the blue pond (bottom right)", "mistake": "Circles the cat in the box."}},

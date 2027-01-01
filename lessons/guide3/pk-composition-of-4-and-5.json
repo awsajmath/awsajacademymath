@@ -1,7 +1,7 @@
 {"slug": "pk-composition-of-4-and-5",
  "slides": [
   {"n": 1, "say": "Today we find the parts of 4 and 5.", "ask": "What 2 parts make 5?", "look_for": {"right": "Like 4 and 1, or 3 and 2.", "mistake": "Gives 2 parts that make 6."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "What comes after 1, 2, 3?", "look_for": {"right": "1: 4 · 2: the 1st and 3rd shapes · 3: the picture on the right · 4: the empty cup", "mistake": "Says 3 again."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "What comes after 1, 2, 3?", "look_for": {"right": "1: 4 · 2: the 1st and 3rd shapes · 3: the picture on the right · 4: the empty cup", "mistake": "Says 3 again."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which shapes are triangles?", "look_for": {"right": "1: 4 · 2: the 1st and 3rd shapes · 3: the picture on the right · 4: the empty cup", "mistake": "Misses the upside-down triangle."}},
   {"n": 4, "say": "Today we find the parts of 4 and 5.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find 1 less.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "How many frogs?", "look_for": {"right": "5: 5 · 6: 4", "mistake": "Counts a frog twice and says 6."}},

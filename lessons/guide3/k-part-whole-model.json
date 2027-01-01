@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many stars?",
    "look_for": {
     "right": "1: 6 · 2: the triangle (2nd shape) · 3: 8 · 4: the top line",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Turn to page 3 and start at the star.",
+   "say": "Start with problem 1. Go as far as you can.",
    "ask": "What is the whole in the circle?",
    "look_for": {
     "right": "The whole is 6 (5 is a part, 1 is a part).",
@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "Draw every counter from both parts in the whole.",
-   "ask": "What is your answer?",
+   "ask": "How many counters are in both parts together?",
    "look_for": {
     "right": "1 is a part. 2 is a part. The whole is 3.",
     "mistake": "Drawing only 2."
@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "In this problem we find the whole on the side.",
-   "ask": "What is your answer?",
+   "ask": "Which circle is the whole?",
    "look_for": {
     "right": "8 is the whole. 2 is a part. 6 is a part.",
     "mistake": "Drawing in a part circle."
@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "The whole is at the bottom this time.",
-   "ask": "What is your answer?",
+   "ask": "How many do 5 and 4 make?",
    "look_for": {
     "right": "5 is a part. 4 is a part. The whole is 9.",
     "mistake": "Writing 5 or 4 at the bottom."

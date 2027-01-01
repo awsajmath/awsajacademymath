@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many cars are there?",
    "look_for": {
     "right": "1: 8 · 2: 18 · 3: 7 · 4: the bottom row (4)",
@@ -43,7 +43,7 @@
    "ask": "How many in the ten frame?",
    "look_for": {
     "right": "5: 10 · 6: 9 · 7: 10",
-    "mistake": "A: says 9: misses a counter."
+    "mistake": "5: says 9: misses a counter."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "How do you write ten?",
    "look_for": {
     "right": "5: 10 · 6: 9 · 7: 10",
-    "mistake": "C: writes 01: puts the 0 first."
+    "mistake": "7: writes 01: puts the 0 first."
    }
   },
   {

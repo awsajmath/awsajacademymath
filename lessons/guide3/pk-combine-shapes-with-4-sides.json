@@ -1,7 +1,7 @@
 {"slug": "pk-combine-shapes-with-4-sides",
  "slides": [
   {"n": 1, "say": "Today we join and fold shapes.", "ask": "What can 2 shapes make?", "look_for": {"right": "2 rectangles can make a square.", "mistake": "Thinks the shapes stay 2 shapes, not a new one."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots are there?", "look_for": {"right": "1: 5 · 2: 4 · 3: the second picture · 4: the brick", "mistake": "Counts the middle dot twice and says 6."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many dots are there?", "look_for": {"right": "1: 5 · 2: 4 · 3: the second picture · 4: the brick", "mistake": "Counts the middle dot twice and says 6."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Where is the ball under the table?", "look_for": {"right": "1: 5 · 2: 4 · 3: the second picture · 4: the brick", "mistake": "Circles the ball on the table."}},
   {"n": 4, "say": "Today we join and fold shapes to make new shapes.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find and name squares and rectangles.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Which shape is the square?", "look_for": {"right": "5: the square (in the middle) · 6: the rectangle (on the right)", "mistake": "Circles the rectangle for the square."}},

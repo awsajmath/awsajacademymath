@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many apples are there?",
    "look_for": {
     "right": "1: 9 · 2: the top ribbon · 3: 14 · 4: 15",
@@ -43,7 +43,7 @@
    "ask": "Which shape is cut into 2 equal parts?",
    "look_for": {
     "right": "5: A · 6: B · 7: up",
-    "mistake": "Circles B for A: the parts are not equal."
+    "mistake": "5: circles B (the parts are not equal)."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Does the arrow point up or down?",
    "look_for": {
     "right": "5: A · 6: B · 7: up",
-    "mistake": "Says down for C: looks at the tail, not the tip."
+    "mistake": "7: says down (looks at the tail, not the tip)."
    }
   },
   {

@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many apples are there?",
    "look_for": {
     "right": "1: 7 · 2: the bottom line · 3: 30 · 4: the triangle (3rd shape)",
@@ -52,7 +52,7 @@
    "ask": "What is the whole?",
    "look_for": {
     "right": "5: 2 · 6: 6 · 7: 8",
-    "mistake": "C: writes 4: gives a part, not the whole."
+    "mistake": "7: writes 4: gives a part, not the whole."
    }
   },
   {

@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 3?",
+   "ask": "Is QR 16 the cost or the change?",
    "look_for": {
     "right": "QR 16 is the total cost (9 + 7). The change is QR 20 − QR",
-    "mistake": "agrees with Bilal: QR 16 is the cost, not the change."
+    "mistake": "Agrees with Bilal: QR 16 is the cost, not the change."
    }
   },
   {
@@ -202,10 +202,10 @@
   {
    "n": 23,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 2?",
+   "ask": "How many ones do 7 ones and 6 ones make?",
    "look_for": {
     "right": "QR 73",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Writes 613: does not exchange 10 ones for 1 ten."
    }
   },
   {
