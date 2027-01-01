@@ -87,7 +87,7 @@ background:transparent;color:inherit;font:600 14px Lexend,Andika,system-ui,sans-
   }
   // typing in the Feedback box is only for the box: a window under it (word cards, Catch-up ...) does not act on the keys
   window.addEventListener('keydown', e => { const m = document.getElementById('fbm'); if (!m || !m.classList.contains('open')) return;
-    if (e.key === 'Escape') { e.preventDefault(); m.classList.remove('open'); } e.stopImmediatePropagation(); }, true);
+    if (e.key === 'Escape') { e.preventDefault(); window.AwsajPlayer.feedbackClose(); } e.stopImmediatePropagation(); }, true);
   let t = 0;
   new MutationObserver(() => { if (!t) t = requestAnimationFrame(() => { t = 0; place(); }); }).observe(document.body, { childList: true, subtree: true });
   place();

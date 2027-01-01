@@ -261,7 +261,7 @@
       const b = document.createElement('button'); b.type = 'button'; b.id = 'awHelpBtn'; b.dataset.help = ''; b.title = 'Help: see how this page works, or how to do a job'; b.innerHTML = '<span aria-hidden="true">?</span>Help';
       document.body.appendChild(b);
       const beside = () => { const f = document.getElementById('sfbBtn'); if (f) b.style.right = f.offsetWidth + 24 + 'px'; };
-      beside(); setTimeout(() => { beside(); const f = document.getElementById('sfbBtn'); if (f && window.ResizeObserver) new ResizeObserver(beside).observe(f); }, 800); addEventListener('load', beside);   // Feedback gets wider when a note waits addEventListener('resize', beside);
+      beside(); setTimeout(() => { beside(); const f = document.getElementById('sfbBtn'); if (f && window.ResizeObserver) new ResizeObserver(beside).observe(f); }, 800); addEventListener('load', beside); addEventListener('resize', beside);   // Feedback gets wider when a note waits
     };
     // a lesson has Help in its top bar (coach.js #lyHow); the older layouts of the player have no such bar: the button, above their bars
     if (!inPlayer()) pill(); else setTimeout(() => { if (!document.getElementById('lyHow')) { document.documentElement.classList.add('ah-low'); pill(); } }, 3500);

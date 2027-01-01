@@ -22,6 +22,24 @@ async function feedback(b, [name, url, btn, box, go, modal]) {
   mode = 'off'; await p.evaluate(() => { Storage.prototype.setItem = () => { throw new Error('full'); }; }); await send(p, 'keep me');
   ok(await p.evaluate(([m, x]) => document.querySelector(m).classList.contains('open') && document.querySelector(x).value === 'keep me', [modal, box]), name + ': nothing can be saved or sent: the words stay on the screen'); await c.close();
 }
+// HF-07, HF-20, HF-22, HF-06: what is sent and who reads it, the question without its answer, words kept, a refused note comes back
+async function words(b, [name, url, btn, box, go, modal, sent, msg]) {
+  const c = await b.newContext({ viewport: { width: 1366, height: 768 } });
+  await c.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => !/api\/feedback/.test(r.request().url()) ? r.abort() : r.fulfill({ status: r.request().method() === 'OPTIONS' ? 204 : 400, headers: CORS, body: '{}' }));
+  const p = await c.newPage(); await p.goto(B + url); await p.waitForSelector(btn, { state: 'attached' }); await p.waitForTimeout(2500);
+  const tap = s => p.evaluate(s => document.querySelector(s).click(), s), val = () => p.evaluate(x => document.querySelector(x).value, box), T = s => p.evaluate(s => document.querySelector(s).textContent, s);
+  await tap(btn); ok(/Sent with your note: .*device\. Only the site owner reads it\./.test(await T(sent)), name + ': says what is sent and who reads it');
+  await p.fill(box, 'half'); if (/^#sfb/.test(modal)) await p.mouse.click(5, 400); else await p.keyboard.press('Escape');
+  ok(!await p.evaluate(m => document.querySelector(m).classList.contains('open'), modal), name + ': closes'); await tap(btn); ok(await val() === 'half', name + ': the words come back');
+  await tap(go); await p.waitForTimeout(800);
+  ok(await val() === 'half' && /shorter/.test(await T(msg)) && await p.evaluate(() => JSON.parse(localStorage.getItem('awsaj_feedback_queue') || '[]').length === 0), name + ': a refused note comes back and does not wait');
+  await tap(modal === '#fbm' ? '#fbCancel' : '#sfbCancel'); await tap(btn); ok(await val() === '', name + ': Cancel drops the words'); await c.close();
+}
+async function noAnswer(b) {
+  const p = await b.newPage(); await p.goto(B + 'lessons/g3-fractions-on-a-number-line/index.html?layout=aplus&bar=simple'); await p.waitForFunction(() => window.AwsajNav && AwsajNav.ask && window.AwsajAplus && AwsajAplus.ready, null, { timeout: 40000 }); await p.waitForTimeout(800);
+  const t = await p.evaluate(() => { const it = AwsajNav.toc.flatMap(t => t.items).find(x => x.key === 'warm-1'); AwsajPlayer.nav.go(it.slide, it.pick); AwsajPlayer.feedback(); return document.getElementById('fbOnText').textContent; });
+  ok(/47 \+ 47 = □/.test(t) && !/94/.test(t), 'the Feedback window shows the question, not the answer (' + t + ')'); await p.close();
+}
 async function packet(b) {
   const c = await b.newContext({ viewport: { width: 1366, height: 900 } }); await c.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' })); const p = await c.newPage();
   await p.goto(B + 'lessons/g4-subtract-from-a-mixed-number-breaking-the-whole/index.html?layout=aplus&bar=simple'); await p.waitForFunction(() => window.AwsajShort && window.AwsajShort.setGroups); await p.waitForTimeout(1500);
@@ -36,5 +54,5 @@ async function keys(b) {
   }
   await p.close();
 }
-(async () => { const b = await chromium.launch(); await Promise.all([feedback(b, ['site', 'index.html', '#sfbBtn', '#sfbText', '#sfbSend', '#sfbM']), feedback(b, ['lesson', 'lessons/g4-factors/index.html', '#fbBtn', '#fbText', '#fbSend', '#fbm']), packet(b), keys(b)].map(x => x.catch(e => ok(false, String(e.message).split('\n')[0]))));
+(async () => { const b = await chromium.launch(); await Promise.all([feedback(b, ['site', 'index.html', '#sfbBtn', '#sfbText', '#sfbSend', '#sfbM']), feedback(b, ['lesson', 'lessons/g4-factors/index.html', '#fbBtn', '#fbText', '#fbSend', '#fbm']), words(b, ['site', 'index.html', '#sfbBtn', '#sfbText', '#sfbSend', '#sfbM', '#sfbM .sent', '#sfbMsg']), words(b, ['lesson', 'lessons/g4-factors/index.html', '#fbBtn', '#fbText', '#fbSend', '#fbm', '#fbOnSent', '#fbMsg']), noAnswer(b), packet(b), keys(b)].map(x => x.catch(e => ok(false, String(e.message).split('\n')[0]))));
   await b.close(); console.log(`audit4_rest_test: ${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0); })();

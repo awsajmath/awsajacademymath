@@ -412,12 +412,12 @@
   <h3>${LU('message-square')} Feedback</h3>
   <div class="fbscope" id="fbScope" role="tablist" aria-label="What is this feedback about?"><button type="button" data-s="problem">This problem</button><button type="button" data-s="tool">This tool</button><button type="button" data-s="slide">This slide</button><button type="button" data-s="general">General</button></div>
   <div class="where" id="fbWhere"></div>
-  <div id="fbOn"><div class="fbon"><span>Feedback on: <b id="fbOnLabel"></b></span></div><div id="fbOnText"></div><div id="fbOnTool"></div><div id="fbOnSent"></div></div>
+  <div id="fbOn"><div class="fbon"><span>Feedback on: <b id="fbOnLabel"></b></span></div><div id="fbOnText"></div><div id="fbOnTool"></div></div>
   <div class="fbask" id="fbAsk"></div>
   <div class="fbtags" id="fbTags" role="group" aria-label="What kind?"></div>
-  <label>Your note<textarea id="fbText" placeholder="What should change? Be as specific as you can."></textarea></label>
+  <label>Your note <b class="fbnm">Do not write student names.</b><textarea id="fbText" maxlength="4000" placeholder="What should change? Be as specific as you can."></textarea></label>
+  <p class="fbsent" id="fbOnSent"></p>
   <label id="fbNameRow">Teacher name (optional)<input id="fbName" placeholder="So we can ask you about it"></label>
-  <p class="fbnm">Do not write student names.</p>
   <div class="fbwait" id="fbWait"></div>
   <div class="row"><button id="fbCancel">Cancel</button><button class="go" id="fbSend">Send</button></div><div class="msg" id="fbMsg"></div>
 </div></div>
@@ -3330,7 +3330,8 @@
   }
 // the tracker refuses any field named student, name, id or score (HANDOFF_STREAMS 4.5): the typed name travels as
   // 'teacher', and tool values as JSON text
-  const wire = it => { const o = Object.assign({}, it); if (o.name && !o.teacher) o.teacher = o.name; delete o.name;
+  // the tracker takes a note of 8,000 letters at most. no: how many times it refused this note; after 5 it is kept here and not sent again
+  const wire = it => { const o = Object.assign({}, it); delete o.no; o.note = String(o.note || '').slice(0, 8000); if (o.name && !o.teacher) o.teacher = o.name; delete o.name;
     ['toolCfg', 'toolState'].forEach(k => { if (o[k] != null && typeof o[k] !== 'string') o[k] = JSON.stringify(o[k]); }); return o; };
   async function sendOne(item) {
     const a = trkAuth(); const h = { 'content-type': 'application/json' };
@@ -3341,14 +3342,15 @@
   }
   // send what is waiting, oldest first; stop at the first "not set up / not reachable" (404, 5xx, offline), so the tracker
   // is asked once and not once per note. A note the tracker refuses (400) stays, and the rest still go.
+  const refused = e => e.status === 400 || e.status === 413 || e.status === 422, waiting = () => queue().filter(x => !(x.no >= 5));
   let flushing = false;
   async function flush() {
-    if (flushing) return; const q = queue().filter(x => !sending.has(qid(x))); if (!q.length) return;
+    if (flushing) return; const q = waiting().filter(x => !sending.has(qid(x))); if (!q.length) return;
     flushing = true; const left = []; let stop = false;
     try {
       for (const it of q) {
         if (stop) { left.push(it); continue; }
-        try { await sendOne(it); } catch (e) { left.push(it); if (!(e.status === 400 || e.status === 413 || e.status === 422)) stop = true; }
+        try { await sendOne(it); } catch (e) { left.push(it); if (refused(e)) it.no = (it.no || 0) + 1; else stop = true; }
       }
     } finally {
       const was = new Set(q.map(qid));
@@ -3357,7 +3359,7 @@
     }
   }
   function updateFbCount() {
-    const n = queue().length, ct = $('fbCt'); if (!ct) return;
+    const n = waiting().length, ct = $('fbCt'); if (!ct) return;
     ct.innerHTML = n ? `<span class="badge-ct" title="${n} feedback note${n === 1 ? '' : 's'} waiting on this device, to be sent when you are online">${n}</span>` : '';
   }
   const clip = (s, n) => { s = String(s || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); n = n || 160; return s.length > n ? s.slice(0, n - 3) + '…' : s; };
@@ -3394,6 +3396,11 @@
   }
   const cfgText = c => { if (!c) return ''; const o = Object.assign({}, c); delete o.k; delete o.label;
     return Object.keys(o).map(k => k + ': ' + (typeof o[k] === 'object' ? JSON.stringify(o[k]) : o[k])).join(' · ').slice(0, 300); };
+  // the words of problem P for the screen: the question only, never its answer (nav.js askOf)
+  function askText(P) {
+    const nv = window.AwsajNav, all = [].concat(...((nv && nv.toc) || []).map(t => t.items)), same = all.filter(x => P && x.key && x.key === P.key), it = same.find(x => x.label === P.label) || (same.length === 1 ? same[0] : null);
+    return it && nv.ask ? clip(nv.ask(it)) : (P && P.text) || '';
+  }
   const toolName = (k, title) => { const T = TOOLS[k]; return T ? T[0].replace(/^[^A-Za-z0-9(]+/, '').trim() || T[0] : (title || k); };
   // pieces on the slide -> the tool they come from
   const PIECE_TOOL = { red: 'counters', yellow: 'counters', tenframe: 'tenframe', rod: 'rod', cube: 'cube', flat: 'flat',
@@ -3483,17 +3490,18 @@
     document.querySelectorAll('#fbScope button').forEach(b => b.classList.toggle('on', b.dataset.s === s));
     const P = fb.prob, T = fb.tool, w = fb.where;
     let lab = '', txt = '', tl = '';
-    if (s === 'problem') { lab = P ? P.label : ''; txt = P && P.text ? P.text : ''; }
+    if (s === 'problem') { lab = P ? P.label : ''; txt = P ? askText(P) : ''; }
     else if (s === 'tool') {
       lab = fb.title || (T ? toolName(T.k) : '');
       tl = T && T.cfg && cfgText(T.cfg) ? 'Settings: ' + cfgText(T.cfg) : '';      // the label already names the tool
-      txt = T && T.q ? 'Opened for: ' + T.q.label + (T.q.text ? ' · ' + T.q.text : '') : '';
+      txt = T && T.q ? 'Opened for: ' + T.q.label + (T.q.text ? ' · ' + askText(T.q) : '') : '';
     } else if (s === 'slide') lab = w.label;
-    else if (fb.part) { lab = fb.part; txt = /^Steps\b/.test(fb.part) && P && P.text ? P.text : 'Problems, likes or ideas about this part of the lesson player.'; }
+    else if (fb.part) { lab = fb.part; txt = /^Steps\b/.test(fb.part) && P && P.text ? askText(P) : 'Problems, likes or ideas about this part of the lesson player.'; }
     else { lab = 'The site and the lesson player overall'; txt = 'Ideas, bugs, or anything that is not about one problem or tool.'; }
     $('fbOnLabel').textContent = lab; $('fbOnText').textContent = txt; $('fbOnTool').textContent = tl;
-    $('fbOnSent').textContent = s === 'tool' && T ? 'Sent with your note: this tool' + (T.cfg ? ', its settings' : '') + (T.state ? ', what it shows now' : '') +
-      ', the lesson, the ' + (w.view === 'sheet' ? 'page' : 'slide') + (T.q ? ', the problem' : '') + ' and your device.' : '';
+    const sp = w.view === 'sheet' ? 'page' : 'slide';
+    $('fbOnSent').textContent = 'Sent with your note: ' + (s === 'tool' && T ? 'this tool' + (T.cfg ? ', its settings' : '') + (T.state ? ', what it shows now' : '') + ', the lesson, the ' + sp + (T.q ? ', the problem' : '')
+      : (s === 'problem' ? 'this problem, ' : '') + 'the lesson, the ' + sp) + ' and your device. Only the site owner reads it.';
     $('fbAsk').textContent = FB_ASK[s] || ''; $('fbText').placeholder = FB_HINT[s] || FB_HINT.general;
     $('fbm').dataset.scope = s;
     const keep = pre || [];
@@ -3519,16 +3527,25 @@
     if ((type === 'tool' && !fb.tool) || (type === 'problem' && !fb.prob)) type = 'slide';
     fbScope(type, type === 'tool' && fb.planned ? ['Need a feature'] : []);
     $('fbNameRow').style.display = trkAuth().teacher ? 'none' : '';
-    const n = queue().length;
+    const n = waiting().length;
     $('fbWait').textContent = n ? `${n} note${n === 1 ? ' is' : 's are'} waiting on this device. They will be sent when you are online.` : '';
-    $('fbMsg').textContent = ''; $('fbMsg').className = 'msg'; $('fbText').value = '';
+    $('fbMsg').textContent = ''; $('fbMsg').className = 'msg'; 
+    fb.opt = opt; fb.dk = draftKey(); const d = drafts.get(fb.dk); $('fbText').value = d ? d.text : '';      // words that were not sent come back
+    if (d) { if (d.scope !== fb.scope && !(document.querySelector('#fbScope [data-s="' + d.scope + '"]') || {}).hidden) fbScope(d.scope); document.querySelectorAll('#fbTags button').forEach(b => b.classList.toggle('on', d.tags.includes(b.dataset.t))); }
     $('fbm').classList.add('open'); setTimeout(() => $('fbText').focus(), 50);
   }
   $('fbScope').addEventListener('click', e => { const b = e.target.closest('button'); if (b && !b.hidden) fbScope(b.dataset.s,
     [...document.querySelectorAll('#fbTags button.on')].map(x => x.dataset.t).filter(t => fbAll(b.dataset.s).includes(t))); });
   $('fbTags').addEventListener('click', e => { const b = e.target.closest('button[data-t]'); if (b) b.classList.toggle('on'); });
   $('fbBtn').onclick = () => openFb();
-  $('fbCancel').onclick = () => $('fbm').classList.remove('open');
+  /* A form that closes without Send or Cancel (Esc) keeps its words for the same problem, tool or panel (Audit 4, HF-22). */
+  const drafts = new Map(), draftKey = () => fb.part || (fb.opt.type === 'tool' && fb.tool ? 'tool ' + fb.tool.k : fb.prob ? fb.prob.key + ' ' + fb.prob.label : fb.where.label);
+  function fbClose(drop) {
+    const m = $('fbm'); if (!m.classList.contains('open')) return; m.classList.remove('open'); if (!fb) return;
+    const text = $('fbText').value, tags = [...document.querySelectorAll('#fbTags button.on')].map(b => b.dataset.t);
+    if (drop || !(text.trim() || tags.length)) drafts.delete(fb.dk); else { drafts.set(fb.dk, { text, tags, scope: fb.scope }); if (text.trim()) toast('Your words are kept. Open Feedback here again to finish.'); }
+  }
+  $('fbCancel').onclick = () => fbClose(true);
   // one note, ready to send (the tracker's columns: TRACKER_FEEDBACK.md)
   function fbItem(note, tags) {
     const a = trkAuth(), s = fb.scope, w = fb.where, U = uaShort(), T = a.teacher || null;
@@ -3551,17 +3568,21 @@
   $('fbSend').onclick = async () => {
     const note = $('fbText').value.trim(), tags = [...document.querySelectorAll('#fbTags button.on')].map(b => b.dataset.t);
     if (!note && !tags.length) { $('fbMsg').textContent = 'Please pick a tag or write a note first.'; $('fbMsg').className = 'msg err'; return; }
-    const item = fbItem(note, tags);
+    const item = fbItem(note, tags), was = { dk: fb.dk, opt: fb.opt, text: note, tags, scope: fb.scope };
     // saved on this device first, so a page that closes on a slow connection cannot lose it (the tracker takes a note once: cid)
     const kept = setQueue(queue().concat([item])), go = $('fbSend');
-    if (kept) { $('fbm').classList.remove('open'); toast('Saved. Sending…'); }
+    if (kept) { fbClose(true); toast('Saved. Sending…'); }
     else { go.disabled = true; $('fbMsg').textContent = 'Sending…'; $('fbMsg').className = 'msg'; }      // nothing can be saved here: the words stay on the screen until they are sent
     sending.add(item.cid);
     try {
-      await sendOne(item); setQueue(queue().filter(x => qid(x) !== item.cid)); if (!kept) $('fbm').classList.remove('open');
+      await sendOne(item); setQueue(queue().filter(x => qid(x) !== item.cid)); if (!kept) fbClose(true);
       toast('Thank you. Your feedback was sent.'); setTimeout(() => flush().catch(() => { }));
     } catch (e) {
-      if (kept) toast('Saved on this device. It will be sent when you are online.');
+      if (refused(e)) {      // the tracker will not take this note: it does not wait, its words come back on the screen
+        setQueue(queue().filter(x => qid(x) !== item.cid)); drafts.set(was.dk, was);
+        if (kept && !$('fbm').classList.contains('open')) openFb(was.opt);
+        if (fb.dk === was.dk) { $('fbMsg').textContent = 'Not sent. Please make the note shorter and press Send again.'; $('fbMsg').className = 'msg err'; } else toast('Your last note was not sent. Its words are kept.');
+      } else if (kept) toast('Saved on this device. It will be sent when you are online.');
       else { $('fbMsg').textContent = 'Not sent. Please check the internet and press Send again.'; $('fbMsg').className = 'msg err'; }
     } finally { sending.delete(item.cid); go.disabled = false; }
   };
@@ -3609,7 +3630,7 @@
   updateFbCount(); flush().catch(() => { });
   setInterval(() => flush().catch(() => { }), 3 * 60 * 1000);
   window.addEventListener('online', () => flush().catch(() => { }));
-  Object.assign(window.AwsajPlayer, { feedbackQueue: queue, feedbackFlush: flush });
+  Object.assign(window.AwsajPlayer, { feedbackQueue: queue, feedbackFlush: flush, feedbackClose: fbClose });
 
   // drawn pictures: when something in a picture reaches past the edge of its drawing (a label, the end of a bar,
   // an axis), grow the drawing's view box to take it in, so nothing is cut off (the picture shrinks a little instead).
@@ -3677,7 +3698,7 @@
   window.addEventListener('blur', () => { spaceDown = false; document.body.classList.remove('space-pan'); });
   document.addEventListener('keydown', e => {
     if (['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
-    if ($('fbm').classList.contains('open')) { if (e.key === 'Escape') $('fbm').classList.remove('open'); return; }
+    if ($('fbm').classList.contains('open')) { if (e.key === 'Escape') fbClose(); return; }
     // all four arrows move through the problems in the student sheet's order (→ ↓ next, ← ↑ back), pen on or off;
     // a slide with no problems moves to the next or last slide. Space, Page Up and Page Down still move a slide or page.
     if (['ArrowRight', 'ArrowDown'].includes(e.key)) { e.preventDefault(); arrowStep(1); }
