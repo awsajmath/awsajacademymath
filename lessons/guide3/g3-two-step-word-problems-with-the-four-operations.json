@@ -75,6 +75,15 @@
   },
   {
    "n": 9,
+   "say": "This time I divide first, and then I add 3 to each plate.",
+   "ask": "How many dates are on each plate after we share?",
+   "look_for": {
+    "right": "20 ÷ 4 = 5, then 5 + 3 = 8 dates",
+    "mistake": "Writes 23: adds 3 to all 20 dates."
+   }
+  },
+  {
+   "n": 10,
    "say": "Talk to your partner about who is right and why.",
    "ask": "What is 4 × 6?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "First let's find all the students.",
    "ask": "What is 21 ÷ 3?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "First let's find the cost of 2 books.",
    "ask": "What is 50 − 30?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Ali says 39 crayons are left.",
    "ask": "How many crayons are there in all?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "5 bags of 4 oranges.",
    "ask": "What is 5 × 4?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Noor has QR 40.",
    "ask": "What is 3 × 8?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "She can spend less than QR 30.",
    "ask": "How much are 4 toys?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Let's check your answers.",
    "ask": "Problem 1: What is 5 × 4?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Do the exit ticket on your own.",
    "ask": "How many pens were there at the start?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "First let's find the cost of 2 caps.",
    "ask": "What is 80 − 50?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "First find all the children.",
    "ask": "What is 28 ÷ 4?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Huda says 38 eggs are left.",
    "ask": "How many eggs are there in all?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "First find the books on each shelf.",
    "ask": "What is 27 ÷ 3?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "4 × 5 = 20. 20 − 3 = 17.",
    "ask": "How many dates are there before Ali eats?",
    "look_for": {

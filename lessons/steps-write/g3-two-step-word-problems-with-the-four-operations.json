@@ -55,6 +55,7 @@
   "keep": [[{"k": "bar", "rows": [{"n": [3, 5, "5", "o"], "top": "15"}]}, {"k": "eq", "rows": ["3 × 5 = 15"]}], [{"k": "own", "marks": [["x", 332, 58, 30, 50]], "h": 170}, {"k": "eq", "rows": ["15 − 2 = 13"]}], {"k": "bar", "rows": [{"lab": "start", "parts": [[15, "15", "o"]]}, {"lab": "left", "parts": [[13, "13", "b"]]}]}, [{"k": "bar", "rows": [{"lab": "start", "parts": [[15, "15", "o"]]}, {"lab": "left", "parts": [[13, "13", "b"]]}]}, {"k": "gk", "p": [["opt", [["makes sense", "now"], "does not make sense"], {"per": 2}]]}]],
   "pic": {"first": true, "see": []}
  },
+ "ido-1": {"goal": "We find: the dates on each plate. 20 dates equally on 4 plates, then 3 more on each.", "steps": ["Share 20 equally onto 4 plates: 20 ÷ 4.", "4 × 5 = 20, so 20 ÷ 4 = 5.", "Each plate gets 3 more: 5 + 3 = 8.", "So each plate has 8 dates."], "why": "5 dates on each plate, then 3 more makes 8.", "say": ["20 ÷ 4 = 5.", "5 + 3 = 8.", "Each plate has 8 dates."], "answer": "20 ÷ 4 = 5. 5 + 3 = 8 dates."},
  "wedo-0": {
   "goal": "We find: how many chairs have a student. 4 rows of 6 chairs. 5 are empty.",
   "steps": [
