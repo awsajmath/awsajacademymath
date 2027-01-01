@@ -894,7 +894,15 @@
     return h + '</span>';
   }
   // a box for a word or expression answer (no digit spaces)
-  const wideBox = t => `<span class="pp-box pp-wbox"><i>${t ? `<span class="pp-kd">${esc(t)}</span>` : ''}</i></span>`;
+  const wideBox = t => `<span class="pp-box pp-wbox${String(t || '').length > 20 ? ' pp-wlong' : ''}"><i>${t ? `<span class="pp-kd">${esc(t)}</span>` : ''}</i></span>`;
+  // the key: a paper whose one box for a word has no answer with it ("It is a [ ].", "hexagon"): the answer goes in the box,
+  // when it is a word or two and says nothing the line already says
+  const NOBOX = '<span class="pp-box pp-wbox"><i></i></span>';
+  function fillWord(o) {
+    const a = String(o.paper_answer || o.answer || '').trim().replace(/\.$/, ''), L = o.parts.filter(p => p.t === 'ans' && p.h.includes('pp-box')); if (!/^[a-z]+(?:[ -][a-z]+)?$/i.test(a) || L.length !== 1 || L[0].h.split('class="pp-box').length !== 2) return;
+    const said = plain(L[0].h).toLowerCase().split(/[^a-z]+/); if (a.toLowerCase().split(/[ -]/).some(w => said.includes(w))) return;
+    L[0].h = L[0].h.replace(NOBOX, wideBox(a));
+  }
   const isDigits = s => /^\d[\d,]*$/.test(String(s || '').trim());
   // an answer the digit boxes can hold: a whole number, a decimal, a time, a number below 0, or a sign (<, > or =)
   const fitsBoxes = s => /^(?:[−-]?\d[\d,]*(?:[.:]\d+)?|[<>=])$/.test(String(s || '').trim());
@@ -925,7 +933,7 @@
     const kd = key && fitsBoxes(o.paper_answer || o.answer) ? String(o.paper_answer || o.answer) : null;
     let ans = '', cls = '';
     if (o.parts) {                                      // the paper's own question: drawings, answer lines, choices, in order
-      if (key) markPicks(o);
+      if (key) { markPicks(o); fillWord(o); }
       const body = o.parts.map(pt => pt.t === 'fig' ? `<div class="pp-fig vis">${pt.h}</div>` : pt.t === 'ans' ? `<div class="pp-aline">${pt.h}</div>`
         : pt.t === 'wl' ? '<div class="pp-wline"></div>' : pt.t === 'draw' ? '<div class="pp-draw"></div>'
         : `<div class="pp-circle pp-chs">${pt.list.map(c => `<span${right(c)}>${chLine(c)}</span>`).join('')}</div>`).join('');
@@ -1316,7 +1324,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
 .pp-box{display:inline-flex;flex:none;border:2.5px solid #111;border-radius:1.6mm;background:#fff;vertical-align:middle}
 .pp-box i{font-style:normal;width:var(--dw);height:calc(var(--dw) * 1.12);display:flex;align-items:center;justify-content:center;font:700 calc(var(--dw) * .72) Andika,sans-serif;color:#C62828}
 .pp-box i+i{border-left:2px dashed #888}
-.pp-wbox i{width:auto;min-width:calc(var(--dw) * 3);padding:0 2mm;font-size:calc(var(--dw) * .55)}
+.pp-wbox i{width:auto;min-width:calc(var(--dw) * 3);padding:0 2mm;font-size:calc(var(--dw) * .55)}.pp-wlong{max-width:100%}.pp-wlong i{height:auto;min-height:var(--dw);padding:1mm 2mm;line-height:1.2;font-size:calc(var(--dw) * .42);text-align:center}
 .pp-kd{visibility:hidden}.pkey .pp-kd{visibility:visible}
 .pp-konly{display:none}.pkey .pp-konly{display:flex}.pkey .pp-konly.klong{display:none}.pkey .pp-konly .pp-box{border-style:dashed}
 .pp-choices{list-style:none;margin:0;padding:0;font:400 var(--lf) Andika,sans-serif}
