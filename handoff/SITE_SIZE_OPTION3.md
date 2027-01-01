@@ -6,10 +6,14 @@
 - Since 27 Dec 2026 the SLIDES are packed too (894 to 793 MB): on the live page `<div id="stage">` holds `<script>__awzw("...");</script>`, which writes them in place while the page loads. In the repo they stay plain HTML, so edit lessons as before.
   - Code on the site that reads another lesson's page: use `fetch()` on a page that loads player.js, home.js, paper.js or databundles.js (it puts the slides back), or `window.awsajPageOf(html)`. A synchronous request, or curl on the live site, sees packed text.
   - No `<script>` inside a slide: that lesson's slides would stay unpacked.
+- Since January 2027 (927 to 736 MB):
+  - **PDFs** are written tighter in the staged copy (`lessons/_kit/tighten_pdfs.py`, needs PyMuPDF). Only how they are stored changes. Each one is read again, and the old file stays when anything differs.
+  - **sheet.html, extra.html and the pages in lessons/tests** are packed like the slides (`compress_paper`). In a frame or a tab they open by themselves. Code that reads one as text: use `fetch()` on a page with databundles.js, or `window.awsajPageOf(text)` after a synchronous request.
+  - **pd/jan3** (the first version of the January 3 training) is off the site. It stays in git: `pd/session/book/build.py` reads from it.
 - `.github/workflows/pages.yml` does this on every push to main and sends the copy to GitHub Pages. It deploys only when Settings > Pages > Source is "GitHub Actions"; until then it only builds.
 - The reader is in the databundles block (`lessons/player/databundles.js` and its 3 copies): `__awz` for the page itself, `window.awsajLessonOf(html)` for code that reads another lesson's page. Use that, not a pattern of your own.
 - Cloudflare still gets the plain pages (it has no total limit), so the backup does not depend on the packing.
-- Test: `lessons/_kit/handoff/team/tests/packed_lessons_test.js PLAIN PACKED`.
+- Test: `lessons/_kit/handoff/team/tests/packed_lessons_test.js PLAIN PACKED` (`PART=5` is the sheets and assessments).
 
 **To switch it on:** merge, wait for the normal deploy, then Settings > Pages > Build and deployment > Source: **GitHub Actions**, then Actions > "Publish GitHub Pages" > Run workflow. Until that run ends, the site stays as it was. Then set `PAGES_PACKED = True` in publish.py so `--check` counts the packed size.
 

@@ -124,7 +124,7 @@
       }
     } else if (req.t) {
       if (!TEST.test(req.t)) throw new Error('This link is not complete. Ask your teacher for a new one.');
-      const u = ROOT + 'lessons/tests/' + req.t, quiz = /^quiz-/.test(req.t); if (quiz) await script(ROOT + 'lessons/player/databundles.js');   // the weekly quizzes' pages are packed on the site
+      const u = ROOT + 'lessons/tests/' + req.t, quiz = /^quiz-/.test(req.t); await script(ROOT + 'lessons/player/databundles.js');   // the assessments' pages are packed on the site
       const res = await fetch(u + '.html'), h = res.ok ? await res.text() : '', cut = /data-q=/.test(h);
       title = titleOf(h) || 'Assessment';
       if (/^minimal\//.test(req.t)) { const M = await fetch(ROOT + 'lessons/tests/minimal/forms.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})); title = (((M.forms || {})[req.t.split('/')[1]]) || {}).title || title; }   // these papers are only PDFs
@@ -135,6 +135,7 @@
       if (!LESSON.test(S || '') || !want.length) throw new Error('This link is not complete. Ask your teacher for a new one.');
       await grades;
       const L = ROOT + 'lessons/', of = p => ({ key: p[0], name: p[1], color: p[2] });
+      await script(ROOT + 'lessons/player/databundles.js');   // the sheets are packed on the site
       const h = await fetch(L + S + '/sheet.html').then(r => r.text()); title = titleOf(h);
       const sh = want.filter(p => /^(warm|ido|youdo|exit)$/.test(p[0])), has = k => want.find(p => p[0] === k);
       const jobs = [];

@@ -5,6 +5,9 @@
 //  1. every lesson: the data read from the packed page is the same as from the plain page, both ways of reading it
 //  2. one lesson per grade in the player: same data after loading, same picture on 3 slides and with the Guide, no new errors
 //  3. the readers of other lessons' pages: Stations, the Short lesson, the print pack's sheet map
+//  5. the web copies of the papers (sheet.html, extra.html, lessons/tests): every one opens to the same text as the plain file, and the
+//     screens that read them look the same: the sheet, its key, the lesson's PDF view, the student page, Assign, the Catch-up paper,
+//     an assessment on paper and on the board
 //  4. load time, on a slow line with a slow computer (medians)
 require('./teacher_view.js');
 const fs = require('fs'), path = require('path'), http = require('http'), zlib = require('zlib'), vm = require('vm');
@@ -118,6 +121,41 @@ async function readers(b, A, B) {
   ok(out[0].short === out[1].short, `Short lesson: same words: "${out[0].short.slice(q - 60, q + 80)}" / "${out[1].short.slice(q - 60, q + 80)}"`); ok(out[0].errs === out[1].errs, 'errors: ' + out[1].errs);
 }
 
+function everyPaper() {
+  const win = { fetch: () => { } }, box = vm.createContext({ window: win, atob, TextDecoder, Uint8Array, Uint16Array, URL, Promise, JSON, Object, String, Response: function () { }, location: { href: 'http://x/' } });
+  vm.runInContext(fs.readFileSync(path.join(PACKED, 'lessons/player/databundles.js'), 'utf8'), box);
+  const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
+  const F = LESSONS.flatMap(s => ['sheet.html', 'extra.html'].map(x => path.join(PLAIN, 'lessons', s, x))).filter(f => fs.existsSync(f)).concat(walk(path.join(PLAIN, 'lessons/tests')).filter(f => f.endsWith('.html')));
+  const bad = []; let packed = 0;
+  for (const f of F) { const r = path.relative(PLAIN, f), a = fs.readFileSync(f, 'utf8'), b = fs.readFileSync(path.join(PACKED, r), 'utf8'), m = /src="([^"]*databundles\.js)\?v=3"/.exec(b); if (m) packed++;
+    if (win.awsajPageOf(b) !== a || win.awsajPageOf(a) !== a || (m && !fs.existsSync(path.join(PACKED, path.dirname(r), m[1])))) bad.push(r); }
+  ok(!bad.length, `${bad.length} papers differ, e.g. ${bad.slice(0, 3)}`); ok(packed > 2700, `only ${packed} papers are packed`);
+  console.log(`5. ${F.length} papers read, ${packed} packed, ${bad.length} different`);
+}
+
+async function papers(b, A, B) {
+  const cmp = await b.newPage(), T = 'lessons/tests/' + fs.readdirSync(path.join(PLAIN, 'lessons/tests')).find(d => /^g3-/.test(d) && fs.existsSync(path.join(PLAIN, 'lessons/tests', d, 'standard-pre.html'))) + '/standard-pre';
+  const key = T.replace('lessons/tests/', ''), P = '?layout=aplus&bar=simple', G = ['k-compare-any-two-numbers', 'g3-what-is-area', 'g5-miles-and-kilometres'].filter(s => LESSONS.includes(s));
+  const view = async p => { await p.evaluate(() => { const x = [...document.querySelectorAll('button')].find(e => /^\s*PDF\s*$/.test(e.textContent) && e.offsetParent); if (x) x.click(); }); await p.waitForFunction(() => document.querySelectorAll('iframe.hframe').length > 1, null, { timeout: 20000 }); await p.waitForTimeout(2500); };
+  const assign = async p => { await p.evaluate(() => { const x = document.createElement('button'); x.dataset.assignLesson = 'lessons/g3-what-is-area/'; document.body.append(x); window.__ab = x; }); await p.evaluate(async () => { if (!window.AwsajAssign) await new Promise(ok => { const s = document.createElement('script'); s.src = new URL('/lessons/student/assign.js', location.origin).href; s.onload = ok; document.head.append(s); }); window.__ab.click(); }); await p.waitForFunction(() => /\d problems/.test((document.querySelector('.asg') || {}).innerText || ''), null, { timeout: 15000 }); };
+  const jobs = [...G.flatMap(s => [['sheet ' + s, `lessons/${s}/sheet.html`], ['sheet key ' + s, `lessons/${s}/sheet.html?key`], ['extra ' + s, `lessons/${s}/extra.html`], ['PDF view ' + s, `lessons/${s}/index.html${P}`, view]]),
+    ['student page, lesson', 'lessons/student/index.html?l=g3-what-is-area&p=youdo,exit'], ['student page, assessment', 'lessons/student/index.html?t=' + key], ['Catch-up paper', 'lessons/intervention/catchup-paper.html?l=g3-what-is-area'],
+    ['assessment page', T + '.html'], ['assessment on paper', `lessons/tests/view.html?paper=${T}.pdf&mode=paper&name=Test`], ['assessment on the board', `lessons/tests/view.html?paper=${T}.pdf&mode=board&name=Test`],
+    ['Assign on a strand page', 'lessons/intervention/index.html', assign], ['Assign on the home page', 'index.html', assign]];
+  const one = async ([name, url, act]) => { let why = '';
+    for (let i = 0; i < 3; i++) { why = ''; const two = await Promise.all([A, B].map(u => open(b, u + url, 3500)));
+      try { if (act) await Promise.all(two.map(t => act(t.p)));
+        const txt = await Promise.all(two.map(t => t.p.evaluate(async () => { const all = d => d.body.innerText + [...d.querySelectorAll('iframe')].map(f => { try { return all(f.contentDocument); } catch (e) { return ''; } }).join('|'); return all(document); })));
+        const dom = await Promise.all(two.map(t => t.p.evaluate(() => document.querySelectorAll('*').length + ' ' + [...document.querySelectorAll('[data-q]')].map(x => { const r = x.getBoundingClientRect(); return [x.dataset.q, Math.round(r.x), Math.round(r.y), Math.round(r.width), Math.round(r.height)]; }).join(' '))));
+        const im = await Promise.all(two.map(t => t.p.screenshot({ animations: 'disabled' }))), n = im[0].equals(im[1]) ? 0 : await pixels(cmp, im[0], im[1]);
+        if (txt[0].length < 40) why += ` nothing on the page (${txt[0].length} letters);`; if (txt[0] !== txt[1]) why += ' other words;'; if (!act && !/view|student/.test(url) && dom[0] !== dom[1]) why += ' other boxes or places;'; if (n > 20) why += ` looks different (${n});`; if (two[0].errs.join() !== two[1].errs.join()) why += ' errors: ' + two[1].errs + ';';
+        if (SHOTS) { fs.mkdirSync(SHOTS, { recursive: true }); im.forEach((x, k) => fs.writeFileSync(path.join(SHOTS, `paper-${name.replace(/\W+/g, '-')}-${k ? 'packed' : 'plain'}.png`), x)); }
+      } catch (e) { why = ' ' + String(e.message).split('\n')[0]; }
+      for (const t of two) await t.c.close(); if (!why) break; }
+    ok(!why, name + ':' + why); console.log((why ? '   no   ' : '   same ') + name); };
+  for (let i = 0; i < jobs.length; i += 3) await Promise.all(jobs.slice(i, i + 3).map(one));
+}
+
 async function speed(b, A, B) {
   const s = 'g3-what-is-area', T = [[], []], KB = [0, 0];
   for (let r = 0; r < 5; r++) for (const i of r % 2 ? [1, 0] : [0, 1]) {
@@ -136,9 +174,9 @@ async function speed(b, A, B) {
 
 (async () => {
   const run = n => !process.env.PART || process.env.PART.includes(n);
-  if (run('1')) everyLesson();
+  if (run('1')) everyLesson(); if (run('5')) everyPaper();
   const A = await serve(PLAIN), B = await serve(PACKED), b = await chromium.launch();
-  try { if (run('2')) await player(b, A.url, B.url); if (run('3')) await readers(b, A.url, B.url); if (run('4')) await speed(b, A.url, B.url); }
+  try { if (run('2')) await player(b, A.url, B.url); if (run('3')) await readers(b, A.url, B.url); if (run('5')) await papers(b, A.url, B.url); if (run('4')) await speed(b, A.url, B.url); }
   finally { await b.close(); A.close(); B.close(); }
   console.log(`${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);
 })();
