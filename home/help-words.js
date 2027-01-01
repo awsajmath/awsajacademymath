@@ -21,6 +21,8 @@ window.AwsajHelpWords = (() => {
   const path = re => re.test(location.pathname);
   const top = { track: '#maTop [data-nav=track]', assess: '#maTop [data-nav=assess]', fluency: '#maTop [data-nav=fluency]', home: '#maTop [data-nav=home]' };
   const catching = () => document.documentElement.classList.contains('cu-on');   // a Catch-up lesson
+  // HF-16: one job on every page; the button is beside Help, in a lesson beside the Guide's tabs
+  const SEND = player => ['Send feedback', [['Press *Feedback*.', player ? ['.g3fb', '.pm-fb', '#apFbB'] : ['#sfbBtn'], 'press'], ['Pick what fits, or write a note. Do not write student names. Then press *Send*.', player ? ['#fbm .box'] : ['#sfbM .box']]]];
   const PRINT3 = ['Print it, show it or check it', 'Green *Paper* prints it. Black *On the board* shows it to the class. Purple *Key* has the answers.', ['.ab3', '.an-key']];
 
   /* ---------- lesson tools: what each one is for */
@@ -176,7 +178,8 @@ window.AwsajHelpWords = (() => {
         ['Open a tool', [['Press *Tools*.', '.ap-tab[data-id=tools]', 'press'], ['Tap a tool. Best tools come first.', ['.appane.on', '#apBody']]]],
         ['Print the part on the screen', [['Press *Print*.', '#apHdrPrint', 'press'], ['It is checked for you. Look at the pages, then press *Print*.', ['.pz-print', '#navPrintBox']]]],
         ['Teach in groups', [['Press *2 groups* or *3 groups*.', ['.pb-gb[data-groups="2"]', '.pb-gb'], 'press'], ['Press *Show*. The parts show what each group does.', ['.gp-s', '#gpPop'], 'press']]],
-        ['Finish the lesson', [['Press *Finish*. You see corrections, homework and the next lesson.', '#flFin', 'press']]]] },
+        ['Finish the lesson', [['Press *Finish*. You see corrections, homework and the next lesson.', '#flFin', 'press']]],
+        SEND(true)] },
     { id: 'guide', kind: 'panel', name: 'Guide', player: true, on: '.ap-tab.on[data-id=guide]', about: 'What to say, ask and do for the problem on the slide.',
       see: [['The Guide', 'It changes with each problem. Read it, then say it in your own words.', ['.appane.on', '#apBody']], ['Must say', 'Only the most important lines. Good when time is short.', '.ap-ui [data-view=must]'], ['Full guide', 'Everything: what to say, what to look for, and why.', '.ap-ui [data-view=full]'], ['Best tools', 'The best pictures for this problem. Number 1 is the best.', ['.g3mtb', '.gbb']], ['Show me', 'The problem, solved step by step.', '.g3show'], ['Class echo', 'You say it. The class says it back.', ['.g3echob', '.gbecho', '.ap-tab[data-id=guide]']]],
       jobs: [['See only what I must say', [['Press *Must say*.', '.ap-ui [data-view=must]', 'press']]], ['Show the steps to the class', [['Press *Show me*. The steps open on the board.', '.g3show', 'press']]], ['Open the best tool', [['Press tool 1. It opens with the numbers from the problem.', ['.g3mtb', '.gbb'], 'press']]], ['Help English learners', [['Press *Support*.', '.ap-tab[data-id=support]', 'press'], ['Look for *key words* and sentence starters. Use only what your students need.', ['.appane.on', '#apBody']]]]] },
@@ -270,8 +273,9 @@ window.AwsajHelpWords = (() => {
         ['Find an assessment', [['Press *Assessments*.', top.assess, 'press'], pick('Tap your grade.', '[data-al-grade]', GRADES), ['Look for *Required* first. Press *Paper* to print.', ['.ab3', '.al-row']]]],
         ['Run Number Fluency', [['Press *Number Fluency*.', top.fluency, 'press']]]] },
     { id: 'site', name: 'This website', about: 'Lessons, assessments and practice for PK4 to Grade 5.',
-      see: [['Home', 'Press the *E* to go home from any page.', [top.home, '[data-nav=home]', 'a[href*="index.html"]']], ['Need more help?', 'Press *Feedback* and tell us what you cannot find.', ['#sfbBtn', '.pfb2']]] }
+      see: [['Home', 'Press the *E* to go home from any page.', [top.home, '[data-nav=home]', 'a[href*="index.html"]']], ['Need more help?', 'Press *Feedback* and tell us what you cannot find.', ['#sfbBtn', '.pfb2']]], jobs: [] }
   ];
+  AREAS.forEach(a => { if (/^(home|grade|strands?|assess(-strand|-grade)?|teaching(-start)?|extrafiles|howteach|progress|guides|nf|about|testlists|site)$/.test(a.id)) (a.jobs = a.jobs || []).push(SEND()); });
 
   /* ---------- how the curriculum works: the story, then the map. Rules: home/when.js RULE and Tim's rules of 20, 21 and 25 Dec */
   const C = { blue: '#A9C3E2', gold: '#F6C96A', green: '#BFD3B2', coral: '#F2AFA4', violet: '#C9C0E6', orchid: '#E2C4DB', sand: '#EADCC3', peach: '#F2C8A0' };

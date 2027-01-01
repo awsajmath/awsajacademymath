@@ -39,6 +39,14 @@
     c.querySelectorAll('.wtag').forEach(x => x.after(': ')); c.querySelectorAll('div, p, li, br, small').forEach(x => x.after(' '));
     return c.textContent.replace(/\s+/g, ' ').trim(); };
   const slideText = i => { const s = slides[i]; if (!s) return ''; return cleanText(s.querySelector('.prompt, .frame, .rule')); };
+  /* A problem's words with no answer in them (Audit 4, HF-20): the Feedback window and the Contents tips stand on the board before
+     Show answer. An answer box is an empty box; the answer lines (.wansv, .a) go. Read when asked, so new numbers are right. */
+  const askOf = it => { const s = it && slides[it.slide]; if (!s) return it ? it.text || '' : '';
+    const src = it.pick != null ? s.querySelectorAll(PROB_SEL)[it.pick] : s.querySelector('.pp-pr') || s.querySelector('.prompt, .frame, .rule'); if (!src) return it.text || '';
+    const c = src.cloneNode(true); c.querySelectorAll('.wansv, .answer').forEach(x => x.remove());
+    c.querySelectorAll('.jbox').forEach(x => { if (x.querySelector('.ans')) x.replaceWith(' □ '); }); c.querySelectorAll('.ans').forEach(x => x.replaceWith(' □ '));
+    c.querySelectorAll('.sch, .spick, .yw').forEach(x => x.before(' ')); c.querySelectorAll('.st').forEach(x => x.remove());
+    return cleanText(c); };
   const colorOf = (name, idx) => { const s = slides[idx]; const b = s && s.querySelector('.bar'); return (b && b.style.background) || COLORS[name] || '#455'; };
   const smapOf = q => SMAP.find(m => m.q === q) || null;
 
@@ -142,7 +150,7 @@
       if (p.items.length) html += '<div class="ntis">' + p.items.map((it, ii) => {
         const ok = v === 'slides' ? it.slide != null : (p.xp ? !!extraUrl : !!it.sheet);
         const lab = it.label.replace(/^(Warm-up|Check|I Do|We Do|You Do|Exit|Extra Practice|Homework) /, '');
-        return `<button class="nti${h.item === it ? ' here' : ''}" data-p="${pi}" data-i="${ii}" ${ok ? '' : 'disabled'} title="${esc(it.label + (it.text ? ': ' + it.text : ''))}">${esc(lab)}</button>`;
+        return `<button class="nti${h.item === it ? ' here' : ''}" data-p="${pi}" data-i="${ii}" ${ok ? '' : 'disabled'} title="${esc(it.label + (it.text ? ': ' + askOf(it) : ''))}">${esc(lab)}</button>`;
       }).join('') + '</div>';
       html += '</div>';
     });
@@ -783,5 +791,5 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
       return { css: '<style>.xpold .imgpage{width:210mm;height:297mm;break-after:page}.xpold .imgpage img{width:100%;height:100%;object-fit:contain}</style>', html: `<div class="xpold">${imgs.map(src => `<div class="imgpage"><img src="${src}" alt=""></div>`).join('')}</div>` }; }
     return null;
   }
-  Object.assign(window.AwsajNav, { loadSheetPages, pdfPages, render: renderPrint, extraPages, extraUrl, toc: TOC, teacherDoc, teacherParts, openContents: () => toggle('toc'), openPrint: want => toggle('print', want), herePart, printPdf, printWords });
+  Object.assign(window.AwsajNav, { loadSheetPages, pdfPages, render: renderPrint, extraPages, extraUrl, toc: TOC, ask: askOf, teacherDoc, teacherParts, openContents: () => toggle('toc'), openPrint: want => toggle('print', want), herePart, printPdf, printWords });
 })();
