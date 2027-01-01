@@ -1090,6 +1090,7 @@
         }
       });
       if (inc.quiz && A.weeklyQuiz) Object.keys(byWk).sort().forEach(function (wk) {
+        if (byWk[wk].length && byWk[wk].every(function (l) { return l.st && l.st.rv && l.st.on != null; })) return;   // a week that only repeats lessons (PK4, W15) has no quiz
         var q = A.weeklyQuiz(W, c.grade, pace, parseInt(wk.slice(1), 10));
         add({ wk: wk, day: weekInfo(wk).days - 1, path: "grade", kind: "quiz", type: "Weekly quiz · " + pace, name: "Week " + parseInt(wk.slice(1), 10) + " quiz" + (q && q.topic ? ": " + q.topic : ""), topic: q ? q.topic : "", order: 3, key: "wq:" + c.grade + ":" + wk,
           ccss: q ? q.ccss : [], links: q ? lk("Print", q.paper, "Key", q.key) : [] });
@@ -1510,6 +1511,7 @@
         : h("div", { className: "hm2-asec", "data-hm2-today": 1 },
           h("p", { className: "mono hm2-ak" }, I.qday ? (I.qday === td ? "Today" : "Next") + " \u00b7 " + niceD(I.qday) + (window.AwsajWhen ? " \u00b7 " + AwsajWhen.weekWord(I.qday) : "") : "Today"),
           q ? h(React.Fragment, null, h("b", { className: "hm2-at", "data-hm2-lesson": 1 }, q.x.title),
+              t.reviewNote && t.reviewNote(q) ? h("small", { className: "hm2-lline", "data-hm2-review": q.key }, t.reviewNote(q)) : null,
               // re-audit 20 Dec (R01): the same numbers as My Teaching, the grade page and the lesson player (home/when.js)
               t.placeOf && window.AwsajWhen ? h("small", { className: "hm2-lline", "data-hm2-lline": 1 }, AwsajWhen.lessonLine(t.placeOf(v, q, I.qday), { noWeek: true, cap: true, inDomain: !v.iv })) : null,
               h("div", { className: "hm2-abtns" }, cl && typeof maRowBtns === "function" ? maRowBtns(cl, ["sheet", "open", "group"]) : null))
@@ -1600,7 +1602,7 @@
         var ad = !cls && !I.ended && I.test && x && I.test.key === x.key, pap = ad && x.files && x.files.paper;
         // the day's own assessment is not the next required one (a unit assessment, or a class with no groups): its name is on top, so the button opens ITS paper; the next lesson stays in the line under it
         var own = !ad && !I.ended && !q && I.test && I.test.files && I.test.files.paper ? I.test : null;
-        var note = I.ended ? "" : [ad ? (x.req ? "Required \u00b7 " : "") + niceD(x.date) + (x.date === td ? " (today)" : "") : own ? (own.req ? "Required" : "Suggested") + " \u00b7 " + niceD(I.qday) + (I.qday === td ? " (today)" : "") : (q || I.test) && I.qday !== day ? niceD(I.qday) : "", I.nl && !ad ? "Next lesson " + niceD(I.nl.d) + ": " + I.nl.q.x.title : "", due && !ad && !(own && (own.key === x.key || !cls)) && (cls || x.date !== td) ? (x.date === td ? "Today: " : "To give: ") + x.name : I.later ? "Strand assessment not given yet" : ""].filter(Boolean).join(" \u00b7 ");
+        var note = I.ended ? "" : [q && TT().reviewNote ? TT().reviewNote(q) : "", ad ? (x.req ? "Required \u00b7 " : "") + niceD(x.date) + (x.date === td ? " (today)" : "") : own ? (own.req ? "Required" : "Suggested") + " \u00b7 " + niceD(I.qday) + (I.qday === td ? " (today)" : "") : (q || I.test) && I.qday !== day ? niceD(I.qday) : "", I.nl && !ad ? "Next lesson " + niceD(I.nl.d) + ": " + I.nl.q.x.title : "", due && !ad && !(own && (own.key === x.key || !cls)) && (cls || x.date !== td) ? (x.date === td ? "Today: " : "To give: ") + x.name : I.later ? "Strand assessment not given yet" : ""].filter(Boolean).join(" \u00b7 ");
         // S07 A: Intervention = the strand's short name + the starting grade, on the strand colour; the full words in the hover tip
         var ivs = !cls && I.v.iv && g.strand, from = ivs && g.start ? gradeOf(g.start).name : "", sfull = ivs ? strandNm(props.D, g.strand) : "";
         var tip = ivs ? g.name + " \u00b7 Intervention \u00b7 " + sfull + (from ? ", from " + from : "") : "Open the full card: today's lesson, the next assessment and Your path";
