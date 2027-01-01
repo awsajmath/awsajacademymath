@@ -129,14 +129,20 @@ window.AwsajKeyMark = function (e, v) {
       if (z * k < 8.5) { s.remove(); b.classList.remove('kbx'); return false; } }      // too long for the box: the red answer line says it
     return true;
   }
-  function unit(c, v) { var m = /^([\d.,\/ ]*\d) ([a-z][a-z ]+)$/i.exec(v); return m && c.textContent.indexOf(m[2]) >= 0 ? m[1] : v; }      // the page prints the unit itself
+  // the page prints the unit itself, beside the box or in the sentence; a unit that only stands in the given numbers ("3 m, 2 cm, 98 cm") is part of the answer
+  function unit(c, v, b, bare) {
+    var m = /^([\d.,\/ ]*\d) ([a-z][a-z ]+)$/i.exec(v), t = c.textContent, r; if (!m || t.indexOf(m[2]) < 0) return v;
+    if (bare || /, /.test(v)) return m[1];     // the other boxes hold numbers only
+    r = document.createRange(); r.setStartAfter(b); r.setEndAfter(c);
+    return r.toString().trim().indexOf(m[2]) === 0 || t.split(m[2]).slice(0, -1).some(function (x) { return !/\d\s*$/.test(x); }) ? m[1] : v;
+  }
   function fill(c, f, a) {
     var bx = [].filter.call(c.querySelectorAll('.box'), function (b) { return !b.parentNode.closest('.box'); }), sh = c.querySelectorAll('svg rect, svg circle'), ch = c.querySelectorAll(CH), tx = [].slice.call(c.querySelectorAll('svg text'));
     var n = [bx.length, sh.length, ch.length, tx.length], said = [], any = 0, left = !!f.u, V = {};
     if (f.n && f.n.join() !== n.join()) { f = {}; left = true; }      // the page changed since: only its own boxes
     (f.b || []).forEach(function (x) { V[x[0]] = x[1]; });
     var S = [].slice.call(sh);
-    bx.forEach(function (b, i) { if (b.textContent.replace(/[,.:\s]/g, '')) return; var v = V[i] || b.getAttribute('data-an'); if (!v) { left = true; return; } v = unit(c, String(v)); if (!put(b, v)) { left = true; return; } said.push(v); any = 1; });
+    bx.forEach(function (b, i) { if (b.textContent.replace(/[,.:\s]/g, '')) return; var v = V[i] || b.getAttribute('data-an'); if (!v) { left = true; return; } v = unit(c, String(v), b, Object.keys(V).some(function (k) { return /^[\d.,]+$/.test(V[k]); })); if (!put(b, v)) { left = true; return; } said.push(v); any = 1; });
     // boxes of the picture that hold their own answer (the area model with "Add the parts", _kit/area_add.py)
     S.forEach(function (e) { if (e.getAttribute('data-cell') !== '1' || !e.hasAttribute('data-an')) return; var v = e.getAttribute('data-an'); e.insertAdjacentHTML('afterend', window.AwsajKeyMark(e, v)); said.push(v); any = 1; });
     (f.c || []).forEach(function (x) { S[x[0]].insertAdjacentHTML('afterend', window.AwsajKeyMark(S[x[0]], x[1])); said.push(x[1]); any = 1; });
