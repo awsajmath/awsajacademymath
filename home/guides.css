@@ -65,7 +65,7 @@
 .awg-loop{font-size:15px;background:#FFF4DC;border:1.5px solid #E8D2A8;border-radius:8px;padding:8px 10px}
 .awg-tile{display:flex;align-items:center;gap:12px;border:2px solid var(--ink);border-radius:10px;background:#fff;padding:8px}
 .awg-tile .n{width:52px;height:56px;border-radius:8px;color:#fff;font:900 30px/1 Archivo,Arial,sans-serif;display:grid;place-items:center}
-.awg-tile div{display:flex;flex-direction:column;flex:1}.awg-tile b{font-size:16px}.awg-tile .t{background:var(--ink);color:#fff;border-radius:6px;padding:8px 12px;font-weight:800;box-shadow:0 0 0 3px var(--gold)}
+.awg-tile div{display:flex;flex-direction:column;flex:1}.awg-tile b{font-size:16px}.awg-tb{display:flex;gap:5px;margin-top:6px}.awg-tb i{font:800 13px/1 Archivo,Arial,sans-serif;border:1.5px solid var(--ink);border-radius:7px;padding:6px 9px;background:#F6C96A;color:#1A1614}.awg-tb .p{background:#2E7D32;border-color:#2E7D32;color:#fff}.awg-tb .s{background:#1A1614;color:#fff;box-shadow:0 0 0 3px var(--gold)}
 .awg-player{position:relative;height:110px;border:2px solid var(--ink);border-radius:8px;background:#fff;padding:12px;display:flex;align-items:center;gap:12px}
 .awg-player .sec{position:absolute;top:8px;right:10px;background:#1F5FA8;color:#fff;font-weight:800;font-size:12px;border-radius:4px;padding:3px 7px}
 .awg-player .circ{width:46px;height:46px;border-radius:50%;background:#1F4E8C;color:#fff;font:800 24px/1 Lexend,Archivo,sans-serif;display:grid;place-items:center}.awg-player .q{font:500 20px Lexend,Archivo,sans-serif}

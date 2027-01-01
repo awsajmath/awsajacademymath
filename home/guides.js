@@ -34,7 +34,7 @@
     follow: '<div class="awg-small awg-mono">Grade level</div><div class="awg-bar"><i style="width:55%"></i></div><div class="awg-small">Lesson 6 of 11 \u00b7 to the end of the unit</div>' +
       '<div class="awg-small awg-mono" style="margin-top:8px">Intervention</div><div class="awg-small">Until the grade level group finishes, then both tests.</div>',
     reassess: chip('st', 'Strand retest', 1) + chip('dm', 'Domain assessment', 1) + '<div class="awg-loop">Then check your groups</div>',
-    today: '<div class="awg-tile"><span class="n" style="background:#7A9AC2">6</span><div><span class="awg-mono awg-small">Today \u00b7 Week 15</span><b>Unit fractions on a number line</b></div><span class="t">Teach</span></div>',
+    today: '<div class="awg-tile"><span class="n" style="background:#7A9AC2">6</span><div><span class="awg-mono awg-small">Today \u00b7 Week 15</span><b>Unit fractions on a number line</b><span class="awg-tb"><i class="p">PDF</i><i class="s">Slides</i><i class="g">Group</i></span></div></div>',
     teach: '<div class="awg-player"><span class="sec">I Do</span><span class="circ">1</span><span class="q">What fraction is shaded?</span></div>',
     mark: '<div class="awg-arow"><span class="awg-k">Taught \u2713</span><span class="awg-w">Skip</span></div><div class="awg-small">The next lesson moves up to Today.</div>',
     quiz: chip('qz', 'Weekly quiz', 0, 'On the review day. Skipped in an assessment week.'),
@@ -56,7 +56,7 @@
       ['Reassess', 'Give every group the domain assessment. Intervention groups also take the strand retest (Form B). Both are required. Then look at your groups again.', 'reassess', ASSESS, 'Assessments']] },
     units: { n: 2, title: 'Move through a unit', tab: 'Moving through units', note: 'Intervention groups: teach the lessons in order, first to last. Teach until the grade level group finishes, then give the strand retest (Form B) and the domain assessment. If every group is on Intervention, teach until the Intervention schedule ends.', steps: [
       ['Open today\u2019s lesson', 'My Teaching shows each group. Today\u2019s lesson is the big tile.', 'today', TRACK, 'My Teaching'],
-      ['Teach it', 'Press Teach. The lesson opens on the board, part by part.', 'teach', TRACK, 'Lesson player'],
+      ['Teach it', 'Press Slides: the lesson opens on the board, part by part. Press PDF for the student sheet.', 'teach', TRACK, 'Lesson player'],
       ['Mark it Taught', 'When you finish, press Taught. Or press Skip. The next lesson moves up.', 'mark', TRACK, 'My Teaching'],
       ['Weekly quiz', 'On the review day. It catches gaps early. It is suggested.', 'quiz', TRACK, 'My Teaching \u00b7 Upcoming assessment'],
       ['End of the unit', 'Give the unit post assessment on the last lesson day. It is suggested.', 'unitend', TRACK, 'My Teaching \u00b7 Upcoming assessment'],
