@@ -16,7 +16,7 @@
     { t: 'Move through the lesson', d: 'Next and Back go slide by slide, problem by problem (← →). Tap a lesson part or a dot at the top to jump there.', parts: ['parts', 'nav'], at: 'stage' },
     { t: 'Slides or PDF', d: 'Slides go on the board. PDF is the student sheet: the same problems. Both shows them side by side. Switch any time.', parts: ['view'], at: 'below' },
     { t: 'Pens and tools', d: 'The pens on the left write on the slide or the sheet. Number Fluency, Resources, Print and More are at the top.', parts: ['rail', 'tools'], at: 'right' },
-    { t: 'The Guide', d: 'What to say, ask and point to for each problem. Support has ELL and Tier 2-3 help. How this works shows every part.', parts: ['guide'], at: 'left' }
+    { t: 'The Guide', d: 'What to say, ask and point to for each problem. Support has ELL and Tier 2-3 help. Help shows every part.', parts: ['guide'], at: 'left' }
   ];
   let ov = null, k = 0;
   const M = () => window.AwsajLayoutMap;

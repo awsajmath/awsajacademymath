@@ -57,8 +57,8 @@
   function page() { for (const [name, test, bad] of PAGES) { try { if (test()) return { name, bad }; } catch (e) { } }
     return { name: '', bad: ['Bug', 'Hard to find', 'Slow'] }; }
   const queue = () => { try { const q = JSON.parse(localStorage.getItem(QKEY) || '[]'); return Array.isArray(q) ? q : []; } catch (e) { return []; } };
-  const setQueue = q => { try { localStorage.setItem(QKEY, JSON.stringify(q.slice(-Q_MAX))); } catch (e) { } count(); };
-  const qid = x => x.cid || (x.at + '|' + x.note);
+  const setQueue = q => { let ok = true; try { localStorage.setItem(QKEY, JSON.stringify(q.slice(-Q_MAX))); } catch (e) { ok = false; } count(); return ok; };   // false: this browser keeps nothing
+  const qid = x => x.cid || (x.at + '|' + x.note), sending = new Set();   // sending: notes on their way now, so flush() leaves them alone
   const auth = () => { try { return JSON.parse(localStorage.getItem('awsaj_trk') || 'null') || {}; } catch (e) { return {}; } };
   function uaShort() {
     const u = navigator.userAgent || '', b = u.match(/(Edg|OPR|Firefox|Chrome|Version)\/(\d+)/) || [];
@@ -74,12 +74,13 @@
     ['toolCfg', 'toolState'].forEach(k => { if (o[k] != null && typeof o[k] !== 'string') o[k] = JSON.stringify(o[k]); }); return o; };
   async function sendOne(item) {
     const a = auth(), h = { 'content-type': 'application/json' }; if (a.token) h.authorization = 'Bearer ' + a.token;
-    const r = await fetch(TRACKER + '/api/feedback', { method: 'POST', headers: h, body: JSON.stringify(wire(item)) });
+    const body = JSON.stringify(wire(item)), stop = new AbortController(), tm = setTimeout(() => stop.abort(), 20000); // no answer in 20 s (a slow line) counts as not sent; keepalive: the send goes on when the page closes
+    const r = await fetch(TRACKER + '/api/feedback', { method: 'POST', headers: h, body, signal: stop.signal, keepalive: body.length < 20000 }).finally(() => clearTimeout(tm));
     if (!r.ok) { const e = new Error('tracker ' + r.status); e.status = r.status; throw e; }
   }
   let flushing = false;
   async function flush() {
-    if (flushing) return; const q = queue(); if (!q.length) return;
+    if (flushing) return; const q = queue().filter(x => !sending.has(qid(x))); if (!q.length) return;
     flushing = true; const left = []; let stop = false;
     try { for (const it of q) { if (stop) { left.push(it); continue; }
       try { await sendOne(it); } catch (e) { left.push(it); if (!(e.status === 400 || e.status === 413 || e.status === 422)) stop = true; } } }
@@ -130,7 +131,7 @@
       `<div class="g good">What works, or an idea</div>` + GOOD.map(chip).join('');
     m.querySelector('.sub').textContent = (part ? 'About: ' + part + '.' : pg.name ? 'About this page: ' + pg.name + '.' : 'About the site.') + ' (For one problem or tool, use the 💬 inside a lesson.)';
     $('sfbText').value = ''; $('sfbMsg').textContent = ''; $('sfbNameRow').style.display = auth().teacher ? 'none' : '';
-    const n = queue().length; $('sfbWait').textContent = n ? `${n} note${n === 1 ? ' is' : 's are'} waiting on this device. They will be sent when the tracker can take them.` : '';
+    const n = queue().length; $('sfbWait').textContent = n ? `${n} note${n === 1 ? ' is' : 's are'} waiting on this device. They will be sent when you are online.` : '';
     m.classList.add('open'); if (m.showModal && !m.open) m.showModal(); $('sfbText').focus();
   }
   const close = () => { m.classList.remove('open'); if (m.open) m.close(); };
@@ -185,9 +186,13 @@
         problem: null, problemLabel: null, problemText: null, tool: null, toolCfg: null, toolState: null,
         at: new Date().toISOString(), url: location.pathname + location.search + location.hash, ua: U.ua, device: U.device, version: VER,
         cid: Date.now().toString(36) + Math.random().toString(36).slice(2, 8) };
-      close();
-      try { await sendOne(item); toast('Thank you. Your feedback was sent.'); flush().catch(() => { }); }
-      catch (e) { setQueue(queue().concat([item])); toast('Saved on this device. It will be sent when the tracker can take it.'); }
+      // saved on this device first, so a page that closes on a slow connection cannot lose it (the same in player.js and tk.js)
+      const kept = setQueue(queue().concat([item])), go = $('sfbSend');
+      if (kept) { close(); toast('Saved. Sending…'); } else { go.disabled = true; $('sfbMsg').textContent = 'Sending…'; }      // nothing can be saved here: the words stay on the screen until they are sent
+      sending.add(item.cid);
+      try { await sendOne(item); setQueue(queue().filter(x => qid(x) !== item.cid)); if (!kept) close(); toast('Thank you. Your feedback was sent.'); setTimeout(() => flush().catch(() => { })); }
+      catch (e) { if (kept) toast('Saved on this device. It will be sent when you are online.'); else $('sfbMsg').textContent = 'Not sent. Please check the internet and press Send again.'; }
+      finally { sending.delete(item.cid); go.disabled = false; }
     };
     count(); flush().catch(() => { });
     setInterval(() => flush().catch(() => { }), 3 * 60 * 1000);

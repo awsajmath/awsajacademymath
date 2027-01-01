@@ -35,7 +35,7 @@ Read this first. It replaces the "what is next" parts of `README.md`, `LATEST-4D
 
 ## Still open
 
-- **Final Audit 4.0:** steps 3 and 4 of its suggested order, and three choices for the owner. See `audits/audit-4-final/report.md`; the whole list is `audits/audit-4-final/all-faults.csv`.
+- **Final Audit 4.0:** step 4 of its suggested order (step 3 is done but for HF-07, HF-16, HF-20, HF-22, HF-25, HF-29 and part of HF-26), and three choices for the owner. See `audits/audit-4-final/report.md`; the whole list is `audits/audit-4-final/all-faults.csv`.
 - **School Drive copy:** sheets and keys changed by pull requests 662 and 663 may still be the older ones there. The PDFs are not kept in git, because they are about 3.5 GB and can be made again (`drive-export/REPORT.md`).
 - **PLAN.md:** M2 (class charts, only if wanted) and the standing rule S18.
 - **Pull requests 25 and 145** stay open on purpose. **590** holds audit notes and is not for merging.
