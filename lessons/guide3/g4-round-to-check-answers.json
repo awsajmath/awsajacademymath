@@ -129,7 +129,7 @@
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
+   "say": "Round each number first. Then add.",
    "ask": "What is your estimate for problem 1?",
    "look_for": {
     "right": "6,000",
