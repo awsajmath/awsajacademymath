@@ -56,6 +56,7 @@ async function handleFeedback(request, env) {
     const st = url.searchParams.get('status') || 'open';
     if (st !== 'all') add('status', st);
     ['type', 'lesson', 'tool', 'grade'].forEach(k => add(k, url.searchParams.get(k)));
+    const before = int(url.searchParams.get('before')); if (before) { args.push(before); where.push(`id < ?${args.length}`); }   // older notes, 2,000 at a time (1 Jan 2027)
     const limit = Math.min(2000, Math.max(1, parseInt(url.searchParams.get('limit'), 10) || 500));
     const q = db.prepare(`SELECT * FROM feedback ${where.length ? 'WHERE ' + where.join(' AND ') : ''} ORDER BY id DESC LIMIT ${limit}`);
     const r = await (args.length ? q.bind(...args) : q).all();

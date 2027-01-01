@@ -43,7 +43,7 @@ async function open(b, mock, vp) {
       if (q.method() === 'POST' && u.pathname === '/api/feedback') { { const b = JSON.parse(q.postData()); rec.raw = (rec.raw || []).concat([b]); ['toolCfg', 'toolState'].forEach(k => { if (typeof b[k] === 'string') b[k] = JSON.parse(b[k]); }); rec.posts.push(b); } return r.fulfill({ status: 200, headers: cors, contentType: 'application/json', body: '{"ok":true}' }); }
       if (q.method() === 'POST') { rec.posts.push({ status: JSON.parse(q.postData()) }); return r.fulfill({ status: 200, headers: cors, contentType: 'application/json', body: '{"ok":true}' }); }
       rec.gets.push(u.pathname + u.search);
-      return r.fulfill({ status: 200, headers: cors, contentType: 'application/json', body: JSON.stringify({ items: mock.items || [] }) });
+      return r.fulfill({ status: 200, headers: cors, contentType: 'application/json', body: JSON.stringify({ items: (mock.items || []).filter(x => !mock.paging || !u.searchParams.get('before') || x.id < +u.searchParams.get('before')).slice(0, 2000) }) });
     }
     if (u.host !== 'site.test') return r.fulfill({ status: 204, body: '' });          // nothing else leaves the test
     let f = path.join(ROOT, decodeURIComponent(u.pathname)); if (f.endsWith('/')) f += 'index.html';
@@ -299,6 +299,30 @@ function common(it, L, tag, msg) {
     await p.click('#items button[data-st="done"] >> nth=0'); await p.waitForTimeout(300);
     ok(rec.posts.some(x => x.status && x.status.row === 3 && x.status.id === 3 && x.status.status === 'done'), 'viewer: Mark done posts the status (id + row: the live tracker reads id)');
     ok(!rec.errs.length, `viewer: errors ${rec.errs.join(' | ')}`);
+    await p.close();
+  }
+  // 9b. Trends and full log: every status, all pages of 2,000, filters, and the message when older notes cannot be loaded
+  for (const paging of [true, false]) {
+    const day = n => new Date(Date.now() - n * 864e5).toISOString(), TAGS = ['Too hard', 'Love it', 'Wrong numbers'];
+    const items = Array.from({ length: 2300 }, (_, i) => ({ id: 2300 - i, created_at: day(i / 20), type: 'problem', lesson: i % 2 ? 'G4_Multiples' : 'G2_The_3_times_table', grade: i % 2 ? 'G4' : 'G2', title: i % 2 ? 'Multiples' : 'The 3 times-table',
+      tags: JSON.stringify([TAGS[i % 3]]), text: 'n' + i, note: 'n' + i, name: 'Ms A', status: i % 4 ? 'done' : 'open' }));
+    const { p, rec } = await open(b, { fb: 'ok', items, paging });
+    await p.addInitScript(() => localStorage.setItem('awsaj_trk', JSON.stringify({ token: 'tok', teacher: { id: 1, name: 'Tim' } })));
+    await p.goto(`${SITE}/lessons/feedback.html`); await p.waitForTimeout(800);
+    await p.click('#vTrends'); await p.waitForTimeout(1200);
+    const v = await p.evaluate(() => ({ n: +document.querySelector('.tile b').textContent, log: document.querySelectorAll('.log tbody tr').length, cut: /could load only/.test(document.querySelector('.kept').textContent),
+      inbox: document.getElementById('inbox').hidden, cols: document.querySelectorAll('.col').length, sum: [...document.querySelectorAll('.col')].reduce((s, c) => s + c.dataset.tip.split('\n').slice(1).reduce((a, x) => a + +x.split(': ')[1], 0), 0) }));
+    const want = paging ? 2300 : 2000;
+    ok(rec.gets.some(g => /status=all/.test(g)) && v.n === want && v.log === want && v.sum === want && v.cut === !paging && v.inbox, `trends (${paging ? 'older notes load' : 'tracker without before'}): ${JSON.stringify(v)}`);
+    if (paging) {
+      await p.click('.hb[data-sel="fGrade"][data-k="G2"]');
+      ok(await p.evaluate(() => document.getElementById('fGrade').value === 'G2' && +document.querySelector('.tile b').textContent === 1150), 'trends: press a grade to filter');
+      await p.click('[data-by="month"]');
+      ok(await p.evaluate(() => /Notes each month/.test(document.getElementById('trends').textContent)), 'trends: by month');
+      await p.click('#vInbox'); await p.waitForTimeout(500);
+      ok(await p.evaluate(() => !document.getElementById('inbox').hidden && document.getElementById('trends').hidden && document.getElementById('fStatus').value === 'open'), 'trends: back to the Inbox, open notes');
+    }
+    ok(!rec.errs.length, `trends: errors ${rec.errs.join(' | ')}`);
     await p.close();
   }
   // 10. the viewer when the route is missing: the friendly message and this browser's waiting notes
