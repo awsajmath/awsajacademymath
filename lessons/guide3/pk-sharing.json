@@ -6,7 +6,7 @@
   {"n": 4, "say": "Look at our path: today we share equally.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to share so it is fair.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Is it fair?", "look_for": {"right": "5: yes (2 and 2) · 6: 8", "mistake": "Circles no: does not count each plate."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "How many shells are there?", "look_for": {"right": "5: yes (2 and 2) · 6: 8", "mistake": "Counts a shell twice and says 9."}},
-  {"n": 7, "say": "Share 1 at a time until none are left.", "ask": "What does left over mean?", "look_for": {"right": "The ones still there at the end.", "mistake": "Gives the left over to one teddy, so it is not fair."}},
+  {"n": 7, "say": "Share 1 at a time. Each one gets the same.", "ask": "What does left over mean?", "look_for": {"right": "The ones still there at the end.", "mistake": "Gives the left over to one teddy, so it is not fair."}},
   {"n": 8, "say": "I share 6 shells, one at a time.", "ask": "How many shells does each teddy get?", "look_for": {"right": "3 each: 3 in each, 6 in all.", "mistake": "Gives 2 to one teddy at a time and loses track."}},
   {"n": 9, "say": "Share 7 strawberries between 2 teddies.", "ask": "Is any left over?", "look_for": {"right": "3 each, 1 left over.", "mistake": "Says 4 and 3: gives the last one away."}},
   {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many dates does each teddy get?", "look_for": {"right": "Omar: 2 each: 2 in each, 6 in all.", "mistake": "Noor: shares between only 2 teddies."}},

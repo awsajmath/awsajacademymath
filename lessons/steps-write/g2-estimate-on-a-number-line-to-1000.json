@@ -255,43 +255,367 @@
   "answer": "Halfway is 100 + 50 = 150."
  },
  "youdo-4": {
-  "asks": {"n": 4, "2": "Is 501 more or less than 500?"},
+  "asks": {
+    "n": 4,
+    "2": "Is 501 more or less than 500?"
+  },
   "goal": "We decide: is each number left or right of halfway?",
   "steps": [
-   "Halfway is 500.",
-   "99 is less than 500.",
-   "501 is more than 500.",
-   "So 99 is to the left. 501 is to the right."
+    "Halfway is 500.",
+    "99 is less than 500.",
+    "501 is more than 500.",
+    "So 99 is to the left. 501 is to the right."
   ],
   "why": "Less is left of halfway. More is right of halfway.",
   "say": [
-   "Halfway is 500.",
-   "Less is left.",
-   "More is right."
+    "Halfway is 500.",
+    "Less is left.",
+    "More is right."
   ],
   "answer": "99 is to the left. 501 is to the right.",
   "pic": {
-   "fp": "c4vq4a",
-   "make": [
-    ["Put tape on the floor. Put 0 at one end and 1,000 at the other end.", {"k": "line", "lo": 0, "hi": 1000, "step": 1000, "lab": [0, 1000]}],
-    ["Make a mark for every 100. Fold the tape in half to find 500.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "half": 500}],
-    ["The first mark is 100. 99 is 1 less. Stand just before the first mark.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "half": 500, "pts": [[99, "99", "g"]]}],
-    ["Now find 501. It is 1 more than 500. Do you pass 500?", [{"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "half": 500, "pts": [[99, "99", "g"]]}, {"k": "cards", "items": [["501", "put this card"]]}]]
-   ],
-   "see": [
-    ["Look at the line. It goes from 0 to 1,000. 500 is halfway.", {"k": "own", "marks": [["ring", 170, 41, 60, 36]], "crop": [0, -24, 400, 114]}],
-    ["Put 99 on the line. It has no hundreds. It is less than 500.", {"k": "own", "marks": [["dot", 78.6, 22, "g"], ["t", 78.6, -2, "99", "g", 22]], "crop": [0, -24, 400, 114]}],
-    ["Compare 501 with 500. Both have 5 hundreds. 501 has 1 more one.", [{"k": "own", "marks": [["ring", 170, 41, 60, 36]], "crop": [0, -24, 400, 114], "h": 130}, {"k": "pv", "cols": "H T O", "rows": ["500", "501"], "hl": ["O"]}]],
-    ["So find the side for each number. Circle left or right for 99 and for 501.", [{"k": "own", "marks": [["dot", 78.6, 22, "g"], ["t", 78.6, -2, "99", "g", 22]], "crop": [0, -24, 400, 114]}, {"k": "cards", "items": [["99", "left or right?"], ["501", "left or right?"]]}]]
-   ],
-   "write": [
-    {"k": "own", "marks": [["ring", 170, 41, 60, 36]], "crop": [0, -24, 400, 114]},
-    {"k": "own", "marks": [["dot", 78.6, 22, "g"], ["t", 78.6, -2, "99", "g", 22]], "crop": [0, -24, 400, 114]},
-    [{"k": "own", "marks": [["ring", 170, 41, 60, 36]], "crop": [0, -24, 400, 114], "h": 130}, {"k": "pv", "cols": "H T O", "rows": ["500", "501"], "hl": ["O"]}],
-    [{"k": "own", "marks": [["dot", 78.6, 22, "g"], ["t", 78.6, -2, "99", "g", 22], ["dot", 200.3, 22, "b"], ["t", 200.3, -2, "501", "b", 22]], "crop": [0, -24, 400, 114]}, {"k": "cards", "items": ["99: left", "501: right"]}]
-   ]
+    "fp": "c4vq4a",
+    "make": [
+      [
+        "Put tape on the floor. Put 0 at one end and 1,000 at the other end.",
+        {
+          "k": "line",
+          "lo": 0,
+          "hi": 1000,
+          "step": 1000,
+          "lab": [
+            0,
+            1000
+          ]
+        }
+      ],
+      [
+        "Make a mark for every 100. Fold the tape in half to find 500.",
+        {
+          "k": "line",
+          "lo": 0,
+          "hi": 1000,
+          "step": 100,
+          "lab": [
+            0,
+            500,
+            1000
+          ],
+          "half": 500
+        }
+      ],
+      [
+        "The first mark is 100. 99 is 1 less. Stand just before the first mark.",
+        {
+          "k": "line",
+          "lo": 0,
+          "hi": 1000,
+          "step": 100,
+          "lab": [
+            0,
+            500,
+            1000
+          ],
+          "half": 500,
+          "pts": [
+            [
+              99,
+              "99",
+              "g"
+            ]
+          ]
+        }
+      ],
+      [
+        "Now find 501. It is 1 more than 500. Do you pass 500?",
+        [
+          {
+            "k": "line",
+            "lo": 0,
+            "hi": 1000,
+            "step": 100,
+            "lab": [
+              0,
+              500,
+              1000
+            ],
+            "half": 500,
+            "pts": [
+              [
+                99,
+                "99",
+                "g"
+              ]
+            ]
+          },
+          {
+            "k": "cards",
+            "items": [
+              [
+                "501",
+                "put this card"
+              ]
+            ]
+          }
+        ]
+      ]
+    ],
+    "see": [
+      [
+        "Look at the line. It goes from 0 to 1,000. 500 is halfway.",
+        {
+          "k": "own",
+          "marks": [
+            [
+              "ring",
+              170,
+              41,
+              60,
+              36
+            ]
+          ],
+          "crop": [
+            0,
+            -24,
+            400,
+            114
+          ]
+        }
+      ],
+      [
+        "Put 99 on the line. It has no hundreds. It is less than 500.",
+        {
+          "k": "own",
+          "marks": [
+            [
+              "dot",
+              78.6,
+              22,
+              "g"
+            ],
+            [
+              "t",
+              78.6,
+              -2,
+              "99",
+              "g",
+              22
+            ]
+          ],
+          "crop": [
+            0,
+            -24,
+            400,
+            114
+          ]
+        }
+      ],
+      [
+        "Compare 501 with 500. Both have 5 hundreds. 501 has 1 more one.",
+        [
+          {
+            "k": "own",
+            "marks": [
+              [
+                "ring",
+                170,
+                41,
+                60,
+                36
+              ]
+            ],
+            "crop": [
+              0,
+              -24,
+              400,
+              114
+            ],
+            "h": 130
+          },
+          {
+            "k": "pv",
+            "cols": "H T O",
+            "rows": [
+              "500",
+              "501"
+            ],
+            "hl": [
+              "O"
+            ]
+          }
+        ]
+      ],
+      [
+        "So find the side for each number. Circle left or right for 99 and for 501.",
+        [
+          {
+            "k": "own",
+            "marks": [
+              [
+                "dot",
+                78.6,
+                22,
+                "g"
+              ],
+              [
+                "t",
+                78.6,
+                -2,
+                "99",
+                "g",
+                22
+              ]
+            ],
+            "crop": [
+              0,
+              -24,
+              400,
+              114
+            ]
+          },
+          {
+            "k": "cards",
+            "items": [
+              [
+                "99",
+                "left or right?"
+              ],
+              [
+                "501",
+                "left or right?"
+              ]
+            ]
+          }
+        ]
+      ]
+    ],
+    "write": [
+      {
+        "k": "own",
+        "marks": [
+          [
+            "ring",
+            170,
+            41,
+            60,
+            36
+          ]
+        ],
+        "crop": [
+          0,
+          -24,
+          400,
+          114
+        ]
+      },
+      {
+        "k": "own",
+        "marks": [
+          [
+            "dot",
+            78.6,
+            22,
+            "g"
+          ],
+          [
+            "t",
+            78.6,
+            -2,
+            "99",
+            "g",
+            22
+          ]
+        ],
+        "crop": [
+          0,
+          -24,
+          400,
+          114
+        ]
+      },
+      [
+        {
+          "k": "own",
+          "marks": [
+            [
+              "ring",
+              170,
+              41,
+              60,
+              36
+            ]
+          ],
+          "crop": [
+            0,
+            -24,
+            400,
+            114
+          ],
+          "h": 130
+        },
+        {
+          "k": "pv",
+          "cols": "H T O",
+          "rows": [
+            "500",
+            "501"
+          ],
+          "hl": [
+            "O"
+          ]
+        }
+      ],
+      [
+        {
+          "k": "own",
+          "marks": [
+            [
+              "dot",
+              78.6,
+              22,
+              "g"
+            ],
+            [
+              "t",
+              78.6,
+              -2,
+              "99",
+              "g",
+              22
+            ],
+            [
+              "dot",
+              209,
+              22,
+              "b"
+            ],
+            [
+              "t",
+              214,
+              -2,
+              "501",
+              "b",
+              22
+            ]
+          ],
+          "crop": [
+            0,
+            -24,
+            400,
+            114
+          ]
+        },
+        {
+          "k": "cards",
+          "items": [
+            "99: left",
+            "501: right"
+          ]
+        }
+      ]
+    ]
   }
- },
+},
  "youdo-5": {
   "goal": "We find: about what numbers the arrows point to.",
   "steps": [

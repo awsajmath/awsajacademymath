@@ -120,56 +120,320 @@
   "answer": "B."
  },
  "exit-1": {
-  "asks": {"n": 4, "1": "Horizontal means straight across. What does vertical mean?"},
+  "asks": {
+    "n": 4,
+    "1": "Horizontal means straight across. What does vertical mean?"
+  },
   "goal": "We find: how to draw 1 horizontal line and 1 vertical line.",
   "steps": [
-   "Horizontal means straight across.",
-   "Vertical means straight up and down.",
-   "Put the ruler on a grid line each time.",
-   "So draw 1 line straight across and 1 line straight up and down."
+    "Horizontal means straight across.",
+    "Vertical means straight up and down.",
+    "Put the ruler on a grid line each time.",
+    "So draw 1 line straight across and 1 line straight up and down."
   ],
   "why": "Grid lines keep each line straight.",
   "say": [
-   "Horizontal: straight across.",
-   "Vertical: up and down."
+    "Horizontal: straight across.",
+    "Vertical: up and down."
   ],
   "answer": "One line goes straight across. One line goes straight up and down.",
-  "keep": [0, 1, 2, {"k": "gk", "p": [["grid", 6, 5, {"p": [[[[1, 4], [4, 4]], "r"], [[[5, 1], [5, 3]], "b"]], "d": [[1, 4, "r"], [4, 4, "r"], [5, 1, "b"], [5, 3, "b"]]}], ["row", ["t", "across", "r", 26], ["t", "up and down", "b", 26], {"gap": 40}]]}]
- },
+  "keep": [
+    {
+      "k": "own",
+      "marks": [
+        [
+          "arrow",
+          62,
+          122,
+          302,
+          122,
+          "r"
+        ]
+      ]
+    },
+    {
+      "k": "own",
+      "marks": [
+        [
+          "arrow",
+          62,
+          122,
+          302,
+          122,
+          "r"
+        ],
+        [
+          "arrow",
+          482,
+          62,
+          482,
+          242,
+          "r"
+        ]
+      ]
+    },
+    {
+      "k": "own",
+      "marks": [
+        [
+          "dot",
+          62,
+          122,
+          "r"
+        ],
+        [
+          "dot",
+          482,
+          62,
+          "r"
+        ]
+      ]
+    },
+    {
+      "k": "own",
+      "marks": [
+        [
+          "line",
+          62,
+          122,
+          302,
+          122,
+          "r"
+        ],
+        [
+          "line",
+          482,
+          62,
+          482,
+          242,
+          "r"
+        ]
+      ]
+    }
+  ],
+  "pic": {
+    "first": true,
+    "see": []
+  }
+},
  "wedo-2": {
-  "asks": {"n": 4, "1": "Which way does a horizontal line go?"},
+  "asks": {
+    "n": 4,
+    "1": "Which way does a horizontal line go?"
+  },
   "goal": "We find: how to draw a horizontal line 4 squares long.",
   "steps": [
-   "Start on a corner.",
-   "Go straight across along a grid line.",
-   "Count the squares: 1, 2, 3, 4. Stop.",
-   "So the line goes straight across and is 4 squares long."
+    "Start on a corner.",
+    "Go straight across along a grid line.",
+    "Count the squares: 1, 2, 3, 4. Stop.",
+    "So the line goes straight across and is 4 squares long."
   ],
   "why": "Horizontal means straight across.",
   "say": [
-   "Horizontal: straight across.",
-   "Count 4 squares. Stop."
+    "Horizontal: straight across.",
+    "Count 4 squares. Stop."
   ],
   "answer": "The line goes straight across and is 4 squares long.",
-  "keep": [1, {"k": "gk", "p": [["grid", 7, 4, {"d": [[1, 2, "r"]], "a": [[1, 2, 3, 2]]}]]}, 2, {"k": "gk", "p": [["grid", 7, 4, {"p": [[[[1, 2], [5, 2]], "b"]], "d": [[1, 2, "b"], [5, 2, "b"]]}], ["t", "straight across, 4 squares", "b", 26]]}]
- },
+  "keep": [
+    {
+      "k": "own",
+      "marks": [
+        [
+          "dot",
+          110,
+          110,
+          "r"
+        ]
+      ]
+    },
+    {
+      "k": "own",
+      "marks": [
+        [
+          "dot",
+          110,
+          110,
+          "r"
+        ],
+        [
+          "arrow",
+          110,
+          110,
+          178,
+          110,
+          "r"
+        ]
+      ]
+    },
+    {
+      "k": "own",
+      "marks": [
+        [
+          "line",
+          110,
+          110,
+          246,
+          110,
+          "r"
+        ],
+        [
+          "t",
+          127,
+          100,
+          "1",
+          "r",
+          20
+        ],
+        [
+          "t",
+          161,
+          100,
+          "2",
+          "r",
+          20
+        ],
+        [
+          "t",
+          195,
+          100,
+          "3",
+          "r",
+          20
+        ],
+        [
+          "t",
+          229,
+          100,
+          "4",
+          "r",
+          20
+        ]
+      ]
+    },
+    {
+      "k": "own",
+      "marks": [
+        [
+          "line",
+          110,
+          110,
+          246,
+          110,
+          "r"
+        ]
+      ]
+    }
+  ],
+  "pic": {
+    "first": true,
+    "see": []
+  }
+},
  "youdo-2": {
-  "asks": {"n": 4, "1": "Which way does a vertical line go?"},
+  "asks": {
+    "n": 4,
+    "1": "Which way does a vertical line go?"
+  },
   "goal": "We find: how to draw a vertical line 3 squares long.",
   "steps": [
-   "Start on a corner.",
-   "Go straight down along a grid line.",
-   "Count the squares: 1, 2, 3. Stop.",
-   "So the line goes straight up and down and is 3 squares long."
+    "Start on a corner.",
+    "Go straight down along a grid line.",
+    "Count the squares: 1, 2, 3. Stop.",
+    "So the line goes straight up and down and is 3 squares long."
   ],
   "why": "Vertical means straight up and down.",
   "say": [
-   "Vertical: up and down.",
-   "Count 3 squares. Stop."
+    "Vertical: up and down.",
+    "Count 3 squares. Stop."
   ],
   "answer": "The line goes straight up and down and is 3 squares long.",
-  "keep": [1, {"k": "gk", "p": [["grid", 5, 5, {"d": [[2, 1, "r"]], "a": [[2, 1, 2, 3]]}]]}, 2, {"k": "gk", "p": [["grid", 5, 5, {"p": [[[[2, 1], [2, 4]], "b"]], "d": [[2, 1, "b"], [2, 4, "b"]]}], ["t", "up and down, 3 squares", "b", 26]]}]
- },
+  "keep": [
+    {
+      "k": "own",
+      "marks": [
+        [
+          "dot",
+          242,
+          62,
+          "r"
+        ]
+      ]
+    },
+    {
+      "k": "own",
+      "marks": [
+        [
+          "dot",
+          242,
+          62,
+          "r"
+        ],
+        [
+          "arrow",
+          242,
+          62,
+          242,
+          152,
+          "r"
+        ]
+      ]
+    },
+    {
+      "k": "own",
+      "marks": [
+        [
+          "line",
+          242,
+          62,
+          242,
+          242,
+          "r"
+        ],
+        [
+          "t",
+          264,
+          100,
+          "1",
+          "r",
+          20
+        ],
+        [
+          "t",
+          264,
+          160,
+          "2",
+          "r",
+          20
+        ],
+        [
+          "t",
+          264,
+          220,
+          "3",
+          "r",
+          20
+        ]
+      ]
+    },
+    {
+      "k": "own",
+      "marks": [
+        [
+          "line",
+          242,
+          62,
+          242,
+          242,
+          "r"
+        ]
+      ]
+    }
+  ],
+  "pic": {
+    "first": true,
+    "see": []
+  }
+},
  "pre-2": {
   "asks": {"n": 3, "2": "Does the line stay on the ruler all the way?"},
   "goal": "We decide: is this line straight?",
