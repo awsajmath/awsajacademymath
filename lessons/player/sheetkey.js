@@ -76,6 +76,23 @@ window.AwsajKeyMark = function (e, v) {
       if (r.bottom > b.bottom + 1 || c.scrollHeight > c.clientHeight + 2 || low(a.parentElement, a) > r.top + 4) a.classList.add('ov'); });
     document.querySelectorAll('.pbody').forEach(function (pb) {
       for (var i = 0; i < 2; i++) { if (over(pb)) pb.querySelectorAll('.awk:not(.ov)').forEach(function (a) { a.classList.add('ov'); }); pb.querySelectorAll('.awk.ov').forEach(clear); } });
+    document.querySelectorAll('.awk').forEach(function (a) { free(a.closest('[data-q]')); });
+  }
+  // the red line takes room, and the picture must not reach over the words, boxes or choices beside it: then it is drawn smaller
+  function touch(c) {
+    var P = [].map.call(c.querySelectorAll('.vis svg text,.vis svg rect,.vis svg circle,.vis svg path,.vis svg line,.vis svg polygon,.vis img'), function (e) { return e.getBoundingClientRect(); });
+    if (!P.length) return 0;
+    var T = [], w = document.createTreeWalker(c, NodeFilter.SHOW_TEXT), n, g = document.createRange(), m = 0;
+    while ((n = w.nextNode())) { if (!n.textContent.trim() || n.parentElement.closest('.vis,.awk,.gapfill,style,script')) continue; g.selectNodeContents(n); [].forEach.call(g.getClientRects(), function (r) { T.push([r, r.height * .2]); }); }
+    c.querySelectorAll('.box,.ch,.pick').forEach(function (e) { if (!e.closest('.vis') && e.offsetWidth) T.push([e.getBoundingClientRect(), 0]); });
+    T.forEach(function (t) { P.forEach(function (p) { m = Math.max(m, Math.min(Math.min(t[0].bottom, p.bottom) - Math.max(t[0].top, p.top) - t[1], Math.min(t[0].right, p.right) - Math.max(t[0].left, p.left))); }); });
+    return m;
+  }
+  function free(c) {
+    var was = touch(c), z, V; if (was <= 1) return;
+    V = [].filter.call(c.querySelectorAll('.vis svg, .vis img'), function (e) { return !e.parentNode.closest('svg'); });
+    for (z = .96; z > .5; z -= .04) { V.forEach(function (e) { e.style.zoom = z; }); if (touch(c) <= 0) return; }
+    if (touch(c) >= was - 1) V.forEach(function (e) { e.style.zoom = ''; });     // smaller does not help: as it was
   }
   // the lowest word, picture or answer box beside this answer
   function low(box, a) {

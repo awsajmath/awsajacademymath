@@ -434,7 +434,19 @@ document.querySelectorAll('.shs .ecell').forEach(function(c){var f=[].slice.call
   for(k=100;k>=20&&over();k-=20)f.forEach(function(e){e.style.marginTop=k+'px';});
   for(z=.95;z>.5&&over();z-=.05)c.querySelectorAll('.evis').forEach(function(e){e.style.zoom=z;});
   for(z=.95;z>.5&&over();z-=.05)f.forEach(function(e){e.style.zoom=z;});});
-document.querySelectorAll('.fold .fm').forEach(function(fm){var i=fm.querySelector('.fmi');if(!i)return;i.style.zoom=1;var q=i.querySelector('[data-q]');if(q&&(i.scrollWidth>q.offsetWidth+4||i.scrollHeight>q.offsetHeight+4)){i.style.width=q.offsetWidth+'px';i.style.height=q.offsetHeight+'px';i.style.overflow='hidden';}var W=fm.clientWidth-8,H=fm.clientHeight-8,w=i.scrollWidth,h=i.scrollHeight;if(q&&i.style.overflow==='hidden'){w=q.offsetWidth;h=q.offsetHeight;}if(!w||!h)return;var k=Math.min(W/w,H/h,2.8);i.style.zoom=Math.max(.3,k);fm.dataset.zoom=k.toFixed(2);});
+document.querySelectorAll('.fold .fm').forEach(function(fm){var i=fm.querySelector('.fmi');if(!i)return;i.style.zoom=1;var q=i.querySelector('[data-q]');if(q&&(i.scrollWidth>q.offsetWidth+4||i.scrollHeight>q.offsetHeight+4)){i.style.width=q.offsetWidth+'px';i.style.height=q.offsetHeight+'px';i.style.overflow='hidden';}var W=fm.clientWidth-8,H=fm.clientHeight-8,w=i.scrollWidth,h=i.scrollHeight;if(q&&i.style.overflow==='hidden'){w=q.offsetWidth;h=q.offsetHeight;}if(!w||!h)return;var k=Math.min(W/w,H/h,2.8);i.style.zoom=Math.max(.3,k);fm.dataset.zoom=k.toFixed(2);
+  // words in the picture under 8 points: the picture goes over the writing, or the picture of a slide grows, and it stays only when the words grow
+  var svgs=[].slice.call(i.querySelectorAll('.vis svg, section svg')).filter(function(v){return v.viewBox&&v.viewBox.baseVal&&v.viewBox.baseVal.width&&v.querySelector('text');});
+  function low(){var m=99;svgs.forEach(function(v){var s=v.getBoundingClientRect().width/v.viewBox.baseVal.width;[].forEach.call(v.querySelectorAll('text'),function(t){if(t.textContent.trim())m=Math.min(m,parseFloat(getComputedStyle(t).fontSize)*s);});});return m;}
+  function fit(){i.style.zoom=1;var z=Math.min(W/i.scrollWidth,H/i.scrollHeight,2.8);i.style.zoom=Math.max(.3,z);return z;}
+  if(!svgs.length||low()>=10.6||i.style.overflow==='hidden')return;
+  var was=low(),pw=i.querySelector('.pw.pwl'),sec=i.querySelector('section'),old,z;
+  if(pw&&svgs.length===1&&svgs[0].closest('.pwl')){old=[pw.getAttribute('style'),svgs[0].getAttribute('style'),svgs[0].parentNode.getAttribute('style')];var b=svgs[0].viewBox.baseVal,cw;
+    pw.style.cssText+=';display:block!important';svgs[0].parentNode.style.cssText+=';width:100%!important;max-width:none!important';cw=pw.clientWidth-8;
+    svgs[0].style.setProperty('width',cw+'px','important');svgs[0].style.setProperty('height',cw*b.height/b.width+'px','important');z=fit();
+    if(low()>was*1.1)fm.dataset.zoom=z.toFixed(2);else{[pw,svgs[0],svgs[0].parentNode].forEach(function(e,j){if(old[j]==null)e.removeAttribute('style');else e.setAttribute('style',old[j]);});fit();}}
+  else if(sec){for(z=2;z>1.05;z-=.1){svgs.forEach(function(v){v.style.zoom=z;});var S=sec.getBoundingClientRect(),bad=sec.scrollHeight>sec.clientHeight+1||sec.scrollWidth>sec.clientWidth+1||[].some.call(sec.querySelectorAll('*'),function(e){var r=e.getBoundingClientRect();return r.width&&(r.left<S.left-1||r.right>S.right+1||r.top<S.top-1||r.bottom>S.bottom+1);});if(!bad)break;}
+    if(z<=1.05)svgs.forEach(function(v){v.style.zoom='';});}});
 document.querySelectorAll('.shsh .pbody:not(.fmbody)').forEach(function(p){var b=[].slice.call(p.querySelectorAll('.blk')),z,H=b.map(function(x){return Math.min(parseFloat(x.dataset.fh||(x.dataset.fh=x.style.height))||0,p.clientHeight)});
   function low(c){return Math.max.apply(0,[].map.call(c.children,function(x){return x.getBoundingClientRect().bottom}))}
   function over(){return p.scrollHeight>p.clientHeight+2||[].some.call(p.querySelectorAll('.row'),function(r){var e=r.getBoundingClientRect().bottom+3;return [].some.call(r.children,function(c){var B=c.getBoundingClientRect().bottom;return B>e||(!c.matches('.calcA')&&low(c)>B-6)})})}
@@ -479,6 +491,7 @@ document.querySelectorAll('.fold .its').forEach(function(b){var k=1,over=functio
     });
     return out;
   }
+  const mix = h => h.replace(/(\d) (?=\d+\/\d)/g, '$1\u00a0');   // a mixed number stays on one line
   function adultItem(it, model, part) {
     const G = guideLines(it.M, it.key), printed = model.text || '', ok = same(it.answer, model.key) || matches(G, printed, model.prompt);
     // the answer: the slide's, or the sheet's own key when the slide has none or has another problem; the whole of it when it is short enough
@@ -488,15 +501,15 @@ document.querySelectorAll('.fold .its').forEach(function(b){var k=1,over=functio
     const safe = s => ok ? true : !nums(s).size;
     const prob = it.key === 'learn' ? 'Key words: ' + ((it.M.L.keyWords || []).map(k => k.w).join(', ') || 'the lesson\'s words') : (strip(model.prompt || '').slice(0, 140) || it.label);
     const pos = it.pos;
-    let h = `<div class="it" data-key="${esc(it.key)}"><span class="bn">${it.order}</span><div class="ip">${esc(prob)}<small>${esc(it.label)}${pos ? ' · ' + pos : ''}</small></div>${last ? `<div class="ia${last.length > 36 ? ' ial' : ''}">${esc(last)}</div>` : '<div></div>'}`;
+    let h = `<div class="it" data-key="${esc(it.key)}"><span class="bn">${it.order}</span><div class="ip">${mix(esc(prob))}<small>${esc(it.label)}${pos ? ' · ' + pos : ''}</small></div>${last ? `<div class="ia${last.length > 36 ? ' ial' : ''}">${mix(esc(last))}</div>` : '<div></div>'}`;
     if (it.key === 'learn') {
       if (G.point) h += `<div class="ln"><span class="tg">Teach</span><span>${esc(G.point)}</span></div>`;
       const kw = (it.M.L.keyWords || []).slice(0, 4).map(k => `<b>${esc(k.w)}</b>: ${esc(k.m)}`).join(' · ');
       if (kw) h += `<div class="ln"><span class="tg t3">Words</span><span>${kw}</span></div>`;
-    } else if (G.steps.length && safe(G.steps.join(' '))) h += `<div class="ln"><span class="tg">Show</span><ol class="sh">${G.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol></div>`;
-    if (G.ask && safe(G.ask)) h += `<div class="ln ln-ask"><span class="tg t2">Ask</span><span>"${esc(G.ask)}"</span></div>`;
+    } else if (G.steps.length && safe(G.steps.join(' '))) h += `<div class="ln"><span class="tg">Show</span><ol class="sh">${G.steps.map(s => `<li>${mix(esc(s))}</li>`).join('')}</ol></div>`;
+    if (G.ask && safe(G.ask)) h += `<div class="ln ln-ask"><span class="tg t2">Ask</span><span>"${mix(esc(G.ask))}"</span></div>`;
     const echoLine = [it.say, it.then].filter(Boolean).join(' / ');
-    if (echoLine && safe(echoLine.replace(/[[\]*]/g, ''))) h += `<div class="ln"><span class="tg t3">Class echo</span><span>${echoHtml(echoLine)}</span></div>`;
+    if (echoLine && safe(echoLine.replace(/[[\]*]/g, ''))) h += `<div class="ln"><span class="tg t3">Class echo</span><span>${mix(echoHtml(echoLine))}</span></div>`;
     const wn = nums(G.watch);
     if (G.watch && ok && [...wn].every(n => pn.has(n) || n < 10)) h += `<div class="ln ln-watch"><span class="tg t4">Watch for</span><span>${esc(G.watch)}</span></div>`;
     if (it.ks) h += `<div class="ks" data-slot="key-skill">${esc(it.ks)}</div>`;
