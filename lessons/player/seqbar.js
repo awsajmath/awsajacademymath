@@ -111,7 +111,7 @@
     const gr = x.g ? gname(x.g) : '';
     if (x.k === 'l') {
       const l = lessonOf(x), nn = nOfN(j), un = unitName(x);
-      const head = nn ? 'Lesson ' + nn.n + ' of ' + nn.N : SEQ.kind === 'grade' && x.y ? x.y + ' lesson' : 'Lesson';
+      const head = nn ? 'Lesson ' + nn.n + ' of ' + nn.N : SEQ.kind === 'grade' && x.y ? x.y.replace(/ lesson$/, '') + ' lesson' : 'Lesson';
       const where = SEQ.kind === 'grade' ? [un && !x.o ? 'Unit: ' + un : (x.y && un ? x.y + ' of Unit: ' + un : ''), l[2]] : [rungName(x.p), un ? 'Unit: ' + un : '', l[2]];
       const pc = placeOf(j), wkw = pc ? (pc.wk ? wkName(pc.wk) + ' · lesson ' + pc.i + ' of ' + pc.n : '') : window.AwsajWhen ? '' : wkName(x.w);   // re-audit 20 Dec: the school calendar's week
       return `<b>${esc(head + (st === 'today' ? ' · this lesson' : stw))}</b><span class="t">${esc(l[1])}</span><small>${esc(where.filter(Boolean).join(' · '))}</small>` +
