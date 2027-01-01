@@ -301,8 +301,8 @@
  "ido-2": {
   "goal": "We find: how many cups can be filled.",
   "steps": [
-   "Make the units the same: 2 liters = 2,000 ml.",
-   "1 cup is 250 ml.",
+   "Make the units the same: 2 liters = 2,000 mL.",
+   "1 cup is 250 mL.",
    "4 cups fill 1 liter: 4 × 250 = 1,000.",
    "So 2,000 ÷ 250 = 8. 8 cups can be filled."
   ],
@@ -315,17 +315,17 @@
   "pic": {
    "fp": "1t0klq0",
    "make": [
-    ["Fill a pitcher to 2 liters. 2 liters = 2,000 ml.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 2000, "unit": "ml"}]}],
-    ["Pour 1 cup of 250 ml. The water goes down 1 mark, to 1,750 ml.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 1750, "unit": "ml"}]}],
-    ["Pour 3 more cups. 4 cups take 1,000 ml. Half of the water is left.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 1000, "unit": "ml"}]}],
-    ["Keep pouring until the pitcher is empty. Count all the cups.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 0, "unit": "ml"}]}]
+    ["Fill a pitcher to 2 liters. 2 liters = 2,000 mL.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 2000, "unit": "mL"}]}],
+    ["Pour 1 cup of 250 mL. The water goes down 1 mark, to 1,750 mL.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 1750, "unit": "mL"}]}],
+    ["Pour 3 more cups. 4 cups take 1,000 mL. Half of the water is left.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 1000, "unit": "mL"}]}],
+    ["Keep pouring until the pitcher is empty. Count all the cups.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 0, "unit": "mL"}]}]
    ],
    "see": [
-    ["Read the story two times. Circle 2 liters and 250 ml.", {"k": "story", "nums": ["2 liters", "250 ml"], "q": "How many cups can be filled?"}],
-    ["The units are different. Change liters to milliliters: 2 liters = 2,000 ml.", {"k": "bar", "rows": [{"top": "2,000 ml", "n": [2, 1000, "1 liter", "o"]}]}],
-    ["1 cup is 250 ml. 4 cups make 1 liter: 4 × 250 = 1,000.", {"k": "bar", "rows": [{"top": "2,000 ml", "parts": [[250, "250", "o"], [250, "250", "o"], [250, "250", "o"], [250, "250", "o"], [1000, "1 liter", "w"]], "under": [[0, 3, "1 liter"]]}]}],
-    ["Cut the other liter the same way.", {"k": "bar", "rows": [{"top": "2,000 ml", "n": [8, 250, "250", "o"], "under": [[0, 3, "1 liter"], [4, 7, "1 liter"]]}]}],
-    ["So count the cups. Write 2,000 ÷ 250.", [{"k": "bar", "rows": [{"top": "2,000 ml", "n": [8, 250, "250", "o"]}]}, {"k": "eq", "rows": ["2,000 ÷ 250 = ?"]}]]
+    ["Read the story two times. Circle 2 liters and 250 mL.", {"k": "story", "nums": ["2 liters", "250 mL"], "q": "How many cups can be filled?"}],
+    ["The units are different. Change liters to milliliters: 2 liters = 2,000 mL.", {"k": "bar", "rows": [{"top": "2,000 mL", "n": [2, 1000, "1 liter", "o"]}]}],
+    ["1 cup is 250 mL. 4 cups make 1 liter: 4 × 250 = 1,000.", {"k": "bar", "rows": [{"top": "2,000 mL", "parts": [[250, "250", "o"], [250, "250", "o"], [250, "250", "o"], [250, "250", "o"], [1000, "1 liter", "w"]], "under": [[0, 3, "1 liter"]]}]}],
+    ["Cut the other liter the same way.", {"k": "bar", "rows": [{"top": "2,000 mL", "n": [8, 250, "250", "o"], "under": [[0, 3, "1 liter"], [4, 7, "1 liter"]]}]}],
+    ["So count the cups. Write 2,000 ÷ 250.", [{"k": "bar", "rows": [{"top": "2,000 mL", "n": [8, 250, "250", "o"]}]}, {"k": "eq", "rows": ["2,000 ÷ 250 = ?"]}]]
    ]
   }
  },
