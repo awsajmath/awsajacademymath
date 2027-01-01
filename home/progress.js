@@ -58,9 +58,10 @@
         var st = r.st, cl = typeof customLesson === "function" ? customLesson(st.g || grade, st.n, u.kind ? (st.b == null ? undefined : st.b) : b, st.s, st.wk) : null;
         var bits = []; if (r.id) bits.push("Unit: " + ((UN[r.id] || {}).name || r.id)); (st.c || []).forEach(function (x) { bits.push(x); });
         var L = { st: st, kind: "grade", wk: r.wk, grade: grade, title: st.n, sub: bits, path: cl ? cl.path : "", sheet: cl ? cl.sheet : "", extra: cl ? cl.extra : "", unit: r.id || "", block: b };
-        return { t: "l", key: cl ? slugOf(cl.path) : "", title: st.n, path: cl ? cl.path : "", crit: !!st.p, wk: r.wk, si: st.si, unit: r.other ? "" : r.id, L: L };
+        // a review lesson with its own day (step key on) is marked on its own: the first time it was taught does not tick it
+        return { t: "l", key: cl ? slugOf(cl.path) + (st.rv && st.on != null ? "." + r.wk : "") : "", title: st.n, path: cl ? cl.path : "", crit: !!st.p, wk: r.wk, si: st.si, unit: r.other ? "" : r.id, L: L };
       });
-      var lastOfWk = {}; ls.forEach(function (x, i) { lastOfWk[x.wk] = i; });
+      var lastOfWk = {}; ls.forEach(function (x, i) { if (!(x.L.st.rv && x.L.st.on != null)) lastOfWk[x.wk] = i; });   // a week that only repeats lessons has no quiz
       var withQuiz = function (idx) { var a = []; idx.forEach(function (i) { a.push(ls[i]); if (lastOfWk[ls[i].wk] === i && u.kind !== "enrich") a.push({ t: "a", key: "wq:" + grade + ":" + ls[i].wk, label: "Quiz", full: "Weekly quiz, " + ls[i].wk, cls: "quiz" }); }); return a; };
       var rows = (B.main || []).map(function (id) {
         var idx = []; ls.forEach(function (x, i) { if (x.unit === id) idx.push(i); }); if (!idx.length) return null;

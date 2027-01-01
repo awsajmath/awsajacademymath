@@ -14,11 +14,14 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
     await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
     await ctx.addInitScript(([d, s]) => { window.AWSAJ_TODAY = d; Object.defineProperty(navigator, 'webdriver', { get: () => false }); sessionStorage.awsajSeen = '1'; localStorage.awsaj_tour = '1'; Object.keys(s).forEach(k => { localStorage[k] = JSON.stringify(s[k]); }); }, [day, store || {}]);
     const p = await ctx.newPage(); await p.goto(BASE + url, { waitUntil: 'domcontentloaded' }); return p; };
-  const home = async (grade, day, given) => { const p = await open('index.html', day, { awsaj_class: { grade }, awsaj_my_teaching_v1: { v: 1, groups: ['Standard', 'Priority', 'Essential'].map((x, i) =>
-      ({ id: 'g' + i, name: x, path: 'grade', grade, pace: x, since: '2027-01-04', given: given || {}, moved: {}, marks: {}, keep: {}, stop: {}, ok: {} })) } });
+  const home = async (grade, day, given, marks) => { const p = await open('index.html', day, { awsaj_class: { grade }, awsaj_my_teaching_v1: { v: 1, groups: ['Standard', 'Priority', 'Essential'].map((x, i) =>
+      ({ id: 'g' + i, name: x, path: 'grade', grade, pace: x, since: '2027-01-04', given: given || {}, moved: {}, marks: marks || {}, keep: {}, stop: {}, ok: {} })) } });
     await p.waitForSelector('#hm2Row [data-hm2-rc]'); await p.waitForTimeout(1500); const t = await p.$$eval('#hm2Row [data-hm2-rc]', L => L.map(e => e.innerText.replace(/\s+/g, ' '))); await p.context().close(); return t; };
   await Promise.all([
     home('PK', '2027-01-04').then(L => ok(L.length === 3 && L.every(t => /Strand assessment · Counting and Place Value Required · Mon 4 Jan \(today\)/.test(t)), 'PK4, 4 January: every pacing shows the strand assessment ' + L[0])),
+    ...[['05', 'Represent 0 to 5', /first taught 24 Nov/], ['06', 'Composition', /first taught (29 Nov|30 Nov|1 Dec)/, { 'pk-represent-0-to-5.W15': ['t', '2027-01-05'] }],
+      ['07', 'Find 6, 7 and 8', /first taught (8|10) Dec/, { 'pk-represent-0-to-5.W15': ['t', '2027-01-05'], 'pk-composition.W15': ['t', '2027-01-06'], 'pk-find-6-7-and-8': ['t', '2026-12-10'] }]].map(([d, n, when, marks]) =>
+      home('PK', '2027-01-' + d, { 'strand:counting-place-value:d:9': 'g' }, marks).then(L => ok(L.every(t => t.includes(n + ' Review') && when.test(t) && !/Week 15/.test(t)), `PK4, ${d} January: every pacing shows the review lesson ${n} and no Week 15 quiz: ${L}`))),
     home('PK', '2027-01-10').then(L => ok(L.every(t => !/Strand assessment · Counting/.test(t)), 'PK4, 10 January: lessons again, not the strand assessment')),
     home('K', '2027-01-04').then(L => ok(L.every(t => !/Strand assessment/.test(t)), 'Kindergarten has lessons on 4 January: nothing changes')),
     (async () => { const p = await open('index.html', '2027-01-04'); await p.click('#maTiles [data-tile=G3]'); await p.waitForSelector('[data-gp-late]'); await p.waitForTimeout(800);

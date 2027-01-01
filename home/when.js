@@ -213,7 +213,7 @@
       // S01 B (Tim, 23 Dec): the domain assessment on the domain's last day takes the place of a unit assessment that week
       if (!own && last && L.t && S[L.t.exam] && weekOf(S[L.t.exam]) === weekOf(last)) return;
       if (last) add({ key: 'upost:' + (un[ui] ? un[ui][0] : ui), kind: 'unit', name: 'End of unit assessment', cal: last, where: W({ unit: uName(ui) }) }); });
-    var wks = []; (L.l || []).forEach(function (q) { var d = S[q[1]], w = d ? weekOf(d) : ''; if (w && wks.indexOf(w) < 0) wks.push(w); });
+    var wks = []; (L.l || []).forEach(function (q) { var d = S[q[1]], w = d ? weekOf(d) : ''; if (w && !/\.W\d+$/.test(((CAL() || {}).lk || {})[grade] && CAL().lk[grade][q[0]] || '') && wks.indexOf(w) < 0) wks.push(w); });
     wks.forEach(function (w) { var d = daysOf(w); if (d.length) add({ key: 'wq:' + grade + ':' + w, kind: 'quiz', name: 'Weekly quiz · Week ' + wn(w), cal: d[d.length - 1], where: W({}) }); });
     var xd = (L.t && S[L.t.exam]) || L.z;   // the domain assessment on its own day in the pacing (calendar.js t.exam)
     if (L.end) add({ key: L.end, kind: 'domain', name: 'Domain assessment', cal: xd, where: W({}) });
