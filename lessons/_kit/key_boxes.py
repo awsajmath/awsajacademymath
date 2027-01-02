@@ -24,6 +24,10 @@ ROOT = os.path.dirname(os.path.dirname(B))
 import fix_test_keys as FT
 
 OK = {      # 'page#question': why the box is right all the same
+    'g3-round-to-the-nearest-100/extra#youdo-8': '850 is between 800 and 900',
+    'g5-form-expressions/sheet#youdo-1': '1 cube and 3 ones: x + 3',
+    'g5-introduction-to-the-ratio-symbol/sheet#warm-1': 'the answer is one sign, 4/5',
+    'g5-primes-to-100/sheet#exit-0': '31 has 2 factors: 1 and 31',
     'g2-tell-the-time-to-the-minute/sheet#youdo-9': 'any two that add to 60: 59 and 1 too',
     'g3-divide-a-1-digit-number-by-10/sheet#ido-2': 'the 0 of 0.3 in the chart, the answer line says 3 tenths',
     'g3-represent-numbers-to-1000/sheet#youdo-10': 'one more of the 10 numbers: 103',
