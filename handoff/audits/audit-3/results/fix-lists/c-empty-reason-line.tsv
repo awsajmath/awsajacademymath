@@ -1,0 +1,42 @@
+lesson	slide	lines	frame_text	answer_line
+g1-count-money-pence-us-dollars-cents	13	1	True FalseI know because .	Answer: False. A has 30 dh. B has 35 dh. B has more.
+g1-count-money-pounds-notes-and-coins-us-dollars-cents	13	1	True FalseI know because .	Answer: True. Both are QR 20.
+g1-count-money-pounds-notes-and-coins-us-dollars-cents	24	1	ABI know because .	Answer: A (QR 12). B has QR 11.
+g1-make-a-pound	13	1	True FalseI know because .	Answer: True. 50 + 25 + 25 = 100 dh = QR 1.
+g1-make-a-pound	22	1	True FalseI know because .	Answer: False. 25 + 25 + 25 = 75 dh. QR 1 is 100 dh.
+g1-make-the-same-amount-us-dollars-cents	13	1	True FalseI know because .	Answer: False. A is 5 dh, B is 50 dh. 2 coins can be worth more.
+g1-two-step-problems-us-dollars-cents	11	1	True FalseThe change is 25 dh.I know because .	Answer: False. 75 dh is the total cost. 100 − 75 = 25: the change is 25 dh.
+g2-compare-and-order-unit-fractions	24	1	110 is than 16because	Answer: 110 is smaller than 16 because tenths are smaller parts than sixths.
+g2-convert-pounds-and-pence-us-dollars-cents	13	1	True FalseQR 5 and 1 dh = 501 dhI know because .	Answer: False. QR 5 is 500 dh, so it is 501 dh.
+g2-convert-pounds-and-pence-us-dollars-cents	23	1	True FalseQR 6 and 2 dh = 602 dhI know because .	Answer: False. QR 6 is 600 dh, so it is 602 dh.
+g2-convert-pounds-and-pence-us-dollars-cents	24	1	6 coinsI know because .	Answer: 6 coins. 2 coins make QR 1, so QR 3 needs 3 × 2 = 6.
+g2-days-and-hours	25	1	YesNoI know because .	Answer: Yes: 1 day = 24 hours, and 24 + 24 = 48
+g2-multiples-of-10	22	1	I know is a multiple of 10 because	Answer: 70 and 300. They end in 0 (they are made of only tens)
+g3-calculate-with-money-us-dollars-cents	23	1	True Falsebecause	Answer: False. 60 + 50 = 110 dh = QR 1 and 10 dh, so the total is QR 6 and 10 dh.
+g3-compare-amounts-of-money	23	1	True Falsebecause	Answer: False. The riyals are the same. 8 dh is less than 80 dh, so QR 3 and 8 dh < QR 3 and 80 dh.
+g3-compare-and-order-mixed-numbers	14	1	AgreeDisagreeI disagree because	Answer: Disagree. 3 wholes is more than 2 wholes, so 3110 > 2910.
+g3-compare-and-order-non-unit-fractions	24	1	4547because	Answer: 45: fifths are bigger parts than sevenths
+g3-compare-decimals	22	1	0.4 < 0.63 True False3.08 > 3.8 True Falsebecause	Answer: True: 4 tenths are less than 6 tenths. False: 0 tenths are less than 8 tenths, so 3.08 < 3.8.
+g3-compare-decimals	23	1	0.5 < 0.72 True Falsebecause	Answer: True. 5 tenths are less than 7 tenths.
+g3-convert-between-pounds-and-pence	22	1	True Falsebecause	Answer: False. QR 4 and 5 dh = 400 dh + 5 dh = 405 dh.
+g3-convert-improper-fractions-to-mixed-numbers	14	1	Yes NoAmir is not finished because	Answer: No. 8 sixths is more than 1 whole, so Amir can make 1 more whole. 32 ÷ 6 = 5 r 2, so 5 and 2 sixths.
+g3-convert-improper-fractions-to-mixed-numbers	17	1	Yes NoKhadija is not finished because	Answer: No. 7 fifths is more than 1 whole. 22 ÷ 5 = 4 r 2, so 4 and 2 fifths.
+g3-convert-improper-fractions-to-mixed-numbers	22	1	Yes NoI know because	Answer: No. 9 sevenths is more than 1 whole, so Yousef can make 1 more whole. 30 ÷ 7 = 4 r 2, so 4 and 2 sevenths.
+g3-efficient-multiplication	25	1	50 + 30 = 808 × 10 = 80break aparthalve and doubleI like it because	Answer: 50 + 30 = 80 and 8 × 10 = 80. Either, with a reason (e.g. halve and double is one easy step).
+g3-estimate-with-money-us-dollars-cents	23	1	True Falsebecause	Answer: False. QR 6 and 50 dh is halfway, and halfway rounds up to QR 7.
+g3-pounds-tens-ones-and-pence-us-dollars-cents	21	1	True Falsebecause	Answer: False. 10 dh is 1 ten of dirhams. 1 dh is 1 one. 10 dh is more.
+g3-solve-problems-with-money-us-dollars-cents	23	1	yes nobecause	Answer: Yes. QR 9 and 85 dh − QR 6 and 50 dh = QR 3 and 35 dh.
+g3-solve-problems-with-money-us-dollars-cents	24	1	True Falsebecause	Answer: False. Half of QR 6 and 50 dh is QR 3 and 25 dh.
+g3-subtract-two-fractions	14	1	Yes NoLuay is not right because	Answer: No. The answer is 3 tenths. Luay subtracted the denominators too. The parts are still tenths.
+g3-subtract-two-fractions	17	1	Yes NoOmar is not right because	Answer: No. The answer is 5 ninths, not 5 wholes. The parts are still ninths, so the denominator stays 9.
+g3-subtract-two-fractions	23	1	Yes NoI know because	Answer: No. The answer is 6 ninths. Noor subtracted the denominators too. The parts are still ninths.
+g4-3d-shapes	22	1	True Falsebecause	Answer: False. A sphere has no vertices. A cylinder has none too.
+g4-3d-shapes	24	1	Mo is wrong because	Answer: Mo missed the 3 edges joining the triangles: it has 9 edges.
+g4-area-of-compound-shapes	16	1	True Falsebecause	Answer: False. A corner is missing. The area is 16 + 30 = 46 cm².
+g4-classify-angles	11	1	True Falsebecause	Answer: False. Both angles are 130°, so both are obtuse. The length of the lines does not change the angle.
+g4-divide-with-remainders	17	1	A: 5,431 ÷ 4 = 1,357 r 3B: 2,618 ÷ 3 = 871 r 5C: 6,045 ÷ 7 = 863 r 4B is wrong because	Answer: B: a remainder of 5 is too big when dividing by 3 (A and C could be correct)
+g5-area-of-a-triangle-counting-squares	26	1	The area is about 15 square cmIt is an estimate because .	Answer: About 15 square cm. Some squares are cut into parts that are not halves.
+g5-common-multiples	20	2	4: 8: Common: 8 16 24	Answer: 8, 16, 24 | 20 days
+g5-multiply-fractions-by-fractions	13	1	YesNoBecause	Answer: Yes. 612 = 12 (divide by 6).
+g5-percentage-of-an-amount-multi-step	25	1	True False20% of 10 = 10% of 20 = because	Answer: True. Both are 2. 20% of 10 is 2 groups of 1; 10% of 20 is 2.
+pk-use-3-d-shapes-for-tasks	19	1	Exit ticketUse 3-D shapes for tasks1Find a shape fo	Answer: the cube or the rectangular prism: “because it has flat faces”

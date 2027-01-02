@@ -15148,6 +15148,589 @@
     "grade": "G4"
    },
    "q": "| 4,700 is between 2 thousands. and"
+  },
+  "G3_Find_the_rule_in_an_input_output_table|ido|0": {
+   "type": "multdiv_rule",
+   "params": {
+    "grade": "G3",
+    "op": "add",
+    "tier": 0
+   },
+   "q": "Find the rule. |"
+  },
+  "G3_Find_the_rule_in_an_input_output_table|ido|1": {
+   "type": "multdiv_rule",
+   "params": {
+    "grade": "G3",
+    "op": "mul",
+    "tier": 0
+   },
+   "q": "Find the rule. Check every pair. |"
+  },
+  "G3_Find_the_rule_in_an_input_output_table|ido|2": {
+   "type": "multdiv_rule",
+   "params": {
+    "grade": "G3",
+    "op": "sub",
+    "tier": 0,
+    "ask": "out"
+   },
+   "q": "The rule is subtract 3. Write the missing outputs. |"
+  },
+  "G3_Find_the_rule_in_an_input_output_table|wedo|0": {
+   "type": "multdiv_rule",
+   "params": {
+    "grade": "G3",
+    "op": "add",
+    "tier": 1
+   },
+   "q": "Find the rule. Write the missing output. |"
+  },
+  "G3_Find_the_rule_in_an_input_output_table|wedo|1": {
+   "type": "multdiv_rule",
+   "params": {
+    "grade": "G3",
+    "op": "mul",
+    "tier": 1
+   },
+   "q": "Find the rule. Write the missing output. |"
+  },
+  "G3_Find_the_rule_in_an_input_output_table|youdo|0": {
+   "type": "multdiv_rule",
+   "params": {
+    "grade": "G3",
+    "op": "add",
+    "tier": 0
+   },
+   "q": "Find the rule. Write the missing output. |"
+  },
+  "G3_Find_the_rule_in_an_input_output_table|youdo|1": {
+   "type": "multdiv_rule",
+   "params": {
+    "grade": "G3",
+    "op": "add",
+    "tier": 0,
+    "ask": "out"
+   },
+   "q": "The rule is add 5. Write the missing outputs. |"
+  },
+  "G3_Find_the_rule_in_an_input_output_table|youdo|2": {
+   "type": "multdiv_rule",
+   "params": {
+    "grade": "G3",
+    "op": "sub",
+    "tier": 0
+   },
+   "q": "Find the rule. Write the missing output. |"
+  },
+  "G3_Find_the_rule_in_an_input_output_table|youdo|3": {
+   "type": "multdiv_rule",
+   "params": {
+    "grade": "G3",
+    "op": "mul",
+    "tier": 0
+   },
+   "q": "Find the rule. Write the missing output. |"
+  },
+  "G3_Find_the_rule_in_an_input_output_table|youdo|4": {
+   "type": "multdiv_rule",
+   "params": {
+    "grade": "G3",
+    "op": "div",
+    "tier": 0
+   },
+   "q": "Find the rule. Write the missing output. |"
+  },
+  "G3_Find_the_rule_in_an_input_output_table|youdo|5": {
+   "type": "multdiv_rule",
+   "params": {
+    "grade": "G3",
+    "op": "add",
+    "tier": 1,
+    "ask": "in"
+   },
+   "q": "The rule is add 6. Write the missing inputs. |"
+  },
+  "G3_Find_the_rule_in_an_input_output_table|youdo|8": {
+   "type": "multdiv_rule",
+   "params": {
+    "grade": "G3",
+    "op": "add",
+    "tier": 0
+   },
+   "q": "Find the rule. Write the missing output. |"
+  },
+  "G3_Find_the_rule_in_an_input_output_table|youdo|9": {
+   "type": "multdiv_rule",
+   "params": {
+    "grade": "G3",
+    "op": "sub",
+    "tier": 0,
+    "ask": "out"
+   },
+   "q": "The rule is subtract 4. Write the missing outputs. |"
+  },
+  "G3_Find_the_rule_in_an_input_output_table|youdo|10": {
+   "type": "multdiv_rule",
+   "params": {
+    "grade": "G3",
+    "op": "mul",
+    "tier": 0
+   },
+   "q": "Find the rule. Write the missing output. |"
+  },
+  "G3_Find_the_rule_in_an_input_output_table|youdo|11": {
+   "type": "multdiv_rule",
+   "params": {
+    "grade": "G3",
+    "op": "add",
+    "tier": 1,
+    "ask": "in"
+   },
+   "q": "The rule is add 8. Write the missing inputs. |"
+  },
+  "G3_Find_the_rule_in_an_input_output_table|exit|0": {
+   "type": "multdiv_rule",
+   "params": {
+    "grade": "G3",
+    "op": "add",
+    "tier": 1
+   },
+   "q": "Find the rule. Write the missing output. |"
+  },
+  "G3_Find_the_rule_in_an_input_output_table|exit|1": {
+   "type": "multdiv_rule",
+   "params": {
+    "grade": "G3",
+    "op": "mul",
+    "tier": 0
+   },
+   "q": "Find the rule. Write the missing output. |"
+  },
+  "G3_Find_the_rule_in_an_input_output_table|wedo|2": {
+   "type": "multdiv_rule",
+   "params": {
+    "grade": "G3",
+    "ask": "say",
+    "tier": 0
+   },
+   "q": "Dawood says, “The rule is add 2.” Circle Yes or No. | Yes No 3 + 2 ="
+  },
+  "G3_Find_the_rule_in_an_input_output_table|wedo|3": {
+   "type": "multdiv_rule",
+   "params": {
+    "grade": "G3",
+    "op": "mul",
+    "ask": "out",
+    "tier": 1
+   },
+   "q": "1 table has 4 chairs. Write the missing numbers. |"
+  },
+  "G3_Find_the_rule_in_an_input_output_table|youdo|6": {
+   "type": "multdiv_rule",
+   "params": {
+    "grade": "G3",
+    "ask": "say",
+    "tier": 1
+   },
+   "q": "Amal says, “The rule is add 6.” 1. Circle Yes or No. 2. Complete. | Yes No 4 + 6 ="
+  },
+  "G3_Patterns_on_the_multiplication_table|ido|0": {
+   "type": "multdiv_col",
+   "params": {
+    "grade": "G3",
+    "tier": 0
+   },
+   "q": "Look down the 5 column. Find the pattern. | The numbers go up by . They end in or ."
+  },
+  "G3_Patterns_on_the_multiplication_table|ido|1": {
+   "type": "multdiv_coldouble",
+   "params": {
+    "grade": "G3",
+    "tier": 0
+   },
+   "q": "Compare the 2 column and the 4 column. | 2 × 3 = 6. 4 × 3 = . That is double."
+  },
+  "G3_Patterns_on_the_multiplication_table|ido|2": {
+   "type": "multdiv_eo",
+   "params": {
+    "grade": "G3",
+    "form": "rows",
+    "tier": 0
+   },
+   "q": "The odd products are orange. Find the pattern. | odd × odd = even × odd = 4 × 7 is even because 4 is ."
+  },
+  "G3_Patterns_on_the_multiplication_table|wedo|0": {
+   "type": "multdiv_col",
+   "params": {
+    "grade": "G3",
+    "n": 3,
+    "tier": 1
+   },
+   "q": "Write the missing numbers in the 3 column. |"
+  },
+  "G3_Patterns_on_the_multiplication_table|wedo|1": {
+   "type": "multdiv_eo",
+   "params": {
+    "grade": "G3",
+    "tier": 1
+   },
+   "q": "Circle even or odd. | 6 × 7 6 is , so the product is even odd"
+  },
+  "G3_Patterns_on_the_multiplication_table|wedo|3": {
+   "type": "multdiv_coldouble",
+   "params": {
+    "grade": "G3",
+    "tier": 1
+   },
+   "q": "Khawla says, “The 10 column is double the 5 column.” Circle Yes or No. | Yes No 5 × 4 = 20. 10 × 4 = ."
+  },
+  "G3_Patterns_on_the_multiplication_table|youdo|0": {
+   "type": "multdiv_col",
+   "params": {
+    "grade": "G3",
+    "tier": 0
+   },
+   "q": "Write the missing numbers in the 2 column. |"
+  },
+  "G3_Patterns_on_the_multiplication_table|youdo|2": {
+   "type": "multdiv_col",
+   "params": {
+    "grade": "G3",
+    "n": 3,
+    "tier": 2
+   },
+   "q": "Write the missing numbers in the 9 column. | The ones go by 1."
+  },
+  "G3_Patterns_on_the_multiplication_table|youdo|3": {
+   "type": "multdiv_eo",
+   "params": {
+    "grade": "G3",
+    "form": "rows",
+    "tier": 0
+   },
+   "q": "Circle even or odd. | 3 × 7 is even odd 4 × 7 is even odd 2 × 9 is even odd"
+  },
+  "G3_Patterns_on_the_multiplication_table|youdo|5": {
+   "type": "multdiv_eo",
+   "params": {
+    "grade": "G3",
+    "tier": 1
+   },
+   "q": "Circle even or odd. | 7 × 9 7 is . 9 is . So the product is even odd"
+  },
+  "G3_Patterns_on_the_multiplication_table|youdo|6": {
+   "type": "multdiv_coldouble",
+   "params": {
+    "grade": "G3",
+    "tier": 1
+   },
+   "q": "Amira says, “The 6 column is double the 3 column.” 1. Circle Yes or No. 2. Write 1 example. | Yes No 3 × = 6 × ="
+  },
+  "G3_Patterns_on_the_multiplication_table|exit|0": {
+   "type": "multdiv_col",
+   "params": {
+    "grade": "G3",
+    "tier": 1
+   },
+   "q": "Write the missing numbers in the 4 column. |"
+  },
+  "G3_Patterns_on_the_multiplication_table|exit|1": {
+   "type": "multdiv_eo",
+   "params": {
+    "grade": "G3",
+    "tier": 1
+   },
+   "q": "Circle even or odd. How do you know? | 5 × 8 even odd I know because is ."
+  },
+  "G3_Properties_of_multiplication|ido|0": {
+   "type": "multdiv_prop",
+   "params": {
+    "grade": "G3",
+    "kind": "both",
+    "tier": 0
+   },
+   "q": "Turn the array. Find both products. | 4 × 6 = 6 × 4 ="
+  },
+  "G3_Properties_of_multiplication|ido|1": {
+   "type": "multdiv_prop",
+   "params": {
+    "grade": "G3",
+    "kind": "one",
+    "tier": 0
+   },
+   "q": "1 row of 9. Find the product. | 1 × 9 = 9 × 1 ="
+  },
+  "G3_Properties_of_multiplication|ido|2": {
+   "type": "multdiv_split",
+   "params": {
+    "grade": "G3",
+    "factor": 6,
+    "parts": [
+     4,
+     2
+    ],
+    "tier": 0
+   },
+   "q": "Split 6 rows into 4 rows and 2 rows. Complete. | 4 × 3 = 2 × 3 = (4 + 2) × 3 = (4 × 3) + (2 × 3) ="
+  },
+  "G3_Properties_of_multiplication|wedo|0": {
+   "type": "multdiv_prop",
+   "params": {
+    "grade": "G3",
+    "tier": 1
+   },
+   "q": "3 × 8 = 24. Complete. | 8 × 3 ="
+  },
+  "G3_Properties_of_multiplication|wedo|1": {
+   "type": "multdiv_prop",
+   "params": {
+    "grade": "G3",
+    "kind": "one",
+    "side": "b",
+    "tier": 1
+   },
+   "q": "Complete. | × 1 = 12"
+  },
+  "G3_Properties_of_multiplication|wedo|2": {
+   "type": "multdiv_split",
+   "params": {
+    "grade": "G3",
+    "factor": 8,
+    "parts": [
+     5,
+     3
+    ],
+    "tier": 0
+   },
+   "q": "Split 8 rows of 4 into 5 rows and 3 rows. Find 8 × 4. | 5 × 4 = 3 × 4 = 8 × 4 ="
+  },
+  "G3_Properties_of_multiplication|wedo|3": {
+   "type": "multdiv_prop",
+   "params": {
+    "grade": "G3",
+    "kind": "name",
+    "tier": 1
+   },
+   "q": "Circle the property: 6 × 9 = 9 × 6 | commutative identity distributive"
+  },
+  "G3_Properties_of_multiplication|youdo|0": {
+   "type": "multdiv_prop",
+   "params": {
+    "grade": "G3",
+    "kind": "both",
+    "tier": 0
+   },
+   "q": "Find both products. | 2 × 5 = 5 × 2 ="
+  },
+  "G3_Properties_of_multiplication|youdo|1": {
+   "type": "multdiv_prop",
+   "params": {
+    "grade": "G3",
+    "kind": "one",
+    "tier": 1
+   },
+   "q": "Complete. | 65 × 1 ="
+  },
+  "G3_Properties_of_multiplication|youdo|2": {
+   "type": "multdiv_prop",
+   "params": {
+    "grade": "G3",
+    "tier": 1
+   },
+   "q": "4 × 9 = 36. Complete. | 9 × 4 ="
+  },
+  "G3_Properties_of_multiplication|youdo|3": {
+   "type": "multdiv_split",
+   "params": {
+    "grade": "G3",
+    "factor": 6,
+    "parts": [
+     5,
+     1
+    ],
+    "tier": 1
+   },
+   "q": "Split 6 rows of 6 into 5 rows and 1 row. Find 6 × 6. | 5 × 6 = 1 × 6 = 6 × 6 ="
+  },
+  "G3_Properties_of_multiplication|youdo|4": {
+   "type": "multdiv_prop",
+   "params": {
+    "grade": "G3",
+    "kind": "dist",
+    "tier": 1
+   },
+   "q": "3 × (5 + 2) = 21. Do not work it out. Complete. | (3 × 5) + (3 × 2) ="
+  },
+  "G3_Properties_of_multiplication|youdo|5": {
+   "type": "multdiv_prop",
+   "params": {
+    "grade": "G3",
+    "kind": "dist",
+    "tier": 1
+   },
+   "q": "3 × (4 + 5) = 27. Complete. Do not multiply. | (3 × 4) + (3 × 5) ="
+  },
+  "G3_Properties_of_multiplication|youdo|6": {
+   "type": "multdiv_prop",
+   "params": {
+    "grade": "G3",
+    "kind": "name",
+    "tier": 1
+   },
+   "q": "Circle the property: 9 × 1 = 9 | commutative identity distributive"
+  },
+  "G3_Properties_of_multiplication|youdo|7": {
+   "type": "multdiv_prop",
+   "params": {
+    "grade": "G3",
+    "tier": 1
+   },
+   "q": "5 × 7 = 35. Complete. | 7 × 5 ="
+  },
+  "G3_Properties_of_multiplication|youdo|10": {
+   "type": "multdiv_prop",
+   "params": {
+    "grade": "G3",
+    "kind": "name",
+    "tier": 1
+   },
+   "q": "Circle the property: 8 × 7 = 7 × 8 | commutative identity distributive"
+  },
+  "G3_Properties_of_multiplication|exit|0": {
+   "type": "multdiv_split",
+   "params": {
+    "grade": "G3",
+    "factor": 7,
+    "parts": [
+     5,
+     2
+    ],
+    "tier": 0
+   },
+   "q": "Split 7 rows of 4. Find 7 × 4. | 7 × 4 = (5 × 4) + (2 × 4) ="
+  },
+  "G3_Properties_of_multiplication|exit|1": {
+   "type": "multdiv_prop",
+   "params": {
+    "grade": "G3",
+    "one": 1,
+    "tier": 1
+   },
+   "q": "6 × 8 = 48. Complete. | 8 × 6 = 37 × 1 ="
+  },
+  "G3_Two_step_word_problems_with_the_four_operations|ido|0": {
+   "type": "multdiv_twostep",
+   "params": {
+    "grade": "G3",
+    "tier": 0
+   },
+   "q": "Sara has 3 bags of 5 dates. She eats 2 dates. How many are left? Does it make sense? | 3 × 5 = − 2 = is less than . makes sense does not make sense"
+  },
+  "G3_Two_step_word_problems_with_the_four_operations|wedo|0": {
+   "type": "multdiv_twostep",
+   "params": {
+    "grade": "G3",
+    "tier": 1
+   },
+   "q": "There are 4 rows of 6 chairs. 5 chairs are empty. Find how many chairs have a student. | 4 × 6 = − 5 ="
+  },
+  "G3_Two_step_word_problems_with_the_four_operations|wedo|1": {
+   "type": "multdiv_two",
+   "params": {
+    "grade": "G3",
+    "kind": "addshare",
+    "tier": 1
+   },
+   "q": "18 students go on a trip. 3 more come. 3 sit in each car. Find how many cars. | 18 + 3 = ÷ 3 ="
+  },
+  "G3_Two_step_word_problems_with_the_four_operations|wedo|2": {
+   "type": "multdiv_two",
+   "params": {
+    "grade": "G3",
+    "kind": "money",
+    "tier": 1
+   },
+   "q": "Omar has QR 50. He buys 2 books at QR 15 each. Find the money left. | 2 × 15 = n = 50 − = QR"
+  },
+  "G3_Two_step_word_problems_with_the_four_operations|wedo|3": {
+   "type": "multdiv_two",
+   "params": {
+    "grade": "G3",
+    "kind": "sense",
+    "tier": 1
+   },
+   "q": "4 boxes have 8 crayons each. 7 crayons break. Ali says, “39 crayons are left.” Circle: does it make sense? | makes sense does not make sense 4 × 8 = . 39 is more than that."
+  },
+  "G3_Two_step_word_problems_with_the_four_operations|youdo|0": {
+   "type": "multdiv_twostep",
+   "params": {
+    "grade": "G3",
+    "tier": 1
+   },
+   "q": "5 bags of 4 oranges. 6 are eaten. Find how many are left. | 5 × 4 = − 6 ="
+  },
+  "G3_Two_step_word_problems_with_the_four_operations|youdo|1": {
+   "type": "multdiv_two",
+   "params": {
+    "grade": "G3",
+    "kind": "addshare",
+    "tier": 1
+   },
+   "q": "16 boys and 12 girls make teams of 4. Find how many teams there are. | 16 + 12 = ÷ 4 ="
+  },
+  "G3_Two_step_word_problems_with_the_four_operations|youdo|2": {
+   "type": "multdiv_two",
+   "params": {
+    "grade": "G3",
+    "kind": "money",
+    "tier": 1
+   },
+   "q": "Noor has QR 40. She buys 3 toys at QR 8 each. Find the money left. | 3 × 8 = 40 − ="
+  },
+  "G3_Two_step_word_problems_with_the_four_operations|youdo|3": {
+   "type": "multdiv_two",
+   "params": {
+    "grade": "G3",
+    "kind": "shareadd",
+    "tier": 1
+   },
+   "q": "Mona puts 27 books equally on 3 shelves. Then Mona adds 2 books to each shelf. Find the books on each shelf. | 27 ÷ 3 = + 2 ="
+  },
+  "G3_Two_step_word_problems_with_the_four_operations|youdo|5": {
+   "type": "multdiv_two",
+   "params": {
+    "grade": "G3",
+    "kind": "money",
+    "tier": 1
+   },
+   "q": "Maryam has QR 80. She buys 2 caps at QR 25 each. Find the money left. | 2 × 25 = n = 80 − = QR"
+  },
+  "G3_Two_step_word_problems_with_the_four_operations|youdo|6": {
+   "type": "multdiv_two",
+   "params": {
+    "grade": "G3",
+    "kind": "sense",
+    "tier": 0
+   },
+   "q": "6 trays have 5 eggs each. 8 eggs break. Huda says, “38 eggs are left.” Circle: does it make sense? | makes sense does not make sense 6 × 5 = . 38 is more than that."
+  },
+  "G3_Two_step_word_problems_with_the_four_operations|exit|0": {
+   "type": "multdiv_twostep",
+   "params": {
+    "grade": "G3",
+    "tier": 1
+   },
+   "q": "3 plates have 7 dates each. 4 dates are eaten. Find how many dates are left. |"
+  },
+  "G3_Two_step_word_problems_with_the_four_operations|exit|1": {
+   "type": "multdiv_two",
+   "params": {
+    "grade": "G3",
+    "kind": "sense",
+    "tier": 1
+   },
+   "q": "5 boxes have 9 pens each. 6 pens are used. Ali says, “51 pens are left.” Does it make sense? | makes sense does not make sense How do you know? There were pens at the start."
   }
  }
 }

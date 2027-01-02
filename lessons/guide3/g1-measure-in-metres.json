@@ -42,8 +42,8 @@
    "say": "Show me what you already know about measuring.",
    "ask": "Where do we start on a ruler?",
    "look_for": {
-    "right": "5: 7 cm · 6: 0 · 7: A",
-    "mistake": "5: counts the marks, not the spaces, and says 8 cm."
+    "right": "5: 7 cubes · 6: 0 · 7: A",
+    "mistake": "5: misses a cube when counting and says 6."
    }
   },
   {
@@ -51,7 +51,7 @@
    "say": "Check off each answer that matches.",
    "ask": "Which one is longer?",
    "look_for": {
-    "right": "5: 7 cm · 6: 0 · 7: A",
+    "right": "5: 7 cubes · 6: 0 · 7: A",
     "mistake": "6: says we start measuring at 1."
    }
   },

@@ -61,6 +61,32 @@ main{max-width:1200px;margin:0 auto;padding:16px}
 .act button{padding:4px 10px;font-size:13px}
 h2.sec{font-size:16px;margin:20px 0 8px}
 .loading{color:var(--ink2);padding:20px 0}
+/* Inbox | Trends (Tim 1 Jan 2027: keep every note for ever, so we can see trends) */
+.views{display:flex;gap:8px;margin:0 0 12px}
+.views button{font:600 16px system-ui,sans-serif;min-height:46px;padding:0 20px;border-radius:12px;border:1.5px solid #D6CDBD;background:#fff;color:var(--ink);cursor:pointer}
+.views button[aria-pressed=true]{background:#1A1614;color:#FBF7EF;border-color:#1A1614}
+#trends[hidden],.grid[hidden]{display:none}
+.kept{margin:0 0 12px;font-size:15px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:12px}
+.tile,.tc{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.tile b{display:block;font-size:34px;line-height:1.15;font-weight:700}.tile span{font-size:14px}.tile small{display:block;font-size:13px;color:var(--ink2)}
+.tc{margin-bottom:12px;min-width:0}.tc h2{margin:0 0 2px;font-size:17px}.tc .s{margin:0 0 10px;font-size:13px;color:var(--ink2)}
+.tc .hd{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:flex-start;justify-content:space-between}
+.seg button{font:600 14px system-ui,sans-serif;min-height:36px;padding:0 12px;border:1px solid #999;background:#fff;cursor:pointer}.seg button:first-child{border-radius:8px 0 0 8px}.seg button:last-child{border-radius:0 8px 8px 0;border-left:0}
+.seg button[aria-pressed=true]{background:#1A1614;color:#fff}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;margin:0 0 8px}.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.cols{display:flex;align-items:flex-end;height:210px;border-bottom:1px solid #8b8378;overflow-x:auto}
+.col{flex:1 1 0;min-width:26px;max-width:90px;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;border:0;background:none;padding:0;font:600 13px system-ui,sans-serif;color:var(--ink);cursor:default}
+.col:hover,.col:focus-visible{background:#f6f2ea}.col i{display:block;width:24px;max-width:70%;margin-top:2px}.col i:first-of-type{border-radius:4px 4px 0 0}
+.xs{display:flex;overflow:hidden}.xs span{flex:1 1 0;min-width:26px;max-width:90px;text-align:center;font-size:12px;color:var(--ink2);padding-top:4px;white-space:nowrap}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hb{display:grid;grid-template-columns:minmax(0,190px) 1fr 74px;gap:10px;align-items:center;width:100%;min-height:32px;border:0;background:none;padding:2px 0;text-align:left;font:14px system-ui,sans-serif;color:var(--ink);cursor:pointer}
+.hb:hover{background:#f6f2ea}.hb>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.hb .tr{display:flex;align-items:center;gap:6px}.hb .tr i{height:16px;border-radius:0 4px 4px 0;background:#1F5FA8;min-width:3px}.hb b{font-variant-numeric:tabular-nums}
+.hb small{color:var(--ink2);font-size:12px;text-align:right}
+.logw{overflow:auto;max-height:520px}.log{border-collapse:collapse;width:100%;font-size:14px}.log th{position:sticky;top:0;background:#fff;text-align:left;font-size:13px;color:var(--ink2);border-bottom:1px solid #8b8378;padding:6px 8px;white-space:nowrap}
+.log td{border-bottom:1px solid #eee7da;padding:7px 8px;vertical-align:top}.log td:nth-child(5){min-width:240px;white-space:pre-wrap}.log td:first-child,.log td:last-child{white-space:nowrap}
+#tTip{position:fixed;z-index:50;background:#1b1b1f;color:#fff;border-radius:8px;padding:8px 11px;font-size:13px;line-height:1.5;pointer-events:none;white-space:pre-line}#tTip[hidden]{display:none}
+@media (max-width:820px){.two{grid-template-columns:1fr}.tiles{grid-template-columns:1fr 1fr}.hb{grid-template-columns:minmax(0,130px) 1fr 60px}.col,.xs span{min-width:10px}.xs,.xs span{overflow:visible}}
 </style>
 </head>
 <body>
@@ -68,6 +94,7 @@ h2.sec{font-size:16px;margin:20px 0 8px}
 <main>
   <div id="banner"></div>
   <div id="signin"></div>
+  <div class="views" role="group" aria-label="View"><button type="button" id="vInbox" aria-pressed="true">Inbox</button><button type="button" id="vTrends" aria-pressed="false">Trends and full log</button></div>
   <div class="filters" id="filters">
     <label>Type<select id="fType"><option value="">All</option><option value="problem">Problem</option><option value="tool">Tool</option><option value="slide">Slide / page</option><option value="general">General</option></select></label>
     <label>Grade<select id="fGrade"><option value="">All</option></select></label>
@@ -82,7 +109,8 @@ h2.sec{font-size:16px;margin:20px 0 8px}
     <button type="button" id="xCsv" title="Download the notes shown (spreadsheet)">⬇ CSV</button>
     <span class="n" id="count"></span>
   </div>
-  <div class="grid">
+  <div id="trends" hidden></div><div id="tTip" hidden></div>
+  <div class="grid" id="inbox">
     <div class="side">
       <div class="card"><h2>By type</h2><ol id="byType"></ol></div>
       <div class="card"><h2>By tool</h2><ol id="byTool"></ol></div>
@@ -147,7 +175,7 @@ h2.sec{font-size:16px;margin:20px 0 8px}
       tool: r.tool || '', toolCfg: parseJ(r.tool_cfg != null ? r.tool_cfg : r.toolCfg, null), toolState: parseJ(r.tool_state != null ? r.tool_state : r.toolState, null),
       view: r.view || '', slide: r.slide, section: r.section || '', page: r.page, tags,
       text: r.text != null && r.text !== '' ? r.text : String(r.note || '').split('\n\n')[0], note: r.note || '',
-      name: r.name || '', teacher: r.teacher || '', at: r.created_at || r.at || '', url: r.url || '', ua: r.ua || '', device: r.device || '',
+      name: r.name || '', teacher: r.teacher || '', at: r.created_at || r.at || '', sent: r.sent_at || '', url: r.url || '', ua: r.ua || '', device: r.device || '',
       version: r.version || '', status: local ? 'waiting' : (r.status || 'open'), reply: r.reply || '' };
   }
   let rows = [], state = 'loading', localRows = queue().map(x => norm(x, true));
@@ -193,7 +221,57 @@ ${r.tool && (r.toolCfg || r.toolState) ? `<div class="cfg">${r.toolCfg ? 'values
 ${r.reply ? `<div class="ptext">Reply: ${esc(r.reply)}</div>` : ''}
 <div class="meta"><span>${esc(r.name || r.teacher || 'no name')}</span>${r.device ? `<span>${esc(r.device)}</span>` : ''}${r.version ? `<span>${esc(r.version)}</span>` : ''}${r.ua ? `<span title="${esc(r.ua)}">${esc(r.ua.split(' · ').slice(0, 2).join(' · '))}</span>` : ''}${link}</div>${acts}</div>`;
   }
+  /* ---- Trends and full log (Tim, 1 Jan 2027): every note ever sent, done ones too. Marking a note done only hides it from the
+     Inbox; the tracker never deletes one (tracker/KEEP_FOREVER.md locks that in the database). The filters work here as well. ---- */
+  let view = 'inbox', by = 'week', cut = false;
+  const GOOD = ['Love it', 'Students got it', 'Idea to improve', 'Add more like this', 'Idea'], DAY = 864e5;
+  const SIDE = [['bad', 'Something wrong', '#D9731A'], ['good', 'Likes it, or an idea', '#1F5FA8'], ['none', 'No choice picked', '#B4ACA0']];
+  const sideOf = r => r.tags.some(t => !GOOD.includes(t) && t !== 'Other') ? 'bad' : r.tags.some(t => GOOD.includes(t)) ? 'good' : 'none';
+  const dayOf = r => { const d = new Date(r.sent || r.at); return isNaN(d) ? null : d; };
+  const startOf = d => by === 'month' ? new Date(d.getFullYear(), d.getMonth(), 1) : new Date(d.getFullYear(), d.getMonth(), d.getDate() - d.getDay());   // a school week starts on Sunday
+  const nextOf = d => by === 'month' ? new Date(d.getFullYear(), d.getMonth() + 1, 1) : new Date(d.getFullYear(), d.getMonth(), d.getDate() + 7);
+  const dm = (d, y) => d.toLocaleDateString('en-GB', Object.assign({ day: 'numeric', month: 'short' }, y ? { year: 'numeric' } : {}));
+  function trends(list) {
+    const box = $('trends');
+    if (state !== 'ok') { box.innerHTML = state === 'loading' ? '<div class="loading">Loading every note…</div>' : ''; return; }
+    const L = list.filter(r => !r.local).map(r => ({ r, d: dayOf(r) })).filter(x => x.d).sort((a, b) => b.d - a.d);
+    if (!L.length) { box.innerHTML = '<div class="loading">No feedback matches these filters.</div>'; return; }
+    const now = Date.now(), last = x => now - x.d < 30 * DAY, prev = x => !last(x) && now - x.d < 60 * DAY;
+    const n30 = L.filter(last).length, p30 = L.filter(prev).length, open = L.filter(x => x.r.status === 'open').length, done = L.filter(x => x.r.status === 'done').length;
+    const tile = (n, a, b) => `<div class="tile"><b>${n}</b><span>${a}</span><small>${b}</small></div>`;
+    const first = L[L.length - 1].d, slots = [];
+    for (let s = startOf(first), end = new Date(now); s <= end; s = nextOf(s)) slots.push({ s, bad: 0, good: 0, none: 0, n: 0 });
+    const at = new Map(slots.map(s => [+s.s, s])); L.forEach(x => { const s = at.get(+startOf(x.d)); if (s) { s[sideOf(x.r)]++; s.n++; } });
+    const shownSlots = slots.slice(-26), max = Math.max(1, ...shownSlots.map(s => s.n)), nice = Math.ceil(max * 1.12), every = Math.ceil(shownSlots.length / (innerWidth < 600 ? 5 : 13));
+    const name = s => by === 'month' ? s.s.toLocaleDateString('en-GB', { month: 'short', year: '2-digit' }) : dm(s.s);
+    const tip = s => (by === 'month' ? s.s.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' }) : 'Week of ' + dm(s.s, 1)) + '\n' + SIDE.map(k => k[1] + ': ' + s[k[0]]).join('\n');
+    const peak = shownSlots.findIndex(s => s.n === max);
+    const bars = (title, sub, keys, sel, label) => {
+      const m = new Map(); L.forEach(x => [].concat(keys(x.r)).filter(Boolean).forEach(k => { const o = m.get(k) || { n: 0, a: 0, b: 0 }; o.n++; if (last(x)) o.a++; else if (prev(x)) o.b++; m.set(k, o); }));
+      const top = [...m.entries()].sort((a, b) => b[1].n - a[1].n || (a[0] < b[0] ? -1 : 1)).slice(0, 8), mx = top.length ? top[0][1].n : 1;
+      return `<div class="tc"><h2>${title}</h2><p class="s">${sub}</p>${top.map(([k, o]) => `<button type="button" class="hb" data-sel="${sel}" data-k="${esc(k)}" data-tip="${esc((label ? label(k) : k) + '\nAll time: ' + o.n + '\nLast 30 days: ' + o.a + '\n30 days before: ' + o.b)}"><span>${esc(label ? label(k) : k)}</span><span class="tr"><i style="width:${(o.n / mx * 84).toFixed(1)}%"></i><b>${o.n}</b></span><small>${o.a > o.b ? '▲ ' + (o.a - o.b) + ' more' : o.a < o.b ? '▼ ' + (o.b - o.a) + ' fewer' : 'same'}</small></button>`).join('') || '<div class="empty">None yet</div>'}</div>`; };
+    const titles = {}; L.forEach(x => { if (x.r.title) titles[x.r.lesson] = x.r.title; });
+    const gname = g => ({ PK: 'PK4', PK4: 'PK4', K: 'Kindergarten' })[g] || g.replace(/^G(\d)$/, 'Grade $1');
+    box.innerHTML = `<p class="kept"><b>Every note is kept.</b> Marking a note done takes it out of the Inbox, and it stays here.${cut ? ` <b>This page could load only the newest ${rows.length}.</b> The older ones are safe in the tracker.` : ''}</p>
+<div class="tiles">${tile(L.length, 'notes in all', 'since ' + dm(first, 1))}${tile(n30, 'in the last 30 days', p30 + ' in the 30 days before')}${tile(open, 'still open', Math.round(open / L.length * 100) + '% of all notes')}${tile(done, 'done', Math.round(done / L.length * 100) + '% of all notes')}</div>
+<div class="tc"><div class="hd"><div><h2>Notes each ${by}</h2><p class="s">${by === 'week' ? 'Weeks start on Sunday.' : 'Calendar months.'}${slots.length > 26 ? ' The newest 26 are shown.' : ''}</p></div><div class="seg" role="group" aria-label="Group by"><button type="button" data-by="week" aria-pressed="${by === 'week'}">Week</button><button type="button" data-by="month" aria-pressed="${by === 'month'}">Month</button></div></div>
+<div class="key">${SIDE.map(k => `<span><i style="background:${k[2]}"></i>${k[1]}</span>`).join('')}</div>
+<div class="cols">${shownSlots.map((s, i) => `<button type="button" class="col" aria-label="${esc(tip(s).replace(/\n/g, ', '))}" data-tip="${esc(tip(s))}">${s.n && (i === peak || i === shownSlots.length - 1) ? s.n : ''}${SIDE.filter(k => s[k[0]]).map(k => `<i style="height:${(s[k[0]] / nice * 180).toFixed(1)}px;background:${k[2]}"></i>`).join('')}</button>`).join('')}</div>
+<div class="xs">${shownSlots.map((s, i) => `<span>${(shownSlots.length - 1 - i) % every ? '' : esc(name(s))}</span>`).join('')}</div></div>
+<div class="two">${bars('What teachers pick most', 'All time. On the right: the last 30 days against the 30 before.', r => r.tags, 'fTag')}${bars('Grades', 'Notes from a lesson. Press one to see only that grade.', r => r.grade, 'fGrade', gname)}${bars('Lessons with the most notes', 'A lesson that keeps coming back needs a closer look.', r => r.lesson === 'site' ? '' : r.lesson, 'fLesson', k => titles[k] || k)}${bars('Tools with the most notes', 'Notes sent from a tool.', r => r.tool, 'fTool')}</div>
+<div class="tc"><h2>Full log</h2><p class="s">${L.length} note${L.length === 1 ? '' : 's'}, newest first. To keep a copy of your own, press ⬇ CSV above.</p><div class="logw" tabindex="0" role="region" aria-label="Full log"><table class="log"><thead><tr><th>Date</th><th>Grade</th><th>Where</th><th>Picked</th><th>Note</th><th>From</th><th>Status</th></tr></thead><tbody>${L.map(({ r, d }) => `<tr><td>${esc(dm(d, 1))}</td><td>${esc(r.grade)}</td><td>${esc([r.title || r.lesson, r.problemLabel, r.tool].filter(Boolean).join(' · '))}</td><td>${esc(r.tags.join(', '))}</td><td>${esc(r.text || '(no note)')}${r.reply ? '\n<small>Reply: ' + esc(r.reply) + '</small>' : ''}</td><td>${esc(r.name || r.teacher || 'no name')}</td><td>${esc(r.status === 'wontfix' ? "won't fix" : r.status)}</td></tr>`).join('')}</tbody></table></div></div>`;
+  }
+  $('trends').addEventListener('click', e => { const b = e.target.closest('[data-by]'), h = e.target.closest('.hb'); $('tTip').hidden = true;
+    if (b) { by = b.dataset.by; render(); } else if (h) { const s = $(h.dataset.sel); s.value = s.value === h.dataset.k ? '' : h.dataset.k; render(); } });
+  const tipOn = e => { const c = e.target.closest && e.target.closest('[data-tip]'), t = $('tTip'); if (!c) { t.hidden = true; return; }
+    t.textContent = c.dataset.tip; t.hidden = false; const q = c.getBoundingClientRect(), x = e.clientX || q.left + q.width / 2, y = e.clientY || q.top;
+    t.style.left = Math.max(8, Math.min(innerWidth - t.offsetWidth - 8, x + 14)) + 'px'; t.style.top = Math.max(8, Math.min(innerHeight - t.offsetHeight - 8, y - t.offsetHeight - 10)) + 'px'; };
+  ['mousemove', 'focusin'].forEach(k => $('trends').addEventListener(k, tipOn)); ['mouseleave', 'focusout'].forEach(k => $('trends').addEventListener(k, () => { $('tTip').hidden = true; }));
+  function setView(v) { view = v; $('vInbox').setAttribute('aria-pressed', String(v === 'inbox')); $('vTrends').setAttribute('aria-pressed', String(v === 'trends'));
+    $('inbox').hidden = v !== 'inbox'; $('trends').hidden = v !== 'trends'; $('fStatus').value = v === 'trends' ? 'all' : 'open'; load(); }
+  $('vInbox').onclick = () => setView('inbox'); $('vTrends').onclick = () => setView('trends');
   function render() {
+    if (view === 'trends') trends((state === 'ok' ? rows : []).filter(r => match(r, F())));
     const f = F(), list = (state === 'ok' ? rows : []).concat(localRows).filter(r => match(r, f));
     $('count').textContent = list.length + ' note' + (list.length === 1 ? '' : 's');
     counts(list, r => r.type, $('byType'), k => $('fType').value = k);
@@ -251,8 +329,10 @@ ${r.reply ? `<div class="ptext">Reply: ${esc(r.reply)}</div>` : ''}
     state = 'loading'; render();
     const h = {}; if (A.token) h.authorization = 'Bearer ' + A.token;
     const st = $('fStatus').value;
+    const mine = load.n = (load.n || 0) + 1;      // a newer load (the view was changed) wins
     try {
-      const r = await fetch(TRACKER + '/api/feedback?status=' + encodeURIComponent(st) + '&limit=2000', { headers: h });
+      const get = more => fetch(TRACKER + '/api/feedback?status=' + encodeURIComponent(st) + '&limit=2000' + (more || ''), { headers: h });
+      const r = await get(); if (mine !== load.n) return;
       if (r.status === 404) {
         state = 'missing';
         banner('warn', '<b>The tracker has not been set up for feedback yet</b> – see <a href="https://github.com/timjmills/awsajacademymath/blob/drafts-w09/lessons/_kit/TRACKER_FEEDBACK.md" target="_blank" rel="noopener">TRACKER_FEEDBACK.md</a> (steps for the Cloudflare dashboard). ' +
@@ -262,7 +342,15 @@ ${r.reply ? `<div class="ptext">Reply: ${esc(r.reply)}</div>` : ''}
       } else if (!r.ok) {
         state = 'error'; banner('err', 'The tracker answered with an error (' + r.status + '). Try again later.');
       } else {
-        const d = await r.json(); rows = (Array.isArray(d) ? d : d.items || []).map(x => norm(x, false)); state = 'ok'; banner('', '');
+        const list = d => Array.isArray(d) ? d : d.items || [];
+        let all = list(await r.json()), page = all; cut = false;
+        // the tracker gives 2,000 notes at a time, newest first: ask for the older ones (&before=<id>) until there are no more
+        while (page.length >= 2000) {
+          const low = Math.min(...page.map(x => +x.id)), q = await get('&before=' + low), next = q.ok ? list(await q.json()).filter(x => +x.id < low) : [];
+          if (!next.length) { cut = low > 1; break; }
+          all = all.concat(next); page = next;
+        }
+        if (mine !== load.n) return; rows = all.map(x => norm(x, false)); state = 'ok'; banner('', '');
       }
     } catch (e) {
       state = 'error'; banner('err', 'Could not reach the tracker (' + esc(e.message) + '). Check the internet connection.' + (localRows.length ? ' This browser\'s waiting notes are shown below.' : ''));

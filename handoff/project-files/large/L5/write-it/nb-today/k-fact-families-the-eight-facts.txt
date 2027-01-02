@@ -1,0 +1,199 @@
+## warm-0 | Warm-up 1 | picture today: pic | source: guide
+  CARD: 1CountHow many birds?6
+  GUIDE Introduce: In this box we count birds.
+  GUIDE Teaching point: The last number we say tells how many: 6.
+  GUIDE How to do it: Touch each bird once.Say one number for each bird.Write the last number: 6.
+  GUIDE ELL Students say: Students say: “I touch each bird *once*. / The last number is how many. | There are [6] birds.”
+  TODAY goal: We find: how many birds?
+  TODAY steps: Touch each bird once. | Say one number for each bird. | Write the last number. So there are 6 birds.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-1 | Warm-up 2 | picture today: pic | source: guide
+  CARD: 2ShapeCircle the square.the square (in the middle)
+  GUIDE Introduce: In this box we find the square.
+  GUIDE Teaching point: A square has 4 straight sides that are the same length and 4 corners.
+  GUIDE How to do it: Look at the 3 shapes.Find 4 straight sides, all the same.Circle the square.
+  GUIDE ELL Students say: Students say: “A *square* has 4 sides, / all the same. | The square is / [the middle shape].”
+  TODAY goal: We circle the square.
+  TODAY steps: Look at the 3 shapes. | Find 4 straight sides, all the same. | Circle the square.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-2 | Warm-up 3 | picture today: pic | source: guide
+  CARD: 3Add more6 apples. 3 more come. How many apples now?9
+  GUIDE Introduce: In this box 3 more apples come.
+  GUIDE Teaching point: Add more: start with 6 and count on the 3 that come.
+  GUIDE How to do it: Start at 6.Count on 3: 7, 8, 9.Write 9.
+  GUIDE ELL Students say: Students say: “*Add* makes it more. / I count on from 6. | 6 + 3 = [9].”
+  TODAY goal: We find: how many apples now?
+  TODAY steps: Start at 6. | Count on 3: 7, 8, 9. | So there are 9 apples now.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-3 | Warm-up 4 | picture today: seq | source: guide
+  CARD: 4Count to 10078, 79, 80
+  GUIDE Introduce: In this box we find the number after 79.
+  GUIDE Teaching point: After 79 comes 80: 7 tens and 10 ones make 8 tens.
+  GUIDE How to do it: Read 78, 79.Say the next number.Circle 80.
+  GUIDE ELL Students say: Students say: “After 79 / we have *8 tens*. | After 79 / comes [80].”
+  TODAY goal: We find the missing number.
+  TODAY steps: Start at 78. | 78 + 1 = 79. | What comes next? Each number is 1 more. 79 + 1 = ? | 79 + 1 = 80. Write 80. So 78, 79, 80.
+  TODAY why: Why? Point to one jump of the rule.
+
+## pre-0 | Check 5 | picture today: words | source: example
+  CARD: 57 red and 1 yellow. How many in all?8
+  GUIDE Introduce: In this problem we add 7 and 1.
+  GUIDE Teaching point: Add 2 parts to make the whole: 7 and 1 make 8.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “2 *parts* make the whole. | 7 and 1 make [8]. / 7 + 1 = [8].”
+  TODAY goal: We look at a worked example.
+  TODAY steps: Count the red counters. | Count on the yellow counters. | Fill the first ten frame. Make 10. | The last number tells how many in all.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-1 | Check 6 | picture today: words | source: example
+  CARD: 610 = 8 + 2
+  GUIDE Introduce: In this problem the whole comes first.
+  GUIDE Teaching point: The whole can come first: 10 = 8 + 2.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “The *whole* can go first. | 10 = 8 + [2].”
+  TODAY goal: We look at a worked example.
+  TODAY steps: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part.
+  TODAY why: 
+
+## pre-2 | Check 7 | picture today: words | source: example
+  CARD: 77 counters. Take away 1. How many are left?6
+  GUIDE Introduce: In this problem we take away 1.
+  GUIDE Teaching point: Take away: some go, the rest are left.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “*Take away* makes it less. | 7 take away 1 / is [6].”
+  TODAY goal: We look at a worked example.
+  TODAY steps: Count all the counters. | Count the ones crossed out. | Count the ones left.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-0 | I Do 1 | picture today: words | source: guide
+  CARD: I Do››Fact families - the eight facts12 red balloons. 3 green balloons. 5 in total.52 + 3 = 5 − 2 = 3 + 2 = 5 − 3 = Answer: 2 + 3 = 5, 3 + 2 = 5, 5 − 2 = 3, 5 − 3 = 2
+  GUIDE Introduce: In this problem we write add and subtract facts for the balloons.
+  GUIDE Teaching point: 2 add facts and 2 subtract facts from one picture. The − means take away.
+  GUIDE How to do it: 1. Say the stem. 2. Add: 2 + 3, 3 + 2. 3. Cover a part: 5 − 2. 4. Cover the other part: 5 − 3.
+  GUIDE ELL Students say: Students say: “2 parts make the *whole*. / Take away a part, / the other part is left. | 2 + 3 = [5]. / 5 − 2 = [3]. / 5 − 3 = [2].”
+  TODAY goal: We find: 2 + 3 = ? 5 − 2 = ? 3 + 2 = ? 5 − 3 = ?
+  TODAY steps: Say the stem. | Add: 2 + 3, 3 + 2. | Cover a part: 5 − 2. | Cover the other part: 5 − 3.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: words | source: guide
+  CARD: I Do››Fact families - the eight facts2The whole is 9. The parts are 5 and 4. Write all 8 facts.5 + 4 = 9 − 5 = 4 + = 9 9 − = 59 = 5 + = 9 − 59 = + 5 5 = 9 − Answer: 5 + 4 = 9, 4 + 5 = 9, 9 = 5 + 4, 9 = 4 + 5, 9 − 5 = 4, 9 − 4 = 5, 4 = 9 − 5, 5 = 9 − 4
+  GUIDE Introduce: In this problem we write all 8 facts for 9, 5 and 4.
+  GUIDE Teaching point: All 8 facts from 5, 4 and 9.
+  GUIDE How to do it: 1. 4 add facts (swap the parts, then the whole first). 2. 4 subtract facts (whole first). 3. Count: 8.
+  GUIDE ELL Students say: Students say: “1 model makes *8 facts*: / 4 add, 4 subtract. | 5 + 4 = [9]. / 9 − 4 = [5]. / And [6] more facts.” Chorus each fact as you write it.
+  TODAY goal: We find: 5 + 4 = ? 9 − 5 = ? 4 + ? = 9 9 − ? = 5 9 = 5 + ? ? = 9 − 5 9 = ? + 5 5 = 9 − ?
+  TODAY steps: 4 add facts (swap the parts, then the whole first). | 4 subtract facts (whole first). | Count: 8.
+  TODAY why: 
+
+## wedo-0 | We Do 1 | picture today: words | source: example
+  CARD: We Do››Fact families - the eight facts1Finish the facts.37103 + 7 = 1010 − 3 = 7Answer: 3 + 7 = 10, 10 − 3 = 7
+  GUIDE Introduce: In this problem the whole is at the bottom.
+  GUIDE Teaching point: The whole can be at the bottom. Read the model, then 1 add fact and 1 subtract fact.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “The *whole* can be / at the bottom. | 3 + 7 = [10]. / 10 − 3 = [7].” Partners say the stem together, then one alone.
+  TODAY goal: We look at a worked example.
+  TODAY steps: Count the red counters. | Count on the yellow counters. | Fill the first ten frame. Make 10. | The last number tells how many in all.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-2 | We Do 3 | picture today: words | source: example
+  CARD: We DoFact families - the eight facts34 red and 3 yellow. Write the 2 subtract facts.77 − 4 = 37 − 3 = 4Answer: 7 − 4 = 3 and 7 − 3 = 4
+  GUIDE Introduce: In this problem we write 2 subtract facts from counters.
+  GUIDE Teaching point: Read subtract facts off a picture: cover a part.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “I *cover* a part. / The other part is left. | 7 − 4 = [3]. / 7 − 3 = [4].”
+  TODAY goal: We look at a worked example.
+  TODAY steps: Count all the counters. | Count the ones crossed out. | Count the ones left.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-0 | You Do 1 ★ | picture today: words | source: guide
+  CARD: You DoFact families - the eight facts1★ Finish the add facts.3212 + 1 = 31 + 2 = 3Answer: 2 + 1 = 3, 1 + 2 = 3
+  GUIDE Introduce: In this problem we write 2 add facts.
+  GUIDE Teaching point: 2 add facts from one model: the parts swap, the whole stays.
+  GUIDE How to do it: 1. The whole is 3. 2. 2 + 1 = 3. 3. Swap the parts: 1 + 2 = 3.
+  GUIDE ELL Students say: Students say: “The parts change places. / The *whole stays* 3. | 2 + 1 = [3]. / 1 + 2 = [3].” Say the stem before writing.
+  TODAY goal: We find: 2 + 1 = ? 1 + 2 = ?
+  TODAY steps: The whole is 3. | 2 + 1 = 3. | Swap the parts: 1 + 2 = 3. So 2 + 1 = 3, 1 + 2 = 3.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-1 | You Do 2 ★ | picture today: words | source: guide
+  CARD: You DoFact families - the eight facts2★ Finish the subtract facts.8628 − 6 = 28 − 2 = 6Answer: 8 − 6 = 2, 8 − 2 = 6
+  GUIDE Introduce: In this problem we write 2 subtract facts.
+  GUIDE Teaching point: 2 subtract facts: the whole first, take away a part.
+  GUIDE How to do it: 1. The whole is 8. 2. 8 − 6 = 2. 3. 8 − 2 = 6.
+  GUIDE ELL Students say: Students say: “The *whole* goes first. / I take away a part. | 8 − 6 = [2]. / 8 − 2 = [6].”
+  TODAY goal: We find: 8 − 6 = ? 8 − 2 = ?
+  TODAY steps: The whole is 8. | 8 − 6 = 2. | 8 − 2 = 6. So 8 − 6 = 2, 8 − 2 = 6.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-2 | You Do 3 ★ | picture today: words | source: guide
+  CARD: You DoFact families - the eight facts3★ 3 sheep and 5 cows. Finish the facts.SheepCows3 + 5 = 88 − 3 = 5Answer: 3 + 5 = 8, 8 − 3 = 5
+  GUIDE Introduce: In this problem we write facts for sheep and cows.
+  GUIDE Teaching point: Make a model from a picture: sheep and cows.
+  GUIDE How to do it: 1. Count the sheep: 3. 2. Count the cows: 5. 3. The whole: 8. 4. 3 + 5 = 8 and 8 − 3 = 5.
+  GUIDE ELL Students say: Students say: “Sheep and cows / are the *parts*. | 3 + 5 = [8]. / 8 − 3 = [5].”
+  TODAY goal: We find: 3 + 5 = ? 8 − 3 = ?
+  TODAY steps: Count the sheep: 3. | Count the cows: 5. | The whole: 8. | 3 + 5 = 8 and 8 − 3 = 5. So 3 + 5 = 8, 8 − 3 = 5.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-3 | You Do 4 ★★ | picture today: words | source: guide
+  CARD: You DoFact families - the eight facts4★★ Finish the facts.9279 = 2 + 77 = 9 − 2Answer: 9 = 2 + 7, 7 = 9 − 2
+  GUIDE Introduce: In this problem the whole comes first.
+  GUIDE Teaching point: ★★ The whole first, on the left of =: 9 = 2 + 7 and 7 = 9 − 2.
+  GUIDE How to do it: 1. The whole is 9. 2. 9 = 2 + 7. 3. 7 = 9 − 2.
+  GUIDE ELL Students say: Students say: “The *whole* can go first, / on the left of =. | [9] = 2 + 7. / [7] = 9 − 2.”
+  TODAY goal: We find: ? = 2 + 7 ? = 9 − 2
+  TODAY steps: The whole is 9. | 9 = 2 + 7. | 7 = 9 − 2. So 9 = 2 + 7, 7 = 9 − 2.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-4 | You Do 5 ★★ | picture today: words | source: guide
+  CARD: You DoFact families - the eight facts5★★ Finish the 4 subtract facts.9639 − 6 = 3 6 = 9 − 69 − 3 = 6 3 = 9 − 3Answer: 9 − 6 = 3, 9 − 3 = 6, 3 = 9 − 6, 6 = 9 − 3
+  GUIDE Introduce: In this problem we write 4 subtract facts.
+  GUIDE Teaching point: ★★ 4 subtract facts from a model on its side.
+  GUIDE How to do it: 1. The whole is 9. 2. 9 − 6, 9 − 3. 3. Swap the = side.
+  GUIDE ELL Students say: Students say: “The *whole* is 9. / I take away a part. | 9 − 6 = [3]. / 9 − 3 = [6]. / Then I turn them around.” Read each fact aloud with a partner.
+  TODAY goal: We find: 9 − 6 = ? ? = 9 − 6 9 − 3 = ? ? = 9 − 3
+  TODAY steps: The whole is 9. | 9 − 6, 9 − 3. | Swap the = side. So 9 − 6 = 3, 6 = 9 − 6, 9 − 3 = 6, 3 = 9 − 3.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-5 | You Do 6 ★★ | picture today: words | source: guide
+  CARD: You DoFact families - the eight facts6★★ Tiny wrote 1 − 6 = 5. Is Tiny right?615Yes No6 − 1 = 5Answer: No. The whole comes first: 6 − 1 = 5
+  GUIDE Introduce: In this problem we check Tiny's subtract fact.
+  GUIDE Teaching point: ★★ Subtraction does not swap.
+  GUIDE How to do it: 1. Find the whole: 6. 2. Is it first? 3. Write 6 − 1 = 5.
+  GUIDE ELL Students say: Students say: “In subtract, / the *whole* comes first. | Is Tiny right? [No]. / 6 − 1 = [5].”
+  TODAY goal: We decide: is Tiny right?
+  TODAY steps: Find the whole: 6. | Is it first? | Write 6 − 1 = 5.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-6 | Extra Practice 1 ★★★ | picture today: words | source: guide
+  CARD: Extra PracticeFact families - the eight facts1★★★ Use the cards. Write 2 subtract facts.461010 − 4 = 610 − 6 = 4Answer: 10 − 4 = 6, 10 − 6 = 4
+  GUIDE Introduce: In this problem we use 3 cards to write 2 subtract facts.
+  GUIDE Teaching point: ★★★ Find the whole from 3 cards, then the subtract facts.
+  GUIDE How to do it: 1. The biggest card is the whole: 10. 2. 10 − 4 = 6. 3. 10 − 6 = 4.
+  GUIDE ELL Students say: Students say: “The biggest card / is the *whole*. | 10 − 4 = [6]. / 10 − 6 = [4].” Point to each card and name it: whole, part, part.
+  TODAY goal: We find: 10 − ? = ? 10 − ? = ?
+  TODAY steps: The biggest card is the whole: 10. | 10 − 4 = 6. | 10 − 6 = 4. So 10 − 4 = 6, 10 − 6 = 4.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-7 | Extra Practice 2 ★★★ | picture today: words | source: guide
+  CARD: Extra PracticeFact families - the eight facts2★★★ 1 T-shirt has spots. 3 do not. Write all 8 facts.SpotsPlain1 + 3 = 4 − 1 = 3 + = 4 4 − = 14 = 1 + = 4 − 14 = + 1 1 = 4 − Answer: 1 + 3 = 4, 3 + 1 = 4, 4 = 1 + 3, 4 = 3 + 1, 4 − 1 = 3, 4 − 3 = 1, 3 = 4 − 1, 1 = 4 − 3
+  GUIDE Introduce: In this problem we write all 8 facts for the T-shirts.
+  GUIDE Teaching point: ★★★ The full family of 8 from a picture.
+  GUIDE How to do it: 1. Spots: 1. No spots: 3. Whole: 4. 2. 4 add facts. 3. 4 subtract facts. 4. Count: 8.
+  GUIDE ELL Students say: Students say: “1 model makes *8 facts*: / 4 add, 4 subtract. | 1 + 3 = [4]. / 4 − 3 = [1]. / And [6] more facts.”
+  TODAY goal: We find: 1 + 3 = ? 4 − 1 = ? 3 + ? = 4 4 − ? = 1 4 = 1 + ? ? = 4 − 1 4 = ? + 1 1 = 4 − ?
+  TODAY steps: Spots: 1. No spots: 3. Whole: 4. | 4 add facts. | 4 subtract facts. | Count: 8.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## exit-0 | Exit 1 | picture today: words | source: example
+  CARD: 1The whole is 7. The parts are 2 and 5. Finish the subtract facts.7257 − 2 = 5 7 − 5 = 2
+  GUIDE Introduce: In this problem we write 2 subtract facts.
+  GUIDE Teaching point: 2 subtract facts from 7, 2 and 5: take away a part from the whole.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “The *whole* goes first. / I take away a part. | 7 − 2 = [5]. / 7 − 5 = [2].” Read the question aloud. Point to the whole and the parts.
+  TODAY goal: We look at a worked example.
+  TODAY steps: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part.
+  TODAY why: Why? Point to the part of the picture that shows it.

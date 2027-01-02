@@ -4344,7 +4344,7 @@
         "2.MD.B.5"
        ],
        "prompt": "The green ribbon is 19 cm. The black ribbon is 44 cm. Find how much longer the black ribbon is.",
-       "form_prompt": "The green ribbon is 19 cm. The black ribbon is 44 cm. Find how much longer the black ribbon is. 44 + / − 19 = ? ? = ___ cm",
+       "form_prompt": "The green ribbon is 19 cm. The black ribbon is 44 cm. Find how much longer the black ribbon is. ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -4569,7 +4569,7 @@
         "2.MD.B.5"
        ],
        "prompt": "The blue ribbon is 60 cm. The green ribbon is 90 cm. Find how much shorter the blue ribbon is.",
-       "form_prompt": "The blue ribbon is 60 cm. The green ribbon is 90 cm. Find how much shorter the blue ribbon is. 90 + / − 60 = ? ? = ___ cm",
+       "form_prompt": "The blue ribbon is 60 cm. The green ribbon is 90 cm. Find how much shorter the blue ribbon is. ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -4888,7 +4888,7 @@
         "2.MD.B.5"
        ],
        "prompt": "Sara's rope is 56 inches. Ali's rope is 93 inches. Find how much shorter Sara's rope is.",
-       "form_prompt": "Sara's rope is 56 inches. Ali's rope is 93 inches. Find how much shorter Sara's rope is. 93 + / − 56 = ? ? = ___ in",
+       "form_prompt": "Sara's rope is 56 inches. Ali's rope is 93 inches. Find how much shorter Sara's rope is. ___ in",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -5158,7 +5158,7 @@
         "2.MD.B.5"
        ],
        "prompt": "The table is 44 inches. The bench is 15 inches shorter. Find the length of the bench.",
-       "form_prompt": "The table is 44 inches. The bench is 15 inches shorter. Find the length of the bench. 44 + / − 15 = ? ? = ___ in",
+       "form_prompt": "The table is 44 inches. The bench is 15 inches shorter. Find the length of the bench. ___ in",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -5255,7 +5255,7 @@
        }
       }
      ],
-     "topic": "Convert and add dollars and cents"
+     "topic": "Convert and add riyals and dirhams"
     },
     "w19": {
      "name": "Week 9 quiz",
@@ -5486,7 +5486,7 @@
         "2.MD.B.5"
        ],
        "prompt": "The mat is 70 inches. The rug is 16 inches longer. Find the length of the rug.",
-       "form_prompt": "The mat is 70 inches. The rug is 16 inches longer. Find the length of the rug. 70 + / − 16 = ? ? = ___ in",
+       "form_prompt": "The mat is 70 inches. The rug is 16 inches longer. Find the length of the rug. ___ in",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -8253,7 +8253,7 @@
         "2.OA.A.1"
        ],
        "prompt": "There were some apples. Mom bought 15 more. Now there are 51. How many apples were there at first?",
-       "form_prompt": "There were some apples. Mom bought 15 more. Now there are 51. How many apples were there at first? ? + 15 = 51 ? = ___",
+       "form_prompt": "There were some apples. Mom bought 15 more. Now there are 51. How many apples were there at first? ? + 15 = 51. ? = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -8538,7 +8538,7 @@
         "2.OA.A.1"
        ],
        "prompt": "A red ribbon is 55 cm. A blue ribbon is 38 cm. How much longer is the red ribbon?",
-       "form_prompt": "A red ribbon is 55 cm. A blue ribbon is 38 cm. How much longer is the red ribbon? (a) ___ − (b) ___ = ? ? = (c) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "A red ribbon is 55 cm. A blue ribbon is 38 cm. How much longer is the red ribbon? (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -8758,7 +8758,7 @@
         "2.OA.A.1"
        ],
        "prompt": "There were some apples. Mom bought 15 more. Now there are 41. How many apples were there at first?",
-       "form_prompt": "There were some apples. Mom bought 15 more. Now there are 41. How many apples were there at first? ? + 15 = 41 ? = ___",
+       "form_prompt": "There were some apples. Mom bought 15 more. Now there are 41. How many apples were there at first? ? + 15 = 41. ? = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],

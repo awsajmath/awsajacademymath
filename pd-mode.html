@@ -79,12 +79,11 @@
 <script src="pd/session/pen.js"></script>
 <script>
 (function () {
-  // the slides: the interactive PD, Session 1 and Session 2 (the default: pd/session/deck/; ?ds=N opens slide N), or an older deck (?deck=jan3: pd/jan3/deck/,
-  // ?deck=google: the Google Slides deck); ?ds=N opens a deck built on this site on slide N
+  // the slides: the interactive PD, Session 1 and Session 2 (the default: pd/session/deck/; ?ds=N opens slide N), or the
+  // Google Slides deck (?deck=google); ?ds=N opens a deck built on this site on slide N
   var DECKS = {
     session: 'pd/session/deck/index.html',
-    google: 'https://docs.google.com/presentation/d/1KNrQHrpsrtYsvOHvAJVmHT2bA39vOnT1h4XAU8kZozg/embed?start=false&loop=false&delayms=60000',
-    jan3: 'pd/jan3/deck/index.html'
+    google: 'https://docs.google.com/presentation/d/1KNrQHrpsrtYsvOHvAJVmHT2bA39vOnT1h4XAU8kZozg/embed?start=false&loop=false&delayms=60000'
   };
   var q = new URLSearchParams(location.search);
   var deckId = DECKS.hasOwnProperty(q.get('deck')) ? q.get('deck') : 'session', deckAt = parseInt(q.get('ds'), 10) || 0;

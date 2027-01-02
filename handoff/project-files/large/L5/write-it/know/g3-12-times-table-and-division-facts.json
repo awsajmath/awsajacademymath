@@ -1,0 +1,205 @@
+{
+  "warm-0": {
+    "say": [
+      "Count in 7s, 4 times.",
+      "7, 14, 21, 28.",
+      "4 × 7 = 28."
+    ],
+    "answer": "4 × 7 = 28."
+  },
+  "warm-1": {
+    "say": [
+      "Add 1 ten.",
+      "8 tens become 9 tens.",
+      "10 more than 485 is 495."
+    ],
+    "answer": "10 more than 485 is 495."
+  },
+  "warm-2": {
+    "say": [
+      "Ones make 13. Exchange 1 ten.",
+      "Tens make 10. Exchange 1 hundred.",
+      "Hundreds make 6.",
+      "356 + 247 = 603."
+    ],
+    "answer": "356 + 247 = 603."
+  },
+  "warm-3": {
+    "say": [
+      "467 is between 460 and 470.",
+      "7 ones. Round up.",
+      "467 rounds to 470."
+    ],
+    "answer": "467 rounds to 470."
+  },
+  "pre-0": {
+    "say": [
+      "Count in 10s, 7 times.",
+      "That is 7 jumps.",
+      "7 × 10 = 70."
+    ],
+    "answer": "7 × 10 = 70."
+  },
+  "pre-1": {
+    "say": [
+      "Count in 2s, 7 times.",
+      "That is 7 jumps.",
+      "7 × 2 = 14."
+    ],
+    "answer": "7 × 2 = 14."
+  },
+  "pre-2": {
+    "say": [
+      "Double 10 is 20.",
+      "Double 8 is 16.",
+      "20 + 16 = 36."
+    ],
+    "answer": "Double 18 = 36."
+  },
+  "ido-0": {
+    "say": [
+      "Each 12 is 1 ten, 2 ones.",
+      "3 tens is 30.",
+      "3 groups of 2 is 6.",
+      "30 + 6 = 36."
+    ],
+    "answer": "3 × 12 = 36."
+  },
+  "ido-1": {
+    "say": [
+      "Split 12 into 10 and 2.",
+      "6 × 10 = 60.",
+      "6 × 2 = 12.",
+      "60 + 12 = 72."
+    ],
+    "answer": "6 × 10 = 60, 6 × 2 = 12, 60 + 12 = 72."
+  },
+  "ido-2": {
+    "say": [
+      "24 eggs. 12 in each box.",
+      "Count in 12s: 12, 24.",
+      "We need 2 boxes."
+    ],
+    "answer": "We need 2 boxes."
+  },
+  "wedo-0": {
+    "say": [
+      "3 × 6 = 18.",
+      "12 is double 6.",
+      "Double 18 is 36.",
+      "3 × 12 = 36."
+    ],
+    "answer": "3 × 6 = 18 and 3 × 12 = 36."
+  },
+  "wedo-1": {
+    "say": [
+      "We need 84.",
+      "B has 7 groups of 12.",
+      "7 × 12 = 84. Circle B."
+    ],
+    "answer": "Bar B shows 84 ÷ 12, so we circle B."
+  },
+  "wedo-2": {
+    "say": [
+      "Circle 1 ten and 2 ones.",
+      "That is 1 group.",
+      "Count the groups: 4.",
+      "48 ÷ 12 = 4."
+    ],
+    "answer": "48 ÷ 12 = 4."
+  },
+  "wedo-3": {
+    "say": [
+      "7 × 10 = 70.",
+      "7 × 2 = 14.",
+      "70 + 14 = 84.",
+      "Not 72. Tiny is wrong."
+    ],
+    "answer": "Tiny is wrong: 7 × 12 = 70 + 14 = 84."
+  },
+  "youdo-0": {
+    "say": [
+      "Split 12 into 10 and 2.",
+      "5 × 10 = 50.",
+      "5 × 2 = 10.",
+      "50 + 10 = 60."
+    ],
+    "answer": "5 × 12 = 60."
+  },
+  "youdo-1": {
+    "say": [
+      "4 × 10 = 40.",
+      "4 × 2 = 8.",
+      "40 + 8 = 48."
+    ],
+    "answer": "4 × 10 = 40, 4 × 2 = 8, 4 × 12 = 48."
+  },
+  "youdo-2": {
+    "say": [
+      "36 eggs. 12 in each box.",
+      "Count in 12s: 12, 24, 36.",
+      "We need 3 boxes."
+    ],
+    "answer": "We need 3 boxes."
+  },
+  "youdo-3": {
+    "say": [
+      "8 × 12 = 96.",
+      "12 × 8 is the same.",
+      "Circle a and b."
+    ],
+    "answer": "We circle a) 8 × 12 and b) 12 × 8."
+  },
+  "youdo-4": {
+    "say": [
+      "Split 12 into 10 and 2.",
+      "9 × 10 = 90.",
+      "9 × 2 = 18.",
+      "90 + 18 = 108."
+    ],
+    "answer": "9 × 12 = 90 + 18 = 108."
+  },
+  "youdo-5": {
+    "say": [
+      "6 packs of 12.",
+      "6 × 12 = 72.",
+      "72 − 20 = 52."
+    ],
+    "answer": "There are 52 pens left."
+  },
+  "youdo-6": {
+    "say": [
+      "Split 12 into 10 and 2.",
+      "13 × 10 = 130.",
+      "13 × 2 = 26.",
+      "130 + 26 = 156."
+    ],
+    "answer": "13 × 12 = 130 + 26 = 156."
+  },
+  "youdo-7": {
+    "say": [
+      "3 notebooks at QR 12.",
+      "3 × 12 = 36.",
+      "50 − 36 = 14."
+    ],
+    "answer": "Ali gets QR 14 change."
+  },
+  "exit-0": {
+    "say": [
+      "5 × 7 = 35.",
+      "24 ÷ 8 = 3.",
+      "12 × 10 = 120.",
+      "90 ÷ 9 = 10."
+    ],
+    "answer": "5 × 7 = 35, 24 ÷ 8 = 3, 12 × 10 = 120, 90 ÷ 9 = 10."
+  },
+  "exit-1": {
+    "say": [
+      "Split 12 into 10 and 2.",
+      "11 × 10 = 110.",
+      "11 × 2 = 22.",
+      "110 + 22 = 132."
+    ],
+    "answer": "11 × 12 = 110 + 22 = 132."
+  }
+}

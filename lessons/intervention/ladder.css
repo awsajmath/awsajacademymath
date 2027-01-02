@@ -198,3 +198,8 @@
 @media (max-width:560px){.pwp-l,.pwp-r{padding:16px}.pwp-t b{font-size:clamp(34px,11vw,58px);overflow-wrap:anywhere}.pwp-t i{font-size:30px}.pwp-line{flex-direction:column;gap:10px}.pwp-line::before{display:none}}
 .pwl .pw-ladder .pw-ls,.pwl .pw-ladder .pw-step{grid-template-columns:minmax(0,1fr)}
 .pw-lk{border:0;background:none;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
+/* the Help, Feedback and full screen buttons stand on their own strip at the bottom of a strand page, so they never cover its words
+   (Audit 4, INT-15: they lay on the countdown and on "The strand, in order" at 1366 by 768) */
+body[data-strand]{padding-bottom:72px}
+body[data-strand]::after{content:"";position:fixed;left:0;right:0;bottom:0;height:64px;background:#FBF7EF;border-top:1.5px solid #D6CDBD;z-index:40}
+@media print{body[data-strand]{padding-bottom:0}body[data-strand]::after{display:none}}

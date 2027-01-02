@@ -78,7 +78,8 @@ const TODAY = '2027-01-04';
   // no group for this strand: the grade the teacher teaches (Grade 3), the same stop as the group's own calendar
   await p.evaluate(() => { const o = JSON.parse(localStorage.getItem('awsaj_my_teaching_v1')); delete o.groups[0].moved; localStorage.setItem('awsaj_my_teaching_v1', JSON.stringify(o)); });
   await p.goto(B + 'lessons/intervention/geometry/'); await p.waitForSelector('[data-pw-count] [data-pw-days]', { timeout: 20000 });
-  SA = await cnt(); ok(SA.n === C.n && /Grade 3 calendar/.test(SA.txt), `the page on its own, no group: the Grade 3 calendar (${SA.n})`);
+  // (Audit 4, INT-03) the grade is in another domain now: the page says so and counts to the day the grade starts this strand
+  SA = await cnt(); ok(SA.n > C.n && /Grade 3 is in .* now\. It starts this strand on /.test(SA.txt), `the page on its own, no group: the domain the grade is in and the day this strand starts (${SA.n})`);
   await p.click('[data-pw-pace]'); await p.check('[data-pw-pace-opt][value=path]'); await p.waitForTimeout(200);
   SA = await cnt(); ok(SA.n > 0 && /The pathway itself/.test(SA.txt), `the page on its own: the pathway itself counts too (${SA.n})`);
   await p.check('[data-pw-pace-opt][value=own]'); await p.waitForTimeout(100);

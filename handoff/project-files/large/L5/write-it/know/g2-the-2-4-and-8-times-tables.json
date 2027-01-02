@@ -1,0 +1,182 @@
+{
+ "warm-0": {
+  "say": [
+   "3 groups of 5.",
+   "5, 10, 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "3 × 5 = 15."
+ },
+ "warm-1": {
+  "say": [
+   "Count in 10s to 30.",
+   "10, 20, 30.",
+   "30 ÷ 10 = 3."
+  ],
+  "answer": "30 ÷ 10 = 3."
+ },
+ "warm-2": {
+  "say": [
+   "A square corner is a right angle.",
+   "Count the corners.",
+   "A square has 4 right angles."
+  ],
+  "answer": "A square has 4 right angles."
+ },
+ "warm-3": {
+  "say": [
+   "Start with the greatest coin.",
+   "25, 50, 60, 65.",
+   "The total is 65 dirhams."
+  ],
+  "answer": "The total is 65 dirhams."
+ },
+ "pre-0": {
+  "say": [
+   "5 groups of 2.",
+   "2, 4, 6, 8, 10.",
+   "5 × 2 = 10."
+  ],
+  "answer": "5 × 2 = 10."
+ },
+ "pre-1": {
+  "say": [
+   "Double 6 is 6 + 6.",
+   "6 + 6 = 12."
+  ],
+  "answer": "6 + 6 = 12."
+ },
+ "pre-2": {
+  "say": [
+   "3 groups of 4.",
+   "4, 8, 12.",
+   "3 × 4 = 12."
+  ],
+  "answer": "3 × 4 = 12."
+ },
+ "ido-0": {
+  "say": [
+   "2 × 3 = 6.",
+   "Double 6: 4 × 3 = 12.",
+   "Double 12: 8 × 3 = 24."
+  ],
+  "answer": "2 × 3 = 6, 4 × 3 = 12, and 8 × 3 = 24."
+ },
+ "ido-1": {
+  "say": [
+   "7 × 2 = 14.",
+   "Double 14: 7 × 4 = 28.",
+   "Double 28: 7 × 8 = 56."
+  ],
+  "answer": "7 × 4 = 28 and 7 × 8 = 56."
+ },
+ "wedo-0": {
+  "say": [
+   "5 × 2 = 10.",
+   "Double 10: 5 × 4 = 20.",
+   "Double 20: 5 × 8 = 40."
+  ],
+  "answer": "5 × 4 = 20 and 5 × 8 = 40."
+ },
+ "wedo-1": {
+  "say": [
+   "÷ 8 is halve 3 times.",
+   "48, 24, 12, 6.",
+   "48 ÷ 8 = 6."
+  ],
+  "answer": "48 ÷ 8 = 6."
+ },
+ "wedo-2": {
+  "say": [
+   "Count in 8s.",
+   "8, 16, 24, 32, 40.",
+   "Circle 16 and 32."
+  ],
+  "answer": "16 and 32 are multiples of 8."
+ },
+ "youdo-0": {
+  "say": [
+   "4 × 2 = 8.",
+   "Double 8: 4 × 4 = 16.",
+   "Double 16: 4 × 8 = 32."
+  ],
+  "answer": "4 × 4 = 16 and 4 × 8 = 32."
+ },
+ "youdo-1": {
+  "say": [
+   "6 × 2 = 12.",
+   "Double 12: 6 × 4 = 24.",
+   "9 × 4 = 36.",
+   "Double 36: 9 × 8 = 72."
+  ],
+  "answer": "6 × 4 = 24 and 9 × 8 = 72."
+ },
+ "youdo-2": {
+  "say": [
+   "10 × 2 = 20.",
+   "Double 20: 10 × 4 = 40.",
+   "Double 40: 10 × 8 = 80."
+  ],
+  "answer": "10 × 4 = 40 and 10 × 8 = 80."
+ },
+ "youdo-3": {
+  "say": [
+   "8 is double 4.",
+   "Keep the 6.",
+   "It is 6 × 8.",
+   "Circle b."
+  ],
+  "answer": "Double 6 × 4 is 6 × 8, so the answer is b) 6 × 8."
+ },
+ "youdo-4": {
+  "say": [
+   "Count in 8s.",
+   "5 jumps to 40.",
+   "8 jumps to 64."
+  ],
+  "answer": "5 × 8 = 40 and 8 × 8 = 64."
+ },
+ "youdo-5": {
+  "say": [
+   "Check each fact.",
+   "7 × 4 = 28, not 24.",
+   "True, false, true."
+  ],
+  "answer": "3 × 8 = 24 is true, 7 × 4 = 24 is false, and 10 × 8 = 80 is true."
+ },
+ "youdo-6": {
+  "say": [
+   "6 packs of 8.",
+   "6 × 8 = 48.",
+   "48 − 20 = 28.",
+   "28 stickers are left."
+  ],
+  "answer": "28 stickers are left."
+ },
+ "youdo-7": {
+  "say": [
+   "4 × 6 = 24.",
+   "Double 24 is 48.",
+   "8 × 6 = 48, not 46.",
+   "Tiny is wrong."
+  ],
+  "answer": "Tiny is wrong, because 8 × 6 = 48, not 46."
+ },
+ "exit-0": {
+  "say": [
+   "6 × 2 = 12.",
+   "Double 12: 6 × 4 = 24.",
+   "Double 24: 6 × 8 = 48."
+  ],
+  "answer": "6 × 4 = 24 and 6 × 8 = 48."
+ },
+ "exit-1": {
+  "say": [
+   "Double 3 times.",
+   "5 × 2 = 10.",
+   "5 × 4 = 20.",
+   "5 × 8 = 40."
+  ],
+  "answer": "5 × 2 = 10, 5 × 4 = 20, and 5 × 8 = 40."
+ }
+}

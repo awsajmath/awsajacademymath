@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 2?",
+   "ask": "How is your second square different from the first?",
    "look_for": {
     "right": "e.g. a 2 by 2 and a 4 by 4 square. Each has 4 sides.",
     "mistake": "Draws 2 squares that are the same."
@@ -211,10 +211,10 @@
   {
    "n": 24,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 3?",
+   "ask": "How many sides does a shape with 8 vertices have?",
    "look_for": {
     "right": "octagon (any shape with 8 straight sides)",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Loses count and draws 7 or 9 sides."
    }
   },
   {

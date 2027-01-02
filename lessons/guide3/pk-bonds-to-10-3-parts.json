@@ -1,7 +1,7 @@
 {"slug": "pk-bonds-to-10-3-parts",
  "slides": [
   {"n": 1, "say": "Today we make 10 with 3 parts.", "ask": "Can 10 have 3 parts?", "look_for": {"right": "Yes: like 4, 5 and 1 make 10.", "mistake": "Thinks 10 can only have 2 parts."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots are there?", "look_for": {"right": "1: 4 · 2: picture 2 · 3: the teddy · 4: the car", "mistake": "Counts a dot twice and says 5."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many dots are there?", "look_for": {"right": "1: 4 · 2: picture 2 · 3: the teddy · 4: the car", "mistake": "Counts a dot twice and says 5."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes next: car, ball, car, ball?", "look_for": {"right": "1: 4 · 2: picture 2 · 3: the teddy · 4: the car", "mistake": "Circles the ball: repeats the last one."}},
   {"n": 4, "say": "Today we make 10 with 3 parts.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to make 10 in different ways.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "How many more make 10?", "look_for": {"right": "5: 4 · 6: 10", "mistake": "Circles 5: thinks the bottom row has 5 gaps."}},

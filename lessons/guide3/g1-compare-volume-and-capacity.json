@@ -43,7 +43,7 @@
    "ask": "Which glass is full?",
    "look_for": {
     "right": "5: A · 6: B · 7: >",
-    "mistake": "C: writes <: points the small end at 7, not 4."
+    "mistake": "7: writes <: points the small end at 7, not 4."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Which glass has more?",
    "look_for": {
     "right": "5: A · 6: B · 7: >",
-    "mistake": "B: picks A: looks at the empty part, not the water."
+    "mistake": "6: picks A: looks at the empty part, not the water."
    }
   },
   {

@@ -5044,7 +5044,7 @@
         "2.MD.B.5"
        ],
        "prompt": "The green ribbon is 19 cm. The black ribbon is 44 cm. Find how much longer the black ribbon is.",
-       "form_prompt": "The green ribbon is 19 cm. The black ribbon is 44 cm. Find how much longer the black ribbon is. 44 + / − 19 = ? ? = ___ cm",
+       "form_prompt": "The green ribbon is 19 cm. The black ribbon is 44 cm. Find how much longer the black ribbon is. ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -5096,7 +5096,7 @@
         "2.MD.B.5"
        ],
        "prompt": "The blue ribbon is 60 cm. The green ribbon is 90 cm. Find how much shorter the blue ribbon is.",
-       "form_prompt": "The blue ribbon is 60 cm. The green ribbon is 90 cm. Find how much shorter the blue ribbon is. 90 + / − 60 = ? ? = ___ cm",
+       "form_prompt": "The blue ribbon is 60 cm. The green ribbon is 90 cm. Find how much shorter the blue ribbon is. ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -5737,7 +5737,7 @@
        }
       }
      ],
-     "topic": "Dollars and cents; convert money"
+     "topic": "Riyals and dirhams; convert money"
     },
     "w18": {
      "name": "Week 8 quiz",
@@ -6230,7 +6230,7 @@
         "2.MD.B.5"
        ],
        "prompt": "Sara's rope is 56 inches. Ali's rope is 93 inches. Find how much shorter Sara's rope is.",
-       "form_prompt": "Sara's rope is 56 inches. Ali's rope is 93 inches. Find how much shorter Sara's rope is. 93 + / − 56 = ? ? = ___ in",
+       "form_prompt": "Sara's rope is 56 inches. Ali's rope is 93 inches. Find how much shorter Sara's rope is. ___ in",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -9358,7 +9358,7 @@
         "2.OA.A.1"
        ],
        "prompt": "There were some apples. Mom bought 15 more. Now there are 51. How many apples were there at first?",
-       "form_prompt": "There were some apples. Mom bought 15 more. Now there are 51. How many apples were there at first? ? + 15 = 51 ? = ___",
+       "form_prompt": "There were some apples. Mom bought 15 more. Now there are 51. How many apples were there at first? ? + 15 = 51. ? = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],

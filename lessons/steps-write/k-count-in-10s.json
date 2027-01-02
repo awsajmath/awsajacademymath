@@ -176,15 +176,15 @@
    "A full ten frame has 10 counters.",
    "Touch and count each full frame.",
    "Count the frames in 10s.",
-   "So 2 full ten frames are 10, 20. 20 in total."
+   "So 2 full ten frames are 10, 20. 20 in all."
   ],
   "why": "2 full frames is 10, 20.",
   "say": [
    "A full ten frame is 1 ten.",
    "10, 20.",
-   "20 in total."
+   "20 in all."
   ],
-  "answer": "I have 2 full ten frames, 20 counters in total.",
+  "answer": "I have 2 full ten frames, 20 counters in all.",
   "pic": {
    "fp": "1yiil5m",
    "make": [

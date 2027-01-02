@@ -985,7 +985,7 @@
         "2.MD.B.5"
        ],
        "prompt": "The green ribbon is 19 cm. The black ribbon is 44 cm. Find how much longer the black ribbon is.",
-       "form_prompt": "The green ribbon is 19 cm. The black ribbon is 44 cm. Find how much longer the black ribbon is. 44 + / − 19 = ? ? = ___ cm",
+       "form_prompt": "The green ribbon is 19 cm. The black ribbon is 44 cm. Find how much longer the black ribbon is. ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],

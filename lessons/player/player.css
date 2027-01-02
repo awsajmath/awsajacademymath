@@ -62,6 +62,8 @@ section.on{display:block}
 /* the card sits in the title bar, so it never covers the problem; longer answers go on two lines */
 .answer.long{font-size:27px;line-height:34px}.answer.xlong{font-size:20px;line-height:23px;max-width:1080px}.answer:has(.sfrac){font-size:26px;line-height:1.1}
 /* the boxes already show the whole answer: the card goes off the slide. right:auto, or right:60px stretches it back over the slide as an empty bar */
+/* a bar with Make it, See it, Write it, Know it: the answer stands under it at the right, in the free row beside the I can line */
+.bar:has(.cpa-chips)~.answer{top:115px;transform:none;padding-top:0;padding-bottom:0;z-index:4;box-shadow:-10px 0 0 #fff}.bar:has(.cpa-chips)~.answer:not(.long,.xlong,:has(.sfrac)){font-size:31px;line-height:46px}
 .answer.inbox{left:-9999px!important;right:auto!important}
 .lead{font:700 40px Andika;margin:30px 0 16px}
 .ylist{list-style:none;padding:0;margin:0}.ylist li{display:flex;align-items:center;gap:22px;font-size:32px;height:86px}
@@ -445,7 +447,7 @@ body.gpos-top #guide .gthis,body.gpos-bottom #guide .gthis{border:0;padding:0;ba
 #fbm .fbscope button[hidden]{display:none}
 #fbOn .fbon{cursor:default}
 #fbOnText,#fbOnTool{margin-left:0}
-#fbm .fbnm{margin:0 0 10px;font-size:15px;font-weight:700}#fbm .fbwait{font-size:13px;color:#8a4b00;margin:-4px 0 8px}#fbm .fbwait:empty{display:none}
+#fbm .fbnm{margin-left:10px;font-size:15px;font-weight:700}#fbm .fbsent{margin:-4px 0 8px;font-size:14px;color:#555}html.aplus[data-theme="dark"] #fbm .fbsent{color:#c9d3de}#fbm .fbwait{font-size:13px;color:#8a4b00;margin:-4px 0 8px}#fbm .fbwait:empty{display:none}
 #guide .gqfb{margin-left:6px;font-size:13px;line-height:1;padding:2px 5px;border:1px solid #9aaabd;border-radius:6px;background:#fff;cursor:pointer;vertical-align:middle;opacity:.8;text-transform:none;letter-spacing:0}
 #guide .gqfb:hover{opacity:1;border-color:#1F5FA8}
 .spage .sqfb{position:absolute;z-index:6;transform:translate(-100%,-100%);margin:-4px 0 0 -4px;font-size:12px;line-height:1;padding:2px 3px;border:1px solid #9aaabd;border-radius:6px;background:rgba(255,255,255,.92);cursor:pointer;opacity:.55}

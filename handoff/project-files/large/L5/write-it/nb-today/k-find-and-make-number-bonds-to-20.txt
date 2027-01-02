@@ -1,0 +1,229 @@
+## warm-0 | Warm-up 1 | picture today: pic | source: guide
+  CARD: 1CountingCount the counters.8
+  GUIDE Introduce: In this box we count.
+  GUIDE Teaching point: The last number we say is how many.
+  GUIDE How to do it: Touch each one once.Count: 1 to 8.Write 8.
+  GUIDE ELL Students say: Students say: “The *last* number / I say is how many. | There are [8].”
+  TODAY goal: We count the counters.
+  TODAY steps: Touch each one once. | Count: 1 to 8. | So there are 8 counters.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-1 | Warm-up 2 | picture today: pic | source: guide
+  CARD: 2DoublesDouble 4 is 8
+  GUIDE Introduce: In this box we double 4.
+  GUIDE Teaching point: Double means 2 groups the same: 4 and 4.
+  GUIDE How to do it: Count 4 in one frame.Count 4 more in the other.4 and 4 make 8. Write 8.
+  GUIDE ELL Students say: Students say: “*Double* means / 2 groups the same. | 4 and 4 / make [8].”
+  TODAY goal: We double 4 is ?.
+  TODAY steps: Count 4 in one frame. | Count 4 more in the other. | 4 and 4 make 8. Write 8. So Double 4 is 8.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-2 | Warm-up 3 | picture today: pv | source: guide
+  CARD: 3CompareCircle the greater number: 17, 13.17
+  GUIDE Introduce: In this box we find the greater number.
+  GUIDE Teaching point: Same tens, so the ones decide: 17 is greater.
+  GUIDE How to do it: Read 17 and 13.Both have 1 ten. 7 ones is more than 3 ones.Circle 17.
+  GUIDE ELL Students say: Students say: “Same tens, / so the *ones* decide. | [17] is greater / than 13.”
+  TODAY goal: We circle the greater number: 17, 13.
+  TODAY steps: Read 17 and 13. | Both have 1 ten. 7 ones is more than 3 ones. | Circle 17.
+  TODAY why: Why? Point to the tens.
+
+## warm-3 | Warm-up 4 | picture today: pic | source: guide
+  CARD: 4ShapeCircle the square.the square (3rd shape)
+  GUIDE Introduce: In this box we find the square.
+  GUIDE Teaching point: A square has 4 straight sides, all the same length, and 4 corners.
+  GUIDE How to do it: Look at each shape.A square has 4 sides, all the same.Circle the square.
+  GUIDE ELL Students say: Students say: “A *square* has 4 sides, / all the same. | The square is / [the 3rd shape].”
+  TODAY goal: We circle the square.
+  TODAY steps: Look at each shape. | A square has 4 sides, all the same. | Circle the square.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-0 | Check 5 | picture today: words | source: guide
+  CARD: 56 + 4 = 10
+  GUIDE Introduce: In this problem we make 10.
+  GUIDE Teaching point: 6 red and 4 empty: 4 more fills the frame.
+  GUIDE How to do it: Count the red: 6.Count the empty boxes: 4.Write 4.
+  GUIDE ELL Students say: Students say: “6 and 4 *make 10*. | 6 and [4] / make 10.”
+  TODAY goal: We find: 6 + ? = 10
+  TODAY steps: Count the red: 6. | Count the empty boxes: 4. | So 6 + 4 = 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-1 | Check 6 | picture today: words | source: guide
+  CARD: 62 + 8 = 10
+  GUIDE Introduce: In this problem we add a bond to 10.
+  GUIDE Teaching point: 2 and 8 fill a ten frame: 10.
+  GUIDE How to do it: Put 2 red on a ten frame.Add 8 yellow.The frame is full: write 10.
+  GUIDE ELL Students say: Students say: “2 and 8 *make 10*. | 2 + 8 = [10].”
+  TODAY goal: We find: 2 + 8 = ?
+  TODAY steps: Put 2 red on a ten frame. | Add 8 yellow. | The frame is full: write 10. So 2 + 8 = 10.
+  TODAY why: 
+
+## pre-2 | Check 7 | picture today: hops | source: guide
+  CARD: 77 + 3 = 10
+  GUIDE Introduce: In this problem we add a bond to 10.
+  GUIDE Teaching point: 7 and 3 make 10.
+  GUIDE How to do it: Show 7 fingers.Count on 3: 8, 9, 10.Write 10.
+  GUIDE ELL Students say: Students say: “7 and 3 *make 10*. | 7 + 3 = [10].”
+  TODAY goal: We find: 7 + 3 = ?
+  TODAY steps: Find 7 on the number line. | Count on 3: 8, 9, 10. So 7 + 3 = 10.
+  TODAY why: Why? Point to where we landed.
+
+## ido-0 | I Do 1 | picture today: words | source: guide
+  CARD: I Do››Find and make number bonds to 201Complete the additions.6 + 4 = 1016 + 4 = 20Answer: 10. 20.
+  GUIDE Introduce: In this problem we go from 10 to 20.
+  GUIDE Teaching point: 6 + 4 fills 1 frame. Add a full ten to the 6: 16 + 4 fills 2 frames, 20.
+  GUIDE How to do it: Look at 1 frame: 6 + 4 = 10.Add a full frame of red: 16.16 + 4 = 20.
+  GUIDE ELL Students say: Students say: “6 + 4 fills 1 frame. / I *add a ten* to 6. | 6 + 4 = [10]. / So 16 + 4 = [20].”
+  TODAY goal: We find: 6 + 4 = ? 16 + 4 = ?
+  TODAY steps: Look at 1 frame: 6 + 4 = 10. | Add a full frame of red: 16. | 16 + 4 = 20. So 6 + 4 = 10, 16 + 4 = 20.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: words | source: guide
+  CARD: I Do››Find and make number bonds to 202Complete the bar model.201313 and 7 make 20.Answer: 7
+  GUIDE Introduce: In this problem we complete a bar model.
+  GUIDE Teaching point: 20 is the whole on top. 3 + 7 = 10, so 13 + 7 = 20.
+  GUIDE How to do it: Point to the whole: 20.Point to the part: 13.Think: 3 + 7 = 10.Write 7.
+  GUIDE ELL Students say: Students say: “20 is the *whole*. / 13 is a part. | 3 + 7 = 10. / So 13 + [7] = 20.”
+  TODAY goal: We find the missing number.
+  TODAY steps: Point to the whole: 20. | Point to the part: 13. | Think: 3 + 7 = 10. | So 13 and 7 make 20.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-0 | We Do 1 | picture today: pic | source: guide
+  CARD: We Do››Find and make number bonds to 201Complete the addition.15 and 5 make 20.Answer: 5
+  GUIDE Introduce: In this problem we complete 15 + __ = 20.
+  GUIDE Teaching point: 15 red; 5 empty boxes fill the frames: 5.
+  GUIDE How to do it: Count the empty boxes.Write 5.
+  GUIDE ELL Students say: Students say: “I count the *empty* boxes. | 15 and [5] / make 20.”
+  TODAY goal: We find the missing number.
+  TODAY steps: Count the empty boxes. | So 15 and 5 make 20.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-1 | We Do 2 | picture today: words | source: guide
+  CARD: We DoFind and make number bonds to 202Complete the bar model.201818 and 2 make 20.Answer: 2
+  GUIDE Introduce: In this problem we complete a bar model.
+  GUIDE Teaching point: 18 + 2 = 20 because 8 + 2 = 10.
+  GUIDE How to do it: Whole: 20.Part: 18.Think 8 + 2 = 10.Write 2.
+  GUIDE ELL Students say: Students say: “20 is the *whole*. / 18 is a part. | 8 + 2 = 10. / So 18 + [2] = 20.”
+  TODAY goal: We find the missing number.
+  TODAY steps: Whole: 20. | Part: 18. | Think 8 + 2 = 10. | So 18 and 2 make 20.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-2 | Extra Practice 1 | picture today: words | source: guide
+  CARD: We DoFind and make number bonds to 203Tiny says: “14 + 16 = 20.” Circle True or False.True FalseAnswer: False. 14 + 6 = 20.
+  GUIDE Introduce: In this problem we check Tiny's idea.
+  GUIDE Teaching point: 14 + 16 fills 3 tens (30). Only 1 part gets the ten: 14 + 6 = 20.
+  GUIDE How to do it: Build 14 on the frames.Count the empty boxes: 6.16 is too many: circle False.
+  GUIDE ELL Students say: Students say: “Only *1 part* / gets the ten. | 14 + [6] = 20. / 14 + 16 is 30. / It is [false].”
+  TODAY goal: We decide: is it true? 14 + 16 = 20.
+  TODAY steps: Build 14 on the frames. | Count the empty boxes: 6. | 16 is too many: circle False. So it is false: 14 + 16 = 20.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-3 | Extra Practice 9 | picture today: words | source: guide
+  CARD: We DoFind and make number bonds to 204Find the pattern. Complete.18 + 2 = 2017 and 3 make 20.Answer: 3
+  GUIDE Introduce: In this problem we continue a pattern.
+  GUIDE Teaching point: 1 less red, 1 more yellow: 18 + 2, then 17 + 3.
+  GUIDE How to do it: Read 18 + 2 = 20.17 is 1 less than 18.So 1 more than 2: 3.
+  GUIDE ELL Students say: Students say: “*1 less* red, / 1 more yellow. | 18 + 2 = 20. / 17 + [3] = 20.” Chorus the pattern.
+  TODAY goal: We find the pattern.
+  TODAY steps: Read 18 + 2 = 20. | 17 is 1 less than 18. | So 1 more than 2: 3.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-0 | You Do 1 ★ | picture today: words | source: guide
+  CARD: You DoFind and make number bonds to 201★ Complete the addition.12 + 8 = 20Answer: 20
+  GUIDE Introduce: In this problem we add 12 and 8.
+  GUIDE Teaching point: ★ 12 red and 8 yellow fill 2 frames: 20.
+  GUIDE How to do it: 1. Count red: 12.2. Count yellow: 8.3. Both frames full: 20.
+  GUIDE ELL Students say: Students say: “2 and 8 *make 10*. / 12 and 8 fill 2 frames. | 12 + 8 = [20].”
+  TODAY goal: We find: 12 + 8 = ?
+  TODAY steps: Count red: 12. | Count yellow: 8. | Both frames full. So 12 + 8 = 20.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-1 | Extra Practice 2 ★ | picture today: pic | source: guide
+  CARD: Extra PracticeFind and make number bonds to 202★ Complete the addition.17 and 3 make 20.Answer: 3
+  GUIDE Introduce: In this problem we complete 17 + __ = 20.
+  GUIDE Teaching point: ★ 3 empty boxes: 3.
+  GUIDE How to do it: 1. Find the empty boxes.2. Count them: 3.3. Write 3.
+  GUIDE ELL Students say: Students say: “I count the *empty* boxes. | 17 and [3] / make 20.”
+  TODAY goal: We find the missing number.
+  TODAY steps: Find the empty boxes. | Count them: 3. | So 17 and 3 make 20.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-2 | Extra Practice 3 ★ | picture today: words | source: guide
+  CARD: Extra PracticeFind and make number bonds to 203★ Complete the bar model.201010 and 10 make 20.Answer: 10
+  GUIDE Introduce: In this problem we complete a bar model.
+  GUIDE Teaching point: ★ 10 + 10 = 20: 2 tens.
+  GUIDE How to do it: The whole is 20.One part is 10.20 is 2 tens, so 10 and 10 make 20.
+  GUIDE ELL Students say: Students say: “20 is *2 tens*. | 10 and [10] / make 20.”
+  TODAY goal: We find the missing number.
+  TODAY steps: The whole is 20. | One part is 10. | 20 is 2 tens, so 10 and 10 make 20.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-3 | You Do 2 ★★ | picture today: words | source: guide
+  CARD: You DoFind and make number bonds to 202★★ Complete.5 + 5 = 105 + 15 = 20Answer: 10. 20.
+  GUIDE Introduce: In this problem we go from 10 to 20.
+  GUIDE Teaching point: ★★ 5 + 5 = 10, so 5 + 15 = 20.
+  GUIDE How to do it: 1. 5 + 5 = 10.2. Add a ten to 1 part: 5 + 15.3. Write 20.
+  GUIDE ELL Students say: Students say: “*Add a ten* / to 1 part. | 5 + 5 = [10]. / So 5 + 15 = [20].”
+  TODAY goal: We find: 5 + 5 = ? 5 + 15 = ?
+  TODAY steps: 5 + 5 = 10. | Add a ten to 1 part: 5 + 15. | So 5 + 5 = 10, 5 + 15 = 20.
+  TODAY why: 
+
+## youdo-4 | Extra Practice 4 ★★ | picture today: words | source: guide
+  CARD: Extra PracticeFind and make number bonds to 204★★ Complete the bar model.20416 and 4 make 20.Answer: 16
+  GUIDE Introduce: In this problem the first part is missing.
+  GUIDE Teaching point: ★★ 16 + 4 = 20 because 6 + 4 = 10.
+  GUIDE How to do it: 1. Whole: 20.2. Part: 4.3. Think 6 + 4 = 10.4. Write 16.
+  GUIDE ELL Students say: Students say: “20 is the *whole*. / 4 is a part. | 6 + 4 = 10. / So [16] + 4 = 20.”
+  TODAY goal: We find the missing number.
+  TODAY steps: Whole: 20. | Part: 4. | Think 6 + 4 = 10. | Write 16.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-5 | Extra Practice 5 ★★ | picture today: words | source: guide
+  CARD: Extra PracticeFind and make number bonds to 205★★ Which makes 20? Circle 1.a) 11 + 8b) 11 + 9c) 11 + 10Answer: b) 11 + 9
+  GUIDE Introduce: In this problem we choose the bond to 20.
+  GUIDE Teaching point: ★★ 11 + 9 = 20 because 1 + 9 = 10 (an assessment format: circle 1 answer).
+  GUIDE How to do it: 1. Read a, b and c.2. Think 1 + 9 = 10.3. Circle b.
+  GUIDE ELL Students say: Students say: “1 and 9 *make 10*, / so 11 and 9 / make 20. | 11 + 9 = [20]. / I circle [b].” Read the 3 choices aloud.
+  TODAY goal: We find: which makes 20? Then we circle it.
+  TODAY steps: Read a, b and c. | Think 1 + 9 = 10. | Circle b. Circle b) 11 + 9.
+  TODAY why: 
+
+## youdo-6 | Extra Practice 6 ★★★ | picture today: words | source: guide
+  CARD: Extra PracticeFind and make number bonds to 206★★★ Circle all that make 20.10 + 1013 + 618 + 215 + 5Answer: 10 + 10, 18 + 2, 15 + 5
+  GUIDE Introduce: In this problem we circle all the bonds to 20.
+  GUIDE Teaching point: ★★★ 10 + 10, 18 + 2 and 15 + 5 make 20; 13 + 6 makes 19.
+  GUIDE How to do it: 1. Check each one.2. Think the bond to 10.3. Circle each one that makes 20.
+  GUIDE ELL Students say: Students say: “I think the *bond to 10*. | [10 + 10], [18 + 2], / [15 + 5]. / 13 + 6 is [19].”
+  TODAY goal: We circle all that make 20.
+  TODAY steps: Check each one. | Think the bond to 10. | Circle each one that makes 20.
+  TODAY why: 
+
+## youdo-7 | Extra Practice 7 ★★★ | picture today: words | source: guide
+  CARD: Extra PracticeFind and make number bonds to 207★★★ Complete.20 = 19 + 120 = 3 + 17Answer: 1. 17.
+  GUIDE Introduce: In this problem the = is first.
+  GUIDE Teaching point: ★★★ 20 = 19 + 1 and 20 = 3 + 17: = means “is the same as”.
+  GUIDE How to do it: 1. Read: 20 is the same as 19 + ___.2. Write 1.3. 3 + 7 = 10, so write 17.
+  GUIDE ELL Students say: Students say: “*Is the same as* / means both sides / are equal. | 20 = 19 + [1]. / 3 + 7 = 10, / so 20 = 3 + [17].”
+  TODAY goal: We find: 20 = 19 + ? 20 = 3 + ?
+  TODAY steps: Read: 20 is the same as 19 + ___. | Write 1. | 3 + 7 = 10, so write 17. So 20 = 19 + 1, 20 = 3 + 17.
+  TODAY why: 
+
+## exit-0 | Exit 1 | picture today: pic | source: guide
+  CARD: 1Complete.15 and 5 make 20.
+  GUIDE Introduce: In this problem we make 20.
+  GUIDE Teaching point: 15 + 5 = 20.
+  GUIDE How to do it: Count the empty boxes.
+  GUIDE ELL Students say: Students say: “I count the *empty* boxes. | 15 + [5] = 20.” Read the problem aloud.
+  TODAY goal: We find the missing number.
+  TODAY steps: Count the empty boxes. So 15 and 5 make 20.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## exit-1 | Extra Practice 8 | picture today: words | source: guide
+  CARD: Extra PracticeFind and make number bonds to 208Complete the bar model.2088 and 12 make 20.Answer: 12
+  GUIDE Introduce: In this problem we complete a bar model.
+  GUIDE Teaching point: 8 + 12 = 20.
+  GUIDE How to do it: The whole is 20 and one part is 8.Count on 2 to 10, then 1 more ten to 20.2 + 10 = 12, so 8 + 12 = 20.
+  GUIDE ELL Students say: Students say: “8 needs 2 / to *make 10*. / Then 1 more ten. | 8 + [12] = 20.” Read the problem aloud.
+  TODAY goal: We find the missing number.
+  TODAY steps: The whole is 20 and one part is 8. | Count on 2 to 10, then 1 more ten to 20. | 2 + 10 = 12, so 8 + 12 = 20. So 8 and 12 make 20.
+  TODAY why: Why? Point to the part of the picture that shows it.

@@ -1,0 +1,229 @@
+## warm-0 | Warm-up 1 | picture today: pic | source: guide
+  CARD: 1CountingCount the dots.9
+  GUIDE Introduce: In this box we count the dots.
+  GUIDE Teaching point: The last number we say is how many: 9.
+  GUIDE How to do it: Touch each dot.Say one number for each dot.Write 9.
+  GUIDE ELL Students say: Students say: “The last number / tells *how many*. | There are [9] dots.”
+  TODAY goal: We count the dots.
+  TODAY steps: Touch each dot. | Say one number for each dot. | So there are 9 dots.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-1 | Warm-up 2 | picture today: seq | source: guide
+  CARD: 2Count onCount on: 12, 13, 14, 151213
+  GUIDE Introduce: In this box we count on from 12.
+  GUIDE Teaching point: Count on: start at 12 and keep going, 1 more each time.
+  GUIDE How to do it: Say 12.Say 13.Write 14 and 15.
+  GUIDE ELL Students say: Students say: “I *count on* / 1 more each time. | 12, 13, [14], [15].”
+  TODAY goal: We count on: 12, 13, ? , ?.
+  TODAY steps: Start at 12. | 12 + 1 = 13. | What comes next? Each number is 1 more. 13 + 1 = ? | 13 + 1 = 14. Write 14. | What comes next? Each number is 1 more. 14 + 1 = ? | 14 + 1 = 15. Write 15. So the numbers are 12, 13, 14, 15.
+  TODAY why: Why? Point to one jump of the rule.
+
+## warm-2 | Warm-up 3 | picture today: pic | source: guide
+  CARD: 3Number bondsThe whole is 7. One part is 5. What is the other part?752
+  GUIDE Introduce: In this box we find a missing part.
+  GUIDE Teaching point: The 2 parts make the whole: 5 and 2 make 7.
+  GUIDE How to do it: The whole is 7.One part is 5.Count on from 5 to 7: 2.
+  GUIDE ELL Students say: Students say: “2 parts / *make the whole*. | 5 and [2] / make 7.”
+  TODAY goal: We find: what is the other part?
+  TODAY steps: The whole is 7. | One part is 5. | Count on from 5 to 7. So the other part is 2.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-3 | Warm-up 4 | picture today: pic | source: guide
+  CARD: 4ShapeCircle the triangle.the triangle (in the middle)
+  GUIDE Introduce: In this box we find the triangle.
+  GUIDE Teaching point: A triangle has 3 straight sides and 3 corners.
+  GUIDE How to do it: Look at the 3 shapes.Count the sides.Circle the shape with 3 sides.
+  GUIDE ELL Students say: Students say: “A *triangle* has / 3 sides and 3 corners. | The triangle is / [in the middle].”
+  TODAY goal: We circle the triangle.
+  TODAY steps: Look at the 3 shapes. | Count the sides. | Circle the shape with 3 sides.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-0 | Check 5 | picture today: words | source: guide
+  CARD: 54 + 5 = 9
+  GUIDE Introduce: In this problem we add 2 small numbers.
+  GUIDE Teaching point: 4 and 5 is a bond to 9: we will use it today.
+  GUIDE How to do it: Show 4 fingers and 5 fingers.Count all: 9.Write 9.
+  GUIDE ELL Students say: Students say: “4 and 5 / *make 9*. | 4 + 5 = [9].”
+  TODAY goal: We find: 4 + 5 = ?
+  TODAY steps: Show 4 fingers and 5 fingers. | Count all: 9. | So 4 + 5 = 9.
+  TODAY why: 
+
+## pre-1 | Check 6 | picture today: words | source: guide
+  CARD: 65 + 4 = 9
+  GUIDE Introduce: In this problem we find a missing part.
+  GUIDE Teaching point: 5 and 4 make 9, so the missing part is 4.
+  GUIDE How to do it: Show 9 counters.Cover 5.4 are left. Write 4.
+  GUIDE ELL Students say: Students say: “5 and 4 / *make 9*. | 5 and [4] / make 9.”
+  TODAY goal: We find: 5 + ? = 9
+  TODAY steps: Show 9 counters. | Cover 5. | 4 are left. Write 4. So 5 + 4 = 9.
+  TODAY why: 
+
+## pre-2 | Check 7 | picture today: pic | source: guide
+  CARD: 71 full ten frame and 5 more. How many?15
+  GUIDE Introduce: In this problem we count a teen number.
+  GUIDE Teaching point: A full ten frame is 10, and 5 more is 15: 1 ten and 5 ones.
+  GUIDE How to do it: Touch the full frame: 10.Count on: 11, 12, 13, 14, 15.Write 15.
+  GUIDE ELL Students say: Students say: “10 and some ones / is a *teen number*. | 10 and 5 / is [15].”
+  TODAY goal: We find: how many?
+  TODAY steps: Touch the full frame: 10. | Count on: 11, 12, 13, 14, 15. | Write 15.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-0 | I Do 1 | picture today: words | source: guide
+  CARD: I Do››Add ones using number bonds16 + 2 = 8. Use it to add.16 + 2 = 18Answer: 18
+  GUIDE Introduce: In this problem we add 2 ones to 16.
+  GUIDE Teaching point: 6 + 2 = 8. The full ten stays, so 16 + 2 = 18, 10 more than 8.
+  GUIDE How to do it: Look at the second frame: 6 red, 2 yellow.6 + 2 = 8.Add the full ten: 18.Write 18.
+  GUIDE ELL Students say: Students say: “16 is 1 ten, 6 ones. / The *ten stays*. | 6 + 2 = [8]. / So 16 + 2 = [18].”
+  TODAY goal: We find: 16 + 2 = ?
+  TODAY steps: Look at the second frame: 6 red, 2 yellow. | 6 + 2 = 8. | Add the full ten: 18. | So 16 + 2 = 18.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: words | source: guide
+  CARD: I Do››Add ones using number bonds24 + 5 = 9. Add the cubes.14 + 5 = 19Answer: 19
+  GUIDE Introduce: In this problem we use cubes.
+  GUIDE Teaching point: 4 cubes and 5 cubes make 9 cubes. The rod is a ten, so 14 + 5 = 19.
+  GUIDE How to do it: Count the red cubes: 4.Add the yellow: 5. 4 and 5 make 9.Add the ten rod: 19.Say the “so” stem.
+  GUIDE ELL Students say: Students say: “The rod is *1 ten*. / 4 and 5 make 9. | 4 + 5 = [9]. / So 14 + 5 = [19].”
+  TODAY goal: We find: 14 + 5 = ?
+  TODAY steps: Count the red cubes: 4. | Add the yellow: 5. 4 and 5 make 9. | Add the ten rod: 19. | Say the “so” stem. So 14 + 5 = 19.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-0 | We Do 1 | picture today: words | source: guide
+  CARD: We Do››Add ones using number bonds1Complete the part-whole model.13413 + 4 = 17Answer: 17
+  GUIDE Introduce: In this problem we fill a part-whole model.
+  GUIDE Teaching point: 3 and 4 make 7, so 13 and 4 make 17: the whole is 17.
+  GUIDE How to do it: Read the parts: 13 and 4.3 + 4 = 7.Keep the ten: 17.Write 17 in the whole.
+  GUIDE ELL Students say: Students say: “3 and 4 make 7. / The *ten stays*. | 3 + 4 = [7]. / So 13 + 4 = [17].”
+  TODAY goal: We find: 13 + 4 = ?
+  TODAY steps: Read the parts: 13 and 4. | 3 + 4 = 7. | Keep the ten: 17. | Write 17 in the whole. So 13 + 4 = 17.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-1 | We Do 2 | picture today: words | source: guide
+  CARD: We DoAdd ones using number bonds2Add. Use the bond you know.15 + 3 = 18Answer: 18
+  GUIDE Introduce: In this problem we add 3 ones to 15.
+  GUIDE Teaching point: 5 + 3 = 8, so 15 + 3 = 18.
+  GUIDE How to do it: Look at the ones: 5 and 3.5 + 3 = 8.Keep the ten: 18.
+  GUIDE ELL Students say: Students say: “15 is 1 ten, 5 ones. / The *ten stays*. | 5 + 3 = [8]. / So 15 + 3 = [18].”
+  TODAY goal: We find: 15 + 3 = ?
+  TODAY steps: Look at the ones: 5 and 3. | 5 + 3 = 8. | Keep the ten. So 15 + 3 = 18.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-2 | Extra Practice 1 | picture today: words | source: guide
+  CARD: We DoAdd ones using number bonds3I know 2 + 7 = 9. Complete.12 + 7 = 1917 + 2 = 19Answer: 19. 19.
+  GUIDE Introduce: In this problem 1 bond gives 2 facts.
+  GUIDE Teaching point: 2 + 7 = 9. The ten can go on the 2 or on the 7: 12 + 7 = 19 and 17 + 2 = 19.
+  GUIDE How to do it: Say the bond: 2 and 7 make 9.Put a ten on the 2: 12 + 7 = 19.Put a ten on the 7: 17 + 2 = 19.
+  GUIDE ELL Students say: Students say: “*1 bond* / gives 2 facts. | 2 + 7 = 9. / 12 + 7 = [19]. / 17 + 2 = [19].”
+  TODAY goal: We find: 12 + 7 = ? 17 + 2 = ?
+  TODAY steps: Say the bond: 2 and 7 make 9. | Put a ten on the 2: 12 + 7 = 19. | Put a ten on the 7: 17 + 2 = 19. So 12 + 7 = 19, 17 + 2 = 19.
+  TODAY why: 
+
+## wedo-3 | Extra Practice 8 | picture today: words | source: guide
+  CARD: We DoAdd ones using number bonds4Circle all the additions that make 16.14 + 215 + 210 + 613 + 3Answer: 14 + 2, 10 + 6 and 13 + 3
+  GUIDE Introduce: In this problem we circle all the additions that make 16.
+  GUIDE Teaching point: The ones must make 6: 14 + 2, 10 + 6 and 13 + 3 all make 16.
+  GUIDE How to do it: Read one addition.Add the ones: is it 6?Circle it if it makes 16.
+  GUIDE ELL Students say: Students say: “The ones / must *make 6*. | [14 + 2], [10 + 6] / and [13 + 3] / make 16.”
+  TODAY goal: We circle all the additions that make 16.
+  TODAY steps: Read one addition. | Add the ones: is it 6? | Circle it if it makes 16.
+  TODAY why: 
+
+## youdo-0 | You Do 1 ★ | picture today: words | source: guide
+  CARD: You DoAdd ones using number bonds1★ Add. Use the bond you know.13 + 5 = 18Answer: 18
+  GUIDE Introduce: In this problem we add 5 ones to 13.
+  GUIDE Teaching point: ★ 3 + 5 = 8, so 13 + 5 = 18.
+  GUIDE How to do it: Look at the ones: 3 and 5.3 + 5 = 8.Keep the ten: 18.
+  GUIDE ELL Students say: Students say: “13 is 1 ten, 3 ones. / The *ten stays*. | 3 + 5 = [8]. / So 13 + 5 = [18].”
+  TODAY goal: We find: 13 + 5 = ?
+  TODAY steps: Look at the ones: 3 and 5. | 3 + 5 = 8. | Keep the ten. So 13 + 5 = 18.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-1 | You Do 2 ★ | picture today: words | source: guide
+  CARD: You DoAdd ones using number bonds2★ Add the cubes.12 + 4 = 16Answer: 16
+  GUIDE Introduce: In this problem we add cubes.
+  GUIDE Teaching point: ★ 2 + 4 = 6, so 12 + 4 = 16.
+  GUIDE How to do it: Count the red ones: 2.Add the yellow: 4.2 + 4 = 6.Add the rod: 16.
+  GUIDE ELL Students say: Students say: “The rod is *1 ten*. / The ten stays. | 2 + 4 = [6]. / So 12 + 4 = [16].”
+  TODAY goal: We find: 12 + 4 = ?
+  TODAY steps: Count the red ones: 2. | Add the yellow: 4. | 2 + 4 = 6. | Add the rod. So 12 + 4 = 16.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-2 | Extra Practice 2 ★ | picture today: words | source: guide
+  CARD: Extra PracticeAdd ones using number bonds2★ Add. 4 + 3 = 7 helps.143+Answer: 17
+  GUIDE Introduce: In this problem we add in a column.
+  GUIDE Teaching point: ★ The ones go under the ones: 4 + 3 = 7, then the ten: 17.
+  GUIDE How to do it: Add the ones: 4 + 3 = 7.Write 7.Bring down the 1 ten.Write 17.
+  GUIDE ELL Students say: Students say: “*Ones under ones*. / Add the ones first. | 4 + 3 = [7]. / So 14 + 3 = [17].”
+  TODAY goal: We add.
+  TODAY steps: Add the ones: 4 + 3 = 7. | Write 7. | Bring down the 1 ten. | Write 17.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-3 | You Do 3 ★★ | picture today: words | source: guide
+  CARD: You DoAdd ones using number bonds3★★ Complete the part-whole model.11611 + 6 = 17Answer: 17
+  GUIDE Introduce: In this problem we fill a part-whole model.
+  GUIDE Teaching point: ★★ 1 + 6 = 7, so 11 + 6 = 17.
+  GUIDE How to do it: Read the parts.1 + 6 = 7.Keep the ten: 17.Write 17 twice.
+  GUIDE ELL Students say: Students say: “1 and 6 make 7. / The *ten stays*. | 1 + 6 = [7]. / So 11 + 6 = [17].”
+  TODAY goal: We find: 11 + 6 = ?
+  TODAY steps: Read the parts. | 1 + 6 = 7. | Keep the ten: 17. | Write 17 twice. So 11 + 6 = 17.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-4 | Extra Practice 3 ★★ | picture today: words | source: guide
+  CARD: Extra PracticeAdd ones using number bonds3★★ What is 13 + 6? Circle the answer.a) 9b) 19c) 20Answer: b) 19
+  GUIDE Introduce: In this problem we choose the answer.
+  GUIDE Teaching point: ★★ 3 + 6 = 9, so 13 + 6 = 19.
+  GUIDE How to do it: Add the ones: 3 + 6 = 9.Keep the ten: 19.Circle 19.
+  GUIDE ELL Students say: Students say: “I add the ones. / The *ten stays*. | 3 + 6 = 9. / So 13 + 6 = [19]. / I circle [b].” Read the 3 choices aloud.
+  TODAY goal: We find: what is 13 + 6? Then we circle it.
+  TODAY steps: Add the ones: 3 + 6 = 9. | Keep the ten: 19. | So 13 + 6 is b) 19. Circle b) 19.
+  TODAY why: 
+
+## youdo-5 | Extra Practice 4 ★★ | picture today: words | source: guide
+  CARD: Extra PracticeAdd ones using number bonds4★★ Is it true? Circle True or False.12 + 4 = 15True FalseAnswer: False. 2 + 4 = 6, so 12 + 4 = 16.
+  GUIDE Introduce: In this problem we check an addition.
+  GUIDE Teaching point: ★★ 2 + 4 = 6, so 12 + 4 = 16, not 15: False.
+  GUIDE How to do it: Add the ones: 2 + 4 = 6.12 + 4 = 16.16 is not 15.Circle False.
+  GUIDE ELL Students say: Students say: “I add the ones. / The *ten stays*. | 2 + 4 = 6. / So 12 + 4 = [16]. / Not 15. It is [false].” Teach True = right, False = not right.
+  TODAY goal: We decide: is it true? 12 + 4 = 15.
+  TODAY steps: Add the ones: 2 + 4 = 6. | 12 + 4 = 16. | 16 is not 15. | Circle False. So it is false: 12 + 4 = 15.
+  TODAY why: 
+
+## youdo-6 | Extra Practice 5 ★★★ | picture today: words | source: guide
+  CARD: Extra PracticeAdd ones using number bonds5★★★ Find the missing number.14 + 5 = 19Answer: 14
+  GUIDE Introduce: In this problem we find a missing part.
+  GUIDE Teaching point: ★★★ 4 + 5 = 9, so 14 + 5 = 19: the missing part is 14.
+  GUIDE How to do it: 19 is 1 ten and 9 ones.What and 5 make 9? 4.Add the ten: 14.
+  GUIDE ELL Students say: Students say: “19 is 1 ten, 9 ones. / 4 and 5 *make 9*. | [14] + 5 = 19.”
+  TODAY goal: We find: ? + 5 = 19
+  TODAY steps: 19 is 1 ten and 9 ones. | What and 5 make 9? 4. | Add the ten. So 14 + 5 = 19.
+  TODAY why: 
+
+## youdo-7 | Extra Practice 6 ★★★ | picture today: words | source: guide
+  CARD: Extra PracticeAdd ones using number bonds6★★★ Complete.15 + 4 is the same as 10 + 9Answer: 9
+  GUIDE Introduce: In this problem we use 10.
+  GUIDE Teaching point: ★★★ 15 is 10 and 5. 5 + 4 = 9, so 15 + 4 is the same as 10 + 9.
+  GUIDE How to do it: 15 is 10 and 5.5 + 4 = 9.So 15 + 4 = 10 + 9.Write 9.
+  GUIDE ELL Students say: Students say: “15 is 10 and 5. / 5 and 4 *make 9*. | 15 + 4 / = 10 + [9].”
+  TODAY goal: We find the missing number.
+  TODAY steps: 15 is 10 and 5. | 5 + 4 = 9. | So 15 + 4 = 10 + 9. | Write 9.
+  TODAY why: 
+
+## exit-0 | Exit 1 | picture today: words | source: guide
+  CARD: 1I know 6 + 3 = 9. Complete.16 + 3 = 19
+  GUIDE Introduce: In this problem we use 6 + 3 = 9.
+  GUIDE Teaching point: 6 + 3 = 9 and the ten stays, so 16 + 3 = 19.
+  GUIDE How to do it: Add the ones.Keep the ten.Write 19.
+  GUIDE ELL Students say: Students say: “I use the fact. / The *ten stays*. | 6 + 3 = 9. / So 16 + 3 = [19].” Read it aloud once.
+  TODAY goal: We find: 16 + 3 = ?
+  TODAY steps: Add the ones. | Keep the ten. | So 16 + 3 = 19.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## exit-1 | Extra Practice 7 | picture today: words | source: guide
+  CARD: Extra PracticeAdd ones using number bonds7Find the missing number.3 + 15 = 18Answer: 15
+  GUIDE Introduce: In this problem we find a missing part.
+  GUIDE Teaching point: 3 and 5 make 8, so 3 + 15 = 18.
+  GUIDE How to do it: 18 is 1 ten and 8 ones.3 and 5 make 8.Write 15.
+  GUIDE ELL Students say: Students say: “18 is 1 ten, 8 ones. / 3 and 5 *make 8*. | 3 + [15] = 18.” Read it aloud once.
+  TODAY goal: We find: 3 + ? = 18
+  TODAY steps: 18 is 1 ten and 8 ones. | 3 and 5 make 8. | So 3 + 15 = 18.
+  TODAY why: 

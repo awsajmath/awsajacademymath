@@ -40,7 +40,7 @@
   {
    "n": 5,
    "say": "Show me what you already know about equal parts.",
-   "ask": "What is 4 × 2?",
+   "ask": "Count in 2s. What comes after 6?",
    "look_for": {
     "right": "5: 10 · 6: 8 · 7: No (4 and 2)",
     "mistake": "7: says Yes because there are 2 parts."

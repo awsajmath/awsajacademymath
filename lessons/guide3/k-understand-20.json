@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many dots are there?",
    "look_for": {
     "right": "1: 9 · 2: 4 · 3: 1 · 4: 6",
@@ -43,7 +43,7 @@
    "ask": "How many counters fill a ten frame?",
    "look_for": {
     "right": "5: 10 · 6: 14 · 7: 19",
-    "mistake": "Writes 5 for A: counts only 1 row."
+    "mistake": "5: writes 5 (counts only 1 row)."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What number is 1 ten and 4 ones?",
    "look_for": {
     "right": "5: 10 · 6: 14 · 7: 19",
-    "mistake": "Writes 41 for C: writes the ones first."
+    "mistake": "7: writes 41 (writes the ones first)."
    }
   },
   {

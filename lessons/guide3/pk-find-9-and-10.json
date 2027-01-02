@@ -1,7 +1,7 @@
 {"slug": "pk-find-9-and-10",
  "slides": [
   {"n": 1, "say": "Today we find 9 and 10.", "ask": "How many boxes are in a ten frame?", "look_for": {"right": "10 boxes. A full ten frame is 10.", "mistake": "Counts the rows, not the boxes."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots?", "look_for": {"right": "1: 6 · 2: the picture with the sun (right) · 3: the empty bottle (on the right) · 4: the red tower (right)", "mistake": "Counts a dot twice and says 7."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many dots?", "look_for": {"right": "1: 6 · 2: the picture with the sun (right) · 3: the empty bottle (on the right) · 4: the red tower (right)", "mistake": "Counts a dot twice and says 7."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which tower is the shortest?", "look_for": {"right": "1: 6 · 2: the picture with the sun (right) · 3: the empty bottle (on the right) · 4: the red tower (right)", "mistake": "Circles the tallest tower."}},
   {"n": 4, "say": "Look at our path: today we find 9 and 10.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to put pictures in order: first, then, finally.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "How many stars?", "look_for": {"right": "5: 8 · 6: 7", "mistake": "Touches a star twice and says 9."}},

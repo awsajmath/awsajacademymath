@@ -33,12 +33,17 @@
   /* ---------------------------------------------------------------- My Teaching's store (the same shape teaching.js writes) */
   function read() { try { const o = JSON.parse(localStorage.getItem(KEY) || 'null'); return o && typeof o === 'object' && Array.isArray(o.groups) ? o : null; } catch (e) { return null; } }
   function groups() { const o = read(); return o ? o.groups.filter(g => g && g.id && g.name) : []; }
-  function taught(g) { const m = g && g.marks && g.marks[slug]; return !!(m && m[0] === 't'); }
+  // a lesson the calendar repeats this week (PK4, 5 to 7 January 2027) has its own mark, "<slug>.W15": the first time does not tick it
+  function keyOf(g) {
+    const W = window.AwsajWhen, C = window.AWSAJ_CAL; if (!g || g.path === 'iv' || !W || !C) return slug;
+    const k = slug + '.' + W.weekOf(today()); return ((C.lk || {})[g.grade] || []).includes(k) ? k : slug;
+  }
+  function taught(g) { const m = g && g.marks && g.marks[keyOf(g)]; return !!(m && m[0] === 't'); }
   function mark(id, on) {
     const o = read(); if (!o || !slug) return false;
     const g = o.groups.find(x => x && x.id === id); if (!g) return false;
     if (!g.marks || typeof g.marks !== 'object') g.marks = {};
-    if (on) g.marks[slug] = ['t', today()]; else delete g.marks[slug];
+    const k = keyOf(g); if (on) g.marks[k] = ['t', today()]; else delete g.marks[k];
     try { localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) { return false; }
     try { window.dispatchEvent(new Event('awsaj-teaching-change')); } catch (e) { }
     return true;

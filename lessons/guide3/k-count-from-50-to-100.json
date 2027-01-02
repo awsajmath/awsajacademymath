@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many counters are there?",
    "look_for": {
     "right": "1: 7 · 2: the square (in the middle) · 3: 19 · 4: 40",
@@ -43,7 +43,7 @@
    "ask": "What number is missing?",
    "look_for": {
     "right": "5: 46 · 6: 39 · 7: 60",
-    "mistake": "B: writes 41: gives the number after, not before."
+    "mistake": "6: writes 41: gives the number after, not before."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Which number is sixty: 16 or 60?",
    "look_for": {
     "right": "5: 46 · 6: 39 · 7: 60",
-    "mistake": "C: circles 16: mixes up sixteen and sixty."
+    "mistake": "7: circles 16: mixes up sixteen and sixty."
    }
   },
   {

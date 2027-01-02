@@ -1,7 +1,7 @@
 {"slug": "pk-3-d-shapes-in-the-environment",
  "slides": [
   {"n": 1, "say": "Today we find 3-D shapes around us.", "ask": "What shape is a ball?", "look_for": {"right": "A ball is a sphere.", "mistake": "Says circle: uses a flat shape name."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "What comes after 5, 6, 7?", "look_for": {"right": "1: 8 · 2: the blue one · 3: the brick · 4: the star", "mistake": "Says 7: repeats the last number."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "What comes after 5, 6, 7?", "look_for": {"right": "1: 8 · 2: the blue one · 3: the brick · 4: the star", "mistake": "Says 7: repeats the last number."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which ribbon is shorter?", "look_for": {"right": "1: 8 · 2: the blue one · 3: the brick · 4: the star", "mistake": "Circles the longer ribbon."}},
   {"n": 4, "say": "Today we find 3-D shapes around us.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to choose a 3-D shape for a job.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Which shape is the cylinder?", "look_for": {"right": "5: the cylinder (on the right) · 6: the cube (on the right)", "mistake": "Circles the cone for the cylinder."}},

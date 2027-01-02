@@ -1,7 +1,7 @@
 {"slug": "pk-replicate-and-build-scenes-and-constructions",
  "slides": [
   {"n": 1, "say": "Today we copy a scene.", "ask": "How do we copy a scene?", "look_for": {"right": "Put each thing in the same place.", "mistake": "Uses the same toys but puts them anywhere."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which tower is taller?", "look_for": {"right": "1: 5 · 2: the tower of 5 (on the right) · 3: the left 2 plates · 4: a banana", "mistake": "Circles the shorter tower."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "Which tower is taller?", "look_for": {"right": "1: 5 · 2: the tower of 5 (on the right) · 3: the left 2 plates · 4: a banana", "mistake": "Circles the shorter tower."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes after apple?", "look_for": {"right": "1: 5 · 2: the tower of 5 (on the right) · 3: the left 2 plates · 4: a banana", "mistake": "Draws an apple again."}},
   {"n": 4, "say": "Look at our path: today we copy a scene.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to copy a pattern and say its rule.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Which picture shows the cat behind the tree?", "look_for": {"right": "5: the second picture (the cat is behind the tree) · 6: the first and the last tower", "mistake": "Circles the cat in front of the tree."}},

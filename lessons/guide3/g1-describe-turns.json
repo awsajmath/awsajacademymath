@@ -43,7 +43,7 @@
    "ask": "Which shape is cut in half?",
    "look_for": {
     "right": "5: A · 6: left of · 7: 3 o'clock",
-    "mistake": "C: picks 6 o'clock: reads the 6 at the bottom, not the hour hand."
+    "mistake": "7: picks 6 o'clock: reads the 6 at the bottom, not the hour hand."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Is the pencil left or right of the lollipop?",
    "look_for": {
     "right": "5: A · 6: left of · 7: 3 o'clock",
-    "mistake": "B: mixes up left and right."
+    "mistake": "6: mixes up left and right."
    }
   },
   {

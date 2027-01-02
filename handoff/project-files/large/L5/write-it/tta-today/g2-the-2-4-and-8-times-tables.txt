@@ -1,0 +1,219 @@
+## warm-0 | Warm-up 1 | picture today: arr | source: guide
+  CARD: 1Multiply3 × 5 = 15
+  GUIDE Introduce: We multiply by 5.
+  GUIDE Teaching point: Multiplying counts equal groups: 3 fives make 15.
+  GUIDE How to do it: 3 × 5 is 3 groups of 5.Count in 5s: 5, 10, 15.Write 15.
+  GUIDE ELL Students say: Students say: “*Multiply* is equal groups. / 3 groups of 5. | 5, 10, 15. / 3 × 5 = [15].”
+  TODAY goal: We find: 3 × 5 = ?
+  TODAY steps: 3 × 5 is 3 groups of 5. | Count in 5s: 5, 10, 15. | So 3 × 5 = 15.
+  TODAY why: Why? Point to one row of 5.
+
+## warm-1 | Warm-up 2 | picture today: groups | source: guide
+  CARD: 2Divide by 1030 ÷ 10 = 3
+  GUIDE Introduce: We divide by 10.
+  GUIDE Teaching point: Dividing by 10 asks how many tens fit: 30 is 3 tens.
+  GUIDE How to do it: 30 is 3 tens.How many 10s in 30? 3.Write 3.
+  GUIDE ELL Students say: Students say: “*Divide* by 10 / is how many tens. / 30 is 3 tens. | 30 ÷ 10 = [3].”
+  TODAY goal: We find: 30 ÷ 10 = ?
+  TODAY steps: 30 is 3 tens. | How many 10s in 30? 3. | So 30 ÷ 10 = 3.
+  TODAY why: Why? Point to one group.
+
+## warm-2 | Warm-up 3 | picture today: chips | source: guide
+  CARD: 3ShapeA square has 4 right angles.
+  GUIDE Introduce: We count right angles.
+  GUIDE Teaching point: A square has 4 square corners, and each square corner is a right angle.
+  GUIDE How to do it: Touch each corner of the square.Each corner is a square corner.4 right angles.
+  GUIDE ELL Students say: Students say: “Each square corner / is a *right angle*. | A square has / [4] right angles.”
+  TODAY goal: We find the missing number.
+  TODAY steps: Touch each corner of the square. | Each corner is a square corner. | 4 right angles. So a square has 4 right angles.
+  TODAY why: Why? How do we know? Each square corner is a right angle.
+
+## warm-3 | Warm-up 4 | picture today: pic | source: guide
+  CARD: 4MoneyFind the total: 25, 25, 10 and 5 dh.25dh25dh10dh5dh65
+  GUIDE Introduce: We count coins.
+  GUIDE Teaching point: We add the value of each coin, biggest first.
+  GUIDE How to do it: 25, 50.60.65.
+  GUIDE ELL Students say: Students say: “I start with / the *greatest* coins / and count on. | 25, 50, 60, [65]. / The total is [65] dirhams.”
+  TODAY goal: We find the total: 25, 25, 10 and 5 dh.
+  TODAY steps: 25, 50. | 60. | So the total: 25, 25, 10 and 5 dh is 65.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-0 | Check 5 | picture today: arr | source: guide
+  CARD: 55 × 2 = 10
+  GUIDE Introduce: In this problem we recall a fact.
+  GUIDE Teaching point: 5 × 2 = 10.
+  GUIDE How to do it: Count in 2s: 2, 4, 6, 8, 10.
+  GUIDE ELL Students say: Students say: “*Multiply* is equal groups. / 5 groups of 2. | 2, 4, 6, 8, 10. / 5 × 2 = [10].”
+  TODAY goal: We find: 5 × 2 = ?
+  TODAY steps: Count in 2s: 2, 4, 6, 8, 10. So 5 × 2 = 10.
+  TODAY why: Why? Point to one group of 2.
+
+## pre-1 | Check 6 | picture today: arr | source: guide
+  CARD: 66 + 6 = 12
+  GUIDE Introduce: In this problem we double 6.
+  GUIDE Teaching point: Double 6 is 6 + 6 = 12.
+  GUIDE How to do it: 6 + 6.Write 12.
+  GUIDE ELL Students say: Students say: “*Double* means / 2 times as many. | 6 + 6 = [12]. / Double 6 is [12].”
+  TODAY goal: We find: 6 + 6 = ?
+  TODAY steps: 6 + 6. | So 6 + 6 = 12.
+  TODAY why: Why? Point to one row of 6.
+
+## pre-2 | Check 7 | picture today: arr | source: guide
+  CARD: 73 × 4 = 12
+  GUIDE Introduce: In this problem we recall a fact.
+  GUIDE Teaching point: 3 × 4 = 12.
+  GUIDE How to do it: Count in 4s: 4, 8, 12.
+  GUIDE ELL Students say: Students say: “*Multiply* is equal groups. / 3 groups of 4. | 4, 8, 12. / 3 × 4 = [12].”
+  TODAY goal: We find: 3 × 4 = ?
+  TODAY steps: Count in 4s: 4, 8, 12. So 3 × 4 = 12.
+  TODAY why: Why? Point to one row of 4.
+
+## ido-0 | I Do 1 | picture today: pic | source: guide
+  CARD: I Do››The 2, 4 and 8 times-tables12 rows of 3, then 4 rows of 3. Find the facts.2 × 3 = 6 4 × 3 = 12 8 × 3 = 24Answer: 6; 12; 24
+  GUIDE Introduce: In this problem we double an array.
+  GUIDE Teaching point: 2 rows of 3 is 6. 4 rows is 2 rows and 2 more rows, so double: 12. 8 rows is double 4 rows: 24.
+  GUIDE How to do it: 2 × 3 = 6.Double the rows: 4 × 3 = 12.Double again: 8 × 3 = 24.
+  GUIDE ELL Students say: Students say: “4 rows is / *double* 2 rows. / 8 rows is double 4 rows. | 2 × 3 = [6]. / 4 × 3 = [12]. / 8 × 3 = [24].” Point to the 2 rows, then the 4 rows.
+  TODAY goal: We find: 2 × 3 = ? 4 × 3 = ? 8 × 3 = ?
+  TODAY steps: 2 × 3 = 6. | Double the rows: 4 × 3 = 12. | Double again: 8 × 3 = 24. So 2 × 3 = 6, 4 × 3 = 12, 8 × 3 = 24.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: groups | source: guide
+  CARD: I Do››The 2, 4 and 8 times-tables2Use 7 × 2 = 14. Double, then double again.7 × 4 = 28 7 × 8 = 56Answer: 28; 56
+  GUIDE Introduce: In this problem we use 7 × 2 = 14.
+  GUIDE Teaching point: 7 × 4 is double 7 × 2: 28. 7 × 8 is double 7 × 4: 56.
+  GUIDE How to do it: 7 × 2 = 14.Double 14 = 28.Double 28 = 56.Students say“× 4 is double × 2. × 8 is double × 4. 7 × 2 = 14. 7 × 4 = 28. 7 × 8 = 56.”
+  GUIDE ELL Students say: Students say: “× 4 is *double* × 2. / × 8 is double × 4. | 7 × 2 = 14. / 7 × 4 = [28]. / 7 × 8 = [56].”
+  TODAY goal: We find: 7 × 4 = ? 7 × 8 = ?
+  TODAY steps: 7 × 2 = 14. | Double 14 = 28. | Double 28 = 56. | Back to the whole: 7 × 8 = 56. | Check: count up in 7s to 56. So 7 × 4 = 28, 7 × 8 = 56.
+  TODAY why: Why? Point to the step that found the answer.
+
+## wedo-0 | We Do 1 | picture today: pic | source: guide
+  CARD: We Do››The 2, 4 and 8 times-tables1Complete the table.5 × 25 × 45 × 810??5 × 4 = 20 5 × 8 = 40Answer: 20; 40
+  GUIDE Introduce: In this problem we complete a table.
+  GUIDE Teaching point: 5 × 2 = 10; double: 20; double: 40.
+  GUIDE How to do it: 5 × 2 = 10.Double: 5 × 4 = 20.Double: 5 × 8 = 40.
+  GUIDE ELL Students say: Students say: “× 4 is *double* × 2. / × 8 is double × 4. | 5 × 2 = 10. / 5 × 4 = [20]. / 5 × 8 = [40].”
+  TODAY goal: We find: 5 × 4 = ? 5 × 8 = ?
+  TODAY steps: 5 × 2 = 10. | Double: 5 × 4 = 20. | Double: 5 × 8 = 40. So 5 × 4 = 20, 5 × 8 = 40.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-1 | We Do 2 | picture today: pwb | source: guide
+  CARD: We DoThe 2, 4 and 8 times-tables2Find 48 ÷ 8. Halve 3 times.48 ÷ 2 = 24 12 ÷ 2 = 6 8 ÷ 2 = 6Answer: 24; 12; 6. 48 ÷ 8 = 6.
+  GUIDE Introduce: In this problem we divide by 8.
+  GUIDE Teaching point: ÷ 8 is halve 3 times: 48, 24, 12, 6.
+  GUIDE How to do it: Halve 48: 24.Halve 24: 12.Halve 12: 6.
+  GUIDE ELL Students say: Students say: “÷ 8 is / *halve* 3 times. | Halve 48: [24]. / Halve again: [12], [6]. / 48 ÷ 8 = [6].”
+  TODAY goal: We find: 48 ÷ 2 = ? ? ÷ 2 = ? ? ÷ 2 = ?
+  TODAY steps: Halve 48: 24. | Halve 24: 12. | Halve 12. So 48 ÷ 2 = 24, 12 ÷ 2 = 6, 8 ÷ 2 = 6.
+  TODAY why: Why? Point to one equal part.
+
+## wedo-2 | We Do 3 | picture today: choice | source: guide
+  CARD: We DoThe 2, 4 and 8 times-tables3Circle all the multiples of 8.a) 16b) 20c) 32d) 36Answer: a) 16 and c) 32
+  GUIDE Introduce: In this problem we find multiples of 8.
+  GUIDE Teaching point: Count in 8s: 8, 16, 24, 32, 40. 16 and 32 are multiples of 8.
+  GUIDE How to do it: Count in 8s.Circle 16 and 32.
+  GUIDE ELL Students say: Students say: “A *multiple* of 8 / is in the 8s. / 8, 16, 24, 32, 40. | I circle [16] / and [32].”
+  TODAY goal: We circle all the multiples of 8.
+  TODAY steps: Read the choices: a) 16, b) 20, c) 32, d) 36. | Count in 8s. | Circle a) 16.
+  TODAY why: Why? Point to the right answer.
+
+## youdo-0 | You Do 1 ★ | picture today: arr | source: guide
+  CARD: You DoThe 2, 4 and 8 times-tables1★ Use 4 × 2 = 8. Double.4 × 4 = 16 4 × 8 = 32Answer: 16; 32
+  GUIDE Introduce: In this problem we double 4 × 2 = 8.
+  GUIDE Teaching point: Double 8 is 16; double 16 is 32.
+  GUIDE How to do it: Double 8.Double 16.
+  GUIDE ELL Students say: Students say: “× 4 is *double* × 2. / × 8 is double × 4. | 4 × 2 = 8. / 4 × 4 = [16]. / 4 × 8 = [32].”
+  TODAY goal: We find: 4 × 4 = ? 4 × 8 = ?
+  TODAY steps: Double 8. | Double 16. | Back to the whole: 4 × 8 = 32. | Check: count up in 4s to 32. So 4 × 4 = 16, 4 × 8 = 32.
+  TODAY why: Why? Point to the step that found the answer.
+
+## youdo-1 | Extra Practice 1 ★ | picture today: groups | source: guide
+  CARD: Extra PracticeThe 2, 4 and 8 times-tables1★ Find the answers.6 × 4 = 249 × 8 = 72Answer: 24; 72
+  GUIDE Introduce: In this problem we multiply.
+  GUIDE Teaching point: 6 × 2 = 12, double: 24. 9 × 2 = 18, double 36, double 72.
+  GUIDE How to do it: Find × 2.Double.Double again for × 8.
+  GUIDE ELL Students say: Students say: “× 4 is *double* × 2. / × 8 is double × 4. | 6 × 4 = [24]. / 9 × 4 = 36. / 9 × 8 = [72].”
+  TODAY goal: We find: 6 × 4 = ? 9 × 8 = ?
+  TODAY steps: Find × 2. | Double. | Double again for × 8. So 6 × 4 = 24, 9 × 8 = 72.
+  TODAY why: Why? Point to one group.
+
+## youdo-2 | Extra Practice 2 ★ | picture today: words | source: guide
+  CARD: Extra PracticeThe 2, 4 and 8 times-tables2★ Complete the table.10 × 210 × 410 × 820??10 × 4 = 40 10 × 8 = 80Answer: 40; 80
+  GUIDE Introduce: In this problem we complete a table.
+  GUIDE Teaching point: 10 × 2 = 20; 40; 80.
+  GUIDE How to do it: Double 20.Double 40.
+  GUIDE ELL Students say: Students say: “× 4 is *double* × 2. / × 8 is double × 4. | 10 × 2 = 20. / 10 × 4 = [40]. / 10 × 8 = [80].”
+  TODAY goal: We find: 10 × 4 = ? 10 × 8 = ?
+  TODAY steps: Double 20. | Double 40. So 10 × 4 = 40, 10 × 8 = 80.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-3 | You Do 2 ★★ | picture today: groups | source: guide
+  CARD: You DoThe 2, 4 and 8 times-tables2★★ Which fact is double 6 × 4? Circle.a) 6 × 2b) 6 × 8c) 12 × 8d) 6 × 6Answer: b) 6 × 8
+  GUIDE Introduce: In this problem we choose a double.
+  GUIDE Teaching point: 8 groups is double 4 groups, so 6 × 8 is double 6 × 4.
+  GUIDE How to do it: Keep the 6.Double the 4: 8.Circle b).
+  GUIDE ELL Students say: Students say: “8 groups is / *double* 4 groups. | Double 6 × 4 / is [6 × 8]. / I circle [b].”
+  TODAY goal: We find: which fact is double 6 × 4? Then we circle it.
+  TODAY steps: Keep the 6. | Double the 4: 8. | Circle b). So: which fact is double 6 × 4? b) 6 × 8.
+  TODAY why: Why? Point to one group.
+
+## youdo-4 | Extra Practice 3 ★★ | picture today: groups | source: guide
+  CARD: Extra PracticeThe 2, 4 and 8 times-tables3★★ Write the missing numbers.5 × 8 = 408 × 8 = 64Answer: 5; 8
+  GUIDE Introduce: In this problem we find missing numbers.
+  GUIDE Teaching point: 5 × 8 = 40; 8 × 8 = 64.
+  GUIDE How to do it: Count in 8s to 40.Count in 8s to 64.
+  GUIDE ELL Students say: Students say: “I count in *8s* / to find / how many groups. | [5] × 8 = 40. / [8] × 8 = 64.”
+  TODAY goal: We find: ? × 8 = 40 8 × ? = 64
+  TODAY steps: Count in 8s to 40. | Count in 8s to 64. So 5 × 8 = 40, 8 × 8 = 64.
+  TODAY why: Why? Point to one group.
+
+## youdo-5 | Extra Practice 4 ★★ | picture today: groups | source: guide
+  CARD: Extra PracticeThe 2, 4 and 8 times-tables4★★ Circle True or False.3 × 8 = 24 True False7 × 4 = 24 True False10 × 8 = 80 True FalseAnswer: True, False (28), True
+  GUIDE Introduce: In this problem we check 3 facts.
+  GUIDE Teaching point: 3 × 8 = 24 (True); 7 × 4 = 28 (False); 10 × 8 = 80 (True).
+  GUIDE How to do it: Check each fact.Circle.
+  GUIDE ELL Students say: Students say: “I *check* each fact. / 7 × 4 is / double 7 × 2. | 3 × 8 = 24: [true]. / 7 × 4 = [28], so [false]. / 10 × 8 = 80: [true].”
+  TODAY goal: We decide: is it true? 3 × 8 = 24 7 × 4 = 24 10 × 8 = 80.
+  TODAY steps: Check each fact. | Circle.
+  TODAY why: Why? Point to one group.
+
+## youdo-6 | You Do 3 ★★★ | picture today: words | source: guide
+  CARD: You DoThe 2, 4 and 8 times-tables3★★★ Stickers come in packs of 8. Sara buys 6 packs. She uses 20 stickers. How many stickers are left?6 × 8 = 4848 − 20 = 28 stickersAnswer: 48; 48 − 20 = 28 stickers
+  GUIDE Introduce: In this problem we use stickers.
+  GUIDE Teaching point: 6 × 8 = 48 stickers; 48 − 20 = 28 left.
+  GUIDE How to do it: 6 × 8 = 48.48 − 20 = 28.Write 28 stickers.
+  GUIDE ELL Students say: Students say: “6 packs of 8: / I *multiply*. / Uses means take away. | 6 × 8 = [48]. / 48 − 20 = [28]. / [28] stickers are left.”
+  TODAY goal: We find: how many stickers are left?
+  TODAY steps: 6 × 8 = 48. | 48 − 20 = 28. | Write 28 stickers.
+  TODAY why: 
+
+## youdo-7 | Extra Practice 5 ★★★ | picture today: groups | source: guide
+  CARD: Extra PracticeThe 2, 4 and 8 times-tables5★★★ Tiny says: “8 × 6 = 46.” Explain why Tiny is wrong. Use 4 × 6.4 × 6 = 8 × 6 = Answer: 24; double 24 is 48, so 8 × 6 = 48, not 46.
+  GUIDE Introduce: In this problem we explain Tiny's mistake.
+  GUIDE Teaching point: 4 × 6 = 24; double 24 is 48, so 8 × 6 = 48. 46 is not double 24.
+  GUIDE How to do it: 4 × 6 = 24.Double 24 = 48.Write why.
+  GUIDE ELL Students say: Students say: “8 groups is / *double* 4 groups. | 4 × 6 = [24]. / Double 24 is [48]. / 8 × 6 = [48], not 46.”
+  TODAY goal: We find: 4 × 6 = ? 8 × 6 = ?
+  TODAY steps: 4 × 6 = 24. | Double 24 = 48. | Write why. So 4 × 6 = 48, 8 × 6 = not 46.
+  TODAY why: Why? Point to one group.
+
+## exit-0 | Exit 1 | picture today: groups | source: guide
+  CARD: 1Use 6 × 2 = 12.6 × 4 = 24 6 × 8 = 48
+  GUIDE Introduce: In this problem we double 6 × 2 = 12.
+  GUIDE Teaching point: 24, then 48.
+  GUIDE How to do it: Double, double.
+  GUIDE ELL Students say: Students say: “× 4 is *double* × 2. / × 8 is double × 4. | 6 × 2 = 12. / 6 × 4 = [24]. / 6 × 8 = [48].” Read the question aloud.
+  TODAY goal: We find: 6 × 4 = ? 6 × 8 = ?
+  TODAY steps: Double, double. So 6 × 4 = 24, 6 × 8 = 48.
+  TODAY why: Why? Point to one group.
+
+## exit-1 | Exit 2 | picture today: groups | source: guide
+  CARD: 2Find 5 × 8. Double 3 times.5 × 2 = 10 5 × 4 = 20 5 × 8 = 40
+  GUIDE Introduce: In this problem we find 5 × 8.
+  GUIDE Teaching point: 10, 20, 40.
+  GUIDE How to do it: Double 3 times.
+  GUIDE ELL Students say: Students say: “I *double* / 3 times. | 5 × 2 = [10]. / 5 × 4 = [20]. / 5 × 8 = [40].” Read the question aloud.
+  TODAY goal: We find: 5 × 2 = ? 5 × 4 = ? 5 × 8 = ?
+  TODAY steps: Double 3 times. So 5 × 2 = 10, 5 × 4 = 20, 5 × 8 = 40.
+  TODAY why: Why? Point to one group.

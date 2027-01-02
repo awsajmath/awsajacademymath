@@ -1,7 +1,7 @@
 {"slug": "pk-sort-objects-to-a-type",
  "slides": [
   {"n": 1, "say": "Today we sort things into groups.", "ask": "What does sort mean?", "look_for": {"right": "Put things that are the same together.", "mistake": "Puts things in groups with no rule."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which crayon is green?", "look_for": {"right": "1: the green crayon · 2: 2 · 3: the ball · 4: the frog", "mistake": "1: Circles the blue crayon: mixes up blue and green."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "Which crayon is green?", "look_for": {"right": "1: the green crayon · 2: 2 · 3: the ball · 4: the frog", "mistake": "1: Circles the blue crayon: mixes up blue and green."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which one does not belong?", "look_for": {"right": "1: the green crayon · 2: 2 · 3: the ball · 4: the frog", "mistake": "3: Circles the apple: does not see the ball is not food."}},
   {"n": 4, "say": "Look at our path: today we sort objects.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find a set.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Are the leaf and stone the same?", "look_for": {"right": "5: different · 6: the red leaf (on the right). Then name both colors: green", "mistake": "Says same because both are from outside."}},

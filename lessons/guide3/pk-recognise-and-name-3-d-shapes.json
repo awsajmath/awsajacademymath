@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 boxes on your page.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "What comes after 9?",
    "look_for": {
     "right": "1: 10 · 2: the empty cup (on the right) · 3: the apple · 4: 3 and 3",

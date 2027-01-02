@@ -1,0 +1,179 @@
+## warm-0 | Warm-up 1 | picture today: words | source: guide
+  CARD: 1Add36 + 20 = 56
+  GUIDE Introduce: Box 1: we add 20 to 36.
+  GUIDE Teaching point: 20 is 2 tens, so only the tens change: 3 tens + 2 tens = 5 tens.
+  GUIDE How to do it: 20 is 2 tens.36 has 3 tens and 6 ones.3 tens + 2 tens = 5 tens.The ones stay 6.36 + 20 = 56.
+  GUIDE ELL Students say: Students say: “20 is *2 tens*. / Only the tens change. | 36, [46], [56]. / 36 + 20 = [56].”
+  TODAY goal: We find: 36 + 20 = ?
+  TODAY steps: 20 is 2 tens. | 36 has 3 tens and 6 ones. | 3 tens + 2 tens = 5 tens. | The ones stay 6. | 36 + 20 = 56.
+  TODAY why: 
+
+## warm-1 | Warm-up 2 | picture today: b10pic | source: guide
+  CARD: 2Place valueWrite the number: 6 hundreds, 1 ten, 2 ones. 612Hundreds100100100100100100Tens10Ones11
+  GUIDE Introduce: Box 2: we read a place value chart.
+  GUIDE Teaching point: The column tells what each counter is worth: hundreds, tens, ones.
+  GUIDE How to do it: 6 hundreds.1 ten.2 ones.612.
+  GUIDE ELL Students say: Students say: “The digit's *place* / gives its value. | 6 hundreds, 1 ten, 2 ones / is [612].”
+  TODAY goal: We find the missing number.
+  TODAY steps: Count the hundreds. 100. | 200. | Keep counting: 300, 400, 500, 600. 6 hundreds. | Count on the tens. 610. 1 ten. | Count on the ones. 611. | 612. 2 ones. | The number is 612. Write 612.
+  TODAY why: Why? Point to the tens.
+
+## warm-2 | Warm-up 3 | picture today: coins | source: guide
+  CARD: 3MoneyCount the money: 50 dh, 10 dh, 1 dh, 1 dh, 1 dh. 63 dirhams50dh10dh1dh1dh1dh
+  GUIDE Introduce: Box 3: we count dirhams.
+  GUIDE Teaching point: Start with the coin worth the most, then count on.
+  GUIDE How to do it: 50.60.61, 62, 63.
+  GUIDE ELL Students say: Students say: “I start with / the *greatest* coin, / then count on. | 50, 60, 61, 62, 63. / There are [63] dirhams.”
+  TODAY goal: We count the money: 50 dh, 10 dh, 1 dh, 1 dh, 1 dh.
+  TODAY steps: 50. | 60. | 61, 62, 63. So the money is 63 dirhams.
+  TODAY why: Why? Point to the coin worth the most.
+
+## warm-3 | Warm-up 4 | picture today: pic | source: guide
+  CARD: 4ShapesCount the sides of the shape. 8 sides
+  GUIDE Introduce: Box 4: we count the sides.
+  GUIDE Teaching point: Marking the first side stops us counting a side twice.
+  GUIDE How to do it: Put a dot on one side.Count round: 8.8 sides.
+  GUIDE ELL Students say: Students say: “I *mark* the first side, / so I count it once. | The shape has [8] sides.”
+  TODAY goal: We count the sides of the shape.
+  TODAY steps: Put a dot on one side. | Count round: 8. | 8 sides.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-0 | Check 5 | picture today: seq | source: own
+  CARD: 5Count in 4s: 8, 12, 16
+  GUIDE Introduce: In this problem we count on in 4s.
+  GUIDE Teaching point: Count on in 4s. Each step adds one more group of 4.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “Each step adds / *one more* 4. | 8, 12, [16].”
+  TODAY goal: We count in 4s: 8, 12, ?.
+  TODAY steps: Start at 8. | 8 + 4 = 12. | What comes next? Each number is 4 more. 12 + 4 = ? | 12 + 4 = 16. Write 16. So the numbers are 8, 12, 16.
+  TODAY why: Why? Point to one jump of the rule.
+
+## pre-1 | Check 6 | picture today: chips | source: example
+  CARD: 6Double 6 = 12
+  GUIDE Introduce: In this problem we double 6.
+  GUIDE Teaching point: Double a number. Double is 2 groups of the same number.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “*Double* is 2 groups / of the same number. | 6 + 6 = [12]. / Double 6 is [12].”
+  TODAY goal: We look at a worked example.
+  TODAY steps: Double means the same number again. | Count on 9 from 9. | Write the double.
+  TODAY why: Why? How do we know? Double is 2 groups of the same number.
+
+## pre-2 | Check 7 | picture today: groups | source: example
+  CARD: 7How many groups of 4?3
+  GUIDE Introduce: In this problem we count the groups of 4.
+  GUIDE Teaching point: Count the groups, not the counters. The number of groups is not the total.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “I count the *groups*, / not the counters. | There are [3] groups of 4.”
+  TODAY goal: We look at a worked example.
+  TODAY steps: Count the groups. | Count in one group. | Count in 5s. | Write the multiplication.
+  TODAY why: Why? Point to one group.
+
+## ido-0 | I Do 1 | picture today: groups | source: example
+  CARD: I Do››Multiply by 41How many counters?8 × 4 = 32Answer: 8 groups of 4. 8 × 4 = 32
+  GUIDE Introduce: In this problem we count 8 boxes of 4 counters.
+  GUIDE Teaching point: Equal groups of 4 to a × fact. 8 groups of 4 is 4 added 8 times, so 8 × 4 is a short way to write it.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “8 groups of 4 / is 4 added 8 times. / *Multiply* is equal groups. | 8 × 4 = [32].”
+  TODAY goal: We look at a worked example.
+  TODAY steps: Count the groups. | Count in one group. | Count in 5s. | Write the multiplication.
+  TODAY why: Why? Point to one group.
+
+## ido-1 | I Do 2 | picture today: pic | source: engine
+  CARD: I Do››Multiply by 42Double, then double again: 7 × 4.7double14double287 × 2 = 14 7 × 4 = 28Answer: 7 × 2 = 14, so 7 × 4 = 28
+  GUIDE Introduce: In this problem we double, then double again, to find 7 × 4.
+  GUIDE Teaching point: × 4 is double, then double again. 4 is 2 twos, so doubling twice multiplies by 4.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “× 4 is *double*, / then double again. | Double 7 is [14]. / Double 14 is [28]. / 7 × 4 = [28].”
+  TODAY goal: We find: 7 × 2 = ? 7 × 4 = ?
+  TODAY steps: Find 7 × 2. | The 4s are double the 2s. | Double 14. So 7 × 2 = 14, 7 × 4 = 28.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-0 | We Do 1 | picture today: count | source: example
+  CARD: We Do››Multiply by 41Count in 4s on the number line.048+4+4+4+4+45 × 4 = 20Answer: 12, 16, 20. 5 × 4 = 20
+  GUIDE Introduce: In this problem we jump in 4s on a number line.
+  GUIDE Teaching point: Each jump is 4; count the jumps. Each jump is one group of 4; 5 jumps is 5 groups.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “Each jump is / *one group* of 4. | [12], [16], [20]. / 5 × 4 = [20].”
+  TODAY goal: We look at a worked example.
+  TODAY steps: Find the rule. | Count on in 4s. | Fill the empty boxes.
+  TODAY why: Why? Point to the last one we counted.
+
+## wedo-1 | We Do 2 | picture today: groups | source: example
+  CARD: We DoMultiply by 42Write two multiplication sentences for the array.4 × 10 = 4010 × 4 = 40Answer: 4 × 10 = 40, 10 × 4 = 40
+  GUIDE Introduce: In this problem we write two multiplications for an array.
+  GUIDE Teaching point: Read an array both ways. Rows and columns are the same counters, so 4 × 10 = 10 × 4.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “Rows and columns are / the *same counters*. | 4 × 10 = [40]. / 10 × 4 = [40].”
+  TODAY goal: We look at a worked example.
+  TODAY steps: Count the rows. Count one row. | Write rows times one row. | Swap the factors. The total stays the same.
+  TODAY why: Why? Point to one group.
+
+## youdo-0 | You Do 1 ★ | picture today: pic | source: guide
+  CARD: You DoMultiply by 41★ Complete.5 boxes4 in each box20 in totalAnswer: 5 · 4 · 20
+  GUIDE Introduce: In this problem we count the boxes, the counters in each box, and the total.
+  GUIDE Teaching point: Groups of 4: boxes, in each, total. 5 boxes with 4 in each is 5 equal groups of 4, so counting in 4s 5 times gives the total: 5 × 4 = 20.
+  GUIDE How to do it: 1. Count the boxes. 2. Count in one box. 3. Count in 4s: “4, 8, 12, 16, 20.”
+  GUIDE ELL Students say: Students say: “5 boxes, 4 in each / is *5 groups* of 4. | 4, 8, 12, 16, 20. / 5 × 4 = [20] in total.”
+  TODAY goal: We find the missing numbers.
+  TODAY steps: Count the boxes. | Count in one box. | Count in 4s: “4, 8, 12, 16, 20.”
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-1 | You Do 2 ★ | picture today: hops | source: guide
+  CARD: You DoMultiply by 42★ 4 towers of 3 cubes. How many cubes?4 towers of 33 + 3 + 3 + 3 = 124 × 3 = 12Answer: 12 · 12
+  GUIDE Introduce: In this problem we count 4 towers of 3 cubes.
+  GUIDE Teaching point: Towers of cubes: repeated addition and ×. 4 towers with 3 in each is 4 equal groups of 3, so 3 + 3 + 3 + 3 and 4 × 3 both give 12.
+  GUIDE How to do it: 1. Count the towers. 2. Count cubes in one tower. 3. Add 3 for each tower. 4. Write 4 × 3.
+  GUIDE ELL Students say: Students say: “4 towers of 3 / is *4 groups* of 3. | 3 + 3 + 3 + 3 / = [12]. / 4 × 3 = [12].”
+  TODAY goal: We find: how many cubes?
+  TODAY steps: Count the towers. | Count cubes in one tower. | Add 3 for each tower. | Write 4 × 3. So 3 + 3 + 3 + 3 = 12, 4 × 3 = 12.
+  TODAY why: Why? How do we know? 4 towers of 3 is 4 groups of 3.
+
+## youdo-2 | You Do 3 ★★ | picture today: pic | source: guide
+  CARD: You DoMultiply by 43★★ Fill in the missing number.44444447 × 4 = 28Answer: 7 × 4 = 28
+  GUIDE Introduce: In this problem we find the whole of a bar with 7 parts of 4.
+  GUIDE Teaching point: ★★ Bar model: 7 parts of 4. Every part of the bar is 4 and there are 7 parts, so the whole is 7 groups of 4: 28.
+  GUIDE How to do it: 1. Count the parts. 2. Read the number in each part. 3. Count in 4s: “parts × 4 = total.”
+  GUIDE ELL Students say: Students say: “Each part is 4. / 7 parts is *7 groups* of 4. | 7 × 4 = [28].”
+  TODAY goal: We find the missing numbers.
+  TODAY steps: Count the parts. | Read the number in each part. | Count in 4s: “parts × 4 = total.”
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-3 | Extra Practice 2 ★★ | picture today: pic | source: guide
+  CARD: Extra PracticeMultiply by 42★★ Double, then double again.11doubledouble11 × 4 = 44Answer: 22, 44. 11 × 4 = 44
+  GUIDE Introduce: In this problem we double 11 twice to find 11 × 4.
+  GUIDE Teaching point: ★★ Double, double: 11 → 22 → 44. 4 is 2 × 2, so doubling twice multiplies by 4: 11, 22, 44.
+  GUIDE How to do it: 1. Double 11. 2. Double the answer. 3. Write 11 × 4 = the last number.
+  GUIDE ELL Students say: Students say: “× 4 is *double*, / then double again. | 11, [22], [44]. / 11 × 4 = [44].”
+  TODAY goal: We find: 11 × 4 = ?
+  TODAY steps: Double 11. | Double the answer. | Write 11 × 4 = the last number. So 11 × 4 = 44.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-4 | You Do 4 ★★★ | picture today: arr | source: guide
+  CARD: You DoMultiply by 44★★★ Ron says: to multiply by 4, double the number, then double again. Is Ron correct? Try it with 5 × 4.Yes No5 → 10 → 205 × 4 = 20Answer: Yes. 5 → 10 → 20, and 5 × 4 = 20
+  GUIDE Introduce: In this problem we check Ron's way to multiply by 4.
+  GUIDE Teaching point: ★★★ Test Ron's rule with 5 × 4. Doubling twice is × 2 × 2, which is × 4, so Ron's rule always works.
+  GUIDE How to do it: 1. Double 5. 2. Double again. 3. Check 5 × 4 by counting in 4s. 4. Are they the same?Students say“Double, double again is × 4. 5, 10, 20. 5 × 4 = 20. Ron is correct: Yes.”
+  GUIDE ELL Students say: Students say: “*Double*, double again / is × 4. | 5, [10], [20]. / 5 × 4 = [20]. / Ron is correct: [Yes].”
+  TODAY goal: We decide: is Ron correct?
+  TODAY steps: Double 5. | Double again. | Check 5 × 4 by counting in 4s. | Are they the same? | Back to the whole: 5 × 4 = 20. | Check: count up in 5s to 20.
+  TODAY why: Why? Point to one row of 5.
+
+## youdo-5 | Extra Practice 3 ★★★ | picture today: groups | source: guide
+  CARD: Extra PracticeMultiply by 43★★★ A bottle holds 4 liters of juice. Ms Huda needs 30 liters. Ms Huda has 7 bottles. Is that enough?7 × 4 = 28Yes NoAnswer: 7 × 4 = 28. No, 28 is less than 30
+  GUIDE Introduce: In this problem we check if 7 bottles of 4 liters make 30 liters.
+  GUIDE Teaching point: ★★★ Use × 4, then compare with 30. 7 bottles of 4 liters is 7 groups of 4: 28 liters, and 28 is less than 30.
+  GUIDE How to do it: 1. Find the total: 7 × 4. 2. Compare with 30. 3. Answer yes or no.Students say“I find the total first, then compare with 30. 7 × 4 = 28. 28 is less than 30. I circle No.”
+  GUIDE ELL Students say: Students say: “I find the *total* first, / then compare with 30. | 7 × 4 = [28]. / 28 is [less] than 30. / I circle [No].”
+  TODAY goal: We decide: is that enough? Then we circle it.
+  TODAY steps: Find the total: 7 × 4. | Compare with 30. | Answer yes or no. Circle No.
+  TODAY why: Why? Point to one group.
+
+## exit-0 | Exit 1 | picture today: groups | source: example
+  CARD: 1An array has 4 rows of 5. Write two × facts.4 × 5 = 205 × 4 = 20
+  GUIDE Introduce: In this problem we write two multiplications for 4 rows of 5.
+  GUIDE Teaching point: Two × facts for 4 rows of 5. The same 20 counters can be read as 4 rows of 5 or 5 columns of 4, so both facts are true.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “Rows and columns are / the *same counters*. | 4 × 5 = [20]. / 5 × 4 = [20].”
+  TODAY goal: We look at a worked example.
+  TODAY steps: Count the rows. Count one row. | Write rows times one row. | Swap the factors. The total stays the same.
+  TODAY why: Why? Point to one group.

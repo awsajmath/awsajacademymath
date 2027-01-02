@@ -11,7 +11,8 @@
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = HERE + 'assign.css'; document.head.append(css);
   const on = k => ON.includes('*') || ON.includes(k), testOf = u => ((/lessons\/tests\/((?!skills-tracker)[a-z0-9-]+\/[A-Za-z0-9-]+)\.(?:pdf|html)$/.exec(String(u || '')) || [])[1] || '');
-  const get = (u, d) => fetch(ROOT + u).then(r => (r.ok ? (/json$/.test(u) ? r.json() : r.text()) : d)).catch(() => d);
+  const get = (u, d) => (/\.html$/.test(u) ? need('../player/databundles.js', '__awsajBundles') : Promise.resolve()).then(() => fetch(ROOT + u))   // the sheets are packed on the site: databundles.js opens them
+    .then(r => (r.ok ? (/json$/.test(u) ? r.json() : r.text()) : d)).catch(() => d);
   const need = (f, g) => (window[g] ? Promise.resolve(window[g]) : new Promise((ok, no) => { const s = document.createElement('script'); s.src = HERE + f; s.onload = () => ok(window[g]); s.onerror = () => no(new Error('load')); document.head.append(s); })), engine = () => need('parts.js', 'AwsajParts'), google = () => need('form-google.js', 'AwsajFormGoogle').catch(() => null);
   let box, from, job, KEEP = 'awsajAssign:parts';
 

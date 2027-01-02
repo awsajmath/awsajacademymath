@@ -22,6 +22,7 @@
 #wwnote{position:fixed;z-index:60;display:flex;align-items:center;gap:16px;background:#fff;border:3px solid #1F4E8C;border-radius:16px;
   box-shadow:0 10px 30px rgba(0,0,0,.35);padding:12px 16px 12px 14px;font-family:Lexend,Andika,sans-serif;max-width:calc(100vw - 24px);box-sizing:border-box}
 #wwnote[hidden],#wwbig[hidden]{display:none}
+#wwnote.narrow .wwn-ths,#wwnote.narrow .wwn-star{display:none}#wwnote.narrow .wwn-h br{display:none}#wwnote.narrow .wwn-h{font-size:18px}
 #wwnote .wwn-star{font-size:40px;line-height:1;flex:none}
 #wwnote .wwn-t{flex:1 1 auto;min-width:170px}
 #wwnote .wwn-h{font:700 21px/1.2 Lexend,sans-serif;color:#1F4E8C}
@@ -102,15 +103,15 @@
     let note = null;
     function place() {                // over the top of the sheet (its header), centred on the sheet column
       const sh = document.getElementById('sheet'); if (!note || !sh) return;
-      const r = sh.getBoundingClientRect(), w = Math.min(note.scrollWidth, r.width - 16);
-      note.style.width = w + 'px';
+      const r = sh.getBoundingClientRect(), w = Math.min(note.classList.contains('narrow') ? 9999 : note.scrollWidth, r.width - 16);
+      note.style.width = w + 'px'; note.classList.toggle('narrow', w < 600);      // Both: a narrow sheet has room for the words and the 2 buttons only
       note.style.left = Math.max(8, r.left + (r.width - w) / 2) + 'px'; note.style.top = (r.top + 8) + 'px';
     }
     function noteClose() { if (note) note.hidden = true; removeEventListener('resize', place); }
     function noteShow() {
       remember();
       note = document.createElement('div'); note.id = 'wwnote'; note.setAttribute('role', 'dialog'); note.setAttribute('aria-label', 'Start the lesson');
-      note.innerHTML = `<div class="wwn-star" aria-hidden="true">⭐</div><div class="wwn-t"><div class="wwn-h">Start the lesson:<br>title and Where we are</div>` +
+      note.innerHTML = `<div class="wwn-star" aria-hidden="true">⭐</div><div class="wwn-t"><div class="wwn-h">Start the lesson: <br>title and Where we are</div>` +
         `<div class="wwn-s">2 slides before I Do. Show them to the class first.</div></div><div class="wwn-ths"></div>` +
         `<div class="wwn-b"><button type="button" class="wwn-go">▶ Show intro</button><button type="button" class="wwn-skip">Skip</button></div>`;
       const ths = note.querySelector('.wwn-ths');
@@ -128,7 +129,9 @@
     const tick = () => {
       if (seen()) { clearInterval(timer); return; }
       let m = '', q = null; try { m = N.mode(); q = N.sheetQ(); } catch (e) { return; }
-      if (m === 'sheet' && lessonQ(q)) { clearInterval(timer); noteShow(); }
+      // the slides are past the two already (a later slide is open, then PDF or Both is pressed): the lesson has started, no note
+      if (m !== 'sheet') { if (N.cur() >= secs.indexOf(where)) { remember(); clearInterval(timer); } return; }
+      if (lessonQ(q)) { clearInterval(timer); noteShow(); }
     };
     const timer = setInterval(tick, 300);
     // leaving the PDF view closes the note (it belongs to the sheet)

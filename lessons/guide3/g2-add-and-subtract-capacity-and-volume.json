@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "Add liters with liters and milliliters with milliliters.",
+   "say": "Add milliliters with milliliters and liters with liters.",
    "ask": "How many milliliters make 1 liter?",
    "look_for": {
     "right": "1 L = 1,000 mL",

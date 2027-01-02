@@ -1,7 +1,7 @@
 {"slug": "pk-explore-sharing",
  "slides": [
   {"n": 1, "say": "Today we share so it is fair.", "ask": "What does fair mean?", "look_for": {"right": "Each one has the same.", "mistake": "Thinks fair means each one gets some."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many fingers?", "look_for": {"right": "1: 5 · 2: the 2 squares (one is turned) · 3: 13 · 4: the cup on the right", "mistake": "Misses the thumb and says 4."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many fingers?", "look_for": {"right": "1: 5 · 2: the 2 squares (one is turned) · 3: 13 · 4: the cup on the right", "mistake": "Misses the thumb and says 4."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many counters?", "look_for": {"right": "1: 5 · 2: the 2 squares (one is turned) · 3: 13 · 4: the cup on the right", "mistake": "Says 3: counts only the counters outside the frame."}},
   {"n": 4, "say": "Today we share so it is fair.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find flat shapes on 3-D shapes.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "How many strawberries?", "look_for": {"right": "5: 5 · 6: the plate with 4 apples", "mistake": "Skips a strawberry and says 4."}},

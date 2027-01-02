@@ -1,0 +1,200 @@
+{
+ "warm-0": {
+  "say": [
+   "Start at 8.",
+   "Count on 2: 9, 10.",
+   "8 + 2 = 10."
+  ],
+  "answer": "8 + 2 = 10."
+ },
+ "warm-1": {
+  "say": [
+   "Each coin is 10 dirhams.",
+   "Count in 10s: 10, 20.",
+   "That is 20 dirhams."
+  ],
+  "answer": "The 2 coins make 20 dirhams."
+ },
+ "warm-2": {
+  "say": [
+   "75 has 7 tens.",
+   "57 has 5 tens.",
+   "More tens is greater.",
+   "75 is greater."
+  ],
+  "answer": "75 is the greater number."
+ },
+ "warm-3": {
+  "say": [
+   "2 rows of 3.",
+   "Count in 3s: 3, 6.",
+   "2 × 3 = 6."
+  ],
+  "answer": "2 × 3 = 6."
+ },
+ "pre-0": {
+  "say": [
+   "I count in 5s.",
+   "Each number is 5 more.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The next number is 20."
+ },
+ "pre-1": {
+  "say": [
+   "Each plate has 5.",
+   "Count in 5s: 5, 10.",
+   "2 groups of 5 is 10."
+  ],
+  "answer": "2 groups of 5 make 10."
+ },
+ "pre-2": {
+  "say": [
+   "Add 5 three times.",
+   "5 + 5 = 10.",
+   "10 + 5 = 15."
+  ],
+  "answer": "5 + 5 + 5 = 15."
+ },
+ "ido-0": {
+  "say": [
+   "Each hand has 5.",
+   "3 groups of 5.",
+   "5, 10, 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "There are 15 fingers. 3 × 5 = 15."
+ },
+ "ido-1": {
+  "say": [
+   "Each jump is 5.",
+   "The gaps are 10, 20, 30.",
+   "7 jumps of 5.",
+   "7 × 5 = 35."
+  ],
+  "answer": "The missing numbers are 10, 20 and 30. 7 × 5 = 35."
+ },
+ "wedo-0": {
+  "say": [
+   "Each coin is 5 dirhams.",
+   "Count in 5s 6 times.",
+   "6 × 5 = 30.",
+   "That is 30 dirhams."
+  ],
+  "answer": "There are 30 dirhams. 6 × 5 = 30."
+ },
+ "wedo-1": {
+  "say": [
+   "4 groups of 5.",
+   "Draw 4 groups of 5 dots.",
+   "5, 10, 15, 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "4 × 5 = 20."
+ },
+ "wedo-2": {
+  "say": [
+   "5 × 8 is 8 × 5.",
+   "7 fives or 8 fives.",
+   "More groups of 5 is more.",
+   "7 × 5 < 5 × 8."
+  ],
+  "answer": "7 × 5 < 5 × 8."
+ },
+ "wedo-3": {
+  "say": [
+   "Count in 5s 9 times: 45.",
+   "45 = 9 × 5.",
+   "8 jumps of 5 make 40.",
+   "40 = 5 × 8."
+  ],
+  "answer": "45 = 9 × 5 and 40 = 5 × 8."
+ },
+ "youdo-0": {
+  "say": [
+   "2 rows of 5.",
+   "Count in 5s: 5, 10.",
+   "2 × 5 = 10."
+  ],
+  "answer": "There are 10 stars. 2 × 5 = 10."
+ },
+ "youdo-1": {
+  "say": [
+   "Each jump is 5.",
+   "4 jumps.",
+   "5, 10, 15, 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "4 × 5 = 20."
+ },
+ "youdo-2": {
+  "say": [
+   "I count in 5s.",
+   "5, 10, 15, 20, 25, 30.",
+   "The missing numbers are 20 and 25."
+  ],
+  "answer": "The missing numbers are 20 and 25."
+ },
+ "youdo-3": {
+  "say": [
+   "55 = 11 × 5.",
+   "35 = 7 × 5.",
+   "0 groups is 0.",
+   "10 = 5 × 2."
+  ],
+  "answer": "55 = 11 × 5, 35 = 7 × 5, 5 × 0 = 0 and 10 = 5 × 2."
+ },
+ "youdo-4": {
+  "say": [
+   "Each jump is 5.",
+   "The jump tells the table.",
+   "It is the 5 times table."
+  ],
+  "answer": "The number line shows c) the 5 times table."
+ },
+ "youdo-5": {
+  "say": [
+   "4 × 5 = 20.",
+   "2 × 5 = 10.",
+   "20 + 10 = 30.",
+   "6 × 5 = 30. Equal."
+  ],
+  "answer": "6 × 5 = 4 × 5 + 2 × 5. Both are 30."
+ },
+ "youdo-6": {
+  "say": [
+   "Multiply, then take away.",
+   "4 × 5 = 20.",
+   "50 − 20 = 30.",
+   "Jack gets 30 dirhams change."
+  ],
+  "answer": "Jack gets 30 dirhams change."
+ },
+ "youdo-7": {
+  "say": [
+   "5 × 7 is 7 × 5.",
+   "7 jumps of 5.",
+   "We land on 35, not 30.",
+   "Tiny is not right."
+  ],
+  "answer": "No, Tiny is not right. 5 × 7 = 35."
+ },
+ "exit-0": {
+  "say": [
+   "Count in 5s 10 times.",
+   "10 × 5 = 50.",
+   "5, 10, 15 is 3 jumps.",
+   "3 × 5 = 15."
+  ],
+  "answer": "10 × 5 = 50 and 3 × 5 = 15."
+ },
+ "exit-1": {
+  "say": [
+   "Each coin is 5 dirhams.",
+   "Count in 5s 5 times.",
+   "5 × 5 = 25.",
+   "That is 25 dirhams."
+  ],
+  "answer": "There are 25 dirhams. 5 × 5 = 25."
+ }
+}

@@ -43,7 +43,7 @@
    "ask": "How many sides does a rectangle have?",
    "look_for": {
     "right": "5: 4 · 6: hexagon · 7: Yes",
-    "mistake": "B: calls a hexagon a pentagon."
+    "mistake": "6: calls a hexagon a pentagon."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Is the red line a side?",
    "look_for": {
     "right": "5: 4 · 6: hexagon · 7: Yes",
-    "mistake": "A: says 2, counting only the long sides."
+    "mistake": "5: says 2, counting only the long sides."
    }
   },
   {

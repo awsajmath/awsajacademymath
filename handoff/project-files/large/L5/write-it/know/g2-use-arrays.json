@@ -1,0 +1,148 @@
+{
+ "warm-0": {
+  "say": [
+   "6 is 4 and 2.",
+   "14 − 4 = 10.",
+   "10 − 2 = 8.",
+   "14 − 6 = 8."
+  ],
+  "answer": "14 − 6 = 8."
+ },
+ "warm-1": {
+  "say": [
+   "2 hundreds is 200.",
+   "5 tens, 3 ones.",
+   "The number is 253."
+  ],
+  "answer": "The number is 253."
+ },
+ "warm-2": {
+  "say": [
+   "Start with the greatest coins.",
+   "20, 25, 26, 27, 28.",
+   "There are 28 dirhams."
+  ],
+  "answer": "The money is 28 dirhams."
+ },
+ "warm-3": {
+  "say": [
+   "The long hand is on 12.",
+   "The short hand is on 11.",
+   "It is 11 o'clock."
+  ],
+  "answer": "The time is 11 o'clock."
+ },
+ "pre-0": {
+  "say": [
+   "4 groups of 2.",
+   "2, 4, 6, 8.",
+   "4 groups of 2 = 8."
+  ],
+  "answer": "4 groups of 2 = 8."
+ },
+ "ido-0": {
+  "say": [
+   "3 rows of 5.",
+   "5 + 5 + 5 = 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "5 + 5 + 5 = 15 and 3 × 5 = 15."
+ },
+ "ido-1": {
+  "say": [
+   "5 columns of 3.",
+   "3, 6, 9, 12, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "3 + 3 + 3 + 3 + 3 = 15 and 5 × 3 = 15."
+ },
+ "wedo-0": {
+  "say": [
+   "One array, two multiplications.",
+   "Rows: 3 × 4 = 12.",
+   "Columns: 4 × 3 = 12."
+  ],
+  "answer": "3 × 4 = 12 and 4 × 3 = 12."
+ },
+ "wedo-2": {
+  "say": [
+   "2 rows of 6.",
+   "6, 12.",
+   "2 × 6 = 12."
+  ],
+  "answer": "The array is 2 rows of 6, and 2 × 6 = 12."
+ },
+ "youdo-0": {
+  "say": [
+   "4 rows of 6.",
+   "6, 12, 18, 24.",
+   "4 × 6 = 24."
+  ],
+  "answer": "4 rows of 6 is 4 × 6 = 24."
+ },
+ "youdo-1": {
+  "say": [
+   "4 columns of 3.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 columns of 3 is 4 × 3 = 12."
+ },
+ "youdo-2": {
+  "say": [
+   "One array, two facts.",
+   "2 × 4 = 8.",
+   "4 × 2 = 8."
+  ],
+  "answer": "2 × 4 = 8 and 4 × 2 = 8."
+ },
+ "youdo-3": {
+  "say": [
+   "Each 3 is 1 row.",
+   "5 rows of 3.",
+   "5 × 3 = 15."
+  ],
+  "answer": "The array is 5 rows of 3, and 5 × 3 = 15."
+ },
+ "youdo-4": {
+  "say": [
+   "3 rows of 10.",
+   "3 × 10 = 30.",
+   "10 × 3 = 30."
+  ],
+  "answer": "3 × 10 = 30 and 10 × 3 = 30."
+ },
+ "youdo-5": {
+  "say": [
+   "4 rows of 5 is 20.",
+   "4 × 4 is 16, no match.",
+   "Circle the other four."
+  ],
+  "answer": "5 + 5 + 5 + 5, 4 × 5, 5 × 4 and 4 + 4 + 4 + 4 + 4 match, and the total is 20."
+ },
+ "youdo-6": {
+  "say": [
+   "An array is filled in.",
+   "The middle is empty.",
+   "4 × 5 = 20, not 14."
+  ],
+  "answer": "Tiny's mistake is that the middle is empty, and 4 × 5 = 20, not 14."
+ },
+ "youdo-7": {
+  "say": [
+   "8 + 10 = 18.",
+   "2 rows of 9.",
+   "2 × 9 = 18.",
+   "3 × 6 = 18."
+  ],
+  "answer": "Mo can make 2 × 9 = 18 and 3 × 6 = 18."
+ },
+ "exit-0": {
+  "say": [
+   "4 rows of 10.",
+   "4 × 10 = 40.",
+   "10 × 4 = 40."
+  ],
+  "answer": "4 × 10 = 40 and 10 × 4 = 40."
+ }
+}

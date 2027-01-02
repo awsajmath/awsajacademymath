@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many counters are there?",
    "look_for": {
     "right": "1: 9 · 2: the circle (in the middle) · 3: 2 · 4: 7",
@@ -43,7 +43,7 @@
    "ask": "What number is missing?",
    "look_for": {
     "right": "5: 3 · 6: 9 · 7: 2",
-    "mistake": "A: writes 5, skips 3."
+    "mistake": "5: writes 5, skips 3."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is 1 less than 3?",
    "look_for": {
     "right": "5: 3 · 6: 9 · 7: 2",
-    "mistake": "C: writes 4, finds 1 more, not 1 less."
+    "mistake": "7: writes 4, finds 1 more, not 1 less."
    }
   },
   {

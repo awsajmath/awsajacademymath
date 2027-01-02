@@ -19,12 +19,15 @@ The page's slides (everything inside <div id="stage">) are packed the same way (
 window.awsajPageOf(html) puts the slides back in a page's text; fetch() of a lesson page does so by itself (databundles.js).
 A lesson's mastery.js (window.MASTERY = {...};) is packed the same way: window.MASTERY = __awz("..."); (25 Dec). It runs after the
 page's decoder; lessons/mastery/index.html loads the decoder itself. It stays plain when the page of its lesson does.
+The web copies of the papers (sheet.html, extra.html and the assessments' pages in lessons/tests; 1 Jan 2027, 75 MB) are packed in
+the same way: everything from <body> to its first script. The writer gets a 1 and takes itself and the decoder's tag away, so the
+page is exactly the plain one; awsajPageOf() and fetch() give the plain page too. A page not in the known shape stays plain.
 window.awsajLessonOf(html), in databundles.js, reads the lesson data from a page's text, packed or plain."""
 import base64, json, os, re, struct, sys, zlib
 from concurrent.futures import ProcessPoolExecutor
 
 PAGE_RE = re.compile(r'^lessons/(?:pk|k|g[1-5])-[^/]+/index\.html$')
-PACKED_RE = re.compile(r'^lessons/(?:pk|k|g[1-5])-[^/]+/(?:index\.html|mastery\.js)$')   # everything this script packs
+PACKED_RE = re.compile(r'^lessons/(?:(?:pk|k|g[1-5])-[^/]+/(?:index\.html|mastery\.js|sheet\.html|extra\.html)|tests/.+\.html)$')   # everything this script packs
 FIRST_RE = re.compile(r'<script>window\.LESSON = (\{.*\});</script>')
 SECOND_RE = re.compile(r'<script>Object\.assign\(window\.LESSON, (\{.*\})\);</script>')
 DECODER = '<script src="../player/databundles.js?v=2"></script>'   # a new v when the page needs a newer decoder: an old copy kept by the browser would show no slides
@@ -120,6 +123,24 @@ def compress_slides(head, name=''):
     return f'{head[:i]}{DECODER}<script>__awzw("{z}");</script>{head[j:]}'
 
 
+PAPER_RE = re.compile(r'^(.*/)?lessons/(?:(?:pk|k|g[1-5])-[^/]+/(?:sheet|extra)|tests/.+)\.html$')
+PAPER_DECODER = '<script src="%splayer/databundles.js?v=3"></script>'
+
+
+def compress_paper(h, p):
+    """A student sheet, an Extra Practice page or an assessment page with its pages packed."""
+    i = h.find('<body')
+    i = h.find('>', i) + 1 if i >= 0 else 0
+    j = h.find('<script', i)
+    if not i or j < 0 or 'class="page' not in h[i:j] or '__awzw' in h:
+        raise ValueError('')                                 # a small page of another kind: plain on purpose
+    z = pack(h[i:j])
+    if join(json.loads(zlib.decompress(base64.b64decode(z)[4:], -15))) != re.sub(r'[\U00010000-\U0010ffff]', lambda m: json.dumps(m.group(0))[1:-1], h[i:j]):
+        raise ValueError(f'{p}: the packed page does not read back the same')
+    rel = p.replace(os.sep, '/').split('lessons/', 1)[1] if not p.startswith('lessons/') else p[8:]
+    return f'{h[:i]}{PAPER_DECODER % ("../" * rel.count("/"))}<script>__awzw("{z}",1);</script>{h[j:]}'
+
+
 def compress_mastery(js, name=''):
     """mastery.js with its data packed. Stops (ValueError) when the file is not in the known shape."""
     m = MASTERY_RE.match(js)
@@ -141,10 +162,14 @@ def one(p, write=True):
             if write and DECODER not in open(os.path.join(os.path.dirname(p), 'index.html'), encoding='utf-8').read():
                 raise ValueError(f'{p}: the page of its lesson is plain')
             out = compress_mastery(h, p)
+        elif PAPER_RE.match(p.replace(os.sep, '/')):
+            out = compress_paper(h, p)
+            if len(out) >= len(h):
+                return n, n, ''
         else:
             out = compress_html(h, p)
     except ValueError as e:
-        return n, n, str(e)
+        return n, n, str(e)          # '' = plain on purpose
     if write:
         open(p, 'w', encoding='utf-8', newline='').write(out)
     return n, len(out.encode('utf-8')), ''
@@ -172,6 +197,10 @@ def compress_dir(dest):
     ms = [p for p in (os.path.join(os.path.dirname(x), 'mastery.js') for x in pages) if os.path.isfile(p)]
     with ProcessPoolExecutor() as ex:
         report(list(ex.map(one, ms, chunksize=16)), 'Mastery Practice files')
+    ps = [p for x in pages for p in (os.path.join(os.path.dirname(x), f) for f in ('sheet.html', 'extra.html')) if os.path.isfile(p)]
+    ps += [os.path.join(d, f) for d, _, fs in os.walk(os.path.join(root, 'tests')) for f in fs if f.endswith('.html')]
+    with ProcessPoolExecutor() as ex:
+        report(list(ex.map(one, ps, chunksize=16)), 'sheets, Extra Practice and assessment pages')
 
 
 def report(sizes, what):

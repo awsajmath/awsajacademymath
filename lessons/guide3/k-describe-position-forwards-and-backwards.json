@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many dots are there?",
    "look_for": {
     "right": "1: 7 · 2: the top ribbon · 3: 13 · 4: 60",
@@ -43,7 +43,7 @@
    "ask": "Is the circle left or right?",
    "look_for": {
     "right": "5: left · 6: 6 · 7: →",
-    "mistake": "A: circles right: mixes up left and right."
+    "mistake": "5: circles right: mixes up left and right."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Which way does the car face?",
    "look_for": {
     "right": "5: left · 6: 6 · 7: →",
-    "mistake": "C: circles ←: looks at the back of the car."
+    "mistake": "7: circles ←: looks at the back of the car."
    }
   },
   {

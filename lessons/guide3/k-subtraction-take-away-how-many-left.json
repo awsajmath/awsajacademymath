@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many counters are there?",
    "look_for": {
     "right": "1: 8 · 2: 13 · 3: 40 · 4: 4",
@@ -43,7 +43,7 @@
    "ask": "How many are left?",
    "look_for": {
     "right": "5: 4 · 6: 9 · 7: −",
-    "mistake": "Writes 6 for A: counts all, not just the ones left."
+    "mistake": "5: writes 6 (counts all, not just the ones left)."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Which is the take away sign: +, − or =?",
    "look_for": {
     "right": "5: 4 · 6: 9 · 7: −",
-    "mistake": "Circles + for C: mixes up add and take away."
+    "mistake": "7: circles + (mixes up add and take away)."
    }
   },
   {

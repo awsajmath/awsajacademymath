@@ -99,12 +99,12 @@
  "g1-make-a-pound": {
   "33g9lk.1jr54f7": {
    "w": [
-    "50 + 25 + 25 = 100 dh = QR 1"
+    "it makes 100 dh"
    ]
   },
   "19aexas.18zdiw2": {
    "w": [
-    "25 + 25 + 25 = 75 dh, and QR 1 is 100 dh"
+    "it makes 75 dh"
    ]
   }
  },
@@ -1132,11 +1132,6 @@
    "q": [
     "8/15"
    ]
-  },
-  "1wxikwg.12a9t1q": {
-   "w": [
-    "you can divide 6 and 12 by 6"
-   ]
   }
  },
  "g5-multiply-fractions-by-integers": {
@@ -1269,6 +1264,35 @@
   "1h1z412.pohcuu": {
    "q": [
     "29"
+   ]
+  }
+ },
+ "g1-write-numbers-to-100-in-words": {
+  "dfpyom.yiqnsg": {
+   "w": [
+    "eighty-three"
+   ]
+  },
+  "1onnrdd.12rdm4w": {
+   "w": [
+    "thirty-nine"
+   ]
+  },
+  "1wpy0pe.40z20e": {
+   "w": [
+    "thirty"
+   ]
+  },
+  "m20cpx.40z20e": {
+   "w": [
+    "fifty-seven"
+   ]
+  }
+ },
+ "g2-reasoning-about-multiplication": {
+  "1cudvkg.1awro6g": {
+   "w": [
+    "more parts make smaller parts"
    ]
   }
  }

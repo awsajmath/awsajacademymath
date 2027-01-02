@@ -342,9 +342,11 @@ def notes_html(E, form, its, P):
             '<th style="width:20mm">CCSS</th><th style="width:13mm">Paced</th><th style="width:52mm">Source lesson (problem)</th><th>Read-aloud line</th></tr>')
     st = standards(E, P)
     weeks = ' and '.join(f'{b["frm"]} to {b["to"]}' for b in E['blocks'])
-    when = (f'Give Version A to everyone at the end of the domain (W{E["post_week"]:02d}), after the last lesson' +
+    # Grade 3 Base Ten: some of its lessons come back in January, so its day is not the end of its first weeks (AF-04)
+    day = ('My Teaching shows the day', 'see My Teaching for the day') if (g, E['domain']) == ('G3', 'NBT') else (f'W{E["post_week"]:02d}', f'W{E["post_week"]:02d} or soon after')
+    when = (f'Give Version A to everyone at the end of the domain ({day[0]}), after the last lesson' +
             (' of the last ' + E['domain'] + ' block.' if len(E['blocks']) > 1 else '.') if form == 'pre'
-            else f'Version B is the retake: give it only to students who missed Version A, after reteaching (W{E["post_week"]:02d} or soon after).')
+            else f'Version B is the retake: give it only to students who missed Version A, after reteaching ({day[1]}).')
     ra = 'Read every question aloud. ' if g in RU.READ_ALOUD else 'Read any question aloud when a student asks. '
     miss = ''.join(f'<li><b>{c}</b>: {H.escape(why)}</li>' for c, why in st['uncovered'].items())
     lead = (f'<p class="lead"><b>One assessment for all pacings.</b> {H.escape(DNAME[E["domain"]])}, {RU.GNAME[g]}, block weeks {weeks}. '

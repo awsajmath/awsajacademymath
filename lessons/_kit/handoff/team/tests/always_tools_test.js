@@ -41,6 +41,10 @@ const sum = c => !c ? '' : c.nums ? c.nums.join(' + ') : c.mode === 'divide' ? `
   [['Math - Multiplication · 12 Arrays', 'G3', 'columnx'], ['Math - Division · 05 Sharing Equally', 'G3', 'column÷'], ['Math - Addition · 02 Ten Frames', 'K', 'column+']].forEach(([n, g, k]) => { const l = ks(n, g); is(l.includes(k) && (k === 'column+' || l.includes('areamodel')), n, l); is(l.filter(x => x === 'areamodel').length < 2, n + ': no second copy', l); });
   is(!ks('Math - Fractions · 18 Adding Proper Fractions', 'G4').some(k => /^column/.test(k)), 'fractions have no columns'); }
 
+// every sum of the problem is a part of the tool, in order; a missing number is put back in its own line (audit 4, PT-06)
+[['5 × = 35 ÷ 4 = 8', '7; 32', '35 ÷ 5|8 × 4'], ['3 bags of 5 dates. 9 are eaten. How many are left?', '6', '3 × 5|15 − 9']].forEach(([w, key, want]) => {
+  const p = A.parts('column', { words: w, key, row: [] }), t = ((p && (p.list || p)) || []).map(x => x.x).join('|'); is(t === want, `parts of "${w}"`, p); });
+
 if (process.argv.includes('--node')) { console.log(`always_tools_test: ${ok} passed, ${bad} failed`); process.exit(bad ? 1 : 0); }
 const { chromium } = require('playwright'), args = process.argv.slice(2).filter(a => !/^--/.test(a));
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2' };

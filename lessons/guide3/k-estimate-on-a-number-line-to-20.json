@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "Which one is the triangle?",
    "look_for": {
     "right": "1: the triangle (on the right) · 2: 7 · 3: 7 · 4: 2",
@@ -52,7 +52,7 @@
    "ask": "Is 2 closer to 0 or to 10?",
    "look_for": {
     "right": "5: 7 · 6: 5 · 7: 0",
-    "mistake": "Says 10 for C: picks the bigger end."
+    "mistake": "7: says 10 (picks the bigger end)."
    }
   },
   {

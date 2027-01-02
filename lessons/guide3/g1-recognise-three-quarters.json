@@ -43,7 +43,7 @@
    "ask": "Which circle has 1 fourth shaded?",
    "look_for": {
     "right": "5: A · 6: A · 7: 2",
-    "mistake": "C: writes 4, counting all the parts."
+    "mistake": "7: writes 4, counting all the parts."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "How many fourths are shaded?",
    "look_for": {
     "right": "5: A · 6: A · 7: 2",
-    "mistake": "A: picks a shape with unequal parts."
+    "mistake": "5: picks a shape with unequal parts."
    }
   },
   {
@@ -150,7 +150,7 @@
    "say": "There can be more than 1 answer.",
    "ask": "Does it have 4 equal parts?",
    "look_for": {
-    "right": "A and C (B has unequal parts; D is two quarters)",
+    "right": "A and C (B has unequal parts; D is two fourths)",
     "mistake": "Circles B."
    }
   },
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "How many fourths are shaded?",
    "look_for": {
-    "right": "1: 3 fourths · 2: any 3 of the 4 parts colored · 3: A and C (B has unequal parts; D is two quarters) · 4: Move the yellow cube to a new place each time. There are only 4 ways. The yellow cube moves.",
+    "right": "1: 3 fourths · 2: any 3 of the 4 parts colored · 3: A and C (B has unequal parts; D is two fourths) · 4: Move the yellow cube to a new place each time. There are only 4 ways. The yellow cube moves.",
     "mistake": "Circles B, which has unequal parts."
    }
   },

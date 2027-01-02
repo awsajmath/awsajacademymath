@@ -106,6 +106,16 @@
     }
     return null;
   }
+  // the lessons before and after `slug` on the grade's calendar at this pace, in day order ("Where we are" in the lesson player):
+  // { last, next } (slugs, '' at the two ends of the grade's year), or null when the lesson is not on that pace's calendar
+  function around(slug, grade, pace, wk) {
+    var c = lessonAt(slug, grade, pace, wk); if (!c || c.other) return null;
+    var C = CAL(), S = schoolDays(), keys = C.lk[grade] || [], ki = keys.indexOf(slug), all = [], at = -1;
+    (C.grades[grade + '|' + c.pace] || []).forEach(function (X) { (X.l || []).forEach(function (r) { if (at < 0 && X === c.block && r[0] === ki && (S[r[1]] || '') === c.date) at = all.length; all.push(r[0]); }); });
+    if (at < 0) return null;
+    var near = function (d) { for (var i = at + d; i >= 0 && i < all.length; i += d) if (all[i] !== ki && !/-mixed-review-/.test(keys[all[i]] || '')) return keys[all[i]] || ''; return ''; };      // (a lesson of two days is one lesson; a review day has no card of its own)
+    return { last: near(-1), next: near(1) };
+  }
   // the teacher's pace for a grade: a grade-level group of that grade (My Teaching), else the class's (Home), else the Assessments pace
   function paceFor(grade) {
     var get = function (k) { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } };
@@ -203,7 +213,7 @@
       // S01 B (Tim, 23 Dec): the domain assessment on the domain's last day takes the place of a unit assessment that week
       if (!own && last && L.t && S[L.t.exam] && weekOf(S[L.t.exam]) === weekOf(last)) return;
       if (last) add({ key: 'upost:' + (un[ui] ? un[ui][0] : ui), kind: 'unit', name: 'End of unit assessment', cal: last, where: W({ unit: uName(ui) }) }); });
-    var wks = []; (L.l || []).forEach(function (q) { var d = S[q[1]], w = d ? weekOf(d) : ''; if (w && wks.indexOf(w) < 0) wks.push(w); });
+    var wks = []; (L.l || []).forEach(function (q) { var d = S[q[1]], w = d ? weekOf(d) : ''; if (w && !/\.W\d+$/.test(((CAL() || {}).lk || {})[grade] && CAL().lk[grade][q[0]] || '') && wks.indexOf(w) < 0) wks.push(w); });
     wks.forEach(function (w) { var d = daysOf(w); if (d.length) add({ key: 'wq:' + grade + ':' + w, kind: 'quiz', name: 'Weekly quiz · Week ' + wn(w), cal: d[d.length - 1], where: W({}) }); });
     var xd = (L.t && S[L.t.exam]) || L.z;   // the domain assessment on its own day in the pacing (calendar.js t.exam)
     if (L.end) add({ key: L.end, kind: 'domain', name: 'Domain assessment', cal: xd, where: W({}) });
@@ -244,7 +254,7 @@
 
   window.AwsajWhen = { RULE: RULE, WHEN_STRAND: WHEN_STRAND, strandDay: strandDay, today: today, nice: nice, wn: wn, okDay: okDay, schoolDays: schoolDays, isSchool: isSchool, daysOf: daysOf, weekOf: weekOf, weekWord: weekWord,
     daysBefore: daysBefore, nextSchoolDay: nextSchoolDay, prevSchoolDay: prevSchoolDay, whenTxt: whenTxt, countdownTxt: countdownTxt,
-    distinct: distinct, placeIn: placeIn, lessonLine: lessonLine, lessonAt: lessonAt, paceFor: paceFor, groupFor: groupFor,
+    distinct: distinct, placeIn: placeIn, lessonLine: lessonLine, lessonAt: lessonAt, around: around, paceFor: paceFor, groupFor: groupFor,
     slotOf: slotOf, ownSlot: ownSlot, keyLessons: keyLessons, isReq: isReq, arrange: arrange, calTests: calTests, quizWeeks: quizWeeks, upcoming: upcoming, whereLine: whereLine,
     tagHtml: tagHtml, ruleHtml: ruleHtml, whereHtml: whereHtml, Tag: Tag, Rule: Rule, Where: Where, GN: GN };
 })();

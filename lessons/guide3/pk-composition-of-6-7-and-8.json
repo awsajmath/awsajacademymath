@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 boxes on your page.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many stars?",
    "look_for": {
     "right": "1: 6 · 2: 7 · 3: the bucket · 4: the picture on the right",

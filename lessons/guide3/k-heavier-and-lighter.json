@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many cubes are there?",
    "look_for": {
     "right": "1: 6 · 2: 50 · 3: 17 · 4: 20",
@@ -43,7 +43,7 @@
    "ask": "Is the melon or the clip heavy?",
    "look_for": {
     "right": "5: A (the melon) · 6: red · 7: B (the pencil)",
-    "mistake": "A: circles the clip, mixes up heavy and light."
+    "mistake": "5: circles the clip, mixes up heavy and light."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Which one is light?",
    "look_for": {
     "right": "5: A (the melon) · 6: red · 7: B (the pencil)",
-    "mistake": "C: circles the book, mixes up heavy and light."
+    "mistake": "7: circles the book, mixes up heavy and light."
    }
   },
   {

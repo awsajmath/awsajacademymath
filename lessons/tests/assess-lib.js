@@ -28,7 +28,7 @@
   function gradeData(d, g, pace) {
     const T = d.T || {}, W = d.W || {}, D = d.D || {}, AA = A();
     const exams = ((D.exams) || []).filter(e => e.grade === g).sort((a, b) => wn(a.pre_week) - wn(b.pre_week));
-    const blocks = exams.map(e => ({ dom: String(e.domain).toUpperCase(), name: (DOM[String(e.domain).toUpperCase()] || [e.name])[0], weeks: (e.blocks && e.blocks[0] && e.blocks[0].weeks) || '',
+    const blocks = exams.map(e => ({ dom: String(e.domain).toUpperCase(), name: (DOM[String(e.domain).toUpperCase()] || [e.name])[0], bid: (e.blocks && e.blocks[0] && e.blocks[0].id) || '', weeks: (e.blocks && e.blocks[0] && e.blocks[0].weeks) || '',
       start: wn(e.pre_week), exam: AA.domainExam(D, g, e.domain), items: e.items || 0, units: [], quizzes: [] }));
     const units = (((T.unit_tests || {}).units) || []).filter(u => u.grade === g && u.versions && u.versions[pace]);
     const other = [];
@@ -63,6 +63,16 @@
         `<div class="al-qb">${AA.block3([['One form', p, k]])}<span class="al-qs">${esc(q.subtitle || '')}${q.questions ? ' · ' + plural(q.questions, 'question') : ''}</span></div></details>`; }).join('');
   }
 
+  // the day of each domain assessment is My Teaching's own (home/calendar.js): Grade 3 Base Ten is in January, long after its lessons.
+  // { wk: 'W16', day: 'Sun 10 Jan' } for a grade's domain at a pacing; null until the calendar is loaded
+  function examDay(g, pace, b) {
+    const C = window.AWSAJ_CAL, W = window.AwsajWhen; if (!C || !W || !b) return null;
+    const k = pace.charAt(0).toUpperCase() + pace.slice(1), B = ((C.grades || {})[g + '|' + k] || []).find(x => x.id === 'd:' + b), d = B && B.t && W.schoolDays()[B.t.exam];
+    return d ? { wk: W2(W.wn(W.weekOf(d))), day: W.nice(d) } : null;
+  }
+  let calP = null;
+  const cal = () => calP || (calP = new Promise(res => { if (window.AWSAJ_CAL) return res(); const s = document.createElement('script'); s.src = 'home/calendar.js'; s.onload = s.onerror = () => res(); document.head.appendChild(s); }));
+
   function gradeHtml(d, g, pace) {
     const AA = A(), blocks = gradeData(d, g, pace);
     const counts = PACE.map(([p, lab]) => { const B = gradeData(d, g, p), ex = B.filter(b => b.exam).length, u = B.reduce((n, b) => n + b.units.length, 0), q = B.reduce((n, b) => n + b.quizzes.length, 0);
@@ -81,7 +91,8 @@
           `${AA.block3([['Pre', rel(u.pre), rel(u.preKey)], ['Post', rel(u.post), rel(u.postKey)]])}</div></div>`;
       });
       if (b.quizzes.length) h += `<div class="al-row al-c-teal"><span class="al-wk"></span><div class="al-main"><div class="al-head">${AA.chip('quiz')}<span class="al-rt al-rq">Weekly quizzes</span><span class="al-rs">One each week · tap a quiz</span></div><div class="al-qw">${quizChips(b.quizzes)}</div></div></div>`;
-      if (e && (e.pre || e.post)) h += `<div class="al-row al-c-red"><span class="al-wk">${esc(e.postWeek || '')}</span><div class="al-main"><div class="al-head">${AA.chip('domain')}<span class="al-rt">Domain assessment: ${esc(b.name)}</span><span class="al-rs">End of the domain · Version A for everyone, Version B to retake${b.items ? ' · ' + plural(b.items, 'question') : ''}</span></div>${AA.block3(AA.examForms(e))}</div></div>`;
+      const xd = e ? examDay(g, pace, b.bid) : null;
+      if (e && (e.pre || e.post)) h += `<div class="al-row al-c-red"><span class="al-wk">${esc(xd ? xd.wk : e.postWeek || '')}</span><div class="al-main"><div class="al-head">${AA.chip('domain')}<span class="al-rt">Domain assessment: ${esc(b.name)}</span><span class="al-rs">${xd ? xd.day : 'End of the domain'} · Version A for everyone, Version B to retake${b.items ? ' · ' + plural(b.items, 'question') : ''}</span></div>${AA.block3(AA.examForms(e))}</div></div>`;
       h += '</section>';
     });
     return h + ctBlock(ctRow(esc(gname(g)) + ' file', 'Both pathways, with or without groups', xl('Download', CT(g))));
@@ -160,7 +171,7 @@
   const loading = el => { el.innerHTML = '<p class="al-load">Loading the assessments…</p>'; };
   function grade(el, g) {
     loading(el);
-    A().load('').then(d => {
+    Promise.all([A().load(''), cal()]).then(([d]) => {
       const draw = () => { el.innerHTML = gradeHtml(d, g, getPace()); };
       draw();
       el.onclick = e => { const b = e.target.closest('[data-al-pace]'); if (!b) return; try { localStorage.setItem(PK, b.dataset.alPace); } catch (er) { } draw(); };

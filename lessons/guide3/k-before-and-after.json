@@ -12,10 +12,10 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many stars are there?",
    "look_for": {
-    "right": "1: 8 · 2: 3 · 3: 30 · 4: 9",
+    "right": "1: 8 · 2: 3 · 3: 30 · 4: 7",
     "mistake": "Counts a star twice."
    }
   },
@@ -24,7 +24,7 @@
    "say": "Let's check the warm-up boxes.",
    "ask": "What number comes after 29?",
    "look_for": {
-    "right": "1: 8 · 2: 3 · 3: 30 · 4: 9",
+    "right": "1: 8 · 2: 3 · 3: 30 · 4: 7",
     "mistake": "3: says twenty-ten after 29, not 30."
    }
   },
@@ -43,7 +43,7 @@
    "ask": "What do we do first?",
    "look_for": {
     "right": "5: wake up · 6: 7 · 7: 8",
-    "mistake": "A: circles bed: picks the first picture, not the first event."
+    "mistake": "5: circles bed: picks the first picture, not the first event."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What number comes before 9: 8 or 10?",
    "look_for": {
     "right": "5: wake up · 6: 7 · 7: 8",
-    "mistake": "C: circles 10: mixes up before and after."
+    "mistake": "7: circles 10: mixes up before and after."
    }
   },
   {

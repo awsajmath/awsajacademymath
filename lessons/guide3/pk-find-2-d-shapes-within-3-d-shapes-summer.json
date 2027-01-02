@@ -1,7 +1,7 @@
 {"slug": "pk-find-2-d-shapes-within-3-d-shapes-summer",
  "slides": [
   {"n": 1, "say": "Today we find flat shapes on 3-D shapes.", "ask": "What is a face?", "look_for": {"right": "A flat part of a 3-D shape.", "mistake": "Thinks the face is the whole 3-D shape."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many counters?", "look_for": {"right": "1: 9 · 2: 4 apples · 3: the orange sock · 4: the purple ribbon (at the bottom)", "mistake": "Counts all 7 apples, not the ones left."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many counters?", "look_for": {"right": "1: 9 · 2: 4 apples · 3: the orange sock · 4: the purple ribbon (at the bottom)", "mistake": "Counts all 7 apples, not the ones left."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many apples are left?", "look_for": {"right": "1: 9 · 2: 4 apples · 3: the orange sock · 4: the purple ribbon (at the bottom)", "mistake": "Circles the longer ribbon for shorter."}},
   {"n": 4, "say": "Today we find flat shapes on 3-D shapes.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to copy a shape picture.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Which one is the cube?", "look_for": {"right": "5: the cube (in the middle) · 6: the square (on the right)", "mistake": "Circles the cylinder for the cube."}},

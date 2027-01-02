@@ -1,7 +1,7 @@
 {"slug": "pk-identify-a-set",
  "slides": [
   {"n": 1, "say": "Today we find a set.", "ask": "What is a set?", "look_for": {"right": "Things that go together.", "mistake": "Calls any pile of things a set."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which balloon is red?", "look_for": {"right": "1: the red balloon (in the middle) · 2: 2 · 3: the car (left) · 4: the fish card (right)", "mistake": "Says 3 dots: touches a dot twice."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "Which balloon is red?", "look_for": {"right": "1: the red balloon (in the middle) · 2: 2 · 3: the car (left) · 4: the fish card (right)", "mistake": "Says 3 dots: touches a dot twice."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which card matches?", "look_for": {"right": "1: the red balloon (in the middle) · 2: 2 · 3: the car (left) · 4: the fish card (right)", "mistake": "Circles a card that looks a bit like the fish."}},
   {"n": 4, "say": "Look at our path: today we find a set.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to match an object to its picture.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "What is this?", "look_for": {"right": "5: “I can see a sandwich.” · 6: the drink (middle)", "mistake": "Calls the sandwich bread."}},

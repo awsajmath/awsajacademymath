@@ -1,7 +1,7 @@
 {"slug": "pk-my-day-and-night",
  "slides": [
   {"n": 1, "say": "Today we talk about the day and the night.", "ask": "What do you do at night?", "look_for": {"right": "At night, I go to sleep.", "mistake": "Mixes up day and night things."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots?", "look_for": {"right": "1: 4 · 2: the square (on the right) · 3: the second picture · 4: the full bottle (on the left)", "mistake": "Touches a dot twice and says 5."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many dots?", "look_for": {"right": "1: 4 · 2: the square (on the right) · 3: the second picture · 4: the full bottle (on the left)", "mistake": "Touches a dot twice and says 5."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Where is the cat in the box?", "look_for": {"right": "1: 4 · 2: the square (on the right) · 3: the second picture · 4: the full bottle (on the left)", "mistake": "Circles the empty bottle for full."}},
   {"n": 4, "say": "Look at our path: the star shows today’s lesson.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find circles and triangles around us.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Which sky is night?", "look_for": {"right": "5: the dark sky with the moon · 6: the child sitting up", "mistake": "Circles the sky with the sun."}},

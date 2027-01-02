@@ -2,7 +2,7 @@
 
 This is the ONE job list. It replaces the order in NEXT_SESSION.md, NEXT_JOBS.md and OTHER_ACCOUNT_PROMPT.md; use NEXT_SESSION.md only for the details of each job, the working rules, the test list and how to merge.
 
-**Checked 30 Dec 2026:** every open job was checked against the site and the merged work. **31 Dec 2026:** L2 and L4 are done too (PRs 640 to 643). Still open: M2 (small part), plus the standing rule S18. What was done since 26 Dec is in WHERE_WE_ARE.md.
+**Checked 30 Dec 2026:** every open job was checked against the site and the merged work. **31 Dec 2026:** L2 and L4 are done too (PRs 640 to 643). Still open: M2 (small part), plus the standing rule S18. What was done since 26 Dec, and what the final Audit 4.0 leaves to do, is in WHERE_WE_ARE.md.
 
 How to run it:
 - Go top to bottom. Run one or two jobs at a time; start the next when one is merged or stopped.
@@ -101,4 +101,4 @@ Done earlier:
 - Ops-algebra review (handoff/ops-algebra-strand/review/review.pdf), then the strand items build.
 - Printed steps key.
 - Unite the Steps and Guide wording (how, to be discussed).
-- ~~Drive upload; Cloudflare token.~~ The site deploys itself from main. The Drive copy is being made (PR 645).
+- ~~Drive upload; Cloudflare token.~~ The site deploys itself from main. The Drive copy was made with the tools of PR 645.

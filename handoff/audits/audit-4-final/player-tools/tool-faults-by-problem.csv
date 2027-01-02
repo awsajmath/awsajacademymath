@@ -1,0 +1,355 @@
+lesson,problem,tool,tool_shows,fault,sure
+g2-solve-longer-by-problems-using-bar-models,mastery-1,barmodel,"#ffd8b5,#222222",bar part drawn near-black,yes
+g2-solve-shorter-by-problems-using-bar-models,mastery-1,barmodel,"#ffd8b5,#222222",bar part drawn near-black,yes
+g3-two-step-word-problems-with-the-four-operations,wedo-1,barmodel,"#ffd8b5,#222222",bar part drawn near-black,yes
+g3-subtract-two-fractions,youdo-6,column,8 - 8,works only some of the numbers of the problem (check by eye),no
+g3-subtract-two-fractions,youdo-7,column,4 - 4,works only some of the numbers of the problem (check by eye),no
+g4-add-two-mixed-numbers,exit-0,column,410 + 310,fraction digits stuck together,yes
+g4-add-two-mixed-numbers,exit-1,column,812 + 712,fraction digits stuck together,yes
+g4-add-two-mixed-numbers,ido-0,column,2 + 3,works only some of the numbers of the problem (check by eye),no
+g4-add-two-mixed-numbers,ido-1,column,1 + 2,works only some of the numbers of the problem (check by eye),no
+g4-add-two-mixed-numbers,ido-2,column,1 + 2,works only some of the numbers of the problem (check by eye),no
+g4-add-two-mixed-numbers,wedo-0,column,1 + 2,works only some of the numbers of the problem (check by eye),no
+g4-add-two-mixed-numbers,wedo-1,column,3 + 1,works only some of the numbers of the problem (check by eye),no
+g4-add-two-mixed-numbers,wedo-2,column,2 + 1,works only some of the numbers of the problem (check by eye),no
+g4-add-two-mixed-numbers,youdo-0,column,1 + 2,works only some of the numbers of the problem (check by eye),no
+g4-add-two-mixed-numbers,youdo-3,column,2 + 1,works only some of the numbers of the problem (check by eye),no
+g4-add-two-mixed-numbers,youdo-6,column,2 + 1,works only some of the numbers of the problem (check by eye),no
+g4-add-two-mixed-numbers,youdo-10,column,3 + 1,works only some of the numbers of the problem (check by eye),no
+g4-add-two-mixed-numbers,youdo-1,column,2 + 1,works only some of the numbers of the problem (check by eye),no
+g4-add-two-mixed-numbers,youdo-2,column,3 + 1,works only some of the numbers of the problem (check by eye),no
+g4-add-two-mixed-numbers,youdo-8,column,3 + 1,works only some of the numbers of the problem (check by eye),no
+g4-add-two-mixed-numbers,youdo-4,column,4 + 2,works only some of the numbers of the problem (check by eye),no
+g4-add-two-mixed-numbers,youdo-5,column,1 + 2,works only some of the numbers of the problem (check by eye),no
+g4-add-two-mixed-numbers,mchart-1,column,3 x 3,works only some of the numbers of the problem (check by eye),no
+g4-add-tenths-and-hundredths-rename-tenths-as-hundredths,exit-0,column,50100 + 9100,fraction digits stuck together,yes
+g4-add-tenths-and-hundredths-rename-tenths-as-hundredths,exit-1,column,2100 + 60100,fraction digits stuck together,yes
+g4-subtract-fractions,exit-0,column,46 - 26,fraction digits stuck together,yes
+g4-subtract-fractions,exit-1,column,610 - 110,fraction digits stuck together,yes
+g4-subtract-fractions,mchart-1,column,3 x 3,works only some of the numbers of the problem (check by eye),no
+g4-subtract-from-a-mixed-number,pre-0,column,3 + 45,fraction digits stuck together,yes
+g4-subtract-from-a-mixed-number,exit-1,column,46 - 16,fraction digits stuck together,yes
+g4-subtract-from-a-mixed-number,ido-1,column,2 - 1,works only some of the numbers of the problem (check by eye),no
+g4-subtract-from-a-mixed-number,wedo-0,column,3 - 2,works only some of the numbers of the problem (check by eye),no
+g4-subtract-from-a-mixed-number,youdo-0,column,3 - 1,works only some of the numbers of the problem (check by eye),no
+g4-subtract-from-a-mixed-number,exit-0,column,5 - 3,works only some of the numbers of the problem (check by eye),no
+g4-subtract-from-a-mixed-number,mchart-1,column,2 x 2,works only some of the numbers of the problem (check by eye),no
+g4-subtract-from-a-mixed-number-breaking-the-whole,exit-0,column,65 - 45,fraction digits stuck together,yes
+g4-subtract-from-a-mixed-number-breaking-the-whole,exit-1,column,108 - 78,fraction digits stuck together,yes
+g4-subtract-from-a-mixed-number-breaking-the-whole,mchart-1,column,3 x 3,works only some of the numbers of the problem (check by eye),no
+g4-subtract-two-mixed-numbers,exit-0,column,915 - 815,fraction digits stuck together,yes
+g4-subtract-two-mixed-numbers,exit-1,column,54 - 34,fraction digits stuck together,yes
+g4-subtract-two-mixed-numbers,ido-0,column,4 - 1,works only some of the numbers of the problem (check by eye),no
+g4-subtract-two-mixed-numbers,ido-1,column,5 - 3,works only some of the numbers of the problem (check by eye),no
+g4-subtract-two-mixed-numbers,ido-2,column,2 - 1,works only some of the numbers of the problem (check by eye),no
+g4-subtract-two-mixed-numbers,wedo-0,column,4 - 2,works only some of the numbers of the problem (check by eye),no
+g4-subtract-two-mixed-numbers,wedo-1,column,2 - 1,works only some of the numbers of the problem (check by eye),no
+g4-subtract-two-mixed-numbers,wedo-3,column,2 - 1,works only some of the numbers of the problem (check by eye),no
+g4-subtract-two-mixed-numbers,youdo-0,column,5 - 2,works only some of the numbers of the problem (check by eye),no
+g4-subtract-two-mixed-numbers,youdo-1,column,3 - 2,works only some of the numbers of the problem (check by eye),no
+g4-subtract-two-mixed-numbers,youdo-3,column,6 - 2,works only some of the numbers of the problem (check by eye),no
+g4-subtract-two-mixed-numbers,youdo-6,column,6 - 2,works only some of the numbers of the problem (check by eye),no
+g4-subtract-two-mixed-numbers,youdo-9,column,4 - 1,works only some of the numbers of the problem (check by eye),no
+g4-subtract-two-mixed-numbers,youdo-4,column,1 - 1,works only some of the numbers of the problem (check by eye),no
+g4-subtract-two-mixed-numbers,youdo-5,column,3 - 1,works only some of the numbers of the problem (check by eye),no
+g4-subtract-two-mixed-numbers,mchart-1,column,5 x 2,works only some of the numbers of the problem (check by eye),no
+g5-divide-a-fraction-by-an-integer,mchart-1,column,2 x 2,works only some of the numbers of the problem (check by eye),no
+g5-divide-a-fraction-by-an-integer,mchart-2,column,6 x 3,works only some of the numbers of the problem (check by eye),no
+g5-divide-a-whole-number-by-a-unit-fraction,youdo-6,column,24 ÷ 1,works only some of the numbers of the problem (check by eye),no
+g5-divide-a-whole-number-by-a-unit-fraction,mchart-1,column,10 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g5-equivalent-fractions-and-simplifying,mchart-1,column,15 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g5-calculate-angles,mastery-3,barmodel,"#ffd8b5,#111111",bar part drawn near-black,yes
+g5-calculate-angles,mastery-4,barmodel,"#ffd8b5,#111111",bar part drawn near-black,yes
+g5-calculate-angles,mastery-25,barmodel,"#ffd8b5,#111111",bar part drawn near-black,yes
+g4-calculate-angles-on-a-straight-line,mastery-3,barmodel,"#e07a1f,#111111",bar part drawn near-black,yes
+g4-calculate-angles-on-a-straight-line,mastery-21,barmodel,"#e07a1f,#111111",bar part drawn near-black,yes
+g4-calculate-angles-on-a-straight-line,mastery-20,barmodel,"#ffd8b5,#111111",bar part drawn near-black,yes
+g5-mixed-review-9,youdo-2,column,3 ÷ 2,works only some of the numbers of the problem (check by eye),no
+g4-multi-step-word-problems-divide-and-interpret-the-remainder,wedo-1,barmodel,"#ffd8b5,#222222",bar part drawn near-black,yes
+g1-non-unit-fractions,mchart-3,column,4 - 1,works only some of the numbers of the problem (check by eye),no
+g4-multiply-a-non-unit-fraction-by-an-integer,mchart-1,column,4 x 2,works only some of the numbers of the problem (check by eye),no
+g3-understand-the-numerators-of-non-unit-fractions,mchart-2,column,8 - 3,works only some of the numbers of the problem (check by eye),no
+g2-fractions-on-a-number-line,mchart-3,column,0 + 3,works only some of the numbers of the problem (check by eye),no
+g4-thousandths-as-fractions,ido-2,column,10 + 100 + 1000,works only some of the numbers of the problem (check by eye),no
+g4-thousandths-as-fractions,wedo-1,column,10 + 100 + 1000,works only some of the numbers of the problem (check by eye),no
+g4-thousandths-as-fractions,youdo-3,column,10 + 100 + 1000,works only some of the numbers of the problem (check by eye),no
+g4-thousandths-as-fractions,exit-0,column,10 + 100 + 1000,works only some of the numbers of the problem (check by eye),no
+g4-thousandths-as-fractions,youdo-2,column,10 + 100 + 1000,works only some of the numbers of the problem (check by eye),no
+g4-thousandths-as-fractions,youdo-7,column,10 + 100 + 1000,works only some of the numbers of the problem (check by eye),no
+g4-multiply-a-mixed-number-by-an-integer,ido-0,column,2 x 3,works only some of the numbers of the problem (check by eye),no
+g4-multiply-a-mixed-number-by-an-integer,ido-1,column,1 x 4,works only some of the numbers of the problem (check by eye),no
+g4-multiply-a-mixed-number-by-an-integer,youdo-3,column,2 x 4,works only some of the numbers of the problem (check by eye),no
+g4-multiply-a-mixed-number-by-an-integer,mchart-1,column,3 x 3,works only some of the numbers of the problem (check by eye),no
+g4-multiply-a-mixed-number-by-an-integer,mchart-2,column,2 x 4,works only some of the numbers of the problem (check by eye),no
+g4-convert-mixed-numbers-to-improper-fractions,ido-2,column,24 + 1,works only some of the numbers of the problem (check by eye),no
+g4-convert-mixed-numbers-to-improper-fractions,wedo-2,column,10 + 4,works only some of the numbers of the problem (check by eye),no
+g4-convert-mixed-numbers-to-improper-fractions,wedo-3,column,10 x 6,works only some of the numbers of the problem (check by eye),no
+g4-convert-mixed-numbers-to-improper-fractions,youdo-3,column,3 x 3,works only some of the numbers of the problem (check by eye),no
+g4-convert-mixed-numbers-to-improper-fractions,youdo-6,column,5 x 8,works only some of the numbers of the problem (check by eye),no
+g4-convert-mixed-numbers-to-improper-fractions,exit-1,column,30 + 1,works only some of the numbers of the problem (check by eye),no
+g4-convert-mixed-numbers-to-improper-fractions,mchart-1,column,15 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g4-use-fractions-as-operators,ido-0,column,6 ÷ 6,works only some of the numbers of the problem (check by eye),no
+g4-use-fractions-as-operators,ido-1,column,6 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g4-use-fractions-as-operators,wedo-2,column,7 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g4-use-fractions-as-operators,wedo-3,column,750 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g4-use-fractions-as-operators,youdo-2,column,24 ÷ 4,works only some of the numbers of the problem (check by eye),no
+g4-use-fractions-as-operators,youdo-3,column,9 ÷ 2,works only some of the numbers of the problem (check by eye),no
+g4-use-fractions-as-operators,youdo-6,column,126 ÷ 7,works only some of the numbers of the problem (check by eye),no
+g4-use-fractions-as-operators,exit-1,column,25 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g4-use-fractions-as-operators,mchart-1,column,45 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g2-reasoning-with-fractions-of-an-amount,ido-0,column,15 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g2-reasoning-with-fractions-of-an-amount,ido-1,column,10 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g2-reasoning-with-fractions-of-an-amount,ido-2,column,40 ÷ 2,works only some of the numbers of the problem (check by eye),no
+g2-reasoning-with-fractions-of-an-amount,wedo-0,column,32 ÷ 8,works only some of the numbers of the problem (check by eye),no
+g2-reasoning-with-fractions-of-an-amount,wedo-1,column,20 - 4,works only some of the numbers of the problem (check by eye),no
+g2-reasoning-with-fractions-of-an-amount,wedo-2,column,2 + 6 + 3,works only some of the numbers of the problem (check by eye),no
+g2-reasoning-with-fractions-of-an-amount,wedo-3,column,3 + 3 + 3 + 3,works only some of the numbers of the problem (check by eye),no
+g2-reasoning-with-fractions-of-an-amount,youdo-1,column,20 ÷ 4,works only some of the numbers of the problem (check by eye),no
+g2-reasoning-with-fractions-of-an-amount,youdo-2,column,6 + 2,works only some of the numbers of the problem (check by eye),no
+g2-reasoning-with-fractions-of-an-amount,youdo-4,column,6 + 2,works only some of the numbers of the problem (check by eye),no
+g2-reasoning-with-fractions-of-an-amount,exit-1,column,3 x 4,works only some of the numbers of the problem (check by eye),no
+g2-reasoning-with-fractions-of-an-amount,youdo-5,column,18 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g2-reasoning-with-fractions-of-an-amount,youdo-7,column,20 - 8,works only some of the numbers of the problem (check by eye),no
+g2-reasoning-with-fractions-of-an-amount,mchart-1,column,25 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g2-reasoning-with-fractions-of-an-amount,mchart-2,column,14 ÷ 2,works only some of the numbers of the problem (check by eye),no
+g2-reasoning-with-fractions-of-an-amount,wedo-3,barmodel,"#ffd8b5,#222222",bar part drawn near-black,yes
+g4-equivalent-fractions-decimals-and-percentages,youdo-6,column,10 + 0,works only some of the numbers of the problem (check by eye),no
+g2-equivalent-fractions-on-a-number-line,mchart-1,column,4 ÷ 2,works only some of the numbers of the problem (check by eye),no
+g5-add-and-subtract-simple-fractions,exit-0,column,412 + 712,fraction digits stuck together,yes
+g5-add-and-subtract-simple-fractions,exit-1,column,68 - 58,fraction digits stuck together,yes
+g5-add-and-subtract-simple-fractions,youdo-6,column,4 + 8,works only some of the numbers of the problem (check by eye),no
+g5-add-and-subtract-simple-fractions,mchart-1,column,5 x 2,works only some of the numbers of the problem (check by eye),no
+g2-subtract-fractions,youdo-6,column,9 - 9,works only some of the numbers of the problem (check by eye),no
+g4-recognise-equivalent-fractions,mchart-1,column,12 ÷ 4,works only some of the numbers of the problem (check by eye),no
+g3-subtract-from-mixed-numbers,youdo-7,column,9 - 9,works only some of the numbers of the problem (check by eye),no
+g3-subtract-from-mixed-numbers,mchart-1,column,6 - 4,works only some of the numbers of the problem (check by eye),no
+g4-convert-improper-fractions-to-mixed-numbers,ido-2,column,32 ÷ 7,works only some of the numbers of the problem (check by eye),no
+g4-convert-improper-fractions-to-mixed-numbers,wedo-2,column,22 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g4-convert-improper-fractions-to-mixed-numbers,wedo-3,column,107 ÷ 10,works only some of the numbers of the problem (check by eye),no
+g4-convert-improper-fractions-to-mixed-numbers,youdo-3,column,10 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g4-convert-improper-fractions-to-mixed-numbers,youdo-4,column,27 ÷ 4,works only some of the numbers of the problem (check by eye),no
+g4-convert-improper-fractions-to-mixed-numbers,youdo-6,column,43 ÷ 4,works only some of the numbers of the problem (check by eye),no
+g4-convert-improper-fractions-to-mixed-numbers,exit-1,column,31 ÷ 8,works only some of the numbers of the problem (check by eye),no
+g4-convert-improper-fractions-to-mixed-numbers,mchart-1,column,19 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g4-convert-improper-fractions-to-mixed-numbers,mastery-13,column,7 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g4-convert-improper-fractions-to-mixed-numbers,mastery-14,column,23 ÷ 8,works only some of the numbers of the problem (check by eye),no
+g4-convert-improper-fractions-to-mixed-numbers,mastery-15,column,7 ÷ 2,works only some of the numbers of the problem (check by eye),no
+g4-convert-improper-fractions-to-mixed-numbers,mastery-16,column,3 ÷ 2,works only some of the numbers of the problem (check by eye),no
+g4-convert-improper-fractions-to-mixed-numbers,mastery-17,column,5 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g4-convert-improper-fractions-to-mixed-numbers,mastery-18,column,9 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g4-convert-improper-fractions-to-mixed-numbers,mastery-29,column,37 ÷ 10,works only some of the numbers of the problem (check by eye),no
+g4-convert-improper-fractions-to-mixed-numbers,mastery-30,column,23 ÷ 12,works only some of the numbers of the problem (check by eye),no
+g4-convert-improper-fractions-to-mixed-numbers,mastery-31,column,31 ÷ 12,works only some of the numbers of the problem (check by eye),no
+g4-convert-improper-fractions-to-mixed-numbers,mastery-32,column,24 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g4-convert-improper-fractions-to-mixed-numbers,mastery-20,column,31 ÷ 9,works only some of the numbers of the problem (check by eye),no
+g2-count-in-fractions-on-a-number-line,mchart-1,column,2 + 1,works only some of the numbers of the problem (check by eye),no
+g2-count-in-fractions-on-a-number-line,mchart-2,column,3 - 1,works only some of the numbers of the problem (check by eye),no
+g2-count-in-fractions-on-a-number-line,mchart-3,column,3 + 4,works only some of the numbers of the problem (check by eye),no
+g3-equivalent-fraction-families,mchart-1,column,2 x 2,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,ido-0,column,3 ÷ 4,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,ido-2,column,3 ÷ 4,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,wedo-0,column,3 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,wedo-2,column,1 ÷ 2,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,wedo-3,column,5 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,youdo-0,column,5 ÷ 8,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,youdo-6,column,12 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,exit-0,column,1 ÷ 8,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,youdo-4,column,7 ÷ 8,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,youdo-5,column,1 ÷ 2,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mchart-1,column,3 ÷ 4,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-2,column,5 ÷ 8,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-4,column,2 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-6,column,7 ÷ 8,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mchart-2,column,11 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-7,column,13 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-8,column,9 ÷ 8,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-9,column,21 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-10,column,31 ÷ 9,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-11,column,23 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-12,column,6 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-13,column,5 ÷ 4,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-14,column,23 ÷ 8,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-15,column,17 ÷ 4,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-17,column,11 ÷ 6,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-21,column,3 ÷ 8,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-22,column,4 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-25,column,29 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-26,column,10 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-27,column,22 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-28,column,17 ÷ 9,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-29,column,8 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-30,column,5 ÷ 4,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-31,column,15 ÷ 8,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-32,column,4 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g5-fractions-as-division,mastery-19,column,20 ÷ 9,works only some of the numbers of the problem (check by eye),no
+g5-divide-any-fraction-by-an-integer,youdo-8,column,3 - 1,works only some of the numbers of the problem (check by eye),no
+g5-divide-any-fraction-by-an-integer,mchart-1,column,5 x 4,works only some of the numbers of the problem (check by eye),no
+g5-subtract-mixed-numbers,exit-1,column,159 - 89,fraction digits stuck together,yes
+g5-subtract-mixed-numbers,ido-0,column,5 - 1,works only some of the numbers of the problem (check by eye),no
+g5-subtract-mixed-numbers,ido-1,column,2 - 1,works only some of the numbers of the problem (check by eye),no
+g5-subtract-mixed-numbers,ido-2,column,3 - 2,works only some of the numbers of the problem (check by eye),no
+g5-subtract-mixed-numbers,wedo-0,column,4 - 2,works only some of the numbers of the problem (check by eye),no
+g5-subtract-mixed-numbers,wedo-1,column,4 - 2,works only some of the numbers of the problem (check by eye),no
+g5-subtract-mixed-numbers,wedo-3,column,5 - 3,works only some of the numbers of the problem (check by eye),no
+g5-subtract-mixed-numbers,youdo-0,column,3 - 1,works only some of the numbers of the problem (check by eye),no
+g5-subtract-mixed-numbers,youdo-3,column,3 - 1,works only some of the numbers of the problem (check by eye),no
+g5-subtract-mixed-numbers,exit-0,column,2820 - 1520,fraction digits stuck together,yes
+g5-subtract-mixed-numbers,youdo-1,column,4 - 1,works only some of the numbers of the problem (check by eye),no
+g5-subtract-mixed-numbers,youdo-8,column,6 - 3,works only some of the numbers of the problem (check by eye),no
+g5-subtract-mixed-numbers,youdo-4,column,5 - 1,works only some of the numbers of the problem (check by eye),no
+g5-subtract-mixed-numbers,youdo-5,column,3 - 2,works only some of the numbers of the problem (check by eye),no
+g5-subtract-mixed-numbers,mchart-1,column,1 - 1,works only some of the numbers of the problem (check by eye),no
+g5-equivalent-fractions-on-a-number-line,mchart-1,column,4 x 2,works only some of the numbers of the problem (check by eye),no
+g5-fraction-line-plots,youdo-6,column,4 + 4 + 4 + 4,works only some of the numbers of the problem (check by eye),no
+g5-fraction-line-plots,youdo-5,column,4 - 2,works only some of the numbers of the problem (check by eye),no
+g5-fraction-line-plots,mchart-2,column,2 + 6 + 7 + 7,works only some of the numbers of the problem (check by eye),no
+g5-fraction-line-plots,mchart-3,column,1 + 7 + 7,works only some of the numbers of the problem (check by eye),no
+g2-fractions-and-scales,youdo-7,column,4 ÷ 4,works only some of the numbers of the problem (check by eye),no
+g3-hundredths-as-fractions,youdo-4,column,10 + 100,works only some of the numbers of the problem (check by eye),no
+g3-hundredths-as-fractions,youdo-7,column,10 + 100,works only some of the numbers of the problem (check by eye),no
+g3-hundredths-as-fractions,mchart-1,column,20 + 4,works only some of the numbers of the problem (check by eye),no
+g2-understand-the-numerators-of-non-unit-fractions,mchart-3,column,8 - 4,works only some of the numbers of the problem (check by eye),no
+g4-line-plots-with-fractions,youdo-7,column,8 + 8 + 8,works only some of the numbers of the problem (check by eye),no
+g4-line-plots-with-fractions,mchart-3,column,3 x 3,works only some of the numbers of the problem (check by eye),no
+g5-draw-pie-charts,mastery-17,barmodel,"#e07a1f,#111111",bar part drawn near-black,yes
+g4-calculate-a-fraction-of-a-quantity,ido-2,column,84 ÷ 4,works only some of the numbers of the problem (check by eye),no
+g4-calculate-a-fraction-of-a-quantity,wedo-2,column,28 ÷ 7,works only some of the numbers of the problem (check by eye),no
+g4-calculate-a-fraction-of-a-quantity,wedo-3,column,10 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g4-calculate-a-fraction-of-a-quantity,youdo-3,column,32 ÷ 8,works only some of the numbers of the problem (check by eye),no
+g4-calculate-a-fraction-of-a-quantity,youdo-4,column,21 ÷ 7,works only some of the numbers of the problem (check by eye),no
+g4-calculate-a-fraction-of-a-quantity,exit-1,column,15 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g4-calculate-a-fraction-of-a-quantity,mchart-1,column,18 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g2-equivalent-fractions-as-bar-models,mchart-1,column,5 x 2,works only some of the numbers of the problem (check by eye),no
+g5-find-the-area-of-a-rectangle-with-fractional-side-lengths,youdo-7,column,4 x 3,works only some of the numbers of the problem (check by eye),no
+g1-unit-fractions,youdo-8,column,1 + 1,works only some of the numbers of the problem (check by eye),no
+g4-fraction-of-an-amount,ido-0,column,35 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g4-fraction-of-an-amount,ido-1,column,7 x 3,works only some of the numbers of the problem (check by eye),no
+g4-fraction-of-an-amount,wedo-0,column,27 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g4-fraction-of-an-amount,wedo-1,column,48 ÷ 4,works only some of the numbers of the problem (check by eye),no
+g4-fraction-of-an-amount,wedo-2,column,20 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g4-fraction-of-an-amount,wedo-3,column,24 ÷ 6,works only some of the numbers of the problem (check by eye),no
+g4-fraction-of-an-amount,youdo-0,column,18 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g4-fraction-of-an-amount,youdo-3,column,48 ÷ 6,works only some of the numbers of the problem (check by eye),no
+g4-fraction-of-an-amount,exit-0,column,40 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g4-fraction-of-an-amount,youdo-2,column,40 ÷ 8,works only some of the numbers of the problem (check by eye),no
+g4-fraction-of-an-amount,youdo-5,column,165 - 110,works only some of the numbers of the problem (check by eye),no
+g4-fraction-of-an-amount,mchart-1,column,48 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g3-add-two-or-more-fractions,youdo-6,column,8 + 8 + 8,works only some of the numbers of the problem (check by eye),no
+g5-multiply-fractions-by-integers,wedo-3,column,12 + 2,fraction digits stuck together,yes
+g5-multiply-fractions-by-integers,ido-1,column,2 x 3,works only some of the numbers of the problem (check by eye),no
+g5-multiply-fractions-by-integers,wedo-2,column,1 x 3,works only some of the numbers of the problem (check by eye),no
+g5-multiply-fractions-by-integers,youdo-3,column,2 x 3,works only some of the numbers of the problem (check by eye),no
+g5-multiply-fractions-by-integers,youdo-8,column,2 x 2,works only some of the numbers of the problem (check by eye),no
+g5-multiply-fractions-by-integers,youdo-9,column,24 + 3,works only some of the numbers of the problem (check by eye),no
+g5-multiply-fractions-by-integers,mchart-1,column,3 x 3,works only some of the numbers of the problem (check by eye),no
+g3-convert-mixed-numbers-to-improper-fractions,ido-2,column,15 + 4,works only some of the numbers of the problem (check by eye),no
+g3-convert-mixed-numbers-to-improper-fractions,wedo-0,column,12 + 3,works only some of the numbers of the problem (check by eye),no
+g3-convert-mixed-numbers-to-improper-fractions,youdo-2,column,8 + 1,works only some of the numbers of the problem (check by eye),no
+g3-convert-mixed-numbers-to-improper-fractions,youdo-4,column,18 + 1,works only some of the numbers of the problem (check by eye),no
+g3-convert-mixed-numbers-to-improper-fractions,mchart-1,column,10 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g4-find-fractions-equivalent-to-a-unit-fraction,mchart-1,column,6 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g4-add-fractions-within-1,exit-0,column,28 + 18,fraction digits stuck together,yes
+g4-add-fractions-within-1,exit-1,column,69 + 29,fraction digits stuck together,yes
+g4-add-fractions-within-1,youdo-6,column,3 + 9,works only some of the numbers of the problem (check by eye),no
+g4-add-fractions-within-1,mchart-1,column,2 x 3,works only some of the numbers of the problem (check by eye),no
+g4-add-fractions-within-1,mchart-2,column,4 x 3,works only some of the numbers of the problem (check by eye),no
+g5-ratio-and-fractions,mchart-1,column,8 + 3,works only some of the numbers of the problem (check by eye),no
+g5-ratio-and-fractions,mchart-2,column,9 - 8,works only some of the numbers of the problem (check by eye),no
+g5-ratio-and-fractions,hw-10,column,7 ÷ 4,works only some of the numbers of the problem (check by eye),no
+g3-understand-improper-fractions,mchart-1,column,2 x 4,works only some of the numbers of the problem (check by eye),no
+g3-understand-improper-fractions,mchart-2,column,12 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g3-understand-improper-fractions,mchart-3,column,10 + 3,works only some of the numbers of the problem (check by eye),no
+g4-add-and-subtract-fractions-with-the-same-denominator,youdo-8,column,7 + 7,works only some of the numbers of the problem (check by eye),no
+g4-add-fractions-with-total-greater-than-1,exit-0,column,912 + 512,fraction digits stuck together,yes
+g4-add-fractions-with-total-greater-than-1,exit-1,column,1620 + 720,fraction digits stuck together,yes
+g4-add-fractions-with-total-greater-than-1,youdo-7,column,4 + 8,works only some of the numbers of the problem (check by eye),no
+g4-add-fractions-with-total-greater-than-1,mchart-1,column,2 x 4,works only some of the numbers of the problem (check by eye),no
+g5-fraction-of-an-amount,ido-0,column,30 ÷ 6,works only some of the numbers of the problem (check by eye),no
+g5-fraction-of-an-amount,ido-1,column,5 x 5,works only some of the numbers of the problem (check by eye),no
+g5-fraction-of-an-amount,ido-2,column,176 ÷ 8,works only some of the numbers of the problem (check by eye),no
+g5-fraction-of-an-amount,wedo-0,column,36 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g5-fraction-of-an-amount,wedo-1,column,300 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g5-fraction-of-an-amount,wedo-2,column,490 ÷ 10,works only some of the numbers of the problem (check by eye),no
+g5-fraction-of-an-amount,wedo-3,column,120 ÷ 4,works only some of the numbers of the problem (check by eye),no
+g5-fraction-of-an-amount,youdo-3,column,96 ÷ 8,works only some of the numbers of the problem (check by eye),no
+g5-fraction-of-an-amount,exit-0,column,200 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g5-fraction-of-an-amount,exit-1,column,240 ÷ 6,works only some of the numbers of the problem (check by eye),no
+g5-fraction-of-an-amount,youdo-2,column,45 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g5-fraction-of-an-amount,youdo-4,column,63 ÷ 7,works only some of the numbers of the problem (check by eye),no
+g5-fraction-of-an-amount,youdo-5,column,960 ÷ 12,works only some of the numbers of the problem (check by eye),no
+g5-fraction-of-an-amount,mchart-1,column,35 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g1-count-in-fractions-up-to-a-whole,mchart-3,column,3 + 1,works only some of the numbers of the problem (check by eye),no
+g3-equivalent-fractions-on-a-number-line,mchart-1,column,4 ÷ 2,works only some of the numbers of the problem (check by eye),no
+g5-mixed-questions-with-fractions,youdo-8,column,3 - 2,works only some of the numbers of the problem (check by eye),no
+g5-mixed-questions-with-fractions,youdo-7,column,1 x 1,works only some of the numbers of the problem (check by eye),no
+g5-mixed-questions-with-fractions,mchart-1,column,5 x 3,works only some of the numbers of the problem (check by eye),no
+g5-mixed-questions-with-fractions,mchart-2,column,3 x 2,works only some of the numbers of the problem (check by eye),no
+g5-mixed-questions-with-fractions,mchart-3,column,30 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g4-multiply-a-unit-fraction-by-an-integer,youdo-8,column,1 x 1,works only some of the numbers of the problem (check by eye),no
+g4-multiply-a-unit-fraction-by-an-integer,youdo-7,column,2 x 1,works only some of the numbers of the problem (check by eye),no
+g4-multiply-a-unit-fraction-by-an-integer,mchart-1,column,1 x 4,works only some of the numbers of the problem (check by eye),no
+g3-tenths-as-fractions,wedo-3,column,10 - 5,works only some of the numbers of the problem (check by eye),no
+g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings,ido-2,column,1 + 1,works only some of the numbers of the problem (check by eye),no
+g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings,youdo-6,column,8 + 8 + 8,works only some of the numbers of the problem (check by eye),no
+g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings,exit-0,column,16 + 16 + 26,works only some of the numbers of the problem (check by eye),no
+g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings,youdo-8,column,10 + 10 + 10,works only some of the numbers of the problem (check by eye),no
+g5-multiplication-as-scaling,exit-0,column,75 x 40,fraction digits stuck together,yes
+g5-multiplication-as-scaling,exit-0,area,"75 , 40",fraction digits stuck together,yes
+g5-fraction-of-an-amount-find-the-whole,ido-1,column,30 x 6,works only some of the numbers of the problem (check by eye),no
+g5-fraction-of-an-amount-find-the-whole,ido-2,column,100 ÷ 2,works only some of the numbers of the problem (check by eye),no
+g5-fraction-of-an-amount-find-the-whole,wedo-1,column,125 x 4,works only some of the numbers of the problem (check by eye),no
+g5-fraction-of-an-amount-find-the-whole,wedo-2,column,24 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g5-fraction-of-an-amount-find-the-whole,wedo-3,column,40 ÷ 2,works only some of the numbers of the problem (check by eye),no
+g5-fraction-of-an-amount-find-the-whole,youdo-3,column,32 ÷ 4,works only some of the numbers of the problem (check by eye),no
+g5-fraction-of-an-amount-find-the-whole,youdo-5,column,45 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g5-fraction-of-an-amount-find-the-whole,mchart-1,column,26 ÷ 2,works only some of the numbers of the problem (check by eye),no
+g5-fraction-of-an-amount-find-the-whole,exit-1,barmodel,"#ffd8b5,#222222",bar part drawn near-black,yes
+g5-add-mixed-numbers,exit-0,column,46 + 16,fraction digits stuck together,yes
+g5-add-mixed-numbers,ido-0,column,2 + 1,works only some of the numbers of the problem (check by eye),no
+g5-add-mixed-numbers,ido-1,column,1 + 3,works only some of the numbers of the problem (check by eye),no
+g5-add-mixed-numbers,ido-2,column,3 + 2,works only some of the numbers of the problem (check by eye),no
+g5-add-mixed-numbers,wedo-0,column,1 + 2,works only some of the numbers of the problem (check by eye),no
+g5-add-mixed-numbers,wedo-1,column,2 + 1,works only some of the numbers of the problem (check by eye),no
+g5-add-mixed-numbers,wedo-3,column,4 + 1,works only some of the numbers of the problem (check by eye),no
+g5-add-mixed-numbers,youdo-0,column,1 + 2,works only some of the numbers of the problem (check by eye),no
+g5-add-mixed-numbers,youdo-3,column,2 + 1,works only some of the numbers of the problem (check by eye),no
+g5-add-mixed-numbers,exit-1,column,1524 + 1624,fraction digits stuck together,yes
+g5-add-mixed-numbers,youdo-1,column,3 + 1,works only some of the numbers of the problem (check by eye),no
+g5-add-mixed-numbers,youdo-8,column,1 + 3,works only some of the numbers of the problem (check by eye),no
+g5-add-mixed-numbers,youdo-4,column,5 + 2,works only some of the numbers of the problem (check by eye),no
+g5-add-mixed-numbers,youdo-5,column,1 + 2,works only some of the numbers of the problem (check by eye),no
+g5-add-mixed-numbers,mchart-1,column,4 + 3,works only some of the numbers of the problem (check by eye),no
+g5-add-and-subtract-any-two-fractions,exit-0,column,1215 - 515,fraction digits stuck together,yes
+g5-add-and-subtract-any-two-fractions,exit-1,column,812 + 912,works only some of the numbers of the problem (check by eye),no
+g4-add-to-a-mixed-number,exit-1,column,39 + 49,fraction digits stuck together,yes
+g4-add-to-a-mixed-number,ido-0,column,2 + 5,works only some of the numbers of the problem (check by eye),no
+g4-add-to-a-mixed-number,wedo-0,column,3 + 4,works only some of the numbers of the problem (check by eye),no
+g4-add-to-a-mixed-number,youdo-0,column,1 + 2,works only some of the numbers of the problem (check by eye),no
+g4-add-to-a-mixed-number,youdo-6,column,6 + 3,works only some of the numbers of the problem (check by eye),no
+g4-add-to-a-mixed-number,exit-0,column,3 + 5,works only some of the numbers of the problem (check by eye),no
+g4-add-to-a-mixed-number,mchart-1,column,2 x 4,works only some of the numbers of the problem (check by eye),no
+g2-unit-fractions-of-a-set-of-objects,ido-0,column,12 ÷ 4,works only some of the numbers of the problem (check by eye),no
+g2-unit-fractions-of-a-set-of-objects,ido-1,column,12 ÷ 3,works only some of the numbers of the problem (check by eye),no
+g2-unit-fractions-of-a-set-of-objects,youdo-3,column,30 ÷ 5,works only some of the numbers of the problem (check by eye),no
+g2-unit-fractions-of-a-set-of-objects,mchart-1,column,18 - 3,works only some of the numbers of the problem (check by eye),no
+g4-find-fractions-equivalent-to-a-non-unit-fraction,youdo-7,column,7 x 5,works only some of the numbers of the problem (check by eye),no
+g4-find-fractions-equivalent-to-a-non-unit-fraction,mchart-1,column,5 x 2,works only some of the numbers of the problem (check by eye),no
+g1-calculate-with-money,mastery-7,barmodel,"#ffd8b5,#222222",bar part drawn near-black,yes
+g5-vertically-opposite-angles,mastery-9,barmodel,"#e07a1f,#111111",bar part drawn near-black,yes
+g5-vertically-opposite-angles,mastery-11,barmodel,"#e07a1f,#111111",bar part drawn near-black,yes
+g5-vertically-opposite-angles,mastery-24,barmodel,"#ffd8b5,#111111",bar part drawn near-black,yes
+g3-subtract-two-4-digit-numbers-one-exchange,mastery-13,barmodel,"#e07a1f,#111111",bar part drawn near-black,yes
+g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle,mastery-3,barmodel,"#ffd8b5,#111111",bar part drawn near-black,yes
+g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle,mastery-4,barmodel,"#ffd8b5,#111111",bar part drawn near-black,yes
+g1-word-problems-how-many-more-how-many-fewer,ido-1,barmodel,"#ffd8b5,#222222",bar part drawn near-black,yes
+g1-word-problems-how-many-more-how-many-fewer,wedo-1,barmodel,"#ffd8b5,#222222",bar part drawn near-black,yes
+g1-word-problems-how-many-more-how-many-fewer,youdo-1,barmodel,"#ffd8b5,#222222",bar part drawn near-black,yes
+g1-word-problems-how-many-more-how-many-fewer,exit-1,barmodel,"#ffd8b5,#222222",bar part drawn near-black,yes
+g1-word-problems-how-many-more-how-many-fewer,youdo-4,barmodel,"#b98a00,#222222",bar part drawn near-black,yes
+g1-word-problems-how-many-more-how-many-fewer,youdo-5,barmodel,"#b98a00,#222222",bar part drawn near-black,yes
+g1-word-problems-how-many-more-how-many-fewer,youdo-6,barmodel,"#ffd8b5,#222222",bar part drawn near-black,yes
+g5-reason-from-known-facts,wedo-1,barmodel,"#ffd8b5,#222222",bar part drawn near-black,yes
+g4-calculate-angles-around-a-point,mastery-5,barmodel,"#e07a1f,#111111",bar part drawn near-black,yes
+g4-calculate-angles-around-a-point,mastery-6,barmodel,"#e07a1f,#111111",bar part drawn near-black,yes
+g1-add-and-subtract-10s,mastery-13,barmodel,"#e07a1f,#111111",bar part drawn near-black,yes
+g4-lengths-and-angles-in-shapes,mastery-1,barmodel,"#e07a1f,#111111",bar part drawn near-black,yes

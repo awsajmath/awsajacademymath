@@ -1,7 +1,7 @@
 {"slug": "pk-compose-shapes",
  "slides": [
   {"n": 1, "say": "Today we put shapes together.", "ask": "What can small shapes make?", "look_for": {"right": "Small shapes fit together to make a bigger shape.", "mistake": "Lets the shapes overlap or leaves gaps."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots are there?", "look_for": {"right": "1: 6 · 2: 5 apples · 3: the set on the right · 4: the second picture", "mistake": "Counts a dot twice and says 7."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many dots are there?", "look_for": {"right": "1: 6 · 2: 5 apples · 3: the set on the right · 4: the second picture", "mistake": "Counts a dot twice and says 7."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What is 4 apples and 1 more?", "look_for": {"right": "1: 6 · 2: 5 apples · 3: the set on the right · 4: the second picture", "mistake": "Says 4: does not count the new apple."}},
   {"n": 4, "say": "Today we put shapes together to make a bigger shape.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to say where a shape is.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "How many triangles?", "look_for": {"right": "5: 3 · 6: the triangle (in the middle)", "mistake": "Counts one triangle twice and says 4."}},

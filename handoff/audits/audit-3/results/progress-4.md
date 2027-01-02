@@ -1,0 +1,92 @@
+# Reader 4 progress
+Scripts in /tmp/a3/r4: strip.js (real clicks on Show me / Best tools, one picture a click), sheet.py, stack.py, order.py (own order check), samp.txt (49 lessons, 7 a grade, seed 41).
+## Notes, parts 5 to 7 (raw)
+- S k-count-within-20 pre-1 "after 9: 8 or 10": boxes 9 8 10 ? all gold, ends 9 8 10 10; no number line; step 2 says "then 10" before the question; picture does not teach.
+- S k-count-within-20 pre-2 "Circle the number ten": "Ten fills a ten frame" but no frame; boxes 1 10 0 ?
+- S pictures often smaller than on the slide, much white room (g1-10s number line wedo-0, g3 properties youdo-2, pk even odd ido-0)
+- S pk-even-and-odd hw-6 Why: "Point to the part of the picture that shows it." not a reason
+- S g2-draw-polygons hw-5 13-5: 2 steps, no picture, no question, no why, never says 13-5=8 in words (only head box)
+- S g2-draw-polygons wedo-0: step 1 (Make it) already shows a finished rectangle
+- S choices run on in the head: "Circle even or odd. even odd"
+- T g2-add-up-to-four ido-1 Ten frame: opens with 87 counters and "Counters 87", no Show me, only boxes "How many?" ; 
+- T pk-even-and-odd wedo-2 Sorter: "Look at the ones digit. Even ends in 0,2,4,6,8" for a share-in-2-groups Pre-K problem
+- T pk-even exit-0: question card says "? is ?. Circle even."
+- T g2-draw-polygons wedo-1: never says 3 squares long
+- T g1-10s line wedo-0 counting stick: "8 jumps of 10" at top tells the answer; "5 x 10 = 50, the middle" in Grade 1
+- F134 own check: g2-multiply-by-8 warm-3 say, g3-round-to-the-nearest-100 warm-0 say (40+30, 7+5); g1-subtract-two-2-digit-numbers-across-a-10 youdo-5 step 1; g4-convert-between-metric pre-0 (whole cm then halves); g2-estimate-answers ido-1, exit-0 (tens before ones)
+- S homework Steps end with a pointing order as the Why: "Point to the part of the picture that shows it." (g1-four-operations hw-14, pk-even hw-6), "Point to the whole bar." (g5-measure hw-7), "Point to one jump of the rule." (k-months hw-7)
+- S g5-measure hw-7 10 x 9/10: step 2 question card is only "?"; picture is 9 of 10 parts of a bar (1 whole), not pieces added one at a time (decision 3); head ends "=" with no box; slide prints 9/10 with a slash
+- S k-months hw-7: step 2 says 11 + 1 = 12, step 3 asks 11 + 1 = ?; the box in the head stays empty at the end
+- S g1-four-operations hw-14: 3 + 3 = 6 but the picture label says 3 x 2 = 6
+- T g1-four-operations ido-2 (4 x 10 L, then share into 2 tanks): tool ends at 40, never 20 each; says "10 is 1 tens"
+- T g5-measure-and-classify-angles wedo-3: button "Protractor" opens "Angle maker" in a large window over the slide (pic r4/raw)
+- T Move blocks works (g2-add-up-to-four ido-0): drag, join, ring, break, Undo only inside More; Ctrl+Z and the rail Undo do nothing to the blocks
+- base10_move_test 41 pass 1 fail (double tap breaks a ten) under load
+- S homework: picture shows the answer before the question card: g3-interpret-line-graphs hw-1 (35 / 5, label 5 x 7 = 35), g4-add-decimals-different hw-14 (5 x 6, 30 under last group), g5-multiply-fractions-by-integers hw-13 (Half of 48, 24 in the bar at step 2)
+- S g2-link hw-4 "76, 78, 80, _": 2 steps, answer 82 never said in words; head has no box
+- S g5-multiply-fractions-by-integers warm-3: 3/8 + 4/8 = [ ]/[ ] at the top stays empty to the end; 7/8 is never written, only "7 eighths"
+- T g2-link-multiplication-and-division wedo-0 (Write 4 facts): array gives only 2 x 6 and 6 x 2, no division facts
+- T g2-link youdo-8 (120 pencils, tens in a box, 3 ways): bar model works 4 x 3 = 12, "Now use 12 to finish the problem."; no way is given
+- T g3-interpret-line-graphs wedo-2 tool opens in a large window over the slide
+- T good: g4-add-decimals ido-2 base ten decimals; g3-line graph youdo-1; pk-position wedo-3; g2 array turned round
+- T SERIOUS? g1-add-and-subtract-10s wedo-1 (60 - 40, 80 - 30): Hundred chart counts UP in 10s "50 and 10 more is 60. 70 and 10 more is 80"; never 20 or 50. check twice
+- T g5-multiply ido-1: Class echo ends 36 fifths, answer is 7 1/5
+- S g1-add-and-subtract-10s youdo-4 (1 addition, 1 subtraction): only the addition has steps; 63 - 50 = 13 appears with no step
+- T fractions typed with a slash in tool words (g5 pre-1 "13/5 = 2 3/5") beside stacked ones on top
+- S SERIOUS? g5-fraction-line-plots hw-4 (1/10 + 1/2 = _/10): 2 steps, no equal fraction 5/10, no 6; bar ends at 1 of 10 parts; head "= /10" lost its box
+- T SERIOUS? g2-add-up-to-four wedo-3 (25+10+25+25): number line part 1 = 15, part 2 = 70, ends "Land on 70"; 85 never said
+- T g2-add-up-to-four youdo-4: line starts at 37 without 13 + 24 shown
+- S g2-add-up-to-four wedo-2: 18 already written under the line while the card asks 8 + 2 = ?; Class echo "I write 8, move 1 ten" but steps write 18 and 70
+- S pictures shrink as cards grow: g5-fraction-line-plots ido-1, g1-subtract-two youdo-0
+- T g1-subtract-two youdo-7: blocks blue and orange, not the place colors
+- T fractions with a slash in table: g5-fraction-line-plots wedo-1
+- S g1-subtract-two warm-2: 25 dh is silver on slide, bronze in Steps
+- S good: g1-subtract youdo-0 (exchange idea), g4 convert youdo-1, k count on wedo-4 (true/false), g2 perimeter
+- T good: g1-subtract wedo-0 base ten both parts; k number track; g4 fraction bar 7/3
+- S SCRIPT homework-core.json, 9,968 number questions: in 1,652 the step words never say the answer; the paper has it beside each step ("change"), the Steps window leaves that part out (pk 72 k 302 g1 184 g2 186 g3 290 g4 352 g5 266). Seen by eye: g2-draw-polygons hw-5, g2-link hw-4, g5-fraction-line-plots hw-4
+- S pk-composition hw-1 (ten frame 3 red 2 yellow): Steps draw 5 red dots in a line and a loose "5" at the right from step 1 (answer early, other picture)
+- S g3-compare-and-order-mixed-numbers hw-8 (10 x 1): fine picture, Why "Point to the step that found the answer."
+- SLIDE g3-compare-and-order-mixed-numbers wedo-3: the slide prints "I disagree because" under Agree / Disagree, so the answer is given away
+- T k-find-a-half wedo-2: top line "1/2 of 10" with a slash
+- T good: g3-compare exit-0 two parts, true/false ends on false
+- S homework: g3-solve-addition...bar-models hw-9: "612 + 245 = 857" under the bars one step before "The answer is ?"; "Add in columns." with no columns
+- S g2-years-months hw-9: head reads "4 weeks = ? days days", no question card
+- S g2-count-in-50s youdo-9: 1,000 in the box tiny
+- T g1-count-vertices-on-2d ido-0: the question asks the shape's name, not the vertices
+- T slash fractions: g3-number-lines-with-mixed youdo-1 (all labels)
+- S/T Class echo other way than Steps: g4-compare-and-order warm-1 (Steps count in 7s, echo 8 x 5 and 8 x 2)
+- SCRIPT 24,601 written Steps: no false sum found; 6 with "1 ones"/"1 tens" (g1-mixed-review-34 wedo-0, g2-mixed-review-3 youdo-3, g3-represent-numbers-to-1000 youdo-10 real)
+- S head loses the box of an unknown top number in homework: "4/5 = /100" (g5-equivalent-fractions-dp hw-11), "1/10 + 1/2 = /10" (g5-fraction-line-plots hw-4). count with script
+- S g4-count-through-zero hw-3 (9 x 8): no picture, "Count in 8s 9 times" but no count shown
+- S g4-divide-by-10 youdo-3: words say 32 but the last box in the chart stays ? in 3 steps (small)
+- T good: g3-solve-addition t_wedo-1 (ones, tens, hundreds jumps back, F134), t_exit-0; g5-equivalent youdo-6; g4-divide ido-1; rounding line g4-divide warm-1
+- T SERIOUS? pk-identify-and-name-circles-and-triangles warm-3 (heavier: dog or leaf): Balance draws the dog off the left edge and the leaf beside the left pan, right pan empty. check twice + count
+- S SERIOUS? k-the-number-line-to-100 pre-1 (What comes after 79?): picture shows 8 tens 0 ones from step 1 while words say "79 is 7 tens and 9 ones". check + count
+- S k-sort-3-d-shapes hw-8 (10 + 8): step 1 "18 is 10 and 8 more" says the answer, no picture; same 'answer first' type
+- S g3-count-beyond-1 hw-11: "the whole bar is full" with no bar; box at top stays empty, a loose 1 below
+- S k-number-line hw-8: question "So: what number is the arrow on?" shown together with 96
+- S g1-measure-in-litres youdo-3: bath crossed out one step before the question "Does a bath hold more or less?"
+- T k-the-number-line-to-100 wedo-4: Grade K table "94 is 44 from 50", ends on "6" at top, not on C
+- S cut text: "Which one rolls? Circle" loses "it"; small
+
+## After sample (last 8 stacks read)
+- CONFIRMED twice fresh: Scale tool pk-identify-and-name-circles-and-triangles warm-3 things off the pans (likely slidecolors.js cut() reads positions while the slide moves).
+- g5-round-decimals hw-11, no picture, no why, 2 steps. pk-recognise-3-d hw-3 "Which is more: 7 or 1?" picture is a pattern row 7, 1, ?; Why = "Point to the step that found the answer."
+- g4-area-of-compound hw-5 600 x 2: "Put on 2 zeros for the tens and hundreds" (zeros are in tens and ones); Why = "Point to the tens."; 00 shown before the fact.
+- g5-area-of-a-parallelogram ido-2 Steps: ring misses "6 cm", red lines cover "5 cm", red base line floats. youdo-3 "8 is the slant side" sits under the 10 cm base. exit tool is a dot array, no parallelogram. ido-2 tool (cut and slide) very good.
+- pk-recognise-3-d warm-3 tool shows 1 ladybug, slide has 2 to choose from.
+- D1 no Best tools row: script over 952 lessons data: 367 of 391 fixed; the other 24 rows are now key word slides. 0 problem slides with no row. FIXED (buttons only, quality judged by sample).
+- Homework Steps: 25 of 25 opened by click have no Class echo; 20 end "Why? Point to ...", 5 have no Why at all. Same words come from player/probsteps.js.
+- "Put on 2 zeros for the tens and hundreds" (600 x 2 = 1,200): 314 texts in papers/fluency/G4.json and G5.json; "Put on 1 zero for the tens and hundreds (120)" too. The zeros stand in the tens and ones.
+- "1 tens" / "1 ones" in homework steps: 134 problems of 12,162 (script).
+- SECOND LOOK, fresh page, all confirmed: k-number-line-to-100 pre-1 (1920x1080); g5-fraction-line-plots hw-4 (1920x1080): 5/10 and 6/10 are only in the Guide's Say; g1-add-and-subtract-10s wedo-1 chart; g2-add-up-to-four wedo-3 number line (5+5+5 = 15, then tens 70, never 85); Scale in g1-draw-pictograms-1-1 warm-1 (apple on the melon's side, words say the melon is heavier) = FALSE picture. 4 of 4 lessons measured are off.
+- MY SCORES BEFORE OPENING OLD ONES. Steps: ease 4, visual 4, teaching 4, coherence 4, step by step 3, ELL 4, accuracy 4, thinking 3, access 4. Show me: 5,4,4,4,4,4,4,3,4. Tools: 4,4,4,4,4,4,3,4,4. Site: 4,5,4,4,4,4,4,n/a,4.
+- Old faults opened again: g1-count-edges hw-9 (ten rod + 2 ones for 12 edges) NOT fixed. g3-multiply-by-1-and-0 youdo-5 step 1 bar "1 | 8" for 1 x 8 = NOT fixed (steps 4 on it is right for the mistake). g1-make-equal-groups youdo-5 fixed. g1-make-equal-groups-grouping Check 5 fixed (extra buttons gone). g4-thousandths-as-decimals youdo-9 fixed. youdo-11 g3 fixed.
+- Tests run alone: pdf_view_tools 64/0, mw4k_large 93/0, frac_bars 59/0, base10_move 42/0.
+- Site copy 870 MB, 17,145 files.
+- My Teaching stays "Set up your groups" when only the name and grade are set, while Home already shows My class, Grade 3, next lesson.
+- Browser Back from a grade page leaves Home for the page before (or a blank tab): grade changes make no history. hist 3 after 7 grades, both sizes.
+- F122/F126 planted faults in a scratch copy (no .git, before_publish --no-player, 4.5 min): 5 planted. STOPPED 3: wrong homework answer, missing player script, sheet number differs from slide. NOT found 2: false sum in lessons/steps-write/g1-add-and-subtract-10s.json ("60 − 40 = 30", its own answer line says 20) and "Add the tens first, then the ones" in g2-add-up-to-four steps. The publish part could not run without git, so packed files check not tried.
+## Done, 29 December
+All files written: 05, 06, 07, no-tool, 01, speed, qatar, 09. Not checked parts stand in section 1 of each file. Last checks: search with 7 words; Assign, More resources, family page and Print window open; same tool twice in 524 of 21,283 rows.
+Planted faults (scratch copy, removed): 5 planted, 3 stopped, 2 false step texts not found.

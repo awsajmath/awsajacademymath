@@ -2,7 +2,7 @@
      assign.js   (the teacher's Assign panel): one PDF of the chosen parts, for Seesaw;
      index.html  (the student page): one problem at a time to write on, then the same PDF with the student's writing.
    Every card comes from the papers the site already has, with no answers: sheet.html and extra.html (drawn from their PDFs, the
-   html only says where each card is), Mastery Practice and Homework (they have no PDF, so their page is drawn from its html).
+   html only says where each card is), Advanced Practice and Homework (they have no PDF, so their page is drawn from its html).
    Only cards ([data-q]) are taken, so nothing round them, such as Homework's answer strip, can reach a student.
    Number Fluency (24 Dec): fluency.js makes the sheets; they are cut here, a few rows or one problem at a time.
    AwsajParts.load({ l: slug, p: ['youdo', ...] } or { t: 'folder/form' } or { f, x, n, d, day }) -> { title, items }; pdf(set, ink) -> Blob. */
@@ -13,7 +13,7 @@
   const PARTS = [   // key, name, color (the lesson player's), the card keys it takes
     ['fluency', 'Daily fluency', '#6A3FA0', /^$/],
     ['warm', 'Warm-up', '#D9731A', /^(warm|pre)-/], ['ido', 'I Do and We Do', '#1F5FA8', /^(learn|ido|wedo)\b/], ['youdo', 'You Do', '#C0392B', /^youdo-/],
-    ['exit', 'Exit ticket', '#4A4F5A', /^exit-/], ['extra', 'Extra Practice', '#C0392B', /./], ['mastery', 'Mastery Practice', '#14325C', /./], ['hw', 'Homework', '#1E6B2E', /./]];
+    ['exit', 'Exit ticket', '#4A4F5A', /^exit-/], ['extra', 'Extra Practice', '#C0392B', /./], ['mastery', 'Advanced Practice', '#14325C', /./], ['hw', 'Homework', '#1E6B2E', /./]];
   const LESSON = /^(pk|k|g[1-5])-[a-z0-9-]+$/, TEST = /^[a-z0-9-]+\/(?!.*key$)[A-Za-z0-9-]+$/;
   const once = {}, script = src => once[src] || (once[src] = new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => { delete once[src]; no(new Error('Could not load ' + src)); }; document.head.append(s); }));
   // the grade that teaches the lesson (a calendar can borrow it from another grade's folder): its daily facts and homework
@@ -124,7 +124,7 @@
       }
     } else if (req.t) {
       if (!TEST.test(req.t)) throw new Error('This link is not complete. Ask your teacher for a new one.');
-      const u = ROOT + 'lessons/tests/' + req.t, quiz = /^quiz-/.test(req.t); if (quiz) await script(ROOT + 'lessons/player/databundles.js');   // the weekly quizzes' pages are packed on the site
+      const u = ROOT + 'lessons/tests/' + req.t, quiz = /^quiz-/.test(req.t); await script(ROOT + 'lessons/player/databundles.js');   // the assessments' pages are packed on the site
       const res = await fetch(u + '.html'), h = res.ok ? await res.text() : '', cut = /data-q=/.test(h);
       title = titleOf(h) || 'Assessment';
       if (/^minimal\//.test(req.t)) { const M = await fetch(ROOT + 'lessons/tests/minimal/forms.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})); title = (((M.forms || {})[req.t.split('/')[1]]) || {}).title || title; }   // these papers are only PDFs
@@ -135,6 +135,7 @@
       if (!LESSON.test(S || '') || !want.length) throw new Error('This link is not complete. Ask your teacher for a new one.');
       await grades;
       const L = ROOT + 'lessons/', of = p => ({ key: p[0], name: p[1], color: p[2] });
+      await script(ROOT + 'lessons/player/databundles.js');   // the sheets are packed on the site
       const h = await fetch(L + S + '/sheet.html').then(r => r.text()); title = titleOf(h);
       const sh = want.filter(p => /^(warm|ido|youdo|exit)$/.test(p[0])), has = k => want.find(p => p[0] === k);
       const jobs = [];

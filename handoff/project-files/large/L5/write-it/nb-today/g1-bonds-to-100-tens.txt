@@ -1,0 +1,219 @@
+## warm-0 | Warm-up 1 | picture today: hops | source: engine
+  CARD: 1Add7 + 3 = 10
+  GUIDE Introduce: In this box we add 7 and 3.
+  GUIDE Teaching point: 7 and 3 is a bond to 10.
+  GUIDE How to do it: Show 7 on a ten frame.Add 3: it is full.Write 10.
+  GUIDE ELL Students say: Students say: “7 and 3 *make 10*. | 7 + 3 = [10].”
+  TODAY goal: We find: 7 + 3 = ?
+  TODAY steps: Find 7 on the number line. | Count on 3: 8, 9, 10. So 7 + 3 = 10.
+  TODAY why: Why? Point to where we landed.
+
+## warm-1 | Warm-up 2 | picture today: b10 | source: guide
+  CARD: 2Place valueCount the tens and ones: 3 tens.30
+  GUIDE Introduce: In this box we count tens and ones.
+  GUIDE Teaching point: A rod is 1 ten. Count the tens first, then count on the ones.
+  GUIDE How to do it: Count the rods in 10s: 10, 20, 30.There are no ones.Write 30.
+  GUIDE ELL Students say: Students say: “A rod is *1 ten*. / Count the tens in 10s. | 10, 20, 30. / There are [30].”
+  TODAY goal: We count the tens and ones: 3 tens.
+  TODAY steps: Count the tens. 10. | 20. | 30. 3 tens. | The number is 30. Write 30. So there are 30 tens and ones.
+  TODAY why: Why? Point to the tens.
+
+## warm-2 | Warm-up 3 | picture today: words | source: guide
+  CARD: 3Place valueCount the tens and ones.3 tens 6 ones (36)
+  GUIDE Introduce: In this box we count the tens and ones.
+  GUIDE Teaching point: A rod is a ten, a cube is a one.
+  GUIDE How to do it: Count the rods in 10s: 10, 20, 30.Count the cubes: 6.Write 3 tens 6 ones.
+  GUIDE ELL Students say: Students say: “A rod is *1 ten*. / A cube is *1 one*. | [3] tens / and [6] ones / is [36].”
+  TODAY goal: We count the tens and ones.
+  TODAY steps: Count the rods in 10s: 10, 20, 30. | Count the cubes: 6. | Write 3 tens 6 ones.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-3 | Warm-up 4 | picture today: chips | source: guide
+  CARD: 4DoublesDouble 4 = 8
+  GUIDE Introduce: In this box we double 4.
+  GUIDE Teaching point: Double means the same number again.
+  GUIDE How to do it: Show 4 cubes.Show 4 more.Count: 8.
+  GUIDE ELL Students say: Students say: “*Double* means / the same number again. | 4 + 4 = [8]. / Double 4 is [8].”
+  TODAY goal: We double 4 = ?.
+  TODAY steps: Show 4 cubes. | Show 4 more. | Count. So Double 4 = 8.
+  TODAY why: Why? How do we know? Double means the same number again.
+
+## pre-0 | Check 5 | picture today: words | source: engine
+  CARD: 53 + 7 = 10
+  GUIDE Introduce: In this problem we find the bond to 10 for 3.
+  GUIDE Teaching point: Bonds to 10.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “3 and 7 *make 10*. | 3 + [7] = 10.”
+  TODAY goal: We find: 3 + ? = 10
+  TODAY steps: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part.
+  TODAY why: 
+
+## pre-1 | Check 6 | picture today: b10 | source: own
+  CARD: 61 ten = 10 ones=
+  GUIDE Introduce: In this problem we see that 1 ten is 10 ones.
+  GUIDE Teaching point: 1 ten = 10 ones.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “10 ones make *1 ten*. | 1 ten = [10] ones.”
+  TODAY goal: We find the missing number.
+  TODAY steps: Count the tens. 10. 1 ten. | The number is 10. Write 10. So 1 ten = 10 ones.
+  TODAY why: Why? Point to the tens.
+
+## pre-2 | Check 7 | picture today: seq | source: own
+  CARD: 760, 70, 80, 90, 100607080
+  GUIDE Introduce: In this problem we count in tens to 100.
+  GUIDE Teaching point: Count in tens to 100.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “I count / in *10s*. | 60, 70, 80, / [90], [100].”
+  TODAY goal: We find the missing numbers.
+  TODAY steps: Start at 60. | 60 + 10 = 70. | 70 + 10 = 80. | What comes next? Each number is 10 more. 80 + 10 = ? | 80 + 10 = 90. Write 90. | What comes next? Each number is 10 more. 90 + 10 = ? | 90 + 10 = 100. Write 100. So 60, 70, 80, 90, 100.
+  TODAY why: Why? Point to one jump of the rule.
+
+## ido-0 | I Do 1 | picture today: words | source: example
+  CARD: I Do››Bonds to 100 (tens)1Write the bonds you see.+3 + 7 = 1030 + 70 = 100Answer: 3 + 7 = 10 · 30 + 70 = 100
+  GUIDE Introduce: In this problem we see 3 + 7 = 10 and 30 + 70 = 100.
+  GUIDE Teaching point: 3 sticks + 7 sticks: 30 + 70 = 100.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “3 tens + 7 tens / = *10 tens*. / 10 tens is 100. | 3 + 7 = [10]. / So 30 + 70 = [100].”
+  TODAY goal: We look at a worked example.
+  TODAY steps: Look at the ones digit. | 4 + 6 = 10 ones. | Exchange 10 ones for 1 ten. | Write the new number.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: words | source: example
+  CARD: I Do››Bonds to 100 (tens)2Write the bonds you see.+1 + 9 = 1010 + 90 = 100Answer: 1 + 9 = 10 · 10 + 90 = 100
+  GUIDE Introduce: In this problem we see 1 + 9 = 10 and 10 + 90 = 100.
+  GUIDE Teaching point: 1 ten and 9 tens.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “1 ten and 9 tens / make *10 tens*. | 1 + 9 = [10]. / So 10 + 90 = [100].”
+  TODAY goal: We look at a worked example.
+  TODAY steps: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-2 | I Do 3 | picture today: words | source: engine
+  CARD: I Do››Bonds to 100 (tens)3Find how many more make 100.70 + 30 = 100Answer: 30
+  GUIDE Introduce: In this problem we find 70 + ___ = 100.
+  GUIDE Teaching point: Read the bond off the rekenrek.
+  GUIDE How to do it: 1. Count red rows: 7 tens, 70. 2. Count white rows: 3 tens, 30. 3. 70 + 30 = 100.
+  GUIDE ELL Students say: Students say: “7 tens and 3 tens / make *10 tens*. | 7 + 3 = 10. / So 70 + [30] = 100.”
+  TODAY goal: We find: 70 + ? = 100
+  TODAY steps: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-0 | We Do 1 | picture today: words | source: example
+  CARD: We Do››Bonds to 100 (tens)1The yellow is 50. Find the white.50 + 50 = 100Answer: 50 + 50 = 100
+  GUIDE Introduce: In this problem we write the bond to 100 on the hundred square.
+  GUIDE Teaching point: Half of 100: 50 + 50.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “5 tens and 5 tens / make *10 tens*. | 5 + 5 = 10. / So 50 + [50] = 100.” Partners say the stem together.
+  TODAY goal: We look at a worked example.
+  TODAY steps: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-1 | We Do 2 | picture today: words | source: engine
+  CARD: We DoBonds to 100 (tens)2Find how many more make 100.90 + 10 = 100Answer: 10
+  GUIDE Introduce: In this problem we find 90 + ___ = 100.
+  GUIDE Teaching point: How many more tens to 100.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “9 tens needs 1 ten / to *make 100*. | 9 + 1 = 10. / So 90 + [10] = 100.”
+  TODAY goal: We find: 90 + ? = 100
+  TODAY steps: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-3 | Extra Practice 7 | picture today: words | source: example
+  CARD: We DoBonds to 100 (tens)4Which is NOT a bond to 100? Circle it.30 + 7060 + 4020 + 90Answer: 20 + 90 (2 + 9 is 11, not 10)
+  GUIDE Introduce: In this problem we find the one that is NOT a bond to 100.
+  GUIDE Teaching point: Check each with its bond to 10.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “I check each one / with its *bond to 10*. | 2 + 9 = 11, not 10. / [20 + 90] / is not 100.”
+  TODAY goal: We look at a worked example.
+  TODAY steps: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part.
+  TODAY why: 
+
+## youdo-0 | You Do 1 ★ | picture today: words | source: engine
+  CARD: 1★Find how many more make 100.
+  GUIDE Introduce: In this problem we find 60 + ___ = 100.
+  GUIDE Teaching point: Rekenrek: 60 + 40.
+  GUIDE How to do it: 1. Red rows: 6 tens. 2. White rows: 4 tens. 3. 60 + 40 = 100.
+  GUIDE ELL Students say: Students say: “6 tens and 4 tens / make *10 tens*. | 6 + 4 = 10. / So 60 + [40] = 100.”
+  TODAY goal: We find: 60 + ? = 100
+  TODAY steps: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part.
+  TODAY why: 
+
+## youdo-1 | Extra Practice 1 ★ | picture today: words | source: guide
+  CARD: Extra PracticeBonds to 100 (tens)1★ Write the bonds you see.+2 + 8 = 1020 + 80 = 100Answer: 10 · 100
+  GUIDE Introduce: In this problem we write the bonds we see.
+  GUIDE Teaching point: Rods: 2 + 8 and 20 + 80.
+  GUIDE How to do it: 1. Count rods: 2 and 8. 2. 2 + 8 = 10. 3. In tens: 20 + 80 = 100.
+  GUIDE ELL Students say: Students say: “2 tens and 8 tens / make *10 tens*. | 2 + 8 = [10]. / 20 + 80 = [100].”
+  TODAY goal: We find: 2 + 8 = ? 20 + 80 = ?
+  TODAY steps: Count rods: 2 and 8. | 2 + 8 = 10. | In tens: 20 + 80 = 100. So 2 + 8 = 10, 20 + 80 = 100.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-2 | Extra Practice 2 ★ | picture today: words | source: guide
+  CARD: Extra PracticeBonds to 100 (tens)2★ Complete.5 + 5 = 1050 + 50 = 100Answer: 5 · 50
+  GUIDE Introduce: In this problem we use 5 + 5 to find 50 + 50.
+  GUIDE Teaching point: Bond to 10, then to 100.
+  GUIDE How to do it: 1. 5 + 5 = 10. 2. Same digits as tens: 50 + 50 = 100.
+  GUIDE ELL Students say: Students say: “5 tens and 5 tens / make *10 tens*. | 5 + [5] = 10. / 50 + [50] = 100.” Read both lines aloud.
+  TODAY goal: We find: 5 + ? = 10 50 + ? = 100
+  TODAY steps: 5 + 5 = 10. | Same digits as tens: 50 + 50 = 100. So 5 + 5 = 10, 50 + 50 = 100.
+  TODAY why: 
+
+## youdo-3 | You Do 2 ★★ | picture today: words | source: guide
+  CARD: 2★★Complete.
+  GUIDE Introduce: In this problem we fill in the missing tens.
+  GUIDE Teaching point: ★★ Missing number in different places.
+  GUIDE How to do it: 1. Find the tens you know. 2. Bond to 10 for that digit. 3. Write it as tens.
+  GUIDE ELL Students say: Students say: “I use the *bond to 10*. / Then I write tens. | [90] + 10 = 100. / 100 = 40 + [60]. / [80] + 20 = 100.”
+  TODAY goal: We find: ___ + 10 = 100 100 = 40 + ? ___ + 20 = 100
+  TODAY steps: Find the tens you know. | Bond to 10 for that digit. | Write it as tens. So ___ + 10 = 100, 100 = 40 + 80 ___ + 20 = 100.
+  TODAY why: 
+
+## youdo-4 | Extra Practice 3 ★★ | picture today: words | source: guide
+  CARD: Extra PracticeBonds to 100 (tens)3★★ Circle True or False.40 + 60 = 100 True False20 + 70 = 100 True False50 + 50 = 100 True FalseAnswer: True · False (20 + 80 = 100) · True
+  GUIDE Introduce: In this problem we decide if each bond to 100 is true or false. Assessments ask it this way.
+  GUIDE Teaching point: 4 tens + 6 tens = 10 tens = 100, because 4 + 6 = 10.
+  GUIDE How to do it: Cover the 0s: 4 + 6, 2 + 7, 5 + 5.Is it a bond to 10?Yes: the tens make 100. Circle True.No: circle False.
+  GUIDE ELL Students say: Students say: “Cover the 0s. / Is it a *bond to 10*? | 40 + 60 is [True]. / 20 + 70 is [False]. / 50 + 50 is [True].”
+  TODAY goal: We decide: is it true? 40 + 60 = 100 20 + 70 = 100 50 + 50 = 100.
+  TODAY steps: Cover the 0s: 4 + 6, 2 + 7, 5 + 5. | Is it a bond to 10? | Yes: the tens make 100. Circle True. | No: circle False.
+  TODAY why: 
+
+## youdo-5 | Extra Practice 4 ★★ | picture today: words | source: guide
+  CARD: Extra PracticeBonds to 100 (tens)4★★ Complete the pattern. Explain what you notice.10 + 90 = 10020 + 80 = 10030 + 70 = 10040 + 60 = 100Answer: 80 · 70 · 60: one number goes up 10, the other goes down 10.
+  GUIDE Introduce: In this problem we complete a pattern.
+  GUIDE Teaching point: ★★ Pattern: one up 10, one down 10.
+  GUIDE How to do it: 1. 20 + ? : bond for 2 is 8, so 80. 2. Then 70. 3. Then 60.
+  GUIDE ELL Students say: Students say: “One number goes up 10. / The other goes down 10. / The *whole stays* 100. | 20 + [80], / 30 + [70], / 40 + [60].”
+  TODAY goal: We find: 10 + 90 = 100 20 + ? = 100 30 + ? = 100 40 + ? = 100
+  TODAY steps: 20 + ? : bond for 2 is 8, so 80. | Then 70. | Then 60. So 10 + 90 = 100, 20 + 80 = 100, 30 + 70 = 100, 40 + 60 = 100.
+  TODAY why: 
+
+## youdo-6 | You Do 3 ★★★ | picture today: words | source: guide
+  CARD: 3★★★Tiny says: “6 + 40 = 100.” Circle Yes or No.
+  GUIDE Introduce: In this problem we check Tiny. Is 6 + 40 = 100?
+  GUIDE Teaching point: ★★★ Spot the error: 6 is not 60.
+  GUIDE How to do it: 1. 6 + 40 = 46, not 100. 2. Circle No. 3. 60 + 40 = 100.
+  GUIDE ELL Students say: Students say: “6 is not 60. / *Both numbers* / must be tens. | 6 + 40 = [46]. / I circle [No]. / 60 + 40 = 100.”
+  TODAY goal: We circle Yes or No.
+  TODAY steps: 6 + 40 = 46, not 100. | Circle No. | 60 + 40 = 100.
+  TODAY why: 
+
+## youdo-7 | Extra Practice 5 ★★★ | picture today: pv | source: guide
+  CARD: Extra PracticeBonds to 100 (tens)5★★★ Write 3 different bonds to 100. Use tens.10 + 90 = 10050 + 50 = 10070 + 30 = 100Answer: Any 3, e.g. 10 + 90, 50 + 50, 70 + 30
+  GUIDE Introduce: In this problem we write 3 bonds to 100.
+  GUIDE Teaching point: ★★★ Find bonds yourself.
+  GUIDE How to do it: 1. Think of a bond to 10. 2. Make both numbers tens. 3. Do 3 different ones.
+  GUIDE ELL Students say: Students say: “I think of a *bond to 10*. / Then I make both tens. | [10 + 90], / [50 + 50], / [70 + 30].”
+  TODAY goal: We find: ? + ? = 100 ? + ? = 100 ? + ? = 100
+  TODAY steps: Think of a bond to 10. | Make both numbers tens. | Do 3 different ones. So 10 + 90 = 100, 50 + 50 = 100, 70 + 30 = 100.
+  TODAY why: Why? Point to the tens.
+
+## exit-0 | Exit 1 | picture today: words | source: engine
+  CARD: 1Complete.40 + 60 = 100
+  GUIDE Introduce: In this problem we find 40 + ___ = 100.
+  GUIDE Teaching point: Read and state the tens bond.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “4 tens and 6 tens / make *10 tens*. | 4 + 6 = 10. / So 40 + [60] = 100.” Read aloud.
+  TODAY goal: We find: 40 + ? = 100
+  TODAY steps: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part.
+  TODAY why: Why? Point to the part of the picture that shows it.

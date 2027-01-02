@@ -90,7 +90,9 @@
     if (!d || !d.paces) return null;
     S._L = d.L;
     const pace = ['Standard', 'Priority', 'Essential'].find(p => p === LS.get('awsajAssess:pace', 'Standard')) || 'Standard';
-    const P = d.paces[pace] || d.paces.Standard, list = P.items.map((it, i) => ({ it, i }));
+    const P = d.paces[pace] || d.paces.Standard, had = {};
+    // the rule line on Assessments: a strand assessment before the strand is FIRST taught, so one mark for each strand in a grade
+    const list = P.items.map((it, i) => ({ it, i })).filter(({ it }) => { if (it.k !== 's') return true; const k = it.g + '|' + it.sn; if (had[k]) return false; had[k] = 1; return true; });
     const cur = pick(list, me, qpw === 'grade' ? sq : null);
     return cur >= 0 ? { kind: 'grade', pace, items: list, pills: P.pills, units: d.units || {}, cur, q: 'pw=grade' } : null;
   }
@@ -111,7 +113,7 @@
     const gr = x.g ? gname(x.g) : '';
     if (x.k === 'l') {
       const l = lessonOf(x), nn = nOfN(j), un = unitName(x);
-      const head = nn ? 'Lesson ' + nn.n + ' of ' + nn.N : SEQ.kind === 'grade' && x.y ? x.y + ' lesson' : 'Lesson';
+      const head = nn ? 'Lesson ' + nn.n + ' of ' + nn.N : SEQ.kind === 'grade' && x.y ? x.y.replace(/ lesson$/, '') + ' lesson' : 'Lesson';
       const where = SEQ.kind === 'grade' ? [un && !x.o ? 'Unit: ' + un : (x.y && un ? x.y + ' of Unit: ' + un : ''), l[2]] : [rungName(x.p), un ? 'Unit: ' + un : '', l[2]];
       const pc = placeOf(j), wkw = pc ? (pc.wk ? wkName(pc.wk) + ' · lesson ' + pc.i + ' of ' + pc.n : '') : window.AwsajWhen ? '' : wkName(x.w);   // re-audit 20 Dec: the school calendar's week
       return `<b>${esc(head + (st === 'today' ? ' · this lesson' : stw))}</b><span class="t">${esc(l[1])}</span><small>${esc(where.filter(Boolean).join(' · '))}</small>` +
@@ -120,15 +122,15 @@
     const un = unitName(x), when = SEQ.kind === 'grade' ? [gr, wkName(x.w)].filter(Boolean).join(', ') : '';
     const nb = x.h ? '' : '<small>Coming: not on the site yet.</small>';
     if (x.k === 's') return SEQ.kind === 'grade'
-      ? `<b>Strand assessment Form ${esc(x.f || 'A')}${esc(stw)}</b><span class="t">${esc(x.sn || '')}</span><small>Give it before Unit: ${esc(un)} starts (${esc(when)}). Form A before one unit, Form B before the next.</small>${nb}`
-      : `<b>Strand assessment${esc(stw)}</b><span class="t">${esc(x.sn || SEQ.name)}</span><small>Give it before the unit, Form A or Form B (alternate from unit to unit). The result tells you which grade rung each student starts at.</small>${nb}`;
+      ? `<b>Strand assessment Form ${esc(x.f || 'A')}${esc(stw)}</b><span class="t">${esc(x.sn || '')}</span><small>Required. Give it before the strand is first taught: before Unit: ${esc(un)} (${esc(when)}).</small>${nb}`
+      : `<b>Strand assessment${esc(stw)}</b><span class="t">${esc(x.sn || SEQ.name)}</span><small>Required. Give Form A before the strand is first taught. It shows the grade each student starts at. Form B is the retest, at the end of the domain.</small>${nb}`;
     if (x.k === 'pre') return SEQ.kind === 'grade'
       ? `<b>Unit pre-assessment${esc(stw)}</b><span class="t">Unit: ${esc(un)} (${esc(SEQ.pace)})</span><small>First day of the unit, before its first lesson (${esc(when)}).</small>${nb}`
       : `<b>Rung pre-assessment${esc(stw)}</b><span class="t">${esc(rungName(x.p))}</span><small>First day of the rung, at the grade where the strand assessment places the student.</small>${nb}`;
     if (x.k === 'post') return SEQ.kind === 'grade'
       ? `<b>Unit post-assessment · STOP${esc(stw)}</b><span class="t">End of Unit: ${esc(un)} (${esc(SEQ.pace)})</span><small>Last day of the unit (${esc(when)}). Give it before the next unit.</small>${nb}`
       : `<b>Rung post-assessment · STOP${esc(stw)}</b><span class="t">End of the ${esc(rungName(x.p))}</span><small>Last day of the rung. Give it before the next rung.</small>${nb}`;
-    if (x.k === 'x') return `<b>Domain assessment${esc(stw)}</b><span class="t">${esc(x.dn || '')}</span><small>At the end of the domain (${esc(when)}), after the unit post-assessment.</small>${nb}`;
+    if (x.k === 'x') return `<b>Domain assessment${esc(stw)}</b><span class="t">${esc(x.dn || '')}</span><small>Required. At the end of the domain. My Teaching shows the day for your group.</small>${nb}`;
     return '';
   }
   function label(j) { const x = SEQ.items[j].it; if (x.k === 'l') return lessonOf(x)[1];
@@ -313,17 +315,19 @@
     if (!SEQ) { S.ready = true; S.none = true; return; }
     build(); frame();
     S.ready = true;
-    if (SEQ.kind === 'intervention') {
-      whereWeAre().catch(() => { });
-    }
+    whereWeAre().catch(() => { });
   })();
   /* Intervention pathway (Tim, 22 Dec: the audit): the "Where we are" slide is made with the grade level order. A teacher who
      came from a strand gets that strand's own last and next lessons on it, with the teacher's words for it (notes, Guide).
-     Each card is the neighbour lesson's own Today card (its picture, title and "we" words), read from that lesson's page. */
+     Each card is the neighbour lesson's own Today card (its picture, title and "we" words), read from that lesson's page.
+     Grade level pathway (Audit 4.0, 1 Jan): the slide kept one fixed order whatever the pacing. Its last and next lessons are now the
+     ones on the school calendar at the teacher's own pacing (AwsajWhen.around); a slide that already says them, or a lesson that is
+     not on that calendar, stays as it is. */
   async function whereWeAre() {
     const sec = document.querySelector('#stage > section[data-sec="Where we are"]'), path = sec && sec.querySelector('.wwa-path'), today = path && path.querySelector('.wwa-card.today');
     if (!today) return;
-    const near = d => { for (let j = SEQ.cur + d; SEQ.items[j]; j += d) if (SEQ.items[j].it.k === 'l' && lessonOf(SEQ.items[j].it)[0]) return lessonOf(SEQ.items[j].it)[0]; return ''; };
+    const g = SEQ.kind === 'grade' ? gradeNear() : null; if (SEQ.kind === 'grade' && !g) return;
+    const near = d => { if (g) return d < 0 ? g.last : g.next; for (let j = SEQ.cur + d; SEQ.items[j]; j += d) if (SEQ.items[j].it.k === 'l' && lessonOf(SEQ.items[j].it)[0]) return lessonOf(SEQ.items[j].it)[0]; return ''; };
     const esc = s => String(s).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
     const read = async p => { if (!p) return null;
       const url = new URL(p.replace(/\/?$/, '/index.html'), SITE).href, r = await fetch(url); if (!r.ok) throw new Error('no page');
@@ -362,7 +366,15 @@
     if (me && L.guideSlides && L.guideSlides[i]) L.guideSlides[i] = `<h4>Introduce</h4><p>${esc(stu)}</p><h4>Teacher words</h4><p>“${esc(spoken)}”</p><h4>How to do it</h4><ol><li>${act}</li><li>Ask: “${ask}”</li></ol>`;
     if (me && window.awsajGuide3Line) window.awsajGuide3Line(i + 1, e => { e.say = `Look at our path: today we ${me}.`; e.ask = ask;
       e.look_for = { right: `We ${a ? 'learned' : 'will learn'} to ${a ? a.say : me}.`, mistake: a ? 'Names today’s lesson, not last lesson.' : 'Talks about the warm-up, not today’s lesson.' }; });
-    sec.dataset.wwaPath = SEQ.strand;
+    sec.dataset.wwaPath = SEQ.kind === 'grade' ? 'grade' : SEQ.strand;
+    // the lesson pages before and after this one on the grade's calendar, or null: nothing to change
+    function gradeNear() {
+      const x = SEQ.items[SEQ.cur].it, W = window.AwsajWhen; if (x.k !== 'l' || !x.g || !W || !W.around) return null;
+      const n = W.around(slugOf(lessonOf(x)[0]), x.g, W.paceFor(x.g), x.y === 'Review' ? x.w : ''); if (!n) return null;
+      const page = s => (s ? `lessons/${s}/` : ''), ttl = s => ((s && (S._L || []).find(l => l[0] === page(s))) || ['', ''])[1];
+      const flat = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(), shown = k => { const e = path.querySelector(`.wwa-card.${k} .wwa-ttl`); return e ? flat(e.textContent) : ''; };
+      return shown('last') === flat(ttl(n.last)) && shown('next') === flat(ttl(n.next)) ? null : { last: page(n.last), next: page(n.next) };
+    }
     function selfWords() { const m = String((L.notes || [])[i] || '').match(/This lesson we will explore how to (.*?)\.(?: This will help us understand how to |\n)/); if (!m) return ''; const x = document.createElement('textarea'); x.innerHTML = m[1]; return x.value; }
   }
   /* re-audit 20 Dec (R01): the week and the lesson numbers come from the ONE school calendar (home/when.js AwsajWhen.lessonAt over

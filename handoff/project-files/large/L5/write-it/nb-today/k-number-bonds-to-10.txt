@@ -1,0 +1,229 @@
+## warm-0 | Warm-up 1 | picture today: pic | source: guide
+  CARD: 1NumberHow many dots?6
+  GUIDE Introduce: How many dots?
+  GUIDE Teaching point: The last number we say tells how many. 3 and 3 is 6.
+  GUIDE How to do it: Look at the 2 rows of 3.Touch each dot once.Write 6.
+  GUIDE ELL Students say: Students say: “2 rows of 3. / *3 and 3* is 6. | There are [6] dots.”
+  TODAY goal: We find: how many dots?
+  TODAY steps: Look at the 2 rows of 3. | Touch each dot once. | So there are 6 dots.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-1 | Warm-up 2 | picture today: words | source: guide
+  CARD: 2CompareCircle the greater number.121717
+  GUIDE Introduce: Which number is greater: 12 or 17?
+  GUIDE Teaching point: The number that comes later when we count is greater.
+  GUIDE How to do it: Find 12 and 17 on a number track.17 comes later when we count.17 is greater than 12. Circle 17.
+  GUIDE ELL Students say: Students say: “17 comes *later* / when we count. | [17] is greater / than 12.”
+  TODAY goal: We circle the greater number. Then we circle it.
+  TODAY steps: Find 12 and 17 on a number track. | 17 comes later when we count. | 17 is greater than 12. Circle 17.
+  TODAY why: 
+
+## warm-2 | Warm-up 3 | picture today: hops | source: guide
+  CARD: 31 moreWrite 1 more than 46.44454647
+  GUIDE Introduce: What is 1 more than 46?
+  GUIDE Teaching point: 1 more is the next number when we count.
+  GUIDE How to do it: Find 46 on the track.Step to the next number.Write 47.
+  GUIDE ELL Students say: Students say: “*1 more* is / the next number. | 1 more than 46 / is [47].”
+  TODAY goal: We write 1 more than 46.
+  TODAY steps: Find 46 on the number line. | Step to the next number. | Write 47.
+  TODAY why: Why? Point to the jump of 1.
+
+## warm-3 | Warm-up 4 | picture today: pic | source: guide
+  CARD: 4ShapeCircle the triangle.the triangle (2nd shape)
+  GUIDE Introduce: Find the triangle.
+  GUIDE Teaching point: A triangle has 3 straight sides and 3 corners.
+  GUIDE How to do it: Look at each shape.Count the sides: 3.Circle the triangle.
+  GUIDE ELL Students say: Students say: “A triangle has / *3 sides* and 3 corners. | The triangle is / [the 2nd shape].”
+  TODAY goal: We circle the triangle.
+  TODAY steps: Look at each shape. | Count the sides: 3. | Circle the triangle.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-0 | Check 5 | picture today: b10 | source: guide
+  CARD: 5Count the ten frame. How many?10
+  GUIDE Introduce: In this problem we count a full ten frame.
+  GUIDE Teaching point: A full ten frame is 10: every square has a counter.
+  GUIDE How to do it: Touch each counter once.Count to 10.Say: “It is full. It is 10.”
+  GUIDE ELL Students say: Students say: “A *full* ten frame / is 10. | It is full. / It is [10].”
+  TODAY goal: We find: how many?
+  TODAY steps: Count the tens. 10. 1 ten. | The number is 10. Write 10.
+  TODAY why: Why? Point to the tens.
+
+## pre-1 | Check 6 | picture today: pic | source: guide
+  CARD: 63 red and 2 yellow. How many in all?5
+  GUIDE Introduce: In this problem we count 2 colors in all.
+  GUIDE Teaching point: In all means both parts counted together.
+  GUIDE How to do it: Count the red: 3.Keep counting the yellow: 4, 5.Write 5.
+  GUIDE ELL Students say: Students say: “*In all* means / both parts together. | 3 and 2 make [5].”
+  TODAY goal: We find: how many in all?
+  TODAY steps: Count the red: 3. | Keep counting the yellow: 4, 5. | So 5 in all.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-2 | Check 7 | picture today: pic | source: guide
+  CARD: 7The whole is 8. One part is 6. Find the other part.86
+  GUIDE Introduce: In this problem we find a missing part. The whole is 8.
+  GUIDE Teaching point: Find a missing part within 10.
+  GUIDE How to do it: The whole is 8.One part is 6.Count on from 6 to 8: 2.Write 2.
+  GUIDE ELL Students say: Students say: “8 is the *whole*. / 6 is a part. / I count on from 6. | 6 and [2] make 8.”
+  TODAY goal: We find the other part.
+  TODAY steps: The whole is 8. | One part is 6. | Count on from 6 to 8: 2. | Write 2.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-0 | I Do 1 | picture today: words | source: guide
+  CARD: I Do››Number bonds to 101Count the red. Count the green. Write the bond.4 + 6 = 10Answer: 4 and 6 make 10. 4 + 6 = 10
+  GUIDE Introduce: In this problem we count the 2 colors in a tower of 10.
+  GUIDE Teaching point: A tower of 10 cubes in 2 colors shows 2 parts of 10.
+  GUIDE How to do it: Count the red: 4.Count the green: 6.Say: “4 and 6 make 10.”Write 4 + 6 = 10.
+  GUIDE ELL Students say: Students say: “2 colors / are 2 *parts* of 10. | 4 and 6 make 10. / 4 + 6 = [10].” Point to each color before you say the number; students echo.
+  TODAY goal: We find: ? + ? = 10
+  TODAY steps: Find 6 on the number line. | Count on 4: 7, 8, 9, 10. So 4 + 6 = 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: words | source: guide
+  CARD: I Do››Number bonds to 102Write 2 facts.7 + 3 = 103 + 7 = 10Answer: 7 + 3 = 10 and 3 + 7 = 10
+  GUIDE Introduce: In this problem we write 2 facts for one ten frame.
+  GUIDE Teaching point: The parts can swap. It is the same bond.
+  GUIDE How to do it: Count the red: 7. Count the yellow: 3.Write 7 + 3 = 10.Turn the frame round: yellow first.Write 3 + 7 = 10.
+  GUIDE ELL Students say: Students say: “The parts change places. / The *whole stays* the same. | 7 + 3 = [10]. / 3 + 7 = [10].”
+  TODAY goal: We find: ? + ? = 10 ? + ? = 10
+  TODAY steps: Count the red: 7. Count the yellow: 3. | Write 7 + 3 = 10. | Turn the frame round: yellow first. | Write 3 + 7 = 10. So 7 + 3 = 10, 3 + 7 = 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-0 | We Do 1 | picture today: words | source: guide
+  CARD: We Do››Number bonds to 101Find the bond to 10.1 + 9 = 10Answer: 1 + 9 = 10
+  GUIDE Introduce: In this problem we find the bond to 10 on a ten frame.
+  GUIDE Teaching point: Read the bond off the ten frame.
+  GUIDE How to do it: Count the red: 1.Count the yellow: 9.The frame is full: 10.Write 1 + 9 = 10.
+  GUIDE ELL Students say: Students say: “The frame is *full*. / 1 and 9 make 10. | 1 + [9] = 10.” Partners say the stem together, then one alone.
+  TODAY goal: We find: ? + ? = 10
+  TODAY steps: Count the red: 1. | Count the yellow: 9. | The frame is full: 10. | Write 1 + 9 = 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-1 | We Do 2 | picture today: words | source: guide
+  CARD: We DoNumber bonds to 1022 are red. How many more to make 10?2 + 8 = 10Answer: 8. 2 + 8 = 10
+  GUIDE Introduce: In this problem we find the missing part of 10.
+  GUIDE Teaching point: Find the missing part: the empty squares are the other part.
+  GUIDE How to do it: The whole is 10. One part is 2.Count the empty squares: 8.Write 2 + 8 = 10.
+  GUIDE ELL Students say: Students say: “The *empty* squares / are the other part. | 2 and [8] make 10. / 2 + 8 = 10.”
+  TODAY goal: We find: how many more to make 10?
+  TODAY steps: The whole is 10. One part is 2. | Count the empty squares: 8. | Write 2 + 8 = 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-2 | Extra Practice 8 | picture today: words | source: guide
+  CARD: We DoNumber bonds to 10310 red. 0 yellow. Is it a bond to 10?Yes No0 + 10 = 10Answer: Yes. 10 + 0 = 10
+  GUIDE Introduce: In this problem we check 10 red and 0 yellow.
+  GUIDE Teaching point: Zero is a part: 10 + 0 = 10.
+  GUIDE How to do it: Count the red: 10.Count the yellow: 0.The frame is full. Circle yes.Write 10 + 0 = 10.
+  GUIDE ELL Students say: Students say: “*0* is a part too. | The frame is full. / I circle [Yes]. / 10 + 0 = [10].”
+  TODAY goal: We decide: is it a bond to 10?
+  TODAY steps: Count the red: 10. | Count the yellow: 0. | The frame is full. Circle yes. | Write 10 + 0 = 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-3 | Extra Practice 7 | picture today: words | source: guide
+  CARD: We DoNumber bonds to 10410 swings. 5 children sit on them. How many swings are empty?105 swings are empty.Answer: 5 swings. 5 + 5 = 10
+  GUIDE Introduce: In this problem we find the empty swings.
+  GUIDE Teaching point: Use a bond to 10 to solve a story.
+  GUIDE How to do it: There are 10 swings: the whole.5 children sit: one part.Count the empty squares: 5.Write 5.
+  GUIDE ELL Students say: Students say: “10 is the *whole*. / 5 children sit. | 5 and [5] make 10. / [5] swings are empty.”
+  TODAY goal: We find: how many swings are empty?
+  TODAY steps: There are 10 swings: the whole. | 5 children sit: one part. | Count the empty squares: 5. | So 5 swings are empty.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-0 | You Do 1 ★ | picture today: words | source: guide
+  CARD: You DoNumber bonds to 101★ Find the bond to 10.9 + 1 = 10Answer: 9 + 1 = 10
+  GUIDE Introduce: In this problem we find the bond to 10.
+  GUIDE Teaching point: Read the bond off the ten frame.
+  GUIDE How to do it: Count the red: 9.Count the yellow: 1.The frame is full: 10.Write 9 + 1 = 10.
+  GUIDE ELL Students say: Students say: “The frame is *full*. / 9 and 1 make 10. | 9 + [1] = 10.”
+  TODAY goal: We find: ? + ? = 10
+  TODAY steps: Count the red: 9. | Count the yellow: 1. | The frame is full: 10. | Write 9 + 1 = 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-1 | Extra Practice 1 ★ | picture today: words | source: guide
+  CARD: Extra PracticeNumber bonds to 101★ Find the bond to 10.0 + 10 = 10Answer: 0 + 10 = 10
+  GUIDE Introduce: In this problem we find the bond to 10 with 0 red.
+  GUIDE Teaching point: Zero is a part: 0 red and 10 yellow.
+  GUIDE How to do it: Count the red: 0.Count the yellow: 10.Write 0 + 10 = 10.
+  GUIDE ELL Students say: Students say: “*0* is a part too. | 0 and 10 make 10. / 0 + [10] = 10.”
+  TODAY goal: We find: ? + ? = 10
+  TODAY steps: Count the red: 0. | Count the yellow: 10. | Write 0 + 10 = 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-2 | Extra Practice 2 ★ | picture today: words | source: engine
+  CARD: Extra PracticeNumber bonds to 102★ Find the missing part.1055 + 5 = 10Answer: 5. 5 + 5 = 10
+  GUIDE Introduce: In this problem we find the missing part of 10.
+  GUIDE Teaching point: Part-whole: find the missing part.
+  GUIDE How to do it: The whole is 10.One part is 5: the red row.Count the empty squares: 5.Write 5 + 5 = 10.
+  GUIDE ELL Students say: Students say: “10 is the *whole*. / 5 is a part. | 5 and [5] make 10. / 5 + 5 = 10.”
+  TODAY goal: We find: 5 + ? = 10
+  TODAY steps: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-3 | You Do 2 ★★ | picture today: words | source: engine
+  CARD: You DoNumber bonds to 102★★ Complete the bar model.107 + 3 = 10Answer: 3. 7 + 3 = 10
+  GUIDE Introduce: In this problem we complete a bar model. The whole is 10.
+  GUIDE Teaching point: ★★ Bar model: the whole is on top, the parts are below.
+  GUIDE How to do it: The bar has 10 squares.7 are filled.Count the empty squares: 3.Write 7 + 3 = 10.
+  GUIDE ELL Students say: Students say: “10 is the *whole*. / 7 is a part. / The empty squares are the other part. | 7 and [3] make 10. / 7 + 3 = 10.”
+  TODAY goal: We find: 7 + ? = 10
+  TODAY steps: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-4 | Extra Practice 3 ★★ | picture today: words | source: guide
+  CARD: Extra PracticeNumber bonds to 103★★ How many more cubes make 10?6 + 4 = 10Answer: 4. 6 + 4 = 10
+  GUIDE Introduce: In this problem 6 cubes and a ten rod. How many more cubes make 10?
+  GUIDE Teaching point: ★★ A ten rod is 10 cubes. 6 cubes and 4 more make a ten rod (the assessment's cubes + ___ = ten rod format).
+  GUIDE How to do it: Count the cubes: 6.The rod is 10.Count on from 6 to 10: 7, 8, 9, 10.Write 4.
+  GUIDE ELL Students say: Students say: “A ten rod / is *10 cubes*. / I count on from 6. | 6 and [4] make 10. / 6 + 4 = 10.”
+  TODAY goal: We find: how many more cubes make 10?
+  TODAY steps: Count the cubes: 6. | The rod is 10. | Count on from 6 to 10: 7, 8, 9, 10. | So 6 + 4 = 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-5 | Extra Practice 4 ★★ | picture today: words | source: guide
+  CARD: Extra PracticeNumber bonds to 104★★ 10 candies. Sam has 4. Mo has the rest. How many candies does Mo have?Mo has 6 sweets.Answer: 6 candies. 4 + 6 = 10
+  GUIDE Introduce: In this problem we share 10 candies. Sam has 4.
+  GUIDE Teaching point: ★★ Story: Sam has 4, Mo has the rest.
+  GUIDE How to do it: There are 10 candies: the whole.Cross out 4 for Sam.Count the rest: 6.Write 6.
+  GUIDE ELL Students say: Students say: “10 is the *whole*. / Sam has 4. | 4 and [6] make 10. / Mo has [6] candies.” Read the story aloud twice. Point to Sam's part, then Mo's part.
+  TODAY goal: We find: how many candies does Mo have?
+  TODAY steps: There are 10 candies: the whole. | Cross out 4 for Sam. | Count the rest: 6. | So Mo has 6 candies.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-6 | Extra Practice 5 ★★★ | picture today: words | source: guide
+  CARD: Extra PracticeNumber bonds to 105★★★ Tiny says 5 + 4 = 10. Is Tiny right?Yes No5 + 5 = 10Answer: No. The frame is not full. 5 + 5 = 10
+  GUIDE Introduce: In this problem we check Tiny. Tiny says 5 + 4 = 10.
+  GUIDE Teaching point: ★★★ Check the parts make 10: a bond to 10 fills the frame.
+  GUIDE How to do it: Count the red: 5.Count the yellow: 4.Is the frame full? No, 1 is empty.Circle no. Write 5 + 5 = 10.Students say“A bond to 10 fills the frame. 5 and 4 make 9, not 10. I circle No. 5 + 5 = 10.”
+  GUIDE ELL Students say: Students say: “A bond to 10 / fills the *frame*. | 5 and 4 make 9, not 10. / I circle [No]. / 5 + [5] = 10.”
+  TODAY goal: We decide: is Tiny right?
+  TODAY steps: Count the red: 5. | Count the yellow: 4. | Is the frame full? No, 1 is empty. | Circle no. Write 5 + 5 = 10. So: is Tiny right? No.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-7 | Extra Practice 9 ★★★ | picture today: words | source: guide
+  CARD: Extra PracticeNumber bonds to 109★★★ Color 2 ways to make 10.3 + 7 = 105 + 5 = 10Answer: Any 2 bonds, for example 3 + 7 = 10 and 5 + 5 = 10
+  GUIDE Introduce: In this problem we make 2 bonds to 10 of our own.
+  GUIDE Teaching point: ★★★ Make your own bonds to 10.
+  GUIDE How to do it: Color some squares red.Color the rest yellow. The frame is full.Write your bond.Make a different bond on frame 2.
+  GUIDE ELL Students say: Students say: “2 colors fill / the *frame*. / The parts make 10. | For example, / [3 + 7 = 10] / and [5 + 5 = 10].”
+  TODAY goal: We find: ? + ? = 10 ? + ? = 10
+  TODAY steps: Color some squares red. | Color the rest yellow. The frame is full. | Write your bond. | Make a different bond on frame 2. So 3 + 7 = 10, 5 + 5 = 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## exit-0 | Exit 1 | picture today: words | source: engine
+  CARD: 1The whole is 10. One part is 3. Find the other part.1033 + 7 = 10
+  GUIDE Introduce: In this problem we find the other part. The whole is 10.
+  GUIDE Teaching point: The whole is 10, one part is 3: find the other part.
+  GUIDE How to do it: The whole is 10.One part is 3.Find the other part: 7.Write 3 + 7 = 10.
+  GUIDE ELL Students say: Students say: “10 is the *whole*. / 3 is a part. | 3 and [7] make 10. / 3 + 7 = 10.” Read the question aloud and point to the whole and the part.
+  TODAY goal: We find: 3 + ? = 10
+  TODAY steps: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## exit-1 | Extra Practice 6 | picture today: words | source: engine
+  CARD: Extra PracticeNumber bonds to 1068 and 2 are a bond to 10. True or false?True FalseAnswer: True. 8 + 2 = 10, the frame is full
+  GUIDE Introduce: In this problem we check: are 8 and 2 a bond to 10?
+  GUIDE Teaching point: Recognize a bond to 10: the frame is full.
+  GUIDE How to do it: Count the red: 8.Count the yellow: 2.Is the frame full? Yes.Circle true.
+  GUIDE ELL Students say: Students say: “A bond to 10 / fills the *frame*. | 8 + 2 = 10. / It is [true].”
+  TODAY goal: We decide: is it true? 8 and 2 are a bond to 10.
+  TODAY steps: Add the two numbers. | Compare with Maha's number. | So it is true.
+  TODAY why: Why? Point to the part of the picture that shows it.

@@ -1,7 +1,7 @@
 {"slug": "pk-patterns-in-the-environment",
  "slides": [
   {"n": 1, "say": "Today we find patterns around us.", "ask": "Where can you see a pattern?", "look_for": {"right": "On a scarf, on the floor tiles, on a plate.", "mistake": "Calls anything busy a pattern, with no repeat."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which shape rolls?", "look_for": {"right": "1: 7 · 2: the sphere · 3: the cat (its side is up) · 4: the ladybug with 3 and 3", "mistake": "Circles the cube for the shape that rolls."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "Which shape rolls?", "look_for": {"right": "1: 7 · 2: the sphere · 3: the cat (its side is up) · 4: the ladybug with 3 and 3", "mistake": "Circles the cube for the shape that rolls."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which ladybug shows a double?", "look_for": {"right": "1: 7 · 2: the sphere · 3: the cat (its side is up) · 4: the ladybug with 3 and 3", "mistake": "Circles the ladybug with different spots on each wing."}},
   {"n": 4, "say": "Look at our path: today we find patterns around us.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to copy a pattern and keep it going.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "What comes after red?", "look_for": {"right": "5: the blue circle (on the left) · 6: yellow, green, green, yellow, green, green", "mistake": "Circles red again."}},

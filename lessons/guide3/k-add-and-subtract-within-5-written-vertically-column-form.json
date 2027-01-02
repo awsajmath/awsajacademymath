@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "Which one is the triangle?",
    "look_for": {
     "right": "1: the triangle (3rd shape) · 2: 7 · 3: 8 · 4: 50",
@@ -43,7 +43,7 @@
    "ask": "What is 2 + 1?",
    "look_for": {
     "right": "5: 3 · 6: 3 · 7: −",
-    "mistake": "A: writes 2: counts only the 2 apples."
+    "mistake": "5: writes 2: counts only the 2 apples."
    }
   },
   {

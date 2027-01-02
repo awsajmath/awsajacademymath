@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "What number is missing?",
    "look_for": {
     "right": "1: 8 · 2: the triangle (in the middle) · 3: 17 · 4: 40",
@@ -43,7 +43,7 @@
    "ask": "How many fingers on 1 hand?",
    "look_for": {
     "right": "5: 5 · 6: 30 · 7: 10",
-    "mistake": "Writes 4 for A: misses the thumb."
+    "mistake": "5: writes 4 (misses the thumb)."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "How many dots in the ten frame?",
    "look_for": {
     "right": "5: 5 · 6: 30 · 7: 10",
-    "mistake": "Says 9 for C: loses count going 1 by 1."
+    "mistake": "7: says 9 (loses count going 1 by 1)."
    }
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Turn to your page and start at 1 star.",
+   "say": "Start with problem 1. Go as far as you can.",
    "ask": "What do we say for each hand?",
    "look_for": {
     "right": "10, 15, 20",

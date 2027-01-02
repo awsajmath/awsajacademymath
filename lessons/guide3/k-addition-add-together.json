@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "What number comes after 17?",
    "look_for": {
     "right": "1: 18 · 2: the top pencil · 3: 18 · 4: 42",
@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 3 and start at 1 star.",
+   "say": "Start with problem 1. Go as far as you can.",
    "ask": "How many bears in all?",
    "look_for": {
     "right": "4 white, 3 brown. 7 bears in all. 4 + 3 = 7",
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we find the whole.",
-   "ask": "What is your answer?",
+   "ask": "How many do 6 and 2 make?",
    "look_for": {
     "right": "8. 6 + 2 = 8",
     "mistake": "Writing a part in the whole circle."
@@ -147,8 +147,8 @@
   },
   {
    "n": 17,
-   "say": "In this problem we draw 1 blue car and 8.",
-   "ask": "What is your answer?",
+   "say": "In this problem we draw 1 blue car and 8 red cars.",
+   "ask": "How many cars are there in all?",
    "look_for": {
     "right": "9 cars. 1 + 8 = 9",
     "mistake": "Drawing 8 and stopping, or losing count in the frame."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "In this problem Tariq has 3 apples and 7 pears.",
-   "ask": "What is your answer?",
+   "ask": "How many apples and how many pears do we draw?",
    "look_for": {
     "right": "10 pieces of fruit. 3 + 7 = 10",
     "mistake": "Drawing 7 apples."

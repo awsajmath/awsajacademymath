@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many balls are there?",
    "look_for": {
     "right": "1: 9 · 2: 3 · 3: 15 · 4: 30",
@@ -52,7 +52,7 @@
    "ask": "How many cars?",
    "look_for": {
     "right": "5: the square · 6: 5 · 7: 4",
-    "mistake": "C: writes 5, counts a car twice."
+    "mistake": "7: writes 5, counts a car twice."
    }
   },
   {

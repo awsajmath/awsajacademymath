@@ -89,7 +89,7 @@
   // the words on a writing line are longer than the slide has room for: they go on 2 or more rows, as big as fits.
   // All of it is on the span, so Hide answer (which takes the span away) leaves the line as it was
   function fitWord(sec, s) {
-    const S = sec.getBoundingClientRect(), pad = S.width * .02, off = () => { const r = s.parentElement.getBoundingClientRect(); return r.right > S.right - pad || r.left < S.left + pad || r.bottom > S.bottom - pad; };
+    const S = sec.getBoundingClientRect(), pad = S.width * .02, off = () => { const r = s.parentElement.getBoundingClientRect(); return r.right > S.right - pad || r.left < S.left + pad || r.bottom > S.bottom - S.width * .006; };
     if (!S.width || !off()) return;
     const own = parseFloat(getComputedStyle(s).fontSize), k = (s.offsetWidth || 1) / (s.getBoundingClientRect().width || 1);
     s.style.whiteSpace = 'normal'; s.style.textAlign = 'left';

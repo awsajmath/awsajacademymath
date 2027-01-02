@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "What number is missing?",
    "look_for": {
     "right": "1: 15 · 2: 20 · 3: B · 4: 51",
@@ -43,7 +43,7 @@
    "ask": "Which is the sphere: A or B?",
    "look_for": {
     "right": "5: B · 6: A · 7: B",
-    "mistake": "A: circles the cylinder, mixes up the names."
+    "mistake": "5: circles the cylinder, mixes up the names."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Which one rolls: A or B?",
    "look_for": {
     "right": "5: B · 6: A · 7: B",
-    "mistake": "C: circles the cube, does not see it has flat faces."
+    "mistake": "7: circles the cube, does not see it has flat faces."
    }
   },
   {

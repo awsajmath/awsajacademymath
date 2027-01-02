@@ -1,0 +1,259 @@
+## warm-0 | Warm-up 1 | picture today: round | source: guide
+  CARD: 1Place valueRound 74 to the nearest 10: 70
+  GUIDE Introduce: In this box we round to the nearest 10.
+  GUIDE Teaching point: 74 is closer to 70 than to 80, so it rounds to 70.
+  GUIDE How to do it: 74 is between 70 and 80.The ones digit is 4: less than 5.Round down: 70.
+  GUIDE ELL Students say: Students say: “74 is between 70 and 80. / The ones digit 4 *rounds down*. | 74 rounds to [70].”
+  TODAY goal: We find: 74 to the nearest 10
+  TODAY steps: Circle the tens digit: 7. | Underline the decider next to it: 4. | You decide: is 4 Rest or Up? | 4 is 4 or less: Rest. 7 tens rests: it stays 7 tens. | Every digit after it turns to 0. So 74 rounds to 70.
+  TODAY why: Why? Check on the number line: 74 is nearer 70 than 80.
+
+## warm-1 | Warm-up 2 | picture today: groups | source: guide
+  CARD: 2Divide24 ÷ 3 = 8
+  GUIDE Introduce: In this box we divide.
+  GUIDE Teaching point: Division undoes ×: 3 × 8 = 24, so 24 ÷ 3 = 8.
+  GUIDE How to do it: Read 24 ÷ 3.Think: 3 × what is 24?3 × 8 = 24.Write 8.
+  GUIDE ELL Students say: Students say: “*Divide* undoes multiply. | 3 × [8] = 24. / 24 ÷ 3 = [8].”
+  TODAY goal: We find: 24 ÷ 3 = ?
+  TODAY steps: Read 24 ÷ 3. | Think: 3 × what is 24? | 3 × 8 = 24. | So 24 ÷ 3 = 8.
+  TODAY why: Why? Point to one group.
+
+## warm-2 | Warm-up 3 | picture today: pic | source: guide
+  CARD: 3FractionsWhat fraction is shaded?14
+  GUIDE Introduce: In this box we name the shaded fraction.
+  GUIDE Teaching point: 1 of 4 equal parts is shaded: 1 fourth.
+  GUIDE How to do it: Count all the equal parts: 4.Count the shaded parts: 1.Write 1 over 4.
+  GUIDE ELL Students say: Students say: “1 of 4 *equal parts* / is shaded. | It is [1 fourth].”
+  TODAY goal: We find: what fraction is shaded?
+  TODAY steps: Count all the equal parts: 4. | Count the shaded parts: 1. | Write 1 over 4. So the fraction shaded is 1⁄4.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-3 | Warm-up 4 | picture today: column | source: guide
+  CARD: 4Add and subtract352 − 27 = 325
+  GUIDE Introduce: In this box we subtract.
+  GUIDE Teaching point: There are not enough ones, so we exchange 1 ten for 10 ones.
+  GUIDE How to do it: Ones: 2 − 7? Exchange 1 ten for 10 ones.12 − 7 = 5.4 tens − 2 tens = 2 tens.3 hundreds: 325.
+  GUIDE ELL Students say: Students say: “Not enough ones? / I *exchange* 1 ten / for 10 ones. | 12 − 7 = [5]. / 40 − 20 = [20]. / 352 − 27 = [325].”
+  TODAY goal: We find: 352 − 27 = ?
+  TODAY steps: Line up the digits. Ones under ones. | Ones: 2 − 7. Not enough ones. | Exchange 1 ten for 10 ones. Now 12 ones. | Ones: 12 − 7 = 5. Write 5. | Tens: 4 − 2 = 2. Write 2. | Hundreds: 3 − 0 = 3. Write 3. So 352 − 27 = 325.
+  TODAY why: Why? Point to the ten we exchanged.
+
+## pre-0 | Check 5 | picture today: arr | source: guide
+  CARD: 56 × 4 = 24
+  GUIDE Introduce: We recall a fact.
+  GUIDE Teaching point: 6 × 4 is 6 groups of 4: 24.
+  GUIDE How to do it: Count in 4s 6 times.4, 8, 12, 16, 20, 24.
+  GUIDE ELL Students say: Students say: “6 × 4 is / 6 *groups* of 4. | 4, 8, 12, 16, 20, [24]. / 6 × 4 = [24].”
+  TODAY goal: We find: 6 × 4 = ?
+  TODAY steps: Count in 4s 6 times. | 4, 8, 12, 16, 20, 24. So 6 × 4 = 24.
+  TODAY why: Why? Point to one row of 4.
+
+## pre-1 | Check 6 | picture today: pic | source: guide
+  CARD: 63 rows of 5. 3 × 5 = 15
+  GUIDE Introduce: We read an array.
+  GUIDE Teaching point: 3 rows of 5 is 3 equal groups of 5, so 3 × 5 = 15.
+  GUIDE How to do it: Count the rows: 3.Count one row: 5.3 × 5 = 15.
+  GUIDE ELL Students say: Students say: “3 rows of 5 / is 3 *equal groups* of 5. | 3 × 5 = [15].”
+  TODAY goal: We find: 3 × 5 = ?
+  TODAY steps: Count the rows: 3. | Count one row: 5. | 3 × 5 = 15.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-2 | Check 7 | picture today: hops | source: guide
+  CARD: 7Split 7: 5 + 2 = 7
+  GUIDE Introduce: We split 7.
+  GUIDE Teaching point: 7 = 5 + 2. We split 7 rows into 5 rows and 2 rows later.
+  GUIDE How to do it: Start at 5.Count on to 7: 2.
+  GUIDE ELL Students say: Students say: “I *split* 7 / into 2 parts. | 5 + [2] = 7.”
+  TODAY goal: We split 7: 5 + ? = 7.
+  TODAY steps: Start at 5. | Count on to 7: 2.
+  TODAY why: Why? Point to the jump we found.
+
+## ido-0 | I Do 1 | picture today: pic | source: guide
+  CARD: I Do››Properties of multiplication: commutative, identity and distributive1Turn the array. Find both products.4 × 66 × 44 × 6 = 246 × 4 = 24Answer: 24 · 24 (commutative)
+  GUIDE Introduce: We turn the array.
+  GUIDE Teaching point: Commutative: turning the array does not add or take away counters, so 4 × 6 = 6 × 4 = 24.
+  GUIDE How to do it: 4 rows of 6: 24.Turn it: 6 rows of 4.Still 24 counters.
+  GUIDE ELL Students say: Students say: “The factors change places. / The *product stays* the same. | 4 × 6 = [24], / so 6 × 4 = [24].”
+  TODAY goal: We find: 4 × 6 = ? 6 × 4 = ?
+  TODAY steps: 4 rows of 6: 24. | Turn it: 6 rows of 4. | Still 24 counters. So 4 × 6 = 24, 6 × 4 = 24.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: pic | source: guide
+  CARD: I Do››Properties of multiplication: commutative, identity and distributive21 row of 9. Find the product.1 × 9 = 99 × 1 = 9Answer: 9 · 9 (identity)
+  GUIDE Introduce: We multiply by 1.
+  GUIDE Teaching point: Identity: 1 row of 9 is 9, and 9 rows of 1 is 9. One group keeps the number.
+  GUIDE How to do it: 1 row of 9 is 9.9 rows of 1 is 9.× 1 keeps the number.
+  GUIDE ELL Students say: Students say: “A number × 1 / is the *same number*. | 1 × 9 = [9]. / 9 × 1 = [9].”
+  TODAY goal: We find: 1 × 9 = ? 9 × 1 = ?
+  TODAY steps: 1 row of 9 is 9. | 9 rows of 1 is 9. | × 1 keeps the number. So 1 × 9 = 9, 9 × 1 = 9.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-2 | I Do 3 | picture today: groups | source: guide
+  CARD: I Do››Properties of multiplication: commutative, identity and distributive3Split 7 rows of 6 into 5 rows and 2 rows. Find 7 × 6.5 × 6 = 30 2 × 6 = 127 × 6 = 42Answer: 30 · 12 · 42
+  GUIDE Introduce: We split an array.
+  GUIDE Teaching point: Distributive: the red line splits 7 rows into 5 rows and 2 rows. No counters are lost, so 7 × 6 = (5 × 6) + (2 × 6) = 30 + 12 = 42.
+  GUIDE How to do it: Split at the red line: 5 rows and 2 rows.5 × 6 = 30.2 × 6 = 12.Add: 30 + 12 = 42.
+  GUIDE ELL Students say: Students say: “I *split* 7 rows / into 5 rows and 2 rows. | 5 × 6 = [30]. / 2 × 6 = [12]. / 7 × 6 = [42].”
+  TODAY goal: We find: 5 × 6 = ? 2 × 6 = ? 7 × 6 = ?
+  TODAY steps: Split at the red line: 5 rows and 2 rows. | 5 × 6 = 30. | 2 × 6 = 12. | Add: 30 + 12 = 42. | Back to the whole: 7 × 6 = 42. | Check: count up in 7s to 42. So 5 × 6 = 30, 2 × 6 = 12, 7 × 6 = 42.
+  TODAY why: Why? Point to the step that found the answer.
+
+## wedo-0 | We Do 1 | picture today: groups | source: guide
+  CARD: We Do››Properties of multiplication: commutative, identity and distributive13 × 8 = 24. Complete.8 × 3 = 24Answer: 24 (commutative)
+  GUIDE Introduce: We use a fact we know.
+  GUIDE Teaching point: Commutative: 3 rows of 8 turned is 8 rows of 3. Same counters, so 8 × 3 = 24.
+  GUIDE How to do it: 3 × 8 = 24.Switch the factors.8 × 3 = 24.
+  GUIDE ELL Students say: Students say: “The factors change places. / The *product stays* the same. | 3 × 8 = 24, / so 8 × 3 = [24].”
+  TODAY goal: We find: 8 × 3 = ?
+  TODAY steps: 3 × 8 = 24. | Switch the factors. | 8 × 3 = 24.
+  TODAY why: Why? Point to one group.
+
+## wedo-1 | We Do 2 | picture today: words | source: guide
+  CARD: We DoProperties of multiplication: commutative, identity and distributive2Complete.12 × 1 = 12Answer: 12 (identity)
+  GUIDE Introduce: We find the missing factor.
+  GUIDE Teaching point: Identity: 12 groups of 1 is 12, so the missing factor is 12.
+  GUIDE How to do it: × 1 keeps the number.The product is 12.Write 12.
+  GUIDE ELL Students say: Students say: “A number × 1 / is the *same number*. | [12] × 1 = 12.”
+  TODAY goal: We find: ? × 1 = 12
+  TODAY steps: × 1 keeps the number. | The product is 12. | So 12 × 1 = 12.
+  TODAY why: 
+
+## wedo-2 | We Do 3 | picture today: arr | source: guide
+  CARD: We DoProperties of multiplication: commutative, identity and distributive3Split 8 rows of 4 into 5 rows and 3 rows. Find 8 × 4.5 × 4 = 20 3 × 4 = 128 × 4 = 32Answer: 20 · 12 · 32
+  GUIDE Introduce: We split 8 rows of 4.
+  GUIDE Teaching point: 8 rows are 5 rows and 3 rows, so 8 × 4 = (5 × 4) + (3 × 4) = 20 + 12 = 32.
+  GUIDE How to do it: 5 × 4 = 20.3 × 4 = 12.20 + 12 = 32.
+  GUIDE ELL Students say: Students say: “I *split* 8 rows / into 5 rows and 3 rows. | 5 × 4 = [20]. / 3 × 4 = [12]. / 8 × 4 = [32].” Partners: A says the top part, B the bottom part.
+  TODAY goal: We find: 5 × 4 = ? 3 × 4 = ? 8 × 4 = ?
+  TODAY steps: 5 × 4 = 20. | 3 × 4 = 12. | 20 + 12 = 32. | Back to the whole: 8 × 4 = 32. | Check: count up in 8s to 32. So 5 × 4 = 20, 3 × 4 = 12, 8 × 4 = 32.
+  TODAY why: Why? Point to the step that found the answer.
+
+## wedo-3 | Extra Practice 1 | picture today: groups | source: guide
+  CARD: We DoProperties of multiplication: commutative, identity and distributive4Circle the property: 6 × 9 = 9 × 6commutativeidentitydistributiveAnswer: commutative
+  GUIDE Introduce: We name the property.
+  GUIDE Teaching point: The same factors in a new order give the same product: commutative.
+  GUIDE How to do it: Look at both sides.Same factors, switched.Circle commutative.
+  GUIDE ELL Students say: Students say: “The factors change places. / The *product stays* the same. | 6 × 9 = 9 × 6 / is [commutative].” Point to the word and its picture on the Learn slide.
+  TODAY goal: We circle the property: 6 × 9 = 9 × 6. Then we circle it.
+  TODAY steps: Look at both sides. | Same factors, switched. | Circle commutative.
+  TODAY why: Why? Point to one group.
+
+## youdo-0 | You Do 1 ★ | picture today: pic | source: guide
+  CARD: You DoProperties of multiplication: commutative, identity and distributive1★ Find both products.2 × 55 × 22 × 5 = 105 × 2 = 10Answer: 10 · 10
+  GUIDE Introduce: Find both products.
+  GUIDE Teaching point: The second array is the first one turned. Same counters, so 2 × 5 = 5 × 2 = 10.
+  GUIDE How to do it: Count 2 rows of 5.Count 5 rows of 2.Compare.
+  GUIDE ELL Students say: Students say: “The array is *turned*. / Same counters. | 2 × 5 = [10]. / 5 × 2 = [10].”
+  TODAY goal: We find: 2 × 5 = ? 5 × 2 = ?
+  TODAY steps: Count 2 rows of 5. | Count 5 rows of 2. | Compare. So 2 × 5 = 10, 5 × 2 = 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-1 | You Do 2 ★ | picture today: column | source: guide
+  CARD: You DoProperties of multiplication: commutative, identity and distributive2★ Complete.65 × 1 = 65Answer: 65
+  GUIDE Introduce: Multiply by 1.
+  GUIDE Teaching point: Identity: 65 × 1 is 65 groups of 1, so it is 65. We do not need to count.
+  GUIDE How to do it: × 1 keeps the number.Write 65.
+  GUIDE ELL Students say: Students say: “A number × 1 / is the *same number*. | 65 × 1 = [65].”
+  TODAY goal: We find: 65 × 1 = ?
+  TODAY steps: × 1 keeps the number. | So 65 × 1 = 65.
+  TODAY why: Why? Point to the tens.
+
+## youdo-2 | Extra Practice 2 ★ | picture today: groups | source: guide
+  CARD: Extra PracticeProperties of multiplication: commutative, identity and distributive2★ 4 × 9 = 36. Complete.9 × 4 = 36Answer: 36
+  GUIDE Introduce: Use 4 × 9 = 36.
+  GUIDE Teaching point: Commutative: 9 × 4 has the same factors as 4 × 9, so the product is the same: 36.
+  GUIDE How to do it: Read 4 × 9 = 36.Switch the factors.Write 36.
+  GUIDE ELL Students say: Students say: “The factors change places. / The *product stays* the same. | 4 × 9 = 36, / so 9 × 4 = [36].”
+  TODAY goal: We find: 9 × 4 = ?
+  TODAY steps: Read 4 × 9 = 36. | Switch the factors. | So 9 × 4 = 36.
+  TODAY why: Why? Point to one group.
+
+## youdo-3 | You Do 3 ★★ | picture today: words | source: guide
+  CARD: You DoProperties of multiplication: commutative, identity and distributive3★★ 3 × (5 + 2) = 21. Do not work it out. Complete.(3 × 5) + (3 × 2) = 21Answer: 21 (the same: 3 rows of 7 split into 5 and 2)
+  GUIDE Introduce: In this problem the brackets show a split array: 3 rows of (5 + 2).
+  GUIDE Teaching point: ★★ Distributive property: 3 × (5 + 2) is 3 rows of 7. Splitting each row into 5 and 2 gives (3 × 5) + (3 × 2). The dots do not change, only how we group them, so the answer is the same: 21.
+  GUIDE How to do it: Read the brackets first: 5 + 2 is one group of 7.3 × (5 + 2) means 3 rows of 7.(3 × 5) + (3 × 2) is the same array, split into 5 and 2.Same array, same answer: write 21.
+  GUIDE ELL Students say: Students say: “I *split* each row / into 5 and 2. / The dots do not change. | (3 × 5) + (3 × 2) / = [21].”
+  TODAY goal: We find: (3 × 5) + (3 × 2) = ?
+  TODAY steps: Read the brackets first: 5 + 2 is one group of 7. | 3 × (5 + 2) means 3 rows of 7. | (3 × 5) + (3 × 2) is the same array, split into 5 and 2. | Same array, same answer: write 21. So (3 × 5) + (3 × 2) = 21.
+  TODAY why: 
+
+## youdo-4 | Extra Practice 3 ★★ | picture today: arr | source: guide
+  CARD: Extra PracticeProperties of multiplication: commutative, identity and distributive3★★ Split 6 rows of 6 into 5 rows and 1 row. Find 6 × 6.5 × 6 = 1 × 6 = 6 × 6 = Answer: 30 · 6 · 36
+  GUIDE Introduce: Split 6 rows of 6.
+  GUIDE Teaching point: 6 rows are 5 rows and 1 row, so 6 × 6 = (5 × 6) + (1 × 6) = 30 + 6 = 36.
+  GUIDE How to do it: Top part: 5 × 6.Bottom part: 1 × 6.Add.
+  GUIDE ELL Students say: Students say: “I *split* 6 rows / into 5 rows and 1 row. | 5 × 6 = [30]. / 1 × 6 = [6]. / 6 × 6 = [36].”
+  TODAY goal: We find: 5 × 6 = ? 1 × 6 = ? 6 × 6 = ?
+  TODAY steps: Top part: 5 × 6. | Bottom part: 1 × 6. | Add. | Back to the whole: 6 × 6 = 36. | Check: count up in 6s to 36.
+  TODAY why: Why? Point to the step that found the answer.
+
+## youdo-5 | Extra Practice 4 ★★ | picture today: words | source: guide
+  CARD: Extra PracticeProperties of multiplication: commutative, identity and distributive4★★ 3 × (4 + 5) = 27. Complete. Do not multiply.(3 × 4) + (3 × 5) = 27Answer: 27 (distributive)
+  GUIDE Introduce: Use 3 × (4 + 5) = 27. Do not multiply.
+  GUIDE Teaching point: Distributive: 3 × (4 + 5) splits 9 into 4 and 5. (3 × 4) + (3 × 5) is the same 3 rows, split. So it is 27 too.
+  GUIDE How to do it: Read 3 × (4 + 5) = 27.See the same 3, 4 and 5.Same array, split: write 27.
+  GUIDE ELL Students say: Students say: “*Splitting* a factor / does not change the product. | (3 × 4) + (3 × 5) / = [27].”
+  TODAY goal: We find: (3 × 4) + (3 × 5) = ?
+  TODAY steps: Read 3 × (4 + 5) = 27. | See the same 3, 4 and 5. | Same array, split: write 27. So (3 × 4) + (3 × 5) = 27.
+  TODAY why: 
+
+## youdo-6 | Extra Practice 5 ★★ | picture today: groups | source: guide
+  CARD: Extra PracticeProperties of multiplication: commutative, identity and distributive5★★ Circle the property: 9 × 1 = 9commutativeidentitydistributiveAnswer: identity
+  GUIDE Introduce: Name the property.
+  GUIDE Teaching point: 1 group of 9 is 9, so × 1 keeps the number: identity.
+  GUIDE How to do it: Look for × 1.The number stayed 9.Circle identity.
+  GUIDE ELL Students say: Students say: “A number × 1 / is the *same number*. | 9 × 1 = 9 / is [identity].” Point to the word and its picture.
+  TODAY goal: We circle the property: 9 × 1 = 9. Then we circle it.
+  TODAY steps: Look for × 1. | The number stayed 9. | Circle identity.
+  TODAY why: Why? Point to one group.
+
+## youdo-7 | Extra Practice 6 ★★ | picture today: groups | source: guide
+  CARD: Extra PracticeProperties of multiplication: commutative, identity and distributive6★★ 5 × 7 = 35. Complete.7 × 5 = 35Answer: 35
+  GUIDE Introduce: Use 5 × 7 = 35.
+  GUIDE Teaching point: Commutative: 7 × 5 is 5 rows of 7 turned, the same counters, so it is 35.
+  GUIDE How to do it: Read the fact: 5 × 7 = 35.Switch the factors: 7 × 5.Same array turned, same product: 35.Concrete/visual accessConcrete (hands-on)Build 5 rows of 7 counters on a mat: 35.Turn the mat: 7 rows of 5.Count again: the same.VisualDraw 5 rows of 7 dots.Turn the paper a quarter turn.Read it as 7 × 5.
+  GUIDE ELL Students say: Students say: “The factors change places. / The *product stays* the same. | 5 × 7 = 35, / so 7 × 5 = [35].”
+  TODAY goal: We find: 7 × 5 = ?
+  TODAY steps: Read the fact: 5 × 7 = 35. | Switch the factors: 7 × 5. | Same array turned, same product. So 7 × 5 = 35.
+  TODAY why: Why? Point to one group.
+
+## youdo-8 | You Do 4 ★★★ | picture today: groups | source: guide
+  CARD: You DoProperties of multiplication: commutative, identity and distributive4★★★ 5 × 8 = 40. 2 × 8 = 16. Find 7 × 8.7 × 8 = (5 × 8) + (2 × 8)7 × 8 = 56Answer: 56 (40 + 16)
+  GUIDE Introduce: Use two facts to find 7 × 8.
+  GUIDE Teaching point: 7 rows of 8 is 5 rows and 2 more rows, so 7 × 8 = (5 × 8) + (2 × 8) = 40 + 16 = 56.
+  GUIDE How to do it: 5 × 8 = 40.2 × 8 = 16.5 + 2 = 7, so add: 40 + 16 = 56.
+  GUIDE ELL Students say: Students say: “I *split* 7 rows / into 5 rows and 2 rows. | 5 × 8 = [40]. / 2 × 8 = [16]. / 7 × 8 = [56].”
+  TODAY goal: We find: 7 × 8 = (5 × 8) + (2 × 8) 7 × 8 = ?
+  TODAY steps: 5 × 8 = 40. | 2 × 8 = 16. | 5 + 2 = 7, so add: 40 + 16 = 56. So 7 × 8 = (5 × 8) + (2 × 8) 7 × 8 = 56.
+  TODAY why: Why? Point to one group.
+
+## youdo-9 | Extra Practice 7 ★★★ | picture today: arr | source: guide
+  CARD: Extra PracticeProperties of multiplication: commutative, identity and distributive7★★★ Split 9 rows into 5 and 4 rows. Find 9 × 6.5 × 6 = 30 4 × 6 = 249 × 6 = 54Answer: 30 · 24 · 54
+  GUIDE Introduce: Split 9 rows of 6.
+  GUIDE Teaching point: 9 rows are 5 rows and 4 rows, so 9 × 6 = (5 × 6) + (4 × 6) = 30 + 24 = 54.
+  GUIDE How to do it: 5 × 6 = 30.4 × 6 = 24.Add: 30 + 24.
+  GUIDE ELL Students say: Students say: “I *split* 9 rows / into 5 rows and 4 rows. | 5 × 6 = [30]. / 4 × 6 = [24]. / 9 × 6 = [54].”
+  TODAY goal: We find: 5 × 6 = ? 4 × 6 = ? 9 × 6 = ?
+  TODAY steps: 5 × 6 = 30. | 4 × 6 = 24. | Add: 30 + 24. | Back to the whole: 9 × 6 = 54. | Check: count up in 9s to 54. So 5 × 6 = 30, 4 × 6 = 24, 9 × 6 = 54.
+  TODAY why: Why? Point to the step that found the answer.
+
+## exit-0 | Exit 1 | picture today: pic | source: guide
+  CARD: 1Split 7 rows of 4. Find 7 × 4.7 × 4 = (5 × 4) + (2 × 4) = 28
+  GUIDE Introduce: Split 7 rows of 4.
+  GUIDE Teaching point: The 7 rows are 5 rows and 2 rows, so 7 × 4 = (5 × 4) + (2 × 4) = 20 + 8 = 28.
+  GUIDE How to do it: 5 × 4 = 20.2 × 4 = 8.Add: 28.
+  GUIDE ELL Students say: Students say: “I *split* 7 rows / into 5 rows and 2 rows. | 5 × 4 = [20]. / 2 × 4 = [8]. / 7 × 4 = [28].”
+  TODAY goal: We find: 7 × 4 = (5 × 4) + (2 × 4) = ?
+  TODAY steps: 5 × 4 = 20. | 2 × 4 = 8. | Add. So 7 × 4 = (5 × 4) + (2 × 4) = 28.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## exit-1 | Exit 2 | picture today: words | source: guide
+  CARD: 24 × (7 + 5) = 48. Do not work it out. Complete.(4 × 7) + (4 × 5) = 48
+  GUIDE Introduce: In this problem we use the distributive property without working it out.
+  GUIDE Teaching point: Splitting a factor does not change the product.
+  GUIDE How to do it: 4 × (7 + 5) is 4 rows of 12.(4 × 7) + (4 × 5) splits the 12 into 7 and 5.Same array, same answer: 48.
+  GUIDE ELL Students say: Students say: “*Splitting* a factor / does not change the product. | (4 × 7) + (4 × 5) / = [48].”
+  TODAY goal: We find: (4 × 7) + (4 × 5) = ?
+  TODAY steps: 4 × (7 + 5) is 4 rows of 12. | (4 × 7) + (4 × 5) splits the 12 into 7 and 5. | Same array, same answer. So (4 × 7) + (4 × 5) = 48.
+  TODAY why: 

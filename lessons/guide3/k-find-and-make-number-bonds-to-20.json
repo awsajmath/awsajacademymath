@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many counters are there?",
    "look_for": {
     "right": "1: 8 · 2: 8 · 3: 17 · 4: the square (3rd shape)",
@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "Turn to your page and start at 1 star.",
+   "say": "Start with problem 1. Go as far as you can.",
    "ask": "What is 12 + 8?",
    "look_for": {
     "right": "20",

@@ -1,0 +1,239 @@
+## warm-0 | Warm-up 1 | picture today: arr | source: guide
+  CARD: 1Multiply5 × 4 = 20
+  GUIDE Introduce: In this box we multiply 5 by 4.
+  GUIDE Teaching point: 5 × 4 is 4 groups of 5, so we count in 5s 4 times.
+  GUIDE How to do it: 4 groups of 5.Count in 5s: 5, 10, 15, 20.Write 20.
+  GUIDE ELL Students say: Students say: “5 × 4 is / *4 groups* of 5. | 5, 10, 15, 20. / 5 × 4 = [20].”
+  TODAY goal: We find: 5 × 4 = ?
+  TODAY steps: 4 groups of 5. | Count in 5s: 5, 10, 15, 20. | So 5 × 4 = 20.
+  TODAY why: Why? Point to one row of 5.
+
+## warm-1 | Warm-up 2 | picture today: seq | source: guide
+  CARD: 2Counting30, 40, 50, 60, 70304050
+  GUIDE Introduce: In this box we count in 10s.
+  GUIDE Teaching point: Counting in 10s adds 1 ten each time, so only the tens digit goes up.
+  GUIDE How to do it: Read 30, 40, 50.Add 1 ten: 60.Add 1 more ten: 70.
+  GUIDE ELL Students say: Students say: “Counting in 10s / adds *1 ten* each time. | 30, 40, 50, / [60], [70].”
+  TODAY goal: We find the missing numbers.
+  TODAY steps: Start at 30. | 30 + 10 = 40. | 40 + 10 = 50. | What comes next? Each number is 10 more. 50 + 10 = ? | 50 + 10 = 60. Write 60. | What comes next? Each number is 10 more. 60 + 10 = ? | 60 + 10 = 70. Write 70. So 30, 40, 50, 60, 70.
+  TODAY why: Why? Point to one jump of the rule.
+
+## warm-2 | Warm-up 3 | picture today: arr | source: guide
+  CARD: 3DoublesDouble 6 = 12
+  GUIDE Introduce: In this box we double 6.
+  GUIDE Teaching point: Double 6 is 2 groups of 6: 6 + 6 = 12.
+  GUIDE How to do it: Double means 2 lots.6 and 6.Write 12.
+  GUIDE ELL Students say: Students say: “*Double* is 2 groups / of the same number. | 6 + 6 = [12]. / Double 6 is [12].”
+  TODAY goal: We double 6 = ?.
+  TODAY steps: Double means 2 lots. | 6 and 6. | So Double 6 = 12.
+  TODAY why: Why? Point to one row of 6.
+
+## warm-3 | Warm-up 4 | picture today: words | source: guide
+  CARD: 4Add47 + 35 = 82
+  GUIDE Introduce: In this box we add 47 and 35.
+  GUIDE Teaching point: 12 ones is 1 ten and 2 ones, so the tens go up by 1.
+  GUIDE How to do it: Add the tens: 40 + 30 = 70.Add the ones: 7 + 5 = 12.70 + 12 = 82.
+  GUIDE ELL Students say: Students say: “12 ones is / *1 ten* and 2 ones. | 40 + 30 = [70]. / 7 + 5 = [12]. / 70 + 12 = [82].”
+  TODAY goal: We find: 47 + 35 = ?
+  TODAY steps: Add the tens: 40 + 30 = 70. | Add the ones: 7 + 5 = 12. | 70 + 12 = 82. So 47 + 35 = 82.
+  TODAY why: 
+
+## pre-0 | Check 5 | picture today: chips | source: guide
+  CARD: 5Double 4 = 8
+  GUIDE Introduce: In this problem we double 4.
+  GUIDE Teaching point: Double means 2 times as many: 4 and 4 make 8.
+  GUIDE How to do it: Show 4 fingers.Show 4 more.Write 8.
+  GUIDE ELL Students say: Students say: “*Double* means / 2 times as many. | 4 + 4 = [8]. / Double 4 is [8].”
+  TODAY goal: We double 4 = ?.
+  TODAY steps: Show 4 fingers. | Show 4 more. | So Double 4 = 8.
+  TODAY why: Why? How do we know? Double means 2 times as many.
+
+## pre-1 | Check 6 | picture today: arr | source: guide
+  CARD: 63 × 4 = 12
+  GUIDE Introduce: In this problem we multiply by 4.
+  GUIDE Teaching point: 3 groups of 4: 4, 8, 12.
+  GUIDE How to do it: Count in 4s 3 times.Write 12.
+  GUIDE ELL Students say: Students say: “3 × 4 is / *3 groups* of 4. | 4, 8, 12. / 3 × 4 = [12].”
+  TODAY goal: We find: 3 × 4 = ?
+  TODAY steps: Count in 4s 3 times. | So 3 × 4 = 12.
+  TODAY why: Why? Point to one row of 4.
+
+## pre-2 | Check 7 | picture today: arr | source: guide
+  CARD: 75 × 2 = 10
+  GUIDE Introduce: In this problem we multiply by 2.
+  GUIDE Teaching point: 5 groups of 2: 10.
+  GUIDE How to do it: Count in 2s 5 times.Write 10.
+  GUIDE ELL Students say: Students say: “5 × 2 is / *5 groups* of 2. | 2, 4, 6, 8, 10. / 5 × 2 = [10].”
+  TODAY goal: We find: 5 × 2 = ?
+  TODAY steps: Count in 2s 5 times. | So 5 × 2 = 10.
+  TODAY why: Why? Point to one row of 2.
+
+## ido-0 | I Do 1 | picture today: pic | source: guide
+  CARD: I Do››Multiply by 814 bags. 8 apples in each bag. How many apples?There are 4 groups of 8.4 × 8 = 32Answer: 4; 4 × 8 = 32
+  GUIDE Introduce: In this problem 4 bags each have 8 apples.
+  GUIDE Teaching point: There are 4 equal groups of 8. Counting in 8s gives 32, so 4 × 8 = 32.
+  GUIDE How to do it: How many groups? 4.How many in each? 8.Count in 8s: 8, 16, 24, 32.Write 4 × 8 = 32.
+  GUIDE ELL Students say: Students say: “4 bags of 8 / is *4 groups* of 8. | 8, 16, 24, 32. / 4 × 8 = [32].”
+  TODAY goal: We find: how many apples?
+  TODAY steps: How many groups? 4. | How many in each? 8. | Count in 8s: 8, 16, 24, 32. | Write 4 × 8 = 32.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: pic | source: guide
+  CARD: I Do››Multiply by 82Complete the bar model.88888?5 × 8 = 40Answer: 40
+  GUIDE Introduce: In this problem we use a bar model.
+  GUIDE Teaching point: 5 parts of 8 make the whole: 5 × 8 = 40.
+  GUIDE How to do it: Count the parts: 5.Each part is 8.5 × 8 = 40.
+  GUIDE ELL Students say: Students say: “5 parts of 8 / make the *whole*. | 5 × 8 = [40].”
+  TODAY goal: We find: 5 × 8 = ?
+  TODAY steps: Count the parts: 5. | Each part is 8. | 5 × 8 = 40.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-2 | I Do 3 | picture today: groups | source: guide
+  CARD: I Do››Multiply by 83Double the 4s to find the 8s.3 × 4 = 123 × 8 = 24Answer: 12. 24.
+  GUIDE Introduce: In this problem we double the 4s.
+  GUIDE Teaching point: A group of 8 is 2 groups of 4, so 3 × 8 is double 3 × 4: 24.
+  GUIDE How to do it: 3 × 4 = 12.8 is double 4.Double 12 is 24.3 × 8 = 24.
+  GUIDE ELL Students say: Students say: “A group of 8 / is *2 groups* of 4. | 3 × 4 = [12]. / Double 12 is [24]. / 3 × 8 = [24].”
+  TODAY goal: We find: 3 × 4 = ? 3 × 8 = ?
+  TODAY steps: 3 × 4 = 12. | 8 is double 4. | Double 12 is 24. | 3 × 8 = 24. | Back to the whole: 3 × 8 = 24. | Check: count up in 3s to 24. So 3 × 4 = 12, 3 × 8 = 24.
+  TODAY why: Why? Point to the step that found the answer.
+
+## wedo-0 | We Do 1 | picture today: pic | source: guide
+  CARD: We Do››Multiply by 81Complete.2 × 8 = 16Answer: 16
+  GUIDE Introduce: In this problem we use an array.
+  GUIDE Teaching point: 2 rows of 8: 16.
+  GUIDE How to do it: Count the rows: 2.8 in each row.2 × 8 = 16.
+  GUIDE ELL Students say: Students say: “2 rows of 8 / is *2 groups* of 8. | 2 × 8 = [16].”
+  TODAY goal: We find: 2 × 8 = ?
+  TODAY steps: Count the rows: 2. | 8 in each row. | 2 × 8 = 16.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-1 | We Do 2 | picture today: pic | source: guide
+  CARD: We DoMultiply by 82How many counters?6 × 8 = 48Answer: 48
+  GUIDE Introduce: In this problem we count 6 groups of 8.
+  GUIDE Teaching point: 6 × 8 = 48: double 6 × 4 = 24.
+  GUIDE How to do it: 6 groups.6 × 4 = 24.Double: 48.
+  GUIDE ELL Students say: Students say: “× 8 is / *double* × 4. | 6 × 4 = [24]. / Double 24 is [48]. / 6 × 8 = [48].”
+  TODAY goal: We find: how many counters?
+  TODAY steps: 6 groups. | 6 × 4 = 24. | Double. So 6 × 8 = 48.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-2 | We Do 3 | picture today: groups | source: guide
+  CARD: We DoMultiply by 83Jack says: “To multiply by 8, multiply by 4. Then double.” Is Jack right? Explain with 6 × 8.Yes NoAnswer: Yes. 6 × 4 = 24. Double 24 is 48. 6 × 8 = 48.
+  GUIDE Introduce: In this problem we check what Jack says.
+  GUIDE Teaching point: × 8 is double × 4 because a group of 8 is 2 groups of 4. 6 × 4 = 24, double 48.
+  GUIDE How to do it: 6 × 4 = 24.Double 24: 48.6 × 8 = 48: Jack is right.Explain.
+  GUIDE ELL Students say: Students say: “× 8 is *double* × 4. / 8 is 2 groups of 4. | 6 × 4 = [24]. / Double 24 is [48]. / Jack is right: [Yes].”
+  TODAY goal: We decide: is Jack right?
+  TODAY steps: 6 × 4 = 24. | Double 24: 48. | 6 × 8 = 48: Jack is right. | Explain.
+  TODAY why: Why? Point to one group.
+
+## wedo-3 | We Do 4 | picture today: words | source: guide
+  CARD: We DoMultiply by 84Ali has 10 packets of seeds. Each packet has 8 seeds. Ron has 4 fewer packets. How many seeds does Ron have?Answer: 10 − 4 = 6 packets; 6 × 8 = 48 seeds
+  GUIDE Introduce: In this problem we solve a 2-step problem.
+  GUIDE Teaching point: First Ron's packets: 10 − 4 = 6. Then 6 × 8 = 48 seeds.
+  GUIDE How to do it: Step 1: 10 − 4 = 6 packets.Step 2: 6 × 8 = 48.Write 48 seeds.
+  GUIDE ELL Students say: Students say: “*Step 1*: Ron's packets. / *Step 2*: the seeds. | 10 − 4 = [6] packets. / 6 × 8 = [48] seeds.”
+  TODAY goal: We find: how many seeds does Ron have?
+  TODAY steps: Step 1: 10 − 4 = 6 packets. | Step 2: 6 × 8 = 48. | Write 48 seeds.
+  TODAY why: 
+
+## youdo-0 | You Do 1 ★ | picture today: pic | source: guide
+  CARD: You DoMultiply by 81★ How many counters?2 × 8 = 16Answer: 16
+  GUIDE Introduce: In this problem we count 2 groups of 8.
+  GUIDE Teaching point: ★ 2 × 8 = 16.
+  GUIDE How to do it: 1. Count the groups.2. Count in 8s.3. Write 16.
+  GUIDE ELL Students say: Students say: “2 groups of 8 / is *double* 8. | 2 × 8 = [16].”
+  TODAY goal: We find: how many counters?
+  TODAY steps: Count the groups. | Count in 8s. | So 2 × 8 = 16.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-1 | You Do 2 ★ | picture today: pic | source: guide
+  CARD: You DoMultiply by 82★ Complete the bar model.888?3 × 8 = 24Answer: 24
+  GUIDE Introduce: In this problem we use a bar model.
+  GUIDE Teaching point: ★ 3 parts of 8: 24.
+  GUIDE How to do it: 1. Count the parts.2. Count in 8s.3. Write 24.
+  GUIDE ELL Students say: Students say: “3 parts of 8 / make the *whole*. | 8, 16, 24. / 3 × 8 = [24].”
+  TODAY goal: We find: 3 × 8 = ?
+  TODAY steps: Count the parts. | Count in 8s. | So 3 × 8 = 24.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-2 | Extra Practice 1 ★ | picture today: groups | source: guide
+  CARD: Extra PracticeMultiply by 81★ Find.5 × 8 =Answer: 40
+  GUIDE Introduce: In this problem we multiply 5 by 8.
+  GUIDE Teaching point: ★ 5 × 8 = 40: double 5 × 4 = 20.
+  GUIDE How to do it: 1. 5 × 4 = 20.2. Double: 40.3. Write 40.
+  GUIDE ELL Students say: Students say: “× 8 is / *double* × 4. | 5 × 4 = [20]. / Double 20 is [40]. / 5 × 8 = [40].”
+  TODAY goal: We find.
+  TODAY steps: 5 × 4 = 20. | Double: 40. | Write 40.
+  TODAY why: Why? Point to one group.
+
+## youdo-3 | You Do 3 ★★ | picture today: arr | source: guide
+  CARD: You DoMultiply by 83★★ Double the 4s to find the 8s.4 × 4 = 164 × 8 = 32Answer: 16. 32.
+  GUIDE Introduce: In this problem we double the 4s.
+  GUIDE Teaching point: ★★ 4 × 4 = 16, double 32.
+  GUIDE How to do it: 1. 4 × 4 = 16.2. Double 16.3. Write 32.
+  GUIDE ELL Students say: Students say: “× 8 is / *double* × 4. | 4 × 4 = [16]. / Double 16 is [32]. / 4 × 8 = [32].”
+  TODAY goal: We find: 4 × 4 = ? 4 × 8 = ?
+  TODAY steps: 4 × 4 = 16. | Double 16. | Write 32. | Back to the whole: 4 × 8 = 32. | Check: count up in 4s to 32. So 4 × 4 = 16, 4 × 8 = 32.
+  TODAY why: Why? Point to the step that found the answer.
+
+## youdo-4 | Extra Practice 2 ★★ | picture today: groups | source: guide
+  CARD: Extra PracticeMultiply by 82★★ A spider has 8 legs. How many legs do 3 spiders have?24 legs3 × 8 = 24Answer: 24 legs; 3 × 8 = 24
+  GUIDE Introduce: In this problem spiders have 8 legs each.
+  GUIDE Teaching point: ★★ 3 groups of 8: 24 legs.
+  GUIDE How to do it: 1. 3 spiders: 3 groups.2. 8 legs each.3. 3 × 8 = 24.
+  GUIDE ELL Students say: Students say: “3 spiders is / *3 groups* of 8. | 8, 16, 24. / 3 × 8 = [24] legs.”
+  TODAY goal: We find: how many legs do 3 spiders have?
+  TODAY steps: 3 spiders: 3 groups. | 8 legs each. | 3 × 8 = 24.
+  TODAY why: Why? Point to one group.
+
+## youdo-5 | Extra Practice 3 ★★ | picture today: groups | source: guide
+  CARD: Extra PracticeMultiply by 83★★ Which is the same as 7 × 8? Circle 1.a) 7 + 8b) 8 × 7c) 7 × 4Answer: b) 8 × 7
+  GUIDE Introduce: In this problem we choose the same multiplication.
+  GUIDE Teaching point: ★★ 8 × 7 is the same as 7 × 8 (any order). An assessment format: circle 1 answer.
+  GUIDE How to do it: 1. Read a, b and c.2. Turn the array round: 7 × 8 = 8 × 7.3. Circle b.
+  GUIDE ELL Students say: Students say: “I can multiply / in *any order*. | 7 × 8 = 8 × 7. / I circle [b].” Read the 3 choices aloud.
+  TODAY goal: We find: which is the same as 7 × 8? Then we circle it.
+  TODAY steps: Read a, b and c. | Turn the array round: 7 × 8 = 8 × 7. | Circle b. Circle b) 8 × 7.
+  TODAY why: Why? Point to one group.
+
+## youdo-6 | You Do 4 ★★★ | picture today: groups | source: guide
+  CARD: You DoMultiply by 84★★★ Circle True or False for each one.2 × 8 = 16 True False8 × 3 = 3 × 8 True False6 × 8 = 42 True FalseAnswer: True. True. False (6 × 8 = 48).
+  GUIDE Introduce: In this problem we check 3 number sentences.
+  GUIDE Teaching point: ★★★ True, true, false: 6 × 8 = 48.
+  GUIDE How to do it: 1. Find each answer.2. Compare.3. Circle True or False.
+  GUIDE ELL Students say: Students say: “I find *each* answer, / then compare. | [True], [True], [False]. / 6 × 8 = [48], / not 42.” Teach True = right, False = not right.
+  TODAY goal: We decide: is it true? 2 × 8 = 16 8 × 3 = 3 × 8 6 × 8 = 42.
+  TODAY steps: Find each answer. | Compare. | Circle True or False.
+  TODAY why: Why? Point to one group.
+
+## youdo-7 | Extra Practice 4 ★★★ | picture today: words | source: guide
+  CARD: Extra PracticeMultiply by 84★★★ Sara buys 3 boxes of pens. Each box has 8 pens. She gives away 5 pens. How many pens are left?Answer: 3 × 8 = 24; 24 − 5 = 19 pens
+  GUIDE Introduce: In this problem we solve a 2-step problem.
+  GUIDE Teaching point: ★★★ 3 × 8 = 24 pens, then 24 − 5 = 19.
+  GUIDE How to do it: Step 1: 3 × 8 = 24.Step 2: 24 − 5 = 19.Write 19 pens.
+  GUIDE ELL Students say: Students say: “*Step 1*: multiply. / *Step 2*: take away. | 3 × 8 = [24] pens. / 24 − 5 = [19] pens.”
+  TODAY goal: We find: how many pens are left?
+  TODAY steps: Step 1: 3 × 8 = 24. | Step 2: 24 − 5 = 19. | Write 19 pens.
+  TODAY why: 
+
+## exit-0 | Exit 1 | picture today: groups | source: guide
+  CARD: 17 bags. 8 dates in each bag. How many dates?56 dates7 × 8 = 56
+  GUIDE Introduce: In this problem 7 bags have 8 dates each.
+  GUIDE Teaching point: 56.
+  GUIDE How to do it: 7 groups of 8.Double 7 × 4 = 28: 56.
+  GUIDE ELL Students say: Students say: “× 8 is *double* × 4. | 7 × 4 = 28. / Double 28 is [56]. / 7 × 8 = [56] dates.” Read the question aloud.
+  TODAY goal: We find: how many dates?
+  TODAY steps: 7 groups of 8. | Double 7 × 4 = 28: 56.
+  TODAY why: Why? Point to one group.
+
+## exit-1 | Extra Practice 5 | picture today: arr | source: guide
+  CARD: Extra PracticeMultiply by 85Complete.9 × 4 = 369 × 8 = 72Answer: 72
+  GUIDE Introduce: In this problem we double the 4s.
+  GUIDE Teaching point: 72.
+  GUIDE How to do it: Double 36.
+  GUIDE ELL Students say: Students say: “× 8 is / *double* × 4. | 9 × 4 = 36. / Double 36 is [72]. / 9 × 8 = [72].” Read the question aloud.
+  TODAY goal: We find: 9 × 4 = 36 9 × 8 = ?
+  TODAY steps: Double 36. | Back to the whole: 9 × 8 = 72. | Check: count up in 9s to 72. So 9 × 4 = 36, 9 × 8 = 72.
+  TODAY why: Why? Point to the step that found the answer.

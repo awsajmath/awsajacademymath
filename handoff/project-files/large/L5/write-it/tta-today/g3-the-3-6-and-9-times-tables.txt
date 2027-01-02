@@ -1,0 +1,229 @@
+## warm-0 | Warm-up 1 | picture today: shift | source: paper
+  CARD: 1Multiply by 107 × 10 = 70
+  GUIDE Introduce: In this box we multiply by 10.
+  GUIDE Teaching point: 7 × 10 is 7 tens: the 7 moves to the tens place.
+  GUIDE How to do it: Read 7 × 10.7 groups of 10: 7 tens.Write 70.
+  GUIDE ELL Students say: Students say: “7 × 10 is *7 tens*. | 7 × 10 = [70].”
+  TODAY goal: We find: 7 × 10 = ?
+  TODAY steps: × 10: each digit moves 1 place left. | 7 × 10 = 70.
+  TODAY why: Why? Point to the step that found the answer.
+
+## warm-1 | Warm-up 2 | picture today: column | source: guide
+  CARD: 2Subtract62 − 28 = 34
+  GUIDE Introduce: In this box we subtract.
+  GUIDE Teaching point: We exchange 1 ten for 10 ones when there are not enough ones.
+  GUIDE How to do it: Write 62 − 28 in columns.Ones: 2 − 8? Exchange 1 ten for 10 ones.12 − 8 = 4.5 tens − 2 tens = 3 tens: 34.
+  GUIDE ELL Students say: Students say: “Not enough ones. / I *exchange* 1 ten / for 10 ones. | 12 − 8 = [4]. / 50 − 20 = [30]. / 62 − 28 = [34].”
+  TODAY goal: We find: 62 − 28 = ?
+  TODAY steps: Line up the digits. Ones under ones. | Ones: 2 − 8. Not enough ones. | Exchange 1 ten for 10 ones. Now 12 ones. | Ones: 12 − 8 = 4. Write 4. | Tens: 5 − 2 = 3. Write 3. So 62 − 28 = 34.
+  TODAY why: Why? Point to the ten we exchanged.
+
+## warm-2 | Warm-up 3 | picture today: pic | source: guide
+  CARD: 3MoneyFind the total: QR 1, 25 dh and 10 dh.QR 11 riyal1125dh10dhQR 1 and 35 dh
+  GUIDE Introduce: In this box we count money.
+  GUIDE Teaching point: Count the riyals first, then the dirhams.
+  GUIDE How to do it: Count the note: QR 1.Count the coins: 25 dh and 10 dh = 35 dh.Write QR 1 and 35 dh.
+  GUIDE ELL Students say: Students say: “I count the *riyals* first, / then the dirhams. | 25 + 10 = [35] dh. / It is [QR 1 and 35 dh].”
+  TODAY goal: We find the total: QR 1, 25 dh and 10 dh.
+  TODAY steps: Count the note: QR 1. | Count the coins: 25 dh and 10 dh = 35 dh. | Write QR 1 and 35 dh.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-3 | Warm-up 4 | picture today: words | source: guide
+  CARD: 4Add45 + 30 = 75
+  GUIDE Introduce: In this box we add.
+  GUIDE Teaching point: Adding tens changes only the tens digit.
+  GUIDE How to do it: Read 45 + 30.Add the tens: 4 tens + 3 tens = 7 tens.Keep the 5 ones: 75.
+  GUIDE ELL Students say: Students say: “I add the *tens*. / The ones stay. | 4 tens + 3 tens / = [7] tens. / 45 + 30 = [75].”
+  TODAY goal: We find: 45 + 30 = ?
+  TODAY steps: Read 45 + 30. | Add the tens: 4 tens + 3 tens = 7 tens. | Keep the 5 ones. So 45 + 30 = 75.
+  TODAY why: 
+
+## pre-0 | Check 5 | picture today: groups | source: guide
+  CARD: 55 × 3 = 15
+  GUIDE Introduce: In this problem we recall a 3s fact.
+  GUIDE Teaching point: 5 × 3 = 15.
+  GUIDE How to do it: Count in 3s.
+  GUIDE ELL Students say: Students say: “I *count in 3s*. | 3, 6, 9, 12, 15. / 5 × 3 = [15].”
+  TODAY goal: We find: 5 × 3 = ?
+  TODAY steps: Count in 3s. So 5 × 3 = 15.
+  TODAY why: Why? Point to one group.
+
+## pre-1 | Check 6 | picture today: groups | source: guide
+  CARD: 612 × 2 = 24
+  GUIDE Introduce: In this problem we double.
+  GUIDE Teaching point: 12 + 12 = 24.
+  GUIDE How to do it: Add 12 to itself.
+  GUIDE ELL Students say: Students say: “*Double* means / 2 times as many. | 12 + 12 = [24]. / Double 12 is [24].”
+  TODAY goal: We find: 12 × 2 = ?
+  TODAY steps: Add 12 to itself. So 12 × 2 = 24.
+  TODAY why: Why? Point to one group.
+
+## pre-2 | Check 7 | picture today: chips | source: guide
+  CARD: 7Is 18 a multiple of 3?
+  GUIDE Introduce: In this problem we spot a multiple.
+  GUIDE Teaching point: 3, 6, 9, 12, 15, 18: yes.
+  GUIDE How to do it: Count in 3s to 18.
+  GUIDE ELL Students say: Students say: “A *multiple* of 3 / is in the 3s. | 3, 6, 9, 12, 15, 18. / 18 is a multiple of 3: [yes].”
+  TODAY goal: We decide: is 18 a multiple of 3?
+  TODAY steps: Count in 3s to 18. So: is 18 a multiple of 3? Yes.
+  TODAY why: Why? How do we know? A multiple of 3 is in the 3s.
+
+## ido-0 | I Do 1 | picture today: pic | source: guide
+  CARD: I Do››The 3, 6 and 9 times-tables1Use the tracks. Find the facts for 4.3s369126s61218249s91827364 × 3 = 12 4 × 6 = 24 4 × 9 = 36Answer: 12; 24; 36
+  GUIDE Introduce: In this problem we read stacked tracks.
+  GUIDE Teaching point: Each 6s box is double the 3s box above; each 9s box is treble.
+  GUIDE How to do it: 4 × 3 = 12.Double: 24.Treble: 36.
+  GUIDE ELL Students say: Students say: “6s are *double* the 3s. / 9s are *treble* the 3s. | 4 × 3 = [12]. / 4 × 6 = [24]. / 4 × 9 = [36].”
+  TODAY goal: We find: 4 × 3 = ? 4 × 6 = ? 4 × 9 = ?
+  TODAY steps: 4 × 3 = 12. | Double: 24. | Treble. So 4 × 3 = 12, 4 × 6 = 24, 4 × 9 = 36.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: groups | source: guide
+  CARD: I Do››The 3, 6 and 9 times-tables2Split the array. 9 = 6 + 3.636 × 4 = 243 × 4 = 129 × 4 = 36Answer: 24; 12; 36
+  GUIDE Introduce: In this problem we split an array.
+  GUIDE Teaching point: 9 columns = 6 + 3, so 9 × 4 = 6 × 4 + 3 × 4 = 24 + 12 = 36.
+  GUIDE How to do it: Red: 24.Blue: 12.Add: 36.
+  GUIDE ELL Students say: Students say: “I *split* 9 / into 6 and 3. | 6 × 4 = [24]. / 3 × 4 = [12]. / So 9 × 4 = [36].”
+  TODAY goal: We find: 6 × 4 = ? 3 × 4 = ? 9 × 4 = ?
+  TODAY steps: Red: 24. | Blue: 12. | Add: 36. | Back to the whole: 9 × 4 = 36. | Check: count up in 9s to 36. So 6 × 4 = 24, 3 × 4 = 12, 9 × 4 = 36.
+  TODAY why: Why? Point to the step that found the answer.
+
+## wedo-0 | We Do 1 | picture today: pic | source: guide
+  CARD: We Do››The 3, 6 and 9 times-tables1Complete the table.5 × 35 × 65 × 915??5 × 6 = 30 5 × 9 = 45Answer: 30; 45
+  GUIDE Introduce: In this problem we complete a table.
+  GUIDE Teaching point: 15, double 30, treble 45.
+  GUIDE How to do it: Double 15.Treble 15.
+  GUIDE ELL Students say: Students say: “6s are *double* the 3s. / 9s are *treble* the 3s. | 5 × 3 = 15. / 5 × 6 = [30]. / 5 × 9 = [45].” Partners: double, treble.
+  TODAY goal: We find: 5 × 6 = ? 5 × 9 = ?
+  TODAY steps: Double 15. | Treble 15. So 5 × 6 = 30, 5 × 9 = 45.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-1 | We Do 2 | picture today: groups | source: guide
+  CARD: We DoThe 3, 6 and 9 times-tables2Divide. Use the 6s.8 × 6 = 4848 ÷ 6 = 8Answer: 48; 8
+  GUIDE Introduce: In this problem we divide.
+  GUIDE Teaching point: 8 × 6 = 48, so 48 ÷ 6 = 8.
+  GUIDE How to do it: 8 × 3 = 24, double 48.48 ÷ 6 = 8.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. | 8 × 6 = [48]. / So 48 ÷ 6 = [8].”
+  TODAY goal: We find: 8 × 6 = ? 48 ÷ 6 = ?
+  TODAY steps: 8 × 3 = 24, double 48. | 48 ÷ 6 = 8. So 8 × 6 = 48, 48 ÷ 6 = 8.
+  TODAY why: Why? Point to one group.
+
+## wedo-2 | We Do 3 | picture today: choice | source: guide
+  CARD: We DoThe 3, 6 and 9 times-tables3Circle all the multiples of 6.a) 12b) 15c) 24d) 27Answer: a) 12 and c) 24
+  GUIDE Introduce: In this problem we find multiples of 6.
+  GUIDE Teaching point: 12 and 24 are in the 6s. 15 and 27 are only in the 3s.
+  GUIDE How to do it: Count in 6s.Circle.
+  GUIDE ELL Students say: Students say: “I *count in 6s*. / 6, 12, 18, 24, 30. | The multiples of 6 / are [12] and [24].”
+  TODAY goal: We circle all the multiples of 6.
+  TODAY steps: Read the choices: a) 12, b) 15, c) 24, d) 27. | Count in 6s. | Circle a) 12.
+  TODAY why: Why? Point to the right answer.
+
+## wedo-3 | We Do 4 | picture today: choice | source: guide
+  CARD: We DoThe 3, 6 and 9 times-tables4Tiny says: “All multiples of 3 are multiples of 6.” Circle True or False.True FalseAnswer: False. 9 is a multiple of 3 but not of 6.
+  GUIDE Introduce: In this problem we check a claim.
+  GUIDE Teaching point: 9 is in the 3s but not the 6s. False.
+  GUIDE How to do it: Find a 3s number not in the 6s.
+  GUIDE ELL Students say: Students say: “9 is in the 3s, / but *not* in the 6s. | It is [false].”
+  TODAY goal: We decide: is it true? All multiples of 3 are multiples of 6. Then we circle it.
+  TODAY steps: Read the choices: True, False. | Circle False. So it is false: all multiples of 3 are multiples of 6.
+  TODAY why: Why? Point to the right answer.
+
+## youdo-0 | You Do 1 ★ | picture today: groups | source: guide
+  CARD: You DoThe 3, 6 and 9 times-tables1★ Use 2 × 3 = 6.2 × 6 = 12 2 × 9 = 18Answer: 12; 18
+  GUIDE Introduce: In this problem we double and treble.
+  GUIDE Teaching point: 12; 18.
+  GUIDE How to do it: Double 6.Treble 6.
+  GUIDE ELL Students say: Students say: “2 × 3 = 6. / I *double*, then *treble*. | 2 × 6 = [12]. / 2 × 9 = [18].”
+  TODAY goal: We find: 2 × 6 = ? 2 × 9 = ?
+  TODAY steps: Double 6. | Treble 6. So 2 × 6 = 12, 2 × 9 = 18.
+  TODAY why: Why? Point to one group.
+
+## youdo-1 | You Do 2 ★ | picture today: groups | source: guide
+  CARD: You DoThe 3, 6 and 9 times-tables2★ Find the answers.7 × 6 = 423 × 9 = 27Answer: 42; 27
+  GUIDE Introduce: In this problem we multiply.
+  GUIDE Teaching point: 7 × 3 = 21, double 42. 3 × 3 = 9, treble 27.
+  GUIDE How to do it: 3s fact.Double or treble.
+  GUIDE ELL Students say: Students say: “*Double* 7 × 3 = 21. / *Treble* 3 × 3 = 9. | 7 × 6 = [42]. / 3 × 9 = [27].”
+  TODAY goal: We find: 7 × 6 = ? 3 × 9 = ?
+  TODAY steps: 3s fact. | Double or treble. So 7 × 6 = 42, 3 × 9 = 27.
+  TODAY why: Why? Point to one group.
+
+## youdo-2 | You Do 3 ★ | picture today: words | source: guide
+  CARD: You DoThe 3, 6 and 9 times-tables3★ Complete the table.10 × 310 × 610 × 930??10 × 6 = 60 10 × 9 = 90Answer: 60; 90
+  GUIDE Introduce: In this problem we complete a table.
+  GUIDE Teaching point: 30, 60, 90.
+  GUIDE How to do it: Double 30.Treble 30.
+  GUIDE ELL Students say: Students say: “6s are *double* the 3s. / 9s are *treble* the 3s. | 10 × 3 = 30. / 10 × 6 = [60]. / 10 × 9 = [90].”
+  TODAY goal: We find: 10 × 6 = ? 10 × 9 = ?
+  TODAY steps: Double 30. | Treble 30. So 10 × 6 = 60, 10 × 9 = 90.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-3 | You Do 4 ★★ | picture today: groups | source: guide
+  CARD: You DoThe 3, 6 and 9 times-tables4★★ Divide.36 ÷ 6 = 663 ÷ 9 = 7Answer: 6; 7
+  GUIDE Introduce: In this problem we divide.
+  GUIDE Teaching point: 6 × 6 = 36, so 36 ÷ 6 = 6. 7 × 9 = 63, so 63 ÷ 9 = 7.
+  GUIDE How to do it: Think the × fact.How many 6s make 36? How many 9s make 63?
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. / 6 × 6 = 36. / 7 × 9 = 63. | 36 ÷ 6 = [6]. / 63 ÷ 9 = [7].”
+  TODAY goal: We find: 36 ÷ 6 = ? 63 ÷ 9 = ?
+  TODAY steps: Think the × fact. | How many 6s make 36? How many 9s make 63? So 36 ÷ 6 = 6, 63 ÷ 9 = 7.
+  TODAY why: Why? Point to one group.
+
+## youdo-4 | You Do 5 ★★ | picture today: groups | source: guide
+  CARD: You DoThe 3, 6 and 9 times-tables5★★ Which fact is double 6 × 3? Circle.a) 6 × 9b) 6 × 6c) 12 × 6d) 3 × 3Answer: b) 6 × 6
+  GUIDE Introduce: In this problem we choose a double.
+  GUIDE Teaching point: 6 × 6 is double 6 × 3.
+  GUIDE How to do it: Keep 6.Double 3: 6.
+  GUIDE ELL Students say: Students say: “6 is 2 threes, / so 6 × 6 is / *double* 6 × 3. | I circle [b], / [6 × 6].”
+  TODAY goal: We find: which fact is double 6 × 3? Then we circle it.
+  TODAY steps: Keep 6. | Double 3. Circle b) 6 × 6.
+  TODAY why: Why? Point to one group.
+
+## youdo-5 | You Do 6 ★★ | picture today: groups | source: guide
+  CARD: You DoThe 3, 6 and 9 times-tables6★★ Circle True or False.6 × 6 = 36 True False4 × 9 = 32 True False27 is a multiple of 3 and 9 True FalseAnswer: True; False (36); True
+  GUIDE Introduce: In this problem we check facts.
+  GUIDE Teaching point: 36 True; 4 × 9 = 36 False; 27 True.
+  GUIDE How to do it: Check each.
+  GUIDE ELL Students say: Students say: “I *check* each fact. | 6 × 6 = 36 is [true]. / 4 × 9 = [36], so [false]. / 27 is in both: [true].”
+  TODAY goal: We decide: is it true? 6 × 6 = 36 4 × 9 = 32 27 is a multiple of 3 and 9.
+  TODAY steps: Check each.
+  TODAY why: Why? Point to one group.
+
+## youdo-6 | You Do 7 ★★★ | picture today: groups | source: guide
+  CARD: You DoThe 3, 6 and 9 times-tables7★★★ Muffins come in boxes of 6. Mona buys 7 boxes. She gives away 12 muffins. How many are left?7 × 6 = 4242 − 12 = 30 muffinsAnswer: 42; 42 − 12 = 30 muffins
+  GUIDE Introduce: In this problem we solve a 2-step problem.
+  GUIDE Teaching point: 7 × 6 = 42; 42 − 12 = 30 left.
+  GUIDE How to do it: Multiply.Subtract.
+  GUIDE ELL Students say: Students say: “*Multiply*, / then *subtract*. | 7 × 6 = [42]. / 42 − 12 = [30] muffins.”
+  TODAY goal: We find: how many are left?
+  TODAY steps: Multiply. | Subtract.
+  TODAY why: Why? Point to one group.
+
+## youdo-7 | Extra Practice 1 ★★★ | picture today: groups | source: guide
+  CARD: Extra PracticeThe 3, 6 and 9 times-tables1★★★ Tiny says: “3 × 8 = 24, so 6 × 8 = 12.” Explain why Tiny is wrong.6 × 8 = double 24 = 48Answer: 48. The 6s are double the 3s, so double 24, not half.
+  GUIDE Introduce: In this problem we explain Tiny's mistake.
+  GUIDE Teaching point: The 6s are double the 3s: double 24 is 48. Tiny halved.
+  GUIDE How to do it: 3 × 8 = 24.Double: 48.
+  GUIDE ELL Students say: Students say: “6s are *double* the 3s, / not half. | Double 24 is [48]. / So 6 × 8 = [48].”
+  TODAY goal: We find the missing number.
+  TODAY steps: 3 × 8 = 24. | Double. So 6 × 8 = double 24 = 48.
+  TODAY why: Why? Point to one group.
+
+## exit-0 | Exit 1 | picture today: groups | source: guide
+  CARD: 1Use 9 × 3 = 27.9 × 6 = 549 × 9 = 81
+  GUIDE Introduce: In this problem we double and treble 27.
+  GUIDE Teaching point: 6 is 2 threes, so 9 × 6 is double 27 = 54. 9 is 3 threes, so 9 × 9 is treble 27 = 81.
+  GUIDE How to do it: Start with 9 × 3 = 27.Double 27: 54.Treble 27: 81.
+  GUIDE ELL Students say: Students say: “9 × 3 = 27. / I *double*, then *treble*. | 9 × 6 = [54]. / 9 × 9 = [81].” Read aloud.
+  TODAY goal: We find: 9 × 6 = ? 9 × 9 = ?
+  TODAY steps: Start with 9 × 3 = 27. | Double 27: 54. | Treble 27. So 9 × 6 = 54, 9 × 9 = 81.
+  TODAY why: Why? Point to one group.
+
+## exit-1 | Exit 2 | picture today: groups | source: guide
+  CARD: 2Divide.18 ÷ 6 = 372 ÷ 9 = 8
+  GUIDE Introduce: In this problem we divide.
+  GUIDE Teaching point: ÷ undoes ×: 3 × 6 = 18, so 18 ÷ 6 = 3. 8 × 9 = 72, so 72 ÷ 9 = 8.
+  GUIDE How to do it: Think the × fact.How many 6s make 18? How many 9s make 72?Write 3 and 8.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. / 3 × 6 = 18. / 8 × 9 = 72. | 18 ÷ 6 = [3]. / 72 ÷ 9 = [8].” Read aloud.
+  TODAY goal: We find: 18 ÷ 6 = ? 72 ÷ 9 = ?
+  TODAY steps: Think the × fact. | How many 6s make 18? How many 9s make 72? | Write 3 and 8. So 18 ÷ 6 = 3, 72 ÷ 9 = 8.
+  TODAY why: Why? Point to one group.

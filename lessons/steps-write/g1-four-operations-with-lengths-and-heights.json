@@ -63,20 +63,20 @@
   "answer": "B is the shortest."
  },
  "pre-2": {
-  "goal": "We find: 3 × 5 = ?",
+  "goal": "We find: 5, 10, ?",
   "steps": [
-   "Count in 5s, 3 times: 5, 10, 15.",
-   "That is 3 jumps.",
-   "So 3 × 5 = 15."
+    "We count in 5s. Start at 5.",
+    "5 more is 10.",
+    "5 more than 10 is 15.",
+    "So the next number is 15."
   ],
-  "why": "3 jumps of 5 land on 15.",
+  "why": "Each number is 5 more.",
   "say": [
-   "Count in 5s, 3 times.",
-   "5, 10, 15.",
-   "3 × 5 = 15."
+    "Count in 5s.",
+    "5, 10, 15."
   ],
-  "answer": "3 × 5 = 15."
- },
+  "answer": "5, 10, 15."
+},
  "ido-2": {
   "goal": "We find: double 6 cm, and half of 6 cm.",
   "steps": [
@@ -96,20 +96,20 @@
   "pic": {"first": true, "see": []}
  },
  "pre-1": {
-  "goal": "We find: half of 6. 6 ÷ 2 = ?",
+  "goal": "We find: half of 6.",
   "steps": [
-   "Half means 2 equal parts.",
-   "Deal 6 cubes into 2 groups, 1 at a time.",
-   "Count 1 group: 3.",
-   "So half of 6 is 3. 6 ÷ 2 = 3."
+    "Half means 2 equal parts.",
+    "Deal 6 cubes into 2 groups, 1 at a time.",
+    "Count 1 group: 3.",
+    "So half of 6 is 3."
   ],
   "why": "3 and 3 make 6.",
   "say": [
-   "3 and 3 make 6.",
-   "Half of 6 is 3."
+    "3 and 3 make 6.",
+    "Half of 6 is 3."
   ],
-  "answer": "6 ÷ 2 = 3."
- },
+  "answer": "Half of 6 = 3."
+},
  "wedo-3": {
   "goal": "We find: how long the 2 ribbons are altogether.",
   "steps": [

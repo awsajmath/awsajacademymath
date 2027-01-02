@@ -1,7 +1,7 @@
 {"slug": "pk-subitise-1-2-and-3",
  "slides": [
   {"n": 1, "say": "Today we see 1, 2 and 3 without counting.", "ask": "Do we need to count 2 dots?", "look_for": {"right": "No, we just see 2.", "mistake": "Touches and counts each dot, even for 1 or 2."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which hat is red?", "look_for": {"right": "1: the red hat · 2: the middle cup · 3: the big dog · 4: the 2 fish", "mistake": "Circles a full cup for empty."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "Which hat is red?", "look_for": {"right": "1: the red hat · 2: the middle cup · 3: the big dog · 4: the 2 fish", "mistake": "Circles a full cup for empty."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which 2 match?", "look_for": {"right": "1: the red hat · 2: the middle cup · 3: the big dog · 4: the 2 fish", "mistake": "Circles 2 that are next to each other, not 2 that match."}},
   {"n": 4, "say": "Today we see 1, 2 and 3 without counting.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find 1, 2 and 3.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "How many stars are there?", "look_for": {"right": "5: 3 · 6: the 2", "mistake": "Shows 4 fingers: counts a star twice."}},

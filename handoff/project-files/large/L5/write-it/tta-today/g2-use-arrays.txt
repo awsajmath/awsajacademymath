@@ -1,0 +1,179 @@
+## warm-0 | Warm-up 1 | picture today: words | source: guide
+  CARD: 1Subtract14 − 6 = 8
+  GUIDE Introduce: In this box we take 6 from 14.
+  GUIDE Teaching point: 6 is 4 and 2: taking 4 first stops at 10.
+  GUIDE How to do it: Take 4 to get to 10.Take 2 more: 8.Write 8.
+  GUIDE ELL Students say: Students say: “6 is 4 and 2. / I *stop at 10*. | 14 − 4 = 10. / 10 − 2 = [8]. / 14 − 6 = [8].”
+  TODAY goal: We find: 14 − 6 = ?
+  TODAY steps: Take 4 to get to 10. | Take 2 more: 8. | So 14 − 6 = 8.
+  TODAY why: 
+
+## warm-1 | Warm-up 2 | picture today: b10pic | source: guide
+  CARD: 2Place valueWrite the number: 2 hundreds, 5 tens, 3 ones. 253Hundreds100100Tens1010101010Ones111
+  GUIDE Introduce: In this box we read a place value chart.
+  GUIDE Teaching point: Each column tells how many of that place: 2 hundreds, 5 tens, 3 ones is 253.
+  GUIDE How to do it: Hundreds: 2.Tens: 5.Ones: 3. Write 253.
+  GUIDE ELL Students say: Students say: “The digit's *place* / gives its value. | 2 hundreds, 5 tens, 3 ones / is [253].”
+  TODAY goal: We find the missing number.
+  TODAY steps: Count the hundreds. 100. | 200. 2 hundreds. | Count on the tens. 210. | 220. | 230. | 240. | 250. 5 tens. | Count on the ones. 251. | 252. | 253. 3 ones. | The number is 253. Write 253.
+  TODAY why: Why? Point to the tens.
+
+## warm-2 | Warm-up 3 | picture today: coins | source: guide
+  CARD: 3MoneyCount the money: 10 dh, 10 dh, 5 dh, 1 dh, 1 dh, 1 dh. 28 dirhams10dh10dh5dh1dh1dh1dh
+  GUIDE Introduce: In this box we count the money.
+  GUIDE Teaching point: Start with the biggest coins and count on.
+  GUIDE How to do it: 10 and 10 is 20.20 and 5 is 25.Count on 1, 1, 1: 28.
+  GUIDE ELL Students say: Students say: “I start with the *greatest* coin. / Then I count on. | 10, 20, 25, / 26, 27, [28]. / There are [28] dirhams.”
+  TODAY goal: We count the money: 10 dh, 10 dh, 5 dh, 1 dh, 1 dh, 1 dh.
+  TODAY steps: 10 and 10 is 20. | 20 and 5 is 25. | Count on 1, 1, 1. So the money is 28 dirhams.
+  TODAY why: Why? Point to the coin worth the most.
+
+## warm-3 | Warm-up 4 | picture today: pic | source: guide
+  CARD: 4TimeWrite the time. o’clock12345678910111211 o’clock
+  GUIDE Introduce: In this box we read the clock.
+  GUIDE Teaching point: Long hand on 12 means o’clock; the short hand shows the hour.
+  GUIDE How to do it: The long hand points to 12.The short hand points to 11.Write 11 o’clock.
+  GUIDE ELL Students say: Students say: “The long hand on 12 / means *o'clock*. | The short hand is on 11. / It is [11] o'clock.”
+  TODAY goal: We find the missing number.
+  TODAY steps: The long hand points to 12. | The short hand points to 11. | Write 11 o’clock.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-0 | Check 5 | picture today: pic | source: engine
+  CARD: 54 groups of 2 = 8
+  GUIDE Introduce: In this problem we count 4 groups of 2.
+  GUIDE Teaching point: “Groups of” means equal groups. Equal groups are the start of an array: each row is one group.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “*Groups of* / means equal groups. | 2, 4, 6, [8]. / 4 groups of 2 = [8].”
+  TODAY goal: We find the missing number.
+  TODAY steps: Count the groups. | Count in one group. | Count in 2s. | Write the multiplication. So 4 groups of 2 = 8.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-0 | I Do 1 | picture today: words | source: guide
+  CARD: I Do››Use arrays1Tiny makes an array with 15 counters. Read the rows.5 + 5 + 5 = 153 × 5 = 15Answer: 3 rows of 5. 5 + 5 + 5 = 15. 3 × 5 = 15
+  GUIDE Introduce: In this problem we read the rows of an array.
+  GUIDE Teaching point: Read the rows: repeated addition, then × fact. Each row is an equal group, so 3 rows of 5 is 5 + 5 + 5 and 3 × 5.
+  GUIDE How to do it: 1. Count the rows. 2. Count one row. 3. Write the addition. 4. Write rows × in each.
+  GUIDE ELL Students say: Students say: “Each *row* / is an equal group. | 3 rows of 5. / 5 + 5 + 5 = [15]. / 3 × 5 = [15].”
+  TODAY goal: We find: 5 + 5 + 5 = ? 3 × 5 = ?
+  TODAY steps: Count the rows. | Count one row. | Write the addition. | Write rows × in each. So 5 + 5 + 5 = 15, 3 × 5 = 15.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: groups | source: example
+  CARD: I Do››Use arrays2Now read the columns.3 + 3 + 3 + 3 + 3 = 155 × 3 = 15Answer: 5 columns of 3. 3 + 3 + 3 + 3 + 3 = 15. 5 × 3 = 15
+  GUIDE Introduce: In this problem we read the columns of the same array.
+  GUIDE Teaching point: Read the columns: the other fact, same total. The same counters read down give 5 groups of 3, so the total stays 15.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “Each *column* / is an equal group. | 5 columns of 3. / 5 threes = [15]. / 5 × 3 = [15].”
+  TODAY goal: We look at a worked example.
+  TODAY steps: Count the rows. | Count in one row. | Count in 3s, one row at a time. | Write the multiplication.
+  TODAY why: Why? Point to one group.
+
+## wedo-0 | We Do 1 | picture today: groups | source: example
+  CARD: We Do››Use arrays1Write two multiplications for the array.3 × 4 = 123 × 4 = 12Answer: 3 rows of 4: 3 × 4 = 12. 4 columns of 3: 4 × 3 = 12
+  GUIDE Introduce: In this problem we write two multiplications for one array.
+  GUIDE Teaching point: One array, two facts. Reading across and down uses the same counters, so 3 × 4 = 4 × 3.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “*One array*, / two multiplications. | Rows: 3 × 4 = [12]. / Columns: 4 × 3 = [12].”
+  TODAY goal: We look at a worked example.
+  TODAY steps: Count the rows. Count one row. | Write rows times one row. | Swap the factors. The total stays the same.
+  TODAY why: Why? Point to one group.
+
+## wedo-2 | We Do 3 | picture today: groups | source: guide
+  CARD: We DoUse arrays3Draw an array for 2 × 6.2 × 6 = 12Answer: 2 rows of 6. 2 × 6 = 12
+  GUIDE Introduce: In this problem we draw an array for 2 × 6.
+  GUIDE Teaching point: Draw an array: rows first, lined up. The first number is the rows; lining up the dots makes the columns.
+  GUIDE How to do it: 1. Draw a row of 6 dots. 2. Draw the next row under it. 3. Check the columns line up.
+  GUIDE ELL Students say: Students say: “The first number / is the *rows*. | [2] rows of [6]. / 2 × 6 = [12].”
+  TODAY goal: We find: 2 × 6 = ?
+  TODAY steps: Draw a row of 6 dots. | Draw the next row under it. | Check the columns line up. So 2 × 6 = 12.
+  TODAY why: Why? Point to one group.
+
+## youdo-0 | You Do 1 ★ | picture today: pic | source: guide
+  CARD: You DoUse arrays1★ Write the multiplication for the rows.4 × 6 = 24Answer: 4 rows of 6. 4 × 6 = 24
+  GUIDE Introduce: In this problem we read the rows of an array.
+  GUIDE Teaching point: Read an array by rows.
+  GUIDE How to do it: 1. Count the rows. 2. Count one row. 3. Write rows × in each. 4. Count all to check.
+  GUIDE ELL Students say: Students say: “Each *row* / is an equal group. | [4] rows of [6]. / 4 × 6 = [24].”
+  TODAY goal: We find the missing numbers.
+  TODAY steps: Count the rows. | Count one row. | Write rows × in each. | Count all to check.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-1 | You Do 2 ★ | picture today: pic | source: guide
+  CARD: You DoUse arrays2★ Write the multiplication for the columns.4 × 3 = 12Answer: 4 columns of 3. 4 × 3 = 12
+  GUIDE Introduce: In this problem we read the columns of an array.
+  GUIDE Teaching point: Read an array by columns.
+  GUIDE How to do it: 1. Count the columns. 2. Count one column. 3. Write columns × in each. 4. Count all to check.
+  GUIDE ELL Students say: Students say: “Each *column* / is an equal group. | [4] columns of [3]. / 4 × 3 = [12].”
+  TODAY goal: We find the missing numbers.
+  TODAY steps: Count the columns. | Count one column. | Write columns × in each. | Count all to check.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-2 | Extra Practice 2 ★ | picture today: pic | source: guide
+  CARD: Extra PracticeUse arrays2★ Write two multiplications for the array.2 × 4 = 84 × 2 = 8Answer: 2 × 4 = 8 and 4 × 2 = 8
+  GUIDE Introduce: In this problem we write both additions and both multiplications.
+  GUIDE Teaching point: Both repeated additions and both facts.
+  GUIDE How to do it: 1. Count the rows: 2 rows of 4. 2. Write 2 × 4. 3. Count the columns: 4 columns of 2. 4. Write 4 × 2.
+  GUIDE ELL Students say: Students say: “2 rows of 4. / 4 columns of 2. / *One array*, two facts. | 2 × 4 = [8]. / 4 × 2 = [8].”
+  TODAY goal: We find the missing numbers.
+  TODAY steps: Count the rows: 2 rows of 4. | Write 2 × 4. | Count the columns: 4 columns of 2. | Write 4 × 2.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-3 | You Do 3 ★★ | picture today: words | source: guide
+  CARD: You DoUse arrays3★★ Draw an array for 3 + 3 + 3 + 3 + 3 = 15.5 × 3 = 15Answer: 5 rows of 3. 5 × 3 = 15
+  GUIDE Introduce: In this problem we draw an array for 3 + 3 + 3 + 3 + 3 = 15.
+  GUIDE Teaching point: ★★ Draw an array for a fact. Each 3 in the addition is one row of the array (CCSS assessment format: an array from a repeated addition).
+  GUIDE How to do it: 1. Count the 3s: there are 5. 2. Draw a row of 3 dots. 3. Draw 4 more rows under it. 4. Write 5 × 3 = 15.
+  GUIDE ELL Students say: Students say: “Each 3 is / *1 row*. / There are 5 threes. | [5] rows of 3. / 5 × 3 = [15].”
+  TODAY goal: We find: ? × 3 = 15
+  TODAY steps: Count the 3s: there are 5. | Draw a row of 3 dots. | Draw 4 more rows under it. | Write 5 × 3 = 15.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-4 | Extra Practice 3 ★★ | picture today: words | source: guide
+  CARD: Extra PracticeUse arrays3★★ Draw an array to show 3 × 10. Write both facts.3 × 10 = 3010 × 3 = 30Answer: 3 rows of 10. 3 × 10 = 30 and 10 × 3 = 30
+  GUIDE Introduce: In this problem we draw an array for 3 × 10.
+  GUIDE Teaching point: ★★ Draw an array and write both facts.
+  GUIDE How to do it: 1. Draw 3 rows of 10. 2. Count in 10s. 3. Write 3 × 10. 4. Read the columns: 10 × 3.
+  GUIDE ELL Students say: Students say: “*One array*, / two multiplications. | 3 rows of 10. / 3 × 10 = [30]. / 10 × 3 = [30].”
+  TODAY goal: We draw an array to show 3 × 10.
+  TODAY steps: Draw 3 rows of 10. | Count in 10s. | Write 3 × 10. | Read the columns: 10 × 3.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-5 | Extra Practice 4 ★★ | picture today: pic | source: guide
+  CARD: Extra PracticeUse arrays4★★ Circle the cards that match the array.5 + 5 + 5 + 54 × 54 × 45 × 44 + 4 + 4 + 4 + 425Total = 20Answer: 5 + 5 + 5 + 5, 4 × 5, 5 × 4, 4 + 4 + 4 + 4 + 4. The total is 20
+  GUIDE Introduce: In this problem we circle every card that matches the array.
+  GUIDE Teaching point: ★★ Find every way to write the array.
+  GUIDE How to do it: 1. Count rows and in each: 4 rows of 5. 2. Find the total. 3. Circle each card that gives the same.
+  GUIDE ELL Students say: Students say: “4 rows of 5. / *Every way* / gives the same total. | I circle [4 × 5], / [5 × 4] and both [additions]. / The total is [20].”
+  TODAY goal: We circle the cards that match the array.
+  TODAY steps: Count rows and in each: 4 rows of 5. | Find the total. | Circle each card that gives the same.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-6 | You Do 4 ★★★ | picture today: pic | source: guide
+  CARD: You DoUse arrays4★★★ Tiny says 4 × 5 = 14. Circle Tiny's mistake.The middle is empty.The rows are equal.4 × 5 = 20Answer: The middle is empty, so it is not an array. 4 × 5 = 20
+  GUIDE Introduce: In this problem we find Tiny's mistake.
+  GUIDE Teaching point: ★★★ An array is filled in, not just the outside.
+  GUIDE How to do it: 1. Count each row. 2. Is every row full? 3. Say Tiny's mistake. 4. Work out 4 × 5.Students say“An array is filled in. The middle is empty. 4 × 5 = 20.”
+  GUIDE ELL Students say: Students say: “An array is / *filled in*. | The middle is [empty]. / 4 × 5 = [20].”
+  TODAY goal: We find: 4 × 5 = ?
+  TODAY steps: Count each row. | Is every row full? | Say Tiny's mistake. | Work out 4 × 5. So 4 × 5 = 20.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-7 | Extra Practice 5 ★★★ | picture today: words | source: guide
+  CARD: Extra PracticeUse arrays5★★★ Mo has 8 counters. Mo gets 10 more. Find 2 arrays Mo can make with all of them.Answer: 18 counters. 2 × 9, 9 × 2, 3 × 6, 6 × 3 (also 1 × 18, 18 × 1)
+  GUIDE Introduce: In this problem we find arrays for 18 counters.
+  GUIDE Teaching point: ★★★ Find all the arrays for 18.
+  GUIDE How to do it: 1. Add: 8 + 10 = 18. 2. Try 2 rows. 3. Try 3 rows. 4. Write each fact.
+  GUIDE ELL Students say: Students say: “An array needs / *equal rows*. / 8 + 10 = 18. | 2 rows of 9: / 2 × 9 = [18]. / 3 × 6 = [18].”
+  TODAY goal: We find 2 arrays Mo can make with all of them.
+  TODAY steps: Add: 8 + 10 = 18. | Try 2 rows. | Try 3 rows. | Write each fact.
+  TODAY why: 
+
+## exit-0 | Exit 1 | picture today: groups | source: example
+  CARD: 1Write two multiplications for the array: 4 rows of 10.4 × 10 = 4010 × 4 = 40
+  GUIDE Introduce: In this problem we write two multiplications for 4 rows of 10.
+  GUIDE Teaching point: Read one array as two facts.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “*One array*, / two multiplications. | 4 × 10 = [40]. / 10 × 4 = [40].”
+  TODAY goal: We look at a worked example.
+  TODAY steps: Count the rows. Count one row. | Write rows times one row. | Swap the factors. The total stays the same.
+  TODAY why: Why? Point to one group.

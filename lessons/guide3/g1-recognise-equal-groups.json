@@ -130,28 +130,28 @@
   {
    "n": 15,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 2?",
+   "ask": "How many counters are in each group?",
    "look_for": {
     "right": "3 · 5 · 15 altogether",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Writes 5 altogether: counts only 1 group."
    }
   },
   {
    "n": 16,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 3?",
+   "ask": "Does every group in the set have the same number?",
    "look_for": {
     "right": "A and C",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Circles only A: stops before set C."
    }
   },
   {
    "n": 17,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 4?",
+   "ask": "How many are in 4 groups of 2?",
    "look_for": {
     "right": "True. Both have 8 altogether.",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Circles False: sees that the groups are different, but does not count the totals."
    }
   },
   {

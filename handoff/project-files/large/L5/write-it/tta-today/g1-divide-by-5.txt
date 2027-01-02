@@ -1,0 +1,229 @@
+## warm-0 | Warm-up 1 | picture today: hops | source: guide
+  CARD: 1Subtraction facts10 − 3 = 7
+  GUIDE Introduce: In this box we take 3 from 10.
+  GUIDE Teaching point: Taking away 3 from 10 leaves 7, because 7 and 3 make 10.
+  GUIDE How to do it: Start at 10.Count back 3: 9, 8, 7.Write 7.
+  GUIDE ELL Students say: Frame: “10 − 3 = 7.”
+  TODAY goal: We find: 10 − 3 = ?
+  TODAY steps: Start at 10. | Count back 3: 9, 8, 7. | So 10 − 3 = 7.
+  TODAY why: Why? Point to where we landed.
+
+## warm-1 | Warm-up 2 | picture today: groups | source: guide
+  CARD: 2Divide by 212 ÷ 2 = 6
+  GUIDE Introduce: In this box we halve 12.
+  GUIDE Teaching point: 12 shared into 2 equal groups is 6, because 6 + 6 = 12.
+  GUIDE How to do it: Share 12 onto 2 plates.1 each, again and again.6 on each plate.
+  GUIDE ELL Students say: Frame: “12 ÷ 2 = 6.”
+  TODAY goal: We find: 12 ÷ 2 = ?
+  TODAY steps: Share 12 onto 2 plates. | 1 each, again and again. | 6 on each plate. So 12 ÷ 2 = 6.
+  TODAY why: Why? Point to one group.
+
+## warm-2 | Warm-up 3 | picture today: b10pic | source: guide
+  CARD: 3MoneyCount the coins: 10 dh, 10 dh, 10 dh.10dh10dh10dh30
+  GUIDE Introduce: In this box we count 10 dh coins.
+  GUIDE Teaching point: Each coin is worth 10, so we count in 10s, not in 1s.
+  GUIDE How to do it: Touch each coin.Count in 10s: 10, 20, 30.Write 30.
+  GUIDE ELL Students say: Frame: “I have 30 dirhams.”
+  TODAY goal: We count the coins: 10 dh, 10 dh, 10 dh.
+  TODAY steps: Count the tens. 10. | 20. | 30. 3 tens. | The number is 30. Write 30. So there are 30 coins.
+  TODAY why: Why? Point to the tens.
+
+## warm-3 | Warm-up 4 | picture today: seq | source: guide
+  CARD: 4Count in 10s40, 50, 60, 70405060
+  GUIDE Introduce: In this box we count in 10s.
+  GUIDE Teaching point: Counting in 10s adds 1 ten each time: 6 tens, then 7 tens.
+  GUIDE How to do it: Read 40, 50, 60.10 more is 70.
+  GUIDE ELL Students say: Count aloud with a clap on each number.
+  TODAY goal: We find the missing number.
+  TODAY steps: Start at 40. | 40 + 10 = 50. | 50 + 10 = 60. | What comes next? Each number is 10 more. 60 + 10 = ? | 60 + 10 = 70. Write 70. So 40, 50, 60, 70.
+  TODAY why: Why? Point to one jump of the rule.
+
+## pre-0 | Check 5 | picture today: seq | source: guide
+  CARD: 55, 10, 15, 20, 255101525
+  GUIDE Introduce: In this problem we count in 5s.
+  GUIDE Teaching point: 15 and 5 more is 20.
+  GUIDE How to do it: Say 5, 10, 15.Next: 20.
+  GUIDE ELL Students say: Frame: “5, 10, 15, 20, 25.”
+  TODAY goal: We find the missing number.
+  TODAY steps: Find the rule. 5 to 10 is + 5. | Start at 5. | 5 + 5 = 10. | 10 + 5 = 15. | What comes next? Each number is 5 more. 15 + 5 = ? | 15 + 5 = 20. Write 20. | Check: 20 + 5 = 25. It fits. So 5, 10, 15, 20, 25.
+  TODAY why: Why? Point to one jump of the rule.
+
+## pre-1 | Check 6 | picture today: arr | source: guide
+  CARD: 64 × 5 = 20
+  GUIDE Introduce: In this problem we multiply by 5.
+  GUIDE Teaching point: 4 groups of 5: 20.
+  GUIDE How to do it: Count in 5s 4 times.20.
+  GUIDE ELL Students say: Frame: “4 × 5 = 20.”
+  TODAY goal: We find: 4 × 5 = ?
+  TODAY steps: Count in 5s 4 times. | So 4 × 5 = 20.
+  TODAY why: Why? Point to one row of 5.
+
+## pre-2 | Check 7 | picture today: pic | source: guide
+  CARD: 7How many groups of 5?3
+  GUIDE Introduce: In this problem we count groups.
+  GUIDE Teaching point: Each plate has 5. There are 3 plates.
+  GUIDE How to do it: Count the plates.3 groups.
+  GUIDE ELL Students say: Frame: “There are 3 groups of 5.”
+  TODAY goal: We find: how many groups of 5?
+  TODAY steps: Count the plates. | 3 groups. So 3 groups of 5.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-0 | I Do 1 | picture today: pic | source: guide
+  CARD: I Do››Divide by 51Make groups of 5. Find the groups.15 ÷ 5 = 3Answer: 3
+  GUIDE Introduce: In this problem we make groups of 5.
+  GUIDE Teaching point: 15 makes 3 groups of 5. 3 × 5 = 15, so 15 ÷ 5 = 3.
+  GUIDE How to do it: Make groups of 5.Count the groups: 3.15 ÷ 5 = 3.
+  GUIDE ELL Students say: Frame: “3 × 5 = 15, so 15 ÷ 5 = 3.”
+  TODAY goal: We find: 15 ÷ 5 = ?
+  TODAY steps: Make groups of 5. | Count the groups: 3. | 15 ÷ 5 = 3.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: pic | source: guide
+  CARD: I Do››Divide by 52Share 10 into 5 equal groups. Find how many in each.10 ÷ 5 = 2Answer: 2
+  GUIDE Introduce: In this problem we share into 5 groups.
+  GUIDE Teaching point: Deal 10 counters onto 5 plates: 2 each. 10 ÷ 5 = 2.
+  GUIDE How to do it: Read it two times. Class echo: teacher reads, class says it back.Circle 10 and 5.Draw an Equal groups bar.Write 10 ÷ 5 = ?Solve: 10 ÷ 5 = 2.Check: 2 × 5 = 10.Why? Point to one group.10?????
+  GUIDE ELL Students say: Frame: “10 shared into 5 groups is 2 each.”
+  TODAY goal: We find: 10 ÷ 5 = ?
+  TODAY steps: Read it two times. Class echo: teacher reads, class says it back. | Circle 10 and 5. | Draw an Equal groups bar. | Write 10 ÷ 5 = ? | Solve: 10 ÷ 5 = 2. | Check: 2 × 5 = 10. | Why? Point to one group. So 10 ÷ 5 = 2.
+  TODAY why: 
+
+## ido-2 | I Do 3 | picture today: pic | source: guide
+  CARD: I Do››Divide by 53Count in 5s from 0 to 30. Count the jumps.0+55+510+515+520+525+53030 ÷ 5 = 6Answer: 6
+  GUIDE Introduce: In this problem we count jumps of 5.
+  GUIDE Teaching point: 0, 5, 10, 15, 20, 25, 30: 6 jumps of 5 make 30, so 30 ÷ 5 = 6.
+  GUIDE How to do it: Start at 0.Jump 5 each time to 30.Count the jumps: 6.
+  GUIDE ELL Students say: Frame: “6 jumps of 5 make 30.”
+  TODAY goal: We find: 30 ÷ 5 = ?
+  TODAY steps: Start at 0. | Jump 5 each time to 30. | Count the jumps. So 30 ÷ 5 = 6.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-0 | We Do 1 | picture today: coins | source: guide
+  CARD: We Do››Divide by 5125 dirhams in 5 dh coins. Find the coins.5dh5dh5dh5dh5dh25 ÷ 5 = 5Answer: 5
+  GUIDE Introduce: In this problem we count 5 dh coins.
+  GUIDE Teaching point: 25 dirhams is 5 coins of 5 dh. 25 ÷ 5 = 5.
+  GUIDE How to do it: Count in 5s: 5, 10, 15, 20, 25.5 coins.
+  GUIDE ELL Students say: Frame: “5 × 5 = 25, so 25 ÷ 5 = 5.”
+  TODAY goal: We find: 25 ÷ 5 = ?
+  TODAY steps: Count in 5s: 5, 10, 15, 20, 25. | 5 coins. So 25 ÷ 5 = 5.
+  TODAY why: Why? Point to the coin worth the most.
+
+## wedo-1 | We Do 2 | picture today: pic | source: guide
+  CARD: We DoDivide by 52Complete the facts.4 × 5 = 2020 ÷ 5 = 4Answer: 20 · 4
+  GUIDE Introduce: In this problem we use an array.
+  GUIDE Teaching point: 4 rows of 5 is 20. So 20 ÷ 5 = 4.
+  GUIDE How to do it: Count the rows: 4.4 × 5 = 20.20 ÷ 5 = 4.
+  GUIDE ELL Students say: Frame: “4 × 5 = 20, so 20 ÷ 5 = 4.”
+  TODAY goal: We find: 4 × 5 = ? 20 ÷ 5 = ?
+  TODAY steps: Count the rows: 4. | 4 × 5 = 20. | 20 ÷ 5 = 4. So 4 × 5 = 20, 20 ÷ 5 = 4.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-2 | We Do 3 | picture today: groups | source: guide
+  CARD: We DoDivide by 53Tiny says: “35 ÷ 5 = 6.” Circle True or False. Explain.True False7 × 5 = 35Answer: False. It is 7.
+  GUIDE Introduce: In this problem we check Tiny.
+  GUIDE Teaching point: Count in 5s to 35: 7 jumps. 35 ÷ 5 = 7, not 6.
+  GUIDE How to do it: Count in 5s to 35.7 jumps.Circle False.
+  GUIDE ELL Students say: Frame: “7 × 5 = 35, so 35 ÷ 5 = 7.”
+  TODAY goal: We decide: is it true? 35 ÷ 5 = 6. Then we circle it.
+  TODAY steps: Count in 5s to 35. | 7 jumps. | Circle False. So it is false: 35 ÷ 5 = 6.
+  TODAY why: Why? Point to one group.
+
+## youdo-0 | You Do 1 ★ | picture today: pic | source: guide
+  CARD: You DoDivide by 51★ Make groups of 5. Find the groups.10 ÷ 5 = 2Answer: 2
+  GUIDE Introduce: In this problem we count groups.
+  GUIDE Teaching point: 10 makes 2 groups of 5.
+  GUIDE How to do it: Count the groups: 2.
+  GUIDE ELL Students say: Frame: “10 ÷ 5 = 2.”
+  TODAY goal: We find: 10 ÷ 5 = ?
+  TODAY steps: Count the groups. So 10 ÷ 5 = 2.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-1 | You Do 2 ★ | picture today: pic | source: guide
+  CARD: You DoDivide by 52★ Each hand has 5 fingers. Count the hands.30 ÷ 5 = 6Answer: 6
+  GUIDE Introduce: In this problem we count hands.
+  GUIDE Teaching point: Each hand is 5 fingers. 6 hands make 30, so 30 ÷ 5 = 6.
+  GUIDE How to do it: Count in 5s: 30.Count the hands: 6.
+  GUIDE ELL Students say: Frame: “6 × 5 = 30, so 30 ÷ 5 = 6.”
+  TODAY goal: We find: 30 ÷ 5 = ?
+  TODAY steps: Count in 5s: 30. | Count the hands. So 30 ÷ 5 = 6.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-2 | You Do 3 ★ | picture today: groups | source: guide
+  CARD: You DoDivide by 53★ Divide.45 ÷ 5 = 9Answer: 9
+  GUIDE Introduce: In this problem we divide.
+  GUIDE Teaching point: 9 × 5 = 45, so 45 ÷ 5 = 9.
+  GUIDE How to do it: Count in 5s to 45.9 jumps.
+  GUIDE ELL Students say: Frame: “9 × 5 = 45.”
+  TODAY goal: We find: 45 ÷ 5 = ?
+  TODAY steps: Count in 5s to 45. | 9 jumps. So 45 ÷ 5 = 9.
+  TODAY why: Why? Point to one group.
+
+## youdo-3 | You Do 4 ★★ | picture today: groups | source: guide
+  CARD: You DoDivide by 54★★ 5 children share 50 riyals equally. Find how much each child gets.Each child gets 10 riyals.Answer: 10 riyals
+  GUIDE Introduce: In this problem we share money.
+  GUIDE Teaching point: 50 shared into 5 equal groups: 10 each.
+  GUIDE How to do it: Read it two times. Class echo: teacher reads, class says it back.Circle 50 and 5.Draw an Equal groups bar.Write 50 ÷ 5 = ?Solve: 50 ÷ 5 = 10.Check: 10 × 5 = 50.Why? Point to one group.50?????
+  GUIDE ELL Students say: Frame: “Each child gets 10 riyals.”
+  TODAY goal: We find how much each child gets.
+  TODAY steps: Read it two times. Class echo: teacher reads, class says it back. | Circle 50 and 5. | Draw an Equal groups bar. | Write 50 ÷ 5 = ? | Solve: 50 ÷ 5 = 10. | Check: 10 × 5 = 50. | Why? Point to one group. So there is 10 each child gets.
+  TODAY why: 
+
+## youdo-4 | Extra Practice 1 ★★ | picture today: groups | source: guide
+  CARD: Extra PracticeDivide by 51★★ Complete.6 × 5 = 3030 ÷ 5 = 6Answer: 30 · 6
+  GUIDE Introduce: In this problem we use a fact family.
+  GUIDE Teaching point: 6 × 5 = 30, so 30 ÷ 5 = 6.
+  GUIDE How to do it: 6 × 5 = 30.30 ÷ 5 = 6.
+  GUIDE ELL Students say: Frame: “6 × 5 = 30, so 30 ÷ 5 = 6.”
+  TODAY goal: We find: 6 × 5 = ? 30 ÷ 5 = ?
+  TODAY steps: 6 × 5 = 30. | 30 ÷ 5 = 6. So 6 × 5 = 30, 30 ÷ 5 = 6.
+  TODAY why: Why? Point to one group.
+
+## youdo-5 | Extra Practice 2 ★★ | picture today: groups | source: guide
+  CARD: Extra PracticeDivide by 52★★ Which fact helps with 35 ÷ 5? Circle it.a) 7 × 5 = 35b) 35 + 5 = 40c) 35 − 5 = 30Answer: a) 7 × 5 = 35
+  GUIDE Introduce: In this problem we choose a helpful fact.
+  GUIDE Teaching point: 7 × 5 = 35 uses the same 3 numbers, so 35 ÷ 5 = 7.
+  GUIDE How to do it: Find the fact with 5 and 35.Circle a).
+  GUIDE ELL Students say: Frame: “7 × 5 = 35 helps.”
+  TODAY goal: We find: which fact helps with 35 ÷ 5?
+  TODAY steps: Find the fact with 5 and 35. | Circle a). So: which fact helps with 35 ÷ 5? 35.
+  TODAY why: Why? Point to one group.
+
+## youdo-6 | You Do 5 ★★★ | picture today: groups | source: guide
+  CARD: You DoDivide by 55★★★ 5 children share 25 stickers equally. Then each child gives 2 stickers away. How many does each child have now?3 stickersAnswer: 3 stickers
+  GUIDE Introduce: In this problem there are 2 steps.
+  GUIDE Teaching point: 25 ÷ 5 = 5 each. Each gives 2 away: 5 − 2 = 3.
+  GUIDE How to do it: Share: 25 ÷ 5 = 5.Take away 2: 3.
+  GUIDE ELL Students say: Frame: “Each has 5. Then 5 − 2 = 3.”
+  TODAY goal: We find: how many does each child have now?
+  TODAY steps: Share: 25 ÷ 5 = 5. | Take away 2. So 3 does each child have now.
+  TODAY why: Why? Point to one group.
+
+## youdo-7 | Extra Practice 3 ★★★ | picture today: groups | source: guide
+  CARD: Extra PracticeDivide by 53★★★ Circle all the true facts.20 ÷ 5 = 415 ÷ 5 = 550 ÷ 5 = 1040 ÷ 5 = 9Answer: 20 ÷ 5 = 4 and 50 ÷ 5 = 10
+  GUIDE Introduce: In this problem we check the facts.
+  GUIDE Teaching point: 4 × 5 = 20 and 10 × 5 = 50 are true. 15 ÷ 5 = 3. 40 ÷ 5 = 8.
+  GUIDE How to do it: Check each with × 5.Circle the true ones.
+  GUIDE ELL Students say: Frame: “4 × 5 = 20, so it is true.”
+  TODAY goal: We circle all the true facts.
+  TODAY steps: Check each with × 5. | Circle the true ones.
+  TODAY why: Why? Point to one group.
+
+## exit-0 | Exit 1 | picture today: groups | source: guide
+  CARD: 120 birds. Put them in groups of 5. Find the groups.20 ÷ 5 = 4
+  GUIDE Introduce: In this problem we make groups of 5.
+  GUIDE Teaching point: 20 in 5s: 4 groups.
+  GUIDE How to do it: Count in 5s to 20.4.
+  GUIDE ELL Students say: Read the question aloud.
+  TODAY goal: We find: 20 ÷ 5 = ?
+  TODAY steps: Count in 5s to 20. | So 20 ÷ 5 = 4.
+  TODAY why: Why? Point to one group.
+
+## exit-1 | Exit 2 | picture today: groups | source: guide
+  CARD: 240 pencils are shared between 5 children. Find how many each child gets.40 ÷ 5 = 8
+  GUIDE Introduce: In this problem we share into 5 groups.
+  GUIDE Teaching point: 40 shared by 5: 8 each.
+  GUIDE How to do it: Read it two times. Class echo: teacher reads, class says it back.Circle 40 and 5.Draw an Equal groups bar.Write 40 ÷ 5 = ?Solve: 40 ÷ 5 = 8.Check: 8 × 5 = 40.Why? Point to one group.40?????
+  GUIDE ELL Students say: Read the question aloud.
+  TODAY goal: We find: 40 ÷ 5 = ?
+  TODAY steps: Read it two times. Class echo: teacher reads, class says it back. | Circle 40 and 5. | Draw an Equal groups bar. | Write 40 ÷ 5 = ? | Solve: 40 ÷ 5 = 8. | Check: 8 × 5 = 40. | Why? Point to one group. So 40 ÷ 5 = 8.
+  TODAY why: 

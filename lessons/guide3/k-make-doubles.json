@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many cubes are there?",
    "look_for": {
     "right": "1: 7 · 2: the triangle (in the middle) · 3: 19 · 4: 50",
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Turn to your page and start at 1 star.",
+   "say": "Start with problem 1. Go as far as you can.",
    "ask": "What is double 2?",
    "look_for": {
     "right": "Double 2 is 4.",
@@ -121,16 +121,16 @@
   {
    "n": 14,
    "say": "Count both dice.",
-   "ask": "What is your answer?",
+   "ask": "How many dots are there in all?",
    "look_for": {
     "right": "Double 4 is 8.",
-    "mistake": "Answers without counting or checking."
+    "mistake": "Writes 44: writes 4 two times, does not count all the dots."
    }
   },
   {
    "n": 15,
    "say": "Look for the same number twice.",
-   "ask": "What is your answer?",
+   "ask": "Double 4 is 4 and how many more?",
    "look_for": {
     "right": "Double 1 → 1 + 1. Double 4 → 4 + 4. Double 6 → 6 + 6.",
     "mistake": "Matching Double 4 to 1 + 1."

@@ -1,7 +1,7 @@
 {"slug": "pk-describe-positions",
  "slides": [
   {"n": 1, "say": "Today we say where things are.", "ask": "What words tell where a thing is?", "look_for": {"right": "Above, under, in between, in front, behind.", "mistake": "Says up or down, not a position word."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many apples?", "look_for": {"right": "1: 6 · 2: the teddy · 3: the left one · 4: the square", "mistake": "Counts an apple twice and says 7."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many apples?", "look_for": {"right": "1: 6 · 2: the teddy · 3: the left one · 4: the square", "mistake": "Counts an apple twice and says 7."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which one shows a double?", "look_for": {"right": "1: 6 · 2: the teddy · 3: the left one · 4: the square", "mistake": "Circles 2 and 3: not the same."}},
   {"n": 4, "say": "Look at our path: today we say where things are.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to say what we see from here.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Which teddy is in front of the box?", "look_for": {"right": "5: the second picture (the teddy is in front of the box) · 6: points to the slide, then to the swing", "mistake": "Circles the teddy behind the box."}},

@@ -1,10 +1,10 @@
-# Where we are (31 December 2026)
+# Where we are (1 January 2027)
 
 Read this first. It replaces the "what is next" parts of `README.md`, `LATEST-4DEC.md`, `NEXT_SESSION.md` and `NEXT_JOBS.md` in this folder; they are kept for their details. The job list is `PLAN.md`. The design and wording rules still hold: `DESIGN_RULES.md`, `STYLE_GUIDE.md` and `SPED_ELL_DECISIONS.md`.
 
-`main` is the source of truth and is what the site shows. All site work up to pull request 656 is merged. Each pull request says what changed and how it was checked.
+`main` is the source of truth and is what the site shows. All site work up to pull request 663 is merged. Each pull request says what changed and how it was checked.
 
-## Done, 26 to 31 December (the main work)
+## Done, 26 December to 1 January (the main work)
 
 | Work | Pull requests |
 |---|---|
@@ -29,13 +29,21 @@ Read this first. It replaces the "what is next" parts of `README.md`, `LATEST-4D
 | Required and suggested assessments shaded in the domain's color; PK4 year in color | 601, 608 |
 | Lesson screen: Slides, PDF and Both at the bottom left, Unit under the Guide | 644 |
 | January 3 PD: slides, PD book, pair page, switch and pen; Delete my groups | 646, 647, 649, 651, 653 to 655 |
+| January 3 PD: a book teachers fill in on the computer, the live view by team, Go live, and static copies | 657, 658, 660, 661 |
+| Tools that make the school Drive copy | 645 |
+| Final Audit 4.0: fixes before the PD and the first lessons, then answer keys, lesson faults and Where we are | 662, 663 |
 
 ## Still open
 
-- **January 3 PD:** a book that teachers fill in on the computer, and its pattern blocks look. Branches `claude/project-thread-4oujnk` (the page) and `claude/project-thread-sn6ub1` (the book).
-- **Copy of the curriculum on the school Drive:** the tools that make it are in pull request 645 (`handoff/drive-export/REPORT.md`). The PDFs themselves are not kept in git, because they are about 3.5 GB and can be made again.
+- **Final Audit 4.0:** step 4 is done but for: the owner's design choices (smaller phone bar, Today line, 12 px text, Ruler beside the slide, larger tool words, a second I Do in Grade 3 Two-step word problems; built on branches or commits, not merged), calendar choices (AF-03, AF-06, G35-07, G35-08, G35-11, G35-14, INT-01, INT-04, INT-10 to INT-12, INT-14, PKG2-17, SD-15), standards tags (G35-13, AF-14), the decimal point size (P23), 46 small pictures on papers (P21), 206 empty boxes on keys (P19), and the Google Forms question pictures of 5 changed questions. The report: `audits/audit-4-final/report.md`.
+- **School Drive copy:** sheets and keys changed by pull requests 662 and 663 may still be the older ones there. The PDFs are not kept in git, because they are about 3.5 GB and can be made again (`drive-export/REPORT.md`).
 - **PLAN.md:** M2 (class charts, only if wanted) and the standing rule S18.
 - **Pull requests 25 and 145** stay open on purpose. **590** holds audit notes and is not for merging.
+
+## Audits and project files
+
+- `audits/`: the reports, scores, faults and pictures of Audit 3.0, Audit 4, the final Audit 4.0 and the PD audit. Read its README before a new audit.
+- `project-files/`: before and after pictures, lists and notes of each job.
 
 ## Good to know
 

@@ -139,19 +139,19 @@
   {
    "n": 16,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 2?",
+   "ask": "Which 2 numbers is the arrow between?",
    "look_for": {
     "right": "17 kg",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Writes 18: reads the nearest number, not the mark the arrow is on."
    }
   },
   {
    "n": 17,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 3?",
+   "ask": "What do your weights make when you add them?",
    "look_for": {
     "right": "5 + 2 + 2 = 9; 5 + 2 + 1 + 1 = 9",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Uses a weight that is not there, such as 3 kg or 6 kg."
    }
   },
   {

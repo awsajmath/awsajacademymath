@@ -1050,7 +1050,7 @@
     const hint = all ? whyLine(M) : tr.hint || (st === 1 ? 'Read the story. Do parts join? Do two amounts compare? Are there equal parts?' : '');
     const hl = hint ? wrapLines(hint, 56) : [], hh = hl.length ? 30 + hl.length * 38 : 0, chipY = H - hh - (hh ? 28 : 16) - 50;
     if (st === 1) {
-      const cw = 290, ch = clamp(chipY - 210, 200, 330), gap = (DW - 3 * cw) / 4, cy = 90 + Math.max(0, (chipY - 140 - 90 - ch) / 2);
+      const cw = 290, ch = clamp(chipY - 180, 120, 330), gap = (DW - 3 * cw) / 4, cy = 90 + Math.max(0, (chipY - 140 - 90 - ch) / 2);
       KINDS.forEach(([k, lab], i) => {
         const x = gap + i * (cw + gap), on = tr.no === k ? ' no' : '';
         g += `<g data-pick="${k}"><rect class="bb-card${on}" x="${x}" y="${cy}" width="${cw}" height="${ch}" rx="18"/>${cardPic(k, x, cy, cw, ch * 0.8)}` +

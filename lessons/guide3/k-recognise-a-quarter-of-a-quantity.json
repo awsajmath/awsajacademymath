@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many cubes are there?",
    "look_for": {
     "right": "1: 6 · 2: the circle (in the middle) · 3: 14 · 4: 8",
@@ -52,7 +52,7 @@
    "ask": "How many groups are circled?",
    "look_for": {
     "right": "5: Yes · 6: 4 · 7: 4",
-    "mistake": "Says 1 for C: counts the stars in one group."
+    "mistake": "7: says 1 (counts the stars in one group)."
    }
   },
   {

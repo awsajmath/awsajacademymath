@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many cubes are there?",
    "look_for": {
     "right": "1: 6 · 2: the circle (in the middle) · 3: 14 · 4: 23",
@@ -43,7 +43,7 @@
    "ask": "Which is the greater number: 5 or 10?",
    "look_for": {
     "right": "5: 10 · 6: 20 · 7: 10",
-    "mistake": "A: circles 5: picks the first number."
+    "mistake": "5: circles 5: picks the first number."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Which is the smaller number: 50 or 10?",
    "look_for": {
     "right": "5: 10 · 6: 20 · 7: 10",
-    "mistake": "C: circles 50: picks the greater number."
+    "mistake": "7: circles 50: picks the greater number."
    }
   },
   {

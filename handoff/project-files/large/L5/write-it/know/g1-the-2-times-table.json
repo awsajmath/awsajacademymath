@@ -1,0 +1,203 @@
+{
+ "warm-0": {
+  "say": [
+   "6 needs 4 to make 10.",
+   "5 is 4 and 1.",
+   "6 + 4 = 10.",
+   "10 + 1 = 11."
+  ],
+  "answer": "5 + 6 = 11."
+ },
+ "warm-1": {
+  "say": [
+   "A triangle has 3 sides.",
+   "Find the shape with 3 sides.",
+   "I circle the triangle."
+  ],
+  "answer": "The triangle is the shape with 3 sides."
+ },
+ "warm-2": {
+  "say": [
+   "Line up the starts.",
+   "The top line goes further.",
+   "The top line is longer."
+  ],
+  "answer": "The top line is longer."
+ },
+ "warm-3": {
+  "say": [
+   "58 is 5 tens, 8 ones.",
+   "Add 1 ten: 6 tens.",
+   "The ones stay 8.",
+   "58 + 10 = 68."
+  ],
+  "answer": "58 + 10 = 68."
+ },
+ "pre-0": {
+  "say": [
+   "I count in 2s.",
+   "Each number is 2 more.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The next number is 8."
+ },
+ "pre-1": {
+  "say": [
+   "Each plate is a group of 2.",
+   "Count the plates: 1, 2, 3, 4.",
+   "There are 4 groups of 2."
+  ],
+  "answer": "There are 4 groups of 2."
+ },
+ "pre-2": {
+  "say": [
+   "Multiply is equal groups.",
+   "Count the 2s: 3.",
+   "That is 3 groups of 2.",
+   "We write 3 × 2."
+  ],
+  "answer": "2 + 2 + 2 = 3 × 2."
+ },
+ "ido-0": {
+  "say": [
+   "3 plates, 2 on each.",
+   "3 groups of 2.",
+   "2, 4, 6.",
+   "3 × 2 = 6."
+  ],
+  "answer": "3 × 2 = 6."
+ },
+ "ido-1": {
+  "say": [
+   "Each column is a group of 2.",
+   "4 columns of 2.",
+   "2, 4, 6, 8.",
+   "4 × 2 = 8."
+  ],
+  "answer": "4 × 2 = 8."
+ },
+ "wedo-0": {
+  "say": [
+   "A pair is a group of 2.",
+   "7 groups of 2.",
+   "7 × 2 = 14.",
+   "There are 14 shoes."
+  ],
+  "answer": "There are 14 shoes. 7 × 2 = 14."
+ },
+ "wedo-1": {
+  "say": [
+   "Each jump is 2.",
+   "2, 4, 6, 8, 10.",
+   "12, 14, 16.",
+   "2s numbers are even."
+  ],
+  "answer": "The missing numbers are 6, 8, 10, 14 and 16."
+ },
+ "wedo-2": {
+  "say": [
+   "Each column is a group of 2.",
+   "5 columns of 2.",
+   "2, 4, 6, 8, 10.",
+   "5 × 2 = 10."
+  ],
+  "answer": "5 × 2 = 10."
+ },
+ "wedo-3": {
+  "say": [
+   "I count in 2s to 18.",
+   "I count the 2s: 9.",
+   "9 groups of 2 is 18.",
+   "9 × 2 = 18."
+  ],
+  "answer": "9 × 2 = 18."
+ },
+ "youdo-0": {
+  "say": [
+   "Each plate is a group of 2.",
+   "5 groups of 2.",
+   "2, 4, 6, 8, 10.",
+   "5 × 2 = 10."
+  ],
+  "answer": "5 × 2 = 10."
+ },
+ "youdo-1": {
+  "say": [
+   "3 columns of 2.",
+   "Count in 2s: 2, 4, 6.",
+   "3 × 2 = 6."
+  ],
+  "answer": "3 × 2 = 6."
+ },
+ "youdo-2": {
+  "say": [
+   "8 groups of 2.",
+   "Count in 2s 8 times.",
+   "That is 8 jumps.",
+   "8 × 2 = 16."
+  ],
+  "answer": "8 × 2 = 16."
+ },
+ "youdo-3": {
+  "say": [
+   "10 groups of 2.",
+   "Count in 2s 10 times.",
+   "That is 10 jumps.",
+   "10 × 2 = 20."
+  ],
+  "answer": "10 × 2 = 20."
+ },
+ "youdo-4": {
+  "say": [
+   "Count in 2s: 2, 4, 6, 8.",
+   "I count the 2s, not 8.",
+   "4 groups of 2 is 8.",
+   "4 × 2 = 8."
+  ],
+  "answer": "4 × 2 = 8."
+ },
+ "youdo-5": {
+  "say": [
+   "Count in 2s to 20.",
+   "2s numbers are even.",
+   "12, 16 and 20 are in."
+  ],
+  "answer": "12, 16 and 20 are in the 2 times table."
+ },
+ "youdo-6": {
+  "say": [
+   "2 times as many is 2 bars.",
+   "2 bars of 8.",
+   "8 + 8 = 16.",
+   "Sara has 16 stickers."
+  ],
+  "answer": "Sara has 16 stickers."
+ },
+ "youdo-7": {
+  "say": [
+   "11 groups of 2.",
+   "11 × 2 = 22.",
+   "Groups of 2 make pairs.",
+   "22 is even."
+  ],
+  "answer": "11 × 2 = 22. 22 is even."
+ },
+ "exit-0": {
+  "say": [
+   "6 groups of 2.",
+   "2, 4, 6, 8, 10, 12.",
+   "That is 6 jumps.",
+   "6 × 2 = 12."
+  ],
+  "answer": "6 × 2 = 12."
+ },
+ "exit-1": {
+  "say": [
+   "I count in 2s to 14.",
+   "I count the 2s: 7.",
+   "7 groups of 2 is 14.",
+   "7 × 2 = 14."
+  ],
+  "answer": "7 × 2 = 14."
+ }
+}

@@ -1,7 +1,7 @@
 {"slug": "pk-explore-length",
  "slides": [
   {"n": 1, "say": "Today we find long and short things.", "ask": "What does long mean?", "look_for": {"right": "Long is a lot from end to end.", "mistake": "Says the fat one is long because it is big."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots are there?", "look_for": {"right": "1: 7 · 2: the bottom pair · 3: 7 · 4: the picture on the right", "mistake": "Counts the middle dot twice and says 8."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many dots are there?", "look_for": {"right": "1: 7 · 2: the bottom pair · 3: 7 · 4: the picture on the right", "mistake": "Counts the middle dot twice and says 8."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Where is the cat next to the box?", "look_for": {"right": "1: 7 · 2: the bottom pair · 3: 7 · 4: the picture on the right", "mistake": "Circles the cat in the box."}},
   {"n": 4, "say": "Today we find long and short things.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to see the parts in 6, 7 and 8.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Where are the 2 ends?", "look_for": {"right": "5: a circle at each end · 6: yes (thumb up): the 2 ribbons are the same", "mistake": "Circles only the point of the pencil."}},

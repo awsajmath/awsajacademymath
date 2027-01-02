@@ -1,7 +1,7 @@
 {"slug": "pk-copy-and-continue-simple-patterns",
  "slides": [
   {"n": 1, "say": "Today we copy a pattern and say what comes next.", "ask": "What is a pattern?", "look_for": {"right": "The same things again and again.", "mistake": "Thinks any line of things is a pattern."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many fingers?", "look_for": {"right": "1: 2 · 2: the car · 3: the middle cup · 4: the 5 cookies", "mistake": "Says 5 for the whole hand."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many fingers?", "look_for": {"right": "1: 2 · 2: the car · 3: the middle cup · 4: the 5 cookies", "mistake": "Says 5 for the whole hand."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which set has more?", "look_for": {"right": "1: 2 · 2: the car · 3: the middle cup · 4: the 5 cookies", "mistake": "Circles the set with fewer cookies."}},
   {"n": 4, "say": "Today we copy a pattern and say what comes next.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to see a pattern.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Which one is the banana?", "look_for": {"right": "5: the banana (on the right) · 6: red, then blue", "mistake": "Colors both cubes the same color."}},
