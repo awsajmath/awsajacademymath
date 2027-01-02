@@ -64,7 +64,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="How many muffins?", svg=trays(3, "muffin", s=30, per=2), work=fr("There are {B} trays of 10.") + fr("There are {B} muffins."), a="3 trays. 30 muffins."),
         dict(stars=1, prompt="How many apples?", svg=trays(2, "apple", s=30), work=fr(GRP), a="2 groups of 10. 20 in all."),
-        dict(stars=1, prompt="How many counters?", svg=tfn(20, cell=30, per=2), work=frs("I have {B} full ten frames.", "I have {B} in total."), a="2 frames. 20 in total."),
+        dict(stars=1, prompt="How many counters?", svg=tfn(20, cell=30, per=2), work=frs("I have {B} full ten frames.", "I have {B} in total."), a="2 frames. 20 in all."),
         dict(stars=2, prompt="Complete the number track.", svg=trk([10, 20, None, None, None], cell=66, h=58, fs=28), a="30, 40, 50"),
         dict(stars=2, prompt="Count back in 10s. Complete the track.", svg=trk([None, 40, None, 20, None, 0], cell=66, h=58, fs=28), a="50, 30, 10"),
         dict(stars=2, prompt="How many?", svg=tfn(50, cell=24, per=3), work=fr("5 groups of 10 are equal to {B}."), a="50"),
@@ -145,7 +145,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="Groups of 10 apples.", ell="Point to each tray: “group.”", tier2="Count one tray in 1s to check it is 10, then count in 10s.",
         steps=["Count the groups: 2.", "Count in 10s: 10, 20.", "Write 2 and 20."], tell="“Groups first, then in all.”",
         watch="Writing 2 in both boxes. Response: “2 groups. How many apples in all?”"),
-    _gd(point="Full frames: count in 10s.", ell="Frame: “I have 2 full ten frames. I have 20 in total.”", tier2="Forced choice: “2 or 20?”",
+    _gd(point="Full frames: count in 10s.", ell="Frame: “I have 2 full ten frames. I have 20 in all.”", tier2="Forced choice: “2 or 20?”",
         steps=["Count the frames: 2.", "Touch each: 10, 20."], tell="“Look: are all the frames full?”", watch="Writing 2 in total. Response: “Each frame is 10.”"),
     _gd(point="★★ Tens track forward.", ell="Say the count aloud before writing.", tier2="Give a tens track with ten frames to copy.",
         steps=["Read 10, 20.", "Say the next ten: 30.", "Keep going: 40, 50."], tell="“Each box is 1 more ten. The last digit is 0.”",
@@ -423,7 +423,7 @@ set_nopencil(L, {
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show how many muffins with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 trays. 30 muffins.', tool={'k': 'equalgroups', 'groups': 3, 'each': 10, 'total': '?', 'answer': 30, 'item': 'muffins'}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for how many apples.', choices=[19, 20, 21], answer=20, correct_when='Shows the 20 card: 2 groups of 10. 20 in all.', tool={'k': 'equalgroups', 'groups': 2, 'each': 10, 'total': '?', 'answer': 20, 'item': 'apples'}),
-        dict(mode='hold_up', card='fingers', prompt='Show how many counters with your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 frames. 20 in total.', tool={'k': 'equalgroups', 'groups': 2, 'each': 10, 'total': '?', 'answer': 20, 'item': 'counters'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many counters with your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 frames. 20 in all.', tool={'k': 'equalgroups', 'groups': 2, 'each': 10, 'total': '?', 'answer': 20, 'item': 'counters'}),
         dict(mode='say', prompt='Say the numbers.', frame='30, 40, ___', correct_when='Says it (or points while the adult says it): 30, 40, 50', tool={'k': 'hundred', 'window': [1, 50], 'shade': [10, 20, 30, 40, 50]}),
         dict(mode='say', prompt='Say the answer.', frame='50, 30, ___', correct_when='Says it (or points while the adult says it): 50, 30, 10', tool={'k': 'hundred', 'window': [1, 50], 'shade': [10, 20, 30, 40, 50]}),
         dict(mode='tap', card='number', prompt='Point to the number that comes next.', choices=[40, 50, 60], answer=50, correct_when='Points to or taps 50: 50', tool={'k': 'hundred', 'window': [1, 50], 'shade': [20, 30, 40]}),

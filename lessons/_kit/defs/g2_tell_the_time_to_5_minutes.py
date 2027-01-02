@@ -83,7 +83,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Draw the hands. Show 10:40.", svg=show_w(10, 40, r=95), a="Long hand on 8. Short hand between 10 and 11."),
-        dict(wide=True, prompt="What time is it?", svg=clk(5, 20, r=90), work=PAST, a="20 minutes past 5"),
+        dict(wide=True, prompt="What time is it?", svg=clk(8, 25, r=90), work=PAST, a="25 minutes past 8"),
     ],
 )
 L["student_intro"] = "In this lesson we will tell and show the time to 5 minutes. Each number on the clock is 5 minutes."
