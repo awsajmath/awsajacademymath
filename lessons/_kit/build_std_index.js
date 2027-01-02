@@ -52,7 +52,8 @@ function lessons() {
   fs.writeFileSync(path.join(ROOT, 'home', 'std_index.json'), JSON.stringify(out));
   // lessons/player/standards.json: each lesson's standard as its slides and papers show it (lessons/player/standard.js, lessons/paper/
   // paper.js); "~" = the lesson has no US standard of its own, this is the nearest one (home/lesson_tags.json)
-  const std = {}; L.forEach(l => { const own = [...new Set(l.cc)], near = (extra[l.slug] || {}).cc || []; if (own.length) std[l.slug] = own.join(', '); else if (near.length) std[l.slug] = '~' + near.join(', '); });
+  const std = {}; L.forEach(l => { const own = [...new Set(l.cc)], near = ((extra[l.slug] || {}).cc || []).filter(c => !/^pk-/.test(l.slug) || /^(K|1)\./.test(c));   // a Pre-K slide shows no Grade 2 or later code
+    if (own.length) std[l.slug] = own.join(', '); else if (near.length) std[l.slug] = '~' + near.join(', '); });
   fs.writeFileSync(path.join(ROOT, 'lessons', 'player', 'standards.json'), JSON.stringify(std));
   const n = k => Object.values(out.t).filter(k).length;
   console.log('lessons', L.length, '| with CCSS', n(t => t[0].length), '| with EE from the map', n(t => t[1].length), '| with a nearest EE only', n(t => !t[1].length && t[2].length),

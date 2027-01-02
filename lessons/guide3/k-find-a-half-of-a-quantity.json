@@ -1,7 +1,7 @@
 {"slug": "k-find-a-half-of-a-quantity",
  "slides": [
   {"n": 1, "say": "Today we find half of a group.", "ask": "What will we learn today?", "look_for": {"right": "Find half of a group: share it into 2 equal groups.", "mistake": "Thinks half means any 2 groups, equal or not."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many cubes are there?", "look_for": {"right": "1: 6 · 2: the rectangle (in the middle) · 3: 13 · 4: 10", "mistake": "Counts a cube twice."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many cubes are there?", "look_for": {"right": "1: 6 · 2: the rectangle (in the middle) · 3: 13 · 4: 10", "mistake": "Counts a cube twice."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is smaller, 13 or 16?", "look_for": {"right": "1: 6 · 2: the rectangle (in the middle) · 3: 13 · 4: 10", "mistake": "Circles 16: picks the bigger number."}},
   {"n": 4, "say": "Today we find half of a group.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to tell when a group is split into halves.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "How many stars are there?", "look_for": {"right": "5: 6 · 6: Yes · 7: 6", "mistake": "Counts a star twice."}},

@@ -1,7 +1,7 @@
 {"slug": "pk-how-many-did-i-add",
  "slides": [
   {"n": 1, "say": "Today we find how many were added.", "ask": "What does added mean?", "look_for": {"right": "Added means we put more in.", "mistake": "Thinks added means how many in all."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many cubes?", "look_for": {"right": "1: 6 · 2: the brick · 3: 16 (10 and 6) · 4: 30", "mistake": "Counts every cube from 1 and loses count."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many cubes?", "look_for": {"right": "1: 6 · 2: the brick · 3: 16 (10 and 6) · 4: 30", "mistake": "Counts every cube from 1 and loses count."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes after 29?", "look_for": {"right": "1: 6 · 2: the brick · 3: 16 (10 and 6) · 4: 30", "mistake": "Circles 20: mixes up the tens."}},
   {"n": 4, "say": "Today we find how many were added.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to add more and say how many now.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "How many now?", "look_for": {"right": "5: 9 · 6: 7", "mistake": "Circles 3: counts only the more."}},

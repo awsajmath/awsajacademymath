@@ -43,7 +43,7 @@
    "ask": "What comes after 30 in 10s?",
    "look_for": {
     "right": "5: 40 · 6: 6 · 7: 25",
-    "mistake": "C: circles 18: compares the ones, 8 and 5."
+    "mistake": "7: circles 18: compares the ones, 8 and 5."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Which is greater, 25 or 18?",
    "look_for": {
     "right": "5: 40 · 6: 6 · 7: 25",
-    "mistake": "B: writes 5, counting in 1s."
+    "mistake": "6: writes 5, counting in 1s."
    }
   },
   {

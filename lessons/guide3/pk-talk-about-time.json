@@ -1,7 +1,7 @@
 {"slug": "pk-talk-about-time",
  "slides": [
   {"n": 1, "say": "Today we talk about time.", "ask": "What is the day after today?", "look_for": {"right": "Tomorrow is the day after today.", "mistake": "Mixes up yesterday and tomorrow."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "What comes after 8?", "look_for": {"right": "1: 9 · 2: the green pencil · 3: the banana · 4: 6", "mistake": "Says 5 for box 4: forgets the 1 more."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "What comes after 8?", "look_for": {"right": "1: 9 · 2: the green pencil · 3: the banana · 4: 6", "mistake": "Says 5 for box 4: forgets the 1 more."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes after apple?", "look_for": {"right": "1: 9 · 2: the green pencil · 3: the banana · 4: 6", "mistake": "Circles the apple: repeats the last one."}},
   {"n": 4, "say": "Look at our path: today we talk about time.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to say which is taller and which is shorter.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "How do you know it is night?", "look_for": {"right": "5: the picture with the moon · 6: 5", "mistake": "Circles the picture with the sun."}},

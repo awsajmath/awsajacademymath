@@ -1,7 +1,7 @@
 {"slug": "pk-explore-capacity",
  "slides": [
   {"n": 1, "say": "Today we fill a container and count.", "ask": "When is a pitcher full?", "look_for": {"right": "It is full right to the top.", "mistake": "Says it is full when it is only half full."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots are there?", "look_for": {"right": "1: 5 · 2: the plate on the right · 3: the brick · 4: the square", "mistake": "Counts the middle dot twice and says 6."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many dots are there?", "look_for": {"right": "1: 5 · 2: the plate on the right · 3: the brick · 4: the square", "mistake": "Counts the middle dot twice and says 6."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which plate has 0 cookies?", "look_for": {"right": "1: 5 · 2: the plate on the right · 3: the brick · 4: the square", "mistake": "Circles the plate with cookies for 0."}},
   {"n": 4, "say": "Today we fill a container and count what fits.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to balance a scale with cubes.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Which glass is full?", "look_for": {"right": "5: the glass on the right · 6: 4", "mistake": "Circles the glass with only a little water."}},

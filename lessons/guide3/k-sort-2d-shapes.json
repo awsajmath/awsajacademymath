@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many stars are there?",
    "look_for": {
     "right": "1: 8 · 2: the bottom line · 3: 30 · 4: 47",
@@ -52,7 +52,7 @@
    "ask": "Is it still a square?",
    "look_for": {
     "right": "5: the triangle (middle) · 6: 4 · 7: Yes",
-    "mistake": "Says No for C: calls the turned square a diamond."
+    "mistake": "7: says No (calls the turned square a diamond)."
    }
   },
   {

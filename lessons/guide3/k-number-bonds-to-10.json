@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many dots?",
    "look_for": {
     "right": "1: 6 · 2: 17 · 3: 47 · 4: the triangle (2nd shape)",

@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many stars are there?",
    "look_for": {
     "right": "1: 5 · 2: 3 · 3: 20 · 4: 23",
@@ -43,7 +43,7 @@
    "ask": "What number comes after 8?",
    "look_for": {
     "right": "5: 9 · 6: 5 · 7: 4",
-    "mistake": "A: writes 7: says the number before 8."
+    "mistake": "5: writes 7: says the number before 8."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "How many cubes are there?",
    "look_for": {
     "right": "5: 9 · 6: 5 · 7: 4",
-    "mistake": "C: says 5, counts a cube twice."
+    "mistake": "7: says 5, counts a cube twice."
    }
   },
   {

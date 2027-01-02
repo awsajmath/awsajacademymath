@@ -372,19 +372,19 @@
   "answer": "There are 4 intervals from 0 to 20."
  },
  "pre-1": {
-  "goal": "We find: 100 ÷ 10 = ?",
+  "goal": "We find: how many 10s make 100.",
   "steps": [
-   "Count up in 10s to 100: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
-   "Count the jumps: 10.",
-   "So 100 ÷ 10 = 10."
+    "Count up in 10s to 100: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
+    "Count the jumps: 10.",
+    "So 10 tens make 100."
   ],
-  "why": "10 × 10 = 100.",
+  "why": "100 is 10 tens.",
   "say": [
-   "How many 10s in 100?",
-   "100 ÷ 10 = 10."
+    "How many 10s make 100?",
+    "10 tens make 100."
   ],
-  "answer": "100 ÷ 10 = 10."
- },
+  "answer": "10 tens make 100."
+},
  "warm-3": {
   "asks": {"n": 4, "1": "Look at the short hand. Which hour has it gone past?"},
   "goal": "We find: what time the clock shows.",

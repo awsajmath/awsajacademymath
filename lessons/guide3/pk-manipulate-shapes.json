@@ -2,7 +2,7 @@
  "slug": "pk-manipulate-shapes",
  "slides": [
   {"n": 1, "say": "Today we slide, turn and flip shapes to fit.", "ask": "Is a turned triangle still a triangle?", "look_for": {"right": "Yes, it is still a triangle.", "mistake": "Thinks a turned shape is a new shape."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many cookies are left?", "look_for": {"right": "1: 5 · 2: 4 cookies · 3: 12 · 4: the blue circle", "mistake": "Counts all 6 cookies, not the ones left."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many cookies are left?", "look_for": {"right": "1: 5 · 2: 4 cookies · 3: 12 · 4: the blue circle", "mistake": "Counts all 6 cookies, not the ones left."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes after red?", "look_for": {"right": "1: 5 · 2: 4 cookies · 3: 12 · 4: the blue circle", "mistake": "Circles red: repeats the last color."}},
   {"n": 4, "say": "Look at our path: the star shows today’s lesson.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to turn a shape to make it fit.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Which one is the triangle?", "look_for": {"right": "5: the triangle (on the right) · 6: the 2 triangles", "mistake": "Circles the square: does not count the corners."}},

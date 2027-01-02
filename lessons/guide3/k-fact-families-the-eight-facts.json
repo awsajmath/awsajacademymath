@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many birds?",
    "look_for": {
     "right": "1: 6 · 2: the square (in the middle) · 3: 9 · 4: 80",
@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 3 and start at 1 star.",
+   "say": "Start with problem 1. Go as far as you can.",
    "ask": "What goes in the boxes?",
    "look_for": {
     "right": "2 + 1 = 3, 1 + 2 = 3",
@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "Start with the whole.",
-   "ask": "What is your answer?",
+   "ask": "8 is the whole and 6 is a part. What is the other part?",
    "look_for": {
     "right": "8 − 6 = 2, 8 − 2 = 6",
     "mistake": "Writing 14 (adding 8 and 6)."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "Count each animal row.",
-   "ask": "What is your answer?",
+   "ask": "How many animals are there in all?",
    "look_for": {
     "right": "3 + 5 = 8, 8 − 3 = 5",
     "mistake": "Writing 8 − 8."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem the whole comes first.",
-   "ask": "What is your answer?",
+   "ask": "9 is the whole. What are the 2 parts?",
    "look_for": {
     "right": "9 = 2 + 7, 7 = 9 − 2",
     "mistake": "Writing 11 (adding 9 and 2)."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "In this problem we write 4 subtract facts.",
-   "ask": "What is your answer?",
+   "ask": "Which number do we take away from each time?",
    "look_for": {
     "right": "9 − 6 = 3, 9 − 3 = 6, 3 = 9 − 6, 6 = 9 − 3",
     "mistake": "Writing 6 − 9."

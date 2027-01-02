@@ -43,7 +43,7 @@
    "ask": "How many sides does a pentagon have?",
    "look_for": {
     "right": "5: B · 6: B · 7: pentagon",
-    "mistake": "C: says hexagon for 5 sides."
+    "mistake": "7: says hexagon for 5 sides."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Which one is round like a ball?",
    "look_for": {
     "right": "5: B · 6: B · 7: pentagon",
-    "mistake": "B: circles C, the cylinder, because it is round too."
+    "mistake": "6: circles C, the cylinder, because it is round too."
    }
   },
   {

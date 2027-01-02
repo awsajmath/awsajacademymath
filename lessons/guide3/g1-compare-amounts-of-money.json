@@ -129,7 +129,7 @@
   },
   {
    "n": 15,
-   "say": "Start at the star on page 4 and go as far as you can.",
+   "say": "Start with problem 1. Go as far as you can.",
    "ask": "Which amount is greater, A or B?",
    "look_for": {
     "right": "A (20 dh)",

@@ -1,7 +1,7 @@
 {"slug": "pk-add-more",
  "slides": [
   {"n": 1, "say": "Today we add more and say how many.", "ask": "When we add more, what happens?", "look_for": {"right": "The group gets bigger.", "mistake": "Thinks the group gets smaller or stays the same."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many counters are there?", "look_for": {"right": "1: 9 · 2: the green tower · 3: 13 · 4: 21", "mistake": "Counts the empty box as a counter."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many counters are there?", "look_for": {"right": "1: 9 · 2: the green tower · 3: 13 · 4: 21", "mistake": "Counts the empty box as a counter."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes after 20?", "look_for": {"right": "1: 9 · 2: the green tower · 3: 13 · 4: 21", "mistake": "Circles 12: mixes up 21 and 12."}},
   {"n": 4, "say": "Today we add more and say how many now.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to say what comes after 19 and 29.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "How many counters?", "look_for": {"right": "5: 6 · 6: 5", "mistake": "Counts a counter twice and says 7."}},

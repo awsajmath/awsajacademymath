@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many apples are there?",
    "look_for": {
     "right": "1: 7 · 2: 59 · 3: the triangle (on the right) · 4: 7",
@@ -52,7 +52,7 @@
    "ask": "Which sign: <, > or =?",
    "look_for": {
     "right": "5: 36 · 6: 50 · 7: 8 > 3",
-    "mistake": "C: writes 8 < 3: turns the sign the wrong way."
+    "mistake": "7: writes 8 < 3: turns the sign the wrong way."
    }
   },
   {
@@ -129,7 +129,7 @@
   },
   {
    "n": 15,
-   "say": "Turn to page 4 and start at the star.",
+   "say": "Start with problem 1. Go as far as you can.",
    "ask": "Which sign: <, > or =?",
    "look_for": {
     "right": "30 < 60",
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "Bundles are tens.",
-   "ask": "What is your answer?",
+   "ask": "Which has more tens, 37 or 52?",
    "look_for": {
     "right": "37 < 52",
     "mistake": "Writing > because 7 > 2."
@@ -148,16 +148,16 @@
   {
    "n": 17,
    "say": "Look at the tens.",
-   "ask": "What is your answer?",
+   "ask": "Which has more tens, 26 or 62?",
    "look_for": {
     "right": "62",
-    "mistake": "Answers without counting or checking."
+    "mistake": "Circles 26: looks at the 6 ones, not the tens."
    }
   },
   {
    "n": 18,
    "say": "Do not look at the ones first.",
-   "ask": "What is your answer?",
+   "ask": "Which has more tens, 90 or 89?",
    "look_for": {
     "right": "48 < 84 · 90 > 89",
     "mistake": "Writing 90 < 89 (0 < 9)."
@@ -166,7 +166,7 @@
   {
    "n": 19,
    "say": "Say the tens out loud.",
-   "ask": "What is your answer?",
+   "ask": "Which has more tens, 43 or 34?",
    "look_for": {
     "right": "100 > 99 · 43 > 34",
     "mistake": "Writing 100 < 99."

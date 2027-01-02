@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Count the notes in 10s.",
+   "say": "Count the coins in 10s.",
    "ask": "What is 4 × 10?",
    "look_for": {
     "right": "40 · 40 dirhams",
-    "mistake": "Writes 4: counts the notes, not their value."
+    "mistake": "Writes 4: counts the coins, not their value."
    }
   },
   {

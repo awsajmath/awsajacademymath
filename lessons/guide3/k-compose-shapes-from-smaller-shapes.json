@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "What comes after 8 when we count back?",
    "look_for": {
     "right": "1: 7 · 2: 14 · 3: the top line · 4: 19",
@@ -43,7 +43,7 @@
    "ask": "Which one is the triangle?",
    "look_for": {
     "right": "5: the triangle (2nd shape) · 6: 4 · 7: the 2 triangles",
-    "mistake": "A: circles the square: does not count the 3 sides."
+    "mistake": "5: circles the square: does not count the 3 sides."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Which 2 shapes are the same?",
    "look_for": {
     "right": "5: the triangle (2nd shape) · 6: 4 · 7: the 2 triangles",
-    "mistake": "C: circles only 1 triangle: needs 2 shapes the same."
+    "mistake": "7: circles only 1 triangle: needs 2 shapes the same."
    }
   },
   {

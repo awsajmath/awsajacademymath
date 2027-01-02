@@ -37,36 +37,189 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Ali is ?. Sara is ?."]}]], "write": [[{"k": "pad", "h": 152, "marks": [["paint", "M160 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M250 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M340 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M430 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M520 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["t", 84, 70, "front", "k", 30]]}, {"k": "eq", "rows": ["Ali is ?. Sara is ?."]}], [{"k": "pad", "h": 152, "marks": [["paint", "M160 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M250 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M340 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M430 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M520 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["t", 84, 70, "front", "k", 30], ["paint", "M160 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "b"], ["t", 190, 130, "Ali", "k", 30], ["t", 190, 18, "1st", "k", 30]]}, {"k": "eq", "rows": ["Ali is 1st. Sara is ?."]}], [{"k": "pad", "h": 152, "marks": [["paint", "M160 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M250 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M340 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M430 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M520 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["t", 84, 70, "front", "k", 30], ["paint", "M160 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "b"], ["t", 190, 130, "Ali", "k", 30], ["t", 190, 18, "1st", "k", 30], ["paint", "M340 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "g"], ["t", 370, 130, "Sara", "k", 30], ["t", 370, 18, "3rd", "k", 30]]}, {"k": "eq", "rows": ["Ali is 1st. Sara is 3rd."]}], [{"k": "pad", "h": 152, "marks": [["paint", "M160 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M250 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M340 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M430 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["paint", "M520 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "r"], ["t", 84, 70, "front", "k", 30], ["paint", "M160 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "b"], ["t", 190, 130, "Ali", "k", 30], ["t", 190, 18, "1st", "k", 30], ["paint", "M340 70a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "g"], ["t", 370, 130, "Sara", "k", 30], ["t", 370, 18, "3rd", "k", 30]]}, {"k": "eq", "rows": ["Ali is 1st. Sara is 3rd.", "Ali is 2nd. Sara is 5th."]}]]}
  },
  "warm-0": {
-  "goal": "We find: 3 + 3 = ?",
+  "goal": "We find: 1 more than 19.",
   "steps": [
-   "Count the red counters: 3.",
-   "Keep counting the blue: 4, 5, 6.",
-   "So 3 + 3 = 6."
+    "Start at 19.",
+    "Count on 1: 19, 20.",
+    "So 1 more than 19 is 20."
   ],
-  "why": "3 + 3 is a double. 3 and 3 more make 6.",
+  "why": "20 comes just after 19.",
   "say": [
-   "3 and 3 is a double.",
-   "I count them all.",
-   "3 + 3 = 6."
+    "1 more is 1 step on.",
+    "1 more than 19 is 20."
   ],
-  "answer": "3 + 3 = 6."
- },
+  "answer": "1 more than 19 is 20."
+},
  "warm-3": {
-  "goal": "We find: 9 − 4 = ?",
+  "goal": "We find: 1 less than 16.",
   "steps": [
-   "Count the counters: 9.",
-   "Take away 4.",
-   "Count the counters left: 1, 2, 3, 4, 5.",
-   "So 9 − 4 = 5."
+    "Find 16.",
+    "1 less is the number just before.",
+    "Go back 1 from 16.",
+    "So 1 less than 16 is 15. Write 15."
   ],
-  "why": "9 take away 4 leaves 5.",
+  "why": "When we count back, each number is 1 less.",
   "say": [
-   "9 take away 4.",
-   "Count the counters left.",
-   "9 − 4 = 5."
+    "Start at 16.",
+    "Go back 1.",
+    "1 less than 16 is 15."
   ],
-  "answer": "9 − 4 = 5."
- },
+  "answer": "1 less than 16 is 15.",
+  "pic": {
+    "fp": "1ki8hpt",
+    "see": [
+      [
+        "Point to 16. Say it.",
+        {
+          "k": "own",
+          "crop": [
+            -6,
+            -46,
+            160,
+            118
+          ],
+          "marks": [
+            [
+              "path",
+              "M74,4 h70 v62 h-70 Z",
+              "b"
+            ]
+          ]
+        }
+      ],
+      [
+        "1 less is 1 jump back.",
+        {
+          "k": "own",
+          "crop": [
+            -6,
+            -46,
+            160,
+            118
+          ],
+          "marks": [
+            [
+              "path",
+              "M106,2 Q74,-40 42,0 M42,0 l12,-2 M42,0 l0,-13",
+              "g"
+            ],
+            [
+              "t",
+              74,
+              -34,
+              "1 less",
+              "g",
+              18
+            ],
+            [
+              "t",
+              39,
+              35,
+              "?",
+              "b",
+              34
+            ]
+          ]
+        }
+      ],
+      [
+        "Look at 16: 1 ten and 6 ones.",
+        [
+          {
+            "k": "own",
+            "h": 110
+          },
+          {
+            "k": "gk",
+            "p": [
+              [
+                "b10",
+                0,
+                1,
+                6
+              ]
+            ]
+          }
+        ]
+      ],
+      [
+        "Take 1 one away. How many now?",
+        [
+          {
+            "k": "own",
+            "h": 110,
+            "marks": [
+              [
+                "t",
+                39,
+                35,
+                "?",
+                "b",
+                34
+              ]
+            ]
+          },
+          {
+            "k": "gk",
+            "p": [
+              [
+                "b10",
+                0,
+                1,
+                6,
+                {
+                  "x": [
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
+      ],
+      [
+        "So write the number just before 16.",
+        {
+          "k": "own",
+          "crop": [
+            -6,
+            -46,
+            160,
+            118
+          ],
+          "marks": [
+            [
+              "path",
+              "M106,2 Q74,-40 42,0 M42,0 l12,-2 M42,0 l0,-13",
+              "g"
+            ],
+            [
+              "t",
+              74,
+              -34,
+              "1 less",
+              "g",
+              18
+            ],
+            [
+              "t",
+              39,
+              35,
+              "?",
+              "b",
+              34
+            ]
+          ]
+        }
+      ]
+    ]
+  },
+  "fill": [
+    "15"
+  ]
+},
  "warm-2": {
   "asks": {"n": 3, "1": "Which side is up?"},
   "goal": "We decide: which is lighter?",

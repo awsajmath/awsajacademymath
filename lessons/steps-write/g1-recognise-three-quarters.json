@@ -60,7 +60,7 @@
    "Count all the parts: 4.",
    "Check: the 4 parts are the same size.",
    "Count the shaded parts: 3.",
-   "So the whole has 4 equal parts, and 3 parts are shaded: three fourths (quarters)."
+   "So the whole has 4 equal parts, and 3 parts are shaded: three fourths."
   ],
   "why": "The whole has 4 equal parts and 3 are shaded, so three fourths is shaded.",
   "say": [
@@ -311,7 +311,7 @@
    "A: 4 equal parts, 3 shaded. Circle A.",
    "B: the parts are not equal. Do not circle B.",
    "C: 4 equal parts, 3 shaded. Circle C.",
-   "D: 2 of 4 shaded, two fourths (quarters). Do not circle D.",
+   "D: 2 of 4 shaded, two fourths. Do not circle D.",
    "So A: yes, B: no, C: yes, D: no."
   ],
   "why": "A and C have 3 of 4 equal parts shaded; B's parts are not equal and D shows two fourths.",

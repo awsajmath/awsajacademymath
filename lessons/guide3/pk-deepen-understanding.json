@@ -1,7 +1,7 @@
 {"slug": "pk-deepen-understanding",
  "slides": [
   {"n": 1, "say": "Today we solve a problem and say how.", "ask": "What if it does not work?", "look_for": {"right": "We change it and try again.", "mistake": "Gives up after one try."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "What comes after 7, 8, 9?", "look_for": {"right": "1: 10 · 2: the triangle · 3: the picture on the right · 4: the second picture", "mistake": "Says 8: goes back."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "What comes after 7, 8, 9?", "look_for": {"right": "1: 10 · 2: the triangle · 3: the picture on the right · 4: the second picture", "mistake": "Says 8: goes back."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Where is the ball under the table?", "look_for": {"right": "1: 10 · 2: the triangle · 3: the picture on the right · 4: the second picture", "mistake": "Circles the ball on the table."}},
   {"n": 4, "say": "Today we solve a problem and say how.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to make a map of a story.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Which plate has more marbles?", "look_for": {"right": "5: the right plate (5 marbles) · 6: 4 boxes colored", "mistake": "Circles the left plate: its marbles make a long row."}},

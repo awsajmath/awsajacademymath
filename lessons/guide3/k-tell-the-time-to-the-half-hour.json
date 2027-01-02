@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many balls are there?",
    "look_for": {
     "right": "1: 8 · 2: half turn · 3: 9 · 4: 8",
@@ -43,7 +43,7 @@
    "ask": "What time is it on clock A?",
    "look_for": {
     "right": "5: 4 · 6: long · 7: 6",
-    "mistake": "Writes 12 for A: reads the minute hand."
+    "mistake": "5: writes 12 (reads the minute hand)."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Which is the minute hand?",
    "look_for": {
     "right": "5: 4 · 6: long · 7: 6",
-    "mistake": "Says short for B: mixes up the hands."
+    "mistake": "6: says short (mixes up the hands)."
    }
   },
   {

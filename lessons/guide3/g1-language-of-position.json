@@ -43,7 +43,7 @@
    "ask": "Is the cat on or under the table?",
    "look_for": {
     "right": "5: B · 6: under · 7: B (the car)",
-    "mistake": "C: picks the thing at the end, not the middle."
+    "mistake": "7: picks the thing at the end, not the middle."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Which one is in the middle?",
    "look_for": {
     "right": "5: B · 6: under · 7: B (the car)",
-    "mistake": "A: picks the square for the triangle."
+    "mistake": "5: picks the square for the triangle."
    }
   },
   {

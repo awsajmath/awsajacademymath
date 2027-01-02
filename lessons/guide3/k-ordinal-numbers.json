@@ -12,11 +12,11 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
-   "ask": "What is 3 + 3?",
+   "say": "Do the 4 warm-up boxes.",
+   "ask": "What is 1 more than 19?",
    "look_for": {
-    "right": "1: 6 · 2: the circle · 3: the apple · 4: 5",
-    "mistake": "Writes 33: writes 3 twice, not 3 + 3."
+    "right": "1: 20 · 2: the circle · 3: the apple · 4: 15",
+    "mistake": "Box 1: says 18, steps back, not on."
    }
   },
   {
@@ -24,7 +24,7 @@
    "say": "Let's check the warm-up boxes.",
    "ask": "Which is lighter: the book or the apple?",
    "look_for": {
-    "right": "1: 6 · 2: the circle · 3: the apple · 4: 5",
+    "right": "1: 20 · 2: the circle · 3: the apple · 4: 15",
     "mistake": "Circles the book (the low side)."
    }
   },

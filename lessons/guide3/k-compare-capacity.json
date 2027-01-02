@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many dots are there?",
    "look_for": {
     "right": "1: 8 · 2: 40 · 3: melon · 4: 16",
@@ -43,7 +43,7 @@
    "ask": "Which glass is full?",
    "look_for": {
     "right": "5: A · 6: 3 · 7: 5",
-    "mistake": "A: circles B: does not look at the water."
+    "mistake": "5: circles B: does not look at the water."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "5 or 3: which is greater?",
    "look_for": {
     "right": "5: A · 6: 3 · 7: 5",
-    "mistake": "C: circles 3: thinks 3 is more than 5."
+    "mistake": "7: circles 3: thinks 3 is more than 5."
    }
   },
   {

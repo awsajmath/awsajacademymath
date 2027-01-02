@@ -213,8 +213,8 @@
    "say": "Count in 5s from the 12 to the long hand.",
    "ask": "What time is it?",
    "look_for": {
-    "right": "20 minutes past 5",
-    "mistake": "Writes 4 minutes past 5: counts 1 minute for each number."
+    "right": "25 minutes past 8",
+    "mistake": "Writes 5 minutes past 8: counts 1 minute for each number."
    }
   },
   {

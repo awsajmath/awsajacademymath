@@ -1,7 +1,7 @@
 {"slug": "pk-compare-length",
  "slides": [
   {"n": 1, "say": "Today we find longer and shorter.", "ask": "How do we find the longer one?", "look_for": {"right": "Line up the ends; the one that goes further is longer.", "mistake": "Says bigger, not longer."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots are there?", "look_for": {"right": "1: 6 · 2: the middle cup · 3: 7 · 4: the second picture", "mistake": "Counts a dot twice and says 7."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many dots are there?", "look_for": {"right": "1: 6 · 2: the middle cup · 3: 7 · 4: the second picture", "mistake": "Counts a dot twice and says 7."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many apples?", "look_for": {"right": "1: 6 · 2: the middle cup · 3: 7 · 4: the second picture", "mistake": "Skips an apple and says 6."}},
   {"n": 4, "say": "Today we say which is longer and which is shorter.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find long and short things.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Which ribbon is long?", "look_for": {"right": "5: the blue ribbon (bottom) · 6: both ends of the worm circled", "mistake": "Circles the short ribbon."}},

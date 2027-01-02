@@ -151,22 +151,161 @@
   "answer": "The wall is 5 m long."
  },
  "pre-0": {
-  "goal": "We find: how long the crayon is.",
+  "goal": "We find: how many cubes long the crayon is.",
   "steps": [
-   "The crayon starts at 0.",
-   "Jump 1 cm at a time to the other end. Count the jumps.",
-   "So there are 7 jumps. The crayon is 7 cm long."
+    "The cubes start where the crayon starts.",
+    "Count the cubes: 1, 2, 3, 4, 5, 6, 7.",
+    "So the crayon is 7 cubes long."
   ],
-  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "why": "The cubes are end to end with no gaps, so we can count them.",
   "say": [
-   "Start at 0.",
-   "Jump 1 cm at a time.",
-   "It is 7 cm long."
+    "No gaps.",
+    "Count each cube.",
+    "It is 7 cubes long."
   ],
-  "answer": "The crayon is 7 cm long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "keep": [[{"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 7, "crayon"]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 7, "crayon"]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "?"]]}], [{"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 7, "crayon"]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "7"]]}]]
- },
+  "answer": "The crayon is 7 cubes long.",
+  "keep": [
+    {
+      "k": "own",
+      "marks": [
+        [
+          "line",
+          18,
+          4,
+          18,
+          86,
+          "r"
+        ]
+      ]
+    },
+    {
+      "k": "own",
+      "marks": [
+        [
+          "t",
+          34,
+          66,
+          "1",
+          "r",
+          22
+        ],
+        [
+          "t",
+          66,
+          66,
+          "2",
+          "r",
+          22
+        ],
+        [
+          "t",
+          98,
+          66,
+          "3",
+          "r",
+          22
+        ],
+        [
+          "t",
+          130,
+          66,
+          "4",
+          "r",
+          22
+        ],
+        [
+          "t",
+          162,
+          66,
+          "5",
+          "r",
+          22
+        ],
+        [
+          "t",
+          194,
+          66,
+          "6",
+          "r",
+          22
+        ],
+        [
+          "t",
+          226,
+          66,
+          "7",
+          "r",
+          22
+        ]
+      ]
+    },
+    {
+      "k": "own",
+      "marks": [
+        [
+          "t",
+          34,
+          66,
+          "1",
+          "r",
+          22
+        ],
+        [
+          "t",
+          66,
+          66,
+          "2",
+          "r",
+          22
+        ],
+        [
+          "t",
+          98,
+          66,
+          "3",
+          "r",
+          22
+        ],
+        [
+          "t",
+          130,
+          66,
+          "4",
+          "r",
+          22
+        ],
+        [
+          "t",
+          162,
+          66,
+          "5",
+          "r",
+          22
+        ],
+        [
+          "t",
+          194,
+          66,
+          "6",
+          "r",
+          22
+        ],
+        [
+          "t",
+          226,
+          66,
+          "7",
+          "r",
+          22
+        ]
+      ]
+    }
+  ],
+  "pic": {
+    "first": true,
+    "see": []
+  }
+},
  "ido-0": {
   "goal": "We find: how long the table is.",
   "steps": [

@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many stars?",
    "look_for": {
     "right": "1: 4 · 2: the circle (3rd shape) · 3: the group of 5 apples · 4: 8",

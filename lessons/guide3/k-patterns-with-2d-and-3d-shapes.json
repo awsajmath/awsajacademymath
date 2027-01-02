@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many balls are there?",
    "look_for": {
     "right": "1: 7 · 2: A · 3: 16 · 4: the sphere (in the middle)",
@@ -43,7 +43,7 @@
    "ask": "Which is a 3D shape: A or B?",
    "look_for": {
     "right": "5: B (the pyramid) · 6: cube · 7: up",
-    "mistake": "A: circles A, a flat shape, not the 3D one."
+    "mistake": "5: circles A, a flat shape, not the 3D one."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What word comes next?",
    "look_for": {
     "right": "5: B (the pyramid) · 6: cube · 7: up",
-    "mistake": "C: says down, copies the last word."
+    "mistake": "7: says down, copies the last word."
    }
   },
   {

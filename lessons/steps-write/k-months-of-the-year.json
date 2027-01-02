@@ -33,20 +33,123 @@
   "answer": "The round shape with no corners is the circle."
  },
  "warm-0": {
-  "goal": "We find: 3 + 2 = ?",
+  "goal": "We find: 1 more than 15.",
   "steps": [
-   "Count the red counters: 3.",
-   "Keep counting the blue: 4, 5.",
-   "So 3 + 2 = 5."
+    "Start at 15.",
+    "Count on 1.",
+    "So 1 more than 15 is 16."
   ],
-  "why": "3 and 2 more make 5.",
+  "why": "1 more is the next number when we count.",
   "say": [
-   "3 and 2 more.",
-   "I count them all.",
-   "3 + 2 = 5."
+    "Start at 15.",
+    "Count on 1.",
+    "1 more than 15 is 16."
   ],
-  "answer": "3 + 2 = 5."
- },
+  "answer": "1 more than 15 is 16.",
+  "pic": {
+    "fp": "zbn5n",
+    "see": [
+      [
+        "Point to 15. Say it.",
+        {
+          "k": "own",
+          "marks": [
+            [
+              "ring",
+              4,
+              4,
+              92,
+              60
+            ]
+          ]
+        }
+      ],
+      [
+        "1 more is 1 jump. Jump from 15.",
+        {
+          "k": "own",
+          "crop": [
+            0,
+            -44,
+            192,
+            114
+          ],
+          "marks": [
+            [
+              "path",
+              "M50,0 Q95.0,-26 140,-2 M132,-3 L140,-1.5 L138.5,-10",
+              "g"
+            ],
+            [
+              "t",
+              95.0,
+              -27,
+              "1 more",
+              "g",
+              20
+            ],
+            [
+              "t",
+              142,
+              34,
+              "?",
+              "b",
+              30
+            ]
+          ]
+        }
+      ],
+      [
+        "15 is 10 and 5. Now put 1 more in a gold box.",
+        [
+          {
+            "k": "own",
+            "h": 110
+          },
+          {
+            "k": "gk",
+            "p": [
+              [
+                "row",
+                [
+                  "tf",
+                  10,
+                  0
+                ],
+                [
+                  "tf",
+                  5,
+                  0,
+                  {
+                    "e": 1
+                  }
+                ]
+              ]
+            ]
+          }
+        ]
+      ],
+      [
+        "So say the next number. Write it.",
+        {
+          "k": "own",
+          "marks": [
+            [
+              "ring",
+              96,
+              4,
+              92,
+              60
+            ]
+          ]
+        }
+      ]
+    ]
+  },
+  "box": [
+    "16"
+  ]
+},
  "pre-0": {
   "asks": {"n": 3, "1": "Which number do we say for Saturday?"},
   "goal": "We find: how many days are in a week.",

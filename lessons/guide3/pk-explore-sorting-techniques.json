@@ -1,7 +1,7 @@
 {"slug": "pk-explore-sorting-techniques",
  "slides": [
   {"n": 1, "say": "Today we sort in different ways.", "ask": "How can we sort buttons?", "look_for": {"right": "By color, by size or by shape.", "mistake": "Thinks there is only one right way to sort."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which apple is green?", "look_for": {"right": "1: the green apple (in the middle) · 2: 2 · 3: the cat (middle) · 4: the 3 stones", "mistake": "Circles the acorn as a stone."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "Which apple is green?", "look_for": {"right": "1: the green apple (in the middle) · 2: 2 · 3: the cat (middle) · 4: the 3 stones", "mistake": "Circles the acorn as a stone."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many fingers?", "look_for": {"right": "1: the green apple (in the middle) · 2: 2 · 3: the cat (middle) · 4: the 3 stones", "mistake": "Says 3: touches a finger twice."}},
   {"n": 4, "say": "Look at our path: today we sort in different ways.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to sort objects.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Which buttons are red?", "look_for": {"right": "5: the 2 red buttons · 6: different shape, same color", "mistake": "Touches only one red button and stops."}},

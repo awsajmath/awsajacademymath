@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many cars?",
    "look_for": {
     "right": "1: 8 · 2: the triangle (3rd shape) · 3: 40 · 4: the 2nd tower",
@@ -43,7 +43,7 @@
    "ask": "What comes after 38: 39 or 40?",
    "look_for": {
     "right": "5: 39 · 6: 30 · 7: 28",
-    "mistake": "B: circles 21: counts in 1s, not 10s."
+    "mistake": "6: circles 21: counts in 1s, not 10s."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "1 more than 27: 26 or 28?",
    "look_for": {
     "right": "5: 39 · 6: 30 · 7: 28",
-    "mistake": "C: circles 26: gives 1 less, not 1 more."
+    "mistake": "7: circles 26: gives 1 less, not 1 more."
    }
   },
   {

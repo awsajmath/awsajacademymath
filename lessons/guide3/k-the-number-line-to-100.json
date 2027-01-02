@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many more make 10?",
    "look_for": {
     "right": "1: 3 · 2: 18 · 3: 7 · 4: 70",
@@ -43,7 +43,7 @@
    "ask": "What number is missing?",
    "look_for": {
     "right": "5: 70 · 6: 80 · 7: 28",
-    "mistake": "A: writes 610: says sixty-ten after 69."
+    "mistake": "5: writes 610: says sixty-ten after 69."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What number is missing?",
    "look_for": {
     "right": "5: 70 · 6: 80 · 7: 28",
-    "mistake": "C: writes 29: skips a mark on the line."
+    "mistake": "7: writes 29: skips a mark on the line."
    }
   },
   {

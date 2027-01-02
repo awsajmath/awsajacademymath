@@ -1,7 +1,7 @@
 {"slug": "pk-subitise-0-to-5",
  "slides": [
   {"n": 1, "say": "Today we see how many without counting.", "ask": "What does subitize mean?", "look_for": {"right": "We just see how many and do not count.", "mistake": "Touches and counts each dot every time."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "What comes after 4?", "look_for": {"right": "1: 5 · 2: the picture on the right · 3: 4 · 4: the apple", "mistake": "Says 3 after 4: counts back."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "What comes after 4?", "look_for": {"right": "1: 5 · 2: the picture on the right · 3: 4 · 4: the apple", "mistake": "Says 3 after 4: counts back."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many ducks are there?", "look_for": {"right": "1: 5 · 2: the picture on the right · 3: 4 · 4: the apple", "mistake": "Circles the pear: says pear after pear."}},
   {"n": 4, "say": "Today we see how many without counting.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find how many, from 0 to 5.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "How many dots can you see?", "look_for": {"right": "5: 2 · 6: 3", "mistake": "Counts the dots one by one with a finger."}},

@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What time does the clock show?", "look_for": {"right": "1: 78 · 2: 10:40 · 3: 41 · 4: 4", "mistake": "Says 8:50: swaps the hour hand and the minute hand."}},
   {"n": 4, "say": "Look at our path: today we use days, weeks, months and years.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to use a.m. and p.m. to tell the time of day.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "Which day comes after Monday?", "look_for": {"right": "5: Tuesday · 6: December · 7: 14", "mistake": "Writes February for 6: goes forward, not back."}},
-  {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What is 2 × 7?", "look_for": {"right": "5: Tuesday · 6: December · 7: 14", "mistake": "Writes 9 for 2 × 7: adds."}},
+  {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What is 7 + 7?", "look_for": {"right": "5: Tuesday · 6: December · 7: 14", "mistake": "Writes 13 for 7 + 7: counts 1 too few."}},
   {"n": 7, "say": "1 week is 7 days, and 1 year is 12 months or 365 days.", "ask": "How many days are in a leap year?", "look_for": {"right": "366 days.", "mistake": "Thinks every month changes in a leap year."}},
   {"n": 8, "say": "2 weeks is 2 groups of 7 days.", "ask": "How many days are in 2 weeks?", "look_for": {"right": "14 days", "mistake": "Writes 9: adds 2 + 7."}},
   {"n": 9, "say": "I read April on the chart. Then I count the days in a whole year.", "ask": "How many more days does a leap year have?", "look_for": {"right": "year: 365 · leap year: 366", "mistake": "Writes 365 for a leap year: forgets February 29."}},

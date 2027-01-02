@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many apples are there?",
    "look_for": {
     "right": "1: 9 · 2: the 1st tower (6 cubes) · 3: the bottom row (4) · 4: 11",

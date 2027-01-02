@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many counters are there?",
    "look_for": {
     "right": "1: 8 · 2: the triangle (3rd shape) · 3: 7 · 4: 27",
@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 3 and start at the star.",
+   "say": "Start with problem 1. Go as far as you can.",
    "ask": "How many frogs now?",
    "look_for": {
     "right": "6 frogs. 2 + 4 = 6",
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem we start on 3 and jump 4.",
-   "ask": "What is your answer?",
+   "ask": "Where do we land after 4 jumps from 3?",
    "look_for": {
     "right": "7. 3 + 4 = 7",
     "mistake": "Jumping from 0 and landing on 4."
@@ -166,7 +166,7 @@
   {
    "n": 19,
    "say": "In this problem we start on 6 and jump 3.",
-   "ask": "What is your answer?",
+   "ask": "Where does the first jump from 6 land?",
    "look_for": {
     "right": "9. 6 + 3 = 9",
     "mistake": "Counting 6 as the first jump, landing on 8."

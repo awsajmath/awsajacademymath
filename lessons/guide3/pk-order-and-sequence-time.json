@@ -1,7 +1,7 @@
 {"slug": "pk-order-and-sequence-time",
  "slides": [
   {"n": 1, "say": "Today we put pictures in order.", "ask": "What words tell the order?", "look_for": {"right": "First, then, finally.", "mistake": "Puts the end picture first."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which tower is taller?", "look_for": {"right": "1: 4 · 2: the triangle (middle) · 3: the orange tower · 4: 6", "mistake": "Circles the shorter tower."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "Which tower is taller?", "look_for": {"right": "1: 4 · 2: the triangle (middle) · 3: the orange tower · 4: 6", "mistake": "Circles the shorter tower."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many ducks?", "look_for": {"right": "1: 4 · 2: the triangle (middle) · 3: the orange tower · 4: 6", "mistake": "Misses a duck and circles 5."}},
   {"n": 4, "say": "Today we put pictures in order: first, then, finally.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to talk about time.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "What happens first: seed or flower?", "look_for": {"right": "5: the seed (right) · 6: the left timer (all the sand at the bottom)", "mistake": "Circles the flower: does not know the flower grows from the seed."}},

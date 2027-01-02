@@ -1,7 +1,7 @@
 {"slug": "pk-identify-units-of-repeating-patterns",
  "slides": [
   {"n": 1, "say": "Today we find the repeat in a pattern.", "ask": "What is the repeat?", "look_for": {"right": "The part that comes again and again.", "mistake": "Thinks the repeat is the whole line."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which pencil is longer?", "look_for": {"right": "1: 5 · 2: the top pencil · 3: the top plates (3 and 3) · 4: the square (on the right)", "mistake": "Circles the shorter pencil."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "Which pencil is longer?", "look_for": {"right": "1: 5 · 2: the top pencil · 3: the top plates (3 and 3) · 4: the square (on the right)", "mistake": "Circles the shorter pencil."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which share is fair?", "look_for": {"right": "1: 5 · 2: the top pencil · 3: the top plates (3 and 3) · 4: the square (on the right)", "mistake": "Circles plates that do not have the same number."}},
   {"n": 4, "say": "Today we find the repeat in a pattern.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to build a double and say “double ___ is ___”.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "What comes after red?", "look_for": {"right": "5: the blue counter · 6: the small shell (on the right)", "mistake": "Circles red again."}},

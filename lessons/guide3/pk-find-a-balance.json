@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 boxes on your page.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "Which plate has zero?",
    "look_for": {
     "right": "1: 5 · 2: the empty plate (on the left) · 3: the square (on the right) · 4: the apple (in the middle)",

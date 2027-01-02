@@ -1,7 +1,7 @@
 {"slug": "pk-find-4-and-5",
  "slides": [
   {"n": 1, "say": "Today we find 4 and 5.", "ask": "How do we count?", "look_for": {"right": "Touch each one and say a number.", "mistake": "Says the numbers fast, not one for each."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots are there?", "look_for": {"right": "1: 3 · 2: the big ball · 3: the circle · 4: the 2 cars", "mistake": "Counts a dot twice and says 4."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many dots are there?", "look_for": {"right": "1: 3 · 2: the big ball · 3: the circle · 4: the 2 cars", "mistake": "Counts a dot twice and says 4."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How do you know there are 3 dots?", "look_for": {"right": "1: 3 · 2: the big ball · 3: the circle · 4: the 2 cars", "mistake": "Circles the small ball."}},
   {"n": 4, "say": "Today we find 4 and 5 and count them.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to say where something is.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "How many apples are there?", "look_for": {"right": "5: 1, 2, 3, 4, 5 · 6: 3", "mistake": "Skips a stone or says a number out of order."}},

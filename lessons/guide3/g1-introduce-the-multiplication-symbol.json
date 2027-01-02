@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 2?",
+   "ask": "How many groups of 10 are there?",
    "look_for": {
     "right": "10 + 10 + 10",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Adds 3s, not 10s: writes 3 + 3 + 3."
    }
   },
   {

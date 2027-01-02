@@ -1,7 +1,7 @@
 {"slug": "pk-match-pictures-and-objects",
  "slides": [
   {"n": 1, "say": "Today we match an object to its picture.", "ask": "What matches a pear?", "look_for": {"right": "The pear picture matches the pear.", "mistake": "Matches by color only, like a red ball to a red apple."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which duck is yellow?", "look_for": {"right": "1: the yellow duck (right) · 2: 2 · 3: the small ball (on the right) · 4: the ball (middle)", "mistake": "Circles the big ball for small."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "Which duck is yellow?", "look_for": {"right": "1: the yellow duck (right) · 2: 2 · 3: the small ball (on the right) · 4: the ball (middle)", "mistake": "Circles the big ball for small."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many fingers?", "look_for": {"right": "1: the yellow duck (right) · 2: 2 · 3: the small ball (on the right) · 4: the ball (middle)", "mistake": "Touches a finger twice and says 3."}},
   {"n": 4, "say": "Today we match an object to its picture.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find a match.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Which one is the same as the spoon?", "look_for": {"right": "5: the spoon (middle) · 6: the pear (middle). Then say: “I can see a pear.”", "mistake": "Touches the key because it is metal too."}},

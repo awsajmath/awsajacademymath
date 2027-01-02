@@ -1,7 +1,7 @@
 {"slug": "pk-explore-own-pattern-rules",
  "slides": [
   {"n": 1, "say": "Today we copy a pattern and say its rule.", "ask": "What is a rule?", "look_for": {"right": "The part we copy again and again.", "mistake": "Thinks the rule is the whole long line."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many fingers are up?", "look_for": {"right": "1: 4 · 2: the middle cup · 3: 3 groups · 4: the second picture (the moon and stars)", "mistake": "Counts the thumb that is down and says 5."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many fingers are up?", "look_for": {"right": "1: 4 · 2: the middle cup · 3: 3 groups · 4: the second picture (the moon and stars)", "mistake": "Counts the thumb that is down and says 5."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many groups of 2?", "look_for": {"right": "1: 4 · 2: the middle cup · 3: 3 groups · 4: the second picture (the moon and stars)", "mistake": "Says 6: counts the apples, not the groups."}},
   {"n": 4, "say": "Today we copy a pattern and say its rule.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to make a pattern with our own rule.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "What comes after the fish?", "look_for": {"right": "5: the duck · 6: the flower, flower, leaf card", "mistake": "Circles the fish again."}},

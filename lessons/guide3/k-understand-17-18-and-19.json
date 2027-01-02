@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many apples are there?",
    "look_for": {
     "right": "1: 8 · 2: 3 · 3: the book · 4: 6",
@@ -43,7 +43,7 @@
    "ask": "What number is 1 ten and 6 ones?",
    "look_for": {
     "right": "5: 16 · 6: Yes · 7: 13",
-    "mistake": "A: writes 61, writes the ones first."
+    "mistake": "5: writes 61, writes the ones first."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What number is missing?",
    "look_for": {
     "right": "5: 16 · 6: Yes · 7: 13",
-    "mistake": "C: writes 14, skips 13."
+    "mistake": "7: writes 14, skips 13."
    }
   },
   {

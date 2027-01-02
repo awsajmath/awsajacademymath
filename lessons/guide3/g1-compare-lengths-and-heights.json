@@ -43,7 +43,7 @@
    "ask": "How long is the crayon?",
    "look_for": {
     "right": "5: 5 cm · 6: > · 7: B",
-    "mistake": "A: says 6 cm: counts the 0 mark as 1."
+    "mistake": "5: says 6 cm: counts the 0 mark as 1."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Which is taller?",
    "look_for": {
     "right": "5: 5 cm · 6: > · 7: B",
-    "mistake": "B: writes <, pointing the sign the wrong way."
+    "mistake": "6: writes <, pointing the sign the wrong way."
    }
   },
   {
