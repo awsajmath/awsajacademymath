@@ -1627,6 +1627,8 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
       if (gs.length && (room - total(h, capped) < 0.3 * room || (pg.nextElementSibling && pg.nextElementSibling.matches('.page:not(.pextra)')))) gs[gs.length - 1].classList.add('gstretch');
       return res;
     };
+    // a wide drawing (a balance, a number line) under 20 mm: cubes too small to count, so the second page stays
+    const tiny = pg => [...pg.querySelectorAll('.pbody > .grid:not(.gf) .pp-fig svg')].some(v => { const q = v.getBoundingClientRect(), b = v.viewBox.baseVal, ar = b && b.height ? b.width / b.height : q.width / (q.height || 1); return ar > 1.3 && Math.min(q.width, q.height * ar) < 20 * PX; });
     const best = pg => {           // every mix of 2 or 3 to a row for the review blocks; the one where the drawings grow most
       const nG = pg.querySelectorAll('.pbody > .grid:not(.gf)').length;
       const combos = nG && nG <= 4 ? [...Array(1 << nG).keys()].map(k => [...Array(nG).keys()].map(i => (k >> i) & 1 ? 3 : 2)) : [2, 3];
@@ -1635,7 +1637,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
       for (const fc of young ? [3] : [4, 3]) for (const c of combos) { const x = lay(pg, c, fc);
         if (!r || (x.ok && (!r.ok || x.t > r.t + 0.02)) || (!x.ok && !r.ok && x.need < r.need - 1)) { r = x; c0 = c; f0 = fc; } }
       // homework that would need a second page: the quick facts 2 to a row (a young class's long facts stand one to a row in 3 columns)
-      if (!r.ok && document.body.classList.contains('phw')) for (const c of combos) { const x = lay(pg, c, 2); if (x.ok && (!r.ok || x.t > r.t + 0.02)) { r = x; c0 = c; f0 = 2; } }
+      if (!r.ok && document.body.classList.contains('phw')) for (const c of combos) { const x = lay(pg, c, 2); if (x.ok && !tiny(pg) && (!r.ok || x.t > r.t + 0.02)) { r = x; c0 = c; f0 = 2; } }
       return Object.assign(lay(pg, c0, f0), { cols: (Array.isArray(c0) ? c0.join('') : c0) + (f0 === 3 && !young ? 'f3' : '') }); };
     const first = pagesEl.querySelector('.page');
     /* a last step before a second page (Tim, 4 Dec: "we can make the text slightly smaller to fit if needed"): the
