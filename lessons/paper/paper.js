@@ -409,6 +409,13 @@
     const g = window.AwsajClassGrade(s);
     return !/^(PK|K|G[1-5])$/.test(g) || g === own ? p : Object.assign({}, p, { grade: g, fluency: null, fluency_week: 0 });
   }
+  // a sum in a question stays on one line ("72,000 ÷ 1,000 ="): up to 22 signs; a longer one starts a new line and breaks there.
+  // In a quick fact, whose card is narrow, a longer sum is a little smaller (paper.js print CSS: .pp-ns)
+  function oneLine(h, fact) {
+    const N = '(?:\\?|_{2,}|\\d[\\d,]*(?:\\.\\d+)?(?:\\/\\d+)?(?:(?:[ \\u00a0]|&nbsp;)(?:cm|mm|km|m|kg|g|mL|L|tens|ones|tenths|hundredths)\\b)?)';
+    const re = new RegExp(N + '(?:(?:[ \\u00a0]|&nbsp;)[+−–×÷=](?:[ \\u00a0]|&nbsp;)' + N + ')*(?:(?:[ \\u00a0]|&nbsp;)[+−–×÷=](?:[ \\u00a0]|&nbsp;)' + N + '|(?:[ \\u00a0]|&nbsp;)[+−×÷]? ?=)(?![\\w])', 'g');
+    return h.split(/(<[^>]*>)/).map(t => t[0] === '<' ? t : t.replace(re, m => { const n = m.replace(/&nbsp;/g, ' ').length; return `<span class="pp-ns${n > 22 ? ' pp-nb' : fact && n > 13 ? ' pp-n2' : fact && n > 11 ? ' pp-n1' : ''}">${m}</span>`; })).join('');
+  }
   // a key's short answer (paper_answer) is cut on some questions: only the last box ("95" for 52 and 95), or only up to the first
   // full stop or bracket ("4 ×" for "4 × (8 + 5)"). The whole answer is in answer_full, or in answer: it is used then.
   function wholeAnswer(it) {
@@ -978,7 +985,7 @@
     if (o.side) cls += ' pp-side';
     if (o.inline && !ans) cls += ' pp-inl';           // the answer is written in the picture: the picture may grow more
     const pr = o.column ? (o.column.op === '+' ? 'Add.' : 'Subtract.') : o.prompt;
-    const prH = sqf ? `<span class="pp-seq">${esc(sqf.replace(/(_{3,})\s+(?=,)/g, '$1')).replace(/_{3,}/, () => digitBox(o.boxes, kd, true))}</span>` : esc(pr);
+    const prH = sqf ? `<span class="pp-seq">${esc(sqf.replace(/(_{3,})\s+(?=,)/g, '$1')).replace(/_{3,}/, () => digitBox(o.boxes, kd, true))}</span>` : oneLine(esc(pr), /fact/i.test(o.sec || ''));
     return `<div class="pp-card${cls}${sqf ? ' pp-seqf' : ''}"${o.svg && o.pic_mm && o.pic_span > 1 ? ` data-span="${Math.round(o.pic_span)}"` : ''}><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${prH}</span></div>` +
       // a quick fact's picture (pic_mm: its height): drawn small, so the card stays a quick fact; --pw its width at that
       // height (PK4 to G2 print it beside the answer box when both fit the card's width, else above it: PRINT_CSS .pfside);
@@ -1303,6 +1310,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
 .pp-ch{display:flex;align-items:flex-start;gap:2.5mm}
 .pp-n{flex:none;width:8mm;height:8mm;border-radius:50%;background:#1F4E8C;color:#fff;font:700 12pt Lexend,sans-serif;display:flex;align-items:center;justify-content:center}
 .pp-pr{font:700 var(--pf) Andika,sans-serif;line-height:1.2;padding-top:.5mm}
+.pp-ns{white-space:nowrap}.pp-nb{display:inline-block;white-space:normal}.gf .pp-n1{font-size:max(11pt,.9em)}.gf .pp-n2{font-size:max(11pt,.8em)}
 .knote{font:700 10pt Lexend,sans-serif;color:#C62828}
 .pp-fig{flex:0 0 var(--fh,0);min-height:var(--fh,0);height:var(--fh,0);display:flex;align-items:center;justify-content:center;overflow:hidden}
 .pp-fig > svg{width:100%;height:100%;display:block}
@@ -1626,6 +1634,8 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
       let r = null, c0 = combos[0], f0 = young ? 3 : 4;
       for (const fc of young ? [3] : [4, 3]) for (const c of combos) { const x = lay(pg, c, fc);
         if (!r || (x.ok && (!r.ok || x.t > r.t + 0.02)) || (!x.ok && !r.ok && x.need < r.need - 1)) { r = x; c0 = c; f0 = fc; } }
+      // homework that would need a second page: the quick facts 2 to a row (a young class's long facts stand one to a row in 3 columns)
+      if (!r.ok && document.body.classList.contains('phw')) for (const c of combos) { const x = lay(pg, c, 2); if (x.ok && (!r.ok || x.t > r.t + 0.02)) { r = x; c0 = c; f0 = 2; } }
       return Object.assign(lay(pg, c0, f0), { cols: (Array.isArray(c0) ? c0.join('') : c0) + (f0 === 3 && !young ? 'f3' : '') }); };
     const first = pagesEl.querySelector('.page');
     /* a last step before a second page (Tim, 4 Dec: "we can make the text slightly smaller to fit if needed"): the
@@ -1647,7 +1657,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
       if (!pr || pr.textContent !== 'Fill in the box.' || !t || t.nodeType !== 3 || !t.data.trim()) return null;
       const m = /^(.*=)\s*(\d+)\s*$/.exec(t.data) || [0, t.data.trim(), ''];      // 13 ÷ 9 = 1 [ ] /9: the 1 stays with its fraction
       return { c, pr, t, was: t.data, lead: m[1].replace(/ ([^ ]+) =$/, '\u00a0$1\u00a0=').replace(/ (=|×|÷)$/, '\u00a0$1'), rest: m[2] ? m[2] + ' ' : '' }; }).filter(Boolean);
-    const short = on => fills.forEach(x => { x.pr.textContent = on ? x.lead : 'Fill in the box.'; x.t.data = on ? x.rest : x.was;
+    const short = on => fills.forEach(x => { x.pr.innerHTML = on ? oneLine(esc(x.lead), true) : 'Fill in the box.'; x.t.data = on ? x.rest : x.was;
       x.c.dataset.fact = on ? 1 : 2; x.c.__mc = null; });
     let one = best(first).ok;
     if (!one && fills.length) { short(true); one = best(first).ok; }
@@ -1750,7 +1760,10 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
       const ttl = pn.parentElement.matches('.phead') && pn.parentElement.querySelector(':scope > .ttl');
       if (ttl) { const sm = ttl.querySelector(':scope > small'), ph = pn.parentElement.getBoundingClientRect();
         const line = sm ? sm.getBoundingClientRect().top - parseFloat(getComputedStyle(ttl).rowGap || 0) : ttl.getBoundingClientRect().bottom;
-        pn.style.top = (line - ph.top - pn.getBoundingClientRect().height) + 'px'; } });
+        pn.style.top = (line - ph.top - pn.getBoundingClientRect().height) + 'px';
+        // a long title ("... · ANSWER KEY") stays clear of the number: a little smaller, then in from both sides
+        const hit = () => { const g = document.createRange(), N = pn.getBoundingClientRect(); g.selectNodeContents(ttl); return [...g.getClientRects()].some(q => q.width && q.right > N.left - 12 && q.left < N.right && q.bottom > N.top + 1 && q.top < N.bottom - 1); };
+        for (let k = .95; k > .62 && hit(); k -= .05) ttl.style.fontSize = (16 * k) + 'pt'; } });
   }
 
   /* ---------------------------------------------------------------- 7. key view: Show steps and Show answer */
