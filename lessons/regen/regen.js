@@ -1329,6 +1329,7 @@
     if (/data-(?:scale|tool)="1"/.test(p.picture || '')) return leaks(Object.assign({}, p, { picture: p.picture.replace(/<text[^>]*data-(?:scale|tool)="1"[^>]*>[^<]*<\/text>/g, '') }));
     var text = studentText(p), tk = tokens(text);
     if (p.choices) return false; // the choices are on the page by design; the checker proves exactly one is right
+    if (p.leak === 'given') return false; // the number to write is given on purpose: "3 × 8 = 24. Complete. 8 × 3 = []" (strands/algebra3.js)
     // a writing line (p.line): no right way to write the answer may be on the page
     if (p.line) { var flat = text.replace(/\s+/g, ' ').toLowerCase(); return p.line.accept.some(function (a) { return flat.indexOf(String(a).toLowerCase()) >= 0; }); }
     if (p.boxes.some(function (b) { return b.symbol; })) return (p.frame || '').indexOf(p.answer) >= 0;

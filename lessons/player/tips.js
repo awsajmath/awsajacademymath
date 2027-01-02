@@ -5,7 +5,7 @@
 (function () {
   'use strict';
   if (window.AwsajTips) return; window.AwsajTips = true;
-  let tip = null, cur = null, timer = 0, press = 0;
+  let tip = null, cur = null, timer = 0, press = 0, at = null;      // at: where the mouse was pressed, while it rests there
   // the look comes with the script: tips.css beside this file (so a page needs only one script tag)
   const me = document.currentScript && document.currentScript.src;
   if (me && !document.querySelector('link[href*="tips.css"]')) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = me.replace(/tips\.js(\?.*)?$/, 'tips.css'); document.head.appendChild(l); }
@@ -88,12 +88,15 @@
   // moves inside a shadow root never reach the page's own listeners)
   function watch(R) {
     if (!R || R.__awTips) return; R.__awTips = 1;
-    R.addEventListener('pointerover', e => { if (e.pointerType === 'touch') return; const o = owner(e.target); if (o) enter(o); else if (cur && !cur.contains(e.target)) hide(); }, true);
+    R.addEventListener('pointerover', e => { if (e.pointerType === 'touch') return;
+      // a press draws the button again under a mouse that rests on it ("Next step" at the last step): its tip stays away until the mouse moves off
+      if (at && Math.hypot(e.clientX - at.x, e.clientY - at.y) < 24) return; at = null;
+      const o = owner(e.target); if (o) enter(o); else if (cur && !cur.contains(e.target)) hide(); }, true);
     R.addEventListener('pointerout', e => { if (cur && (!e.relatedTarget || !cur.contains(e.relatedTarget))) hide(); }, true);
     R.addEventListener('focusin', e => { const o = owner(e.target); if (o && e.target.matches(':focus-visible')) enter(o, true); }, true);
     R.addEventListener('focusout', () => hide(), true);
     R.addEventListener('pointerdown', e => {
-      if (e.pointerType !== 'touch') { hide(); return; }
+      if (e.pointerType !== 'touch') { hide(); at = { x: e.clientX, y: e.clientY }; return; }
       const o = owner(e.target); clearTimeout(press); if (!o) return;
       press = setTimeout(() => enter(o, true), 550);
     }, true);

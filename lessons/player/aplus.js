@@ -645,7 +645,7 @@
     /* ================================================================ the deck: tabs and panes */
     function meta(id) {
       if (id === 'guide') return { icon: '📘', name: 'Guide', full: 'Guide (teacher wording)' };
-      if (id === 'support') return { icon: '🤝', name: 'Support', full: 'Support (ELL access, Tier 2-3 access, No writing access, Concrete/visual, If stuck), always open' };
+      if (id === 'support') return { icon: '🤝', name: 'Support', full: 'Support: ' + (window.AwsajNopencil && Object.keys(window.AwsajNopencil.NP || {}).length ? 'ELL, Tier 2-3, no writing, hands-on' : 'ELL, Tier 2-3, hands-on, if stuck') };      // the tip names only what the lesson has
       if (id === 'contents') return { icon: '☰', name: 'Contents', full: 'Contents (parts and problems)' };
       if (id === 'tools') return { icon: '🧰', name: 'Tools', full: 'Tools (the open tools, and the best tools for this problem)' };
       const w = W[kOf(id)], t = w && TOOLS[w.k];
@@ -710,7 +710,8 @@
         $('.tn', el).textContent = m.name;
         el.classList.toggle('on', on); el.classList.toggle('second', !!S.two && t.id === S.two); el.classList.toggle('shadow', out); el.classList.toggle('tucked', !!w && !out && !!w.tucked); el.classList.toggle('upd', !!(w && w.upd));
         el.setAttribute('aria-selected', on ? 'true' : 'false');
-        el.title = out ? `${m.full}: ${whereName(w)}. Tap to bring it into the tab` : w && w.tucked ? `${m.full}: tap to send it back out` : m.full;
+        // Guide, Support and Tools say what they are: no box opens over the buttons around them
+        if (PINNED.includes(t.id)) { el.removeAttribute('title'); el.setAttribute('aria-label', m.full); } else el.title = out ? `${m.full}: ${whereName(w)}. Tap to bring it into the tab` : w && w.tucked ? `${m.full}: tap to send it back out` : m.full;
         const pl = $('.tpl', el);
         if (pl) { const st = !!w && (w.where === 'stage' || isWide(w)); pl.hidden = !on || (w && (w.where === 'float' || w.where === 'overlay'));
           pl.innerHTML = ic(st ? 'small' : 'big'); pl.title = placeTitle(w, st); pl.setAttribute('aria-label', pl.title); }
@@ -1375,7 +1376,7 @@
       const m = lmenu;
       if (show) {
         const row = (cmd, icon, label, key, extra = '') => `<button class="ap-mm" role="menuitem" data-cmd="${esc(cmd)}"${extra}>${ic(icon)}<span>${label}</span>${key ? `<kbd>${esc(key)}</kbd>` : ''}</button>`;
-        const tabRow = t => { const mm = meta(t.id), w = isTool(t.id) ? W[kOf(t.id)] : null, st = w ? (isOut(w) ? whereName(w) : w.tucked ? 'in its tab, back out with a tap' : '') : ({ guide: 'teacher wording', support: 'ELL, Tier 2-3, No writing access, Concrete/visual, If stuck', contents: 'parts and problems' })[t.id] || '';
+        const tabRow = t => { const mm = meta(t.id), w = isTool(t.id) ? W[kOf(t.id)] : null, st = w ? (isOut(w) ? whereName(w) : w.tucked ? 'in its tab, back out with a tap' : '') : ({ guide: 'teacher wording', support: meta('support').full.replace('Support: ', ''), contents: 'parts and problems' })[t.id] || '';
           const icon = t.id === 'guide' ? 'guide' : t.id === 'support' ? 'support' : t.id === 'contents' ? 'list' : t.id === 'tools' ? 'tools' : toolIc(w ? w.k : t.id, mm.full);
           const on = t.id === S.active && !folded();
           return `<button class="ap-mm${on ? ' sel' : ''}" role="menuitemradio" aria-checked="${on}" data-cmd="go:${esc(t.id)}">${ic(icon)}<span>${esc(PINNED.includes(t.id) ? mm.name : mm.full)}${st ? `<small>${esc(st)}</small>` : ''}</span>${on ? ic('check') : t.id === 'contents' ? '<kbd>C</kbd>' : t.id === 'guide' ? '<kbd>G</kbd>' : ''}</button>`; };
