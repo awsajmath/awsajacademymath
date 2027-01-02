@@ -10,14 +10,14 @@ window.PD_LESSON = '../../lessons/g3-represent-numbers-to-1000/';
 window.PD_SITE = '../../';
 window.PD_GUIDES = [
   [1, 'guide-1-lights-camera-lesson', 'Lights, camera, lesson!', 'A lesson on the board: the parts and the WHY'],
-  [2, 'guide-2-pick-your-path', 'Pick your path', 'The two pathways, units and rungs'],
+  [2, 'guide-2-pick-your-path', 'Pick your path', 'The two pathways, strands and steps'],
   [3, 'guide-3-show-what-you-know', 'Show what you know', 'The assessments'],
   [4, 'guide-4-hot-off-the-press', 'Hot off the press', 'Printing'],
   [5, 'guide-5-small-group-big-wins', 'Small group, big wins', 'For instructional assistants: leading a group'],
   [6, 'guide-6-no-pencil-no-problem', 'No pencil? No problem!', 'No writing access'],
-  [7, 'guide-7-keep-the-record', 'Keep the record', 'The strand record (Google Sheet)'],
-  [8, 'guide-8-every-button', 'Every button, explained', 'The lesson player, button by button'],
-  [9, 'guide-9-problem-superpowers', 'Problem superpowers', 'Steps, Easier, Same, Harder and Practice pages'],
+  [7, 'guide-7-keep-the-record', 'Keep the record', 'The class tracker (Excel)'],
+  [8, 'guide-8-every-button', 'Every button, explained', 'The lesson screen, button by button'],
+  [9, 'guide-9-problem-superpowers', 'Problem superpowers', 'Show me, Easier, Same, Harder and Practice'],
   [10, 'guide-10-cheat-codes', 'Cheat codes', 'Shortcuts and common mistakes']
 ];
 (function () {
@@ -38,7 +38,7 @@ window.PD_GUIDES = [
             'Spot the big <b>Teach</b> button, <b>Parts</b>, <b>Stations</b> and <b>Print today\'s pack</b>.'],
           hunt: ['What does the site open on next time you visit, even if you were on another page?', 'Today: today\'s lesson for your class. A new visit always starts there; the lesson\'s Back button still returns you to where you were.'],
           challenge: 'Race! First volunteer to sign up with two grades and switch between them with the chips.',
-          coach: 'The one habit to build: open the site, press Teach. Everything a teacher needs today hangs off that one card.',
+          coach: 'The one habit to build: open My Teaching, press Slides. Everything a teacher needs today is beside that one lesson.',
           board: 'The full screen button is at the bottom left of every page. On the board, press it once and tap the screen.' }
       ] },
     { id: 'paths', n: 2, title: 'Pathways: two ways through the year', short: 'Pathways', min: 5, color: '#9AB88B', badge: ['🧭', 'Pathfinder'],
@@ -223,7 +223,7 @@ window.PD_GUIDES = [
     { id: 'solo', n: 10, title: 'Solo run: your own grade', short: 'Solo run', min: 8, color: '#E86A5C', badge: ['🚀', 'Solo Star'], solo: true,
       why: 'Can you do it alone, in your own grade? This is exactly what you will coach.',
       missions: [
-        { id: 's1', title: 'Open today\'s lesson for your grade', go: S, steps: ['From Today (or your grade tile), press <b>Teach</b>.'], guide: 1 },
+        { id: 's1', title: 'Open today\'s lesson for your grade', go: S, steps: ['From My Teaching (or your grade page), press <b>Slides</b> on the lesson.'], guide: 1 },
         { id: 's2', title: 'Find this week\'s domain and your pacing', go: S, steps: ['On your grade page: the <b>This week</b> domain and the pacing (Standard, Priority, Essential).'], guide: 2 },
         { id: 's3', title: 'Find the WHY of We Do', steps: ['In your lesson, tap <b>We Do</b> on the part bar and read the Guide\'s <b>SAY</b>.'], guide: 1 },
         { id: 's4', title: 'Magic-color a picture', steps: ['Find a slide with a picture and color part of it with the <b>Magic pen</b>.'], guide: 8 },

@@ -90,7 +90,9 @@
     if (!d || !d.paces) return null;
     S._L = d.L;
     const pace = ['Standard', 'Priority', 'Essential'].find(p => p === LS.get('awsajAssess:pace', 'Standard')) || 'Standard';
-    const P = d.paces[pace] || d.paces.Standard, list = P.items.map((it, i) => ({ it, i }));
+    const P = d.paces[pace] || d.paces.Standard, had = {};
+    // the rule line on Assessments: a strand assessment before the strand is FIRST taught, so one mark for each strand in a grade
+    const list = P.items.map((it, i) => ({ it, i })).filter(({ it }) => { if (it.k !== 's') return true; const k = it.g + '|' + it.sn; if (had[k]) return false; had[k] = 1; return true; });
     const cur = pick(list, me, qpw === 'grade' ? sq : null);
     return cur >= 0 ? { kind: 'grade', pace, items: list, pills: P.pills, units: d.units || {}, cur, q: 'pw=grade' } : null;
   }
@@ -120,15 +122,15 @@
     const un = unitName(x), when = SEQ.kind === 'grade' ? [gr, wkName(x.w)].filter(Boolean).join(', ') : '';
     const nb = x.h ? '' : '<small>Coming: not on the site yet.</small>';
     if (x.k === 's') return SEQ.kind === 'grade'
-      ? `<b>Strand assessment Form ${esc(x.f || 'A')}${esc(stw)}</b><span class="t">${esc(x.sn || '')}</span><small>Give it before Unit: ${esc(un)} starts (${esc(when)}). Form A before one unit, Form B before the next.</small>${nb}`
-      : `<b>Strand assessment${esc(stw)}</b><span class="t">${esc(x.sn || SEQ.name)}</span><small>Give it before the unit, Form A or Form B (alternate from unit to unit). The result tells you which grade rung each student starts at.</small>${nb}`;
+      ? `<b>Strand assessment Form ${esc(x.f || 'A')}${esc(stw)}</b><span class="t">${esc(x.sn || '')}</span><small>Required. Give it before the strand is first taught: before Unit: ${esc(un)} (${esc(when)}).</small>${nb}`
+      : `<b>Strand assessment${esc(stw)}</b><span class="t">${esc(x.sn || SEQ.name)}</span><small>Required. Give Form A before the strand is first taught. It shows the grade each student starts at. Form B is the retest, at the end of the domain.</small>${nb}`;
     if (x.k === 'pre') return SEQ.kind === 'grade'
       ? `<b>Unit pre-assessment${esc(stw)}</b><span class="t">Unit: ${esc(un)} (${esc(SEQ.pace)})</span><small>First day of the unit, before its first lesson (${esc(when)}).</small>${nb}`
       : `<b>Rung pre-assessment${esc(stw)}</b><span class="t">${esc(rungName(x.p))}</span><small>First day of the rung, at the grade where the strand assessment places the student.</small>${nb}`;
     if (x.k === 'post') return SEQ.kind === 'grade'
       ? `<b>Unit post-assessment · STOP${esc(stw)}</b><span class="t">End of Unit: ${esc(un)} (${esc(SEQ.pace)})</span><small>Last day of the unit (${esc(when)}). Give it before the next unit.</small>${nb}`
       : `<b>Rung post-assessment · STOP${esc(stw)}</b><span class="t">End of the ${esc(rungName(x.p))}</span><small>Last day of the rung. Give it before the next rung.</small>${nb}`;
-    if (x.k === 'x') return `<b>Domain assessment${esc(stw)}</b><span class="t">${esc(x.dn || '')}</span><small>At the end of the domain (${esc(when)}), after the unit post-assessment.</small>${nb}`;
+    if (x.k === 'x') return `<b>Domain assessment${esc(stw)}</b><span class="t">${esc(x.dn || '')}</span><small>Required. At the end of the domain. My Teaching shows the day for your group.</small>${nb}`;
     return '';
   }
   function label(j) { const x = SEQ.items[j].it; if (x.k === 'l') return lessonOf(x)[1];

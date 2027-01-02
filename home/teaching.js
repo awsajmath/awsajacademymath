@@ -292,7 +292,7 @@
       if (!own && ex && last && last.x.wk === ex.wk) return;
       var pd = tDate(L, "upost:" + r.id) || (last && last.date);
       if (pd) T({ key: post.key, kind: "unit", name: "End of unit assessment", sub: r.name, cal: pd, must: true, unit: r.id, uname: r.name }); });
-    if (L.end && L.end.length) T({ key: L.end[0].key, kind: "domain", name: "Domain assessment", sub: iv ? L.name + " · the " + GN[G] + " test. Intervention groups take it too." : L.name + " · every " + GN[G] + " group", cal: xd, must: true, dom: L.dom, grade: G });
+    if (L.end && L.end.length) T({ key: L.end[0].key, kind: "domain", name: "Domain assessment", full: "Domain assessment · " + L.name, sub: iv ? L.name + " · the " + GN[G] + " test. Intervention groups take it too." : L.name + " · every " + GN[G] + " group", cal: xd, must: true, dom: L.dom, grade: G });
     // a group that came to its strand on or after the retest day has nothing to retest yet
     if (!(iv && !prev && !L.own && changed(g, L) >= retestDay(L))) sls.concat(owe.filter(function (x) { return sls.indexOf(x) < 0; })).forEach(function (sl) { var iv = g.path === "iv" || owe.indexOf(sl) >= 0; T({ key: "strand2:" + sl + ":" + L.id, kind: "strand2", owe: owe.indexOf(sl) >= 0, name: (iv ? "Strand retest (Form B) · " : "Strand assessment again · ") + strandName(D, sl), sub: iv ? "Compare it with the first strand assessment to see growth, then check the group's pathway." : "Shows growth since the first strand assessment. Give it or skip it.", cal: xd, must: iv, slug: sl }); });
     // R02: required = each strand assessment before its strand is first taught + the domain assessment at the end; the rest
@@ -477,6 +477,7 @@
     C.wks.forEach(function (wk) {
       var d = daysOf(wk); if (!d.length) return; var day = d[d.length - 1]; if (day < g.since) return;
       if (!v.iv) { if (noQuiz(C, wk)) return; var q = A && A.weeklyQuiz ? A.weeklyQuiz(W, g.grade, g.pace, wn(wk)) : null;
+        if (!q && W && (W.quizzes || []).length) return;   // no quiz was made for this week at this pacing: no row
         var wu = v.seq.filter(function (s) { return s.date && daysOf(wk).indexOf(s.date) >= 0 && s.x.unit; }).pop(), wr = wu && (C.rows || []).find(function (r) { return r.id === wu.x.unit; });
         out.push(stamp(g, { key: "wq:" + g.grade + ":" + wk, kind: "quiz", name: "Weekly quiz · Week " + wn(wk) + (q && q.topic ? ": " + q.topic : ""), sub: g.pace + (q && q.questions ? " · " + plural(q.questions, "question") : "") + " · covers this week's lessons", cal: day, must: true, req: false, paper: q && q.paper, qkey: q && q.key,
           where: AW() ? AW().whereLine({ grade: g.grade, dom: C.name, unit: wr ? wr.name : "" }) : "" }));
