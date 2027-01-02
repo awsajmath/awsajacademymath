@@ -192,11 +192,17 @@
       const n = all.filter(r => r.iso && r.iso >= TODAY).sort((p, q) => (p.iso < q.iso ? -1 : p.iso > q.iso ? 1 : 0))[0];
       return h('div', { className: 'pc-nn', 'data-no-new': wkNow }, h('b', null, 'This week \u00b7 ' + wkNow), h('span', null, 'No new lesson. Catch up, or practice a unit that was hard.'),
         n ? h('button', { type: 'button', className: 'pc-now w', 'data-next-lesson': n.iso, onClick: () => { pickU(n.c, !n.other && B.find(q => q.c === n.c).units.some(u => u.id === n.id) ? n.id : 'other'); show('#maLessonList [data-date="' + n.iso + '"]'); } }, 'Next lesson: ' + fmt(n.iso)) : null); };
+    // today's lesson under the header, so it is on the first screen of a school computer (Audit 4, SD-17); no lesson today: the next one
+    const todayLine = () => { const all = B.flatMap(q => q.rows).filter(r => r.iso && r.cl).sort((p, q) => (p.iso < q.iso ? -1 : p.iso > q.iso ? 1 : 0));
+      const r = all.find(z => z.iso === TODAY) || all.find(z => z.iso > TODAY); if (!r || !B.flatMap(q => q.rows).some(z => z.wk === wkNow)) return null;
+      const isT = r.iso === TODAY;
+      return h('div', { className: 'pc-td', 'data-today-line': r.iso }, h('em', null, isT ? 'Today' : 'Next lesson'), h('span', null, fmt(r.iso)), h('b', null, r.st.n),
+        h('span', { className: 'bt' }, maRowBtns(r.cl, ['sheet', 'open']), h('button', { type: 'button', className: 'pc-now w', 'data-today-see': 1, title: 'Show this lesson in the list, with all its buttons', onClick: () => { pickU(r.c, !r.other && B.find(q => q.c === r.c).units.some(u => u.id === r.id) ? r.id : 'other'); show('#maLessonList [data-date="' + r.iso + '"]'); } }, 'All buttons'))); };
     const nUnits = B.reduce((n, q) => n + q.units.length, 0);
 
     // ---------- Teach
     const teach = () => { const id = uid(b), u = b.units.find(z => z.id === id), nw = u ? u.rows.some(r => r.wk === wkNow) : b.others.some(r => r.wk === wkNow);
-      return h(React.Fragment, null, bar('The year, in order', 'Tap a domain, then a unit.', nowBtn), noNew(), kinds,
+      return h(React.Fragment, null, todayLine(), bar('The year, in order', 'Tap a domain, then a unit.', nowBtn), noNew(), kinds,
         chart('', 'Domain', domCells, 'Unit', unitCells(b, true), 'Lessons', h('div', { className: 'pc-le', id: 'maLessonList', 'data-kind': b.u.kind || '', tabIndex: -1 },
           u ? uhead(u.name, uline(u), nw, [famA(u.id, '', 'with this unit'), isLast(b, u) ? famDom(b) : null, h(React.Fragment, { key: 'ch' }, chal(u, false, isLast(b, u) ? exOf(b) : null)), h(React.Fragment, { key: 'ck' }, check(u))]) : uhead(b.units.length ? 'More lessons' : b.name, howMany(b.others) + (b.units.length ? ' \u00b7 reviews, and lessons outside these units' : ''), nw, b.small.flatMap(u => [famA(u.id, u.name, 'with this unit'), chal(u, true)]).concat(b.units.length ? [] : [famDom(b)], !b.units.length && exOf(b) ? [chal({ id: 'explain:' + b.c, name: b.name }, true, exOf(b))] : [])), inside(b, id)), vars(b))); };
     // ---------- Quarters: a unit in every quarter it is taught in
