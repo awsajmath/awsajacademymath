@@ -1691,6 +1691,12 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
       if (tk === 1 && !st.textContent) st.remove();
     }
     if (fills.length && !best(first).ok) short(false);      // it goes onto 2 pages anyway: the words come back
+    // no room for a wide card: two rulers stand one under the other, so their numbers still print large enough to read
+    const rs = bigC.filter(c => c.dataset.minw !== c.dataset.minwb).map(c => c.querySelector('.pp-circle.pcx:not(.pstack)')).filter(x => x && x.querySelectorAll('.pp-chsvg > svg').length === 2 && x.querySelector('text.rl'));
+    if (rs.length && best(first).ok) {
+      rs.forEach(x => { x.classList.add('pstack'); x.style.setProperty('--n', 2); });
+      if (!best(first).ok) rs.forEach(x => x.classList.remove('pstack'));
+    }
     const r1 = best(first); window.__one = { need_mm: Math.round(r1.need), room_mm: Math.round(r1.room), narrow: r1.ok ? false : r1.need <= r1.room + 1 };
     // what the one-page layout measured, block by block and card by card (handoff/warmups-all/cardinfo.html reads it)
     window.__lay1 = { cols: r1.cols, blocks: [...first.querySelectorAll('.pbody > *')].map(b => ({ cls: b.className, h_mm: +(b.getBoundingClientRect().height / PX).toFixed(1),
