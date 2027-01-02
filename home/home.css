@@ -590,7 +590,7 @@ html.hm2-lock{overflow:hidden}
 .hm2-rnx .hm2-rnxs,.hm2-rnx .hm2-rnxd{flex:none;white-space:nowrap}
 .hm2-rnxp{flex:none;display:inline-flex;align-items:center;gap:3px;min-height:32px;padding:0 8px;border:1.5px solid #1A1614;border-radius:7px;background:#fff;color:#1A1614;font-weight:700;font-size:13px;text-decoration:none}
 /* an overdue one has a long date: its name keeps a line of its own, not cut to one letter */
-.hm2-rnx.late .hm2-rnxw{display:none}.hm2-rnx.late .hm2-rnxt{flex-wrap:wrap}.hm2-rl .hm2-rnx.late .hm2-rnxt>b{flex:1 1 100%}.hm2-rnx.late .hm2-rnxs{display:none}
+.hm2-rnx:is(.late,.long) .hm2-rnxw{display:none}.hm2-rnx:is(.late,.long) .hm2-rnxt{flex-wrap:wrap}.hm2-rl .hm2-rnx:is(.late,.long) .hm2-rnxt>b{flex:1 1 100%;white-space:normal}.hm2-rnx:is(.late,.long) .hm2-rnxs{display:none}
 .hm2-rnxp:hover{background:#FBF7EF}
 .hm2-rl{container-type:inline-size}
 @media (max-width:1300px){.hm2-rl>b{-webkit-line-clamp:3}}   /* "Domain assessment · Operations & Algebraic Thinking" whole in a narrow card */
