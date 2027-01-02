@@ -576,7 +576,7 @@
         "2.OA.A.1"
        ],
        "prompt": "There were some apples. Mom bought 15 more. Now there are 41. How many apples were there at first?",
-       "form_prompt": "There were some apples. Mom bought 15 more. Now there are 41. How many apples were there at first? ? + 15 = 41 ? = ___",
+       "form_prompt": "There were some apples. Mom bought 15 more. Now there are 41. How many apples were there at first? ? + 15 = 41. ? = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -628,7 +628,7 @@
         "2.OA.A.1"
        ],
        "prompt": "A red ribbon is 65 cm. A blue ribbon is 38 cm. How much longer is the red ribbon?",
-       "form_prompt": "A red ribbon is 65 cm. A blue ribbon is 38 cm. How much longer is the red ribbon? (a) ___ − (b) ___ = ? ? = (c) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "A red ribbon is 65 cm. A blue ribbon is 38 cm. How much longer is the red ribbon? (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],

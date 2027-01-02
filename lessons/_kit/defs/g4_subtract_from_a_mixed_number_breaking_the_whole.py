@@ -61,7 +61,7 @@ L = dict(
         dict(stars=1, prompt="Find 4 2/5 − 3/5. Circle the answer.", svg=E(M(4, 2, 5), "−", (3, 5), "=", "?", fs=44),
              work=choices(["4 1/5", "3 4/5", "3 1/5"]), a="3 4/5"),
         psub(M(5, 1, 10), (8, 10), stars=2, bars_=False),
-        psub(M(2, 3, 10), (4, 5), stars=2, bars_=False, prompt="A pitcher has 2 3/10 l of juice. Omar pours out 4/5 l. Find how much is left."),
+        psub(M(2, 3, 10), (4, 5), stars=2, bars_=False, prompt="A pitcher has 2 3/10 L of juice. Omar pours out 4/5 L. Find how much is left."),
         psub(M(6, 1, 3), (5, 9), stars=2, bars_=False),
         psub(M(4, 1, 6), (5, 6), stars=3, bars_=False, **WORK,
              prompt="Noor has 4 1/6 kg of flour. Noor uses 5/6 kg. Then Noor uses 1/3 kg. Find how much is left.",

@@ -4399,7 +4399,7 @@
         "<, >",
         "7/4 < 11/4 and 13/9 > 10/9"
        ],
-       "paper_answer": "7/4  10/9",
+       "paper_answer": "7/4 < 11/4 and 13/9 > 10/9",
        "answer_full": "7/4 < 11/4 and 13/9 > 10/9",
        "points": 1,
        "help": "Same denominator. Write <, > or =.",
