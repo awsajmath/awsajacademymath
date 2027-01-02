@@ -997,7 +997,8 @@ function maGradePlan(pg, track, LU, UN) {
       if (r.st.rv) { r.why = "Review"; r.whyText = nm ? "Review of Unit: " + nm + (I ? ", taught in " + I.first.wk : "") : "A review lesson"; return; }
       if (!r.id) { r.why = "Not in a unit yet"; r.whyText = "This lesson is not matched to a unit yet"; return; }
       if (!I) { const n = (seenIn[r.id] || []).reduce((s, x) => s + blocks[x].cnt[r.id], 0);
-        r.why = "Extra lesson"; r.whyText = "From Unit: " + nm + " (" + n + (n === 1 ? " lesson" : " lessons") + " on this pacing, no unit assessments)"; return; }
+        r.why = (r.st.c || []).some(c => c.startsWith(r.id.split(".")[0].replace("G", "") + ".")) ? "Core lesson" : "Extra lesson";   // the grade's own standard is never extra (1 Jan)
+        r.whyText = "From Unit: " + nm + " (" + n + (n === 1 ? " lesson" : " lessons") + " on this pacing, no unit assessments)"; return; }
       const fb = blocks[I.first.b], lb = blocks[I.last.b];
       if (fb.bi > B.bi) { r.why = "Early start"; r.whyText = "From Unit: " + nm + " (" + maBlockName(fb) + "), taught early here"; return; }
       if (lb.bi === B.bi - 1 && !r.st.rv) { r.why = "Finishes a unit"; r.whyText = "Last lesson of Unit: " + nm + ", from " + maBlockName(lb); r.finish = true; return; }

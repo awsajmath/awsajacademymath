@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "The 100 ml left is 1 fourth of the bottle.",
+   "say": "The 100 mL left is 1 fourth of the bottle.",
    "ask": "How much juice was in the full bottle?",
    "look_for": {
-    "right": "100 ml is 1/4. Whole: 100 × 4 = 400 ml.",
-    "mistake": "Writes 133 ml: uses the 3/4 for the 100 ml."
+    "right": "100 mL is 1/4. Whole: 100 × 4 = 400 mL.",
+    "mistake": "Writes 133 mL: uses the 3/4 for the 100 mL."
    }
   },
   {
@@ -195,7 +195,7 @@
    "say": "Find 1 part first in each one.",
    "ask": "Which sentences are true?",
    "look_for": {
-    "right": "1: 30 · 2: 15. 45. · 3: 56 (7 × 8) · 4: b) 54 (45 ÷ 5 = 9, 9 × 6 = 54) · 5: True. False (18). True. · 6: 100 ml is 1/4 . Whole: 100 × 4 = 400 ml. · 7: A: 1 part 10, whole 40. B: 1 part 6, whole 36. A is greater. · 8: 3/4 of 24 is 18 · 3/4 of 28 is 21 · 3/4 of 36 is 27. Also 32 and 24.",
+    "right": "1: 30 · 2: 15. 45. · 3: 56 (7 × 8) · 4: b) 54 (45 ÷ 5 = 9, 9 × 6 = 54) · 5: True. False (18). True. · 6: 100 mL is 1/4 . Whole: 100 × 4 = 400 mL. · 7: A: 1 part 10, whole 40. B: 1 part 6, whole 36. A is greater. · 8: 3/4 of 24 is 18 · 3/4 of 28 is 21 · 3/4 of 36 is 27. Also 32 and 24.",
     "mistake": "Says True for 2/3 is 12: multiplies 12 by 3."
    }
   },
