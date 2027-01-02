@@ -210,11 +210,7 @@
         ]
       ]
     }
-  ],
-  "pic": {
-    "first": true,
-    "see": []
-  }
+  ]
 },
  "wedo-2": {
   "asks": {
@@ -323,11 +319,7 @@
         ]
       ]
     }
-  ],
-  "pic": {
-    "first": true,
-    "see": []
-  }
+  ]
 },
  "youdo-2": {
   "asks": {
@@ -428,11 +420,7 @@
         ]
       ]
     }
-  ],
-  "pic": {
-    "first": true,
-    "see": []
-  }
+  ]
 },
  "pre-2": {
   "asks": {"n": 3, "2": "Does the line stay on the ruler all the way?"},
