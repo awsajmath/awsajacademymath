@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many counters are there?",
    "look_for": {
     "right": "1: 8 · 2: the triangle (in the middle) · 3: 16 · 4: 6",
@@ -52,7 +52,7 @@
    "ask": "Which tower is taller?",
    "look_for": {
     "right": "5: 6 · 6: the top ribbon · 7: the tower of 6",
-    "mistake": "Circles the left tower for C: mixes up taller and shorter."
+    "mistake": "7: circles the left tower (mixes up taller and shorter)."
    }
   },
   {

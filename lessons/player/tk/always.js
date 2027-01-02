@@ -6,6 +6,7 @@
    them yet: a row never gets a second copy. Nothing is saved in the lessons: the sum is read from the problem on screen, so a
    new or changed problem has them too. The Tools drawer opens the two with the same numbers (tk.js setupFor).
      AwsajAlways.read({ words, key, row }) -> { col, area }   the set-ups, or null for each. Plain text in: always_tools_test.js runs it in node
+     AwsajAlways.parts(tool, { words, key }) -> the problem's sums as parts, when it has 2 or more to do (tk.js partsOf)
      AwsajAlways.now()                      -> the same for the problem on screen; join(row) adds the buttons
    A sum the written method cannot line up (fractions, a number too long for the squared paper) gets no Column method. */
 (function (root) {
@@ -58,13 +59,13 @@
     // (3 + 5) × 4: the brackets give the number the next sum starts with
     for (let i = 0; i < 3; i++) { const u = t.replace(new RegExp(`\\( ?${N} ?([+−×÷]) ?${N} ?\\)`, 'g'), (m, a, o, b) => { const z = mk(OP[o], a, b); return z ? ` ${fix(z.r)} ` : m; }).replace(/\s+/g, ' '); if (u === t) break; t = u; scan(t); }
     // a missing number is found with the opposite sum
-    const miss = (re, f) => { if (open) return; for (const m of t.matchAll(new RegExp(re, 'g'))) { const z = f(m); if (z) out.push(Object.assign(z, { at: m.index, find: 1 })); } };
+    const miss = (re, f, g) => { if (open) return; for (const m of t.matchAll(new RegExp(re, 'g'))) { const z = f(m); if (z) out.push(Object.assign(z, { at: m.index, find: 1 }, g ? { back: g(m) } : {})); } };      // back: the number sentence with its missing number (*) in place
     const Q = '(?: ?\\?)? ', S = '([+−×÷])', first = (o, a, r) => (o === '+' ? mk('-', r, a) : o === '-' ? mk('-', a, r) : o === 'x' ? mk('÷', r, a) : mk('÷', a, r)), second = (o, b, r) => (o === '+' ? mk('-', r, b) : o === '-' ? mk('+', r, b) : o === 'x' ? mk('÷', r, b) : mk('x', r, b));
     const END = '(?! ?[+−×÷])', whole = z => z && (z.op !== '÷' || dec(fix(z.r)) <= 3) ? z : null;
-    miss(`(?<![+−×÷] ?)${N} ?${S}${Q}?= ?${N}${END}`, m => whole(first(OP[m[2]], val(m[1]), val(m[3]))));
-    miss(`(?<![\\d)%°] ?)(?:^|[^\\d+−×÷]) ?${S} ?${N} ?= ?${N}${END}`, m => whole(second(OP[m[1]], val(m[2]), val(m[3]))));
-    miss(`(?<![+−×÷] ?)${N} ?= ?${N} ?${S}(?! ?[\\d(])`, m => whole(first(OP[m[3]], val(m[2]), val(m[1]))));
-    miss(`(?<![+−×÷] ?)${N} ?=(?: ?\\?)? ?${S} ?${N}${END}`, m => whole(second(OP[m[2]], val(m[3]), val(m[1]))));
+    miss(`(?<![+−×÷] ?)${N} ?${S}${Q}?= ?${N}${END}`, m => whole(first(OP[m[2]], val(m[1]), val(m[3]))), m => `${m[1]} ${m[2]} * = ${m[3]}`);
+    miss(`(?<![\\d)%°] ?)(?:^|[^\\d+−×÷]) ?${S} ?${N} ?= ?${N}${END}`, m => whole(second(OP[m[1]], val(m[2]), val(m[3]))), m => `* ${m[1]} ${m[2]} = ${m[3]}`);
+    miss(`(?<![+−×÷] ?)${N} ?= ?${N} ?${S}(?! ?[\\d(])`, m => whole(first(OP[m[3]], val(m[2]), val(m[1]))), m => `${m[1]} = ${m[2]} ${m[3]} *`);
+    miss(`(?<![+−×÷] ?)${N} ?=(?: ?\\?)? ?${S} ?${N}${END}`, m => whole(second(OP[m[2]], val(m[3]), val(m[1]))), m => `${m[1]} = * ${m[2]} ${m[3]}`);
     // 9 + 1 + ? = 17
     miss(`${N}((?: ?\\+ ?${N})+) ?\\+${Q}?= ?${N}${END}`, m => mk('-', m[4], fix([m[1], ...(m[2].match(/[\d.]+/g) || [])].reduce((a, v) => a + val(v), 0))));
     // 19.175 = 19 + 0.1 + 0.07 + ?
@@ -167,7 +168,21 @@
     const best = (l, f) => { let b = null, s = -1; l.forEach(z => { const c = f(z); if (c && size(z) > s) { b = c; s = size(z); } }); return b; };
     // words: the first sum with no answer yet, else the first one (a tool with several parts goes through all of them); a story in steps: its hardest sum
     const pick = (l, f) => (from === 'words' ? l.filter(z => !z.done).map(f).find(Boolean) || l.map(f).find(Boolean) || null : best(l, f));
-    return { col: pick(L, column), area: pick(md, areaOf) || fractions(words, key) || null, sums: L, from };
+    // the sums this set-up leaves out (rest: their answers, chain: they use this one's answer): tk.js says so after the last step when the tool cannot show them all
+    const rest = c => { if (!c || c.mode === 'fraction' || from === 'row') return c; const me = L.find(z => near(z.r, c.op === '+' && c.nums ? c.nums.reduce((t, v) => t + val(v), 0) : c.mode === 'divide' ? z.r : calc[c.op || 'x'](val(c.a), val(c.b))) && (c.of ? said(z) === c.of : c.mode === 'divide' ? z.op === '÷' && near(z.a, c.area) && near(z.b, c.b) : 1));
+      const o = me ? L.filter(z => z !== me && !z.done && !(near(z.r, me.r) && z.op === me.op)) : []; return o.length ? Object.assign(c, { rest: o.map(z => z.r), chain: o.some(z => near(z.a, me.r) || near(z.b, me.r)) ? 1 : 0 }) : c; };
+    return { col: rest(pick(L, column)), area: rest(pick(md, areaOf)) || fractions(words, key) || null, sums: L, from };
+  }
+
+  // the sums of a problem that are still to do ("5 × ? = 35 and ? ÷ 4 = 8"; the two sums of a story in two steps), as parts for tk.js
+  // (partsOf): the tool goes through all of them, with a blue number for each. null: one sum, or a sum this tool cannot show
+  function parts(k, P) {
+    const r = read(P), f = { column, areamodel: areaOf }[k], said1 = z => (z.nums ? z.nums.join(' + ') : said(z)); if (!f || r.from === 'row') return null;
+    if (r.from === 'key' && /\b(?:or|e\.g|example|any|ways?|not|mistake)\b/i.test(tidy(String(P.key)))) return null;      // other ways to the same answer
+    let L = r.sums.filter(z => r.from !== 'words' || !z.done); if (k === 'areamodel' && L.some(z => z.op !== 'x' && z.op !== '÷')) return null;
+    L = L.filter((z, i) => L.findIndex(y => said1(y) === said1(z)) === i); if (L.length < 2 || L.length > 6) return null;
+    const out = L.map(z => { const c = f(z), x = said1(z); return c && { x, t: x + ' =', n: (z.nums || [z.a, z.b]).map(val), v: [z.r], a: fix(z.r), lead: 'Work out.', fin: z.back ? `So ${z.back.replace('*', `<b>${big(z.r)}</b>`)}.` : '', set: [c], only: 1 }; });
+    return out.every(Boolean) ? out : null;
   }
 
   // the first and last words of a sum worked with easier numbers: 1.2 ÷ 0.4 as 12 ÷ 4, 0.9 × 0.6 as 9 × 6
@@ -182,10 +197,10 @@
   /* ---------- on the page ---------- */
   const TK = () => root.AwsajTK, ANS = '.answer, .ylist .a, .wansv';
   // the problem on screen: its words, and its printed answer or the answer the Guide tells the teacher to look for
-  function now(row) {
-    const K = TK(), none = { col: null, area: null }; if (!K || !K.probEl || !K.textOf) return none;
+  function problem(row) {
+    const K = TK(); if (!K || !K.probEl || !K.textOf) return null;
     try {
-      let el = K.probEl(), more = ''; if (!el) return none; const probEl = el;
+      let el = K.probEl(), more = ''; if (!el) return null; const probEl = el;
       // the choices of a Circle problem stand side by side with no space: "12 ÷ 3" "12 − 3"
       if (el.querySelector('.pp-circle > span')) { el = el.cloneNode(true); el.querySelectorAll('.pp-circle > span').forEach(x => x.after(document.createTextNode(' ; '))); }
       // a fraction with an empty box on top (the missing numerators) is not its bottom number: ?/9 + ?/9, never 9 + 9
@@ -198,9 +213,11 @@
         // numbers drawn in columns on the page are not in its words: the paper's own steps write the sum
         if (g && g.pans && !written(words).length && !story(words, key)) more = (g.psteps || []).map(s => s.change || '').find(c => written(c).length) || ''; }
       if (!key) key = [...document.querySelectorAll('#guideBody .g3-look .g3ok')].slice(0, 1).map(x => K.textOf(x, true).replace(/^\W*\u2713/, '')).join(' ').trim();
-      return read({ words: more || words, key, row: row || [] });
-    } catch (e) { return none; }
+      return { words: more || words, key, row: row || [] };
+    } catch (e) { return null; }
   }
+  const now = row => { const P = problem(row); try { return P ? read(P) : { col: null, area: null }; } catch (e) { return { col: null, area: null }; } };
+  const partsNow = k => { const P = problem(rowCfgs(topRow())); return P ? parts(k, P) : null; };
   const NAME = { col: 'column', area: 'areamodel' }, rowCfgs = top => { let l = []; try { l = JSON.parse((top && top.dataset.best) || '[]'); } catch (e) { l = []; } return (Array.isArray(l) ? l : []).concat(top ? [...top.querySelectorAll('.gbb')].map(b => b._cfg).filter(Boolean) : []); };
   const topRow = () => document.querySelector('#guide > .gbest-top, #guideBody > .gbest-top');
   // is there one to add for the problem on screen? (player.js bestTop makes a row for a problem that had no tools: homework)
@@ -223,7 +240,7 @@
   // the Tools drawer: the same numbers when the lesson has no set-up of its own (tk.js setupFor)
   const setup = key => { const w = key === 'column' ? 'col' : key === 'areamodel' ? 'area' : null; return w ? now(rowCfgs(topRow()))[w] : null; };
 
-  const A = { read, written, story, of, now, any, join, setup };
+  const A = { read, written, story, parts, partsNow, of, now, any, join, setup };
   if (typeof module !== 'undefined' && module.exports) { module.exports = A; return; }
   root.AwsajAlways = A;
 })(typeof window !== 'undefined' ? window : this);

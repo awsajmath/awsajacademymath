@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many dots are there?",
    "look_for": {
     "right": "1: 8 · 2: 39 · 3: 12 · 4: 15",
@@ -43,7 +43,7 @@
    "ask": "Which balloon is higher?",
    "look_for": {
     "right": "5: the red balloon · 6: under · 7: left",
-    "mistake": "A: circles the blue: thinks lower is higher."
+    "mistake": "5: circles the blue: thinks lower is higher."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Is the circle left or right?",
    "look_for": {
     "right": "5: the red balloon · 6: under · 7: left",
-    "mistake": "C: says right: mixes up left and right."
+    "mistake": "7: says right: mixes up left and right."
    }
   },
   {

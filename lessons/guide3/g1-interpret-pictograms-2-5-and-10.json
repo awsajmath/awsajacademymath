@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 2?",
+   "ask": "How many children does 1 circle show?",
    "look_for": {
     "right": "30 − 20 = 10 fewer",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Writes 1: counts 1 circle, not 10 children."
    }
   },
   {

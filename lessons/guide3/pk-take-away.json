@@ -1,7 +1,7 @@
 {"slug": "pk-take-away",
  "slides": [
   {"n": 1, "say": "Today we take away and find how many are left.", "ask": "What happens when we take away?", "look_for": {"right": "The group gets smaller.", "mistake": "Thinks the group gets bigger, like adding."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many counters are there?", "look_for": {"right": "1: 7 · 2: the full glass · 3: 13 · 4: 30", "mistake": "Counts a counter twice and says 8."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many counters are there?", "look_for": {"right": "1: 7 · 2: the full glass · 3: 13 · 4: 30", "mistake": "Counts a counter twice and says 8."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes after 29?", "look_for": {"right": "1: 7 · 2: the full glass · 3: 13 · 4: 30", "mistake": "Circles 20: goes back to the start of the twenties."}},
   {"n": 4, "say": "Today we take away and say how many are left.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find how many were added.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "How many buns are there?", "look_for": {"right": "5: 7 · 6: the hand with 4 fingers", "mistake": "Touches a bun twice and circles 8."}},

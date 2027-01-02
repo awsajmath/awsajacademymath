@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 boxes on your page.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "Which one is lighter?",
    "look_for": {
     "right": "1: 6 · 2: the feather (its side is up) · 3: the tree in the middle, at the top · 4: 9",

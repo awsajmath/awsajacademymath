@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "What number comes after 6?",
    "look_for": {
     "right": "1: 7 · 2: the circle · 3: the top pencil · 4: the book",
@@ -52,7 +52,7 @@
    "ask": "How many cubes are there?",
    "look_for": {
     "right": "5: 5 · 6: 6 · 7: 4",
-    "mistake": "Says 5 for C: counts a cube twice."
+    "mistake": "7: says 5 (counts a cube twice)."
    }
   },
   {

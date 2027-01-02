@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many stars are there?",
    "look_for": {
     "right": "1: 7 · 2: the triangle (on the right) · 3: 20 · 4: 70",
@@ -52,7 +52,7 @@
    "ask": "What is the other part?",
    "look_for": {
     "right": "5: 6 · 6: 5 · 7: 1",
-    "mistake": "C: writes 7, adds 4 and 3."
+    "mistake": "7: writes 7, adds 4 and 3."
    }
   },
   {

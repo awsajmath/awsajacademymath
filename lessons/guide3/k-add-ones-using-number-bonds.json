@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many dots are there?",
    "look_for": {
     "right": "1: 9 · 2: 14, 15 · 3: 2 · 4: the triangle (in the middle)",
@@ -52,7 +52,7 @@
    "ask": "How many in all?",
    "look_for": {
     "right": "5: 9 · 6: 4 · 7: 15",
-    "mistake": "Says 6 for C: counts the full ten frame as 1."
+    "mistake": "7: says 6 (counts the full ten frame as 1)."
    }
   },
   {

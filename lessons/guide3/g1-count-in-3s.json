@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 2?",
+   "ask": "What number comes after 3 when we count in 3s?",
    "look_for": {
     "right": "6, 9, 12",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Counts on in 1s: writes 4, 5, 6."
    }
   },
   {
@@ -211,10 +211,10 @@
   {
    "n": 24,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 3?",
+   "ask": "What is 3 more than 6?",
    "look_for": {
     "right": "9, 12, 15, 18",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Counts on in 1s: writes 7, 8, 9, 10."
    }
   },
   {

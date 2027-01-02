@@ -95,6 +95,8 @@
 .fdw .fdmix .mixrow .ex{margin-left:auto;font-size:19px;padding:2px 10px;min-height:0}
 .fdw .fdmix.two{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px}.fdw .fdmix.two>.fdk,.fdw .fdmix.two>.fds{grid-column:1/-1}.fdw .fdmix.two .mixrow{min-width:0}.fdw .fdmix.two .mixrow .ex{min-width:0;font-size:17px;flex:none}.fdw .fdl:has(.nftd){gap:10px}.fdw .fdl .nftd,.fdw .fdl:has(.nftd) .nftopic{margin-top:0!important}
 @media (max-height:800px){.fdw .fdl:has(.nftd){padding-top:12px;gap:8px}.fdw .fdl:has(.nftd) .fdgo{min-height:66px}.fdw .fdmix.two .mixrow b{font-size:14px;line-height:1.15}.fdw .fdmix.two .mixrow{padding-top:3px;padding-bottom:3px;min-height:0;margin:0}}
+/* a short screen (a Chromebook): the topic box stays one row, so Start does not cut it (AF-21) */
+@media (max-height:800px){.fdw .nftopic{gap:12px!important;padding:7px 12px!important}.fdw .nftopic b{font-size:18px!important;line-height:1.15!important}.fdw .nftopic .kick{font-size:12px;letter-spacing:.04em;white-space:nowrap}.fdw .nftopic .ex{font-size:19px;flex:none}.fdw .nftopic .b{flex:none;padding:0 12px;font-size:14px;min-height:42px}}
 /* the skills, today's skill and the topic scroll in their own box, so Start is always in sight under them and never over them */
 .fdw .fdl>*{flex:none}.fdw .fdl>.fdsc{flex:1 1 auto;min-height:110px;overflow:auto;display:flex;flex-direction:column;gap:12px;padding:0 6px 5px 0}.fdw .fdsc>*{flex:none}.fdw .fdl:has(.nftd) .fdsc{gap:10px}
 @media (max-height:800px){.fdw .fdl{padding-top:12px;padding-bottom:10px;gap:8px}.fdw .fdgo{min-height:66px}.fdw .fdnote{display:none}}

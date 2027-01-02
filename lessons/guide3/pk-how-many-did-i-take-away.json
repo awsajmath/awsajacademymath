@@ -1,7 +1,7 @@
 {"slug": "pk-how-many-did-i-take-away",
  "slides": [
   {"n": 1, "say": "Today we find how many were taken away.", "ask": "What does taken away mean?", "look_for": {"right": "Taken away means moved out, gone.", "mistake": "Thinks taken away means the ones left."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many counters?", "look_for": {"right": "1: 9 · 2: the red ribbon (at the bottom) · 3: the cylinder (on the left) · 4: 21", "mistake": "Counts a counter twice and says 10."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many counters?", "look_for": {"right": "1: 9 · 2: the red ribbon (at the bottom) · 3: the cylinder (on the left) · 4: 21", "mistake": "Counts a counter twice and says 10."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes after 20?", "look_for": {"right": "1: 9 · 2: the red ribbon (at the bottom) · 3: the cylinder (on the left) · 4: 21", "mistake": "Circles 12: mixes up the digits of 21."}},
   {"n": 4, "say": "Today we find how many were taken away.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to take away and say how many are left.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "How many are left?", "look_for": {"right": "5: 4 · 6: 10", "mistake": "Circles 3: counts the ones that went."}},

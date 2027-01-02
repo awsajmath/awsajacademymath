@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many stars?",
    "look_for": {
     "right": "1: 7 · 2: the square (in the middle) · 3: 7 · 4: 18",
@@ -43,7 +43,7 @@
    "ask": "Which pencil is longer?",
    "look_for": {
     "right": "5: the top pencil · 6: 6 · 7: 8",
-    "mistake": "A: circles the thicker pencil, not the longer one."
+    "mistake": "5: circles the thicker pencil, not the longer one."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What number is missing?",
    "look_for": {
     "right": "5: the top pencil · 6: 6 · 7: 8",
-    "mistake": "C: writes 9, skips 8."
+    "mistake": "7: writes 9, skips 8."
    }
   },
   {

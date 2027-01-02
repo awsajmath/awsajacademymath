@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "Which one is the triangle?",
    "look_for": {
     "right": "1: the triangle (2nd shape) · 2: the bottom pencil · 3: 11 · 4: 10",
@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 4 and start at the star.",
+   "say": "Start with problem 1. Go as far as you can.",
    "ask": "How many do not have hats?",
    "look_for": {
     "right": "3. 5 − 2 = 3",
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we draw the other part.",
-   "ask": "What is your answer?",
+   "ask": "6 is the whole and 4 is a part. What is the other part?",
    "look_for": {
     "right": "2. 6 − 4 = 2",
     "mistake": "Drawing 6 counters."
@@ -148,16 +148,16 @@
   {
    "n": 17,
    "say": "There is nothing to count.",
-   "ask": "What is your answer?",
+   "ask": "8 is the whole and 7 is a part. What is the other part?",
    "look_for": {
     "right": "1. 8 − 7 = 1",
-    "mistake": "Writing 7 − 8 order or 15."
+    "mistake": "Writes 15: adds 8 and 7."
    }
   },
   {
    "n": 18,
    "say": "In this problem the model is upside down.",
-   "ask": "What is your answer?",
+   "ask": "Which number is the whole, 3 or 10?",
    "look_for": {
     "right": "7. 10 − 3 = 7",
     "mistake": "Writing 3 − 10."

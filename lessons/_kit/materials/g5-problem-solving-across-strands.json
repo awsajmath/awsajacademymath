@@ -100,7 +100,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Pour 2 liters of water into 250 ml cups.",
+   "example": "Pour 2 liters of water into 250 mL cups.",
    "sources": [
     "I Do (slide 10)"
    ]

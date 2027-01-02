@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many balls are there?",
    "look_for": {
     "right": "1: 8 · 2: the bottom line · 3: 5 · 4: 7",
@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Stop counting red where the color changes.",
-   "ask": "What is your answer?",
+   "ask": "How many dots are there in all?",
    "look_for": {
     "right": "4 + 3 = 7",
     "mistake": "Counting the yellow as part of the red."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "There are always 6 counters.",
-   "ask": "What is your answer?",
+   "ask": "Which 2 parts make 6?",
    "look_for": {
     "right": "Any 2, e.g. 5 + 1, 4 + 2, 3 + 3, 6 + 0",
     "mistake": "Changing the whole."

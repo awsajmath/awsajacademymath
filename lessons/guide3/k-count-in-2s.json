@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "What is 5 + 5?",
    "look_for": {
     "right": "1: 10 · 2: 10 · 3: 13 · 4: 40",
@@ -43,7 +43,7 @@
    "ask": "What number is missing?",
    "look_for": {
     "right": "5: 13 · 6: 8 · 7: 2",
-    "mistake": "A: writes 14, skips 13."
+    "mistake": "5: writes 14, skips 13."
    }
   },
   {
@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "Let's learn 3 words: pair, count in 2s and altogether.",
+   "say": "Let's learn 3 words: pair, count in 2s and in all.",
    "ask": "What does “pair” mean?",
    "look_for": {
     "right": "Pair means 2 things that go together.",
@@ -87,7 +87,7 @@
    "say": "Talk to your partner about who is right and why.",
    "ask": "How many socks in all?",
    "look_for": {
-    "right": "Dana: 12 socks altogether (6 equal groups of 2)",
+    "right": "Dana: 12 socks in all (6 equal groups of 2)",
     "mistake": "Rashid: counts the pairs, not the socks."
    }
   },
@@ -195,7 +195,7 @@
    "say": "Let's count shoes.",
    "ask": "How many shoes in all?",
    "look_for": {
-    "right": "16 shoes altogether (8 equal groups of 2)",
+    "right": "16 shoes in all (8 equal groups of 2)",
     "mistake": "Writes 8: counts the pairs, not the shoes."
    }
   },

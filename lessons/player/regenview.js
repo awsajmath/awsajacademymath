@@ -101,7 +101,7 @@
     // a group answer (sort): the numbers big and centered, wrapping onto 2 or 3 rows
     if (p.leak === 'joined') return '<div class="rg-frame" style="gap:.5em 1.1em;flex-wrap:wrap;white-space:normal;font-size:calc(' + (p.frame.length > 40 ? 18 : 24) + 'px * var(--fs, 1))">' + p.frame.split(/\s{2,}/).map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div>';
     // a statement to judge (true or false) is the focus: big and centered, wrapping onto a second line if long
-    if (p.choices) return '<div class="rg-frame" style="white-space:normal;flex-wrap:wrap;max-width:100%">' + esc(p.frame) + '</div>';
+    if (p.choices) return '<div class="rg-frame" style="white-space:normal;flex-wrap:wrap;max-width:100%">' + esc(p.frame).replace(/(\d) (?=\d+\/\d)/g, '$1\u00a0') + '</div>';
     return '<div class="rg-frame">' + esc(p.frame) + '</div>';
   }
   function inFrame(p) { return ['partition', 'compare', 'times10'].indexOf(kindOf(p)) >= 0; }

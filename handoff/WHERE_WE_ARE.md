@@ -35,7 +35,7 @@ Read this first. It replaces the "what is next" parts of `README.md`, `LATEST-4D
 
 ## Still open
 
-- **Final Audit 4.0:** step 4 of its suggested order (step 3 is done but for HF-25, HF-29, part of HF-26 and 8 of the 9 jobs in HF-16), and three choices for the owner. See `audits/audit-4-final/report.md`; the whole list is `audits/audit-4-final/all-faults.csv`.
+- **Final Audit 4.0:** step 4 is done but for: the owner's design choices (smaller phone bar, Today line, 12 px text, Ruler beside the slide, larger tool words, a second I Do in Grade 3 Two-step word problems; built on branches or commits, not merged), calendar choices (AF-03, AF-06, G35-07, G35-08, G35-11, G35-14, INT-01, INT-04, INT-10 to INT-12, INT-14, PKG2-17, SD-15), standards tags (G35-13, AF-14), the decimal point size (P23), 46 small pictures on papers (P21), 206 empty boxes on keys (P19), and the Google Forms question pictures of 5 changed questions. The report: `audits/audit-4-final/report.md`.
 - **School Drive copy:** sheets and keys changed by pull requests 662 and 663 may still be the older ones there. The PDFs are not kept in git, because they are about 3.5 GB and can be made again (`drive-export/REPORT.md`).
 - **PLAN.md:** M2 (class charts, only if wanted) and the standing rule S18.
 - **Pull requests 25 and 145** stay open on purpose. **590** holds audit notes and is not for merging.

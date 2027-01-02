@@ -138,7 +138,7 @@
   },
   {
    "n": 16,
-   "say": "Start at the star on page 4 and go as far as you can.",
+   "say": "Start with problem 1. Go as far as you can.",
    "ask": "What comes after 103?",
    "look_for": {
     "right": "104, 105, 106",

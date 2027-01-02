@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
+  "subtitle": "Multiply and divide decimals by powers of 10",
   "grade": "G5",
   "minutes": 4,
   "teacher": {
@@ -27,7 +27,7 @@
    "read_aloud": "Say: \"Find 6.3 × 10².\"",
    "ccss": "5.NBT.A.2",
    "source_lesson": {
-    "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
+    "title": "Multiply and divide decimals by powers of 10",
     "url": "lessons/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/",
     "problem": "Exit 1"
    },
@@ -50,7 +50,7 @@
    "read_aloud": "Say: \"Find 45 ÷ 10³. How many places did the digits move? Which way?\"",
    "ccss": "5.NBT.A.2",
    "source_lesson": {
-    "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
+    "title": "Multiply and divide decimals by powers of 10",
     "url": "lessons/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/",
     "problem": "Exit 2"
    },

@@ -1,7 +1,7 @@
 {"slug": "pk-continue-patterns-beyond-10-10-13",
  "slides": [
   {"n": 1, "say": "Today we count after 10.", "ask": "What comes after 10?", "look_for": {"right": "11 comes after 10.", "mistake": "Says 12: skips 11."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which shape is the cube?", "look_for": {"right": "1: the cube · 2: the full glass · 3: the top strip · 4: the ladybug with 3 and 3", "mistake": "Circles the cylinder: does not check for square faces."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "Which shape is the cube?", "look_for": {"right": "1: the cube · 2: the full glass · 3: the top strip · 4: the ladybug with 3 and 3", "mistake": "Circles the cylinder: does not check for square faces."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which ladybug shows a double?", "look_for": {"right": "1: the cube · 2: the full glass · 3: the top strip · 4: the ladybug with 3 and 3", "mistake": "Circles 3 and 2: not the same."}},
   {"n": 4, "say": "Today we say what comes after 10, 11 and 12.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to build 11, 12 and 13.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "What comes after 6, 7, 8, 9?", "look_for": {"right": "5: 10 · 6: 12", "mistake": "Circles 8: goes back."}},

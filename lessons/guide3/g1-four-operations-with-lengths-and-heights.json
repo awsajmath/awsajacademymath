@@ -43,7 +43,7 @@
    "ask": "What is 50 + 30?",
    "look_for": {
     "right": "5: 80 · 6: 3 · 7: 15",
-    "mistake": "7: writes 8, adding 3 and 5."
+    "mistake": "7: writes 11, counting on 1, not 5."
    }
   },
   {
@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 2?",
+   "ask": "18 is which number and the same number again?",
    "look_for": {
     "right": "9 cm",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Writes 36 cm: doubles 18, not halves it."
    }
   },
   {

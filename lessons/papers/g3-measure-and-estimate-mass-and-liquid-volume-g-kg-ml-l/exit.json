@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+  "subtitle": "Measure and estimate mass and liquid volume (g, kg, mL, L)",
   "grade": "G3",
   "minutes": 4,
   "teacher": {
@@ -27,7 +27,7 @@
    "read_aloud": "Say: \"Read the mass.\" Point to the picture.",
    "ccss": "3.MD.A.2",
    "source_lesson": {
-    "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+    "title": "Measure and estimate mass and liquid volume (g, kg, mL, L)",
     "url": "lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
     "problem": "Exit 1"
    },
@@ -51,7 +51,7 @@
    "read_aloud": "Say: \"Circle the better estimate for the mass of a melon.\" Point to the picture.",
    "ccss": "3.MD.A.2",
    "source_lesson": {
-    "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+    "title": "Measure and estimate mass and liquid volume (g, kg, mL, L)",
     "url": "lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
     "problem": "Exit 2"
    },

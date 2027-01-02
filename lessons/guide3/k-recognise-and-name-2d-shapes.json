@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "What comes after 49?",
    "look_for": {
     "right": "1: 50 · 2: 8 · 3: 8 · 4: 40",
@@ -43,7 +43,7 @@
    "ask": "Which shape is flat?",
    "look_for": {
     "right": "5: the green square (right) · 6: 3 · 7: 4",
-    "mistake": "A: circles the cube, thinks a cube is flat."
+    "mistake": "5: circles the cube, thinks a cube is flat."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "How many sides does this shape have?",
    "look_for": {
     "right": "5: the green square (right) · 6: 3 · 7: 4",
-    "mistake": "B: writes 4, counts the first side again."
+    "mistake": "6: writes 4, counts the first side again."
    }
   },
   {

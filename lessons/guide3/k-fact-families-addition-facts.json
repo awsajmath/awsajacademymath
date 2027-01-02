@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "What comes after 6?",
    "look_for": {
     "right": "1: 7 · 2: the top row (6) · 3: 17 · 4: 70",
@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 3 and start at the star.",
+   "say": "Start with problem 1. Go as far as you can.",
    "ask": "What is 2 + 4?",
    "look_for": {
     "right": "2 + 4 = 6",
@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "Your 2 facts must be different.",
-   "ask": "What is your answer?",
+   "ask": "Which number is the whole?",
    "look_for": {
     "right": "2 + 1 = 3 and 1 + 2 = 3",
     "mistake": "Writing 3 + 2 = 1."
@@ -138,8 +138,8 @@
   },
   {
    "n": 16,
-   "say": "In this problem we write the other 2 facts for.",
-   "ask": "What is your answer?",
+   "say": "In this problem we write 2 more facts. The whole comes first.",
+   "ask": "The whole goes first. Which number is it?",
    "look_for": {
     "right": "3 = 2 + 1 and 3 = 1 + 2",
     "mistake": "Writing 2 = 3 + 1."

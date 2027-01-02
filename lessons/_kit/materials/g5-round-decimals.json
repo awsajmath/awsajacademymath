@@ -79,7 +79,7 @@
    "type": "real",
    "print_instead": "nets printed on card",
    "used_in": "lesson",
-   "example": "Stand on 4372. Put a cone on halfway, 4350.0.",
+   "example": "Stand on 4,372. Put a cone on halfway, 4350.0.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",

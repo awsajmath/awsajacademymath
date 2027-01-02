@@ -104,7 +104,7 @@
    "Liters: add 2 and 1.",
    "So 2 + 1 = 3. The total is 3 L 900 mL."
   ],
-  "why": "We add liters with liters and milliliters with milliliters.",
+  "why": "We add milliliters with milliliters and liters with liters.",
   "say": [
    "mL with mL.",
    "Liters with liters.",
@@ -159,10 +159,10 @@
    "Liters: 3 + 2 = 5 L.",
    "So the total is 5 L 900 mL."
   ],
-  "why": "We add liters with liters and milliliters with milliliters.",
+  "why": "We add milliliters with milliliters and liters with liters.",
   "say": [
-   "Liters with liters.",
    "mL with mL.",
+   "Liters with liters.",
    "The total is 5 L 900 mL."
   ],
   "answer": "500 mL + 400 mL = 900 mL. 3 L + 2 L = 5 L. Total: 5 L 900 mL.",
@@ -217,10 +217,10 @@
    "Liters: 2 + 4 = 6 L.",
    "So the total is 6 L 500 mL."
   ],
-  "why": "We add liters with liters and milliliters with milliliters.",
+  "why": "We add milliliters with milliliters and liters with liters.",
   "say": [
-   "Liters with liters.",
    "mL with mL.",
+   "Liters with liters.",
    "The total is 6 L 500 mL."
   ],
   "answer": "300 mL + 200 mL = 500 mL. 2 L + 4 L = 6 L. Total: 6 L 500 mL.",
@@ -290,10 +290,10 @@
    "Liters: 1 + 3 = 4 L.",
    "So the total is 4 L 700 mL."
   ],
-  "why": "We add liters with liters and milliliters with milliliters.",
+  "why": "We add milliliters with milliliters and liters with liters.",
   "say": [
-   "Liters with liters.",
    "mL with mL.",
+   "Liters with liters.",
    "It is 4 L 700 mL."
   ],
   "answer": "200 mL + 500 mL = 700 mL. 1 L + 3 L = 4 L. Total: 4 L 700 mL.",

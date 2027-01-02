@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many birds are there?",
    "look_for": {
     "right": "1: 6 · 2: 18 · 3: 12 · 4: 16",
@@ -52,7 +52,7 @@
    "ask": "How many in all?",
    "look_for": {
     "right": "5: 6 · 6: the car · 7: 5",
-    "mistake": "C: writes 3: counts only one group of balls."
+    "mistake": "7: writes 3: counts only one group of balls."
    }
   },
   {

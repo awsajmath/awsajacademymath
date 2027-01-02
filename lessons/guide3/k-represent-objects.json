@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many stars are there?",
    "look_for": {
     "right": "1: 7 · 2: 4 · 3: 17 · 4: 5",
@@ -43,7 +43,7 @@
    "ask": "What number is missing?",
    "look_for": {
     "right": "5: 8 · 6: 5 · 7: 4 counters drawn",
-    "mistake": "Writes 6 for A: says the number before 7."
+    "mistake": "5: writes 6 (says the number before 7)."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "How many counters do you draw for C?",
    "look_for": {
     "right": "5: 8 · 6: 5 · 7: 4 counters drawn",
-    "mistake": "Draws 5 for C: does not stop at 4."
+    "mistake": "7: draws 5 (does not stop at 4)."
    }
   },
   {

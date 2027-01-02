@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many stars are there?",
    "look_for": {
     "right": "1: 8 · 2: 47 · 3: a) 34 · 4: 9",
@@ -129,7 +129,7 @@
   },
   {
    "n": 15,
-   "say": "Turn to your page and start at 1 star.",
+   "say": "Start with problem 1. Go as far as you can.",
    "ask": "Which sign: <, > or =?",
    "look_for": {
     "right": "32 < 35",
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "Count the bundles first.",
-   "ask": "What is your answer?",
+   "ask": "Both have 4 tens. Which has more ones?",
    "look_for": {
     "right": "46 > 43",
     "mistake": "Counting every straw."
@@ -148,16 +148,16 @@
   {
    "n": 17,
    "say": "Greater means more.",
-   "ask": "What is your answer?",
+   "ask": "Both have 2 tens. Which has more ones?",
    "look_for": {
     "right": "27",
-    "mistake": "Answers without counting or checking."
+    "mistake": "Circles 24: thinks fewer ones is greater."
    }
   },
   {
    "n": 18,
    "say": "In this problem we write 2 signs.",
-   "ask": "What is your answer?",
+   "ask": "Which has more ones, 54 or 58?",
    "look_for": {
     "right": "54 < 58 · 71 = 71",
     "mistake": "Writing < for 71 and 71."
@@ -166,7 +166,7 @@
   {
    "n": 19,
    "say": "Make it a number first.",
-   "ask": "What is your answer?",
+   "ask": "What number is 7 tens 5 ones?",
    "look_for": {
     "right": "72 < 75 (7 tens 5 ones)",
     "mistake": "Reading “7 tens 5 ones” as 12."
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Check which side has more ones.",
-   "ask": "What is your answer?",
+   "ask": "Which is greater, 8 ones or 9 ones?",
    "look_for": {
     "right": "False. 8 ones is less than 9 ones, so 38 < 39.",
-    "mistake": "Answers without counting or checking."
+    "mistake": "Circles True: thinks 8 ones is more than 9 ones."
    }
   },
   {

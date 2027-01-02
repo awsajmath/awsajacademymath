@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many counters are there?",
    "look_for": {
     "right": "1: 7 · 2: the square (3rd shape) · 3: 19 · 4: 70",
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Turn to page 4 and start at the star.",
+   "say": "Start with problem 1. Go as far as you can.",
    "ask": "How many rows of candies are there?",
    "look_for": {
     "right": "3 rows (of 4)",
@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "In this problem we find the array.",
-   "ask": "What is your answer?",
+   "ask": "Which picture has the same number in every row?",
    "look_for": {
     "right": "right (3 equal rows of 3)",
-    "mistake": "Answers without counting or checking."
+    "mistake": "Circles left: does not count each row."
    }
   },
   {

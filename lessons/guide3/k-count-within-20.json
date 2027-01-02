@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many counters on the ten frame?",
    "look_for": {
     "right": "1: 7 · 2: 7 · 3: the triangle (2nd shape) · 4: 6",

@@ -520,7 +520,7 @@
         "2.OA.A.1"
        ],
        "prompt": "There are 24 cats and 15 dogs. How many animals altogether?",
-       "form_prompt": "There are 24 cats and 15 dogs. How many animals altogether? 24 + 15 = ? ? = ___",
+       "form_prompt": "There are 24 cats and 15 dogs. How many animals altogether? 24 + 15 = ___",
        "form": "as on paper",
        "help": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
        "kind": "number",
@@ -1316,7 +1316,7 @@
         "2.OA.A.1"
        ],
        "prompt": "There are 44 cats and 15 dogs. How many animals altogether?",
-       "form_prompt": "There are 44 cats and 15 dogs. How many animals altogether? 44 + 15 = ? ? = ___",
+       "form_prompt": "There are 44 cats and 15 dogs. How many animals altogether? 44 + 15 = ___",
        "form": "as on paper",
        "help": "Say: \"There are 44 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"44 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
        "kind": "number",

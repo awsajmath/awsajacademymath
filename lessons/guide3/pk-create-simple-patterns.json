@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 boxes on your page.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many dots?",
    "look_for": {
     "right": "1: 2 · 2: the ball (third) · 3: the big ball · 4: the brick",
@@ -52,7 +52,7 @@
    "ask": "How did you copy the pattern?",
    "look_for": {
     "right": "5: the ball · 6: red, yellow, red, yellow",
-    "mistake": "B: Colors red, red, yellow, yellow: does not copy the order."
+    "mistake": "6: Colors red, red, yellow, yellow: does not copy the order."
    }
   },
   {

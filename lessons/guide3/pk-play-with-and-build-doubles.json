@@ -1,7 +1,7 @@
 {"slug": "pk-play-with-and-build-doubles",
  "slides": [
   {"n": 1, "say": "Today we build doubles.", "ask": "What is a double?", "look_for": {"right": "The same number 2 times.", "mistake": "Thinks double means 1 more."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which pencil is shorter?", "look_for": {"right": "1: 5 · 2: the square (in the middle) · 3: the top pencil (blue) · 4: 3 groups of 2", "mistake": "Circles the longer pencil."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "Which pencil is shorter?", "look_for": {"right": "1: 5 · 2: the square (in the middle) · 3: the top pencil (blue) · 4: 3 groups of 2", "mistake": "Circles the longer pencil."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many groups of 2?", "look_for": {"right": "1: 5 · 2: the square (in the middle) · 3: the top pencil (blue) · 4: 3 groups of 2", "mistake": "Says 6: counts the things, not the groups."}},
   {"n": 4, "say": "Today we build a double and say “double ___ is ___”.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to share between 2.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Which 2 towers are the same?", "look_for": {"right": "5: the first and the last towers · 6: 4", "mistake": "Circles a tower of 2 and a tower of 3."}},

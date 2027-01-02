@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many apples are there?",
    "look_for": {
     "right": "1: 6 · 2: the triangle (in the middle) · 3: 50 · 4: 60",
@@ -43,7 +43,7 @@
    "ask": "What is the other part?",
    "look_for": {
     "right": "5: 3 · 6: 5 · 7: 4",
-    "mistake": "A: writes 7, adds 5 and 2."
+    "mistake": "5: writes 7, adds 5 and 2."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is 4 equal to?",
    "look_for": {
     "right": "5: 3 · 6: 5 · 7: 4",
-    "mistake": "C: writes 5, thinks = needs a new number."
+    "mistake": "7: writes 5, thinks = needs a new number."
    }
   },
   {

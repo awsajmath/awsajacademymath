@@ -1,7 +1,7 @@
 {"slug": "pk-build-numbers-beyond-10-10-13",
  "slides": [
   {"n": 1, "say": "Today we build 11, 12 and 13.", "ask": "What is 10 and 1 more?", "look_for": {"right": "11. 11 has 10 and 1.", "mistake": "Says 10: forgets the 1 more."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "What comes next in the pattern?", "look_for": {"right": "1: the blue circle · 2: the green tower · 3: the cube · 4: 3", "mistake": "Circles red: repeats the last color."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "What comes next in the pattern?", "look_for": {"right": "1: the blue circle · 2: the green tower · 3: the cube · 4: 3", "mistake": "Circles red: repeats the last color."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many boxes are empty?", "look_for": {"right": "1: the blue circle · 2: the green tower · 3: the cube · 4: 3", "mistake": "Circles 7: counts the full boxes."}},
   {"n": 4, "say": "Today we build 11, 12 and 13.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find patterns around us.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Is the ten frame full?", "look_for": {"right": "5: 10 · 6: 9", "mistake": "Says 9: misses one counter."}},

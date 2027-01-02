@@ -43,7 +43,7 @@
    "ask": "What comes after 15 in 5s?",
    "look_for": {
     "right": "5: 20 · 6: 10 · 7: 15",
-    "mistake": "C: writes 3, counting the 5s."
+    "mistake": "7: writes 3, counting the 5s."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is 5 + 5?",
    "look_for": {
     "right": "5: 20 · 6: 10 · 7: 15",
-    "mistake": "B: writes 7, adding 2 and 5."
+    "mistake": "6: writes 7, adding 2 and 5."
    }
   },
   {

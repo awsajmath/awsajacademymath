@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Today we draw a picture graph and a bar graph with a key of 2, 5 or 10.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to read the key of a picture graph and the scale of a bar graph.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Count in 5s, 2s and 10s.",
    "ask": "What comes after 15 in 5s?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Let's check the answers together.",
    "ask": "How many riyals do 3 circles show?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "The key tells what 1 picture stands for.",
    "ask": "If 1 circle stands for 2, what do 3 circles show?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "I read the key, then count in 2s.",
    "ask": "How many circles show 8 books?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "The scale counts in 5s.",
    "ask": "Where does the bar for 20 stop?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Talk to your partner about who is right and why.",
    "ask": "Where does the orange bar stop?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Read the key: 1 circle stands for 5.",
    "ask": "How many circles show 20 children?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "The scale counts in 10s.",
    "ask": "Where does the blue bar stop?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Read the key, then draw.",
    "ask": "How many circles show 6 stickers?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Count up the scale in 2s.",
    "ask": "Where does the red bar stop?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Read the key: 1 circle stands for 10 riyals.",
    "ask": "How many circles show QR 50?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "A bigger key needs fewer circles.",
    "ask": "How many 10s make 40?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Let's check your answers.",
    "ask": "How did you use the key?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Do the exit ticket on your own.",
    "ask": "What does the scale count in?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Count up the scale in 5s.",
    "ask": "Where does the Tuesday bar stop?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Count in 5s to 45.",
    "ask": "How many circles show 45 shells?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Choose 3 numbers that add to 50. Then draw them.",
    "ask": "Do your 3 numbers add to 50?",
    "look_for": {

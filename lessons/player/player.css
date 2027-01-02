@@ -62,6 +62,8 @@ section.on{display:block}
 /* the card sits in the title bar, so it never covers the problem; longer answers go on two lines */
 .answer.long{font-size:27px;line-height:34px}.answer.xlong{font-size:20px;line-height:23px;max-width:1080px}.answer:has(.sfrac){font-size:26px;line-height:1.1}
 /* the boxes already show the whole answer: the card goes off the slide. right:auto, or right:60px stretches it back over the slide as an empty bar */
+/* a bar with Make it, See it, Write it, Know it: the answer stands under it at the right, in the free row beside the I can line */
+.bar:has(.cpa-chips)~.answer{top:115px;transform:none;padding-top:0;padding-bottom:0;z-index:4;box-shadow:-10px 0 0 #fff}.bar:has(.cpa-chips)~.answer:not(.long,.xlong,:has(.sfrac)){font-size:31px;line-height:46px}
 .answer.inbox{left:-9999px!important;right:auto!important}
 .lead{font:700 40px Andika;margin:30px 0 16px}
 .ylist{list-style:none;padding:0;margin:0}.ylist li{display:flex;align-items:center;gap:22px;font-size:32px;height:86px}

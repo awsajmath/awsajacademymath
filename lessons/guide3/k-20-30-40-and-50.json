@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many dots?",
    "look_for": {
     "right": "1: 5 · 2: the bottom ribbon · 3: 7 · 4: 17",
@@ -43,7 +43,7 @@
    "ask": "How many counters?",
    "look_for": {
     "right": "5: 10 · 6: 1 · 7: 20",
-    "mistake": "C: writes 2: thinks 2 tens is 2."
+    "mistake": "7: writes 2: thinks 2 tens is 2."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What goes in the boxes?",
    "look_for": {
     "right": "5: 10 · 6: 1 · 7: 20",
-    "mistake": "B: writes 12: counts all the counters, not full tens."
+    "mistake": "6: writes 12: counts all the counters, not full tens."
    }
   },
   {

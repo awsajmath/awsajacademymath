@@ -12,7 +12,7 @@
   },
   {
    "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
+   "say": "Do the 4 warm-up boxes.",
    "ask": "How many balls are there?",
    "look_for": {
     "right": "1: 9 · 2: 8 · 3: 8 · 4: the square (on the right)",
@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "Shorter means not as high.",
-   "ask": "What is your answer?",
+   "ask": "Which tree is not as high?",
    "look_for": {
     "right": "B",
     "mistake": "Circling the taller tree."
@@ -193,7 +193,7 @@
   {
    "n": 22,
    "say": "Circle all the words that fit, not just one.",
-   "ask": "What is your answer?",
+   "ask": "Which words fit the elephant, not the butterfly?",
    "look_for": {
     "right": "heavy, large, long",
     "mistake": "Circling only one word."

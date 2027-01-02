@@ -244,7 +244,7 @@
    "3 tenths are not enough to take away 8 tenths.",
    "Exchange 1 whole for 10 tenths: 1 whole and 13 tenths.",
    "Cross out 8 tenths: 13 − 8 = 5 tenths left.",
-   "So 2 3/10 − 4/5 = 1 5/10. 1 5/10 l of juice is left."
+   "So 2 3/10 − 4/5 = 1 5/10. 1 5/10 L of juice is left."
   ],
   "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
   "say": [
@@ -252,7 +252,7 @@
    "Exchange 1 whole.",
    "13 − 8 = 5 tenths."
   ],
-  "answer": "1 5/10 l",
+  "answer": "1 5/10 L",
   "keep": [2, 3, 3, 4, 5, {"k": "frac", "items": [[10, 10, "1"], [5, 10, "5/10"]]}],
   "makePics": [-1, {"k": "bar", "rows": [{"parts": [[10, null, "o"]], "lab": "1"}, {"parts": [[1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""]]}, {"parts": [[1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""]]}]}, {"k": "bar", "rows": [{"parts": [[10, null, "o"]], "lab": "1"}, {"parts": [[1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""]]}, {"parts": [[1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""]]}, {"parts": [[1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "w", ""], [1, null, "w", ""]], "lab": "4/5"}]}, {"k": "bar", "rows": [{"parts": [[10, null, "o"]], "lab": "1"}, {"parts": [[1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", "x"], [1, null, "o", "x"], [1, null, "o", "x"], [1, null, "o", "x"], [1, null, "o", "x"]]}, {"parts": [[1, null, "o", "x"], [1, null, "o", "x"], [1, null, "o", "x"], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""], [1, null, "w", ""]]}, {"parts": [[1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "g", ""], [1, null, "w", ""], [1, null, "w", ""]], "lab": "4/5"}]}]
  },

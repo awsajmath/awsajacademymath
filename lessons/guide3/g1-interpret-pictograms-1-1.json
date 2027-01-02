@@ -43,7 +43,7 @@
    "ask": "Which is bigger, 9 or 6?",
    "look_for": {
     "right": "5: 7 · 6: 9 · 7: 3",
-    "mistake": "A: counts a circle twice and writes 8."
+    "mistake": "5: counts a circle twice and writes 8."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is 9 − 6?",
    "look_for": {
     "right": "5: 7 · 6: 9 · 7: 3",
-    "mistake": "C: writes 15, adding."
+    "mistake": "7: writes 15, adding."
    }
   },
   {
@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 2?",
+   "ask": "How many children chose purple, and how many chose blue?",
    "look_for": {
     "right": "5 − 2 = 3 more",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Writes 7: adds 5 and 2."
    }
   },
   {

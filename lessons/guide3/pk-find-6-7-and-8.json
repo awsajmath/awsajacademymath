@@ -1,7 +1,7 @@
 {"slug": "pk-find-6-7-and-8",
  "slides": [
   {"n": 1, "say": "Today we find 6, 7 and 8.", "ask": "How do we find how many?", "look_for": {"right": "Touch and count. The last number tells how many.", "mistake": "Says the numbers fast, not one for each."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots?", "look_for": {"right": "1: 4 · 2: 5 (3 and 2) · 3: the night (right) · 4: the right picture", "mistake": "Counts a dot twice and says 5."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "How many dots?", "look_for": {"right": "1: 4 · 2: 5 (3 and 2) · 3: the night (right) · 4: the right picture", "mistake": "Counts a dot twice and says 5."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How do you see 5 without counting?", "look_for": {"right": "1: 4 · 2: 5 (3 and 2) · 3: the night (right) · 4: the right picture", "mistake": "Circles the cat on the table, not under."}},
   {"n": 4, "say": "Today we find 6, 7 and 8.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find which container holds more.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "How many ducks?", "look_for": {"right": "5: 5 · 6: the middle card (5)", "mistake": "Skips a duck and says 4."}},

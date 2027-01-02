@@ -29,6 +29,8 @@ li[data-open="1"] > .ma-rh .ma-chev{transform:rotate(180deg)}
 @media (max-width:1580px){#maTop .ma-brand{display:none}#maTop [data-nav=home]{min-width:52px}#maTop [data-nav=track]>svg,#maTop [data-nav=assess]>svg,#maTop [data-nav=fluency]>svg,#maTop [data-nav=school]>svg:first-child:not(:last-child){display:none}}
 @media (max-width:1440px){#maTop{padding-left:16px !important;padding-right:16px !important;gap:6px !important}#maTop .ma-tb{padding-left:12px;padding-right:12px}}
 @media (max-width:1340px){#maTop [data-nav].ma-tb{padding-left:8px !important;padding-right:8px !important}}
+/* an iPad on its side (1180): the two text size buttons stay on the same line (Audit 4, SD-19) */
+@media (min-width:1100px) and (max-width:1240px){#maTop{padding-left:10px !important;padding-right:10px !important;gap:4px !important}#maTop [data-nav].ma-tb{padding-left:5px !important;padding-right:5px !important}#maTop .ma-tb{padding-left:7px;padding-right:7px}#maTop [data-nav=home]{min-width:44px}#maTop>*{letter-spacing:-.01em}}
 /* "You are here" breadcrumb under the top bar (Tim, 19 Dec, mockup 02 A) */
 .ma-crumbs{background:var(--paper);border-bottom:3px solid var(--ink);padding:9px 28px}
 .ma-crumbs ol{display:flex;flex-wrap:wrap;align-items:center;gap:4px 0;margin:0;padding:0;list-style:none;font-size:16px;font-weight:600;color:var(--ink)}
@@ -703,9 +705,9 @@ function MaLessonNav({ onGo }) {
 }
 function MaGradeTiles({ onGo }) {
   // re-audit 20 Dec (R07 A): the card says what the grade page says: its lessons (each block's lessons counted once, as the year
-  // strip adds them up, Standard pacing) and its domains; dark text on every card
+  // strip adds them up, Standard pacing, mixed review days left out) and its domains; dark text on every card
   const count = g => { const pg = PAC.grades[g.id]; if (!pg) return [0, 0]; const AWn = window.AwsajWhen, bl = maBlocks(pg); let n = 0;
-    bl.forEach(([b]) => { const nm = maBlockSteps(pg, b, "standard").map(st => String((st && st.n) || "").toLowerCase()); n += AWn ? AWn.distinct(nm).length : nm.length; });
+    bl.forEach(([b]) => { const nm = maBlockSteps(pg, b, "standard").map(st => String((st && st.n) || "").toLowerCase()).filter(x => !/^mixed review/.test(x)); n += AWn ? AWn.distinct(nm).length : nm.length; });
     return [n, bl.filter(([, x]) => x.kind !== "enrich").length, bl.some(([, x]) => x.kind === "domain") ? "domain" : "block"]; };
   return React.createElement("div", null,
     React.createElement("div", { id: "maTiles", style: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))", gap: 12 } },
@@ -997,7 +999,8 @@ function maGradePlan(pg, track, LU, UN) {
       if (r.st.rv) { r.why = "Review"; r.whyText = nm ? "Review of Unit: " + nm + (I ? ", taught in " + I.first.wk : "") : "A review lesson"; return; }
       if (!r.id) { r.why = "Not in a unit yet"; r.whyText = "This lesson is not matched to a unit yet"; return; }
       if (!I) { const n = (seenIn[r.id] || []).reduce((s, x) => s + blocks[x].cnt[r.id], 0);
-        r.why = "Extra lesson"; r.whyText = "From Unit: " + nm + " (" + n + (n === 1 ? " lesson" : " lessons") + " on this pacing, no unit assessments)"; return; }
+        r.why = (r.st.c || []).some(c => c.startsWith(r.id.split(".")[0].replace("G", "") + ".")) ? "Core lesson" : "Extra lesson";   // the grade's own standard is never extra (1 Jan)
+        r.whyText = "From Unit: " + nm + " (" + n + (n === 1 ? " lesson" : " lessons") + " on this pacing, no unit assessments)"; return; }
       const fb = blocks[I.first.b], lb = blocks[I.last.b];
       if (fb.bi > B.bi) { r.why = "Early start"; r.whyText = "From Unit: " + nm + " (" + maBlockName(fb) + "), taught early here"; return; }
       if (lb.bi === B.bi - 1 && !r.st.rv) { r.why = "Finishes a unit"; r.whyText = "Last lesson of Unit: " + nm + ", from " + maBlockName(lb); r.finish = true; return; }

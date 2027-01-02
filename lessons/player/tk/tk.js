@@ -1042,6 +1042,11 @@
     const ms = window.AwsajMastery && window.AwsajMastery.sum && window.AwsajMastery.sum(probKey());
     return ms && ms.fin && !planSays(p, ms.fin.replace(/^The answer is |\.$/g, '')) ? ms.fin : verdictEnd(ctx, p);
   }
+  // a set-up that works one sum of the problem and leaves others (always.js: rest) never ends as if the problem is done
+  function restEnd(ctx, p) {
+    const c = ctx.loaded || {}, t = Array.isArray(c.rest) ? planText(p) : ''; if (!t || /finish the problem/.test(t)) return '';
+    const N = numsIn(t), n = c.rest.filter(v => !N.some(k => near(k, v))).length; return !n ? '' : c.chain ? 'Now use it to finish the problem.' : n > 1 ? 'Now do the other sums.' : 'Now do the other sum.';
+  }
   // "Is Ali right?", "True or False?": the tool shows the sum, and the slide wants the word. The word comes from the answer key, never
   // from the tool's own sum, and only when the tool has shown every sum of the key ("So the answer is No, because 21 + 46 = 67, not 58.")
   function verdictEnd(ctx, p) {
@@ -1082,7 +1087,12 @@
     const c = i < 0 ? null : slide.slice(i + e[1].length + 3).match(/^\d[\d,]*(?:\.\d+)?(?:\/\d+)?(?! ?[+−×÷/\d]| \d)/);
     return t + (c && c[0] !== e[2] ? ', not ' + c[0] : '');
   }
+  // the Column method and the Area model go through every sum of a problem, not only the first one (always.js parts), when nothing else has parts for it
   function partsOf(ctx, own) {
+    const r = partsOf0(ctx, own); if (r || ctx.opts.problem != null || ctx.opts.store || ctx.opts.as || own && own.all || !probEl() || !/^(column|areamodel)$/.test(ctx.key) || !window.AwsajAlways) return r;
+    const L = window.AwsajAlways.partsNow(ctx.key); return L && !(own && L.every(o => planHas(own, o))) ? fitParts(ctx, null, L) : null;
+  }
+  function partsOf0(ctx, own) {
     if (ctx.opts.problem != null || ctx.opts.store || ctx.opts.as || own && own.all) return null;
     const el = probEl(); if (!el) return null;
     const words = textOf(el, false, true), work = probWork(el), L = partList(words, work);
@@ -1196,7 +1206,7 @@
     if (ctx.dplan) p.steps = Object.assign(p.steps.map(z => Object.create(z, { say: { get: () => slideWords(ctx, one1(z.say)), enumerable: true } })), p.steps.D0 ? { D0: p.steps.D0 } : null);
     // the part's closing line ("Yes. It makes 13.") goes after the answer, before Why; so does a Mastery story's ("The answer is
     // Hamad.", "0.6 = 6/10.") when the tool's own plan does not say the answer, or not who or what
-    const fin = ctx.dplan && (ctx.part ? ctx.part.fin || verdictEnd(ctx, ctx.dplan) : storyEnd(ctx, ctx.dplan));
+    const fin = ctx.dplan && (ctx.part ? ctx.part.fin || verdictEnd(ctx, ctx.dplan) : storyEnd(ctx, ctx.dplan) || restEnd(ctx, ctx.dplan));
     if (fin) {
       const k = p.steps.length - 1, z = p.steps[k], f = ` <span class="dm-fin">${fin.replace(/(\d+)\/(\d+)/g, (m, n, d) => fracHTML(n, d))}</span>`, put = t => { const i = t.indexOf('<span class="dm-whyl">'); return i < 0 ? t + f : t.slice(0, i) + f + t.slice(i); };
       p.steps[k] = Object.create(z, { say: { get: () => put(z.say), enumerable: true } });      // the fraction tools' words are made when they are read

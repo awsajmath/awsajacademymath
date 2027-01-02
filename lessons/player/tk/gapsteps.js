@@ -25,8 +25,10 @@
     return L.length > 0 && L.every(b => Object.keys(b).length === 1); } catch (e) { return false; } };
   function plan(ctx, P) {
     if (ctx.part || !P || P.again) return null; let w = null; try { const G = here(); const k = G && pick(G, ctx.def, ctx.key, fromOf(ctx)); w = k && G[k]; } catch (e) { w = null; } const p = w && K.make(w); if (!p) return null;
+    // Try it starts with the first step of Show me to read, so the picture is the problem's own from the start (the tool's example, 4 × 3, stood beside "Put in the sides: 10")
     // all: these steps work the whole problem, so tk.js does not cut it into parts
-    const d = SM.demo(ctx, { kind: 'x-' + w.do, eq: p.eq, steps: p.steps.map((x, i) => ({ say: x.say, run: S => { S.work = w; S.dm = { wk: i }; }, mo: K.move(p, i) })) }); return d && Object.assign(d, { all: 1 });
+    const d = SM.demo(ctx, { kind: 'x-' + w.do, eq: p.eq, steps: p.steps.map((x, i) => ({ say: x.say, try: !i && p.steps.length > 1 ? false : undefined, run: S => { S.work = w; S.dm = { wk: i }; }, mo: K.move(p, i) })) }); const only = Object.keys(ctx.loaded || {}).every(k => /^(?:k|gap|_.*)$/.test(k));      // a button that is only a name: the tool's own Try it has nothing of the problem (the Bar model builder with one "?"), so these steps make it
+    return d && Object.assign(d, { all: 1 }, only ? { guide: 1 } : null);
   }
   // a tool tapped while the slide was still coming in found no steps (1 of 4,000 taps in a test): it looks once more, half a second later
   const again = ctx => { if (ctx._gap2 || ctx.part) return; ctx._gap2 = 1; setTimeout(() => { try { const G = here(); if (G && !ctx.dplan && !ctx.stp && !ctx.part && ctx.root.isConnected && ctx.opts.problem == null && !ctx.opts.store && pick(G, ctx.def, ctx.key, fromOf(ctx))) ctx.load(); } catch (e) { /* the tool stays as it is */ } }, 500); };

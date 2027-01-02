@@ -130,19 +130,19 @@
   {
    "n": 15,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 2?",
+   "ask": "Do we look for the whole or for a part?",
    "look_for": {
     "right": "68",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "mistake": "Writes 18: subtracts 25 from 43, but the whole is missing."
    }
   },
   {
    "n": 16,
    "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 3?",
+   "ask": "Which 2 ones digits are 3 apart?",
    "look_for": {
     "right": "Ones 3 apart: 43 − 20, 44 − 21, 45 − 22 … 49 − 26",
-    "mistake": "For 3 stars, picks digits that are not 3 apart."
+    "mistake": "Picks ones that add to 3, such as 1 and 2."
    }
   },
   {

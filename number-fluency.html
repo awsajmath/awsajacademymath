@@ -43,6 +43,8 @@ button{cursor:pointer}
 /* the search box needs room: the name steps aside, then the bar takes a second row */
 @media (max-width:1500px){#nfTop .logo span{display:none}}@media (max-width:1120px){#nfTop{flex-wrap:wrap}}
 .wrap{max-width:1400px;margin:0 auto;padding:22px 20px 60px}
+/* Help and Feedback stand on their own strip at the bottom, as on a strand page, so they never cover a level name (Audit 4, AF-23) */
+@media screen{.wrap{padding-bottom:84px}body::after{content:"";position:fixed;left:0;right:0;bottom:0;height:64px;background:var(--bg);border-top:1.5px solid var(--line-2);z-index:40}}
 /* poster */
 .poster{display:grid;grid-template-columns:1.35fr 1fr;border:3px solid var(--ink);border-radius:14px;overflow:hidden;box-shadow:6px 6px 0 var(--ink)}
 .pg{background:var(--gold);padding:22px 26px 20px;display:flex;flex-direction:column;gap:6px;min-width:0}

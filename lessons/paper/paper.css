@@ -57,6 +57,7 @@
 .pp-fig .pp-lit.pp-lit-old{stroke-width:3px!important;filter:none}
 .pp-fig .pp-add{opacity:0}.pp-fig .pp-add.pp-lit{opacity:1;transition:opacity .4s}
 .pp-wbox i{min-width:260px;width:auto;padding:0 14px;font-size:50px}
+.pp-wlong{max-width:100%;box-sizing:border-box}.pp-card .pp-box.pp-wlong i{height:auto;min-height:92px;padding:10px 16px;font-size:40px;line-height:1.2;text-align:center}   /* a long answer: the box grows with it */
 @keyframes ppin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.pp-step.pp-on{animation:none}}
 .pp-kd{visibility:hidden}

@@ -1,7 +1,7 @@
 {"slug": "pk-represent-1-2-and-3",
  "slides": [
   {"n": 1, "say": "Today we show 1, 2 and 3 in different ways.", "ask": "How can we show 3?", "look_for": {"right": "3 cups, 3 claps or 3 counters.", "mistake": "Thinks 3 cups and 3 claps are different numbers."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which set has more?", "look_for": {"right": "1: the blue fish (on the right) · 2: the set on the right (5 buttons) · 3: the ball · 4: the flower", "mistake": "Circles the set with fewer buttons."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes.", "ask": "Which set has more?", "look_for": {"right": "1: the blue fish (on the right) · 2: the set on the right (5 buttons) · 3: the ball · 4: the flower", "mistake": "Circles the set with fewer buttons."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which one is lighter?", "look_for": {"right": "1: the blue fish (on the right) · 2: the set on the right (5 buttons) · 3: the ball · 4: the flower", "mistake": "Circles the side that is down."}},
   {"n": 4, "say": "Today we show 1, 2 and 3 in different ways.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to see 1, 2 and 3 without counting.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "How many dots?", "look_for": {"right": "5: 3 · 6: 2", "mistake": "Shows 2 fingers for 3 dots."}},
